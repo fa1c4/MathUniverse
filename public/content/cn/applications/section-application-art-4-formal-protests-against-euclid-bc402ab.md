@@ -186,7 +186,7 @@ formula_confidence: {}
 - **Dada Manifesto — Dada Manifesto** · PDF p.970
 - **Seated Woman Book — Seated Woman with a Book** · PDF p.970
 - **Bride Stripped Bare — The Bride Stripped Bare** · PDF p.970
-- **her Bachelors，Even ( 大 Glass — by her Bachelors, Even (The Large Glass** · PDF p.970
+- **her Bachelors，Even (大 Glass — by her Bachelors, Even (The Large Glass** · PDF p.970
 
 ## 展开的原书交叉引用
 

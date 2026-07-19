@@ -148,7 +148,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.510 · `high`
 
@@ -162,9 +162,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.511 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{\mu \nu}\frac{1}{2}g^{\lambda \rho} (\partial _{\mu}g_{\rho \nu} + \partial _{\nu}g_{\mu \rho} -\partial _{\rho}g_{\mu \nu} ).
-$$
+```
 
 - **原始转写:** `μν= 12gλρ(∂μgρν + ∂νgμρ -∂ρgμν).`
 - **英文上下文:** bols Γλ μνby Here, the numbers gμνare the components of the “inverse metric” of g: that is, they are the unique solu-
@@ -197,7 +199,7 @@ $$
 $$
 
 - **原始转写:** `∇λTμν = ∂λTμν -Γσ`
-- **英文上下文:** (16) and on covariant 2-tensors by λμTσν -Γ σ λνTμσ .
+- **英文上下文:** (16) and on covariant 2-tensors by λμTσν -Γ σ λνTμσ.
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.511 · `high`
@@ -207,7 +209,7 @@ T_{\lambda \mu \sigma \nu} -Γ \sigma
 $$
 
 - **原始转写:** `λμTσν -Γ σ`
-- **英文上下文:** and on covariant 2-tensors by ∇λTμν = ∂λTμν -Γσ λνTμσ . (17)
+- **英文上下文:** and on covariant 2-tensors by ∇λTμν = ∂λTμν -Γσ λνTμσ. (17)
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.511 · `high`
@@ -237,7 +239,7 @@ $$
 
 **中文导读：** 这是“Lorentzian Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors v q at a point q as timelike , null , or spacelike and to define proper times of world lines γ(s) = (x 0 (s), x 1 (s), x 2 (s), x 3 (s)) by the formula (7), but with ⟨ γ ˙ , ˙ γ ⟩ replaced by g μν ˙ x μ x ˙ ν .
+> Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors v q at a point q as timelike, null, or spacelike and to define proper times of world lines γ(s) = (x 0 (s), x 1 (s), x 2 (s), x 3 (s)) by the formula (7), but with ⟨ γ ˙, ˙ γ ⟩ replaced by g μν ˙ x μ x ˙ ν.
 
 ### T2. 公式性陈述 · PDF p.510-511 · `medium`
 
@@ -249,7 +251,7 @@ $$
 
 **中文导读：** 这是“Lorentzian Geometry”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is the principle that the equations of physics refer to the space-time coordinates only via geometric quantities naturally associated with g .
+> It is the principle that the equations of physics refer to the space-time coordinates only via geometric quantities naturally associated with g.
 
 ### T4. 理论陈述 · PDF p.510-511 · `medium`
 
@@ -261,7 +263,7 @@ $$
 
 **中文导读：** 这是“Lorentzian Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Finally, it is important to remark that for a general metric g , the identity (18) does not imply global conservation laws (11) for “total energy” and “total momentum.” Such laws hold only if g has symmetries.
+> Finally, it is important to remark that for a general metric g, the identity (18) does not imply global conservation laws (11) for “total energy” and “total momentum.” Such laws hold only if g has symmetries.
 
 
 ## 数学概念清单

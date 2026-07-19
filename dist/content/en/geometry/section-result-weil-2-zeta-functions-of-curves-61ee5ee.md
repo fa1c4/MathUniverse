@@ -26,8 +26,7 @@ objects:
 - Foundations of Algebraic Geometry
 - abstract
 - Frobenius map
-- Bul-
-- letin of the American Mathematical Society
+- Bulletin of the American Mathematical Society
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -59,8 +58,7 @@ keywords:
 - Foundations of Algebraic Geometry
 - abstract
 - Frobenius map
-- Bul-
-- letin of the American Mathematical Society
+- Bulletin of the American Mathematical Society
 source_synopsis_en: ''
 outline: []
 parent: result-weil
@@ -203,7 +201,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Zeta Functions of Curves：complete mathematical theory card
+# Zeta Functions of Curves: complete mathematical theory card
 
 > 中文: **Zeta Functions of Curves**
 
@@ -224,25 +222,27 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.753-754; confidence `medium`
 
-Here, “plane” means F 2 q , that is, the set of all pairs (x, y) with x and y in F q .
+Here, “plane” means F 2 q, that is, the set of all pairs (x, y) with x and y in F q.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.753-754; confidence `medium`
 
-It immediately follows that a point (x, y) ∈ F 2 is a fixed point of Φ q m if and only if (x, y) ∈ F 2 q m .
+It immediately follows that a point (x, y) ∈ F 2 is a fixed point of Φ q m if and only if (x, y) ∈ F 2 q m.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.753 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x, y) =
-$$
+```
 
 - **Source transcription:** `f(x, y) =`
 - **Context:** “plane” F2defined by the same equation f(x, y) = 0. If
@@ -271,10 +271,10 @@ $$
 ### F4. definition · PDF p.753 · `high`
 
 $$
-N_{1}(C), N_{2}(C), N_{3}(C), . . .
+N_{1}(C), N_{2}(C), N_{3}(C),...
 $$
 
-- **Source transcription:** `N1(C), N2(C), N3(C), . . .`
+- **Source transcription:** `N1(C), N2(C), N3(C),...`
 - **Context:** Fqm for m ⩾1. For each m ⩾1 let us define Nm(C) to be the number of points belonging to the curve C(Fqm). try to understand. Given our plane curve C, we can define the ring
 - **Transcription note:** clean mathematical typography
 
@@ -305,17 +305,19 @@ N_{m} (C)t^{m}
 $$
 
 - **Source transcription:** `Nm(C)tm`
-- **Context:** ∞ \sum . (1)
+- **Context:** ∞ \sum. (1)
 - **Transcription note:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.753 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Z_{C}(t) =
-$$
+```
 
 - **Source transcription:** `ZC(t) =`
-- **Context:** . (1) m m=1
+- **Context:**. (1) m m=1
 - **Transcription note:** expression appears truncated
 
 ### F9. definition · PDF p.753 · `high`
@@ -410,9 +412,11 @@ $$
 
 ### F18. inequality · PDF p.754 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |N_{m} (C) -q^{m} + 1| \le 2g\intq^{m}
-$$
+```
 
 - **Source transcription:** `|Nm(C) -qm+ 1| ⩽2g\intqm`
 - **Context:** affine or projective space. Weil realized that it would is an elementary observation that this is equivalent to which are obtained by gluing together affine algebraic The next step in exploiting the geometric nature of
@@ -431,7 +435,7 @@ $$
 ### F20. mathematical-expression · PDF p.754 · `high`
 
 $$
-(x^{q m} , y^{q m} )
+(x^{q m}, y^{q m} )
 $$
 
 - **Source transcription:** `(xqm, yqm)`
@@ -511,7 +515,7 @@ $$
 ### F28. equation-or-identity · PDF p.754 · `high`
 
 $$
-(s + t)^{q m} = s^{q m} + t^{q m} , if s, t
+(s + t)^{q m} = s^{q m} + t^{q m}, \text{if} s, t
 $$
 
 - **Source transcription:** `(s + t)qm= sqm+ tqm, if s, t`
@@ -531,7 +535,7 @@ $$
 ### F30. equation-or-identity · PDF p.754 · `high`
 
 $$
-f (\Phi _{q m} (x, y)) = f(x^{q m} , y^{q m} ) = (f(x, y)) f(x, y) =^{q m} 0, then= 0,
+f (\Phi _{q m} (x, y)) = f(x^{q m}, y^{q m} ) = (f(x, y)) f(x, y) =^{q m} 0, \text{then}= 0,
 $$
 
 - **Source transcription:** `f (Φqm(x, y)) = f(xqm, yqm) = (f(x, y)) f(x, y) =qm 0, then= 0,`
@@ -573,7 +577,7 @@ $$
 
 ### T1. Formula / identity · PDF p.753-754 · `medium`
 
-However, in our geometric context we have the following equivalent and more elementary formula, which explicitly relates Z C (t) to the number of points over finite fields: ∞ ∑ N m (C) t m .
+However, in our geometric context we have the following equivalent and more elementary formula, which explicitly relates Z C (t) to the number of points over finite fields: ∞ ∑ N m (C) t m.
 
 ### T2. Theorem · PDF p.753-754 · `high`
 
@@ -581,7 +585,7 @@ The nicest form of Schmidt’s theorem applies to curves that satisfy two additi
 
 ### T3. Theorem · PDF p.753-754 · `high`
 
-It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m , then t q m = t .
+It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m, then t q m = t.
 
 
 ## Mathematical concept inventory
@@ -613,7 +617,7 @@ It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-3-3-quotients-95f999b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 753
-> on C should be considered the same. Formally, O C is simply the quotient [I.3 §3.3] ring F q [x, y]/(f(x, y)) . Artin’s basic observation was that the definition of the
+> on C should be considered the same. Formally, O C is simply the quotient [I.3 §3.3] ring F q [x, y]/(f(x, y)). Artin’s basic observation was that the definition of the
 
 ### R3. Manifolds and Differential Geometry (I.3 §6.9)
 
@@ -621,7 +625,7 @@ It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 753
-> smoothness on C , which is analogous to asking that C be a manifold [I.3 §6.9]. In order to state Schmidt’s result, recall that there is
+> smoothness on C, which is analogous to asking that C be a manifold [I.3 §6.9]. In order to state Schmidt’s result, recall that there is
 
 ### R4. Modular Arithmetic (III.58)
 
@@ -629,7 +633,7 @@ It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 754
-> a point (x, y) ∈ F 2 to the point (x q m , y q m ) . It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m , then t q m = t . Moreover, the converse holds:
+> a point (x, y) ∈ F 2 to the point (x q m, y q m). It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m, then t q m = t. Moreover, the converse holds:
 
 ### R5. Classification of Curves (IV.4 §10)
 

@@ -173,12 +173,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If T : N → N is some integer function, we say that the task has complexity at most T if there is an algorithm M that solves the task such that T M ⩽ T (i.e., T M (n) ⩽ T(n) for every n ).
+> If T : N → N is some integer function, we say that the task has complexity at most T if there is an algorithm M that solves the task such that T M ⩽ T (i.e., T M (n) ⩽ T(n) for every n).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.602 · `high`
 
@@ -202,9 +202,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.602 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n).
-$$
+```
 
 - **原始转写:** `n).`
 - **英文上下文:** an algorithm M that solves the task such that TM ⩽T efficient algorithms. Understanding it is the major goal of computational complexity theory. Here is a formal If you want to show that a computational task is not
@@ -242,9 +244,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.602 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M(x) =
-$$
+```
 
 - **原始转写:** `M(x) =`
 - **英文上下文:** nating in polynomial time, such that M(x) = 1 if and

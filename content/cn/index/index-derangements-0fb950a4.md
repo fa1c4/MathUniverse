@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.583 / book p.560
 
-> S Applying Burnside’s lemma, we may deduce that the For example, if the set A is the set of all permutations number of different colorings of U (up to G-equiva- π of {1, . . . , n} and the ith sin is having π[i] = i,lence) is 1 then |AS| = (n -|S|)!, and we get that the number of c#cycles(g), |G| derangements (permutations without fixed points) is g∈G n n n 1since an equivalence class of colorings is simply an (-1)k (n -k)! = n!
+> S Applying Burnside’s lemma, we may deduce that the For example, if the set A is the set of all permutations number of different colorings of U (up to G-equiva- π of {1,..., n} and the ith sin is having π[i] = i,lence) is 1 then |AS| = (n -|S|)!, and we get that the number of c#cycles(g), |G| derangements (permutations without fixed points) is g∈G n n n 1since an equivalence class of colorings is simply an (-1)k (n -k)! = n!
 
 ## 关联知识卡
 

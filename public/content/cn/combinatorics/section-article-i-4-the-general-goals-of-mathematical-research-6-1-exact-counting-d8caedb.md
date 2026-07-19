@@ -201,7 +201,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that between the initial R and the final L they give a walk of length 2 (k - 1 ) that starts and ends at 1 and is never less than 1.
+> This means that between the initial R and the final L they give a walk of length 2 (k - 1) that starts and ends at 1 and is never less than 1.
 
 ### D3. quadric surface
 
@@ -212,7 +212,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (iii) The number of lines in space that meet a given four lines L 1 , L 2 , L 3 , and L 4 when those four are in “general position.” (This means that they do not have special properties such as two of them being parallel or intersecting each other.) It turns out that for any three such lines, there is a subset of R 3 known as a quadric surface that contains them, and this quadric surface is unique.
+> (iii) The number of lines in space that meet a given four lines L 1, L 2, L 3, and L 4 when those four are in “general position.” (This means that they do not have special properties such as two of them being parallel or intersecting each other.) It turns out that for any three such lines, there is a subset of R 3 known as a quadric surface that contains them, and this quadric surface is unique.
 
 ### D4. Schubert calculus
 
@@ -223,7 +223,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This question can be generalized very considerably, and answered by means of a technique known as Schubert calculus .
+> This question can be generalized very considerably, and answered by means of a technique known as Schubert calculus.
 
 ### D5. partition 函数
 
@@ -234,12 +234,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The function p(n) is called the partition function .
+> The function p(n) is called the partition function.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.84 · `high`
 
@@ -263,12 +263,14 @@ $$
 
 ### F3. equation-or-identity · PDF p.84 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 W(1) = W(0)W(0) =
-$$
+```
 
 - **原始转写:** `W(1) = W(0)W(0) =`
-- **英文上下文:** This allows us to calculate the first few values of of integers a0, a1, a2, . . . , an, such that for each i the difference ai -ai-1 is either 1 or -1. For example, ier to see directly: the only possibility is RL. Then
+- **英文上下文:** This allows us to calculate the first few values of of integers a0, a1, a2,..., an, such that for each i the difference ai -ai-1 is either 1 or -1. For example, ier to see directly: the only possibility is RL. Then
 - **转写说明:** expression appears truncated
 
 ### F4. mathematical-expression · PDF p.84 · `high`
@@ -283,9 +285,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.84 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 0, 1, 2, 1, 2, 1, 0, -
-$$
+```
 
 - **原始转写:** `0, 1, 2, 1, 2, 1, 0, -`
 - **英文上下文:** 0, 1, 2, 1, 2, 1, 0, -1 is a seven-step random walk. The
@@ -294,7 +298,7 @@ $$
 ### F6. equation-or-identity · PDF p.84 · `high`
 
 $$
-W(2) = W(1)W(0) + W(0)W(1) = 2, and W(3)
+W(2) = W(1)W(0) + W(0)W(1) = 2, \text{and} W(3)
 $$
 
 - **原始转写:** `W(2) = W(1)W(0) + W(0)W(1) = 2, and W(3)`
@@ -303,9 +307,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.84 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 W(0)W(2) + W(1)W(1) + W(2)W(0) =
-$$
+```
 
 - **原始转写:** `W(0)W(2) + W(1)W(1) + W(2)W(0) =`
 - **英文上下文:** counts the number of such walks of length 6, equals 2n, since there are two choices for each step (either you add 1 or you subtract 1). our earlier calculation.
@@ -314,7 +320,7 @@ $$
 ### F8. mathematical-expression · PDF p.85 · `high`
 
 $$
-M(s^{′})
+M(s^{\\text{prime}})
 $$
 
 - **原始转写:** `M(s′)`
@@ -353,9 +359,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.85 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1+1+1+1+1+1 = 2+1+1+
-$$
+```
 
 - **原始转写:** `= 1+1+1+1+1+1 = 2+1+1+`
 - **英文上下文:** number is 11, since 6 = 1+1+1+1+1+1 = 2+1+1+
@@ -363,9 +371,11 @@ $$
 
 ### F13. definition · PDF p.85 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 31 ++1 3 = = 2 4+ +2 1+ +1 1+ =1 = 4 + 2 2+ =2+ 52 + = 1 3 =+ 6. The function1+1+1 = 3+2 p(n)+1 =
-$$
+```
 
 - **原始转写:** `31 ++1 3 = = 2 4+ +2 1+ +1 1+ =1 = 4 + 2 2+ =2+ 52 + = 1 3 =+ 6. The function1+1+1 = 3+2 p(n)+1 =`
 - **英文上下文:** integer n as a sum of positive integers. When n = 6 this number is 11, since 6 = 1+1+1+1+1+1 = 2+1+1+ is called the partition function. A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an
@@ -383,9 +393,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.85 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +^{2}(-3)^{2}+
-$$
+```
 
 - **原始转写:** `2+(-3)2+`
 - **英文上下文:** example, 12+32+42+22, 32+42+12+22, 12+(-3)2+
@@ -423,9 +435,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.85 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 s(12) = 8(1 + 2 + 3 + 6) =
-$$
+```
 
 - **原始转写:** `s(12) = 8(1 + 2 + 3 + 6) =`
 - **英文上下文:** s(12) = 8(1 + 2 + 3 + 6) = 96. The different ways are
@@ -476,7 +490,7 @@ $$
 
 **中文导读：** 这是“Exact Counting”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an approximation α(n) to p(n) that is so accurate that p(n) is always the nearest integer to α(n) .
+> A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an approximation α(n) to p(n) that is so accurate that p(n) is always the nearest integer to α(n).
 
 
 ## 数学概念清单

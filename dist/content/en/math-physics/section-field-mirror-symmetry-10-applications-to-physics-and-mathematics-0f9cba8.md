@@ -19,8 +19,7 @@ summary_en: Within “Mirror Symmetry,” this section develops applications and
 intuition: ''
 objects:
 - auxiliary
-- differ-
-- ent
+- different
 - all
 - Mirror Symmetry
 key_ideas: []
@@ -47,8 +46,7 @@ keywords:
 - 镜像对称
 - Mirror Symmetry
 - auxiliary
-- differ-
-- ent
+- different
 - all
 source_synopsis_en: ''
 outline: []
@@ -113,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Applications to Physics and Mathematics：complete mathematical theory card
+# Applications to Physics and Mathematics: complete mathematical theory card
 
 > 中文: **Applications to Physics and Mathematics**
 

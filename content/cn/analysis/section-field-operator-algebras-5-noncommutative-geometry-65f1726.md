@@ -172,7 +172,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.545 · `high`
 
@@ -236,9 +236,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.546 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(p)^ :
-$$
+```
 
 - **原始转写:** `f(p)^:`
 - **英文上下文:** derivative f′(x) relates in a very simple way to f(p)^:
@@ -247,7 +249,7 @@ $$
 ### F8. mathematical-expression · PDF p.546 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **原始转写:** `f′(x)`
@@ -256,9 +258,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.546 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 pf(p)^
-$$
+```
 
 - **原始转写:** `pf(p)^`
 - **英文上下文:** it is ipf(p)^, where i is the imaginary number
@@ -267,7 +271,7 @@ $$
 ### F10. equation-or-identity · PDF p.546 · `high`
 
 $$
-f^{′}(x) + 2f(x) = h(x), where h(x)
+f^{\\text{prime}}(x) + 2f(x) = h(x), \text{where} h(x)
 $$
 
 - **原始转写:** `f′(x) + 2f(x) = h(x), where h(x)`
@@ -276,9 +280,11 @@ $$
 
 ### F11. transform · PDF p.546 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 pf(p)^ + 2 f(p)^ =
-$$
+```
 
 - **原始转写:** `pf(p)^ + 2 f(p)^ =`
 - **英文上下文:** to its Fourier transform equation ipf(p)^ + 2 f(p)^ =
@@ -297,13 +303,13 @@ $$
 
 **中文导读：** 这是“Noncommutative Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Mirror Symmetry points on the circle can be recovered from C(S 1 ) and D by the formula d(p, q) = max {| f(p) - f(q) | : ∥ Df - fD ∥ ⩽ 1 } .
+> Mirror Symmetry points on the circle can be recovered from C(S 1) and D by the formula d(p, q) = max {| f(p) - f(q) | : ∥ Df - fD ∥ ⩽ 1}.
 
 ### T3. 定理 · PDF p.545-546 · `high`
 
 **中文导读：** 这是“Noncommutative Geometry”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We now have two kinds of “noncommutative algebraic topology,” namely K -theory and a new variant of homology called cyclic cohomology ; the connection between the two is provided by a very general index theorem.
+> We now have two kinds of “noncommutative algebraic topology,” namely K -theory and a new variant of homology called cyclic cohomology; the connection between the two is provided by a very general index theorem.
 
 ### T4. 定理 · PDF p.545-546 · `high`
 

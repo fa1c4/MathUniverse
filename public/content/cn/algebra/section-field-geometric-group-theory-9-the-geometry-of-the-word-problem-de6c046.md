@@ -190,7 +190,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The largest such area, over all closed paths of length l , is defined to be Fill M (l) .
+> The largest such area, over all closed paths of length l, is defined to be Fill M (l).
 
 ### D2. of
 
@@ -201,7 +201,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b , a , b , a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a , a - 1 .
+> The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b, a, b, a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a, a - 1.
 
 ### D3. isoperimetric inequalities
 
@@ -212,12 +212,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Results bounding the Dehn function are called isoperimetric inequalities .
+> Results bounding the Dehn function are called isoperimetric inequalities.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.468 · `medium`
 
@@ -231,9 +231,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.468 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aba^{2}b =
-$$
+```
 
 - **原始转写:** `aba2b =`
 - **英文上下文:** aba2b = 1). The equalities in the proof can be thought
@@ -292,7 +294,7 @@ $$
 ### F8. equation-or-identity · PDF p.468 · `high`
 
 $$
-Γ = ⟨A | R⟩
+Γ = \langle A | R\rangle
 $$
 
 - **原始转写:** `Γ = ⟨A | R⟩`
@@ -301,9 +303,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.468 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f, g : [0, \infty ) \to [0, \infty )
-$$
+```
 
 - **原始转写:** `f, g : [0, ∞) →[0, ∞)`
 - **英文上下文:** geometric group theory: given two monotone functions can do other than repeatedly insert or remove the given relations r ∈R. aba2b = a(b2a)ba2b = ab(baba)ab
@@ -312,7 +316,7 @@ $$
 ### F10. inequality · PDF p.468 · `high`
 
 $$
-C > 0 such that f (l) \le Cg(Cl+C)+Cl+C
+C > 0 \text{such that} f (l) \le Cg(Cl+C)+Cl+C
 $$
 
 - **原始转写:** `C > 0 such that f (l) ⩽Cg(Cl+C)+Cl+C`
@@ -331,9 +335,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.469 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, \infty ).
-$$
+```
 
 - **原始转写:** `[0, ∞).`
 - **英文上下文:** this relation to include functions from N to [0, ∞).
@@ -398,7 +404,7 @@ $$
 
 **中文导读：** 这是“The Geometry of the Word Problem”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we wish to know whether a word w equals the identity in Γ and do not have any further insight into the nature of Γ , then there is not much we can do other than repeatedly insert or remove the given relations r ∈ R .
+> If we wish to know whether a word w equals the identity in Γ and do not have any further insight into the nature of Γ, then there is not much we can do other than repeatedly insert or remove the given relations r ∈ R.
 
 ### T4. 公式性陈述 · PDF p.468-469 · `medium`
 
@@ -410,19 +416,19 @@ $$
 
 **中文导读：** 这是“The Geometry of the Word Problem”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since aba 2 b = 1 in the group Γ , we obtain a cycle in this graph if we start at the identity and go along edges labeled a , b , a , a , b , in that order (in which case we visit the vertices 1, a , ab , aba , aba 2 , aba 2 b = 1).
+> Since aba 2 b = 1 in the group Γ, we obtain a cycle in this graph if we start at the identity and go along edges labeled a, b, a, a, b, in that order (in which case we visit the vertices 1, a, ab, aba, aba 2, aba 2 b = 1).
 
 ### T6. 公式性陈述 · PDF p.468-469 · `medium`
 
 **中文导读：** 这是“The Geometry of the Word Problem”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b , a , b , a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a , a - 1 .
+> The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b, a, b, a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a, a - 1.
 
 ### T7. 公式性陈述 · PDF p.468-469 · `medium`
 
 **中文导读：** 这是“The Geometry of the Word Problem”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Thus, the difficulty of demonstrating that a word w equals the identity is intimately connected with the area of w , denoted Area (w) , which can be thought of algebraically as the smallest sequence of relations you need to insert and delete to turn w into the identity, or geometrically as the smallest number of faces you need to make a disk that fills the cycle represented by w .
+> Thus, the difficulty of demonstrating that a word w equals the identity is intimately connected with the area of w, denoted Area (w), which can be thought of algebraically as the smallest sequence of relations you need to insert and delete to turn w into the identity, or geometrically as the smallest number of faces you need to make a disk that fills the cycle represented by w.
 
 ### T8. 公式性陈述 · PDF p.468-469 · `medium`
 
@@ -434,7 +440,7 @@ $$
 
 **中文导读：** 这是“The Geometry of the Word Problem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The filling theorem relates them precisely: it states that if M is a smooth compact manifold, then Fill M (l) ≃ δ Γ (l) , where Γ is the fundamental group π 1 M of M .
+> The filling theorem relates them precisely: it states that if M is a smooth compact manifold, then Fill M (l) ≃ δ Γ (l), where Γ is the fundamental group π 1 M of M.
 
 
 ## 数学概念清单

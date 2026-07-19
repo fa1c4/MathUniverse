@@ -165,7 +165,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Curvature：complete mathematical theory card
+# Curvature: complete mathematical theory card
 
 > 中文: **曲率**
 
@@ -186,7 +186,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** positively curved
 - **Evidence:** PDF p.195; confidence `medium`
 
-Surfaces such as spheres are said to be positively curved , ones with a saddle-like shape are negatively curved , and ones like a piece of wallpaper are flat .
+Surfaces such as spheres are said to be positively curved, ones with a saddle-like shape are negatively curved, and ones like a piece of wallpaper are flat.
 
 
 ## Formulae and mathematical expressions
@@ -221,7 +221,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-ricci-flow`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 195
-> number but by the so-called Ricci tensor . See ricci flow [III.78] for more details. Curvature is one of the fundamental concepts of
+> number but by the so-called Ricci tensor. See ricci flow [III.78] for more details. Curvature is one of the fundamental concepts of
 
 ### R3. General Relativity and the Einstein Equations (IV.13)
 

@@ -143,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Complex Manifolds and Hermitian Structure：complete mathematical theory card
+# Complex Manifolds and Hermitian Structure: complete mathematical theory card
 
 > 中文: **Complex Manifolds and Hermitian Structure**
 
@@ -164,21 +164,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** “厄米 metric
 - **Evidence:** PDF p.186; confidence `high`
 
-On complex manifolds, a Hermitian inner product on the tangent spaces is called a “Hermitian metric,” and is represented in a coordinate basis by a Hermitian matrix g a b ¯ , which depends on position.
+On complex manifolds, a Hermitian inner product on the tangent spaces is called a “Hermitian metric,” and is represented in a coordinate basis by a Hermitian matrix g a b ¯, which depends on position.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.186 · `high`
 
 $$
-z = (z^{1}, . . . , z^{n})
+z = (z^{1},..., z^{n})
 $$
 
-- **Source transcription:** `z = (z1, . . . , zn)`
-- **Context:** that one can find complex coordinates z = (z1, . . . , zn)
+- **Source transcription:** `z = (z1,..., zn)`
+- **Context:** that one can find complex coordinates z = (z1,..., zn)
 - **Transcription note:** clean mathematical typography
 
 
@@ -208,7 +208,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-concept-linear-operators-3-properties-of-operators-defined-on-a-hilbert-spa-0053464`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 186
-> Hermitian inner products [III.37] represented by hermitian matrices [III.50 §3] g a b ¯ with respect to a basis e a . On complex manifolds, a Hermitian inner product
+> Hermitian inner products [III.37] represented by hermitian matrices [III.50 §3] g a b ¯ with respect to a basis e a. On complex manifolds, a Hermitian inner product
 
 
 ## Verification boundary

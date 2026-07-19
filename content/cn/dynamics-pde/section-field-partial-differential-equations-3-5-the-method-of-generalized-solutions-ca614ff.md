@@ -176,7 +176,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It was riemann [VI.49] who first had the idea of trying to use this fact to solve the Dirichlet problem: in order to find a solution u to the problem u | ∂D = u 0 , Δ u = 0 , one should find (by some means other than solving the Dirichlet problem) a function u that minimizes the Dirichlet integral while equaling u 0 on ∂D .
+> It was riemann [VI.49] who first had the idea of trying to use this fact to solve the Dirichlet problem: in order to find a solution u to the problem u | ∂D = u 0, Δ u = 0, one should find (by some means other than solving the Dirichlet problem) a function u that minimizes the Dirichlet integral while equaling u 0 on ∂D.
 
 ### D2. strictly hyperbolic
 
@@ -187,18 +187,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Today we have a satisfactory theory of global solutions to a large class of hyperbolic systems of one-dimensional “conservation laws.” These systems, for which the above-mentioned theory applies, are called strictly hyperbolic .
+> Today we have a satisfactory theory of global solutions to a large class of hyperbolic systems of one-dimensional “conservation laws.” These systems, for which the above-mentioned theory applies, are called strictly hyperbolic.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.498 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{Dr} 1
-$$
+```
 
 - **原始转写:** `Dr= 1`
 - **英文上下文:** d \sum |∇u|2=1 ∥u∥2
@@ -246,11 +248,13 @@ $$
 
 ### F6. equation-or-identity · PDF p.499 · `low`
 
-$$
-∥v∥_{C 1 (} ¯_{D)} =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `∥v∥C1( ¯D) =`
+```text
+∥v∥_{C 1 (} ¯_{D)} =
+```
+
+- **原始转写:** `∥v∥C1(¯D) =`
 - **英文上下文:** of continuously differentiable functions on D¯, where the norm of a function v is (|v(x)| + |∂v(x)|). x∈D
 - **转写说明:** expression appears truncated
 
@@ -261,14 +265,16 @@ $$
 $$
 
 - **原始转写:** `x∈D(|v(x)| + |∂v(x)|).`
-- **英文上下文:** the norm of a function v is ∥v∥C1( ¯D) = sup In particular, the Dirichlet norm ∥v∥Dr is finite when v belongs to this space. In fact, Riemann chose X =
+- **英文上下文:** the norm of a function v is ∥v∥C1(¯D) = sup In particular, the Dirichlet norm ∥v∥Dr is finite when v belongs to this space. In fact, Riemann chose X =
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.499 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial _{t}u + u\partial _{x}u =
-$$
+```
 
 - **原始转写:** `∂tu + u∂xu =`
 - **英文上下文:** tion (21). As we have seen, solutions to ∂tu + u∂xu =
@@ -361,7 +367,7 @@ $$
 
 **中文导读：** 这是“The Method of Generalized Solutions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The best way to introduce generalized solutions in PDEs and explain why they are important is through the Dirichlet principle .
+> The best way to introduce generalized solutions in PDEs and explain why they are important is through the Dirichlet principle.
 
 ### T2. 公式性陈述 · PDF p.498-500 · `medium`
 
@@ -373,7 +379,7 @@ $$
 
 **中文导读：** 这是“The Method of Generalized Solutions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Integrating this by parts (the first term with respect to t and the second with respect to x ) one obtains the following formulation: R 1 + 1 u∂ t φ + 1 R 1 + 1 u 2 ∂ x φ = 0 0 ( R 1 + 1 ). ∀ φ ∈ C ∞ It can be shown that, under additional conditions called entropy conditions , the IVP for the Burgers equation admits a unique generalized solution that is global : that is, valid for every t ∈ R .
+> Integrating this by parts (the first term with respect to t and the second with respect to x) one obtains the following formulation: R 1 + 1 u∂ t φ + 1 R 1 + 1 u 2 ∂ x φ = 0 0 (R 1 + 1). ∀ φ ∈ C ∞ It can be shown that, under additional conditions called entropy conditions, the IVP for the Burgers equation admits a unique generalized solution that is global : that is, valid for every t ∈ R.
 
 
 ## 数学概念清单

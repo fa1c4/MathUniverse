@@ -171,7 +171,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To be precise, we consider the set of all finite sequences of 0s and 1s, and we call this set I .
+> To be precise, we consider the set of all finite sequences of 0s and 1s, and we call this set I.
 
 ### D2. computes
 
@@ -182,7 +182,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If M is the Turing machine and f M is the corresponding function, then we say that M computes f M .
+> If M is the Turing machine and f M is the corresponding function, then we say that M computes f M.
 
 ### D3. computable
 
@@ -193,7 +193,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that f is computable if this is possible: that is, if there exists a Turing machine M such that the corresponding function f M is equal to f .
+> We say that f is computable if this is possible: that is, if there exists a Turing machine M such that the corresponding function f M is equal to f.
 
 ### D4. instance
 
@@ -204,7 +204,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I , we say that y is a valid solution of problem instance x if xRy .
+> We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I, we say that y is a valid solution of problem instance x if xRy.
 
 ### D5. Definition 5
 
@@ -215,7 +215,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This notation means that x is related to y in the way specified by R ; another common notation for the same thing is (x, y) ∈ R .) For example, we might let x and y be binary expansions of positive integers N and K , respectively, and say that xRy if and only if N is a composite number and K is a nontrivial factor of N .
+> (This notation means that x is related to y in the way specified by R; another common notation for the same thing is (x, y) ∈ R.) For example, we might let x and y be binary expansions of positive integers N and K, respectively, and say that xRy if and only if N is a composite number and K is a nontrivial factor of N.
 
 ### D6. computes
 
@@ -226,7 +226,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Informally, this search problem would be, “Find a nontrivial factor of N .” If M is an algorithm that computes a certain function f M : I → I , then we say that M solves the search problem R if f M (x) is a valid solution of x for every problem instance x that has a solution.
+> Informally, this search problem would be, “Find a nontrivial factor of N.” If M is an algorithm that computes a certain function f M : I → I, then we say that M solves the search problem R if f M (x) is a valid solution of x for every problem instance x that has a solution.
 
 ### D7. Definition 7
 
@@ -270,7 +270,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> When do we say that a machine M solves the decision problem S ?
+> When do we say that a machine M solves the decision problem S?
 
 ### D11. solves 问题
 
@@ -281,12 +281,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, we say that M solves the problem S if the associated function f M is a function from I to the set { 0 , 1 } such that f M (x) = 1 whenever x ∈ S and f M (x) = 0 otherwise.
+> That is, we say that M solves the problem S if the associated function f M is a function from I to the set {0, 1} such that f M (x) = 1 whenever x ∈ S and f M (x) = 0 otherwise.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.600 · `high`
 
@@ -341,7 +341,7 @@ $$
 ### F6. equation-or-identity · PDF p.601 · `high`
 
 $$
-f_{M} (x) = 1 whenever x \in S and f_{M} (x) = 0
+f_{M} (x) = 1 \text{\text{whenever}} x \in S \text{and} f_{M} (x) = 0
 $$
 
 - **原始转写:** `fM(x) = 1 whenever x ∈S and fM(x) = 0`

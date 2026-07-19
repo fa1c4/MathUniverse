@@ -186,7 +186,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is called the dispersion relation of (1): with the help of the Fourier transform it is not hard to show that every solution is a superposition of solutions of the form e i (kx - ωt) , and the dispersion relation tells us how the “wave number” k is related to the “angular frequency” ω in each of these elementary solutions.
+> This is called the dispersion relation of (1): with the help of the Fourier transform it is not hard to show that every solution is a superposition of solutions of the form e i (kx - ωt), and the dispersion relation tells us how the “wave number” k is related to the “angular frequency” ω in each of these elementary solutions.
 
 ### D2. dispersive
 
@@ -197,7 +197,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For this reason, the equation (1) is called dispersive .
+> For this reason, the equation (1) is called dispersive.
 
 ### D3. inviscid Burgers
 
@@ -208,7 +208,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Therefore, if 1 2 u(x, t) 2 ] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law .
+> Therefore, if 1 2 u(x, t) 2] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law.
 
 ### D4. 一般 conservation law
 
@@ -219,7 +219,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is known as the general conservation law .
+> This is known as the general conservation law.
 
 ### D5. Definition 5
 
@@ -246,7 +246,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.258 · `high`
 
@@ -300,9 +300,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial ^{2}u/\partial \xi \partial \eta =
-$$
+```
 
 - **原始转写:** `∂2u/∂ξ∂η =`
 - **英文上下文:** ∂2u/∂ξ∂η = 0, which clearly has the general solu-
@@ -321,7 +323,7 @@ $$
 ### F8. equation-or-identity · PDF p.259 · `high`
 
 $$
-u(\xi , \eta ) = F(\xi ) + G(\eta )
+u(\xi, \eta ) = F(\xi ) + G(\eta )
 $$
 
 - **原始转写:** `u(ξ, η) = F(ξ) + G(η)`
@@ -330,9 +332,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{2}^{2})
-$$
+```
 
 - **原始转写:** `2u2)`
 - **英文上下文:** (2) The term uux can be rewritten as (∂/∂x)(1 of t. The derivative of this function is equation (2) tells us is equal to
@@ -390,28 +394,32 @@ $$
 
 ### F15. mathematical-expression · PDF p.259 · `low`
 
-$$
-\partial x (^{1}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `∂x ( 1`
+```text
+\partial x (^{1}
+```
+
+- **原始转写:** `∂x (1`
 - **英文上下文:** ∞ ∂ 2u2) dx, -
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F16. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{-\infty 2}^{2}) dx,
-$$
+```
 
 - **原始转写:** `-∞2u2) dx,`
-- **英文上下文:** ∂ ∂x ( 1 which equals [-1 -∞. Therefore, if 1
+- **英文上下文:** ∂ ∂x (1 which equals [-1 -∞. Therefore, if 1
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F17. equation-or-identity · PDF p.259 · `high`
 
 $$
-u(x, t) =\frac{1}{2}[u_{0}(x -ct) + u_{0}(x + ct)]_{x x - + ct ct} v_{0}(\xi ) d\xi ,
+u(x, t) =\frac{1}{2}[u_{0}(x -ct) + u_{0}(x + ct)]_{x x - + ct ct} v_{0}(\xi ) d\xi,
 $$
 
 - **原始转写:** `u(x, t) =12[u0(x -ct) + u0(x + ct)] xx-+ctctv0(ξ) dξ,`
@@ -420,9 +428,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [-^{1}
-$$
+```
 
 - **原始转写:** `[-1`
 - **英文上下文:** - -∞ -∞. Therefore, if 1 2u(x, t)2]∞
@@ -430,9 +440,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x, t)_{2}^{2}]^{\infty} 1
-$$
+```
 
 - **原始转写:** `2u(x, t)2]∞ 1`
 - **英文上下文:** -∞ which equals [-1 2u(x, t)2 ∞
@@ -450,9 +462,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(u) = -(^{1}
-$$
+```
 
 - **原始转写:** `F(u) = -(1`
 - **英文上下文:** partial derivatives with respect to x. This is known as the general conservation law. For example, taking 2u2+δ2uxx) gives rise to the KdV equation.) The inviscid Burgers equation (and other conserva-
@@ -460,9 +474,11 @@ $$
 
 ### F22. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{2}^{2}+\delta ^{2}u_{xx} )
-$$
+```
 
 - **原始转写:** `2u2+δ2uxx)`
 - **英文上下文:** 2u2+δ2uxx) gives rise to the KdV equation.)
@@ -471,7 +487,7 @@ $$
 ### F23. equation-or-identity · PDF p.259 · `high`
 
 $$
-u_{0}(x) = F(x) + G(x), u^{′}
+u_{0}(x) = F(x) + G(x), u^{\\text{prime}}
 $$
 
 - **原始转写:** `u0(x) = F(x) + G(x), u′`
@@ -480,9 +496,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 cGF^{′}(x)_{′}(x) +. G^{′}(x), while v_{0}(x) = u_{t}(x, 0) = -cF^{0 ′}(x)(x) = +
-$$
+```
 
 - **原始转写:** `cGF′(x)′(x) +. G′(x), while v0(x) = ut(x, 0) = -cF0′(x)(x) = +`
 - **英文上下文:** easy exercise to derive d’Alembert’s solution using the following hint: since u0(x) = F(x) + G(x), u′ The next equation to think about is ut = -uxxx,
@@ -511,7 +529,7 @@ $$
 ### F27. equation-or-identity · PDF p.259 · `high`
 
 $$
-u_{t} = -u_{xxx} ,
+u_{t} = -u_{xxx},
 $$
 
 - **原始转写:** `ut = -uxxx,`
@@ -541,7 +559,7 @@ $$
 ### F30. equation-or-identity · PDF p.259 · `high`
 
 $$
-(d/ds)u(x(s), t(s)) = u_{x}x^{′}+ u_{t}t^{′}
+(d/ds)u(x(s), t(s)) = u_{x}x^{\\text{prime}}+ u_{t}t^{\\text{prime}}
 $$
 
 - **原始转写:** `(d/ds)u(x(s), t(s)) = uxx′+ utt′`
@@ -580,9 +598,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x, t) =
-$$
+```
 
 - **原始转写:** `u(x, t) =`
 - **英文上下文:** “plane-wave” solution of the form u(x, t) = ei(kx-ωt). If
@@ -591,7 +611,7 @@ $$
 ### F35. equation-or-identity · PDF p.259 · `high`
 
 $$
-t= x^{′}(s)
+t= x^{\\text{prime}}(s)
 $$
 
 - **原始转写:** `t= x′(s)`
@@ -601,7 +621,7 @@ $$
 ### F36. equation-or-identity · PDF p.259 · `high`
 
 $$
-t_{′}(s)= -u^{t}
+t_{\\text{prime}}(s)= -u^{t}
 $$
 
 - **原始转写:** `t′(s)= -ut`
@@ -610,9 +630,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.259 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = u(x(s), t(s)) = u_{0}(x_{0}),
-$$
+```
 
 - **原始转写:** `= u(x(s), t(s)) = u0(x0),`
 - **英文上下文:** t′(s)= -ut dx ux so the characteristic curve is a straight line of slope
@@ -621,7 +643,7 @@ $$
 ### F38. definition · PDF p.259 · `high`
 
 $$
--i\omega e^{i (kx - \omega t)} = ik^{3}e^{i (kx - \omega t)} ,
+-i\omega e^{i (kx - \omega t)} = ik^{3}e^{i (kx - \omega t)},
 $$
 
 - **原始转写:** `-iωei(kx-ωt)= ik3ei(kx-ωt),`
@@ -695,19 +717,19 @@ $$
 
 **中文导读：** 这是“Some Model Equations”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If the initial shape of the wave is u(x, 0 ) = u 0 (x) and its initial velocity is u t (x, 0 ) = v(x, 0 ) = v 0 (x) , then an easy algebraic computation gives the following very explicit formula: u(x, t) = 1 2 [u 0 (x - ct) + u 0 (x + ct)] x + ct + 1 v 0 (ξ) d ξ, 2 c x - ct known as “d’Alembert’s solution” of the Cauchy problem for the wave equation.
+> If the initial shape of the wave is u(x, 0) = u 0 (x) and its initial velocity is u t (x, 0) = v(x, 0) = v 0 (x), then an easy algebraic computation gives the following very explicit formula: u(x, t) = 1 2 [u 0 (x - ct) + u 0 (x + ct)] x + ct + 1 v 0 (ξ) d ξ, 2 c x - ct known as “d’Alembert’s solution” of the Cauchy problem for the wave equation.
 
 ### T2. 理论陈述 · PDF p.258-260 · `high`
 
 **中文导读：** 这是“Some Model Equations”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Therefore, if 1 2 u(x, t) 2 ] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law .
+> Therefore, if 1 2 u(x, t) 2] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law.
 
 ### T3. 理论陈述 · PDF p.258-260 · `high`
 
 **中文导读：** 这是“Some Model Equations”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is known as the general conservation law .
+> This is known as the general conservation law.
 
 
 ## 数学概念清单

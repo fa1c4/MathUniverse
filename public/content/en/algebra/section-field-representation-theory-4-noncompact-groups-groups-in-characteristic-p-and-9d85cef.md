@@ -146,13 +146,13 @@ formula_confidence:
   medium: 2
 ---
 
-# Noncompact Groups, Groups in Characteristic p , and Lie Algebras
+# Noncompact Groups, Groups in Characteristic p, and Lie Algebras
 
 > 中文：**非紧群、特征 p 的群与李代数**
 
 ## Overview
 
-Within “Representation Theory,” this section develops the topic's definitions, questions, examples, and conceptual relationships for “Noncompact Groups, Groups in Characteristic p , and Lie Algebras.” It is indexed as part of Algebra and connected to the source hierarchy and every explicit cross-reference detected in the book.
+Within “Representation Theory,” this section develops the topic's definitions, questions, examples, and conceptual relationships for “Noncompact Groups, Groups in Characteristic p, and Lie Algebras.” It is indexed as part of Algebra and connected to the source hierarchy and every explicit cross-reference detected in the book.
 
 ## Knowledge-map coordinates
 
@@ -172,9 +172,9 @@ Within “Representation Theory,” this section develops the topic's definition
 
 ## Direct connections
 
-- **belongs to** → **Representation Theory**: Noncompact Groups, Groups in Characteristic p , and Lie Algebras is a source-section node nested under Representation Theory.
-- **book cross-reference** → **Distributions**: The source explicitly points from Noncompact Groups, Groups in Characteristic p , and Lie Algebras to Distributions (1 aggregated occurrence).
-- **book cross-reference** → **Lie Algebras**: The source explicitly points from Noncompact Groups, Groups in Characteristic p , and Lie Algebras to Lie Algebras (1 aggregated occurrence).
+- **belongs to** → **Representation Theory**: Noncompact Groups, Groups in Characteristic p, and Lie Algebras is a source-section node nested under Representation Theory.
+- **book cross-reference** → **Distributions**: The source explicitly points from Noncompact Groups, Groups in Characteristic p, and Lie Algebras to Distributions (1 aggregated occurrence).
+- **book cross-reference** → **Lie Algebras**: The source explicitly points from Noncompact Groups, Groups in Characteristic p, and Lie Algebras to Lie Algebras (1 aggregated occurrence).
 
 ## Provenance and scope
 
@@ -182,9 +182,9 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Noncompact Groups, Groups in Characteristic p , and Lie Algebras：complete mathematical theory card
+# Noncompact Groups, Groups in Characteristic p, and Lie Algebras: complete mathematical theory card
 
-> 中文: **Noncompact Groups, Groups in Characteristic p , and Lie Algebras**
+> 中文: **Noncompact Groups, Groups in Characteristic p, and Lie Algebras**
 
 ## Source and coverage
 
@@ -203,21 +203,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Fourier
 - **Evidence:** PDF p.449-452; confidence `medium`
 
-First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x .
+First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x.
 
 ### D2. Plancherel
 
 - **Chinese term:** Plancherel
 - **Evidence:** PDF p.449-452; confidence `high`
 
-A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X .
+A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X.
 
 ### D3. can
 
 - **Chinese term:** 能够
 - **Evidence:** PDF p.449-452; confidence `medium`
 
-We can also split W s up as W + s ⊕ W - s , where W + and W - consist of the s s even and odd functions in W s , respectively.
+We can also split W s up as W + s ⊕ W - s, where W + and W - consist of the s s even and odd functions in W s, respectively.
 
 ### D4. infinitesimal
 
@@ -229,7 +229,7 @@ To make this precise requires some care about what we mean by “isomorphic.” 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.449 · `high`
 
@@ -253,9 +253,11 @@ $$
 
 ### F3. definition · PDF p.449 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \chi _{\lambda}(x) =
-$$
+```
 
 - **Source transcription:** `χλ(x) =`
 - **Context:** number λ we can define the function χλ by χλ(x) =
@@ -263,9 +265,11 @@ $$
 
 ### F4. definition · PDF p.449 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (\lambda )^ =
-$$
+```
 
 - **Source transcription:** `f (λ)^ =`
 - **Context:** we define the Fourier transform f^ of f by the formula f(x)e2πiλxdx. The desired decomposition of ^f (λ)e-2πiλx dλ. This, the Fourier f is then f(x) =
@@ -283,9 +287,11 @@ $$
 
 ### F6. transform · PDF p.449 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** f (λ)^ = ^f (λ)e-2πiλx dλ. This, the Fourier inversion formula, tells us that f is a weighted integral of the functions χλ. We can also think of it as some-
@@ -304,7 +310,7 @@ $$
 ### F8. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = mw_{m} ,
+\cdot w_{m} = mw_{m},
 $$
 
 - **Source transcription:** `· wm = mwm,`
@@ -314,7 +320,7 @@ $$
 ### F9. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = (m -s)w_{m + 2} ,
+\cdot w_{m} = (m -s)w_{m + 2},
 $$
 
 - **Source transcription:** `· wm = (m -s)wm+2,`
@@ -324,7 +330,7 @@ $$
 ### F10. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = (-m -s)w_{m - 2} .
+\cdot w_{m} = (-m -s)w_{m - 2}.
 $$
 
 - **Source transcription:** `· wm = (-m -s)wm-2.`
@@ -393,9 +399,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.450 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 W_{s}^{+} \oplus W\frac{-}{s}, where W +
-$$
+```
 
 - **Source transcription:** `Ws+⊕W -s, where W +`
 - **Context:** shall denote by Ws, are of this form. We can also split used an averaging process to show that reducible repand Wconsist of the
@@ -413,9 +421,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.450 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{c - a}
-$$
+```
 
 - **Source transcription:** `c -a)`
 - **Context:** they contain an invariant subspace of dimension s + 1. matrices of trace 0, with (a b sum of irreducible representations. (One can do some- Every element of Ws is a function on R2. If we restrict
@@ -443,9 +453,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.450 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** x2+ y2= 1. There is a unique extension of this from a
@@ -493,9 +505,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.451 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{1 x}
-$$
+```
 
 - **Source transcription:** `(1 x`
 - **Context:** action of Z/pZ on the space F2 pthat takes x to the 2 × 2 1 0). This is reducible, since the column vector (1
@@ -566,27 +580,27 @@ $$
 
 ### T1. Theorem · PDF p.449-452 · `high`
 
-Noncompact Groups, Groups in Characteristic p , and Lie Algebras The “character table is square” theorem focuses our attention on groups with nice conjugacy-class structure.
+Noncompact Groups, Groups in Characteristic p, and Lie Algebras The “character table is square” theorem focuses our attention on groups with nice conjugacy-class structure.
 
 ### T2. Formula / identity · PDF p.449-452 · `medium`
 
-First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x .
+First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x.
 
 ### T3. Formula / identity · PDF p.449-452 · `medium`
 
-This, the Fourier f is then f(x) = inversion formula , tells us that f is a weighted integral of the functions χ λ .
+This, the Fourier f is then f(x) = inversion formula, tells us that f is a weighted integral of the functions χ λ.
 
 ### T4. Theorem · PDF p.449-452 · `high`
 
-A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X .
+A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X.
 
 ### T5. Formula / identity · PDF p.449-452 · `medium`
 
-For those readers unfamiliar with Lie algebras, we will say only that the Lie algebra of a Lie group G keeps track of the action of elements of G that are “infinitesimally close to the identity,” and that in this case the Lie algebra sl 2 can be identified with the space of 2 × 2 matrices of trace 0, with ( a b c - a ) acting as the differential operator ( - ax - by)(∂/∂x) + ( - cx + ay)(∂/∂y) .
+For those readers unfamiliar with Lie algebras, we will say only that the Lie algebra of a Lie group G keeps track of the action of elements of G that are “infinitesimally close to the identity,” and that in this case the Lie algebra sl 2 can be identified with the space of 2 × 2 matrices of trace 0, with (a b c - a) acting as the differential operator (- ax - by)(∂/∂x) + (- cx + ay)(∂/∂y).
 
 ### T6. Formula / identity · PDF p.449-452 · `medium`
 
-For SL 2 ( R ) , the representations we have just constructed (which were subquotients of W ± s ) exhaust all the irreducible representations, 7 and there is a Plancherel formula for L 2 ( R 2 ) that tells us which ones appear in L 2 ( R 2 ) and with what multiplicity: ∞ W - 1 + i t e i t d t.
+For SL 2 (R), the representations we have just constructed (which were subquotients of W ± s) exhaust all the irreducible representations, 7 and there is a Plancherel formula for L 2 (R 2) that tells us which ones appear in L 2 (R 2) and with what multiplicity: ∞ W - 1 + i t e i t d t.
 
 ### T7. Theorem · PDF p.449-452 · `high`
 
@@ -602,11 +616,11 @@ However, as before, there are only finitely many irreducible representations, so
 
 ### T10. Theorem · PDF p.449-452 · `high`
 
-Brauer proved just such a theorem, pairing the characters with p -semisimple conjugacy classes in G : that is, conjugacy classes of elements whose order is not divisible by p .
+Brauer proved just such a theorem, pairing the characters with p -semisimple conjugacy classes in G : that is, conjugacy classes of elements whose order is not divisible by p.
 
 ### T11. Theorem · PDF p.449-452 · `high`
 
-Objects in this category do not necessarily decompose as a direct sum of irreducibles (one says that the category is not semisimple ), and can occur in infinite families, but irreducible objects pair offin some precise way with certain “diagonalizable” conjugacy classes in the group—there is always some kind of analogue of “the character table is square” theorem.
+Objects in this category do not necessarily decompose as a direct sum of irreducibles (one says that the category is not semisimple), and can occur in infinite families, but irreducible objects pair offin some precise way with certain “diagonalizable” conjugacy classes in the group—there is always some kind of analogue of “the character table is square” theorem.
 
 ### T12. Formula / identity · PDF p.449-452 · `medium`
 
@@ -649,7 +663,7 @@ For special classes of groups, there are partially successful general principles
 - **Graph node:** `concept-distributions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 451
-> acters are not functions on G , but only distributions [III.18]. The character of a representation determines the semisimplification of a representation ρ : that is, it
+> acters are not functions on G, but only distributions [III.18]. The character of a representation determines the semisimplification of a representation ρ : that is, it
 
 ### R2. Lie Algebras (III.48 §2)
 
@@ -657,7 +671,7 @@ For special classes of groups, there are partially successful general principles
 - **Graph node:** `section-concept-lie-theory-2-lie-algebras-520e309`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 450
-> The easiest way of analyzing the structure of W s is to compute the action of the lie algebra [III.48 §2] sl 2 . For those readers unfamiliar with Lie algebras, we will
+> The easiest way of analyzing the structure of W s is to compute the action of the lie algebra [III.48 §2] sl 2. For those readers unfamiliar with Lie algebras, we will
 
 
 ## Verification boundary

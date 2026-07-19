@@ -103,7 +103,7 @@ relations:
 
 ### PDF p.534 / book p.511
 
-> On the other hand, for a general function Hilbert’s spectral theorem led to an explosion of activf , solutions exist if and only if the single linear con- 1 ity, since integral operators arise in many different dition 0 f (y) dy = 0 is satisfied.
+> On the other hand, for a general function Hilbert’s spectral theorem led to an explosion of activf, solutions exist if and only if the single linear con- 1 ity, since integral operators arise in many different dition 0 f (y) dy = 0 is satisfied.
 
 ### PDF p.538 / book p.515
 

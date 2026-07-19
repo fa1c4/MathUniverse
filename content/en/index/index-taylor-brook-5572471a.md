@@ -93,7 +93,7 @@ relations:
 
 ### PDF p.142 / book p.119
 
-> This phrasing uses, once For example, sin x = x -x3/3! + x5/5! + · · · , a fact again, the differential notation of Leibniz, though the already known to Newton though such series are now same issues arose for Newton with a slightly different named after Newton’s disciple brook taylor [VI.16]. notational and conceptual approach.
+> This phrasing uses, once For example, sin x = x -x3/3! + x5/5! + · · ·, a fact again, the differential notation of Leibniz, though the already known to Newton though such series are now same issues arose for Newton with a slightly different named after Newton’s disciple brook taylor [VI.16]. notational and conceptual approach.
 
 ### PDF p.768 / book p.745
 

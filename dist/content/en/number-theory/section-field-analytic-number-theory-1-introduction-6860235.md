@@ -18,8 +18,7 @@ summary_en: Within “Analytic Number Theory,” this section introduces the set
   in the book.
 intuition: ''
 objects:
-- inte-
-- ger
+- integer
 - prime numbers
 - algebraic
 - analytic
@@ -47,8 +46,7 @@ keywords:
 - IV.2 §1
 - 解析数论
 - Analytic Number Theory
-- inte-
-- ger
+- integer
 - prime numbers
 - algebraic
 - analytic
@@ -165,7 +163,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction：complete mathematical theory card
+# Introduction: complete mathematical theory card
 
 > 中文: **Introduction**
 
@@ -186,14 +184,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 素数
 - **Evidence:** PDF p.355-356; confidence `medium`
 
-These components are called prime numbers , and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
+These components are called prime numbers, and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
 
 ### D2. ger
 
 - **Chinese term:** ger
 - **Evidence:** PDF p.355-356; confidence `medium`
 
-For example, it is known that the equation x 2 + y 2 = n has an integer solution if and only if every prime of the form 4 m + 3 occurs an even number of times in the prime factorization of n .
+For example, it is known that the equation x 2 + y 2 = n has an integer solution if and only if every prime of the form 4 m + 3 occurs an even number of times in the prime factorization of n.
 
 ### D3. ger
 
@@ -212,13 +210,15 @@ We write f (x) ∼ g(x) if lim x →∞ f(x)/g(x) = 1; and also f (x) ≈ g(x) w
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.355 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 5^{2}\times 7^{2}\times 13.
-$$
+```
 
 - **Source transcription:** `= 52×72×13.`
 - **Context:** posed further: it is 49×13. That is, 15 925 = 52×72×13.
@@ -226,9 +226,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^{2} + b^{2} =
-$$
+```
 
 - **Source transcription:** `a2+ b2=`
 - **Context:** integers a and b such that a2+ b2= 13, then we can
@@ -236,9 +238,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +^{2}3^{2} =
-$$
+```
 
 - **Source transcription:** `2+32=`
 - **Context:** b = 3 works, since 22+32= 13. Multiplying these num-
@@ -246,9 +250,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +^{2} 105^{2} =
-$$
+```
 
 - **Source transcription:** `2+ 1052=`
 - **Context:** bers by 35, we obtain the solution 702+ 1052= 15 925
@@ -266,9 +272,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** no integer solutions to the equation x2+ y2= 13 475,
@@ -276,9 +284,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 5^{2} \times 7^{2} \times
-$$
+```
 
 - **Source transcription:** `= 52× 72×`
 - **Context:** since 13 475 = 52× 72× 11, and 11 appears an odd
@@ -286,9 +296,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{1} = 2, x_{2} = 3, and x_{k + 1} = x_{1}x_{2} \cdot \cdot \cdot x_{k} +
-$$
+```
 
 - **Source transcription:** `x1 = 2, x2 = 3, and xk+1 = x1x2 · · · xk +`
 - **Context:** ble to correct this deficiency by defining the sequence this article, one looks for good approximations. For the sort of quantity that one estimates in analytic numk ⩾2. Then each xk must contain at least one prime
@@ -316,9 +328,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {p^{a 1}
-$$
+```
 
 - **Source transcription:** `{pa1`
 - **Context:** those are the only primes, is the set {pa1
@@ -346,12 +360,14 @@ $$
 
 ### F14. inequality · PDF p.356 · `low`
 
-$$
-a_{1}, a_{2}, . . . , a_{k} \ge 0}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `a1, a2, . . . , ak ⩾0}`
-- **Context:** a1, a2, . . . , ak ⩾0}. But, as Euler observed, this implies
+```text
+a_{1}, a_{2}, . . . , a_{k} \ge 0}
+```
+
+- **Source transcription:** `a1, a2,..., ak ⩾0}`
+- **Context:** a1, a2,..., ak ⩾0}. But, as Euler observed, this implies
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F15. mathematical-expression · PDF p.356 · `high`
@@ -386,9 +402,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x)/g(x)_{x \to \infty} =
-$$
+```
 
 - **Source transcription:** `x→∞f(x)/g(x) =`
 - **Context:** large. n a positive integer also f (x) ≈g(x) when we are being a little less precise, =
@@ -409,7 +427,7 @@ $$
 
 ### T1. Theorem · PDF p.355-356 · `high`
 
-These components are called prime numbers , and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
+These components are called prime numbers, and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
 
 ### T2. Formula / identity · PDF p.355-356 · `medium`
 
@@ -453,7 +471,7 @@ For the sort of quantity that one estimates in analytic number theory, one does 
 - **Graph node:** `result-fundamental-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 355
-> components are called prime numbers , and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of
+> components are called prime numbers, and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of
 
 
 ## Verification boundary

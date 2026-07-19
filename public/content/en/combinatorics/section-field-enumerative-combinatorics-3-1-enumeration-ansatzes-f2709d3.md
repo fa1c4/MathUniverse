@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - theory
 - classification
-- enumer-
-- ation paradigms
+- enumeration paradigms
 - quasi-polynomial
 - C-recursive
 - rational
@@ -53,8 +52,7 @@ keywords:
 - Enumerative and Algebraic Combinatorics
 - theory
 - classification
-- enumer-
-- ation paradigms
+- enumeration paradigms
 - quasi-polynomial
 - C-recursive
 - rational
@@ -127,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Enumeration Ansatzes：complete mathematical theory card
+# Enumeration Ansatzes: complete mathematical theory card
 
 > 中文: **Enumeration Ansatzes**
 
@@ -148,55 +146,59 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.577-578; confidence `medium`
 
-But since “paradigm” is such a pretentious word, let us use the much humbler German word “ansatz,” which roughly means “form of solution.” Let (a n ) ∞ n = 0 be a sequence, and let ∞ ∑ a n x n f(x) = n = 0 IV.
+But since “paradigm” is such a pretentious word, let us use the much humbler German word “ansatz,” which roughly means “form of solution.” Let (a n) ∞ n = 0 be a sequence, and let ∞ ∑ a n x n f(x) = n = 0 IV.
 
 ### D2. P-recursive
 
 - **Chinese term:** P-recursive
 - **Evidence:** PDF p.577-578; confidence `medium`
 
-(iv) If a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d , where the coefficients c i (n) are polynomial in n , then it is said to be P-recursive .
+(iv) If a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d, where the coefficients c i (n) are polynomial in n, then it is said to be P-recursive.
 
 ### D3. P-recursive
 
 - **Chinese term:** P-recursive
 - **Evidence:** PDF p.577-578; confidence `medium`
 
-(For example, a n = n ! is P-recursive since we have the recurrence a n = na n - 1 .) If this is the case, then f(x) is D-finite , which means that it satisfies a linear differential equation with polynomial coefficients (in x ).
+(For example, a n = n! is P-recursive since we have the recurrence a n = na n - 1.) If this is the case, then f(x) is D-finite, which means that it satisfies a linear differential equation with polynomial coefficients (in x).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.577 · `high`
 
 $$
-(1 -P(x)x)^{d + 1} ,
+(1 -P(x)x)^{d + 1},
 $$
 
-- **Source transcription:** `(1 -P(x)x)d+1 ,`
+- **Source transcription:** `(1 -P(x)x)d+1,`
 - **Context:** we can often deduce the form of f(x) (and vice versa). (i) If an is a polynomial in n, then f(x) has the form f(x) = where P is a polynomial function and d is the
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.577 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
-- **Context:** P(x) (1 -x)d+1 , where P is a polynomial function and d is the degree of the polynomial that describes an.
+- **Context:** P(x) (1 -x)d+1, where P is a polynomial function and d is the degree of the polynomial that describes an.
 - **Transcription note:** expression appears truncated
 
 ### F3. equation-or-identity · PDF p.577 · `low`
 
-$$
-r = 0, . . . , N -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `r = 0, . . . , N -`
-- **Context:** integer N such that for each r = 0, . . . , N -1, the
+```text
+r = 0, . . . , N -
+```
+
+- **Source transcription:** `r = 0,..., N -`
+- **Context:** integer N such that for each r = 0,..., N -1, the
 - **Transcription note:** expression appears truncated
 
 ### F4. mathematical-expression · PDF p.577 · `high`
@@ -212,11 +214,11 @@ $$
 ### F5. mathematical-expression · PDF p.577 · `high`
 
 $$
-(1 -x)^{d 1} (1 -xP(x)^{2})^{d 2} (1 -x^{3})^{d 3} \cdot \cdot \cdot .
+(1 -x)^{d 1} (1 -xP(x)^{2})^{d 2} (1 -x^{3})^{d 3} \cdot \cdot \cdot.
 $$
 
 - **Source transcription:** `(1 -x)d1(1 -xP(x)2)d2(1 -x3)d3· · ·.`
-- **Context:** for some (finite) sequence of integers d1, d2, . . . and some polynomial function P, f(x) = (iii) If an is C-recursive, that is, if it satisfies a linear
+- **Context:** for some (finite) sequence of integers d1, d2,... and some polynomial function P, f(x) = (iii) If an is C-recursive, that is, if it satisfies a linear
 - **Transcription note:** clean mathematical typography
 
 ### F6. recurrence · PDF p.577 · `high`
@@ -242,7 +244,7 @@ $$
 ### F8. recurrence · PDF p.577 · `high`
 
 $$
-c_{0}(n)a_{n} = c_{1}(n)a_{n - 1} + c_{2}(n)a+ \cdot \cdot \cdot +_{n - 2} c_{d}(n)a_{n - d} ,
+c_{0}(n)a_{n} = c_{1}(n)a_{n - 1} + c_{2}(n)a+ \cdot \cdot \cdot +_{n - 2} c_{d}(n)a_{n - d},
 $$
 
 - **Source transcription:** `c0(n)an = c1(n)an-1 + c2(n)a+ · · · +n-2 cd(n)an-d,`
@@ -292,11 +294,11 @@ $$
 ### F13. mathematical-expression · PDF p.577 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **Source transcription:** `{1, . . . , n}`
-- **Context:** ber of involutions on {1, . . . , n}. (An involution is a
+- **Source transcription:** `{1,..., n}`
+- **Context:** ber of involutions on {1,..., n}. (An involution is a
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F14. recurrence · PDF p.577 · `high`
@@ -312,7 +314,7 @@ $$
 ### F15. recurrence · PDF p.577 · `high`
 
 $$
-w_{n} = w_{n - 1} + (n -1)w_{n - 2} .
+w_{n} = w_{n - 1} + (n -1)w_{n - 2}.
 $$
 
 - **Source transcription:** `wn = wn-1 + (n -1)wn-2.`
@@ -361,11 +363,13 @@ $$
 
 ### F20. mathematical-expression · PDF p.577 · `low`
 
-$$
-{1, . . . , i -1, i + 1, . . . , n -1}.)
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `{1, . . . , i -1, i + 1, . . . , n -1}.)`
+```text
+{1, . . . , i -1, i + 1, . . . , n -1}.)
+```
+
+- **Source transcription:** `{1,..., i -1, i + 1,..., n -1}.)`
 - **Context:** ways of choosing the cycle-mate, i, say, of n, and deleting the resulting cycle leaves an involution of the n -2
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 

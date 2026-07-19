@@ -104,12 +104,10 @@ keywords:
 - condition
 - initial time surface
 - Cauchy problem
-- initial value prob-
-- lem
+- initial value problem
 - scalar
 - system
-- initial con-
-- ditions
+- initial conditions
 - initial data
 - data
 - future
@@ -117,8 +115,7 @@ keywords:
 - matrix
 - position
 - velocity
-- deter-
-- mined system
+- determined system
 - overdetermined
 - underdetermined
 - compatibility conditions
@@ -136,8 +133,7 @@ keywords:
 - control
 - control theory
 - determined
-- stochastic differen-
-- tial equations
+- stochastic differential equations
 - order
 - the euler characteristic [I
 source_synopsis_en: ''
@@ -638,7 +634,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Basic Definitions and Examples：complete mathematical theory card
+# Basic Definitions and Examples: complete mathematical theory card
 
 > 中文: **Basic Definitions and Examples**
 
@@ -666,49 +662,49 @@ Both equations are called evolution equations because they are supposed to descr
 - **Chinese term:** homogeneous 线性
 - **Evidence:** PDF p.479-484; confidence `medium`
 
-Equations that obey this property are known as homogeneous linear equations .
+Equations that obey this property are known as homogeneous linear equations.
 
 ### D3. homogeneous linear
 
 - **Chinese term:** homogeneous 线性
 - **Evidence:** PDF p.479-484; confidence `medium`
 
-If the space of solutions is an affine space (that is, a translate of a vector space) rather than a vector space, we say that the PDE is an inhomogeneous linear equation ; a good example is Poisson’s equation : Δ u = f, (6) where f : R 3 → R is a function that is given to us and u : R 3 → R is the unknown function.
+If the space of solutions is an affine space (that is, a translate of a vector space) rather than a vector space, we say that the PDE is an inhomogeneous linear equation; a good example is Poisson’s equation : Δ u = f, (6) where f : R 3 → R is a function that is given to us and u : R 3 → R is the unknown function.
 
 ### D4. homogeneous linear
 
 - **Chinese term:** homogeneous 线性
 - **Evidence:** PDF p.479-484; confidence `medium`
 
-Equations that are neither homogeneous linear nor inhomogeneous linear are known as nonlinear .
+Equations that are neither homogeneous linear nor inhomogeneous linear are known as nonlinear.
 
 ### D5. differential operator
 
 - **Chinese term:** differential 算子
 - **Evidence:** PDF p.479-484; confidence `medium`
 
-This means that they can be expressed in the form P [u] = 0 , (8) where P is a differential operator that involves linear combinations, with constant real or complex coefficients, of mixed partial derivatives of u .
+This means that they can be expressed in the form P [u] = 0, (8) where P is a differential operator that involves linear combinations, with constant real or complex coefficients, of mixed partial derivatives of u.
 
 ### D6. constant-coefficient linear differential
 
 - **Chinese term:** constant-coefficient 线性 differential
 - **Evidence:** PDF p.479-484; confidence `medium`
 
-(Such operators are called constant-coefficient linear differential operators .) For instance, in the case of the Laplace equation (1), P is simply the Laplacian Δ , while for the wave equation (3), P is the d’Alembertian P = □ = - ∂ 2 t + ∂ 2 1 + ∂ 2 2 + ∂ 2 3 .
+(Such operators are called constant-coefficient linear differential operators.) For instance, in the case of the Laplace equation (1), P is simply the Laplacian Δ, while for the wave equation (3), P is the d’Alembertian P = □ = - ∂ 2 t + ∂ 2 1 + ∂ 2 2 + ∂ 2 3.
 
 ### D7. Definition 7
 
 - **Chinese term:** Definition 7
 - **Evidence:** PDF p.479-484; confidence `medium`
 
-Roughly speaking, this means that if you translate a function u , then you translate P u in the same way.
+Roughly speaking, this means that if you translate a function u, then you translate P u in the same way.
 
 ### D8. and
 
 - **Chinese term:** 与
 - **Evidence:** PDF p.479-484; confidence `high`
 
-More precisely, if v(x) is defined to be u(x - a) (so the value of u at x becomes the value of v at x + a ; note that x and a belong to R 3 here), then P v(x) is equal to P u(x - a) .
+More precisely, if v(x) is defined to be u(x - a) (so the value of u at x becomes the value of v at x + a; note that x and a belong to R 3 here), then P v(x) is equal to P u(x - a).
 
 ### D9. and
 
@@ -722,7 +718,7 @@ A symmetry of a PDE is any invertible operation T : u ↦ T(u) from functions to
 - **Chinese term:** Poincaré 变换
 - **Evidence:** PDF p.479-484; confidence `medium`
 
-This means that the Laplacian commutes with all the rigid motions of the Euclidean space R 3 , while the d’Alembertian commutes with the corresponding class of Poincaré transformations of Minkowski spacetime.
+This means that the Laplacian commutes with all the rigid motions of the Euclidean space R 3, while the d’Alembertian commutes with the corresponding class of Poincaré transformations of Minkowski spacetime.
 
 ### D11. Definition 11
 
@@ -736,21 +732,21 @@ In the former case this simply means that invariance applies to all transformati
 - **Chinese term:** Galilean invariant
 - **Evidence:** PDF p.479-484; confidence `medium`
 
-They are also ∈ Galilean invariant , which means, in the particular case of the Schrödinger equation (4), that whenever u = u(t, x) is a solution so is the function u v (t, x) = e i (x · v) e i t | v | 2 (t, x - vt) for any vector v ∈ R 3 .
+They are also ∈ Galilean invariant, which means, in the particular case of the Schrödinger equation (4), that whenever u = u(t, x) is a solution so is the function u v (t, x) = e i (x · v) e i t | v | 2 (t, x - vt) for any vector v ∈ R 3.
 
 ### D13. constant-coefficient inhomogeneous linear
 
 - **Chinese term:** constant-coefficient inhomogeneous 线性
 - **Evidence:** PDF p.479-484; confidence `medium`
 
-Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear equation , which means that it takes the form P [u] = f for some constant-coefficient linear differential operator P and known function f .
+Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear equation, which means that it takes the form P [u] = f for some constant-coefficient linear differential operator P and known function f.
 
 ### D14. linear equations with variable coefficients
 
 - **Chinese term:** 线性方程变量 coefficients
 - **Evidence:** PDF p.479-484; confidence `medium`
 
-Equations like this are called linear equations with variable coefficients .
+Equations like this are called linear equations with variable coefficients.
 
 ### D15. system
 
@@ -764,7 +760,7 @@ In such cases, we say that we have a system of PDEs.
 - **Chinese term:** 系统
 - **Evidence:** PDF p.479-484; confidence `medium`
 
-It was observed by cauchy [VI.29] that a complex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1 , u 2 satisfy the system (12).
+It was observed by cauchy [VI.29] that a complex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1, u 2 satisfy the system (12).
 
 ### D17. underdetermined
 
@@ -785,19 +781,19 @@ The equation D u = ku is called the Dirac equation and it is associated with a f
 - **Chinese term:** euler characteristic [I
 - **Evidence:** PDF p.479-484; confidence `high`
 
-This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S) , which is called the euler characteristic [I.4 §2.2] of the surface S .
+This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S), which is called the euler characteristic [I.4 §2.2] of the surface S.
 
 ### D20. control theory
 
 - **Chinese term:** 控制理论
 - **Evidence:** PDF p.479-484; confidence `high`
 
-The mathematical theory dealing with these types of issues is called control theory .
+The mathematical theory dealing with these types of issues is called control theory.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.479 · `high`
 
@@ -811,9 +807,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.479 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v(t, x_{1}, x_{2}, x_{3}) =
-$$
+```
 
 - **Source transcription:** `v(t, x1, x2, x3) =`
 - **Context:** a solution of (3), for example, then v(t, x1, x2, x3) =
@@ -841,9 +839,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.479 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial _{t}u =
-$$
+```
 
 - **Source transcription:** `∂tu =`
 - **Context:** is independent of t, then ∂tu = 0, so u must satisfy (1).
@@ -901,9 +901,11 @@ $$
 
 ### F11. definition · PDF p.479 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =\Delta \partial u(x\frac{2}{1}u(x^{1}, x_{1}^{2}, x, x_{2}^{3}, x)_{3} ) + \partial ^{2}
-$$
+```
 
 - **Source transcription:** `=Δ ∂u(x12u(x1, x12, x, x23, x)3) + ∂2`
 - **Context:** that transforms functions u = u(x1, x2, x3) defined from R3to R according to the rule 2u(x1, x2, x3) + ∂2 3u(x1, x2, x3),
@@ -951,9 +953,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.479 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -\partial \frac{2}{t}u + c^{2}\Delta u -
-$$
+```
 
 - **Source transcription:** `-∂t2u + c2Δu -`
 - **Context:** A further example is the Klein-Gordon equation mc2 u = 0. (5)
@@ -1071,9 +1075,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.480 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 0.
-$$
+```
 
 - **Source transcription:** `= 0.`
 - **Context:** similar in many respects. The Laplacian is fundamen- ∂2u (7) + ∂2
@@ -1122,7 +1128,7 @@ $$
 ### F33. equation-or-identity · PDF p.480 · `high`
 
 $$
-P = (t, x_{1}, x_{2}, x_{3}) and Q(s, y_{1}, y_{2}, y_{3})
+P = (t, x_{1}, x_{2}, x_{3}) \text{and} Q(s, y_{1}, y_{2}, y_{3})
 $$
 
 - **Source transcription:** `P = (t, x1, x2, x3) and Q(s, y1, y2, y3)`
@@ -1181,9 +1187,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.481 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P[0] =
-$$
+```
 
 - **Source transcription:** `P[0] =`
 - **Context:** particular, if P[0] = 0 (as is the case in our example),
@@ -1201,9 +1209,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.481 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 e^{i (x \cdot v)} e^{i t | v | 2} (t, x-vt) u^{v}(t, x) =
-$$
+```
 
 - **Source transcription:** `ei(x·v)eit|v|2(t, x-vt) uv(t, x) =`
 - **Context:** Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear
@@ -1346,7 +1356,7 @@ P[u] =_{i = 1}
 $$
 
 - **Source transcription:** `P[u] =i=1`
-- **Context:** (1 + |∂u|2)1/2 ∂iu , where |∂u|2= (∂1u)2+(∂2u)2. Operators such as these are clearly not linear. However, because they are ulti-
+- **Context:** (1 + |∂u|2)1/2 ∂iu, where |∂u|2= (∂1u)2+(∂2u)2. Operators such as these are clearly not linear. However, because they are ulti-
 - **Transcription note:** clean mathematical typography
 
 ### F56. mathematical-expression · PDF p.481 · `high`
@@ -1356,13 +1366,13 @@ $$
 $$
 
 - **Source transcription:** `∂i(1 + |∂u|2)1/2 ∂iu`
-- **Context:** relevant operator for (7) is given by the formula \sum , P[u] =
+- **Context:** relevant operator for (7) is given by the formula \sum, P[u] =
 - **Transcription note:** clean mathematical typography
 
 ### F57. equation-or-identity · PDF p.481 · `high`
 
 $$
-n(x)\cdot \nabla _{x}u(x) = u_{1}(x) on \partial D, where n(x)
+n(x)\cdot \nabla _{x}u(x) = u_{1}(x) on \partial D, \text{where} n(x)
 $$
 
 - **Source transcription:** `n(x)·∇xu(x) = u1(x) on ∂D, where n(x)`
@@ -1411,9 +1421,11 @@ $$
 
 ### F62. definition · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{t} -\partial \frac{2}{x}u =
-$$
+```
 
 - **Source transcription:** `tu -∂x2u =`
 - **Context:** in R × (R3\ D) with a boundary condition on D. dimensional Laplacian Δ. One can define a similar type ∂1u2 -∂2u1 = 0, ∂1u1 + ∂2u2 = 0,
@@ -1491,9 +1503,11 @@ $$
 
 ### F70. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(a) = u(b) =
-$$
+```
 
 - **Source transcription:** `u(a) = u(b) =`
 - **Context:** dition u(a) = u(b) = 0 is what tells us that the two
@@ -1591,9 +1605,11 @@ $$
 
 ### F80. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{R}^{+} \times \mathbb{R}^{3} =
-$$
+```
 
 - **Source transcription:** `R+× R3=`
 - **Context:** tion fails if one replaces the future domain R+× R3=
@@ -1611,9 +1627,11 @@ $$
 
 ### F82. inequality · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {(t, x) : t < 0, x \in \mathbb{R}^{3}}. \mathbb{R}^{-} \times \mathbb{R}^{3} =
-$$
+```
 
 - **Source transcription:** `{(t, x) : t < 0, x ∈R3}. R-× R3=`
 - **Context:** tion fails if one replaces the future domain R+× R3= plex function w(x+iy) = u1(x, y)+iu2(x, y) is holoparts u1, u2 satisfy the system (12). This system can A similar formulation of the IVP holds for the Schrö-
@@ -1631,9 +1649,11 @@ $$
 
 ### F84. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{u 2}, and P
-$$
+```
 
 - **Source transcription:** `u2), and P`
 - **Context:** ∂1u1 + ∂2u2 = 0, (12) ∂2). ∂1
@@ -1641,9 +1661,11 @@ $$
 
 ### F85. matrix · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{- \partial 2 \partial 1}
-$$
+```
 
 - **Source transcription:** `(-∂2 ∂1`
 - **Context:** not a scalar differential operator, but rather a matrix of the wave equation (3) we need to specify not just the initial position u(0, x) = u0(x) on the initial time sur- The system (12) contains two equations and two
@@ -1651,9 +1673,11 @@ $$
 
 ### F86. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{\partial 2}.
-$$
+```
 
 - **Source transcription:** `∂2).`
 - **Context:** (12) u2), and P is ∂1
@@ -1671,9 +1695,11 @@ $$
 
 ### F88. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 0 \times D)
-$$
+```
 
 - **Source transcription:** `0 × D)`
 - **Context:** 0 × D) and Dirichlet or Neumann data (on the spatial
@@ -1691,12 +1717,14 @@ $$
 
 ### F90. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P^{2}[u] = P[P[u]] =
-$$
+```
 
 - **Source transcription:** `P2[u] = P[P[u]] =`
-- **Context:** Δu1 . Δu2
+- **Context:** Δu1. Δu2
 - **Transcription note:** expression appears truncated
 
 ### F91. mathematical-expression · PDF p.482 · `high`
@@ -1731,9 +1759,11 @@ $$
 
 ### F94. matrix · PDF p.483 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 when_{2} \alpha =
-$$
+```
 
 - **Source transcription:** `2when α =`
 - **Context:** γαγβ+ γβγα= -2mαβI. Here, I is the unit 4 × 4 matrix and mαβ=1 β = 1, -1 2when α = β ̸= 1, and 0 otherwise. Using
@@ -1752,7 +1782,7 @@ $$
 ### F96. equation-or-identity · PDF p.483 · `low`
 
 $$
-\alpha = \beta ̸=
+\alpha = \beta \ne
 $$
 
 - **Source transcription:** `α = β ̸=`
@@ -1848,7 +1878,7 @@ All the PDEs listed so far obey a simple but fundamental property called the pri
 
 ### T2. Formula / identity · PDF p.479-484 · `medium`
 
-In the case of the wave equation, the Euclidean distance has to be replaced by the spacetime distance between points (which would be called events in the language of relativity): if P = (t, x 1 , x 2 , x 3 ) and Q(s, y 1 , y 2 , y 3 ) , then the distance between them is given by the formula d M (P, Q) 2 = - (t - s) 2 + (x 1 - y 1 ) 2 + (x 2 - y 2 ) 2 + (x 3 - y 3 ) 2 .
+In the case of the wave equation, the Euclidean distance has to be replaced by the spacetime distance between points (which would be called events in the language of relativity): if P = (t, x 1, x 2, x 3) and Q(s, y 1, y 2, y 3), then the distance between them is given by the formula d M (P, Q) 2 = - (t - s) 2 + (x 1 - y 1) 2 + (x 2 - y 2) 2 + (x 3 - y 3) 2.
 
 ### T3. Theory statement · PDF p.479-484 · `medium`
 
@@ -1856,11 +1886,11 @@ Linear homogeneous PDEs satisfy the principle of superposition but they do not h
 
 ### T4. Formula / identity · PDF p.479-484 · `medium`
 
-For instance, the relevant operator for (7) is given by the formula ∑ ∂ i ( 1 + | ∂u | 2 ) 1 / 2 ∂ i u , P [u] = i = 1 where | ∂u | 2 = (∂ 1 u) 2 + (∂ 2 u) 2 .
+For instance, the relevant operator for (7) is given by the formula ∑ ∂ i (1 + | ∂u | 2) 1 / 2 ∂ i u, P [u] = i = 1 where | ∂u | 2 = (∂ 1 u) 2 + (∂ 2 u) 2.
 
 ### T5. Theory statement · PDF p.479-484 · `medium`
 
-A basic result in PDEs asserts that if the domain D has a sufficiently smooth boundary, then there is exactly one solution to the problem (10) for any prescribed function u 0 on the boundary ∂D .
+A basic result in PDEs asserts that if the domain D has a sufficiently smooth boundary, then there is exactly one solution to the problem (10) for any prescribed function u 0 on the boundary ∂D.
 
 ### T6. Theory statement · PDF p.479-484 · `medium`
 
@@ -1876,7 +1906,7 @@ Another striking example is the uniformization theorem [V.34] in the theory of s
 
 ### T9. Theorem · PDF p.479-484 · `high`
 
-This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S) , which is called the euler characteristic [I.4 §2.2] of the surface S .
+This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S), which is called the euler characteristic [I.4 §2.2] of the surface S.
 
 ### T10. Conjecture · PDF p.479-484 · `high`
 
@@ -1971,7 +2001,7 @@ To overcome the many technical details in establishing this conjecture, one need
 - **Graph node:** `concept-ricci-flow`
 - **Occurrences:** 3
 - **Evidence PDF pages:** 483, 484
-> Ric (g) = 0 , where Ric (g) is the ricci curvature [III.78] tensor of the spacetime manifold M = (M, g) . In this case the
+> Ric (g) = 0, where Ric (g) is the ricci curvature [III.78] tensor of the spacetime manifold M = (M, g). In this case the
 > at all points on the surface (or, more precisely, has constant scalar curvature [III.78]) without changing the conformal class of the metric (i.e., without distort-
 > who did so by solving yet another PDE; in this case, the equation is the ricci flow [III.78] equation ∂ t g = 2 Ric (g),
 
@@ -1981,7 +2011,7 @@ To overcome the many technical details in establishing this conjecture, one need
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 479
-> The simplest example of a PDE is the laplace equation [I.3 §5.4] Δ u = 0 .
+> The simplest example of a PDE is the laplace equation [I.3 §5.4] Δ u = 0.
 > shorthand throughout the article.) Two other fundamental examples (also described in [I.3 §5.4]) are the heat equation and the wave equation :
 
 ### R3. Holomorphic Functions (I.3 §5.6)
@@ -1990,8 +2020,8 @@ To overcome the many technical details in establishing this conjecture, one need
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 482
-> important example of a system is that of the cauchyriemann equations [I.3 §5.6]: ∂ 1 u 2 - ∂ 2 u 1 = 0 ,
-> plex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1 , u 2 satisfy the system (12). This system can
+> important example of a system is that of the cauchyriemann equations [I.3 §5.6]: ∂ 1 u 2 - ∂ 2 u 1 = 0,
+> plex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1, u 2 satisfy the system (12). This system can
 
 ### R4. Lorentz Geometry (I.3 §6.8)
 
@@ -1999,7 +2029,7 @@ To overcome the many technical details in establishing this conjecture, one need
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-8-lorentz-geometry-6e96ef0`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 480
-> [I.3 §6.2] R 3 and the d’Alembertian is similarly associated with the geometry of minkowski space [I.3 §6.8] R 1 + 3 . This means that the Laplacian commutes with
+> [I.3 §6.2] R 3 and the d’Alembertian is similarly associated with the geometry of minkowski space [I.3 §6.8] R 1 + 3. This means that the Laplacian commutes with
 > solutions to the wave equation (3) are invariant under translations and lorentz transformations [I.3 §6.8]. Our other evolution equations (2) and (4) are clearly
 
 ### R5. The Schrödinger Equation (III.83)
@@ -2008,7 +2038,7 @@ To overcome the many technical details in establishing this conjecture, one need
 - **Graph node:** `concept-schrodinger-equation`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 479, 483
-> Here are some further examples of important PDEs. The first is the schrödinger equation [III.83], i ∂ t u + k Δ u = 0 ,
+> Here are some further examples of important PDEs. The first is the schrödinger equation [III.83], i ∂ t u + k Δ u = 0,
 > navier-stokes equations [III.23], the heat equation [III.36], the schrödinger equation [III.83], and the einstein equations [IV.13].
 
 ### R6. General Relativity and the Einstein Equations (IV.13)
@@ -2075,7 +2105,7 @@ To overcome the many technical details in establishing this conjecture, one need
 - **Graph node:** `section-article-i-4-the-general-goals-of-mathematical-research-2-2-equivalence-nonequivalence-and-invariants-eb8f0ae`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 484
-> in terms of a single number χ(S) , which is called the euler characteristic [I.4 §2.2] of the surface S . The three-dimensional analogue of the uniformization the-
+> in terms of a single number χ(S), which is called the euler characteristic [I.4 §2.2] of the surface S. The three-dimensional analogue of the uniformization the-
 
 ### R14. Distributions (III.18)
 
@@ -2131,7 +2161,7 @@ To overcome the many technical details in establishing this conjecture, one need
 - **Graph node:** `section-concept-variational-methods-3-1-least-area-1b0277d`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 480
-> are known as nonlinear . The following equation, the minimal surface equation [III.94 §3.1], is manifestly nonlinear:
+> are known as nonlinear. The following equation, the minimal surface equation [III.94 §3.1], is manifestly nonlinear:
 
 ### R21. The Heat Equation (IV.24 §5.2)
 

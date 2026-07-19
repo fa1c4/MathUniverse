@@ -22,16 +22,13 @@ objects:
 - Waring’s problem
 - additive number theory
 - sumset
-- dif-
-- critical strip
+- difcritical strip
 - ference set
 - Riemann hypothesis
-- Vinogradov’s three-primes theo-
-- rem
+- Vinogradov’s three-primes theorem
 - odd
 - three
-- ternary Gold-
-- bach problem
+- ternary Gold bach problem
 - li (n) (which stands for the “logarithmic V
 - Riemann zeta function
 key_ideas: []
@@ -63,16 +60,13 @@ keywords:
 - Waring’s problem
 - additive number theory
 - sumset
-- dif-
-- critical strip
+- difcritical strip
 - ference set
 - Riemann hypothesis
-- Vinogradov’s three-primes theo-
-- rem
+- Vinogradov’s three-primes theorem
 - odd
 - three
-- ternary Gold-
-- bach problem
+- ternary Gold bach problem
 - li (n) (which stands for the “logarithmic V
 - Riemann zeta function
 source_synopsis_en: This result entry situates Prime Number Theorem and the Riemann Hypothesis in its mathematical setting.
@@ -226,7 +220,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Prime Number Theorem and the Riemann Hypothesis：complete mathematical theory card
+# The Prime Number Theorem and the Riemann Hypothesis: complete mathematical theory card
 
 > 中文: **素数定理与黎曼猜想**
 
@@ -268,19 +262,19 @@ The Riemann zeta function is defined to be 1 - s + 2 - s + 3 - s +· · · whene
 - **Chinese term:** 临界 strip
 - **Evidence:** PDF p.737-738; confidence `medium`
 
-Riemann proved that the prime number theorem was equivalent to the assertion that the only “nontrivial zeros” were inside the critical strip , which consists of those complex numbers with real part strictly between 0 and 1.
+Riemann proved that the prime number theorem was equivalent to the assertion that the only “nontrivial zeros” were inside the critical strip, which consists of those complex numbers with real part strictly between 0 and 1.
 
 ### D5. rem
 
 - **Chinese term:** rem
 - **Evidence:** PDF p.737-738; confidence `medium`
 
-Since li (n) is around n/ log n , which is much bigger than √ n log n , this would mean that the error | π(n) - li (n) | was extremely small compared with π(n) or li (n) themselves.
+Since li (n) is around n/ log n, which is much bigger than √ n log n, this would mean that the error | π(n) - li (n) | was extremely small compared with π(n) or li (n) themselves.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.737 · `medium`
 
@@ -289,7 +283,7 @@ $$
 $$
 
 - **Source transcription:** `π(n) ≃`
-- **Context:** n dx log x . The function defined by the integral on the right-hand
+- **Context:** n dx log x. The function defined by the integral on the right-hand
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F2. definition · PDF p.738 · `low`
@@ -324,9 +318,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.738 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {2, 6,
-$$
+```
 
 - **Source transcription:** `{2, 6,`
 - **Context:** A is the set {1, 5, 9, 10, 13}, then A + A is the set {2, 6,
@@ -334,9 +330,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.738 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 10, 11, 14, 15, 18, 19, 20, 22, 23, 26}
-$$
+```
 
 - **Source transcription:** `10, 11, 14, 15, 18, 19, 20, 22, 23, 26}`
 - **Context:** 10, 11, 14, 15, 18, 19, 20, 22, 23, 26}. Similarly, the dif-
@@ -344,9 +342,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.738 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A-A =
-$$
+```
 
 - **Source transcription:** `A-A =`
 - **Context:** x and y both belong to A. In the above example, A-A =
@@ -365,18 +365,20 @@ $$
 ### F9. mathematical-expression · PDF p.738 · `medium`
 
 $$
-{6, 8, 10, 12, . . . }
+{6, 8, 10, 12,... }
 $$
 
-- **Source transcription:** `{6, 8, 10, 12, . . . }`
-- **Context:** set {6, 8, 10, 12, . . . }, and the special case of Waring’s
+- **Source transcription:** `{6, 8, 10, 12,...}`
+- **Context:** set {6, 8, 10, 12,...}, and the special case of Waring’s
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F10. inequality · PDF p.738 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n)| \le \sqrt{}n
-$$
+```
 
 - **Source transcription:** `(n)| ⩽√n`
 - **Context:** tends to 1, but even that |π(n) -li(n)| ⩽√n log n for
@@ -384,9 +386,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.738 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\pi (n) -
-$$
+```
 
 - **Source transcription:** `|π(n) -`
 - **Context:** tends to 1, but even that |π(n) -li(n)| ⩽√n log n for
@@ -427,11 +431,11 @@ $$
 
 ### T1. Formula / identity · PDF p.737-738 · `medium`
 
-A natural first reaction to this question is to define π(n) to be the number of prime numbers between 1 and n and to search for a formula for π(n) .
+A natural first reaction to this question is to define π(n) to be the number of prime numbers between 1 and n and to search for a formula for π(n).
 
 ### T2. Formula / identity · PDF p.737-738 · `medium`
 
-However, the primes do not have any obvious pattern to them and it has become clear that no such formula exists (unless one counts highly artificial formulas that do not actually help one to calculate π(n) ).
+However, the primes do not have any obvious pattern to them and it has become clear that no such formula exists (unless one counts highly artificial formulas that do not actually help one to calculate π(n)).
 
 ### T3. Conjecture · PDF p.737-738 · `high`
 
@@ -439,11 +443,11 @@ The modern form of the prime number theorem was first conjectured by gauss [VI.2
 
 ### T4. Theorem · PDF p.737-738 · `high`
 
-The prime number theorem, proved independently by hadamard [VI.65] and de la vallée poussin [VI.67] in 1896, states that li (n) is indeed a good approximation to π(n) , in the sense that the ratio of the two functions tends to 1 as n tends to infinity.
+The prime number theorem, proved independently by hadamard [VI.65] and de la vallée poussin [VI.67] in 1896, states that li (n) is indeed a good approximation to π(n), in the sense that the ratio of the two functions tends to 1 as n tends to infinity.
 
 ### T5. Theorem · PDF p.737-738 · `high`
 
-Riemann proved that the prime number theorem was equivalent to the assertion that the only “nontrivial zeros” were inside the critical strip , which consists of those complex numbers with real part strictly between 0 and 1.
+Riemann proved that the prime number theorem was equivalent to the assertion that the only “nontrivial zeros” were inside the critical strip, which consists of those complex numbers with real part strictly between 0 and 1.
 
 ### T6. Theorem · PDF p.737-738 · `high`
 
@@ -483,7 +487,7 @@ The prime number theorem and the Riemann hypothesis are discussed in more detail
 - **Graph node:** `section-field-analytic-number-theory-3-the-analysis-in-analytic-number-theory-2e2ebee`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 738
-> proofs of Hadamard and de la Vallée Poussin used the riemann zeta function [IV.2 §3] ζ(s) . The Riemann zeta function is defined to be 1 - s + 2 - s + 3 - s +· · · when-
+> proofs of Hadamard and de la Vallée Poussin used the riemann zeta function [IV.2 §3] ζ(s). The Riemann zeta function is defined to be 1 - s + 2 - s + 3 - s +· · · when-
 > esis are discussed in more detail in analytic number theory [IV.2 §3]. V.27
 
 ### R2. Holomorphic Functions (I.3 §5.6)

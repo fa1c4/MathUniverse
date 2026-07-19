@@ -211,7 +211,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Special Topics for Linear Equations：complete mathematical theory card
+# Special Topics for Linear Equations: complete mathematical theory card
 
 > 中文: **Special Topics for Linear Equations**
 
@@ -232,7 +232,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** eigenfunction
 - **Evidence:** PDF p.494-495; confidence `medium`
 
-A function u that is localized in space (for example, by being bounded in the L 2 ( R d ) -norm) and that satisfies this equation is mapped by the linear operator - Δ + V to the function λu : we say that u is an eigenfunction with eigenvalue λ .
+A function u that is localized in space (for example, by being bounded in the L 2 (R d) -norm) and that satisfies this equation is mapped by the linear operator - Δ + V to the function λu : we say that u is an eigenfunction with eigenvalue λ.
 
 ### D2. bound states
 
@@ -244,7 +244,7 @@ Such solutions are called bound states of the physical system described by (47).
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.494 · `high`
 
@@ -278,9 +278,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.495 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial _{t}\psi + \Delta \psi =
-$$
+```
 
 - **Source transcription:** `∂tψ + Δψ =`
 - **Context:** Schrödinger equation i∂tψ + Δψ = 0. A typical prob-
@@ -299,7 +301,7 @@ $$
 ### F6. mathematical-expression · PDF p.495 · `high`
 
 $$
-t \to \infty .
+t \to \infty.
 $$
 
 - **Source transcription:** `t →∞.`
@@ -365,7 +367,7 @@ The Cauchy-Kovalevskaya theorem gives a criterion for local solvability when f a
 
 ### T2. Theorem · PDF p.494-495 · `high`
 
-Another example in a similar spirit is Holmgren’s theorem , which asserts that solutions to a linear PDE (9) that has realanalytic coefficients and data are unique, even in the class of smooth functions.
+Another example in a similar spirit is Holmgren’s theorem, which asserts that solutions to a linear PDE (9) that has realanalytic coefficients and data are unique, even in the class of smooth functions.
 
 
 ## Mathematical concept inventory

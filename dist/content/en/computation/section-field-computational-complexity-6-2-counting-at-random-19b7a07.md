@@ -130,7 +130,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Counting at Random：complete mathematical theory card
+# Counting at Random: complete mathematical theory card
 
 > 中文: **Counting at Random**
 
@@ -156,7 +156,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Formula / identity · PDF p.618-619 · `medium`
 
-A central example is Identity Testing : given an arithmetic circuit over Q , decide if it computes the identically zero polynomial. determine whether a solution exists at all.
+A central example is Identity Testing : given an arithmetic circuit over Q, decide if it computes the identically zero polynomial. determine whether a solution exists at all.
 
 ### T2. Formula / identity · PDF p.618-619 · `medium`
 
@@ -164,7 +164,7 @@ For example, if one knows the approximate number of satisfying assignments for a
 
 ### T3. Formula / identity · PDF p.618-619 · `medium`
 
-This tells us whether the formula is satisfiable and solves an instance of SAT .
+This tells us whether the formula is satisfiable and solves an instance of SAT.
 
 
 ## Mathematical concept inventory

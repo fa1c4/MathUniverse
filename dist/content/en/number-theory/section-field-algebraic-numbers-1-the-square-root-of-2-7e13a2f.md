@@ -153,7 +153,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Square Root of 2：complete mathematical theory card
+# The Square Root of 2: complete mathematical theory card
 
 > 中文: **The Square Root of 2**
 
@@ -179,13 +179,15 @@ The Golden Mean
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2 = |1 -i|,
-$$
+```
 
 - **Source transcription:** `2 = |1 -i|,`
 - **Context:** 2 in various forms, e.g., √ (1)
@@ -193,12 +195,14 @@ $$
 
 ### F2. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2 = 1 +
-$$
+```
 
 - **Source transcription:** `2 = 1 +`
-- **Context:** √ . (2)
+- **Context:** √. (2)
 - **Transcription note:** expression appears truncated
 
 ### F3. mathematical-expression · PDF p.338 · `high`
@@ -223,9 +227,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{2 5}= 1 1 + +\frac{1}{2}= 1.5,
-$$
+```
 
 - **Source transcription:** `25== 1 1 + + 12= 1.5,`
 - **Context:** (3) ⎫ = 1.4, 2 +1
@@ -233,9 +239,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1.4,
-$$
+```
 
 - **Source transcription:** `= 1.4,`
 - **Context:** 2= 1.5, 5= 1 + 2 +1 (4)
@@ -243,29 +251,35 @@ $$
 
 ### F7. equation-or-identity · PDF p.338 · `high`
 
-$$
-= 1.416 . . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= 1.416 . . . .`
+```text
+= 1.416 . . . .
+```
+
+- **Source transcription:** `= 1.416....`
 - **Context:** ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ 12= 1 + 2 + 2+1
 - **Transcription note:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{12} 1 +
-$$
+```
 
 - **Source transcription:** `12= 1 +`
-- **Context:** (4) ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ = 1.416 . . . . 2 +
+- **Context:** (4) ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ = 1.416.... 2 +
 - **Transcription note:** expression appears truncated
 
 ### F9. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X^{2} -Y^{2} =
-$$
+```
 
 - **Source transcription:** `X2-Y2=`
 - **Context:** and you get 2X2-Y2= 0, an equation all of whose
@@ -273,9 +287,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Y/X =
-$$
+```
 
 - **Source transcription:** `Y/X =`
 - **Context:** positive real-number solutions (X, Y) have the ratio numbers but rather as obstructions to simple answers to questions in geometry. fractions (4) (these being alternately larger and smaller
@@ -284,10 +300,10 @@ $$
 ### F11. limit · PDF p.338 · `high`
 
 $$
-2 = 1.414 . . .
+2 = 1.414...
 $$
 
-- **Source transcription:** `2 = 1.414 . . .`
+- **Source transcription:** `2 = 1.414...`
 - **Context:** √ 2 in the limit. Even
 - **Transcription note:** clean mathematical typography
 
@@ -303,21 +319,23 @@ $$
 
 ### F13. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2 + 1)= 1 -_{1}
-$$
+```
 
 - **Source transcription:** `2 + 1)= 1 -1`
-- **Context:** √ log( 3-1 5+ 1
+- **Context:** √ log(3-1 5+ 1
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F14. mathematical-expression · PDF p.339 · `high`
 
 $$
-+ \cdot \cdot \cdot \pm _{9}\frac{1}{n}+ \cdot \cdot \cdot . (5)
++ \cdot \cdot \cdot \pm _{9}\frac{1}{n}+ \cdot \cdot \cdot. (5)
 $$
 
-- **Source transcription:** `9+ · · · ± 1n+ · · · . (5)`
+- **Source transcription:** `9+ · · · ± 1n+ · · ·. (5)`
 - **Context:** 5+ 1 7+ 1 Here the n range over positive odd numbers, and the sign of the term ±1/n is plus if n has a remainder of
 - **Transcription note:** clean mathematical typography
 

@@ -22,10 +22,8 @@ objects:
 - almost
 - Virasoro algebra
 - central charge
-- projec-
-- tive representation
-- state-
-- field correspondence
+- projective representation
+- statefield correspondence
 - operator product expansion
 - chiral algebra
 - rational
@@ -61,10 +59,8 @@ keywords:
 - almost
 - Virasoro algebra
 - central charge
-- projec-
-- tive representation
-- state-
-- field correspondence
+- projective representation
+- statefield correspondence
 - operator product expansion
 - chiral algebra
 - rational
@@ -184,7 +180,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Conformal Field Theory：complete mathematical theory card
+# Conformal Field Theory: complete mathematical theory card
 
 > 中文: **Conformal Field Theory**
 
@@ -226,21 +222,21 @@ This allows us to say what we mean by conformal symmetries of the cylinder.
 - **Chinese term:** ϕ holomora 形式化 power series phic if this 形式化 power series 能够 be identified ϕ
 - **Evidence:** PDF p.566-568; confidence `medium`
 
-We call ϕ holomora formal power series phic if this formal power series can be identified with ϕ , in a sense that we shall discuss more in section 3.1.
+We call ϕ holomora formal power series phic if this formal power series can be identified with ϕ, in a sense that we shall discuss more in section 3.1.
 
 ### D5. V
 
 - **Chinese term:** V
 - **Evidence:** PDF p.566-568; confidence `medium`
 
-We will focus on the space of holomorphic fields ϕ(z) , which we call V .
+We will focus on the space of holomorphic fields ϕ(z), which we call V.
 
 ### D6. Virasoro algebra
 
 - **Chinese term:** Virasoro 代数
 - **Evidence:** PDF p.566-568; confidence `high`
 
-The resulting infinite-dimensional Lie algebra is called the Virasoro algebra Vir .
+The resulting infinite-dimensional Lie algebra is called the Virasoro algebra Vir.
 
 ### D7. central charge
 
@@ -254,7 +250,7 @@ The number c appearing in (4) is called the central charge of the CFT and is a r
 - **Chinese term:** Virasoro 代数
 - **Evidence:** PDF p.566-568; confidence `medium`
 
-In our case, the state space H carries inside it a true representation of the Virasoro algebra Vir , which is useful as it means Vir can be used to organize H .
+In our case, the state space H carries inside it a true representation of the Virasoro algebra Vir, which is useful as it means Vir can be used to organize H.
 
 ### D9. field correspondence
 
@@ -275,14 +271,14 @@ This means we can identify H and V and use states to label all fields.
 - **Chinese term:** 算子 product expansion
 - **Evidence:** PDF p.566-568; confidence `medium`
 
-By the operator product expansion , we mean expanding products ϕ 1 (z 1 )ϕ 2 (z 2 ) as sums of the form h (z 1 - z 2 ) h O h (z 1 ) .
+By the operator product expansion, we mean expanding products ϕ 1 (z 1)ϕ 2 (z 2) as sums of the form h (z 1 - z 2) h O h (z 1).
 
 ### D12. Definition 12
 
 - **Chinese term:** Definition 12
 - **Evidence:** PDF p.566-568; confidence `medium`
 
-Being an observable, L 0 is diagonalizable on H , which means that any state v ∈ h v h , where v h ∈H has H can be written as a sum energy h : that is, L 0 v h = hv h .
+Being an observable, L 0 is diagonalizable on H, which means that any state v ∈ h v h, where v h ∈H has H can be written as a sum energy h : that is, L 0 v h = hv h.
 
 ### D13. Definition 13
 
@@ -303,12 +299,12 @@ We call the CFT rational if V ⊕ ¯ V is so large that it has finite index, in 
 - **Chinese term:** chiral 基本块
 - **Evidence:** PDF p.566-568; confidence `medium`
 
-These chiral quantities are called conformal or chiral blocks , and are found using simple Feynman-like rules applied to dissections like figure 2.
+These chiral quantities are called conformal or chiral blocks, and are found using simple Feynman-like rules applied to dissections like figure 2.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.566 · `high`
 
@@ -342,9 +338,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.567 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T(z) =
-$$
+```
 
 - **Source transcription:** `T(z) =`
 - **Context:** “conserved charges” here) by Ln = nLnz-n-2, we find that they almost realize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations
@@ -363,7 +361,7 @@ $$
 ### F6. equation-or-identity · PDF p.567 · `high`
 
 $$
-[L_{m} , L_{n}] = (m -n)L_{m + n} + \delta _{n, - m}
+[L_{m}, L_{n}] = (m -n)L_{m + n} + \delta _{n, - m}
 $$
 
 - **Source transcription:** `[Lm, Ln] = (m -n)Lm+n + δn,-m`
@@ -383,7 +381,7 @@ $$
 ### F8. transform · PDF p.567 · `high`
 
 $$
-[l_{m} , l_{n}] = (m -n)l_{m + n} .
+[l_{m}, l_{n}] = (m -n)l_{m + n}.
 $$
 
 - **Source transcription:** `[lm, ln] = (m -n)lm+n.`
@@ -392,9 +390,11 @@ $$
 
 ### F9. inequality · PDF p.567 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta < 2\pi
-$$
+```
 
 - **Source transcription:** `⩽θ < 2π`
 - **Context:** time t < 0 and the angle 0 ⩽θ < 2π around the string.
@@ -413,7 +413,7 @@ $$
 ### F11. mathematical-expression · PDF p.567 · `medium`
 
 $$
-\varphi |0⟩
+\varphi |0\rangle
 $$
 
 - **Source transcription:** `ϕ|0⟩`
@@ -517,17 +517,17 @@ T(z_{1})T(z_{2}) =^{1}
 $$
 
 - **Source transcription:** `T(z1)T(z2) =1`
-- **Context:** product in the sense that each coefficient Oh(z) lies in V . A typical example is 2c(z1 -z2)-4I + 2(z1 -z2)-2T(z1) + (z1 -z2)d
+- **Context:** product in the sense that each coefficient Oh(z) lies in V. A typical example is 2c(z1 -z2)-4I + 2(z1 -z2)-2T(z1) + (z1 -z2)d
 - **Transcription note:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.567 · `high`
 
 $$
-c(z_{2 1} -z_{2})^{-}+^{4}I (z +_{1} 2 -(zz_{1 2} -)dzdz _{2})T(z^{- 2}T(z_{1}) + \cdot \cdot \cdot _{1}) .
+c(z_{2 1} -z_{2})^{-}+^{4}I (z +_{1} 2 -(zz_{1 2} -)dzdz _{2})T(z^{- 2}T(z_{1}) + \cdot \cdot \cdot _{1}).
 $$
 
-- **Source transcription:** `2c(z1 -z2)-+4I (z +1 2 -(zz12 -)dzdz 2)T(z-2T(z1) + · · ·1) .`
-- **Context:** in V . A typical example is T(z1)T(z2) =1 Physicists call V a chiral algebra; for us it is the prototypical example of a vertex operator algebra. It is not an
+- **Source transcription:** `2c(z1 -z2)-+4I (z +1 2 -(zz12 -)dzdz 2)T(z-2T(z1) + · · ·1).`
+- **Context:** in V. A typical example is T(z1)T(z2) =1 Physicists call V a chiral algebra; for us it is the prototypical example of a vertex operator algebra. It is not an
 - **Transcription note:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.568 · `high`
@@ -542,9 +542,11 @@ $$
 
 ### F24. definition · PDF p.568 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{c d}
-$$
+```
 
 - **Source transcription:** `c d)`
 - **Context:** around the string as well as the time -∞< t < 0 “symmetric” with respect to the group SL2(Z) of 2 × 2 What VOAs Are Their Definition
@@ -597,17 +599,17 @@ f ((a\tau + b)/(c\tau + d))
 $$
 
 - **Source transcription:** `f ((aτ + b)/(cτ + d))`
-- **Context:** is closely related (though not necessarily exactly equal) single product ϕ1(z) ∗ϕ2(z) in V but infinitely many products ϕ1(z) ∗h ϕ2(z) = Oh(z), all belonging to V . this further in section 3.2.
+- **Context:** is closely related (though not necessarily exactly equal) single product ϕ1(z) ∗ϕ2(z) in V but infinitely many products ϕ1(z) ∗h ϕ2(z) = Oh(z), all belonging to V. this further in section 3.2.
 - **Transcription note:** clean mathematical typography
 
 ### F30. mathematical-expression · PDF p.568 · `high`
 
 $$
-v_{h h}, where v_{h} \in H
+v_{h h}, \text{where} v_{h} \in H
 $$
 
 - **Source transcription:** `hvh, where vh∈H`
-- **Context:** diagonalizable on H , which means that any state v ∈ The moduli space M1,0 for the torus can be written as H can be written as a sum the quotient of the half-plane H by the action of SL2(Z).
+- **Context:** diagonalizable on H, which means that any state v ∈ The moduli space M1,0 for the torus can be written as H can be written as a sum the quotient of the half-plane H by the action of SL2(Z).
 - **Transcription note:** clean mathematical typography
 
 ### F31. mathematical-expression · PDF p.568 · `high`
@@ -642,9 +644,11 @@ $$
 
 ### F34. mathematical-expression · PDF p.568 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M_{g,n} ).
-$$
+```
 
 - **Source transcription:** `Mg,n).`
 - **Context:** the fundamental group π1 of the moduli space Mg,n).
@@ -652,9 +656,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.568 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H = {\tau \in \mathbb{C} |
-$$
+```
 
 - **Source transcription:** `H = {τ ∈C |`
 - **Context:** the upper half-plane H = {τ ∈C | Im τ > 0} and that is
@@ -662,9 +668,11 @@ $$
 
 ### F36. inequality · PDF p.568 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \tau > 0}
-$$
+```
 
 - **Source transcription:** `τ > 0}`
 - **Context:** the upper half-plane H = {τ ∈C | Im τ > 0} and that is
@@ -695,7 +703,7 @@ $$
 
 ### T1. Formula / identity · PDF p.566-568 · `medium`
 
-First, you calculate its modes ϕ n , one for each n ∈ Z , which are linear maps from the state space H to itself, given by the formula ϕ(z)z n - 1 d z, ϕ n = where the integral is around a small circle about the origin.
+First, you calculate its modes ϕ n, one for each n ∈ Z, which are linear maps from the state space H to itself, given by the formula ϕ(z)z n - 1 d z, ϕ n = where the integral is around a small circle about the origin.
 
 ### T2. Theorem · PDF p.566-568 · `high`
 
@@ -703,7 +711,7 @@ For example, the most important vertex operator comes directly from the conforma
 
 ### T3. Formula / identity · PDF p.566-568 · `medium`
 
-Branches of Mathematics T(z)z - n - 3 d z , so “conserved charges” here) by L n = n L n z - n - 2 , we find that they almost realthat T(z) = ize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations m(m 2 - 1 ) cI, (4) [L m , L n ] = (m - n)L m + n + δ n, - m where I is the identity.
+Branches of Mathematics T(z)z - n - 3 d z, so “conserved charges” here) by L n = n L n z - n - 2, we find that they almost realthat T(z) = ize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations m(m 2 - 1) cI, (4) [L m, L n] = (m - n)L m + n + δ n, - m where I is the identity.
 
 ### T4. Theorem · PDF p.566-568 · `high`
 
@@ -737,7 +745,7 @@ This Γ g,n -representation is the source, for instance, of Jones’s relation o
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 566
-> identify R 2 with the complex plane C , then any holomorphic function [I.3 §5.6] f(z) that does not have
+> identify R 2 with the complex plane C, then any holomorphic function [I.3 §5.6] f(z) that does not have
 
 ### R2. Braid Groups (III.4)
 

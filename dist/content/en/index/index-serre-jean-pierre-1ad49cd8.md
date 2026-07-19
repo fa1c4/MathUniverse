@@ -93,7 +93,7 @@ relations:
 
 ### PDF p.715 / book p.692
 
-> Jean-Pierre Serre came upthat it can be fruitful to study Fermat’s last theorem in larger rings [III.81 §1], since these, if appropriately with a precise statement (the “epsilon conjecture”) that would imply this, and Ken Ribet proved Serre’s con-chosen, allow one to factorize the polynomial zn -yn. jecture, thus establishing that Fermat’s last theoremIndeed, if we write 1, ζ, ζ2, . . . , ζn-1 for the nth roots was a consequence of the Shimura-Taniyama-Weil conof 1, then we can factorize it as jecture.
+> Jean-Pierre Serre came upthat it can be fruitful to study Fermat’s last theorem in larger rings [III.81 §1], since these, if appropriately with a precise statement (the “epsilon conjecture”) that would imply this, and Ken Ribet proved Serre’s con-chosen, allow one to factorize the polynomial zn -yn. jecture, thus establishing that Fermat’s last theoremIndeed, if we write 1, ζ, ζ2,..., ζn-1 for the nth roots was a consequence of the Shimura-Taniyama-Weil conof 1, then we can factorize it as jecture.
 
 ### PDF p.755 / book p.732
 

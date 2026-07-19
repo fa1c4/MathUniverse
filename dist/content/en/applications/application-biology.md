@@ -20,15 +20,13 @@ objects:
 - homeostasis
 - two different ways
 - lengths
-- restric-
-- tion mapping problem
+- restriction mapping problem
 - double digest problem
 - networks
 - microarrays
 - molecular dynamics
 - Voronoi surface
-- his-
-- tones
+- histones
 - baroreceptor reflex
 - alveoli
 - system properties
@@ -73,15 +71,13 @@ keywords:
 - homeostasis
 - two different ways
 - lengths
-- restric-
-- tion mapping problem
+- restriction mapping problem
 - double digest problem
 - networks
 - microarrays
 - molecular dynamics
 - Voronoi surface
-- his-
-- tones
+- histones
 - baroreceptor reflex
 - alveoli
 - system properties
@@ -103,12 +99,10 @@ keywords:
 - Theoretical Population Biology
 - 'Screening for Cancer: Theory, Analysis'
 - and Design
-- Compu-
-- tational Cell Biology
+- Computational Cell Biology
 - Proceedings of the National Academy of
 - Sciences of the United States of America
-- 'Studies of Mind and Brain: Neural Princi-'
-- ples of Learning, Perception, Development, Cognition, and
+- 'Studies of Mind and Brain: Neural Principles of Learning, Perception, Development, Cognition, and'
 - Motor Control
 - Mathematical Physiology
 - Science
@@ -117,8 +111,7 @@ keywords:
 - Algorithmic Approach
 - Molecular Modeling and Simulation
 - Phylogenetics
-- Introduction to Computational Biol-
-- 'ogy: Maps, Sequences, and Genomes'
+- 'Introduction to Computational Biology: Maps, Sequences, and Genomes'
 source_synopsis_en: This application article explains how mathematical structures and methods enter Mathematical Biology.
   It links abstract ideas to modeling, inference, computation, or practical decision making.
 outline:
@@ -410,7 +403,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematical Biology：complete mathematical theory card
+# Mathematical Biology: complete mathematical theory card
 
 > 中文: **数学生物学**
 
@@ -431,14 +424,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** homeostasis
 - **Evidence:** PDF p.860-871; confidence `medium`
 
-A brief example of this phenomenon, which is known as homeostasis , will illustrate the problem of “context.” Let us suppose that the chemical reaction above is one step in the pathway for making the thymines necessary for cell division.
+A brief example of this phenomenon, which is known as homeostasis, will illustrate the problem of “context.” Let us suppose that the chemical reaction above is one step in the pathway for making the thymines necessary for cell division.
 
 ### D2. double digest problem
 
 - **Chinese term:** double digest 问题
 - **Evidence:** PDF p.860-871; confidence `high`
 
-This is called the double digest problem .
+This is called the double digest problem.
 
 ### D3. Definition 3
 
@@ -459,7 +452,7 @@ Suppose we have a protein that consists of N atoms.
 - **Chinese term:** 根
 - **Evidence:** PDF p.860-871; confidence `medium`
 
-Finding this configuration would mean finding the roots of ∇ E( x ) , by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy.
+Finding this configuration would mean finding the roots of ∇ E(x), by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy.
 
 ### D6. Definition 6
 
@@ -473,14 +466,14 @@ Now let R x denote the intersection of all such open half-spaces as y ranges ove
 - **Chinese term:** Voronoi surface
 - **Evidence:** PDF p.860-871; confidence `medium`
 
-The union of the boundaries, x ∂(R x ) , called a Voronoi surface , consists of triangles and pieces of planes and has the property that each point on the surface is equidistant from at least two atom positions.
+The union of the boundaries, x ∂(R x), called a Voronoi surface, consists of triangles and pieces of planes and has the property that each point on the surface is equidistant from at least two atom positions.
 
 ### D8. tones
 
 - **Chinese term:** tones
 - **Evidence:** PDF p.860-871; confidence `medium`
 
-The DNA double helix is wound around proteins called histones , which consist of about two hundred base pairs each, yielding chromatin, which is a sequence of such DNA-wrapped histones connected by short segments of DNA.
+The DNA double helix is wound around proteins called histones, which consist of about two hundred base pairs each, yielding chromatin, which is a sequence of such DNA-wrapped histones connected by short segments of DNA.
 
 ### D9. Definition 9
 
@@ -508,21 +501,21 @@ Usually, the models consist of ordinary differential equations for the firing ra
 - **Chinese term:** tree
 - **Evidence:** PDF p.860-871; confidence `high`
 
-A connected graph with no cycles is called a tree .
+A connected graph with no cycles is called a tree.
 
 ### D13. rooted
 
 - **Chinese term:** rooted
 - **Evidence:** PDF p.860-871; confidence `high`
 
-If we distinguish a particular vertex, ρ , and call it the root , then the tree is called rooted .
+If we distinguish a particular vertex, ρ, and call it the root, then the tree is called rooted.
 
 ### D14. leaves
 
 - **Chinese term:** leaves
 - **Evidence:** PDF p.860-871; confidence `medium`
 
-The vertices of the tree that have degree one (i.e., have only one attached edge) are called leaves .
+The vertices of the tree that have degree one (i.e., have only one attached edge) are called leaves.
 
 ### D15. Definition 15
 
@@ -536,14 +529,14 @@ We say that ν 1 ⩽ ν 2 if the path from ρ to ν 2 contains ν 1 (see figure 
 - **Chinese term:** rooted phylogenetic
 - **Evidence:** PDF p.860-871; confidence `high`
 
-Such a tree is called a rooted phylogenetic X -tree .
+Such a tree is called a rooted phylogenetic X -tree.
 
 ### D17. character
 
 - **Chinese term:** character
 - **Evidence:** PDF p.860-871; confidence `high`
 
-A character is called convex if f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C , the subset f ¯ - 1 (c) of V is a connected subgraph of the tree.
+A character is called convex if f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C, the subset f ¯ - 1 (c) of V is a connected subgraph of the tree.
 
 ### D18. compatible
 
@@ -557,20 +550,20 @@ A collection of characters is called compatible if there exists a phylogenetic t
 - **Chinese term:** perfect phylogeny 问题
 - **Evidence:** PDF p.860-871; confidence `high`
 
-Determining when this is the case and finding an algorithm for constructing such a tree (or a minimal such tree) is called the perfect phylogeny problem .
+Determining when this is the case and finding an algorithm for constructing such a tree (or a minimal such tree) is called the perfect phylogeny problem.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.860 · `high`
 
 $$
-b^{′}(t) = f (a, b, E) + \cdot \cdot \cdot -\cdot \cdot \cdot .
+b^{\\text{prime}}(t) = f (a, b, E) + \cdot \cdot \cdot -\cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `b′(t) = f (a, b, E) + · · · -· · · .`
+- **Source transcription:** `b′(t) = f (a, b, E) + · · · -· · ·.`
 - **Context:** Introduction How Do Cells Work? is the rate of production, which typically
 - **Transcription note:** clean mathematical typography
 
@@ -587,7 +580,7 @@ $$
 ### F3. equation-or-identity · PDF p.862 · `high`
 
 $$
-B_{j} if A_{i} \cap B_{j} ̸= \varnothing .
+B_{j} \text{if} A_{i} \cap B_{j} \ne \varnothing.
 $$
 
 - **Source transcription:** `Bj if Ai ∩Bj ̸= ∅.`
@@ -646,9 +639,11 @@ $$
 
 ### F9. definition · PDF p.863 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d({a_{i}}, {b_{i}}) =
-$$
+```
 
 - **Source transcription:** `d({ai}, {bi}) =`
 - **Context:** i=1. Naively, one could just compare ai with bi and define δ(ai, bi). However, DNA sequences have evolved typically by inser-
@@ -880,8 +875,8 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-graphs`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 862, 869
-> tion mapping problem is really a problem in graph theory [III.34]: the vertices of the graph correspond to the sets A i or B j , and there is an edge between A i
-> natural when thinking about such questions to draw directed graphs [III.34] in which the vertices, V , are species (past or present) and an edge from species ν 1
+> tion mapping problem is really a problem in graph theory [III.34]: the vertices of the graph correspond to the sets A i or B j, and there is an edge between A i
+> natural when thinking about such questions to draw directed graphs [III.34] in which the vertices, V, are species (past or present) and an edge from species ν 1
 
 ### R2. The Newton-Raphson Method: Recurrence Formulas (II.4 §2.3)
 
@@ -889,7 +884,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-core-algorithm-2-3-the-newton-raphson-method-recurrence-formulas-65af597`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 864
-> configuration would mean finding the roots of ∇ E( x ) , by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy. Again this is
+> configuration would mean finding the roots of ∇ E(x), by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy. Again this is
 
 ### R3. Metric Spaces (III.56)
 
@@ -897,7 +892,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-metric-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 863
-> Naively, one could just compare a i with b i and define a metric [III.56] like d( { a i } , { b i } ) = δ(a i , b i ) . How-
+> Naively, one could just compare a i with b i and define a metric [III.56] like d({a i}, {b i}) = δ(a i, b i). How-
 
 ### R4. Stochastic Processes (IV.24)
 

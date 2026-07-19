@@ -18,8 +18,7 @@ summary_en: Within “Optimization and Lagrange Multipliers,” this section dev
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- con-
-- tour lines
+- contour lines
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -43,8 +42,7 @@ keywords:
 - III.64 §2
 - 优化与拉格朗日乘子
 - Optimization and Lagrange Multipliers
-- con-
-- tour lines
+- contour lines
 source_synopsis_en: ''
 outline: []
 parent: concept-lagrange-multipliers
@@ -110,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Gradient and Contours：complete mathematical theory card
+# The Gradient and Contours: complete mathematical theory card
 
 > 中文: **The Gradient and Contours**
 
@@ -131,12 +129,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** tour 直线
 - **Evidence:** PDF p.279; confidence `medium`
 
-One of the most common ways of representing surfaces (landscapes on maps, for example) is by means of contour lines , or curves of constant height.
+One of the most common ways of representing surfaces (landscapes on maps, for example) is by means of contour lines, or curves of constant height.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.279 · `high`
 
@@ -213,7 +211,7 @@ $$
 
 ### T1. Theory statement · PDF p.279 · `medium`
 
-The vector equation (1) shows that the direction h in which F is instantaneously constant is the direction which makes the scalar product h · ∇ F equal to 0: the direction perpendicular to ∇ F .
+The vector equation (1) shows that the direction h in which F is instantaneously constant is the direction which makes the scalar product h · ∇ F equal to 0: the direction perpendicular to ∇ F.
 
 
 ## Mathematical concept inventory

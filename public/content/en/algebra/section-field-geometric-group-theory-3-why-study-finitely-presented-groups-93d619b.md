@@ -171,7 +171,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Why Study Finitely Presented Groups?：complete mathematical theory card
+# Why Study Finitely Presented Groups?: complete mathematical theory card
 
 > 中文: **Why Study Finitely Presented Groups?**
 

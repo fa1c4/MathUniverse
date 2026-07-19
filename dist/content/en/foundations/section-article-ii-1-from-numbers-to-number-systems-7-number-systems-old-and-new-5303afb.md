@@ -25,10 +25,8 @@ objects:
 - Math through the
 - 'Ages: A Gentle History for Teachers and Others'
 - Numbers
-- The History of Mathe-
-- 'matics: A Reader'
-- Mathemat-
-- ics Teaching
+- 'The History of Mathematics: A Reader'
+- Mathematics Teaching
 - The Mathematics of Plato’s Academy
 - '-adic Numbers: An Introduction'
 - A History of Mathematics
@@ -72,10 +70,8 @@ keywords:
 - Math through the
 - 'Ages: A Gentle History for Teachers and Others'
 - Numbers
-- The History of Mathe-
-- 'matics: A Reader'
-- Mathemat-
-- ics Teaching
+- 'The History of Mathematics: A Reader'
+- Mathematics Teaching
 - The Mathematics of Plato’s Academy
 - '-adic Numbers: An Introduction'
 - A History of Mathematics
@@ -186,7 +182,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Number Systems, Old and New：complete mathematical theory card
+# Number Systems, Old and New: complete mathematical theory card
 
 > 中文: **Number Systems, Old and New**
 

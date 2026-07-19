@@ -177,12 +177,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. transform · PDF p.126 · `high`
 
 $$
-x = \alpha x^{′}+ \beta y^{′}, y = \gamma x^{′}+ \delta y^{′}
+x = \alpha x^{\\text{prime}}+ \beta y^{\\text{prime}}, y = \gamma x^{\\text{prime}}+ \delta y^{\\text{prime}}
 $$
 
 - **原始转写:** `x = αx′+ βy′, y = γx′+ δy′`
@@ -191,9 +191,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.126 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{1} a_{1}^{1}\alpha (x^{2} +^{′})^{2} 2 +a 2_{3 2}a=\alpha \gamma \frac{′}{2} ax +_{1}^{′}y\beta a_{2}^{′} + +_{3}\gamma 2 a^{2}a\frac{′}{3}, a(y_{2}\beta \delta ^{′ ′}) +^{2},
-$$
+```
 
 - **原始转写:** `1= a11α(x2 +′)2 2 +a 232a=αγ′2 ax +1′yβ a2′ + +3γ 2 a2a′3, a(y2βδ′′) +2,`
 - **英文上下文:** algebra. the theory of invariants, and this too has its origins in 3= (a2 2-a′
@@ -202,7 +204,7 @@ $$
 ### F3. mathematical-expression · PDF p.126 · `high`
 
 $$
-a_{1}\alpha \beta + a_{2}(\alpha \delta + \beta \gamma ) + a_{3}\gamma \delta , and a^{′}
+a_{1}\alpha \beta + a_{2}(\alpha \delta + \beta \gamma ) + a_{3}\gamma \delta, \text{and} a^{\\text{prime}}
 $$
 
 - **原始转写:** `a1αβ + a2(αδ + βγ) + a3γδ, and a′`
@@ -211,9 +213,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.126 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -_{2}a_{3}^{′} = (a^{2}
-$$
+```
 
 - **原始转写:** `2-a′3= (a2`
 - **英文上下文:** 2= 3= a1β2 + 2a2βδ + 1a′ 2-a1a3)(αδ -βγ)2. To
@@ -221,9 +225,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.126 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -_{2}a_{1}a_{3})(\alpha \delta -\beta \gamma )^{2}
-$$
+```
 
 - **原始转写:** `2-a1a3)(αδ -βγ)2`
 - **英文上下文:** 2-a′ 1a′ 2-a1a3 in
@@ -241,9 +247,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.126 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{3}z_{2} + 2 aa_{4 1}xyx^{2} ++ 2 2aa_{2 5}xyxz + + a 2_{3}ay_{6}^{2}yzand a_{1}x^{2} + a_{2}y^{2} +
-$$
+```
 
 - **原始转写:** `a3z2+ 2 aa41xyx2 ++ 2 2aa25xyxz + + a 23ay62yzand a1x2+ a2y2+`
 - **英文上下文:** ants proper, which aimed to determine all invariants for ratic forms with integer coefficients—expressions of as well as simultaneous invariants for systems of such polynomials.
@@ -252,7 +260,7 @@ $$
 ### F8. transform · PDF p.126 · `high`
 
 $$
-z = \alpha x_{′′} =x \alpha x_{′}+ \beta ^{′}+_{′′}y \beta y_{′}+^{′} \gamma +_{′′} \gamma zz_{′}^{′} , y = \alpha ^{′}x^{′}+ \beta ^{′}y^{′}+ \gamma ^{′}z^{′}, and
+z = \alpha x_{\\text{prime} \\text{prime} } =x \alpha x_{\\text{prime}}+ \beta ^{\\text{prime}}+_{\\text{prime} \\text{prime} }y \beta y_{\\text{prime}}+^{\\text{prime}} \gamma +_{\\text{prime} \\text{prime} } \gamma zz_{\\text{prime}}^{\\text{prime}}, y = \alpha ^{\\text{prime}}x^{\\text{prime}}+ \beta ^{\\text{prime}}y^{\\text{prime}}+ \gamma ^{\\text{prime}}z^{\\text{prime}}, \text{and}
 $$
 
 - **原始转写:** `z = α x′′ =x αx′+ β′+′′y βy′+′ γ+′′ γzz′′, y = α′x′+ β′y′+ γ′z′, and`

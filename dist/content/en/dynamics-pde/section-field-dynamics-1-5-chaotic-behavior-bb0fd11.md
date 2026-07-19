@@ -21,10 +21,8 @@ objects:
 - strange attractors
 - attractor
 - fractal
-- Lorenz at-
-- tractor
-- interval arith-
-- metic
+- Lorenz at tractor
+- interval arithmetic
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -51,10 +49,8 @@ keywords:
 - strange attractors
 - attractor
 - fractal
-- Lorenz at-
-- tractor
-- interval arith-
-- metic
+- Lorenz at tractor
+- interval arithmetic
 source_synopsis_en: ''
 outline: []
 parent: section-field-dynamics-1-introduction-ad94eaa
@@ -120,7 +116,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Chaotic Behavior：complete mathematical theory card
+# Chaotic Behavior: complete mathematical theory card
 
 > 中文: **Chaotic Behavior**
 
@@ -141,18 +137,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** attractor
 - **Evidence:** PDF p.518-520; confidence `high`
 
-A set A is called an attractor if all orbits that start in A stay in A and if all orbits through nearby points get closer and closer to A .
+A set A is called an attractor if all orbits that start in A stay in A and if all orbits through nearby points get closer and closer to A.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.519 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, 1)
-$$
+```
 
 - **Source transcription:** `[0, 1)`
 - **Context:** val [0, 1), and let F be the function that doubles a num-
@@ -171,7 +169,7 @@ $$
 ### F3. inequality · PDF p.519 · `high`
 
 $$
-0 \le x <\frac{1}{2}and F(x) = 2x -1 when 1
+0 \le x <\frac{1}{2}\text{and} F(x) = 2x -1 when 1
 $$
 
 - **Source transcription:** `0 ⩽x <12and F(x) = 2x -1 when 1`
@@ -180,9 +178,11 @@ $$
 
 ### F4. inequality · PDF p.519 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le _{2}x < 1. Let x_{0}
-$$
+```
 
 - **Source transcription:** `2⩽x < 1. Let x0`
 - **Context:** 0 ⩽x <1 2and F(x) = 2x -1 when 1 be a number in X and let its iterates be x1 = F(x0), x2 = F(x1), and so on. Then xk is the fractional part of
@@ -221,41 +221,45 @@ $$
 ### F8. equation-or-identity · PDF p.519 · `high`
 
 $$
-x_{1} = 0.10100010100111 . . .
+x_{1} = 0.10100010100111...
 $$
 
-- **Source transcription:** `x1 = 0.10100010100111 . . .`
-- **Context:** gives us x1 = 0.10100010100111 . . . . Repeating the
+- **Source transcription:** `x1 = 0.10100010100111...`
+- **Context:** gives us x1 = 0.10100010100111.... Repeating the
 - **Transcription note:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.519 · `low`
 
-$$
-x_{2} = 0.0100010100111 . . . , x_{3} =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `x2 = 0.0100010100111 . . . , x3 =`
-- **Context:** process we find that x2 = 0.0100010100111 . . . , x3 =
+```text
+x_{2} = 0.0100010100111 . . . , x_{3} =
+```
+
+- **Source transcription:** `x2 = 0.0100010100111..., x3 =`
+- **Context:** process we find that x2 = 0.0100010100111..., x3 =
 - **Transcription note:** expression appears truncated
 
 ### F10. equation-or-identity · PDF p.519 · `high`
 
 $$
-x_{10} = 0.00111 . . . and x^{′}
+x_{10} = 0.00111... \text{and} x^{\\text{prime}}
 $$
 
-- **Source transcription:** `x10 = 0.00111 . . . and x′`
-- **Context:** 0, then their respective eleventh digits have shifted leftwards and become the first digits 10= 0.10110 . . . . These two numbers differ by almost1
+- **Source transcription:** `x10 = 0.00111... and x′`
+- **Context:** 0, then their respective eleventh digits have shifted leftwards and become the first digits 10= 0.10110.... These two numbers differ by almost1
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.519 · `high`
 
-$$
-=_{10} 0.10110 . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `10= 0.10110 . . .`
-- **Context:** its have shifted leftwards and become the first digits of x10 = 0.00111 . . . and x′ numbers differ by almost1 2, so they are not at all close.
+```text
+=_{10} 0.10110 . . .
+```
+
+- **Source transcription:** `10= 0.10110...`
+- **Context:** its have shifted leftwards and become the first digits of x10 = 0.00111... and x′ numbers differ by almost1 2, so they are not at all close.
 - **Transcription note:** clean mathematical typography
 
 

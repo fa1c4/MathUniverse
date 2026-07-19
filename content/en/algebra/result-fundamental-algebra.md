@@ -18,8 +18,7 @@ intuition: ''
 objects:
 - every
 - prime factors
-- prime fac-
-- torization
+- prime factorization
 key_ideas: []
 questions:
 - What structure does an object carry?
@@ -45,8 +44,7 @@ keywords:
 - Algebra
 - every
 - prime factors
-- prime fac-
-- torization
+- prime factorization
 source_synopsis_en: This result entry situates Fundamental Theorem of Algebra in its mathematical setting. It records whether
   the item is a theorem, conjecture, paradox, or problem, why it matters, and which concepts and fields it connects.
 outline: []
@@ -185,7 +183,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Fundamental Theorem of Algebra：complete mathematical theory card
+# The Fundamental Theorem of Algebra: complete mathematical theory card
 
 > 中文: **代数基本定理**
 
@@ -220,25 +218,27 @@ Therefore, at some point the graph of P crosses the x -axis, which means that th
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.721-722; confidence `medium`
 
-But this means that the path traced out by P(r e i θ ) does not go around zero at all.
+But this means that the path traced out by P(r e i θ) does not go around zero at all.
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.721-722; confidence `medium`
 
-This gives us the root we are looking for, since the path consists of points of the form P(r e i θ ) and one of these points is 0.
+This gives us the root we are looking for, since the path consists of points of the form P(r e i θ) and one of these points is 0.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.721 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} = -
-$$
+```
 
 - **Source transcription:** `x2= -`
 - **Context:** that it is a solution of the equation x2= -1, or equiv-
@@ -256,9 +256,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.722 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 1 =
-$$
+```
 
 - **Source transcription:** `x2+ 1 =`
 - **Context:** x2+ 1 = 0, we can solve all polynomial equations (even
@@ -286,9 +288,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.722 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(x) = 3x^{7}-
-$$
+```
 
 - **Source transcription:** `P(x) = 3x7-`
 - **Context:** roots of real polynomials. For example, if P(x) = 3x7-
@@ -296,9 +300,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.722 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 10x^{6} + x^{3} +
-$$
+```
 
 - **Source transcription:** `10x6+ x3+`
 - **Context:** 10x6+ x3+ 1, then we know that P(x) is large and
@@ -306,9 +312,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.722 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(x) =
-$$
+```
 
 - **Source transcription:** `P(x) =`
 - **Context:** x with P(x) = 0. Notice that this argument does not
@@ -326,9 +334,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.722 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{4}+x^{2}-6x+
-$$
+```
 
 - **Source transcription:** `x4+x2-6x+`
 - **Context:** x4+x2-6x+9. This can be rewritten x4+(x-3)2, and
@@ -336,9 +346,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.722 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2 \times 2 \times 3,
-$$
+```
 
 - **Source transcription:** `= 2 × 2 × 3,`
 - **Context:** torization. To give a few examples: 12 = 2 × 2 × 3,
@@ -366,9 +378,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.722 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 47 \times
-$$
+```
 
 - **Source transcription:** `= 47 ×`
 - **Context:** 343 = 7 × 7 × 7, 4559 = 47 × 97, and 7187 is itself a
@@ -376,9 +390,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.722 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )^{\theta 4} = r^{4}
-$$
+```
 
 - **Source transcription:** `θ)4= r4`
 - **Context:** Now (reiθ)4= r4e4iθ, so the x4part of P(reiθ) traces
@@ -386,9 +402,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.722 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -^{\theta}3)^{2}
-$$
+```
 
 - **Source transcription:** `θ-3)2`
 - **Context:** r is large enough, then the rest (that is, (reiθ-3)2) is so

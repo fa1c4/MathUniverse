@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.522 / book p.499
 
-> We call the fixed point rationally or irrasions, such as 0.1100011000110001100011000 . . . are tionally indifferent if θ is rational or irrational, respecperiodic, and any finite sequence of 0s and 1s is the tively.
+> We call the fixed point rationally or irrasions, such as 0.1100011000110001100011000... are tionally indifferent if θ is rational or irrational, respecperiodic, and any finite sequence of 0s and 1s is the tively.
 
 ## Linked knowledge cards
 

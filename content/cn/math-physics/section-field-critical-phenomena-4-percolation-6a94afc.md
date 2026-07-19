@@ -131,12 +131,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A d -dimensional medium can be modeled with the help of the infinite d -dimensional lattice Z d , which consists of all points x of the form (x 1 , . . . , x d ) , where each x i is an integer.
+> A d -dimensional medium can be modeled with the help of the infinite d -dimensional lattice Z d, which consists of all points x of the form (x 1,..., x d), where each x i is an integer.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.685 · `high`
 
@@ -161,11 +161,11 @@ $$
 ### F3. mathematical-expression · PDF p.685 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **原始转写:** `(x1, . . . , xd)`
-- **英文上下文:** (x1, . . . , xd), where each xi is an integer. This set can
+- **原始转写:** `(x1,..., xd)`
+- **英文上下文:** (x1,..., xd), where each xi is an integer. This set can
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.685 · `medium`

@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Orbifolds and Nongeometric Phases：complete mathematical theory card
+# Orbifolds and Nongeometric Phases: complete mathematical theory card
 
 > 中文: **Orbifolds and Nongeometric Phases**
 

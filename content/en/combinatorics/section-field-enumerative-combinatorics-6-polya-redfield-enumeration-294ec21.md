@@ -173,7 +173,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Pólya-Redfield Enumeration：complete mathematical theory card
+# Pólya-Redfield Enumeration: complete mathematical theory card
 
 > 中文: **Pólya-Redfield Enumeration**
 
@@ -194,21 +194,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.582-583; confidence `medium`
 
-This means that there is some symmetry g in the group G that transforms a to b .
+This means that there is some symmetry g in the group G that transforms a to b.
 
 ### D2. orbits
 
 - **Chinese term:** orbits
 - **Evidence:** PDF p.582-583; confidence `medium`
 
-This is easily seen to be an equivalence relation and the equivalence classes are the sets Orbit (a) = { g(a) | g ∈ G } , a ∈ A, which are known as orbits .
+This is easily seen to be an equivalence relation and the equivalence classes are the sets Orbit (a) = {g(a) | g ∈ G}, a ∈ A, which are known as orbits.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.582-583; confidence `medium`
 
-But then f(u) = f(gu) = f(g 2 u) = · · · , which means that, given any cycle of g , f must assign the same color to all members of that cycle.
+But then f(u) = f(gu) = f(g 2 u) = · · ·, which means that, given any cycle of g, f must assign the same color to all members of that cycle.
 
 ### D4. colors
 
@@ -220,7 +220,7 @@ How many necklaces (without a clasp) are there that consist of p beads (where p 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.582 · `high`
 
@@ -244,9 +244,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.582 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{a \in A}Orbit(a)|.
-$$
+```
 
 - **Source transcription:** `a∈A|Orbit(a)|.`
 - **Context:** a ∈A, \sum Fix(a) = {g ∈G | g(a) = a}.
@@ -284,9 +286,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.583 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a)|/|G|
-$$
+```
 
 - **Source transcription:** `(a)|/|G|`
 - **Context:** is |G/ Fix(a)|. We can therefore substitute |Fix(a)|/|G|
@@ -295,18 +299,20 @@ $$
 ### F8. mathematical-expression · PDF p.583 · `medium`
 
 $$
-{0, . . . , p -1}
+{0,..., p -1}
 $$
 
-- **Source transcription:** `{0, . . . , p -1}`
-- **Context:** The underlying set is {0, . . . , p -1}, and the symme-
+- **Source transcription:** `{0,..., p -1}`
+- **Context:** The underlying set is {0,..., p -1}, and the symme-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F9. mathematical-expression · PDF p.583 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |G|_{a \in A} |Fix(a)|.
-$$
+```
 
 - **Source transcription:** `|G|a∈A|Fix(a)|.`
 - **Context:** that the number of orbits is \sum Let us use the notation χ(statement) to stand for 1 if the statement is true and 0 if it is false. Then
@@ -314,9 +320,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.583 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |Fix(a)| =
-$$
+```
 
 - **Source transcription:** `|Fix(a)| =`
 - **Context:** \sum χ(g(a) = a) |G|
@@ -334,9 +342,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.583 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |G|
-$$
+```
 
 - **Source transcription:** `|G|`
 - **Context:** |Fix(a)| = χ(g(a) = a) |G| a∈A
@@ -355,7 +365,7 @@ $$
 ### F14. equation-or-identity · PDF p.583 · `high`
 
 $$
-||GG||_{g g \in \in G G a}^{a \in A g} ﬁx_{\in A}^{\in G}(g),\chi (g(a) = a)
+||GG||_{g g \in \in G G a}^{a \in A g} fix_{\in A}^{\in G}(g),\chi (g(a) = a)
 $$
 
 - **Source transcription:** `||GG||agg∈∈∈AGGgafix∈∈GA(g),χ(g(a) = a)`
@@ -369,7 +379,7 @@ p ((p -1) \cdot a + 1 \cdot a^{p}) = a + a^{p} -a
 $$
 
 - **Source transcription:** `p ((p -1) · a + 1 · ap) = a + ap -a`
-- **Context:** (all of length 1). It follows that the number of necklaces is . p
+- **Context:** (all of length 1). It follows that the number of necklaces is. p
 - **Transcription note:** clean mathematical typography
 
 ### F16. mathematical-expression · PDF p.583 · `high`
@@ -384,9 +394,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.583 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + \cdot \cdot \cdot +_{1} x\frac{2}{c})^{\alpha 2} \cdot \cdot \cdot
-$$
+```
 
 - **Source transcription:** `1+ · · · + xc2)α2 · · ·`
 - **Context:** by weighted counting, and c#cycles(g)is replaced by (x1 + · · · + xc)α1· (x2 (assuming that g has α1 1-cycles, α2 2-cycles, etc.). The resulting expression is the celebrated cycle-index
@@ -394,9 +406,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.583 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x_{1} + \cdot \cdot \cdot + x_{c})^{\alpha 1} \cdot (x^{2}
-$$
+```
 
 - **Source transcription:** `(x1 + · · · + xc)α1· (x2`
 - **Context:** are of each color, one simply replaces straight counting by weighted counting, and c#cycles(g)is replaced by c)α2 · · · 1+ · · · + x2
@@ -444,9 +458,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.583 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c = |C|
-$$
+```
 
 - **Source transcription:** `c = |C|`
 - **Context:** c = |C| is the number of colors.
@@ -455,7 +471,7 @@ $$
 ### F24. mathematical-expression · PDF p.583 · `high`
 
 $$
-|G|_{g \in G} c^{#cycles (g)} ,
+|G|_{g \in G} c^{\#cycles (g)},
 $$
 
 - **Source transcription:** `|G|g∈Gc#cycles(g),`
@@ -467,27 +483,27 @@ $$
 
 ### T1. Formula / identity · PDF p.582-583 · `medium`
 
-We can therefore substitute | Fix (a) | / | G | for 1 / | Orbit (a) | in the previous formula, which implies that the number of orbits is ∑ | Fix (a) | . | G | a ∈ A Let us use the notation χ( statement ) to stand for 1 if the statement is true and 0 if it is false.
+We can therefore substitute | Fix (a) | / | G | for 1 / | Orbit (a) | in the previous formula, which implies that the number of orbits is ∑ | Fix (a) |. | G | a ∈ A Let us use the notation χ(statement) to stand for 1 if the statement is true and 0 if it is false.
 
 ### T2. Lemma · PDF p.582-583 · `medium`
 
-We have just proved what used to be called Burnside’s lemma , but it goes back to cauchy [VI.29] and frobenius [VI.58].
+We have just proved what used to be called Burnside’s lemma, but it goes back to cauchy [VI.29] and frobenius [VI.58].
 
 ### T3. Theory statement · PDF p.582-583 · `medium`
 
-It states that the total number of orbits equals the average number of fixed points of g , over all transformations g in G .
+It states that the total number of orbits equals the average number of fixed points of g, over all transformations g in G.
 
 ### T4. Lemma · PDF p.582-583 · `medium`
 
-Applying Burnside’s lemma, we may deduce that the number of different colorings of U (up to G -equivalence) is ∑ c #cycles (g) , | G | g ∈ G since an equivalence class of colorings is simply an orbit of one of the colorings in that class.
+Applying Burnside’s lemma, we may deduce that the number of different colorings of U (up to G -equivalence) is ∑ c #cycles (g), | G | g ∈ G since an equivalence class of colorings is simply an orbit of one of the colorings in that class.
 
 ### T5. Formula / identity · PDF p.582-583 · `medium`
 
-Since p is a prime, there are p - 1 elements of Z p with one cycle (of length p ), and one element (the identity permutation) with p cycles (all of length 1).
+Since p is a prime, there are p - 1 elements of Z p with one cycle (of length p), and one element (the identity permutation) with p cycles (all of length 1).
 
 ### T6. Theorem · PDF p.582-583 · `high`
 
-It follows that the number of necklaces is p ((p - 1 ) · a + 1 · a p ) = a + a p - a . p In particular, since this number is necessarily an integer, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p .
+It follows that the number of necklaces is p ((p - 1) · a + 1 · a p) = a + a p - a. p In particular, since this number is necessarily an integer, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p.
 
 ### T7. Theorem · PDF p.582-583 · `high`
 
@@ -519,7 +535,7 @@ Perhaps one day there will be an equally nice combinatorial proof of Fermat’s 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 582
-> alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural equivalence relation. Let the symmetry group be G , and
+> alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural equivalence relation. Let the symmetry group be G, and
 
 ### R2. Modular Arithmetic (III.58)
 
@@ -527,7 +543,7 @@ Perhaps one day there will be an equally nice combinatorial proof of Fermat’s 
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 583
-> ger, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p . Perhaps one day there will be an equally
+> ger, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p. Perhaps one day there will be an equally
 
 ### R3. Chemical Topology (VII.1 §2.3)
 

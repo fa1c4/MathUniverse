@@ -203,7 +203,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such a function is called a retraction from D to ∂D .
+> Such a function is called a retraction from D to ∂D.
 
 ### D2. Definition 2
 
@@ -214,12 +214,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{ 0 } and ψ : { 0 } → Z such that ψ ◦ φ is the identity on Z , which is obviously impossible.
+> (That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{0} and ψ : {0} → Z such that ψ ◦ φ is the identity on Z, which is obviously impossible.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.716 · `high`
 
@@ -274,7 +274,7 @@ $$
 ### F6. equation-or-identity · PDF p.717 · `high`
 
 $$
-f(x) ̸= x
+f(x) \ne x
 $$
 
 - **原始转写:** `f(x) ̸= x`
@@ -323,9 +323,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.717 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi , g_{t}(\theta ) =
-$$
+```
 
 - **原始转写:** `π, gt(θ) =`
 - **英文上下文:** θ goes from 0 to 2π, gt(θ) = eiθgoes once around
@@ -364,7 +366,7 @@ $$
 ### F15. mathematical-expression · PDF p.717 · `high`
 
 $$
-\pi , g_{t}(\theta )
+\pi, g_{t}(\theta )
 $$
 
 - **原始转写:** `π, gt(θ)`
@@ -418,7 +420,7 @@ $$
 
 **中文导读：** 这是“Brouwer’s Fixed Point Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The fixed point theorem we have just proved is the onedimensional version of Brouwer’s fixed point theorem , which states that if B n is the unit ball of R n (that is, the set of all (x 1 , . . . , x n ) such that x 2 1 + · · · + x 2 n ⩽ 1) and f is a continuous function from B n to B n , then f must have a fixed point.
+> The fixed point theorem we have just proved is the onedimensional version of Brouwer’s fixed point theorem, which states that if B n is the unit ball of R n (that is, the set of all (x 1,..., x n) such that x 2 1 + · · · + x 2 n ⩽ 1) and f is a continuous function from B n to B n, then f must have a fixed point.
 
 ### T2. 定理 · PDF p.716-718 · `high`
 
@@ -430,7 +432,7 @@ $$
 
 **中文导读：** 这是“Brouwer’s Fixed Point Theorem”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If there is a continuous retraction g from D to ∂D , then we can find continuous maps h : ∂D → D and g : D → ∂D such that g ◦ h is the identity on ∂D .
+> If there is a continuous retraction g from D to ∂D, then we can find continuous maps h : ∂D → D and g : D → ∂D such that g ◦ h is the identity on ∂D.
 
 ### T4. 公式性陈述 · PDF p.716-718 · `medium`
 
@@ -442,7 +444,7 @@ $$
 
 **中文导读：** 这是“Brouwer’s Fixed Point Theorem”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{ 0 } and ψ : { 0 } → Z such that ψ ◦ φ is the identity on Z , which is obviously impossible.
+> (That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{0} and ψ : {0} → Z such that ψ ◦ φ is the identity on Z, which is obviously impossible.
 
 ### T6. 定理 · PDF p.716-718 · `high`
 
@@ -466,19 +468,19 @@ $$
 
 **中文导读：** 这是“Brouwer’s Fixed Point Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An extension of Brouwer’s theorem, called the Kakutani fixed point theorem , was used by John Nash to establish the existence of a “social equilibrium,” a state of affairs in which no household can individually improve its well-being by altering the amount that it consumes of various items.
+> An extension of Brouwer’s theorem, called the Kakutani fixed point theorem, was used by John Nash to establish the existence of a “social equilibrium,” a state of affairs in which no household can individually improve its well-being by altering the amount that it consumes of various items.
 
 ### T10. 定理 · PDF p.716-718 · `high`
 
 **中文导读：** 这是“Brouwer’s Fixed Point Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Kakutani’s theorem concerns functions that take points in a closed ball B n not to other points in B n but to subsets of B n .
+> Kakutani’s theorem concerns functions that take points in a closed ball B n not to other points in B n but to subsets of B n.
 
 ### T11. 定理 · PDF p.716-718 · `high`
 
 **中文导读：** 这是“Brouwer’s Fixed Point Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Fixed Point Theorems the theorem says that there must be some x such that x ∈ f (x) .
+> Fixed Point Theorems the theorem says that there must be some x such that x ∈ f (x).
 
 ### T12. 定理 · PDF p.716-718 · `high`
 

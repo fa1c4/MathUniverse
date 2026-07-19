@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.519 / book p.496
 
-> He coined the poetic phrase “the butsince the first digit after the “decimal point” was a 0.) terfly effect” to describe this phenomenon, suggesting Now consider a different choice of initial number, x′0 = that a small disturbance such as a butterfly flickering its 0.110100010110110 . . . .
+> He coined the poetic phrase “the butsince the first digit after the “decimal point” was a 0.) terfly effect” to describe this phenomenon, suggesting Now consider a different choice of initial number, x′0 = that a small disturbance such as a butterfly flickering its 0.110100010110110....
 
 ## Linked knowledge cards
 

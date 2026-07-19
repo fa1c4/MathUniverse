@@ -17,8 +17,7 @@ summary_en: This branch survey maps the central objects, questions, methods, and
 intuition: ''
 objects:
 - Andrew Granville
-- inte-
-- ger
+- integer
 - prime numbers
 - algebraic
 - analytic
@@ -26,8 +25,7 @@ objects:
 - all
 - absolutely convergent
 - its
-- inclusion-
-- exclusion principle
+- inclusionexclusion principle
 - can
 - does not
 - complex
@@ -70,8 +68,7 @@ keywords:
 - 数论
 - Number Theory
 - Andrew Granville
-- inte-
-- ger
+- integer
 - prime numbers
 - algebraic
 - analytic
@@ -79,8 +76,7 @@ keywords:
 - all
 - absolutely convergent
 - its
-- inclusion-
-- exclusion principle
+- inclusionexclusion principle
 - can
 - does not
 - complex
@@ -122,8 +118,7 @@ keywords:
 - twin primes
 - asymptotic twin prime conjecture
 - at most two
-- admissi-
-- ble set
+- admissible set
 - repel
 - in all aspects
 - sieve methods
@@ -142,14 +137,11 @@ keywords:
 - Annals of Mathematics
 - An Introduction to the
 - Theory of Numbers
-- Mathe-
-- matical Reviews
-- Multiplica-
-- 'tive Number Theory I: Classical Theory'
+- Mathematical Reviews
+- 'Multiplicative Number Theory I: Classical Theory'
 - Bulletin of the
 - American Mathematical Society
-- The Theory of the Riemann Zeta-
-- Function
+- The Theory of the Riemann Zeta Function
 source_synopsis_en: This branch survey maps the central objects, questions, methods, and representative results of Analytic
   Number Theory. It also shows how the field interacts with the wider landscape of Number Theory and other branches.
 outline:
@@ -642,7 +634,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Analytic Number Theory：complete mathematical theory card
+# Analytic Number Theory: complete mathematical theory card
 
 > 中文: **解析数论**
 
@@ -663,14 +655,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 素数
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-These components are called prime numbers , and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
+These components are called prime numbers, and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
 
 ### D2. if and only if
 
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-For example, it is known that the equation x 2 + y 2 = n has an integer solution if and only if every prime of the form 4 m + 3 occurs an even number of times in the prime factorization of n .
+For example, it is known that the equation x 2 + y 2 = n has an integer solution if and only if every prime of the form 4 m + 3 occurs an even number of times in the prime factorization of n.
 
 ### D3. ger
 
@@ -691,7 +683,7 @@ We write f (x) ∼ g(x) if lim x →∞ f(x)/g(x) = 1; and also f (x) ≈ g(x) w
 - **Chinese term:** ger
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-After deleting every second integer up to x other than 2 (which we call “sieving by 2”) one is left with roughly half the integers up to x ; after sieving by 3, one is left with roughly two thirds of those that had remained; continuing like this we expect to have about 1 - 1 x (4) p p ⩽ y integers left by the time we have sieved with all the primes up to y .
+After deleting every second integer up to x other than 2 (which we call “sieving by 2”) one is left with roughly half the integers up to x; after sieving by 3, one is left with roughly two thirds of those that had remained; continuing like this we expect to have about 1 - 1 x (4) p p ⩽ y integers left by the time we have sieved with all the primes up to y.
 
 ### D6. if and only if
 
@@ -733,42 +725,42 @@ Here, the word “elementary” does not mean “easy” but merely that the pro
 - **Chinese term:** Definition 11
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-(If you do not know what this means, see modular arithmetic [III.58].) Let us write π(x ; q, a) for this quantity.
+(If you do not know what this means, see modular arithmetic [III.58].) Let us write π(x; q, a) for this quantity.
 
 ### D12. quadratic residue
 
 - **Chinese term:** 二次 residue
 - **Evidence:** PDF p.355-371; confidence `high`
 
-(An integer n is called a quadratic residue mod q if n is congruent mod q to a perfect square.) If q is composite, then a function known as the Legendre-Jacobi symbol ( · q ) , which generalizes the Legendre symbol, is also a character.
+(An integer n is called a quadratic residue mod q if n is congruent mod q to a perfect square.) If q is composite, then a function known as the Legendre-Jacobi symbol (· q), which generalizes the Legendre symbol, is also a character.
 
 ### D13. if and only if
 
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-Another immediately implies that L( 1 , ( · consequence is that h - q is small if and only if L( 1 , ( · q )) is small.
+Another immediately implies that L(1, (· consequence is that h - q is small if and only if L(1, (· q)) is small.
 
 ### D14. if and only if
 
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-This implies that L( 1 , ( · q )) is small if and only if L(s, ( · q )) has a real zero close to 1, that is, a Siegel zero β .
+This implies that L(1, (· q)) is small if and only if L(s, (· q)) has a real zero close to 1, that is, a Siegel zero β.
 
 ### D15. if and only if
 
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-If we ask the more restricted question of when the polynomial x 2 + x + p is prime for x = 0 , 1 , 2 , . . . , p - 2, then the answer, given by Rabinowitch, is rather surprising: it happens if and only if h - q = 1, where q = 4 p - 1.
+If we ask the more restricted question of when the polynomial x 2 + x + p is prime for x = 0, 1, 2,..., p - 2, then the answer, given by Rabinowitch, is rather surprising: it happens if and only if h - q = 1, where q = 4 p - 1.
 
 ### D16. does not
 
 - **Chinese term:** 会非
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-“Almost all” means that, out of all q less than √ x/( log x) 2 , the proportion for which (11) does not hold for every a with (a, q) = 1 tends to 0 as x →∞ .
+“Almost all” means that, out of all q less than √ x/(log x) 2, the proportion for which (11) does not hold for every a with (a, q) = 1 tends to 0 as x →∞.
 
 ### D17. all
 
@@ -782,21 +774,21 @@ Once again, “almost all” means with density tending to 1, rather than “all
 - **Chinese term:** 素数定理
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z ), and let x be the integer between X and 2 X such that x ≡- a p ( mod p) for every p ⩽ z .
+Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z), and let x be the integer between X and 2 X such that x ≡- a p (mod p) for every p ⩽ z.
 
 ### D19. asymptotic twin prime conjecture
 
 - **Chinese term:** asymptotic twin prime 猜想
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-Adjusting our formula for each prime p we end up with the prediction # { q ⩽ x : q and q + 2 both prime } ( 1 - 2 /p) x ( log x) 2 . ∼ 2 ( 1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture .
+Adjusting our formula for each prime p we end up with the prediction # {q ⩽ x : q and q + 2 both prime} (1 - 2 /p) x (log x) 2. ∼ 2 (1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture.
 
 ### D20. all
 
 - **Chinese term:** 所有
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-This has recently been extended to support the prediction that, as we vary x from X to 2 X , the number of primes in the interval [x, x + y] is normally distributed with x + y mean ( 1 / log t) d t and variance ( 1 - δ)y/ log x , x where δ is some constant strictly between 0 and 1 and we take y to be x δ .
+This has recently been extended to support the prediction that, as we vary x from X to 2 X, the number of primes in the interval [x, x + y] is normally distributed with x + y mean (1 / log t) d t and variance (1 - δ)y/ log x, x where δ is some constant strictly between 0 and 1 and we take y to be x δ.
 
 ### D21. zeros
 
@@ -810,28 +802,28 @@ This means that there are far fewer pairs of zeros of ζ(s) that are close toget
 - **Chinese term:** major arcs
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-For in this case, ℓ ∑ ∑ e 2i πaℓ/m P = m p ⩽ n, (a,m) = 1 p ≡ a ( mod m) ∑ φ(m) = μ(m) π(n) e 2i πaℓ/m π(n) φ(m) . ≈ (a,m) = 1 If t is sufficiently close to ℓ/m , then P(t) ≈ P(ℓ/m) ; such values of t are called the major arcs and we believe that the integral over the major arcs gives, in total, a very good approximation to r(n) ; indeed, we get something very close to the quantity one predicts from something like (15).
+For in this case, ℓ ∑ ∑ e 2i πaℓ/m P = m p ⩽ n, (a,m) = 1 p ≡ a (mod m) ∑ φ(m) = μ(m) π(n) e 2i πaℓ/m π(n) φ(m). ≈ (a,m) = 1 If t is sufficiently close to ℓ/m, then P(t) ≈ P(ℓ/m); such values of t are called the major arcs and we believe that the integral over the major arcs gives, in total, a very good approximation to r(n); indeed, we get something very close to the quantity one predicts from something like (15).
 
 ### D23. exponential
 
 - **Chinese term:** exponential
 - **Evidence:** PDF p.355-371; confidence `medium`
 
-Sums like P(j/m) in the paragraph above or more n ⩽ N e 2i πn k /m are called exponential simple sums like sums .
+Sums like P(j/m) in the paragraph above or more n ⩽ N e 2i πn k /m are called exponential simple sums like sums.
 
 ### D24. ger
 
 - **Chinese term:** ger
 - **Evidence:** PDF p.355-371; confidence `high`
 
-(17) L(E, s) = p s + p 2 s p Here a p is an integer which, for primes p not dividing 4 a 3 + 27 b 2 , is defined to be p minus the number of solutions (x, y) ( mod p) to the equation y 2 ≡ x 3 + ax + b ( mod p) .
+(17) L(E, s) = p s + p 2 s p Here a p is an integer which, for primes p not dividing 4 a 3 + 27 b 2, is defined to be p minus the number of solutions (x, y) (mod p) to the equation y 2 ≡ x 3 + ax + b (mod p).
 
 ### D25. algebraic
 
 - **Chinese term:** 代数
 - **Evidence:** PDF p.355-371; confidence `high`
 
-As discussed in algebraic numbers [IV.1] one can write a p = α p + ¯ α p , where | α p | = √ p , and α p is called the Weil number.
+As discussed in algebraic numbers [IV.1] one can write a p = α p + ¯ α p, where | α p | = √ p, and α p is called the Weil number.
 
 ### D26. elliptic curve
 
@@ -843,13 +835,15 @@ The surprise is that for almost all elliptic curves the θ p are not uniformly d
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.355 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 5^{2}\times 7^{2}\times 13.
-$$
+```
 
 - **Source transcription:** `= 52×72×13.`
 - **Context:** posed further: it is 49×13. That is, 15 925 = 52×72×13.
@@ -857,9 +851,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^{2} + b^{2} =
-$$
+```
 
 - **Source transcription:** `a2+ b2=`
 - **Context:** integers a and b such that a2+ b2= 13, then we can
@@ -867,9 +863,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +^{2}3^{2} =
-$$
+```
 
 - **Source transcription:** `2+32=`
 - **Context:** b = 3 works, since 22+32= 13. Multiplying these num-
@@ -877,9 +875,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +^{2} 105^{2} =
-$$
+```
 
 - **Source transcription:** `2+ 1052=`
 - **Context:** bers by 35, we obtain the solution 702+ 1052= 15 925
@@ -897,9 +897,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** no integer solutions to the equation x2+ y2= 13 475,
@@ -907,9 +909,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 5^{2} \times 7^{2} \times
-$$
+```
 
 - **Source transcription:** `= 52× 72×`
 - **Context:** since 13 475 = 52× 72× 11, and 11 appears an odd
@@ -917,9 +921,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{1} = 2, x_{2} = 3, and x_{k + 1} = x_{1}x_{2} \cdot \cdot \cdot x_{k} +
-$$
+```
 
 - **Source transcription:** `x1 = 2, x2 = 3, and xk+1 = x1x2 · · · xk +`
 - **Context:** ble to correct this deficiency by defining the sequence this article, one looks for good approximations. For the sort of quantity that one estimates in analytic numk ⩾2. Then each xk must contain at least one prime
@@ -957,9 +963,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {p^{a 1}
-$$
+```
 
 - **Source transcription:** `{pa1`
 - **Context:** those are the only primes, is the set {pa1
@@ -987,12 +995,14 @@ $$
 
 ### F15. inequality · PDF p.356 · `low`
 
-$$
-a_{1}, a_{2}, . . . , a_{k} \ge 0}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `a1, a2, . . . , ak ⩾0}`
-- **Context:** a1, a2, . . . , ak ⩾0}. But, as Euler observed, this implies
+```text
+a_{1}, a_{2}, . . . , a_{k} \ge 0}
+```
+
+- **Source transcription:** `a1, a2,..., ak ⩾0}`
+- **Context:** a1, a2,..., ak ⩾0}. But, as Euler observed, this implies
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F16. mathematical-expression · PDF p.356 · `high`
@@ -1037,9 +1047,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x)/g(x)_{x \to \infty} =
-$$
+```
 
 - **Source transcription:** `x→∞f(x)/g(x) =`
 - **Context:** large. n a positive integer also f (x) ≈g(x) when we are being a little less precise, =
@@ -1087,9 +1099,11 @@ $$
 
 ### F25. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (p^{a 1}
-$$
+```
 
 - **Source transcription:** `(pa1`
 - **Context:** \sum · · · (pa2 (pak
@@ -1097,9 +1111,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (p^{a k}
-$$
+```
 
 - **Source transcription:** `(pak`
 - **Context:** (pa1 (pa2 1)s 2)s
@@ -1107,9 +1123,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (p^{a 2}
-$$
+```
 
 - **Source transcription:** `(pa2`
 - **Context:** · · · (pa1 (pak 1)s
@@ -1117,9 +1135,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{2}^{s}
-$$
+```
 
 - **Source transcription:** `2)s`
 - **Context:** (pak 1)s k)s a1⩾0
@@ -1127,9 +1147,11 @@ $$
 
 ### F29. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{1}^{s}
-$$
+```
 
 - **Source transcription:** `1)s`
 - **Context:** (pa2 (pak 2)s k)s
@@ -1137,9 +1159,11 @@ $$
 
 ### F30. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{k}^{s}
-$$
+```
 
 - **Source transcription:** `k)s`
 - **Context:** 1)s 2)s a1⩾0 a2⩾0
@@ -1182,14 +1206,16 @@ j=1
 $$
 
 - **Source transcription:** `j=1`
-- **Context:** . pjs > 1)
+- **Context:**. pjs > 1)
 - **Transcription note:** clean mathematical typography
 
 ### F35. inequality · PDF p.356 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \int^{n + 1}\frac{N}{n}\frac{-}{=}\frac{1}{1}(1/n) \ge
-$$
+```
 
 - **Source transcription:** `n+1Nn=-11(1/n) ⩾`
 - **Context:** > 1) 1(1/t) dt = log N n-s
@@ -1217,12 +1243,14 @@ $$
 
 ### F38. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \infty as N \to \infty .)
-$$
+```
 
 - **Source transcription:** `∞as N →∞.)`
-- **Context:** ing, and therefore finitely many primes, say k of them, which we will denote by p1, p2, . . . , pk. What are the prime factors of During the proof above, we gave a formula for
+- **Context:** ing, and therefore finitely many primes, say k of them, which we will denote by p1, p2,..., pk. What are the prime factors of During the proof above, we gave a formula for
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F39. mathematical-expression · PDF p.356 · `high`
@@ -1237,9 +1265,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{1}p_{2} \cdot \cdot \cdot p_{k} +
-$$
+```
 
 - **Source transcription:** `p1p2 · · · pk +`
 - **Context:** p1p2 · · · pk + 1? Since this number is greater than 1 it
@@ -1257,12 +1287,14 @@ $$
 
 ### F42. inequality · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n_{n \ge 1}s =
-$$
+```
 
 - **Source transcription:** `n⩾1ns =`
-- **Context:** . (1) n a positive integer
+- **Context:**. (1) n a positive integer
 - **Transcription note:** expression appears truncated
 
 ### F43. inequality · PDF p.357 · `high`
@@ -1277,9 +1309,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.357 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y = \sqrt{}x
-$$
+```
 
 - **Source transcription:** `y = √x`
 - **Context:** primes up to y. Once y = √x the undeleted integers
@@ -1297,9 +1331,11 @@ $$
 
 ### F46. equation-or-identity · PDF p.357 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ts =
-$$
+```
 
 - **Source transcription:** `ts =`
 - **Context:** dt s -1, so it diverges as s →1+. We deduce that
@@ -1307,9 +1343,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.357 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x when y = \sqrt{}x
-$$
+```
 
 - **Source transcription:** `x when y = √x`
 - **Context:** has a prime factor no bigger than its square root. So, is (4) a good approximation for the number of primes up To answer this question, we need to be more precise (2)
@@ -1327,9 +1365,11 @@ $$
 
 ### F49. equation-or-identity · PDF p.357 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 0.
-$$
+```
 
 - **Source transcription:** `= 0.`
 - **Context:** 1 -1 p p prime
@@ -1338,7 +1378,7 @@ $$
 ### F50. equation-or-identity · PDF p.357 · `high`
 
 $$
-p= \infty .
+p= \infty.
 $$
 
 - **Source transcription:** `p= ∞.`
@@ -1357,9 +1397,11 @@ $$
 
 ### F52. mathematical-expression · PDF p.357 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y \approx \sqrt{}x
-$$
+```
 
 - **Source transcription:** `y ≈√x`
 - **Context:** y ≈√x. Thus it is not clear whether (4) can be used
@@ -1387,9 +1429,11 @@ $$
 
 ### F55. inequality · PDF p.357 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1_{n \ge 1}/n(
-$$
+```
 
 - **Source transcription:** `n⩾11/n(`
 - **Context:** n⩾11/n(log n)2 converges, we see that the primes
@@ -1397,9 +1441,11 @@ $$
 
 ### F56. inequality · PDF p.357 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n)^{2} : n \ge 1}
-$$
+```
 
 - **Source transcription:** `n)2: n ⩾1}`
 - **Context:** bers {n(log n)2: n ⩾1}, and hence there are infinitely
@@ -1407,9 +1453,11 @@ $$
 
 ### F57. mathematical-expression · PDF p.357 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x)^{2}.
-$$
+```
 
 - **Source transcription:** `x)2.`
 - **Context:** than or equal to x is at least x/(log x)2.
@@ -1468,7 +1516,7 @@ $$
 ### F63. inequality · PDF p.358 · `high`
 
 $$
-\pi (x) = #{primes \le x}
+\pi (x) = \#{\text{primes} \le x}
 $$
 
 - **Source transcription:** `π(x) = #{primes ⩽x}`
@@ -1477,9 +1525,11 @@ $$
 
 ### F64. mathematical-expression · PDF p.358 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}x.
-$$
+```
 
 - **Source transcription:** `√x.`
 - **Context:** central one it appears that the difference is something this assumption is false. This is one of the main reasons that it is hard to estimate the number of primes In the 1930s, Harald Cramér, the great probabil-
@@ -1492,24 +1542,28 @@ n_{n = 2}\approx
 $$
 
 - **Source transcription:** `n=2 n≈`
-- **Context:** dt log t . ing about Xm itself. Cramér’s suggestion was that any Let us compare this prediction (rounded to the nearest
+- **Context:** dt log t. ing about Xm itself. Cramér’s suggestion was that any Let us compare this prediction (rounded to the nearest
 - **Transcription note:** clean mathematical typography
 
 ### F66. mathematical-expression · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \log x)
-$$
+```
 
 - **Source transcription:** `x log x)`
-- **Context:** dt log t+ O( 1s among the first x terms in our sequence. The model tells us that the same should be true of the sequence
+- **Context:** dt log t+ O(1s among the first x terms in our sequence. The model tells us that the same should be true of the sequence
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F67. mathematical-expression · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t+ O(
-$$
+```
 
 - **Source transcription:** `t+ O(`
 - **Context:** √ dt x log x) 1s among the first x terms in our sequence. The model
@@ -1517,9 +1571,11 @@ $$
 
 ### F68. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (s) =
-$$
+```
 
 - **Source transcription:** `ζ(s) =`
 - **Context:** for which ζ(s) = 0. Riemann’s deep work gave birth to
@@ -1527,29 +1583,35 @@ $$
 
 ### F69. mathematical-expression · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \log x),
-$$
+```
 
 - **Source transcription:** `x log x),`
-- **Context:** dt log t+ O( #{primes up to x} = just as the table suggests.
+- **Context:** dt log t+ O(#{primes up to x} = just as the table suggests.
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F70. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x} =
-$$
+```
 
 - **Source transcription:** `x} =`
-- **Context:** log t+ O( x log x), just as the table suggests. The Gauss-Cramér model provides a beautiful way
+- **Context:** log t+ O(x log x), just as the table suggests. The Gauss-Cramér model provides a beautiful way
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F71. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -\zeta \zeta (s)^{′}(s)=
-$$
+```
 
 - **Source transcription:** `-ζζ(s)′(s)=`
 - **Context:** \sum ps-1= p prime
@@ -1557,12 +1619,14 @@ $$
 
 ### F72. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p^{s} -1=
-$$
+```
 
 - **Source transcription:** `ps-1=`
-- **Context:** pms . ζ(s)= p prime
+- **Context:** pms. ζ(s)= p prime
 - **Transcription note:** expression appears truncated
 
 ### F73. inequality · PDF p.359 · `high`
@@ -1648,7 +1712,7 @@ $$
 ### F81. equation-or-identity · PDF p.359 · `high`
 
 $$
-y = x/p^{m} ,
+y = x/p^{m},
 $$
 
 - **Source transcription:** `y = x/pm,`
@@ -1662,7 +1726,7 @@ $$
 $$
 
 - **Source transcription:** `ζ(s) =n⩾1`
-- **Context:** \sum ns . It can be shown quite easily that this sum converges whenever the real part of s is greater than 1, as we
+- **Context:** \sum ns. It can be shown quite easily that this sum converges whenever the real part of s is greater than 1, as we
 - **Transcription note:** clean mathematical typography
 
 ### F83. inequality · PDF p.359 · `high`
@@ -1688,7 +1752,7 @@ $$
 ### F85. inequality · PDF p.359 · `high`
 
 $$
-p primep_{m} \le , mx\ge 1
+p primep_{m} \le, mx\ge 1
 $$
 
 - **Source transcription:** `p primepm⩽, mx⩾1`
@@ -1698,7 +1762,7 @@ $$
 ### F86. inequality · PDF p.359 · `high`
 
 $$
-\zeta ^{p prime , m \ge 1 ′}(s)
+\zeta ^{p \text{prime}, m \ge 1 \\text{prime} }(s)
 $$
 
 - **Source transcription:** `p prime, m⩾1ζ′(s)`
@@ -1707,9 +1771,11 @@ $$
 
 ### F87. equation-or-identity · PDF p.359 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = - 1
-$$
+```
 
 - **Source transcription:** `= -1`
 - **Context:** xs ζ′(s) sds. (6)
@@ -1757,9 +1823,11 @@ $$
 
 ### F92. definition · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = 1.)
-$$
+```
 
 - **Source transcription:** `z = 1.)`
 - **Context:** phic function that is defined everywhere except z = 1.)
@@ -1768,11 +1836,11 @@ $$
 ### F93. mathematical-expression · PDF p.360 · `medium`
 
 $$
--2, -4, . . .
+-2, -4,...
 $$
 
-- **Source transcription:** `-2, -4, . . .`
-- **Context:** Re(s) < 0 lie at the negative even integers -2, -4, . . .
+- **Source transcription:** `-2, -4,...`
+- **Context:** Re(s) < 0 lie at the negative even integers -2, -4,...
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F94. inequality · PDF p.360 · `high`
@@ -1782,7 +1850,7 @@ $$
 $$
 
 - **Source transcription:** `(s) <`
-- **Context:** Re(s) < 0 lie at the negative even integers -2, -4, . . .
+- **Context:** Re(s) < 0 lie at the negative even integers -2, -4,...
 - **Transcription note:** clean mathematical typography
 
 ### F95. inequality · PDF p.360 · `high`
@@ -1808,7 +1876,7 @@ $$
 ### F97. probability · PDF p.360 · `high`
 
 $$
-(\zeta ^{′}(s)/\zeta (s))(x^{s}/s)
+(\zeta ^{\\text{prime}}(s)/\zeta (s))(x^{s}/s)
 $$
 
 - **Source transcription:** `(ζ′(s)/ζ(s))(xs/s)`
@@ -1818,7 +1886,7 @@ $$
 ### F98. mathematical-expression · PDF p.360 · `high`
 
 $$
-f^{′}(s)/f(s)
+f^{\\text{prime}}(s)/f(s)
 $$
 
 - **Source transcription:** `f′(s)/f(s)`
@@ -1828,31 +1896,33 @@ $$
 ### F99. mathematical-expression · PDF p.360 · `high`
 
 $$
-\rho -\zeta ^{′}(0)
+\rho -\zeta ^{\\text{prime}}(0)
 $$
 
 - **Source transcription:** `ρ-ζ′(0)`
-- **Context:** \sum xρ ζ(0) . (7)
+- **Context:** \sum xρ ζ(0). (7)
 - **Transcription note:** clean mathematical typography
 
 ### F100. mathematical-expression · PDF p.360 · `medium`
 
 $$
-\zeta (0) .
+\zeta (0).
 $$
 
-- **Source transcription:** `ζ(0) .`
+- **Source transcription:** `ζ(0).`
 - **Context:** xρ ρ-ζ′(0) (7) log p = x -
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F101. inequality · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{p prime , m \ge 1} = x -
-$$
+```
 
 - **Source transcription:** `p prime, m⩾1 p = x -`
-- **Context:** ζ(0) . (7) ρ:ζ(ρ)=0 weil [VI.93] got hold of Riemann’s unpublished notes
+- **Context:** ζ(0). (7) ρ:ζ(ρ)=0 weil [VI.93] got hold of Riemann’s unpublished notes
 - **Transcription note:** expression appears truncated
 
 ### F102. equation-or-identity · PDF p.360 · `high`
@@ -1877,9 +1947,11 @@ $$
 
 ### F104. inequality · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le
-$$
+```
 
 - **Source transcription:** `⩽`
 - **Context:** 2. 2, crowding closer and closer together as xρ
@@ -1887,9 +1959,11 @@ $$
 
 ### F105. mathematical-expression · PDF p.360 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |Imx^{1}(\rho )^{/ 2}|.
-$$
+```
 
 - **Source transcription:** `|Imx1(ρ)/2|.`
 - **Context:** xρ ρ \sum
@@ -1907,19 +1981,23 @@ $$
 
 ### F107. mathematical-expression · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \log^{2}x).
-$$
+```
 
 - **Source transcription:** `x log2x).`
-- **Context:** \sum √ log p = x + O( (9)
+- **Context:** \sum √ log p = x + O((9)
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F108. inequality · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{p \le x} = x + O(
-$$
+```
 
 - **Source transcription:** `p⩽x p = x + O(`
 - **Context:** √ x log2x).
@@ -1927,9 +2005,11 @@ $$
 
 ### F109. equation-or-identity · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \xi (s) =
-$$
+```
 
 - **Source transcription:** `ξ(s) =`
 - **Context:** He determined that this can be done by taking ξ(s) =
@@ -1937,29 +2017,35 @@ $$
 
 ### F110. mathematical-expression · PDF p.360 · `low`
 
-$$
-s(s_{2} -1)\pi ^{- s/ 2} Γ ( 1
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `2s(s -1)π-s/2Γ ( 1`
+```text
+s(s_{2} -1)\pi ^{- s/ 2} Γ ( 1
+```
+
+- **Source transcription:** `2s(s -1)π-s/2Γ (1`
 - **Context:** (8) He determined that this can be done by taking ξ(s) = 2s)ζ(s). Here Γ (s) is the famous gamma function [III.31], which equals the factorial
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F111. mathematical-expression · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 s)\zeta (s)_{2}. Here Γ (s)
-$$
+```
 
 - **Source transcription:** `2s)ζ(s). Here Γ (s)`
-- **Context:** He determined that this can be done by taking ξ(s) = 2s(s -1)π-s/2Γ ( 1 gamma function [III.31], which equals the factorial This, in turn, can be “translated” into (5). In fact these
+- **Context:** He determined that this can be done by taking ξ(s) = 2s(s -1)π-s/2Γ (1 gamma function [III.31], which equals the factorial This, in turn, can be “translated” into (5). In fact these
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F112. equation-or-identity · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Γ (n) = (n -1)!),
-$$
+```
 
 - **Source transcription:** `Γ (n) = (n -1)!),`
 - **Context:** function at positive integers (that is, Γ (n) = (n -1)!),
@@ -1992,44 +2078,48 @@ N(\log N)^{2}.
 $$
 
 - **Source transcription:** `N(log N)2.`
-- **Context:** that, for every N ⩾100, √ |log(lcm[1, 2, . . . , N]) -N| ⩽ To focus on the overcount in Gauss’s guesstimate for
+- **Context:** that, for every N ⩾100, √ |log(lcm[1, 2,..., N]) -N| ⩽ To focus on the overcount in Gauss’s guesstimate for
 - **Transcription note:** clean mathematical typography
 
 ### F116. inequality · PDF p.361 · `high`
 
 $$
-|\log(lcm[1, 2, . . . , N]) -N| \le
+|\log(lcm[1, 2,..., N]) -N| \le
 $$
 
-- **Source transcription:** `|log(lcm[1, 2, . . . , N]) -N| ⩽`
+- **Source transcription:** `|log(lcm[1, 2,..., N]) -N| ⩽`
 - **Context:** √ N(log N)2. To focus on the overcount in Gauss’s guesstimate for the number of primes up to x, we use the following
 - **Transcription note:** clean mathematical typography
 
 ### F117. inequality · PDF p.361 · `high`
 
 $$
-{primes \le x} ∼
+{\text{primes} \le x} ∼
 $$
 
 - **Source transcription:** `{primes ⩽x} ∼`
-- **Context:** x dt log t , the so-called prime number theorem, we can take the
+- **Context:** x dt log t, the so-called prime number theorem, we can take the
 - **Transcription note:** clean mathematical typography
 
 ### F118. inequality · PDF p.361 · `high`
 
-$$
-(_{2}1/ \log t)\sqrt{} dx/t - \log#{ xprimes \le x}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `2(1/ log t)√ dx/t - log#{ xprimes ⩽x}`
+```text
+(_{2}1/ \log t)\sqrt{} dx/t - \log#{ xprimes \le x}
+```
+
+- **Source transcription:** `2(1/ log t)√ dx/t - log#{xprimes ⩽x}`
 - **Context:** only if, the Riemann hypothesis is true: x \sum sin(γ log x)
 - **Transcription note:** clean mathematical typography
 
 ### F119. equation-or-identity · PDF p.361 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (s) =
-$$
+```
 
 - **Source transcription:** `(s) =`
 - **Context:** the line Re(s) = 1 do not contribute much to the for-
@@ -2042,7 +2132,7 @@ $$
 $$
 
 - **Source transcription:** `(γ log x)`
-- **Context:** √x/ log x \sum . (10)
+- **Context:** √x/ log x \sum. (10)
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F121. mathematical-expression · PDF p.361 · `high`
@@ -2052,7 +2142,7 @@ $$
 $$
 
 - **Source transcription:** `≈1 + 2`
-- **Context:** . (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
+- **Context:**. (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
 - **Transcription note:** clean mathematical typography
 
 ### F122. inequality · PDF p.361 · `high`
@@ -2062,7 +2152,7 @@ $$
 $$
 
 - **Source transcription:** `2+i γ>γ0`
-- **Context:** . (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
+- **Context:**. (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
 - **Transcription note:** clean mathematical typography
 
 ### F123. mathematical-expression · PDF p.361 · `medium`
@@ -2072,7 +2162,7 @@ $$
 $$
 
 - **Source transcription:** `ζ(s)`
-- **Context:** . (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
+- **Context:**. (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F124. mathematical-expression · PDF p.361 · `high`
@@ -2088,7 +2178,7 @@ $$
 ### F125. mathematical-expression · PDF p.361 · `high`
 
 $$
-x \approx 1.398 \times 10^{316} .
+x \approx 1.398 \times 10^{316}.
 $$
 
 - **Source transcription:** `x ≈1.398 × 10316.`
@@ -2108,7 +2198,7 @@ $$
 ### F127. mathematical-expression · PDF p.362 · `medium`
 
 $$
-2, -1 if n \equiv 4, -i if n \equiv 3, and 1 if n \equiv
+2, -1 \text{if} n \equiv 4, -i \text{if} n \equiv 3, \text{and} 1 \text{if} n \equiv
 $$
 
 - **Source transcription:** `2, -1 if n ≡4, -i if n ≡3, and 1 if n ≡`
@@ -2118,28 +2208,32 @@ $$
 ### F128. mathematical-expression · PDF p.362 · `high`
 
 $$
-a, a + q, a + 2q, . . . if a and q
+a, a + q, a + 2q,... \text{if} a \text{and} q
 $$
 
-- **Source transcription:** `a, a + q, a + 2q, . . . if a and q`
-- **Context:** indeed there can be no more than one prime in any see that this is a character, note that the powers of 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1, . . . , while the powers of have a common factor greater than 1. Let φ(q) denote
+- **Source transcription:** `a, a + q, a + 2q,... if a and q`
+- **Context:** indeed there can be no more than one prime in any see that this is a character, note that the powers of 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1,..., while the powers of have a common factor greater than 1. Let φ(q) denote
 - **Transcription note:** clean mathematical typography
 
 ### F129. mathematical-expression · PDF p.362 · `medium`
 
-$$
-, -1, -i, 1, i, -1, -i, 1, . . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, -1, -i, 1, i, -1, -i, 1, . . . .`
-- **Context:** 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1, . . . , while the powers of have a common factor greater than 1. Let φ(q) denote the number of integers a, 1 ⩽a ⩽q, such that (a, q) = It can be shown that there are precisely φ(q) distinct
+```text
+, -1, -i, 1, i, -1, -i, 1, . . . .
+```
+
+- **Source transcription:** `, -1, -i, 1, i, -1, -i, 1,....`
+- **Context:** 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1,..., while the powers of have a common factor greater than 1. Let φ(q) denote the number of integers a, 1 ⩽a ⩽q, such that (a, q) = It can be shown that there are precisely φ(q) distinct
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F130. inequality · PDF p.362 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le a \le q
-$$
+```
 
 - **Source transcription:** `⩽a ⩽q`
 - **Context:** the number of integers a, 1 ⩽a ⩽q, such that (a, q) =
@@ -2147,9 +2241,11 @@ $$
 
 ### F131. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a, q) =
-$$
+```
 
 - **Source transcription:** `(a, q) =`
 - **Context:** the number of integers a, 1 ⩽a ⩽q, such that (a, q) =
@@ -2157,18 +2253,20 @@ $$
 
 ### F132. inequality · PDF p.362 · `high`
 
-$$
-a, a + q, a + 2q, . . . with 1 \le a < q
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `a, a + q, a + 2q, . . . with 1 ⩽a < q`
+```text
+a, a + q, a + 2q, . . . with 1 \le a < q
+```
+
+- **Source transcription:** `a, a + q, a + 2q,... with 1 ⩽a < q`
 - **Context:** of the infinitely many primes belong to the φ(q) arithmula, in which the sum is over all characters mod q and ¯χ(a) denotes the complex conjugate of χ(a): and (a, q) = 1. Calculation reveals that the primes seem
 - **Transcription note:** clean mathematical typography
 
 ### F133. mathematical-expression · PDF p.362 · `medium`
 
 $$
-n \equiv a (mod q),
+n \equiv a (\operatorname{mod} q),
 $$
 
 - **Source transcription:** `n ≡a (mod q),`
@@ -2177,9 +2275,11 @@ $$
 
 ### F134. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi (q) \chi (a)\chi (n)¯ =
-$$
+```
 
 - **Source transcription:** `φ(q)χ(a)χ(n)¯ =`
 - **Context:** \sum if n ≡a (mod q), otherwise. χ
@@ -2188,7 +2288,7 @@ $$
 ### F135. mathematical-expression · PDF p.362 · `high`
 
 $$
-x \to \infty ,
+x \to \infty,
 $$
 
 - **Source transcription:** `x →∞,`
@@ -2198,18 +2298,20 @@ $$
 ### F136. mathematical-expression · PDF p.362 · `medium`
 
 $$
-\pi (x; q, a) ∼\pi (x)\phi (q) .
+\pi (x; q, a) ∼\pi (x)\phi (q).
 $$
 
-- **Source transcription:** `π(x; q, a) ∼π(x)φ(q) .`
+- **Source transcription:** `π(x; q, a) ∼π(x)φ(q).`
 - **Context:** x →∞, lent to understanding the function that takes the value (11) 1 if n ≡a (mod q) and 0 otherwise. This function
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F137. mathematical-expression · PDF p.362 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n \equiv a (
-$$
+```
 
 - **Source transcription:** `n ≡a (`
 - **Context:** 1 if n ≡a (mod q) and 0 otherwise. This function
@@ -2218,7 +2320,7 @@ $$
 ### F138. inequality · PDF p.362 · `high`
 
 $$
-pp prime_{m}\equiv a (mod, m\ge q)1
+pp prime_{m}\equiv a (\operatorname{mod}, m\ge q)1
 $$
 
 - **Source transcription:** `pp primem≡a (mod, m⩾ q)1`
@@ -2237,9 +2339,11 @@ $$
 
 ### F140. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (i) \chi (n) =
-$$
+```
 
 - **Source transcription:** `(i) χ(n) =`
 - **Context:** (i) χ(n) = 0 whenever n and q have a common factor
@@ -2278,7 +2382,7 @@ $$
 ### F144. inequality · PDF p.362 · `high`
 
 $$
-\chi (mod q) p prime, m\ge 1
+\chi (\operatorname{mod} q) p \text{prime}, m\ge 1
 $$
 
 - **Source transcription:** `χ (mod q)p prime, m⩾1`
@@ -2298,7 +2402,7 @@ $$
 ### F146. inequality · PDF p.362 · `high`
 
 $$
-\frac{prime}{p}_{p m \le}\frac{, m}{x}_{\ge 1} \chi (p^{m} ) \log p.
+\frac{\text{prime}}{p}_{p m \le}\frac{, m}{x}_{\ge 1} \chi (p^{m} ) \log p.
 $$
 
 - **Source transcription:** `p primepm⩽, mx⩾1χ(pm) log p.`
@@ -2307,9 +2411,11 @@ $$
 
 ### F147. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n, q) =
-$$
+```
 
 - **Source transcription:** `(n, q) =`
 - **Context:** (n, q) = 1 and 0 otherwise. If q is prime, then another
@@ -2332,7 +2438,7 @@ $$
 $$
 
 - **Source transcription:** `1 -χ(p)`
-- **Context:** χ(n) . (12)
+- **Context:** χ(n). (12)
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F150. mathematical-expression · PDF p.362 · `medium`
@@ -2342,13 +2448,13 @@ $$
 $$
 
 - **Source transcription:** `χ(n)`
-- **Context:** \sum 1 -χ(p) .
+- **Context:** \sum 1 -χ(p).
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F151. equation-or-identity · PDF p.362 · `high`
 
 $$
-q = 5. Set \chi (n) to be 0 if n \equiv 0 (mod 5), i if n \equiv
+q = 5. Set \chi (n) to be 0 \text{if} n \equiv 0 (\operatorname{mod} 5), i \text{if} n \equiv
 $$
 
 - **Source transcription:** `q = 5. Set χ(n) to be 0 if n ≡0 (mod 5), i if n ≡`
@@ -2367,9 +2473,11 @@ $$
 
 ### F153. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(\rho , \chi ) =
-$$
+```
 
 - **Source transcription:** `L(ρ, χ) =`
 - **Context:** of L(ρ, χ) = 0 in the critical strip satisfy Re(ρ) =
@@ -2377,9 +2485,11 @@ $$
 
 ### F154. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\rho ) =
-$$
+```
 
 - **Source transcription:** `(ρ) =`
 - **Context:** of L(ρ, χ) = 0 in the critical strip satisfy Re(ρ) =
@@ -2407,9 +2517,11 @@ $$
 
 ### F157. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )x_{q}^{\beta}/\beta \phi (q).
-$$
+```
 
 - **Source transcription:** `q)xβ/βφ(q).`
 - **Context:** it turns out that in the explicit formula there are now two obviously large terms: x/φ(q) and -(a When (a q) = 1 it appears that they might almost cancel
@@ -2437,9 +2549,11 @@ $$
 
 ### F160. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{q} = -
-$$
+```
 
 - **Source transcription:** `q) = -`
 - **Context:** q) = -1, the same two terms tell us that
@@ -2457,9 +2571,11 @@ $$
 
 ### F162. definition · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ))_{q} = \pi h_{- q} /\sqrt{}q for q > 6,
-$$
+```
 
 - **Source transcription:** `q)) = πh-q/√q for q > 6,`
 - **Context:** and class numbers, which are defined and discussed in algebraic numbers [IV.1 §7]. Dirichlet’s class number formula states that L(1, (· where h-q is the class number of the field Q(√-q). A
@@ -2467,9 +2583,11 @@ $$
 
 ### F163. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(1, (^{\cdot}
-$$
+```
 
 - **Source transcription:** `L(1, (·`
 - **Context:** formula states that L(1, (·
@@ -2477,9 +2595,11 @@ $$
 
 ### F164. mathematical-expression · PDF p.363 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{Q}(\sqrt{}-q)
-$$
+```
 
 - **Source transcription:** `Q(√-q)`
 - **Context:** where h-q is the class number of the field Q(√-q). A
@@ -2487,9 +2607,11 @@ $$
 
 ### F165. inequality · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ))_{q} \ge \pi /\sqrt{}q. Another_{q}))
-$$
+```
 
 - **Source transcription:** `q)) ⩾π/√q. Anotherq))`
 - **Context:** where h-q is the class number of the field Q(√-q). A class number is always a positive integer, so this result is small. The reason this gives us information about Siegel zeros is that one can show that the derivative
@@ -2497,9 +2619,11 @@ $$
 
 ### F166. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L^{′}(\sigma , (^{\cdot}
-$$
+```
 
 - **Source transcription:** `L′(σ, (·`
 - **Context:** is small. The reason this gives us information about Siegel zeros is that one can show that the derivative q)) is positive (and not too small) for real numbers σ close to 1. This implies that L(1, (·
@@ -2507,9 +2631,11 @@ $$
 
 ### F167. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ))_{q}
-$$
+```
 
 - **Source transcription:** `q))`
 - **Context:** q)) is positive (and not too small) for real numbers σ close to 1. This implies that L(1, (· if and only if L(s, (· q)) has a real zero close to 1, that
@@ -2517,9 +2643,11 @@ $$
 
 ### F168. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(s, (^{\cdot}
-$$
+```
 
 - **Source transcription:** `L(s, (·`
 - **Context:** bers σ close to 1. This implies that L(1, (· q)) is small q)) has a real zero close to 1, that is, a Siegel zero β. When h-q = 1, the link is more
@@ -2527,9 +2655,11 @@ $$
 
 ### F169. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h_{- q} =
-$$
+```
 
 - **Source transcription:** `h-q =`
 - **Context:** is, a Siegel zero β. When h-q = 1, the link is more
@@ -2537,9 +2667,11 @@ $$
 
 ### F170. mathematical-expression · PDF p.363 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -6/(\pi \sqrt{}q)
-$$
+```
 
 - **Source transcription:** `-6/(π√q)`
 - **Context:** imately 1-6/(π√q). (There are also more complicated
@@ -2547,9 +2679,11 @@ $$
 
 ### F171. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h_{- q} .)
-$$
+```
 
 - **Source transcription:** `h-q.)`
 - **Context:** formulas for larger values of h-q.)
@@ -2557,9 +2691,11 @@ $$
 
 ### F172. inequality · PDF p.363 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \beta > 1 -c/\sqrt{}q
-$$
+```
 
 - **Source transcription:** `β > 1 -c/√q`
 - **Context:** numbers with β > 1 -c/√q; they can be shown to be
@@ -2577,9 +2713,11 @@ $$
 
 ### F174. inequality · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ))_{q} \ge c_{\varepsilon}q^{- \varepsilon}
-$$
+```
 
 - **Source transcription:** `q)) ⩾cεq-ε`
 - **Context:** q)) ⩾cεq-ε. His proof was unsatis-
@@ -2588,7 +2726,7 @@ $$
 ### F175. mathematical-expression · PDF p.364 · `high`
 
 $$
-x \to \infty .
+x \to \infty.
 $$
 
 - **Source transcription:** `x →∞.`
@@ -2597,9 +2735,11 @@ $$
 
 ### F176. inequality · PDF p.364 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 q \le x/(
-$$
+```
 
 - **Source transcription:** `q ⩽x/(`
 - **Context:** for “almost all” pairs q and a such that q ⩽x/(log x)2
@@ -2612,24 +2752,26 @@ $$
 $$
 
 - **Source transcription:** `(a, q) = 1.`
-- **Context:** for “almost all” pairs q and a such that q ⩽x/(log x)2 take on prime values when we substitute in an integer. To see this, note that if p divides f(m) then p also divides f (m + p), f(m + 2p), . . . . However, there
+- **Context:** for “almost all” pairs q and a such that q ⩽x/(log x)2 take on prime values when we substitute in an integer. To see this, note that if p divides f(m) then p also divides f (m + p), f(m + 2p),.... However, there
 - **Transcription note:** clean mathematical typography
 
 ### F178. mathematical-expression · PDF p.364 · `high`
 
 $$
-f (m + p), f(m + 2p), . . .
+f (m + p), f(m + 2p),...
 $$
 
-- **Source transcription:** `f (m + p), f(m + 2p), . . .`
+- **Source transcription:** `f (m + p), f(m + 2p),...`
 - **Context:** and (a, q) = 1. ger. To see this, note that if p divides f(m) then p are some prime-rich polynomials, a famous example being the polynomial x2+ x + 41, which is prime for
 - **Transcription note:** clean mathematical typography
 
 ### F179. mathematical-expression · PDF p.364 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + x +
-$$
+```
 
 - **Source transcription:** `x2+ x +`
 - **Context:** being the polynomial x2+ x + 41, which is prime for
@@ -2638,11 +2780,11 @@ $$
 ### F180. equation-or-identity · PDF p.364 · `high`
 
 $$
-x = 0, 1, 2, . . . ,
+x = 0, 1, 2,...,
 $$
 
-- **Source transcription:** `x = 0, 1, 2, . . . ,`
-- **Context:** x = 0, 1, 2, . . . , 39. There are almost certainly quadratic
+- **Source transcription:** `x = 0, 1, 2,...,`
+- **Context:** x = 0, 1, 2,..., 39. There are almost certainly quadratic
 - **Transcription note:** clean mathematical typography
 
 ### F181. mathematical-expression · PDF p.364 · `high`
@@ -2658,10 +2800,10 @@ $$
 ### F182. equation-or-identity · PDF p.364 · `high`
 
 $$
-x = 0, 1, 2, . . . , p -2,
+x = 0, 1, 2,..., p -2,
 $$
 
-- **Source transcription:** `x = 0, 1, 2, . . . , p -2,`
+- **Source transcription:** `x = 0, 1, 2,..., p -2,`
 - **Context:** might expect the number of primes between x and large. If we ask the more restricted question of when the x + y to be about y/ log x. That is, in terms of the prime-counting function π, we might expect that
 - **Transcription note:** clean mathematical typography
 
@@ -2687,9 +2829,11 @@ $$
 
 ### F185. equation-or-identity · PDF p.364 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 4 \times 41 -1.
-$$
+```
 
 - **Source transcription:** `= 4 × 41 -1.`
 - **Context:** with h-q = 1, the largest of which is 163 = 4 × 41 -1.
@@ -2697,9 +2841,11 @@ $$
 
 ### F186. mathematical-expression · PDF p.364 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x)^{2}.
-$$
+```
 
 - **Source transcription:** `x)2.`
 - **Context:** (14) should hold when |y| is a little bigger than (log x)2.
@@ -2727,9 +2873,11 @@ $$
 
 ### F189. inequality · PDF p.364 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le y(x^{x + y} +t y)^{Re}t_{Re (\rho )}^{\rho (\rho ) - 1 -} d^{1}td_{-}t_{1}.
-$$
+```
 
 - **Source transcription:** `⩽y(x x+y +t y)Retρ(ρ)-Re1-(ρ)d1td-t1.`
 - **Context:** x+y (x + y)ρ-xρ 2, it has been shown that (14) holds for y
@@ -2807,9 +2955,11 @@ $$
 
 ### F197. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [x, x + \lambda
-$$
+```
 
 - **Source transcription:** `[x, x + λ`
 - **Context:** intervals [x, x + λ log x] containing exactly k primes
@@ -2827,9 +2977,11 @@ $$
 
 ### F199. probability · PDF p.365 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (p_{n \to \infty n + 1} -p_{n})/(\log p_{n})^{2} =
-$$
+```
 
 - **Source transcription:** `n→∞(pn+1 -pn)/(log pn)2=`
 - **Context:** shall see, is supported by other considerations. By looking at the tail of this distribution, Cramér conjecthe evidence we have seems to support this (see table 2). The Gauss-Cramér model does have a big drawback:
@@ -2837,9 +2989,11 @@ $$
 
 ### F200. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n \equiv a_{p} (
-$$
+```
 
 - **Source transcription:** `n ≡ap (`
 - **Context:** least one of the congruences n ≡ap (mod p). Now let
@@ -2847,9 +3001,11 @@ $$
 
 ### F201. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \equiv -a_{p} (
-$$
+```
 
 - **Source transcription:** `x ≡-ap (`
 - **Context:** x ≡-ap (mod p) for every p ⩽z. (This integer exists,
@@ -2857,9 +3013,11 @@ $$
 
 ### F202. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 m -x \equiv a_{p} (
-$$
+```
 
 - **Source transcription:** `m -x ≡ap (`
 - **Context:** integer less than y, so m -x ≡ap (mod p) for some
@@ -2887,9 +3045,11 @@ $$
 
 ### F205. inequality · PDF p.365 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le j \le n
-$$
+```
 
 - **Source transcription:** `⩽j ⩽n`
 - **Context:** that n! + j is composite for 2 ⩽j ⩽n, as it is divisi-
@@ -2907,9 +3067,11 @@ $$
 
 ### F207. equation-or-identity · PDF p.366 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (p_{n \to \infty n + 1} -p_{n})/(\log p_{n}) =
-$$
+```
 
 - **Source transcription:** `n→∞(pn+1 -pn)/(log pn) =`
 - **Context:** secutive primes whose difference is much smaller than four primes). We actually believe that every odd integer greater than 5 is the sum of three primes but the 0. Of course, it is believed that there are infinitely many
@@ -2917,9 +3079,11 @@ $$
 
 ### F208. mathematical-expression · PDF p.366 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 q, q +
-$$
+```
 
 - **Source transcription:** `q, q +`
 - **Context:** q, q + 2 with q ⩽x we proceed as follows. If we do
@@ -2937,9 +3101,11 @@ $$
 
 ### F210. mathematical-expression · PDF p.366 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}x (as
-$$
+```
 
 - **Source transcription:** `√x (as`
 - **Context:** ticular, that (11) holds for almost all q up to√x (as
@@ -2951,7 +3117,7 @@ $$
 )/(_{2} 1
 $$
 
-- **Source transcription:** `2)/( 1`
+- **Source transcription:** `2)/(1`
 - **Context:** Thus we should adjust our guess x/(log x)2by a factor (1 that there exists an integer B such that pn+1 -pn ⩽B of integers that are both not divisible by 3 (or indeed by
 - **Transcription note:** clean mathematical typography
 
@@ -2968,7 +3134,7 @@ $$
 ### F213. mathematical-expression · PDF p.366 · `high`
 
 $$
-)_{3}^{2} (and (1 -1/p)^{2}
+)_{3}^{2} (\text{and} (1 -1/p)^{2}
 $$
 
 - **Source transcription:** `3)2 (and (1 -1/p)2`
@@ -2988,20 +3154,20 @@ $$
 ### F215. inequality · PDF p.366 · `high`
 
 $$
-{q \le x : q and q + 2 both prime}
+{q \le x : q \text{and} q + 2 both \text{prime}}
 $$
 
 - **Source transcription:** `{q ⩽x : q and q + 2 both prime}`
-- **Context:** two, like 3 and 5, 5 and 7, . . . , the so-called twin primes, though no one has yet proved that there are infinitely many. In fact, for every even integer 2k there seem to be many pairs of primes that differ by 2k, but again no
+- **Context:** two, like 3 and 5, 5 and 7,..., the so-called twin primes, though no one has yet proved that there are infinitely many. In fact, for every even integer 2k there seem to be many pairs of primes that differ by 2k, but again no
 - **Transcription note:** clean mathematical typography
 
 ### F216. mathematical-expression · PDF p.366 · `high`
 
 $$
-((11 - -12/p)/p)^{2}(\log x)^{2} .
+((11 - -12/p)/p)^{2}(\log x)^{2}.
 $$
 
-- **Source transcription:** `((11 - -12/p)/p)2(log x)2 .`
+- **Source transcription:** `((11 - -12/p)/p)2(log x)2.`
 - **Context:** 3)2 (and (1 -1/p)2, respec- p an odd prime 2(1/(log t)2) dt, and then we expect that the dif-
 - **Transcription note:** clean mathematical typography
 
@@ -3017,9 +3183,11 @@ $$
 
 ### F218. mathematical-expression · PDF p.366 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t)^{2})
-$$
+```
 
 - **Source transcription:** `t)2)`
 - **Context:** 2(1/(log t)2) dt, and then we expect that the dif-
@@ -3027,9 +3195,11 @@ $$
 
 ### F219. mathematical-expression · PDF p.366 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1/(
-$$
+```
 
 - **Source transcription:** `2(1/(`
 - **Context:** 2(1/(log t)2) dt, and then we expect that the dif-
@@ -3038,18 +3208,20 @@ $$
 ### F220. mathematical-expression · PDF p.366 · `high`
 
 $$
-f_{1}(t), f_{2}(t), . . . , f_{k}(t) \in \mathbb{Z}[t]
+f_{1}(t), f_{2}(t),..., f_{k}(t) \in \mathbb{Z}[t]
 $$
 
-- **Source transcription:** `f1(t), f2(t), . . . , fk(t) ∈Z[t]`
+- **Source transcription:** `f1(t), f2(t),..., fk(t) ∈Z[t]`
 - **Context:** the number of primes in any polynomial-type patterns. integer greater than 1 can be written as the sum of at most three primes, which would imply what we now call polynomials of degree greater than or equal to 1 with
 - **Transcription note:** clean mathematical typography
 
 ### F221. mathematical-expression · PDF p.367 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [x, x+\lambda
-$$
+```
 
 - **Source transcription:** `[x, x+λ`
 - **Context:** tion of intervals [x, x+λ log x] which contain exactly k
@@ -3077,19 +3249,23 @@ $$
 
 ### F224. equation-or-identity · PDF p.367 · `low`
 
-$$
-\omega (p) = 2 for all odd primes f_{1}(t) = t, f_{2}(t) = t p +.) If 2 with \omega (p) \omega ( =2) p = then 1 and p
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `ω(p) = 2 for all odd primes f1(t) = t, f2(t) = t p +.) If 2 with ω(p) ω( =2) p = then 1 and p`
+```text
+\omega (p) = 2 for all odd primes f_{1}(t) = t, f_{2}(t) = t p +.) If 2 with \omega (p) \omega ( =2) p = then 1 and p
+```
+
+- **Source transcription:** `ω(p) = 2 for all odd primes f1(t) = t, f2(t) = t p +.) If 2 with ω(p) ω(=2) p = then 1 and p`
 - **Context:** always divides at least one of the polynomial values, so they can be simultaneously prime just finitely often
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F225. equation-or-identity · PDF p.367 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f_{1}(t) = t, f_{2}(t) = t +
-$$
+```
 
 - **Source transcription:** `f1(t) = t, f2(t) = t +`
 - **Context:** (an example of this is when f1(t) = t, f2(t) = t + 1, in
@@ -3117,9 +3293,11 @@ $$
 
 ### F228. equation-or-identity · PDF p.367 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega (2) =
-$$
+```
 
 - **Source transcription:** `ω(2) =`
 - **Context:** which case ω(2) = 2). Otherwise we have an admissi-
@@ -3137,9 +3315,11 @@ $$
 
 ### F230. inequality · PDF p.367 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y >\sqrt{}x
-$$
+```
 
 - **Source transcription:** `y >√x`
 - **Context:** When y >√x the Riemann zeta function supplies
@@ -3148,10 +3328,10 @@ $$
 ### F231. mathematical-expression · PDF p.367 · `high`
 
 $$
-f_{1}(n), f_{2}(n), . . . , f_{k}(n)
+f_{1}(n), f_{2}(n),..., f_{k}(n)
 $$
 
-- **Source transcription:** `f1(n), f2(n), . . . , fk(n)`
+- **Source transcription:** `f1(n), f2(n),..., fk(n)`
 - **Context:** ble set of polynomials for which we predict that the number of integers n less than x for which all of p prime x
 - **Transcription note:** clean mathematical typography
 
@@ -3161,15 +3341,17 @@ $$
 (1( -1 -\omega (p)/p)1/p)^{k}
 $$
 
-- **Source transcription:** `(1( -1 -ω(p)/p)1/p)k`
+- **Source transcription:** `(1(-1 -ω(p)/p)1/p)k`
 - **Context:** ble set of polynomials for which we predict that the number of integers n less than x for which all of p prime x
 - **Transcription note:** clean mathematical typography
 
 ### F233. mathematical-expression · PDF p.367 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [x, x + y)
-$$
+```
 
 - **Source transcription:** `[x, x + y)`
 - **Context:** [x, x + y) via the explicit formula (7). Indeed, when we
@@ -3177,9 +3359,11 @@ $$
 
 ### F234. mathematical-expression · PDF p.367 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f_{1}(x)| \log |f_{2}(x)| \cdot \cdot \cdot \log |f_{k}(x)|
-$$
+```
 
 - **Source transcription:** `|f1(x)| log |f2(x)| · · · log |fk(x)|`
 - **Context:** (15) × once x is sufficiently large. One can use a similar heuristic to make predictions in Goldbach’s conjecture, that
@@ -3222,14 +3406,16 @@ $$
 $$
 
 - **Source transcription:** `< γ1 < γ2 < · · ·`
-- **Context:** 2± iγn with 0 < γ1 < γ2 < · · · . This sum is domi-
+- **Context:** 2± iγn with 0 < γ1 < γ2 < · · ·. This sum is domi-
 - **Transcription note:** expression appears truncated
 
 ### F239. mathematical-expression · PDF p.367 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\gamma _{j} -\gamma _{k}|
-$$
+```
 
 - **Source transcription:** `|γj -γk|`
 - **Context:** for which |γj -γk| is small (in which case there is lit-
@@ -3247,9 +3433,11 @@ $$
 
 ### F241. mathematical-expression · PDF p.367 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 at^{2} + btu + cu^{2} \in
-$$
+```
 
 - **Source transcription:** `at2+ btu + cu2∈`
 - **Context:** progressions) and for admissible at2+ btu + cu2∈
@@ -3268,10 +3456,10 @@ $$
 ### F243. mathematical-expression · PDF p.367 · `high`
 
 $$
-a, a+d, a+2d, . . . , a+(k-1)d
+a, a+d, a+2d,..., a+(k-1)d
 $$
 
-- **Source transcription:** `a, a+d, a+2d, . . . , a+(k-1)d`
+- **Source transcription:** `a, a+d, a+2d,..., a+(k-1)d`
 - **Context:** which states that for every k there are infinitely many k-term arithmetic progressions of primes: that is, pairs are all prime. Green and Tao are currently hard at work attempting to show that the number of k-term arith-
 - **Transcription note:** clean mathematical typography
 
@@ -3297,9 +3485,11 @@ $$
 
 ### F246. mathematical-expression · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + r \times (-1) +
-$$
+```
 
 - **Source transcription:** `+ r × (-1) +`
 - **Context:** divide m. We have now counted 1 + r × (-1) +
@@ -3317,9 +3507,11 @@ $$
 
 ### F248. mathematical-expression · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\zeta (^{1}
-$$
+```
 
 - **Source transcription:** `|ζ(1`
 - **Context:** big does ζ(s) get on the \int of (m, n). Expanding this sum with the binomial the- 2+ it)| gets larger than
@@ -3327,9 +3519,11 @@ $$
 
 ### F249. equation-or-identity · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \chi _{m} (n) = 1 if (n, m) =
-$$
+```
 
 - **Source transcription:** `χm(n) = 1 if (n, m) =`
 - **Context:** orem we may reexpress this identity as follows. Let close to T, and that it gets no larger than log T. However, it is unclear, even if we do not insist on a rigorous proof, whether the true maximal order is nearer the
@@ -3347,9 +3541,11 @@ $$
 
 ### F251. equation-or-identity · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \chi _{m} (n) =
-$$
+```
 
 - **Source transcription:** `χm(n) =`
 - **Context:** × 1 \sum μ(d), d|(m,n)
@@ -3387,11 +3583,13 @@ $$
 
 ### F255. mathematical-expression · PDF p.368 · `low`
 
-$$
-k-tuples of primes n + a_{1}, n + a_{2}, . . . , n + a_{k}).
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `k-tuples of primes n + a1, n + a2, . . . , n + ak).`
+```text
+k-tuples of primes n + a_{1}, n + a_{2}, . . . , n + a_{k}).
+```
+
+- **Source transcription:** `k-tuples of primes n + a1, n + a2,..., n + ak).`
 - **Context:** may be obtained from as one might wish to many natural questions (such as However, one can go back to sieve methods, which are modifications of the sieve of Eratosthenes, and at least
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -3447,9 +3645,11 @@ $$
 
 ### F261. mathematical-expression · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n, n +
-$$
+```
 
 - **Source transcription:** `n, n +`
 - **Context:** n, n + 2 with N < n ⩽2N. One possibility would be
@@ -3467,9 +3667,11 @@ $$
 
 ### F263. mathematical-expression · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p, p +
-$$
+```
 
 - **Source transcription:** `p, p +`
 - **Context:** twin primes p, p + 2; indeed, the sum of 1/p, over all
@@ -3497,9 +3699,11 @@ $$
 
 ### F266. equation-or-identity · PDF p.369 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d^{2i \pi nt}t =
-$$
+```
 
 - **Source transcription:** `2iπntdt =`
 - **Context:** ⎨ if n = 0, ⎩ otherwise.
@@ -3548,7 +3752,7 @@ $$
 ### F271. inequality · PDF p.369 · `high`
 
 $$
--2i\pi nt p prime, p\le n
+-2i\pi nt p \text{prime}, p\le n
 $$
 
 - **Source transcription:** `-2iπntp prime, p⩽n`
@@ -3558,7 +3762,7 @@ $$
 ### F272. equation-or-identity · PDF p.369 · `high`
 
 $$
-p + q ̸= n
+p + q \ne n
 $$
 
 - **Source transcription:** `p + q ̸= n`
@@ -3577,9 +3781,11 @@ $$
 
 ### F274. equation-or-identity · PDF p.369 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(t) = ℓ/m with m
-$$
+```
 
 - **Source transcription:** `P(t) = ℓ/m with m`
 - **Context:** is not the case. For instance, the prime number theorem for arithmetic progressions allows us to estimate small. For in this case, ℓ
@@ -3608,7 +3814,7 @@ $$
 ### F277. equation-or-identity · PDF p.369 · `high`
 
 $$
-\phi (m)^{p \equiv a ( mod}= \mu (m) \pi (n)^{m)}
+\phi (m)^{p \equiv a ( \operatorname{mod}}= \mu (m) \pi (n)^{m)}
 $$
 
 - **Source transcription:** `φ(m)p≡a(mod= μ(m) π(n) m)`
@@ -3638,7 +3844,7 @@ $$
 ### F280. equation-or-identity · PDF p.369 · `high`
 
 $$
-If t^{(a,m) = 1}
+\text{if} t^{(a,m) = 1}
 $$
 
 - **Source transcription:** `If t(a,m)=1`
@@ -3648,7 +3854,7 @@ $$
 ### F281. mathematical-expression · PDF p.369 · `medium`
 
 $$
-ℓ/m, then P(t) \approx P(ℓ/m);
+ℓ/m, \text{then} P(t) \approx P(ℓ/m);
 $$
 
 - **Source transcription:** `ℓ/m, then P(t) ≈P(ℓ/m);`
@@ -3677,9 +3883,11 @@ $$
 
 ### F284. definition · PDF p.369 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \rho (u) = 1-
-$$
+```
 
 - **Source transcription:** `ρ(u) = 1-`
 - **Context:** have ρ(u) = 1-log u, but for larger u it is best defined
@@ -3718,7 +3926,7 @@ $$
 ### F288. mathematical-expression · PDF p.370 · `medium`
 
 $$
-n \equiv 0 (mod m),
+n \equiv 0 (\operatorname{mod} m),
 $$
 
 - **Source transcription:** `n ≡0(mod m),`
@@ -3727,9 +3935,11 @@ $$
 
 ### F289. equation-or-identity · PDF p.370 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d_{j = 0}^{\pi jn/m}t =
-$$
+```
 
 - **Source transcription:** `j=0πjn/mdt =`
 - **Context:** if n ≡0 (mod m), related to the value of a modular function, and subse- (which holds for any given integer m ⩾1), we have that
@@ -3737,9 +3947,11 @@ $$
 
 ### F290. equation-or-identity · PDF p.370 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha \delta -\beta \gamma =
-$$
+```
 
 - **Source transcription:** `αδ-βγ =`
 - **Context:** ing αδ-βγ = 1. Sometimes an exponential sum can be
@@ -3817,9 +4029,11 @@ $$
 
 ### F298. mathematical-expression · PDF p.370 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ps +
-$$
+```
 
 - **Source transcription:** `ps +`
 - **Context:** (17) L(E, s) = p2s p
@@ -3848,7 +4062,7 @@ $$
 ### F301. definition · PDF p.370 · `medium`
 
 $$
-(x, y) (mod p)
+(x, y) (\operatorname{mod} p)
 $$
 
 - **Source transcription:** `(x, y) (mod p)`
@@ -3867,9 +4081,11 @@ $$
 
 ### F303. mathematical-expression · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |a_{p}|
-$$
+```
 
 - **Source transcription:** `|ap|`
 - **Context:** (mod p). It can be shown that each |ap| is less than
@@ -3918,7 +4134,7 @@ $$
 ### F308. inequality · PDF p.370 · `high`
 
 $$
-e^{n 1 ,n 2 \le N 2i \pi h 2 /m}
+e^{n 1,n 2 \le N 2i \pi h 2 /m}
 $$
 
 - **Source transcription:** `n1,n2⩽eN2iπh2/m`
@@ -3927,9 +4143,11 @@ $$
 
 ### F309. mathematical-expression · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,^{\pi hn 2 /m}
-$$
+```
 
 - **Source transcription:** `πhn2/m,`
 - **Context:** deep problem—the answer is yes; in fact, it is the celee2iπh2/m = brated theorem of Andrew Wiles that implied fermat’s
@@ -3947,9 +4165,11 @@ $$
 
 ### F311. inequality · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le {\min0,-{hN,N}<n-^{2}h}
-$$
+```
 
 - **Source transcription:** `⩽{min0,-{hN,N}<n-2h}`
 - **Context:** brated theorem of Andrew Wiles that implied fermat’s |h|⩽N Another interesting question is to understand the and the inner sum is now a geometric progression.
@@ -3957,9 +4177,11 @@ $$
 
 ### F312. probability · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{p}/2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `ap/2√p`
 - **Context:** distribution of values of ap/2√p as we range over
@@ -3977,9 +4199,11 @@ $$
 
 ### F314. equation-or-identity · PDF p.370 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{p} = \alpha _{p} +
-$$
+```
 
 - **Source transcription:** `ap = αp +`
 - **Context:** algebraic numbers [IV.1] one can write ap = αp + ¯αp,
@@ -3988,7 +4212,7 @@ $$
 ### F315. definition · PDF p.370 · `high`
 
 $$
-e_{a 1 a 2 \cdot \cdot \cdot a k \equiv b ( mod p)}^{2i \pi (a 1 + a 2 +\cdot \cdot \cdot + a k )/p}
+e_{a 1 a 2 \cdot \cdot \cdot a k \equiv b ( \operatorname{mod} p)}^{2i \pi (a 1 + a 2 +\cdot \cdot \cdot + a k )/p}
 $$
 
 - **Source transcription:** `a1a2···ak≡b (mod p)e2iπ(a1+a2+···+ak)/p`
@@ -3997,9 +4221,11 @@ $$
 
 ### F316. definition · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\alpha _{p}| = \sqrt{}p
-$$
+```
 
 - **Source transcription:** `|αp| = √p`
 - **Context:** where |αp| = √p, and αp is called the Weil number. If
@@ -4007,9 +4233,11 @@ $$
 
 ### F317. equation-or-identity · PDF p.370 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (b, p) =
-$$
+```
 
 - **Source transcription:** `(b, p) =`
 - **Context:** ai run over the integers mod p and (b, p) = 1, appears
@@ -4017,9 +4245,11 @@ $$
 
 ### F318. definition · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha = \sqrt{}pe^{\pm i \theta p} , then a_{p} = 2\sqrt{}p \cos(\theta _{p})
-$$
+```
 
 - **Source transcription:** `α = √pe±iθp, then ap = 2√p cos(θp)`
 - **Context:** where |αp| = √p, and αp is called the Weil number. If ai run over the integers mod p and (b, p) = 1, appears naturally in many questions; Deligne showed that it angle θp ∈[0, π]. We can then think of θp as belong-
@@ -4067,9 +4297,11 @@ $$
 
 ### F323. equation-or-identity · PDF p.371 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (s) =
-$$
+```
 
 - **Source transcription:** `(s) =`
 - **Context:** on the line Re(s) = 1. This is believed to be true. More-
@@ -4077,9 +4309,11 @@ $$
 
 ### F324. mathematical-expression · PDF p.371 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h_{- q} ).
-$$
+```
 
 - **Source transcription:** `h-q).`
 - **Context:** functions (which is what was used by Goldfeld, Gross, and Zagier, as mentioned in section 4, to get their lower L-functions arise in many areas of arithmetic geometry, and their coefficients typically describe the num-
@@ -4107,12 +4341,14 @@ $$
 
 ### F327. definition · PDF p.371 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{p}1 + b_{p}/p^{s} + b_{p 2} /p^{2 s} +
-$$
+```
 
 - **Source transcription:** `p(1 + bp/ps + bp2/p2s +`
-- **Context:** A(s) = • are well-defined when Re(s) > 1, • have an Euler product · · · ) in this (or an even smaller) region,
+- **Context:** A(s) = • are well-defined when Re(s) > 1, • have an Euler product · · ·) in this (or an even smaller) region,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F328. inequality · PDF p.371 · `high`
@@ -4150,7 +4386,7 @@ $$
 
 ### T1. Theorem · PDF p.355-371 · `high`
 
-These components are called prime numbers , and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
+These components are called prime numbers, and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
 
 ### T2. Formula / identity · PDF p.355-371 · `medium`
 
@@ -4166,15 +4402,15 @@ Many people dislike this proof, since it does not actually exhibit infinitely ma
 
 ### T5. Theorem · PDF p.355-371 · `high`
 
-As we have mentioned, the fundamental theorem of arithmetic implies that there is a one-to-one correspondence between the set of all integers and the set of products of the primes, which, if 2 · · · p a k those are the only primes, is the set { p a 1 1 p a 2 : k a 1 , a 2 , . . . , a k ⩾ 0 } .
+As we have mentioned, the fundamental theorem of arithmetic implies that there is a one-to-one correspondence between the set of all integers and the set of products of the primes, which, if 2 · · · p a k those are the only primes, is the set {p a 1 1 p a 2 : k a 1, a 2,..., a k ⩾ 0}.
 
 ### T6. Theory statement · PDF p.355-371 · `medium`
 
-But, as Euler observed, this implies that a sum involving the elements of the first set should equal the analogous sum involving the elements of the second set: ∑ n s n ⩾ 1 n a positive integer ∑ = 2 · · · p a k (p a 1 1 p a 2 k ) s a 1 ,a 2 ,...,a k ⩾ 0 ∑ ∑ ∑ · · · = (p a 1 (p a 2 (p a k 1 ) s 2 ) s k ) s a 1 ⩾ 0 a 2 ⩾ 0 a k ⩾ 0 - 1 k 1 - . = p j s j = 1 The last equality holds because each sum in the secondlast line is the sum of a geometric progression.
+But, as Euler observed, this implies that a sum involving the elements of the first set should equal the analogous sum involving the elements of the second set: ∑ n s n ⩾ 1 n a positive integer ∑ = 2 · · · p a k (p a 1 1 p a 2 k) s a 1,a 2,...,a k ⩾ 0 ∑ ∑ ∑ · · · = (p a 1 (p a 2 (p a k 1) s 2) s k) s a 1 ⩾ 0 a 2 ⩾ 0 a k ⩾ 0 - 1 k 1 -. = p j s j = 1 The last equality holds because each sum in the secondlast line is the sum of a geometric progression.
 
 ### T7. Formula / identity · PDF p.355-371 · `medium`
 
-(To see why the left-hand side is infinite when s = 1, note that n + 1 ( 1 /n) ⩾ ( 1 /t) d t since the function 1 /t is decreasn N N - 1 ing, and therefore n = 1 ( 1 /n) ⩾ 1 ( 1 /t) d t = log N which tends to ∞ as N →∞ .) n - s During the proof above, we gave a formula for under the false assumption that there are only finitely many primes.
+(To see why the left-hand side is infinite when s = 1, note that n + 1 (1 /n) ⩾ (1 /t) d t since the function 1 /t is decreasn N N - 1 ing, and therefore n = 1 (1 /n) ⩾ 1 (1 /t) d t = log N which tends to ∞ as N →∞.) n - s During the proof above, we gave a formula for under the false assumption that there are only finitely many primes.
 
 ### T8. Formula / identity · PDF p.355-371 · `medium`
 
@@ -4190,11 +4426,11 @@ To answer this question, we need to be more precise (2) about what the formula i
 
 ### T11. Theory statement · PDF p.355-371 · `medium`
 
-The so-called inclusion- (3) exclusion principle can be used to show that the approximation given in (4) is accurate to within 2 k , where k is the number of primes less than or equal to y .
+The so-called inclusion- (3) exclusion principle can be used to show that the approximation given in (4) is accurate to within 2 k, where k is the number of primes less than or equal to y.
 
 ### T12. Theory statement · PDF p.355-371 · `medium`
 
-Analytic Number Theory Even though the error term in the inclusion-exclusion principle is too large for us to use that method to estimate (4) when y = √ x , we can still hope that (4) is a good approximation for the number of primes up to x : perhaps a different argument would give us a much smaller error term.
+Analytic Number Theory Even though the error term in the inclusion-exclusion principle is too large for us to use that method to estimate (4) when y = √ x, we can still hope that (4) is a good approximation for the number of primes up to x : perhaps a different argument would give us a much smaller error term.
 
 ### T13. Formula / identity · PDF p.355-371 · `medium`
 
@@ -4210,7 +4446,7 @@ However, it is possible to formulate a general principle that takes account of s
 
 ### T16. Theorem · PDF p.355-371 · `high`
 
-With the help of the central limit theorem [III.71 §5] one can prove that, with probability 1, there are x √ d t log t + O( x log x) 1s among the first x terms in our sequence.
+With the help of the central limit theorem [III.71 §5] one can prove that, with probability 1, there are x √ d t log t + O(x log x) 1s among the first x terms in our sequence.
 
 ### T17. Theorem · PDF p.355-371 · `high`
 
@@ -4218,15 +4454,15 @@ So far, our discussion of the primes has concentrated on upper and lower bounds 
 
 ### T18. Formula / identity · PDF p.355-371 · `medium`
 
-The “Analysis” in Analytic Number Theory These analytic techniques were born in an 1859 memoir of riemann [VI.49], in which he looked at the function that appears in the formula (1) of Euler, but with one crucial difference: now he considered complex values of s .
+The “Analysis” in Analytic Number Theory These analytic techniques were born in an 1859 memoir of riemann [VI.49], in which he looked at the function that appears in the formula (1) of Euler, but with one crucial difference: now he considered complex values of s.
 
 ### T19. Formula / identity · PDF p.355-371 · `medium`
 
-However, when it does converge, it equals 1 /( 1 - z) , and this formula defines a holomorphic function that is defined everywhere except z = 1.) Riemann proved the remarkable fact that confirming IV.
+However, when it does converge, it equals 1 /(1 - z), and this formula defines a holomorphic function that is defined everywhere except z = 1.) Riemann proved the remarkable fact that confirming IV.
 
 ### T20. Conjecture · PDF p.355-371 · `high`
 
-Branches of Mathematics Gauss’s conjecture for the number of primes up to x is equivalent to gaining a good understanding of the zeros of the function ζ(s) , that is, of the values of s for which ζ(s) = 0.
+Branches of Mathematics Gauss’s conjecture for the number of primes up to x is equivalent to gaining a good understanding of the zeros of the function ζ(s), that is, of the values of s for which ζ(s) = 0.
 
 ### T21. Formula / identity · PDF p.355-371 · `medium`
 
@@ -4234,7 +4470,7 @@ Riemann’s starting point was Euler’s formula (1).
 
 ### T22. Formula / identity · PDF p.355-371 · `medium`
 
-It is (5) not hard to prove that this formula is valid when s is complex, as long as its real part is greater than 1, so we have - 1 1 - 1 ζ(s) = . p s p prime If we take the logarithm of both sides and then differentiate, we obtain the equation ∑ ∑ ∑ - ζ ′ (s) log p log p p ms . ζ(s) = p s - 1 = p prime p prime m ⩾ 1 We need some way to distinguish between primes p ⩽ x and primes p > x ; that is, we want to count those primes p for which x/p ⩾ 1, but not those with x/p < 1.
+It is (5) not hard to prove that this formula is valid when s is complex, as long as its real part is greater than 1, so we have - 1 1 - 1 ζ(s) =. p s p prime If we take the logarithm of both sides and then differentiate, we obtain the equation ∑ ∑ ∑ - ζ ′ (s) log p log p p ms. ζ(s) = p s - 1 = p prime p prime m ⩾ 1 We need some way to distinguish between primes p ⩽ x and primes p > x; that is, we want to count those primes p for which x/p ⩾ 1, but not those with x/p < 1.
 
 ### T23. Formula / identity · PDF p.355-371 · `medium`
 
@@ -4242,15 +4478,15 @@ Perron’s formula, one of the big tools of analytic number theory. describes th
 
 ### T24. Formula / identity · PDF p.355-371 · `medium`
 
-We apply Perron’s formula with y = x/p m , so that we count the term corresponding to p m when p m < x , but not when p m > x .
+We apply Perron’s formula with y = x/p m, so that we count the term corresponding to p m when p m < x, but not when p m > x.
 
 ### T25. Theorem · PDF p.355-371 · `high`
 
-If you know some complex analysis, then you will know that Cauchy’s residue theorem allows one to evaluate the integral in (6) in terms of the “residues” of the integrand (ζ ′ (s)/ζ(s))(x s /s) , that is, the poles of this function.
+If you know some complex analysis, then you will know that Cauchy’s residue theorem allows one to evaluate the integral in (6) in terms of the “residues” of the integrand (ζ ′ (s)/ζ(s))(x s /s), that is, the poles of this function.
 
 ### T26. Formula / identity · PDF p.355-371 · `medium`
 
-Using these facts we can obtain the explicit formula ∑ ∑ x ρ ρ - ζ ′ ( 0 ) ζ( 0 ) .
+Using these facts we can obtain the explicit formula ∑ ∑ x ρ ρ - ζ ′ (0) ζ(0).
 
 ### T27. Formula / identity · PDF p.355-371 · `medium`
 
@@ -4262,7 +4498,7 @@ Riemann’s memoir gives no hint as to how he came up with such an extraordinary
 
 ### T29. Theorem · PDF p.355-371 · `high`
 
-To prove unconditionally that x d t # { primes ⩽ x } ∼ log t , the so-called prime number theorem , we can take the same approach as above but, since we are not asking for such a strong approximation to the number of primes up to x , we need to show only that the zeros near to the line Re (s) = 1 do not contribute much to the for- .
+To prove unconditionally that x d t # {primes ⩽ x} ∼ log t, the so-called prime number theorem, we can take the same approach as above but, since we are not asking for such a strong approximation to the number of primes up to x, we need to show only that the zeros near to the line Re (s) = 1 do not contribute much to the for-.
 
 ### T30. Theorem · PDF p.355-371 · `high`
 
@@ -4274,7 +4510,7 @@ In 1949 Selberg and Erd˝os surprised the mathematical world by giving an elemen
 
 ### T32. Conjecture · PDF p.355-371 · `high`
 
-That is, whenever (a, q) = 1, we might conjecture that, as x →∞ , π(x ; q, a) ∼ π(x) φ(q) .
+That is, whenever (a, q) = 1, we might conjecture that, as x →∞, π(x; q, a) ∼ π(x) φ(q).
 
 ### T33. Theorem · PDF p.355-371 · `high`
 
@@ -4282,11 +4518,11 @@ This is a famous theorem of dirichlet [VI.36].
 
 ### T34. Theory statement · PDF p.355-371 · `medium`
 
-It can be shown that there are precisely φ(q) distinct characters mod q .
+It can be shown that there are precisely φ(q) distinct characters mod q.
 
 ### T35. Formula / identity · PDF p.355-371 · `medium`
 
-Their usefulness to us comes from the properties above, together with the following formula, in which the sum is over all characters mod q and ¯ χ(a) denotes the complex conjugate of χ(a) : ⎧ ⎨ ∑ if n ≡ a ( mod q), χ(a)χ(n) ¯ = ⎩ φ(q) otherwise . χ What is this formula doing for us?
+Their usefulness to us comes from the properties above, together with the following formula, in which the sum is over all characters mod q and ¯ χ(a) denotes the complex conjugate of χ(a) : ⎧ ⎨ ∑ if n ≡ a (mod q), χ(a)χ(n) ¯ = ⎩ φ(q) otherwise. χ What is this formula doing for us?
 
 ### T36. Formula / identity · PDF p.355-371 · `medium`
 
@@ -4294,19 +4530,19 @@ This function appears on the right-hand side of the formula.
 
 ### T37. Formula / identity · PDF p.355-371 · `medium`
 
-From the formula, it follows that ∑ log p p prime , m ⩾ 1 p m ⩽ x p m ≡ a ( mod q) ∑ ∑ χ(p m ) log p. χ(a) ¯ = φ(q) p prime , m ⩾ 1 χ ( mod q) p m ⩽ x The sum on the left-hand side is a natural adaptation of the sum we considered earlier when we were counting all primes.
+From the formula, it follows that ∑ log p p prime, m ⩾ 1 p m ⩽ x p m ≡ a (mod q) ∑ ∑ χ(p m) log p. χ(a) ¯ = φ(q) p prime, m ⩾ 1 χ (mod q) p m ⩽ x The sum on the left-hand side is a natural adaptation of the sum we considered earlier when we were counting all primes.
 
 ### T38. Formula / identity · PDF p.355-371 · `medium`
 
-And we can estimate it if we can get good estimates for each of the sums ∑ χ(p m ) log p. p prime , m ⩾ 1 p m ⩽ x We approach these sums much as we did before, obtaining an explicit formula, analogous to (7), (10), now in terms of the zeros of the Dirichlet L -function : ∑ χ(n) .
+And we can estimate it if we can get good estimates for each of the sums ∑ χ(p m) log p. p prime, m ⩾ 1 p m ⩽ x We approach these sums much as we did before, obtaining an explicit formula, analogous to (7), (10), now in terms of the zeros of the Dirichlet L -function : ∑ χ(n).
 
 ### T39. Formula / identity · PDF p.355-371 · `medium`
 
-In particular, it is here that the multiplicativity of χ is all-important, since it gives us a formula similar to (1): - 1 ∑ χ(n) 1 - χ(p) .
+In particular, it is here that the multiplicativity of χ is all-important, since it gives us a formula similar to (1): - 1 ∑ χ(n) 1 - χ(p).
 
 ### T40. Formula / identity · PDF p.355-371 · `medium`
 
-We also believe the “generalized Riemann hypothesis” that all zeros ρ of L(ρ, χ) = 0 in the critical strip satisfy Re (ρ) = This would imply that the number of primes up to x that are congruent to a mod q can be estimated as √ π(x ; q, a) = π(x) x log 2 (qx)). φ(q) + O( Therefore, the generalized Riemann hypothesis implies the estimate we were hoping for (formula (11)), provided that x is a little bigger than q 2 .
+We also believe the “generalized Riemann hypothesis” that all zeros ρ of L(ρ, χ) = 0 in the critical strip satisfy Re (ρ) = This would imply that the number of primes up to x that are congruent to a mod q can be estimated as √ π(x; q, a) = π(x) x log 2 (qx)). φ(q) + O(Therefore, the generalized Riemann hypothesis implies the estimate we were hoping for (formula (11)), provided that x is a little bigger than q 2.
 
 ### T41. Theorem · PDF p.355-371 · `high`
 
@@ -4314,43 +4550,43 @@ Although we can more or less translate the proof of the prime number theorem ove
 
 ### T42. Theorem · PDF p.355-371 · `high`
 
-We see a new type of problem emerging here, in which we are asking for a good starting point for the range of x for which we obtain good estimates, as a function of the modulus q ; this does not have an analogy in our exploration of the prime number theorem.
+We see a new type of problem emerging here, in which we are asking for a good starting point for the range of x for which we obtain good estimates, as a function of the modulus q; this does not have an analogy in our exploration of the prime number theorem.
 
 ### T43. Formula / identity · PDF p.355-371 · `medium`
 
-If there are Siegel zeros, then we go 2 . back to the explicit formula, which is similar to (7) but now concerns zeros of L(s, χ) .
+If there are Siegel zeros, then we go 2. back to the explicit formula, which is similar to (7) but now concerns zeros of L(s, χ).
 
 ### T44. Formula / identity · PDF p.355-371 · `medium`
 
-If β is a Siegel zero, then it turns out that in the explicit formula there are now (13) two obviously large terms: x/φ(q) and - ( a q )x β /βφ(q) .
+If β is a Siegel zero, then it turns out that in the explicit formula there are now (13) two obviously large terms: x/φ(q) and - (a q)x β /βφ(q).
 
 ### T45. Theory statement · PDF p.355-371 · `medium`
 
-When ( a q ) = 1 it appears that they might almost cancel (since β is close to 1), but with more care we obtain x β 1 - 1 x - a β = (x - x β ) + x β ∼ x( 1 - β) log x. q β This is a smaller main term than before, but it is not too hard to show that it is bigger than the contributions of all of the other zeros combined, because the Deuring-Heilbronn phenomenon implies that the Siegel zero repels those zeros, forcing them to be far to the left.
+When (a q) = 1 it appears that they might almost cancel (since β is close to 1), but with more care we obtain x β 1 - 1 x - a β = (x - x β) + x β ∼ x(1 - β) log x. q β This is a smaller main term than before, but it is not too hard to show that it is bigger than the contributions of all of the other zeros combined, because the Deuring-Heilbronn phenomenon implies that the Siegel zero repels those zeros, forcing them to be far to the left.
 
 ### T46. Formula / identity · PDF p.355-371 · `medium`
 
-Dirichlet’s class number q )) = πh - q / √ q for q > 6, formula states that L( 1 , ( · where h - q is the class number of the field Q ( √ - q) .
+Dirichlet’s class number q)) = πh - q / √ q for q > 6, formula states that L(1, (· where h - q is the class number of the field Q (√ - q).
 
 ### T47. Theory statement · PDF p.355-371 · `medium`
 
-Another immediately implies that L( 1 , ( · consequence is that h - q is small if and only if L( 1 , ( · q )) is small.
+Another immediately implies that L(1, (· consequence is that h - q is small if and only if L(1, (· q)) is small.
 
 ### T48. Theory statement · PDF p.355-371 · `medium`
 
-This implies that L( 1 , ( · q )) is small if and only if L(s, ( · q )) has a real zero close to 1, that is, a Siegel zero β .
+This implies that L(1, (· q)) is small if and only if L(s, (· q)) has a real zero close to 1, that is, a Siegel zero β.
 
 ### T49. Theory statement · PDF p.355-371 · `medium`
 
-When h - q = 1, the link is more direct: it can be shown that the Siegel zero β is approximately 1 - 6 /(π √ q) .
+When h - q = 1, the link is more direct: it can be shown that the Siegel zero β is approximately 1 - 6 /(π √ q).
 
 ### T50. Theorem · PDF p.355-371 · `high`
 
-The Barban-Davenport-Halberstam theorem gives a weaker result, but it is valid for the whole feasible range: for any given large x , the estimate (11) holds for “almost all” pairs q and a such that q ⩽ x/( log x) 2 and (a, q) = 1.
+The Barban-Davenport-Halberstam theorem gives a weaker result, but it is valid for the whole feasible range: for any given large x, the estimate (11) holds for “almost all” pairs q and a such that q ⩽ x/(log x) 2 and (a, q) = 1.
 
 ### T51. Theorem · PDF p.355-371 · `high`
 
-If we attempt to prove (14) using the same methods we used in the proof of the prime number theorem, we find ourselves bounding differences between ρ th powers as follows: = x + y (x + y) ρ - x ρ t ρ - 1 d t ρ x x + y t Re (ρ) - 1 d t ⩽ x ⩽ y(x + y) Re (ρ) - 1 .
+If we attempt to prove (14) using the same methods we used in the proof of the prime number theorem, we find ourselves bounding differences between ρ th powers as follows: = x + y (x + y) ρ - x ρ t ρ - 1 d t ρ x x + y t Re (ρ) - 1 d t ⩽ x ⩽ y(x + y) Re (ρ) - 1.
 
 ### T52. Conjecture · PDF p.355-371 · `high`
 
@@ -4358,23 +4594,23 @@ Since there are these glaring errors in the simpler model, Cramér’s conjectur
 
 ### T53. Conjecture · PDF p.355-371 · `high`
 
-And in fact, if one corrects the model to account for divisibility by small primes, one is led to conjecture that lim sup n →∞ (p n + 1 - p n )/( log p n ) 2 is greater than 9 Finding large gaps between primes is equivalent to finding long sequences of composite numbers.
+And in fact, if one corrects the model to account for divisibility by small primes, one is led to conjecture that lim sup n →∞ (p n + 1 - p n)/(log p n) 2 is greater than 9 Finding large gaps between primes is equivalent to finding long sequences of composite numbers.
 
 ### T54. Theorem · PDF p.355-371 · `high`
 
-Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z ), and let x be the integer between X and 2 X such that x ≡- a p ( mod p) for every p ⩽ z .
+Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z), and let x be the integer between X and 2 X such that x ≡- a p (mod p) for every p ⩽ z.
 
 ### T55. Theorem · PDF p.355-371 · `high`
 
-(This integer exists, by the Chinese remainder theorem .) If m is an integer between x + 1 and x + y , then m - x is a positive integer less than y , so m - x ≡ a p ( mod p) for some prime p ⩽ z .
+(This integer exists, by the Chinese remainder theorem.) If m is an integer between x + 1 and x + y, then m - x is a positive integer less than y, so m - x ≡ a p (mod p) for some prime p ⩽ z.
 
 ### T56. Conjecture · PDF p.355-371 · `high`
 
-Using this basic idea, it can be shown that there are infinitely many primes p n for which p n + 1 - p n is about ( log p n )( log log p n ) , which is significantly larger than the average but nowhere close to Cramér’s conjecture.
+Using this basic idea, it can be shown that there are infinitely many primes p n for which p n + 1 - p n is about (log p n)(log log p n), which is significantly larger than the average but nowhere close to Cramér’s conjecture.
 
 ### T57. Theory statement · PDF p.355-371 · `medium`
 
-However, a recent method of Goldston, Pintz, and Yıldırım, which counts primes in short intervals with simple weighting functions, proves that lim inf n →∞ (p n + 1 - p n )/( log p n ) = 0, and even that there are infinitely many pairs of consecutive primes with difference no larger than about ∫ log p n .
+However, a recent method of Goldston, Pintz, and Yıldırım, which counts primes in short intervals with simple weighting functions, proves that lim inf n →∞ (p n + 1 - p n)/(log p n) = 0, and even that there are infinitely many pairs of consecutive primes with difference no larger than about ∫ log p n.
 
 ### T58. Conjecture · PDF p.355-371 · `high`
 
@@ -4386,11 +4622,11 @@ He asked Euler, in a letter in the 1760s, whether every integer greater than 1 c
 
 ### T60. Conjecture · PDF p.355-371 · `high`
 
-Adjusting our formula for each prime p we end up with the prediction # { q ⩽ x : q and q + 2 both prime } ( 1 - 2 /p) x ( log x) 2 . ∼ 2 ( 1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture .
+Adjusting our formula for each prime p we end up with the prediction # {q ⩽ x : q and q + 2 both prime} (1 - 2 /p) x (log x) 2. ∼ 2 (1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture.
 
 ### T61. Conjecture · PDF p.355-371 · `high`
 
-One can use a similar heuristic to make predictions in Goldbach’s conjecture, that is, for the number of pairs of primes p , q for which p + q = 2 N .
+One can use a similar heuristic to make predictions in Goldbach’s conjecture, that is, for the number of pairs of primes p, q for which p + q = 2 N.
 
 ### T62. Conjecture · PDF p.355-371 · `high`
 
@@ -4402,7 +4638,7 @@ Modifications of the proof of the prime number theorem give such a result for ad
 
 ### T64. Theory statement · PDF p.355-371 · `medium`
 
-Another truly extraordinary breakthrough occurred recently with a result of Green and Tao, proved in 2004, which states that for every k there are infinitely many k -term arithmetic progressions of primes: that is, pairs of integers a , d such that a, a + d, a + 2 d, . . . , a + (k - 1 )d are all prime.
+Another truly extraordinary breakthrough occurred recently with a result of Green and Tao, proved in 2004, which states that for every k there are infinitely many k -term arithmetic progressions of primes: that is, pairs of integers a, d such that a, a + d, a + 2 d,..., a + (k - 1)d are all prime.
 
 ### T65. Formula / identity · PDF p.355-371 · `medium`
 
@@ -4410,15 +4646,15 @@ When y > √ x the Riemann zeta function supplies information on the distributio
 
 ### T66. Formula / identity · PDF p.355-371 · `medium`
 
-Indeed, when we compute the “variance” 2 X (15) ∑ log p - y d x X X p prime , x < p ⩽ x + y using the explicit formula we obtain a sum of terms 2 X x i (γ j - γ k ) d x .
+Indeed, when we compute the “variance” 2 X (15) ∑ log p - y d x X X p prime, x < p ⩽ x + y using the explicit formula we obtain a sum of terms 2 X x i (γ j - γ k) d x.
 
 ### T67. Theory statement · PDF p.355-371 · `medium`
 
-(However, the bounds given by these methods become less accurate as the power gets closer to 1 2 .) In the 1920s Brun showed how to make the principle of inclusion-exclusion into a useful tool in this type of question.
+(However, the bounds given by these methods become less accurate as the power gets closer to 1 2.) In the 1920s Brun showed how to make the principle of inclusion-exclusion into a useful tool in this type of question.
 
 ### T68. Theory statement · PDF p.355-371 · `medium`
 
-This principle is best exhibited when counting the number of integers n in a set S that are coprime to given integer m .
+This principle is best exhibited when counting the number of integers n in a set S that are coprime to given integer m.
 
 ### T69. Theorem · PDF p.355-371 · `high`
 
@@ -4430,15 +4666,15 @@ For instance, the prime number theorem for arithmetic progressions allows us to 
 
 ### T71. Conjecture · PDF p.355-371 · `high`
 
-Thus to prove the Goldbach conjecture we need to show that the contribution to the integral from the other values of t (that is, from the minor arcs ) is small.
+Thus to prove the Goldbach conjecture we need to show that the contribution to the integral from the other values of t (that is, from the minor arcs) is small.
 
 ### T72. Formula / identity · PDF p.355-371 · `medium`
 
-Also useful is the “discrete analogue” of the above: using the identity ⎧ ⎨ m - 1 ∑ if n ≡ 0 ( mod m), e 2i πjn/m d t = ⎩ m otherwise j = 0 (which holds for any given integer m ⩾ 1), we have that m - 1 ∑ ∑ e 2i πj(p + q - n)/m r(n) = m p,q ⩽ n j = 0 both prime m - 1 ∑ e - 2i πjn/m P(j/m) 2 = j = 0 provided m > n .
+Also useful is the “discrete analogue” of the above: using the identity ⎧ ⎨ m - 1 ∑ if n ≡ 0 (mod m), e 2i πjn/m d t = ⎩ m otherwise j = 0 (which holds for any given integer m ⩾ 1), we have that m - 1 ∑ ∑ e 2i πj(p + q - n)/m r(n) = m p,q ⩽ n j = 0 both prime m - 1 ∑ e - 2i πjn/m P(j/m) 2 = j = 0 provided m > n.
 
 ### T73. Theory statement · PDF p.355-371 · `medium`
 
-It can be shown that each | a p | is less than 2 √ p , so the Euler product above converges absolutely when Re (s) > 3 2 .
+It can be shown that each | a p | is less than 2 √ p, so the Euler product above converges absolutely when Re (s) > 3 2.
 
 ### T74. Theorem · PDF p.355-371 · `high`
 
@@ -4446,7 +4682,7 @@ This is a very deep problem—the answer is yes; in fact, it is the celebrated t
 
 ### T75. Conjecture · PDF p.355-371 · `high`
 
-These L -functions often have zeros at s = 1 (which is linked to the birch-swinnerton-dyer conjecture [V.4]) and these zeros repel zeros of Dirichlet L - functions (which is what was used by Goldfeld, Gross, and Zagier, as mentioned in section 4, to get their lower bound on h - q ).
+These L -functions often have zeros at s = 1 (which is linked to the birch-swinnerton-dyer conjecture [V.4]) and these zeros repel zeros of Dirichlet L - functions (which is what was used by Goldfeld, Gross, and Zagier, as mentioned in section 4, to get their lower bound on h - q).
 
 
 ## Mathematical concept inventory
@@ -4552,7 +4788,7 @@ These L -functions often have zeros at s = 1 (which is linked to the birch-swinn
 - **Occurrences:** 2
 - **Evidence PDF pages:** 356, 370
 > in algebraic number theory (which is the main topic of algebraic numbers [IV.1]) one typically considers questions with answers that are given by exact formu-
-> val, but in fact this is never the case. As discussed in algebraic numbers [IV.1] one can write a p = α p + ¯ α p , where | α p | = √ p , and α p is called the Weil number. If
+> val, but in fact this is never the case. As discussed in algebraic numbers [IV.1] one can write a p = α p + ¯ α p, where | α p | = √ p, and α p is called the Weil number. If
 
 ### R3. Computational Number Theory (IV.3)
 
@@ -4585,7 +4821,7 @@ These L -functions often have zeros at s = 1 (which is linked to the birch-swinn
 - **Graph node:** `concept-gamma-function`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 360
-> 2 s)ζ(s) . Here Γ (s) is the famous gamma function [III.31], which equals the factorial function at positive integers (that is, Γ (n) = (n - 1 ) !),
+> 2 s)ζ(s). Here Γ (s) is the famous gamma function [III.31], which equals the factorial function at positive integers (that is, Γ (n) = (n - 1)!),
 
 ### R7. Properties of Operators Defined on a Hilbert Space (III.50 §3)
 
@@ -4601,7 +4837,7 @@ These L -functions often have zeros at s = 1 (which is linked to the birch-swinn
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 361
-> congruent to a mod q . (If you do not know what this means, see modular arithmetic [III.58].) Let us write π(x ; q, a) for this quantity. To start with, note that
+> congruent to a mod q. (If you do not know what this means, see modular arithmetic [III.58].) Let us write π(x; q, a) for this quantity. To start with, note that
 
 ### R9. Random Variables, Mean, and Variance (III.71 §4)
 
@@ -4609,7 +4845,7 @@ These L -functions often have zeros at s = 1 (which is linked to the birch-swinn
 - **Graph node:** `section-concept-probability-distributions-4-random-variables-mean-and-variance-b470cd0`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 358
-> let X 3 , X 4 , . . . be an infinite sequence of random variables [III.71 §4] taking the values 0 or 1, and let the variable X n equal 1 with probability 1 / log n (so that
+> let X 3, X 4,... be an infinite sequence of random variables [III.71 §4] taking the values 0 or 1, and let the variable X n equal 1 with probability 1 / log n (so that
 
 ### R10. The Normal Distribution and the Central Limit Theorem (III.71 §5)
 
@@ -4625,7 +4861,7 @@ These L -functions often have zeros at s = 1 (which is linked to the birch-swinn
 - **Graph node:** `section-field-algebraic-numbers-7-class-numbers-and-the-unique-factorization-prope-7135c62`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 363
-> and class numbers , which are defined and discussed in algebraic numbers [IV.1 §7]. Dirichlet’s class number q )) = πh - q / √ q for q > 6,
+> and class numbers, which are defined and discussed in algebraic numbers [IV.1 §7]. Dirichlet’s class number q)) = πh - q / √ q for q > 6,
 
 ### R12. Factoring Composite Numbers (IV.3 §3)
 
@@ -4641,7 +4877,7 @@ These L -functions often have zeros at s = 1 (which is linked to the birch-swinn
 - **Graph node:** `section-field-arithmetic-geometry-5-1-from-fermat-to-birch-swinnerton-dyer-868d138`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 370
-> can be associated with elliptic curves (see arithmetic geometry [IV.5 §5.1]). An elliptic curve E is given by an equation of the form y 2 = x 3 + ax + b , where the
+> can be associated with elliptic curves (see arithmetic geometry [IV.5 §5.1]). An elliptic curve E is given by an equation of the form y 2 = x 3 + ax + b, where the
 
 ### R14. Fermat’s Last Theorem (V.10)
 
@@ -4657,7 +4893,7 @@ These L -functions often have zeros at s = 1 (which is linked to the birch-swinn
 - **Graph node:** `result-fundamental-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 355
-> components are called prime numbers , and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of
+> components are called prime numbers, and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of
 
 ### R16. The Weil Conjectures (V.35)
 

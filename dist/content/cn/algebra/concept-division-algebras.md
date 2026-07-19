@@ -351,7 +351,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Before we try to do that, let us think about what we might mean by the “conjugate” of a pair (z, w) .
+> Before we try to do that, let us think about what we might mean by the “conjugate” of a pair (z, w).
 
 ### D3. 该
 
@@ -373,7 +373,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (And that is true because the composition of functions is associative: see [I.3 §3.2].) Notice that the determinant [III.15] of the matrix - w ¯ z ) is | z | 2 +| w | 2 , so the modulus of the pair (z, w) ¯ z w ( ∫ | z | 2 + | w | 2 ) is just the determi- (which is defined to be nant of the associated matrix.
+> (And that is true because the composition of functions is associative: see [I.3 §3.2].) Notice that the determinant [III.15] of the matrix - w ¯ z) is | z | 2 +| w | 2, so the modulus of the pair (z, w) ¯ z w (∫ | z | 2 + | w | 2) is just the determi- (which is defined to be nant of the associated matrix.
 
 ### D5. Cayley 数
 
@@ -384,7 +384,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is denoted O and its elements are called the octonions (or sometimes the Cayley numbers ).
+> It is denoted O and its elements are called the octonions (or sometimes the Cayley numbers).
 
 ### D6. 复
 
@@ -395,7 +395,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For √ x ∗ x , a quaternion or octonion x , it is defined to be where x ∗ is the conjugate of x (a definition that works for real and complex numbers as well).
+> For √ x ∗ x, a quaternion or octonion x, it is defined to be where x ∗ is the conjugate of x (a definition that works for real and complex numbers as well).
 
 ### D7. Hurwitz’s 定理
 
@@ -406,7 +406,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There are various ways to prove this fact, which is known as Hurwitz’s theorem .
+> There are various ways to prove this fact, which is known as Hurwitz’s theorem.
 
 ### D8. 该
 
@@ -417,12 +417,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> With some algebraic manipulation, one can demonstrate that this consists of elements of the form x + i y , with x and y belonging to O .
+> With some algebraic manipulation, one can demonstrate that this consists of elements of the form x + i y, with x and y belonging to O.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.298 · `high`
 
@@ -466,9 +466,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (z,¯ -
-$$
+```
 
 - **原始转写:** `(z,¯ -`
 - **英文上下文:** of (z, w) should be (z, -w). This leaves us with two reasonable possibilities for a general pair (z, w): either w) or (z,¯ -w). Let us consider the second of these. We would like the product of (z, w) and its conjugate,
@@ -496,9 +498,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y = x^{- 1} xy = x^{- 1} 0 =
-$$
+```
 
 - **原始转写:** `y = x-1xy = x-10 =`
 - **英文上下文:** y = x-1xy = x-10 = 0. And if we do not have multi-
@@ -516,9 +520,11 @@ $$
 
 ### F10. definition · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 wv, ¯zv + wu),
-$$
+```
 
 - **原始转写:** `wv, ¯zv + wu),`
 - **英文上下文:** An obvious way of getting the result we want is to take (z, w)(u, v) = (zu -¯ and this modified formula, it turns out, defines an associative binary operation [I.2 §2.4] on the set of pairs
@@ -526,9 +532,11 @@ $$
 
 ### F11. definition · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (z, w)(u, v) = (zu -
-$$
+```
 
 - **原始转写:** `(z, w)(u, v) = (zu -`
 - **英文上下文:** (z, w)(u, v) = (zu -wv, zv + wu). An obvious way of getting the result we want is to take wv, ¯zv + wu), and this modified formula, it turns out, defines an asso-
@@ -567,7 +575,7 @@ $$
 ### F15. mathematical-expression · PDF p.299 · `medium`
 
 $$
-(1, i) and (1, -i)
+(1, i) \text{and} (1, -i)
 $$
 
 - **原始转写:** `(1, i) and (1, -i)`
@@ -576,9 +584,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z = a +
-$$
+```
 
 - **原始转写:** `z = a +`
 - **英文上下文:** modulus of a complex number z = a + ib, which mea-
@@ -596,9 +606,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |z| =
-$$
+```
 
 - **原始转写:** `|z| =`
 - **英文上下文:** a2+ b2. This can also be written as zz¯, where z¯ is the complex conjugate a -ib of z. Now if a and b are allowed to take complex values, then there is no
@@ -606,9 +618,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.299 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , 0) = (0,
-$$
+```
 
 - **原始转写:** `, 0) = (0,`
 - **英文上下文:** commutative. For example, (0, 1)(i, 0) = (0, i), while
@@ -616,9 +630,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (0, 1)(
-$$
+```
 
 - **原始转写:** `(0, 1)(`
 - **英文上下文:** commutative. For example, (0, 1)(i, 0) = (0, i), while
@@ -646,9 +662,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a = b =
-$$
+```
 
 - **原始转写:** `a = b =`
 - **英文上下文:** it does not follow that a = b = 0. The example above
@@ -656,9 +674,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1, -
-$$
+```
 
 - **原始转写:** `(1, -`
 - **英文上下文:** number (1, i) by its “conjugate” (1, -i).
@@ -676,9 +696,11 @@ $$
 
 ### F26. matrix · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{a - b}
-$$
+```
 
 - **原始转写:** `(a -b`
 - **英文上下文:** the complex number a+ib, as the matrix (a -b
@@ -686,9 +708,11 @@ $$
 
 ### F27. matrix · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{b a}
-$$
+```
 
 - **原始转写:** `b a)`
 - **英文上下文:** ticularly clear if we choose yet another way of writing the complex number a+ib, as the matrix (a -b plication by the complex number a+ib can be thought of as a linear map [I.3 §4.2] on the plane R2, and this
@@ -696,9 +720,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w = c +
-$$
+```
 
 - **原始转写:** `w = c +`
 - **英文上下文:** root. Moreover, if z = a + ib and w = c + id, then
@@ -716,9 +742,11 @@ $$
 
 ### F30. matrix · PDF p.299 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{0 - 1}
-$$
+```
 
 - **原始转写:** `(0 -1`
 - **英文上下文:** plex number i corresponds to the matrix (0 -1
@@ -767,7 +795,7 @@ $$
 ### F35. matrix · PDF p.300 · `high`
 
 $$
-(ab -v \cdot w, aw + bv + v ∧w), where v \cdot w and v ∧w
+(ab -v \cdot w, aw + bv + v \land w), \text{where} v \cdot w \text{and} v \land w
 $$
 
 - **原始转写:** `(ab -v · w, aw + bv + v ∧w), where v · w and v ∧w`
@@ -776,9 +804,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.300 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (zu -w
-$$
+```
 
 - **原始转写:** `(zu -w`
 - **英文上下文:** the pair (zu -w ¯v, zv + w ¯u), which is the quater-
@@ -806,9 +836,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.300 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥u∥^{2} =
-$$
+```
 
 - **原始转写:** `∥u∥2=`
 - **英文上下文:** ∥u∥2= 1, so we can write q in the form (cos θ, v sin θ)
@@ -826,9 +858,11 @@ $$
 
 ### F41. definition · PDF p.300 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{- w ¯ z} is |z|^{2} +|w|^{2}
-$$
+```
 
 - **原始转写:** `-w ¯z) is |z|2 +|w|2`
 - **英文上下文:** Notice that the determinant [III.15] of the matrix represent it as the quaternion (0, w). We would now (which is defined to be turns out that (0, Rw) = q(0, w)q∗, where q∗is the
@@ -857,7 +891,7 @@ $$
 ### F44. definition · PDF p.300 · `high`
 
 $$
-(0, Rw) = q(0, w)q^{\ast}, where q^{\ast}
+(0, Rw) = q(0, w)q^{\ast}, \text{where} q^{\ast}
 $$
 
 - **原始转写:** `(0, Rw) = q(0, w)q∗, where q∗`
@@ -867,7 +901,7 @@ $$
 ### F45. mathematical-expression · PDF p.300 · `medium`
 
 $$
-\theta , -v
+\theta, -v
 $$
 
 - **原始转写:** `θ, -v`
@@ -876,9 +910,11 @@ $$
 
 ### F46. matrix · PDF p.300 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{z ¯ -}
-$$
+```
 
 - **原始转写:** `(z¯ -`
 - **英文上下文:** of the matrix (that is, the complex conjugate of the “conjugate,” referring to multiplying on one side by w z), which is the matrix asso-
@@ -886,9 +922,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.300 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |z|^{2} + |w|^{2} =
-$$
+```
 
 - **原始转写:** `|z|2+ |w|2=`
 - **英文上下文:** ciated with the conjugate pair (z,¯ -w). Finally, notice are quaternions corresponding to rotations R1 and R2, respectively, then
@@ -906,12 +944,14 @@ $$
 
 ### F49. mathematical-expression · PDF p.300 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{- w ¯ z}
-$$
+```
 
 - **原始转写:** `-w ¯z)`
-- **英文上下文:** z w can easily be shown to have the form ( The unit quaternions form a group, as we have
+- **英文上下文:** z w can easily be shown to have the form (The unit quaternions form a group, as we have
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F50. equation-or-identity · PDF p.300 · `high`
@@ -966,9 +1006,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.301 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x(y +z) =
-$$
+```
 
 - **原始转写:** `x(y +z) =`
 - **英文上下文:** (ii) Multiplication is bilinear, meaning that x(y +z) =
@@ -977,7 +1019,7 @@ $$
 ### F56. equation-or-identity · PDF p.301 · `high`
 
 $$
-x, y, and z, and x(ay) = a(xy)
+x, y, \text{and} z, \text{and} x(ay) = a(xy)
 $$
 
 - **原始转写:** `x, y, and z, and x(ay) = a(xy)`
@@ -1017,7 +1059,7 @@ $$
 ### F60. equation-or-identity · PDF p.301 · `high`
 
 $$
-(q, r)(s, t) = (qs -\operatorname{tr}^{\ast} , q^{\ast}t + sr),
+(q, r)(s, t) = (qs -\operatorname{tr}^{\ast}, q^{\ast}t + sr),
 $$
 
 - **原始转写:** `(q, r)(s, t) = (qs -tr∗, q∗t + sr),`
@@ -1105,7 +1147,7 @@ $$
 
 **中文导读：** 这是“四元数、八元数与赋范除代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An obvious way of getting the result we want is to take (z, w)(u, v) = (zu - ¯ wv, ¯ zv + wu), and this modified formula, it turns out, defines an associative binary operation [I.2 §2.4] on the set of pairs (z, w) .
+> An obvious way of getting the result we want is to take (z, w)(u, v) = (zu - ¯ wv, ¯ zv + wu), and this modified formula, it turns out, defines an associative binary operation [I.2 §2.4] on the set of pairs (z, w).
 
 ### T6. 推论 · PDF p.298-302 · `medium`
 
@@ -1129,7 +1171,7 @@ $$
 
 **中文导读：** 这是“四元数、八元数与赋范除代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since the conjugate q ∗ of a quaternion q is the analogue of the complex conjugate ¯ z of a complex number z , this is basically the same formula that we used for multiplication of pairs of complex numbers—that is, for quaternions.
+> Since the conjugate q ∗ of a quaternion q is the analogue of the complex conjugate ¯ z of a complex number z, this is basically the same formula that we used for multiplication of pairs of complex numbers—that is, for quaternions.
 
 ### T10. 公式性陈述 · PDF p.298-302 · `medium`
 
@@ -1141,19 +1183,19 @@ $$
 
 **中文导读：** 这是“四元数、八元数与赋范除代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, the modified formula (q, r)(s, t) = (qs - tr ∗ , q ∗ t + sr), which one can discover fairly quickly if one bears in mind that one would like (q, r)(q ∗ , - r) to work out as ( | q | 2 + | r | 2 , 0 ) , does produce a useful number system.
+> However, the modified formula (q, r)(s, t) = (qs - tr ∗, q ∗ t + sr), which one can discover fairly quickly if one bears in mind that one would like (q, r)(q ∗, - r) to work out as (| q | 2 + | r | 2, 0), does produce a useful number system.
 
 ### T12. 公式性陈述 · PDF p.298-302 · `medium`
 
 **中文导读：** 这是“四元数、八元数与赋范除代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (i) There is a multiplicative identity: that is, a number 1 such that 1 x = x 1 = x for every x .
+> (i) There is a multiplicative identity: that is, a number 1 such that 1 x = x 1 = x for every x.
 
 ### T13. 定理 · PDF p.298-302 · `high`
 
 **中文导读：** 这是“四元数、八元数与赋范除代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There are various ways to prove this fact, which is known as Hurwitz’s theorem .
+> There are various ways to prove this fact, which is known as Hurwitz’s theorem.
 
 
 ## 数学概念清单

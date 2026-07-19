@@ -130,7 +130,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Mean Ergodic Theorem：complete mathematical theory card
+# The Mean Ergodic Theorem: complete mathematical theory card
 
 > 中文: **The Mean Ergodic Theorem**
 
@@ -151,12 +151,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.535-536; confidence `medium`
 
-The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf )(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
+The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf)(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.535 · `medium`
 
@@ -184,18 +184,18 @@ $$
 (Uf )(y) = f(\phi ^{- 1} (y)),
 $$
 
-- **Source transcription:** `(Uf )(y) = f(φ-1(y)),`
+- **Source transcription:** `(Uf)(y) = f(φ-1(y)),`
 - **Context:** the circle. The rearrangement rule gives rise to a unitary operator U on H by means of the formula where φ is the function describing the rearrangement. Von Neumann’s ergodic theorem asserts that if no non-
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.535 · `medium`
 
 $$
-00100110010110100100 \cdot \cdot \cdot .
+00100110010110100100 \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `00100110010110100100 · · · .`
-- **Context:** or not there is a piece on the square. This produces a succession of readings R1, R2, R3, . . . like this: We might expect that over time, the average number of positive readings Rj = 1 will converge to the num-
+- **Source transcription:** `00100110010110100100 · · ·.`
+- **Context:** or not there is a piece on the square. This produces a succession of readings R1, R2, R3,... like this: We might expect that over time, the average number of positive readings Rj = 1 will converge to the num-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F5. equation-or-identity · PDF p.535 · `high`
@@ -237,11 +237,11 @@ A beautiful application of the spectral theorem was found by von neumann [VI.91]
 
 ### T2. Formula / identity · PDF p.535-536 · `medium`
 
-The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf )(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
+The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf)(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
 
 ### T3. Theorem · PDF p.535-536 · `high`
 
-Von Neumann’s ergodic theorem asserts that if no nonconstant function in H is fixed by U (this is one way of saying that the rearrangement rule is “sufficiently complicated”), then, for every function f ∈ H , the limit n ∑ U j f lim n n →∞ j = 1 exists and is equal to the constant function whose value everywhere is the average value of f .
+Von Neumann’s ergodic theorem asserts that if no nonconstant function in H is fixed by U (this is one way of saying that the rearrangement rule is “sufficiently complicated”), then, for every function f ∈ H, the limit n ∑ U j f lim n n →∞ j = 1 exists and is equal to the constant function whose value everywhere is the average value of f.
 
 ### T4. Theorem · PDF p.535-536 · `high`
 
@@ -249,7 +249,7 @@ Operator Algebras Von Neumann’s theorem can be deduced from a spectral theorem
 
 ### T5. Formula / identity · PDF p.535-536 · `medium`
 
-This in turn ( 1 /n) is easily proved using the formula for the sum of a geon j = 1 z j = z( 1 - z n )/( 1 - z) .
+This in turn (1 /n) is easily proved using the formula for the sum of a geon j = 1 z j = z(1 - z n)/(1 - z).
 
 
 ## Mathematical concept inventory

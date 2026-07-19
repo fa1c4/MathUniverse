@@ -139,7 +139,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> So something like 1 , 20 means one sixty and twenty units, that is, 1 × 60 + 20 = 80.
+> So something like 1, 20 means one sixty and twenty units, that is, 1 × 60 + 20 = 80.
 
 ### D2. Definition 2
 
@@ -150,7 +150,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then, for example, 1;24,36 means 1 + 24 60 + 36 60 2 , which we would more usually write as 141 100 , or 1 .
+> Then, for example, 1;24,36 means 1 + 24 60 + 36 60 2, which we would more usually write as 141 100, or 1.
 
 ### D3. 值系统
 
@@ -166,13 +166,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.100 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 60+20 =
-$$
+```
 
 - **原始转写:** `×60+20 =`
 - **英文上下文:** twenty units, that is, 1×60+20 = 80. The same system

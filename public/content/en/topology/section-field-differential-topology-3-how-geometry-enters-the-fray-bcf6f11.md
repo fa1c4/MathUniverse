@@ -18,15 +18,12 @@ summary_en: Within “Differential Topology,” this section develops the topic'
   and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- Ricci cur-
-- vature
-- geo-
-- metric
+- Ricci curvature
+- geometric
 - smooth
 - Topology from the
 - Differentiable Viewpoint
-- Differential Topol-
-- ogy
+- Differential Topology
 - Three-Dimensional Geometry and Topology
 - Ricci
 - Flow and the Poincaré Conjecture
@@ -40,8 +37,7 @@ objects:
 - the
 - -Cobordism Theorem
 - Foundational
-- Essays on Topological Manifolds, Smoothings and Tri-
-- angulations
+- Essays on Topological Manifolds, Smoothings and Tri angulations
 key_ideas: []
 questions:
 - Can two spaces be continuously deformed into one another?
@@ -65,15 +61,12 @@ keywords:
 - IV.7 §3
 - 微分拓扑
 - Differential Topology
-- Ricci cur-
-- vature
-- geo-
-- metric
+- Ricci curvature
+- geometric
 - smooth
 - Topology from the
 - Differentiable Viewpoint
-- Differential Topol-
-- ogy
+- Differential Topology
 - Three-Dimensional Geometry and Topology
 - Ricci
 - Flow and the Poincaré Conjecture
@@ -87,8 +80,7 @@ keywords:
 - the
 - -Cobordism Theorem
 - Foundational
-- Essays on Topological Manifolds, Smoothings and Tri-
-- angulations
+- Essays on Topological Manifolds, Smoothings and Tri angulations
 source_synopsis_en: ''
 outline: []
 parent: field-differential-topology
@@ -249,7 +241,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# How Geometry Enters the Fray：complete mathematical theory card
+# How Geometry Enters the Fray: complete mathematical theory card
 
 > 中文: **How Geometry Enters the Fray**
 
@@ -269,7 +261,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.429 · `high`
 
@@ -333,9 +325,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.430 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial f /\partial x + \tau f -f^{3} =
-$$
+```
 
 - **Source transcription:** `∂f /∂x + τf -f3=`
 - **Context:** ∂f /∂x + τf -f3= 0, where τ is a constant that is
@@ -344,7 +338,7 @@ $$
 ### F8. inequality · PDF p.430 · `high`
 
 $$
-\partial _{\tau}(g_{\tau})_{ij} = -2R_{ij} [g_{\tau}], where {R_{ij} }_{1 \le i, j \le n}
+\partial _{\tau}(g_{\tau})_{ij} = -2R_{ij} [g_{\tau}], \text{where} {R_{ij} }_{1 \le i, j \le n}
 $$
 
 - **Source transcription:** `∂τ(gτ)ij = -2Rij[gτ], where {Rij}1⩽i, j⩽n`
@@ -402,7 +396,7 @@ Perelman proved that the pieces required by the geometrization conjecture emerge
 
 ### T5. Conjecture · PDF p.428-431 · `high`
 
-A full account of Perelman’s proof of the Poincaré conjecture can be found in Ricci Flow and the Poincaré Conjecture , by J.
+A full account of Perelman’s proof of the Poincaré conjecture can be found in Ricci Flow and the Poincaré Conjecture, by J.
 
 ### T6. Theorem · PDF p.428-431 · `high`
 

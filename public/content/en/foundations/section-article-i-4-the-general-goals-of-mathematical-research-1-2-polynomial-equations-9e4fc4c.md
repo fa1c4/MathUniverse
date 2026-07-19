@@ -148,7 +148,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Polynomial Equations：complete mathematical theory card
+# Polynomial Equations: complete mathematical theory card
 
 > 中文: **Polynomial Equations**
 
@@ -188,13 +188,15 @@ The solution, x = 3 ± 2, is given by an explicit expression, but inside that ex
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x-3)^{2}-
-$$
+```
 
 - **Source transcription:** `(x-3)2-`
 - **Context:** square, rewriting x2-6x+7 as (x-3)2-2. This allows
@@ -202,9 +204,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}-6x+
-$$
+```
 
 - **Source transcription:** `x2-6x+`
 - **Context:** square, rewriting x2-6x+7 as (x-3)2-2. This allows
@@ -212,9 +216,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x-3)^{2} =
-$$
+```
 
 - **Source transcription:** `(x-3)2=`
 - **Context:** us to rewrite the equation as (x-3)2= 2, which has the
@@ -232,9 +238,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -6x + 7 =
-$$
+```
 
 - **Source transcription:** `x2-6x + 7 =`
 - **Context:** we have a solution of x2-6x + 7 = 0 that lies between
@@ -242,9 +250,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -7x + 12 =
-$$
+```
 
 - **Source transcription:** `x2-7x + 12 =`
 - **Context:** such as x2-7x + 12 = 0. More generally, a polynomial
@@ -272,9 +282,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.72 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -6x + 7 = 0:
-$$
+```
 
 - **Source transcription:** `x2-6x + 7 = 0:`
 - **Context:** solve the more complicated equation x2-6x + 7 = 0:
@@ -282,9 +294,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -2 =
-$$
+```
 
 - **Source transcription:** `x2-2 =`
 - **Context:** tion x2-2 = 0, or equivalently x2= 2. The solution to

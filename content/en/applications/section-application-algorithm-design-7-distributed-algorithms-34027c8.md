@@ -33,8 +33,7 @@ objects:
 - Distributed Algorithms
 - ACM
 - SIGACT News
-- Proceedings of the 24th ACM Sympo-
-- sium on Theory of Computing
+- Proceedings of the 24th ACM Symposium on Theory of Computing
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -72,8 +71,7 @@ keywords:
 - Guided Tour of Combinatorial Optimization
 - ACM
 - SIGACT News
-- Proceedings of the 24th ACM Sympo-
-- sium on Theory of Computing
+- Proceedings of the 24th ACM Symposium on Theory of Computing
 source_synopsis_en: ''
 outline: []
 parent: application-algorithm-design
@@ -137,7 +135,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Distributed Algorithms：complete mathematical theory card
+# Distributed Algorithms: complete mathematical theory card
 
 > 中文: **Distributed Algorithms**
 

@@ -166,18 +166,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A connected graph with no cycles is called a tree .
+> A connected graph with no cycles is called a tree.
 
 ### D2. rooted
 
 - **英文术语:** rooted
 - **证据位置:** PDF p.869-870; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“rooted”： we distinguish a particular vertex, ρ , and call it the root , then the tree is called rooted 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“rooted”： we distinguish a particular vertex, ρ, and call it the root, then the tree is called rooted 。
 
 **原文严谨表述：**
 
-> If we distinguish a particular vertex, ρ , and call it the root , then the tree is called rooted .
+> If we distinguish a particular vertex, ρ, and call it the root, then the tree is called rooted.
 
 ### D3. leaves
 
@@ -188,7 +188,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The vertices of the tree that have degree one (i.e., have only one attached edge) are called leaves .
+> The vertices of the tree that have degree one (i.e., have only one attached edge) are called leaves.
 
 ### D4. Definition 4
 
@@ -210,18 +210,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such a tree is called a rooted phylogenetic X -tree .
+> Such a tree is called a rooted phylogenetic X -tree.
 
 ### D6. character
 
 - **英文术语:** character
 - **证据位置:** PDF p.869-870; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“character”： f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C , the subset f ¯ - 1 (c) of V is a connected subgraph of the tree。
+**中文结构化表述：** 当满足以下条件时，称该对象为“character”： f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C, the subset f ¯ - 1 (c) of V is a connected subgraph of the tree。
 
 **原文严谨表述：**
 
-> A character is called convex if f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C , the subset f ¯ - 1 (c) of V is a connected subgraph of the tree.
+> A character is called convex if f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C, the subset f ¯ - 1 (c) of V is a connected subgraph of the tree.
 
 ### D7. 相容
 
@@ -243,12 +243,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Determining when this is the case and finding an algorithm for constructing such a tree (or a minimal such tree) is called the perfect phylogeny problem .
+> Determining when this is the case and finding an algorithm for constructing such a tree (or a minimal such tree) is called the perfect phylogeny problem.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.869 · `high`
 

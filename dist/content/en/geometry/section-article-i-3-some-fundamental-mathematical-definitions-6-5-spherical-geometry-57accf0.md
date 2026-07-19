@@ -29,8 +29,7 @@ objects:
 - only
 - more
 - half-plane model
-- dis-
-- tances
+- distances
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -65,8 +64,7 @@ keywords:
 - only
 - more
 - half-plane model
-- dis-
-- tances
+- distances
 source_synopsis_en: ''
 outline: []
 parent: section-article-i-3-some-fundamental-mathematical-definitions-6-what-is-geometry-66d1c14
@@ -132,7 +130,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Spherical Geometry：complete mathematical theory card
+# Spherical Geometry: complete mathematical theory card
 
 > 中文: **Spherical Geometry**
 
@@ -153,26 +151,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** dimensional sphere
 - **Evidence:** PDF p.63-64; confidence `high`
 
-Here the universe is no longer R n but the n - dimensional sphere S n , which is defined to be the surface of the (n + 1 ) -dimensional ball of radius 1, or, to put it more algebraically, the set of all points (x 1 , x 2 , . . . , x n + 1 ) in R n + 1 such that x 2 1 + x 2 2 + · · · + x 2 n + 1 = 1.
+Here the universe is no longer R n but the n - dimensional sphere S n, which is defined to be the surface of the (n + 1) -dimensional ball of radius 1, or, to put it more algebraically, the set of all points (x 1, x 2,..., x n + 1) in R n + 1 such that x 2 1 + x 2 2 + · · · + x 2 n + 1 = 1.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.63-64; confidence `medium`
 
-The appropriate group of transformations is SO ( 3 ) : the group that consists of all rotations about axes that go through the origin.
+The appropriate group of transformations is SO (3) : the group that consists of all rotations about axes that go through the origin.
 
 ### D3. distance
 
 - **Chinese term:** distance
 - **Evidence:** PDF p.63-64; confidence `high`
 
-The distance between two points x and y is defined to be the length of the shortest path from x to y that lies entirely in S 2 .
+The distance between two points x and y is defined to be the length of the shortest path from x to y that lies entirely in S 2.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.63 · `high`
 
@@ -187,18 +185,20 @@ $$
 ### F2. definition · PDF p.63 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n + 1} ) in\mathbb{R}^{n + 1}
+(x_{1}, x_{2},..., x_{n + 1} ) in\mathbb{R}^{n + 1}
 $$
 
-- **Source transcription:** `(x1, x2, . . . , xn+1) in Rn+1`
+- **Source transcription:** `(x1, x2,..., xn+1) in Rn+1`
 - **Context:** defined to be the surface of the (n + 1)-dimensional ball of radius 1, or, to put it more algebraically, the three-dimensional ball is two dimensional, so this set is n dimensional. We shall discuss the case n = 2
 - **Transcription note:** clean mathematical typography
 
 ### F3. definition · PDF p.63 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +_{1} x\frac{2}{2}+ \cdot \cdot \cdot + x\frac{2}{n}_{+ 1} =
-$$
+```
 
 - **Source transcription:** `1+ x22+ · · · + xn2+1=`
 - **Context:** defined to be the surface of the (n + 1)-dimensional ball of radius 1, or, to put it more algebraically, the three-dimensional ball is two dimensional, so this set is n dimensional. We shall discuss the case n = 2
@@ -206,9 +206,11 @@ $$
 
 ### F4. transform · PDF p.63 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (3):
-$$
+```
 
 - **Source transcription:** `(3):`
 - **Context:** The appropriate group of transformations is SO(3):
@@ -226,9 +228,11 @@ $$
 
 ### F6. matrix · PDF p.64 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{3 - 1}
-$$
+```
 
 - **Source transcription:** `(3 -1`
 - **Context:** regards each matrix A as equivalent to -A: for example, to be the length of the shortest path from x to y that lies entirely in S2. (If x and y are opposite each other, To get from this group to the geometry one must first
@@ -246,9 +250,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.64 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = x +
-$$
+```
 
 - **Source transcription:** `z = x +`
 - **Context:** is, the set of all complex numbers z = x + iy such that
@@ -256,9 +262,11 @@ $$
 
 ### F9. inequality · PDF p.64 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y > 0. Given a matrix (^{a b}
-$$
+```
 
 - **Source transcription:** `y > 0. Given a matrix (a b`
 - **Context:** is, the set of all complex numbers z = x + iy such that triangle with three right angles. The smaller a triangle, the flatter it becomes, and so the closer the sum of its formation is the one that takes the point z to the point
@@ -276,9 +284,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.64 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ad -bc =
-$$
+```
 
 - **Source transcription:** `ad -bc =`
 - **Context:** formation.) The condition ad -bc = 1 can be used
@@ -299,11 +309,11 @@ $$
 
 ### T1. Theorem · PDF p.63-64 · `high`
 
-There is a beautiful theorem that gives a precise expression to this: if we switch to radians, and if we have a spherical triangle with angles α , β , and γ , then its area is α + β + γ - π .
+There is a beautiful theorem that gives a precise expression to this: if we switch to radians, and if we have a spherical triangle with angles α, β, and γ, then its area is α + β + γ - π.
 
 ### T2. Formula / identity · PDF p.63-64 · `medium`
 
-(For example, this formula tells us that the triangle with three angles of 1 2 π has area 1 2 π , which indeed it does as the surface area of a ball of radius 1 is 4 π and this triangle occupies one-eighth of the surface.) 6.6 Hyperbolic Geometry
+(For example, this formula tells us that the triangle with three angles of 1 2 π has area 1 2 π, which indeed it does as the surface area of a ball of radius 1 is 4 π and this triangle occupies one-eighth of the surface.) 6.6 Hyperbolic Geometry
 
 
 ## Mathematical concept inventory

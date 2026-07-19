@@ -96,7 +96,7 @@ relations:
 
 ### PDF p.651 / book p.628
 
-> It is null, or to this question turns out to be undecidable in ZFC: in has measure zero, if for every ε > 0 there is a sequence L there are Σ12 sets that are not Lebesgue measurable, " of open intervals I0, I1, I2, . . . such that A ⊆ n In and and with forcing one can construct models where all Σ12 n |In| < ε.
+> It is null, or to this question turns out to be undecidable in ZFC: in has measure zero, if for every ε > 0 there is a sequence L there are Σ12 sets that are not Lebesgue measurable, " of open intervals I0, I1, I2,... such that A ⊆ n In and and with forcing one can construct models where all Σ12 n |In| < ε.
 
 ## 关联知识卡
 

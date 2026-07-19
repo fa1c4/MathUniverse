@@ -177,7 +177,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The commutant of an isotypical unitary representation is called a factor .
+> The commutant of an isotypical unitary representation is called a factor.
 
 ### D2. factor
 
@@ -188,7 +188,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Concretely, a factor is a von Neumann algebra M whose center , the set of all operators in M that commute with every member of M , consists of nothing more than scalar multiples of the identity operator.
+> Concretely, a factor is a von Neumann algebra M whose center, the set of all operators in M that commute with every member of M, consists of nothing more than scalar multiples of the identity operator.
 
 ### D3. factor
 
@@ -226,25 +226,25 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.539 · `medium`
 
 $$
-{0, 1, . . . , n}.
+{0, 1,..., n}.
 $$
 
-- **原始转写:** `{0, 1, . . . , n}.`
+- **原始转写:** `{0, 1,..., n}.`
 - **英文上下文:** structure of the (isomorphism classes of) subrepresentations is the same as the order structure of the integers Murray and von Neumann showed that the only order structures that can arise from factors are the following
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.539 · `high`
 
 $$
-{[00,, 1 1], 2 or, . . . , n [0, \infty }] or; {0, 1, 2, . . . , \infty };
+{[00,, 1 1], 2 \text{or},..., n [0, \infty }] \text{or}; {0, 1, 2,..., \infty };
 $$
 
-- **原始转写:** `{[00,, 1 1], 2 or, . . . , n [0, ∞}] or; {0, 1, 2, . . . , ∞};`
+- **原始转写:** `{[00,, 1 1], 2 or,..., n [0, ∞}] or; {0, 1, 2,..., ∞};`
 - **英文上下文:** very simple ones: Type I, The type of a factor is determined from the order structure of its projections according to this table.
 - **转写说明:** clean mathematical typography
 
@@ -271,7 +271,7 @@ $$
 ### F5. mathematical-expression · PDF p.539 · `high`
 
 $$
-[g^{′}]
+[g^{\\text{prime}}]
 $$
 
 - **原始转写:** `[g′]`
@@ -291,7 +291,7 @@ $$
 ### F7. mathematical-expression · PDF p.539 · `high`
 
 $$
-[gg^{′}]
+[gg^{\\text{prime}}]
 $$
 
 - **原始转写:** `[gg′]`
@@ -330,9 +330,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.540 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (T^{\ast} T) =
-$$
+```
 
 - **原始转写:** `φ(T∗T) =`
 - **英文上下文:** which φ(T∗T) = 0 implies T = 0. If φ is a state, then
@@ -365,7 +367,7 @@ $$
 
 **中文导读：** 这是“Factors”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Concretely, a factor is a von Neumann algebra M whose center , the set of all operators in M that commute with every member of M , consists of nothing more than scalar multiples of the identity operator.
+> Concretely, a factor is a von Neumann algebra M whose center, the set of all operators in M that commute with every member of M, consists of nothing more than scalar multiples of the identity operator.
 
 ### T2. 定理 · PDF p.539-540 · `high`
 
@@ -377,7 +379,7 @@ $$
 
 **中文导读：** 这是“Factors”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Then there is a natural representation of G on H derived from the group multiplication law, called the regular representation : given an element g of G , the corresponding unitary map U g is the linear operator that takes each basis vector [g ′ ] in ℓ 2 (G) to the basis vector [gg ′ ] .
+> Then there is a natural representation of G on H derived from the group multiplication law, called the regular representation : given an element g of G, the corresponding unitary map U g is the linear operator that takes each basis vector [g ′] in ℓ 2 (G) to the basis vector [gg ′].
 
 ### T4. 理论陈述 · PDF p.539-540 · `medium`
 
@@ -389,7 +391,7 @@ $$
 
 **中文导读：** 这是“Factors”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is a simple explicit formula for the real-valued dimension of a subrepresentation corresponding to an orthogonal projection P ∈ M .
+> There is a simple explicit formula for the real-valued dimension of a subrepresentation corresponding to an orthogonal projection P ∈ M.
 
 
 ## 数学概念清单

@@ -113,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Fredholm Operators：complete mathematical theory card
+# Fredholm Operators: complete mathematical theory card
 
 > 中文: **Fredholm Operators**
 
@@ -148,12 +148,12 @@ This means that the homogeneous equation Tu = 0 admits only finitely many linear
 - **Chinese term:** 弗雷德霍姆算子
 - **Evidence:** PDF p.543; confidence `high`
 
-The index of a Fredholm operator is defined to be the integer difference index (T) = dim ( ker (T)) - dim ( coker (T)).
+The index of a Fredholm operator is defined to be the integer difference index (T) = dim (ker (T)) - dim (coker (T)).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.543 · `high`
 
@@ -168,10 +168,10 @@ $$
 ### F2. mathematical-expression · PDF p.543 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . ) to (0, a_{1}, a_{2}, . . . )
+(a_{1}, a_{2}, a_{3},... ) to (0, a_{1}, a_{2},... )
 $$
 
-- **Source transcription:** `(a1, a2, a3, . . . ) to (0, a1, a2, . . . )`
+- **Source transcription:** `(a1, a2, a3,...) to (0, a1, a2,...)`
 - **Context:** but in general this need not be so. The unilateral shift operator S, which maps the infinite “row vec- The equation Su = 0 has only the zero solution, but the equation Su = v has a solution only if the first
 - **Transcription note:** clean mathematical typography
 

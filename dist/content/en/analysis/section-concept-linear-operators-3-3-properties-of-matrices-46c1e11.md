@@ -19,8 +19,7 @@ summary_en: Within “Linear Operators and Their Properties,” this section dev
 intuition: ''
 objects:
 - transpose
-- conjugate trans-
-- pose
+- conjugate transpose
 - unitary
 - orthogonal
 - Hermitian
@@ -50,8 +49,7 @@ keywords:
 - 线性算子及其性质
 - Linear Operators and Their Properties
 - transpose
-- conjugate trans-
-- pose
+- conjugate transpose
 - unitary
 - orthogonal
 - Hermitian
@@ -121,7 +119,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Properties of Matrices：complete mathematical theory card
+# Properties of Matrices: complete mathematical theory card
 
 > 中文: **Properties of Matrices**
 
@@ -142,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** self-adjoint
 - **Evidence:** PDF p.263; confidence `medium`
 
-An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗ , and self-adjoint if A = A T (in which case we say that A is symmetric ).
+An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗, and self-adjoint if A = A T (in which case we say that A is symmetric).
 
 ### D2. Definition 2
 
@@ -154,13 +152,15 @@ The operator T has one of these four properties if and only if its matrix A has 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.263 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{ij} = A_{ji}
-$$
+```
 
 - **Source transcription:** `)ij = Aji`
 - **Context:** ATdefined by (AT)ij = Aji, and the conjugate trans-
@@ -169,7 +169,7 @@ $$
 ### F2. definition · PDF p.263 · `high`
 
 $$
-(A^{\ast})_{ij} = A_{ji} . An n \times n
+(A^{\ast})_{ij} = A_{ji}. An n \times n
 $$
 
 - **Source transcription:** `(A∗)ij = Aji. An n × n`
@@ -191,7 +191,7 @@ $$
 
 ### T1. Formula / identity · PDF p.263 · `medium`
 
-An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗ , and self-adjoint if A = A T (in which case we say that A is symmetric ).
+An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗, and self-adjoint if A = A T (in which case we say that A is symmetric).
 
 
 ## Mathematical concept inventory

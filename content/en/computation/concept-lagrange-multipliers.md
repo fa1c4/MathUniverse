@@ -19,8 +19,7 @@ summary_en: Optimization and Lagrange Multipliers is presented as a central conc
 intuition: ''
 objects:
 - Keith Ball
-- con-
-- tour lines
+- contour lines
 - over all pairs
 - satisfying the constraint
 - constrained
@@ -53,8 +52,7 @@ keywords:
 - 计算、算法与数值
 - Computation, Algorithms & Numerics
 - Keith Ball
-- con-
-- tour lines
+- contour lines
 - over all pairs
 - satisfying the constraint
 - constrained
@@ -197,7 +195,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Optimization and Lagrange Multipliers：complete mathematical theory card
+# Optimization and Lagrange Multipliers: complete mathematical theory card
 
 > 中文: **优化与拉格朗日乘子**
 
@@ -225,33 +223,33 @@ This means that we can narrow down the search for the maximum and minimum values
 - **Chinese term:** tour 直线
 - **Evidence:** PDF p.278-280; confidence `medium`
 
-The Gradient and Contours One of the most common ways of representing surfaces (landscapes on maps, for example) is by means of contour lines , or curves of constant height.
+The Gradient and Contours One of the most common ways of representing surfaces (landscapes on maps, for example) is by means of contour lines, or curves of constant height.
 
 ### D3. Lagrange multiplier
 
 - **Chinese term:** Lagrange multiplier
 - **Evidence:** PDF p.278-280; confidence `high`
 
-(Taking λ = - 1 yields the minimum.) The number λ that we introduced to solve the problem is called a Lagrange multiplier .
+(Taking λ = - 1 yields the minimum.) The number λ that we introduced to solve the problem is called a Lagrange multiplier.
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.278-280; confidence `medium`
 
-The partial derivative of L with respect to λ i is zero if and only if G i (x 1 , . . . , x n ) = 0.
+The partial derivative of L with respect to λ i is zero if and only if G i (x 1,..., x n) = 0.
 
 ### D5. Definition 5
 
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.278-280; confidence `medium`
 
-And the partial derivatives with respect to the x i will all be zero if and only if m ∇ F = 1 λ i ∇ G i .
+And the partial derivatives with respect to the x i will all be zero if and only if m ∇ F = 1 λ i ∇ G i.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.278 · `high`
 
@@ -285,9 +283,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.279 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(x, y) =
-$$
+```
 
 - **Source transcription:** `F(x, y) =`
 - **Context:** keeping y fixed: so to find a, we differentiate F(x, y) =
@@ -365,9 +365,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.279 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = 4, y =
-$$
+```
 
 - **Source transcription:** `x = 4, y =`
 - **Context:** to get x = 4, y = 3. Thus, the only candidate for the
@@ -465,9 +467,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.279 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G(x, y) =
-$$
+```
 
 - **Source transcription:** `G(x, y) =`
 - **Context:** G(x, y) = 0 (an ellipse), and also a number of contour
@@ -495,9 +499,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.280 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y -x =
-$$
+```
 
 - **Source transcription:** `y -x =`
 - **Context:** touches the curve is the one labeled 4y -x = 7. So the
@@ -516,51 +522,55 @@ $$
 ### F27. definition · PDF p.280 · `high`
 
 $$
-G_{m} (x_{1}, . . . , x G_{1}(x_{n 1}), . . . , x_{n}) = 0, G_{2}(x_{1}, . . . , x_{n}) = 0, . . . ,
+G_{m} (x_{1},..., x G_{1}(x_{n 1}),..., x_{n}) = 0, G_{2}(x_{1},..., x_{n}) = 0,...,
 $$
 
-- **Source transcription:** `Gm(x1, . . . , x G1(xn1), . . . , xn) = 0, G2(x1, . . . , xn) = 0, . . . ,`
-- **Context:** tion F of many variables x1, . . . , xn under many conthe optimizing line is tangent to the curve: the line and was chosen to be a contour of the function F. The curve Lagrange multiplier for each constraint and define the
+- **Source transcription:** `Gm(x1,..., x G1(xn1),..., xn) = 0, G2(x1,..., xn) = 0,...,`
+- **Context:** tion F of many variables x1,..., xn under many conthe optimizing line is tangent to the curve: the line and was chosen to be a contour of the function F. The curve Lagrange multiplier for each constraint and define the
 - **Transcription note:** clean mathematical typography
 
 ### F28. mathematical-expression · PDF p.280 · `high`
 
 $$
-L(x_{1}, . . . , x_{n}, \lambda _{1}, . . . , \lambda _{m} )
+L(x_{1},..., x_{n}, \lambda _{1},..., \lambda _{m} )
 $$
 
-- **Source transcription:** `L(x1, . . . , xn, λ1, . . . , λm)`
+- **Source transcription:** `L(x1,..., xn, λ1,..., λm)`
 - **Context:** sion in the previous section we know that these contours are perpendicular to the gradients of F and G, respectively (at the point in question). So the two gradient vectors are parallel to one another and are therefore
 - **Transcription note:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.280 · `low`
 
-$$
-= F(x_{1}, . . . , x_{n}) -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= F(x1, . . . , xn) -`
-- **Context:** m \sum λiGi(x1, . . . , xn).
+```text
+= F(x_{1}, . . . , x_{n}) -
+```
+
+- **Source transcription:** `= F(x1,..., xn) -`
+- **Context:** m \sum λiGi(x1,..., xn).
 - **Transcription note:** expression appears truncated
 
 ### F30. mathematical-expression · PDF p.280 · `high`
 
 $$
-\lambda _{i}G_{i}(x_{1}, . . . , x_{n}).
+\lambda _{i}G_{i}(x_{1},..., x_{n}).
 $$
 
-- **Source transcription:** `λiGi(x1, . . . , xn).`
-- **Context:** \sum = F(x1, . . . , xn) - m 1λi∇Gi. This tells us that any direction that is
+- **Source transcription:** `λiGi(x1,..., xn).`
+- **Context:** \sum = F(x1,..., xn) - m 1λi∇Gi. This tells us that any direction that is
 - **Transcription note:** clean mathematical typography
 
 ### F31. equation-or-identity · PDF p.280 · `low`
 
-$$
-G_{i}(x_{1}, . . . , x_{n}) =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `Gi(x1, . . . , xn) =`
-- **Context:** and only if Gi(x1, . . . , xn) = 0. And the partial deriva-
+```text
+G_{i}(x_{1}, . . . , x_{n}) =
+```
+
+- **Source transcription:** `Gi(x1,..., xn) =`
+- **Context:** and only if Gi(x1,..., xn) = 0. And the partial deriva-
 - **Transcription note:** expression appears truncated
 
 ### F32. equation-or-identity · PDF p.280 · `high`
@@ -595,9 +605,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.280 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \nabla F =
-$$
+```
 
 - **Source transcription:** `∇F =`
 - **Context:** maximize F(x, y) subject to G(x, y) = 0. We look for a point (x, y) and a number λ such that perpendicular to all the gradients ∇Gi (and therefore
@@ -640,7 +652,7 @@ y =7 -\lambda
 $$
 
 - **Source transcription:** `y =7 -λ`
-- **Context:** from which we conclude that probably trying to minimize), and the constraints force x =2 + λ 3λ ,
+- **Context:** from which we conclude that probably trying to minimize), and the constraints force x =2 + λ 3λ,
 - **Transcription note:** clean mathematical typography
 
 ### F40. equation-or-identity · PDF p.280 · `high`
@@ -650,7 +662,7 @@ x =2 + \lambda
 $$
 
 - **Source transcription:** `x =2 + λ`
-- **Context:** probably trying to minimize), and the constraints force y =7 -λ 3λ , 3λ .
+- **Context:** probably trying to minimize), and the constraints force y =7 -λ 3λ, 3λ.
 - **Transcription note:** clean mathematical typography
 
 ### F41. equation-or-identity · PDF p.280 · `high`
@@ -698,11 +710,11 @@ $$
 
 ### T1. Theory statement · PDF p.278-280 · `medium`
 
-The vector equation (1) shows that the direction h in which F is instantaneously constant is the direction which makes the scalar product h · ∇ F equal to 0: the direction perpendicular to ∇ F .
+The vector equation (1) shows that the direction h in which F is instantaneously constant is the direction which makes the scalar product h · ∇ F equal to 0: the direction perpendicular to ∇ F.
 
 ### T2. Formula / identity · PDF p.278-280 · `medium`
 
-In this case we introduce a = Lagrange multiplier for each constraint and define the Lagrangian L by the formula L (x 1 , . . . , x n , λ 1 , . . . , λ m ) m ∑ = F(x 1 , . . . , x n ) - λ i G i (x 1 , . . . , x n ).
+In this case we introduce a = Lagrange multiplier for each constraint and define the Lagrangian L by the formula L (x 1,..., x n, λ 1,..., λ m) m ∑ = F(x 1,..., x n) - λ i G i (x 1,..., x n).
 
 
 ## Mathematical concept inventory

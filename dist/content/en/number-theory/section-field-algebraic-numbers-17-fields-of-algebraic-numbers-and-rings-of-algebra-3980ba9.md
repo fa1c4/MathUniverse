@@ -138,7 +138,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Fields of Algebraic Numbers and Rings of Algebraic Integers：complete mathematical theory card
+# Fields of Algebraic Numbers and Rings of Algebraic Integers: complete mathematical theory card
 
 > 中文: **Fields of Algebraic Numbers and Rings of Algebraic Integers**
 
@@ -159,26 +159,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** K的维数
 - **Evidence:** PDF p.352-353; confidence `high`
 
-The degree of this algebraic number equals the degree of K , which is defined to be the dimension of K when K is viewed as a vector space over the field Q of rational numbers.
+The degree of this algebraic number equals the degree of K, which is defined to be the dimension of K when K is viewed as a vector space over the field Q of rational numbers.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.352-353; confidence `medium`
 
-(This means that ι sends 1 to 1 and respects the addition and multiplication laws within K .
+(This means that ι sends 1 to 1 and respects the addition and multiplication laws within K.
 
 ### D3. discriminant
 
 - **Chinese term:** discriminant
 - **Evidence:** PDF p.352-353; confidence `high`
 
-The discriminant of K , denoted D(K) , is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i , Θ j ⟩ , for { Θ 1 , Θ 2 , . . . , Θ n } a basis of the lattice IV.
+The discriminant of K, denoted D(K), is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i, Θ j ⟩, for {Θ 1, Θ 2,..., Θ n} a basis of the lattice IV.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.353 · `high`
 
@@ -193,7 +193,7 @@ $$
 ### F2. equation-or-identity · PDF p.353 · `high`
 
 $$
-\iota (x + y) = \iota (x) + \iota (y) and \iota (x \cdot y) = \iota (x) \cdot \iota (y)
+\iota (x + y) = \iota (x) + \iota (y) \text{and} \iota (x \cdot y) = \iota (x) \cdot \iota (y)
 $$
 
 - **Source transcription:** `ι(x + y) = ι(x) + ι(y) and ι(x · y) = ι(x) · ι(y)`
@@ -203,21 +203,21 @@ $$
 ### F3. equation-or-identity · PDF p.353 · `high`
 
 $$
-a_{j}(x) = A_{j}(x_{1}, x_{2}, . . . , x_{n}),
+a_{j}(x) = A_{j}(x_{1}, x_{2},..., x_{n}),
 $$
 
-- **Source transcription:** `aj(x) = Aj(x1, x2, . . . , xn),`
-- **Context:** the images of x under the n different embeddings of K into C. We then let where Aj(X1, X2, . . . , Xn) is the jth symmetric polynomial of section 14 above. (Because the polynomials Aj
+- **Source transcription:** `aj(x) = Aj(x1, x2,..., xn),`
+- **Context:** the images of x under the n different embeddings of K into C. We then let where Aj(X1, X2,..., Xn) is the jth symmetric polynomial of section 14 above. (Because the polynomials Aj
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.353 · `high`
 
 $$
-A_{j}(X_{1}, X_{2}, . . . , X_{n})
+A_{j}(X_{1}, X_{2},..., X_{n})
 $$
 
-- **Source transcription:** `Aj(X1, X2, . . . , Xn)`
-- **Context:** where Aj(X1, X2, . . . , Xn) is the jth symmetric polyno-
+- **Source transcription:** `Aj(X1, X2,..., Xn)`
+- **Context:** where Aj(X1, X2,..., Xn) is the jth symmetric polyno-
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.353 · `high`
@@ -273,7 +273,7 @@ $$
 ### F10. definition · PDF p.353 · `high`
 
 $$
-⟨x, y⟩= trace_{K/ \mathbb{Q}} (x \cdot y),
+\langle x, y\rangle = trace_{K/ \mathbb{Q}} (x \cdot y),
 $$
 
 - **Source transcription:** `⟨x, y⟩= traceK/Q(x · y),`
@@ -283,17 +283,17 @@ $$
 ### F11. mathematical-expression · PDF p.353 · `high`
 
 $$
-{Θ_{1}, Θ_{2}, . . . , Θ_{n}}
+{Θ_{1}, Θ_{2},..., Θ_{n}}
 $$
 
-- **Source transcription:** `{Θ1, Θ2, . . . , Θn}`
-- **Context:** a finite set {Θ1, Θ2, . . . , Θn}, such that any other alge-
+- **Source transcription:** `{Θ1, Θ2,..., Θn}`
+- **Context:** a finite set {Θ1, Θ2,..., Θn}, such that any other alge-
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.353 · `medium`
 
 $$
-(x, y) \mapsto ⟨x, y⟩
+(x, y) \mapsto \langle x, y\rangle
 $$
 
 - **Source transcription:** `(x, y) ↦⟨x, y⟩`
@@ -313,10 +313,10 @@ $$
 ### F14. definition · PDF p.353 · `high`
 
 $$
-⟨Θ_{i}, Θ_{j}⟩, for {Θ_{1}, Θ_{2}, . . . , Θ_{n}}
+\langle Θ_{i}, Θ_{j}\rangle, \text{for} {Θ_{1}, Θ_{2},..., Θ_{n}}
 $$
 
-- **Source transcription:** `⟨Θi, Θj⟩, for {Θ1, Θ2, . . . , Θn}`
+- **Source transcription:** `⟨Θi, Θj⟩, for {Θ1, Θ2,..., Θn}`
 - **Context:** The discriminant of K, denoted D(K), is defined to be the determinant [III.15] of the matrix whose ij-entry IV. Branches of Mathematics
 - **Transcription note:** clean mathematical typography
 
@@ -329,19 +329,19 @@ This states that any matrix with integer coefficients (and therefore also any li
 
 ### T2. Theorem · PDF p.352-353 · `high`
 
-The Cayley-Hamilton theorem says that P(T) = 0, and this translates into the statement √ √ that 2 + 3 is a root of P .
+The Cayley-Hamilton theorem says that P(T) = 0, and this translates into the statement √ √ that 2 + 3 is a root of P.
 
 ### T3. Theorem · PDF p.352-353 · `high`
 
-(Because the polynomials A j are symmetric, we do not have to worry about the order of the images x 1 , x 2 , . . . , x n in the above expression.) It is not immediately obvious that the values of a j are rational numbers, but there is a theorem that tells us this.
+(Because the polynomials A j are symmetric, we do not have to worry about the order of the images x 1, x 2,..., x n in the above expression.) It is not immediately obvious that the values of a j are rational numbers, but there is a theorem that tells us this.
 
 ### T4. Theorem · PDF p.352-353 · `high`
 
-By a theorem of minkowski [VI.64], the absolute value of the discriminant D(K) of a number field K of degree n is always greater than π n n n . · n !
+By a theorem of minkowski [VI.64], the absolute value of the discriminant D(K) of a number field K of degree n is always greater than π n n n. · n!
 
 ### T5. Theorem · PDF p.352-353 · `high`
 
-This integer D(K) really is quite a discriminating “tag” for our number field K , for, by a theorem of hermite [VI.47], given any integer D there are only finitely many different number fields with discriminant equal to D .
+This integer D(K) really is quite a discriminating “tag” for our number field K, for, by a theorem of hermite [VI.47], given any integer D there are only finitely many different number fields with discriminant equal to D.
 
 
 ## Mathematical concept inventory
@@ -363,7 +363,7 @@ This integer D(K) really is quite a discriminating “tag” for our number fiel
 - **Graph node:** `concept-determinants`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 353
-> The discriminant of K , denoted D(K) , is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i , Θ j ⟩ , for { Θ 1 , Θ 2 , . . . , Θ n } a basis of the lattice
+> The discriminant of K, denoted D(K), is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i, Θ j ⟩, for {Θ 1, Θ 2,..., Θ n} a basis of the lattice
 
 
 ## Verification boundary

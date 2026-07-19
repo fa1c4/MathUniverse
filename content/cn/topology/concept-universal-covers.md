@@ -283,7 +283,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If all loops are contractible, then X is said to be simply connected .
+> If all loops are contractible, then X is said to be simply connected.
 
 ### D2. universal cover
 
@@ -305,7 +305,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The torus can be defined as the quotient of R 2 by the equivalence relation where we define two points as equivalent if their difference belongs to Z 2 .
+> The torus can be defined as the quotient of R 2 by the equivalence relation where we define two points as equivalent if their difference belongs to Z 2.
 
 ### D4. homotopic
 
@@ -327,7 +327,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, the elements of the torus are the orbits of the action (which are sets of the form { (x + m, y + n) : (m, n) ∈ Z 2 } ) with the quotient topology (which basically means that two translates of Z 2 are close when you think they are close).
+> That is, the elements of the torus are the orbits of the action (which are sets of the form {(x + m, y + n) : (m, n) ∈ Z 2}) with the quotient topology (which basically means that two translates of Z 2 are close when you think they are close).
 
 ### D6. 离散
 
@@ -338,12 +338,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The action of Z 2 on R 2 is free and discrete , which means that each nonzero element of Z 2 moves a small neighborhood of each point entirely offitself.
+> The action of Z 2 on R 2 is free and discrete, which means that each nonzero element of Z 2 moves a small neighborhood of each point entirely offitself.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.332 · `high`
 
@@ -468,7 +468,7 @@ $$
 ### F13. definition · PDF p.332 · `high`
 
 $$
-t, and F(0, s) = f (s)
+t, \text{and} F(0, s) = f (s)
 $$
 
 - **原始转写:** `t, and F(0, s) = f (s)`
@@ -507,9 +507,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.333 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {(x + m, y + n) : (m, n) \in \mathbb{Z}^{2}})
-$$
+```
 
 - **原始转写:** `{(x + m, y + n) : (m, n) ∈Z2})`
 - **英文上下文:** elements of the torus are the orbits of the action (which with the quotient topology (which basically means that two translates of Z2are close when you think they are

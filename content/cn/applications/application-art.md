@@ -475,7 +475,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“数学与艺术”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 1412-92), who, having made a transcription of Jacopo of Cremona’s Latin translation of Archimedes’ Codex A , wrote out his own mathematical theories of perspective; Hans Holbein’s (1497-1543) Ambassadors (1533), which illustrates how an artist can use a distorted variation on mathematical perspective to fool the eye (anamorphosis); Artemesia Gentileschi’s (1593-1652) deliberate correction of a smattering of blood in her first version of Judith Beheading Holofernes (1612-13) to a parabolic arc of blood in the second version (1620) to match a sketch that her friend, scientist, court mathematician, and amateur painter Galileo Galilei (1564-1642) had made as a study for his as yet unpublished law of projectile…
+> 1412-92), who, having made a transcription of Jacopo of Cremona’s Latin translation of Archimedes’ Codex A, wrote out his own mathematical theories of perspective; Hans Holbein’s (1497-1543) Ambassadors (1533), which illustrates how an artist can use a distorted variation on mathematical perspective to fool the eye (anamorphosis); Artemesia Gentileschi’s (1593-1652) deliberate correction of a smattering of blood in her first version of Judith Beheading Holofernes (1612-13) to a parabolic arc of blood in the second version (1620) to match a sketch that her friend, scientist, court mathematician, and amateur painter Galileo Galilei (1564-1642) had made as a study for his as yet unpublished law of projectile…
 
 ### T2. 定理 · PDF p.967-978 · `high`
 
@@ -499,7 +499,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“数学与艺术”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In 1880 Washington Irving Stringham (1847-1909), in another influential article, “Regular figures in n -dimensional space,” published in the American Journal of Mathematics , extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in which polyhedra are joined by their faces so as to enclose a hyperspace.
+> In 1880 Washington Irving Stringham (1847-1909), in another influential article, “Regular figures in n -dimensional space,” published in the American Journal of Mathematics, extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in which polyhedra are joined by their faces so as to enclose a hyperspace.
 
 ### T6. 理论陈述 · PDF p.967-978 · `medium`
 
@@ -552,7 +552,7 @@ formula_confidence: {}
 - **Dada Manifesto — Dada Manifesto** · PDF p.970
 - **Seated Woman Book — Seated Woman with a Book** · PDF p.970
 - **Bride Stripped Bare — The Bride Stripped Bare** · PDF p.970
-- **her Bachelors，Even ( 大 Glass — by her Bachelors, Even (The Large Glass** · PDF p.970
+- **her Bachelors，Even (大 Glass — by her Bachelors, Even (The Large Glass** · PDF p.970
 - **À l’Infinitif — À l’Infinitif** · PDF p.971
 - **Science与方法 — Science and Method** · PDF p.971
 - **tout — tout** · PDF p.971

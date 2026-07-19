@@ -144,7 +144,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Phylogenetics and Graph Theory：complete mathematical theory card
+# Phylogenetics and Graph Theory: complete mathematical theory card
 
 > 中文: **Phylogenetics and Graph Theory**
 
@@ -165,21 +165,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** tree
 - **Evidence:** PDF p.869-870; confidence `high`
 
-A connected graph with no cycles is called a tree .
+A connected graph with no cycles is called a tree.
 
 ### D2. rooted
 
 - **Chinese term:** rooted
 - **Evidence:** PDF p.869-870; confidence `high`
 
-If we distinguish a particular vertex, ρ , and call it the root , then the tree is called rooted .
+If we distinguish a particular vertex, ρ, and call it the root, then the tree is called rooted.
 
 ### D3. leaves
 
 - **Chinese term:** leaves
 - **Evidence:** PDF p.869-870; confidence `medium`
 
-The vertices of the tree that have degree one (i.e., have only one attached edge) are called leaves .
+The vertices of the tree that have degree one (i.e., have only one attached edge) are called leaves.
 
 ### D4. Definition 4
 
@@ -193,14 +193,14 @@ We say that ν 1 ⩽ ν 2 if the path from ρ to ν 2 contains ν 1 (see figure 
 - **Chinese term:** rooted phylogenetic
 - **Evidence:** PDF p.869-870; confidence `high`
 
-Such a tree is called a rooted phylogenetic X -tree .
+Such a tree is called a rooted phylogenetic X -tree.
 
 ### D6. character
 
 - **Chinese term:** character
 - **Evidence:** PDF p.869-870; confidence `high`
 
-A character is called convex if f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C , the subset f ¯ - 1 (c) of V is a connected subgraph of the tree.
+A character is called convex if f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C, the subset f ¯ - 1 (c) of V is a connected subgraph of the tree.
 
 ### D7. compatible
 
@@ -214,12 +214,12 @@ A collection of characters is called compatible if there exists a phylogenetic t
 - **Chinese term:** perfect phylogeny 问题
 - **Evidence:** PDF p.869-870; confidence `high`
 
-Determining when this is the case and finding an algorithm for constructing such a tree (or a minimal such tree) is called the perfect phylogeny problem .
+Determining when this is the case and finding an algorithm for constructing such a tree (or a minimal such tree) is called the perfect phylogeny problem.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.869 · `high`
 
@@ -289,7 +289,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-graphs`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 869
-> natural when thinking about such questions to draw directed graphs [III.34] in which the vertices, V , are species (past or present) and an edge from species ν 1
+> natural when thinking about such questions to draw directed graphs [III.34] in which the vertices, V, are species (past or present) and an edge from species ν 1
 
 
 ## Verification boundary

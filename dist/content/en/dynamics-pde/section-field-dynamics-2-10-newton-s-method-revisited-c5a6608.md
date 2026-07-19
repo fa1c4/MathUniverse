@@ -18,8 +18,7 @@ summary_en: Within “Dynamics,” this section develops the topic's definitions
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- quasi-
-- conformal mappings
+- quasiconformal mappings
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -43,8 +42,7 @@ keywords:
 - IV.14 §2.10
 - 动力系统
 - Dynamics
-- quasi-
-- conformal mappings
+- quasiconformal mappings
 source_synopsis_en: ''
 outline: []
 parent: section-field-dynamics-2-holomorphic-dynamics-0289c56
@@ -110,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Newton’s Method Revisited：complete mathematical theory card
+# Newton’s Method Revisited: complete mathematical theory card
 
 > 中文: **Newton’s Method Revisited**
 
@@ -130,13 +128,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.532 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -_{2}\lambda )(z -\frac{1}{2}+ \lambda )
-$$
+```
 
 - **Source transcription:** `2-λ)(z -12+ λ)`
 - **Context:** onto ∞, provides a change of variables that turns duced into holomorphic dynamics in the early 1980s by 2+λ, 1 2-λ. We can then color the
@@ -145,7 +145,7 @@ $$
 ### F2. mathematical-expression · PDF p.532 · `high`
 
 $$
-+_{2}\lambda , 1
++_{2}\lambda, 1
 $$
 
 - **Source transcription:** `2+λ, 1`
@@ -164,9 +164,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(z) = (z-r_{1})(z-
-$$
+```
 
 - **Source transcription:** `P(z) = (z-r1)(z-`
 - **Context:** polynomials with two distinct roots P(z) = (z-r1)(z-
@@ -174,9 +176,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mu (z) = (z -r_{1})/(z -
-$$
+```
 
 - **Source transcription:** `μ(z) = (z -r1)/(z -`
 - **Context:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2
@@ -184,9 +188,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.532 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r_{2})
-$$
+```
 
 - **Source transcription:** `r2)`
 - **Context:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2

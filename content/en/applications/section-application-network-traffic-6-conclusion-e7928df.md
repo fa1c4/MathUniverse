@@ -19,14 +19,11 @@ summary_en: Within “The Mathematics of Traffic in Networks,” this section de
 intuition: ''
 objects:
 - algorithms
-- Stud-
-- ies in the Economics of Transportation
+- Studies in the Economics of Transportation
 - Unternehmenforschung
 - American Scientist
-- Com-
-- puter Communication Review
-- Philosophical Transac-
-- tions of the Royal Society of London
+- Computer Communication Review
+- Philosophical Transactions of the Royal Society of London
 - Mathematics Unlimited—2001 and Beyond
 - IEEE Control Systems Magazine
 - Proceedings of the Institute of Civil Engineers
@@ -54,14 +51,11 @@ keywords:
 - 网络流量数学
 - The Mathematics of Traffic in Networks
 - algorithms
-- Stud-
-- ies in the Economics of Transportation
+- Studies in the Economics of Transportation
 - Unternehmenforschung
 - American Scientist
-- Com-
-- puter Communication Review
-- Philosophical Transac-
-- tions of the Royal Society of London
+- Computer Communication Review
+- Philosophical Transactions of the Royal Society of London
 - Mathematics Unlimited—2001 and Beyond
 - IEEE Control Systems Magazine
 - Proceedings of the Institute of Civil Engineers
@@ -128,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Conclusion：complete mathematical theory card
+# Conclusion: complete mathematical theory card
 
 > 中文: **Conclusion**
 

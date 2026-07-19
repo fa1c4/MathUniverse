@@ -131,7 +131,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Heat Equation：complete mathematical theory card
+# The Heat Equation: complete mathematical theory card
 
 > 中文: **The Heat Equation**
 
@@ -152,14 +152,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.677; confidence `high`
 
-To find a solution to this equation with initial value f means to find a continuous function u(t, x) , defined for every t ⩾ 0 and x ∈ R d , that solves the partial differential equation ∂u ∂t = 1 2 Δ u whenever t > 0, and that satisfies the condition u( 0 , x) = f(x) for every x .
+To find a solution to this equation with initial value f means to find a continuous function u(t, x), defined for every t ⩾ 0 and x ∈ R d, that solves the partial differential equation ∂u ∂t = 1 2 Δ u whenever t > 0, and that satisfies the condition u(0, x) = f(x) for every x.
 
 ### D2. the expected value of f(B t
 
 - **Chinese term:** f(B t的expected 值
 - **Evidence:** PDF p.677; confidence `high`
 
-(The factor 1 2 in this equation is not important but it makes the probabilistic interpretation easier to express.) The heat equation also has a simple solution in terms of Brownian motion: u(t, x) is defined to be the expected value of f(B t ) when B t is a Brownian motion that starts at x .
+(The factor 1 2 in this equation is not important but it makes the probabilistic interpretation easier to express.) The heat equation also has a simple solution in terms of Brownian motion: u(t, x) is defined to be the expected value of f(B t) when B t is a Brownian motion that starts at x.
 
 ### D3. Definition 3
 
@@ -171,7 +171,7 @@ This means that we specify an initial value f(x) for the temperature of each poi
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.677 · `high`
 
@@ -258,7 +258,7 @@ $$
 
 ### T1. Formula / identity · PDF p.677 · `medium`
 
-The preceding probabilistic representation is quite easy to derive since one can write down an explicit formula for the expectation of f(B t ) in terms of the Gaussian density function.
+The preceding probabilistic representation is quite easy to derive since one can write down an explicit formula for the expectation of f(B t) in terms of the Gaussian density function.
 
 ### T2. Formula / identity · PDF p.677 · `medium`
 

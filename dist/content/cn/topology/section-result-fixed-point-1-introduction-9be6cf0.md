@@ -133,28 +133,30 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This x we call a fixed point of f .
+> This x we call a fixed point of f.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.716 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
+- **原始转写:** `(x1,..., xn)`
 - **英文上下文:** which states that if Bnis the unit ball of Rn(that is, the and has a bottle of water with him. Prove that there is at least one moment on the journey when the volume of f is a continuous function from Bnto Bn, then f must
 - **转写说明:** clean mathematical typography
 
 ### F2. inequality · PDF p.716 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le f(x) \le
-$$
+```
 
 - **原始转写:** `⩽f(x) ⩽`
 - **英文上下文:** pleted is x. Then 0 ⩽f(x) ⩽1 for every x, since the
@@ -183,7 +185,7 @@ $$
 ### F5. definition · PDF p.716 · `high`
 
 $$
-g(0) \le 0 and g(1) \ge 0.
+g(0) \le 0 \text{and} g(1) \ge 0.
 $$
 
 - **原始转写:** `g(0) ⩽0 and g(1) ⩾0.`
@@ -192,9 +194,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.716 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(x) =
-$$
+```
 
 - **原始转写:** `g(x) =`
 - **英文上下文:** some moment at which g(x) = 0, so that f(x) = x,
@@ -217,7 +221,7 @@ $$
 
 **中文导读：** 这是“Introduction”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (We deduced the result from the intermediate value theorem , a basic result in analysis that states that if g is a continuous function from [ 0 , 1 ] to R such that g( 0 ) ⩽ 0 and g( 1 ) ⩾ 0, then there must be some x such that g(x) = 0.) In general, a fixed point theorem is a theorem that asserts that a function that satisfies certain conditions must have a fixed point.
+> (We deduced the result from the intermediate value theorem, a basic result in analysis that states that if g is a continuous function from [0, 1] to R such that g(0) ⩽ 0 and g(1) ⩾ 0, then there must be some x such that g(x) = 0.) In general, a fixed point theorem is a theorem that asserts that a function that satisfies certain conditions must have a fixed point.
 
 ### T2. 定理 · PDF p.716 · `high`
 

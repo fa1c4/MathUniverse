@@ -138,7 +138,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Stream Ciphers and Linear Feedback Shift Registers：complete mathematical theory card
+# Stream Ciphers and Linear Feedback Shift Registers: complete mathematical theory card
 
 > 中文: **Stream Ciphers and Linear Feedback Shift Registers**
 
@@ -159,26 +159,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.910-912; confidence `medium`
 
-The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4 .
+The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4.
 
 ### D2. feedback positions
 
 - **Chinese term:** feedback positions
 - **Evidence:** PDF p.910-912; confidence `medium`
 
-More generally, one specifies some positive integers a 1 , a 2 , . . . , a r , called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r , where again the addition is mod 2.
+More generally, one specifies some positive integers a 1, a 2,..., a r, called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r, where again the addition is mod 2.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.910-912; confidence `medium`
 
-To see what this means, let us take the polynomial x 3 + x + 1 and calculate the remainder when, for the first few positive integers m , we divide x m by x 3 + x + 1 (with all coefficients in F 2 ).
+To see what this means, let us take the polynomial x 3 + x + 1 and calculate the remainder when, for the first few positive integers m, we divide x m by x 3 + x + 1 (with all coefficients in F 2).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.911 · `high`
 
@@ -212,9 +212,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + x +
-$$
+```
 
 - **Source transcription:** `x3+ x +`
 - **Context:** us take the polynomial x3+ x + 1 and calculate the
@@ -222,9 +224,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{F}_{2}).
-$$
+```
 
 - **Source transcription:** `F2).`
 - **Context:** we divide xmby x3+ x + 1 (with all coefficients in F2).
@@ -232,9 +236,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}, x + 1, x^{2} + x, x^{2} + x + 1, x^{2} +
-$$
+```
 
 - **Source transcription:** `x2, x + 1, x2+ x, x2+ x + 1, x2+`
 - **Context:** x2, x + 1, x2+ x, x2+ x + 1, x2+ 1, 1. For instance,
@@ -253,7 +259,7 @@ $$
 ### F8. recurrence · PDF p.911 · `high`
 
 $$
-x_{t} = x_{t - 3} + x_{t - 4} .
+x_{t} = x_{t - 3} + x_{t - 4}.
 $$
 
 - **Source transcription:** `xt = xt-3 + xt-4.`
@@ -272,9 +278,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.911 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2^{3} -
-$$
+```
 
 - **Source transcription:** `= 23-`
 - **Context:** was when m = 7, and 7 = 23-1. This shows that
@@ -283,7 +291,7 @@ $$
 ### F11. mathematical-expression · PDF p.911 · `high`
 
 $$
-x_{t - 3} , x_{t - 4}
+x_{t - 3}, x_{t - 4}
 $$
 
 - **Source transcription:** `xt-3, xt-4`
@@ -313,10 +321,10 @@ $$
 ### F14. recurrence · PDF p.911 · `high`
 
 $$
-x_{t} = x_{t - a 1} + x_{t - a 2} + \cdot \cdot \cdot + x_{t - a r} ,
+x_{t} = x_{t - a 1} + x_{t - a 2} + \cdot \cdot \cdot + x_{t - a r},
 $$
 
-- **Source transcription:** `xt = xt-a1 + xt-a2 + · · · + xt-ar ,`
+- **Source transcription:** `xt = xt-a1 + xt-a2 + · · · + xt-ar,`
 - **Context:** 3 and 4 in the above example—and defines a sequence by means of the recurrence formula where again the addition is mod 2. A sequence produced in this way usually looks fairly
 - **Transcription note:** clean mathematical typography
 
@@ -335,11 +343,11 @@ $$
 
 ### T1. Formula / identity · PDF p.910-912 · `medium`
 
-The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4 .
+The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4.
 
 ### T2. Formula / identity · PDF p.910-912 · `medium`
 
-More generally, one specifies some positive integers a 1 , a 2 , . . . , a r , called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r , where again the addition is mod 2.
+More generally, one specifies some positive integers a 1, a 2,..., a r, called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r, where again the addition is mod 2.
 
 ### T3. Theory statement · PDF p.910-912 · `medium`
 

@@ -177,18 +177,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The moduli orbifold (also called the moduli space) of smooth curves of genus g is denoted by M g .
+> The moduli orbifold (also called the moduli space) of smooth curves of genus g is denoted by M g.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = x(x --11)(xy) and + 1 (x, y)) has four symme- \mapsto (x, \pm y).
-$$
+```
 
 - **原始转写:** `= x(x --11)(xy) and + 1 (x, y)) has four symme- ↦(x, ±y).`
 - **英文上下文:** six values are different, but there may be coincidences. For instance, we get only three different values if Effective Nullstellensatz g1f1 + · · · + gmfm = 1.
@@ -196,9 +198,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + 2y^{3} +
-$$
+```
 
 - **原始转写:** `x3+ 2y3+`
 - **英文上下文:** x3+ 2y3+ 1 and 3x3+ 6y3+ 3 are different polyno-
@@ -206,9 +210,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + 6y^{3} +
-$$
+```
 
 - **原始转写:** `x3+ 6y3+`
 - **英文上下文:** x3+ 2y3+ 1 and 3x3+ 6y3+ 3 are different polyno-
@@ -226,9 +232,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2x^{3} + y^{3} +
-$$
+```
 
 - **原始转写:** `2x3+ y3+`
 - **英文上下文:** 2x3+ y3+ 1, since they are obtained from each other
@@ -237,7 +245,7 @@ $$
 ### F6. transform · PDF p.394 · `high`
 
 $$
-y^{2} = f (x), where f = ax^{3} + bx^{2} + cx + d.
+y^{2} = f (x), \text{where} f = ax^{3} + bx^{2} + cx + d.
 $$
 
 - **原始转写:** `y2= f (x), where f = ax3+ bx2+ cx + d.`
@@ -246,9 +254,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.394 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y = \sqrt{}ay_{1}
-$$
+```
 
 - **原始转写:** `y = √ay1`
 - **英文上下文:** coefficient of f to be 1. Indeed, substitute y = √ay1
@@ -261,7 +271,7 @@ x^{3} + \cdot \cdot \cdot
 $$
 
 - **原始转写:** `x3+ · · ·`
-- **英文上下文:** x3+ · · · . Second, we can make a substitution x =
+- **英文上下文:** x3+ · · ·. Second, we can make a substitution x =
 - **转写说明:** expression appears truncated
 
 ### F9. mathematical-expression · PDF p.394 · `high`
@@ -277,7 +287,7 @@ $$
 ### F10. equation-or-identity · PDF p.394 · `high`
 
 $$
-y^{2} = f(ux_{1} + v) = f_{1}(x_{1}), where f_{1}
+y^{2} = f(ux_{1} + v) = f_{1}(x_{1}), \text{where} f_{1}
 $$
 
 - **原始转写:** `y2= f(ux1 + v) = f1(x1), where f1`
@@ -286,9 +296,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y^{2} = (
-$$
+```
 
 - **原始转写:** `y2= (`
 - **英文上下文:** up the form y2= (cubic polynomial).
@@ -296,9 +308,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = (x -
-$$
+```
 
 - **原始转写:** `f(x) = (x -`
 - **英文上下文:** answer, look at the three roots of f, so f(x) = (x -
@@ -306,9 +320,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r_{1})(x-r_{2})(x-r_{3})
-$$
+```
 
 - **原始转写:** `r1)(x-r2)(x-r3)`
 - **英文上下文:** r1)(x-r2)(x-r3). (Again, complex numbers inevitably
@@ -316,9 +332,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \mapsto (r_{2} -r_{1})x +
-$$
+```
 
 - **原始转写:** `x ↦(r2 -r1)x +`
 - **英文上下文:** appear.) If we make the substitution x ↦(r2 -r1)x +
@@ -357,27 +375,27 @@ $$
 ### F18. mathematical-expression · PDF p.394 · `high`
 
 $$
-\lambda \mapsto 1 -\lambda , or x \mapsto \lambda x, sending \lambda \mapsto \lambda ^{- 1}
+\lambda \mapsto 1 -\lambda, \text{or} x \mapsto \lambda x, sending \lambda \mapsto \lambda ^{- 1}
 $$
 
 - **原始转写:** `λ ↦1 -λ, or x ↦λx, sending λ ↦λ-1`
-- **英文上下文:** any two roots. For instance, we can substitute x ↦1-x, no common complex zero if and only if there are polynomials g1, . . . , gm such that together, the six values
+- **英文上下文:** any two roots. For instance, we can substitute x ↦1-x, no common complex zero if and only if there are polynomials g1,..., gm such that together, the six values
 - **转写说明:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.394 · `medium`
 
 $$
-1 -\lambda , 1 -\lambda
+1 -\lambda, 1 -\lambda
 $$
 
 - **原始转写:** `1 -λ, 1 -λ`
-- **英文上下文:** nomials g1, . . . , gm such that together, the six values -λ λ,1
+- **英文上下文:** nomials g1,..., gm such that together, the six values -λ λ,1
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F20. mathematical-expression · PDF p.394 · `medium`
 
 $$
-\lambda , 1 -\lambda ,
+\lambda, 1 -\lambda,
 $$
 
 - **原始转写:** `λ, 1 -λ,`
@@ -387,7 +405,7 @@ $$
 ### F21. mathematical-expression · PDF p.394 · `medium`
 
 $$
-1 -\lambda ,
+1 -\lambda,
 $$
 
 - **原始转写:** `1 -λ,`

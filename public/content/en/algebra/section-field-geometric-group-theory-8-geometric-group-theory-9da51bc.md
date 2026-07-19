@@ -23,8 +23,7 @@ objects:
 - Milnor-Švarc lemma
 - length space
 - classify finitely generated groups up to
-- Gromov’s polynomial-
-- growth theorem
+- Gromov’s polynomial-growth theorem
 - commutator
 - -step nilpotent
 - nilpotent
@@ -56,8 +55,7 @@ keywords:
 - Milnor-Švarc lemma
 - length space
 - classify finitely generated groups up to
-- Gromov’s polynomial-
-- growth theorem
+- Gromov’s polynomial-growth theorem
 - commutator
 - -step nilpotent
 - nilpotent
@@ -127,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Geometric Group Theory：complete mathematical theory card
+# Geometric Group Theory: complete mathematical theory card
 
 > 中文: **Geometric Group Theory**
 
@@ -155,14 +153,14 @@ The action of Z 2 on R 2 consists of isometries on a space with a fine geometric
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.466-468; confidence `high`
 
-In the second strand, one regards finitely generated groups as geometric objects in their own right equipped with word metrics , which are defined as follows.
+In the second strand, one regards finitely generated groups as geometric objects in their own right equipped with word metrics, which are defined as follows.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.466-468; confidence `medium`
 
-At the other extreme, if Γ is a free group with two generators a and b , say, then f(r) is exponentially large, since all sequences of length r that consist of a s and b s (and not their inverses) give different elements of Γ .
+At the other extreme, if Γ is a free group with two generators a and b, say, then f(r) is exponentially large, since all sequences of length r that consist of a s and b s (and not their inverses) give different elements of Γ.
 
 ### D4. nilpotent
 
@@ -174,13 +172,15 @@ Gromov’s theorem states that a group has polynomial growth if and only if it h
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.466 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P \equiv ⟨a, b |
-$$
+```
 
 - **Source transcription:** `P ≡⟨a, b |`
 - **Context:** by thinking again about the presentation P ≡⟨a, b |
@@ -189,7 +189,7 @@ $$
 ### F2. mathematical-expression · PDF p.466 · `high`
 
 $$
-aba^{- 1} b^{- 1} ⟩
+aba^{- 1} b^{- 1} \rangle
 $$
 
 - **Source transcription:** `aba-1b-1⟩`
@@ -219,7 +219,7 @@ $$
 ### F5. inequality · PDF p.466 · `high`
 
 $$
-cd(x, x^{′}) -ϵ \le
+cd(x, x^{\\text{prime}}) -ϵ \le
 $$
 
 - **Source transcription:** `cd(x, x′) -ϵ ⩽`
@@ -239,7 +239,7 @@ $$
 ### F7. inequality · PDF p.466 · `high`
 
 $$
-d(\phi (x), \phi (x^{′})) \le Cd(x, x^{′}) + ϵ
+d(\phi (x), \phi (x^{\\text{prime}})) \le Cd(x, x^{\\text{prime}}) + ϵ
 $$
 
 - **Source transcription:** `d(φ(x), φ(x′)) ⩽Cd(x, x′) + ϵ`
@@ -248,9 +248,11 @@ $$
 
 ### F8. inequality · PDF p.466 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d(\phi (x), y) \le C^{′}:
-$$
+```
 
 - **Source transcription:** `d(φ(x), y) ⩽C′:`
 - **Context:** factor. Second, there is a constant C′such that for every it forms a copy of Z2, and one can thereby see the large-scale geometry of Z2laid out for us. We can make this says that φ is a “quasi-surjection” in the sense that
@@ -288,9 +290,11 @@ $$
 
 ### F12. definition · PDF p.466 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x, y) to (⌊x⌋, ⌊y⌋) (where ⌊x⌋
-$$
+```
 
 - **Source transcription:** `(x, y) to (⌊x⌋, ⌊y⌋) (where ⌊x⌋`
 - **Context:** defined earlier. In this case the map φ : R2→Z2 involves the two main (intertwined) strands of geometric group theory. In the first and more classical strand, largest integer less than or equal to x) is easily seen to
@@ -299,7 +303,7 @@ $$
 ### F13. mathematical-expression · PDF p.466 · `high`
 
 $$
-(x^{′}, y^{′})
+(x^{\\text{prime}}, y^{\\text{prime}})
 $$
 
 - **Source transcription:** `(x′, y′)`
@@ -309,7 +313,7 @@ $$
 ### F14. mathematical-expression · PDF p.466 · `high`
 
 $$
-(⌊x⌋, ⌊y⌋) and (⌊x^{′}⌋, ⌊y^{′}⌋)
+(⌊x⌋, ⌊y⌋) \text{and} (⌊x^{\\text{prime}}⌋, ⌊y^{\\text{prime}}⌋)
 $$
 
 - **Source transcription:** `(⌊x⌋, ⌊y⌋) and (⌊x′⌋, ⌊y′⌋)`
@@ -338,9 +342,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.467 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha (0).)
-$$
+```
 
 - **Source transcription:** `α(0).)`
 - **Context:** element α of ΓΔ to the point of Z2nearest α(0).)
@@ -359,7 +365,7 @@ $$
 ### F19. equation-or-identity · PDF p.467 · `high`
 
 $$
-G_{0} = G and G_{i + 1} = [G, G_{i}]
+G_{0} = G \text{and} G_{i + 1} = [G, G_{i}]
 $$
 
 - **Source transcription:** `G0 = G and Gi+1 = [G, Gi]`
@@ -369,7 +375,7 @@ $$
 ### F20. equation-or-identity · PDF p.468 · `high`
 
 $$
-Γ = ⟨a, b | b^{2}a, baba⟩.
+Γ = \langle a, b | b^{2}a, baba\rangle.
 $$
 
 - **Source transcription:** `Γ = ⟨a, b | b2a, baba⟩.`
@@ -378,12 +384,14 @@ $$
 
 ### F21. equation-or-identity · PDF p.468 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aba^{2}b =
-$$
+```
 
 - **Source transcription:** `aba2b =`
-- **Context:** Cayley graph. Since aba2b = 1 in the group Γ , we
+- **Context:** Cayley graph. Since aba2b = 1 in the group Γ, we
 - **Transcription note:** expression appears truncated
 
 
@@ -391,19 +399,19 @@ $$
 
 ### T1. Lemma · PDF p.466-468 · `medium`
 
-A fundamental fact, discovered independently by many people and often called the Milnor-Švarc lemma , provides a crucial link between the two main strands of geometric group theory.
+A fundamental fact, discovered independently by many people and often called the Milnor-Švarc lemma, provides a crucial link between the two main strands of geometric group theory.
 
 ### T2. Lemma · PDF p.466-468 · `medium`
 
-The Milnor-Švarc lemma states that if a group Γ acts “properly discontinuously” as a set of isometries of a length space X , and if the quotient is compact, then Γ is finitely generated and quasi-isometric to X (for any choice of word metric).
+The Milnor-Švarc lemma states that if a group Γ acts “properly discontinuously” as a set of isometries of a length space X, and if the quotient is compact, then Γ is finitely generated and quasi-isometric to X (for any choice of word metric).
 
 ### T3. Theorem · PDF p.466-468 · `high`
 
-At the heart of this result is Gromov’s polynomialgrowth theorem , a landmark theorem published in IV.
+At the heart of this result is Gromov’s polynomialgrowth theorem, a landmark theorem published in IV.
 
 ### T4. Theorem · PDF p.466-468 · `high`
 
-This theorem concerns the number of points within a distance r of the identity in a finitely generated group Γ .
+This theorem concerns the number of points within a distance r of the identity in a finitely generated group Γ.
 
 ### T5. Formula / identity · PDF p.466-468 · `medium`
 
@@ -411,7 +419,7 @@ If G is Abelian, then [G, H] contains just the identity.
 
 ### T6. Formula / identity · PDF p.466-468 · `medium`
 
-If G is not Abelian, then [G, G] forms a group G 1 that contains other elements besides the identity, but it may be that [G, G 1 ] is trivial.
+If G is not Abelian, then [G, G] forms a group G 1 that contains other elements besides the identity, but it may be that [G, G 1] is trivial.
 
 ### T7. Theorem · PDF p.466-468 · `high`
 

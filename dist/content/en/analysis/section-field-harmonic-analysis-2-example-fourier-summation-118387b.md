@@ -18,15 +18,12 @@ summary_en: 'Within “Harmonic Analysis,” this section organizes representati
   detected in the book.'
 intuition: ''
 objects:
-- almost every-
-- where
+- almost everywhere
 - maximal operator
 - Fejér summation
 - operators
-- Weierstrass approximation the-
-- orem
-- Hardy-Littlewood maxi-
-- mal inequality
+- Weierstrass approximation theorem
+- Hardy-Littlewood maximal inequality
 - local
 - global
 - spatial variable
@@ -59,15 +56,12 @@ keywords:
 - IV.11 §2
 - 调和分析
 - Harmonic Analysis
-- almost every-
-- where
+- almost everywhere
 - maximal operator
 - Fejér summation
 - operators
-- Weierstrass approximation the-
-- orem
-- Hardy-Littlewood maxi-
-- mal inequality
+- Weierstrass approximation theorem
+- Hardy-Littlewood maximal inequality
 - local
 - global
 - spatial variable
@@ -189,7 +183,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Example: Fourier Summation：complete mathematical theory card
+# Example: Fourier Summation: complete mathematical theory card
 
 > 中文: **Example: Fourier Summation**
 
@@ -210,19 +204,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** trigonometric 多项式
 - **Evidence:** PDF p.474-476; confidence `high`
 
-A function like this, which can be written as a finite linear combination of functions of the form sin (nx) and cos (nx) , is called a trigonometric polynomial .
+A function like this, which can be written as a finite linear combination of functions of the form sin (nx) and cos (nx), is called a trigonometric polynomial.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.474-476; confidence `medium`
 
-We can then define the Fourier coefficients f (n) ˆ of f , using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx , f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
+We can then define the Fourier coefficients f (n) ˆ of f, using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx, f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.474 · `high`
 
@@ -246,9 +240,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.474 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (n)^ =
-$$
+```
 
 - **Source transcription:** `f (n)^ =`
 - **Context:** 2π f(x)e-inxdx. ∞
@@ -266,9 +262,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.474 · `high`
 
-$$
-f(x) =_{n =-\infty} f (n)^ e^{i nx} ,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+f(x) =_{n =-\infty} f (n)^ e^{i nx},
+```
 
 - **Source transcription:** `f(x) =n=-∞f (n)^einx,`
 - **Context:** ∞ \sum N
@@ -276,9 +274,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.474 · `high`
 
-$$
-f (n)^ e^{i nx} .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+f (n)^ e^{i nx}.
+```
 
 - **Source transcription:** `f (n)^einx.`
 - **Context:** N \sum SNf(x) = n=-N
@@ -296,9 +296,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.475 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Ny)_{2}
-$$
+```
 
 - **Source transcription:** `2Ny)`
 - **Context:** π sin2(1 FNf(x) = f(x -y) dy.
@@ -306,9 +308,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F_{N} f(x) =
-$$
+```
 
 - **Source transcription:** `FNf(x) =`
 - **Context:** sin2(1 2Ny) f(x -y) dy. N sin2(1
@@ -326,9 +330,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(y) =N \sin\frac{2}{2}(Ny)\frac{1}{2}y)
-$$
+```
 
 - **Source transcription:** `u(y) =N sin22(Ny)12y)`
 - **Context:** than two properties of the function sin2(1 that we shall use. One is that u(y) is always nonneg- π
@@ -346,9 +352,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(y)_{- \pi} dy =
-$$
+```
 
 - **Source transcription:** `-πu(y) dy =`
 - **Context:** π ative and the other is that facts allow us to say that
@@ -366,9 +374,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F_{N} h(x) =
-$$
+```
 
 - **Source transcription:** `FNh(x) =`
 - **Context:** facts allow us to say that π u(y)h(x -y) dy -π
@@ -376,9 +386,11 @@ $$
 
 ### F16. inequality · PDF p.475 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le ∥^{-}h^{\pi}∥_{L}u(y)h(x_{\infty - \pi}u(y) - dy)y d = ∥yh∥_{L \infty} .
-$$
+```
 
 - **Source transcription:** `⩽∥-hπ∥Lu(y)h(x∞-πu(y) - dy)y d = ∥yh∥L∞.`
 - **Context:** π FNh(x) = That is, ∥FNh∥L∞⩽∥h∥L∞for any bounded function h. To apply this result, we choose a trigonometric poly-
@@ -436,9 +448,11 @@ $$
 
 ### F22. inequality · PDF p.475 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{N> 0}S_{N} f(x)|.
-$$
+```
 
 - **Source transcription:** `N>0 |SNf(x)|.`
 - **Context:** sum SNf(x), as well as estimates connected with the closely related maximal operator, which takes f to the As these results are a little tricky to prove, let us first discuss a simpler result, in which the Dirichlet summa-
@@ -457,7 +471,7 @@ $$
 ### F24. inequality · PDF p.475 · `high`
 
 $$
-∥F^{N} f -\le f∥∥^{L}F_{N}^{\infty} f -F_{N} g∥_{L \infty} + ∥F_{N} g -g∥_{L \infty} + ∥g -f ∥_{L \infty} .
+∥F^{N} f -\le f∥∥^{L}F_{N}^{\infty} f -F_{N} g∥_{L \infty} + ∥F_{N} g -g∥_{L \infty} + ∥g -f ∥_{L \infty}.
 $$
 
 - **Source transcription:** `∥FNf -⩽f∥∥LF∞Nf -FNg∥L∞+ ∥FNg -g∥L∞+ ∥g -f ∥L∞.`
@@ -496,9 +510,11 @@ $$
 
 ### F28. inequality · PDF p.475 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le p \le \infty ,
-$$
+```
 
 - **Source transcription:** `⩽p⩽∞,`
 - **Context:** inequality [V.19] instead of the triangle inequality) shows that ∥FNf∥Lp ⩽∥f∥Lp for all 1 f ∈Lp, and N ⩾1. As a consequence, one can modify the above argument to show that FNf converges
@@ -536,9 +552,11 @@ $$
 
 ### F32. inequality · PDF p.475 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \in L^{p} and 1 < p \le \infty
-$$
+```
 
 - **Source transcription:** `∈Lpand 1 < p ⩽∞`
 - **Context:** ∥supN |FNf|∥Lp ⩽Cp∥f∥Lp for all f ∈Lp; as a consequence, one can show that FNf converges to f almost everywhere for every f slight modification of this argument also allows one
@@ -567,7 +585,7 @@ $$
 ### F35. equation-or-identity · PDF p.476 · `low`
 
 $$
-f_{i}(x) ̸=
+f_{i}(x) \ne
 $$
 
 - **Source transcription:** `fi(x) ̸=`
@@ -576,9 +594,11 @@ $$
 
 ### F36. transform · PDF p.476 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 and p = \infty ,
-$$
+```
 
 - **Source transcription:** `= 1 and p= ∞,`
 - **Context:** the process to the Fourier transform f^ of f. Having on SN fails at the endpoints p split f up like this, one can carry out estimates for and from this one can also show that the convergence
@@ -606,9 +626,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.476 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(\xi )^ |
-$$
+```
 
 - **Source transcription:** `|f(ξ)^|`
 - **Context:** equal to 1, it follows that |f(ξ)^| is at most
@@ -663,43 +685,43 @@ If we know that f can be expressed in this form, then we can work out the coeffi
 
 ### T2. Formula / identity · PDF p.474-476 · `medium`
 
-We can then define the Fourier coefficients f (n) ˆ of f , using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx , f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
+We can then define the Fourier coefficients f (n) ˆ of f, using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx, f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
 
 ### T3. Formula / identity · PDF p.474-476 · `medium`
 
-This takes a function f to the function S N f that is defined by the formula N ∑ f (n) ˆ e i nx .
+This takes a function f to the function S N f that is defined by the formula N ∑ f (n) ˆ e i nx.
 
 ### T4. Formula / identity · PDF p.474-476 · `medium`
 
-For each N , the operator F N is the average of the first N Dirichlet operators: that is, it is given by the formula F N = 1 N (S 0 + · · · + S N - 1 ).
+For each N, the operator F N is the average of the first N Dirichlet operators: that is, it is given by the formula F N = 1 N (S 0 + · · · + S N - 1).
 
 ### T5. Theorem · PDF p.474-476 · `high`
 
-Now the Weierstrass approximation theorem says that every continuous periodic function f can be uniformly approximated by trigonometric polynomials: that is, for every ε > 0 there is a trigonometric polynomial such that ∥ f - g ∥ L ∞ ⩽ ε .
+Now the Weierstrass approximation theorem says that every continuous periodic function f can be uniformly approximated by trigonometric polynomials: that is, for every ε > 0 there is a trigonometric polynomial such that ∥ f - g ∥ L ∞ ⩽ ε.
 
 ### T6. Formula / identity · PDF p.474-476 · `medium`
 
-Branches of Mathematics The first step is to use some routine trigonometric manipulation to prove the identity π sin 2 ( 1 2 Ny) F N f(x) = f(x - y) d y.
+Branches of Mathematics The first step is to use some routine trigonometric manipulation to prove the identity π sin 2 (1 2 Ny) F N f(x) = f(x - y) d y.
 
 ### T7. Theory statement · PDF p.474-476 · `medium`
 
-Since each term on the right-hand side is at most ε , this shows that ∥ F N f - f ∥ L ∞ is at most 3 ε .
+Since each term on the right-hand side is at most ε, this shows that ∥ F N f - f ∥ L ∞ is at most 3 ε.
 
 ### T8. Theory statement · PDF p.474-476 · `medium`
 
-And since ε can be made arbitrarily small, this shows that F N f converges to f .
+And since ε can be made arbitrarily small, this shows that F N f converges to f.
 
 ### T9. Theory statement · PDF p.474-476 · `medium`
 
-A similar argument (using minkowski’s integral inequality [V.19] instead of the triangle inequality) shows that ∥ F N f ∥ L p ⩽ ∥ f ∥ L p for all 1 ⩽ p ⩽ ∞ , f ∈ L p , and N ⩾ 1.
+A similar argument (using minkowski’s integral inequality [V.19] instead of the triangle inequality) shows that ∥ F N f ∥ L p ⩽ ∥ f ∥ L p for all 1 ⩽ p ⩽ ∞, f ∈ L p, and N ⩾ 1.
 
 ### T10. Theory statement · PDF p.474-476 · `medium`
 
-A slightly more difficult result (relying on a basic result in harmonic analysis known as the Hardy-Littlewood maximal inequality ) asserts that, for every 1 < p ⩽ ∞ , there exists a constant C p such that one has the inequality ∥ sup N | F N f |∥ L p ⩽ C p ∥ f ∥ L p for all f ∈ L p ; as a consequence, one can show that F N f converges to f almost ∈ L p and 1 < p ⩽ ∞ .
+A slightly more difficult result (relying on a basic result in harmonic analysis known as the Hardy-Littlewood maximal inequality) asserts that, for every 1 < p ⩽ ∞, there exists a constant C p such that one has the inequality ∥ sup N | F N f |∥ L p ⩽ C p ∥ f ∥ L p for all f ∈ L p; as a consequence, one can show that F N f converges to f almost ∈ L p and 1 < p ⩽ ∞.
 
 ### T11. Theory statement · PDF p.474-476 · `medium`
 
-However, the quantitative estimate on S N fails at the endpoints p = 1 and p = ∞ , and from this one can also show that the convergence result also fails at these endpoints (either by explicitly constructing a counterexample or by using general results such as the so-called uniform boundedness principle ).
+However, the quantitative estimate on S N fails at the endpoints p = 1 and p = ∞, and from this one can also show that the convergence result also fails at these endpoints (either by explicitly constructing a counterexample or by using general results such as the so-called uniform boundedness principle).
 
 ### T12. Theorem · PDF p.474-476 · `high`
 
@@ -707,7 +729,7 @@ It turns out to be a much harder question, and was a famous open problem, eventu
 
 ### T13. Theory statement · PDF p.474-476 · `medium`
 
-This result implies that the Dirichlet sums of an L p function do indeed converge almost everywhere when 1 < p ⩽ ∞ .
+This result implies that the Dirichlet sums of an L p function do indeed converge almost everywhere when 1 < p ⩽ ∞.
 
 ### T14. Theory statement · PDF p.474-476 · `medium`
 
@@ -715,7 +737,7 @@ In particular they use many decompositions of both the spatial variable and the 
 
 ### T15. Theory statement · PDF p.474-476 · `medium`
 
-In fact there are a number of principles (notably the uniform boundedness principle and a result known as Stein’s maximal principle ) which assert that in certain circumstances this is the only route, in the sense that a quantitative estimate must exist in order for the qualitative result to be true.
+In fact there are a number of principles (notably the uniform boundedness principle and a result known as Stein’s maximal principle) which assert that in certain circumstances this is the only route, in the sense that a quantitative estimate must exist in order for the qualitative result to be true.
 
 
 ## Mathematical concept inventory
@@ -747,7 +769,7 @@ In fact there are a number of principles (notably the uniform boundedness princi
 - **Graph node:** `result-inequalities`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 475
-> then ∥ F N g - g ∥ L ∞ ⩽ ε , and then we use the triangle inequality [V.19] to say that ∥ F N f - f ∥ L ∞
+> then ∥ F N g - g ∥ L ∞ ⩽ ε, and then we use the triangle inequality [V.19] to say that ∥ F N f - f ∥ L ∞
 > A similar argument (using minkowski’s integral inequality [V.19] instead of the triangle inequality) shows that ∥ F N f ∥ L p ⩽ ∥ f ∥ L p for all 1
 
 ### R2. Measures (III.55)
@@ -756,7 +778,7 @@ In fact there are a number of principles (notably the uniform boundedness princi
 - **Graph node:** `concept-measures`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 475
-> where , meaning that the set of x for which S N f(x) does not converge to x has measure [III.55] zero. If instead one assumes only that f is absolutely integrable, then
+> where, meaning that the set of x for which S N f(x) does not converge to x has measure [III.55] zero. If instead one assumes only that f is absolutely integrable, then
 
 ### R3. Carleson’s Theorem (V.5)
 

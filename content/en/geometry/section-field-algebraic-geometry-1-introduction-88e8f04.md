@@ -111,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction：complete mathematical theory card
+# Introduction: complete mathematical theory card
 
 > 中文: **Introduction**
 
@@ -132,12 +132,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.386; confidence `medium`
 
-Many of us were taught the beginnings of algebraic geometry in high school, under the name “analytic geometry.” When we say that y = mx + b is the equation of a line L , or that x 2 + y 2 = r 2 describes a circle C of radius r , we establish a basic connection between geometry and algebra.
+Many of us were taught the beginnings of algebraic geometry in high school, under the name “analytic geometry.” When we say that y = mx + b is the equation of a line L, or that x 2 + y 2 = r 2 describes a circle C of radius r, we establish a basic connection between geometry and algebra.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.386 · `high`
 
@@ -191,9 +191,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.386 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y -mx -b =
-$$
+```
 
 - **Source transcription:** `y -mx -b =`
 - **Context:** all points (x, y) such that y -mx -b = 0) and C is the
@@ -211,9 +213,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.386 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}+3y^{2}-z^{2}-
-$$
+```
 
 - **Source transcription:** `x2+3y2-z2-`
 - **Context:** Similarly, the zero set of 2x2+3y2-z2-7 in 3-space

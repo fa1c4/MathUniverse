@@ -128,7 +128,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Discrete Geometry：complete mathematical theory card
+# Discrete Geometry: complete mathematical theory card
 
 > 中文: **Discrete Geometry**
 
@@ -148,7 +148,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.593 · `high`
 
@@ -182,9 +182,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.593 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⌊\sqrt{}m⌋
-$$
+```
 
 - **Source transcription:** `⌊√m⌋`
 - **Context:** prove it by letting P contain all the points of a ⌊√m⌋by
@@ -203,7 +205,7 @@ $$
 ### F6. mathematical-expression · PDF p.593 · `high`
 
 $$
-n^{1 + c ′ /}
+n^{1 + c \\text{prime} /}
 $$
 
 - **Source transcription:** `n1+c′/`
@@ -213,7 +215,7 @@ $$
 ### F7. inequality · PDF p.593 · `high`
 
 $$
-c^{′}> 0.
+c^{\\text{prime}}> 0.
 $$
 
 - **Source transcription:** `c′> 0.`
@@ -255,11 +257,11 @@ $$
 
 ### T1. Formula / identity · PDF p.593-594 · `medium`
 
-(This is a rather simple consequence of the famous Euler formula connecting the numbers of vertices, edges, and regions in any drawing of a planar graph.) To bound the number of incidences between a set of points P and a set of lines L in the plane, one considers the graph whose vertices are the points P , and whose edges are all segments between consecutive points along a line in L .
+(This is a rather simple consequence of the famous Euler formula connecting the numbers of vertices, edges, and regions in any drawing of a planar graph.) To bound the number of incidences between a set of points P and a set of lines L in the plane, one considers the graph whose vertices are the points P, and whose edges are all segments between consecutive points along a line in L.
 
 ### T2. Theorem · PDF p.593-594 · `high`
 
-Extremal and Probabilistic Combinatorics A fundamental theorem of Helly asserts that if you have a finite family F of at least d + 1 convex sets in R d , and if any d + 1 of them have a point in common, then all sets in the family have a common point.
+Extremal and Probabilistic Combinatorics A fundamental theorem of Helly asserts that if you have a finite family F of at least d + 1 convex sets in R d, and if any d + 1 of them have a point in common, then all sets in the family have a common point.
 
 ### T3. Theorem · PDF p.593-594 · `high`
 

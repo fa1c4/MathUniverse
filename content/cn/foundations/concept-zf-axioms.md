@@ -164,12 +164,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.337 · `high`
 
 $$
-(\forall x)(\forall y)(\exists z)(\forall t)(t \in z ⇐\Rightarrow t = x or t = y).
+(\forall x)(\forall y)(\exists z)(\forall t)(t \in z ⇐\Rightarrow t = x \text{or} t = y).
 $$
 
 - **原始转写:** `(∀x)(∀y)(∃z)(∀t)(t ∈z ⇐⇒t = x or t = y).`
@@ -183,7 +183,7 @@ $$
 
 **中文导读：** 这是“策梅洛-弗兰克尔公理”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, there is an axiom that states that, given sets x and y , there exists a “pair set,” whose members are precisely x and y .
+> For example, there is an axiom that states that, given sets x and y, there exists a “pair set,” whose members are precisely x and y.
 
 ### T2. 公理 · PDF p.337-338 · `high`
 
@@ -201,7 +201,7 @@ $$
 
 **中文导读：** 这是“策梅洛-弗兰克尔公理”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the pair-set axiom above would be formally written as ( ∀ x)( ∀ y)( ∃ z)( ∀ t)(t ∈ z ⇐⇒ t = x or t = y).
+> For example, the pair-set axiom above would be formally written as (∀ x)(∀ y)(∃ z)(∀ t)(t ∈ z ⇐⇒ t = x or t = y).
 
 ### T5. 公理 · PDF p.337-338 · `high`
 

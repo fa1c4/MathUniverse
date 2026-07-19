@@ -151,7 +151,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.653 · `medium`
 
@@ -165,9 +165,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.653 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0,^{1}
-$$
+```
 
 - **原始转写:** `[0,1`
 - **英文上下文:** For example, if A is the interval [0,1
@@ -175,9 +177,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.653 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A = [0,^{1}
-$$
+```
 
 - **原始转写:** `A = [0,1`
 - **英文上下文:** 2], then a winning strategy for player I is simply to start by play- 4), then player II wins the game by playing 1 in her first move. But for most
@@ -186,21 +190,21 @@ $$
 ### F4. mathematical-expression · PDF p.653 · `high`
 
 $$
-f(n_{0}, n_{1}, . . . , n_{2 k} )
+f(n_{0}, n_{1},..., n_{2 k} )
 $$
 
-- **原始转写:** `f(n0, n1, . . . , n2k)`
-- **英文上下文:** f(n0, n1, . . . , n2k) in her kth turn, whatever moves are
+- **原始转写:** `f(n0, n1,..., n2k)`
+- **英文上下文:** f(n0, n1,..., n2k) in her kth turn, whatever moves are
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.654 · `high`
 
 $$
-a = ⟨n_{0}, n_{2}, n_{4}, . . . ⟩
+a = \langle n_{0}, n_{2}, n_{4},... \rangle
 $$
 
-- **原始转写:** `a = ⟨n0, n2, n4, . . . ⟩`
-- **英文上下文:** so that the sequence a = ⟨n0, n2, n4, . . . ⟩represents
+- **原始转写:** `a = ⟨n0, n2, n4,... ⟩`
+- **英文上下文:** so that the sequence a = ⟨n0, n2, n4,... ⟩represents
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.654 · `high`

@@ -18,8 +18,7 @@ intuition: ''
 objects:
 - T. W. Körner
 - mental
-- cate-
-- nary
+- catenary
 - Borsuk’s antipodal theorem
 - antipodal
 - geometrical
@@ -63,8 +62,7 @@ keywords:
 - Applications & Interdisciplinary Mathematics
 - T. W. Körner
 - mental
-- cate-
-- nary
+- catenary
 - Borsuk’s antipodal theorem
 - antipodal
 - geometrical
@@ -473,7 +471,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Ubiquity of Mathematics：complete mathematical theory card
+# The Ubiquity of Mathematics: complete mathematical theory card
 
 > 中文: **The Ubiquity of Mathematics**
 
@@ -494,14 +492,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** nary
 - **Evidence:** PDF p.1000-1006; confidence `high`
 
-(It is called a catenary .
+(It is called a catenary.
 
 ### D2. mathematics
 
 - **Chinese term:** 数学
 - **Evidence:** PDF p.1000-1006; confidence `medium`
 
-In general, the differential equations that arise from this technique are called the Euler-Lagrange equations .) Even the way that wet sand behaves when you walk across it involves interesting mathematics, as Reynolds realized in 1885.
+In general, the differential equations that arise from this technique are called the Euler-Lagrange equations.) Even the way that wet sand behaves when you walk across it involves interesting mathematics, as Reynolds realized in 1885.
 
 ### D3. their
 
@@ -515,7 +513,7 @@ Therefore, at least somewhere had to go first, which means that parts of the wor
 - **Chinese term:** 是
 - **Evidence:** PDF p.1000-1006; confidence `medium`
 
-This means that for each point (x, y) in the unit circle we must pick some w such that cos w = x and sin w = y .
+This means that for each point (x, y) in the unit circle we must pick some w such that cos w = x and sin w = y.
 
 ### D5. are
 
@@ -590,7 +588,7 @@ You can, of course, just live offthe interest of your savings but this means tha
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.1001 · `high`
 
@@ -625,11 +623,11 @@ $$
 ### F4. mathematical-expression · PDF p.1003 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{7})
+(x_{1}, x_{2},..., x_{7})
 $$
 
-- **Source transcription:** `(x1, x2, . . . , x7)`
-- **Context:** begins by writing down all sequences (x1, x2, . . . , x7)
+- **Source transcription:** `(x1, x2,..., x7)`
+- **Context:** begins by writing down all sequences (x1, x2,..., x7)
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.1004 · `high`
@@ -665,10 +663,10 @@ $$
 ### F8. equation-or-identity · PDF p.1004 · `high`
 
 $$
-(y_{1}, . . . , y_{7}) = (0, 0, 0, 1, 0, 0, 1).
+(y_{1},..., y_{7}) = (0, 0, 0, 1, 0, 0, 1).
 $$
 
-- **Source transcription:** `(y1, . . . , y7) = (0, 0, 0, 1, 0, 0, 1).`
+- **Source transcription:** `(y1,..., y7) = (0, 0, 0, 1, 0, 0, 1).`
 - **Context:** third digit of the sequence above, so we now have the step is to think of any piece of information that they can share secretly—it turns out to be a short step from The first step is to note that y1 + y3 + y5 + y7 and
 - **Transcription note:** clean mathematical typography
 
@@ -684,9 +682,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.1004 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y_{4}+y_{5}+y_{6}+
-$$
+```
 
 - **Source transcription:** `y4+y5+y6+`
 - **Context:** y2+y3+y6+y7 have become odd, while y4+y5+y6+
@@ -764,9 +764,11 @@ $$
 
 ### F18. inequality · PDF p.1004 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le N \le n
-$$
+```
 
 - **Source transcription:** `⩽N ⩽n`
 - **Context:** number N to Bertha. Assuming that 1 ⩽N ⩽n, then
@@ -784,9 +786,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.1004 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (M, N).)
-$$
+```
 
 - **Source transcription:** `(M, N).)`
 - **Context:** eavesdroppers will effectively know nothing about the what experimental evidence also corroborates: that the DNA carries a set of general instructions, but the fine Why do we believe that it is “hard” to calculate uab
@@ -861,7 +865,7 @@ By taking a large number of such bets and relying on results like the strong law
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 1006
-> x . Therefore, majority preference is not a transitive relation [I.2 §2.3]. One consequence of this is that if voters are first asked to vote between two of x , y , and
+> x. Therefore, majority preference is not a transitive relation [I.2 §2.3]. One consequence of this is that if voters are first asked to vote between two of x, y, and
 
 ### R2. Partial Differential Equations (I.3 §5.4)
 

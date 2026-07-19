@@ -22,11 +22,9 @@ objects:
 - balance
 - Research
 - not
-- your-
-- self
+- yourself
 - expect
-- enjoy mathematics and be enthusi-
-- astic about it
+- enjoy mathematics and be enthusiastic about it
 - Neque enim ingenium sine disciplina aut disciplina sine
 - ingenio perfectum artificem potest efficere
 - reading
@@ -63,11 +61,9 @@ keywords:
 - balance
 - Research
 - not
-- your-
-- self
+- yourself
 - expect
-- enjoy mathematics and be enthusi-
-- astic about it
+- enjoy mathematics and be enthusiastic about it
 - Neque enim ingenium sine disciplina aut disciplina sine
 - ingenio perfectum artificem potest efficere
 - reading
@@ -146,7 +142,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Advice to a Young Mathematician：complete mathematical theory card
+# Advice to a Young Mathematician: complete mathematical theory card
 
 > 中文: **数学学习与研究方法**
 

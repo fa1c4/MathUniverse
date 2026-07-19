@@ -477,11 +477,11 @@ formula_confidence:
 - **英文术语:** even
 - **证据位置:** PDF p.227-231; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“even”： f( - x) = f(x) for every x , and it is called odd if f( - x) = - f(x) for every x 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“even”： f(- x) = f(x) for every x, and it is called odd if f(- x) = - f(x) for every x 。
 
 **原文严谨表述：**
 
-> For instance, f is called even if f( - x) = f(x) for every x , and it is called odd if f( - x) = - f(x) for every x .
+> For instance, f is called even if f(- x) = f(x) for every x, and it is called odd if f(- x) = - f(x) for every x.
 
 ### D2. order的harmonic
 
@@ -503,7 +503,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we define n - 1 ∑ f j (z) = 1 f(ω k z)ω - jk , n k = 0 then it is a simple exercise to prove that n - 1 ∑ f j (z) f(z) = j = 0 j ω - jk = n if k = 0 for every z (use the fact that and 0 otherwise), and that f j (ωz) = ω j f j (z) for every z .
+> If we define n - 1 ∑ f j (z) = 1 f(ω k z)ω - jk, n k = 0 then it is a simple exercise to prove that n - 1 ∑ f j (z) f(z) = j = 0 j ω - jk = n if k = 0 for every z (use the fact that and 0 otherwise), and that f j (ωz) = ω j f j (z) for every z.
 
 ### D4. Pontryagin
 
@@ -514,7 +514,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The group Z is known as the Pontryagin dual of T .
+> The group Z is known as the Pontryagin dual of T.
 
 ### D5. 傅里叶变换
 
@@ -525,7 +525,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These notational differences have some minor benefits and drawbacks, but they are all equivalent to each other. where R d f(x) e - 2 π i x · ξ d x. f(ξ) ˆ = The function f(ξ) ˆ is known as the Fourier transform of f , and the second formula is known as the Fourier inversion formula .
+> These notational differences have some minor benefits and drawbacks, but they are all equivalent to each other. where R d f(x) e - 2 π i x · ξ d x. f(ξ) ˆ = The function f(ξ) ˆ is known as the Fourier transform of f, and the second formula is known as the Fourier inversion formula.
 
 ### D6. 傅里叶变换
 
@@ -541,7 +541,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.227 · `medium`
 
@@ -615,9 +615,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.227 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = x^{3} + 3x^{2} + 3x +
-$$
+```
 
 - **原始转写:** `f(x) = x3+ 3x2+ 3x +`
 - **英文上下文:** the function f(x) = x3+ 3x2+ 3x + 1 is neither even
@@ -636,7 +638,7 @@ $$
 ### F10. equation-or-identity · PDF p.227 · `high`
 
 $$
-f_{e}(x) = 3x^{2} + 1 and f_{o}(x) = x^{3} + 3x
+f_{e}(x) = 3x^{2} + 1 \text{and} f_{o}(x) = x^{3} + 3x
 $$
 
 - **原始转写:** `fe(x) = 3x2+ 1 and fo(x) = x3+ 3x`
@@ -686,7 +688,7 @@ $$
 ### F15. equation-or-identity · PDF p.228 · `high`
 
 $$
-f (n)z_{n =-\infty}^^{n}
+f (n)z_{n =-\infty}^{n}
 $$
 
 - **原始转写:** `n=-∞f (n)z^n`
@@ -696,7 +698,7 @@ $$
 ### F16. equation-or-identity · PDF p.228 · `high`
 
 $$
-f(\omega _{k = 0}^{k}z)\omega ^{- jk} ,
+f(\omega _{k = 0}^{k}z)\omega ^{- jk},
 $$
 
 - **原始转写:** `k=0f(ωkz)ω-jk,`
@@ -706,7 +708,7 @@ $$
 ### F17. equation-or-identity · PDF p.228 · `high`
 
 $$
-f(z) =^{n j = - 0 1} f^{j}(z)_{j}\omega ^{- jk} = n if k = 0
+f(z) =^{n j = - 0 1} f^{j}(z)_{j}\omega ^{- jk} = n \text{if} k = 0
 $$
 
 - **原始转写:** `f(z) =nj=-01fj(z)jω-jk = n if k = 0`
@@ -726,11 +728,11 @@ $$
 ### F19. mathematical-expression · PDF p.228 · `high`
 
 $$
-1, \omega , . . . , \omega ^{n - 1}
+1, \omega,..., \omega ^{n - 1}
 $$
 
-- **原始转写:** `1, ω, . . . , ωn-1`
-- **英文上下文:** 1, ω, . . . , ωn-1, or the cyclic group of order n. The root
+- **原始转写:** `1, ω,..., ωn-1`
+- **英文上下文:** 1, ω,..., ωn-1, or the cyclic group of order n. The root
 - **转写说明:** clean mathematical typography
 
 ### F20. mathematical-expression · PDF p.228 · `medium`
@@ -836,7 +838,7 @@ $$
 ### F30. transform · PDF p.228 · `high`
 
 $$
-f(z) =_{n =-\infty} f(n)z^^{n} ,
+f(z) =_{n =-\infty} f(n)z^{n},
 $$
 
 - **原始转写:** `f(z) =n=-∞f(n)z^n,`
@@ -856,7 +858,7 @@ $$
 ### F32. mathematical-expression · PDF p.228 · `high`
 
 $$
-H_{\lambda + 2 \pi} .
+H_{\lambda + 2 \pi}.
 $$
 
 - **原始转写:** `Hλ+2π.`
@@ -865,9 +867,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.228 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(n)^ =
-$$
+```
 
 - **原始转写:** `f(n)^ =`
 - **英文上下文:** f on Hλ is always equal to the value taken on Hλ+2π. f(eiθ)e-inθdθ. This explains the name “plane waves.” It turns out that 2π
@@ -876,7 +880,7 @@ $$
 ### F34. mathematical-expression · PDF p.228 · `high`
 
 $$
-f(e^{i \theta} )e^{- i n\theta} d\theta .
+f(e^{i \theta} )e^{- i n\theta} d\theta.
 $$
 
 - **原始转写:** `f(eiθ)e-inθdθ.`
@@ -895,9 +899,11 @@ $$
 
 ### F36. equation-or-identity · PDF p.228 · `high`
 
-$$
-f(x) = f(\xi )^ e^{2 \pi i x \cdot \xi} d\xi ,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+f(x) = f(\xi )^ e^{2 \pi i x \cdot \xi} d\xi,
+```
 
 - **原始转写:** `f(x) =f(ξ)^e2πix·ξdξ,`
 - **英文上下文:** ∞ n=-∞f (n)z^n converges. The issue becomes Rd
@@ -925,9 +931,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.228 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{n} =
-$$
+```
 
 - **原始转写:** `an =`
 - **英文上下文:** f(z) places. These notational differences have some minor benefits and zn+1 dz. drawbacks, but they are all equivalent to each other.
@@ -955,19 +963,23 @@ $$
 
 ### F42. transform · PDF p.229 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(\xi )^ =
-$$
+```
 
 - **原始转写:** `f(ξ)^ =`
-- **英文上下文:** where Rd f(x)e-2πix·ξ dx. The function f(ξ)^ is known as the Fourier transform of f , and the second formula is known as the Fourier
+- **英文上下文:** where Rd f(x)e-2πix·ξ dx. The function f(ξ)^ is known as the Fourier transform of f, and the second formula is known as the Fourier
 - **转写说明:** expression appears truncated
 
 ### F43. mathematical-expression · PDF p.229 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(\xi )^ e^{2 \pi i x \cdot \xi} d\xi
-$$
+```
 
 - **原始转写:** `f(ξ)^e2πix·ξdξ`
 - **英文上下文:** of plane waves, and the Laplacian has a very simple effect on each plane wave. To be explicit about it, Δf(x) = Δ Rd
@@ -996,7 +1008,7 @@ $$
 ### F46. mathematical-expression · PDF p.229 · `high`
 
 $$
-(_{\mathbb{R} d}-4\pi ^{2}|\xi |^{2}) ^f(\xi )e^{2 \pi i x \cdot \xi} d\xi ,
+(_{\mathbb{R} d}-4\pi ^{2}|\xi |^{2}) ^f(\xi )e^{2 \pi i x \cdot \xi} d\xi,
 $$
 
 - **原始转写:** `Rd(-4π2|ξ|2) ^f(ξ)e2πix·ξ dξ,`
@@ -1006,7 +1018,7 @@ $$
 ### F47. transform · PDF p.229 · `high`
 
 $$
-\Delta f(x) = \Delta f(\xi )e^{2 \pi i x \cdot \xi} d\xi .
+\Delta f(x) = \Delta f(\xi )e^{2 \pi i x \cdot \xi} d\xi.
 $$
 
 - **原始转写:** `Δf(x) =Δf(ξ)e2πix·ξdξ.`
@@ -1030,7 +1042,7 @@ $$
 $$
 
 - **原始转写:** `Δf(x) =j=1∂x∂2f2`
-- **英文上下文:** d \sum where we think of the vector x in coordinate form, x = (x1, . . . , xd), and of f as a function f(x1, . . . , xd) of d
+- **英文上下文:** d \sum where we think of the vector x in coordinate form, x = (x1,..., xd), and of f as a function f(x1,..., xd) of d
 - **转写说明:** clean mathematical typography
 
 ### F50. mathematical-expression · PDF p.229 · `high`
@@ -1046,28 +1058,30 @@ $$
 ### F51. mathematical-expression · PDF p.229 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **原始转写:** `(x1, . . . , xd)`
+- **原始转写:** `(x1,..., xd)`
 - **英文上下文:** j=1 where we think of the vector x in coordinate form, x = real variables. To avoid technicalities let us consider only those functions that are smooth enough for the
 - **转写说明:** clean mathematical typography
 
 ### F52. mathematical-expression · PDF p.229 · `high`
 
 $$
-f(x_{1}, . . . , x_{d}) of d
+f(x_{1},..., x_{d}) of d
 $$
 
-- **原始转写:** `f(x1, . . . , xd) of d`
+- **原始转写:** `f(x1,..., xd) of d`
 - **英文上下文:** j=1 where we think of the vector x in coordinate form, x = real variables. To avoid technicalities let us consider only those functions that are smooth enough for the
 - **转写说明:** clean mathematical typography
 
 ### F53. equation-or-identity · PDF p.229 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** wave such as f(x) = e2πix·ξ, there is a very simple
@@ -1076,7 +1090,7 @@ $$
 ### F54. equation-or-identity · PDF p.229 · `high`
 
 $$
-\Delta e^{2 \pi i x \cdot \xi} = -4\pi ^{2}|\xi |^{2}e^{2 \pi i x \cdot \xi} .
+\Delta e^{2 \pi i x \cdot \xi} = -4\pi ^{2}|\xi |^{2}e^{2 \pi i x \cdot \xi}.
 $$
 
 - **原始转写:** `Δe2πix·ξ= -4π2|ξ|2e2πix·ξ.`
@@ -1085,29 +1099,33 @@ $$
 
 ### F55. equation-or-identity · PDF p.229 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Delta ^{n}f(\xi ) = (-4\pi ^{2}|\xi |^{2})^{n} ^f(\xi )
-$$
+```
 
 - **原始转写:** `Δnf(ξ) = (-4π2|ξ|2)n ^f(ξ)`
-- **英文上下文:** the above formula to compute higher powers of the Laplacian: \int for n = 0, 1, 2, . . . .
+- **英文上下文:** the above formula to compute higher powers of the Laplacian: \int for n = 0, 1, 2,....
 - **转写说明:** clean mathematical typography
 
 ### F56. equation-or-identity · PDF p.229 · `high`
 
 $$
-n = 0, 1, 2, . . . .
+n = 0, 1, 2,....
 $$
 
-- **原始转写:** `n = 0, 1, 2, . . . .`
+- **原始转写:** `n = 0, 1, 2,....`
 - **英文上下文:** Δnf(ξ) = (-4π2|ξ|2)n ^f(ξ) \int Indeed, we are now in a position to develop more general functions of the Laplacian. For instance, we can
 - **转写说明:** clean mathematical typography
 
 ### F57. equation-or-identity · PDF p.229 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -\Delta f(\xi ) = 2\pi |\xi |f(\xi ).^
-$$
+```
 
 - **原始转写:** `-Δf(ξ) = 2π|ξ|f(ξ).^`
 - **英文上下文:** -Δf(ξ) = 2π|ξ|f(ξ).^
@@ -1135,9 +1153,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.230 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (f (x), g(x)) \mapsto
-$$
+```
 
 - **原始转写:** `(f (x), g(x)) ↦`
 - **英文上下文:** of the pointwise product operation (f (x), g(x)) ↦
@@ -1145,9 +1165,11 @@ $$
 
 ### F61. equation-or-identity · PDF p.230 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{\mathbb{R} d}f (x)|^{2} dx =
-$$
+```
 
 - **原始转写:** `Rd |f (x)|2 dx =`
 - **英文上下文:** type is the Plancherel identity, of a plane wave is replaced by the notion of a char- Rd | ^f(ξ)|2 dξ, acter (if the group is Abelian) or a representation (if
@@ -1156,7 +1178,7 @@ $$
 ### F62. transform · PDF p.230 · `high`
 
 $$
-|_{\mathbb{R} d} ^f(\xi )|^{2} d\xi ,
+|_{\mathbb{R} d} ^f(\xi )|^{2} d\xi,
 $$
 
 - **原始转写:** `Rd | ^f(ξ)|2 dξ,`
@@ -1165,9 +1187,11 @@ $$
 
 ### F63. mathematical-expression · PDF p.230 · `high`
 
-$$
-f(\xi )^ g(\xi )^ e^{2 \pi i x \cdot \xi} d\xi .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+f(\xi )^ g(\xi )^ e^{2 \pi i x \cdot \xi} d\xi.
+```
 
 - **原始转写:** `f(ξ)^g(ξ)^e2πix·ξdξ.`
 - **英文上下文:** important series expansions, notably Dirichlet series, as well as expansions of functions in terms of special Rd f (y)g(x -y) dy = polynomials [III.85] such as orthogonal polynomials
@@ -1175,9 +1199,11 @@ $$
 
 ### F64. equation-or-identity · PDF p.230 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (y)g(x_{\mathbb{R} d} -y) dy =
-$$
+```
 
 - **原始转写:** `Rd f (y)g(x -y) dy =`
 - **英文上下文:** as well as expansions of functions in terms of special f(ξ)^g(ξ)^e2πix·ξdξ. polynomials [III.85] such as orthogonal polynomials Rd
@@ -1200,7 +1226,7 @@ $$
 
 **中文导读：** 这是“傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We have a group of two transformations of the real line: one is the identity map ι : x ↦ x and the other is the reflection ρ : x ↦- x .
+> We have a group of two transformations of the real line: one is the identity map ι : x ↦ x and the other is the reflection ρ : x ↦- x.
 
 ### T2. 公式性陈述 · PDF p.227-231 · `medium`
 
@@ -1212,25 +1238,25 @@ $$
 
 **中文导读：** 这是“傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, one can write ∞ ∑ f(n)z ˆ n , f(z) = n =-∞ where the numbers f(n) ˆ , called the Fourier coefficients of f at the frequencies n , are given by the formula 2 π f( e i θ ) e - i nθ d θ. f(n) ˆ = 2 π This formula can be thought of as the limiting case n → ∞ of the previous decomposition, restricted to the unit circle.
+> Indeed, one can write ∞ ∑ f(n)z ˆ n, f(z) = n =-∞ where the numbers f(n) ˆ, called the Fourier coefficients of f at the frequencies n, are given by the formula 2 π f(e i θ) e - i nθ d θ. f(n) ˆ = 2 π This formula can be thought of as the limiting case n → ∞ of the previous decomposition, restricted to the unit circle.
 
 ### T4. 公式性陈述 · PDF p.227-231 · `medium`
 
 **中文导读：** 这是“傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If f is holomorphic on the closed unit disk { z ∈ C : | z | ⩽ 1 } , then one can write ∞ ∑ a n z n , f(z) = n = 0 where the Taylor coefficient a n is given by the formula f(z) a n = z n + 1 d z.
+> If f is holomorphic on the closed unit disk {z ∈ C : | z | ⩽ 1}, then one can write ∞ ∑ a n z n, f(z) = n = 0 where the Taylor coefficient a n is given by the formula f(z) a n = z n + 1 d z.
 
 ### T5. 公式性陈述 · PDF p.227-231 · `medium`
 
 **中文导读：** 这是“傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These notational differences have some minor benefits and drawbacks, but they are all equivalent to each other. where R d f(x) e - 2 π i x · ξ d x. f(ξ) ˆ = The function f(ξ) ˆ is known as the Fourier transform of f , and the second formula is known as the Fourier inversion formula .
+> These notational differences have some minor benefits and drawbacks, but they are all equivalent to each other. where R d f(x) e - 2 π i x · ξ d x. f(ξ) ˆ = The function f(ξ) ˆ is known as the Fourier transform of f, and the second formula is known as the Fourier inversion formula.
 
 ### T6. 公式性陈述 · PDF p.227-231 · `medium`
 
 **中文导读：** 这是“傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Given a function f : R d → C , its Laplacian Δ f is defined by the formula d ∑ ∂ 2 f Δ f(x) = , ∂x 2 j j = 1 where we think of the vector x in coordinate form, x = (x 1 , . . . , x d ) , and of f as a function f(x 1 , . . . , x d ) of d real variables.
+> Given a function f : R d → C, its Laplacian Δ f is defined by the formula d ∑ ∂ 2 f Δ f(x) =, ∂x 2 j j = 1 where we think of the vector x in coordinate form, x = (x 1,..., x d), and of f as a function f(x 1,..., x d) of d real variables.
 
 ### T7. 公式性陈述 · PDF p.227-231 · `medium`
 
@@ -1242,7 +1268,7 @@ $$
 
 **中文导读：** 这是“傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To be explicit about it, f(ξ) ˆ e 2 π i x · ξ d ξ Δ f(x) = Δ R d f(ξ) ˆ Δ e 2 π i x · ξ d ξ = R d R d ( - 4 π 2 | ξ | 2 ) ˆ f(ξ) e 2 π i x · ξ d ξ, = which gives us a formula for the Laplacian of a general function.
+> To be explicit about it, f(ξ) ˆ e 2 π i x · ξ d ξ Δ f(x) = Δ R d f(ξ) ˆ Δ e 2 π i x · ξ d ξ = R d R d (- 4 π 2 | ξ | 2) ˆ f(ξ) e 2 π i x · ξ d ξ, = which gives us a formula for the Laplacian of a general function.
 
 ### T9. 公式性陈述 · PDF p.227-231 · `medium`
 
@@ -1254,25 +1280,25 @@ $$
 
 **中文导读：** 这是“傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But any such representation is unique, and the Fourier inversion formula tells us that Δ f(ξ) e 2 π i x · ξ d ξ. Δ f(x) = R d Therefore, Δ f(ξ) = ( - 4 π 2 | ξ | 2 ) f(ξ), ˆ a fact that can also be derived directly from the definition of the Fourier transform using integration by parts.
+> But any such representation is unique, and the Fourier inversion formula tells us that Δ f(ξ) e 2 π i x · ξ d ξ. Δ f(x) = R d Therefore, Δ f(ξ) = (- 4 π 2 | ξ | 2) f(ξ), ˆ a fact that can also be derived directly from the definition of the Fourier transform using integration by parts.
 
 ### T11. 公式性陈述 · PDF p.227-231 · `medium`
 
 **中文导读：** 这是“傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This identity shows that the Fourier transform diagonalizes the Laplacian: the operation of taking the Laplacian, when viewed using the Fourier transform, is nothing more than multiplication of a function F(ξ) by the multiplier - 4 π 2 | ξ | 2 .
+> This identity shows that the Fourier transform diagonalizes the Laplacian: the operation of taking the Laplacian, when viewed using the Fourier transform, is nothing more than multiplication of a function F(ξ) by the multiplier - 4 π 2 | ξ | 2.
 
 ### T12. 公式性陈述 · PDF p.227-231 · `medium`
 
 **中文导读：** 这是“傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, we can iterate the above formula to compute higher powers of the Laplacian: Δ n f(ξ) = ( - 4 π 2 | ξ | 2 ) n ˆ f(ξ) ∫ for n = 0 , 1 , 2 , . . . .
+> For instance, we can iterate the above formula to compute higher powers of the Laplacian: Δ n f(ξ) = (- 4 π 2 | ξ | 2) n ˆ f(ξ) ∫ for n = 0, 1, 2,....
 
 ### T13. 公式性陈述 · PDF p.227-231 · `medium`
 
 **中文导读：** 这是“傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One particularly important and striking estimate of this type is the Plancherel identity , R d | f (x) | 2 d x = R d | ˆ f(ξ) | 2 d ξ, which shows that the L 2 -norm of a Fourier transform is actually equal to the L 2 -norm of the original function.
+> One particularly important and striking estimate of this type is the Plancherel identity, R d | f (x) | 2 d x = R d | ˆ f(ξ) | 2 d ξ, which shows that the L 2 -norm of a Fourier transform is actually equal to the L 2 -norm of the original function.
 
 ### T14. 公式性陈述 · PDF p.227-231 · `medium`
 
@@ -1296,7 +1322,7 @@ $$
 
 **中文导读：** 这是“傅里叶变换”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Such decompositions can have the advantage of being less constrained by the uncertainty principle , which asserts that it is impossible for both a function and its Fourier transform to be concentrated in very small regions of R d .
+> Such decompositions can have the advantage of being less constrained by the uncertainty principle, which asserts that it is impossible for both a function and its Fourier transform to be concentrated in very small regions of R d.
 
 ### T18. 理论陈述 · PDF p.227-231 · `medium`
 

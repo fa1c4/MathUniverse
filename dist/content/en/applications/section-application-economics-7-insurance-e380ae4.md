@@ -136,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Insurance：complete mathematical theory card
+# Insurance: complete mathematical theory card
 
 > 中文: **Insurance**
 
@@ -157,7 +157,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 随机变量 [III.71 §4] ˜ X
 - **Evidence:** PDF p.926-929; confidence `high`
 
-(Formally, a random variable [III.71 §4] ˜ X is said to be riskier than a random variable Y ˜ if there is a random variable Z ˜ with zero mean such that ˜ X has the same distribution as Y ˜ + Z ˜ .
+(Formally, a random variable [III.71 §4] ˜ X is said to be riskier than a random variable Y ˜ if there is a random variable Z ˜ with zero mean such that ˜ X has the same distribution as Y ˜ + Z ˜.
 
 ### D2. Definition 2
 
@@ -178,7 +178,7 @@ This means that h will prefer a sure level of consumption to a risky one with me
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.926-929; confidence `medium`
 
-We will make use of this measure when discussing intertemporal choices.) To see how households could gain by pooling their risks, let us write ˜ X h = μ + ˜ ε h , where ˜ ε h is a random variable with mean zero, variance σ 2 , and finite support.
+We will make use of this measure when discussing intertemporal choices.) To see how households could gain by pooling their risks, let us write ˜ X h = μ + ˜ ε h, where ˜ ε h is a random variable with mean zero, variance σ 2, and finite support.
 
 ### D5. Definition 5
 
@@ -192,7 +192,7 @@ To see why, notice first that the luckiest households will renege because their 
 - **Chinese term:** Definition 6
 - **Evidence:** PDF p.926-929; confidence `medium`
 
-Therefore, h ’s own best option in all following periods will be to defect also, which means that subsequent to a single deviation by h , the outcome can be predicted to be pure self-sufficiency.
+Therefore, h ’s own best option in all following periods will be to defect also, which means that subsequent to a single deviation by h, the outcome can be predicted to be pure self-sufficiency.
 
 ### D7. Definition 7
 
@@ -204,13 +204,15 @@ For example, political instability (in the extreme, civil war) can mean that hou
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.926 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{h}))
-$$
+```
 
 - **Source transcription:** `Xh))`
 - **Context:** X is more Xh, with expected value μ, which is assumed to be
@@ -218,9 +220,11 @@ $$
 
 ### F2. inequality · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 W(\mu ) > E(W(
-$$
+```
 
 - **Source transcription:** `W(μ) > E(W(`
 - **Context:** strict concavity of W implies that W(μ) > E(W(˜
@@ -228,9 +232,11 @@ $$
 
 ### F3. definition · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{h})). So ¯\mu
-$$
+```
 
 - **Source transcription:** `Xh)). So ¯μ`
 - **Context:** with mean equal to that sure level. In short, h is risk averse. Define a number ¯μ by W(μ)¯ = E(W(˜ is the level of production that achieves the expected well-being. This will be less than μ, and so μ -μ¯ is a
@@ -238,9 +244,11 @@ $$
 
 ### F4. definition · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = E(W(
-$$
+```
 
 - **Source transcription:** `= E(W(`
 - **Context:** averse. Define a number ¯μ by W(μ)¯ = E(W(˜
@@ -249,7 +257,7 @@ $$
 ### F5. mathematical-expression · PDF p.927 · `high`
 
 $$
--XW^{′′} (X)/W^{′}(X)
+-XW^{\\text{prime} \\text{prime} } (X)/W^{\\text{prime}}(X)
 $$
 
 - **Source transcription:** `-XW′′(X)/W′(X)`
@@ -268,9 +276,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{h} = \mu +
-$$
+```
 
 - **Source transcription:** `Xh = μ +`
 - **Context:** Xh = μ + ˜εh, where ˜εh is a random vari-
@@ -278,9 +288,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{h ′} )/H
-$$
+```
 
 - **Source transcription:** `εh′)/H`
 - **Context:** ˜εh′)/H, and if there is no agreement, then it
@@ -288,9 +300,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mu + (
-$$
+```
 
 - **Source transcription:** `μ + (`
 - **Context:** participating in the agreement, then Y˜h(t) will be ˜εh′)/H, and if there is no agreement, then it for each t ⩾0, the expected well-being of h at time t and divided it by (1 + δ)t. Then we added these
@@ -308,9 +322,11 @@ $$
 
 ### F11. integral · PDF p.927 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \int\frac{\infty}{0}E(W(Y˜_{h}(t)))/(1 + \delta )^{t} t
-$$
+```
 
 - **Source transcription:** `∞0E(W(Y˜h(t)))/(1 + δ)t t`
 - **Context:** participating in the agreement, then Y˜h(t) will be ˜εh′)/H, and if there is no agreement, then it for each t ⩾0, the expected well-being of h at time t and divided it by (1 + δ)t. Then we added these
@@ -319,18 +335,20 @@ $$
 ### F12. inequality · PDF p.927 · `high`
 
 $$
-X_{h ′} /H)) > E(W(
+X_{h \\text{prime} } /H)) > E(W(
 $$
 
 - **Source transcription:** `Xh′/H)) > E(W(`
-- **Context:** XH, which is an improvement on self-sufficiency ˜ because E(W( Xh)). The problem is
+- **Context:** XH, which is an improvement on self-sufficiency ˜ because E(W(Xh)). The problem is
 - **Transcription note:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E(W(
-$$
+```
 
 - **Source transcription:** `E(W(`
 - **Context:** ˜ Xh′/H)) > E(W(˜ Xh)). The problem is that, without an enforcement mechanism, the agree-
@@ -353,7 +371,7 @@ $$
 $$
 
 - **Source transcription:** `δ < LW(B) -W`
-- **Context:** H B + (H -1)A . (1)
+- **Context:** H B + (H -1)A. (1)
 - **Transcription note:** clean mathematical typography
 
 ### F16. inequality · PDF p.928 · `high`
@@ -363,7 +381,7 @@ $$
 $$
 
 - **Source transcription:** `δ > LW(B) -W`
-- **Context:** H B + (H -1)A . (2)
+- **Context:** H B + (H -1)A. (2)
 - **Transcription note:** clean mathematical typography
 
 ### F17. mathematical-expression · PDF p.928 · `high`
@@ -388,9 +406,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.928 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 be E(W( X_{h ′} /H)) -E(W(˜
-$$
+```
 
 - **Source transcription:** `be E(W(Xh′/H)) -E(W(˜`
 - **Context:** ˜ when people have reasons to value the future benefits Xh)). In order to simplify
@@ -398,12 +418,14 @@ $$
 
 ### F20. mathematical-expression · PDF p.928 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{h ′} /H)) -E(W(X˜_{h}))
-$$
+```
 
 - **Source transcription:** `Xh′/H)) -E(W(X˜h))`
-- **Context:** Xh′/H)) -E(W(˜ be E(W( In the above analysis, we allowed for the possibility as L. Household h can then calculate that the expected
+- **Context:** Xh′/H)) -E(W(˜ be E(W(In the above analysis, we allowed for the possibility as L. Household h can then calculate that the expected
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F21. mathematical-expression · PDF p.928 · `high`
@@ -431,11 +453,11 @@ $$
 
 ### T1. Theory statement · PDF p.926-929 · `medium`
 
-However, the strict concavity of W implies that W(μ) > E (W( ˜ put this in words: h ’s well-being at the average level of production is greater than the expectation of h ’s wellbeing if the production is random.
+However, the strict concavity of W implies that W(μ) > E (W(˜ put this in words: h ’s well-being at the average level of production is greater than the expectation of h ’s wellbeing if the production is random.
 
 ### T2. Theory statement · PDF p.926-929 · `high`
 
-With enough households and enough independence of their risk, the law of large numbers [III.71 §4] practically guarantees that equal sharing among those households will provide each one with the average μ .
+With enough households and enough independence of their risk, the law of large numbers [III.71 §4] practically guarantees that equal sharing among those households will provide each one with the average μ.
 
 
 ## Mathematical concept inventory

@@ -135,7 +135,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Vector Bundles：complete mathematical theory card
+# Vector Bundles: complete mathematical theory card
 
 > 中文: **向量丛**
 
@@ -156,14 +156,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 局部 triviality
 - **Evidence:** PDF p.336; confidence `high`
 
-Moreover, for every sufficiently small region U of X , the inverse image of U is homeomorphic to R n × U (this property is called local triviality ).
+Moreover, for every sufficiently small region U of X, the inverse image of U is homeomorphic to R n × U (this property is called local triviality).
 
 ### D2. the trivial bundle
 
 - **Chinese term:** trivial bundle
 - **Evidence:** PDF p.336; confidence `high`
 
-The most obvious vector bundle of rank n over X is the space R n × X with the map p(v, x) = x ; this is called the trivial bundle .
+The most obvious vector bundle of rank n over X is the space R n × X with the map p(v, x) = x; this is called the trivial bundle.
 
 
 ## Formulae and mathematical expressions

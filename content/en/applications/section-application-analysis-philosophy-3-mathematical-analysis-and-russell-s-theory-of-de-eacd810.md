@@ -25,8 +25,7 @@ objects:
 - exists
 - that word or phrase taken
 - by itself
-- whole sentences con-
-- taining the word or phrase
+- whole sentences containing the word or phrase
 - contextual
 - as a whole
 - kind
@@ -60,8 +59,7 @@ keywords:
 - exists
 - that word or phrase taken
 - by itself
-- whole sentences con-
-- taining the word or phrase
+- whole sentences containing the word or phrase
 - contextual
 - as a whole
 - kind
@@ -134,7 +132,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematical Analysis and Russell’s Theory of Descriptions：complete mathematical theory card
+# Mathematical Analysis and Russell’s Theory of Descriptions: complete mathematical theory card
 
 > 中文: **Mathematical Analysis and Russell’s Theory of Descriptions**
 
@@ -155,14 +153,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** the
 - **Evidence:** PDF p.956-957; confidence `medium`
 
-(Here “ ∼ ” represents “it is not the case that.”) This is logically equivalent to saying there is something such that a thing is both golden and a mountain if and only if it is identical with that thing: ∃ x ∀ y( Golden (y) & Mountain (y) ↔ y = x).
+(Here “ ∼ ” represents “it is not the case that.”) This is logically equivalent to saying there is something such that a thing is both golden and a mountain if and only if it is identical with that thing: ∃ x ∀ y(Golden (y) & Mountain (y) ↔ y = x).
 
 ### D2. the
 
 - **Chinese term:** the
 - **Evidence:** PDF p.956-957; confidence `medium`
 
-To say that the king of France is bald is, similarly, to say that there is something such that a thing is king of France if and only if it is identical with that thing, and that thing is bald: ∃ x( ∀ y( King-of-France (y) ↔ y = x) & Bald (x)).
+To say that the king of France is bald is, similarly, to say that there is something such that a thing is king of France if and only if it is identical with that thing, and that thing is bald: ∃ x(∀ y(King-of-France (y) ↔ y = x) & Bald (x)).
 
 ### D3. taining the word or phrase
 
@@ -174,13 +172,15 @@ The examples illustrate in miniature two lessons: first, that the logical form o
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.956 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \exists x(Golden(x) & Mountain(x)
-$$
+```
 
 - **Source transcription:** `∃x(Golden(x) & Mountain(x)`
 - **Context:** and no other such thing: the philosophy of mathematics, he created an instrument, his theory of descriptions, and a more general method, that of contextual definition, which his suc-
@@ -188,9 +188,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.956 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∼\exists y(Golden(y) & Mountain(y) & y \ne x)).
-$$
+```
 
 - **Source transcription:** `∼∃y(Golden(y) & Mountain(y) & y ≠x)).`
 - **Context:** exists. The examples illustrate in miniature two lessons: someone or something does not exist, one must assume ∃x∀y(Golden(y) & Mountain(y) ↔y = x). ∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -198,9 +200,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.956 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \exists x\forall y(Golden(y) & Mountain(y) ↔y = x).
-$$
+```
 
 - **Source transcription:** `∃x∀y(Golden(y) & Mountain(y) ↔y = x).`
 - **Context:** someone or something does not exist, one must assume & ∼∃y(Golden(y) & Mountain(y) & y ≠x)). ∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -208,9 +212,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.956 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∼\exists x\forall y(Golden(y) & Mountain(y) ↔y = x).
-$$
+```
 
 - **Source transcription:** `∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).`
 - **Context:** & ∼∃y(Golden(y) & Mountain(y) & y ≠x)). ∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -219,7 +225,7 @@ $$
 ### F5. equation-or-identity · PDF p.956 · `medium`
 
 $$
-\exists x(\forall y(King-of-France(y) ↔y = x) & Bald(x)).
+\exists x(\forall y(King-of-France(y) \leftrightarrow y = x) \land Bald(x)).
 $$
 
 - **Source transcription:** `∃x(∀y(King-of-France(y) ↔y = x) & Bald(x)).`
@@ -248,9 +254,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.957 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x) -f(x)
-$$
+```
 
 - **Source transcription:** `x) -f(x)`
 - **Context:** change f(x + dx) -f(x) in the value when the argu-
@@ -268,9 +276,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.957 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =(x + dx)^{2} -x^{2}
-$$
+```
 
 - **Source transcription:** `=(x + dx)2 -x2`
 - **Context:** in other circumstances. Thus the derivative of the function f(x) = x2was computed as follows: df(x) =f(x + dx) -f(x)
@@ -288,9 +298,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.957 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2x + dx = 2x.
-$$
+```
 
 - **Source transcription:** `= 2x + dx = 2x.`
 - **Context:** dx =2x dx + (dx)2 Here dx is treated as nonzero at the next-to-last step,

@@ -18,8 +18,7 @@ summary_en: Within “The Atiyah-Singer Index Theorem,” this section organizes
   detected in the book.
 intuition: ''
 objects:
-- polyno-
-- mial
+- polynomial
 - either
 - or
 - square-integrable
@@ -51,8 +50,7 @@ keywords:
 - V.2 §3
 - 阿蒂亚–辛格指标定理
 - The Atiyah-Singer Index Theorem
-- polyno-
-- mial
+- polynomial
 - either
 - or
 - square-integrable
@@ -126,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# An Example：complete mathematical theory card
+# An Example: complete mathematical theory card
 
 > 中文: **An Example**
 
@@ -147,19 +145,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** square-integrable
 - **Evidence:** PDF p.705-706; confidence `medium`
 
-Let us also agree to consider only solutions f of the equation or its adjoint that are square-integrable , which means that | f(x) | 2 d x < ∞ .
+Let us also agree to consider only solutions f of the equation or its adjoint that are square-integrable, which means that | f(x) | 2 d x < ∞.
 
 ### D2. Bott invariant
 
 - **Chinese term:** Bott invariant
 - **Evidence:** PDF p.705-706; confidence `medium`
 
-Furthermore, Bott’s theorem asserts that, provided that k ⩾ n , one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
+Furthermore, Bott’s theorem asserts that, provided that k ⩾ n, one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.705 · `high`
 
@@ -184,7 +182,7 @@ $$
 ### F3. inequality · PDF p.705 · `high`
 
 $$
-|f(x)|^{2}dx < \infty .
+|f(x)|^{2}dx < \infty.
 $$
 
 - **Source transcription:** `|f(x)|2dx < ∞.`
@@ -263,9 +261,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.706 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S^{2 n - 1} \to
-$$
+```
 
 - **Source transcription:** `S2n-1→`
 - **Context:** S2n-1→GLk(C). Furthermore, Bott’s theorem asserts
@@ -273,9 +273,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.706 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n = k =
-$$
+```
 
 - **Source transcription:** `n = k =`
 - **Context:** n = k = 1, where we are dealing with maps from the
@@ -294,15 +296,15 @@ A remarkable theorem of Bott provides the answer.
 
 ### T3. Theorem · PDF p.705-706 · `high`
 
-The Bott periodicity theorem associates an integer, which we shall call the Bott invariant , with each map V.2.
+The Bott periodicity theorem associates an integer, which we shall call the Bott invariant, with each map V.2.
 
 ### T4. Theorem · PDF p.705-706 · `high`
 
-The Atiyah-Singer Index Theorem S 2 n - 1 → GL k ( C ) .
+The Atiyah-Singer Index Theorem S 2 n - 1 → GL k (C).
 
 ### T5. Theorem · PDF p.705-706 · `high`
 
-Furthermore, Bott’s theorem asserts that, provided that k ⩾ n , one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
+Furthermore, Bott’s theorem asserts that, provided that k ⩾ n, one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
 
 ### T6. Theorem · PDF p.705-706 · `high`
 
@@ -310,7 +312,7 @@ The index theorem for equations of the type that we are considering in this sect
 
 ### T7. Formula / identity · PDF p.705-706 · `medium`
 
-For instance, in the case of the simple example (1) considered above, the symbol i ξ + x corresponds to the identity map from the unit circle in (x, ξ) -space to the unit circle in C .
+For instance, in the case of the simple example (1) considered above, the symbol i ξ + x corresponds to the identity map from the unit circle in (x, ξ) -space to the unit circle in C.
 
 ### T8. Theorem · PDF p.705-706 · `high`
 

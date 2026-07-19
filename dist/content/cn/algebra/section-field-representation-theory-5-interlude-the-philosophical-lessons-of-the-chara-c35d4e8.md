@@ -194,7 +194,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, the determinant of a matrix is a polynomial in the matrix coefficients, so the group SL n , which consists of all matrices in GL n with determinant 1, is such a group.
+> For example, the determinant of a matrix is a polynomial in the matrix coefficients, so the group SL n, which consists of all matrices in GL n with determinant 1, is such a group.
 
 ### D2. 复
 
@@ -205,23 +205,23 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> When we say that SL n ( R ) and SU n ( R ) are both “real forms” of SL n ( C ) , what is meant more precisely is that in both cases the group can be described as a subgroup of some group of real matrices that consists of all solutions to a set of polynomial equations, and that when the same set of equations is applied instead to the group of complex matrices the result is isomorphic to SL n ( C ) .
+> When we say that SL n (R) and SU n (R) are both “real forms” of SL n (C), what is meant more precisely is that in both cases the group can be described as a subgroup of some group of real matrices that consists of all solutions to a set of polynomial equations, and that when the same set of equations is applied instead to the group of complex matrices the result is isomorphic to SL n (C).
 
 ### D3. reductive
 
 - **英文术语:** reductive
 - **证据位置:** PDF p.452-453; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“reductive”： G( C ) has a compact real form。
+**中文结构化表述：** 当满足以下条件时，称该对象为“reductive”： G(C) has a compact real form。
 
 **原文严谨表述：**
 
-> An algebraic group is called reductive if G( C ) has a compact real form.
+> An algebraic group is called reductive if G(C) has a compact real form.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.452 · `medium`
 
@@ -352,7 +352,7 @@ $$
 
 **中文导读：** 这是“Interlude: The Philosophical Lessons of “The Character Table Is Square””条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The “philosophy” suggested by the theorem that the character table is square suggests that the representation theory should also admit such a decoupling: it should be built out of the representation theory of k ∗ , which is the analogue of the circle, and out of the combinatorial structure of G( k) ¯ (such as the finite groups W ).
+> The “philosophy” suggested by the theorem that the character table is square suggests that the representation theory should also admit such a decoupling: it should be built out of the representation theory of k ∗, which is the analogue of the circle, and out of the combinatorial structure of G(k) ¯ (such as the finite groups W).
 
 
 ## 数学概念清单

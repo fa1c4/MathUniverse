@@ -309,7 +309,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In the categories of topological spaces and metric spaces, these “almostfinite” objects are known as compact spaces .
+> In the categories of topological spaces and metric spaces, these “almostfinite” objects are known as compact spaces.
 
 ### D2. Bolzano-Weierstrass 定理
 
@@ -320,18 +320,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This statement is known as the Bolzano-Weierstrass theorem .) To these assertions we can add a fourth (which, like the others, has a rather trivial analogue for finite sets).
+> (This statement is known as the Bolzano-Weierstrass theorem.) To these assertions we can add a fourth (which, like the others, has a rather trivial analogue for finite sets).
 
 ### D3. cover
 
 - **英文术语:** cover
 - **证据位置:** PDF p.190-192; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“cover”： V is a collection of open sets and the union of all these open sets contains X (in which case V is called an open cover of X ), then there must exist a finite subcollection V n 1 , V n 2 , . . . , V n k of sets in V that still covers X 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“cover”： V is a collection of open sets and the union of all these open sets contains X (in which case V is called an open cover of X), then there must exist a finite subcollection V n 1, V n 2,..., V n k of sets in V that still covers X 。
 
 **原文严谨表述：**
 
-> If V is a collection of open sets and the union of all these open sets contains X (in which case V is called an open cover of X ), then there must exist a finite subcollection V n 1 , V n 2 , . . . , V n k of sets in V that still covers X .
+> If V is a collection of open sets and the union of all these open sets contains X (in which case V is called an open cover of X), then there must exist a finite subcollection V n 1, V n 2,..., V n k of sets in V that still covers X.
 
 ### D4. compact
 
@@ -342,7 +342,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To oversimplify a little, we say that a topological space X is compact if one (and hence all) of the above four assertions holds for X .
+> To oversimplify a little, we say that a topological space X is compact if one (and hence all) of the above four assertions holds for X.
 
 ### D5. Tychonoff’s 定理
 
@@ -353,7 +353,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This last result is known as Tychonoff’s theorem .
+> This last result is known as Tychonoff’s theorem.
 
 ### D6. pactification
 
@@ -364,7 +364,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, one can often recover compactness by adding a few more points to the space: this process is known as compactification .
+> However, one can often recover compactness by adding a few more points to the space: this process is known as compactification.
 
 ### D7. plexity class
 
@@ -375,7 +375,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Computational Complexity Classes line by adding one point at each end: we call the added points +∞ and -∞ .
+> Computational Complexity Classes line by adding one point at each end: we call the added points +∞ and -∞.
 
 ### D8. extended real 直线
 
@@ -386,12 +386,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The resulting object, known as the extended real line [ -∞ , +∞ ] , can be given a topology in a natural way, which basically defines what it means to converge to +∞ or to -∞ .
+> The resulting object, known as the extended real line [-∞, +∞], can be given a topology in a natural way, which basically defines what it means to converge to +∞ or to -∞.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.191 · `high`
 
@@ -486,7 +486,7 @@ $$
 ### F10. mathematical-expression · PDF p.192 · `high`
 
 $$
-[-\infty , +\infty ]
+[-\infty, +\infty ]
 $$
 
 - **原始转写:** `[-∞, +∞]`
@@ -496,11 +496,11 @@ $$
 ### F11. mathematical-expression · PDF p.192 · `medium`
 
 $$
-\mathbb{Z}/2\mathbb{Z},\mathbb{Z}/3\mathbb{Z},\mathbb{Z}/4\mathbb{Z}, . . .
+\mathbb{Z}/2\mathbb{Z},\mathbb{Z}/3\mathbb{Z},\mathbb{Z}/4\mathbb{Z},...
 $$
 
-- **原始转写:** `Z/2Z, Z/3Z, Z/4Z, . . .`
-- **英文上下文:** ble to compactify the sequence Z/2Z, Z/3Z, Z/4Z, . . . of
+- **原始转写:** `Z/2Z, Z/3Z, Z/4Z,...`
+- **英文上下文:** ble to compactify the sequence Z/2Z, Z/3Z, Z/4Z,... of
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F12. equation-or-identity · PDF p.192 · `high`
@@ -516,7 +516,7 @@ $$
 ### F13. mathematical-expression · PDF p.192 · `high`
 
 $$
-(x/(1 +_{2} x^{2}), x^{2}/(1 + x^{2})), then
+(x/(1 +_{2} x^{2}), x^{2}/(1 + x^{2})), \text{then}
 $$
 
 - **原始转写:** `(x/(1 +2 x2), x2/(1 + x2)), then`
@@ -525,9 +525,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.192 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (0, 1
-$$
+```
 
 - **原始转写:** `(0, 1`
 - **英文上下文:** gle point removed. (For example, if one maps the real analysis, and algebra. 2), with III.10
@@ -540,13 +542,13 @@ $$
 
 **中文导读：** 这是“紧致性与紧化”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This fact is sometimes known as the infinite pigeonhole principle .) The first statement—that all functions on a finite set are bounded—can be viewed as a very simple example of a local-to-global principle .
+> (This fact is sometimes known as the infinite pigeonhole principle.) The first statement—that all functions on a finite set are bounded—can be viewed as a very simple example of a local-to-global principle.
 
 ### T2. 理论陈述 · PDF p.190-192 · `medium`
 
 **中文导读：** 这是“紧致性与紧化”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The hypothesis is an assertion of “local” boundedness: it asserts that | f(x) | is bounded for each point x ∈ X separately, but with a bound that may depend on x .
+> The hypothesis is an assertion of “local” boundedness: it asserts that | f(x) | is bounded for each point x ∈ X separately, but with a bound that may depend on x.
 
 ### T3. 理论陈述 · PDF p.190-192 · `medium`
 
@@ -558,19 +560,19 @@ $$
 
 **中文导读：** 这是“紧致性与紧化”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This statement is known as the Bolzano-Weierstrass theorem .) To these assertions we can add a fourth (which, like the others, has a rather trivial analogue for finite sets).
+> (This statement is known as the Bolzano-Weierstrass theorem.) To these assertions we can add a fourth (which, like the others, has a rather trivial analogue for finite sets).
 
 ### T5. 定理 · PDF p.190-192 · `high`
 
 **中文导读：** 这是“紧致性与紧化”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Heine-Borel theorem asserts that when X is a subset of a Euclidean space R n , the above statements are all true when X is topologically closed and bounded, and all false otherwise.
+> The Heine-Borel theorem asserts that when X is a subset of a Euclidean space R n, the above statements are all true when X is topologically closed and bounded, and all false otherwise.
 
 ### T6. 定理 · PDF p.190-192 · `high`
 
 **中文导读：** 这是“紧致性与紧化”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This last result is known as Tychonoff’s theorem .
+> This last result is known as Tychonoff’s theorem.
 
 
 ## 数学概念清单

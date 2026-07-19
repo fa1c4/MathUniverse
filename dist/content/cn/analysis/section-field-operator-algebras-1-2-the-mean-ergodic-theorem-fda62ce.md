@@ -153,12 +153,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf )(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
+> The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf)(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.535 · `medium`
 
@@ -186,18 +186,18 @@ $$
 (Uf )(y) = f(\phi ^{- 1} (y)),
 $$
 
-- **原始转写:** `(Uf )(y) = f(φ-1(y)),`
+- **原始转写:** `(Uf)(y) = f(φ-1(y)),`
 - **英文上下文:** the circle. The rearrangement rule gives rise to a unitary operator U on H by means of the formula where φ is the function describing the rearrangement. Von Neumann’s ergodic theorem asserts that if no non-
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.535 · `medium`
 
 $$
-00100110010110100100 \cdot \cdot \cdot .
+00100110010110100100 \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `00100110010110100100 · · · .`
-- **英文上下文:** or not there is a piece on the square. This produces a succession of readings R1, R2, R3, . . . like this: We might expect that over time, the average number of positive readings Rj = 1 will converge to the num-
+- **原始转写:** `00100110010110100100 · · ·.`
+- **英文上下文:** or not there is a piece on the square. This produces a succession of readings R1, R2, R3,... like this: We might expect that over time, the average number of positive readings Rj = 1 will converge to the num-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F5. equation-or-identity · PDF p.535 · `high`
@@ -243,13 +243,13 @@ $$
 
 **中文导读：** 这是“The Mean Ergodic Theorem”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf )(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
+> The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf)(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
 
 ### T3. 定理 · PDF p.535-536 · `high`
 
 **中文导读：** 这是“The Mean Ergodic Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Von Neumann’s ergodic theorem asserts that if no nonconstant function in H is fixed by U (this is one way of saying that the rearrangement rule is “sufficiently complicated”), then, for every function f ∈ H , the limit n ∑ U j f lim n n →∞ j = 1 exists and is equal to the constant function whose value everywhere is the average value of f .
+> Von Neumann’s ergodic theorem asserts that if no nonconstant function in H is fixed by U (this is one way of saying that the rearrangement rule is “sufficiently complicated”), then, for every function f ∈ H, the limit n ∑ U j f lim n n →∞ j = 1 exists and is equal to the constant function whose value everywhere is the average value of f.
 
 ### T4. 定理 · PDF p.535-536 · `high`
 
@@ -261,7 +261,7 @@ $$
 
 **中文导读：** 这是“The Mean Ergodic Theorem”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This in turn ( 1 /n) is easily proved using the formula for the sum of a geon j = 1 z j = z( 1 - z n )/( 1 - z) .
+> This in turn (1 /n) is easily proved using the formula for the sum of a geon j = 1 z j = z(1 - z n)/(1 - z).
 
 
 ## 数学概念清单

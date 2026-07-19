@@ -238,7 +238,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is easy to see that the graph of any map in the plane can be drawn in such a way that no two edges cross each other: such graphs are called planar .
+> It is easy to see that the graph of any map in the plane can be drawn in such a way that no two edges cross each other: such graphs are called planar.
 
 ### D2. proper
 
@@ -249,7 +249,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If no two vertices that are joined by an edge have the same color, then we say that the coloring is proper .
+> If no two vertices that are joined by an edge have the same color, then we say that the coloring is proper.
 
 ### D3. 该
 
@@ -276,13 +276,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.720 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 V -E + F =
-$$
+```
 
 - **原始转写:** `V -E + F =`
 - **英文上下文:** euler’s formula [I.4 §2.2] says that V -E + F = 2 for

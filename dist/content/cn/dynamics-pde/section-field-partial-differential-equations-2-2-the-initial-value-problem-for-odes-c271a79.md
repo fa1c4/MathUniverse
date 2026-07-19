@@ -150,18 +150,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Otherwise, we say that the IVP (28) is characteristic .
+> Otherwise, we say that the IVP (28) is characteristic.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x, u) =
-$$
+```
 
 - **原始转写:** `f (x, u) =`
 - **英文上下文:** lytic, as is certainly the case for our function f (x, u) =
@@ -169,9 +171,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.487 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{3} -u + 1 +
-$$
+```
 
 - **原始转写:** `u3-u + 1 +`
 - **英文上下文:** u3-u + 1 + sin x, then there will be some neighbor-
@@ -199,9 +203,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x -x_{0})\partial _{x}u =
-$$
+```
 
 - **原始转写:** `(x -x0)∂xu =`
 - **英文上下文:** down in the case of the scalar equation (x -x0)∂xu =
@@ -229,9 +235,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x_{0}) =
-$$
+```
 
 - **原始转写:** `u(x0) =`
 - **英文上下文:** determine ∂xu(x0) from the initial condition u(x0) =
@@ -239,9 +247,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{0})\partial _{x}u = f(x, u)
-$$
+```
 
 - **原始转写:** `u0)∂xu = f(x, u)`
 - **英文上下文:** u0)∂xu = f(x, u). An obvious condition that allows us
@@ -350,10 +360,10 @@ $$
 ### F20. inequality · PDF p.487 · `high`
 
 $$
-u(x) == u(x_{0}^{k \ge 0}) + \partial _{x}u(x_{0})(x_{x} -(xx_{0 0})(x) -x_{0})_{2} + \cdot \cdot \cdot .
+u(x) == u(x_{0}^{k \ge 0}) + \partial _{x}u(x_{0})(x_{x} -(xx_{0 0})(x) -x_{0})_{2} + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `u(x) == u(xk⩾00) + ∂xu(x0)(xx -(xx00)(x) -x0)2 + · · · .`
+- **原始转写:** `u(x) == u(xk⩾00) + ∂xu(x0)(xx -(xx00)(x) -x0)2 + · · ·.`
 - **英文上下文:** k!∂k xu(x0)(x -x0)k 2!∂2 IV.
 - **转写说明:** clean mathematical typography
 
@@ -469,12 +479,14 @@ $$
 
 ### F32. equation-or-identity · PDF p.488 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 k -1 =
-$$
+```
 
 - **原始转写:** `k -1 =`
-- **英文上下文:** Γ , and since k -1 = 0 we must specify the restriction
+- **英文上下文:** Γ, and since k -1 = 0 we must specify the restriction
 - **转写说明:** expression appears truncated
 
 ### F33. mathematical-expression · PDF p.488 · `high`
@@ -504,7 +516,7 @@ $$
 
 **中文导读：** 这是“The Initial Value Problem for ODEs”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Therefore, one can in principle determine u(x) with the help of the Taylor series ∑ k ! ∂ k x u(x 0 )(x - x 0 ) k u(x) = k ⩾ 0 = u(x 0 ) + ∂ x u(x 0 )(x - x 0 ) + 1 x (x 0 )(x - x 0 ) 2 + · · · .
+> Therefore, one can in principle determine u(x) with the help of the Taylor series ∑ k! ∂ k x u(x 0)(x - x 0) k u(x) = k ⩾ 0 = u(x 0) + ∂ x u(x 0)(x - x 0) + 1 x (x 0)(x - x 0) 2 + · · ·.
 
 ### T2. 理论陈述 · PDF p.487-488 · `medium`
 
@@ -516,13 +528,13 @@ $$
 
 **中文导读：** 这是“The Initial Value Problem for ODEs”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is, however, a very important theorem, called the Cauchy-Kovalevskaya theorem , which asserts that if the function f is real analytic, as is certainly the case for our function f (x, u) = u 3 - u + 1 + sin x , then there will be some neighborhood J of x 0 where the Taylor series converges to a real-analytic solution u of the equation.
+> There is, however, a very important theorem, called the Cauchy-Kovalevskaya theorem, which asserts that if the function f is real analytic, as is certainly the case for our function f (x, u) = u 3 - u + 1 + sin x, then there will be some neighborhood J of x 0 where the Taylor series converges to a real-analytic solution u of the equation.
 
 ### T4. 定理 · PDF p.487-488 · `high`
 
 **中文导读：** 这是“The Initial Value Problem for ODEs”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If both a and f are also real analytic, the Cauchy-Kovalevskaya theorem applies again and we obtain a unique, real-analytic solution of (28) in a small neighborhood of x 0 .
+> If both a and f are also real analytic, the Cauchy-Kovalevskaya theorem applies again and we obtain a unique, real-analytic solution of (28) in a small neighborhood of x 0.
 
 ### T5. 定理 · PDF p.487-488 · `high`
 
@@ -534,7 +546,7 @@ $$
 
 **中文导读：** 这是“The Initial Value Problem for ODEs”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The proof of the theorem is based on the Picard iteration method .
+> The proof of the theorem is based on the Picard iteration method.
 
 ### T7. 公式性陈述 · PDF p.487-488 · `medium`
 

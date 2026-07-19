@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.675 / book p.652
 
-> A martingale is a stochastic pro- The stochastic integral term is defined formally in cess (Mt)t⩾0 with the property that, whenever s ⩽t, terms of one-dimensional stochastic integrals in the the expected value of Mt, conditional on the values of obvious way: Mr for all r ⩽s, is just Ms. t d t ∂f Brownian motion is a particularly simple kind of mar- ∇f(Bs) · dBs = (Bs) dBjs . tingale, but martingales are much more general because 0 j=1 0 ∂xj Mt -Ms is not independent of the values of Mr with Since stochastic…
+> A martingale is a stochastic pro- The stochastic integral term is defined formally in cess (Mt)t⩾0 with the property that, whenever s ⩽t, terms of one-dimensional stochastic integrals in the the expected value of Mt, conditional on the values of obvious way: Mr for all r ⩽s, is just Ms. t d t ∂f Brownian motion is a particularly simple kind of mar- ∇f(Bs) · dBs = (Bs) dBjs. tingale, but martingales are much more general because 0 j=1 0 ∂xj Mt -Ms is not independent of the values of Mr with Since stochastic…
 
 ## Linked knowledge cards
 

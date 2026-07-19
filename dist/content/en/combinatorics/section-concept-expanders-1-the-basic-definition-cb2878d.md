@@ -126,7 +126,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Basic Definition：complete mathematical theory card
+# The Basic Definition: complete mathematical theory card
 
 > 中文: **The Basic Definition**
 
@@ -147,7 +147,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** expander
 - **Evidence:** PDF p.219-220; confidence `medium`
 
-More precisely, we say that a graph with n vertices is a c -expander if for every m ⩽ 1 2 n and every set S of m vertices there are at least cm edges between S and the complement of S .
+More precisely, we say that a graph with n vertices is a c -expander if for every m ⩽ 1 2 n and every set S of m vertices there are at least cm edges between S and the complement of S.
 
 ### D2. regular of degree
 
@@ -166,7 +166,7 @@ As this comment suggests, we are usually interested not in single graphs but in 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.219 · `high`
 

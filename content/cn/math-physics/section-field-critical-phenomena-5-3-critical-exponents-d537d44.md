@@ -132,17 +132,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For T > T c , the magnetic susceptibil- T < T c ity , denoted χ(T) , is defined to be the rate of change of T = T c M(h, T) with respect to h , at h = 0.
+> For T > T c, the magnetic susceptibil- T < T c ity, denoted χ(T), is defined to be the rate of change of T = T c M(h, T) with respect to h, at h = 0.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.691 · `high`
 
 $$
-\chi (T) ∼C(T -T_{c})^{- \gamma} ,
+\chi (T) ∼C(T -T_{c})^{- \gamma},
 $$
 
 - **原始转写:** `χ(T) ∼C(T -Tc)-γ,`
@@ -162,7 +162,7 @@ $$
 ### F3. mathematical-expression · PDF p.691 · `high`
 
 $$
-M(h, T_{c}) ∼Ch^{1 /\delta} ,
+M(h, T_{c}) ∼Ch^{1 /\delta},
 $$
 
 - **原始转写:** `M(h, Tc) ∼Ch1/δ,`

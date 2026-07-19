@@ -171,7 +171,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Warmup: The Moduli Space of Lines in the Plane：complete mathematical theory card
+# Warmup: The Moduli Space of Lines in the Plane: complete mathematical theory card
 
 > 中文: **Warmup: The Moduli Space of Lines in the Plane**
 
@@ -206,12 +206,12 @@ What is important about this is that we already know what it means for two point
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.431-432; confidence `medium`
 
-Put more abstractly, we have an intuitive notion of what it means for a collection of lines through the origin to depend continuously on some parameters, and this notion is captured precisely by the geometry of RP 1 : for instance, if you tell me you have a continuous 37-parameter family of lines in R 2 , this is the same as saying that you have a continuous map from R 37 to RP 1 , which sends a point v ∈ R 37 to a line L(v) ∈ RP 1 .
+Put more abstractly, we have an intuitive notion of what it means for a collection of lines through the origin to depend continuously on some parameters, and this notion is captured precisely by the geometry of RP 1 : for instance, if you tell me you have a continuous 37-parameter family of lines in R 2, this is the same as saying that you have a continuous map from R 37 to RP 1, which sends a point v ∈ R 37 to a line L(v) ∈ RP 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.432 · `high`
 
@@ -225,9 +225,11 @@ $$
 
 ### F2. inequality · PDF p.432 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta < \pi
-$$
+```
 
 - **Source transcription:** `⩽θ < π`
 - **Context:** of θ are those for which 0 ⩽θ < π, and that for every
@@ -235,9 +237,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.432 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, \pi ).
-$$
+```
 
 - **Source transcription:** `[0, π).`
 - **Context:** correspondence with the half-open interval [0, π).
@@ -265,9 +269,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.432 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, \pi )
-$$
+```
 
 - **Source transcription:** `[0, π)`
 - **Context:** interval [0, π) so that π becomes close to 0.

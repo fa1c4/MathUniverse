@@ -94,7 +94,7 @@ relations:
 
 ### PDF p.596 / book p.573
 
-> Thus, the of graphs are highly “concentrated.” A striking examexpected number of cliques with this property is ple that illustrates what this means is the fact that, for any fixed value of p and for most values of n, almost n k 21-( 2). all graphs G(n, p) have the same clique number.
+> Thus, the of graphs are highly “concentrated.” A striking examexpected number of cliques with this property is ple that illustrates what this means is the fact that, for any fixed value of p and for most values of n, almost n k 21-(2). all graphs G(n, p) have the same clique number.
 
 ## 关联知识卡
 

@@ -150,7 +150,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Eigenvalues and Eigenvectors：complete mathematical theory card
+# Eigenvalues and Eigenvectors: complete mathematical theory card
 
 > 中文: **Eigenvalues and Eigenvectors**
 
@@ -171,12 +171,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** eigenvalue
 - **Evidence:** PDF p.53; confidence `high`
 
-The scalar in question is called the eigenvalue corresponding to v .
+The scalar in question is called the eigenvalue corresponding to v.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.53 · `high`
 
@@ -201,7 +201,7 @@ $$
 ### F3. equation-or-identity · PDF p.53 · `high`
 
 $$
-f(x) = e^{x}, then f^{′}(x) = f(x)
+f(x) = e^{x}, \text{then} f^{\\text{prime}}(x) = f(x)
 $$
 
 - **Source transcription:** `f(x) = ex, then f′(x) = f(x)`
@@ -211,7 +211,7 @@ $$
 ### F4. equation-or-identity · PDF p.53 · `high`
 
 $$
-f^{′}(x) = f(x)
+f^{\\text{prime}}(x) = f(x)
 $$
 
 - **Source transcription:** `f′(x) = f(x)`
@@ -220,9 +220,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.53 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g(x) =
-$$
+```
 
 - **Source transcription:** `g(x) =`
 - **Context:** tor with eigenvalue 1. More generally, if g(x) = eλx,
@@ -231,7 +233,7 @@ $$
 ### F6. equation-or-identity · PDF p.53 · `high`
 
 $$
-g^{′}(x) = \lambda e^{\lambda x} = \lambda g(x), so g
+g^{\\text{prime}}(x) = \lambda e^{\lambda x} = \lambda g(x), so g
 $$
 
 - **Source transcription:** `g′(x) = λeλx= λg(x), so g`

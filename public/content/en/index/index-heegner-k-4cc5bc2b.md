@@ -127,11 +127,11 @@ relations:
 
 ### PDF p.278 / book p.255
 
-> Heegner in 1952. √ Now suppose that we have an objective function The fact that h(Q( -163)) = 1 is closely related to of more than one variable, such as, for example, the some remarkable facts.
+> Heegner in 1952. √ Now suppose that we have an objective function The fact that h(Q(-163)) = 1 is closely related to of more than one variable, such as, for example, the some remarkable facts.
 
 ### PDF p.347 / book p.324
 
-> However, Heegner’s proof was framed j(z) = e-2πiz + 744 + 196 884 e2πiz in somewhat unfamiliar language and was not under- + 21 493 760 e4πiz + 864 299 970 e6πiz + · · · . stood by the mathematicians of the time.
+> However, Heegner’s proof was framed j(z) = e-2πiz + 744 + 196 884 e2πiz in somewhat unfamiliar language and was not under- + 21 493 760 e4πiz + 864 299 970 e6πiz + · · ·. stood by the mathematicians of the time.
 
 ### PDF p.364 / book p.341
 

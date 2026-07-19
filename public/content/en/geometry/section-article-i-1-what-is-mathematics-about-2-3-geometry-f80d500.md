@@ -163,7 +163,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Geometry：complete mathematical theory card
+# Geometry: complete mathematical theory card
 
 > 中文: **几何**
 
@@ -196,7 +196,7 @@ A differential topologist asks for the deformations to be “smooth” (which me
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.28 · `medium`
 
@@ -234,7 +234,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 27
-> A central object of study is the manifold , which is discussed in [I.3 §6.9]. Manifolds are higher-dimensional generalizations of shapes like the surface of a sphere: a
+> A central object of study is the manifold, which is discussed in [I.3 §6.9]. Manifolds are higher-dimensional generalizations of shapes like the surface of a sphere: a
 
 ### R3. Ricci Flow (III.78)
 

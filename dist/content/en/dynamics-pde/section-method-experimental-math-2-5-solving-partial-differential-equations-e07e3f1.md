@@ -121,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Solving Partial Differential Equations：complete mathematical theory card
+# Solving Partial Differential Equations: complete mathematical theory card
 
 > 中文: **Solving Partial Differential Equations**
 
@@ -141,12 +141,12 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.1017 · `high`
 
 $$
-(1 -=\alpha x y(\beta - +\alpha ^{′} \beta y)_{′}y)\partial u(x, y)\partial u(x, y)\partial x
+(1 -=\alpha x y(\beta - +\alpha ^{\\text{prime}} \beta y)_{\\text{prime}}y)\partial u(x, y)\partial u(x, y)\partial x
 $$
 
 - **Source transcription:** `(1 -=αx y(β - +α′ βy)′y)∂u(x, y)∂u(x, y)∂x`
@@ -156,7 +156,7 @@ $$
 ### F2. mathematical-expression · PDF p.1017 · `high`
 
 $$
-\partial y + (\gamma + (\beta ^{′}+ \gamma ^{′})y)u(x, y)
+\partial y + (\gamma + (\beta ^{\\text{prime}}+ \gamma ^{\\text{prime}})y)u(x, y)
 $$
 
 - **Source transcription:** `∂y+ (γ + (β′+ γ′)y)u(x, y)`
@@ -186,7 +186,7 @@ $$
 ### F5. equation-or-identity · PDF p.1017 · `high`
 
 $$
-u(x, y)=(1 + (\beta ^{′}/\beta )y(1 -(1 -\alpha x)^{- \beta /\alpha} ))^{1 + \gamma ′ /\beta ′}
+u(x, y)=(1 + (\beta ^{\\text{prime}}/\beta )y(1 -(1 -\alpha x)^{- \beta /\alpha} ))^{1 + \gamma \\text{prime} /\beta \\text{prime} }
 $$
 
 - **Source transcription:** `u(x, y)=(1 + (β′/β)y(1 -(1 -αx)-β/α))1+γ′/β′`

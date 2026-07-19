@@ -186,7 +186,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Surfaces such as spheres are said to be positively curved , ones with a saddle-like shape are negatively curved , and ones like a piece of wallpaper are flat .
+> Surfaces such as spheres are said to be positively curved, ones with a saddle-like shape are negatively curved, and ones like a piece of wallpaper are flat.
 
 
 ## 完整公式与数学表达式

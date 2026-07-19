@@ -21,8 +21,7 @@ objects:
 - Elements
 - Arithmetica
 - geometrical
-- geomet-
-- rical
+- geometrical
 - six
 - sides
 - measured
@@ -54,8 +53,7 @@ keywords:
 - Elements
 - Arithmetica
 - geometrical
-- geomet-
-- rical
+- geometrical
 - six
 - sides
 - measured
@@ -143,7 +141,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algebra before There Was Algebra: From Old Babylon to the Hellenistic Era：complete mathematical theory card
+# Algebra before There Was Algebra: From Old Babylon to the Hellenistic Era: complete mathematical theory card
 
 > 中文: **Algebra before There Was Algebra: From Old Babylon to the Hellenistic Era**
 
@@ -163,7 +161,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.119 · `high`
 
@@ -177,9 +175,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.119 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{60} 3
-$$
+```
 
 - **Source transcription:** `60= 3`
 - **Context:** 60= 3
@@ -187,9 +187,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.119 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (2a + b)b + a^{2} =
-$$
+```
 
 - **Source transcription:** `(2a + b)b + a2=`
 - **Context:** square” and to the algebraic equation (2a + b)b + a2=
@@ -218,7 +220,7 @@ $$
 ### F6. equation-or-identity · PDF p.120 · `high`
 
 $$
-(x+1)^{2}-(2x+1) = x^{2} and (2x+1)^{2}-(4x+1) = 4x^{2}
+(x+1)^{2}-(2x+1) = x^{2} \text{and} (2x+1)^{2}-(4x+1) = 4x^{2}
 $$
 
 - **Source transcription:** `(x+1)2-(2x+1) = x2and (2x+1)2-(4x+1) = 4x2`
@@ -237,9 +239,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.120 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 7x =
-$$
+```
 
 - **Source transcription:** `x2+ 7x =`
 - **Context:** to be a square as well. Arbitrarily setting 16x2+ 7x =
@@ -286,7 +290,7 @@ The Development of Abstract Algebra C B D A M K L H F E G Figure 1 The sixth pro
 - **Graph node:** `history-geometry`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 119
-> ics in around 300 b.c.e. in his magisterial, geometrical treatise, the Elements . (See geometry [II.2] for a further discussion of this work.) There, building on explicit
+> ics in around 300 b.c.e. in his magisterial, geometrical treatise, the Elements. (See geometry [II.2] for a further discussion of this work.) There, building on explicit
 
 
 ## Verification boundary

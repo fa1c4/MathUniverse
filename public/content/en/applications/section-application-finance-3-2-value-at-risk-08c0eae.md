@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - Value-at-Risk
 - joint
-- capital asset pric-
-- ing model
+- capital asset pricing model
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -46,8 +45,7 @@ keywords:
 - 货币与金融数学
 - The Mathematics of Money
 - joint
-- capital asset pric-
-- ing model
+- capital asset pricing model
 source_synopsis_en: ''
 outline: []
 parent: section-application-finance-3-risk-management-ecb8c7a
@@ -111,7 +109,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Value-at-Risk：complete mathematical theory card
+# Value-at-Risk: complete mathematical theory card
 
 > 中文: **Value-at-Risk**
 

@@ -149,7 +149,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# What Does an Algorithm Compute?：complete mathematical theory card
+# What Does an Algorithm Compute?: complete mathematical theory card
 
 > 中文: **What Does an Algorithm Compute?**
 
@@ -170,42 +170,42 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 有限
 - **Evidence:** PDF p.600-601; confidence `medium`
 
-To be precise, we consider the set of all finite sequences of 0s and 1s, and we call this set I .
+To be precise, we consider the set of all finite sequences of 0s and 1s, and we call this set I.
 
 ### D2. computes
 
 - **Chinese term:** computes
 - **Evidence:** PDF p.600-601; confidence `medium`
 
-If M is the Turing machine and f M is the corresponding function, then we say that M computes f M .
+If M is the Turing machine and f M is the corresponding function, then we say that M computes f M.
 
 ### D3. computable
 
 - **Chinese term:** computable
 - **Evidence:** PDF p.600-601; confidence `medium`
 
-We say that f is computable if this is possible: that is, if there exists a Turing machine M such that the corresponding function f M is equal to f .
+We say that f is computable if this is possible: that is, if there exists a Turing machine M such that the corresponding function f M is equal to f.
 
 ### D4. instance
 
 - **Chinese term:** instance
 - **Evidence:** PDF p.600-601; confidence `high`
 
-We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I , we say that y is a valid solution of problem instance x if xRy .
+We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I, we say that y is a valid solution of problem instance x if xRy.
 
 ### D5. Definition 5
 
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.600-601; confidence `high`
 
-(This notation means that x is related to y in the way specified by R ; another common notation for the same thing is (x, y) ∈ R .) For example, we might let x and y be binary expansions of positive integers N and K , respectively, and say that xRy if and only if N is a composite number and K is a nontrivial factor of N .
+(This notation means that x is related to y in the way specified by R; another common notation for the same thing is (x, y) ∈ R.) For example, we might let x and y be binary expansions of positive integers N and K, respectively, and say that xRy if and only if N is a composite number and K is a nontrivial factor of N.
 
 ### D6. computes
 
 - **Chinese term:** computes
 - **Evidence:** PDF p.600-601; confidence `medium`
 
-Informally, this search problem would be, “Find a nontrivial factor of N .” If M is an algorithm that computes a certain function f M : I → I , then we say that M solves the search problem R if f M (x) is a valid solution of x for every problem instance x that has a solution.
+Informally, this search problem would be, “Find a nontrivial factor of N.” If M is an algorithm that computes a certain function f M : I → I, then we say that M solves the search problem R if f M (x) is a valid solution of x for every problem instance x that has a solution.
 
 ### D7. Definition 7
 
@@ -233,19 +233,19 @@ So if the problem is to determine primality, then S would consist of all binary 
 - **Chinese term:** Definition 10
 - **Evidence:** PDF p.600-601; confidence `medium`
 
-When do we say that a machine M solves the decision problem S ?
+When do we say that a machine M solves the decision problem S?
 
 ### D11. solves the problem
 
 - **Chinese term:** solves 问题
 - **Evidence:** PDF p.600-601; confidence `medium`
 
-That is, we say that M solves the problem S if the associated function f M is a function from I to the set { 0 , 1 } such that f M (x) = 1 whenever x ∈ S and f M (x) = 0 otherwise.
+That is, we say that M solves the problem S if the associated function f M is a function from I to the set {0, 1} such that f M (x) = 1 whenever x ∈ S and f M (x) = 0 otherwise.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.600 · `high`
 
@@ -300,7 +300,7 @@ $$
 ### F6. equation-or-identity · PDF p.601 · `high`
 
 $$
-f_{M} (x) = 1 whenever x \in S and f_{M} (x) = 0
+f_{M} (x) = 1 \text{\text{whenever}} x \in S \text{and} f_{M} (x) = 0
 $$
 
 - **Source transcription:** `fM(x) = 1 whenever x ∈S and fM(x) = 0`
@@ -329,7 +329,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 600
-> this solution might not be unique. We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I , we say that y is a valid solu-
+> this solution might not be unique. We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I, we say that y is a valid solu-
 
 ### R2. The Insolubility of the Halting Problem (V.20)
 

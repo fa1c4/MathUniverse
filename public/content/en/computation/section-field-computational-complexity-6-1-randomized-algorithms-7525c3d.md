@@ -145,7 +145,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Randomized Algorithms：complete mathematical theory card
+# Randomized Algorithms: complete mathematical theory card
 
 > 中文: **Randomized Algorithms**
 
@@ -165,7 +165,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.618 · `high`
 
@@ -189,9 +189,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.618 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{4}^{k},
-$$
+```
 
 - **Source transcription:** `4)k,`
 - **Context:** As we mentioned earlier, a deterministic polynomialto detect it for any of the k numbers is at most (1 time algorithm was recently discovered for primality which is very small indeed for even modestly large val-
@@ -209,9 +211,11 @@ $$
 
 ### F5. probability · PDF p.618 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M(x) =
-$$
+```
 
 - **Source transcription:** `M(x) =`
 - **Context:** “The probability that M(x) = 1 is p.” The actual value
@@ -274,7 +278,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-field-computational-number-theory-2-distinguishing-prime-numbers-from-composite-numb-82596da`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 618
-> ues of k . Details of how the test works can be found in computational number theory [IV.3 §2]. It is not hard to give a rigorous definition of a ran-
+> ues of k. Details of how the test works can be found in computational number theory [IV.3 §2]. It is not hard to give a rigorous definition of a ran-
 
 
 ## Verification boundary

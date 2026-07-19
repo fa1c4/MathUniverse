@@ -187,7 +187,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (21) These are known as the vacuum equations .
+> (21) These are known as the vacuum equations.
 
 ### D2. 曲率
 
@@ -198,18 +198,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The part of the curvature tensor R μνλρ that is not forced to vanish from (21) is known as the Weyl curvature .
+> The part of the curvature tensor R μνλρ that is not forced to vanish from (21) is known as the Weyl curvature.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.511 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R_{\mu \nu \lambda \rho} = g_{\mu \sigma} (\partial _{\rho}Γ^{\sigma}
-$$
+```
 
 - **原始转写:** `Rμνλρ = gμσ (∂ρΓσ`
 - **英文上下文:** Rμνλρ dxμdxνdxλdxρ with components given by νρΓ σ νρ+ Γ τ
@@ -227,9 +229,11 @@ $$
 
 ### F3. definition · PDF p.511 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -_{\tau \rho}Γ \tau _{\tau \lambda} ).
-$$
+```
 
 - **原始转写:** `τρ-Γ ττλ).`
 - **英文上下文:** νλ-∂λΓ σ νλΓ σ One can also define the Ricci curvature Rμν dxμdxν,
@@ -238,7 +242,7 @@ $$
 ### F4. equation-or-identity · PDF p.511 · `high`
 
 $$
-R_{\mu \nu} = g^{\lambda \rho} R_{\mu \nu \lambda \rho} ,
+R_{\mu \nu} = g^{\lambda \rho} R_{\mu \nu \lambda \rho},
 $$
 
 - **原始转写:** `Rμν = gλρRμνλρ,`
@@ -248,7 +252,7 @@ $$
 ### F5. equation-or-identity · PDF p.511 · `high`
 
 $$
-R = g^{\mu \nu} R_{\mu \nu} .
+R = g^{\mu \nu} R_{\mu \nu}.
 $$
 
 - **原始转写:** `R = gμνRμν.`
@@ -278,7 +282,7 @@ $$
 ### F8. mathematical-expression · PDF p.511 · `high`
 
 $$
-g_{ij} ∼(1 -2\phi /c^{2})\delta _{ij} .
+g_{ij} ∼(1 -2\phi /c^{2})\delta _{ij}.
 $$
 
 - **原始转写:** `gij ∼(1 -2φ/c2)δij.`
@@ -307,9 +311,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.512 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T_{\mu \nu} =
-$$
+```
 
 - **原始转写:** `Tμν =`
 - **英文上下文:** Tμν = 0. The equations then simplify to

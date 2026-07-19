@@ -112,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Vanilla versus Exotics：complete mathematical theory card
+# Vanilla versus Exotics: complete mathematical theory card
 
 > 中文: **Vanilla versus Exotics**
 
@@ -133,7 +133,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** vanilla option
 - **Evidence:** PDF p.937; confidence `medium`
 
-2.6 Vanilla versus Exotics Generally, a simple option to buy or sell an asset is known as a vanilla option , whereas a more complicated derivative is known as an exotic option .
+2.6 Vanilla versus Exotics Generally, a simple option to buy or sell an asset is known as a vanilla option, whereas a more complicated derivative is known as an exotic option.
 
 ### D2. vanilla option
 
@@ -147,7 +147,7 @@ This means that when one prices exotic options, one wishes not just to capture t
 - **Chinese term:** 局部 volatility 模型
 - **Evidence:** PDF p.937; confidence `medium`
 
-Such models are known as local volatility models or Dupire models .
+Such models are known as local volatility models or Dupire models.
 
 
 ## Formulae and mathematical expressions

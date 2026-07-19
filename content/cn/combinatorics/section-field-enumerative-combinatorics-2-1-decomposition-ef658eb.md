@@ -124,12 +124,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.574 · `high`
 
 $$
-(if A \cap B = \varnothing ).
+(\text{if} A \cap B = \varnothing ).
 $$
 
 - **原始转写:** `(if A ∩B = ∅).`
@@ -138,9 +138,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.574 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A \cap B = \varnothing ).
-$$
+```
 
 - **原始转写:** `A ∩B = ∅).`
 - **英文上下文:** Decomposition |A ∪B| = |A| + |B| |A × B| = |A| · |B|. |AB| = |A||B|.
@@ -148,9 +150,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.574 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A \cup B| = |A| + |B|
-$$
+```
 
 - **原始转写:** `|A ∪B| = |A| + |B|`
 - **英文上下文:** Methods Decomposition (if A ∩B = ∅). |A × B| = |A| · |B|.
@@ -158,9 +162,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.574 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A \times B| = |A| \cdot |B|.
-$$
+```
 
 - **原始转写:** `|A × B| = |A| · |B|.`
 - **英文上下文:** |A ∪B| = |A| + |B| (if A ∩B = ∅). |AB| = |A||B|. Refinement
@@ -169,11 +175,11 @@ $$
 ### F5. equation-or-identity · PDF p.574 · `high`
 
 $$
-|A^{B}| = |A|^{| B |} .
+|A^{B}| = |A|^{| B |}.
 $$
 
 - **原始转写:** `|AB| = |A||B|.`
-- **英文上下文:** (if A ∩B = ∅). |A × B| = |A| · |B|. Refinement .
+- **英文上下文:** (if A ∩B = ∅). |A × B| = |A| · |B|. Refinement.
 - **转写说明:** clean mathematical typography
 
 

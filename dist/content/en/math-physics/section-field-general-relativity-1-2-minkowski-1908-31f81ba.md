@@ -24,8 +24,7 @@ objects:
 - events
 - inner product
 - symmetry group
-- time-
-- like
+- timelike
 - 'null'
 - spacelike
 - world lines
@@ -77,8 +76,7 @@ keywords:
 - events
 - inner product
 - symmetry group
-- time-
-- like
+- timelike
 - 'null'
 - spacelike
 - world lines
@@ -169,7 +167,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Minkowski, 1908：complete mathematical theory card
+# Minkowski, 1908: complete mathematical theory card
 
 > 中文: **Minkowski, 1908**
 
@@ -190,7 +188,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 闵可夫斯基 space-time
 - **Evidence:** PDF p.507-508; confidence `medium`
 
-We call R 4 endowed with the metric (5) Minkowski space-time and denote it R 3 + 1 .
+We call R 4 endowed with the metric (5) Minkowski space-time and denote it R 3 + 1.
 
 ### D2. world lines
 
@@ -202,7 +200,7 @@ Idealized point particles traverse curves γ through space-time; these are calle
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.507 · `high`
 
@@ -237,7 +235,7 @@ $$
 ### F4. transform · PDF p.507 · `high`
 
 $$
-⟨v, w⟩= -v^{0}w^{0} + v^{1}w^{1} + v^{2}w^{2} + v^{3}w^{3}.
+\langle v, w\rangle = -v^{0}w^{0} + v^{1}w^{1} + v^{2}w^{2} + v^{3}w^{3}.
 $$
 
 - **Source transcription:** `⟨v, w⟩= -v0w0+ v1w1+ v2w2+ v3w3.`
@@ -247,7 +245,7 @@ $$
 ### F5. mathematical-expression · PDF p.507 · `high`
 
 $$
-\mathbb{R}^{3 + 1} .
+\mathbb{R}^{3 + 1}.
 $$
 
 - **Source transcription:** `R3+1.`
@@ -257,17 +255,17 @@ $$
 ### F6. mathematical-expression · PDF p.507 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **Source transcription:** `⟨· , ·⟩`
-- **Context:** the inner product ⟨· , ·⟩into three types, called time-
+- **Source transcription:** `⟨·, ·⟩`
+- **Context:** the inner product ⟨·, ·⟩into three types, called time-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F7. inequality · PDF p.507 · `high`
 
 $$
-⟨v, v⟩<
+\langle v, v\rangle <
 $$
 
 - **Source transcription:** `⟨v, v⟩<`
@@ -277,7 +275,7 @@ $$
 ### F8. inequality · PDF p.507 · `high`
 
 $$
-⟨v, v⟩>
+\langle v, v\rangle >
 $$
 
 - **Source transcription:** `⟨v, v⟩>`
@@ -286,9 +284,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.507 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 0, ⟨v, v⟩=
-$$
+```
 
 - **Source transcription:** `0, ⟨v, v⟩=`
 - **Context:** 0, ⟨v, v⟩= 0, or ⟨v, v⟩> 0, respectively. Idealized
@@ -297,7 +297,7 @@ $$
 ### F10. inequality · PDF p.507 · `high`
 
 $$
-s, (c^{- 1} , 0, 0, 0)⟩<
+s, (c^{- 1}, 0, 0, 0)\rangle <
 $$
 
 - **Source transcription:** `s, (c-1, 0, 0, 0)⟩<`
@@ -306,9 +306,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t) = f
-$$
+```
 
 - **Source transcription:** `t) = f`
 - **Context:** to generalize Newton’s second law m(dv/dt) = f to a
@@ -317,7 +319,7 @@ $$
 ### F12. equation-or-identity · PDF p.508 · `high`
 
 $$
-L(\gamma ) = -⟨\gamma ˙, ˙\gamma ⟩ds
+L(\gamma ) = -\langle \gamma ˙, ˙\gamma \rangle ds
 $$
 
 - **Source transcription:** `L(γ) =-⟨γ˙, ˙γ⟩ds`
@@ -396,9 +398,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.508 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1 -x dx^{2} +
-$$
+```
 
 - **Source transcription:** `1 -xdx2+`
 - **Context:** 1 -y 1 -z dy2+ dz2
@@ -406,9 +410,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.508 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y^{2} +
-$$
+```
 
 - **Source transcription:** `y2+`
 - **Context:** 1 -x dx2+ dz2 often identify R4with R4
@@ -416,9 +422,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t = c^{- 1} r =
-$$
+```
 
 - **Source transcription:** `t = c-1r =`
 - **Context:** when it is restricted to the hypersurface t = c-1r =
@@ -447,7 +455,7 @@ $$
 ### F25. equation-or-identity · PDF p.508 · `high`
 
 $$
-⟨u, u⟩= -c^{2}, \rho
+\langle u, u\rangle = -c^{2}, \rho
 $$
 
 - **Source transcription:** `⟨u, u⟩= -c2, ρ`
@@ -456,9 +464,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \delta _{ij} =
-$$
+```
 
 - **Source transcription:** `δij =`
 - **Context:** pressure, and where δij = 1 if i = j, 0 if i ̸= j, and i and
@@ -467,7 +477,7 @@ $$
 ### F27. equation-or-identity · PDF p.508 · `high`
 
 $$
-i ̸= j
+i \ne j
 $$
 
 - **Source transcription:** `i ̸= j`
@@ -479,7 +489,7 @@ $$
 
 ### T1. Theory statement · PDF p.507-508 · `medium`
 
-Branches of Mathematics its underlying geometric structure, namely, that the content of the principle was contained in the metric element - c 2 d t 2 + d x 2 + d y 2 + d z 2 (5) defined on R 4 with coordinates (t, x, y, z) .
+Branches of Mathematics its underlying geometric structure, namely, that the content of the principle was contained in the metric element - c 2 d t 2 + d x 2 + d y 2 + d z 2 (5) defined on R 4 with coordinates (t, x, y, z).
 
 ### T2. Theory statement · PDF p.507-508 · `medium`
 

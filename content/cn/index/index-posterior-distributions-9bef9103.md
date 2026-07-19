@@ -107,7 +107,7 @@ relations:
 
 ### PDF p.943 / book p.920
 
-> The mean value distributionsof θ with respect to the posterior distribution π(θ|x) gives a Bayes estimator: exp -(x -θ1)2 2θ22 ˆθBayes(x) = θ π(θ|x). , -∞< θ1 < ∞, 0 < θ2 < ∞, 2πθ22 For the squared-error loss function, all Bayes estimais invariant under ax+b transformations: if you change tors are admissible, and, in the converse direction, any x to ax + b, then after some easy manipulations you admissible estimator is a limit of Bayes estimators. can rewrite the resulting modified formula in the form (However…
+> The mean value distributionsof θ with respect to the posterior distribution π(θ|x) gives a Bayes estimator: exp -(x -θ1)2 2θ22 ˆθBayes(x) = θ π(θ|x)., -∞< θ1 < ∞, 0 < θ2 < ∞, 2πθ22 For the squared-error loss function, all Bayes estimais invariant under ax+b transformations: if you change tors are admissible, and, in the converse direction, any x to ax + b, then after some easy manipulations you admissible estimator is a limit of Bayes estimators. can rewrite the resulting modified formula in the form (However…
 
 ## 关联知识卡
 

@@ -192,7 +192,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call R 4 endowed with the metric (5) Minkowski space-time and denote it R 3 + 1 .
+> We call R 4 endowed with the metric (5) Minkowski space-time and denote it R 3 + 1.
 
 ### D2. 世界直线
 
@@ -208,7 +208,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.507 · `high`
 
@@ -243,7 +243,7 @@ $$
 ### F4. transform · PDF p.507 · `high`
 
 $$
-⟨v, w⟩= -v^{0}w^{0} + v^{1}w^{1} + v^{2}w^{2} + v^{3}w^{3}.
+\langle v, w\rangle = -v^{0}w^{0} + v^{1}w^{1} + v^{2}w^{2} + v^{3}w^{3}.
 $$
 
 - **原始转写:** `⟨v, w⟩= -v0w0+ v1w1+ v2w2+ v3w3.`
@@ -253,7 +253,7 @@ $$
 ### F5. mathematical-expression · PDF p.507 · `high`
 
 $$
-\mathbb{R}^{3 + 1} .
+\mathbb{R}^{3 + 1}.
 $$
 
 - **原始转写:** `R3+1.`
@@ -263,17 +263,17 @@ $$
 ### F6. mathematical-expression · PDF p.507 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **原始转写:** `⟨· , ·⟩`
-- **英文上下文:** the inner product ⟨· , ·⟩into three types, called time-
+- **原始转写:** `⟨·, ·⟩`
+- **英文上下文:** the inner product ⟨·, ·⟩into three types, called time-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F7. inequality · PDF p.507 · `high`
 
 $$
-⟨v, v⟩<
+\langle v, v\rangle <
 $$
 
 - **原始转写:** `⟨v, v⟩<`
@@ -283,7 +283,7 @@ $$
 ### F8. inequality · PDF p.507 · `high`
 
 $$
-⟨v, v⟩>
+\langle v, v\rangle >
 $$
 
 - **原始转写:** `⟨v, v⟩>`
@@ -292,9 +292,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.507 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 0, ⟨v, v⟩=
-$$
+```
 
 - **原始转写:** `0, ⟨v, v⟩=`
 - **英文上下文:** 0, ⟨v, v⟩= 0, or ⟨v, v⟩> 0, respectively. Idealized
@@ -303,7 +305,7 @@ $$
 ### F10. inequality · PDF p.507 · `high`
 
 $$
-s, (c^{- 1} , 0, 0, 0)⟩<
+s, (c^{- 1}, 0, 0, 0)\rangle <
 $$
 
 - **原始转写:** `s, (c-1, 0, 0, 0)⟩<`
@@ -312,9 +314,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t) = f
-$$
+```
 
 - **原始转写:** `t) = f`
 - **英文上下文:** to generalize Newton’s second law m(dv/dt) = f to a
@@ -323,7 +327,7 @@ $$
 ### F12. equation-or-identity · PDF p.508 · `high`
 
 $$
-L(\gamma ) = -⟨\gamma ˙, ˙\gamma ⟩ds
+L(\gamma ) = -\langle \gamma ˙, ˙\gamma \rangle ds
 $$
 
 - **原始转写:** `L(γ) =-⟨γ˙, ˙γ⟩ds`
@@ -402,9 +406,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.508 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1 -x dx^{2} +
-$$
+```
 
 - **原始转写:** `1 -xdx2+`
 - **英文上下文:** 1 -y 1 -z dy2+ dz2
@@ -412,9 +418,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.508 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y^{2} +
-$$
+```
 
 - **原始转写:** `y2+`
 - **英文上下文:** 1 -x dx2+ dz2 often identify R4with R4
@@ -422,9 +430,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t = c^{- 1} r =
-$$
+```
 
 - **原始转写:** `t = c-1r =`
 - **英文上下文:** when it is restricted to the hypersurface t = c-1r =
@@ -453,7 +463,7 @@ $$
 ### F25. equation-or-identity · PDF p.508 · `high`
 
 $$
-⟨u, u⟩= -c^{2}, \rho
+\langle u, u\rangle = -c^{2}, \rho
 $$
 
 - **原始转写:** `⟨u, u⟩= -c2, ρ`
@@ -462,9 +472,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \delta _{ij} =
-$$
+```
 
 - **原始转写:** `δij =`
 - **英文上下文:** pressure, and where δij = 1 if i = j, 0 if i ̸= j, and i and
@@ -473,7 +485,7 @@ $$
 ### F27. equation-or-identity · PDF p.508 · `high`
 
 $$
-i ̸= j
+i \ne j
 $$
 
 - **原始转写:** `i ̸= j`
@@ -487,7 +499,7 @@ $$
 
 **中文导读：** 这是“Minkowski, 1908”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics its underlying geometric structure, namely, that the content of the principle was contained in the metric element - c 2 d t 2 + d x 2 + d y 2 + d z 2 (5) defined on R 4 with coordinates (t, x, y, z) .
+> Branches of Mathematics its underlying geometric structure, namely, that the content of the principle was contained in the metric element - c 2 d t 2 + d x 2 + d y 2 + d z 2 (5) defined on R 4 with coordinates (t, x, y, z).
 
 ### T2. 理论陈述 · PDF p.507-508 · `medium`
 

@@ -139,11 +139,11 @@ formula_confidence:
 - **英文术语:** Definition 1
 - **证据位置:** PDF p.280; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：G i (x 1 , . . . , x n ) = 0。
+**中文结构化表述：** 的充要条件为：G i (x 1,..., x n) = 0。
 
 **原文严谨表述：**
 
-> The partial derivative of L with respect to λ i is zero if and only if G i (x 1 , . . . , x n ) = 0.
+> The partial derivative of L with respect to λ i is zero if and only if G i (x 1,..., x n) = 0.
 
 ### D2. Definition 2
 
@@ -154,31 +154,33 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> And the partial derivatives with respect to the x i will all be zero if and only if m ∇ F = 1 λ i ∇ G i .
+> And the partial derivatives with respect to the x i will all be zero if and only if m ∇ F = 1 λ i ∇ G i.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.280 · `low`
 
-$$
-= F(x_{1}, . . . , x_{n}) -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= F(x1, . . . , xn) -`
-- **英文上下文:** m \sum λiGi(x1, . . . , xn).
+```text
+= F(x_{1}, . . . , x_{n}) -
+```
+
+- **原始转写:** `= F(x1,..., xn) -`
+- **英文上下文:** m \sum λiGi(x1,..., xn).
 - **转写说明:** expression appears truncated
 
 ### F2. mathematical-expression · PDF p.280 · `high`
 
 $$
-\lambda _{i}G_{i}(x_{1}, . . . , x_{n}).
+\lambda _{i}G_{i}(x_{1},..., x_{n}).
 $$
 
-- **原始转写:** `λiGi(x1, . . . , xn).`
-- **英文上下文:** \sum = F(x1, . . . , xn) - m 1λi∇Gi. This tells us that any direction that is
+- **原始转写:** `λiGi(x1,..., xn).`
+- **英文上下文:** \sum = F(x1,..., xn) - m 1λi∇Gi. This tells us that any direction that is
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.280 · `high`
@@ -198,7 +200,7 @@ $$
 
 **中文导读：** 这是“The General Method of Lagrange Multipliers”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In this case we introduce a = Lagrange multiplier for each constraint and define the Lagrangian L by the formula L (x 1 , . . . , x n , λ 1 , . . . , λ m ) m ∑ = F(x 1 , . . . , x n ) - λ i G i (x 1 , . . . , x n ).
+> In this case we introduce a = Lagrange multiplier for each constraint and define the Lagrangian L by the formula L (x 1,..., x n, λ 1,..., λ m) m ∑ = F(x 1,..., x n) - λ i G i (x 1,..., x n).
 
 
 ## 数学概念清单

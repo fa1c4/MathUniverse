@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Combinatorics: An Introduction：complete mathematical theory card
+# Combinatorics: An Introduction: complete mathematical theory card
 
 > 中文: **Combinatorics: An Introduction**
 

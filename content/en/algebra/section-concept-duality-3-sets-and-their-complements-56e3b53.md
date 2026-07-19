@@ -18,8 +18,7 @@ summary_en: Within “Duality,” this section develops the topic's definitions,
   cross-reference detected in the book.
 intuition: ''
 objects:
-- com-
-- plement
+- complement
 - De Morgan’s
 - laws
 key_ideas: []
@@ -45,8 +44,7 @@ keywords:
 - III.19 §3
 - 对偶性
 - Duality
-- com-
-- plement
+- complement
 - De Morgan’s
 - laws
 source_synopsis_en: ''
@@ -113,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Sets and Their Complements：complete mathematical theory card
+# Sets and Their Complements: complete mathematical theory card
 
 > 中文: **Sets and Their Complements**
 
@@ -133,7 +131,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.211 · `medium`
 
@@ -157,9 +155,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.211 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = A \cup B
-$$
+```
 
 - **Source transcription:** `= A ∪B`
 - **Context:** that (Ac∩Bc)c= A ∪B. Taking complements of both
@@ -190,7 +190,7 @@ $$
 
 ### T1. Theory statement · PDF p.211 · `high`
 
-Notice that if we apply the first law to A c and B c , then we find that (A c ∩ B c ) c = A ∪ B .
+Notice that if we apply the first law to A c and B c, then we find that (A c ∩ B c) c = A ∪ B.
 
 ### T2. Theory statement · PDF p.211 · `high`
 
@@ -202,11 +202,11 @@ Because of de Morgan’s laws, any identity involving unions and intersections r
 
 ### T4. Formula / identity · PDF p.211 · `medium`
 
-For example, one useful identity is A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) .
+For example, one useful identity is A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).
 
 ### T5. Formula / identity · PDF p.211 · `medium`
 
-Applying this to the complements of the sets and using de Morgan’s laws, it is straightforward to deduce the equally useful identity A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) .
+Applying this to the complements of the sets and using de Morgan’s laws, it is straightforward to deduce the equally useful identity A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C).
 
 
 ## Mathematical concept inventory

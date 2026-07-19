@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - norm
 - supremum norm
-- essential supre-
-- mum
+- essential supremum
 - Banach
 - algebra
 - unitary transformations
@@ -54,8 +53,7 @@ keywords:
 - Function Spaces
 - norm
 - supremum norm
-- essential supre-
-- mum
+- essential supremum
 - Banach
 - algebra
 - unitary transformations
@@ -190,7 +188,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Examples of Function Spaces：complete mathematical theory card
+# Examples of Function Spaces: complete mathematical theory card
 
 > 中文: **Examples of Function Spaces**
 
@@ -211,21 +209,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 与
 - **Evidence:** PDF p.233-235; confidence `medium`
 
-Function Spaces C 0 [ - 1 , 1 ] 2.1 This space consists of all continuous functions [I.3 §5.2] from [ - 1 , 1 ] to R , and is sometimes denoted C[ - 1 , 1 ] .
+Function Spaces C 0 [- 1, 1] 2.1 This space consists of all continuous functions [I.3 §5.2] from [- 1, 1] to R, and is sometimes denoted C[- 1, 1].
 
 ### D2. supremum norm
 
 - **Chinese term:** supremum norm
 - **Evidence:** PDF p.233-235; confidence `high`
 
-(Formally, it is defined to be sup {| f(x) | : x ∈ [ - 1 , 1 ] } , but for continuous functions on [ - 1 , 1 ] the two definitions are equivalent.) The supremum norm is the norm associated with uniform convergence: a sequence f 1 , f 2 , . . . converges uniformly to f if and only if ∥ f n - f ∥ ∞ tends to 0 as n tends to ∞ .
+(Formally, it is defined to be sup {| f(x) | : x ∈ [- 1, 1]}, but for continuous functions on [- 1, 1] the two definitions are equivalent.) The supremum norm is the norm associated with uniform convergence: a sequence f 1, f 2,... converges uniformly to f if and only if ∥ f n - f ∥ ∞ tends to 0 as n tends to ∞.
 
 ### D3. norm
 
 - **Chinese term:** norm
 - **Evidence:** PDF p.233-235; confidence `high`
 
-Instead, the right norm here is the C 1 - norm ∥ f ∥ C 1 [ - 1 , 1 ] , which is defined to be ∥ f ∥ ∞ + ∥ f ′ ∥ ∞ .
+Instead, the right norm here is the C 1 - norm ∥ f ∥ C 1 [- 1, 1], which is defined to be ∥ f ∥ ∞ + ∥ f ′ ∥ ∞.
 
 ### D4. Definition 4
 
@@ -246,12 +244,12 @@ The norm ∥ f ∥ ∞ of a measurable function f is its essential supremum : ro
 - **Chinese term:** Definition 6
 - **Evidence:** PDF p.233-235; confidence `medium`
 
-The space L ∞ [ - 1 , 1 ] consists of those measurable functions f for which ∥ f ∥ ∞ is finite.
+The space L ∞ [- 1, 1] consists of those measurable functions f for which ∥ f ∥ ∞ is finite.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.233 · `medium`
 
@@ -285,9 +283,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.234 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)|
-$$
+```
 
 - **Source transcription:** `|f(x)|`
 - **Context:** of x for which |f(x)| is very large, then ∥f∥∞is very
@@ -325,9 +325,11 @@ $$
 
 ### F8. definition · PDF p.234 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le p < \infty
-$$
+```
 
 - **Source transcription:** `⩽p < ∞`
 - **Context:** This is defined for 1 ⩽p < ∞and for any measurable f.
@@ -426,7 +428,7 @@ $$
 ### F18. definition · PDF p.234 · `high`
 
 $$
-∥f∥_{C 1 [ - 1 , 1 ]}
+∥f∥_{C 1 [ - 1, 1 ]}
 $$
 
 - **Source transcription:** `∥f∥C1[-1,1]`
@@ -436,7 +438,7 @@ $$
 ### F19. definition · PDF p.234 · `high`
 
 $$
-∥f ∥_{\infty} + ∥f^{′}∥_{\infty} .
+∥f ∥_{\infty} + ∥f^{\\text{prime}}∥_{\infty}.
 $$
 
 - **Source transcription:** `∥f ∥∞+ ∥f′∥∞.`
@@ -446,7 +448,7 @@ $$
 ### F20. inequality · PDF p.234 · `high`
 
 $$
-∥f∥_{W k,p [ - 1 , 1 ]} , deﬁned for 1 \le p \le \infty and k \ge
+∥f∥_{W k,p [ - 1, 1 ]}, defined \text{for} 1 \le p \le \infty \text{and} k \ge
 $$
 
 - **Source transcription:** `∥f∥W k,p[-1,1], defined for 1 ⩽p ⩽∞and k ⩾`
@@ -455,12 +457,14 @@ $$
 
 ### F21. equation-or-identity · PDF p.234 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥f∥_{W k,p [ - 1 , 1 ]} =
-$$
+```
 
 - **Source transcription:** `∥f∥W k,p[-1,1] =`
-- **Context:** djf . dxj p
+- **Context:** djf. dxj p
 - **Transcription note:** expression appears truncated
 
 ### F22. equation-or-identity · PDF p.234 · `high`
@@ -496,7 +500,7 @@ $$
 ### F25. mathematical-expression · PDF p.234 · `high`
 
 $$
-C^{0 ,\alpha} [-1, 1]
+C^{0,\alpha} [-1, 1]
 $$
 
 - **Source transcription:** `C0,α[-1, 1]`
@@ -505,9 +509,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.234 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = |x|
-$$
+```
 
 - **Source transcription:** `f(x) = |x|`
 - **Context:** the function f(x) = |x| is not differentiable at zero,
@@ -516,7 +522,7 @@ $$
 ### F27. mathematical-expression · PDF p.234 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **Source transcription:** `f′(x)`
@@ -536,7 +542,7 @@ $$
 ### F29. mathematical-expression · PDF p.234 · `high`
 
 $$
-f^{′}(0)
+f^{\\text{prime}}(0)
 $$
 
 - **Source transcription:** `f′(0)`
@@ -546,7 +552,7 @@ $$
 ### F30. mathematical-expression · PDF p.234 · `high`
 
 $$
-W^{1 , \infty} [-1, 1]
+W^{1, \infty} [-1, 1]
 $$
 
 - **Source transcription:** `W1,∞[-1, 1]`
@@ -580,7 +586,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-2-continuity-64b0827`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 234
-> This space consists of all continuous functions [I.3 §5.2] from [ - 1 , 1 ] to R , and is sometimes denoted C[ - 1 , 1 ] . Continuous functions are regular enough to
+> This space consists of all continuous functions [I.3 §5.2] from [- 1, 1] to R, and is sometimes denoted C[- 1, 1]. Continuous functions are regular enough to
 
 ### R2. Distributions (III.18)
 
@@ -596,7 +602,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 234
-> Particularly important among these norms is the L 2 -norm, since L 2 [ - 1 , 1 ] is a hilbert space [III.37]. This space is exceptionally rich in symmetries: there
+> Particularly important among these norms is the L 2 -norm, since L 2 [- 1, 1] is a hilbert space [III.37]. This space is exceptionally rich in symmetries: there
 
 ### R4. Compactness and Compactification (III.9)
 
@@ -604,7 +610,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-compactness`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 234
-> associated with very rough functions. Continuous functions on a compact [III.9] interval such as [ - 1 , 1 ] are bounded, so the most natural norm to place on this
+> associated with very rough functions. Continuous functions on a compact [III.9] interval such as [- 1, 1] are bounded, so the most natural norm to place on this
 
 
 ## Verification boundary

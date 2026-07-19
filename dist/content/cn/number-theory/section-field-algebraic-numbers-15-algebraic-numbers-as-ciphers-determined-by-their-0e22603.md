@@ -135,18 +135,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Any root of the minimal polynomial of Θ satisfies all the same polynomial relations with rational coefficients that Θ satisfies; these roots are called conjugates of Θ .
+> Any root of the minimal polynomial of Θ satisfies all the same polynomial relations with rational coefficients that Θ satisfies; these roots are called conjugates of Θ.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.351 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(X) = X^{3} -X -
-$$
+```
 
 - **原始转写:** `P(X) = X3-X -`
 - **英文上下文:** Θ is P(X) = X3-X -1, then, according to this view,
@@ -155,11 +157,11 @@ $$
 ### F2. mathematical-expression · PDF p.352 · `high`
 
 $$
-A_{j}(T_{1}, T_{2}, . . . , T_{n})
+A_{j}(T_{1}, T_{2},..., T_{n})
 $$
 
-- **原始转写:** `Aj(T1, T2, . . . , Tn)`
-- **英文上下文:** the symmetric polynomials Aj(T1, T2, . . . , Tn), and sim-
+- **原始转写:** `Aj(T1, T2,..., Tn)`
+- **英文上下文:** the symmetric polynomials Aj(T1, T2,..., Tn), and sim-
 - **转写说明:** clean mathematical typography
 
 

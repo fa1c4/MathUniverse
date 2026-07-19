@@ -150,18 +150,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> But since “paradigm” is such a pretentious word, let us use the much humbler German word “ansatz,” which roughly means “form of solution.” Let (a n ) ∞ n = 0 be a sequence, and let ∞ ∑ a n x n f(x) = n = 0 IV.
+> But since “paradigm” is such a pretentious word, let us use the much humbler German word “ansatz,” which roughly means “form of solution.” Let (a n) ∞ n = 0 be a sequence, and let ∞ ∑ a n x n f(x) = n = 0 IV.
 
 ### D2. P-recursive
 
 - **英文术语:** P-recursive
 - **证据位置:** PDF p.577-578; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“P-recursive”： a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d , where the coefficients c i (n) are polynomial in n , then it is said to be P-recursive 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“P-recursive”： a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d, where the coefficients c i (n) are polynomial in n, then it is said to be P-recursive 。
 
 **原文严谨表述：**
 
-> (iv) If a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d , where the coefficients c i (n) are polynomial in n , then it is said to be P-recursive .
+> (iv) If a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d, where the coefficients c i (n) are polynomial in n, then it is said to be P-recursive.
 
 ### D3. P-recursive
 
@@ -172,41 +172,45 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (For example, a n = n ! is P-recursive since we have the recurrence a n = na n - 1 .) If this is the case, then f(x) is D-finite , which means that it satisfies a linear differential equation with polynomial coefficients (in x ).
+> (For example, a n = n! is P-recursive since we have the recurrence a n = na n - 1.) If this is the case, then f(x) is D-finite, which means that it satisfies a linear differential equation with polynomial coefficients (in x).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.577 · `high`
 
 $$
-(1 -P(x)x)^{d + 1} ,
+(1 -P(x)x)^{d + 1},
 $$
 
-- **原始转写:** `(1 -P(x)x)d+1 ,`
+- **原始转写:** `(1 -P(x)x)d+1,`
 - **英文上下文:** we can often deduce the form of f(x) (and vice versa). (i) If an is a polynomial in n, then f(x) has the form f(x) = where P is a polynomial function and d is the
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.577 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
-- **英文上下文:** P(x) (1 -x)d+1 , where P is a polynomial function and d is the degree of the polynomial that describes an.
+- **英文上下文:** P(x) (1 -x)d+1, where P is a polynomial function and d is the degree of the polynomial that describes an.
 - **转写说明:** expression appears truncated
 
 ### F3. equation-or-identity · PDF p.577 · `low`
 
-$$
-r = 0, . . . , N -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `r = 0, . . . , N -`
-- **英文上下文:** integer N such that for each r = 0, . . . , N -1, the
+```text
+r = 0, . . . , N -
+```
+
+- **原始转写:** `r = 0,..., N -`
+- **英文上下文:** integer N such that for each r = 0,..., N -1, the
 - **转写说明:** expression appears truncated
 
 ### F4. mathematical-expression · PDF p.577 · `high`
@@ -222,11 +226,11 @@ $$
 ### F5. mathematical-expression · PDF p.577 · `high`
 
 $$
-(1 -x)^{d 1} (1 -xP(x)^{2})^{d 2} (1 -x^{3})^{d 3} \cdot \cdot \cdot .
+(1 -x)^{d 1} (1 -xP(x)^{2})^{d 2} (1 -x^{3})^{d 3} \cdot \cdot \cdot.
 $$
 
 - **原始转写:** `(1 -x)d1(1 -xP(x)2)d2(1 -x3)d3· · ·.`
-- **英文上下文:** for some (finite) sequence of integers d1, d2, . . . and some polynomial function P, f(x) = (iii) If an is C-recursive, that is, if it satisfies a linear
+- **英文上下文:** for some (finite) sequence of integers d1, d2,... and some polynomial function P, f(x) = (iii) If an is C-recursive, that is, if it satisfies a linear
 - **转写说明:** clean mathematical typography
 
 ### F6. recurrence · PDF p.577 · `high`
@@ -252,7 +256,7 @@ $$
 ### F8. recurrence · PDF p.577 · `high`
 
 $$
-c_{0}(n)a_{n} = c_{1}(n)a_{n - 1} + c_{2}(n)a+ \cdot \cdot \cdot +_{n - 2} c_{d}(n)a_{n - d} ,
+c_{0}(n)a_{n} = c_{1}(n)a_{n - 1} + c_{2}(n)a+ \cdot \cdot \cdot +_{n - 2} c_{d}(n)a_{n - d},
 $$
 
 - **原始转写:** `c0(n)an = c1(n)an-1 + c2(n)a+ · · · +n-2 cd(n)an-d,`
@@ -302,11 +306,11 @@ $$
 ### F13. mathematical-expression · PDF p.577 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **原始转写:** `{1, . . . , n}`
-- **英文上下文:** ber of involutions on {1, . . . , n}. (An involution is a
+- **原始转写:** `{1,..., n}`
+- **英文上下文:** ber of involutions on {1,..., n}. (An involution is a
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F14. recurrence · PDF p.577 · `high`
@@ -322,7 +326,7 @@ $$
 ### F15. recurrence · PDF p.577 · `high`
 
 $$
-w_{n} = w_{n - 1} + (n -1)w_{n - 2} .
+w_{n} = w_{n - 1} + (n -1)w_{n - 2}.
 $$
 
 - **原始转写:** `wn = wn-1 + (n -1)wn-2.`
@@ -371,11 +375,13 @@ $$
 
 ### F20. mathematical-expression · PDF p.577 · `low`
 
-$$
-{1, . . . , i -1, i + 1, . . . , n -1}.)
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `{1, . . . , i -1, i + 1, . . . , n -1}.)`
+```text
+{1, . . . , i -1, i + 1, . . . , n -1}.)
+```
+
+- **原始转写:** `{1,..., i -1, i + 1,..., n -1}.)`
 - **英文上下文:** ways of choosing the cycle-mate, i, say, of n, and deleting the resulting cycle leaves an involution of the n -2
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 

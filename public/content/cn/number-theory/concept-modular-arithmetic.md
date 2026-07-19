@@ -194,7 +194,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If two numbers (like n and r ) leave the same remainder on division by 10, then we say that they are congruent modulo 10 and write n ≡ r mod 10.
+> If two numbers (like n and r) leave the same remainder on division by 10, then we say that they are congruent modulo 10 and write n ≡ r mod 10.
 
 ### D2. rem
 
@@ -205,7 +205,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Everything we have just said applies equally well if we replace 10 by an arbitrary modulus m : if n and r leave the same remainder on division by m , then we say that n and r are congruent modulo m and we write n ≡ r mod m .
+> Everything we have just said applies equally well if we replace 10 by an arbitrary modulus m : if n and r leave the same remainder on division by m, then we say that n and r are congruent modulo m and we write n ≡ r mod m.
 
 ### D3. 是
 
@@ -216,7 +216,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that N = a d 10 d + a d - 1 10 d - 1 + · · · + a 1 10 + a 0 .
+> This means that N = a d 10 d + a d - 1 10 d - 1 + · · · + a 1 10 + a 0.
 
 ### D4. 是
 
@@ -238,7 +238,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To say that ac ≡ bc mod m means that m divides ac - bc = (a - b) × c .
+> To say that ac ≡ bc mod m means that m divides ac - bc = (a - b) × c.
 
 ### D6. 是
 
@@ -249,7 +249,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> But this clearly does not mean that m divides a - b , since m could divide c (or at least have a common factor with it).
+> But this clearly does not mean that m divides a - b, since m could divide c (or at least have a common factor with it).
 
 ### D7. coprime
 
@@ -260,12 +260,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It states that if m is a positive integer and a is another positive integer that is coprime to m (this means that a and m have no common factor), then a φ(m) ≡ 1 mod m .
+> It states that if m is a positive integer and a is another positive integer that is coprime to m (this means that a and m have no common factor), then a φ(m) ≡ 1 mod m.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.272 · `high`
 
@@ -273,8 +273,8 @@ $$
 n^{2} === ( 100 1010(q10q +^{2}q+ r)_{2} 20+^{2} 2qrqr) + + r^{2} r_{2}.
 $$
 
-- **原始转写:** `n2=== ( 100 1010(q10q +2q+ r)2 20+2 2qrqr) + + r2 r2.`
-- **英文上下文:** is precisely one value of r between 0 and m -1 such 1, 4, 9, 6, 5, 6, 9, 4, 1, 0, 1, 4, 9, 6, 5, 6, . . . , N = ad10d+ ad-110d-1+ · · · + a110 + a0. N ≡ad + ad-1 + · · · + a1 + a0 mod 9.
+- **原始转写:** `n2=== (100 1010(q10q +2q+ r)2 20+2 2qrqr) + + r2 r2.`
+- **英文上下文:** is precisely one value of r between 0 and m -1 such 1, 4, 9, 6, 5, 6, 9, 4, 1, 0, 1, 4, 9, 6, 5, 6,..., N = ad10d+ ad-110d-1+ · · · + a110 + a0. N ≡ad + ad-1 + · · · + a1 + a0 mod 9.
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.272 · `high`
@@ -290,7 +290,7 @@ $$
 ### F3. mathematical-expression · PDF p.272 · `high`
 
 $$
-N \equiv a_{d} + a_{d - 1} + \cdot \cdot \cdot + a_{1} + a_{0} mod 9.
+N \equiv a_{d} + a_{d - 1} + \cdot \cdot \cdot + a_{1} + a_{0} \operatorname{mod} 9.
 $$
 
 - **原始转写:** `N ≡ad + ad-1 + · · · + a1 + a0 mod 9.`
@@ -320,7 +320,7 @@ $$
 ### F6. mathematical-expression · PDF p.273 · `high`
 
 $$
-a^{p - 1} (p -1)! \equiv (p -1)! mod p.
+a^{p - 1} (p -1)! \equiv (p -1)! \operatorname{mod} p.
 $$
 
 - **原始转写:** `ap-1(p -1)! ≡(p -1)! mod p.`
@@ -369,9 +369,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.273 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (9) =
-$$
+```
 
 - **原始转写:** `φ(9) =`
 - **英文上下文:** 1, 2, 4, 5, 7, and 8, so φ(9) = 6 and we can deduce
@@ -409,9 +411,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.273 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 m divides ac -bc =
-$$
+```
 
 - **原始转写:** `m divides ac -bc =`
 - **英文上下文:** b = 4, c = 3, m = 6. Let us examine what has just gone wrong. To say (a-b)×c. But this clearly does not mean that m divides a -b, since m could divide c (or at least have a com-
@@ -420,7 +424,7 @@ $$
 ### F16. mathematical-expression · PDF p.273 · `medium`
 
 $$
-ac \equiv bc mod m
+ac \equiv bc \operatorname{mod} m
 $$
 
 - **原始转写:** `ac ≡bc mod m`
@@ -440,7 +444,7 @@ $$
 ### F18. mathematical-expression · PDF p.273 · `medium`
 
 $$
-a \equiv b mod p.
+a \equiv b \operatorname{mod} p.
 $$
 
 - **原始转写:** `a ≡b mod p.`
@@ -460,10 +464,10 @@ $$
 ### F20. mathematical-expression · PDF p.273 · `medium`
 
 $$
-a, 2a, 3a, . . . , (p -1)a mod p
+a, 2a, 3a,..., (p -1)a \operatorname{mod} p
 $$
 
-- **原始转写:** `a, 2a, 3a, . . . , (p -1)a mod p`
+- **原始转写:** `a, 2a, 3a,..., (p -1)a mod p`
 - **英文上下文:** rem, which states that if p is a prime and a ̸≡0 mod p, then ap-1≡1 mod p. Let us quickly prove this. Conra ≡sa mod p, then from the cancelation law we can deduce that r ≡s mod p, from which it follows that
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -480,31 +484,35 @@ $$
 ### F22. mathematical-expression · PDF p.273 · `medium`
 
 $$
-a, 2a, . . . , (p -1)a
+a, 2a,..., (p -1)a
 $$
 
-- **原始转写:** `a, 2a, . . . , (p -1)a`
-- **英文上下文:** a, 2a, . . . , (p -1)a are all different modulo p. Further-
+- **原始转写:** `a, 2a,..., (p -1)a`
+- **英文上下文:** a, 2a,..., (p -1)a are all different modulo p. Further-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F23. mathematical-expression · PDF p.273 · `low`
 
-$$
-a, 2a, 3a, . . . , (p -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `a, 2a, 3a, . . . , (p -`
-- **英文上下文:** forced to conclude that the numbers a, 2a, 3a, . . . , (p -
+```text
+a, 2a, 3a, . . . , (p -
+```
+
+- **原始转写:** `a, 2a, 3a,..., (p -`
+- **英文上下文:** forced to conclude that the numbers a, 2a, 3a,..., (p -
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F24. mathematical-expression · PDF p.273 · `medium`
 
-$$
-, 2, 3, . . . , p -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, 2, 3, . . . , p -`
-- **英文上下文:** bers 1, 2, 3, . . . , p -1 mod p. In particular, the products
+```text
+, 2, 3, . . . , p -
+```
+
+- **原始转写:** `, 2, 3,..., p -`
+- **英文上下文:** bers 1, 2, 3,..., p -1 mod p. In particular, the products
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 
@@ -514,31 +522,31 @@ $$
 
 **中文导读：** 这是“模算术”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, for any prime number p we have the very useful cancelation law : if ac ≡ bc mod p and c ̸≡ 0 mod p , then a ≡ b mod p .
+> In particular, for any prime number p we have the very useful cancelation law : if ac ≡ bc mod p and c ̸≡ 0 mod p, then a ≡ b mod p.
 
 ### T2. 定理 · PDF p.272-273 · `high`
 
 **中文导读：** 这是“模算术”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, one of the basic results in number theory is Fermat’s little theorem , which states that if p is a prime and a ̸≡ 0 mod p , then a p - 1 ≡ 1 mod p .
+> For example, one of the basic results in number theory is Fermat’s little theorem, which states that if p is a prime and a ̸≡ 0 mod p, then a p - 1 ≡ 1 mod p.
 
 ### T3. 理论陈述 · PDF p.272-273 · `high`
 
 **中文导读：** 这是“模算术”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If ra ≡ sa mod p , then from the cancelation law we can deduce that r ≡ s mod p , from which it follows that a, 2 a, . . . , (p - 1 )a are all different modulo p .
+> If ra ≡ sa mod p, then from the cancelation law we can deduce that r ≡ s mod p, from which it follows that a, 2 a,..., (p - 1)a are all different modulo p.
 
 ### T4. 理论陈述 · PDF p.272-273 · `medium`
 
 **中文导读：** 这是“模算术”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Mathematical Concepts of the numbers in these two sets are the same, which implies that a p - 1 (p - 1 ) ! ≡ (p - 1 ) ! mod p.
+> Mathematical Concepts of the numbers in these two sets are the same, which implies that a p - 1 (p - 1)! ≡ (p - 1)! mod p.
 
 ### T5. 理论陈述 · PDF p.272-273 · `high`
 
 **中文导读：** 这是“模算术”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since (p - 1 ) ! is not a multiple of p , we can apply the cancelation law again and divide both sides by (p - 1 ) !.
+> Since (p - 1)! is not a multiple of p, we can apply the cancelation law again and divide both sides by (p - 1)!.
 
 ### T6. 定理 · PDF p.272-273 · `high`
 
@@ -550,13 +558,13 @@ $$
 
 **中文导读：** 这是“模算术”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It states that if m is a positive integer and a is another positive integer that is coprime to m (this means that a and m have no common factor), then a φ(m) ≡ 1 mod m .
+> It states that if m is a positive integer and a is another positive integer that is coprime to m (this means that a and m have no common factor), then a φ(m) ≡ 1 mod m.
 
 ### T8. 定理 · PDF p.272-273 · `high`
 
 **中文导读：** 这是“模算术”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, if m = 9, then the integers less than m and coprime to m are 1, 2, 4, 5, 7, and 8, so φ( 9 ) = 6 and we can deduce from Euler’s theorem that 5 6 ≡ 1 mod 9.
+> For instance, if m = 9, then the integers less than m and coprime to m are 1, 2, 4, 5, 7, and 8, so φ(9) = 6 and we can deduce from Euler’s theorem that 5 6 ≡ 1 mod 9.
 
 ### T9. 猜想 · PDF p.272-273 · `high`
 

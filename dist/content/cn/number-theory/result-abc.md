@@ -236,13 +236,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.704 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2^{3} \times 3^{2} \times 5 \times
-$$
+```
 
 - **原始转写:** `= 23× 32× 5 ×`
 - **英文上下文:** instance, 3960 = 23× 32× 5 × 11, so its radical is
@@ -250,9 +252,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.704 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2 \times 3 \times 5 \times 11 =
-$$
+```
 
 - **原始转写:** `2 × 3 × 5 × 11 =`
 - **英文上下文:** 2 × 3 × 5 × 11 = 330. Let us write rad(n) for the radical
@@ -271,7 +275,7 @@ $$
 ### F4. inequality · PDF p.704 · `high`
 
 $$
-c < K_{ϵ} rad(abc)^{1 + ϵ} .
+c < K_{ϵ} rad(abc)^{1 + ϵ}.
 $$
 
 - **原始转写:** `c < Kϵ rad(abc)1+ϵ.`
@@ -301,7 +305,7 @@ $$
 ### F7. inequality · PDF p.704 · `medium`
 
 $$
-c =rad z^{r}(abc). Then = rad(xyz) \le xyz = (abc)^{1 /r} \le c^{3 /r} ,
+c =rad z^{r}(abc). \text{then} = rad(xyz) \le xyz = (abc)^{1 /r} \le c^{3 /r},
 $$
 
 - **原始转写:** `c =rad zr(abc). Then = rad(xyz) ⩽xyz = (abc)1/r⩽c3/r,`
@@ -330,9 +334,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.704 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z = x +
-$$
+```
 
 - **原始转写:** `z = x +`
 - **英文上下文:** variable z = x + iy, and it was already known in the
@@ -367,19 +373,19 @@ $$
 
 **中文导读：** 这是“ABC 猜想”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The ABC conjecture asserts that for every positive real number ϵ there is a constant K ϵ such that if a , b , and c are coprime integers and a + b = c , then c < K ϵ rad (abc) 1 + ϵ .
+> The ABC conjecture asserts that for every positive real number ϵ there is a constant K ϵ such that if a, b, and c are coprime integers and a + b = c, then c < K ϵ rad (abc) 1 + ϵ.
 
 ### T4. 猜想 · PDF p.704 · `high`
 
 **中文导读：** 这是“ABC 猜想”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To get a feel for the meaning of this conjecture, consider the Fermat equation x r + y r = z r .
+> To get a feel for the meaning of this conjecture, consider the Fermat equation x r + y r = z r.
 
 ### T5. 猜想 · PDF p.704 · `high`
 
 **中文导读：** 这是“ABC 猜想”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we set ϵ to be 1 6 , then the ABC conjecture gives us a constant K such that c cannot be more than K(c 3 /r ) 7 / 6 = Kc 7 / 2 r .
+> If we set ϵ to be 1 6, then the ABC conjecture gives us a constant K such that c cannot be more than K(c 3 /r) 7 / 6 = Kc 7 / 2 r.
 
 ### T6. 猜想 · PDF p.704 · `high`
 

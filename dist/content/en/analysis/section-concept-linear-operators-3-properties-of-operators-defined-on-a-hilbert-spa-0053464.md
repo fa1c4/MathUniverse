@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Properties of Operators Defined on a Hilbert Space：complete mathematical theory card
+# Properties of Operators Defined on a Hilbert Space: complete mathematical theory card
 
 > 中文: **Properties of Operators Defined on a Hilbert Space**
 

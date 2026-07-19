@@ -184,7 +184,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (In other words, B 0 (ω) = x for every ω in the underlying probability space.) • The sample paths are continuous. • Given any s < t the distribution of B t - B s is Gaussian with mean 0 and variance t - s . • Moreover, B t - B s is independent of the process up to time s .
+> (In other words, B 0 (ω) = x for every ω in the underlying probability space.) • The sample paths are continuous. • Given any s < t the distribution of B t - B s is Gaussian with mean 0 and variance t - s. • Moreover, B t - B s is independent of the process up to time s.
 
 ### D2. Definition 2
 
@@ -206,7 +206,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x( 1 - x) . π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2 .
+> The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x(1 - x). π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2.
 
 ### D4. Definition 4
 
@@ -217,12 +217,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A typical result is that if each individual step has mean 0 (as is the case when we have + 1 or - 1 with probability 1 2 ) and finite variance, then the limiting process will always be a simple rescaling of Brownian motion.
+> A typical result is that if each individual step has mean 0 (as is the case when we have + 1 or - 1 with probability 1 2) and finite variance, then the limiting process will always be a simple rescaling of Brownian motion.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.672 · `high`
 
@@ -236,9 +236,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.672 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 • B_{0} = x
-$$
+```
 
 - **原始转写:** `• B0 = x`
 - **英文上下文:** • B0 = x. (In other words, B0(ω) = x for every ω in
@@ -326,9 +328,11 @@ $$
 
 ### F11. inequality · PDF p.673 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P[a \le X \le b] =
-$$
+```
 
 - **原始转写:** `P[a ⩽X ⩽b] =`
 - **英文上下文:** dx \int x(1 -x). π
@@ -336,9 +340,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.673 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \frac{2}{d}^{1 +\cdot \cdot \cdot + x )/ 2} .
-$$
+```
 
 - **原始转写:** `1+···+xd2)/2.`
 - **英文上下文:** one-dimensional Gaussian random variables is (2π)d/2 e-(x2 Since the quantity x2 1+ · · · + x2
@@ -346,9 +352,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.673 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (2\pi )^{d/ 2} e^{- (x 2}
-$$
+```
 
 - **原始转写:** `(2π)d/2 e-(x2`
 - **英文上下文:** tion [III.71 §3] of a vector made up of d independent one-dimensional Gaussian random variables is 1+···+x2 d)/2.
@@ -361,17 +369,17 @@ $$
 $$
 
 - **原始转写:** `1+ · · · + x2`
-- **英文上下文:** d)/2. Since the quantity x2 dis just the square of the distance from 0 to (x1, . . . , xd), the density does
+- **英文上下文:** d)/2. Since the quantity x2 dis just the square of the distance from 0 to (x1,..., xd), the density does
 - **转写说明:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.673 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **原始转写:** `(x1, . . . , xd)`
-- **英文上下文:** the distance from 0 to (x1, . . . , xd), the density does
+- **原始转写:** `(x1,..., xd)`
+- **英文上下文:** the distance from 0 to (x1,..., xd), the density does
 - **转写说明:** clean mathematical typography
 
 ### F16. mathematical-expression · PDF p.674 · `high`
@@ -401,7 +409,7 @@ $$
 
 **中文导读：** 这是“From Random Walks to Brownian Motion”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x( 1 - x) . π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2 .
+> The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x(1 - x). π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2.
 
 
 ## 数学概念清单

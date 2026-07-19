@@ -128,7 +128,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Brunn-Minkowski Inequality：complete mathematical theory card
+# The Brunn-Minkowski Inequality: complete mathematical theory card
 
 > 中文: **The Brunn-Minkowski Inequality**
 
@@ -149,7 +149,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 集合
 - **Evidence:** PDF p.695-696; confidence `medium`
 
-If C and D are sets, then the sum C + D consists of all points which can be obtained by adding a point of C to a point of D .
+If C and D are sets, then the sum C + D consists of all points which can be obtained by adding a point of C to a point of D.
 
 ### D2. Definition 2
 
@@ -161,7 +161,7 @@ We place a copy of the square at each point of the triangle (some of these are i
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.695 · `high`
 
@@ -185,9 +185,11 @@ $$
 
 ### F3. inequality · PDF p.695 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \ge ^{n}1 +
-$$
+```
 
 - **Source transcription:** `n⩾1 +`
 - **Context:** of two cubes, it is certainly true that 2n⩾1 + 1. But the
@@ -196,7 +198,7 @@ $$
 ### F4. inequality · PDF p.695 · `high`
 
 $$
-(C + D)^{1 /n} \ge vol(C)^{1 /n} + vol(D)^{1 /n} .
+(C + D)^{1 /n} \ge vol(C)^{1 /n} + vol(D)^{1 /n}.
 $$
 
 - **Source transcription:** `(C + D)1/n⩾vol(C)1/n+ vol(D)1/n.`
@@ -226,7 +228,7 @@ $$
 ### F7. inequality · PDF p.695 · `high`
 
 $$
-(C + \varepsilon B)^{1 /n} \ge vol(C)^{1 /n} + vol(\varepsilon B)^{1 /n} .
+(C + \varepsilon B)^{1 /n} \ge vol(C)^{1 /n} + vol(\varepsilon B)^{1 /n}.
 $$
 
 - **Source transcription:** `(C + εB)1/n⩾vol(C)1/n+ vol(εB)1/n.`
@@ -325,9 +327,11 @@ $$
 
 ### F17. inequality · PDF p.696 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (C_{2} + D))^{1 /n} \ge ^{1}
-$$
+```
 
 - **Source transcription:** `2(C + D))1/n ⩾1`
 - **Context:** the ball; for example, C might be the set pictured in 2vol(C)1/n + 1 vol(1 2vol(D)1/n.
@@ -335,9 +339,11 @@ $$
 
 ### F18. inequality · PDF p.696 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{2} +^{2}\frac{1}{2}voly \ge (D)\sqrt{}^{1}xy^{/n}. for
-$$
+```
 
 - **Source transcription:** `2x +2 12voly ⩾(D)√1xy/n. for`
 - **Context:** 2(C + D))1/n ⩾1 vol(1 Now extend the set C by including all points of the positive numbers, the right-hand side of this inequality
@@ -345,9 +351,11 @@ $$
 
 ### F19. inequality · PDF p.696 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (C_{2} + D))^{1 /n} \ge
-$$
+```
 
 - **Source transcription:** `2(C + D))1/n ⩾`
 - **Context:** when deducing the isoperimetric inequality (the dashed vol(C)1/nvol(D)1/n vol(1
@@ -365,9 +373,11 @@ $$
 
 ### F21. inequality · PDF p.696 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (C_{2} + D)) \ge
-$$
+```
 
 - **Source transcription:** `2(C + D)) ⩾`
 - **Context:** trated). Then if c is a point in C and d is a point in D, vol(1 vol(C) vol(D). (2)
@@ -396,7 +406,7 @@ A couple of decades later a different approach to the principle, with far-reachi
 
 ### T3. Theory statement · PDF p.695-696 · `medium`
 
-It states that (as long as the two sets C and D are not empty) vol (C + D) 1 /n ⩾ vol (C) 1 /n + vol (D) 1 /n .
+It states that (as long as the two sets C and D are not empty) vol (C + D) 1 /n ⩾ vol (C) 1 /n + vol (D) 1 /n.
 
 ### T4. Theory statement · PDF p.695-696 · `medium`
 
@@ -424,7 +434,7 @@ Bernstein) found an astonishing connection between the theory of mixed volumes a
 - **Graph node:** `concept-compactness`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 695
-> approach to the isoperimetric principle. Let us see why. Let C be a compact set [III.9] in R n whose volume is equal to that of the unit ball B . We want to show that
+> approach to the isoperimetric principle. Let us see why. Let C be a compact set [III.9] in R n whose volume is equal to that of the unit ball B. We want to show that
 
 
 ## Verification boundary

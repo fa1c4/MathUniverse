@@ -152,7 +152,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.143 · `high`
 
@@ -166,9 +166,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.143 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sqrt{}x 3!+ x^{2}
-$$
+```
 
 - **原始转写:** `√x3!+ x2`
 - **英文上下文:** His method is as follows. Using the known series expansion for sin x he considered the zeros of 5!-x3 = 1 -x
@@ -181,44 +183,48 @@ $$
 $$
 
 - **原始转写:** `-x3`
-- **英文上下文:** sin√x 3!+ x2 = 1 -x 7!+ · · · .
+- **英文上下文:** sin√x 3!+ x2 = 1 -x 7!+ · · ·.
 - **转写说明:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.143 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 -x
-$$
+```
 
 - **原始转写:** `= 1 -x`
-- **英文上下文:** 3!+ x2 5!-x3 7!+ · · · . √x
+- **英文上下文:** 3!+ x2 5!-x3 7!+ · · ·. √x
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.143 · `high`
 
 $$
-+ \cdot \cdot \cdot .
++ \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `+ · · · .`
+- **原始转写:** `+ · · ·.`
 - **英文上下文:** 5!-x3 = 1 -x √x
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.144 · `high`
 
 $$
-\pi ^{2}, (2\pi )^{2}, (3\pi )^{2}, . . .
+\pi ^{2}, (2\pi )^{2}, (3\pi )^{2},...
 $$
 
-- **原始转写:** `π2, (2π)2, (3π)2, . . .`
-- **英文上下文:** These lie at π2, (2π)2, (3π)2, . . . . Applying (with-
+- **原始转写:** `π2, (2π)2, (3π)2,...`
+- **英文上下文:** These lie at π2, (2π)2, (3π)2,.... Applying (with-
 - **转写说明:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.144 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sqrt{}x 1 -x
-$$
+```
 
 - **原始转写:** `√x1 -x`
 - **英文上下文:** equations he expressed this equation as Controversial matters did arise, however, and dex
@@ -227,10 +233,10 @@ $$
 ### F8. mathematical-expression · PDF p.144 · `medium`
 
 $$
-\cdot \cdot \cdot .
+\cdot \cdot \cdot.
 $$
 
-- **原始转写:** `· · · .`
+- **原始转写:** `· · ·.`
 - **英文上下文:** 1 - √x =
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -246,9 +252,11 @@ $$
 
 ### F10. transform · PDF p.144 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi 2 +
-$$
+```
 
 - **原始转写:** `π2 +`
 - **英文上下文:** a vibrating string extended the idea of function, and 6, 4π2 + the work of fourier [VI.25] in the early nineteenth
@@ -256,9 +264,11 @@ $$
 
 ### F11. transform · PDF p.144 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 4\pi ^{2} +
-$$
+```
 
 - **原始转写:** `4π2 +`
 - **英文上下文:** 6, π2 + the work of fourier [VI.25] in the early nineteenth and multiplying both sides by π2gives the required
@@ -271,7 +281,7 @@ $$
 
 **中文导读：** 这是“Euler”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Applying (without argument) the factor theorem for finite algebraic equations he expressed this equation as sin √ x 1 - x x x 1 - 1 - · · · . √ x = π 2 4 π 2 9 π 2 Now, it can be seen that the coefficient of x in the infinite sum, - 1 6 , should equal the negative of the sum of the coefficients of x in the product.
+> Applying (without argument) the factor theorem for finite algebraic equations he expressed this equation as sin √ x 1 - x x x 1 - 1 - · · ·. √ x = π 2 4 π 2 9 π 2 Now, it can be seen that the coefficient of x in the infinite sum, - 1 6, should equal the negative of the sum of the coefficients of x in the product.
 
 
 ## 数学概念清单

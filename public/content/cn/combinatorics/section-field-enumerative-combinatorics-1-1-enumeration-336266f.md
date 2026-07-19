@@ -222,12 +222,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To be precise, given an infinite sequence of sets { A n } ∞ n = 0 , where each set A n consists of objects satisfying some combinatorial specifications that depend on the parameter n , answer the question: How many elements does A n have?
+> To be precise, given an infinite sequence of sets {A n} ∞ n = 0, where each set A n consists of objects satisfying some combinatorial specifications that depend on the parameter n, answer the question: How many elements does A n have?
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.573 · `high`
 
@@ -241,9 +241,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.573 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A_{n}|
-$$
+```
 
 - **原始转写:** `|An|`
 - **英文上下文:** instead of |An|. That is, an will stand for the number
@@ -252,11 +254,11 @@ $$
 ### F3. mathematical-expression · PDF p.573 · `medium`
 
 $$
-{1, . . . , n},
+{1,..., n},
 $$
 
-- **原始转写:** `{1, . . . , n},`
-- **英文上下文:** (i) I Ching. If An is the set of all subsets of {1, . . . , n},
+- **原始转写:** `{1,..., n},`
+- **英文上下文:** (i) I Ching. If An is the set of all subsets of {1,..., n},
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F4. equation-or-identity · PDF p.573 · `high`
@@ -266,16 +268,16 @@ a_{n} = 2^{n}.
 $$
 
 - **原始转写:** `an = 2n.`
-- **英文上下文:** of elements of An. (i) I Ching. If An is the set of all subsets of {1, . . . , n}, (ii) Rabbi Levi Ben Gerson. If An is the set of permutations [III.68] on {1, . . . , n}, then an = n!.
+- **英文上下文:** of elements of An. (i) I Ching. If An is the set of all subsets of {1,..., n}, (ii) Rabbi Levi Ben Gerson. If An is the set of permutations [III.68] on {1,..., n}, then an = n!.
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.573 · `high`
 
 $$
-{1, . . . , n}, then a_{n} = n
+{1,..., n}, \text{then} a_{n} = n
 $$
 
-- **原始转写:** `{1, . . . , n}, then an = n`
+- **原始转写:** `{1,..., n}, then an = n`
 - **英文上下文:** then an = 2n. (ii) Rabbi Levi Ben Gerson. If An is the set of permu- (iii) Catalan. If An is the set of legal bracketings with n opening brackets and n closing brackets, then an =
 - **转写说明:** clean mathematical typography
 
@@ -291,11 +293,13 @@ $$
 
 ### F7. mathematical-expression · PDF p.573 · `low`
 
-$$
-[ ][ ] and [ [ ] ].)
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `[ ][ ] and [ [ ] ].)`
+```text
+[ ][ ] and [ [ ] ].)
+```
+
+- **原始转写:** `[][] and [[]].)`
 - **英文上下文:** brackets exceeded the number of opening brackets. For instance, when n = 2 the legal bracketings are (iv) leonardo of pisa [VI.6]. Let An be the set of finite sequences that consist only of 1s and 2s and
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -316,7 +320,7 @@ a_{n} =1
 $$
 
 - **原始转写:** `an =1`
-- **英文上下文:** 1+ 1- √ .
+- **英文上下文:** 1+ 1- √.
 - **转写说明:** clean mathematical typography
 
 ### F10. recurrence · PDF p.573 · `high`
@@ -401,9 +405,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.574 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n (n \times n
-$$
+```
 
 - **原始转写:** `n (n × n`
 - **英文上下文:** (viii) If An is the set of Latin squares of size n (n × n
@@ -412,11 +418,11 @@ $$
 ### F19. mathematical-expression · PDF p.574 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **原始转写:** `{1, . . . , n}`
-- **英文上下文:** mutation of {1, . . . , n}), then not even a good approx-
+- **原始转写:** `{1,..., n}`
+- **英文上下文:** mutation of {1,..., n}), then not even a good approx-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F20. equation-or-identity · PDF p.574 · `high`
@@ -432,7 +438,7 @@ $$
 ### F21. equation-or-identity · PDF p.574 · `high`
 
 $$
-else n = a_{n} 0 = then 2 \cdot a a\frac{n}{n}_{-} =_{1}, 1,
+else n = a_{n} 0 = \text{then} 2 \cdot a a\frac{n}{n}_{-} =_{1}, 1,
 $$
 
 - **原始转写:** `else n = an 0 = then 2 · a ann- =1, 1,`
@@ -442,11 +448,11 @@ $$
 ### F22. mathematical-expression · PDF p.574 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **原始转写:** `{1, 2, . . . , n}`
-- **英文上下文:** which can be viewed as functions from {1, 2, . . . , n} to
+- **原始转写:** `{1, 2,..., n}`
+- **英文上下文:** which can be viewed as functions from {1, 2,..., n} to
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F23. mathematical-expression · PDF p.574 · `high`
@@ -456,13 +462,13 @@ $$
 $$
 
 - **原始转写:** `{0, 1}, equals 2n.`
-- **英文上下文:** which can be viewed as functions from {1, 2, . . . , n} to else an = 2 · an-1, which takes O(n) steps. However, using the algorithm 2.2
+- **英文上下文:** which can be viewed as functions from {1, 2,..., n} to else an = 2 · an-1, which takes O(n) steps. However, using the algorithm 2.2
 - **转写说明:** clean mathematical typography
 
 ### F24. equation-or-identity · PDF p.574 · `high`
 
 $$
-n = 0 then a_{n} = 1,
+n = 0 \text{then} a_{n} = 1,
 $$
 
 - **原始转写:** `n = 0 then an = 1,`
@@ -472,7 +478,7 @@ $$
 ### F25. equation-or-identity · PDF p.574 · `high`
 
 $$
-a_{n} = 2a_{n - 1} ,
+a_{n} = 2a_{n - 1},
 $$
 
 - **原始转写:** `an = 2an-1,`
@@ -516,7 +522,7 @@ $$
 
 **中文导读：** 这是“Enumeration”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 1.1 Enumeration The fundamental theorem of enumeration, independently discovered by several anonymous cave dwellers, states that ∑ 1 . | A | = a ∈ A In words: the number of elements in A is the sum over all elements of A of the constant function 1.
+> 1.1 Enumeration The fundamental theorem of enumeration, independently discovered by several anonymous cave dwellers, states that ∑ 1. | A | = a ∈ A In words: the number of elements in A is the sum over all elements of A of the constant function 1.
 
 ### T2. 公式性陈述 · PDF p.573-574 · `medium`
 

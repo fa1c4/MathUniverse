@@ -96,7 +96,7 @@ relations:
 
 # Paley, R. E. A. C.
 
-> 中文: **Paley，R. E. . C.**
+> 中文: **Paley，R. E.. C.**
 
 ## Index location
 

@@ -313,11 +313,11 @@ formula_confidence:
 - **英文术语:** convex
 - **证据位置:** PDF p.94-96; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“convex”：, given any two points x and y in K , the line segment joining x to y lies entirely inside K 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“convex”：, given any two points x and y in K, the line segment joining x to y lies entirely inside K 。
 
 **原文严谨表述：**
 
-> A shape K is called convex if, given any two points x and y in K , the line segment joining x to y lies entirely inside K .
+> A shape K is called convex if, given any two points x and y in K, the line segment joining x to y lies entirely inside K.
 
 ### D2. Definition 2
 
@@ -333,13 +333,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{5}-x -13 =
-$$
+```
 
 - **原始转写:** `x5-x -13 =`
 - **英文上下文:** There is no doubt that the equation x5-x -13 = 0 has
@@ -347,9 +349,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = x^{5} -x -
-$$
+```
 
 - **原始转写:** `f(x) = x5-x -`
 - **英文上下文:** a solution. After all, if we set f(x) = x5-x -13, then
@@ -357,9 +361,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(2) =
-$$
+```
 
 - **原始转写:** `f(2) =`
 - **英文上下文:** f (1) = -13 and f(2) = 17, so somewhere between 1
@@ -367,9 +373,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (1) = -
-$$
+```
 
 - **原始转写:** `f (1) = -`
 - **英文上下文:** f (1) = -13 and f(2) = 17, so somewhere between 1
@@ -387,9 +395,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -x -13 =
-$$
+```
 
 - **原始转写:** `x2-x -13 =`
 - **英文上下文:** tion had been x2-x -13 = 0, then we could have
@@ -397,9 +407,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 53)/
-$$
+```
 
 - **原始转写:** `53)/`
 - **英文上下文:** √ 53)/2 and (1 - (they are (1 + dental and demonstrated that it is easy to construct
@@ -407,9 +419,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 +
-$$
+```
 
 - **原始转写:** `(1 +`
 - **英文上下文:** 53)/2 and (1 - 53)/2). However, there dental and demonstrated that it is easy to construct is no similar formula for quintic equations. (See the
@@ -417,9 +431,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.94 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 53)/2 and (1 -
-$$
+```
 
 - **原始转写:** `53)/2 and (1 -`
 - **英文上下文:** √ 53)/2). However, there (they are (1 +
@@ -448,7 +464,7 @@ $$
 ### F12. mathematical-expression · PDF p.95 · `high`
 
 $$
-K_{i + 1} .
+K_{i + 1}.
 $$
 
 - **原始转写:** `Ki+1.`
@@ -468,18 +484,20 @@ $$
 ### F14. mathematical-expression · PDF p.95 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
-- **英文上下文:** for each point (x1, . . . , xn), whether or not that point
+- **原始转写:** `(x1,..., xn)`
+- **英文上下文:** for each point (x1,..., xn), whether or not that point
 - **转写说明:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.96 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \ast (y \ast
-$$
+```
 
 - **原始转写:** `x ∗(y ∗`
 - **英文上下文:** a binary operation [I.2 §2.4] “∗” states that x ∗(y ∗
@@ -487,9 +505,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.96 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z) = (x\ast y)\ast z
-$$
+```
 
 - **原始转写:** `z) = (x∗y)∗z`
 - **英文上下文:** z) = (x∗y)∗z. One often describes this law informally
@@ -512,13 +532,13 @@ $$
 
 **中文导读：** 这是“Finding Explicit Proofs and Algorithms”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If the equation had been x 2 - x - 13 = 0, then we could have used an argument of a very different sort: the formula for quadratic equations tells us that there are precisely two solutions, and it even tells us what they are √ √ 53 )/ 2 and ( 1 - 53 )/ 2).
+> If the equation had been x 2 - x - 13 = 0, then we could have used an argument of a very different sort: the formula for quadratic equations tells us that there are precisely two solutions, and it even tells us what they are √ √ 53)/ 2 and (1 - 53)/ 2).
 
 ### T2. 公式性陈述 · PDF p.94-96 · `medium`
 
 **中文导读：** 这是“Finding Explicit Proofs and Algorithms”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, there (they are ( 1 + is no similar formula for quintic equations.
+> However, there (they are (1 + is no similar formula for quintic equations.
 
 ### T3. 公式性陈述 · PDF p.94-96 · `medium`
 

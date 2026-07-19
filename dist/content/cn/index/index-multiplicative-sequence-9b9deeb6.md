@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.251 / book p.228
 
-> The existence of such that might even give us new insights into the sequence? an expansion is closely related to, but a little stronger One standard technique is to use a generating functhan, the property that the sequence a1, a2, . . . shouldtion [III.32], but here is another way, which has proved be multiplicative, which means that amn = aman very fruitful in number theory and elsewhere.
+> The existence of such that might even give us new insights into the sequence? an expansion is closely related to, but a little stronger One standard technique is to use a generating functhan, the property that the sequence a1, a2,... shouldtion [III.32], but here is another way, which has proved be multiplicative, which means that amn = aman very fruitful in number theory and elsewhere.
 
 ## 关联知识卡
 

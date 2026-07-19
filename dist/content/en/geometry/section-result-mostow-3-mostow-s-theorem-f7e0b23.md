@@ -27,8 +27,7 @@ objects:
 - Mathématiciens, Nice, 1970
 - Proceedings of the
 - International Congress of Mathematicians, Vancouver
-- Strong Rigidity of Locally Symmet-
-- ric Spaces
+- Strong Rigidity of Locally Symmetric Spaces
 - Three-Dimensional Geometry and
 - Topology
 - verified
@@ -65,8 +64,7 @@ keywords:
 - Mathématiciens, Nice, 1970
 - Proceedings of the
 - International Congress of Mathematicians, Vancouver
-- Strong Rigidity of Locally Symmet-
-- ric Spaces
+- Strong Rigidity of Locally Symmetric Spaces
 - Three-Dimensional Geometry and
 - Topology
 - verified
@@ -181,7 +179,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mostow’s Theorem：complete mathematical theory card
+# Mostow’s Theorem: complete mathematical theory card
 
 > 中文: **Mostow’s Theorem**
 
@@ -216,12 +214,12 @@ Given a manifold with a metric, we say that it is locally V.24.
 - **Chinese term:** cocompact
 - **Evidence:** PDF p.735-736; confidence `medium`
 
-In general, given a Lie group G and a discrete subgroup Γ , we say that Γ is a cocompact lattice if there is a compact fundamental domain for Γ in G .
+In general, given a Lie group G and a discrete subgroup Γ, we say that Γ is a cocompact lattice if there is a compact fundamental domain for Γ in G.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.735 · `high`
 
@@ -230,7 +228,7 @@ H^{n}/Γ
 $$
 
 - **Source transcription:** `Hn/Γ`
-- **Context:** Hn/Γ , then how many ways are there of giving X this
+- **Context:** Hn/Γ, then how many ways are there of giving X this
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.735 · `high`
@@ -295,9 +293,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.736 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Γ \G/K
-$$
+```
 
 - **Source transcription:** `Γ \G/K`
 - **Context:** symmetric space is a quotient Γ \G/K, where G is the
@@ -328,11 +328,11 @@ The work of cartan [VI.69] shows that the resulting isometry groups are exactly 
 
 ### T6. Theorem · PDF p.735-736 · `high`
 
-Cartan’s theorem has the consequence that any compact locally symmetric space is a quotient Γ \ G/K , where G is the isometry group of the universal cover and K is the (necessarily compact) set of isometries that fix a specified point.
+Cartan’s theorem has the consequence that any compact locally symmetric space is a quotient Γ \ G/K, where G is the isometry group of the universal cover and K is the (necessarily compact) set of isometries that fix a specified point.
 
 ### T7. Theorem · PDF p.735-736 · `high`
 
-Mostow’s theorem says the same here as it said for H n /Γ : given such a manifold, there is only one way to realize it as Γ \ G/K .
+Mostow’s theorem says the same here as it said for H n /Γ : given such a manifold, there is only one way to realize it as Γ \ G/K.
 
 ### T8. Theorem · PDF p.735-736 · `high`
 
@@ -365,7 +365,7 @@ Another point worth making is that Mostow’s proof is at least as surprising as
 - **Graph node:** `section-concept-lie-theory-1-lie-groups-cacc2b5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 736
-> etry groups are exactly the semisimple lie groups [III.48 §1]. We will not say precisely what these are, but they include the classical matrix groups such as SL n ( R ) ,
+> etry groups are exactly the semisimple lie groups [III.48 §1]. We will not say precisely what these are, but they include the classical matrix groups such as SL n (R),
 
 ### R2. Homotopy Groups (IV.6 §2)
 
@@ -373,7 +373,7 @@ Another point worth making is that Mostow’s proof is at least as surprising as
 - **Graph node:** `section-field-algebraic-topology-2-homotopy-groups-5b70090`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 735
-> completely determines the group Γ up to isomorphism: it is just the fundamental group [IV.6 §2] of M . The result we have just stated tells us that this purely topo-
+> completely determines the group Γ up to isomorphism: it is just the fundamental group [IV.6 §2] of M. The result we have just stated tells us that this purely topo-
 
 ### R3. Dimension 3 (IV.7 §2.4)
 

@@ -148,7 +148,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.1019 · `high`
 
@@ -222,9 +222,11 @@ $$
 
 ### F8. matrix · PDF p.1019 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |i -j|
-$$
+```
 
 - **原始转写:** `|i -j|`
 - **英文上下文:** minant (5), the matrix entries depend only on |i -j|
@@ -237,13 +239,13 @@ a_{- i} = a_{i},
 $$
 
 - **原始转写:** `a-i = ai,`
-- **英文上下文:** follows. If a0, a1, . . . is some sequence, and a-i = ai,
+- **英文上下文:** follows. If a0, a1,... is some sequence, and a-i = ai,
 - **转写说明:** clean mathematical typography
 
 ### F10. inequality · PDF p.1019 · `high`
 
 $$
-u_{n \ge 0}^{k}(n)x^{2 n} = \det(I_{| i - j |} (2x))_{i,j = 1 ,...,k} ,
+u_{n \ge 0}^{k}(n)x^{2 n} = \det(I_{| i - j |} (2x))_{i,j = 1,...,k},
 $$
 
 - **原始转写:** `n⩾0uk(n)x2n= det(I|i-j|(2x))i,j=1,...,k,`
@@ -252,9 +254,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.1019 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =(a \det^{i - j})(a\frac{2}{i,j}_{i}^{m}\frac{=}{-}\frac{1}{j} + a_{i + j - 1} )^{m}
-$$
+```
 
 - **原始转写:** `=(a deti-j)(a2i,jmi=-1j + ai+j-1)m`
 - **英文上下文:** (5) then we have i,j=1det(ai-j -ai+j-1)m i,j=1.
@@ -273,7 +277,7 @@ $$
 ### F13. equation-or-identity · PDF p.1019 · `high`
 
 $$
-\det_{i,j = 1}(a_{i - j} -a_{i + j - 1} )\frac{m}{i,j}_{= 1} .
+\det_{i,j = 1}(a_{i - j} -a_{i + j - 1} )\frac{m}{i,j}_{= 1}.
 $$
 
 - **原始转写:** `i,j=1det(ai-j -ai+j-1)mi,j=1.`
@@ -282,9 +286,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.1019 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 j!^{2}(jt) +^{2 j} \nu )^{+ \nu}!.
-$$
+```
 
 - **原始转写:** `j!2(jt) +2j ν)+ν!.`
 - **英文上下文:** (1 ∞ Iν(t) = j=0
@@ -322,9 +328,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.1019 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 U_{k}(x) =
-$$
+```
 
 - **原始转写:** `Uk(x) =`
 - **英文上下文:** x2n xn. and Yk(x) =
@@ -332,9 +340,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.1019 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Y_{k}(x) =
-$$
+```
 
 - **原始转写:** `Yk(x) =`
 - **英文上下文:** Uk(x) = and n!2 n!
@@ -357,16 +367,16 @@ U_{k}(x) = Y_{k}(x)Y_{k}(-x)
 $$
 
 - **原始转写:** `Uk(x) = Yk(x)Yk(-x)`
-- **英文上下文:** In terms of these two generating functions, the general factorization theorem states that (k = 2, 4, 6, . . . ). Why is it useful to have such factorizations? For one
+- **英文上下文:** In terms of these two generating functions, the general factorization theorem states that (k = 2, 4, 6,...). Why is it useful to have such factorizations? For one
 - **转写说明:** clean mathematical typography
 
 ### F22. equation-or-identity · PDF p.1019 · `high`
 
 $$
-(k = 2, 4, 6, . . . ).
+(k = 2, 4, 6,... ).
 $$
 
-- **原始转写:** `(k = 2, 4, 6, . . . ).`
+- **原始转写:** `(k = 2, 4, 6,...).`
 - **英文上下文:** factorization theorem states that Uk(x) = Yk(x)Yk(-x) Why is it useful to have such factorizations? For one thing we can equate the coefficients of like powers of x
 - **转写说明:** clean mathematical typography
 
@@ -383,7 +393,7 @@ $$
 ### F24. equation-or-identity · PDF p.1019 · `high`
 
 $$
-(I_{| i - j |} (2x))_{i,j = 1 , 2} = I^{2}
+(I_{| i - j |} (2x))_{i,j = 1, 2} = I^{2}
 $$
 
 - **原始转写:** `(I|i-j|(2x))i,j=1,2 = I2`
@@ -417,13 +427,13 @@ $$
 
 **中文导读：** 这是“An Unexpected Factorization”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A spectacular theorem of Gessel (1990) states that ∑ u k (n) x 2 n = det (I | i - j | ( 2 x)) i,j = 1 ,...,k , n !
+> A spectacular theorem of Gessel (1990) states that ∑ u k (n) x 2 n = det (I | i - j | (2 x)) i,j = 1,...,k, n!
 
 ### T2. 定理 · PDF p.1018-1020 · `high`
 
 **中文导读：** 这是“An Unexpected Factorization”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 2 n ! n ⩾ 0 n ⩾ 0 In terms of these two generating functions, the general factorization theorem states that U k (x) = Y k (x)Y k ( - x) (k = 2 , 4 , 6 , . . . ).
+> 2 n! n ⩾ 0 n ⩾ 0 In terms of these two generating functions, the general factorization theorem states that U k (x) = Y k (x)Y k (- x) (k = 2, 4, 6,...).
 
 ### T3. 公式性陈述 · PDF p.1018-1020 · `medium`
 

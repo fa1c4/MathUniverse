@@ -114,7 +114,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# More General Lattices：complete mathematical theory card
+# More General Lattices: complete mathematical theory card
 
 > 中文: **More General Lattices**
 
@@ -135,12 +135,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** this 格 Λ τ与note 该 Λ τ = Λ - τ
 - **Evidence:** PDF p.274; confidence `medium`
 
-We call this lattice Λ τ and note that Λ τ = Λ - τ .
+We call this lattice Λ τ and note that Λ τ = Λ - τ.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.274 · `high`
 
@@ -154,9 +154,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.274 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \tau = x +
-$$
+```
 
 - **Source transcription:** `τ = x +`
 - **Context:** If τ = x + iy is a complex number with y ≠0, then

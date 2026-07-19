@@ -128,7 +128,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Leech Lattice：complete mathematical theory card
+# The Leech Lattice: complete mathematical theory card
 
 > 中文: **利奇格**
 
@@ -148,15 +148,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.251 · `high`
 
 $$
-a_{1}v_{1} + \cdot \cdot \cdot + a_{d}v_{d}, where a_{1}, . . . , a_{d}
+a_{1}v_{1} + \cdot \cdot \cdot + a_{d}v_{d}, \text{where} a_{1},..., a_{d}
 $$
 
-- **Source transcription:** `a1v1 + · · · + advd, where a1, . . . , ad`
+- **Source transcription:** `a1v1 + · · · + advd, where a1,..., ad`
 - **Context:** integers. For example, to define the hexagonal lattice √
 - **Transcription note:** clean mathematical typography
 

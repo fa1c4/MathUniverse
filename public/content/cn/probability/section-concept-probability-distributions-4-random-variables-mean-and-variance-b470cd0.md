@@ -157,7 +157,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> P (X = k) = p k = k A function like this is called a random variable .
+> P (X = k) = p k = k A function like this is called a random variable.
 
 ### D3. 数
 
@@ -168,7 +168,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Associated with a random variable X are two important numbers that begin to characterize it, called the mean or expectation E (X) and the variance var (X) .
+> Associated with a random variable X are two important numbers that begin to characterize it, called the mean or expectation E (X) and the variance var (X).
 
 ### D4. Definition 4
 
@@ -190,7 +190,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The variance, or more precisely its square root, ∫ var (X) , tells us how far the standard deviation σ = away X lies, typically, from its mean.
+> The variance, or more precisely its square root, ∫ var (X), tells us how far the standard deviation σ = away X lies, typically, from its mean.
 
 ### D6. Definition 6
 
@@ -234,7 +234,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It follows that if all the X i have the same distribution with mean μ and variance σ 2 , then the variance of the sample average ¯ X = n - 1 (X 1 + · · · + X n ) is n - 2 (nσ 2 ) = σ 2 /n , which tends to zero as n tends to infinity.
+> It follows that if all the X i have the same distribution with mean μ and variance σ 2, then the variance of the sample average ¯ X = n - 1 (X 1 + · · · + X n) is n - 2 (nσ 2) = σ 2 /n, which tends to zero as n tends to infinity.
 
 ### D10. sample average
 
@@ -245,7 +245,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Thus, the sample average “converges in probability” to the mean μ .
+> Thus, the sample average “converges in probability” to the mean μ.
 
 ### D11. 数
 
@@ -256,17 +256,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This result is called the weak law of large numbers .
+> This result is called the weak law of large numbers.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.288 · `high`
 
 $$
-p^{k}(1 -p)^{n - k} .
+p^{k}(1 -p)^{n - k}.
 $$
 
 - **原始转写:** `pk(1 -p)n-k.`
@@ -275,9 +275,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(X = k) = p_{k} =
-$$
+```
 
 - **原始转写:** `P(X = k) = pk =`
 - **英文上下文:** n pk(1 -p)n-k. k P(A) = P(X ∈A) = P({ω ∈Ω : X(ω) ∈A}).
@@ -315,9 +317,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E(X) =
-$$
+```
 
 - **原始转写:** `E(X) =`
 - **英文上下文:** \sum (k -μ)2pk, kpk, var(X) =
@@ -325,9 +329,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (X) =
-$$
+```
 
 - **原始转写:** `(X) =`
 - **英文上下文:** E(X) = kpk, k
@@ -345,9 +351,11 @@ $$
 
 ### F9. probability · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{2} 1]
-$$
+```
 
 - **原始转写:** `2, 1]`
 - **英文上下文:** the probability space is the interval [0, 1] with the uniform distribution, then the interval [1 where μ = E(X). The mean tells us how big X is on represents a randomly chosen number between 0 and
@@ -385,9 +393,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p_{k} =
-$$
+```
 
 - **原始转写:** `pk =`
 - **英文上下文:** n pk(1 -p)n-k, and we described that ple take an exam and you are told that their average k
@@ -396,18 +406,20 @@ $$
 ### F14. probability · PDF p.288 · `medium`
 
 $$
-{0, 1, 2, . . . , n}.
+{0, 1, 2,..., n}.
 $$
 
-- **原始转写:** `{0, 1, 2, . . . , n}.`
-- **英文上下文:** as a distribution on the sample space {0, 1, 2, . . . , n}.
+- **原始转写:** `{0, 1, 2,..., n}.`
+- **英文上下文:** as a distribution on the sample space {0, 1, 2,..., n}.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F15. equation-or-identity · PDF p.289 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , then_{2} E(X) =
-$$
+```
 
 - **原始转写:** `2, then E(X) =`
 - **英文上下文:** ber of heads in n tosses, that is, if X is binomially distributed with parameters n and1 2n. The variance of X is1
@@ -425,12 +437,14 @@ $$
 
 ### F17. probability · PDF p.289 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (X_{1}+\cdot \cdot \cdot +X_{n}) = var(X_{1})+\cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `(X1+· · ·+Xn) = var(X1)+· · ·+`
-- **英文上下文:** with experience. More generally, if X1, X2, . . . , Xn are independent ranvar(Xn). It follows that if all the Xi have the same distribution with mean μ and variance σ2, then the vari-
+- **英文上下文:** with experience. More generally, if X1, X2,..., Xn are independent ranvar(Xn). It follows that if all the Xi have the same distribution with mean μ and variance σ2, then the vari-
 - **转写说明:** expression appears truncated
 
 ### F18. mathematical-expression · PDF p.289 · `high`
@@ -465,9 +479,11 @@ $$
 
 ### F21. probability · PDF p.289 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X -\mu |
-$$
+```
 
 - **原始转写:** `X -μ|`
 - **英文上下文:** infinity. This observation can be used to prove that, for any ϵ > 0, the probability that |¯ tends to zero as n tends to infinity. Thus, the sample average “converges in probability” to the mean μ.
@@ -480,25 +496,25 @@ $$
 
 **中文导读：** 这是“Random Variables, Mean, and Variance”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If X is a random variable and it takes values in a set Y , then the distribution of X is the function P defined on subsets of Y by the formula P(A) = P (X ∈ A) = P ( { ω ∈ Ω : X(ω) ∈ A } ).
+> If X is a random variable and it takes values in a set Y, then the distribution of X is the function P defined on subsets of Y by the formula P(A) = P (X ∈ A) = P ({ω ∈ Ω : X(ω) ∈ A}).
 
 ### T2. 公式性陈述 · PDF p.288-289 · `medium`
 
 **中文导读：** 这是“Random Variables, Mean, and Variance”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is not hard to derive the following useful alternative formula for the variance: var (X) = E (X 2 ) - E (X) 2 .
+> It is not hard to derive the following useful alternative formula for the variance: var (X) = E (X 2) - E (X) 2.
 
 ### T3. 理论陈述 · PDF p.288-289 · `high`
 
 **中文导读：** 这是“Random Variables, Mean, and Variance”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This result is called the weak law of large numbers .
+> This result is called the weak law of large numbers.
 
 ### T4. 理论陈述 · PDF p.288-289 · `high`
 
 **中文导读：** 这是“Random Variables, Mean, and Variance”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is also a strong law of large numbers , which states that, with probability 1, the sample average of the first n variables converges to μ as n tends to infinity.
+> There is also a strong law of large numbers, which states that, with probability 1, the sample average of the first n variables converges to μ as n tends to infinity.
 
 ### T5. 理论陈述 · PDF p.288-289 · `high`
 

@@ -21,8 +21,7 @@ objects:
 - imperfect consonances
 - Pythagorean
 - comma
-- just into-
-- nation
+- just intonation
 - Organum
 - cantus
 - firmus
@@ -35,8 +34,7 @@ objects:
 - compound meters
 - subject
 - rhythmic augmentation
-- diminu-
-- tion
+- diminution
 - Well-Tempered Clavier
 - circle of fifths
 - melodic inversion
@@ -74,8 +72,7 @@ keywords:
 - imperfect consonances
 - Pythagorean
 - comma
-- just into-
-- nation
+- just intonation
 - Organum
 - cantus
 - firmus
@@ -88,8 +85,7 @@ keywords:
 - compound meters
 - subject
 - rhythmic augmentation
-- diminu-
-- tion
+- diminution
 - Well-Tempered Clavier
 - circle of fifths
 - melodic inversion
@@ -105,8 +101,7 @@ keywords:
 - Musical Offering
 - Menuetto
 - al rovescio
-- Music for Strings, Percus-
-- sion, and Celesta
+- Music for Strings, Percussion, and Celesta
 - Music
 - for Strings, Percussion, and Celesta
 - tone row
@@ -114,8 +109,7 @@ keywords:
 - Suite
 - Modulor
 - atonal set theory
-- transfor-
-- mation network
+- transformation network
 - not
 - Generalized Musical
 - Intervals and Transformations
@@ -124,14 +118,12 @@ keywords:
 - The Structure of Atonal Music
 - 'Gödel, Escher, Bach: An Eternal'
 - Golden Braid
-- Generalized Musical Intervals and Transfor-
-- mations
+- Generalized Musical Intervals and Transformations
 - 'Composition with Pitch-Classes: A Theory'
 - of Compositional Design
 - 'Musical Transformation and Musical Intuition: Essays in'
 - Honor of David Lewin
-- The Cam-
-- bridge History of Western Music Theory
+- The Cambridge History of Western Music Theory
 - The Cambridge
 - History of Western Music Theory
 - 'Emblems of Mind: The Inner Life of'
@@ -318,7 +310,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics and Music：complete mathematical theory card
+# Mathematics and Music: complete mathematical theory card
 
 > 中文: **数学与音乐**
 
@@ -339,7 +331,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** syntonic comma
 - **Evidence:** PDF p.958-967; confidence `medium`
 
-The difference between these two intervals is known as the syntonic comma , which corresponds to the ratio 81:80, or 1.0125.
+The difference between these two intervals is known as the syntonic comma, which corresponds to the ratio 81:80, or 1.0125.
 
 ### D2. not
 
@@ -407,7 +399,7 @@ He develops a model called the generalized interval system (GIS), which consists
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.959 · `high`
 
@@ -421,9 +413,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.959 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{2}^{12}
-$$
+```
 
 - **Source transcription:** `2)12`
 - **Context:** 2)12 does not
@@ -431,9 +425,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.959 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{2}^{12} /2^{7},
-$$
+```
 
 - **Source transcription:** `2)12/27,`
 - **Context:** ference is a small interval known as the Pythagorean comma, which corresponds to a ratio of (3 which is about 1.013643. Pythagorean tuning was originally conceived in terms
@@ -441,9 +437,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.960 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{2}^{4}/2^{2}, or 81
-$$
+```
 
 - **Source transcription:** `2)4/22, or 81`
 - **Context:** Pythagorean major third, which has the relatively complex ratio of (3 is that, while modulation to closely related keys sounds 64, was replaced by the slightly
@@ -451,12 +449,14 @@ $$
 
 ### F5. mathematical-expression · PDF p.960 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2)^{n},
-$$
+```
 
 - **Source transcription:** `2)n,`
-- **Context:** 128, which is 1.498307 . . . , whereas a just perfect 12√
+- **Context:** 128, which is 1.498307..., whereas a just perfect 12√
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. equation-or-identity · PDF p.960 · `high`
@@ -471,9 +471,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.960 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n = 1200.)
-$$
+```
 
 - **Source transcription:** `n = 1200.)`
 - **Context:** notice that if a = 2b then one does indeed get the comma among the major thirds or the perfect fifths of the scale, thereby compromising the purity of one interval to preserve the purity of another. This prac-
@@ -491,9 +493,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.964 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 12 \times
-$$
+```
 
 - **Source transcription:** `= 12 ×`
 - **Context:** degree of selectivity, since there are 48 (= 12 × 4) avail-
@@ -608,7 +612,7 @@ Such exercises, while seemingly of little practical or aesthetic value, at least
 
 ### T2. Formula / identity · PDF p.958-967 · `medium`
 
-If a and b are two frequencies, then the distance in cents between the corresponding pitches is given by the formula n = 1200 log 2 (a/b) .
+If a and b are two frequencies, then the distance in cents between the corresponding pitches is given by the formula n = 1200 log 2 (a/b).
 
 ### T3. Formula / identity · PDF p.958-967 · `medium`
 

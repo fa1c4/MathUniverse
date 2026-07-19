@@ -129,21 +129,23 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This can be split into a disjoint union of subsets B nk , where each B nk consists of the sequences in A n that have exactly k 2s.
+> This can be split into a disjoint union of subsets B nk, where each B nk consists of the sequences in A n that have exactly k 2s.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.574 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A_{n} =
-$$
+```
 
 - **原始转写:** `An =`
-- **英文上下文:** Refinement . Bnk (disjoint union),
+- **英文上下文:** Refinement. Bnk (disjoint union),
 - **转写说明:** expression appears truncated
 
 ### F2. mathematical-expression · PDF p.575 · `medium`
@@ -153,7 +155,7 @@ n-k
 $$
 
 - **原始转写:** `n-k`
-- **英文上下文:** . This 2s, then there must be n -2k 1s, so bnk =
+- **英文上下文:**. This 2s, then there must be n -2k 1s, so bnk =
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F3. mathematical-expression · PDF p.575 · `medium`
@@ -168,9 +170,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b_{nk} =
-$$
+```
 
 - **原始转写:** `bnk =`
 - **英文上下文:** 2s, then there must be n -2k 1s, so bnk =

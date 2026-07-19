@@ -22,8 +22,7 @@ objects:
 - compound meters
 - subject
 - rhythmic augmentation
-- diminu-
-- tion
+- diminution
 - Well-Tempered Clavier
 - circle of fifths
 - melodic inversion
@@ -39,8 +38,7 @@ objects:
 - Musical Offering
 - Menuetto
 - al rovescio
-- Music for Strings, Percus-
-- sion, and Celesta
+- Music for Strings, Percussion, and Celesta
 - Music
 - for Strings, Percussion, and Celesta
 - tone row
@@ -73,8 +71,7 @@ keywords:
 - compound meters
 - subject
 - rhythmic augmentation
-- diminu-
-- tion
+- diminution
 - Well-Tempered Clavier
 - circle of fifths
 - melodic inversion
@@ -90,8 +87,7 @@ keywords:
 - Musical Offering
 - Menuetto
 - al rovescio
-- Music for Strings, Percus-
-- sion, and Celesta
+- Music for Strings, Percussion, and Celesta
 - Music
 - for Strings, Percussion, and Celesta
 - tone row
@@ -162,7 +158,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics and Music Composition：complete mathematical theory card
+# Mathematics and Music Composition: complete mathematical theory card
 
 > 中文: **Mathematics and Music Composition**
 
@@ -209,7 +205,7 @@ When the melody is played backwards and forwards simultaneously, the technique i
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.961 · `medium`
 
@@ -223,9 +219,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.964 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 12 \times
-$$
+```
 
 - **Source transcription:** `= 12 ×`
 - **Context:** degree of selectivity, since there are 48 (= 12 × 4) avail-

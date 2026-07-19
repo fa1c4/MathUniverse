@@ -149,7 +149,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.224 · `high`
 
@@ -158,7 +158,7 @@ $$
 $$
 
 - **原始转写:** `1 + z +z2`
-- **英文上下文:** Extending the Definition to Complex Numbers 2!+ z3 3!+ · · · .
+- **英文上下文:** Extending the Definition to Complex Numbers 2!+ z3 3!+ · · ·.
 - **转写说明:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.224 · `high`
@@ -168,16 +168,16 @@ $$
 $$
 
 - **原始转写:** `+ z3`
-- **英文上下文:** Complex Numbers 1 + z +z2 3!+ · · · . 1 -θ2
+- **英文上下文:** Complex Numbers 1 + z +z2 3!+ · · ·. 1 -θ2
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.224 · `high`
 
 $$
-+ \cdot \cdot \cdot .
++ \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `+ · · · .`
+- **原始转写:** `+ · · ·.`
 - **英文上下文:** 1 + z +z2 2!+ z3 1 -θ2 2!+ θ4
 - **转写说明:** clean mathematical typography
 
@@ -188,7 +188,7 @@ $$
 $$
 
 - **原始转写:** `+ θ5`
-- **英文上下文:** 2!+ θ4 θ -θ3 4!+ · · · + i ,
+- **英文上下文:** 2!+ θ4 θ -θ3 4!+ · · · + i,
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.224 · `high`
@@ -198,7 +198,7 @@ $$
 $$
 
 - **原始转写:** `1 -θ2`
-- **英文上下文:** 2!+ z3 3!+ · · · . 2!+ θ4 θ -θ3
+- **英文上下文:** 2!+ z3 3!+ · · ·. 2!+ θ4 θ -θ3
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.224 · `high`
@@ -208,7 +208,7 @@ $$
 $$
 
 - **原始转写:** `+ θ4`
-- **英文上下文:** 3!+ · · · . 1 -θ2 θ -θ3 3!+ θ5
+- **英文上下文:** 3!+ · · ·. 1 -θ2 θ -θ3 3!+ θ5
 - **转写说明:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.224 · `high`
@@ -223,12 +223,14 @@ $$
 
 ### F8. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `+ · · · +`
-- **英文上下文:** θ -θ3 3!+ θ5 , 5!-· · ·
+- **英文上下文:** θ -θ3 3!+ θ5, 5!-· · ·
 - **转写说明:** expression appears truncated
 
 ### F9. mathematical-expression · PDF p.224 · `medium`
@@ -238,14 +240,16 @@ $$
 $$
 
 - **原始转写:** `-· · ·`
-- **英文上下文:** 4!+ · · · + i ,
+- **英文上下文:** 4!+ · · · + i,
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F10. equation-or-identity · PDF p.225 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (z + w) =
-$$
+```
 
 - **原始转写:** `(z + w) =`
 - **英文上下文:** We know already that exp(z + w) = exp(z) exp(w), so
@@ -253,9 +257,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.225 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (w) -1)/w
-$$
+```
 
 - **原始转写:** `(w) -1)/w`
 - **英文上下文:** zero of exp(z)(exp(w) -1)/w. It is therefore enough
@@ -288,13 +294,13 @@ $$
 
 **中文导读：** 这是“Extending the Definition to Complex Numbers”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Setting z = i θ , for a real number θ , and splitting the resulting expression into its real and imaginary parts, we obtain 1 - θ 2 2! + θ 4 θ - θ 3 3! + θ 5 4! + · · · + i , 5! -· · · which, using the power-series expansions for cos (θ) and sin (θ) , tells us that exp ( i θ) = cos (θ) + i sin (θ) , the formula for the point with argument θ on the unit circle in the complex plane.
+> Setting z = i θ, for a real number θ, and splitting the resulting expression into its real and imaginary parts, we obtain 1 - θ 2 2! + θ 4 θ - θ 3 3! + θ 5 4! + · · · + i, 5! -· · · which, using the power-series expansions for cos (θ) and sin (θ), tells us that exp (i θ) = cos (θ) + i sin (θ), the formula for the point with argument θ on the unit circle in the complex plane.
 
 ### T2. 公式性陈述 · PDF p.224-225 · `medium`
 
 **中文导读：** 这是“Extending the Definition to Complex Numbers”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, if we take θ = π , we obtain the famous formula e i π = - 1 (since cos (π) = - 1 and sin (π) = 0).
+> In particular, if we take θ = π, we obtain the famous formula e i π = - 1 (since cos (π) = - 1 and sin (π) = 0).
 
 ### T3. 公式性陈述 · PDF p.224-225 · `medium`
 
@@ -306,7 +312,7 @@ $$
 
 **中文导读：** 这是“Extending the Definition to Complex Numbers”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The same argument can be used to justify the formula exp ( i θ) = cos (θ) + i sin (θ) .
+> The same argument can be used to justify the formula exp (i θ) = cos (θ) + i sin (θ).
 
 
 ## 数学概念清单

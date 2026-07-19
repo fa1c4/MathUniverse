@@ -198,7 +198,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.698 · `medium`
 
@@ -223,37 +223,37 @@ $$
 ### F3. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, 1, . . . , 1)
+(1, 1,..., 1)
 $$
 
-- **原始转写:** `(1, 1, . . . , 1)`
-- **英文上下文:** gin. The corners of the cube are points like (1, 1, . . . , 1)
+- **原始转写:** `(1, 1,..., 1)`
+- **英文上下文:** gin. The corners of the cube are points like (1, 1,..., 1)
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F4. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, -1, -1, . . . , 1)
+(1, -1, -1,..., 1)
 $$
 
-- **原始转写:** `(1, -1, -1, . . . , 1)`
-- **英文上下文:** or (1, -1, -1, . . . , 1), whose coordinates are all equal to
+- **原始转写:** `(1, -1, -1,..., 1)`
+- **英文上下文:** or (1, -1, -1,..., 1), whose coordinates are all equal to
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F5. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, 0, 0, . . . , 0)
+(1, 0, 0,..., 0)
 $$
 
-- **原始转写:** `(1, 0, 0, . . . , 0)`
-- **英文上下文:** (1, 0, 0, . . . , 0) which has just one coordinate equal to
+- **原始转写:** `(1, 0, 0,..., 0)`
+- **英文上下文:** (1, 0, 0,..., 0) which has just one coordinate equal to
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F6. inequality · PDF p.699 · `high`
 
 $$
-(K \cap B)^{1 /n} \le vol(K)^{1 /n} .
+(K \cap B)^{1 /n} \le vol(K)^{1 /n}.
 $$
 
 - **原始转写:** `(K ∩B)1/n⩽vol(K)1/n.`
@@ -263,7 +263,7 @@ $$
 ### F7. inequality · PDF p.699 · `high`
 
 $$
-(K \cap E)^{1 /n} \ge \alpha vol(K)^{1 /n} ,
+(K \cap E)^{1 /n} \ge \alpha vol(K)^{1 /n},
 $$
 
 - **原始转写:** `(K ∩E)1/n⩾α vol(K)1/n,`
@@ -331,7 +331,7 @@ $$
 
 **中文导读：** 这是“High-Dimensional Geometry”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Dvoretzky’s theorem can be recast as a statement about the behavior of the entire body K , rather than just its sections, by using the Minkowski sums defined in the previous section.
+> Dvoretzky’s theorem can be recast as a statement about the behavior of the entire body K, rather than just its sections, by using the Minkowski sums defined in the previous section.
 
 ### T6. 理论陈述 · PDF p.698-700 · `medium`
 
@@ -343,13 +343,13 @@ $$
 
 **中文导读：** 这是“High-Dimensional Geometry”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The reverse Brunn-Minkowski inequality states that for every convex body K , there is an ellipsoid E of the same volume for which vol (K ∩E ) 1 /n ⩾ α vol (K) 1 /n , where α is a fixed positive number.
+> The reverse Brunn-Minkowski inequality states that for every convex body K, there is an ellipsoid E of the same volume for which vol (K ∩E) 1 /n ⩾ α vol (K) 1 /n, where α is a fixed positive number.
 
 ### T8. 理论陈述 · PDF p.698-700 · `medium`
 
 **中文导读：** 这是“High-Dimensional Geometry”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is a widespread (but not quite universal) belief that an apparently much stronger principle is true: that if we are allowed to enlarge the ellipsoid by a factor of (say) 10, then we can ensure that it includes half the volume of K .
+> There is a widespread (but not quite universal) belief that an apparently much stronger principle is true: that if we are allowed to enlarge the ellipsoid by a factor of (say) 10, then we can ensure that it includes half the volume of K.
 
 ### T9. 理论陈述 · PDF p.698-700 · `medium`
 

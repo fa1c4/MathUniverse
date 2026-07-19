@@ -168,7 +168,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.235 · `medium`
 
@@ -183,7 +183,7 @@ $$
 ### F2. inequality · PDF p.235 · `high`
 
 $$
-∥f∥_{\infty} \le ∥f∥_{W 1 , 1 [ - 1 , 1 ]} ,
+∥f∥_{\infty} \le ∥f∥_{W 1, 1 [ - 1, 1 ]},
 $$
 
 - **原始转写:** `∥f∥∞⩽∥f∥W 1,1[-1,1],`
@@ -192,9 +192,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.235 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f^{′}(x)|
-$$
+```
 
 - **原始转写:** `|f′(x)|`
 - **英文上下文:** which tells us that if the integrals of |f(x)| and |f′(x)|
@@ -202,9 +204,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.235 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|
-$$
+```
 
 - **原始转写:** `|f(x)|`
 - **英文上下文:** which tells us that if the integrals of |f(x)| and |f′(x)|
@@ -212,9 +216,11 @@ $$
 
 ### F5. definition · PDF p.235 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥f∥_{1}).
-$$
+```
 
 - **原始转写:** `∥f∥1).`
 - **英文上下文:** are both finite, then f must be bounded (which is a far stronger integrability condition than the finiteness Another very useful concept is that of duality [III.19]. Given a function space X, one can define the
@@ -222,9 +228,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.235 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega : X \to \mathbb{R} (or \omega : X \to \mathbb{C}
-$$
+```
 
 - **原始转写:** `ω : X →R (or ω : X →C`
 - **英文上下文:** cisely all maps ω : X →R (or ω : X →C, if the function
@@ -256,7 +264,7 @@ $$
 \omega (f ) = f(x)g(x) dx
 $$
 
-- **原始转写:** `ω(f ) =f(x)g(x) dx`
+- **原始转写:** `ω(f) =f(x)g(x) dx`
 - **英文上下文:** that every linear functional ω on the space Lp[-1, 1] is of the form -1 for some function g in Lq[-1, 1], where q is the dual
 - **转写说明:** clean mathematical typography
 
@@ -283,7 +291,7 @@ $$
 ### F12. mathematical-expression · PDF p.235 · `high`
 
 $$
-N \to \infty .
+N \to \infty.
 $$
 
 - **原始转写:** `N →∞.`
@@ -333,7 +341,7 @@ $$
 ### F17. mathematical-expression · PDF p.235 · `high`
 
 $$
-T^{\ast} : Y^{\ast} \to X^{\ast} ,
+T^{\ast} : Y^{\ast} \to X^{\ast},
 $$
 
 - **原始转写:** `T∗: Y∗→X∗,`
@@ -422,9 +430,11 @@ $$
 
 ### F26. inequality · PDF p.236 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le p, q, r \le \infty
-$$
+```
 
 - **原始转写:** `⩽p, q, r ⩽∞`
 - **英文上下文:** ing statement. Let 1 ⩽p, q, r ⩽∞satisfy the equation
@@ -443,7 +453,7 @@ $$
 ### F28. equation-or-identity · PDF p.236 · `high`
 
 $$
-1/p + 1/q = 1/r + 1, let f and g
+1/p + 1/q = 1/r + 1, let f \text{and} g
 $$
 
 - **原始转写:** `1/p + 1/q = 1/r + 1, let f and g`
@@ -467,7 +477,7 @@ f \ast g(x)_{1} =_{/r}
 $$
 
 - **原始转写:** `f ∗g(x)1 =/r`
-- **英文上下文:** The gamma function, written Γ , is a function that -∞f(y)g(x -y) dy. Then |f ∗g(x)|rdx values, but that makes sense for any real number, and
+- **英文上下文:** The gamma function, written Γ, is a function that -∞f(y)g(x -y) dy. Then |f ∗g(x)|rdx values, but that makes sense for any real number, and
 - **转写说明:** clean mathematical typography
 
 ### F31. mathematical-expression · PDF p.236 · `high`
@@ -477,7 +487,7 @@ f(y)g(x_{-\infty} -y) dy
 $$
 
 - **原始转写:** `-∞f(y)g(x -y) dy`
-- **英文上下文:** ∞ The gamma function, written Γ , is a function that and g: that is, f ∗g(x) = agrees with the factorial function at positive integer
+- **英文上下文:** ∞ The gamma function, written Γ, is a function that and g: that is, f ∗g(x) = agrees with the factorial function at positive integer
 - **转写说明:** clean mathematical typography
 
 ### F32. mathematical-expression · PDF p.236 · `high`
@@ -537,17 +547,17 @@ $$
 $$
 
 - **原始转写:** `|g(x)|qdx`
-- **英文上下文:** 1/q |f(x)|pdx sons it is natural to define Γ so that Γ (n) = (n-1)! for .
+- **英文上下文:** 1/q |f(x)|pdx sons it is natural to define Γ so that Γ (n) = (n-1)! for.
 - **转写说明:** clean mathematical typography
 
 ### F38. equation-or-identity · PDF p.236 · `high`
 
 $$
-n = 2, 3, . . .
+n = 2, 3,...
 $$
 
-- **原始转写:** `n = 2, 3, . . .`
-- **英文上下文:** n = 2, 3, . . . . Let us start by writing
+- **原始转写:** `n = 2, 3,...`
+- **英文上下文:** n = 2, 3,.... Let us start by writing
 - **转写说明:** clean mathematical typography
 
 
@@ -557,25 +567,25 @@ $$
 
 **中文导读：** 这是“Properties of Function Spaces”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, one basic result about L 2 [ - 1 , 1 ] is the Plancherel theorem , which asserts, among other things, that there are numbers (a n ) ∞ n =-∞ such that f - N ∑ a n e π i nx → 0 as N →∞ . n =- N This shows that any function in L 2 [ - 1 , 1 ] can be approximated to any desired accuracy in L 2 by a trigonometric polynomial : that is, an expression of the N n =- N a n e π i nx .
+> For instance, one basic result about L 2 [- 1, 1] is the Plancherel theorem, which asserts, among other things, that there are numbers (a n) ∞ n =-∞ such that f - N ∑ a n e π i nx → 0 as N →∞. n =- N This shows that any function in L 2 [- 1, 1] can be approximated to any desired accuracy in L 2 by a trigonometric polynomial : that is, an expression of the N n =- N a n e π i nx.
 
 ### T2. 公式性陈述 · PDF p.235-236 · `medium`
 
 **中文导读：** 这是“Properties of Function Spaces”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is given by the formula f(n) ˆ = 1 f(x) e - π i nx d x. - 1 One can regard this result as saying that the functions e π i nx form a very good basis for L 2 [ - 1 , 1 ] .
+> It is given by the formula f(n) ˆ = 1 f(x) e - π i nx d x. - 1 One can regard this result as saying that the functions e π i nx form a very good basis for L 2 [- 1, 1].
 
 ### T3. 定理 · PDF p.235-236 · `high`
 
 **中文导读：** 这是“Properties of Function Spaces”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Mathematical Concepts true if one replaces the interval [ - 1 , 1 ] by a set of infinite measure, such as the real line R .) These inclusions cannot be reversed; however, one does have the Sobolev embedding theorem , which allows one to “trade” regularity for integrability.
+> Mathematical Concepts true if one replaces the interval [- 1, 1] by a set of infinite measure, such as the real line R.) These inclusions cannot be reversed; however, one does have the Sobolev embedding theorem, which allows one to “trade” regularity for integrability.
 
 ### T4. 公式性陈述 · PDF p.235-236 · `medium`
 
 **中文导读：** 这是“Properties of Function Spaces”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Similarly, one can often analyze a continuous linear operator T : X → Y from one function space to another by first considering the adjoint operator T ∗ : Y ∗ → X ∗ , defined for all linear functionals ω : Y → R by letting T ∗ ω be the functional on X defined by the formula T ∗ ω(x) = ω(Tx) .
+> Similarly, one can often analyze a continuous linear operator T : X → Y from one function space to another by first considering the adjoint operator T ∗ : Y ∗ → X ∗, defined for all linear functionals ω : Y → R by letting T ∗ ω be the functional on X defined by the formula T ∗ ω(x) = ω(Tx).
 
 
 ## 数学概念清单

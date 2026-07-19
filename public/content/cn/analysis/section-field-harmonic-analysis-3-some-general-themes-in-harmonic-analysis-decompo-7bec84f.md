@@ -190,7 +190,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.476 · `high`
 
@@ -244,9 +244,11 @@ $$
 
 ### F6. transform · PDF p.477 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (n)^ =
-$$
+```
 
 - **原始转写:** `f (n)^ =`
 - **英文上下文:** Fourier coefficient π f(x)e-inx 2π
@@ -375,7 +377,7 @@ $$
 ### F19. inequality · PDF p.477 · `high`
 
 $$
-L^{2} and ∥f_{1}∥_{L 2} \le \lambda ^{2 - p} ∥f_{1}∥_{L p} .
+L^{2} \text{and} ∥f_{1}∥_{L 2} \le \lambda ^{2 - p} ∥f_{1}∥_{L p}.
 $$
 
 - **原始转写:** `L2and ∥f1∥L2 ⩽λ2-p∥f1∥Lp.`
@@ -395,7 +397,7 @@ $$
 ### F21. equation-or-identity · PDF p.477 · `low`
 
 $$
-f_{2}(x) ̸=
+f_{2}(x) \ne
 $$
 
 - **原始转写:** `f2(x) ̸=`
@@ -439,7 +441,7 @@ $$
 $$
 
 - **原始转写:** `|cn|2`
-- **英文上下文:** \sum cneinx . =
+- **英文上下文:** \sum cneinx. =
 - **转写说明:** clean mathematical typography
 
 ### F26. inequality · PDF p.477 · `high`
@@ -455,7 +457,7 @@ $$
 ### F27. inequality · PDF p.477 · `high`
 
 $$
-∥f_{2}∥_{L p} /\lambda ^{p - 1} .
+∥f_{2}∥_{L p} /\lambda ^{p - 1}.
 $$
 
 - **原始转写:** `∥f2∥Lp/λp-1.`
@@ -474,9 +476,11 @@ $$
 
 ### F29. inequality · PDF p.477 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{n =- N}c_{n}|
-$$
+```
 
 - **原始转写:** `n=-N|cn|`
 - **英文上下文:** N lation) is smaller than the upper bound of that would be obtained if we simply applied the triangle inequality to the functions cneinx. This identity can
@@ -504,9 +508,11 @@ $$
 
 ### F32. equation-or-identity · PDF p.477 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ⟨f, g⟩=
-$$
+```
 
 - **原始转写:** `⟨f, g⟩=`
 - **英文上下文:** 2π f(x)g(x) dx. This concept of orthogonality has been generalized in
@@ -515,7 +521,7 @@ $$
 ### F33. inequality · PDF p.477 · `high`
 
 $$
-∥f^∥_{L p} ′\le C_{p}∥f∥_{L p} .
+∥f^∥_{L p} \\text{prime} \le C_{p}∥f∥_{L p}.
 $$
 
 - **原始转写:** `∥f^∥Lp′⩽Cp∥f∥Lp.`
@@ -525,7 +531,7 @@ $$
 ### F34. mathematical-expression · PDF p.477 · `high`
 
 $$
-p^{1 / 2 p} /(p^{′})^{1 / 2 p ′}
+p^{1 / 2 p} /(p^{\\text{prime}})^{1 / 2 p \\text{prime} }
 $$
 
 - **原始转写:** `p1/2p/(p′)1/2p′`
@@ -534,12 +540,14 @@ $$
 
 ### F35. inequality · PDF p.478 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \ge _{j = 1}5^{- n} vol
-$$
+```
 
 - **原始转写:** `j=1⩾5-nvol`
-- **英文上下文:** . ume 29. Providence, RI: American Mathematical Society. j=1 (The constant 5-ncan be improved, but this will not
+- **英文上下文:**. ume 29. Providence, RI: American Mathematical Society. j=1 (The constant 5-ncan be improved, but this will not
 - **转写说明:** clean mathematical typography
 
 ### F36. equation-or-identity · PDF p.478 · `high`
@@ -574,9 +582,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.478 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** tions (such as x2+ y2= 1, for example) are to num-
@@ -595,7 +605,7 @@ $$
 ### F41. inequality · PDF p.478 · `high`
 
 $$
-5^{n}∥f ∥_{L 1} /\lambda .^{2}
+5^{n}∥f ∥_{L 1} /\lambda.^{2}
 $$
 
 - **原始转写:** `5n∥f ∥L1/λ.2`
@@ -629,19 +639,19 @@ $$
 
 **中文导读：** 这是“Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To give a simple example of the method of decomposition, let us consider the Fourier transform f(ξ) ˆ of a function f : R → C , defined (for suitably nice functions f ) by the formula f(x) e - 2 π i xξ d x. f(ξ) ˆ = R What we can say about the size of f ˆ , as measured by suitable norms, if we are given information about the size of f , as measured by other norms?
+> To give a simple example of the method of decomposition, let us consider the Fourier transform f(ξ) ˆ of a function f : R → C, defined (for suitably nice functions f) by the formula f(x) e - 2 π i xξ d x. f(ξ) ˆ = R What we can say about the size of f ˆ, as measured by suitable norms, if we are given information about the size of f, as measured by other norms?
 
 ### T2. 定理 · PDF p.476-478 · `high`
 
 **中文导读：** 这是“Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Secondly, the Plancherel theorem, a very basic fact of Fourier analysis, tells us that ∥ f ˆ ∥ L 2 is equal to ∥ f ∥ L 2 if f ∈ L 2 .
+> Secondly, the Plancherel theorem, a very basic fact of Fourier analysis, tells us that ∥ f ˆ ∥ L 2 is equal to ∥ f ∥ L 2 if f ∈ L 2.
 
 ### T3. 理论陈述 · PDF p.476-478 · `medium`
 
 **中文导读：** 这是“Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Generalizations of this phenomenon include the so-called principle of stationary phase , which among other things allows one to obtain precise control on the Airy function Ai (x) discussed earlier.
+> Generalizations of this phenomenon include the so-called principle of stationary phase, which among other things allows one to obtain precise control on the Airy function Ai (x) discussed earlier.
 
 ### T4. 理论陈述 · PDF p.476-478 · `medium`
 
@@ -659,7 +669,7 @@ $$
 
 **中文导读：** 这是“Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, the Plancherel theorem in Fourier analysis implies, among other things, N n =- N c n e i nx has an that a trigonometric polynomial L 2 -norm of 2 π 2 1 / 2 1 / 2 N N ∑ ∑ c n e i nx | c n | 2 . = 2 π n =- N n =- N This bound (which can also be proved by direct calcu- N lation) is smaller than the upper bound of n =- N | c n | that would be obtained if we simply applied the triangle inequality to the functions c n e i nx .
+> For instance, the Plancherel theorem in Fourier analysis implies, among other things, N n =- N c n e i nx has an that a trigonometric polynomial L 2 -norm of 2 π 2 1 / 2 1 / 2 N N ∑ ∑ c n e i nx | c n | 2. = 2 π n =- N n =- N This bound (which can also be proved by direct calcu- N lation) is smaller than the upper bound of n =- N | c n | that would be obtained if we simply applied the triangle inequality to the functions c n e i nx.
 
 ### T7. 定理 · PDF p.476-478 · `high`
 
@@ -671,19 +681,19 @@ $$
 
 **中文导读：** 这是“Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, one useful such statement is the Vitali covering lemma , which asserts that, given any collection B 1 , . . . , B k of balls in Euclidean space R n , there will be a subcollection B i 1 , . . . , B i m of balls that are disjoint, but that nevertheless contain a significant fraction of the volume covered by the original balls.
+> For instance, one useful such statement is the Vitali covering lemma, which asserts that, given any collection B 1,..., B k of balls in Euclidean space R n, there will be a subcollection B i 1,..., B i m of balls that are disjoint, but that nevertheless contain a significant fraction of the volume covered by the original balls.
 
 ### T9. 引理 · PDF p.476-478 · `medium`
 
 **中文导读：** 这是“Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One consequence of the Vitali covering lemma is the Hardy-Littlewood maximal inequality , which we will briefly describe.
+> One consequence of the Vitali covering lemma is the Hardy-Littlewood maximal inequality, which we will briefly describe.
 
 ### T10. 理论陈述 · PDF p.476-478 · `medium`
 
 **中文导读：** 这是“Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Hardy-Littlewood maximal inequality asserts that the volume of X λ is at most 5 n ∥ f ∥ L 1 /λ .
+> The Hardy-Littlewood maximal inequality asserts that the volume of X λ is at most 5 n ∥ f ∥ L 1 /λ.
 
 ### T11. 引理 · PDF p.476-478 · `medium`
 
@@ -695,7 +705,7 @@ $$
 
 **中文导读：** 这是“Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Hardy-Littlewood maximal inequality is a quantitative result, but it has as a qualitative consequence the Lebesgue differentiation theorem , which asserts the following.
+> The Hardy-Littlewood maximal inequality is a quantitative result, but it has as a qualitative consequence the Lebesgue differentiation theorem, which asserts the following.
 
 
 ## 数学概念清单

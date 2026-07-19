@@ -141,7 +141,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Why Present Groups in Terms of Generators and Relations?：complete mathematical theory card
+# Why Present Groups in Terms of Generators and Relations?: complete mathematical theory card
 
 > 中文: **Why Present Groups in Terms of Generators and Relations?**
 
@@ -162,7 +162,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.457-458; confidence `medium`
 
-Then any choice of path-connected open subset U ⊂ X such that the images of U cover all of X gives rise to a presentation Γ = ⟨ S | R ⟩ , where S = { γ ∈ Γ | γ(U) ∩ U ̸= ∅} and R consists of all words w ∈ F(S) of length at most 3 such that w = 1 in Γ .
+Then any choice of path-connected open subset U ⊂ X such that the images of U cover all of X gives rise to a presentation Γ = ⟨ S | R ⟩, where S = {γ ∈ Γ | γ(U) ∩ U ̸= ∅} and R consists of all words w ∈ F(S) of length at most 3 such that w = 1 in Γ.
 
 ### D2. word problem
 
@@ -174,13 +174,15 @@ Determining which words are relations is called the word problem for the group.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.458 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 U = (-^{1}
-$$
+```
 
 - **Source transcription:** `U = (-1`
 - **Context:** cover the whole of the real line, say U = (-1
@@ -209,7 +211,7 @@ $$
 ### F4. mathematical-expression · PDF p.458 · `high`
 
 $$
-⟨\alpha _{0}, \alpha _{1} | \alpha ^{2}
+\langle \alpha _{0}, \alpha _{1} | \alpha ^{2}
 $$
 
 - **Source transcription:** `⟨α0, α1 | α2`
@@ -219,7 +221,7 @@ $$
 ### F5. equation-or-identity · PDF p.458 · `high`
 
 $$
-Γ = ⟨S | R⟩, where S = {\gamma \in Γ | \gamma (U) \cap U ̸= \varnothing }
+Γ = \langle S | R\rangle, \text{where} S = {\gamma \in Γ | \gamma (U) \cap U \ne \varnothing }
 $$
 
 - **Source transcription:** `Γ = ⟨S | R⟩, where S = {γ ∈Γ | γ(U) ∩U ̸= ∅}`
@@ -239,28 +241,30 @@ $$
 ### F7. equation-or-identity · PDF p.458 · `high`
 
 $$
-a_{i i + 1} a_{i}a\frac{-}{i}\frac{2}{+}_{1}, i = 1, . . . , n⟩,
+a_{i i + 1} a_{i}a\frac{-}{i}\frac{2}{+}_{1}, i = 1,..., n\rangle,
 $$
 
-- **Source transcription:** `iai+1aia-i+21, i = 1, . . . , n⟩,`
-- **Context:** about finitely presented groups. For example, he gave Gn = ⟨a1, . . . , an | a-1 a simple formula for associating with a knot diagram where we interpret i+1 as 1 when i = n. One of G3 and
+- **Source transcription:** `iai+1aia-i+21, i = 1,..., n⟩,`
+- **Context:** about finitely presented groups. For example, he gave Gn = ⟨a1,..., an | a-1 a simple formula for associating with a knot diagram where we interpret i+1 as 1 when i = n. One of G3 and
 - **Transcription note:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.458 · `high`
 
 $$
-G_{n} = ⟨a_{1}, . . . , a_{n} | a^{- 1}
+G_{n} = \langle a_{1},..., a_{n} | a^{- 1}
 $$
 
-- **Source transcription:** `Gn = ⟨a1, . . . , an | a-1`
-- **Context:** he was wrestling with could be “reduced” to questions about finitely presented groups. For example, he gave iai+1aia-2 i+1, i = 1, . . . , n⟩,
+- **Source transcription:** `Gn = ⟨a1,..., an | a-1`
+- **Context:** he was wrestling with could be “reduced” to questions about finitely presented groups. For example, he gave iai+1aia-2 i+1, i = 1,..., n⟩,
 - **Transcription note:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.458 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⟨a_{1}, a_{2}, a_{3}, a_{4}, a_{5} |
-$$
+```
 
 - **Source transcription:** `⟨a1, a2, a3, a4, a5 |`
 - **Context:** products (words) in the given generators. But as we begin to do so we hit a problem: we do not want to list any element more than once and in order to avoid redundancy we have to know which pairs of words
@@ -271,7 +275,7 @@ $$
 
 ### T1. Formula / identity · PDF p.457-458 · `medium`
 
-Now let us record two pieces of data: the only elements of D (apart from the identity) that fail to move U completely offitself are α 0 and α 1 , and, among all products of length at most 3 in those two letters, the only nontrivial ones that act as the identity on R are α 2 0 and α 2 1 .
+Now let us record two pieces of data: the only elements of D (apart from the identity) that fail to move U completely offitself are α 0 and α 1, and, among all products of length at most 3 in those two letters, the only nontrivial ones that act as the identity on R are α 2 0 and α 2 1.
 
 
 ## Mathematical concept inventory

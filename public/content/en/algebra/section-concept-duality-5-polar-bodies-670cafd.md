@@ -124,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Polar Bodies：complete mathematical theory card
+# Polar Bodies: complete mathematical theory card
 
 > 中文: **Polar Bodies**
 
@@ -144,16 +144,16 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.212 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **Source transcription:** `⟨· , ·⟩`
-- **Context:** Let X be a subset of Rnand let ⟨· , ·⟩be the standard
+- **Source transcription:** `⟨·, ·⟩`
+- **Context:** Let X be a subset of Rnand let ⟨·, ·⟩be the standard
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.212 · `high`
@@ -169,7 +169,7 @@ $$
 ### F3. inequality · PDF p.212 · `high`
 
 $$
-⟨x, y⟩\le
+\langle x, y\rangle \le
 $$
 
 - **Source transcription:** `⟨x, y⟩⩽`
@@ -204,7 +204,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 212
-> Let X be a subset of R n and let ⟨· , ·⟩ be the standard inner product [III.37] on R n . Then the polar of X , denoted X ◦ , is the set of all points y ∈ R n such that
+> Let X be a subset of R n and let ⟨·, ·⟩ be the standard inner product [III.37] on R n. Then the polar of X, denoted X ◦, is the set of all points y ∈ R n such that
 
 
 ## Verification boundary

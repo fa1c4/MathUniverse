@@ -166,7 +166,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> One, known as mean curvature , is the appropriate one for area-minimization problems.
+> One, known as mean curvature, is the appropriate one for area-minimization problems.
 
 ### D4. 含义曲率
 

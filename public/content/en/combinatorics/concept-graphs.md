@@ -17,8 +17,7 @@ summary_en: Graphs is presented as a central concept associated with Combinatori
 intuition: ''
 objects:
 - vertices
-- Hamil-
-- tonian
+- Hamiltonian
 - edge
 key_ideas: []
 questions:
@@ -44,8 +43,7 @@ keywords:
 - 组合数学
 - Combinatorics
 - vertices
-- Hamil-
-- tonian
+- Hamiltonian
 - edge
 source_synopsis_en: Graphs is presented as a central concept associated with Combinatorics. The knowledge card records its
   mathematical role, motivating questions, representative structure, and links to neighboring topics.
@@ -124,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Graphs：complete mathematical theory card
+# Graphs: complete mathematical theory card
 
 > 中文: **图**
 

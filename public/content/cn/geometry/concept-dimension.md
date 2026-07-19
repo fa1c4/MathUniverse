@@ -375,7 +375,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A finite set is zero dimensional, and in general we say that X is at most d dimensional if between any two points in X there is a barrier that is at most (d - 1 ) dimensional.
+> A finite set is zero dimensional, and in general we say that X is at most d dimensional if between any two points in X there is a barrier that is at most (d - 1) dimensional.
 
 ### D5. inductive
 
@@ -408,7 +408,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> On the other hand, the n th homology group of the n -sphere itself is Z , which says that one can classify the maps from the n -sphere to itself by means of an integer parameter.
+> On the other hand, the n th homology group of the n -sphere itself is Z, which says that one can classify the maps from the n -sphere to itself by means of an integer parameter.
 
 ### D8. homological
 
@@ -430,7 +430,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In general, X n is a union of closed intervals, and X n + 1 is what you get by removing the middle thirds of each of these intervals—so X n + 1 consists of twice as many intervals as X n , but they are a third of the size.
+> In general, X n is a union of closed intervals, and X n + 1 is what you get by removing the middle thirds of each of these intervals—so X n + 1 consists of twice as many intervals as X n, but they are a third of the size.
 
 ### D10. Cantor 集合
 
@@ -441,7 +441,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since the Cantor set is contained in every X n , its measure must be smaller than ( 2 3 ) n , whatever n is, which means that it must be zero.
+> Since the Cantor set is contained in every X n, its measure must be smaller than (2 3) n, whatever n is, which means that it must be zero.
 
 ### D11. Cantor 集合
 
@@ -474,7 +474,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that d should be log 2 / log 3, which is roughly 0 .
+> This means that d should be log 2 / log 3, which is roughly 0.
 
 ### D14. 曲线的L length
 
@@ -507,12 +507,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (For instance, the c -dimensional Hausdorffmeasure of a smooth surface is 0 if c < 2 and infinite if c > 2.) This d is called the Hausdorffdimension of the set X .
+> (For instance, the c -dimensional Hausdorffmeasure of a smooth surface is 0 if c < 2 and infinite if c > 2.) This d is called the Hausdorffdimension of the set X.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.204 · `high`
 
@@ -537,21 +537,23 @@ $$
 ### F3. equation-or-identity · PDF p.204 · `high`
 
 $$
-\pi = 3.141592653 . . .
+\pi = 3.141592653...
 $$
 
-- **原始转写:** `π = 3.141592653 . . .`
-- **英文上下文:** instance, from the two numbers π = 3.141592653 . . .
+- **原始转写:** `π = 3.141592653...`
+- **英文上下文:** instance, from the two numbers π = 3.141592653...
 - **转写说明:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.204 · `high`
 
-$$
-= 2.718281828 . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= 2.718281828 . . .`
-- **英文上下文:** and e = 2.718281828 . . . you can form the number
+```text
+= 2.718281828 . . .
+```
+
+- **原始转写:** `= 2.718281828...`
+- **英文上下文:** and e = 2.718281828... you can form the number
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.204 · `medium`
@@ -566,21 +568,25 @@ $$
 
 ### F6. mathematical-expression · PDF p.206 · `low`
 
-$$
-]_{3}, [ 2_{9} ], and [\frac{8}{9}, 1].
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `3], [ 29], and [ 89, 1].`
+```text
+]_{3}, [ 2_{9} ], and [\frac{8}{9}, 1].
+```
+
+- **原始转写:** `3], [29], and [89, 1].`
 - **英文上下文:** 3, 1]. Next, you 9, 1 3can 3belongs to the Cantor set.) Indeed,
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F7. mathematical-expression · PDF p.206 · `low`
 
-$$
-[0,\frac{1}{9}], [ 2
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `[0,19], [ 2`
+```text
+[0,\frac{1}{9}], [ 2
+```
+
+- **原始转写:** `[0,19], [2`
 - **英文上下文:** tures such as rings [III.81 §1] or groups [I.3 §2.1]. This to produce a set X2, so X2 is the union of the intervals is a very good example of geometrical ideas having an algebraic payoff.
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -596,9 +602,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.206 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{n} is (^{2}
-$$
+```
 
 - **原始转写:** `Xn is (2`
 - **英文上下文:** To justify the second, note that the total length of the It may look as though we still have to decide in advance whether we will talk about length, area, or volthird of Xn-1 to produce Xn). Since the Cantor set is
@@ -606,9 +614,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.206 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{3}^{n}
-$$
+```
 
 - **原始转写:** `3)n`
 - **英文上下文:** 3can 3belongs to the Cantor set.) Indeed, 3)n, whatever n is, which means that it must be
@@ -626,19 +636,23 @@ $$
 
 ### F12. mathematical-expression · PDF p.206 · `low`
 
-$$
-]_{3} and [\frac{2}{3}, 1]
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `3] and [ 23, 1]`
-- **英文上下文:** 3themselves. So X1 is the union of the closed intervals [0,1 9, 1 3], [ 2
+```text
+]_{3} and [\frac{2}{3}, 1]
+```
+
+- **原始转写:** `3] and [23, 1]`
+- **英文上下文:** 3themselves. So X1 is the union of the closed intervals [0,1 9, 1 3], [2
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F13. mathematical-expression · PDF p.206 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0,^{1}
-$$
+```
 
 - **原始转写:** `[0,1`
 - **英文上下文:** union of the closed intervals [0,1
@@ -657,7 +671,7 @@ $$
 
 **中文导读：** 这是“维数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If X is a manifold of dimension less than n , then it can be shown that the n th homology group is trivial: in a sense, there is not enough room in X to define any map that is interestingly different from a constant map.
+> If X is a manifold of dimension less than n, then it can be shown that the n th homology group is trivial: in a sense, there is not enough room in X to define any map that is interestingly different from a constant map.
 
 ### T3. 理论陈述 · PDF p.203-207 · `medium`
 

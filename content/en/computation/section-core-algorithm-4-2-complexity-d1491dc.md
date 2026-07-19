@@ -137,7 +137,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Complexity：complete mathematical theory card
+# Complexity: complete mathematical theory card
 
 > 中文: **Complexity**
 
@@ -157,7 +157,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.137 · `high`
 
@@ -191,9 +191,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 5 \times 38 -9 \times
-$$
+```
 
 - **Source transcription:** `= 5 × 38 -9 ×`
 - **Context:** Rearranging this, we find that 1 = 5 × 38 -9 × 21, and
@@ -211,9 +213,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (n) =
-$$
+```
 
 - **Source transcription:** `f (n) =`
 - **Context:** between 1030and 1031have f (n) = 0. There does not
@@ -221,9 +225,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a = 38, b =
-$$
+```
 
 - **Source transcription:** `a = 38, b =`
 - **Context:** set a = 38, b = 21, and find integers u and v such that
@@ -231,9 +237,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 38u + 21v =
-$$
+```
 
 - **Source transcription:** `38u + 21v =`
 - **Context:** 38u + 21v = 1. We begin by writing down the first step
@@ -251,9 +259,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 38 -
-$$
+```
 
 - **Source transcription:** `= 38 -`
 - **Context:** This tells us that 17 = 38 -21. Now we write down the
@@ -281,9 +291,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2\times 21-
-$$
+```
 
 - **Source transcription:** `= 2×21-`
 - **Context:** Rearranging this, we discover that 4 = 2×21-38. Now

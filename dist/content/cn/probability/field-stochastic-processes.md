@@ -534,7 +534,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> He worked out that if a Brownian particle starts at the origin, then after a fixed time t its position should be randomly distributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t , where σ 2 is a constant, called the diffusion constant , that measures how quickly the distribution spreads out with time.
+> He worked out that if a Brownian particle starts at the origin, then after a fixed time t its position should be randomly distributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t, where σ 2 is a constant, called the diffusion constant, that measures how quickly the distribution spreads out with time.
 
 ### D2. 布朗运动
 
@@ -545,7 +545,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Bachelier pointed out what we call today the Markov property of Brownian motion: if we wish to predict the displacement after time t of a Brownian particle, then knowledge of the path followed by the particle before time t does not help us any more than just knowing the position at time t .
+> Bachelier pointed out what we call today the Markov property of Brownian motion: if we wish to predict the displacement after time t of a Brownian particle, then knowledge of the path followed by the particle before time t does not help us any more than just knowing the position at time t.
 
 ### D3. sample path
 
@@ -556,7 +556,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For fixed ω , the function that takes t to B t (ω) is called a sample path .
+> For fixed ω, the function that takes t to B t (ω) is called a sample path.
 
 ### D4. tion
 
@@ -578,7 +578,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, the limiting behavior of the distribution of ( 1 / √ n)S n is Gaussian with mean 0 and standard deviation 1.
+> That is, the limiting behavior of the distribution of (1 / √ n)S n is Gaussian with mean 0 and standard deviation 1.
 
 ### D6. sample path
 
@@ -589,7 +589,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (In other words, B 0 (ω) = x for every ω in the underlying probability space.) • The sample paths are continuous. • Given any s < t the distribution of B t - B s is Gaussian with mean 0 and variance t - s . • Moreover, B t - B s is independent of the process up to time s .
+> (In other words, B 0 (ω) = x for every ω in the underlying probability space.) • The sample paths are continuous. • Given any s < t the distribution of B t - B s is Gaussian with mean 0 and variance t - s. • Moreover, B t - B s is independent of the process up to time s.
 
 ### D7. 布朗运动
 
@@ -611,7 +611,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x( 1 - x) . π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2 .
+> The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x(1 - x). π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2.
 
 ### D9. 布朗运动
 
@@ -622,7 +622,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A typical result is that if each individual step has mean 0 (as is the case when we have + 1 or - 1 with probability 1 2 ) and finite variance, then the limiting process will always be a simple rescaling of Brownian motion.
+> A typical result is that if each individual step has mean 0 (as is the case when we have + 1 or - 1 with probability 1 2) and finite variance, then the limiting process will always be a simple rescaling of Brownian motion.
 
 ### D10. stochastic integral
 
@@ -633,7 +633,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This suggests that the first sum should also converge to a limit, which indeed it does: the limit is called the stochastic integral and is t 0 f ′ (B s ) d B s .
+> This suggests that the first sum should also converge to a limit, which indeed it does: the limit is called the stochastic integral and is t 0 f ′ (B s) d B s.
 
 ### D11. Itô’S 公式
 
@@ -644,7 +644,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More precisely, one ends up with written the formula t t f ′ (B s ) d B s + 1 f ′′ (B s ) d s, f(B t ) = f(B 0 ) + (1) which is known as Itô’s formula .
+> More precisely, one ends up with written the formula t t f ′ (B s) d B s + 1 f ′′ (B s) d s, f(B t) = f(B 0) + (1) which is known as Itô’s formula.
 
 ### D12. gradient
 
@@ -666,7 +666,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To state a martingale problem for a stochastic process (X t ) t ⩾ 0 is to give a collection of martingales defined as functionals of this stochastic process—just as M f above is defined as a certain function of (B s ) s ⩾ 0 .
+> To state a martingale problem for a stochastic process (X t) t ⩾ 0 is to give a collection of martingales defined as functionals of this stochastic process—just as M f above is defined as a certain function of (B s) s ⩾ 0.
 
 ### D14. martingale 问题
 
@@ -684,11 +684,11 @@ formula_confidence:
 - **英文术语:** Brownian Motion
 - **证据位置:** PDF p.670-680; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“布朗运动”： the average value of h over any closed ball contained in U , or equivalently the average value over the boundary of any such ball, is equal to its value at the center of the ball。
+**中文结构化表述：** 当满足以下条件时，称该对象为“布朗运动”： the average value of h over any closed ball contained in U, or equivalently the average value over the boundary of any such ball, is equal to its value at the center of the ball。
 
 **原文严谨表述：**
 
-> Brownian Motion and Analysis 5.1 Harmonic Functions A continuous function h defined on an open subset U of R d is called harmonic if the average value of h over any closed ball contained in U , or equivalently the average value over the boundary of any such ball, is equal to its value at the center of the ball.
+> Brownian Motion and Analysis 5.1 Harmonic Functions A continuous function h defined on an open subset U of R d is called harmonic if the average value of h over any closed ball contained in U, or equivalently the average value over the boundary of any such ball, is equal to its value at the center of the ball.
 
 ### D16. harmonic
 
@@ -710,7 +710,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Informally, this means that T does not depend on what the Brownian motion does after T .
+> Informally, this means that T does not depend on what the Brownian motion does after T.
 
 ### D18. tion
 
@@ -721,7 +721,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To find a solution to this equation with initial value f means to find a continuous function u(t, x) , defined for every t ⩾ 0 and x ∈ R d , that solves the partial differential equation ∂u ∂t = 1 2 Δ u whenever t > 0, and that satisfies the condition u( 0 , x) = f(x) for every x .
+> To find a solution to this equation with initial value f means to find a continuous function u(t, x), defined for every t ⩾ 0 and x ∈ R d, that solves the partial differential equation ∂u ∂t = 1 2 Δ u whenever t > 0, and that satisfies the condition u(0, x) = f(x) for every x.
 
 ### D19. 布朗运动
 
@@ -732,7 +732,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The factor 1 2 in this equation is not important but it makes the probabilistic interpretation easier to express.) The heat equation also has a simple solution in terms of Brownian motion: u(t, x) is defined to be the expected value of f(B t ) when B t is a Brownian motion that starts at x .
+> (The factor 1 2 in this equation is not important but it makes the probabilistic interpretation easier to express.) The heat equation also has a simple solution in terms of Brownian motion: u(t, x) is defined to be the expected value of f(B t) when B t is a Brownian motion that starts at x.
 
 ### D20. Definition 20
 
@@ -754,7 +754,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More precisely, a solution to the above equation is defined to be a continuous stochastic process (X t ) that satisfies, for every t ⩾ 0, the integral equation t t X t = X 0 + σ(X s ) d B s + b(X s ) d s.
+> More precisely, a solution to the above equation is defined to be a continuous stochastic process (X t) that satisfies, for every t ⩾ 0, the integral equation t t X t = X 0 + σ(X s) d B s + b(X s) d s.
 
 ### D22. volatility
 
@@ -776,7 +776,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is called the Galton-Watson tree with offspring distribution μ .
+> It is called the Galton-Watson tree with offspring distribution μ.
 
 ### D24. tion
 
@@ -787,12 +787,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The conditioned tree is called θ n .
+> The conditioned tree is called θ n.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.670 · `high`
 
@@ -817,7 +817,7 @@ $$
 ### F3. probability · PDF p.671 · `high`
 
 $$
-k, then S_{n} = k -(n -k) = 2k -n
+k, \text{then} S_{n} = k -(n -k) = 2k -n
 $$
 
 - **原始转写:** `k, then Sn = k -(n -k) = 2k -n`
@@ -827,7 +827,7 @@ $$
 ### F4. inequality · PDF p.671 · `high`
 
 $$
-m > 0 then S_{m + n} -S_{m} = \varepsilon _{m + 1} +\cdot \cdot \cdot +\varepsilon _{m + n} ,
+m > 0 \text{then} S_{m + n} -S_{m} = \varepsilon _{m + 1} +\cdot \cdot \cdot +\varepsilon _{m + n},
 $$
 
 - **原始转写:** `m > 0 then Sm+n -Sm = εm+1 +· · ·+εm+n,`
@@ -846,9 +846,11 @@ $$
 
 ### F6. probability · PDF p.671 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1/\sqrt{}n)S_{n}
-$$
+```
 
 - **原始转写:** `(1/√n)Sn`
 - **英文上下文:** distribution of (1/√n)Sn: the reason it is appropriate
@@ -866,9 +868,11 @@ $$
 
 ### F8. inequality · PDF p.671 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a < (1/\sqrt{}n)S_{n} < b
-$$
+```
 
 - **原始转写:** `a < (1/√n)Sn < b`
 - **英文上下文:** The precise information that the central limit theorem gives us is that for any real numbers a and b with √ 2π
@@ -896,9 +900,11 @@ $$
 
 ### F11. probability · PDF p.671 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S_{m + n} -
-$$
+```
 
 - **原始转写:** `Sm+n -`
 - **英文上下文:** standard deviation 1. Since the distribution of Sm+n -
@@ -916,9 +922,11 @@ $$
 
 ### F13. probability · PDF p.671 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1/\sqrt{}n)(S_{m + n} -S_{m} )
-$$
+```
 
 - **原始转写:** `(1/√n)(Sm+n -Sm)`
 - **英文上下文:** Sm is the same as that of Sn (as we saw earlier), this also tells us the limiting behavior of the distribution of
@@ -946,9 +954,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.672 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 • B_{0} = x
-$$
+```
 
 - **原始转写:** `• B0 = x`
 - **英文上下文:** • B0 = x. (In other words, B0(ω) = x for every ω in
@@ -1036,9 +1046,11 @@ $$
 
 ### F25. inequality · PDF p.673 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P[a \le X \le b] =
-$$
+```
 
 - **原始转写:** `P[a ⩽X ⩽b] =`
 - **英文上下文:** dx \int x(1 -x). π
@@ -1046,9 +1058,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.673 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \frac{2}{d}^{1 +\cdot \cdot \cdot + x )/ 2} .
-$$
+```
 
 - **原始转写:** `1+···+xd2)/2.`
 - **英文上下文:** one-dimensional Gaussian random variables is (2π)d/2 e-(x2 Since the quantity x2 1+ · · · + x2
@@ -1056,9 +1070,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.673 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (2\pi )^{d/ 2} e^{- (x 2}
-$$
+```
 
 - **原始转写:** `(2π)d/2 e-(x2`
 - **英文上下文:** tion [III.71 §3] of a vector made up of d independent one-dimensional Gaussian random variables is 1+···+x2 d)/2.
@@ -1071,17 +1087,17 @@ $$
 $$
 
 - **原始转写:** `1+ · · · + x2`
-- **英文上下文:** d)/2. Since the quantity x2 dis just the square of the distance from 0 to (x1, . . . , xd), the density does
+- **英文上下文:** d)/2. Since the quantity x2 dis just the square of the distance from 0 to (x1,..., xd), the density does
 - **转写说明:** clean mathematical typography
 
 ### F29. mathematical-expression · PDF p.673 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **原始转写:** `(x1, . . . , xd)`
-- **英文上下文:** the distance from 0 to (x1, . . . , xd), the density does
+- **原始转写:** `(x1,..., xd)`
+- **英文上下文:** the distance from 0 to (x1,..., xd), the density does
 - **转写说明:** clean mathematical typography
 
 ### F30. mathematical-expression · PDF p.674 · `high`
@@ -1107,21 +1123,23 @@ $$
 ### F32. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **原始转写:** `f′(x)`
-- **英文上下文:** that we are told the values of f′(x) at 0, 1/n, 2/n, . . . ,
+- **英文上下文:** that we are told the values of f′(x) at 0, 1/n, 2/n,...,
 - **转写说明:** clean mathematical typography
 
 ### F33. mathematical-expression · PDF p.674 · `medium`
 
-$$
-, 1/n, 2/n, . . . ,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, 1/n, 2/n, . . . ,`
-- **英文上下文:** that we are told the values of f′(x) at 0, 1/n, 2/n, . . . ,
+```text
+, 1/n, 2/n, . . . ,
+```
+
+- **原始转写:** `, 1/n, 2/n,...,`
+- **英文上下文:** that we are told the values of f′(x) at 0, 1/n, 2/n,...,
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F34. mathematical-expression · PDF p.674 · `medium`
@@ -1147,7 +1165,7 @@ $$
 ### F36. equation-or-identity · PDF p.674 · `high`
 
 $$
-f(x_{j + 1} ) -f(x_{j}) = (x_{j + 1} -x_{j})f^{′}(x_{j})
+f(x_{j + 1} ) -f(x_{j}) = (x_{j + 1} -x_{j})f^{\\text{prime}}(x_{j})
 $$
 
 - **原始转写:** `f(xj+1) -f(xj) = (xj+1 -xj)f′(xj)`
@@ -1157,7 +1175,7 @@ $$
 ### F37. mathematical-expression · PDF p.674 · `high`
 
 $$
-(x_{2 j + 1} -x_{j})^{2}f ′′(x_{j}).
+(x_{2 j + 1} -x_{j})^{2}f \\text{prime} \\text{prime} (x_{j}).
 $$
 
 - **原始转写:** `2(xj+1 -xj)2f ′′(xj).`
@@ -1177,7 +1195,7 @@ $$
 ### F39. mathematical-expression · PDF p.674 · `high`
 
 $$
-(1/n)f^{′}(j/n)
+(1/n)f^{\\text{prime}}(j/n)
 $$
 
 - **原始转写:** `(1/n)f′(j/n)`
@@ -1197,17 +1215,17 @@ $$
 ### F41. mathematical-expression · PDF p.674 · `high`
 
 $$
-+ f^{′} + \cdot \cdot \cdot + f^{′}
++ f^{\\text{prime}} + \cdot \cdot \cdot + f^{\\text{prime}}
 $$
 
 - **原始转写:** `+ f′+ · · · + f′`
-- **英文上下文:** tive f′′exists and is continuous.) Notice that in the f′(0) + f′ . example f(x) = x2just considered, f′′(x) = 2 for
+- **英文上下文:** tive f′′exists and is continuous.) Notice that in the f′(0) + f′. example f(x) = x2just considered, f′′(x) = 2 for
 - **转写说明:** clean mathematical typography
 
 ### F42. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(0) + f^{′}
+f^{\\text{prime}}(0) + f^{\\text{prime}}
 $$
 
 - **原始转写:** `f′(0) + f′`
@@ -1226,9 +1244,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.674 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f^{′′} (x) =
-$$
+```
 
 - **原始转写:** `f′′(x) =`
 - **英文上下文:** example f(x) = x2just considered, f′′(x) = 2 for
@@ -1247,7 +1267,7 @@ $$
 ### F46. mathematical-expression · PDF p.674 · `high`
 
 $$
-(x_{j + 1} -x_{j})f^{′}(x_{j}) +1
+(x_{j + 1} -x_{j})f^{\\text{prime}}(x_{j}) +1
 $$
 
 - **原始转写:** `(xj+1 -xj)f′(xj) +1`
@@ -1257,7 +1277,7 @@ $$
 ### F47. equation-or-identity · PDF p.674 · `high`
 
 $$
-(x_{j = 0 j + 1} -x_{j})^{2}f^{′′} (x_{j}).
+(x_{j = 0 j + 1} -x_{j})^{2}f^{\\text{prime} \\text{prime} } (x_{j}).
 $$
 
 - **原始转写:** `j=0(xj+1 -xj)2f′′(xj).`
@@ -1271,16 +1291,16 @@ j=0
 $$
 
 - **原始转写:** `j=0`
-- **英文上下文:** x0, x1, x2, . . . , xn are the positions of a random walk with step size 1/√n. Suppose that f is a function with a well-behaved derivative, and that we know the val- Now let us think about what happens to these two
+- **英文上下文:** x0, x1, x2,..., xn are the positions of a random walk with step size 1/√n. Suppose that f is a function with a well-behaved derivative, and that we know the val- Now let us think about what happens to these two
 - **转写说明:** clean mathematical typography
 
 ### F49. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(x) at x_{0}, x_{1}, . . . , x_{n - 1}
+f^{\\text{prime}}(x) at x_{0}, x_{1},..., x_{n - 1}
 $$
 
-- **原始转写:** `f′(x) at x0, x1, . . . , xn-1`
+- **原始转写:** `f′(x) at x0, x1,..., xn-1`
 - **英文上下文:** a well-behaved derivative, and that we know the val- Now let us think about what happens to these two Brownian motion Bt. A relatively straightforward argument, based on the fact that (xj+1 -xj)2is just the
 - **转写说明:** clean mathematical typography
 
@@ -1317,7 +1337,7 @@ $$
 ### F53. probability · PDF p.674 · `high`
 
 $$
-(x_{j + 1} -x_{j})f^{′}(x_{j})
+(x_{j + 1} -x_{j})f^{\\text{prime}}(x_{j})
 $$
 
 - **原始转写:** `(xj+1 -xj)f′(xj)`
@@ -1327,7 +1347,7 @@ $$
 ### F54. mathematical-expression · PDF p.674 · `high`
 
 $$
-f_{0} ′′(B_{s})
+f_{0} \\text{prime} \\text{prime} (B_{s})
 $$
 
 - **原始转写:** `0f ′′(Bs)`
@@ -1337,7 +1357,7 @@ $$
 ### F55. limit · PDF p.674 · `high`
 
 $$
-(x_{1} -x_{0})f^{′}(x_{0}) + (x+ \cdot \cdot \cdot +_{2} -x_{1})f (x^{′}(x_{n} -_{1})x_{n - 1} )f_{′}(x_{n - 1} ).
+(x_{1} -x_{0})f^{\\text{prime}}(x_{0}) + (x+ \cdot \cdot \cdot +_{2} -x_{1})f (x^{\\text{prime}}(x_{n} -_{1})x_{n - 1} )f_{\\text{prime}}(x_{n - 1} ).
 $$
 
 - **原始转写:** `(x1 -x0)f′(x0) + (x+ · · · +2 -x1)f (x′(xn -1)xn-1)f′(xn-1).`
@@ -1347,7 +1367,7 @@ $$
 ### F56. mathematical-expression · PDF p.674 · `high`
 
 $$
-f_{0} ′(B_{s})
+f_{0} \\text{prime} (B_{s})
 $$
 
 - **原始转写:** `0f ′(Bs)`
@@ -1357,7 +1377,7 @@ $$
 ### F57. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(B_{s}) dB_{s} +1
+f^{\\text{prime}}(B_{s}) dB_{s} +1
 $$
 
 - **原始转写:** `f′(Bs) dBs +1`
@@ -1367,7 +1387,7 @@ $$
 ### F58. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′′} (B_{s}) ds,
+f^{\\text{prime} \\text{prime} } (B_{s}) ds,
 $$
 
 - **原始转写:** `f′′(Bs) ds,`
@@ -1376,9 +1396,11 @@ $$
 
 ### F59. equation-or-identity · PDF p.674 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(B_{t}) = f(B_{0}) +
-$$
+```
 
 - **原始转写:** `f(Bt) = f(B0) +`
 - **英文上下文:** Now it is not obvious that this will still be a good estimate. The reason is that, typically, the random walk will have gone backwards and forwards, covering the same ground several times before reaching its eventual des-
@@ -1466,9 +1488,11 @@ $$
 
 ### F68. equation-or-identity · PDF p.675 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \nabla f(B_{s}) \cdot dB_{s} =
-$$
+```
 
 - **原始转写:** `∇f(Bs) · dBs =`
 - **英文上下文:** ∂f (Bs) dBj s. ∂xj
@@ -1506,9 +1530,11 @@ $$
 
 ### F72. equation-or-identity · PDF p.675 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{t} f(B_{t}) -1
-$$
+```
 
 - **原始转写:** `t= f(Bt) -1`
 - **英文上下文:** chastic process t Mf Δf(Bs) ds
@@ -1577,7 +1603,7 @@ $$
 ### F79. equation-or-identity · PDF p.675 · `high`
 
 $$
-f^{′}(B_{s}) dB_{s} = \beta _{t}
+f^{\\text{prime}}(B_{s}) dB_{s} = \beta _{t}
 $$
 
 - **原始转写:** `f′(Bs) dBs = βt`
@@ -1587,7 +1613,7 @@ $$
 ### F80. mathematical-expression · PDF p.675 · `high`
 
 $$
-._{0 f ′ (B s ) 2 d s}
+._{0 f \\text{prime} (B s ) 2 d s}
 $$
 
 - **原始转写:** `0f ′(Bs)2 ds.`
@@ -1597,10 +1623,10 @@ $$
 ### F81. equation-or-identity · PDF p.675 · `high`
 
 $$
-x = (x_{1}, . . . , x_{d}) and y = (y_{1}, . . . , y_{d})
+x = (x_{1},..., x_{d}) \text{and} y = (y_{1},..., y_{d})
 $$
 
-- **原始转写:** `x = (x1, . . . , xd) and y = (y1, . . . , yd)`
+- **原始转写:** `x = (x1,..., xd) and y = (y1,..., yd)`
 - **英文上下文:** It is straightforward to generalize the previous derivation of Itô’s formula to multidimensional Brownian to Rdand are close together, then the first approximation to f(x) -f(y) is now
 - **转写说明:** clean mathematical typography
 
@@ -1611,7 +1637,7 @@ f(x) -f(y)
 $$
 
 - **原始转写:** `f(x) -f(y)`
-- **英文上下文:** motion. If x = (x1, . . . , xd) and y = (y1, . . . , yd) belong to Rdand are close together, then the first approximad \sum
+- **英文上下文:** motion. If x = (x1,..., xd) and y = (y1,..., yd) belong to Rdand are close together, then the first approximad \sum
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F83. equation-or-identity · PDF p.675 · `high`
@@ -1676,9 +1702,11 @@ $$
 
 ### F89. equation-or-identity · PDF p.677 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f = f_{1} +
-$$
+```
 
 - **原始转写:** `f = f1 +`
 - **英文上下文:** identify R2with the complex plane C. Let f = f1 + if2
@@ -1756,9 +1784,11 @@ $$
 
 ### F97. equation-or-identity · PDF p.677 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f_{j}(B_{t}) = f_{j}(x) +
-$$
+```
 
 - **原始转写:** `fj(Bt) = fj(x) +`
 - **英文上下文:** (Bs) dB1 (Bs) dB2 s, s+
@@ -1766,9 +1796,11 @@ $$
 
 ### F98. mathematical-expression · PDF p.677 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial x_{1} s+
-$$
+```
 
 - **原始转写:** `∂x1s+`
 - **英文上下文:** fj(Bt) = fj(x) + s, ∂x2 (2)
@@ -1916,9 +1948,11 @@ $$
 
 ### F113. equation-or-identity · PDF p.678 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{t} = X_{0} + \sigma (X_{s}) dB_{s} +
-$$
+```
 
 - **原始转写:** `Xt = X0 +σ(Xs) dBs +`
 - **英文上下文:** t large number of two-dimensional models, and their defb(Xs) ds. inition involves both linear Brownian motion and the
@@ -1936,9 +1970,11 @@ $$
 
 ### F115. equation-or-identity · PDF p.678 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sigma (x) =
-$$
+```
 
 - **原始转写:** `σ(x) =`
 - **英文上下文:** Notice that if σ(x) = 0 for every x, this boils down to
@@ -1947,7 +1983,7 @@ $$
 ### F116. equation-or-identity · PDF p.678 · `high`
 
 $$
-x^{′}(t) = b(x(t))
+x^{\\text{prime}}(t) = b(x(t))
 $$
 
 - **原始转写:** `x′(t) = b(x(t))`
@@ -1967,31 +2003,31 @@ $$
 ### F118. equation-or-identity · PDF p.678 · `high`
 
 $$
-\sigma (x) = \sigma x and b(x) = bx, where \sigma and b
+\sigma (x) = \sigma x \text{and} b(x) = bx, \text{where} \sigma \text{and} b
 $$
 
 - **原始转写:** `σ(x) = σx and b(x) = bx, where σ and b`
-- **英文上下文:** stochastic differential equation of the type above with the population to its children. As for the labels, the children of the original ancestor are labeled 1, 2, . . . , left to constants. This is motivated by the simple idea that the
+- **英文上下文:** stochastic differential equation of the type above with the population to its children. As for the labels, the children of the original ancestor are labeled 1, 2,..., left to constants. This is motivated by the simple idea that the
 - **转写说明:** clean mathematical typography
 
 ### F119. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(1, 1), (1, 2), . . .
+(1, 1), (1, 2),...
 $$
 
-- **原始转写:** `(1, 1), (1, 2), . . .`
-- **英文上下文:** right, the children of 1 are labeled (1, 1), (1, 2), . . . , the
+- **原始转写:** `(1, 1), (1, 2),...`
+- **英文上下文:** right, the children of 1 are labeled (1, 1), (1, 2),..., the
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F120. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(2, 1), (2, 2), . . .
+(2, 1), (2, 2),...
 $$
 
-- **原始转写:** `(2, 1), (2, 2), . . .`
-- **英文上下文:** children of 2 are labeled (2, 1), (2, 2), . . . , and so on. (For
+- **原始转写:** `(2, 1), (2, 2),...`
+- **英文上下文:** children of 2 are labeled (2, 1), (2, 2),..., and so on. (For
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F121. mathematical-expression · PDF p.678 · `medium`
@@ -2007,11 +2043,11 @@ $$
 ### F122. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(3, 4, 2, 1), (3, 4, 2, 2), . . .
+(3, 4, 2, 1), (3, 4, 2, 2),...
 $$
 
-- **原始转写:** `(3, 4, 2, 1), (3, 4, 2, 2), . . .`
-- **英文上下文:** labeled (3, 4, 2, 1), (3, 4, 2, 2), . . . .) See the left-hand side
+- **原始转写:** `(3, 4, 2, 1), (3, 4, 2, 2),...`
+- **英文上下文:** labeled (3, 4, 2, 1), (3, 4, 2, 2),....) See the left-hand side
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F123. mathematical-expression · PDF p.679 · `high`
@@ -2046,9 +2082,11 @@ $$
 
 ### F126. mathematical-expression · PDF p.679 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 /\sqrt{}x_{2} -x_{1}
-$$
+```
 
 - **原始转写:** `/√x2 -x1`
 - **英文上下文:** priately, by dividing by 1/√x2 -x1. Also, if the path
@@ -2066,9 +2104,11 @@ $$
 
 ### F128. mathematical-expression · PDF p.680 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sigma /2\sqrt{}n
-$$
+```
 
 - **原始转写:** `σ/2√n`
 - **英文上下文:** tree to be its original height multiplied by σ/2√n. The
@@ -2097,13 +2137,13 @@ $$
 
 **中文导读：** 这是“随机过程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The precise information that the central limit theorem gives us is that for any real numbers a and b with a < b , the probability that a < ( 1 / √ n)S n < b tends to b e - x 2 / 2 d x √ 2 π a as n tends to ∞ .
+> The precise information that the central limit theorem gives us is that for any real numbers a and b with a < b, the probability that a < (1 / √ n)S n < b tends to b e - x 2 / 2 d x √ 2 π a as n tends to ∞.
 
 ### T3. 理论陈述 · PDF p.670-680 · `high`
 
 **中文导读：** 这是“随机过程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x( 1 - x) . π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2 .
+> The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x(1 - x). π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2.
 
 ### T4. 公式性陈述 · PDF p.670-680 · `medium`
 
@@ -2115,25 +2155,25 @@ $$
 
 **中文导读：** 这是“随机过程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If the derivative f ′ did not vary too rapidly, then we would expect the difference f((j + 1 )/n) - f(j/n) to be approximately ( 1 /n)f ′ (j/n) , so a good approximation ought to be n - 1 f ′ ( 0 ) + f ′ + f ′ + · · · + f ′ . n n n n the fundamental theorem of calculus [I.3 §5.5] implies that this argument is indeed correct if the derivative f ′ is continuous.
+> If the derivative f ′ did not vary too rapidly, then we would expect the difference f((j + 1)/n) - f(j/n) to be approximately (1 /n)f ′ (j/n), so a good approximation ought to be n - 1 f ′ (0) + f ′ + f ′ + · · · + f ′. n n n n the fundamental theorem of calculus [I.3 §5.5] implies that this argument is indeed correct if the derivative f ′ is continuous.
 
 ### T6. 理论陈述 · PDF p.670-680 · `medium`
 
 **中文导读：** 这是“随机过程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In this case, f (x j + 1 ) - f(x j ) = x 2 j + 1 - x 2 j and a simple calculation shows that this is equal to (x j + 1 - x j ) 2 x j + (x j + 1 - x j ) 2 .
+> In this case, f (x j + 1) - f(x j) = x 2 j + 1 - x 2 j and a simple calculation shows that this is equal to (x j + 1 - x j) 2 x j + (x j + 1 - x j) 2.
 
 ### T7. 理论陈述 · PDF p.670-680 · `medium`
 
 **中文导读：** 这是“随机过程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A relatively straightforward argument, based on the fact that (x j + 1 - x j ) 2 is just the reciprocal of the number of steps, shows that the limiting distribution of the second sum exists and is given t by the integral 1 0 f ′′ (B s ) d s .
+> A relatively straightforward argument, based on the fact that (x j + 1 - x j) 2 is just the reciprocal of the number of steps, shows that the limiting distribution of the second sum exists and is given t by the integral 1 0 f ′′ (B s) d s.
 
 ### T8. 公式性陈述 · PDF p.670-680 · `medium`
 
 **中文导读：** 这是“随机过程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More precisely, one ends up with written the formula t t f ′ (B s ) d B s + 1 f ′′ (B s ) d s, f(B t ) = f(B 0 ) + (1) which is known as Itô’s formula .
+> More precisely, one ends up with written the formula t t f ′ (B s) d B s + 1 f ′′ (B s) d s, f(B t) = f(B 0) + (1) which is known as Itô’s formula.
 
 ### T9. 定理 · PDF p.670-680 · `high`
 
@@ -2169,13 +2209,13 @@ $$
 
 **中文导读：** 这是“随机过程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics derivative of f , it naturally generalizes to the Laplacian Δ f (for reasons that are explained in some fundamental mathematical definitions [I.3 §5.4]), and we therefore arrive at the formula t t ∇ f(B s ) · d B s + 1 f(B t ) = f(B 0 ) + Δ f (B s ) d s.
+> Branches of Mathematics derivative of f, it naturally generalizes to the Laplacian Δ f (for reasons that are explained in some fundamental mathematical definitions [I.3 §5.4]), and we therefore arrive at the formula t t ∇ f(B s) · d B s + 1 f(B t) = f(B 0) + Δ f (B s) d s.
 
 ### T15. 理论陈述 · PDF p.670-680 · `medium`
 
 **中文导读：** 这是“随机过程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Recall that the Markov property of a Brownian motion states that, given a fixed time T and another time t with T < t , the value of B t - B T is independent of B s for s ⩽ T .
+> Recall that the Markov property of a Brownian motion states that, given a fixed time T and another time t with T < t, the value of B t - B T is independent of B s for s ⩽ T.
 
 ### T16. 理论陈述 · PDF p.670-680 · `medium`
 
@@ -2187,7 +2227,7 @@ $$
 
 **中文导读：** 这是“随机过程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The preceding probabilistic representation is quite easy to derive since one can write down an explicit formula for the expectation of f(B t ) in terms of the Gaussian density function.
+> The preceding probabilistic representation is quite easy to derive since one can write down an explicit formula for the expectation of f(B t) in terms of the Gaussian density function.
 
 ### T18. 公式性陈述 · PDF p.670-680 · `medium`
 
@@ -2205,7 +2245,7 @@ $$
 
 **中文导读：** 这是“随机过程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More precisely, Itô’s formula tells us that, for j = 1 , 2, t t ∂f j ∂f j (B s ) d B 1 (B s ) d B 2 f j (B t ) = f j (x) + s , s + ∂x 1 ∂x 2 (2) since the Itô term vanishes.
+> More precisely, Itô’s formula tells us that, for j = 1, 2, t t ∂f j ∂f j (B s) d B 1 (B s) d B 2 f j (B t) = f j (x) + s, s + ∂x 1 ∂x 2 (2) since the Itô term vanishes.
 
 ### T21. 理论陈述 · PDF p.670-680 · `medium`
 
@@ -2223,7 +2263,7 @@ $$
 
 **中文导读：** 这是“随机过程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Aldous’s theorem states that the limiting distribution of the contour function C θ n (rescaled in time by √ 2 n , the factor 1 / 2 n and in space by the factor 1 / like the rescaling in section 3) is a Brownian excursion.
+> Aldous’s theorem states that the limiting distribution of the contour function C θ n (rescaled in time by √ 2 n, the factor 1 / 2 n and in space by the factor 1 / like the rescaling in section 3) is a Brownian excursion.
 
 ### T24. 定理 · PDF p.670-680 · `high`
 

@@ -196,7 +196,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Another important property of homology groups is that they are “functorial” in the sense that a continuous map f from a space X to a space Y leads in a natural way to a homomorphism f ∗ from H i (X) to H i (Y) for each i : f ∗ ([A]) is defined to be [f(A)] .
+> Another important property of homology groups is that they are “functorial” in the sense that a continuous map f from a space X to a space Y leads in a natural way to a homomorphism f ∗ from H i (X) to H i (Y) for each i : f ∗ ([A]) is defined to be [f(A)].
 
 ### D3. 上同调群
 
@@ -207,7 +207,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then we define the i th cohomology group H i (X) to be the homology group H n - i (X) .
+> Then we define the i th cohomology group H i (X) to be the homology group H n - i (X).
 
 ### D4. Definition 4
 
@@ -218,7 +218,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This means that the dimension of S is n - i .) We write [S] for the corresponding cohomology class.
+> (This means that the dimension of S is n - i.) We write [S] for the corresponding cohomology class.
 
 ### D5. 交
 
@@ -234,7 +234,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.413 · `medium`
 
@@ -439,7 +439,7 @@ $$
 ### F21. equation-or-identity · PDF p.414 · `high`
 
 $$
-Aand^{2}= B A_{2} \cdot = A B^{′} \cdot = B 0,_{′} A= 0. \cdot B = [point],
+Aand^{2}= B A_{2} \cdot = A B^{\\text{prime}} \cdot = B 0,_{\\text{prime}} A= 0. \cdot B = [point],
 $$
 
 - **原始转写:** `Aand2= B A2 ·= A B′ ·= B 0,′ A= 0. · B = [point],`
@@ -458,9 +458,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.414 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [B] \in H^{j}(X), then [A] \cdot [B] \in H^{i + j} (X).)
-$$
+```
 
 - **原始转写:** `[B] ∈Hj(X), then [A] · [B] ∈Hi+j(X).)`
 - **英文上下文:** a so-called graded ring. In particular, if [A] ∈Hi(X) X to a space Y leads in a natural way to a homomorphism f∗from Hi(X) to Hi(Y) for each i: f∗([A]) is The multiplication of cohomology classes has a rich
@@ -568,9 +570,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.414 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [CP^{1}][CP^{1}] = [
-$$
+```
 
 - **原始转写:** `[CP1][CP1] = [`
 - **英文上下文:** ring is described by saying that [CP1][CP1] = [point],
@@ -618,9 +622,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.415 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [CP^{1}][CP^{1}] =
-$$
+```
 
 - **原始转写:** `[CP1][CP1] =`
 - **英文上下文:** zero, unlike what happens in CP2where [CP1][CP1] =
@@ -643,19 +649,19 @@ $$
 
 **中文导读：** 这是“Homology Groups and the Cohomology Ring”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Algebraic Topology π 2 (S 1 × S 1 ) is the trivial group: there are no interesting maps from the 2-sphere to the 2-torus, but homology shows that there are interesting maps from other closed 2-manifolds to the 2-torus.
+> Algebraic Topology π 2 (S 1 × S 1) is the trivial group: there are no interesting maps from the 2-sphere to the 2-torus, but homology shows that there are interesting maps from other closed 2-manifolds to the 2-torus.
 
 ### T2. 理论陈述 · PDF p.412-415 · `medium`
 
 **中文导读：** 这是“Homology Groups and the Cohomology Ring”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By moving S slightly (which does not change its class in H i (X) ) we can assume that S and T intersect transversely, which implies that the intersection of S and T is a smooth submanifold of codimension i + j in X .
+> By moving S slightly (which does not change its class in H i (X)) we can assume that S and T intersect transversely, which implies that the intersection of S and T is a smooth submanifold of codimension i + j in X.
 
 ### T3. 公式性陈述 · PDF p.412-415 · `medium`
 
 **中文导读：** 这是“Homology Groups and the Cohomology Ring”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For another example, it is not hard to show that the cohomology of the complex projective plane [III.72] CP 2 has a basis given by three basic submanifolds: a point, which belongs to H 4 ( CP 2 ) because it is a submanifold of codimension 4; a complex projective line CP 1 = S 2 , which belongs to H 2 ( CP 2 ) ; and the whole manifold CP 2 , which is in H 0 ( CP 2 ) and represents the identity element 1 of the cohomology ring.
+> For another example, it is not hard to show that the cohomology of the complex projective plane [III.72] CP 2 has a basis given by three basic submanifolds: a point, which belongs to H 4 (CP 2) because it is a submanifold of codimension 4; a complex projective line CP 1 = S 2, which belongs to H 2 (CP 2); and the whole manifold CP 2, which is in H 0 (CP 2) and represents the identity element 1 of the cohomology ring.
 
 ### T4. 定理 · PDF p.412-415 · `high`
 
@@ -667,7 +673,7 @@ $$
 
 **中文导读：** 这是“Homology Groups and the Cohomology Ring”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A more careful version of this argument shows that π 3 (S 2 ) is isomorphic to the integers, and the Hopf map f : S 3 → S 2 is a generator of this group.
+> A more careful version of this argument shows that π 3 (S 2) is isomorphic to the integers, and the Hopf map f : S 3 → S 2 is a generator of this group.
 
 
 ## 数学概念清单

@@ -154,7 +154,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.267 · `high`
 
@@ -168,9 +168,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.267 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z_{1} = f(z_{0}), z_{2} =
-$$
+```
 
 - **原始转写:** `z1 = f(z0), z2 =`
 - **英文上下文:** applying, the function f. So we let z1 = f(z0), z2 =
@@ -188,9 +190,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.267 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 - z_{1} = z^{2}
-$$
+```
 
 - **原始转写:** `2(1 - z1 = z2`
 - **英文上下文:** tends to infinity, whereas if we start with z0 equal to √ 0+ 2 = z0 so the sequence is bounded since all its terms are equal to z0.
@@ -213,7 +217,7 @@ $$
 
 **中文导读：** 这是“曼德博集合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Suppose we have a complex polynomial f defined by a formula f(z) = z 2 + C for some complex number C .
+> Suppose we have a complex polynomial f defined by a formula f(z) = z 2 + C for some complex number C.
 
 
 ## 数学概念清单

@@ -19,8 +19,7 @@ intuition: ''
 objects:
 - algebraic curve
 - complex
-- inef-
-- fective
+- ineffective
 - curve of genus 1
 - this
 key_ideas: []
@@ -48,8 +47,7 @@ keywords:
 - Number Theory
 - algebraic curve
 - complex
-- inef-
-- fective
+- ineffective
 - curve of genus 1
 - this
 source_synopsis_en: This result entry situates Rational Points on Curves and the Mordell Conjecture in its mathematical setting.
@@ -282,7 +280,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Rational Points on Curves and the Mordell Conjecture：complete mathematical theory card
+# Rational Points on Curves and the Mordell Conjecture: complete mathematical theory card
 
 > 中文: **曲线上的有理点与 Mordell 猜想**
 
@@ -303,7 +301,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 代数曲线
 - **Evidence:** PDF p.743-745; confidence `high`
 
-A curve of this kind, defined by one or more polynomial equations, is called an algebraic curve .
+A curve of this kind, defined by one or more polynomial equations, is called an algebraic curve.
 
 ### D2. complex
 
@@ -331,12 +329,12 @@ A curve of genus 1 is called an elliptic curve [III.21].
 - **Chinese term:** this
 - **Evidence:** PDF p.743-745; confidence `medium`
 
-If we think of it as a curve in R 2 , then we can define a binary R ' Q E P L R Figure 1 The group law for an elliptic curve. operation on it as follows: given any two points P and Q on E , let L be the line through P and Q (where we define this to be the tangent to the curve at P if P = Q).
+If we think of it as a curve in R 2, then we can define a binary R ' Q E P L R Figure 1 The group law for an elliptic curve. operation on it as follows: given any two points P and Q on E, let L be the line through P and Q (where we define this to be the tangent to the curve at P if P = Q).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.743 · `high`
 
@@ -350,9 +348,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.743 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^{3} + b^{3} =
-$$
+```
 
 - **Source transcription:** `a3+ b3=`
 - **Context:** to the equation a3+ b3= 1: indeed, if we had integers
@@ -410,9 +410,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.744 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{3} + v^{3} =
-$$
+```
 
 - **Source transcription:** `u3+ v3=`
 - **Context:** the plane curve u3+ v3= 1, which is a simpler object
@@ -420,9 +422,11 @@ $$
 
 ### F9. definition · PDF p.744 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = Q).
-$$
+```
 
 - **Source transcription:** `= Q).`
 - **Context:** define this to be the tangent to the curve at P if P = Q).
@@ -440,9 +444,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.744 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{2} + v^{2} =
-$$
+```
 
 - **Source transcription:** `u2+ v2=`
 - **Context:** u2+ v2= 1, which corresponds to the Diophantine
@@ -460,9 +466,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.744 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (u, v) \mapsto u+
-$$
+```
 
 - **Source transcription:** `(u, v) ↦u+`
 - **Context:** shows that the function (u, v) ↦u+iv is a homeomor-
@@ -553,19 +561,19 @@ $$
 
 ### T1. Conjecture · PDF p.743-745 · `high`
 
-Rational Points on Curves and the Mordell Conjecture Suppose that we wish to study a Diophantine equation such as x 3 + y 3 = z 3 .
+Rational Points on Curves and the Mordell Conjecture Suppose that we wish to study a Diophantine equation such as x 3 + y 3 = z 3.
 
 ### T2. Conjecture · PDF p.743-745 · `high`
 
-Rational Points on Curves and the Mordell Conjecture The advantage of doing this is that it reduces the number of variables by 1 and focuses our attention on the plane curve u 3 + v 3 = 1, which is a simpler object than the surface x 3 + y 3 = z 3 .
+Rational Points on Curves and the Mordell Conjecture The advantage of doing this is that it reduces the number of variables by 1 and focuses our attention on the plane curve u 3 + v 3 = 1, which is a simpler object than the surface x 3 + y 3 = z 3.
 
 ### T3. Theory statement · PDF p.743-745 · `medium`
 
-This shows that the function (u, v) ↦ u + i v is a homeomorphism from the curve to the set C \ { 0 } of all nonzero complex numbers, which itself is homeomorphic to a sphere with two points removed.
+This shows that the function (u, v) ↦ u + i v is a homeomorphism from the curve to the set C \ {0} of all nonzero complex numbers, which itself is homeomorphic to a sphere with two points removed.
 
 ### T4. Theory statement · PDF p.743-745 · `high`
 
-If we think of it as a curve in R 2 , then we can define a binary R ' Q E P L R Figure 1 The group law for an elliptic curve. operation on it as follows: given any two points P and Q on E , let L be the line through P and Q (where we define this to be the tangent to the curve at P if P = Q).
+If we think of it as a curve in R 2, then we can define a binary R ' Q E P L R Figure 1 The group law for an elliptic curve. operation on it as follows: given any two points P and Q on E, let L be the line through P and Q (where we define this to be the tangent to the curve at P if P = Q).
 
 ### T5. Formula / identity · PDF p.743-745 · `medium`
 
@@ -581,7 +589,7 @@ For instance, one can start with a small solution, associate with it a rational 
 
 ### T8. Theory statement · PDF p.743-745 · `high`
 
-If you calculate 5P using the group law, then you obtain the point ( - 5 248 681 / 4 020 025, 16 718 705 378 / 8 060 150 125 ) .
+If you calculate 5P using the group law, then you obtain the point (- 5 248 681 / 4 020 025, 16 718 705 378 / 8 060 150 125).
 
 ### T9. Conjecture · PDF p.743-745 · `high`
 
@@ -621,7 +629,7 @@ Theorems and Problems now than Mordell’s conjecture seemed before Faltings pro
 
 ### T18. Conjecture · PDF p.743-745 · `high`
 
-One cannot expect such a variety to contain only finitely many rational points, but a higher-dimensional analogue of the Mordell conjecture, due to Serge Lang, asserts that the rational points on a variety X of general type must all be contained in a union of finitely many lower-dimensional subvarieties of X .
+One cannot expect such a variety to contain only finitely many rational points, but a higher-dimensional analogue of the Mordell conjecture, due to Serge Lang, asserts that the rational points on a variety X of general type must all be contained in a union of finitely many lower-dimensional subvarieties of X.
 
 ### T19. Conjecture · PDF p.743-745 · `high`
 
@@ -653,7 +661,7 @@ This conjecture is considered to be well out of reach of present methods: indeed
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 744
-> cise, it can be regarded as a two-dimensional manifold [I.3 §6.9] living in R 4 . From a complex perspective it is a one-dimensional subset of C 2 , but from either per-
+> cise, it can be regarded as a two-dimensional manifold [I.3 §6.9] living in R 4. From a complex perspective it is a one-dimensional subset of C 2, but from either per-
 
 ### R3. Elliptic Curves (III.21)
 

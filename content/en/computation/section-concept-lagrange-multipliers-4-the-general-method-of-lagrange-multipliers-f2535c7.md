@@ -121,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The General Method of Lagrange Multipliers：complete mathematical theory card
+# The General Method of Lagrange Multipliers: complete mathematical theory card
 
 > 中文: **The General Method of Lagrange Multipliers**
 
@@ -142,38 +142,40 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.280; confidence `medium`
 
-The partial derivative of L with respect to λ i is zero if and only if G i (x 1 , . . . , x n ) = 0.
+The partial derivative of L with respect to λ i is zero if and only if G i (x 1,..., x n) = 0.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.280; confidence `medium`
 
-And the partial derivatives with respect to the x i will all be zero if and only if m ∇ F = 1 λ i ∇ G i .
+And the partial derivatives with respect to the x i will all be zero if and only if m ∇ F = 1 λ i ∇ G i.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.280 · `low`
 
-$$
-= F(x_{1}, . . . , x_{n}) -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= F(x1, . . . , xn) -`
-- **Context:** m \sum λiGi(x1, . . . , xn).
+```text
+= F(x_{1}, . . . , x_{n}) -
+```
+
+- **Source transcription:** `= F(x1,..., xn) -`
+- **Context:** m \sum λiGi(x1,..., xn).
 - **Transcription note:** expression appears truncated
 
 ### F2. mathematical-expression · PDF p.280 · `high`
 
 $$
-\lambda _{i}G_{i}(x_{1}, . . . , x_{n}).
+\lambda _{i}G_{i}(x_{1},..., x_{n}).
 $$
 
-- **Source transcription:** `λiGi(x1, . . . , xn).`
-- **Context:** \sum = F(x1, . . . , xn) - m 1λi∇Gi. This tells us that any direction that is
+- **Source transcription:** `λiGi(x1,..., xn).`
+- **Context:** \sum = F(x1,..., xn) - m 1λi∇Gi. This tells us that any direction that is
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.280 · `high`
@@ -191,7 +193,7 @@ $$
 
 ### T1. Formula / identity · PDF p.280 · `medium`
 
-In this case we introduce a = Lagrange multiplier for each constraint and define the Lagrangian L by the formula L (x 1 , . . . , x n , λ 1 , . . . , λ m ) m ∑ = F(x 1 , . . . , x n ) - λ i G i (x 1 , . . . , x n ).
+In this case we introduce a = Lagrange multiplier for each constraint and define the Lagrangian L by the formula L (x 1,..., x n, λ 1,..., λ m) m ∑ = F(x 1,..., x n) - λ i G i (x 1,..., x n).
 
 
 ## Mathematical concept inventory

@@ -298,16 +298,16 @@ formula_confidence:
 
 ## 严谨定义与定义性陈述
 
-### D1. 群 SL 2 ( C
+### D1. 群 SL 2 (C
 
-- **英文术语:** group SL 2 ( C
+- **英文术语:** group SL 2 (C
 - **证据位置:** PDF p.295-296; confidence `high`
 
-**中文结构化表述：** “群 SL 2 ( C”按英文陈述中的等式、集合或公理条件定义。
+**中文结构化表述：** “群 SL 2 (C”按英文陈述中的等式、集合或公理条件定义。
 
 **原文严谨表述：**
 
-> For example, the group SL 2 ( C ) is defined as the set of 2 × 2 matrices ( α β γ δ ) of complex numbers such that αδ - βγ = 1.
+> For example, the group SL 2 (C) is defined as the set of 2 × 2 matrices (α β γ δ) of complex numbers such that αδ - βγ = 1.
 
 ### D2. coproduct
 
@@ -318,7 +318,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The set SL 2 ( C ) × SL 2 ( C ) is a variety in C 8 and the matrix product depends in a polynomial way on the entries in the matrices, so we obtain an algebra homomorphism Δ : C [ SL 2 ] → C [ SL 2 ] ⊗ C [ SL 2 ] , which is known as the coproduct .
+> The set SL 2 (C) × SL 2 (C) is a variety in C 8 and the matrix product depends in a polynomial way on the entries in the matrices, so we obtain an algebra homomorphism Δ : C [SL 2] → C [SL 2] ⊗ C [SL 2], which is known as the coproduct.
 
 ### D3. Definition 3
 
@@ -329,7 +329,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To understand what these expressions mean, bear in mind that Δ takes elements of C [ SL 2 ] to elements of C [ SL 2 ] ⊗ C [ SL 2 ] .
+> To understand what these expressions mean, bear in mind that Δ takes elements of C [SL 2] to elements of C [SL 2] ⊗ C [SL 2].
 
 ### D4. noncommutative
 
@@ -340,18 +340,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, the quantum group C q [ SL 2 ] is defined as the free associative noncommutative algebra on symbols a , b , c , and d modulo the relations ba = qab, bc = cb, ca = qac, dc = qcd, db = qbd, da = ad + (q - q - 1 )bc, ad - q - 1 bc = 1 .
+> For example, the quantum group C q [SL 2] is defined as the free associative noncommutative algebra on symbols a, b, c, and d modulo the relations ba = qab, bc = cb, ca = qac, dc = qcd, db = qbd, da = ad + (q - q - 1)bc, ad - q - 1 bc = 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.295 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ad -bc -
-$$
+```
 
 - **原始转写:** `ad -bc -`
 - **英文上下文:** erated by the polynomial ad -bc -1. (This construc-
@@ -380,7 +382,7 @@ $$
 ### F4. definition · PDF p.295 · `high`
 
 $$
-x \in X and p \in \mathbb{C}[Y].
+x \in X \text{and} p \in \mathbb{C}[Y].
 $$
 
 - **原始转写:** `x ∈X and p ∈C[Y].`
@@ -399,9 +401,11 @@ $$
 
 ### F6. definition · PDF p.295 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}\mathbb{C}) \to
-$$
+```
 
 - **原始转写:** `2(C) →`
 - **英文上下文:** structure SL2(C) × SL2(C) →SL2(C) defined by the
@@ -419,9 +423,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.295 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Delta :\mathbb{C}[
-$$
+```
 
 - **原始转写:** `Δ : C[`
 - **英文上下文:** homomorphism Δ : C[SL2] →C[SL2]⊗C[SL2], which is
@@ -469,9 +475,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.295 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \otimes \Delta )\Delta
-$$
+```
 
 - **原始转写:** `⊗Δ)Δ`
 - **英文上下文:** that (Δ ⊗id)Δ = (id ⊗Δ)Δ. To understand what these
@@ -479,9 +487,11 @@ $$
 
 ### F14. definition · PDF p.295 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{\gamma \delta}
-$$
+```
 
 - **原始转写:** `γ δ)`
 - **英文上下文:** corresponding algebras. For example, the group SL2(C) is defined as the set of 2 × 2 matrices (α β numbers such that αδ-βγ = 1. We can think of this as a subset of C4, and indeed not just a subset but a vari-
@@ -489,9 +499,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.295 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \alpha \delta -\beta \gamma =
-$$
+```
 
 - **原始转写:** `αδ-βγ =`
 - **英文上下文:** numbers such that αδ-βγ = 1. We can think of this as
@@ -509,9 +521,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.296 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ϵ :\mathbb{C}[
-$$
+```
 
 - **原始转写:** `ϵ : C[`
 - **英文上下文:** C[SL2]. There is a counit map ϵ : C[SL2] →k, which
@@ -519,9 +533,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.296 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ]_{2} \to k
-$$
+```
 
 - **原始转写:** `2] →k`
 - **英文上下文:** C[SL2]. There is a counit map ϵ : C[SL2] →k, which
@@ -529,9 +545,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.296 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S :\mathbb{C}[
-$$
+```
 
 - **原始转写:** `S : C[`
 - **英文上下文:** S : C[SL2] →C[SL2], which corresponds to the group
@@ -540,7 +558,7 @@ $$
 ### F20. definition · PDF p.296 · `medium`
 
 $$
-(H, \Delta , ϵ, S)
+(H, \Delta, ϵ, S)
 $$
 
 - **原始转写:** `(H, Δ, ϵ, S)`
@@ -569,9 +587,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.296 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (ϵ \otimes id)\Delta = (id \otimes ϵ)\Delta =
-$$
+```
 
 - **原始转写:** `(ϵ ⊗id)Δ = (id ⊗ϵ)Δ =`
 - **英文上下文:** morphisms such that (Δ ⊗id)Δ = (id ⊗Δ)Δ and not merely a Hopf algebra but has additional structure analogous to that of a Lie group. (iii) S : H →H is a linear map such that m(id ⊗S)Δ =
@@ -589,9 +609,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.296 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \otimes S)\Delta =
-$$
+```
 
 - **原始转写:** `⊗S)Δ =`
 - **英文上下文:** (iii) S : H →H is a linear map such that m(id ⊗S)Δ =
@@ -599,9 +621,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.296 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )\Delta = 1ϵ
-$$
+```
 
 - **原始转写:** `)Δ = 1ϵ`
 - **英文上下文:** m(S⊗id)Δ = 1ϵ, where m is the product operation
@@ -610,17 +634,17 @@ $$
 ### F27. equation-or-identity · PDF p.296 · `high`
 
 $$
-(\Delta f )(g, h) = f(gh) for f \in k(G) and g, h \in G
+(\Delta f )(g, h) = f(gh) \text{for} f \in k(G) \text{and} g, h \in G
 $$
 
-- **原始转写:** `(Δf )(g, h) = f(gh) for f ∈k(G) and g, h ∈G`
+- **原始转写:** `(Δf)(g, h) = f(gh) for f ∈k(G) and g, h ∈G`
 - **英文上下文:** tions on G with pointwise product and a coproduct sense over any field. The second is that nowhere did derived from a group, then it certainly is commutative into a function of two variables, and one may check
 - **转写说明:** clean mathematical typography
 
 ### F28. mathematical-expression · PDF p.296 · `medium`
 
 $$
-k(G)\otimes k(G) and k(G\times G)
+k(G)\otimes k(G) \text{and} k(G\times G)
 $$
 
 - **原始转写:** `k(G)⊗k(G) and k(G×G)`
@@ -629,9 +653,11 @@ $$
 
 ### F29. mathematical-expression · PDF p.296 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\Omega ^{1},
-$$
+```
 
 - **原始转写:** `(Ω1,`
 - **英文上下文:** translation-invariant complexes (Ω1, d) on any finite
@@ -659,9 +685,11 @@ $$
 
 ### F32. equation-or-identity · PDF p.296 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X \times Y, with g(x, y) = (gx, gy)
-$$
+```
 
 - **原始转写:** `X × Y, with g(x, y) = (gx, gy)`
 - **英文上下文:** acts on two objects X and Y, then it also acts on their it is unique up to a scalar multiple, and it does indeed exist in most cases of interest, including all finitewe are making implicit use of a diagonal or “duplica-
@@ -690,25 +718,25 @@ $$
 
 **中文导读：** 这是“Quantum Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More precisely, the map φ from X to Y has to be polynomial (in a suitable sense) and the resulting map from C [Y] to C [X] is an algebra homomorphism φ ∗ that satisfies the formula φ ∗ (p)(x) = p(φx) for every x ∈ X and p ∈ C [Y] .
+> More precisely, the map φ from X to Y has to be polynomial (in a suitable sense) and the resulting map from C [Y] to C [X] is an algebra homomorphism φ ∗ that satisfies the formula φ ∗ (p)(x) = p(φx) for every x ∈ X and p ∈ C [Y].
 
 ### T3. 公式性陈述 · PDF p.295-296 · `medium`
 
 **中文导读：** 这是“Quantum Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The algebra C [ SL 2 ] ⊗ C [ SL 2 ] is isomorphic to C [ SL 2 × SL 2 ] .) It turns out that Δ can be expressed by the formula a b a b a b . Δ = ⊗ c d c d c d This formula needs a word or two of explanation: the variables a , b , c , and d are the four generators of the algebra of polynomials in four variables (and hence of its quotient by ad - bc - 1), and the right-hand side is a shorthand way of saying that Δ a = a ⊗ a + b ⊗ c , and so on.
+> (The algebra C [SL 2] ⊗ C [SL 2] is isomorphic to C [SL 2 × SL 2].) It turns out that Δ can be expressed by the formula a b a b a b. Δ = ⊗ c d c d c d This formula needs a word or two of explanation: the variables a, b, c, and d are the four generators of the algebra of polynomials in four variables (and hence of its quotient by ad - bc - 1), and the right-hand side is a shorthand way of saying that Δ a = a ⊗ a + b ⊗ c, and so on.
 
 ### T4. 公式性陈述 · PDF p.295-296 · `medium`
 
 **中文导读：** 这是“Quantum Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is a counit map ϵ : C [ SL 2 ] → k , which corresponds to the group identity, and an antipode map S : C [ SL 2 ] → C [ SL 2 ] , which corresponds to the group inversion.
+> There is a counit map ϵ : C [SL 2] → k, which corresponds to the group identity, and an antipode map S : C [SL 2] → C [SL 2], which corresponds to the group inversion.
 
 ### T5. 公式性陈述 · PDF p.295-296 · `medium`
 
 **中文导读：** 这是“Quantum Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This forms a Hopf algebra with Δ given by the same formula as it is for C [ SL 2 ] and with suitable maps ϵ and S .
+> This forms a Hopf algebra with Δ given by the same formula as it is for C [SL 2] and with suitable maps ϵ and S.
 
 
 ## 数学概念清单
@@ -719,7 +747,7 @@ $$
 - **antipode — antipode** · PDF p.296
 - **Hopf 代数 — Hopf algebra** · PDF p.296
 - **noncommutative — noncommutative** · PDF p.296
-- **群 SL 2 ( C — group SL 2 ( C** · PDF p.295
+- **群 SL 2 (C — group SL 2 (C** · PDF p.295
 
 ## 展开的原书交叉引用
 

@@ -144,7 +144,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> The information needed to do this is called the key .
+> The information needed to do this is called the key.
 
 ### D3. key management
 
@@ -155,7 +155,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Making sure that keys are known only by the right people is called key management .
+> Making sure that keys are known only by the right people is called key management.
 
 
 ## 完整公式与数学表达式

@@ -108,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Logarithm Function：complete mathematical theory card
+# The Logarithm Function: complete mathematical theory card
 
 > 中文: **The Logarithm Function**
 
@@ -128,13 +128,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.225 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \exp(b) (s) + \log(t). Write s = \exp(a) and t =
-$$
+```
 
 - **Source transcription:** `exp(b)(s) + log(t). Write s = exp(a) and t =`
 - **Context:** Mathematical Concepts Let us use the first definition of log to see why log(st) The result follows. In general, the properties of log closely follow those
@@ -143,10 +145,10 @@ $$
 ### F2. definition · PDF p.225 · `high`
 
 $$
-\log(st)(s) = === a \log \log a, \log +(( b.\exp\exp(t)(a)(a = + b \exp b)), and(b))
+\log(st)(s) = === a \log \log a, \log +(( b.\exp\exp(t)(a)(a = + b \exp b)), \text{and}(b))
 $$
 
-- **Source transcription:** `log(st)(s) = === a log log a, log +(( b.expexp(t)(a)(a = + b exp b)), and(b))`
+- **Source transcription:** `log(st)(s) = === a log log a, log +((b.expexp(t)(a)(a = + b exp b)), and(b))`
 - **Context:** Mathematical Concepts Let us use the first definition of log to see why log(st) The result follows. In general, the properties of log closely follow those
 - **Transcription note:** clean mathematical typography
 
@@ -162,9 +164,11 @@ $$
 
 ### F4. inequality · PDF p.225 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta < 2\pi ,
-$$
+```
 
 - **Source transcription:** `⩽θ < 2π,`
 - **Context:** vention is to write z = reiθwith r > 0 and 0 ⩽θ < 2π,
@@ -182,32 +186,34 @@ $$
 
 ### F6. equation-or-identity · PDF p.225 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (t) =
-$$
+```
 
 - **Source transcription:** `(t) =`
-- **Context:** dx x . 2x2 + 1 3x3 -· · · .
+- **Context:** dx x. 2x2 + 1 3x3 -· · ·.
 - **Transcription note:** expression appears truncated
 
 ### F7. definition · PDF p.225 · `high`
 
 $$
-x_{2}^{2} +\frac{1}{3}x^{3} -\cdot \cdot \cdot .
+x_{2}^{2} +\frac{1}{3}x^{3} -\cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `2x2 + 13x3 -· · · .`
-- **Context:** x . log(t) = (iii) If |x| < 1 then log(1 + x) = x -1 This defines log(t) for 0 < t < 2. If t ⩾2 then
+- **Source transcription:** `2x2 + 13x3 -· · ·.`
+- **Context:** x. log(t) = (iii) If |x| < 1 then log(1 + x) = x -1 This defines log(t) for 0 < t < 2. If t ⩾2 then
 - **Transcription note:** clean mathematical typography
 
 ### F8. definition · PDF p.225 · `high`
 
 $$
-|x| < 1 then \log(1 + x) = x -^{1}
+|x| < 1 \text{then} \log(1 + x) = x -^{1}
 $$
 
 - **Source transcription:** `|x| < 1 then log(1 + x) = x -1`
-- **Context:** 2x2 + 1 3x3 -· · · . This defines log(t) for 0 < t < 2. If t ⩾2 then log(t) can be defined as -log(1/t).
+- **Context:** 2x2 + 1 3x3 -· · ·. This defines log(t) for 0 < t < 2. If t ⩾2 then log(t) can be defined as -log(1/t).
 - **Transcription note:** clean mathematical typography
 
 ### F9. definition · PDF p.225 · `medium`
@@ -222,9 +228,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.225 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (st) =
-$$
+```
 
 - **Source transcription:** `(st) =`
 - **Context:** functional equation for exp, namely log(st) = log(s) +

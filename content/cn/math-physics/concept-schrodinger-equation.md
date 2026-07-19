@@ -318,7 +318,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Eventually we shall observe the familiar law p(t) = mv(t) , where v(t) = q ′ (t) is the velocity of the particle.) Thus, the state of this system at any given time t is described by the element (q(t), p(t)) of the space R n × R n , which is known as phase space .
+> (Eventually we shall observe the familiar law p(t) = mv(t), where v(t) = q ′ (t) is the velocity of the particle.) Thus, the state of this system at any given time t is described by the element (q(t), p(t)) of the space R n × R n, which is known as phase space.
 
 ### D2. 量子 observable
 
@@ -329,7 +329,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More generally, given any quantum observable , by which we mean a self-adjoint operator [III.50] A acting on the space L 2 ( R n ) of complex-valued square integrable (2) functions, we can define the average value ⟨ A(t) ⟩ of A 1.
+> More generally, given any quantum observable, by which we mean a self-adjoint operator [III.50] A acting on the space L 2 (R n) of complex-valued square integrable (2) functions, we can define the average value ⟨ A(t) ⟩ of A 1.
 
 ### D3. 量子 ergodicity
 
@@ -340,7 +340,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, if the classical equations of motion have periodic solutions, then the Schrödinger equation often has nearly periodic solutions, whereas if the classical equations have very chaotic solutions, then the Schrödinger equation typically does as well (this phenomenon is known as quantum chaos or quantum ergodicity ).
+> For example, if the classical equations of motion have periodic solutions, then the Schrödinger equation often has nearly periodic solutions, whereas if the classical equations have very chaotic solutions, then the Schrödinger equation typically does as well (this phenomenon is known as quantum chaos or quantum ergodicity).
 
 ### D4. scattering amplitude 函数
 
@@ -351,7 +351,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If the potential function V decays sufficiently quickly at infinity, and k ∈ R n is a nonzero frequency vector, then, setting the energy level as E = ℏ 2 | k | 2 / 2 m , the timeindependent Schrödinger equation Hψ = Eψ admits solutions ψ(q) that behave asymptotically (as | q | →∞ ) as e i | k || q | q ψ(q) ≈ e i k · q + f | q | , k r (n - 1 )/ 2 for some canonical function f : S n - 1 × R n → C , which is known as the scattering amplitude function .
+> If the potential function V decays sufficiently quickly at infinity, and k ∈ R n is a nonzero frequency vector, then, setting the energy level as E = ℏ 2 | k | 2 / 2 m, the timeindependent Schrödinger equation Hψ = Eψ admits solutions ψ(q) that behave asymptotically (as | q | →∞) as e i | k || q | q ψ(q) ≈ e i k · q + f | q |, k r (n - 1)/ 2 for some canonical function f : S n - 1 × R n → C, which is known as the scattering amplitude function.
 
 ### D5. scattering transform
 
@@ -362,12 +362,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such a localized function, exhibiting such “particle-like” behavior as having a reasonably well-defined position and velocity, is sometimes known as a “wave packet.” A typical solution of the Schrödinger equation does not behave like a wave packet, but can be decomposed as a superposition or linear combination of wave packets; such decompositions are a useful tool in analyzing general solutions of such equations. the potential V , and the map from V to f is known as the scattering transform .
+> Such a localized function, exhibiting such “particle-like” behavior as having a reasonably well-defined position and velocity, is sometimes known as a “wave packet.” A typical solution of the Schrödinger equation does not behave like a wave packet, but can be decomposed as a superposition or linear combination of wave packets; such decompositions are a useful tool in analyzing general solutions of such equations. the potential V, and the map from V to f is known as the scattering transform.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.309 · `high`
 
@@ -442,7 +442,7 @@ $$
 ### F8. equation-or-identity · PDF p.309 · `high`
 
 $$
-⟨\psi (t), \psi (t)⟩= 1,
+\langle \psi (t), \psi (t)\rangle = 1,
 $$
 
 - **原始转写:** `⟨ψ(t), ψ(t)⟩= 1,`
@@ -452,11 +452,11 @@ $$
 ### F9. mathematical-expression · PDF p.309 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **原始转写:** `⟨· , ·⟩`
-- **英文上下文:** where ⟨· , ·⟩denotes the inner product
+- **原始转写:** `⟨·, ·⟩`
+- **英文上下文:** where ⟨·, ·⟩denotes the inner product
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F10. mathematical-expression · PDF p.309 · `high`
@@ -472,11 +472,11 @@ $$
 ### F11. equation-or-identity · PDF p.309 · `high`
 
 $$
-⟨\phi , \psi ⟩=_{\mathbb{R} n} \phi (q)\psi (q) dq.
+\langle \phi, \psi \rangle =_{\mathbb{R} n} \phi (q)\psi (q) dq.
 $$
 
 - **原始转写:** `⟨φ, ψ⟩=Rn φ(q)ψ(q) dq.`
-- **英文上下文:** to obey the normalization condition ⟨ψ(t), ψ(t)⟩= 1, where ⟨· , ·⟩denotes the inner product Unlike a classical particle, a wave function ψ(t) does not necessarily have a specific position q(t). However,
+- **英文上下文:** to obey the normalization condition ⟨ψ(t), ψ(t)⟩= 1, where ⟨·, ·⟩denotes the inner product Unlike a classical particle, a wave function ψ(t) does not necessarily have a specific position q(t). However,
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.309 · `high`
@@ -492,7 +492,7 @@ $$
 ### F13. equation-or-identity · PDF p.309 · `high`
 
 $$
-p(t) = mv(t), where v(t) = q^{′}(t)
+p(t) = mv(t), \text{where} v(t) = q^{\\text{prime}}(t)
 $$
 
 - **原始转写:** `p(t) = mv(t), where v(t) = q′(t)`
@@ -502,7 +502,7 @@ $$
 ### F14. definition · PDF p.309 · `medium`
 
 $$
-⟨q(t)⟩
+\langle q(t)\rangle
 $$
 
 - **原始转写:** `⟨q(t)⟩`
@@ -541,9 +541,11 @@ $$
 
 ### F18. definition · PDF p.309 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ⟨q(t)⟩= ⟨Q\psi (t), \psi (t)⟩=
-$$
+```
 
 - **原始转写:** `⟨q(t)⟩= ⟨Qψ(t), ψ(t)⟩=`
 - **英文上下文:** it does have an average position ⟨q(t)⟩, defined as Rn q|ψ(t, q)|2 dq. Here, we have written ψ(t, q) for the value of ψ(t) at the point q, and Q is the position operator, defined
@@ -582,7 +584,7 @@ $$
 ### F22. definition · PDF p.309 · `medium`
 
 $$
-⟨p(t)⟩
+\langle p(t)\rangle
 $$
 
 - **原始转写:** `⟨p(t)⟩`
@@ -592,7 +594,7 @@ $$
 ### F23. definition · PDF p.309 · `high`
 
 $$
-⟨p(t)⟩= ⟨P\psi (t), \psi (t)⟩=ℏ
+\langle p(t)\rangle = \langle P\psi (t), \psi (t)\rangle =ℏ
 $$
 
 - **原始转写:** `⟨p(t)⟩= ⟨Pψ(t), ψ(t)⟩=ℏ`
@@ -612,31 +614,31 @@ $$
 ### F25. equation-or-identity · PDF p.309 · `high`
 
 $$
-q^{′}(t) =\partial H
+q^{\\text{prime}}(t) =\partial H
 $$
 
 - **原始转写:** `q′(t) =∂H`
-- **英文上下文:** The system then evolves according to Hamilton’s equations of motion: p′(t) = -∂H ∂p ,
+- **英文上下文:** The system then evolves according to Hamilton’s equations of motion: p′(t) = -∂H ∂p,
 - **转写说明:** clean mathematical typography
 
 ### F26. equation-or-identity · PDF p.309 · `high`
 
 $$
-\partial p , p^{′}(t) = -\partial H
+\partial p, p^{\\text{prime}}(t) = -\partial H
 $$
 
-- **原始转写:** `∂p ,p′(t) = -∂H`
-- **英文上下文:** tions of motion: q′(t) =∂H ∂q , where we keep in mind that p and q are vectors, so that
+- **原始转写:** `∂p,p′(t) = -∂H`
+- **英文上下文:** tions of motion: q′(t) =∂H ∂q, where we keep in mind that p and q are vectors, so that
 - **转写说明:** clean mathematical typography
 
 ### F27. mathematical-expression · PDF p.309 · `medium`
 
 $$
-\partial q ,
+\partial q,
 $$
 
-- **原始转写:** `∂q ,`
-- **英文上下文:** p′(t) = -∂H ∂p , where we keep in mind that p and q are vectors, so that these derivatives are gradients [I.3 §5.3]. Hamilton’s
+- **原始转写:** `∂q,`
+- **英文上下文:** p′(t) = -∂H ∂p, where we keep in mind that p and q are vectors, so that these derivatives are gradients [I.3 §5.3]. Hamilton’s
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F28. equation-or-identity · PDF p.309 · `high`
@@ -662,7 +664,7 @@ $$
 ### F30. equation-or-identity · PDF p.309 · `high`
 
 $$
-q^{′}(t) =1
+q^{\\text{prime}}(t) =1
 $$
 
 - **原始转写:** `q′(t) =1`
@@ -672,7 +674,7 @@ $$
 ### F31. equation-or-identity · PDF p.309 · `high`
 
 $$
-m p(t), p^{′}(t) = -\nabla V(q).
+m p(t), p^{\\text{prime}}(t) = -\nabla V(q).
 $$
 
 - **原始转写:** `m p(t),p′(t) = -∇V(q).`
@@ -682,7 +684,7 @@ $$
 ### F32. definition · PDF p.309 · `medium`
 
 $$
-⟨A(t)⟩
+\langle A(t)\rangle
 $$
 
 - **原始转写:** `⟨A(t)⟩`
@@ -712,7 +714,7 @@ $$
 ### F35. equation-or-identity · PDF p.310 · `high`
 
 $$
-⟨A(t)⟩= ⟨A\psi (t), \psi (t)⟩.
+\langle A(t)\rangle = \langle A\psi (t), \psi (t)\rangle.
 $$
 
 - **原始转写:** `⟨A(t)⟩= ⟨Aψ(t), ψ(t)⟩.`
@@ -731,9 +733,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.310 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(t) =
-$$
+```
 
 - **原始转写:** `L(t) =`
 - **英文上下文:** p(s)2 -V(q(s)) ds 2m Rn |ϕ(q)|2 dq = 1.
@@ -742,7 +746,7 @@ $$
 ### F38. equation-or-identity · PDF p.310 · `high`
 
 $$
-ℏ\partial \psi \partial t= H\psi ,
+ℏ\partial \psi \partial t= H\psi,
 $$
 
 - **原始转写:** `ℏ∂ψ∂t= Hψ,`
@@ -801,9 +805,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.310 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t⟨A(t)⟩=
-$$
+```
 
 - **原始转写:** `t⟨A(t)⟩=`
 - **英文上下文:** d then the Schrödinger equation often has nearly peri- ℏ[H(t), A(t)] (6)
@@ -821,9 +827,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.310 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 /ℏ)[A, B]
-$$
+```
 
 - **原始转写:** `/ℏ)[A, B]`
 - **英文上下文:** (i/ℏ)[A, B] is occasionally referred to as the quantum
@@ -881,9 +889,11 @@ $$
 
 ### F52. mathematical-expression · PDF p.310 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |q| \to \infty )
-$$
+```
 
 - **原始转写:** `|q| →∞)`
 - **英文上下文:** solutions ψ(q) that behave asymptotically (as |q| →∞)
@@ -891,9 +901,11 @@ $$
 
 ### F53. mathematical-expression · PDF p.310 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |k||q|
-$$
+```
 
 - **原始转写:** `|k||q|`
 - **英文上下文:** 2m Rn |ϕ(q)|2 dq = 1. q ψ(q) ≈eik·q+ f
@@ -932,7 +944,7 @@ $$
 ### F57. equation-or-identity · PDF p.310 · `high`
 
 $$
-t⟨q(t)⟩= 1
+t\langle q(t)\rangle = 1
 $$
 
 - **原始转写:** `t⟨q(t)⟩= 1`
@@ -942,7 +954,7 @@ $$
 ### F58. mathematical-expression · PDF p.310 · `medium`
 
 $$
-m⟨p(t)⟩,
+m\langle p(t)\rangle,
 $$
 
 - **原始转写:** `m⟨p(t)⟩,`
@@ -952,7 +964,7 @@ $$
 ### F59. definition · PDF p.310 · `high`
 
 $$
-t⟨p(t)⟩= -⟨\nabla _{q}V(q)(t)⟩,
+t\langle p(t)\rangle = -\langle \nabla _{q}V(q)(t)\rangle,
 $$
 
 - **原始转写:** `t⟨p(t)⟩= -⟨∇qV(q)(t)⟩,`
@@ -976,55 +988,55 @@ $$
 
 **中文导读：** 这是“薛定谔方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Eventually we shall observe the familiar law p(t) = mv(t) , where v(t) = q ′ (t) is the velocity of the particle.) Thus, the state of this system at any given time t is described by the element (q(t), p(t)) of the space R n × R n , which is known as phase space .
+> (Eventually we shall observe the familiar law p(t) = mv(t), where v(t) = q ′ (t) is the velocity of the particle.) Thus, the state of this system at any given time t is described by the element (q(t), p(t)) of the space R n × R n, which is known as phase space.
 
 ### T2. 理论陈述 · PDF p.308-311 · `high`
 
 **中文导读：** 这是“薛定谔方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Hamilton’s equations of motion are valid for any classical system, but in our specific case of a particle in a “potential well,” they become q ′ (t) = 1 p ′ (t) = -∇ V(q). m p(t), The first equation is asserting that p = mv , while the second equation is basically Newton’s second law of motion.
+> Hamilton’s equations of motion are valid for any classical system, but in our specific case of a particle in a “potential well,” they become q ′ (t) = 1 p ′ (t) = -∇ V(q). m p(t), The first equation is asserting that p = mv, while the second equation is basically Newton’s second law of motion.
 
 ### T3. 理论陈述 · PDF p.308-311 · `high`
 
 **中文导读：** 这是“薛定谔方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Setting A = H , we have in particular the conservation-of-energy law : H(q(t), p(t)) = E (4) for all t ∈ R and some quantity E independent of t .
+> Setting A = H, we have in particular the conservation-of-energy law : H(q(t), p(t)) = E (4) for all t ∈ R and some quantity E independent of t.
 
 ### T4. 理论陈述 · PDF p.308-311 · `high`
 
 **中文导读：** 这是“薛定谔方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Similarly, while ψ does not have a specific momentum p(t) , it does have an average momentum ⟨ p(t) ⟩ , defined as ⟨ p(t) ⟩= ⟨ Pψ(t), ψ(t) ⟩= ℏ R n ( ∇ q ψ(t, q))ψ(t, q) d q, i where the momentum operator P is defined by Planck’s (1) law Pψ(t, q) = ℏ i ∇ q ψ(t, q).
+> Similarly, while ψ does not have a specific momentum p(t), it does have an average momentum ⟨ p(t) ⟩, defined as ⟨ p(t) ⟩= ⟨ Pψ(t), ψ(t) ⟩= ℏ R n (∇ q ψ(t, q))ψ(t, q) d q, i where the momentum operator P is defined by Planck’s (1) law Pψ(t, q) = ℏ i ∇ q ψ(t, q).
 
 ### T5. 公式性陈述 · PDF p.308-311 · `medium`
 
 **中文导读：** 这是“薛定谔方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Schrödinger Equation at time t by the formula ⟨ A(t) ⟩= ⟨ Aψ(t), ψ(t) ⟩ .
+> The Schrödinger Equation at time t by the formula ⟨ A(t) ⟩= ⟨ Aψ(t), ψ(t) ⟩.
 
 ### T6. 公式性陈述 · PDF p.308-311 · `medium`
 
 **中文导读：** 这是“薛定谔方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The quantity ( i / ℏ )[A, B] is occasionally referred to as the quantum Poisson bracket of A and B .) If the quantum state ψ oscillates in time according to the formula ψ(t, q) = e (E/ i ℏ )t ψ( 0 , q) for some real number E (known as the energy level or eigenvalue ), then one has the time-independent Schrödinger equation : Hψ(t) = Eψ(t) for all times t (7) (compare this with (4)).
+> (The quantity (i / ℏ)[A, B] is occasionally referred to as the quantum Poisson bracket of A and B.) If the quantum state ψ oscillates in time according to the formula ψ(t, q) = e (E/ i ℏ)t ψ(0, q) for some real number E (known as the energy level or eigenvalue), then one has the time-independent Schrödinger equation : Hψ(t) = Eψ(t) for all times t (7) (compare this with (4)).
 
 ### T7. 公式性陈述 · PDF p.308-311 · `medium`
 
 **中文导读：** 这是“薛定谔方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Also, given any classical solution t ↦ (q(t), p(t)) to Hamilton’s equation of motion, one can construct a corresponding family of approximate solutions ψ(t) to Schrödinger’s equation, for instance by the formula 2 ψ(t, q) = e ( i / ℏ )L(t) e ( i / ℏ )p(t) · (q - q(t)) ϕ(q - q(t)), where t p(s) 2 - V(q(s)) d s L(t) = 2 m is the classical action and ϕ is any slowly varying function that is normalized in the sense that R n | ϕ(q) | 2 d q = 1 .
+> Also, given any classical solution t ↦ (q(t), p(t)) to Hamilton’s equation of motion, one can construct a corresponding family of approximate solutions ψ(t) to Schrödinger’s equation, for instance by the formula 2 ψ(t, q) = e (i / ℏ)L(t) e (i / ℏ)p(t) · (q - q(t)) ϕ(q - q(t)), where t p(s) 2 - V(q(s)) d s L(t) = 2 m is the classical action and ϕ is any slowly varying function that is normalized in the sense that R n | ϕ(q) | 2 d q = 1.
 
 ### T8. 理论陈述 · PDF p.308-311 · `medium`
 
 **中文导读：** 这是“薛定谔方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In physics, this fact is an example of the correspondence principle , which asserts that classical mechanics can be used to approximate quantum mechanics accurately if Planck’s constant is small and one is working at macroscopic scales (which is what allows us to use slowly varying functions ϕ ).
+> In physics, this fact is an example of the correspondence principle, which asserts that classical mechanics can be used to approximate quantum mechanics accurately if Planck’s constant is small and one is working at macroscopic scales (which is what allows us to use slowly varying functions ϕ).
 
 ### T9. 理论陈述 · PDF p.308-311 · `medium`
 
 **中文导读：** 这是“薛定谔方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In mathematics (and more precisely in the fields of microlocal analysis and semi-classical analysis ), there are a number of formalizations of this principle that allow us to use knowledge about the behavior of Hamilton’s equations of motion in order to analyze the Schrödinger equation.
+> In mathematics (and more precisely in the fields of microlocal analysis and semi-classical analysis), there are a number of formalizations of this principle that allow us to use knowledge about the behavior of Hamilton’s equations of motion in order to analyze the Schrödinger equation.
 
 
 ## 数学概念清单

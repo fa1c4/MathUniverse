@@ -145,12 +145,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Two polynomials with integer coefficients f and g have the same solutions modulo m for every m if and only if f = ± g .
+> Two polynomials with integer coefficients f and g have the same solutions modulo m for every m if and only if f = ± g.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.387 · `high`
 
@@ -164,9 +164,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.387 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R; if R =
-$$
+```
 
 - **原始转写:** `R; if R =`
 - **英文上下文:** Consider the equation x2+ y2= R. If R > 0, then the √ real solutions form a circle of radius get only the origin; and if R < 0, we get the empty set.
@@ -174,9 +176,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R, 0).)
-$$
+```
 
 - **原始转写:** `R, 0).)`
 - **英文上下文:** they have the same irreducible factors. intersection points with the x-axis are (± If R is a rational number, we can ask about rational We can do even better for polynomials with integer
@@ -184,9 +188,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -y^{2} -1 =
-$$
+```
 
 - **原始转写:** `x2-y2-1 =`
 - **英文上下文:** coefficients. For instance, x2-y2-1 = 0 and 2(x2-
@@ -194,9 +200,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2} -
-$$
+```
 
 - **原始转写:** `(x2-`
 - **英文上下文:** coefficients. For instance, x2-y2-1 = 0 and 2(x2-
@@ -204,9 +212,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y^{2} -1) =
-$$
+```
 
 - **原始转写:** `y2-1) =`
 - **英文上下文:** y2-1) = 0 have the same solutions over the real or
@@ -244,9 +254,11 @@ $$
 
 ### F10. inequality · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R < 0).
-$$
+```
 
 - **原始转写:** `R < 0).`
 - **英文上下文:** (like the above real snapshot for R < 0).
@@ -254,9 +266,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x, y) =
-$$
+```
 
 - **原始转写:** `f(x, y) =`
 - **英文上下文:** multiplicity. What happens with a system f(x, y) =
@@ -264,9 +278,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(x, y) =
-$$
+```
 
 - **原始转写:** `g(x, y) =`
 - **英文上下文:** g(x, y) = 0? Geometrically we see two curves in the
@@ -274,9 +290,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -y^{2} -R =
-$$
+```
 
 - **原始转写:** `x2-y2-R =`
 - **英文上下文:** the hyperbola x2-y2-R = 0 can also be given by
@@ -284,9 +302,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 cx^{2} -cy^{2} -cR =
-$$
+```
 
 - **原始转写:** `cx2-cy2-cR =`
 - **英文上下文:** an equation cx2-cy2-cR = 0, for any c ≠0. We can
@@ -294,9 +314,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2}-y^{2} -R)^{2} =
-$$
+```
 
 - **原始转写:** `(x2-y2-R)2=`
 - **英文上下文:** also use the equation (x2-y2-R)2= 0, which we may
@@ -304,9 +326,11 @@ $$
 
 ### F16. definition · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2} -y^{2} -R)(x^{2} + y^{2} + R^{2}) =
-$$
+```
 
 - **原始转写:** `(x2-y2-R)(x2+ y2+ R2) =`
 - **英文上下文:** can also be used. What about the equation f(x, y) = to the classical declaration that “parallel lines meet at infinity” and the definition of projective planes and at real solutions, this is still just the hyperbola since
@@ -324,9 +348,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -1R, 0) =
-$$
+```
 
 - **原始转写:** `-1R, 0) =`
 - **英文上下文:** -1R, 0) = 0, but the complex point (
@@ -334,12 +360,14 @@ $$
 
 ### F19. mathematical-expression · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -1R, 0)
-$$
+```
 
 - **原始转写:** `-1R, 0)`
-- **英文上下文:** that f ( -1R, 0) = 0, but the complex point ( at the most basic level.) is not on the hyperbola x2-y2-R = 0. In general,
+- **英文上下文:** that f (-1R, 0) = 0, but the complex point (at the most basic level.) is not on the hyperbola x2-y2-R = 0. In general,
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F20. mathematical-expression · PDF p.388 · `high`
@@ -365,7 +393,7 @@ $$
 ### F22. mathematical-expression · PDF p.388 · `medium`
 
 $$
-c \ne 0. m and
+c \ne 0. m \text{and}
 $$
 
 - **原始转写:** `c ≠0. m and`
@@ -389,16 +417,16 @@ x^{2} -y^{2} = (x + y)(x -y)
 $$
 
 - **原始转写:** `x2-y2= (x + y)(x -y)`
-- **英文上下文:** to formulate a basic result, dating back to 1779. is, it cannot be written as the product of other polyno- Bézout’s theorem. Let f1(x), . . . , fn(x) be n polynomials in n variables, and for each i let di be the degree
+- **英文上下文:** to formulate a basic result, dating back to 1779. is, it cannot be written as the product of other polyno- Bézout’s theorem. Let f1(x),..., fn(x) be n polynomials in n variables, and for each i let di be the degree
 - **转写说明:** clean mathematical typography
 
 ### F25. mathematical-expression · PDF p.388 · `high`
 
 $$
-f_{1}(x), . . . , f_{n}(x) be n
+f_{1}(x),..., f_{n}(x) be n
 $$
 
-- **原始转写:** `f1(x), . . . , fn(x) be n`
+- **原始转写:** `f1(x),..., fn(x) be n`
 - **英文上下文:** is, it cannot be written as the product of other polynomials), while x2-y2= (x + y)(x -y) is reducible mials in n variables, and for each i let di be the degree with irreducible factors x + y and x -y. In the lat-
 - **转写说明:** clean mathematical typography
 
@@ -435,7 +463,7 @@ $$
 ### F29. mathematical-expression · PDF p.388 · `medium`
 
 $$
-m, n and c \ne 0.
+m, n \text{and} c \ne 0.
 $$
 
 - **原始转写:** `m, n and c ≠0.`
@@ -444,9 +472,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 xz -y^{2} = y^{3} -z^{2} = x^{3} -
-$$
+```
 
 - **原始转写:** `xz -y2= y3-z2= x3-`
 - **英文上下文:** the system of equations xz -y2= y3-z2= x3-

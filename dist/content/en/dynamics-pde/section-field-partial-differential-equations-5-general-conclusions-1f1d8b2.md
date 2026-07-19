@@ -18,8 +18,7 @@ summary_en: Within “Partial Differential Equations,” this section develops t
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- subcritical equations are regular and that supercrit-
-- ical equations are not
+- subcritical equations are regular and that supercritical equations are not
 - Understand in a rigorous mathematical fashion the
 - range of validity of various approximations
 - that is incompatible with the
@@ -57,8 +56,7 @@ keywords:
 - IV.12 §5
 - 偏微分方程
 - Partial Differential Equations
-- subcritical equations are regular and that supercrit-
-- ical equations are not
+- subcritical equations are regular and that supercritical equations are not
 - Understand in a rigorous mathematical fashion the
 - range of validity of various approximations
 - that is incompatible with the
@@ -135,7 +133,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# General Conclusions：complete mathematical theory card
+# General Conclusions: complete mathematical theory card
 
 > 中文: **General Conclusions**
 

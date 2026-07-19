@@ -18,8 +18,7 @@ summary_en: Within “Probabilistic Models of Critical Phenomena,” this sectio
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- magnetic susceptibil-
-- ity
+- magnetic susceptibility
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -43,8 +42,7 @@ keywords:
 - IV.25 §5.3
 - 临界现象的概率模型
 - Probabilistic Models of Critical Phenomena
-- magnetic susceptibil-
-- ity
+- magnetic susceptibility
 source_synopsis_en: ''
 outline: []
 parent: section-field-critical-phenomena-5-the-ising-model-a7cdf25
@@ -109,7 +107,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Critical Exponents：complete mathematical theory card
+# Critical Exponents: complete mathematical theory card
 
 > 中文: **Critical Exponents**
 
@@ -130,17 +128,17 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** magnetic susceptibil
 - **Evidence:** PDF p.691; confidence `high`
 
-For T > T c , the magnetic susceptibil- T < T c ity , denoted χ(T) , is defined to be the rate of change of T = T c M(h, T) with respect to h , at h = 0.
+For T > T c, the magnetic susceptibil- T < T c ity, denoted χ(T), is defined to be the rate of change of T = T c M(h, T) with respect to h, at h = 0.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.691 · `high`
 
 $$
-\chi (T) ∼C(T -T_{c})^{- \gamma} ,
+\chi (T) ∼C(T -T_{c})^{- \gamma},
 $$
 
 - **Source transcription:** `χ(T) ∼C(T -Tc)-γ,`
@@ -160,7 +158,7 @@ $$
 ### F3. mathematical-expression · PDF p.691 · `high`
 
 $$
-M(h, T_{c}) ∼Ch^{1 /\delta} ,
+M(h, T_{c}) ∼Ch^{1 /\delta},
 $$
 
 - **Source transcription:** `M(h, Tc) ∼Ch1/δ,`

@@ -196,21 +196,21 @@ formula_confidence:
 
 ## 严谨定义与定义性陈述
 
-### D1. { + B：∈
+### D1. {+ B：∈
 
-- **英文术语:** { a + b : a ∈ A
+- **英文术语:** {a + b : a ∈ A
 - **证据位置:** PDF p.592-593; confidence `high`
 
-**中文结构化表述：** “{ + B：∈”按英文陈述中的等式、集合或公理条件定义。
+**中文结构化表述：** “{+ B：∈”按英文陈述中的等式、集合或公理条件定义。
 
 **原文严谨表述：**
 
-> If A and B are two sets of integers, or more generally are two subsets of an abelian group [I.3 §2.1], then the sumset A + B is defined to be { a + b : a ∈ A, b ∈ B } .
+> If A and B are two sets of integers, or more generally are two subsets of an abelian group [I.3 §2.1], then the sumset A + B is defined to be {a + b : a ∈ A, b ∈ B}.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.593 · `high`
 
@@ -225,7 +225,7 @@ $$
 ### F2. equation-or-identity · PDF p.593 · `high`
 
 $$
-a ̸= b
+a \ne b
 $$
 
 - **原始转写:** `a ̸= b`
@@ -289,7 +289,7 @@ $$
 
 **中文导读：** 这是“Combinatorial Number Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the Cauchy-Davenport theorem , which has numerous applications in additive number theory, is the statement that if p is a prime, and A , B are two nonempty subsets of Z p , then the size of A + B is at least the minimum of p and | A |+| B |- 1.
+> For example, the Cauchy-Davenport theorem, which has numerous applications in additive number theory, is the statement that if p is a prime, and A, B are two nonempty subsets of Z p, then the size of A + B is at least the minimum of p and | A |+| B |- 1.
 
 ### T2. 定理 · PDF p.592-593 · `high`
 
@@ -330,7 +330,7 @@ $$
 
 ## 数学概念清单
 
-- **{ + B：∈ — { a + b : a ∈ A** · PDF p.592
+- **{+ B：∈ — {a + b : a ∈ A** · PDF p.592
 
 ## 展开的原书交叉引用
 

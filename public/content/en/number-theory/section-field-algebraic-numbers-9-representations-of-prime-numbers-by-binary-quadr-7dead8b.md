@@ -108,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Representations of Prime Numbers by Binary Quadratic Forms：complete mathematical theory card
+# Representations of Prime Numbers by Binary Quadratic Forms: complete mathematical theory card
 
 > 中文: **Representations of Prime Numbers by Binary Quadratic Forms**
 
@@ -141,7 +141,7 @@ That any prime number p of the form 4 k + 1 admits such an expression as a sum o
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.348 · `high`
 
@@ -156,10 +156,10 @@ $$
 ### F2. mathematical-expression · PDF p.348 · `high`
 
 $$
-c, m+c, 2m+c, . . .
+c, m+c, 2m+c,...
 $$
 
-- **Source transcription:** `c, m+c, 2m+c, . . .`
+- **Source transcription:** `c, m+c, 2m+c,...`
 - **Context:** that there are infinitely many primes in the arithmetic may be expressed as a sum of two squares, p = a2+b2 with 0 < a ⩽b, then it has only one such expression. are relatively prime. A more precise version of his result
 - **Transcription note:** clean mathematical typography
 
@@ -185,9 +185,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.348 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^{2} + b^{2} = (a + ib)(a -ib), with i =
-$$
+```
 
 - **Source transcription:** `a2+ b2= (a + ib)(a -ib), with i =`
 - **Context:** our query: for q equal either to 4 or to an odd prime, √ -1, then we can let A(x) be the number of primes ℓ< x that are quad-
@@ -238,7 +240,7 @@ $$
 
 ### T1. Theorem · PDF p.348 · `high`
 
-My favorite elementary example of this type is the theorem due to fermat [VI.12] that if a prime number p may be expressed as a sum of two squares, p = a 2 + b 2 with 0 < a ⩽ b , then it has only one such expression.
+My favorite elementary example of this type is the theorem due to fermat [VI.12] that if a prime number p may be expressed as a sum of two squares, p = a 2 + b 2 with 0 < a ⩽ b, then it has only one such expression.
 
 ### T2. Theorem · PDF p.348 · `high`
 

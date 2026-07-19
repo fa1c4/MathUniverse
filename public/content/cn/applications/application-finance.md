@@ -410,7 +410,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The pre-agreed price is called the strike .
+> The pre-agreed price is called the strike.
 
 ### D3. logarithm
 
@@ -432,7 +432,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (3) Notice that the expectation of log S is log S 0 + μt , so it changes at a rate μ , which is called the drift .
+> (3) Notice that the expectation of log S is log S 0 + μt, so it changes at a rate μ, which is called the drift.
 
 ### D5. volatility
 
@@ -443,7 +443,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The term σ is known as the volatility .
+> The term σ is known as the volatility.
 
 ### D6. call option
 
@@ -465,7 +465,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that the value of an option behaves in a similar way to time-reversed heat: it diffuses and spreads out the farther back one gets from the option’s expiry and the more uncertainty there is about the value of the share at time T .
+> This means that the value of an option behaves in a similar way to time-reversed heat: it diffuses and spreads out the farther back one gets from the option’s expiry and the more uncertainty there is about the value of the share at time T.
 
 ### D8. market 完备性
 
@@ -476,7 +476,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The property that the payoffof any derivative can be replicated is called market completeness .
+> The property that the payoffof any derivative can be replicated is called market completeness.
 
 ### D9. risk
 
@@ -498,7 +498,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Two measures with the same sets of measure zero are said to be equivalent .
+> Two measures with the same sets of measure zero are said to be equivalent.
 
 ### D11. Definition 11
 
@@ -509,7 +509,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that we can change the term μ .
+> This means that we can change the term μ.
 
 ### D12. drift
 
@@ -531,7 +531,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (An investor who does not demand such compensation is said to be risk neutral .) However, now that we are measuring expectations differently, we have managed to build an equivalent model in which this is no longer the case.
+> (An investor who does not demand such compensation is said to be risk neutral.) However, now that we are measuring expectations differently, we have managed to build an equivalent model in which this is no longer the case.
 
 ### D14. volatility
 
@@ -553,7 +553,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An example of such a model is known as the variance gamma model .
+> An example of such a model is known as the variance gamma model.
 
 ### D16. Definition 16
 
@@ -575,7 +575,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 2.6 Vanilla versus Exotics Generally, a simple option to buy or sell an asset is known as a vanilla option , whereas a more complicated derivative is known as an exotic option .
+> 2.6 Vanilla versus Exotics Generally, a simple option to buy or sell an asset is known as a vanilla option, whereas a more complicated derivative is known as an exotic option.
 
 ### D18. vanilla option
 
@@ -597,7 +597,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such models are known as local volatility models or Dupire models .
+> Such models are known as local volatility models or Dupire models.
 
 ### D20. diversifiable
 
@@ -608,7 +608,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (A risk that can be canceled out by other risks that have a tendency to move in the opposite direction is called diversifiable .) The control of risk becomes particularly important when dealing with portfolios of derivatives, which are often of zero value initially but which can very quickly change value.
+> (A risk that can be canceled out by other risks that have a tendency to move in the opposite direction is called diversifiable.) The control of risk becomes particularly important when dealing with portfolios of derivatives, which are often of zero value initially but which can very quickly change value.
 
 ### D21. 风险价值（VaR）
 
@@ -635,13 +635,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.933 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{, €} FX_{$ , ¥} FX_{¥ , €} .
-$$
+```
 
 - **原始转写:** `,€ = FX$,¥FX¥,€.`
 - **英文上下文:** simple relationship between the three foreign exchange (FX) rates: Of course, occasional anomalies and exceptions to this relationship can occur, but these will be spotted
@@ -650,7 +652,7 @@ $$
 ### F2. equation-or-identity · PDF p.934 · `high`
 
 $$
-(S, t, r, \sigma , T) = S\Phi (d_{1}) -Ke^{- r(T - t)} \Phi (d_{2}),
+(S, t, r, \sigma, T) = S\Phi (d_{1}) -Ke^{- r(T - t)} \Phi (d_{2}),
 $$
 
 - **原始转写:** `(S, t, r, σ, T) = SΦ(d1) -Ke-r(T-t)Φ(d2),`
@@ -690,7 +692,7 @@ $$
 ### F6. mathematical-expression · PDF p.934 · `high`
 
 $$
--\infty , \Phi (x)
+-\infty, \Phi (x)
 $$
 
 - **原始转写:** `-∞, Φ(x)`
@@ -699,9 +701,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.934 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \infty , \Phi (x)
-$$
+```
 
 - **原始转写:** `∞, Φ(x)`
 - **英文上下文:** to ∞, Φ(x) tends to 1, and as x tends to -∞, Φ(x) tends
@@ -709,9 +713,11 @@ $$
 
 ### F8. inequality · PDF p.934 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \infty if S_{T} > K
-$$
+```
 
 - **原始转写:** `∞if ST > K`
 - **英文上下文:** to 0. If we let t tend to T, we find that d1 and d2 tend tively rather than additively. (For example, we measure inflation in terms of percentage increases.) They also if ST < K. It follows that the price C(S, t) converges to
@@ -719,9 +725,11 @@ $$
 
 ### F9. inequality · PDF p.934 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (S_{T} /K) > 0) and to -\infty
-$$
+```
 
 - **原始转写:** `(ST /K) > 0) and to -∞`
 - **英文上下文:** to 0. If we let t tend to T, we find that d1 and d2 tend tively rather than additively. (For example, we measure inflation in terms of percentage increases.) They also if ST < K. It follows that the price C(S, t) converges to
@@ -839,12 +847,14 @@ $$
 
 ### F21. mathematical-expression · PDF p.935 · `high`
 
-$$
-, f(t_{1}, . . . , t_{n}).
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, f(t1, . . . , tn).`
-- **英文上下文:** be expressed in terms of a payofffunction, f(t1, . . . , tn).
+```text
+, f(t_{1}, . . . , t_{n}).
+```
+
+- **原始转写:** `, f(t1,..., tn).`
+- **英文上下文:** be expressed in terms of a payofffunction, f(t1,..., tn).
 - **转写说明:** clean mathematical typography
 
 ### F22. equation-or-identity · PDF p.935 · `high`
@@ -954,7 +964,7 @@ $$
 
 **中文导读：** 这是“货币与金融数学”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A second fact, which may seem rather paradoxical, is that μ , the drift, does not appear anywhere in the Black- Scholes formula.
+> A second fact, which may seem rather paradoxical, is that μ, the drift, does not appear anywhere in the Black- Scholes formula.
 
 ### T12. 理论陈述 · PDF p.933-939 · `medium`
 
@@ -990,13 +1000,13 @@ $$
 
 **中文导读：** 这是“货币与金融数学”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The basis of this method is very simple: both intuitively and (via the law of large numbers) mathematically, an expectation is the long-run average of a series of independent samples of a random variable X .
+> The basis of this method is very simple: both intuitively and (via the law of large numbers) mathematically, an expectation is the long-run average of a series of independent samples of a random variable X.
 
 ### T18. 定理 · PDF p.933-939 · `high`
 
 **中文导读：** 这是“货币与金融数学”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It follows from the central limit theorem [III.71 §5] that the error after N draws is approximately distributed as a normal distribution with variance equal to N - 1 / 2 times the variance of f (X) .
+> It follows from the central limit theorem [III.71 §5] that the error after N draws is approximately distributed as a normal distribution with variance equal to N - 1 / 2 times the variance of f (X).
 
 ### T19. 推论 · PDF p.933-939 · `medium`
 

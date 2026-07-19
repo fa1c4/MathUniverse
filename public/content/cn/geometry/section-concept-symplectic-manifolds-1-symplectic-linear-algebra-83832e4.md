@@ -207,11 +207,11 @@ formula_confidence:
 - **英文术语:** linear transformation
 - **证据位置:** PDF p.320-321; confidence `high`
 
-**中文结构化表述：** 线性变换 的充要条件为：A T JA = J , where A T is the transpose of A 。
+**中文结构化表述：** 线性变换 的充要条件为：A T JA = J, where A T is the transpose of A 。
 
 **原文严谨表述：**
 
-> A linear map A : R 2 n → R 2 n that preserves the product ω 0 of any two vectors (that is, ω 0 (Av, Av ′ ) = ω 0 (v, v ′ ) for all v, v ′ ∈ R 2 n ) is called a symplectic linear transformation ; equivalently, a 2 n × 2 n matrix A is symplectic if and only if A T JA = J , where A T is the transpose of A .
+> A linear map A : R 2 n → R 2 n that preserves the product ω 0 of any two vectors (that is, ω 0 (Av, Av ′) = ω 0 (v, v ′) for all v, v ′ ∈ R 2 n) is called a symplectic linear transformation; equivalently, a 2 n × 2 n matrix A is symplectic if and only if A T JA = J, where A T is the transpose of A.
 
 ### D2. 线性变换
 
@@ -222,7 +222,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The set of all symplectic linear transformations of ( R 2 n , ω 0 ) is one of the classical lie groups [III.48 §1] and is denoted by Sp ( 2 n) .
+> The set of all symplectic linear transformations of (R 2 n, ω 0) is one of the classical lie groups [III.48 §1] and is denoted by Sp (2 n).
 
 ### D3. nondegenerate
 
@@ -233,7 +233,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Finally, it is nondegenerate , which means that for every nonzero v there is a nonzero v ′ such that ω 0 (v, v ′ ) ≠ 0.
+> Finally, it is nondegenerate, which means that for every nonzero v there is a nonzero v ′ such that ω 0 (v, v ′) ≠ 0.
 
 ### D4. smooth
 
@@ -251,11 +251,11 @@ formula_confidence:
 - **英文术语:** linear transformation
 - **证据位置:** PDF p.320-321; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“线性变换”：, for every x ∈ U , the Jacobian matrix φ ′ (x) of first derivatives of φ is a symplectic linear transformation。
+**中文结构化表述：** 当满足以下条件时，称该对象为“线性变换”：, for every x ∈ U, the Jacobian matrix φ ′ (x) of first derivatives of φ is a symplectic linear transformation。
 
 **原文严谨表述：**
 
-> (2) A smooth nonlinear map φ : U → R 2 n is said to be symplectic if, for every x ∈ U , the Jacobian matrix φ ′ (x) of first derivatives of φ is a symplectic linear transformation.
+> (2) A smooth nonlinear map φ : U → R 2 n is said to be symplectic if, for every x ∈ U, the Jacobian matrix φ ′ (x) of first derivatives of φ is a symplectic linear transformation.
 
 ### D6. 线性变换
 
@@ -266,18 +266,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since symplectic linear transformations have determinant 1, we can conclude using several-variable calculus that a symplectic map is always locally volume preserving and locally invertible; roughly speaking, this means that the map φ : A → φ(A) is invertible whenever A is a sufficiently small subset of U , and φ(A) has the same volume as A .
+> Since symplectic linear transformations have determinant 1, we can conclude using several-variable calculus that a symplectic map is always locally volume preserving and locally invertible; roughly speaking, this means that the map φ : A → φ(A) is invertible whenever A is a sufficiently small subset of U, and φ(A) has the same volume as A.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.320 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = (q, p) and v^{′} = (q^{′}, p^{′})
-$$
+```
 
 - **原始转写:** `= (q, p) and v′= (q′, p′)`
 - **英文上下文:** Gabriel P. Paternain Symplectic Linear Algebra
@@ -285,9 +287,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.320 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega _{0}(v, v^{′}) =
-$$
+```
 
 - **原始转写:** `ω0(v, v′) =`
 - **英文上下文:** q = pq′-qp′. p′ p
@@ -295,9 +299,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.320 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = pq^{′}-qp^{′}.
-$$
+```
 
 - **原始转写:** `= pq′-qp′.`
 - **英文上下文:** q′ q ω0(v, v′) = det p′
@@ -306,7 +312,7 @@ $$
 ### F4. mathematical-expression · PDF p.321 · `high`
 
 $$
-(\mathbb{R}^{2 n} , \omega _{0})
+(\mathbb{R}^{2 n}, \omega _{0})
 $$
 
 - **原始转写:** `(R2n, ω0)`
@@ -346,7 +352,7 @@ $$
 ### F8. definition · PDF p.321 · `high`
 
 $$
-\omega _{0}(v, v^{′}) = p \cdot q^{′}-q \cdot p^{′},
+\omega _{0}(v, v^{\\text{prime}}) = p \cdot q^{\\text{prime}}-q \cdot p^{\\text{prime}},
 $$
 
 - **原始转写:** `ω0(v, v′) = p · q′-q · p′,`
@@ -356,7 +362,7 @@ $$
 ### F9. mathematical-expression · PDF p.321 · `high`
 
 $$
-\omega _{0}(v, v^{′})
+\omega _{0}(v, v^{\\text{prime}})
 $$
 
 - **原始转写:** `ω0(v, v′)`
@@ -376,7 +382,7 @@ $$
 ### F11. matrix · PDF p.321 · `high`
 
 $$
-\omega _{0}(v, v^{′}) = v^{′}\cdot Jv,
+\omega _{0}(v, v^{\\text{prime}}) = v^{\\text{prime}}\cdot Jv,
 $$
 
 - **原始转写:** `ω0(v, v′) = v′· Jv,`
@@ -426,7 +432,7 @@ $$
 ### F16. mathematical-expression · PDF p.321 · `high`
 
 $$
-\phi ^{′}(x)
+\phi ^{\\text{prime}}(x)
 $$
 
 - **原始转写:** `φ′(x)`
@@ -445,9 +451,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.321 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega _{0}(Av, Av^{′}) =
-$$
+```
 
 - **原始转写:** `ω0(Av, Av′) =`
 - **英文上下文:** uct ω0 of any two vectors (that is, ω0(Av, Av′) =
@@ -456,7 +464,7 @@ $$
 ### F19. definition · PDF p.321 · `high`
 
 $$
-v, v^{′} \in \mathbb{R}^{2 n}
+v, v^{\\text{prime}} \in \mathbb{R}^{2 n}
 $$
 
 - **原始转写:** `v, v′∈R2n`
@@ -526,7 +534,7 @@ $$
 ### F26. equation-or-identity · PDF p.321 · `high`
 
 $$
-\omega _{0}(v, v^{′}) = -\omega _{0}(v^{′}, v)
+\omega _{0}(v, v^{\\text{prime}}) = -\omega _{0}(v^{\\text{prime}}, v)
 $$
 
 - **原始转写:** `ω0(v, v′) = -ω0(v′, v)`
@@ -535,9 +543,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.321 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega _{0}(v, v) =
-$$
+```
 
 - **原始转写:** `ω0(v, v) =`
 - **英文上下文:** ular ω0(v, v) = 0. Finally, it is nondegenerate, which
@@ -546,7 +556,7 @@ $$
 ### F28. mathematical-expression · PDF p.321 · `high`
 
 $$
-\omega _{0}(v, v^{′}) \ne
+\omega _{0}(v, v^{\\text{prime}}) \ne
 $$
 
 - **原始转写:** `ω0(v, v′) ≠`
@@ -560,25 +570,25 @@ $$
 
 **中文导读：** 这是“Symplectic Linear Algebra”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Just as riemannian geometry [I.3 §6.10] is based on euclidean geometry [I.3 §6.2], symplectic geometry is based on the geometry of the so-called linear symplectic space ( R 2 n , ω 0 ) . = (q, p) and v ′ = (q ′ , p ′ ) Given two vectors v in the plane R 2 , the signed area ω 0 (v, v ′ ) of the parallelogram spanned by v and v ′ is given by the formula q ′ q = pq ′ - qp ′ . ω 0 (v, v ′ ) = det p ′ p It can also be written using matrices and inner products as ω 0 (v, v ′ ) = v ′ · Jv , where J is the 2 × 2 matrix J = . - 1 If a linear transformation A : R 2 → R 2 is area preserving and orientation preserving, then ω 0 (Av, Av ′ ) = ω 0 (v, v ′ ) for every v and v ′ .
+> Just as riemannian geometry [I.3 §6.10] is based on euclidean geometry [I.3 §6.2], symplectic geometry is based on the geometry of the so-called linear symplectic space (R 2 n, ω 0). = (q, p) and v ′ = (q ′, p ′) Given two vectors v in the plane R 2, the signed area ω 0 (v, v ′) of the parallelogram spanned by v and v ′ is given by the formula q ′ q = pq ′ - qp ′. ω 0 (v, v ′) = det p ′ p It can also be written using matrices and inner products as ω 0 (v, v ′) = v ′ · Jv, where J is the 2 × 2 matrix J =. - 1 If a linear transformation A : R 2 → R 2 is area preserving and orientation preserving, then ω 0 (Av, Av ′) = ω 0 (v, v ′) for every v and v ′.
 
 ### T2. 公式性陈述 · PDF p.320-321 · `medium`
 
 **中文导读：** 这是“Symplectic Linear Algebra”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The standard symplectic form ω 0 : R 2 n × R 2 n → R is defined by the formula ω 0 (v, v ′ ) = p · q ′ - q · p ′ , where “ · ” denotes the usual inner product in R n .
+> The standard symplectic form ω 0 : R 2 n × R 2 n → R is defined by the formula ω 0 (v, v ′) = p · q ′ - q · p ′, where “ · ” denotes the usual inner product in R n.
 
 ### T3. 公式性陈述 · PDF p.320-321 · `medium`
 
 **中文导读：** 这是“Symplectic Linear Algebra”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In terms of matrices, we can write ω 0 (v, v ′ ) = v ′ · Jv, where J is the 2 n × 2 n matrix I J = - I and I is the n × n identity matrix.
+> In terms of matrices, we can write ω 0 (v, v ′) = v ′ · Jv, where J is the 2 n × 2 n matrix I J = - I and I is the n × n identity matrix.
 
 ### T4. 定理 · PDF p.320-321 · `high`
 
 **中文导读：** 这是“Symplectic Linear Algebra”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This is a special case of Darboux’s theorem .) Thus ( R 2 n , ω 0 ) is essentially the “only” linear symplectic geometry in 2 n dimensions.
+> (This is a special case of Darboux’s theorem.) Thus (R 2 n, ω 0) is essentially the “only” linear symplectic geometry in 2 n dimensions.
 
 ### T5. 定理 · PDF p.320-321 · `high`
 

@@ -140,17 +140,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Adjusting our formula for each prime p we end up with the prediction # { q ⩽ x : q and q + 2 both prime } ( 1 - 2 /p) x ( log x) 2 . ∼ 2 ( 1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture .
+> Adjusting our formula for each prime p we end up with the prediction # {q ⩽ x : q and q + 2 both prime} (1 - 2 /p) x (log x) 2. ∼ 2 (1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.366 · `high`
 
 $$
-)_{3}^{2} (and (1 -1/p)^{2}
+)_{3}^{2} (\text{and} (1 -1/p)^{2}
 $$
 
 - **原始转写:** `3)2 (and (1 -1/p)2`
@@ -170,20 +170,20 @@ $$
 ### F3. inequality · PDF p.366 · `high`
 
 $$
-{q \le x : q and q + 2 both prime}
+{q \le x : q \text{and} q + 2 both \text{prime}}
 $$
 
 - **原始转写:** `{q ⩽x : q and q + 2 both prime}`
-- **英文上下文:** two, like 3 and 5, 5 and 7, . . . , the so-called twin primes, though no one has yet proved that there are infinitely many. In fact, for every even integer 2k there seem to be many pairs of primes that differ by 2k, but again no
+- **英文上下文:** two, like 3 and 5, 5 and 7,..., the so-called twin primes, though no one has yet proved that there are infinitely many. In fact, for every even integer 2k there seem to be many pairs of primes that differ by 2k, but again no
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.366 · `high`
 
 $$
-((11 - -12/p)/p)^{2}(\log x)^{2} .
+((11 - -12/p)/p)^{2}(\log x)^{2}.
 $$
 
-- **原始转写:** `((11 - -12/p)/p)2(log x)2 .`
+- **原始转写:** `((11 - -12/p)/p)2(log x)2.`
 - **英文上下文:** 3)2 (and (1 -1/p)2, respec- p an odd prime 2(1/(log t)2) dt, and then we expect that the dif-
 - **转写说明:** clean mathematical typography
 
@@ -199,9 +199,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.366 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t)^{2})
-$$
+```
 
 - **原始转写:** `t)2)`
 - **英文上下文:** 2(1/(log t)2) dt, and then we expect that the dif-
@@ -209,9 +211,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.366 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1/(
-$$
+```
 
 - **原始转写:** `2(1/(`
 - **英文上下文:** 2(1/(log t)2) dt, and then we expect that the dif-
@@ -220,10 +224,10 @@ $$
 ### F8. mathematical-expression · PDF p.366 · `high`
 
 $$
-f_{1}(t), f_{2}(t), . . . , f_{k}(t) \in \mathbb{Z}[t]
+f_{1}(t), f_{2}(t),..., f_{k}(t) \in \mathbb{Z}[t]
 $$
 
-- **原始转写:** `f1(t), f2(t), . . . , fk(t) ∈Z[t]`
+- **原始转写:** `f1(t), f2(t),..., fk(t) ∈Z[t]`
 - **英文上下文:** the number of primes in any polynomial-type patterns. integer greater than 1 can be written as the sum of at most three primes, which would imply what we now call polynomials of degree greater than or equal to 1 with
 - **转写说明:** clean mathematical typography
 
@@ -239,19 +243,23 @@ $$
 
 ### F10. equation-or-identity · PDF p.367 · `low`
 
-$$
-\omega (p) = 2 for all odd primes f_{1}(t) = t, f_{2}(t) = t p +.) If 2 with \omega (p) \omega ( =2) p = then 1 and p
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `ω(p) = 2 for all odd primes f1(t) = t, f2(t) = t p +.) If 2 with ω(p) ω( =2) p = then 1 and p`
+```text
+\omega (p) = 2 for all odd primes f_{1}(t) = t, f_{2}(t) = t p +.) If 2 with \omega (p) \omega ( =2) p = then 1 and p
+```
+
+- **原始转写:** `ω(p) = 2 for all odd primes f1(t) = t, f2(t) = t p +.) If 2 with ω(p) ω(=2) p = then 1 and p`
 - **英文上下文:** always divides at least one of the polynomial values, so they can be simultaneously prime just finitely often
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F11. equation-or-identity · PDF p.367 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f_{1}(t) = t, f_{2}(t) = t +
-$$
+```
 
 - **原始转写:** `f1(t) = t, f2(t) = t +`
 - **英文上下文:** (an example of this is when f1(t) = t, f2(t) = t + 1, in
@@ -259,9 +267,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.367 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega (2) =
-$$
+```
 
 - **原始转写:** `ω(2) =`
 - **英文上下文:** which case ω(2) = 2). Otherwise we have an admissi-
@@ -270,10 +280,10 @@ $$
 ### F13. mathematical-expression · PDF p.367 · `high`
 
 $$
-f_{1}(n), f_{2}(n), . . . , f_{k}(n)
+f_{1}(n), f_{2}(n),..., f_{k}(n)
 $$
 
-- **原始转写:** `f1(n), f2(n), . . . , fk(n)`
+- **原始转写:** `f1(n), f2(n),..., fk(n)`
 - **英文上下文:** ble set of polynomials for which we predict that the number of integers n less than x for which all of p prime x
 - **转写说明:** clean mathematical typography
 
@@ -283,15 +293,17 @@ $$
 (1( -1 -\omega (p)/p)1/p)^{k}
 $$
 
-- **原始转写:** `(1( -1 -ω(p)/p)1/p)k`
+- **原始转写:** `(1(-1 -ω(p)/p)1/p)k`
 - **英文上下文:** ble set of polynomials for which we predict that the number of integers n less than x for which all of p prime x
 - **转写说明:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.367 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f_{1}(x)| \log |f_{2}(x)| \cdot \cdot \cdot \log |f_{k}(x)|
-$$
+```
 
 - **原始转写:** `|f1(x)| log |f2(x)| · · · log |fk(x)|`
 - **英文上下文:** (15) × once x is sufficiently large. One can use a similar heuristic to make predictions in Goldbach’s conjecture, that
@@ -319,9 +331,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.367 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 at^{2} + btu + cu^{2} \in
-$$
+```
 
 - **原始转写:** `at2+ btu + cu2∈`
 - **英文上下文:** progressions) and for admissible at2+ btu + cu2∈
@@ -340,10 +354,10 @@ $$
 ### F20. mathematical-expression · PDF p.367 · `high`
 
 $$
-a, a+d, a+2d, . . . , a+(k-1)d
+a, a+d, a+2d,..., a+(k-1)d
 $$
 
-- **原始转写:** `a, a+d, a+2d, . . . , a+(k-1)d`
+- **原始转写:** `a, a+d, a+2d,..., a+(k-1)d`
 - **英文上下文:** which states that for every k there are infinitely many k-term arithmetic progressions of primes: that is, pairs are all prime. Green and Tao are currently hard at work attempting to show that the number of k-term arith-
 - **转写说明:** clean mathematical typography
 
@@ -366,13 +380,13 @@ $$
 
 **中文导读：** 这是“Very Small Gaps between Primes”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Adjusting our formula for each prime p we end up with the prediction # { q ⩽ x : q and q + 2 both prime } ( 1 - 2 /p) x ( log x) 2 . ∼ 2 ( 1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture .
+> Adjusting our formula for each prime p we end up with the prediction # {q ⩽ x : q and q + 2 both prime} (1 - 2 /p) x (log x) 2. ∼ 2 (1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture.
 
 ### T4. 猜想 · PDF p.366-367 · `high`
 
 **中文导读：** 这是“Very Small Gaps between Primes”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One can use a similar heuristic to make predictions in Goldbach’s conjecture, that is, for the number of pairs of primes p , q for which p + q = 2 N .
+> One can use a similar heuristic to make predictions in Goldbach’s conjecture, that is, for the number of pairs of primes p, q for which p + q = 2 N.
 
 ### T5. 猜想 · PDF p.366-367 · `high`
 
@@ -390,7 +404,7 @@ $$
 
 **中文导读：** 这是“Very Small Gaps between Primes”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another truly extraordinary breakthrough occurred recently with a result of Green and Tao, proved in 2004, which states that for every k there are infinitely many k -term arithmetic progressions of primes: that is, pairs of integers a , d such that a, a + d, a + 2 d, . . . , a + (k - 1 )d are all prime.
+> Another truly extraordinary breakthrough occurred recently with a result of Green and Tao, proved in 2004, which states that for every k there are infinitely many k -term arithmetic progressions of primes: that is, pairs of integers a, d such that a, a + d, a + 2 d,..., a + (k - 1)d are all prime.
 
 
 ## 数学概念清单

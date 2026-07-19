@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Higher-Dimensional Problems：complete mathematical theory card
+# Higher-Dimensional Problems: complete mathematical theory card
 
 > 中文: **Higher-Dimensional Problems**
 

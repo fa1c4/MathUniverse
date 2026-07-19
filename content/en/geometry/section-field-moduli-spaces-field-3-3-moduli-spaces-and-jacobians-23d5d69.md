@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Moduli Spaces and Jacobians：complete mathematical theory card
+# Moduli Spaces and Jacobians: complete mathematical theory card
 
 > 中文: **Moduli Spaces and Jacobians**
 
@@ -130,13 +130,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.441 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Γ_{g} \simeq \pi _{1}(X) (g >
-$$
+```
 
 - **Source transcription:** `Γg ≃π1(X) (g >`
 - **Context:** that the fundamental group Γg ≃π1(X) (g > 1) is no
@@ -164,9 +166,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.441 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = A_{1 , 1 1}
-$$
+```
 
 - **Source transcription:** `1,1 = A1`
 - **Context:** elliptic curves M1,1 = A1. The good news—the Torelli
@@ -175,7 +179,7 @@ $$
 ### F5. equation-or-identity · PDF p.441 · `high`
 
 $$
-H = T_{1 , 1}
+H = T_{1, 1}
 $$
 
 - **Source transcription:** `H = T1,1`
@@ -197,7 +201,7 @@ $$
 
 ### T1. Theorem · PDF p.441 · `high`
 
-The good news—the Torelli theorem—is that by assigning to each Riemann surface X its Jacobian we embed M g as a closed, complexanalytic subset of A g .
+The good news—the Torelli theorem—is that by assigning to each Riemann surface X its Jacobian we embed M g as a closed, complexanalytic subset of A g.
 
 
 ## Mathematical concept inventory

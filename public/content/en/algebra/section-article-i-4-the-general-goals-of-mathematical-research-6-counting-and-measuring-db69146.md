@@ -122,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Counting and Measuring：complete mathematical theory card
+# Counting and Measuring: complete mathematical theory card
 
 > 中文: **Counting and Measuring**
 
@@ -142,7 +142,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.84 · `high`
 
@@ -221,7 +221,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-permutation-groups`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 84
-> to go further and show that the group of rotations of the icosahedron is A 5 , the alternating group [III.68] on five elements.
+> to go further and show that the group of rotations of the icosahedron is A 5, the alternating group [III.68] on five elements.
 
 
 ## Verification boundary

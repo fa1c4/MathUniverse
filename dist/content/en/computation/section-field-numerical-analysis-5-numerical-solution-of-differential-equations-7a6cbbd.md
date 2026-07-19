@@ -28,14 +28,10 @@ objects:
 - fundamental theorem
 - of numerical analysis
 - Consistency
-- Sta-
-- bility
-- Conver-
-- gence
-- com-
-- putational fluid dynamics
-- Lax-
-- Wendroffformula
+- Stability
+- Convergence
+- computational fluid dynamics
+- Lax-Wendroffformula
 - Lax equivalence theorem
 - implicit formulas
 key_ideas: []
@@ -71,14 +67,10 @@ keywords:
 - fundamental theorem
 - of numerical analysis
 - Consistency
-- Sta-
-- bility
-- Conver-
-- gence
-- com-
-- putational fluid dynamics
-- Lax-
-- Wendroffformula
+- Stability
+- Convergence
+- computational fluid dynamics
+- Lax-Wendroffformula
 - Lax equivalence theorem
 - implicit formulas
 source_synopsis_en: ''
@@ -257,7 +249,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Numerical Solution of Differential Equations：complete mathematical theory card
+# Numerical Solution of Differential Equations: complete mathematical theory card
 
 > 中文: **Numerical Solution of Differential Equations**
 
@@ -277,7 +269,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.632 · `high`
 
@@ -332,7 +324,7 @@ $$
 ### F6. equation-or-identity · PDF p.633 · `high`
 
 $$
-v^{n + 1} = v^{n} + \Delta tf^{n} .
+v^{n + 1} = v^{n} + \Delta tf^{n}.
 $$
 
 - **Source transcription:** `vn+1= vn+ Δtfn.`
@@ -441,9 +433,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.633 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b = \Delta tf (t_{n} +^{1}
-$$
+```
 
 - **Source transcription:** `b = Δtf (tn +1`
 - **Context:** a = Δtf (tn, vn), 2Δt, vn + 1 2a),
@@ -451,9 +445,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.633 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta _{2}t, v^{n} +\frac{2}{1}a),
-$$
+```
 
 - **Source transcription:** `2Δt, vn + 12a),`
 - **Context:** 2Δt, vn + 1 b = Δtf (tn +1 c = Δtf (tn +1 2b),
@@ -461,9 +457,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.633 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c = \Delta tf (t_{n} +^{1}
-$$
+```
 
 - **Source transcription:** `c = Δtf (tn +1`
 - **Context:** 2a), 2Δt, vn + 1 2b), d = Δtf (tn + Δt, vn+ c),
@@ -471,9 +469,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.633 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b),_{2}
-$$
+```
 
 - **Source transcription:** `2b),`
 - **Context:** 2Δt, vn + 1 c = Δtf (tn +1 d = Δtf (tn + Δt, vn+ c), vn+1= vn+1
@@ -541,9 +541,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.634 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{j - 1}+ 1
-$$
+```
 
 - **Source transcription:** `j-1)+ 1`
 - **Context:** tion is obtained by solving a variational form of the j+ 1 vn+1 = vn
@@ -551,9 +553,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.634 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v^{n + 1} = v_{2}^{n} \lambda (v\frac{n}{j}_{+ 1} -v_{2}^{n} \lambda ^{2}(v\frac{n}{j}_{+ 1} -2v\frac{n}{j}+v\frac{n}{j}_{- 1} ),
-$$
+```
 
 - **Source transcription:** `vn+1= vn2λ(vjn+1-vn2λ2(vjn+1-2vjn+vjn-1),`
 - **Context:** j+ 1 j-1)+ 1 j PDE within the corresponding finite-dimensional sub-
@@ -571,9 +575,11 @@ $$
 
 ### F30. mathematical-expression · PDF p.634 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta x, \Delta t \to
-$$
+```
 
 - **Source transcription:** `Δx, Δt →`
 - **Context:** rect solution as Δx, Δt →0 (ignoring rounding errors).
@@ -584,7 +590,7 @@ $$
 
 ### T1. Formula / identity · PDF p.632-635 · `medium`
 
-(The superscript here is just a superscript, not a power.) The simplest such approximate formula, going back to euler [VI.19], is v n + 1 = v n + Δ tf(t n , v n ), or, using the abbreviation f n = f(t n , v n ) , v n + 1 = v n + Δ tf n .
+(The superscript here is just a superscript, not a power.) The simplest such approximate formula, going back to euler [VI.19], is v n + 1 = v n + Δ tf(t n, v n), or, using the abbreviation f n = f(t n, v n), v n + 1 = v n + Δ tf n.
 
 ### T2. Formula / identity · PDF p.632-635 · `medium`
 
@@ -592,19 +598,19 @@ The Adams formulas are higher-order generalizations of Euler’s formula that ar
 
 ### T3. Formula / identity · PDF p.632-635 · `medium`
 
-For example, the fourth-order Adams-Bashforth formula is v n + 1 = v n + 1 24 Δ t( 55 f n - 59 f n - 1 + 37 f n - 2 - 9 f n - 3 ).
+For example, the fourth-order Adams-Bashforth formula is v n + 1 = v n + 1 24 Δ t(55 f n - 59 f n - 1 + 37 f n - 2 - 9 f n - 3).
 
 ### T4. Formula / identity · PDF p.632-635 · `medium`
 
-The formula above is of fourth order in the sense that it will normally converge at the rate O(( Δ t) 4 ) .
+The formula above is of fourth order in the sense that it will normally converge at the rate O((Δ t) 4).
 
 ### T5. Formula / identity · PDF p.632-635 · `medium`
 
-For example, for any s , it is a trivial matter to derive the coefficients of the s -step Adams-Bashforth formula, which has order of accuracy p = s .
+For example, for any s, it is a trivial matter to derive the coefficients of the s -step Adams-Bashforth formula, which has order of accuracy p = s.
 
 ### T6. Theorem · PDF p.632-635 · `high`
 
-This landmark paper introduced what might be called the fundamental theorem of numerical analysis : consistency + stability = convergence .
+This landmark paper introduced what might be called the fundamental theorem of numerical analysis : consistency + stability = convergence.
 
 ### T7. Formula / identity · PDF p.632-635 · `medium`
 
@@ -612,7 +618,7 @@ Consistency is the property that the discrete formula has locally positive order
 
 ### T8. Theorem · PDF p.632-635 · `high`
 
-A theory soon appeared that gave rigor to this observation: the Lax equivalence theorem , published by Lax and Richtmyer in 1956, the same year as Dahlquist’s paper.
+A theory soon appeared that gave rigor to this observation: the Lax equivalence theorem, published by Lax and Richtmyer in 1956, the same year as Dahlquist’s paper.
 
 ### T9. Theory statement · PDF p.632-635 · `medium`
 
@@ -620,7 +626,7 @@ Mathematically, the key point was the uniform boundedness principle.
 
 ### T10. Theory statement · PDF p.632-635 · `high`
 
-Here are some examples that illustrate the successful reliance of today’s science and engineering on the numerical solution of PDEs: chemistry (the schrödinger equation [III.83]); structural mechanics (the equations of elasticity); weather prediction (the geostrophic equations); turbine design (the navierstokes equations [III.23]); acoustics (the Helmholtz equation); telecommunications ( maxwell’s equations [IV.13 §1.1]); cosmology (the Einstein equations); oil discovery (the migration equations); groundwater remediation (Darcy’s law); integrated circuit design (the drift diffusion equations); tsunami modeling (the shallowwater equations); optical fibers (the nonlinear wave equations [III.49]); image…
+Here are some examples that illustrate the successful reliance of today’s science and engineering on the numerical solution of PDEs: chemistry (the schrödinger equation [III.83]); structural mechanics (the equations of elasticity); weather prediction (the geostrophic equations); turbine design (the navierstokes equations [III.23]); acoustics (the Helmholtz equation); telecommunications (maxwell’s equations [IV.13 §1.1]); cosmology (the Einstein equations); oil discovery (the migration equations); groundwater remediation (Darcy’s law); integrated circuit design (the drift diffusion equations); tsunami modeling (the shallowwater equations); optical fibers (the nonlinear wave equations [III.49]); image…
 
 
 ## Mathematical concept inventory
@@ -654,7 +660,7 @@ Here are some examples that illustrate the successful reliance of today’s scie
 - **Graph node:** `concept-navier-stokes`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 635
-> geostrophic equations); turbine design (the navierstokes equations [III.23]); acoustics (the Helmholtz equation); telecommunications ( maxwell’s equations
+> geostrophic equations); turbine design (the navierstokes equations [III.23]); acoustics (the Helmholtz equation); telecommunications (maxwell’s equations
 
 ### R2. The Fourier Transform (III.27)
 
@@ -686,7 +692,7 @@ Here are some examples that illustrate the successful reliance of today’s scie
 - **Graph node:** `concept-special-functions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 632
-> are clustered near the endpoints. (A proof is sketched in special functions [III.85].) Equally good for most purposes is Clenshaw-Curtis quadrature , where the inter-
+> are clustered near the endpoints. (A proof is sketched in special functions [III.85].) Equally good for most purposes is Clenshaw-Curtis quadrature, where the inter-
 
 ### R6. Einstein, 1905 (IV.13 §1.1)
 
@@ -694,7 +700,7 @@ Here are some examples that illustrate the successful reliance of today’s scie
 - **Graph node:** `section-field-general-relativity-1-1-einstein-1905-f34c6a2`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 635
-> equation); telecommunications ( maxwell’s equations [IV.13 §1.1]); cosmology (the Einstein equations); oil discovery (the migration equations); groundwater remedi-
+> equation); telecommunications (maxwell’s equations [IV.13 §1.1]); cosmology (the Einstein equations); oil discovery (the migration equations); groundwater remedi-
 
 ### R7. Derivatives Pricing (VII.9 §2)
 

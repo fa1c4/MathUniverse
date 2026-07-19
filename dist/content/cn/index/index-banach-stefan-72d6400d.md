@@ -84,7 +84,7 @@ relations:
 
 ### PDF p.277 / book p.254
 
-> A complete normed space is known as a Banach (x + -7)(x - -7) = 2n space, after the Polish mathematician stefan banach √ if we allow coefficients in the field Q( -7), while the[VI.84], who developed much of the general theory of Fermat equation xn + yn = zn is equivalent tosuch spaces.
+> A complete normed space is known as a Banach (x + -7)(x - -7) = 2n space, after the Polish mathematician stefan banach √ if we allow coefficients in the field Q(-7), while the[VI.84], who developed much of the general theory of Fermat equation xn + yn = zn is equivalent tosuch spaces.
 
 ## 关联知识卡
 

@@ -105,7 +105,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Critical Exponents and Universality：complete mathematical theory card
+# Critical Exponents and Universality: complete mathematical theory card
 
 > 中文: **Critical Exponents and Universality**
 
@@ -126,12 +126,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.682-683; confidence `medium`
 
-They are called critical exponents , and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
+They are called critical exponents, and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.682 · `high`
 
@@ -156,7 +156,7 @@ $$
 ### F3. mathematical-expression · PDF p.682 · `high`
 
 $$
-P_{k}(p_{c}) ∼C_{2}k^{- 1 /\delta} ,
+P_{k}(p_{c}) ∼C_{2}k^{- 1 /\delta},
 $$
 
 - **Source transcription:** `Pk(pc) ∼C2k-1/δ,`
@@ -166,7 +166,7 @@ $$
 ### F4. mathematical-expression · PDF p.682 · `high`
 
 $$
-k \to \infty ,
+k \to \infty,
 $$
 
 - **Source transcription:** `k →∞,`
@@ -176,7 +176,7 @@ $$
 ### F5. mathematical-expression · PDF p.682 · `high`
 
 $$
-\chi (p) ∼C_{3}(p_{c} -p)^{- \gamma} ,
+\chi (p) ∼C_{3}(p_{c} -p)^{- \gamma},
 $$
 
 - **Source transcription:** `χ(p) ∼C3(pc -p)-γ,`
@@ -198,7 +198,7 @@ $$
 
 ### T1. Theory statement · PDF p.682-683 · `high`
 
-They are called critical exponents , and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
+They are called critical exponents, and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
 
 
 ## Mathematical concept inventory

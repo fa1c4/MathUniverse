@@ -165,7 +165,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Where VOAs Come From”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The electron is a particle , i.e., in principle it can be localized to a point.
+> The electron is a particle, i.e., in principle it can be localized to a point.
 
 
 ## 数学概念清单

@@ -117,7 +117,7 @@ relations:
 
 ### PDF p.52 / book p.29
 
-> Some Fundamental Mathematical Definitions 29 These numbers can be written in an array, as follows: difficult problems in mathematics arise when one tries ⎛ ⎞ to understand the structure of the general linear groups a11 a12 · · · a1n (and related groups) for certain interesting fields F (see a21 a22 · · · a2n . representation theory [IV.9 §§5,6]). ⎜⎜⎜⎜⎜⎝ ... ... ... ... ⎟⎟⎟⎟⎟⎠ While matrices are very useful, many interesting am1 am2 · · · amn linear maps are between infinite-dimensional vector An array like this is…
+> Some Fundamental Mathematical Definitions 29 These numbers can be written in an array, as follows: difficult problems in mathematics arise when one tries ⎛ ⎞ to understand the structure of the general linear groups a11 a12 · · · a1n (and related groups) for certain interesting fields F (see a21 a22 · · · a2n. representation theory [IV.9 §§5,6]). ⎜⎜⎜⎜⎜⎝............ ⎟⎟⎟⎟⎟⎠ While matrices are very useful, many interesting am1 am2 · · · amn linear maps are between infinite-dimensional vector An array like this is…
 
 ### PDF p.88 / book p.65
 

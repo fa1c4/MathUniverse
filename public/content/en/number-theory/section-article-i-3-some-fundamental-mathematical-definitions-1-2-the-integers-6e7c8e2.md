@@ -112,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Integers：complete mathematical theory card
+# The Integers: complete mathematical theory card
 
 > 中文: **The Integers**
 
@@ -133,7 +133,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.40; confidence `medium`
 
-However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity , which means that adding zero to any number leaves that number unchanged.
+However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity, which means that adding zero to any number leaves that number unchanged.
 
 
 ## Formulae and mathematical expressions
@@ -144,7 +144,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Formula / identity · PDF p.40 · `medium`
 
-However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity , which means that adding zero to any number leaves that number unchanged.
+However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity, which means that adding zero to any number leaves that number unchanged.
 
 
 ## Mathematical concept inventory

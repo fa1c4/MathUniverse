@@ -147,7 +147,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This can be turned into a module over Z , with addition given by the group operation and scalar multiplication defined in the obvious way: for instance, 3 g means g + g + g , and - 2 g means the inverse of g + g .
+> This can be turned into a module over Z, with addition given by the group operation and scalar multiplication defined in the obvious way: for instance, 3 g means g + g + g, and - 2 g means the inverse of g + g.
 
 ### D2. P(α)v
 
@@ -158,18 +158,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This can be made into a module over the ring C [X] : if v ∈ V and P is a complex polynomial, then Pv is defined to be P(α)v .
+> This can be made into a module over the ring C [X] : if v ∈ V and P is a complex polynomial, then Pv is defined to be P(α)v.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.308 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x + y)^{2} =
-$$
+```
 
 - **原始转写:** `(x + y)2=`
 - **英文上下文:** tions x + y = 0 and (x + y)2= 0. The two equations
@@ -177,9 +179,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.308 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x + y =
-$$
+```
 
 - **原始转写:** `x + y =`
 - **英文上下文:** tions x + y = 0 and (x + y)2= 0. The two equations
@@ -242,7 +246,7 @@ $$
 
 **中文导读：** 这是“Modules”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (For instance, if P is the polynomial x 2 + 1, then Pv = α 2 v + v .) Applying general structural results about modules to this example, one obtains a proof of the jordan normal form theorem [III.43].
+> (For instance, if P is the polynomial x 2 + 1, then Pv = α 2 v + v.) Applying general structural results about modules to this example, one obtains a proof of the jordan normal form theorem [III.43].
 
 
 ## 数学概念清单

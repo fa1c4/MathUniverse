@@ -146,7 +146,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Complex Numbers：complete mathematical theory card
+# The Complex Numbers: complete mathematical theory card
 
 > 中文: **The Complex Numbers**
 
@@ -167,18 +167,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** argument
 - **Evidence:** PDF p.41-42; confidence `high`
 
-If z = r e i θ with r > 0, then r is called the modulus of z , denoted by | z | , and θ is the argument of z .
+If z = r e i θ with r > 0, then r is called the modulus of z, denoted by | z |, and θ is the argument of z.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.41 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} = -
-$$
+```
 
 - **Source transcription:** `x2= -`
 - **Context:** tion x2= -1, which has no real solution since the
@@ -207,7 +209,7 @@ $$
 ### F4. equation-or-identity · PDF p.41 · `high`
 
 $$
-a^{2} + b^{2} and \theta = \tan^{- 1} (b/a)
+a^{2} + b^{2} \text{and} \theta = \tan^{- 1} (b/a)
 $$
 
 - **Source transcription:** `a2+ b2and θ = tan-1(b/a)`
@@ -216,9 +218,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.41 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a, b). If r =
-$$
+```
 
 - **Source transcription:** `(a, b). If r =`
 - **Context:** √ a2+ b2and θ = tan-1(b/a), then
@@ -236,9 +240,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.42 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^{2} + b^{2} =
-$$
+```
 
 - **Source transcription:** `a2+ b2=`
 - **Context:** by θ. In particular, if a2+ b2= 1, then multiplying by
@@ -256,9 +262,11 @@ $$
 
 ### F9. inequality · PDF p.42 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta < 2\pi
-$$
+```
 
 - **Source transcription:** `⩽θ < 2π`
 - **Context:** usually understood that 0 ⩽θ < 2π, or sometimes that
@@ -266,9 +274,11 @@ $$
 
 ### F10. definition · PDF p.42 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = x +
-$$
+```
 
 - **Source transcription:** `z = x +`
 - **Context:** -π ⩽θ < π.) One final useful definition: if z = x + iy

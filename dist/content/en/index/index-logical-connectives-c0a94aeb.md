@@ -135,7 +135,7 @@ relations:
 
 ### PDF p.658 / book p.635
 
-> In Mathematical logic is the study of formal languages general, if φ is built out of smaller formulas φ1, . . . , φn that are used to describe mathematical structures and using logical connectives (and parentheses), then we what these can tell us about the structures themselves. call φ a Boolean combination of φ1, . . . , φn.
+> In Mathematical logic is the study of formal languages general, if φ is built out of smaller formulas φ1,..., φn that are used to describe mathematical structures and using logical connectives (and parentheses), then we what these can tell us about the structures themselves. call φ a Boolean combination of φ1,..., φn.
 
 ## Linked knowledge cards
 

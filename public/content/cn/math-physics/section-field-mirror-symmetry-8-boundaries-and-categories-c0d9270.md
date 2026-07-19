@@ -278,7 +278,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A boundary condition that preserves supersymmetry and allows a chosen topological twisting is called a brane .
+> A boundary condition that preserves supersymmetry and allows a chosen topological twisting is called a brane.
 
 ### D3. morphisms
 
@@ -289,7 +289,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A category is a way of talking about structure: it consists of objects , and for any pair of objects there is a space of morphisms from one object to the other.
+> A category is a way of talking about structure: it consists of objects, and for any pair of objects there is a space of morphisms from one object to the other.
 
 ### D4. cal 镜像对称猜想
 
@@ -300,7 +300,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The mathematical translation of this statement is called the homological mirror symmetry conjecture , due to Kontsevich.
+> The mathematical translation of this statement is called the homological mirror symmetry conjecture, due to Kontsevich.
 
 ### D5. morphisms
 
@@ -333,7 +333,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For the complex circle, the space of tangent vectors at (x, y) consists of all multiples of the vector ( - y, x) , an assignment which is clearly complex analytic.
+> For the complex circle, the space of tangent vectors at (x, y) consists of all multiples of the vector (- y, x), an assignment which is clearly complex analytic.
 
 ### D8. relationships
 
@@ -344,12 +344,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The equivalence of categories means that not only is there a corresponding Lagrangian A-brane of M for every complex B-brane of W , but that the relationships , or morphisms, between branes are also in correspondence.
+> The equivalence of categories means that not only is there a corresponding Lagrangian A-brane of M for every complex B-brane of W, but that the relationships, or morphisms, between branes are also in correspondence.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.559 · `high`
 
@@ -408,7 +408,7 @@ $$
 
 **中文导读：** 这是“Boundaries and Categories”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The mathematical translation of this statement is called the homological mirror symmetry conjecture , due to Kontsevich.
+> The mathematical translation of this statement is called the homological mirror symmetry conjecture, due to Kontsevich.
 
 ### T2. 猜想 · PDF p.558-559 · `high`
 

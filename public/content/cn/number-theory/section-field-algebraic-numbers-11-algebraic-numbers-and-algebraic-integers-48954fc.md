@@ -160,7 +160,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By a monic polynomial, we mean a polynomial of the form P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n , i.e., a polynomial of degree n such that the coefficient of X n is 1.
+> By a monic polynomial, we mean a polynomial of the form P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n, i.e., a polynomial of degree n such that the coefficient of X n is 1.
 
 ### D2. 根
 
@@ -171,7 +171,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 , we say that Θ is a root of the polynomial P(X) . the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
+> If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0, we say that Θ is a root of the polynomial P(X). the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
 
 ### D3. braic 数
 
@@ -182,7 +182,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If Θ is a root of such a polynomial P(X) = X n + a 1 X n - 1 +· · ·+ a n - 1 X + a n and if in addition the coefficients a i are rational numbers, then Θ is called an algebraic number .
+> If Θ is a root of such a polynomial P(X) = X n + a 1 X n - 1 +· · ·+ a n - 1 X + a n and if in addition the coefficients a i are rational numbers, then Θ is called an algebraic number.
 
 ### D4. 代数
 
@@ -193,12 +193,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics but are in fact integers, then Θ is called an algebraic integer .
+> Branches of Mathematics but are in fact integers, then Θ is called an algebraic integer.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.349 · `high`
 
@@ -213,7 +213,7 @@ $$
 ### F2. mathematical-expression · PDF p.349 · `high`
 
 $$
-X^{3} + 3 491 750X^{2} -5 151 296 875+ 12 771 880 859 375X .
+X^{3} + 3 491 750X^{2} -5 151 296 875+ 12 771 880 859 375X.
 $$
 
 - **原始转写:** `X3+ 3 491 750X2-5 151 296 875+ 12 771 880 859 375X.`
@@ -232,9 +232,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.349 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(X) = X^{n} +
-$$
+```
 
 - **原始转写:** `P(X) = Xn+`
 - **英文上下文:** assumed to be complex numbers. If P(X) = Xn+
@@ -252,9 +254,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.349 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(Θ) =
-$$
+```
 
 - **原始转写:** `P(Θ) =`
 - **英文上下文:** if Θ is a complex number such that P(Θ) = 0, or,
@@ -277,7 +281,7 @@ P(X) = (X -Θ_{1})(X -Θ_{2}) \cdot \cdot \cdot (X -Θ_{n})
 $$
 
 - **原始转写:** `P(X) = (X -Θ1)(X -Θ2) · · · (X -Θn)`
-- **英文上下文:** mial of degree n factors into a product of n linear polynomials. That is, for some complex numbers Θ1, Θ2, . . . , Θn that are in fact precisely the roots of the polynomial P(X).
+- **英文上下文:** mial of degree n factors into a product of n linear polynomials. That is, for some complex numbers Θ1, Θ2,..., Θn that are in fact precisely the roots of the polynomial P(X).
 - **转写说明:** clean mathematical typography
 
 
@@ -287,7 +291,7 @@ $$
 
 **中文导读：** 这是“Algebraic Numbers and Algebraic Integers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 , we say that Θ is a root of the polynomial P(X) . the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
+> If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0, we say that Θ is a root of the polynomial P(X). the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
 
 ### T2. 定理 · PDF p.348-349 · `high`
 
@@ -299,7 +303,7 @@ $$
 
 **中文导读：** 这是“Algebraic Numbers and Algebraic Integers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For a (random) particular case of that theorem, the complex number j(τ - 23 ) is a root of the monic polynomial X 3 + 3 491 750 X 2 - 5 151 296 875 X + 12 771 880 859 375 .
+> For a (random) particular case of that theorem, the complex number j(τ - 23) is a root of the monic polynomial X 3 + 3 491 750 X 2 - 5 151 296 875 X + 12 771 880 859 375.
 
 
 ## 数学概念清单

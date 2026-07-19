@@ -129,7 +129,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> This is called the comprehension principle , and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
+> This is called the comprehension principle, and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
 
 
 ## 完整公式与数学表达式
@@ -148,7 +148,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Paradoxes and Consistency”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is called the comprehension principle , and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
+> This is called the comprehension principle, and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
 
 ### T3. 理论陈述 · PDF p.168-169 · `high`
 
@@ -166,7 +166,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Paradoxes and Consistency”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The comprehension principle yields the existence of the set R = { x : x ∉ x } , but this leads quickly to a contradiction: if R ∈ R , then R ∉ R (by the definition of R ), and similarly, if R ∉ R , then R ∈ R .
+> The comprehension principle yields the existence of the set R = {x : x ∉ x}, but this leads quickly to a contradiction: if R ∈ R, then R ∉ R (by the definition of R), and similarly, if R ∉ R, then R ∈ R.
 
 ### T6. 公理 · PDF p.168-169 · `high`
 

@@ -103,7 +103,7 @@ relations:
 
 ### PDF p.41 / book p.18
 
-> For example, One explanation for the utility of complex numbers the squares of the numbers 1, 1.4, 1.41, 1.414, 1.4142, is that they provide a concise way to talk about many 1.41421, . . . , get as close as you like to 2, if you go far aspects of geometry, via Argand diagrams.
+> For example, One explanation for the utility of complex numbers the squares of the numbers 1, 1.4, 1.41, 1.414, 1.4142, is that they provide a concise way to talk about many 1.41421,..., get as close as you like to 2, if you go far aspects of geometry, via Argand diagrams.
 
 ## 关联知识卡
 

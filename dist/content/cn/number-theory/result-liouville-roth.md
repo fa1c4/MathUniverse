@@ -185,7 +185,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that there √ is no pair of integers p and q such that 2 = p/q , or equivalently that the equation p 2 = 2 q 2 has no integer solutions apart from the trivial solution p = q = 0.
+> This means that there √ is no pair of integers p and q such that 2 = p/q, or equivalently that the equation p 2 = 2 q 2 has no integer solutions apart from the trivial solution p = q = 0.
 
 ### D2. every
 
@@ -196,12 +196,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is not immediately obvious what this question means, since every irrational number can be approximated as closely as you like by rational numbers. √ 2 begins For example, the decimal expansion of √ 2 is within 1 / 100 000 1 .
+> It is not immediately obvious what this question means, since every irrational number can be approximated as closely as you like by rational numbers. √ 2 begins For example, the decimal expansion of √ 2 is within 1 / 100 000 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.733 · `high`
 
@@ -225,9 +225,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.733 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p = q =
-$$
+```
 
 - **原始转写:** `p = q =`
 - **英文上下文:** solutions apart from the trivial solution p = q = 0. The
@@ -235,9 +237,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.733 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + x -
-$$
+```
 
 - **原始转写:** `x3+ x -`
 - **英文上下文:** since x3+ x -1 is negative when x = 0 and positive
@@ -266,7 +270,7 @@ $$
 ### F7. inequality · PDF p.733 · `high`
 
 $$
-2 = m+\beta , then |2\alpha =- n\beta | \le -m1/N+\gamma .
+2 = m+\beta, \text{then} |2\alpha =- n\beta | \le -m1/N+\gamma.
 $$
 
 - **原始转写:** `2 = m+β, then |2α =- nβ| ⩽-m1/N+γ.`
@@ -276,7 +280,7 @@ $$
 ### F8. equation-or-identity · PDF p.733 · `high`
 
 $$
-2 = n+\alpha and s
+2 = n+\alpha \text{and} s
 $$
 
 - **原始转写:** `2 = n+α and s`
@@ -286,7 +290,7 @@ $$
 ### F9. inequality · PDF p.733 · `high`
 
 $$
-and |\gamma | \le 1/N (s-r)
+\text{and} |\gamma | \le 1/N (s-r)
 $$
 
 - **原始转写:** `and |γ| ⩽1/N (s-r)`
@@ -306,7 +310,7 @@ $$
 ### F11. equation-or-identity · PDF p.733 · `high`
 
 $$
-2 = p/q + \gamma /q, so | q = s -r and p = n -m,
+2 = p/q + \gamma /q, so | q = s -r \text{and} p = n -m,
 $$
 
 - **原始转写:** `2 = p/q + γ/q, so | q = s -r and p = n -m,`
@@ -365,9 +369,11 @@ $$
 
 ### F17. inequality · PDF p.734 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2) \ge 1/q^{2}
-$$
+```
 
 - **原始转写:** `2) ⩾1/q2`
 - **英文上下文:** √ of objects is much smaller than one might expect. To inequality |p/q - make this notion clear, let us look at some examples of
@@ -375,9 +381,11 @@ $$
 
 ### F18. inequality · PDF p.734 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2|(p/q +
-$$
+```
 
 - **原始转写:** `2|(p/q +`
 - **英文上下文:** √ of objects is much smaller than one might expect. To inequality |p/q - make this notion clear, let us look at some examples of
@@ -385,9 +393,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.734 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |p/q -
-$$
+```
 
 - **原始转写:** `|p/q -`
 - **英文上下文:** 2) ⩾1/q2. We may 2|(p/q + make this notion clear, let us look at some examples of as well assume that p/q is less than 2, since other-
@@ -395,9 +405,11 @@ $$
 
 ### F20. inequality · PDF p.734 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p/q|p/q + -
-$$
+```
 
 - **原始转写:** `p/q|p/q + -`
 - **英文上下文:** spaces of a certain type would in general be large. 2 is less than 4, so the inequality implies that cannot achieve an accuracy better than 1/4q2. A generalization of this argument proves Liouville’s
@@ -425,9 +437,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.734 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |p/q -x|
-$$
+```
 
 - **原始转写:** `|p/q -x|`
 - **英文上下文:** degree d and p and q are integers, then |p/q -x| can-
@@ -435,9 +449,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.734 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -2 =
-$$
+```
 
 - **原始转写:** `x2-2 =`
 - **英文上下文:** x2-2 = 0 and we can set d = 2. However, from
@@ -445,9 +461,11 @@ $$
 
 ### F25. mathematical-expression · PDF p.734 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 than 1/q |_{3}p/q. -
-$$
+```
 
 - **原始转写:** `than 1/q |3p/q. -`
 - **英文上下文:** shall consider flat metrics on a torus. We shall consider 2| cannot be substantially smaller shall discuss occur in higher dimensions as well. Roth’s theorem, proved in 1955, is the astonishing
@@ -465,9 +483,11 @@ $$
 
 ### F27. definition · PDF p.734 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r and x.)
-$$
+```
 
 - **原始转写:** `r and x.)`
 - **英文上下文:** open problem to understand something about how c it to Z2, and then define the torus as R2/A(Z2), which gives rise to another metric. A natural question to ask To see why this is a much deeper result than Liou-
@@ -536,7 +556,7 @@ $$
 
 **中文导读：** 这是“刘维尔定理与 Roth 定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Mostow’s Strong Rigidity Theorem integers q we can achieve an accuracy of 1 /q 2 using a denominator of q .
+> Mostow’s Strong Rigidity Theorem integers q we can achieve an accuracy of 1 /q 2 using a denominator of q.
 
 ### T3. 理论陈述 · PDF p.733-734 · `medium`
 
@@ -554,31 +574,31 @@ $$
 
 **中文导读：** 这是“刘维尔定理与 Roth 定理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But then wise it is not a good approximation to √ 2 is less than 4, so the inequality implies that p/q + √ 2 | ⩾ 1 / 4 q 2 .
+> But then wise it is not a good approximation to √ 2 is less than 4, so the inequality implies that p/q + √ 2 | ⩾ 1 / 4 q 2.
 
 ### T6. 定理 · PDF p.733-734 · `high`
 
 **中文导读：** 这是“刘维尔定理与 Roth 定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A generalization of this argument proves Liouville’s theorem : if x is an irrational root of a polynomial of degree d and p and q are integers, then | p/q - x | can- √ not be substantially smaller than 1 /q d .
+> A generalization of this argument proves Liouville’s theorem : if x is an irrational root of a polynomial of degree d and p and q are integers, then | p/q - x | can- √ not be substantially smaller than 1 /q d.
 
 ### T7. 定理 · PDF p.733-734 · `high`
 
 **中文导读：** 这是“刘维尔定理与 Roth 定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, from Liouville’s theorem we know many similar facts, such √ 3 2 | cannot be substantially smaller as that | p/q - than 1 /q 3 .
+> However, from Liouville’s theorem we know many similar facts, such √ 3 2 | cannot be substantially smaller as that | p/q - than 1 /q 3.
 
 ### T8. 定理 · PDF p.733-734 · `high`
 
 **中文导读：** 这是“刘维尔定理与 Roth 定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Roth’s theorem , proved in 1955, is the astonishing assertion that the power d that appears in Liouville’s theorem can be improved—almost as far as 2.
+> Roth’s theorem, proved in 1955, is the astonishing assertion that the power d that appears in Liouville’s theorem can be improved—almost as far as 2.
 
 ### T9. 定理 · PDF p.733-734 · `high`
 
 **中文导读：** 这是“刘维尔定理与 Roth 定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is a major open problem to understand something about how c depends on r and x .) To see why this is a much deeper result than Liou- √ 3 ville’s theorem, consider the example of 2.
+> It is a major open problem to understand something about how c depends on r and x.) To see why this is a much deeper result than Liou- √ 3 ville’s theorem, consider the example of 2.
 
 ### T10. 定理 · PDF p.733-734 · `high`
 
@@ -590,7 +610,7 @@ $$
 
 **中文导读：** 这是“刘维尔定理与 Roth 定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, if one wishes to prove Roth’s theorem when r = 5 2 , it is necessary to show that p 3 and 2 q 3 must always differ by an amount comparable to or greater than √ p , and it is far from obvious why this should be so.
+> For example, if one wishes to prove Roth’s theorem when r = 5 2, it is necessary to show that p 3 and 2 q 3 must always differ by an amount comparable to or greater than √ p, and it is far from obvious why this should be so.
 
 ### T12. 猜想 · PDF p.733-734 · `high`
 

@@ -118,7 +118,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Topology of Elliptic Equations and the Fredholm Index：complete mathematical theory card
+# Topology of Elliptic Equations and the Fredholm Index: complete mathematical theory card
 
 > 中文: **Topology of Elliptic Equations and the Fredholm Index**
 
@@ -144,7 +144,7 @@ This means that continuous variations in the coefficients of an elliptic equatio
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.705 · `high`
 
@@ -193,24 +193,26 @@ $$
 $$
 
 - **Source transcription:** `ξ1a1(x) + · · · + iξnan(x)`
-- **Context:** cients aj and b are complex matrix-valued functions. It is elliptic if its symbol is an invertible matrix for every nonzero vector ξ = (ξ1, . . . , ξn) and every x. The regularity theorem applies
+- **Context:** cients aj and b are complex matrix-valued functions. It is elliptic if its symbol is an invertible matrix for every nonzero vector ξ = (ξ1,..., ξn) and every x. The regularity theorem applies
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.705 · `high`
 
 $$
-(\xi _{1}, . . . , \xi _{n})
+(\xi _{1},..., \xi _{n})
 $$
 
-- **Source transcription:** `(ξ1, . . . , ξn)`
-- **Context:** (ξ1, . . . , ξn) and every x. The regularity theorem applies
+- **Source transcription:** `(ξ1,..., ξn)`
+- **Context:** (ξ1,..., ξn) and every x. The regularity theorem applies
 - **Transcription note:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.705 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 - \partial (a^{\ast}
-$$
+```
 
 - **Source transcription:** `-∂(a∗`
 - **Context:** dent solutions of the equation minus the number of linearly independent solutions of the adjoint equation (a∗ nf) + b∗f = 0.
@@ -228,9 +230,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.705 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial x_{1 1} f) -\cdot \cdot \cdot -
-$$
+```
 
 - **Source transcription:** `∂x11f) -· · · -`
 - **Context:** (a∗ nf) + b∗f = 0. ∂xn The reason for introducing the Fredholm index is
@@ -241,7 +245,7 @@ $$
 
 ### T1. Theorem · PDF p.705 · `high`
 
-The regularity theorem applies in this generality, and it allows us to form the Fredholm index of an elliptic equation (with suitable boundary conditions), which is the number of linearly independent solutions of the equation minus the number of linearly independent solutions of the adjoint equation - ∂ ∂ (a ∗ (a ∗ n f) + b ∗ f = 0 .
+The regularity theorem applies in this generality, and it allows us to form the Fredholm index of an elliptic equation (with suitable boundary conditions), which is the number of linearly independent solutions of the equation minus the number of linearly independent solutions of the adjoint equation - ∂ ∂ (a ∗ (a ∗ n f) + b ∗ f = 0.
 
 ### T2. Theorem · PDF p.705 · `high`
 

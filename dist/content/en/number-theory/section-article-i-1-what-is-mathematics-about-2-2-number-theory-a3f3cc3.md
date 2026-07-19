@@ -152,7 +152,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Number Theory：complete mathematical theory card
+# Number Theory: complete mathematical theory card
 
 > 中文: **数论**
 
@@ -173,18 +173,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 整数
 - **Evidence:** PDF p.27; confidence `medium`
 
-(The answer is that 1 + 7 λ is a multiple of 13 if and only if λ has the form 13 m + 11 for some integer m .) However, this description does not do full justice to modern number theory, which has developed into a highly sophisticated subject.
+(The answer is that 1 + 7 λ is a multiple of 13 if and only if λ has the form 13 m + 11 for some integer m.) However, this description does not do full justice to modern number theory, which has developed into a highly sophisticated subject.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.27 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x -7y =
-$$
+```
 
 - **Source transcription:** `x -7y =`
 - **Context:** vided by the equation 13x -7y = 1. An algebraist
@@ -222,9 +224,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.27 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 13m +
-$$
+```
 
 - **Source transcription:** `13m +`
 - **Context:** 13m + 11 for some integer m.)

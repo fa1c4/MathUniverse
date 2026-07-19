@@ -134,7 +134,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then 1 ⩾ 1 n trace (A) ( since all A i,i ⩽ 1 ) = 1 n (λ 1 + λ 2 + · · · + λ n ) ⩾ (λ 1 λ 2 · · · λ n ) 1 /n = ( det A) 1 /n ⩾ 1 , in which the third line uses the arithmetic-geometric mean inequality, and the last line uses the fact that det A is a positive integer.
+> Then 1 ⩾ 1 n trace (A) (since all A i,i ⩽ 1) = 1 n (λ 1 + λ 2 + · · · + λ n) ⩾ (λ 1 λ 2 · · · λ n) 1 /n = (det A) 1 /n ⩾ 1, in which the third line uses the arithmetic-geometric mean inequality, and the last line uses the fact that det A is a positive integer.
 
 ### D2. Definition 2
 
@@ -150,7 +150,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. matrix · PDF p.1020 · `high`
 
@@ -165,10 +165,10 @@ $$
 ### F2. equation-or-identity · PDF p.1020 · `high`
 
 $$
-(for n = 1, 2, . . . , 5).
+(\text{for} n = 1, 2,..., 5).
 $$
 
-- **原始转写:** `(for n = 1, 2, . . . , 5).`
+- **原始转写:** `(for n = 1, 2,..., 5).`
 - **英文上下文:** encyclopedia! 1, 3, 25, 543, 29 281 Upon looking up this sequence in Sloane’s database, Weisstein found, interestingly, that this sequence is
 - **转写说明:** clean mathematical typography
 
@@ -214,9 +214,11 @@ $$
 
 ### F7. inequality · PDF p.1020 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A_{i,i} \le 1)
-$$
+```
 
 - **原始转写:** `Ai,i ⩽1)`
 - **英文上下文:** 1 ⩾1 ntrace(A) in which =1
@@ -224,9 +226,11 @@ $$
 
 ### F8. inequality · PDF p.1020 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \ge (\lambda n(\lambda _{1}\lambda _{2}^{1} + \cdot \cdot \cdot \lambda ^{2} \lambda + \cdot \cdot \cdot +_{n})_{1 /n} \lambda ^{n})
-$$
+```
 
 - **原始转写:** `⩾(λn(λ1λ12 + · · · λ2 λ + · · · +n)1/n λn)`
 - **英文上下文:** in which =1 and (x)j is the rising factorial x(x + 1) · · · (x + j -1). = (det A)1/n
@@ -254,9 +258,11 @@ $$
 
 ### F11. inequality · PDF p.1020 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =\ge (1\det, A)^{1 /n}
-$$
+```
 
 - **原始转写:** `=⩾ (1det, A)1/n`
 - **英文上下文:** ⩾(λ1λ2 · · · λn)1/n and (x)j is the rising factorial x(x + 1) · · · (x + j -1). tion and difficult in execution: we are going to find an upper triangular matrix En(μ), whose diagonal entries

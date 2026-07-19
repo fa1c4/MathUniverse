@@ -20,16 +20,14 @@ intuition: ''
 objects:
 - triangulation
 - any
-- Euler charac-
-- teristic
+- Euler characteristic
 - Although a surface can be triangulated in many
 - ways, the quantity
 - will be the same for
 - all triangulations
 - If two surfaces are continuous deformations of each
 - other, then they have the same Euler characteristic
-- invari-
-- ant
+- invariant
 - fine
 - genus
 key_ideas: []
@@ -57,16 +55,14 @@ keywords:
 - The General Goals of Mathematical Research
 - triangulation
 - any
-- Euler charac-
-- teristic
+- Euler characteristic
 - Although a surface can be triangulated in many
 - ways, the quantity
 - will be the same for
 - all triangulations
 - If two surfaces are continuous deformations of each
 - other, then they have the same Euler characteristic
-- invari-
-- ant
+- invariant
 - fine
 - genus
 source_synopsis_en: ''
@@ -204,7 +200,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Equivalence, Nonequivalence, and Invariants：complete mathematical theory card
+# Equivalence, Nonequivalence, and Invariants: complete mathematical theory card
 
 > 中文: **Equivalence, Nonequivalence, and Invariants**
 
@@ -225,7 +221,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.76-77; confidence `medium`
 
-The sphere and the torus are examples of compact orientable surfaces , which means, roughly speaking, two-dimensional shapes that occupy a finite portion of space and have no boundary.
+The sphere and the torus are examples of compact orientable surfaces, which means, roughly speaking, two-dimensional shapes that occupy a finite portion of space and have no boundary.
 
 ### D2. triangulation
 
@@ -246,7 +242,7 @@ The result is called the Euler characteristic of that surface.
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.76-77; confidence `medium`
 
-This means a function φ , the domain of which is the set of all objects of the kind one is studying, with the property that if X and Y are equivalent objects, then φ(X) = φ(Y) .
+This means a function φ, the domain of which is the set of all objects of the kind one is studying, with the property that if X and Y are equivalent objects, then φ(X) = φ(Y).
 
 ### D5. fine
 
@@ -260,7 +256,7 @@ It is as fine as possible, but unless we have some independent means of specifyi
 - **Chinese term:** teristic
 - **Evidence:** PDF p.76-77; confidence `medium`
 
-To be precise, k is the Euler characteristic of a compact orientable surface if and only if it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2 , 0 , - 2 , - 4 , . . . ), and two compact orientable surfaces with the same Euler characteristic are equivalent.
+To be precise, k is the Euler characteristic of a compact orientable surface if and only if it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2, 0, - 2, - 4,...), and two compact orientable surfaces with the same Euler characteristic are equivalent.
 
 ### D7. genus
 
@@ -272,13 +268,15 @@ It is called the genus of the surface, and can be interpreted geometrically as t
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.77 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 V -E +F =
-$$
+```
 
 - **Source transcription:** `V -E +F =`
 - **Context:** Euler’s theorem tells us that V -E +F = 2 regardless
@@ -297,11 +295,11 @@ $$
 ### F3. mathematical-expression · PDF p.77 · `medium`
 
 $$
-2, 0, -2, -4, . . .
+2, 0, -2, -4,...
 $$
 
-- **Source transcription:** `2, 0, -2, -4, . . .`
-- **Context:** 2, 0, -2, -4, . . . ), and two compact orientable surfaces
+- **Source transcription:** `2, 0, -2, -4,...`
+- **Context:** 2, 0, -2, -4,...), and two compact orientable surfaces
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F4. equation-or-identity · PDF p.77 · `high`
@@ -335,7 +333,7 @@ Euler’s theorem tells us that V - E + F = 2 regardless of what triangulation o
 
 ### T5. Formula / identity · PDF p.76-77 · `medium`
 
-Moreover, the formula is still valid if the surface we triangulate is not a sphere but another shape that is topologically equivalent to the sphere, since triangulations can be continuously deformed without V , E , or F changing.
+Moreover, the formula is still valid if the surface we triangulate is not a sphere but another shape that is topologically equivalent to the sphere, since triangulations can be continuously deformed without V, E, or F changing.
 
 ### T6. Theorem · PDF p.76-77 · `high`
 

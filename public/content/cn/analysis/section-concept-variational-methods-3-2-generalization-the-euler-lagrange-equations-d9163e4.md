@@ -157,7 +157,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.335 · `high`
 
@@ -191,9 +191,11 @@ $$
 
 ### F4. definition · PDF p.335 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(v, z, x) =
-$$
+```
 
 - **原始转写:** `L(v, z, x) =`
 - **英文上下文:** A given PDE is called variational if it has this form. 2|v|2 + G(z), the corresponding Euler-Lagrange equation is the nonlinear Poisson equation
@@ -202,7 +204,7 @@ $$
 ### F5. equation-or-identity · PDF p.335 · `high`
 
 $$
-where g = G^{′} and \Delta \Delta uu = = g(u),
+\text{where} g = G^{\\text{prime}} \text{and} \Delta \Delta uu = = g(u),
 $$
 
 - **原始转写:** `where g = G′and ΔΔuu = = g(u),`
@@ -221,9 +223,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.335 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F[u] =
-$$
+```
 
 - **原始转写:** `F[u] =`
 - **英文上下文:** ers (or other critical points) of the functional F[u] =

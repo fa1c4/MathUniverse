@@ -18,8 +18,7 @@ summary_en: Within “From Numbers to Number Systems,” this section develops t
   connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- sexagesimal place-
-- value system
+- sexagesimal place value system
 - decimal
 - finite
 - designed
@@ -46,8 +45,7 @@ keywords:
 - II.1 §1
 - 从数到数系
 - From Numbers to Number Systems
-- sexagesimal place-
-- value system
+- sexagesimal place value system
 - decimal
 - finite
 - designed
@@ -116,7 +114,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Numbers in Early Mathematics：complete mathematical theory card
+# Numbers in Early Mathematics: complete mathematical theory card
 
 > 中文: **Numbers in Early Mathematics**
 
@@ -137,14 +135,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.100-101; confidence `medium`
 
-So something like 1 , 20 means one sixty and twenty units, that is, 1 × 60 + 20 = 80.
+So something like 1, 20 means one sixty and twenty units, that is, 1 × 60 + 20 = 80.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.100-101; confidence `medium`
 
-Then, for example, 1;24,36 means 1 + 24 60 + 36 60 2 , which we would more usually write as 141 100 , or 1 .
+Then, for example, 1;24,36 means 1 + 24 60 + 36 60 2, which we would more usually write as 141 100, or 1.
 
 ### D3. value system
 
@@ -156,13 +154,15 @@ The Mesopotamian way of writing numbers is called a sexagesimal placevalue syste
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.100 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 60+20 =
-$$
+```
 
 - **Source transcription:** `×60+20 =`
 - **Context:** twenty units, that is, 1×60+20 = 80. The same system

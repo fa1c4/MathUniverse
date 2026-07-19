@@ -17,8 +17,7 @@ summary_en: This result entry situates Gromov's Polynomial-Growth Theorem in its
 intuition: ''
 objects:
 - Cayley graph
-- Heisen-
-- berg group
+- Heisenberg group
 - rigidity theorem
 key_ideas: []
 questions:
@@ -44,8 +43,7 @@ keywords:
 - 代数
 - Algebra
 - Cayley graph
-- Heisen-
-- berg group
+- Heisenberg group
 - rigidity theorem
 source_synopsis_en: This result entry situates Gromov's Polynomial-Growth Theorem in its mathematical setting. It records
   whether the item is a theorem, conjecture, paradox, or problem, why it matters, and which concepts and fields it connects.
@@ -195,7 +193,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Gromov’s Polynomial-Growth Theorem：complete mathematical theory card
+# Gromov’s Polynomial-Growth Theorem: complete mathematical theory card
 
 > 中文: **格罗莫夫多项式增长定理**
 
@@ -223,12 +221,12 @@ It states that the growth rate of the sets γ r is bounded above by a polynomial
 - **Chinese term:** berg 群
 - **Evidence:** PDF p.725-726; confidence `medium`
 
-This condition does indeed say that G is somewhat like an Abelian group, since nilpotent groups are “close to Abelian” and a subgroup of finite index is “close to the whole group.” For example, a typical nilpotent group is the Heisenberg group , which consists of all 3 × 3 matrices with 0s below the diagonal, 1s on the diagonal, and integers above the diagonal.
+This condition does indeed say that G is somewhat like an Abelian group, since nilpotent groups are “close to Abelian” and a subgroup of finite index is “close to the whole group.” For example, a typical nilpotent group is the Heisenberg group, which consists of all 3 × 3 matrices with 0s below the diagonal, 1s on the diagonal, and integers above the diagonal.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.725 · `high`
 
@@ -237,7 +235,7 @@ gg^{- 1}
 $$
 
 - **Source transcription:** `gg-1`
-- **Context:** Theorems and Problems and joining g to h if there is some i such that h is equal . i
+- **Context:** Theorems and Problems and joining g to h if there is some i such that h is equal. i
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.725 · `high`
@@ -252,18 +250,20 @@ $$
 
 ### F3. mathematical-expression · PDF p.725 · `low`
 
-$$
-g_{1}, . . . , g_{r} .)
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `g1, . . . , gr .)`
-- **Context:** given length in the generators g1, . . . , gr .)
+```text
+g_{1}, . . . , g_{r} .)
+```
+
+- **Source transcription:** `g1,..., gr.)`
+- **Context:** given length in the generators g1,..., gr.)
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F4. inequality · PDF p.725 · `high`
 
 $$
-|_{i = 1}^{i}a^{=}\frac{1}{i}|a \le ^{i}gr^{i}, where
+|_{i = 1}^{i}a^{=}\frac{1}{i}|a \le ^{i}gr^{i}, \text{where}
 $$
 
 - **Source transcription:** `i=1|ia=i1|a ⩽igri, where`
@@ -295,11 +295,11 @@ $$
 
 ### T1. Theorem · PDF p.725-726 · `high`
 
-Gromov’s Polynomial-Growth Theorem If G is a group and g 1 , . . . , g k are generators of G (meaning that every element of G can be expressed as a product of the g i and their inverses), then we can define a Cayley graph by taking the elements of G as vertices V.
+Gromov’s Polynomial-Growth Theorem If G is a group and g 1,..., g k are generators of G (meaning that every element of G can be expressed as a product of the g i and their inverses), then we can define a Cayley graph by taking the elements of G as vertices V.
 
 ### T2. Theorem · PDF p.725-726 · `medium`
 
-Theorems and Problems and joining g to h if there is some i such that h is equal either to gg i or to gg - 1 . i For each r , let γ r be the number of elements that are at a distance of at most r from the identity: that is, the number of elements that can be written as a “word” of length at most r in the generators and their inverses.
+Theorems and Problems and joining g to h if there is some i such that h is equal either to gg i or to gg - 1. i For each r, let γ r be the number of elements that are at a distance of at most r from the identity: that is, the number of elements that can be written as a “word” of length at most r in the generators and their inverses.
 
 ### T3. Theorem · PDF p.725-726 · `high`
 
@@ -345,7 +345,7 @@ Inequalities rigidity theorem : if a group behaves roughly in the way that a nil
 - **Graph node:** `section-field-geometric-group-theory-2-presenting-groups-15df424`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 725
-> bounded above by a polynomial of degree k in r . If G is the free group [IV.10 §2] generated by g 1 , . . . , g k , then all words of length r in the elements g i (but not their
+> bounded above by a polynomial of degree k in r. If G is the free group [IV.10 §2] generated by g 1,..., g k, then all words of length r in the elements g i (but not their
 
 ### R3. Mostow’s Strong Rigidity Theorem (V.23)
 

@@ -170,7 +170,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Topology：complete mathematical theory card
+# Topology: complete mathematical theory card
 
 > 中文: **拓扑**
 
@@ -191,7 +191,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.63; confidence `medium`
 
-So in that case we say that the two shapes are equivalent .
+So in that case we say that the two shapes are equivalent.
 
 ### D2. equivalent
 
@@ -231,7 +231,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 63
-> precise using the notion of equivalence relations [I.2 §2.3]. Indeed, let G be a group of transformations of R n . We might think of an n -dimensional “shape” as
+> precise using the notion of equivalence relations [I.2 §2.3]. Indeed, let G be a group of transformations of R n. We might think of an n -dimensional “shape” as
 
 ### R2. Equivalence, Nonequivalence, and Invariants (I.4 §2.2)
 

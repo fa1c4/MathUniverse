@@ -252,22 +252,24 @@ formula_confidence:
 - **英文术语:** of coherent states
 - **证据位置:** PDF p.882-885; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“coherent states”： v is some fixed state, then the family of vectors { g v ; g ∈G} is called a family of coherent states 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“coherent states”： v is some fixed state, then the family of vectors {g v; g ∈G} is called a family of coherent states 。
 
 **原文严谨表述：**
 
-> The elements of H are called states , and for certain Lie groups, if v is some fixed state, then the family of vectors { g v ; g ∈G} is called a family of coherent states .
+> The elements of H are called states, and for certain Lie groups, if v is some fixed state, then the family of vectors {g v; g ∈G} is called a family of coherent states.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. transform · PDF p.882 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi _{[ Sh ]} (\xi ) =\psi ^{[ Sh ]} (\xi ) =
-$$
+```
 
 - **原始转写:** `ψ[Sh](ξ) =ψ[Sh](ξ) =`
 - **英文上下文:** 2j/2ψ[Sh](2jx -k) constitute an orthonormal basis for Is the smoothness reflected in the Fourier transform? ⩽|ξ| < 2π, and ^ ψ[Sh]denotes the Fourier transform of the
@@ -275,9 +277,11 @@ $$
 
 ### F2. inequality · PDF p.882 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le |\xi | < 2\pi
-$$
+```
 
 - **原始转写:** `⩽|ξ| < 2π`
 - **英文上下文:** ψ[Sh](ξ) = ψ[Sh](ξ) = 0 other- ψ[Sh]denotes the Fourier transform of the j,k(x) =
@@ -285,9 +289,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.882 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, 1)
-$$
+```
 
 - **原始转写:** `[0, 1)`
 - **英文上下文:** in the interval [0, 1) (which is then repeated at all inte-
@@ -295,9 +301,11 @@ $$
 
 ### F4. transform · PDF p.882 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x)_{j,k} =
-$$
+```
 
 - **原始转写:** `j,k(x) =`
 - **英文上下文:** ⩽|ξ| < 2π, and ^ ψ[Sh]denotes the Fourier transform of the
@@ -305,9 +313,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.882 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{]}2^{j}x -k)
-$$
+```
 
 - **原始转写:** `](2jx -k)`
 - **英文上下文:** 2j/2ψ[Sh](2jx -k) constitute an orthonormal basis for
@@ -315,9 +325,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.882 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2^{j/ 2} \psi ^{[}
-$$
+```
 
 - **原始转写:** `2j/2ψ[`
 - **英文上下文:** 2j/2ψ[Sh](2jx -k) constitute an orthonormal basis for
@@ -326,7 +338,7 @@ $$
 ### F7. definition · PDF p.883 · `high`
 
 $$
-g(\xi ) =f(\xi )^ if |\xi | \le \Omega /
+g(\xi ) =f(\xi )^ \text{if} |\xi | \le \Omega /
 $$
 
 - **原始转写:** `g(ξ) =f(ξ)^ if |ξ| ⩽Ω/`
@@ -335,9 +347,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.883 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(\xi ) =f(\xi )^ L(\xi )^
-$$
+```
 
 - **原始转写:** `g(ξ) =f(ξ)^L(ξ)^`
 - **英文上下文:** Equivalently, we could say that ^g(ξ) =f(ξ)^L(ξ)^, where
@@ -345,9 +359,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.883 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(\xi )^ =
-$$
+```
 
 - **原始转写:** `L(ξ)^ =`
 - **英文上下文:** L(ξ)^ = 1 if |ξ| ⩽Ω/2 and 0 otherwise. The next step
@@ -365,9 +381,11 @@ $$
 
 ### F11. limit · PDF p.883 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L_{n \in \mathbb{Z} n}f ((k -n)\pi /\Omega ) g(k\pi /\Omega ) =
-$$
+```
 
 - **原始转写:** `n∈ZLnf ((k -n)π/Ω) g(kπ/Ω) =`
 - **英文上下文:** Equivalently, we could say that ^g(ξ) =f(ξ)^L(ξ)^, where L(ξ)^ = 1 if |ξ| ⩽Ω/2 and 0 otherwise. The next step n∈ZLnak-n. On the other hand, g clearly has bandlimit Ω/2, so to characterize g it suf-
@@ -386,7 +404,7 @@ $$
 ### F13. limit · PDF p.883 · `high`
 
 $$
-a_{n} and b˜_{n} for f (n\pi /\Omega ) and g(n\pi /\Omega )
+a_{n} \text{and} \widetilde b_{n} \text{for} f (n\pi /\Omega ) \text{and} g(n\pi /\Omega )
 $$
 
 - **原始转写:** `an and b˜n for f (nπ/Ω) and g(nπ/Ω)`
@@ -395,9 +413,11 @@ $$
 
 ### F14. limit · PDF p.883 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b˜_{k} =
-$$
+```
 
 - **原始转写:** `b˜k =`
 - **英文上下文:** Equivalently, we could say that ^g(ξ) =f(ξ)^L(ξ)^, where L(ξ)^ = 1 if |ξ| ⩽Ω/2 and 0 otherwise. The next step n∈ZLnak-n. On the other hand, g clearly has bandlimit Ω/2, so to characterize g it suf-
@@ -435,9 +455,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.883 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b_{k} =
-$$
+```
 
 - **原始转写:** `bk =`
 - **英文上下文:** multiples of 2π/Ω. In other words, we just need to know the numbers bk =b˜2k. The transition from f n∈ZLna2k-n. In the appropriate electrical engineering vocabulary, we have
@@ -475,12 +497,14 @@ $$
 
 ### F22. mathematical-expression · PDF p.883 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x)\psi _{-\infty}\frac{[}{j,k}^{Sh ]}(x) dx)_{k \in \mathbb{Z}}
-$$
+```
 
 - **原始转写:** `-∞f(x)ψj,k[Sh](x) dx)k∈Z`
-- **英文上下文:** L2(R), and for each f and each j the collection of inner ∞ products ( restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
+- **英文上下文:** L2(R), and for each f and each j the collection of inner ∞ products (restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F23. mathematical-expression · PDF p.883 · `medium`
@@ -490,14 +514,16 @@ f(\xi )
 $$
 
 - **原始转写:** `f(ξ)`
-- **英文上下文:** L2(R), and for each f and each j the collection of inner ∞ products ( restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
+- **英文上下文:** L2(R), and for each f and each j the collection of inner ∞ products (restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F24. inequality · PDF p.883 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le ^{j - 1}\pi ^{- 1} |\xi | < 2^{j}
-$$
+```
 
 - **原始转写:** `j-1⩽π-1|ξ| < 2j`
 - **英文上下文:** restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
@@ -516,7 +542,7 @@ $$
 ### F26. limit · PDF p.883 · `medium`
 
 $$
-[-\Omega , \Omega ]
+[-\Omega, \Omega ]
 $$
 
 - **原始转写:** `[-Ω, Ω]`
@@ -526,7 +552,7 @@ $$
 ### F27. equation-or-identity · PDF p.884 · `high`
 
 $$
-W_{m,n} (t) = w(t -n\tau ) \cos(m\omega t), where w
+W_{m,n} (t) = w(t -n\tau ) \cos(m\omega t), \text{where} w
 $$
 
 - **原始转写:** `Wm,n(t) = w(t -nτ) cos(mωt), where w`
@@ -556,7 +582,7 @@ $$
 
 **中文导读：** 这是“Brief Overview of Several Influences on the Development of Wavelets”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In many applications it helps not to use the whole family of coherent states but only those coherent states that correspond to a certain kind of discrete subset of G .
+> In many applications it helps not to use the whole family of coherent states but only those coherent states that correspond to a certain kind of discrete subset of G.
 
 ### T3. 理论陈述 · PDF p.882-885 · `medium`
 

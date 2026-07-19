@@ -148,7 +148,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Formal Protests against Euclid：complete mathematical theory card
+# Formal Protests against Euclid: complete mathematical theory card
 
 > 中文: **Formal Protests against Euclid**
 
@@ -189,7 +189,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Dada Manifesto — Dada Manifesto** · PDF p.970
 - **Seated Woman with a Book — Seated Woman Book** · PDF p.970
 - **The Bride Stripped Bare — Bride Stripped Bare** · PDF p.970
-- **by her Bachelors, Even (The Large Glass — her Bachelors，Even ( 大 Glass** · PDF p.970
+- **by her Bachelors, Even (The Large Glass — her Bachelors，Even (大 Glass** · PDF p.970
 
 ## Expanded source cross-references
 

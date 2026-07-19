@@ -145,7 +145,7 @@ relations:
 
 ### PDF p.668 / book p.645
 
-> Q(λ1, . . . , λn, eλ1, . . . , eλn) has transcendence degree at The argument above shows that with probability 1 least n. the random graphs we constructed are models of T.
+> Q(λ1,..., λn, eλ1,..., eλn) has transcendence degree at The argument above shows that with probability 1 least n. the random graphs we constructed are models of T.
 
 ### PDF p.845 / book p.822
 

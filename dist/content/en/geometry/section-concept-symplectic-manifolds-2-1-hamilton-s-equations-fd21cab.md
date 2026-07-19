@@ -18,9 +18,8 @@ summary_en: Within “Symplectic Manifolds,” this section develops the topic's
   explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- Liouville’s theo-
+- Liouville’s theorem
 - momentum
-- rem
 - phase plane
 - vector field
 - evolution map
@@ -50,9 +49,8 @@ keywords:
 - III.88 §2.1
 - 辛流形
 - Symplectic Manifolds
-- Liouville’s theo-
+- Liouville’s theorem
 - momentum
-- rem
 - phase plane
 - vector field
 - evolution map
@@ -154,7 +152,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Hamilton’s Equations：complete mathematical theory card
+# Hamilton’s Equations: complete mathematical theory card
 
 > 中文: **Hamilton’s Equations**
 
@@ -175,12 +173,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** vector 域
 - **Evidence:** PDF p.321-322; confidence `medium`
 
-If we define the momentum p as p = ml 2 q ˙ , then we may transform this second-order differential equation into a first-order system in the phase plane R 2 , namely d d t (q, p) = X(q, p), (3) R 2 is given by R 2 where the vector field X : → the formula X(q, p) = (p/ml 2 , - mgl sin q) .
+If we define the momentum p as p = ml 2 q ˙, then we may transform this second-order differential equation into a first-order system in the phase plane R 2, namely d d t (q, p) = X(q, p), (3) R 2 is given by R 2 where the vector field X : → the formula X(q, p) = (p/ml 2, - mgl sin q).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.321 · `high`
 
@@ -294,9 +292,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.322 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ml2 +
-$$
+```
 
 - **Source transcription:** `ml2 +`
 - **Context:** d p other using a symplectic map. This means that we are dp (-mgl sin q) = 0.
@@ -324,9 +324,11 @@ $$
 
 ### F15. inequality · PDF p.322 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 B(R) = {x \in \mathbb{R}^{2 n} : |x| <
-$$
+```
 
 - **Source transcription:** `B(R) = {x ∈R2n: |x| <`
 - **Context:** the volume of V, but is this restriction all that matwith finitely many degrees of freedom can be reformulated in a similar fashion, so that the evolution R}, which has radius R and center at the origin, and
@@ -334,9 +336,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.322 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H :\mathbb{R}^{2 n} \to
-$$
+```
 
 - **Source transcription:** `H : R2n→`
 - **Context:** 170 years ago. Given any smooth function H : R2n→
@@ -349,27 +353,27 @@ t = \partial H
 $$
 
 - **Source transcription:** `t= ∂H`
-- **Context:** symplectic map dqi , i = 1, . . . , n,
+- **Context:** symplectic map dqi, i = 1,..., n,
 - **Transcription note:** clean mathematical typography
 
 ### F18. equation-or-identity · PDF p.322 · `high`
 
 $$
-i = 1, . . . , n,
+i = 1,..., n,
 $$
 
-- **Source transcription:** `i = 1, . . . , n,`
-- **Context:** dt= ∂H , (4) (q, p) ↦(aq1, aq2, q3, . . . , qn, p1/a, p2/a, p3, . . . , pn)
+- **Source transcription:** `i = 1,..., n,`
+- **Context:** dt= ∂H, (4) (q, p) ↦(aq1, aq2, q3,..., qn, p1/a, p2/a, p3,..., pn)
 - **Transcription note:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.322 · `high`
 
 $$
-(q, p) \mapsto (aq_{1}, aq_{2}, q_{3}, . . . , q_{n}, p_{1}/a, p_{2}/a, p_{3}, . . . , p_{n})
+(q, p) \mapsto (aq_{1}, aq_{2}, q_{3},..., q_{n}, p_{1}/a, p_{2}/a, p_{3},..., p_{n})
 $$
 
-- **Source transcription:** `(q, p) ↦(aq1, aq2, q3, . . . , qn, p1/a, p2/a, p3, . . . , pn)`
-- **Context:** i = 1, . . . , n, (4) ∂pi will do the trick when a is sufficiently small and pos-
+- **Source transcription:** `(q, p) ↦(aq1, aq2, q3,..., qn, p1/a, p2/a, p3,..., pn)`
+- **Context:** i = 1,..., n, (4) ∂pi will do the trick when a is sufficiently small and pos-
 - **Transcription note:** clean mathematical typography
 
 ### F20. equation-or-identity · PDF p.322 · `high`
@@ -379,23 +383,23 @@ dt = -\partial p\partial H^{i}
 $$
 
 - **Source transcription:** `dt= -∂p∂Hi`
-- **Context:** (4) (q, p) ↦(aq1, aq2, q3, . . . , qn, p1/a, p2/a, p3, . . . , pn) dpi ,
+- **Context:** (4) (q, p) ↦(aq1, aq2, q3,..., qn, p1/a, p2/a, p3,..., pn) dpi,
 - **Transcription note:** clean mathematical typography
 
 ### F21. equation-or-identity · PDF p.322 · `high`
 
 $$
-\partial q_{i} i = 1, . . . , n,
+\partial q_{i} i = 1,..., n,
 $$
 
-- **Source transcription:** `∂qii = 1, . . . , n,`
-- **Context:** dpi , instead we consider the infinite-volume cylinder will (under some mild growth assumptions on H, which
+- **Source transcription:** `∂qii = 1,..., n,`
+- **Context:** dpi, instead we consider the infinite-volume cylinder will (under some mild growth assumptions on H, which
 - **Transcription note:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.322 · `high`
 
 $$
-(\mathbb{R}^{2 n} , \omega _{0})
+(\mathbb{R}^{2 n}, \omega _{0})
 $$
 
 - **Source transcription:** `(R2n, ω0)`
@@ -415,10 +419,10 @@ $$
 ### F24. mathematical-expression · PDF p.322 · `high`
 
 $$
-(q, p) \mapsto (aq_{1}, q_{2}/a, q_{3}, . . . , q_{n}, ap_{1}, p_{2}/a, p_{3}, . . . , p_{n}).
+(q, p) \mapsto (aq_{1}, q_{2}/a, q_{3},..., q_{n}, ap_{1}, p_{2}/a, p_{3},..., p_{n}).
 $$
 
-- **Source transcription:** `(q, p) ↦(aq1, q2/a, q3, . . . , qn, ap1, p2/a, p3, . . . , pn).`
+- **Source transcription:** `(q, p) ↦(aq1, q2/a, q3,..., qn, ap1, p2/a, p3,..., pn).`
 - **Context:** We could try with a similar linear map like every time t. To see the connection with the symplectic form ω0, observe that we may rewrite (4) and (5) in the following equivalent form:
 - **Transcription note:** clean mathematical typography
 
@@ -434,9 +438,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.322 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega _{0}(\phi ^{′}
-$$
+```
 
 - **Source transcription:** `ω0(φ′`
 - **Context:** theorem of Gromov from 1985 asserts that it is not is symplectic for every t (the main trick is to compute t(x)v, φ′ t(x)v′) in t and check
@@ -444,9 +450,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.322 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x)v, \phi _{t}\frac{′}{t}(x)v^{′}) in t
-$$
+```
 
 - **Source transcription:** `t(x)v, φ′t(x)v′) in t`
 - **Context:** is symplectic for every t (the main trick is to compute the derivative of ω0(φ′ possible to find such a map. that it equals zero).
@@ -457,11 +465,11 @@ $$
 
 ### T1. Formula / identity · PDF p.321-322 · `medium`
 
-If we define the momentum p as p = ml 2 q ˙ , then we may transform this second-order differential equation into a first-order system in the phase plane R 2 , namely d d t (q, p) = X(q, p), (3) R 2 is given by R 2 where the vector field X : → the formula X(q, p) = (p/ml 2 , - mgl sin q) .
+If we define the momentum p as p = ml 2 q ˙, then we may transform this second-order differential equation into a first-order system in the phase plane R 2, namely d d t (q, p) = X(q, p), (3) R 2 is given by R 2 where the vector field X : → the formula X(q, p) = (p/ml 2, - mgl sin q).
 
 ### T2. Theorem · PDF p.321-322 · `high`
 
-The preservation of volume by Hamiltonian systems (a result known as Liouville’s theorem ) attracted considerable attention in the nineteenth century and it was a driving force in the development of ergodic theory [V.9], which studies recurrence properties of measure-preserving transformations.
+The preservation of volume by Hamiltonian systems (a result known as Liouville’s theorem) attracted considerable attention in the nineteenth century and it was a driving force in the development of ergodic theory [V.9], which studies recurrence properties of measure-preserving transformations.
 
 ### T3. Theorem · PDF p.321-322 · `high`
 

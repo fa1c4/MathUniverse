@@ -22,22 +22,19 @@ objects:
 - Elements
 - axioms
 - theorems
-- Ele-
-- ments
+- Elements
 - arithmetic
 - ekthesis
 - apodeixis
 - exhaustion method
-- double contradic-
-- tion
+- double contradiction
 - al-Kit¯ab al-mukhtas. ar f¯ı
 - h. is¯ab al-jabr wa’l-muq¯abala
 - justification
 - proves
 - Ars
 - Magna
-- ade-
-- quare
+- adequare
 - La Géométrie
 - Arithmetica Universalis
 - Principia
@@ -75,22 +72,19 @@ keywords:
 - Elements
 - axioms
 - theorems
-- Ele-
-- ments
+- Elements
 - arithmetic
 - ekthesis
 - apodeixis
 - exhaustion method
-- double contradic-
-- tion
+- double contradiction
 - al-Kit¯ab al-mukhtas. ar f¯ı
 - h. is¯ab al-jabr wa’l-muq¯abala
 - justification
 - proves
 - Ars
 - Magna
-- ade-
-- quare
+- adequare
 - La Géométrie
 - Arithmetica Universalis
 - Principia
@@ -110,15 +104,12 @@ keywords:
 - 'false'
 - computer-generated
 - Redefining Geometrical Exactness. Descartes’
-- Transformation of the Early Modern Concept of Construc-
-- Labyrinth of Thought. A History of Set
+- Transformation of the Early Modern Concept of Construc-Labyrinth of Thought. A History of Set
 - Theory and Its Role in Modern Mathematics
 - The Search for Mathematical
-- 'Roots, 1870-1940: Logics, Set Theories and the Foun-'
-- dations of Mathematics from Cantor through Russell to
+- 'Roots, 1870-1940: Logics, Set Theories and the Foundations of Mathematics from Cantor through Russell to'
 - Gödel
-- The Shaping of Deduction in Greek Mathemat-
-- 'ics: A Study in Cognitive History'
+- 'The Shaping of Deduction in Greek Mathematics: A Study in Cognitive History'
 - The Development of Arabic Mathematics
 - Between Arithmetic and Algebra
 source_synopsis_en: This historical article traces the development of The Development of the Idea of Proof. It highlights
@@ -498,7 +489,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Development of the Idea of Proof：complete mathematical theory card
+# The Development of the Idea of Proof: complete mathematical theory card
 
 > 中文: **The Development of the Idea of Proof**
 
@@ -566,16 +557,16 @@ Hilbert asserted that, just as the physicist examines the physical apparatus wit
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.154 · `high`
 
 $$
-a_{1}, a_{2}, . . . , a_{n + 1}
+a_{1}, a_{2},..., a_{n + 1}
 $$
 
-- **Source transcription:** `a1, a2, . . . , an+1`
-- **Context:** geometric progression a1, a2, . . . , an+1, we have
+- **Source transcription:** `a1, a2,..., an+1`
+- **Context:** geometric progression a1, a2,..., an+1, we have
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.154 · `high`
@@ -590,9 +581,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.156 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 10x =
-$$
+```
 
 - **Source transcription:** `x2+ 10x =`
 - **Context:** Consider, for instance, the equation x2+ 10x =
@@ -630,9 +623,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.157 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (y/a)^{m} = (x/b)^{n} (m, n \ne
-$$
+```
 
 - **Source transcription:** `(y/a)m= (x/b)n(m, n ≠`
 - **Context:** in the work of Fermat, as can be seen in his calculation of the area enclosed by a generalized hyperbola its asymptotes. The quadratic hyperbola (i.e., a figure represented by
@@ -670,19 +665,23 @@ $$
 
 ### F11. mathematical-expression · PDF p.158 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2k)^{2}
-$$
+```
 
 - **Source transcription:** `2k)2`
-- **Context:** in which AB represents the unit length. surface is 2πx(k2/x) = π( Although the proof was Euclid-like in appearance is independent of x and equal to the area of a circle
+- **Context:** in which AB represents the unit length. surface is 2πx(k2/x) = π(Although the proof was Euclid-like in appearance is independent of x and equal to the area of a circle
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F12. equation-or-identity · PDF p.158 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi x(k^{2}/x) = \pi (
-$$
+```
 
 - **Source transcription:** `πx(k2/x) = π(`
 - **Context:** √ in which AB represents the unit length. 2k)2, a constant value that Although the proof was Euclid-like in appearance
@@ -727,7 +726,7 @@ However, this litmus test certainly provides a useful criterion—one that we do
 
 ### T2. Theory statement · PDF p.152-165 · `high`
 
-Since the emphasis on the use of logic and reason in constructing an argument was well-entrenched in other spheres of public life in ancient Greece—such as politics, rhetoric, and law—much earlier than the fifth century b.c.e. , it is possible that it is in those domains that the origins of mathematical proof are to be found.
+Since the emphasis on the use of logic and reason in constructing an argument was well-entrenched in other spheres of public life in ancient Greece—such as politics, rhetoric, and law—much earlier than the fifth century b.c.e., it is possible that it is in those domains that the origins of mathematical proof are to be found.
 
 ### T3. Axiom · PDF p.152-165 · `medium`
 
@@ -743,11 +742,11 @@ This is an example of a proposition that states a property of geometric figures.
 
 ### T6. Theory statement · PDF p.152-165 · `medium`
 
-An D A E F B C Figure 1 Proposition I.37 of Euclid’s Elements .
+An D A E F B C Figure 1 Proposition I.37 of Euclid’s Elements.
 
 ### T7. Theory statement · PDF p.152-165 · `medium`
 
-A B C G D E F L K H Figure 2 Proposition IX.35 of Euclid’s Elements . example is proposition I.1: “On a given finite straight line to construct an equilateral triangle.” The same six parts of the proof and the diagram invariably appear in propositions of this kind as well.
+A B C G D E F L K H Figure 2 Proposition IX.35 of Euclid’s Elements. example is proposition I.1: “On a given finite straight line to construct an equilateral triangle.” The same six parts of the proof and the diagram invariably appear in propositions of this kind as well.
 
 ### T8. Theory statement · PDF p.152-165 · `medium`
 
@@ -755,7 +754,7 @@ Thus, for instance, consider proposition IX.35, which in its original version re
 
 ### T9. Theorem · PDF p.152-165 · `high`
 
-In more modern terms, an equivalent to this theorem would state that, given a geometric progression a 1 , a 2 , . . . , a n + 1 , we have (a n + 1 - a 1 ) : (a 1 + a 2 + · · · + a n ) = (a 2 - a 1 ) : a 1 .
+In more modern terms, an equivalent to this theorem would state that, given a geometric progression a 1, a 2,..., a n + 1, we have (a n + 1 - a 1) : (a 1 + a 2 + · · · + a n) = (a 2 - a 1) : a 1.
 
 ### T10. Theory statement · PDF p.152-165 · `medium`
 
@@ -779,7 +778,7 @@ This implicit passage to the infinite was based on the application of a continui
 
 ### T15. Theory statement · PDF p.152-165 · `medium`
 
-The Origins of Modern Mathematics A O R E K S H D B F L M G Q P C Figure 3 Proposition XII.2 of Euclid’s Elements . ple states that, given two unequal magnitudes of the same kind, A , B (be they two lengths, two areas, or two volumes), with A greater than B , and if we subtract from A a magnitude which is greater than A/ 2, and from the remainder we subtract a magnitude that is greater than its half, and if this process is iterated a sufficient number of times, then we will eventually remain with a magnitude that is smaller than B .
+The Origins of Modern Mathematics A O R E K S H D B F L M G Q P C Figure 3 Proposition XII.2 of Euclid’s Elements. ple states that, given two unequal magnitudes of the same kind, A, B (be they two lengths, two areas, or two volumes), with A greater than B, and if we subtract from A a magnitude which is greater than A/ 2, and from the remainder we subtract a magnitude that is greater than its half, and if this process is iterated a sufficient number of times, then we will eventually remain with a magnitude that is smaller than B.
 
 ### T16. Theory statement · PDF p.152-165 · `medium`
 
@@ -799,7 +798,7 @@ Still, c a f d b e Figure 4 Al-Khw¯arizm¯ı’s geometric justification of the
 
 ### T20. Theory statement · PDF p.152-165 · `medium`
 
-Fermat made use of proposition IX.35 of the Elements (mentioned above), which comprises an expression for the sum of any number of quantities in a geometric progression, namely (in more modern notation): (a n + 1 - a 1 ) : (a 1 + a 2 + · · · + a n ) = (a 2 - a 1 ) : a 1 .
+Fermat made use of proposition IX.35 of the Elements (mentioned above), which comprises an expression for the sum of any number of quantities in a geometric progression, namely (in more modern notation): (a n + 1 - a 1) : (a 1 + a 2 + · · · + a n) = (a 2 - a 1) : a 1.
 
 ### T21. Theory statement · PDF p.152-165 · `medium`
 
@@ -913,7 +912,7 @@ Mathematicians persuaded of the truth of such conjectures increasingly undertake
 - **Graph node:** `section-core-axiom-3-2-quantifiers-3f5033a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 163
-> ever, came with the increased understanding of the role of the logical quantifiers [I.2 §3.2] (universal, ∀ , and existential, ∃ ) in the process of formulating a modern
+> ever, came with the increased understanding of the role of the logical quantifiers [I.2 §3.2] (universal, ∀, and existential, ∃) in the process of formulating a modern
 
 ### R2. Projective Geometry (I.3 §6.7)
 

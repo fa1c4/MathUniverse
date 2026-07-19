@@ -150,7 +150,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It also has a derivation T = L - 1 , with respect to the product u ∗ v = u - 1 (v) : this means a linear map that obeys the product rule satisfied by derivatives, namely T(u ∗ v) = (Tu) ∗ v + u ∗ (Tv) .
+> It also has a derivation T = L - 1, with respect to the product u ∗ v = u - 1 (v) : this means a linear map that obeys the product rule satisfied by derivatives, namely T(u ∗ v) = (Tu) ∗ v + u ∗ (Tv).
 
 ### D2. Definition 2
 
@@ -161,7 +161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, for the VOAs associated with rational CFT, they are reductive , which means that they are a direct sum of copies of the trivial Lie algebra C with simple Lie algebras.
+> For instance, for the VOAs associated with rational CFT, they are reductive, which means that they are a direct sum of copies of the trivial Lie algebra C with simple Lie algebras.
 
 ### D3. Definition 3
 
@@ -188,13 +188,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.570 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =\mathbb{C}|0⟩
-$$
+```
 
 - **原始转写:** `= C|0⟩`
 - **英文上下文:** his proof is extremely long.) Basic Properties
@@ -213,7 +215,7 @@ $$
 ### F3. definition · PDF p.571 · `high`
 
 $$
-\chi _{M} (\tau ) = M_{h}e^{2 \pi i \tau (h - c/ 24 )} ,
+\chi _{M} (\tau ) = M_{h}e^{2 \pi i \tau (h - c/ 24 )},
 $$
 
 - **原始转写:** `χM(τ) = Mhe2πiτ(h-c/24),`
@@ -252,9 +254,11 @@ $$
 
 ### F7. matrix · PDF p.571 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \rho (^{a b}
-$$
+```
 
 - **原始转写:** `ρ(a b`
 - **英文上下文:** N∈Irr(V) where Irr(V) denotes the (finite) set of irreducible Vc d) is a matrix with complex entries, whose rows and columns are labeled by M, N ∈Irr(V).
@@ -262,9 +266,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.571 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M, N \in
-$$
+```
 
 - **原始转写:** `M, N ∈`
 - **英文上下文:** whose rows and columns are labeled by M, N ∈Irr(V).
@@ -272,9 +278,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.571 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{c d}
-$$
+```
 
 - **原始转写:** `c d)`
 - **英文上下文:** whose rows and columns are labeled by M, N ∈Irr(V). Equation (9) holds for any (a b integers a, b, c, d satisfying ad -bc = 1. The lengthy proof of (9), by Zhu, is perhaps the high point of VOA
@@ -292,9 +300,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.571 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ad -bc =
-$$
+```
 
 - **原始转写:** `ad -bc =`
 - **英文上下文:** integers a, b, c, d satisfying ad -bc = 1. The lengthy

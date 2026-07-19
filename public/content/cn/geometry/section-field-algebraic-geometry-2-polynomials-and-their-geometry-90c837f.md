@@ -134,7 +134,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In general, one can use n variables, in which case they are frequently denoted by x 1 , x 2 , . . . , x n , and we write f(x 1 , . . . , x n ) , f ( x ) or simply f to denote an unspecified polynomial.
+> In general, one can use n variables, in which case they are frequently denoted by x 1, x 2,..., x n, and we write f(x 1,..., x n), f (x) or simply f to denote an unspecified polynomial.
 
 ### D2. zero
 
@@ -145,18 +145,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The set of common zeros of a system of polynomial equations in any number of variables is called an algebraic set .
+> The set of common zeros of a system of polynomial equations in any number of variables is called an algebraic set.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.386 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} -x +
-$$
+```
 
 - **原始转写:** `x3-x +`
 - **英文上下文:** such as x3-x + 4, but we can use two or three vari-
@@ -205,10 +207,10 @@ $$
 ### F6. mathematical-expression · PDF p.386 · `high`
 
 $$
-f(x_{1}, . . . , x_{n}),
+f(x_{1},..., x_{n}),
 $$
 
-- **原始转写:** `f(x1, . . . , xn),`
+- **原始转写:** `f(x1,..., xn),`
 - **英文上下文:** (which has degree 10 in three variables). In general, one can use n variables, in which case they are frequently and work with it. This equation is also something a f (x) or simply f to denote an unspecified polynomial.
 - **转写说明:** clean mathematical typography
 
@@ -224,9 +226,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.386 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y -mx -b =
-$$
+```
 
 - **原始转写:** `y -mx -b =`
 - **英文上下文:** for the line L and the circle C: as y -mx -b = 0 and
@@ -234,9 +238,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.386 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} -r^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2-r2=`
 - **英文上下文:** x2+ y2-r2= 0. We can then describe L and C as zero

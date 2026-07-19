@@ -18,8 +18,7 @@ summary_en: Within “The Language and Grammar of Mathematics,” this section d
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- binary opera-
-- tions
+- binary operations
 - commutative
 - associative
 - inclusive
@@ -51,8 +50,7 @@ keywords:
 - I.2 §2.4
 - 数学的语言与语法
 - The Language and Grammar of Mathematics
-- binary opera-
-- tions
+- binary operations
 - commutative
 - associative
 - inclusive
@@ -150,7 +148,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Binary Operations：complete mathematical theory card
+# Binary Operations: complete mathematical theory card
 
 > 中文: **Binary Operations**
 
@@ -171,19 +169,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** commutative
 - **Evidence:** PDF p.35-36; confidence `medium`
 
-The operation ∗ is said to be commutative if x ∗ y is always equal to y ∗ x , and associative if x ∗ (y ∗ z) is always equal to (x ∗ y) ∗ z .
+The operation ∗ is said to be commutative if x ∗ y is always equal to y ∗ x, and associative if x ∗ (y ∗ z) is always equal to (x ∗ y) ∗ z.
 
 ### D2. identity
 
 - **Chinese term:** identity
 - **Evidence:** PDF p.35-36; confidence `high`
 
-An element e of A is called an identity for ∗ if e ∗ x = x ∗ e = x for every element x of A .
+An element e of A is called an identity for ∗ if e ∗ x = x ∗ e = x for every element x of A.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.36 · `high`
 
@@ -217,9 +215,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.36 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -(5 -3) =
-$$
+```
 
 - **Source transcription:** `-(5 -3) =`
 - **Context:** power” are neither (for instance, 9 -(5 -3) = 7 while
@@ -227,9 +227,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.36 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (9-5)-3 =
-$$
+```
 
 - **Source transcription:** `(9-5)-3 =`
 - **Context:** (9-5)-3 = 1). These last two operations raise another
@@ -237,9 +239,11 @@ $$
 
 ### F6. definition · PDF p.36 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 e\ast x =
-$$
+```
 
 - **Source transcription:** `e∗x =`
 - **Context:** An element e of A is called an identity for ∗if e∗x =
@@ -270,11 +274,11 @@ $$
 
 ### T1. Formula / identity · PDF p.35-36 · `medium`
 
-An element e of A is called an identity for ∗ if e ∗ x = x ∗ e = x for every element x of A .
+An element e of A is called an identity for ∗ if e ∗ x = x ∗ e = x for every element x of A.
 
 ### T2. Formula / identity · PDF p.35-36 · `medium`
 
-Finally, if ∗ has an identity e and x belongs to A , then an inverse for x is an element y such that x ∗ y = y ∗ x = e .
+Finally, if ∗ has an identity e and x belongs to A, then an inverse for x is an element y such that x ∗ y = y ∗ x = e.
 
 
 ## Mathematical concept inventory

@@ -160,7 +160,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Extrapolating from these two examples, a general “quantum symmetry” means an algebra H equipped with further structure Δ that allows one to form a tensor product V ⊗ W of any two representations V , W of the algebra in an associative manner.
+> Extrapolating from these two examples, a general “quantum symmetry” means an algebra H equipped with further structure Δ that allows one to form a tensor product V ⊗ W of any two representations V, W of the algebra in an associative manner.
 
 ### D2. Definition 2
 
@@ -171,12 +171,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This happens for a large class of examples, denoted by U q ( g ) and associated with all complex simple Lie algebras.
+> This happens for a large class of examples, denoted by U q (g) and associated with all complex simple Lie algebras.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.297 · `high`
 

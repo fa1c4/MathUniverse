@@ -144,7 +144,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Hilbert’s Program：complete mathematical theory card
+# Hilbert’s Program: complete mathematical theory card
 
 > 中文: **Hilbert’s Program**
 
@@ -179,7 +179,7 @@ The main goal was to establish, by means of syntactic consistency proofs, the lo
 - **Chinese term:** metamathematics
 - **Evidence:** PDF p.174-176; confidence `medium`
 
-Axiomatics, logic, and formalization made it possible to study mathematical theories from a purely mathematical standpoint (hence the name metamathematics ), and Hilbert hoped to establish the consistency of the theories by employing very weak means.
+Axiomatics, logic, and formalization made it possible to study mathematical theories from a purely mathematical standpoint (hence the name metamathematics), and Hilbert hoped to establish the consistency of the theories by employing very weak means.
 
 ### D4. logic
 

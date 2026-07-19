@@ -18,8 +18,7 @@ summary_en: Within “The General Goals of Mathematical Research,” this sectio
   Logic & Set Theory and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- mathe-
-- matical statements
+- mathematical statements
 - subgoals
 - lemmas
 - theorem
@@ -58,8 +57,7 @@ keywords:
 - I.4 §10
 - 数学研究的一般目标
 - The General Goals of Mathematical Research
-- mathe-
-- matical statements
+- mathematical statements
 - subgoals
 - lemmas
 - theorem
@@ -249,7 +247,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# What Do You Find in a Mathematical Paper?：complete mathematical theory card
+# What Do You Find in a Mathematical Paper?: complete mathematical theory card
 
 > 中文: **What Do You Find in a Mathematical Paper?**
 
@@ -284,7 +282,7 @@ One cannot always draw sharp distinctions between these kinds of statements, but
 - **Chinese term:** 证明
 - **Evidence:** PDF p.96-100; confidence `medium`
 
-A mathematical statement is established by means of a proof .
+A mathematical statement is established by means of a proof.
 
 ### D4. formalized
 
@@ -298,7 +296,7 @@ It took until the late nineteenth and early twentieth centuries for this phenome
 - **Chinese term:** matical statements
 - **Evidence:** PDF p.96-100; confidence `medium`
 
-From a logician’s point of view a proof is a sequence of mathematical statements, each written in a formal language, with the following properties: the first few statements are the initial assumptions, or premises ; each remaining statement in the sequence follows from earlier ones by means of logical rules that are so simple that the deductions are clearly valid (for instance rules such as “if P ∧ Q is true then P is true,” where “ ∧ ” is the logical symbol for “and”); and the final statement in the sequence is the statement that is to be proved.
+From a logician’s point of view a proof is a sequence of mathematical statements, each written in a formal language, with the following properties: the first few statements are the initial assumptions, or premises; each remaining statement in the sequence follows from earlier ones by means of logical rules that are so simple that the deductions are clearly valid (for instance rules such as “if P ∧ Q is true then P is true,” where “ ∧ ” is the logical symbol for “and”); and the final statement in the sequence is the statement that is to be proved.
 
 ### D6. palindromic
 
@@ -312,7 +310,7 @@ A number is called palindromic if its representation in base 10 is a palindrome:
 - **Chinese term:** reverse
 - **Evidence:** PDF p.96-100; confidence `medium`
 
-Suppose that, given an integer n , we define r(n) to be the reverse of n —that is, the number obtained if you write n in binary and then reverse its digits.
+Suppose that, given an integer n, we define r(n) to be the reverse of n —that is, the number obtained if you write n in binary and then reverse its digits.
 
 ### D8. palindromic
 
@@ -324,7 +322,7 @@ Does this mean that nobody would be interested in a proof that there were infini
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.96 · `medium`
 
@@ -348,9 +346,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.97 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = 2x^{3}-3x^{2}-6x+
-$$
+```
 
 - **Source transcription:** `f(x) = 2x3-3x2-6x+`
 - **Context:** f(x) = 2x3-3x2-6x+1 takes its smallest value. If you
@@ -387,11 +387,11 @@ Here is a quick example of a statement that one might choose to call a propositi
 
 ### T5. Theory statement · PDF p.96-100 · `high`
 
-The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z .
+The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z.
 
 ### T6. Theory statement · PDF p.96-100 · `high`
 
-One often describes this law informally by saying that “brackets do not matter.” However, while it shows that we can write x ∗ y ∗ z without fear of ambiguity, it does not show quite so obviously that we can write a ∗ b ∗ c ∗ d ∗ e , for example.
+One often describes this law informally by saying that “brackets do not matter.” However, while it shows that we can write x ∗ y ∗ z without fear of ambiguity, it does not show quite so obviously that we can write a ∗ b ∗ c ∗ d ∗ e, for example.
 
 ### T7. Theory statement · PDF p.96-100 · `high`
 
@@ -498,7 +498,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `section-core-axiom-2-4-binary-operations-6c87fa7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 96
-> choose to call a proposition. The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z . One often describes this law informally
+> choose to call a proposition. The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z. One often describes this law informally
 
 ### R3. The Degree of an Algebraic Number (IV.1 §14)
 

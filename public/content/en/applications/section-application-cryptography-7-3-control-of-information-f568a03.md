@@ -29,8 +29,7 @@ objects:
 - The Code Book
 - Advances in Cryptology—
 - CRYPTO 2001
-- Split Knowledge Generation of RSA Parame-
-- ters. Cryptography and Coding
+- Split Knowledge Generation of RSA Parameters. Cryptography and Coding
 - Journal of
 - Cryptology
 - The Design of Rijndael
@@ -68,8 +67,7 @@ keywords:
 - The Code Book
 - Advances in Cryptology—
 - CRYPTO 2001
-- Split Knowledge Generation of RSA Parame-
-- ters. Cryptography and Coding
+- Split Knowledge Generation of RSA Parameters. Cryptography and Coding
 - Journal of
 - Cryptology
 - The Design of Rijndael
@@ -136,7 +134,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Control of Information：complete mathematical theory card
+# Control of Information: complete mathematical theory card
 
 > 中文: **Control of Information**
 

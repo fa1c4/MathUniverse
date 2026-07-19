@@ -18,13 +18,11 @@ summary_en: Within “Extremal and Probabilistic Combinatorics,” this section 
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- set sys-
-- tems
+- set systems
 - intersecting family
 - sumset
-- com-
+- compression
 - Cauchy-Davenport theorem
-- pression
 key_ideas: []
 questions:
 - How many objects are there?
@@ -48,13 +46,11 @@ keywords:
 - IV.19 §2.3
 - 极值与概率组合
 - Extremal and Probabilistic Combinatorics
-- set sys-
-- tems
+- set systems
 - intersecting family
 - sumset
-- com-
+- compression
 - Cauchy-Davenport theorem
-- pression
 source_synopsis_en: ''
 outline: []
 parent: section-field-extremal-combinatorics-2-extremal-combinatorics-642f5b2
@@ -121,7 +117,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Extremal Theory of Set Systems：complete mathematical theory card
+# Extremal Theory of Set Systems: complete mathematical theory card
 
 > 中文: **Extremal Theory of Set Systems**
 
@@ -142,21 +138,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** intersecting family
 - **Evidence:** PDF p.591-592; confidence `high`
 
-(To see this, compare a sum that used to involve x i with the corresponding sum that does not involve - x i , and vice versa.) But now, if A is a proper subset of B , then some x i belongs to B and not to A , so ∑ ∑ x i - x i ⩾ x i ⩾ 1 . i ∈ B i ∈ A Therefore, the total number of subset sums you can find with any two differing by less than 1 is at most n , by Sperner’s theorem. ⌊ n/ 2 ⌋ A set system is called an intersecting family if any two sets in the system intersect.
+(To see this, compare a sum that used to involve x i with the corresponding sum that does not involve - x i, and vice versa.) But now, if A is a proper subset of B, then some x i belongs to B and not to A, so ∑ ∑ x i - x i ⩾ x i ⩾ 1. i ∈ B i ∈ A Therefore, the total number of subset sums you can find with any two differing by less than 1 is at most n, by Sperner’s theorem. ⌊ n/ 2 ⌋ A set system is called an intersecting family if any two sets in the system intersect.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.591 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **Source transcription:** `{1, 2, . . . , n}`
-- **Context:** of all subsets of the set {1, 2, . . . , n} of size at most
+- **Source transcription:** `{1, 2,..., n}`
+- **Context:** of all subsets of the set {1, 2,..., n} of size at most
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.591 · `medium`
@@ -192,18 +188,20 @@ $$
 ### F5. mathematical-expression · PDF p.592 · `medium`
 
 $$
-{1, 2, . . . , 2k -1}
+{1, 2,..., 2k -1}
 $$
 
-- **Source transcription:** `{1, 2, . . . , 2k -1}`
-- **Context:** of all subsets of {1, 2, . . . , 2k -1}, which is clearly an
+- **Source transcription:** `{1, 2,..., 2k -1}`
+- **Context:** of all subsets of {1, 2,..., 2k -1}, which is clearly an
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F6. mathematical-expression · PDF p.592 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n -2k +
-$$
+```
 
 - **Source transcription:** `n -2k +`
 - **Context:** largest element is i. There are n -2k + 1 such families,
@@ -226,7 +224,7 @@ $$
 $$
 
 - **Source transcription:** `⌊n/2⌋`
-- **Context:** n , by Sperner’s theorem. 2.4 A set system is called an intersecting family if any two
+- **Context:** n, by Sperner’s theorem. 2.4 A set system is called an intersecting family if any two
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F9. inequality · PDF p.592 · `high`
@@ -251,9 +249,11 @@ $$
 
 ### F11. definition · PDF p.592 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {a + b : a \in
-$$
+```
 
 - **Source transcription:** `{a + b : a ∈`
 - **Context:** then the sumset A + B is defined to be {a + b : a ∈
@@ -261,22 +261,24 @@ $$
 
 ### F12. mathematical-expression · PDF p.592 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A, b \in B}
-$$
+```
 
 - **Source transcription:** `A, b ∈B}`
-- **Context:** , Therefore, the family itself has size at most (k/n)
+- **Context:**, Therefore, the family itself has size at most (k/n)
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F13. equation-or-identity · PDF p.592 · `high`
 
 $$
-A = {1, 3} and B = {5, 6, 12},
+A = {1, 3} \text{and} B = {5, 6, 12},
 $$
 
 - **Source transcription:** `A = {1, 3} and B = {5, 6, 12},`
-- **Context:** , Therefore, the family itself has size at most (k/n)
+- **Context:**, Therefore, the family itself has size at most (k/n)
 - **Transcription note:** clean mathematical typography
 
 ### F14. equation-or-identity · PDF p.592 · `high`
@@ -301,9 +303,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.592 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A|+|B|-
-$$
+```
 
 - **Source transcription:** `|A|+|B|-`
 - **Context:** is at least the minimum of p and |A|+|B|-1. (Equality
@@ -314,7 +318,7 @@ $$
 
 ### T1. Theorem · PDF p.591-592 · `high`
 
-(To see this, compare a sum that used to involve x i with the corresponding sum that does not involve - x i , and vice versa.) But now, if A is a proper subset of B , then some x i belongs to B and not to A , so ∑ ∑ x i - x i ⩾ x i ⩾ 1 . i ∈ B i ∈ A Therefore, the total number of subset sums you can find with any two differing by less than 1 is at most n , by Sperner’s theorem. ⌊ n/ 2 ⌋ A set system is called an intersecting family if any two sets in the system intersect.
+(To see this, compare a sum that used to involve x i with the corresponding sum that does not involve - x i, and vice versa.) But now, if A is a proper subset of B, then some x i belongs to B and not to A, so ∑ ∑ x i - x i ⩾ x i ⩾ 1. i ∈ B i ∈ A Therefore, the total number of subset sums you can find with any two differing by less than 1 is at most n, by Sperner’s theorem. ⌊ n/ 2 ⌋ A set system is called an intersecting family if any two sets in the system intersect.
 
 ### T2. Conjecture · PDF p.591-592 · `high`
 

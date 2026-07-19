@@ -189,12 +189,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Another important parameter of a d -regular graph G is the largest absolute value of any eigenvalue apart from λ 1 ; this parameter is denoted by λ(G) .
+> Another important parameter of a d -regular graph G is the largest absolute value of any eigenvalue apart from λ 1; this parameter is denoted by λ(G).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.221 · `medium`
 
@@ -228,9 +228,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.221 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A| |B|
-$$
+```
 
 - **原始转写:** `|A| |B|`
 - **英文上下文:** \int by at most λ(G) fraction of d, then between any two reasonably large sets A and B we get roughly the number of edges that
@@ -259,7 +261,7 @@ $$
 ### F7. inequality · PDF p.221 · `high`
 
 $$
-\lambda (G) \le 2 d -1 + h(n), where h(n)
+\lambda (G) \le 2 d -1 + h(n), \text{where} h(n)
 $$
 
 - **原始转写:** `λ(G) ⩽2d -1 + h(n), where h(n)`
@@ -323,19 +325,19 @@ $$
 
 **中文导读：** 这是“Expanders and Eigenvalues”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More precisely, it can be shown that c lies between ∫ 2 (d - λ 2 ) and 2 d(d - λ 2 ) .
+> More precisely, it can be shown that c lies between ∫ 2 (d - λ 2) and 2 d(d - λ 2).
 
 ### T2. 理论陈述 · PDF p.221 · `medium`
 
 **中文导读：** 这是“Expanders and Eigenvalues”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If G were random, a small calculation shows that we would expect the number E(A, B) of edges from A to B to be about d | A | | B | /n .
+> If G were random, a small calculation shows that we would expect the number E(A, B) of edges from A to B to be about d | A | | B | /n.
 
 ### T3. 理论陈述 · PDF p.221 · `medium`
 
 **中文导读：** 这是“Expanders and Eigenvalues”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that, for any two disjoint sets in any d -regular graph G , E(A, B) will differ from this expected amount ∫ by at most λ(G) | A | | B | .
+> It can be shown that, for any two disjoint sets in any d -regular graph G, E(A, B) will differ from this expected amount ∫ by at most λ(G) | A | | B |.
 
 ### T4. 理论陈述 · PDF p.221 · `medium`
 

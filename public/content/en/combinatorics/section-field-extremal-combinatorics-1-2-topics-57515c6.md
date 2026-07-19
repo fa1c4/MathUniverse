@@ -119,7 +119,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Topics：complete mathematical theory card
+# Topics: complete mathematical theory card
 
 > 中文: **Topics**
 

@@ -164,7 +164,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We define the domain of attraction , denoted A(z) , to be the set of all complex numbers z 0 such that the resulting sequence does indeed converge to z .
+> We define the domain of attraction, denoted A(z), to be the set of all complex numbers z 0 such that the resulting sequence does indeed converge to z.
 
 ### D2. Definition 2
 
@@ -175,12 +175,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Note that if a 0 is close to √ c , then c/a 0 is also close, √ c lies between them, and a 1 = 1 2 (a 0 + c/a 0 ) is their arithmetic mean.
+> Note that if a 0 is close to √ c, then c/a 0 is also close, √ c lies between them, and a 1 = 1 2 (a 0 + c/a 0) is their arithmetic mean.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.132 · `high`
 
@@ -214,9 +214,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.132 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} -2x -5 =
-$$
+```
 
 - **原始转写:** `x3-2x -5 =`
 - **英文上下文:** erence to the example x3-2x -5 = 0. His explanation
@@ -244,9 +246,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.132 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p^{3} + 6p^{2} + 10p -1 =
-$$
+```
 
 - **原始转写:** `p3+ 6p2+ 10p -1 =`
 - **英文上下文:** be p3+ 6p2+ 10p -1 = 0. Because x is close to 2, p is
@@ -274,9 +278,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.133 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y -f(a) =
-$$
+```
 
 - **原始转写:** `y -f(a) =`
 - **英文上下文:** point of x-coordinate a has the equation y -f(a) =
@@ -285,7 +291,7 @@ $$
 ### F11. mathematical-expression · PDF p.133 · `high`
 
 $$
-f^{′}(a)(x -a)
+f^{\\text{prime}}(a)(x -a)
 $$
 
 - **原始转写:** `f′(a)(x -a)`
@@ -295,7 +301,7 @@ $$
 ### F12. mathematical-expression · PDF p.133 · `high`
 
 $$
-a -f (a)/f^{′}(a)
+a -f (a)/f^{\\text{prime}}(a)
 $$
 
 - **原始转写:** `a -f (a)/f′(a)`
@@ -315,7 +321,7 @@ $$
 ### F14. recurrence · PDF p.133 · `high`
 
 $$
-a_{n + 1} = a_{n} -ff(a_{′}(a\frac{n}{n})).
+a_{n + 1} = a_{n} -ff(a_{\\text{prime}}(a\frac{n}{n})).
 $$
 
 - **原始转写:** `an+1 = an -ff(a′(ann)).`
@@ -324,9 +330,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.133 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) =
-$$
+```
 
 - **原始转写:** `f (x) =`
 - **英文上下文:** As an example, let us consider the function f (x) =
@@ -344,9 +352,11 @@ $$
 
 ### F17. recurrence · PDF p.133 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{n + 1} =
-$$
+```
 
 - **原始转写:** `an+1 =`
 - **英文上下文:** the recurrence formula an+1 =
@@ -411,13 +421,13 @@ $$
 
 **中文导读：** 这是“The Newton-Raphson Method: Recurrence Formulas”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One starts with an initial approximation a 0 = a and then defines successive approximations using the recurrence formula a n + 1 = a n - f(a n ) f ′ (a n ) .
+> One starts with an initial approximation a 0 = a and then defines successive approximations using the recurrence formula a n + 1 = a n - f(a n) f ′ (a n).
 
 ### T4. 公式性陈述 · PDF p.132-133 · `medium`
 
 **中文导读：** 这是“The Newton-Raphson Method: Recurrence Formulas”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here, Newton’s method provides a sequence of approximations of the square root √ c of c , given by 2 (a n + c/a n ) (which the recurrence formula a n + 1 = we obtain by substituting x 2 + c for f in the general formula above).
+> Here, Newton’s method provides a sequence of approximations of the square root √ c of c, given by 2 (a n + c/a n) (which the recurrence formula a n + 1 = we obtain by substituting x 2 + c for f in the general formula above).
 
 
 ## 数学概念清单

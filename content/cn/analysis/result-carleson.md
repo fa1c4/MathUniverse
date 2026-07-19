@@ -286,7 +286,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The next major advance, due to dirichlet [VI.36], was a formula for the N th partial sum S N f(θ) , which is defined to be N ∑ a n e i nθ .
+> The next major advance, due to dirichlet [VI.36], was a formula for the N th partial sum S N f(θ), which is defined to be N ∑ a n e i nθ.
 
 ### D2. Lebesgue
 
@@ -297,12 +297,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Finally, given any real number p ⩾ 1, the Lebesgue space L p [ 0 , 2 π] consists of all measurable functions f on [ 0 , 2 π] that are not too big, in the sense that 2 π | f(θ) | p d θ is finite.
+> Finally, given any real number p ⩾ 1, the Lebesgue space L p [0, 2 π] consists of all measurable functions f on [0, 2 π] that are not too big, in the sense that 2 π | f(θ) | p d θ is finite.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.709 · `medium`
 
@@ -356,9 +356,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.709 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta \in (0, 2\pi ]
-$$
+```
 
 - **原始转写:** `θ ∈(0, 2π]`
 - **英文上下文:** θ ∈(0, 2π], then the integral of F is infinite.
@@ -407,7 +409,7 @@ $$
 ### F11. inequality · PDF p.709 · `high`
 
 $$
-|_{n =-\infty}a_{n}|^{2} < \infty .
+|_{n =-\infty}a_{n}|^{2} < \infty.
 $$
 
 - **原始转写:** `n=-∞|an|2< ∞.`
@@ -426,9 +428,11 @@ $$
 
 ### F13. inequality · PDF p.709 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-\infty < n < \infty
-$$
+```
 
 - **原始转写:** `(-∞< n < ∞`
 - **英文上下文:** (-∞< n < ∞) satisfying (4) arises as the sequence of
@@ -456,9 +460,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.709 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(\theta )|^{2}d\theta =
-$$
+```
 
 - **原始转写:** `|f(θ)|2dθ =`
 - **英文上下文:** ∞ \sum |an|2. 2π
@@ -516,9 +522,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.710 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Y_{n} = (X_{1} + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `Yn = (X1 + · · · +`
 - **英文上下文:** the Xi are independent.) Therefore, Yn = (X1 + · · · +
@@ -526,9 +534,11 @@ $$
 
 ### F23. limit · PDF p.710 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{n})/\sqrt{}n
-$$
+```
 
 - **原始转写:** `Xn)/√n`
 - **英文上下文:** Xn)/√n has mean 0 and variance 1. The central limit
@@ -546,9 +556,11 @@ $$
 
 ### F25. probability · PDF p.710 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (S_{N \to \infty N} f (\theta )/
-$$
+```
 
 - **原始转写:** `N→∞(SNf (θ)/`
 - **英文上下文:** \int distributions [III.71 §5]. log N) = 0 almost everywhere when f is in L2[0, 2π], withstood all attempts at improve-
@@ -556,9 +568,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.710 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |S_{N} f(\theta )|
-$$
+```
 
 - **原始转写:** `|SNf(θ)|`
 - **英文上下文:** A finite group G is said to be simple if its only normal subgroups are the identity subgroup and G itself. To C(f)(θ) = sup N⩾1
@@ -606,9 +620,11 @@ $$
 
 ### F31. inequality · PDF p.710 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = H_{r} <
-$$
+```
 
 - **原始转写:** `= Hr <`
 - **英文上下文:** and so on. This gives a sequence of subgroups 1 = Hr <
@@ -637,11 +653,11 @@ $$
 ### F34. mathematical-expression · PDF p.710 · `high`
 
 $$
-G_{0}, G_{1}, . . . , G_{r - 1}
+G_{0}, G_{1},..., G_{r - 1}
 $$
 
-- **原始转写:** `G0, G1, . . . , Gr-1`
-- **英文上下文:** collection G0, G1, . . . , Gr-1 of simple groups (although
+- **原始转写:** `G0, G1,..., Gr-1`
+- **英文上下文:** collection G0, G1,..., Gr-1 of simple groups (although
 - **转写说明:** clean mathematical typography
 
 
@@ -651,19 +667,19 @@ $$
 
 **中文导读：** 这是“卡尔松定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Carleson’s Theorem Charles Fefferman Carleson’s theorem asserts that the fourier series [III.27] of a function f in L 2 [ 0 , 2 π] converges almost everywhere.
+> Carleson’s Theorem Charles Fefferman Carleson’s theorem asserts that the fourier series [III.27] of a function f in L 2 [0, 2 π] converges almost everywhere.
 
 ### T2. 公式性陈述 · PDF p.709-710 · `medium`
 
 **中文导读：** 这是“卡尔松定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Fourier obtained the formula for the coefficients a n , and proved that (1) holds in interesting special cases.
+> Fourier obtained the formula for the coefficients a n, and proved that (1) holds in interesting special cases.
 
 ### T3. 公式性陈述 · PDF p.709-710 · `medium`
 
 **中文导读：** 这是“卡尔松定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The next major advance, due to dirichlet [VI.36], was a formula for the N th partial sum S N f(θ) , which is defined to be N ∑ a n e i nθ .
+> The next major advance, due to dirichlet [VI.36], was a formula for the N th partial sum S N f(θ), which is defined to be N ∑ a n e i nθ.
 
 ### T4. 公式性陈述 · PDF p.709-710 · `medium`
 
@@ -675,7 +691,7 @@ $$
 
 **中文导读：** 这是“卡尔松定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More- (3) over, the size of a function f and its Fourier coefficients a n are related by the Plancherel formula : 2 π ∞ ∑ | f(θ) | 2 d θ = | a n | 2 .
+> More- (3) over, the size of a function f and its Fourier coefficients a n are related by the Plancherel formula : 2 π ∞ ∑ | f(θ) | 2 d θ = | a n | 2.
 
 ### T6. 公式性陈述 · PDF p.709-710 · `medium`
 
@@ -693,13 +709,13 @@ $$
 
 **中文导读：** 这是“卡尔松定理”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For several decades it looked as though Luzin’s conjecture might well be false. kolmogorov [VI.88] constructed a function f in L 1 [ 0 , 2 π] whose Fourier series converges nowhere.
+> For several decades it looked as though Luzin’s conjecture might well be false. kolmogorov [VI.88] constructed a function f in L 1 [0, 2 π] whose Fourier series converges nowhere.
 
 ### T9. 定理 · PDF p.709-710 · `high`
 
 **中文导读：** 这是“卡尔松定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Also, a theorem of Kolmogorov, Seliverstov, and Plessner, which asserted that ∫ lim N →∞ (S N f (θ)/ log N) = 0 almost everywhere when f is in L 2 [ 0 , 2 π] , withstood all attempts at improvement for over thirty years.
+> Also, a theorem of Kolmogorov, Seliverstov, and Plessner, which asserted that ∫ lim N →∞ (S N f (θ)/ log N) = 0 almost everywhere when f is in L 2 [0, 2 π], withstood all attempts at improvement for over thirty years.
 
 ### T10. 猜想 · PDF p.709-710 · `high`
 

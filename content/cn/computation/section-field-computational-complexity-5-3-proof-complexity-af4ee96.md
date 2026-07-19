@@ -243,18 +243,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A ( propositional ) proof system is a polynomial-time Turing machine M with the property that T is a tautology if and only if there exists a (“ proof ”) π such that M(π, T) = 1.
+> A (propositional) proof system is a polynomial-time Turing machine M with the property that T is a tautology if and only if there exists a (“ proof ”) π such that M(π, T) = 1.
 
 ### D3. Definition 3
 
 - **英文术语:** Definition 3
 - **证据位置:** PDF p.614-618; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：π is a list of all binary strings of length n , and for each such string σ we have T(σ) = 1。
+**中文结构化表述：** 的充要条件为：π is a list of all binary strings of length n, and for each such string σ we have T(σ) = 1。
 
 **原文严谨表述：**
 
-> A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n , and for each such string σ we have T(σ) = 1.
+> A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n, and for each such string σ we have T(σ) = 1.
 
 ### D4. tautology
 
@@ -276,7 +276,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It follows quite easily from the NP-completeness of SAT , the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
+> It follows quite easily from the NP-completeness of SAT, the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
 
 ### D6. 证明系统
 
@@ -287,7 +287,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There exists a proof system M such that L M is polynomial if and only if NP = co NP .
+> There exists a proof system M such that L M is polynomial if and only if NP = co NP.
 
 ### D7. 证明
 
@@ -331,7 +331,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The most widely studied system is called resolution .
+> The most widely studied system is called resolution.
 
 ### D11. 证明系统
 
@@ -347,13 +347,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.615 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{ij} =
-$$
+```
 
 - **原始转写:** `xij =`
 - **英文上下文:** pret xij = 1 to mean that the ith pigeon is placed
@@ -362,7 +364,7 @@ $$
 ### F2. mathematical-expression · PDF p.615 · `high`
 
 $$
-i \ne i^{′}
+i \ne i^{\\text{prime}}
 $$
 
 - **原始转写:** `i ≠i′`
@@ -372,7 +374,7 @@ $$
 ### F3. equation-or-identity · PDF p.615 · `high`
 
 $$
-x_{ij} = x_{i ′ j} = 1.^{5}
+x_{ij} = x_{i \\text{prime} j} = 1.^{5}
 $$
 
 - **原始转写:** `xij = xi′j = 1.5`
@@ -392,7 +394,7 @@ $$
 ### F5. equation-or-identity · PDF p.615 · `high`
 
 $$
-M(\pi , T) = 1.^{7}
+M(\pi, T) = 1.^{7}
 $$
 
 - **原始转写:** `M(π, T) = 1.7`
@@ -401,9 +403,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.615 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\pi , T) =
-$$
+```
 
 - **原始转写:** `(π, T) =`
 - **英文上下文:** MTT(π, T) = 1 if and only if π is a list of all binary
@@ -431,9 +435,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.616 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M(\pi , T) =
-$$
+```
 
 - **原始转写:** `M(π, T) =`
 - **英文上下文:** that M(π, T) = 1. We then measure the efficiency of the
@@ -462,7 +468,7 @@ $$
 ### F12. mathematical-expression · PDF p.616 · `medium`
 
 $$
-(A ∨C), (B ∨\neg C)
+(A \lor C), (B \lor \neg C)
 $$
 
 - **原始转写:** `(A ∨C), (B ∨¬C)`
@@ -471,12 +477,14 @@ $$
 
 ### F13. mathematical-expression · PDF p.617 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L_{Frege} (PHP^{n + 1}
-$$
+```
 
 - **原始转写:** `LFrege(PHPn+1`
-- **英文上下文:** ciple can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that ) is polynomial in n. The major open n
+- **英文上下文:** ciple can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that) is polynomial in n. The major open n
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F14. mathematical-expression · PDF p.617 · `high`
@@ -486,13 +494,13 @@ g_{i i}f_{i}\equiv
 $$
 
 - **原始转写:** `igifi≡`
-- **英文上下文:** variables) that have no common root, then there exist polynomials g1, . . . , gn such that cient are such proofs? Can we always have proofs (i.e., gis) of length polynomial in the description of the fis?
+- **英文上下文:** variables) that have no common root, then there exist polynomials g1,..., gn such that cient are such proofs? Can we always have proofs (i.e., gis) of length polynomial in the description of the fis?
 - **转写说明:** clean mathematical typography
 
 ### F15. definition · PDF p.617 · `medium`
 
 $$
-(A ∨x), (B ∨\neg x)
+(A \lor x), (B \lor \neg x)
 $$
 
 - **原始转写:** `(A ∨x), (B ∨¬x)`
@@ -501,9 +509,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ) = 2^{\Omega (n)}
-$$
+```
 
 - **原始转写:** `) = 2Ω(n)`
 - **英文上下文:** pigeonhole principle is hard in the resolution system. Theorem. Lresolution(PHPn+1 n The proof of this result is related in an interest-
@@ -511,9 +521,11 @@ $$
 
 ### F17. inequality · PDF p.617 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{n} \ge
-$$
+```
 
 - **原始转写:** `n) ⩾`
 - **英文上下文:** we have the following theorem. Theorem. For every n and every m > n, LPC(PHPm 2n/2, over every field. 5.3.3
@@ -541,9 +553,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {f_{1} = xy +
-$$
+```
 
 - **原始转写:** `{f1 = xy +`
 - **英文上下文:** How would you prove that the system {f1 = xy +
@@ -551,9 +565,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1, f_{2} = 2yz -1, f_{3} = xz + 1, f_{4} = x + y + z -1}
-$$
+```
 
 - **原始转写:** `1, f2 = 2yz -1, f3 = xz + 1, f4 = x + y + z -1}`
 - **英文上下文:** polynomials without a common root.10 How would you prove that the system {f1 = xy + has no common root (over any field)? A quick way is to observe that zf1 -xf2 + yf3 -f4 ≡1. Clearly, a com-
@@ -602,7 +618,7 @@ $$
 
 **中文导读：** 这是“Proof Complexity”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The theorem in question is the well-known pigeonhole principle , which states that if you have more pigeons than holes then at least two pigeons will have to share a hole.
+> The theorem in question is the well-known pigeonhole principle, which states that if you have more pigeons than holes then at least two pigeons will have to share a hole.
 
 ### T3. 定理 · PDF p.614-618 · `high`
 
@@ -632,7 +648,7 @@ $$
 
 **中文导读：** 这是“Proof Complexity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As there are mn variables, the proof length is 2 mn , which is exponential in the size of the formula describing the assertion PHP m n . • A more sophisticated (“mechanical”) proof uses counting.
+> As there are mn variables, the proof length is 2 mn, which is exponential in the size of the formula describing the assertion PHP m n. • A more sophisticated (“mechanical”) proof uses counting.
 
 ### T8. 理论陈述 · PDF p.614-618 · `medium`
 
@@ -662,13 +678,13 @@ $$
 
 **中文导读：** 这是“Proof Complexity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n , and for each such string σ we have T(σ) = 1.
+> A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n, and for each such string σ we have T(σ) = 1.
 
 ### T13. 定理 · PDF p.614-618 · `high`
 
 **中文导读：** 这是“Proof Complexity”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here, efficiency of the verification procedure refers to its running time measured in terms of the total length of the alleged theorem and proof .
+> Here, efficiency of the verification procedure refers to its running time measured in terms of the total length of the alleged theorem and proof.
 
 ### T14. 定理 · PDF p.614-618 · `high`
 
@@ -698,7 +714,7 @@ $$
 
 **中文导读：** 这是“Proof Complexity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It follows quite easily from the NP-completeness of SAT , the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
+> It follows quite easily from the NP-completeness of SAT, the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
 
 ### T19. 公式性陈述 · PDF p.614-618 · `medium`
 
@@ -710,13 +726,13 @@ $$
 
 **中文导读：** 这是“Proof Complexity”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The counting-based proof of the pigeonhole principle can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that L Frege ( PHP n + 1 ) is polynomial in n .
+> The counting-based proof of the pigeonhole principle can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that L Frege (PHP n + 1) is polynomial in n.
 
 ### T21. 定理 · PDF p.614-618 · `high`
 
 **中文导读：** 这是“Proof Complexity”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Its importance stems from its use by most propositional (as well as first-order) automated theorem provers .
+> Its importance stems from its use by most propositional (as well as first-order) automated theorem provers.
 
 ### T22. 理论陈述 · PDF p.614-618 · `medium`
 
@@ -728,7 +744,7 @@ $$
 
 **中文导读：** 这是“Proof Complexity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> First, one puts such a formula into conjunctive normal form , or CNF: that is, one expresses it as the conjunction of a collection of clauses.
+> First, one puts such a formula into conjunctive normal form, or CNF: that is, one expresses it as the conjunction of a collection of clauses.
 
 ### T24. 定理 · PDF p.614-618 · `high`
 
@@ -740,7 +756,7 @@ $$
 
 **中文导读：** 这是“Proof Complexity”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It states that if f 1 , f 2 , . . . , f n are polynomials (with any number of variables) that have no common root, then there exist polynomials g 1 , . . . , g n such that i g i f i ≡ 1.
+> It states that if f 1, f 2,..., f n are polynomials (with any number of variables) that have no common root, then there exist polynomials g 1,..., g n such that i g i f i ≡ 1.
 
 ### T26. 定理 · PDF p.614-618 · `high`
 

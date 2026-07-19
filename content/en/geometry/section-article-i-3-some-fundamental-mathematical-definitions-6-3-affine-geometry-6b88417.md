@@ -105,7 +105,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Affine Geometry：complete mathematical theory card
+# Affine Geometry: complete mathematical theory card
 
 > 中文: **Affine Geometry**
 
@@ -126,7 +126,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.62-63; confidence `medium`
 
-These maps all leave the origin fixed, but if we want we can incorporate translations and consider a larger group that consists of all transformations of the form x ↦ T x + b , where b is a fixed vector and T is an invertible linear map.
+These maps all leave the origin fixed, but if we want we can incorporate translations and consider a larger group that consists of all transformations of the form x ↦ T x + b, where b is a fixed vector and T is an invertible linear map.
 
 ### D2. affine geometry
 

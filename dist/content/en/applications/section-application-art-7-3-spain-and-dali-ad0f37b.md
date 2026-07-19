@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Spain and Dalí：complete mathematical theory card
+# Spain and Dalí: complete mathematical theory card
 
 > 中文: **Spain and Dalí**
 

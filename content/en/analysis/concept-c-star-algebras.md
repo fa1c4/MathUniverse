@@ -17,8 +17,7 @@ summary_en: C*-Algebras is presented as a central concept associated with Analys
 intuition: ''
 objects:
 - algebra
-- Banach alge-
-- bra
+- Banach algebra
 - involution
 - identity
 - adjoint
@@ -46,8 +45,7 @@ keywords:
 - 分析
 - Analysis
 - algebra
-- Banach alge-
-- bra
+- Banach algebra
 - involution
 - identity
 - adjoint
@@ -194,7 +192,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# C*-Algebras：complete mathematical theory card
+# C*-Algebras: complete mathematical theory card
 
 > 中文: **C* 代数**
 
@@ -215,26 +213,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 代数
 - **Evidence:** PDF p.195; confidence `high`
 
-However, sometimes one can: a vector space with a multiplicative structure is called an algebra , and if the vector space is also a Banach space, and if the multiplication has the property that ∥ xy ∥ ⩽ ∥ x ∥∥ y ∥ for any two elements x and y , then it is called a Banach algebra .
+However, sometimes one can: a vector space with a multiplicative structure is called an algebra, and if the vector space is also a Banach space, and if the multiplication has the property that ∥ xy ∥ ⩽ ∥ x ∥∥ y ∥ for any two elements x and y, then it is called a Banach algebra.
 
 ### D2. involution
 
 - **Chinese term:** involution
 - **Evidence:** PDF p.195; confidence `medium`
 
-A more appropriate name might have been Gelfand algebras.) A C ∗ -algebra is a Banach algebra with an involution , which means a function that associates with each element x another element x ∗ in such a way that x ∗∗ = x , ∥ x ∗ ∥= ∥ x ∥ , (x + y) ∗ = x ∗ + y ∗ , and (xy) ∗ = y ∗ x ∗ for any elements x and y ; this involution is required to satisfy the C ∗ - identity ∥ xx ∗ ∥= ∥ x ∥ 2 .
+A more appropriate name might have been Gelfand algebras.) A C ∗ -algebra is a Banach algebra with an involution, which means a function that associates with each element x another element x ∗ in such a way that x ∗∗ = x, ∥ x ∗ ∥= ∥ x ∥, (x + y) ∗ = x ∗ + y ∗, and (xy) ∗ = y ∗ x ∗ for any elements x and y; this involution is required to satisfy the C ∗ - identity ∥ xx ∗ ∥= ∥ x ∥ 2.
 
 ### D3. involution
 
 - **Chinese term:** involution
 - **Evidence:** PDF p.195; confidence `high`
 
-The norm of T is defined to be the smallest constant M such that ∥ Tx ∥ ⩽ M ∥ x ∥ for every x ∈ H , and the involution takes T to its adjoint .
+The norm of T is defined to be the smallest constant M such that ∥ Tx ∥ ⩽ M ∥ x ∥ for every x ∈ H, and the involution takes T to its adjoint.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.195 · `high`
 
@@ -259,7 +257,7 @@ $$
 ### F3. equation-or-identity · PDF p.195 · `high`
 
 $$
-∥x^{\ast}∥= ∥x∥, (x + y)^{\ast} = x^{\ast} + y^{\ast} , and (xy)^{\ast} = y^{\ast} x^{\ast}
+∥x^{\ast}∥= ∥x∥, (x + y)^{\ast} = x^{\ast} + y^{\ast}, \text{and} (xy)^{\ast} = y^{\ast} x^{\ast}
 $$
 
 - **Source transcription:** `∥x∗∥= ∥x∥, (x + y)∗= x∗+ y∗, and (xy)∗= y∗x∗`
@@ -299,7 +297,7 @@ $$
 ### F7. equation-or-identity · PDF p.195 · `high`
 
 $$
-⟨x, Ty⟩= ⟨T^{\ast} x, y⟩
+\langle x, Ty\rangle = \langle T^{\ast} x, y\rangle
 $$
 
 - **Source transcription:** `⟨x, Ty⟩= ⟨T∗x, y⟩`
@@ -311,15 +309,15 @@ $$
 
 ### T1. Formula / identity · PDF p.195 · `medium`
 
-A more appropriate name might have been Gelfand algebras.) A C ∗ -algebra is a Banach algebra with an involution , which means a function that associates with each element x another element x ∗ in such a way that x ∗∗ = x , ∥ x ∗ ∥= ∥ x ∥ , (x + y) ∗ = x ∗ + y ∗ , and (xy) ∗ = y ∗ x ∗ for any elements x and y ; this involution is required to satisfy the C ∗ - identity ∥ xx ∗ ∥= ∥ x ∥ 2 .
+A more appropriate name might have been Gelfand algebras.) A C ∗ -algebra is a Banach algebra with an involution, which means a function that associates with each element x another element x ∗ in such a way that x ∗∗ = x, ∥ x ∗ ∥= ∥ x ∥, (x + y) ∗ = x ∗ + y ∗, and (xy) ∗ = y ∗ x ∗ for any elements x and y; this involution is required to satisfy the C ∗ - identity ∥ xx ∗ ∥= ∥ x ∥ 2.
 
 ### T2. Theory statement · PDF p.195 · `medium`
 
-(It can be shown that there is exactly one map with this property.) If H is finite dimensional, then T can be thought of as an n × n matrix for some n , and T ∗ is then the complex conjugate of the transpose of T .
+(It can be shown that there is exactly one map with this property.) If H is finite dimensional, then T can be thought of as an n × n matrix for some n, and T ∗ is then the complex conjugate of the transpose of T.
 
 ### T3. Theorem · PDF p.195 · `high`
 
-A fundamental theorem of Gelfand and Naimark states that every C ∗ -algebra can be represented as a subalgebra of B(H) for some Hilbert space H .
+A fundamental theorem of Gelfand and Naimark states that every C ∗ -algebra can be represented as a subalgebra of B(H) for some Hilbert space H.
 
 
 ## Mathematical concept inventory
@@ -347,7 +345,7 @@ A fundamental theorem of Gelfand and Naimark states that every C ∗ -algebra ca
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 195
-> of a C ∗ -algebra is the algebra B(H) of all continuous linear maps T defined on a hilbert space [III.37] H . The norm of T is defined to be the smallest constant
+> of a C ∗ -algebra is the algebra B(H) of all continuous linear maps T defined on a hilbert space [III.37] H. The norm of T is defined to be the smallest constant
 
 ### R3. Metric Spaces (III.56)
 

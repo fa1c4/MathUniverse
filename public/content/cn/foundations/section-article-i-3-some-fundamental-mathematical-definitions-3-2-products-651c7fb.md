@@ -131,7 +131,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.46 · `high`
 
@@ -216,7 +216,7 @@ $$
 ### F9. equation-or-identity · PDF p.47 · `high`
 
 $$
-(T^{i}, R^{j})(T^{i ′} , R^{j ′} ) = (T^{i + ( - 1 ) j i ′} , R^{j + j ′} ).
+(T^{i}, R^{j})(T^{i \\text{prime} }, R^{j \\text{prime} } ) = (T^{i + ( - 1 ) j i \\text{prime} }, R^{j + j \\text{prime} } ).
 $$
 
 - **原始转写:** `(Ti, Rj)(Ti′, Rj′) = (Ti+(-1)ji′, Rj+j′).`
@@ -246,7 +246,7 @@ $$
 ### F12. mathematical-expression · PDF p.47 · `high`
 
 $$
-\mathbb{F} \times \mathbb{F}^{′}
+\mathbb{F} \times \mathbb{F}^{\\text{prime}}
 $$
 
 - **原始转写:** `F × F′`
@@ -326,7 +326,7 @@ $$
 ### F20. definition · PDF p.47 · `high`
 
 $$
-\mathbb{F} =\mathbb{F}^{′} =\mathbb{R}
+\mathbb{F} =\mathbb{F}^{\\text{prime}} =\mathbb{R}
 $$
 
 - **原始转写:** `F = F′= R`
@@ -350,7 +350,7 @@ $$
 
 **中文导读：** 这是“Products”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Geometrically, this says that you can produce any symmetry by either rotating through a multiple of 90 ◦ or reflecting and then rotating.) This suggests that we might be able to regard D 4 as a product of the group { I, T, T 2 , T 3 } , consisting of four rotations, with the group { I, R } , consisting of the identity I and the reflection R .
+> (Geometrically, this says that you can produce any symmetry by either rotating through a multiple of 90 ◦ or reflecting and then rotating.) This suggests that we might be able to regard D 4 as a product of the group {I, T, T 2, T 3}, consisting of four rotations, with the group {I, R}, consisting of the identity I and the reflection R.
 
 
 ## 数学概念清单

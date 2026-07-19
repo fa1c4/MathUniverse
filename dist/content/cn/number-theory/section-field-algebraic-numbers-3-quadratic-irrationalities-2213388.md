@@ -161,13 +161,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.340 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 +
-$$
+```
 
 - **原始转写:** `2(1 +`
 - **英文上下文:** 2 and expres- √ 5)). For complex irrational-
@@ -205,9 +207,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.340 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aX^{2}+bX+c =
-$$
+```
 
 - **原始转写:** `aX2+bX+c =`
 - **英文上下文:** ratic polynomial equation aX2+bX+c = 0 as a rational
@@ -226,7 +230,7 @@ $$
 ### F7. equation-or-identity · PDF p.340 · `high`
 
 $$
-D, where D = b^{2} -4ac
+D, \text{where} D = b^{2} -4ac
 $$
 
 - **原始转写:** `D, where D = b2-4ac`
@@ -255,9 +259,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.340 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aX^{2}+bX+
-$$
+```
 
 - **原始转写:** `aX2+bX+`
 - **英文上下文:** known as the discriminant of the polynomial aX2+bX+
@@ -280,7 +286,7 @@ $$
 
 **中文导读：** 这是“Quadratic Irrationalities”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Quadratic Irrationalities The quadratic formula √ b 2 - 4 ac X = - b ± 2 a gives the solutions (usually two) to the general quadratic polynomial equation aX 2 + bX + c = 0 as a rational √ D , where D = b 2 - 4 ac is expression of the number known as the discriminant of the polynomial aX 2 + bX + c , or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2 .
+> Quadratic Irrationalities The quadratic formula √ b 2 - 4 ac X = - b ± 2 a gives the solutions (usually two) to the general quadratic polynomial equation aX 2 + bX + c = 0 as a rational √ D, where D = b 2 - 4 ac is expression of the number known as the discriminant of the polynomial aX 2 + bX + c, or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2.
 
 ### T2. 公式性陈述 · PDF p.340 · `medium`
 
@@ -292,7 +298,7 @@ $$
 
 **中文导读：** 这是“Quadratic Irrationalities”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Nicholas Chuquet, for example, in his 1484 manuscript, Le Triparty , raised the question of whether or not there is a number whose triple is four plus its square and he comes to the conclusion that there is no such number because the quadratic formula applied to this problem yields “impossible” numbers, i.e., complex quadratic irrationalities in our terminology.
+> Nicholas Chuquet, for example, in his 1484 manuscript, Le Triparty, raised the question of whether or not there is a number whose triple is four plus its square and he comes to the conclusion that there is no such number because the quadratic formula applied to this problem yields “impossible” numbers, i.e., complex quadratic irrationalities in our terminology.
 
 ### T4. 公式性陈述 · PDF p.340 · `medium`
 

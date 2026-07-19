@@ -178,7 +178,7 @@ relations:
 
 ### PDF p.241 / book p.218
 
-> In fact, the mathematical description of ΔM takes the form Brownian motion is in terms of a random process Bt with transitional probability densities given by the ΔM = 1 n ∂ gij(x) det g(x) ∂ . heat kernel p(t, x, y).
+> In fact, the mathematical description of ΔM takes the form Brownian motion is in terms of a random process Bt with transitional probability densities given by the ΔM = 1 n ∂ gij(x) det g(x) ∂. heat kernel p(t, x, y).
 
 ## Linked knowledge cards
 

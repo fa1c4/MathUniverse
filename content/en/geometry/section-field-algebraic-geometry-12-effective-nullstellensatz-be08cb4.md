@@ -107,7 +107,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Effective Nullstellensatz：complete mathematical theory card
+# Effective Nullstellensatz: complete mathematical theory card
 
 > 中文: **Effective Nullstellensatz**
 
@@ -128,12 +128,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.394-395; confidence `medium`
 
-The polynomials f 1 , . . . , f m have no common complex zero if and only if there are polynomials g 1 , . . . , g m such that g 1 f 1 + · · · + g m f m = 1 .
+The polynomials f 1,..., f m have no common complex zero if and only if there are polynomials g 1,..., g m such that g 1 f 1 + · · · + g m f m = 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.394 · `high`
 

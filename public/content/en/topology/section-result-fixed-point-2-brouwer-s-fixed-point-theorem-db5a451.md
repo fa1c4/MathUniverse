@@ -22,8 +22,7 @@ objects:
 - degree
 - stochastic
 - matrix
-- Kaku-
-- tani fixed point theorem
+- Kakutani fixed point theorem
 - subsets
 key_ideas: []
 questions:
@@ -52,8 +51,7 @@ keywords:
 - degree
 - stochastic
 - matrix
-- Kaku-
-- tani fixed point theorem
+- Kakutani fixed point theorem
 - subsets
 source_synopsis_en: ''
 outline: []
@@ -183,7 +181,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Brouwer’s Fixed Point Theorem：complete mathematical theory card
+# Brouwer’s Fixed Point Theorem: complete mathematical theory card
 
 > 中文: **Brouwer’s Fixed Point Theorem**
 
@@ -204,19 +202,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** retraction
 - **Evidence:** PDF p.716-718; confidence `high`
 
-Such a function is called a retraction from D to ∂D .
+Such a function is called a retraction from D to ∂D.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.716-718; confidence `medium`
 
-(That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{ 0 } and ψ : { 0 } → Z such that ψ ◦ φ is the identity on Z , which is obviously impossible.
+(That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{0} and ψ : {0} → Z such that ψ ◦ φ is the identity on Z, which is obviously impossible.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.716 · `high`
 
@@ -271,7 +269,7 @@ $$
 ### F6. equation-or-identity · PDF p.717 · `high`
 
 $$
-f(x) ̸= x
+f(x) \ne x
 $$
 
 - **Source transcription:** `f(x) ̸= x`
@@ -320,9 +318,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.717 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi , g_{t}(\theta ) =
-$$
+```
 
 - **Source transcription:** `π, gt(θ) =`
 - **Context:** θ goes from 0 to 2π, gt(θ) = eiθgoes once around
@@ -361,7 +361,7 @@ $$
 ### F15. mathematical-expression · PDF p.717 · `high`
 
 $$
-\pi , g_{t}(\theta )
+\pi, g_{t}(\theta )
 $$
 
 - **Source transcription:** `π, gt(θ)`
@@ -413,7 +413,7 @@ $$
 
 ### T1. Theorem · PDF p.716-718 · `high`
 
-The fixed point theorem we have just proved is the onedimensional version of Brouwer’s fixed point theorem , which states that if B n is the unit ball of R n (that is, the set of all (x 1 , . . . , x n ) such that x 2 1 + · · · + x 2 n ⩽ 1) and f is a continuous function from B n to B n , then f must have a fixed point.
+The fixed point theorem we have just proved is the onedimensional version of Brouwer’s fixed point theorem, which states that if B n is the unit ball of R n (that is, the set of all (x 1,..., x n) such that x 2 1 + · · · + x 2 n ⩽ 1) and f is a continuous function from B n to B n, then f must have a fixed point.
 
 ### T2. Theorem · PDF p.716-718 · `high`
 
@@ -421,7 +421,7 @@ If we can prove that it cannot, then we will have contradicted the assumption th
 
 ### T3. Formula / identity · PDF p.716-718 · `medium`
 
-If there is a continuous retraction g from D to ∂D , then we can find continuous maps h : ∂D → D and g : D → ∂D such that g ◦ h is the identity on ∂D .
+If there is a continuous retraction g from D to ∂D, then we can find continuous maps h : ∂D → D and g : D → ∂D such that g ◦ h is the identity on ∂D.
 
 ### T4. Formula / identity · PDF p.716-718 · `medium`
 
@@ -429,7 +429,7 @@ If there is a continuous retraction g from D to ∂D , then we can find continuo
 
 ### T5. Formula / identity · PDF p.716-718 · `medium`
 
-(That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{ 0 } and ψ : { 0 } → Z such that ψ ◦ φ is the identity on Z , which is obviously impossible.
+(That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{0} and ψ : {0} → Z such that ψ ◦ φ is the identity on Z, which is obviously impossible.
 
 ### T6. Theorem · PDF p.716-718 · `high`
 
@@ -445,15 +445,15 @@ Since the map x ↦ A x is continuous, Brouwer’s theorem gives us an x such th
 
 ### T9. Theorem · PDF p.716-718 · `high`
 
-An extension of Brouwer’s theorem, called the Kakutani fixed point theorem , was used by John Nash to establish the existence of a “social equilibrium,” a state of affairs in which no household can individually improve its well-being by altering the amount that it consumes of various items.
+An extension of Brouwer’s theorem, called the Kakutani fixed point theorem, was used by John Nash to establish the existence of a “social equilibrium,” a state of affairs in which no household can individually improve its well-being by altering the amount that it consumes of various items.
 
 ### T10. Theorem · PDF p.716-718 · `high`
 
-Kakutani’s theorem concerns functions that take points in a closed ball B n not to other points in B n but to subsets of B n .
+Kakutani’s theorem concerns functions that take points in a closed ball B n not to other points in B n but to subsets of B n.
 
 ### T11. Theorem · PDF p.716-718 · `high`
 
-Fixed Point Theorems the theorem says that there must be some x such that x ∈ f (x) .
+Fixed Point Theorems the theorem says that there must be some x such that x ∈ f (x).
 
 ### T12. Theorem · PDF p.716-718 · `high`
 

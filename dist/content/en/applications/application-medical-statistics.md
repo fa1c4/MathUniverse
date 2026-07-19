@@ -44,8 +44,7 @@ objects:
 - Journal of the Royal Statistical Society
 - Journal of the American
 - Statistical Association
-- Using and Under-
-- standing Medical Statistics
+- Using and Understanding Medical Statistics
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -97,8 +96,7 @@ keywords:
 - Journal of the Royal Statistical Society
 - Journal of the American
 - Statistical Association
-- Using and Under-
-- standing Medical Statistics
+- Using and Understanding Medical Statistics
 source_synopsis_en: This application article explains how mathematical structures and methods enter Mathematics and Medical
   Statistics. It links abstract ideas to modeling, inference, computation, or practical decision making.
 outline:
@@ -307,7 +305,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics and Medical Statistics：complete mathematical theory card
+# Mathematics and Medical Statistics: complete mathematical theory card
 
 > 中文: **医学统计**
 
@@ -342,28 +340,28 @@ Models In this context, by a model we mean a mathematical description of a proba
 - **Chinese term:** testing hypothesis
 - **Evidence:** PDF p.944-951; confidence `high`
 
-These may include • estimating unknown parameters, such as the mean reduction in blood pressure when giving a certain dose of a certain drug to a defined population; • predicting future quantities, such as the number of people with AIDS in a country in ten years’ time; • testing a hypothesis , such as whether a particular drug improves survival for a particular class of patents, or equivalently assessing the “null hypothesis” that it has no effect; • making decisions , such as whether to provide a particular treatment in a health care system.
+These may include • estimating unknown parameters, such as the mean reduction in blood pressure when giving a certain dose of a certain drug to a defined population; • predicting future quantities, such as the number of people with AIDS in a country in ten years’ time; • testing a hypothesis, such as whether a particular drug improves survival for a particular class of patents, or equivalently assessing the “null hypothesis” that it has no effect; • making decisions, such as whether to provide a particular treatment in a health care system.
 
 ### D4. risk set
 
 - **Chinese term:** risk 集合
 - **Evidence:** PDF p.944-951; confidence `high`
 
-(The tick marks on the curves show the censored survival times.) The set of patients alive just before time t is called the risk set and the hazard at t is estimated to be 1 /m .
+(The tick marks on the curves show the censored survival times.) The set of patients alive just before time t is called the risk set and the hazard at t is estimated to be 1 /m.
 
 ### D5. survival function
 
 - **Chinese term:** survival 函数
 - **Evidence:** PDF p.944-951; confidence `medium`
 
-That is, we assume that the survival function belongs to some natural class of functions, each of which can be fully parametrized by a small number of parameters, collectively denoted by θ .
+That is, we assume that the survival function belongs to some natural class of functions, each of which can be fully parametrized by a small number of parameters, collectively denoted by θ.
 
 ### D6. survival function
 
 - **Chinese term:** survival 函数
 - **Evidence:** PDF p.944-951; confidence `medium`
 
-For example, suppose we assume an exponential survival function with mean survival time θ , so that the probability of surviving beyond time t is S(t | θ) = e - t/θ .
+For example, suppose we assume an exponential survival function with mean survival time θ, so that the probability of surviving beyond time t is S(t | θ) = e - t/θ.
 
 ### D7. model
 
@@ -384,7 +382,7 @@ Mathematics and Medical Statistics (a) (b) Log-likelihood -1 Likelihood -2 -3 Me
 - **Chinese term:** hazard
 - **Evidence:** PDF p.944-951; confidence `medium`
 
-More generally, we see that an increase of one unit in a factor x j will multiply the hazard by a factor e β j , for which reason this is known as the “proportional hazards” regression model.
+More generally, we see that an increase of one unit in a factor x j will multiply the hazard by a factor e β j, for which reason this is known as the “proportional hazards” regression model.
 
 ### D10. likelihood
 
@@ -398,7 +396,7 @@ This is known as a “partial” likelihood since it ignores any possible inform
 - **Chinese term:** Bayesian
 - **Evidence:** PDF p.944-951; confidence `medium`
 
-For example, in the Bayesian framework one could express one’s uncertainty about a survival curve by saying that one had assessed that the probability that the mean survival time was greater than three years was 0 .
+For example, in the Bayesian framework one could express one’s uncertainty about a survival curve by saying that one had assessed that the probability that the mean survival time was greater than three years was 0.
 
 ### D12. Definition 12
 
@@ -424,7 +422,7 @@ Mathematics and Medical Statistics Likelihood Prior Posterior Mean survival Figu
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.946 · `medium`
 
@@ -438,9 +436,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.946 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E = 11.9).
-$$
+```
 
 - **Source transcription:** `E = 11.9).`
 - **Context:** ber one would have expected if H0 were true (E = 11.9).
@@ -468,9 +468,11 @@ $$
 
 ### F5. probability · PDF p.947 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S(t|\theta ) =
-$$
+```
 
 - **Source transcription:** `S(t|θ) =`
 - **Context:** probability of surviving beyond time t is S(t|θ) = e-t/θ.
@@ -488,9 +490,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.947 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p(t|\theta ) =
-$$
+```
 
 - **Source transcription:** `p(t|θ) =`
 - **Context:** The density is p(t|θ) = e-t/θ/θ. Therefore, the haz-
@@ -548,9 +552,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.947 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{- t i /\theta} \theta ^{- n O} e^{- T/\theta} .
-$$
+```
 
 - **Source transcription:** `-ti/θ= θ-nOe-T/θ.`
 - **Context:** θ-1e-ti/θ L(θ) =
@@ -559,7 +565,7 @@ $$
 ### F14. equation-or-identity · PDF p.947 · `high`
 
 $$
-LL(\theta ) = -T/\theta -n_{O} \log \theta .
+LL(\theta ) = -T/\theta -n_{O} \log \theta.
 $$
 
 - **Source transcription:** `LL(θ) = -T/θ -nO log θ.`
@@ -568,9 +574,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.947 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S(t|\theta ) = p(x|\theta ) dx = 1 -
-$$
+```
 
 - **Source transcription:** `S(t|θ) =p(x|θ) dx = 1 -`
 - **Context:** ∞ t p(x|θ) dx.
@@ -619,7 +627,7 @@ $$
 ### F20. equation-or-identity · PDF p.948 · `high`
 
 $$
-h(t|\theta ) = h_{0}(t)e^{\beta \cdot x} .
+h(t|\theta ) = h_{0}(t)e^{\beta \cdot x}.
 $$
 
 - **Source transcription:** `h(t|θ) = h0(t)eβ·x.`
@@ -638,9 +646,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.948 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{\beta \cdot x}
-$$
+```
 
 - **Source transcription:** `β·x=`
 - **Context:** risk factor vector is x = 0, since then eβ·x= 1. More
@@ -678,9 +688,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.949 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{1 . 2} 3.3,
-$$
+```
 
 - **Source transcription:** `1.2= 3.3,`
 - **Context:** is 1.2: easier to interpret is its exponent e1.2= 3.3,
@@ -705,7 +717,7 @@ $$
 
 ### T2. Theorem · PDF p.944-951 · `high`
 
-That is, ∞ t S(t | θ) = p(x | θ) d x = 1 - p(x | θ) d x. t From this and the fundamental theorem of calculus [I.3 §5.5] it follows that p(t | θ) = - d S(t | θ)/ d t .
+That is, ∞ t S(t | θ) = p(x | θ) d x = 1 - p(x | θ) d x. t From this and the fundamental theorem of calculus [I.3 §5.5] it follows that p(t | θ) = - d S(t | θ)/ d t.
 
 ### T3. Theorem · PDF p.944-951 · `high`
 
@@ -713,7 +725,7 @@ Bayesian Analysis Bayes’s theorem is a basic result in probability theory.
 
 ### T4. Theory statement · PDF p.944-951 · `medium`
 
-It states that, for two random quantities t and θ , p(θ | t) = p(t | θ)p(θ)/p(t).
+It states that, for two random quantities t and θ, p(θ | t) = p(t | θ)p(θ)/p(t).
 
 ### T5. Theorem · PDF p.944-951 · `high`
 
@@ -725,7 +737,7 @@ The major step in using Bayes’s theorem for inference is in considering parame
 
 ### T7. Theorem · PDF p.944-951 · `high`
 
-To make such an assessment, one can combine a “prior” distribution p(θ) (a distribution representing the relative plausibility of different values of θ before you look at the data) with a likelihood p(t | θ) (how likely you were to observe the data t with that value of θ ) and then use Bayes’s theorem to provide a “posterior” distribution p(θ | t) (a distribution representing the relative plausibility of different values of θ after you look at the data).
+To make such an assessment, one can combine a “prior” distribution p(θ) (a distribution representing the relative plausibility of different values of θ before you look at the data) with a likelihood p(t | θ) (how likely you were to observe the data t with that value of θ) and then use Bayes’s theorem to provide a “posterior” distribution p(θ | t) (a distribution representing the relative plausibility of different values of θ after you look at the data).
 
 ### T8. Theory statement · PDF p.944-951 · `medium`
 
@@ -773,7 +785,7 @@ Theory and general principle in statistics.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-5-integration-9b3e904`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 947
-> From this and the fundamental theorem of calculus [I.3 §5.5] it follows that p(t | θ) = - d S(t | θ)/ d t . The hazard function h(t | θ) d t is the risk of death in the
+> From this and the fundamental theorem of calculus [I.3 §5.5] it follows that p(t | θ) = - d S(t | θ)/ d t. The hazard function h(t | θ) d t is the risk of death in the
 
 ### R2. The Fourier Transform (III.27)
 

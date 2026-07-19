@@ -117,7 +117,7 @@ relations:
 
 ### PDF p.58 / book p.35
 
-> If f is a function of just one variable x, Δh -1 . v2 ∂t2this says that the second derivative of f is zero, which The operation □2 is called the d’Alembertian, afterimplies that f is of the form ax + b.
+> If f is a function of just one variable x, Δh -1. v2 ∂t2this says that the second derivative of f is zero, which The operation □2 is called the d’Alembertian, afterimplies that f is of the form ax + b.
 
 ### PDF p.480 / book p.457
 

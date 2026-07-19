@@ -103,7 +103,7 @@ relations:
 
 ### PDF p.577 / book p.554
 
-> Good, enables one to enumerate colored trees satisfying a higher-order linear recurrence with polynoand many other extensions. mial coefficients is the sequence that counts the number of involutions on {1, . . . , n}.
+> Good, enables one to enumerate colored trees satisfying a higher-order linear recurrence with polynoand many other extensions. mial coefficients is the sequence that counts the number of involutions on {1,..., n}.
 
 ## 关联知识卡
 

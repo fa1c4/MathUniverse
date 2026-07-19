@@ -108,7 +108,7 @@ relations:
 
 ### PDF p.641 / book p.618
 
-> This is the famous cardinals: continuum hypothesis, which will be discussed at length in section 5 below. ℵ0, ℵ1, . . . , ℵω, ℵω+1, . . . , ℵωω, . . . , It is not immediately obvious, but there are many ℵω1, . . . , ℵω2, . . . , ℵωω, . . . . mathematical contexts in which transfinite ordinals Given two natural numbers, we can calculate their occur naturally.
+> This is the famous cardinals: continuum hypothesis, which will be discussed at length in section 5 below. ℵ0, ℵ1,..., ℵω, ℵω+1,..., ℵωω,..., It is not immediately obvious, but there are many ℵω1,..., ℵω2,..., ℵωω,.... mathematical contexts in which transfinite ordinals Given two natural numbers, we can calculate their occur naturally.
 
 ## 关联知识卡
 

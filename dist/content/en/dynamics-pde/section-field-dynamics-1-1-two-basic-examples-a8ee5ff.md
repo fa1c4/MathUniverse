@@ -138,7 +138,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Two Basic Examples：complete mathematical theory card
+# Two Basic Examples: complete mathematical theory card
 
 > 中文: **Two Basic Examples**
 
@@ -158,15 +158,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.516 · `high`
 
 $$
-∥_{j \ne i}rr_{j}^{j} - -rr_{i}^{i}∥^{3} .
+∥_{j \ne i}rr_{j}^{j} - -rr_{i}^{i}∥^{3}.
 $$
 
-- **Source transcription:** `j≠i∥rrjj - -rrii∥3 .`
+- **Source transcription:** `j≠i∥rrjj - -rrii∥3.`
 - **Context:** Two Basic Examples \sum rj(t) -ri(t)
 - **Transcription note:** clean mathematical typography
 
@@ -187,24 +187,26 @@ $$
 $$
 
 - **Source transcription:** `i(t) = g`
-- **Context:** rj(t) -ri(t) mir′′ mimj ∥rj(t) -ri(t)∥3 ,
+- **Context:** rj(t) -ri(t) mir′′ mimj ∥rj(t) -ri(t)∥3,
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.516 · `high`
 
 $$
-∥_{j \ne i}r_{j}(t) -r_{i}(t)∥^{3} ,
+∥_{j \ne i}r_{j}(t) -r_{i}(t)∥^{3},
 $$
 
-- **Source transcription:** `j≠i∥rj(t) -ri(t)∥3 ,`
+- **Source transcription:** `j≠i∥rj(t) -ri(t)∥3,`
 - **Context:** i(t) = g mimj
 - **Transcription note:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** that is, a solution to the equation f(x) = 0. Newton’s
@@ -213,7 +215,7 @@ $$
 ### F6. definition · PDF p.517 · `high`
 
 $$
-N_{f} (x) = x -ff(x)_{′}(x).
+N_{f} (x) = x -ff(x)_{\\text{prime}}(x).
 $$
 
 - **Source transcription:** `Nf (x) = x -ff(x)′(x).`
@@ -252,9 +254,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (If f^{′}(x) =
-$$
+```
 
 - **Source transcription:** `(If f′(x) =`
 - **Context:** (If f′(x) = 0, then this tangent line is horizontal and
@@ -262,12 +266,14 @@ $$
 
 ### F11. equation-or-identity · PDF p.517 · `low`
 
-$$
-x_{0}, x_{1}, x_{2}, . . . , where x_{1} = N_{f} (x_{0}), x_{2} =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `x0, x1, x2, . . . , where x1 = Nf (x0), x2 =`
-- **Context:** we start with some value x0 and form the sequence obtained by repeated application of Nf , that is, the Nf (x1), and so on, we can expect that this sequence will converge to a zero of f. And this is true: if the
+```text
+x_{0}, x_{1}, x_{2}, . . . , where x_{1} = N_{f} (x_{0}), x_{2} =
+```
+
+- **Source transcription:** `x0, x1, x2,..., where x1 = Nf (x0), x2 =`
+- **Context:** we start with some value x0 and form the sequence obtained by repeated application of Nf, that is, the Nf (x1), and so on, we can expect that this sequence will converge to a zero of f. And this is true: if the
 - **Transcription note:** expression appears truncated
 
 ### F12. mathematical-expression · PDF p.517 · `high`
@@ -285,11 +291,11 @@ $$
 
 ### T1. Theory statement · PDF p.516-517 · `high`
 
-Each body is represented by a single point, namely its center of mass, and the motion is determined by Newton’s universal law of gravitation —also called the inverse square law .
+Each body is represented by a single point, namely its center of mass, and the motion is determined by Newton’s universal law of gravitation —also called the inverse square law.
 
 ### T2. Theory statement · PDF p.516-517 · `high`
 
-Since a unit vector in the direction from r i to r j is ( r j - r i )/ ∥ r j - r i ∥ , we obtain a force of ∑ r j - r i g m i m j ∥ r j - r i ∥ 3 . j ≠ i (There is a cube on the bottom rather than a square in order to compensate for the magnitude of r j - r i .) A solution to the N -body problem is a set of differentiable vector functions ( r 1 (t), . . . , r N (t)) , depending on time t , that satisfy the N differential equations ∑ r j (t) - r i (t) m i r ′′ i (t) = g m i m j ∥ r j (t) - r i (t) ∥ 3 , j ≠ i which result from Newton’s second law, which states that force = mass × acceleration.
+Since a unit vector in the direction from r i to r j is (r j - r i)/ ∥ r j - r i ∥, we obtain a force of ∑ r j - r i g m i m j ∥ r j - r i ∥ 3. j ≠ i (There is a cube on the bottom rather than a square in order to compensate for the magnitude of r j - r i.) A solution to the N -body problem is a set of differentiable vector functions (r 1 (t),..., r N (t)), depending on time t, that satisfy the N differential equations ∑ r j (t) - r i (t) m i r ′′ i (t) = g m i m j ∥ r j (t) - r i (t) ∥ 3, j ≠ i which result from Newton’s second law, which states that force = mass × acceleration.
 
 
 ## Mathematical concept inventory

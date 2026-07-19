@@ -19,10 +19,8 @@ objects:
 - Ben Green
 - residue
 - is
-- cance-
-- lation law
-- Fermat’s little theo-
-- rem
+- cancelation law
+- Fermat’s little theorem
 - Euler’s theorem
 - coprime to
 - Euler’s
@@ -53,10 +51,8 @@ keywords:
 - Ben Green
 - residue
 - is
-- cance-
-- lation law
-- Fermat’s little theo-
-- rem
+- cancelation law
+- Fermat’s little theorem
 - Euler’s theorem
 - coprime to
 - Euler’s
@@ -173,7 +169,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Modular Arithmetic：complete mathematical theory card
+# Modular Arithmetic: complete mathematical theory card
 
 > 中文: **模算术**
 
@@ -194,21 +190,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** rem
 - **Evidence:** PDF p.272-273; confidence `medium`
 
-If two numbers (like n and r ) leave the same remainder on division by 10, then we say that they are congruent modulo 10 and write n ≡ r mod 10.
+If two numbers (like n and r) leave the same remainder on division by 10, then we say that they are congruent modulo 10 and write n ≡ r mod 10.
 
 ### D2. rem
 
 - **Chinese term:** rem
 - **Evidence:** PDF p.272-273; confidence `medium`
 
-Everything we have just said applies equally well if we replace 10 by an arbitrary modulus m : if n and r leave the same remainder on division by m , then we say that n and r are congruent modulo m and we write n ≡ r mod m .
+Everything we have just said applies equally well if we replace 10 by an arbitrary modulus m : if n and r leave the same remainder on division by m, then we say that n and r are congruent modulo m and we write n ≡ r mod m.
 
 ### D3. is
 
 - **Chinese term:** 是
 - **Evidence:** PDF p.272-273; confidence `medium`
 
-This means that N = a d 10 d + a d - 1 10 d - 1 + · · · + a 1 10 + a 0 .
+This means that N = a d 10 d + a d - 1 10 d - 1 + · · · + a 1 10 + a 0.
 
 ### D4. is
 
@@ -222,26 +218,26 @@ That would mean that n 2 ≡ 5 mod 8, but this is never the case.
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.272-273; confidence `medium`
 
-To say that ac ≡ bc mod m means that m divides ac - bc = (a - b) × c .
+To say that ac ≡ bc mod m means that m divides ac - bc = (a - b) × c.
 
 ### D6. is
 
 - **Chinese term:** 是
 - **Evidence:** PDF p.272-273; confidence `medium`
 
-But this clearly does not mean that m divides a - b , since m could divide c (or at least have a common factor with it).
+But this clearly does not mean that m divides a - b, since m could divide c (or at least have a common factor with it).
 
 ### D7. coprime to
 
 - **Chinese term:** coprime
 - **Evidence:** PDF p.272-273; confidence `medium`
 
-It states that if m is a positive integer and a is another positive integer that is coprime to m (this means that a and m have no common factor), then a φ(m) ≡ 1 mod m .
+It states that if m is a positive integer and a is another positive integer that is coprime to m (this means that a and m have no common factor), then a φ(m) ≡ 1 mod m.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.272 · `high`
 
@@ -249,8 +245,8 @@ $$
 n^{2} === ( 100 1010(q10q +^{2}q+ r)_{2} 20+^{2} 2qrqr) + + r^{2} r_{2}.
 $$
 
-- **Source transcription:** `n2=== ( 100 1010(q10q +2q+ r)2 20+2 2qrqr) + + r2 r2.`
-- **Context:** is precisely one value of r between 0 and m -1 such 1, 4, 9, 6, 5, 6, 9, 4, 1, 0, 1, 4, 9, 6, 5, 6, . . . , N = ad10d+ ad-110d-1+ · · · + a110 + a0. N ≡ad + ad-1 + · · · + a1 + a0 mod 9.
+- **Source transcription:** `n2=== (100 1010(q10q +2q+ r)2 20+2 2qrqr) + + r2 r2.`
+- **Context:** is precisely one value of r between 0 and m -1 such 1, 4, 9, 6, 5, 6, 9, 4, 1, 0, 1, 4, 9, 6, 5, 6,..., N = ad10d+ ad-110d-1+ · · · + a110 + a0. N ≡ad + ad-1 + · · · + a1 + a0 mod 9.
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.272 · `high`
@@ -266,7 +262,7 @@ $$
 ### F3. mathematical-expression · PDF p.272 · `high`
 
 $$
-N \equiv a_{d} + a_{d - 1} + \cdot \cdot \cdot + a_{1} + a_{0} mod 9.
+N \equiv a_{d} + a_{d - 1} + \cdot \cdot \cdot + a_{1} + a_{0} \operatorname{mod} 9.
 $$
 
 - **Source transcription:** `N ≡ad + ad-1 + · · · + a1 + a0 mod 9.`
@@ -296,7 +292,7 @@ $$
 ### F6. mathematical-expression · PDF p.273 · `high`
 
 $$
-a^{p - 1} (p -1)! \equiv (p -1)! mod p.
+a^{p - 1} (p -1)! \equiv (p -1)! \operatorname{mod} p.
 $$
 
 - **Source transcription:** `ap-1(p -1)! ≡(p -1)! mod p.`
@@ -345,9 +341,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.273 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi (9) =
-$$
+```
 
 - **Source transcription:** `φ(9) =`
 - **Context:** 1, 2, 4, 5, 7, and 8, so φ(9) = 6 and we can deduce
@@ -385,9 +383,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.273 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 m divides ac -bc =
-$$
+```
 
 - **Source transcription:** `m divides ac -bc =`
 - **Context:** b = 4, c = 3, m = 6. Let us examine what has just gone wrong. To say (a-b)×c. But this clearly does not mean that m divides a -b, since m could divide c (or at least have a com-
@@ -396,7 +396,7 @@ $$
 ### F16. mathematical-expression · PDF p.273 · `medium`
 
 $$
-ac \equiv bc mod m
+ac \equiv bc \operatorname{mod} m
 $$
 
 - **Source transcription:** `ac ≡bc mod m`
@@ -416,7 +416,7 @@ $$
 ### F18. mathematical-expression · PDF p.273 · `medium`
 
 $$
-a \equiv b mod p.
+a \equiv b \operatorname{mod} p.
 $$
 
 - **Source transcription:** `a ≡b mod p.`
@@ -436,10 +436,10 @@ $$
 ### F20. mathematical-expression · PDF p.273 · `medium`
 
 $$
-a, 2a, 3a, . . . , (p -1)a mod p
+a, 2a, 3a,..., (p -1)a \operatorname{mod} p
 $$
 
-- **Source transcription:** `a, 2a, 3a, . . . , (p -1)a mod p`
+- **Source transcription:** `a, 2a, 3a,..., (p -1)a mod p`
 - **Context:** rem, which states that if p is a prime and a ̸≡0 mod p, then ap-1≡1 mod p. Let us quickly prove this. Conra ≡sa mod p, then from the cancelation law we can deduce that r ≡s mod p, from which it follows that
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -456,31 +456,35 @@ $$
 ### F22. mathematical-expression · PDF p.273 · `medium`
 
 $$
-a, 2a, . . . , (p -1)a
+a, 2a,..., (p -1)a
 $$
 
-- **Source transcription:** `a, 2a, . . . , (p -1)a`
-- **Context:** a, 2a, . . . , (p -1)a are all different modulo p. Further-
+- **Source transcription:** `a, 2a,..., (p -1)a`
+- **Context:** a, 2a,..., (p -1)a are all different modulo p. Further-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F23. mathematical-expression · PDF p.273 · `low`
 
-$$
-a, 2a, 3a, . . . , (p -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `a, 2a, 3a, . . . , (p -`
-- **Context:** forced to conclude that the numbers a, 2a, 3a, . . . , (p -
+```text
+a, 2a, 3a, . . . , (p -
+```
+
+- **Source transcription:** `a, 2a, 3a,..., (p -`
+- **Context:** forced to conclude that the numbers a, 2a, 3a,..., (p -
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F24. mathematical-expression · PDF p.273 · `medium`
 
-$$
-, 2, 3, . . . , p -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, 2, 3, . . . , p -`
-- **Context:** bers 1, 2, 3, . . . , p -1 mod p. In particular, the products
+```text
+, 2, 3, . . . , p -
+```
+
+- **Source transcription:** `, 2, 3,..., p -`
+- **Context:** bers 1, 2, 3,..., p -1 mod p. In particular, the products
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 
@@ -488,23 +492,23 @@ $$
 
 ### T1. Theory statement · PDF p.272-273 · `high`
 
-In particular, for any prime number p we have the very useful cancelation law : if ac ≡ bc mod p and c ̸≡ 0 mod p , then a ≡ b mod p .
+In particular, for any prime number p we have the very useful cancelation law : if ac ≡ bc mod p and c ̸≡ 0 mod p, then a ≡ b mod p.
 
 ### T2. Theorem · PDF p.272-273 · `high`
 
-For example, one of the basic results in number theory is Fermat’s little theorem , which states that if p is a prime and a ̸≡ 0 mod p , then a p - 1 ≡ 1 mod p .
+For example, one of the basic results in number theory is Fermat’s little theorem, which states that if p is a prime and a ̸≡ 0 mod p, then a p - 1 ≡ 1 mod p.
 
 ### T3. Theory statement · PDF p.272-273 · `high`
 
-If ra ≡ sa mod p , then from the cancelation law we can deduce that r ≡ s mod p , from which it follows that a, 2 a, . . . , (p - 1 )a are all different modulo p .
+If ra ≡ sa mod p, then from the cancelation law we can deduce that r ≡ s mod p, from which it follows that a, 2 a,..., (p - 1)a are all different modulo p.
 
 ### T4. Theory statement · PDF p.272-273 · `medium`
 
-Mathematical Concepts of the numbers in these two sets are the same, which implies that a p - 1 (p - 1 ) ! ≡ (p - 1 ) ! mod p.
+Mathematical Concepts of the numbers in these two sets are the same, which implies that a p - 1 (p - 1)! ≡ (p - 1)! mod p.
 
 ### T5. Theory statement · PDF p.272-273 · `high`
 
-Since (p - 1 ) ! is not a multiple of p , we can apply the cancelation law again and divide both sides by (p - 1 ) !.
+Since (p - 1)! is not a multiple of p, we can apply the cancelation law again and divide both sides by (p - 1)!.
 
 ### T6. Theorem · PDF p.272-273 · `high`
 
@@ -512,11 +516,11 @@ Euler’s theorem is a generalization of Fermat’s little theorem to composite 
 
 ### T7. Theory statement · PDF p.272-273 · `medium`
 
-It states that if m is a positive integer and a is another positive integer that is coprime to m (this means that a and m have no common factor), then a φ(m) ≡ 1 mod m .
+It states that if m is a positive integer and a is another positive integer that is coprime to m (this means that a and m have no common factor), then a φ(m) ≡ 1 mod m.
 
 ### T8. Theorem · PDF p.272-273 · `high`
 
-For instance, if m = 9, then the integers less than m and coprime to m are 1, 2, 4, 5, 7, and 8, so φ( 9 ) = 6 and we can deduce from Euler’s theorem that 5 6 ≡ 1 mod 9.
+For instance, if m = 9, then the integers less than m and coprime to m are 1, 2, 4, 5, 7, and 8, so φ(9) = 6 and we can deduce from Euler’s theorem that 5 6 ≡ 1 mod 9.
 
 ### T9. Conjecture · PDF p.272-273 · `high`
 

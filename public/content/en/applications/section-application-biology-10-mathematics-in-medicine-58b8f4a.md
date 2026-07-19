@@ -119,7 +119,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics in Medicine：complete mathematical theory card
+# Mathematics in Medicine: complete mathematical theory card
 
 > 中文: **Mathematics in Medicine**
 

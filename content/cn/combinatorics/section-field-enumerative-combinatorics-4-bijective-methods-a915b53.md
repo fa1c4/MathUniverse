@@ -231,7 +231,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The “ugly way” is to get, by some means or other, algebraic or analytic expressions for a n = | A n | and b n = | B n | .
+> The “ugly way” is to get, by some means or other, algebraic or analytic expressions for a n = | A n | and b n = | B n |.
 
 ### D2. partition
 
@@ -253,7 +253,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Every tree has at least two vertices with only one neighbor (these are called leaves ).
+> Every tree has at least two vertices with only one neighbor (these are called leaves).
 
 ### D4. Prüfer 码
 
@@ -264,21 +264,21 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This vector is called its Prüfer code .
+> This vector is called its Prüfer code.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.578 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **原始转写:** `{1, . . . , n}`
-- **英文上下文:** The number of involutions of {1, . . . , n} with exactly
+- **原始转写:** `{1,..., n}`
+- **英文上下文:** The number of involutions of {1,..., n} with exactly
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.578 · `medium`
@@ -303,12 +303,14 @@ $$
 
 ### F4. definition · PDF p.578 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w_{n} =
-$$
+```
 
 - **原始转写:** `wn =`
-- **英文上下文:** the set M of males and the set F of females: the funck!2k . 2k tion w : M →F defined by w(x) = WifeOf(x) is a
+- **英文上下文:** the set M of males and the set F of females: the funck!2k. 2k tion w : M →F defined by w(x) = WifeOf(x) is a
 - **转写说明:** expression appears truncated
 
 ### F5. definition · PDF p.578 · `high`
@@ -333,9 +335,11 @@ $$
 
 ### F7. definition · PDF p.578 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 h(y) =
-$$
+```
 
 - **原始转写:** `h(y) =`
 - **英文上下文:** bijection, with inverse h : F →M defined by h(y) =
@@ -373,9 +377,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.578 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + 1 + 1 +
-$$
+```
 
 - **原始转写:** `+ 1 + 1 +`
 - **英文上下文:** 3111 is shorthand for the sum 3 + 1 + 1 + 1, and so on.
@@ -383,9 +389,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A_{n}| = |B_{n}|
-$$
+```
 
 - **原始转写:** `|An| = |Bn|`
 - **英文上下文:** Suppose one has to prove that |An| = |Bn| for every
@@ -393,9 +401,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.578 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (6) =
-$$
+```
 
 - **原始转写:** `(6) =`
 - **英文上下文:** partitions of n, respectively. For example, Odd(6) =
@@ -403,9 +413,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{n} = |A_{n}|
-$$
+```
 
 - **原始转写:** `an = |An|`
 - **英文上下文:** or analytic expressions for an = |An| and bn = |Bn|.
@@ -413,9 +425,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b_{n} = |B_{n}|.
-$$
+```
 
 - **原始转写:** `bn = |Bn|.`
 - **英文上下文:** or analytic expressions for an = |An| and bn = |Bn|.
@@ -443,9 +457,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n)| = |
-$$
+```
 
 - **原始转写:** `(n)| = |`
 - **英文上下文:** Euler proved that |Odd(n)| = |Dis(n)| for all n. His
@@ -503,9 +519,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A_{n}| = |B_{n}|.
-$$
+```
 
 - **原始转写:** `|An| = |Bn|.`
 - **英文上下文:** |An| = |Bn| is by constructing a (preferably nice) bijection Tn : An →Bn, which immediately implies, as a With the help of the “multiplication principle” for In addition to being more aesthetically pleasing, a
@@ -563,9 +581,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.579 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 + q^{i}) =
-$$
+```
 
 - **原始转写:** `(1 + qi) =`
 - **英文上下文:** 1 -q2i 1 -qi i=0
@@ -604,10 +624,10 @@ $$
 ### F34. equation-or-identity · PDF p.579 · `high`
 
 $$
-Hence g(q) = f(q)^{i = 0}1 -q^{2 i + 1} .
+Hence g(q) = f(q)^{i = 0}1 -q^{2 i + 1}.
 $$
 
-- **原始转写:** `Hence g(q) = f(q)i=01 -q2i+1 .`
+- **原始转写:** `Hence g(q) = f(q)i=01 -q2i+1.`
 - **英文上下文:** ∞ follows by extracting the coefficient of qn. For a very long time, these kinds of manipulation
 - **转写说明:** clean mathematical typography
 
@@ -653,9 +673,11 @@ $$
 
 ### F39. definition · PDF p.579 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A| = |B|, and |C| = |D|,
-$$
+```
 
 - **原始转写:** `|A| = |B|, and |C| = |D|,`
 - **英文上下文:** into a bijective argument, in the sense that if C ⊂A and D ⊂B, and there are natural bijections f : A →B and then it is possible to construct an explicit bijection between A\C and B\D. Let us define it in terms of peo-
@@ -693,9 +715,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.579 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 3 + 3 + 3 +
-$$
+```
 
 - **原始转写:** `3 + 3 + 3 +`
 - **英文上下文:** 3 + 3 + 3 + 3.) The output is obviously a partition of the
@@ -773,11 +797,13 @@ $$
 
 ### F51. definition · PDF p.580 · `high`
 
-$$
-(a_{1}, . . . , a_{n - 2} ), with 1 \le a_{i} \le n
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(a1, . . . , an-2), with 1 ⩽ai ⩽n`
+```text
+(a_{1}, . . . , a_{n - 2} ), with 1 \le a_{i} \le n
+```
+
+- **原始转写:** `(a1,..., an-2), with 1 ⩽ai ⩽n`
 - **英文上下文:** (iii) pick the objects for each component from the A associates with every labeled tree T a vector of integers tor is called its Prüfer code. Since there are nn-2such vectors, Cayley’s formula follows once we have defined
 - **转写说明:** clean mathematical typography
 
@@ -803,9 +829,11 @@ $$
 
 ### F54. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (C) =
-$$
+```
 
 - **原始转写:** `(C) =`
 - **英文上下文:** Hence EGF(C) = EGF(A) EGF(B). Iterating, we get
@@ -814,11 +842,11 @@ $$
 ### F55. mathematical-expression · PDF p.580 · `high`
 
 $$
-(a_{2}, . . . , a_{n - 2} )
+(a_{2},..., a_{n - 2} )
 $$
 
-- **原始转写:** `(a2, . . . , an-2)`
-- **英文上下文:** the smallest leaf and let (a2, . . . , an-2) be the code of
+- **原始转写:** `(a2,..., an-2)`
+- **英文上下文:** the smallest leaf and let (a2,..., an-2) be the code of
 - **转写说明:** clean mathematical typography
 
 ### F56. equation-or-identity · PDF p.580 · `high`
@@ -828,7 +856,7 @@ $$
 $$
 
 - **原始转写:** `(A1 × A2 × · · · × Ak) = EGF(A1) · · · EGF(Ak).`
-- **英文上下文:** sequence. Otherwise, let a1 be the (sole) neighbor of the smallest leaf and let (a2, . . . , an-2) be the code of the smaller tree obtained by deleting that leaf. In particular, if all the Ai are the same, we have that
+- **英文上下文:** sequence. Otherwise, let a1 be the (sole) neighbor of the smallest leaf and let (a2,..., an-2) be the code of the smaller tree obtained by deleting that leaf. In particular, if all the Ai are the same, we have that
 - **转写说明:** clean mathematical typography
 
 
@@ -838,7 +866,7 @@ $$
 
 **中文导读：** 这是“Bijective Methods”条目中的推论。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> On the other hand, the nice way of proving that | A n | = | B n | is by constructing a (preferably nice) bijection T n : A n → B n , which immediately implies, as a corollary, that | A n | = | B n | .
+> On the other hand, the nice way of proving that | A n | = | B n | is by constructing a (preferably nice) bijection T n : A n → B n, which immediately implies, as a corollary, that | A n | = | B n |.
 
 ### T2. 定理 · PDF p.578-580 · `high`
 
@@ -850,19 +878,19 @@ $$
 
 **中文导读：** 这是“Bijective Methods”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let o(n) and d(n) be the number of odd and distinct partitions of n , respectively, and let us define the generating functions ∞ ∞ ∑ ∑ o(n)q n d(n)q n . and g(q) = f(q) = n = 0 n = 0 With the help of the “multiplication principle” for weighted counting, Euler showed that ∞ ∞ ( 1 + q i ). and g(q) = f(q) = 1 - q 2 i + 1 i = 0 i = 0 Using the algebraic identity 1 + y = ( 1 - y 2 )/( 1 - y) , we have ∞ ∞ 1 - q 2 i ( 1 + q i ) = 1 - q i i = 0 i = 0 ∞ i = 0 ( 1 - q 2 i ) ∞ ∞ = i = 0 ( 1 - q 2 i ) i = 0 ( 1 - q 2 i + 1 ) ∞ 1 - q 2 i + 1 . = i = 0 Hence g(q) = f(q) , and the identity o(n) = d(n) follows by extracting the coefficient of q n .
+> Let o(n) and d(n) be the number of odd and distinct partitions of n, respectively, and let us define the generating functions ∞ ∞ ∑ ∑ o(n)q n d(n)q n. and g(q) = f(q) = n = 0 n = 0 With the help of the “multiplication principle” for weighted counting, Euler showed that ∞ ∞ (1 + q i). and g(q) = f(q) = 1 - q 2 i + 1 i = 0 i = 0 Using the algebraic identity 1 + y = (1 - y 2)/(1 - y), we have ∞ ∞ 1 - q 2 i (1 + q i) = 1 - q i i = 0 i = 0 ∞ i = 0 (1 - q 2 i) ∞ ∞ = i = 0 (1 - q 2 i) i = 0 (1 - q 2 i + 1) ∞ 1 - q 2 i + 1. = i = 0 Hence g(q) = f(q), and the identity o(n) = d(n) follows by extracting the coefficient of q n.
 
 ### T4. 定理 · PDF p.578-580 · `high`
 
 **中文导读：** 这是“Bijective Methods”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For a very long time, these kinds of manipulation were considered to belong to the realm of analysis , and in order to justify the manipulations of the infinite series and products, one talked about the “region of convergence,” usually | q | < 1, and every step had to be justified by the appropriate analytical theorem.
+> For a very long time, these kinds of manipulation were considered to belong to the realm of analysis, and in order to justify the manipulations of the infinite series and products, one talked about the “region of convergence,” usually | q | < 1, and every step had to be justified by the appropriate analytical theorem.
 
 ### T5. 理论陈述 · PDF p.578-580 · `medium`
 
 **中文导读：** 这是“Bijective Methods”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In 1982, Garsia and Steven Milne filled this gap by producing an ingenious “involution principle” that enables one to translate the implication a = b and c = d a - c = b - d ⇒ into a bijective argument, in the sense that if C ⊂ A and D ⊂ B , and there are natural bijections f : A → B and g : C → D establishing that | A | = | B | , and | C | = | D | , then it is possible to construct an explicit bijection between A \ C and B \ D .
+> In 1982, Garsia and Steven Milne filled this gap by producing an ingenious “involution principle” that enables one to translate the implication a = b and c = d a - c = b - d ⇒ into a bijective argument, in the sense that if C ⊂ A and D ⊂ B, and there are natural bijections f : A → B and g : C → D establishing that | A | = | B |, and | C | = | D |, then it is possible to construct an explicit bijection between A \ C and B \ D.
 
 ### T6. 理论陈述 · PDF p.578-580 · `medium`
 
@@ -904,7 +932,7 @@ $$
 
 **中文导读：** 这是“Bijective Methods”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This really needs four steps: defining f , defining its alleged inverse map g , and proving that g ◦ f and f ◦ g are the identity maps on their respective domains.
+> This really needs four steps: defining f, defining its alleged inverse map g, and proving that g ◦ f and f ◦ g are the identity maps on their respective domains.
 
 
 ## 数学概念清单

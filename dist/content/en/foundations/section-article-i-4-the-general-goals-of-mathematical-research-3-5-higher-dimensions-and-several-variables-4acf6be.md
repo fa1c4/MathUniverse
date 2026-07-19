@@ -119,7 +119,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Higher Dimensions and Several Variables：complete mathematical theory card
+# Higher Dimensions and Several Variables: complete mathematical theory card
 
 > 中文: **Higher Dimensions and Several Variables**
 

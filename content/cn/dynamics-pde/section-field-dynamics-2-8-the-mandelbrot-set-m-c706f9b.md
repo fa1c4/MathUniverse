@@ -207,7 +207,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In particular, they defined a sort of Böttcher map, denoted by Φ M , for the Mandelbrot set, which is a map from the complement of the Mandelbrot set to the complement of the closed unit disk.
+> In particular, they defined a sort of Böttcher map, denoted by Φ M, for the Mandelbrot set, which is a map from the complement of the Mandelbrot set to the complement of the closed unit disk.
 
 ### D5. 非
 
@@ -218,7 +218,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The latter is denoted by R M (θ) and it is asymptotic to the radial line of argument θ .
+> The latter is denoted by R M (θ) and it is asymptotic to the radial line of argument θ.
 
 ### D6. equivalent
 
@@ -229,7 +229,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To be precise, they are J - equivalent , which means that there is a continuous change of variables that converts the dynamics on one Julia set to the dynamics on the other.
+> To be precise, they are J - equivalent, which means that there is a continuous change of variables that converts the dynamics on one Julia set to the dynamics on the other.
 
 ### D7. multiplier 映射
 
@@ -240,7 +240,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The unit disk { λ : | λ | < 1 } corresponds to the central component H 0 , and the function that takes a parameter c in H 0 to the corresponding parameter λ in the unit disk is called the multiplier map , and is denoted by ρ H 0 .
+> The unit disk {λ : | λ | < 1} corresponds to the central component H 0, and the function that takes a parameter c in H 0 to the corresponding parameter λ in the unit disk is called the multiplier map, and is denoted by ρ H 0.
 
 ### D8. hyperbolic component
 
@@ -251,7 +251,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call a component H of the Mandelbrot set a hyperbolic component if, for every parameter c in H , the polynomial Q c has an attracting periodic orbit.
+> We call a component H of the Mandelbrot set a hyperbolic component if, for every parameter c in H, the polynomial Q c has an attracting periodic orbit.
 
 ### D9. center
 
@@ -262,7 +262,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The points ρ - 1 H ( 0 ) and ρ - 1 H ( 1 ) are called the center and the root of H .
+> The points ρ - 1 H (0) and ρ - 1 H (1) are called the center and the root of H.
 
 ### D10. Definition 10
 
@@ -278,13 +278,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.528 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M = {c \in \mathbb{C} | Q^{k}
-$$
+```
 
 - **原始转写:** `M = {c ∈C | Qk`
 - **英文上下文:** natural and useful parametrization of the Julia set JP. The Mandelbrot Set M c(0) ↛∞as k →∞}.
@@ -292,9 +294,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.528 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{c}0) ↛\infty as k \to \infty }.
-$$
+```
 
 - **原始转写:** `c(0) ↛∞as k →∞}.`
 - **英文上下文:** The Mandelbrot Set M M = {c ∈C | Qk
@@ -322,9 +326,11 @@ $$
 
 ### F5. definition · PDF p.529 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G(c) = g_{c}(c) = \log |\Phi _{M} (c)|.
-$$
+```
 
 - **原始转写:** `G(c) = gc(c) = log |ΦM(c)|.`
 - **英文上下文:** just as we did with the Böttcher map. For instance, we can define a potential G on the complement of the An equipotential is then a level set of ΦM (that is, a set of the form {c ∈C : |ΦM(c)| = r} for some
@@ -523,11 +529,11 @@ $$
 ### F25. mathematical-expression · PDF p.530 · `high`
 
 $$
-\rho \frac{-}{H}^{1}(0) and \rho ^{- 1}
+\rho \frac{-}{H}^{1}(0) \text{and} \rho ^{- 1}
 $$
 
 - **原始转写:** `ρH-1(0) and ρ-1`
-- **英文上下文:** extends continuously to the boundary ∂H of H . The above discussion raises an obvious question: we H(1) are called the center have a good understanding of the hyperbolic com-
+- **英文上下文:** extends continuously to the boundary ∂H of H. The above discussion raises an obvious question: we H(1) are called the center have a good understanding of the hyperbolic com-
 - **转写说明:** clean mathematical typography
 
 ### F26. mathematical-expression · PDF p.530 · `high`
@@ -542,9 +548,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.531 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c = 0).
-$$
+```
 
 - **原始转写:** `c = 0).`
 - **英文上下文:** the geometry is fractal (except for c = 0).
@@ -563,7 +571,7 @@ $$
 
 **中文导读：** 这是“The Mandelbrot Set M”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The hyperbolicity conjecture can be stated in greater generality for rational functions, where it says that every rational function can be approximated arbitrarily closely by a hyperbolic rational function .
+> The hyperbolicity conjecture can be stated in greater generality for rational functions, where it says that every rational function can be approximated arbitrarily closely by a hyperbolic rational function.
 
 ### T3. 猜想 · PDF p.528-531 · `high`
 

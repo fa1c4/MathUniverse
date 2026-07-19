@@ -161,7 +161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In the second strand, one regards finitely generated groups as geometric objects in their own right equipped with word metrics , which are defined as follows.
+> In the second strand, one regards finitely generated groups as geometric objects in their own right equipped with word metrics, which are defined as follows.
 
 ### D3. Definition 3
 
@@ -172,7 +172,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> At the other extreme, if Γ is a free group with two generators a and b , say, then f(r) is exponentially large, since all sequences of length r that consist of a s and b s (and not their inverses) give different elements of Γ .
+> At the other extreme, if Γ is a free group with two generators a and b, say, then f(r) is exponentially large, since all sequences of length r that consist of a s and b s (and not their inverses) give different elements of Γ.
 
 ### D4. nilpotent
 
@@ -188,13 +188,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.466 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P \equiv ⟨a, b |
-$$
+```
 
 - **原始转写:** `P ≡⟨a, b |`
 - **英文上下文:** by thinking again about the presentation P ≡⟨a, b |
@@ -203,7 +205,7 @@ $$
 ### F2. mathematical-expression · PDF p.466 · `high`
 
 $$
-aba^{- 1} b^{- 1} ⟩
+aba^{- 1} b^{- 1} \rangle
 $$
 
 - **原始转写:** `aba-1b-1⟩`
@@ -233,7 +235,7 @@ $$
 ### F5. inequality · PDF p.466 · `high`
 
 $$
-cd(x, x^{′}) -ϵ \le
+cd(x, x^{\\text{prime}}) -ϵ \le
 $$
 
 - **原始转写:** `cd(x, x′) -ϵ ⩽`
@@ -253,7 +255,7 @@ $$
 ### F7. inequality · PDF p.466 · `high`
 
 $$
-d(\phi (x), \phi (x^{′})) \le Cd(x, x^{′}) + ϵ
+d(\phi (x), \phi (x^{\\text{prime}})) \le Cd(x, x^{\\text{prime}}) + ϵ
 $$
 
 - **原始转写:** `d(φ(x), φ(x′)) ⩽Cd(x, x′) + ϵ`
@@ -262,9 +264,11 @@ $$
 
 ### F8. inequality · PDF p.466 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d(\phi (x), y) \le C^{′}:
-$$
+```
 
 - **原始转写:** `d(φ(x), y) ⩽C′:`
 - **英文上下文:** factor. Second, there is a constant C′such that for every it forms a copy of Z2, and one can thereby see the large-scale geometry of Z2laid out for us. We can make this says that φ is a “quasi-surjection” in the sense that
@@ -302,9 +306,11 @@ $$
 
 ### F12. definition · PDF p.466 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x, y) to (⌊x⌋, ⌊y⌋) (where ⌊x⌋
-$$
+```
 
 - **原始转写:** `(x, y) to (⌊x⌋, ⌊y⌋) (where ⌊x⌋`
 - **英文上下文:** defined earlier. In this case the map φ : R2→Z2 involves the two main (intertwined) strands of geometric group theory. In the first and more classical strand, largest integer less than or equal to x) is easily seen to
@@ -313,7 +319,7 @@ $$
 ### F13. mathematical-expression · PDF p.466 · `high`
 
 $$
-(x^{′}, y^{′})
+(x^{\\text{prime}}, y^{\\text{prime}})
 $$
 
 - **原始转写:** `(x′, y′)`
@@ -323,7 +329,7 @@ $$
 ### F14. mathematical-expression · PDF p.466 · `high`
 
 $$
-(⌊x⌋, ⌊y⌋) and (⌊x^{′}⌋, ⌊y^{′}⌋)
+(⌊x⌋, ⌊y⌋) \text{and} (⌊x^{\\text{prime}}⌋, ⌊y^{\\text{prime}}⌋)
 $$
 
 - **原始转写:** `(⌊x⌋, ⌊y⌋) and (⌊x′⌋, ⌊y′⌋)`
@@ -352,9 +358,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.467 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \alpha (0).)
-$$
+```
 
 - **原始转写:** `α(0).)`
 - **英文上下文:** element α of ΓΔ to the point of Z2nearest α(0).)
@@ -373,7 +381,7 @@ $$
 ### F19. equation-or-identity · PDF p.467 · `high`
 
 $$
-G_{0} = G and G_{i + 1} = [G, G_{i}]
+G_{0} = G \text{and} G_{i + 1} = [G, G_{i}]
 $$
 
 - **原始转写:** `G0 = G and Gi+1 = [G, Gi]`
@@ -383,7 +391,7 @@ $$
 ### F20. equation-or-identity · PDF p.468 · `high`
 
 $$
-Γ = ⟨a, b | b^{2}a, baba⟩.
+Γ = \langle a, b | b^{2}a, baba\rangle.
 $$
 
 - **原始转写:** `Γ = ⟨a, b | b2a, baba⟩.`
@@ -392,12 +400,14 @@ $$
 
 ### F21. equation-or-identity · PDF p.468 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aba^{2}b =
-$$
+```
 
 - **原始转写:** `aba2b =`
-- **英文上下文:** Cayley graph. Since aba2b = 1 in the group Γ , we
+- **英文上下文:** Cayley graph. Since aba2b = 1 in the group Γ, we
 - **转写说明:** expression appears truncated
 
 
@@ -407,25 +417,25 @@ $$
 
 **中文导读：** 这是“Geometric Group Theory”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A fundamental fact, discovered independently by many people and often called the Milnor-Švarc lemma , provides a crucial link between the two main strands of geometric group theory.
+> A fundamental fact, discovered independently by many people and often called the Milnor-Švarc lemma, provides a crucial link between the two main strands of geometric group theory.
 
 ### T2. 引理 · PDF p.466-468 · `medium`
 
 **中文导读：** 这是“Geometric Group Theory”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Milnor-Švarc lemma states that if a group Γ acts “properly discontinuously” as a set of isometries of a length space X , and if the quotient is compact, then Γ is finitely generated and quasi-isometric to X (for any choice of word metric).
+> The Milnor-Švarc lemma states that if a group Γ acts “properly discontinuously” as a set of isometries of a length space X, and if the quotient is compact, then Γ is finitely generated and quasi-isometric to X (for any choice of word metric).
 
 ### T3. 定理 · PDF p.466-468 · `high`
 
 **中文导读：** 这是“Geometric Group Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> At the heart of this result is Gromov’s polynomialgrowth theorem , a landmark theorem published in IV.
+> At the heart of this result is Gromov’s polynomialgrowth theorem, a landmark theorem published in IV.
 
 ### T4. 定理 · PDF p.466-468 · `high`
 
 **中文导读：** 这是“Geometric Group Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This theorem concerns the number of points within a distance r of the identity in a finitely generated group Γ .
+> This theorem concerns the number of points within a distance r of the identity in a finitely generated group Γ.
 
 ### T5. 公式性陈述 · PDF p.466-468 · `medium`
 
@@ -437,7 +447,7 @@ $$
 
 **中文导读：** 这是“Geometric Group Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If G is not Abelian, then [G, G] forms a group G 1 that contains other elements besides the identity, but it may be that [G, G 1 ] is trivial.
+> If G is not Abelian, then [G, G] forms a group G 1 that contains other elements besides the identity, but it may be that [G, G 1] is trivial.
 
 ### T7. 定理 · PDF p.466-468 · `high`
 

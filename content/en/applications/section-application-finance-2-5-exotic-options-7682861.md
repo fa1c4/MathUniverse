@@ -123,7 +123,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Exotic Options：complete mathematical theory card
+# Exotic Options: complete mathematical theory card
 
 > 中文: **Exotic Options**
 
@@ -149,7 +149,7 @@ However, these tend to be the exception rather than the rule, and this means tha
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.937 · `high`
 
@@ -176,11 +176,11 @@ $$
 
 ### T1. Theory statement · PDF p.936-937 · `high`
 
-The basis of this method is very simple: both intuitively and (via the law of large numbers) mathematically, an expectation is the long-run average of a series of independent samples of a random variable X .
+The basis of this method is very simple: both intuitively and (via the law of large numbers) mathematically, an expectation is the long-run average of a series of independent samples of a random variable X.
 
 ### T2. Theorem · PDF p.936-937 · `high`
 
-It follows from the central limit theorem [III.71 §5] that the error after N draws is approximately distributed as a normal distribution with variance equal to N - 1 / 2 times the variance of f (X) .
+It follows from the central limit theorem [III.71 §5] that the error after N draws is approximately distributed as a normal distribution with variance equal to N - 1 / 2 times the variance of f (X).
 
 
 ## Mathematical concept inventory

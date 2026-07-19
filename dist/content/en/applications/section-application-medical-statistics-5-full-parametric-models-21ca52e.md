@@ -130,7 +130,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Full Parametric Models：complete mathematical theory card
+# Full Parametric Models: complete mathematical theory card
 
 > 中文: **Full Parametric Models**
 
@@ -151,14 +151,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.947-948; confidence `medium`
 
-That is, we assume that the survival function belongs to some natural class of functions, each of which can be fully parametrized by a small number of parameters, collectively denoted by θ .
+That is, we assume that the survival function belongs to some natural class of functions, each of which can be fully parametrized by a small number of parameters, collectively denoted by θ.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.947-948; confidence `medium`
 
-For example, suppose we assume an exponential survival function with mean survival time θ , so that the probability of surviving beyond time t is S(t | θ) = e - t/θ .
+For example, suppose we assume an exponential survival function with mean survival time θ, so that the probability of surviving beyond time t is S(t | θ) = e - t/θ.
 
 ### D3. Definition 3
 
@@ -177,7 +177,7 @@ Mathematics and Medical Statistics (a) (b) Log-likelihood -1 Likelihood -2 -3 Me
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. probability · PDF p.947 · `high`
 
@@ -201,9 +201,11 @@ $$
 
 ### F3. probability · PDF p.947 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S(t|\theta ) =
-$$
+```
 
 - **Source transcription:** `S(t|θ) =`
 - **Context:** probability of surviving beyond time t is S(t|θ) = e-t/θ.
@@ -221,9 +223,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.947 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p(t|\theta ) =
-$$
+```
 
 - **Source transcription:** `p(t|θ) =`
 - **Context:** The density is p(t|θ) = e-t/θ/θ. Therefore, the haz-
@@ -281,9 +285,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.947 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{- t i /\theta} \theta ^{- n O} e^{- T/\theta} .
-$$
+```
 
 - **Source transcription:** `-ti/θ= θ-nOe-T/θ.`
 - **Context:** θ-1e-ti/θ L(θ) =
@@ -292,7 +298,7 @@ $$
 ### F12. equation-or-identity · PDF p.947 · `high`
 
 $$
-LL(\theta ) = -T/\theta -n_{O} \log \theta .
+LL(\theta ) = -T/\theta -n_{O} \log \theta.
 $$
 
 - **Source transcription:** `LL(θ) = -T/θ -nO log θ.`
@@ -301,9 +307,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.947 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S(t|\theta ) = p(x|\theta ) dx = 1 -
-$$
+```
 
 - **Source transcription:** `S(t|θ) =p(x|θ) dx = 1 -`
 - **Context:** ∞ t p(x|θ) dx.
@@ -361,9 +369,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.948 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{\beta \cdot x}
-$$
+```
 
 - **Source transcription:** `β·x=`
 - **Context:** risk factor vector is x = 0, since then eβ·x= 1. More
@@ -374,7 +384,7 @@ $$
 
 ### T1. Theorem · PDF p.947-948 · `high`
 
-That is, ∞ t S(t | θ) = p(x | θ) d x = 1 - p(x | θ) d x. t From this and the fundamental theorem of calculus [I.3 §5.5] it follows that p(t | θ) = - d S(t | θ)/ d t .
+That is, ∞ t S(t | θ) = p(x | θ) d x = 1 - p(x | θ) d x. t From this and the fundamental theorem of calculus [I.3 §5.5] it follows that p(t | θ) = - d S(t | θ)/ d t.
 
 
 ## Mathematical concept inventory
@@ -392,7 +402,7 @@ That is, ∞ t S(t | θ) = p(x | θ) d x = 1 - p(x | θ) d x. t From this and th
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-5-integration-9b3e904`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 947
-> From this and the fundamental theorem of calculus [I.3 §5.5] it follows that p(t | θ) = - d S(t | θ)/ d t . The hazard function h(t | θ) d t is the risk of death in the
+> From this and the fundamental theorem of calculus [I.3 §5.5] it follows that p(t | θ) = - d S(t | θ)/ d t. The hazard function h(t | θ) d t is the risk of death in the
 
 
 ## Verification boundary

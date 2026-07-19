@@ -223,7 +223,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These prime numbers are known as the prime factors of the original number and the product itself is the prime factorization .
+> These prime numbers are known as the prime factors of the original number and the product itself is the prime factorization.
 
 ### D2. Definition 2
 
@@ -239,23 +239,27 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -5)
-$$
+```
 
 - **原始转写:** `-5)`
-- **英文上下文:** √ that the important property that Z( is an appropriate analogue of the following basic principle for integers: that if m and n are integers, then
+- **英文上下文:** √ that the important property that Z(is an appropriate analogue of the following basic principle for integers: that if m and n are integers, then
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F2. inequality · PDF p.723 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le r < |m|
-$$
+```
 
 - **原始转写:** `⩽r < |m|`
 - **英文上下文:** one can write n = qm + r with 0 ⩽r < |m|. This fact
@@ -273,9 +277,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.723 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2 \times 2 \times 2 \times 3 \times 7.
-$$
+```
 
 - **原始转写:** `= 2 × 2 × 2 × 3 × 7.`
 - **英文上下文:** we have shown that 168 = 2 × 2 × 2 × 3 × 7.
@@ -283,9 +289,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a + b \mathbb{Z}(
-$$
+```
 
 - **原始转写:** `a + b Z(`
 - **英文上下文:** have more than one prime factorization. This structure, √ -5, where a and b are integers. Such numbers can be added and multiplied just like ordinary integers.
@@ -293,9 +301,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 + 3 -5) + (6 -7
-$$
+```
 
 - **原始转写:** `(1 + 3-5) + (6 -7`
 - **英文上下文:** √ -5) = 7 -4 -5
@@ -303,9 +313,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.723 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -5) = 7 -4
-$$
+```
 
 - **原始转写:** `-5) = 7 -4`
 - **英文上下文:** (1 + 3 -5) + (6 -7 -5 and
@@ -313,9 +325,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 + 3
-$$
+```
 
 - **原始转写:** `(1 + 3`
 - **英文上下文:** -5)(6 -7 -5) √
@@ -323,9 +337,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -5)(6 -7 -5)
-$$
+```
 
 - **原始转写:** `-5)(6 -7-5)`
 - **英文上下文:** √ (1 + 3
@@ -333,9 +349,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -5)^{2}
-$$
+```
 
 - **原始转写:** `-5)2`
 - **英文上下文:** √ -5 + 18 -5 -21(
@@ -343,19 +361,23 @@ $$
 
 ### F11. equation-or-identity · PDF p.723 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 === 6 111 6 - + 11 +7 11-5- +5 21. \times 5
-$$
+```
 
 - **原始转写:** `=== 6 111 6 - + 11 +7 11-5- +5 21. × 5`
-- **英文上下文:** -5 + 18 -5 -21( In this structure, we can regard a number x = a + √
+- **英文上下文:** -5 + 18 -5 -21(In this structure, we can regard a number x = a + √
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -5 + 18 -5 -21(
-$$
+```
 
 - **原始转写:** `-5 + 18-5 -21(`
 - **英文上下文:** √ -5)2 = 6 -7
@@ -363,9 +385,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.723 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = a +
-$$
+```
 
 - **原始转写:** `x = a +`
 - **英文上下文:** In this structure, we can regard a number x = a +
@@ -373,9 +397,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 either as 2 \times 3 or as (-1 +5 and 1-
-$$
+```
 
 - **原始转写:** `either as 2 × 3 or as (-1 +5 and 1-`
 - **英文上下文:** √ other primes are 1+ -5)(1 - -5), so 6 has two
@@ -383,9 +409,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -5)(1 - -5)
-$$
+```
 
 - **原始转写:** `-5)(1 --5)`
 - **英文上下文:** √ either as 2 × 3 or as (1 + different prime factorizations. For a further discussion of this point see algebraic numbers [IV.1 §§4-8].
@@ -416,13 +444,13 @@ $$
 
 **中文导读：** 这是“算术基本定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> What this example shows is that any proof of the fundamental theorem of arithmetic must use some feature √ of Z , the set of integers, that is lacking in Z ( - 5 ) .
+> What this example shows is that any proof of the fundamental theorem of arithmetic must use some feature √ of Z, the set of integers, that is lacking in Z (- 5).
 
 ### T5. 理论陈述 · PDF p.722-723 · `medium`
 
 **中文导读：** 这是“算术基本定理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It turns out √ that the important property that Z ( - 5 ) does not have is an appropriate analogue of the following basic principle for integers: that if m and n are integers, then one can write n = qm + r with 0 ⩽ r < | m | .
+> It turns out √ that the important property that Z (- 5) does not have is an appropriate analogue of the following basic principle for integers: that if m and n are integers, then one can write n = qm + r with 0 ⩽ r < | m |.
 
 ### T6. 定理 · PDF p.722-723 · `high`
 

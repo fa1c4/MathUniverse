@@ -323,7 +323,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The “state space” of a probabilistic computer consists of all possible probability distributions on Q n , or equivalently all possible functions p : Q n → [ 0 , 1 ] σ ∈ Q n p σ = 1.
+> The “state space” of a probabilistic computer consists of all possible probability distributions on Q n, or equivalently all possible functions p : Q n → [0, 1] σ ∈ Q n p σ = 1.
 
 ### D4. tum
 
@@ -334,7 +334,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The state space of a quansuch that tum computer also consists of functions defined on Q n , but there are two differences.
+> The state space of a quansuch that tum computer also consists of functions defined on Q n, but there are two differences.
 
 ### D5. Definition 5
 
@@ -405,13 +405,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.293 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\psi ⟩= (1/
-$$
+```
 
 - **原始转写:** `|ψ⟩= (1/`
 - **英文上下文:** 2)|01101⟩+ (i/ 2)|11001⟩. To get from one state to another, we again apply “local” operations, but adapted to the new, Hilbert
@@ -420,7 +422,7 @@ $$
 ### F2. mathematical-expression · PDF p.293 · `high`
 
 $$
-2)|01101⟩+ (i/
+2)|01101\rangle + (i/
 $$
 
 - **原始转写:** `2)|01101⟩+ (i/`
@@ -429,9 +431,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.293 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2)|11001⟩.
-$$
+```
 
 - **原始转写:** `2)|11001⟩.`
 - **英文上下文:** √ 2)|01101⟩+ (i/ in is |ψ⟩= (1/ To get from one state to another, we again apply
@@ -449,9 +453,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.293 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mu : Q_{3} \to
-$$
+```
 
 - **原始转写:** `μ : Q3 →`
 - **英文上下文:** smaller state space: the space of all functions μ : Q3 →
@@ -459,9 +465,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.293 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{\tau \in Q 3}\mu _{\tau}|^{2} =
-$$
+```
 
 - **原始转写:** `τ∈Q3|μτ|2 =`
 - **英文上下文:** which we could think of as the basis states in a much smaller state space: the space of all functions μ : Q3 → C such that that take unit vectors to unit vectors in a complex
@@ -470,7 +478,7 @@ $$
 ### F7. mathematical-expression · PDF p.293 · `medium`
 
 $$
-|000⟩
+|000\rangle
 $$
 
 - **原始转写:** `|000⟩`
@@ -480,7 +488,7 @@ $$
 ### F8. mathematical-expression · PDF p.293 · `high`
 
 $$
-|111⟩to (i|000⟩+ |111⟩)/
+|111\rangle to (i|000\rangle + |111\rangle )/
 $$
 
 - **原始转写:** `|111⟩to (i|000⟩+ |111⟩)/`
@@ -490,7 +498,7 @@ $$
 ### F9. mathematical-expression · PDF p.293 · `high`
 
 $$
-(|000⟩+ i|111⟩)/
+(|000\rangle + i|111\rangle )/
 $$
 
 - **原始转写:** `(|000⟩+ i|111⟩)/`
@@ -500,7 +508,7 @@ $$
 ### F10. mathematical-expression · PDF p.293 · `medium`
 
 $$
-|01000⟩
+|01000\rangle
 $$
 
 - **原始转写:** `|01000⟩`
@@ -510,7 +518,7 @@ $$
 ### F11. mathematical-expression · PDF p.293 · `high`
 
 $$
-(|01000⟩+ i|11110⟩)/
+(|01000\rangle + i|11110\rangle )/
 $$
 
 - **原始转写:** `(|01000⟩+ i|11110⟩)/`
@@ -529,9 +537,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.293 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p_{\sigma \in Q n \sigma} =
-$$
+```
 
 - **原始转写:** `σ∈Qnpσ=`
 - **英文上下文:** σ∈Qnpσ= 1. The state space of a quan-
@@ -559,9 +569,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.293 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{\sigma \in Q n}\lambda |^{2} =
-$$
+```
 
 - **原始转写:** `σ∈Qn|λ|2 =`
 - **英文上下文:** σ∈Qn|λ|2 = 1. In other words, λ is a unit vec-
@@ -590,7 +602,7 @@ $$
 ### F19. probability · PDF p.293 · `high`
 
 $$
-\lambda _{\sigma \in Q n \sigma} |\sigma ⟩
+\lambda _{\sigma \in Q n \sigma} |\sigma \rangle
 $$
 
 - **原始转写:** `σ∈Qnλσ|σ⟩`

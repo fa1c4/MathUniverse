@@ -191,7 +191,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> After all, an expression like 34 291 really means 34 291 = 1 + 9 · 10 + 2 · 10 2 + 4 · 10 3 + 3 · 10 4 .
+> After all, an expression like 34 291 really means 34 291 = 1 + 9 · 10 + 2 · 10 2 + 4 · 10 3 + 3 · 10 4.
 
 ### D2. Definition 2
 
@@ -213,7 +213,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is called the 11 -adic expansion of 1 2 .
+> It is called the 11 -adic expansion of 1 2.
 
 ### D4. adic expansions
 
@@ -224,7 +224,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These we call their p -adic expansions .
+> These we call their p -adic expansions.
 
 ### D5. Definition 5
 
@@ -235,28 +235,32 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 718 . . . , what we mean is that e = 2 + 7 · 10 - 1 + 1 · 10 - 2 + 8 · 10 - 3 + · · · .
+> 718..., what we mean is that e = 2 + 7 · 10 - 1 + 1 · 10 - 2 + 8 · 10 - 3 + · · ·.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.265 · `high`
 
-$$
-=_{2} 6+5\cdot 11+5\cdot 11^{2} +5\cdot 11^{3} +5\cdot 11^{4} +5\cdot 11^{5} +\cdot \cdot \cdot .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `2= 6+5·11+5·112 +5·113 +5·114 +5·115 +· · · .`
+```text
+=_{2} 6+5\cdot 11+5\cdot 11^{2} +5\cdot 11^{3} +5\cdot 11^{4} +5\cdot 11^{5} +\cdot \cdot \cdot .
+```
+
+- **原始转写:** `2= 6+5·11+5·112 +5·113 +5·114 +5·115 +· · ·.`
 - **英文上下文:** of the remaining terms will have coefficient 5. In other words, It is not clear quite what the equals sign means here, but in any case we have obtained an infinite expansion
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.265 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + 9 \cdot 10 + 2 \cdot 10^{2} + 4 \cdot 10^{3} + 3 \cdot 10^{4}.
-$$
+```
 
 - **原始转写:** `= 1 + 9 · 10 + 2 · 102+ 4 · 103+ 3 · 104.`
 - **英文上下文:** the right direction. After all, an expression like 34 291 really means If we allow ourselves to think of 10 as being something like the variable x, this looks exactly like a polynomial.
@@ -264,9 +268,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.265 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 6 = 12 = 1 +
-$$
+```
 
 - **原始转写:** `× 6 = 12 = 1 +`
 - **英文上下文:** all the rearranging (2 × 6 = 12 = 1 + 11, so carry a 1,
@@ -284,9 +290,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.265 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 4 + 4 \cdot 11 + 8 \cdot 11^{2} + 3 \cdot 11^{3} + 2 \cdot 11^{4}.
-$$
+```
 
 - **原始转写:** `= 4 + 4 · 11 + 8 · 112+ 3 · 113+ 2 · 114.`
 - **英文上下文:** terms of different expressions (x -a), we can write numbers in other bases. For example, It is easy to see how to find this expansion. First, divide 34 291 by 11, and look at the remainder. It is 4. That
@@ -354,19 +362,23 @@ $$
 
 ### F12. equation-or-identity · PDF p.265 · `high`
 
-$$
-= 2.718 . . . ,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= 2.718 . . . ,`
-- **英文上下文:** their decimal expansions. When we write e = 2.718 . . . ,
+```text
+= 2.718 . . . ,
+```
+
+- **原始转写:** `= 2.718...,`
+- **英文上下文:** their decimal expansions. When we write e = 2.718...,
 - **转写说明:** clean mathematical typography
 
 ### F13. equation-or-identity · PDF p.265 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r = 6.)
-$$
+```
 
 - **原始转写:** `r = 6.)`
 - **英文上下文:** 22, which has a factor of 11 in the denominator. It is this that is not allowed and that does not happen when Now we repeat with the quotient, which was -1 2. We
@@ -374,12 +386,14 @@ $$
 
 ### F14. equation-or-identity · PDF p.265 · `high`
 
-$$
-= 2 + 7 \cdot 10^{- 1} + 1 \cdot 10^{- 2} + 8 \cdot 10^{- 3} + \cdot \cdot \cdot .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= 2 + 7 · 10-1+ 1 · 10-2+ 8 · 10-3+ · · · .`
-- **英文上下文:** their decimal expansions. When we write e = 2.718 . . . , what we mean is that The set of all such expansions is the set of all real numbers. It contains all the rational numbers, but is much
+```text
+= 2 + 7 \cdot 10^{- 1} + 1 \cdot 10^{- 2} + 8 \cdot 10^{- 3} + \cdot \cdot \cdot .
+```
+
+- **原始转写:** `= 2 + 7 · 10-1+ 1 · 10-2+ 8 · 10-3+ · · ·.`
+- **英文上下文:** their decimal expansions. When we write e = 2.718..., what we mean is that The set of all such expansions is the set of all real numbers. It contains all the rational numbers, but is much
 - **转写说明:** clean mathematical typography
 
 ### F15. equation-or-identity · PDF p.265 · `high`

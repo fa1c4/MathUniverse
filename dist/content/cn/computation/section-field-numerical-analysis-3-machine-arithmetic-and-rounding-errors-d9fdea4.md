@@ -147,12 +147,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here ε is a very small quantity, no greater in absolute value than a number known as machine epsilon , denoted by ε mach , that measures the accuracy of the computer.
+> Here ε is a very small quantity, no greater in absolute value than a number known as machine epsilon, denoted by ε mach, that measures the accuracy of the computer.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.629 · `high`
 
@@ -167,7 +167,7 @@ $$
 ### F2. mathematical-expression · PDF p.629 · `high`
 
 $$
-\approx ^{\pm 2 10}10^{\pm 308} ,
+\approx ^{\pm 2 10}10^{\pm 308},
 $$
 
 - **原始转写:** `±210≈10±308,`
@@ -206,9 +206,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.629 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2^{- 53} \approx 1.1 \times
-$$
+```
 
 - **原始转写:** `= 2-53≈1.1 ×`
 - **英文上下文:** computer. In the IEEE system, εmach = 2-53≈1.1 ×
@@ -217,7 +219,7 @@ $$
 ### F7. mathematical-expression · PDF p.629 · `high`
 
 $$
-10^{- 16} .
+10^{- 16}.
 $$
 
 - **原始转写:** `10-16.`

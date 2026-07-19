@@ -108,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Adjectives and Qualities：complete mathematical theory card
+# Adjectives and Qualities: complete mathematical theory card
 
 > 中文: **Adjectives and Qualities**
 

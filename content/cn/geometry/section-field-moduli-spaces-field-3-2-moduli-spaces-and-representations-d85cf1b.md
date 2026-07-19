@@ -134,7 +134,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Ignoring the Fuchsian condition for a moment, this means finding 2 g real matrices (up to ± Id) A i , B i ∈ PSL 2 ( R ) satisfying the commutator relation of Γ g .
+> Ignoring the Fuchsian condition for a moment, this means finding 2 g real matrices (up to ± Id) A i, B i ∈ PSL 2 (R) satisfying the commutator relation of Γ g.
 
 ### D2. Definition 2
 
@@ -145,7 +145,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Once we have described the space of all representations of Γ g into PSL 2 ( R ) , we can then single out Teichmüller space as the subset of the representation variety that consists of Fuchsian representations of Γ g into PSL 2 ( R ) .
+> Once we have described the space of all representations of Γ g into PSL 2 (R), we can then single out Teichmüller space as the subset of the representation variety that consists of Fuchsian representations of Γ g into PSL 2 (R).
 
 ### D3. class 群
 
@@ -156,7 +156,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The mapping class group is defined as the group of all self-diffeomorphisms of a genusg surface—remember that all such surfaces are topologically the same—modulo those diffeomorphisms that act trivially on the fundamental group.) As in the case of elliptic curves, Riemann surfaces with automorphisms correspond to points in T g fixed by some subgroup of MCG g , and give rise to singular points in the quotient M g = T g / MCG g .
+> (The mapping class group is defined as the group of all self-diffeomorphisms of a genusg surface—remember that all such surfaces are topologically the same—modulo those diffeomorphisms that act trivially on the fundamental group.) As in the case of elliptic curves, Riemann surfaces with automorphisms correspond to points in T g fixed by some subgroup of MCG g, and give rise to singular points in the quotient M g = T g / MCG g.
 
 ### D4. Definition 4
 
@@ -172,12 +172,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.441 · `high`
 
 $$
-\pi _{1}(X) ≊Γ_{g}
+\pi _{1}(X) \cong Γ_{g}
 $$
 
 - **原始转写:** `π1(X) ≊Γg`
@@ -197,7 +197,7 @@ $$
 ### F3. definition · PDF p.441 · `high`
 
 $$
-H = T_{1 , 1}
+H = T_{1, 1}
 $$
 
 - **原始转写:** `H = T1,1`
@@ -206,9 +206,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.441 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = T_{g g}/ MCG_{g}.
-$$
+```
 
 - **原始转写:** `g = Tg/ MCGg.`
 - **英文上下文:** correspond to points in Tg fixed by some subgroup of MCGg, and give rise to singular points in the quotient Representation varieties, or moduli spaces of representations, are an important and concrete class of mod-

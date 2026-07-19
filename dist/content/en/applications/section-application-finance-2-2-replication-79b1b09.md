@@ -18,8 +18,7 @@ summary_en: Within “The Mathematics of Money,” this section develops the top
   the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- dy-
-- namic replication
+- dynamic replication
 - payofffunction
 - market completeness
 key_ideas: []
@@ -45,8 +44,7 @@ keywords:
 - VII.9 §2.2
 - 货币与金融数学
 - The Mathematics of Money
-- dy-
-- namic replication
+- dynamic replication
 - payofffunction
 - market completeness
 source_synopsis_en: ''
@@ -113,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Replication：complete mathematical theory card
+# Replication: complete mathematical theory card
 
 > 中文: **Replication**
 
@@ -134,12 +132,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** market 完备性
 - **Evidence:** PDF p.935; confidence `high`
 
-The property that the payoffof any derivative can be replicated is called market completeness .
+The property that the payoffof any derivative can be replicated is called market completeness.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.935 · `high`
 
@@ -163,12 +161,14 @@ $$
 
 ### F3. mathematical-expression · PDF p.935 · `high`
 
-$$
-, f(t_{1}, . . . , t_{n}).
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, f(t1, . . . , tn).`
-- **Context:** be expressed in terms of a payofffunction, f(t1, . . . , tn).
+```text
+, f(t_{1}, . . . , t_{n}).
+```
+
+- **Source transcription:** `, f(t1,..., tn).`
+- **Context:** be expressed in terms of a payofffunction, f(t1,..., tn).
 - **Transcription note:** clean mathematical typography
 
 

@@ -26,8 +26,7 @@ objects:
 - then
 - not
 - universal affirmative
-- univer-
-- sal negative
+- universal negative
 - particular affirmative
 - particular negative
 - Barbara
@@ -37,13 +36,11 @@ objects:
 - mathematical
 - numbers
 - because he
-- follows the mathematical analysts who allowed func-
-- tions of two or more arguments
+- follows the mathematical analysts who allowed functions of two or more arguments
 - that
 - Philosophical Analysis in
 - the Twentieth Century
-- The Dawn of Analy-
-- sis
+- The Dawn of Analysis
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -75,8 +72,7 @@ keywords:
 - then
 - not
 - universal affirmative
-- univer-
-- sal negative
+- universal negative
 - particular affirmative
 - particular negative
 - Barbara
@@ -86,13 +82,11 @@ keywords:
 - mathematical
 - numbers
 - because he
-- follows the mathematical analysts who allowed func-
-- tions of two or more arguments
+- follows the mathematical analysts who allowed functions of two or more arguments
 - that
 - Philosophical Analysis in
 - the Twentieth Century
-- The Dawn of Analy-
-- sis
+- The Dawn of Analysis
 source_synopsis_en: ''
 outline: []
 parent: application-analysis-philosophy
@@ -158,7 +152,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematical Analysis and Frege’s New Logic：complete mathematical theory card
+# Mathematical Analysis and Frege’s New Logic: complete mathematical theory card
 
 > 中文: **Mathematical Analysis and Frege’s New Logic**
 
@@ -186,7 +180,7 @@ Besides addition, multiplication, exponentiation, and their converses, the vario
 - **Chinese term:** then
 - **Evidence:** PDF p.953-956; confidence `medium`
 
-(Thus “ → ” means “if . . . , then . . . ,” “ ∀ ” means “for every,” and “ ∃ ” means “there is.”) This style of logical analysis is the invention of Frege.
+(Thus “ → ” means “if..., then...,” “ ∀ ” means “for every,” and “ ∃ ” means “there is.”) This style of logical analysis is the invention of Frege.
 
 ### D3. not
 
@@ -198,12 +192,12 @@ Aristotle analyzed the concept Human Being in terms of the concepts Animal and R
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.953 · `high`
 
 $$
-f(x) = \sin x + \cos x or f(x, y) = x^{2} + y^{2}
+f(x) = \sin x + \cos x \text{or} f(x, y) = x^{2} + y^{2}
 $$
 
 - **Source transcription:** `f(x) = sin x + cos x or f(x, y) = x2+ y2`
@@ -212,9 +206,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.955 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \forall \exists \forall x(y(x(RectangleSquare\exists x(Square(x)(x) \to (x) & DrawsRectangle & Draws(y, x))).(x))(y, x)) \to
-$$
+```
 
 - **Source transcription:** `∀∃∀x(y(x(RectangleSquare∃x(Square(x)(x) →(x) & DrawsRectangle & Draws(y, x))).(x))(y, x)) →`
 - **Context:** ing relations. The example just given would appear textbook-style as follows: In words this would amount to the following. For every x, if x is a square, then x is a rectangle. Therefore,
@@ -222,9 +218,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.955 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x) ↔Animal(x) & Rational(x).
-$$
+```
 
 - **Source transcription:** `(x) ↔Animal(x) & Rational(x).`
 - **Context:** of “language-using.” In present-day textbook notation (writing “↔” for “if and only if”), this would be But Aristotle, with no theory of relations, was unable to analyze the notion of Mother (respectively, Father)
@@ -232,9 +230,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.956 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x) ↔Female(x) & \exists y Parent(x, y).
-$$
+```
 
 - **Source transcription:** `(x) ↔Female(x) & ∃y Parent(x, y).`
 - **Context:** to whom or which the property of nonexistence may be ascribed. Russell cites Alexius Meinong (a student of Husserl’s teacher Franz Brentano) as a philosopher A mother is a female who is someone’s parent, and
@@ -245,7 +245,7 @@ $$
 
 ### T1. Formula / identity · PDF p.953-956 · `medium`
 
-The eighteenth-century notion of “function” had been that of an operation applying to one or more real numbers as inputs or “arguments” and yielding a real number as output or “value,” according to a certain formula , such as f(x) = sin x + cos x or f(x, y) = x 2 + y 2 .
+The eighteenth-century notion of “function” had been that of an operation applying to one or more real numbers as inputs or “arguments” and yielding a real number as output or “value,” according to a certain formula, such as f(x) = sin x + cos x or f(x, y) = x 2 + y 2.
 
 ### T2. Formula / identity · PDF p.953-956 · `medium`
 

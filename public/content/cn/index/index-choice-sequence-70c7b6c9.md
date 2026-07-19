@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.173 / book p.150
 
-> In classical analysis, one con- Catalan’s constant is the number ceives of such sequences as existing in their entirety, ∞ (-1)n but Brouwer defined a notion that he called a choice K = .
+> In classical analysis, one con- Catalan’s constant is the number ceives of such sequences as existing in their entirety, ∞ (-1)n but Brouwer defined a notion that he called a choice K =.
 
 ## 关联知识卡
 

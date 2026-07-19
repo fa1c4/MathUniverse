@@ -139,7 +139,7 @@ relations:
 
 ### PDF p.282 / book p.259
 
-> Permutation Groups 259 Note that this does express our intuitive idea that there ing structures other than the natural numbers that are no “extra” natural numbers, since we can take A to satisfy the axioms of first-order Peano arithmetic. be the set of all the numbers 0, s(0), s(s(0)), . . . that Actually, one also allows parameters in the statewere on our list. ments p(x); for example, p(x) could be the statement Rules (i), (ii), and (iii) are called the Peano axioms for “there exists z with x = y+z,” which would…
+> Permutation Groups 259 Note that this does express our intuitive idea that there ing structures other than the natural numbers that are no “extra” natural numbers, since we can take A to satisfy the axioms of first-order Peano arithmetic. be the set of all the numbers 0, s(0), s(s(0)),... that Actually, one also allows parameters in the statewere on our list. ments p(x); for example, p(x) could be the statement Rules (i), (ii), and (iii) are called the Peano axioms for “there exists z with x = y+z,” which would…
 
 ### PDF p.337 / book p.314
 

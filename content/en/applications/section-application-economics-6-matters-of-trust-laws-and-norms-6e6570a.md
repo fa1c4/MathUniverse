@@ -119,7 +119,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Matters of Trust: Laws and Norms：complete mathematical theory card
+# Matters of Trust: Laws and Norms: complete mathematical theory card
 
 > 中文: **Matters of Trust: Laws and Norms**
 
@@ -159,7 +159,7 @@ By a social norm we mean a rule of behavior followed by members of a community.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.926 · `high`
 
@@ -174,7 +174,7 @@ $$
 ### F2. inequality · PDF p.926 · `high`
 
 $$
-W^{′}(X_{h}) >
+W^{\\text{prime}}(X_{h}) >
 $$
 
 - **Source transcription:** `W′(Xh) >`
@@ -184,7 +184,7 @@ $$
 ### F3. inequality · PDF p.926 · `high`
 
 $$
-W^{′′} (X_{h}) <
+W^{\\text{prime} \\text{prime} } (X_{h}) <
 $$
 
 - **Source transcription:** `W′′(Xh) <`

@@ -22,8 +22,7 @@ objects:
 - connected
 - linear
 - general linear group
-- special lin-
-- ear group
+- special linear group
 - orthogonal
 - group
 - special orthogonal group
@@ -57,8 +56,7 @@ keywords:
 - connected
 - linear
 - general linear group
-- special lin-
-- ear group
+- special linear group
 - orthogonal
 - group
 - special orthogonal group
@@ -222,7 +220,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Lie Groups：complete mathematical theory card
+# Lie Groups: complete mathematical theory card
 
 > 中文: **Lie Groups**
 
@@ -243,7 +241,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 群
 - **Evidence:** PDF p.252-254; confidence `medium`
 
-One of the simplest “continuous” groups is the group SO ( 2 ) , which consists of all rotations of the plane R 2 about the origin.
+One of the simplest “continuous” groups is the group SO (2), which consists of all rotations of the plane R 2 about the origin.
 
 ### D2. group
 
@@ -257,21 +255,21 @@ Roughly speaking, this means that it is a group in which one can meaningfully de
 - **Chinese term:** Lie 群
 - **Evidence:** PDF p.252-254; confidence `medium`
 
-(The most obvious such path would be given in parametric form by R ( 1 - t)θ + tϕ , as t goes from 0 to 1.) It is not always the case that every pair of points in a Lie group can be connected by a path: when they can, the Lie group is said to be connected .
+(The most obvious such path would be given in parametric form by R (1 - t)θ + tϕ, as t goes from 0 to 1.) It is not always the case that every pair of points in a Lie group can be connected by a path: when they can, the Lie group is said to be connected.
 
 ### D4. Lie group
 
 - **Chinese term:** Lie 群
 - **Evidence:** PDF p.252-254; confidence `medium`
 
-An example of a Lie group that is not connected is O ( 2 ) , which consists of SO ( 2 ) together with all reflections of the plane about lines through the origin.
+An example of a Lie group that is not connected is O (2), which consists of SO (2) together with all reflections of the plane about lines through the origin.
 
 ### D5. Lie group
 
 - **Chinese term:** Lie 群
 - **Evidence:** PDF p.252-254; confidence `high`
 
-Lie groups that consist of invertible linear transformations of R n or C n , like the examples above, are called linear Lie groups, and they are an important subclass.
+Lie groups that consist of invertible linear transformations of R n or C n, like the examples above, are called linear Lie groups, and they are an important subclass.
 
 ### D6. Lie group
 
@@ -285,7 +283,7 @@ For linear Lie groups it is fairly easy to work out what terms such as “contin
 - **Chinese term:** 一般线性群
 - **Evidence:** PDF p.252-254; confidence `high`
 
-For instance, the general linear group GL n ( R ) is defined to be the group of all invertible linear transformations from R n to R n .
+For instance, the general linear group GL n (R) is defined to be the group of all invertible linear transformations from R n to R n.
 
 ### D8. Lie group
 
@@ -297,7 +295,7 @@ Many important examples of Lie groups are finite dimensional, which roughly mean
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.253 · `high`
 
@@ -341,9 +339,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.253 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{n}\mathbb{R}) \cap
-$$
+```
 
 - **Source transcription:** `n(R) ∩`
 - **Context:** to equal SLn(R) ∩O(n). The Euclidean group E(n) of
@@ -354,11 +354,11 @@ $$
 
 ### T1. Formula / identity · PDF p.252-254 · `medium`
 
-If we write R θ for the counterclockwise rotation by θ , then the group operation is given by R θ R ϕ = R θ + ϕ , where R 2 π is understood to equal R 0 , the identity element of the group.
+If we write R θ for the counterclockwise rotation by θ, then the group operation is given by R θ R ϕ = R θ + ϕ, where R 2 π is understood to equal R 0, the identity element of the group.
 
 ### T2. Formula / identity · PDF p.252-254 · `medium`
 
-With O itself we associate the identity map, so the only ambiguity is that a rotation through π radians is associated with two opposite points P and P ′ on the surface of B .
+With O itself we associate the identity map, so the only ambiguity is that a rotation through π radians is associated with two opposite points P and P ′ on the surface of B.
 
 
 ## Mathematical concept inventory
@@ -384,7 +384,7 @@ With O itself we associate the identity map, so the only ambiguity is that a rot
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-7-projective-geometry-137b1a2`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 253
-> equivalent to the three-dimensional projective space [I.3 §6.7] RP 3 . The group SO ( 2 ) , by comparison, is much simpler, and is topologically equivalent to a circle.
+> equivalent to the three-dimensional projective space [I.3 §6.7] RP 3. The group SO (2), by comparison, is much simpler, and is topologically equivalent to a circle.
 
 ### R2. Manifolds and Differential Geometry (I.3 §6.9)
 
@@ -408,7 +408,7 @@ With O itself we associate the identity map, so the only ambiguity is that a rot
 - **Graph node:** `concept-division-algebras`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 253
-> analogues of O (n) and U (n) over the quaternions [III.76]. These are all manifestly linear Lie groups except for E (n) , and in fact it is not difficult to describe a linear
+> analogues of O (n) and U (n) over the quaternions [III.76]. These are all manifestly linear Lie groups except for E (n), and in fact it is not difficult to describe a linear
 
 ### R5. Topological Spaces (III.90)
 
@@ -416,7 +416,7 @@ With O itself we associate the identity map, so the only ambiguity is that a rot
 - **Graph node:** `concept-topological-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 253
-> ing all such pairs of points together. This tells us what SO ( 3 ) looks like as a topological space [III.90]: it is equivalent to the three-dimensional projective space
+> ing all such pairs of points together. This tells us what SO (3) looks like as a topological space [III.90]: it is equivalent to the three-dimensional projective space
 
 ### R6. The Insolubility of the Quintic (V.21)
 

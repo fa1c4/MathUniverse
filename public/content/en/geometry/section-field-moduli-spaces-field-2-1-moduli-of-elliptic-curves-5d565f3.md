@@ -184,7 +184,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Moduli of Elliptic Curves：complete mathematical theory card
+# Moduli of Elliptic Curves: complete mathematical theory card
 
 > 中文: **Moduli of Elliptic Curves**
 
@@ -205,26 +205,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.435-436; confidence `medium`
 
-For example, we can look at a quotient of C by Z , which means that we regard two complex numbers z and w as equivalent if z - w is an integer.
+For example, we can look at a quotient of C by Z, which means that we regard two complex numbers z and w as equivalent if z - w is an integer.
 
 ### D2. discrete
 
 - **Chinese term:** 离散
 - **Evidence:** PDF p.435-436; confidence `medium`
 
-Second, it is discrete , which means that there is a constant d > 0 such that the distance between any two points in L is at least d .
+Second, it is discrete, which means that there is a constant d > 0 such that the distance between any two points in L is at least d.
 
 ### D3. elliptic curve
 
 - **Chinese term:** 椭圆曲线
 - **Evidence:** PDF p.435-436; confidence `medium`
 
-We say that a marked elliptic curve is an elliptic curve E, e together with the choice of an oriented basis ω 1 , ω 2 for the associated lattice (fundamental group) L of E .
+We say that a marked elliptic curve is an elliptic curve E, e together with the choice of an oriented basis ω 1, ω 2 for the associated lattice (fundamental group) L of E.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.435 · `high`
 
@@ -248,9 +248,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.435 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v = 1 +
-$$
+```
 
 - **Source transcription:** `v = 1 +`
 - **Context:** and v = i, but u = 1 and v = 1 + i would do just as
@@ -361,11 +363,11 @@ $$
 
 ### T1. Formula / identity · PDF p.435-436 · `medium`
 
-In fact, since L ⊂ C is a subgroup of the Abelian group C , the elliptic curve E = C /L is naturally an Abelian group, with e as its identity element.
+In fact, since L ⊂ C is a subgroup of the Abelian group C, the elliptic curve E = C /L is naturally an Abelian group, with e as its identity element.
 
 ### T2. Formula / identity · PDF p.435-436 · `medium`
 
-We saw earlier that an elliptic curve is defined by a lattice L and an identity e .
+We saw earlier that an elliptic curve is defined by a lattice L and an identity e.
 
 
 ## Mathematical concept inventory
@@ -410,7 +412,7 @@ We saw earlier that an elliptic curve is defined by a lattice L and an identity 
 - **Graph node:** `section-field-algebraic-topology-2-homotopy-groups-5b70090`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 436
-> order. From the geometric point of view of the elliptic curve E , L is the fundamental group [IV.6 §2] of E , and the orientation condition says that we generate L
+> order. From the geometric point of view of the elliptic curve E, L is the fundamental group [IV.6 §2] of E, and the orientation condition says that we generate L
 
 
 ## Verification boundary

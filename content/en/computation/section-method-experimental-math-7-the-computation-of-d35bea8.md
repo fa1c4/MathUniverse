@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - Discrete Mathematics
 - Proceedings of the Organic Mathematics
-- Workshop, 12-14 December 1995, Simon Fraser Univer-
-- sity
+- Workshop, 12-14 December 1995, Simon Fraser University
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -47,8 +46,7 @@ keywords:
 - 'Mathematics: An Experimental Science'
 - Discrete Mathematics
 - Proceedings of the Organic Mathematics
-- Workshop, 12-14 December 1995, Simon Fraser Univer-
-- sity
+- Workshop, 12-14 December 1995, Simon Fraser University
 source_synopsis_en: ''
 outline: []
 parent: method-experimental-math
@@ -114,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Computation of π：complete mathematical theory card
+# The Computation of π: complete mathematical theory card
 
 > 中文: **The Computation of π**
 
@@ -134,16 +132,18 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi = 8i + 1-
-$$
+```
 
 - **Source transcription:** `π =8i + 1-`
-- **Context:** \sum . (9) 8i + 4- 8i + 5-
+- **Context:** \sum. (9) 8i + 4- 8i + 5-
 - **Transcription note:** expression appears truncated
 
 ### F2. mathematical-expression · PDF p.1021 · `high`
@@ -158,9 +158,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 8i + 4-
-$$
+```
 
 - **Source transcription:** `8i + 4-`
 - **Context:** π = 8i + 1- 8i + 5- 16i
@@ -192,7 +194,7 @@ $$
 \mu + 2 (\mu +(\mu 2)(\mu +6 3 +(\mu )( 3 +2)(\mu 5 +2)\mu 11 + 11) )
 $$
 
-- **Source transcription:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)( 3 +2)(μ 5 +2)μ 11 + 11))`
+- **Source transcription:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)(3 +2)(μ 5 +2)μ 11 + 11))`
 - **Context:** - Figure 3 The upper triangular matrix E5(μ). a computer can never investigate infinitely many cases,
 - **Transcription note:** clean mathematical typography
 
@@ -229,21 +231,23 @@ $$
 ### F10. equation-or-identity · PDF p.1022 · `high`
 
 $$
-(_{i = 0}8i + k)16i (k = 1, . . . , 7)
+(_{i = 0}8i + k)16i (k = 1,..., 7)
 $$
 
-- **Source transcription:** `i=0(8i + k)16i(k = 1, . . . , 7)`
+- **Source transcription:** `i=0(8i + k)16i(k = 1,..., 7)`
 - **Context:** far-reaching role for computers. Perhaps one day we αk = conclusion, press the “Enter” key, and get a printout that sums to 0. As in equation (3), we now compute the
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.1022 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha _{k} =
-$$
+```
 
 - **Source transcription:** `αk =`
-- **Context:** \sum far-reaching role for computers. Perhaps one day we (k = 1, . . . , 7) (8i + k)16i
+- **Context:** \sum far-reaching role for computers. Perhaps one day we (k = 1,..., 7) (8i + k)16i
 - **Transcription note:** expression appears truncated
 
 ### F12. equation-or-identity · PDF p.1022 · `high`
@@ -259,10 +263,10 @@ $$
 ### F13. equation-or-identity · PDF p.1022 · `high`
 
 $$
-(m, m_{1}, m_{2}, . . . , m_{7}) = (1, -4, 0, 0, 2, 1, 1, 0),
+(m, m_{1}, m_{2},..., m_{7}) = (1, -4, 0, 0, 2, 1, 1, 0),
 $$
 
-- **Source transcription:** `(m, m1, m2, . . . , m7) = (1, -4, 0, 0, 2, 1, 1, 0),`
+- **Source transcription:** `(m, m1, m2,..., m7) = (1, -4, 0, 0, 2, 1, 1, 0),`
 - **Context:** package. The output vector, Further Reading Andrews, G. E. 1998. Pfaff’s method. I. The Mills-Robbinsyields the identity (9). You should do this calculation
 - **Transcription note:** clean mathematical typography
 
@@ -275,11 +279,11 @@ The Computation of π In 1997, a remarkable formula for π was found (Bailey et 
 
 ### T2. Formula / identity · PDF p.1021-1022 · `medium`
 
-This formula permits the computation of just a single hexadecimal digit of π , if desired, using minimal space and time.
+This formula permits the computation of just a single hexadecimal digit of π, if desired, using minimal space and time.
 
 ### T3. Formula / identity · PDF p.1021-1022 · `medium`
 
-The output vector, (m, m 1 , m 2 , . . . , m 7 ) = ( 1 , - 4 , 0 , 0 , 2 , 1 , 1 , 0 ), yields the identity (9).
+The output vector, (m, m 1, m 2,..., m 7) = (1, - 4, 0, 0, 2, 1, 1, 0), yields the identity (9).
 
 ### T4. Formula / identity · PDF p.1021-1022 · `medium`
 

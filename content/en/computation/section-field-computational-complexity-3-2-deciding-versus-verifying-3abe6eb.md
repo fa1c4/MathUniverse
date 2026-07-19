@@ -22,8 +22,7 @@ objects:
 - short proof
 - mere fact
 - proof
-- wit-
-- ness
+- witness
 - verification procedure
 - every
 key_ideas: []
@@ -53,8 +52,7 @@ keywords:
 - short proof
 - mere fact
 - proof
-- wit-
-- ness
+- witness
 - verification procedure
 - every
 source_synopsis_en: ''
@@ -139,7 +137,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Deciding versus Verifying：complete mathematical theory card
+# Deciding versus Verifying: complete mathematical theory card
 
 > 中文: **Deciding versus Verifying**
 
@@ -160,39 +158,41 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 证明
 - **Evidence:** PDF p.603-604; confidence `medium`
 
-Such a proof consists of a factor of N , and is easy to check that this proof is correct.
+Such a proof consists of a factor of N, and is easy to check that this proof is correct.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.603-604; confidence `medium`
 
-(ii) x belongs to S if and only if there is some y such that (x, y) belongs to R .
+(ii) x belongs to S if and only if there is some y such that (x, y) belongs to R.
 
 ### D3. proof
 
 - **Chinese term:** 证明
 - **Evidence:** PDF p.603-604; confidence `high`
 
-When such a y exists, it is called a proof (or witness ) of the fact that x belongs to S .
+When such a y exists, it is called a proof (or witness) of the fact that x belongs to S.
 
 ### D4. verification procedure
 
 - **Chinese term:** verification procedure
 - **Evidence:** PDF p.603-604; confidence `high`
 
-The polynomialtime algorithm for determining whether a pair (x, y) belongs to R is called a verification procedure for determining whether x belongs to S .
+The polynomialtime algorithm for determining whether a pair (x, y) belongs to R is called a verification procedure for determining whether x belongs to S.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.603 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M(N, K) =
-$$
+```
 
 - **Source transcription:** `M(N, K) =`
 - **Context:** wise. If N is prime, then M(N, K) = 0 for every K, while
@@ -200,9 +200,11 @@ $$
 
 ### F2. definition · PDF p.604 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 NP^{1}).
-$$
+```
 
 - **Source transcription:** `NP1).`
 - **Context:** Definition (the complexity class NP1). A decision
@@ -221,7 +223,7 @@ $$
 ### F4. mathematical-expression · PDF p.604 · `high`
 
 $$
-p(|x|) whenever (x, y) \in R.
+p(|x|) \text{\text{whenever}} (x, y) \in R.
 $$
 
 - **Source transcription:** `p(|x|) whenever (x, y) ∈R.`

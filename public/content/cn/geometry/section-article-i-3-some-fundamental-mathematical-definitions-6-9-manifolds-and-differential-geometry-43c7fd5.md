@@ -198,7 +198,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The object we have just defined, the 3 -sphere S 3 , can also be described in what is known as an intrinsic way: that is, without reference to some surrounding space.
+> The object we have just defined, the 3 -sphere S 3, can also be described in what is known as an intrinsic way: that is, without reference to some surrounding space.
 
 ### D3. atlas
 
@@ -209,7 +209,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A different and more general approach is to use what is called an atlas .
+> A different and more general approach is to use what is called an atlas.
 
 ### D4. overlaps
 
@@ -264,12 +264,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Manifolds with this property are called differentiable manifolds : manifolds for which the transition functions are continuous but not necessarily differentiable are called topological manifolds .
+> Manifolds with this property are called differentiable manifolds : manifolds for which the transition functions are continuous but not necessarily differentiable are called topological manifolds.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.67 · `high`
 
@@ -293,9 +293,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.68 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}+y^{2}+z^{2} =
-$$
+```
 
 - **原始转写:** `x2+y2+z2=`
 - **英文上下文:** the simple formula x2+y2+z2= 1 and the torus by the
@@ -313,9 +315,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.68 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (r -2)^{2}+z^{2} =
-$$
+```
 
 - **原始转写:** `(r -2)2+z2=`
 - **英文上下文:** (r -2)2+z2= 1, where r is shorthand for
@@ -340,7 +344,7 @@ $$
 
 **中文导读：** 这是“Manifolds and Differential Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, while the 2-sphere is described by the simple formula x 2 + y 2 + z 2 = 1 and the torus by the slightly more complicated and more artificial formula ∫ (r - 2 ) 2 + z 2 = 1, where r is shorthand for x 2 + y 2 , it is not easy to come up with a formula that describes a two-holed torus.
+> For example, while the 2-sphere is described by the simple formula x 2 + y 2 + z 2 = 1 and the torus by the slightly more complicated and more artificial formula ∫ (r - 2) 2 + z 2 = 1, where r is shorthand for x 2 + y 2, it is not easy to come up with a formula that describes a two-holed torus.
 
 
 ## 数学概念清单

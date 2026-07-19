@@ -407,7 +407,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, we say that the well-being of the household is W(U 1 ( Y 1 ), . . . , U N ( Y N )) , for some function W .
+> That is, we say that the well-being of the household is W(U 1 (Y 1),..., U N (Y N)), for some function W.
 
 ### D3. household maximization 问题
 
@@ -418,7 +418,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is called the household maximization problem .
+> This is called the household maximization problem.
 
 ### D4. their
 
@@ -440,7 +440,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Assume also that U is a strictly concave function of the Y i , which means that the rate of increase of well-being declines as consumption increases.
+> Assume also that U is a strictly concave function of the Y i, which means that the rate of increase of well-being declines as consumption increases.
 
 ### D6. goods
 
@@ -473,7 +473,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To save space, we shall denote this sequence, which consists of every household’s consumption vector except h ’s, by X - h .
+> To save space, we shall denote this sequence, which consists of every household’s consumption vector except h ’s, by X - h.
 
 ### D9. 社会均衡
 
@@ -484,18 +484,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call any such state of affairs a social equilibrium .
+> We call any such state of affairs a social equilibrium.
 
 ### D10. 社会均衡
 
 - **英文术语:** social equilibrium
 - **证据位置:** PDF p.918-933; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“社会均衡”：, for every h , the choice X ∗ h of household h maximizes the well-being W h ( X h ) over all choices of X h in its feasible set F h ( X ∗ - h ) 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“社会均衡”：, for every h, the choice X ∗ h of household h maximizes the well-being W h (X h) over all choices of X h in its feasible set F h (X ∗ - h) 。
 
 **原文严谨表述：**
 
-> Formally, a sequence ( X ∗ 1 , . . . , X ∗ H ) of household choices is called a social equilibrium if, for every h , the choice X ∗ h of household h maximizes the well-being W h ( X h ) over all choices of X h in its feasible set F h ( X ∗ - h ) .
+> Formally, a sequence (X ∗ 1,..., X ∗ H) of household choices is called a social equilibrium if, for every h, the choice X ∗ h of household h maximizes the well-being W h (X h) over all choices of X h in its feasible set F h (X ∗ - h).
 
 ### D11. potentially feasible
 
@@ -506,7 +506,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Assume that each well-being function W h is continuous and quasi-concave (which means that for any potentially feasible choice X ′ h in J h , the set of X h in J h for which W h ( X h ) is greater than or equal to W h ( X ′ h ) is convex).
+> Assume that each well-being function W h is continuous and quasi-concave (which means that for any potentially feasible choice X ′ h in J h, the set of X h in J h for which W h (X h) is greater than or equal to W h (X ′ h) is convex).
 
 ### D12. 社会均衡
 
@@ -517,7 +517,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In Becky’s world, a social equilibrium is called a market equilibrium .
+> In Becky’s world, a social equilibrium is called a market equilibrium.
 
 ### D13. 社会均衡
 
@@ -539,7 +539,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Whether or not a particular choice of vectors G and I is actually feasible for the government will depend on T , so we define K T to be the set of feasible pairs of vectors ( G , I ) , given the choice of T .
+> Whether or not a particular choice of vectors G and I is actually feasible for the government will depend on T, so we define K T to be the set of feasible pairs of vectors (G, I), given the choice of T.
 
 ### D15. 社会均衡
 
@@ -550,7 +550,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that the social equilibrium cannot be guaranteed to depend continuously on G , I , and T , as was shown by Mirrlees in 1984.
+> This means that the social equilibrium cannot be guaranteed to depend continuously on G, I, and T, as was shown by Mirrlees in 1984.
 
 ### D16. 该
 
@@ -605,7 +605,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Formally, a random variable [III.71 §4] ˜ X is said to be riskier than a random variable Y ˜ if there is a random variable Z ˜ with zero mean such that ˜ X has the same distribution as Y ˜ + Z ˜ .
+> (Formally, a random variable [III.71 §4] ˜ X is said to be riskier than a random variable Y ˜ if there is a random variable Z ˜ with zero mean such that ˜ X has the same distribution as Y ˜ + Z ˜.
 
 ### D21. the
 
@@ -638,7 +638,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We will make use of this measure when discussing intertemporal choices.) To see how households could gain by pooling their risks, let us write ˜ X h = μ + ˜ ε h , where ˜ ε h is a random variable with mean zero, variance σ 2 , and finite support.
+> We will make use of this measure when discussing intertemporal choices.) To see how households could gain by pooling their risks, let us write ˜ X h = μ + ˜ ε h, where ˜ ε h is a random variable with mean zero, variance σ 2, and finite support.
 
 ### D24. their
 
@@ -660,7 +660,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Therefore, h ’s own best option in all following periods will be to defect also, which means that subsequent to a single deviation by h , the outcome can be predicted to be pure self-sufficiency.
+> Therefore, h ’s own best option in all following periods will be to defect also, which means that subsequent to a single deviation by h, the outcome can be predicted to be pure self-sufficiency.
 
 ### D26. their
 
@@ -693,7 +693,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that if household wealth at time t is K(t) , then the income it earns from that wealth at t is rK(t) .
+> This means that if household wealth at time t is K(t), then the income it earns from that wealth at t is rK(t).
 
 ### D29. 该
 
@@ -715,12 +715,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that W has the form B - AX - (α - 1 ) , where A (which is a positive number) and B (which can be of either sign) are the two arbitrary constants that arise when we integrate the curvature of W to arrive at W itself.
+> This means that W has the form B - AX - (α - 1), where A (which is a positive number) and B (which can be of either sign) are the two arbitrary constants that arise when we integrate the curvature of W to arrive at W itself.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.921 · `high`
 
@@ -745,10 +745,10 @@ $$
 ### F3. equation-or-identity · PDF p.921 · `high`
 
 $$
-Y_{i} = (Y_{i}(1), . . . , Y_{i}(M))
+Y_{i} = (Y_{i}(1),..., Y_{i}(M))
 $$
 
-- **原始转写:** `Yi = (Yi(1), . . . , Yi(M))`
+- **原始转写:** `Yi = (Yi(1),..., Yi(M))`
 - **英文上下文:** (e.g., food eaten or clothing worn) and Yi(j) < 0 if j is supplied by i (e.g., labor). Now consider the vector the goods and services consumed or supplied by i. Yi is a point in RM—the Euclidean space of M dimensions.
 - **转写说明:** clean mathematical typography
 
@@ -764,29 +764,33 @@ $$
 
 ### F5. mathematical-expression · PDF p.921 · `low`
 
-$$
-N-dimensional vector, (U_{1}(Y_{1}), . . . , U_{N} (Y_{N} )
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `N-dimensional vector, (U1(Y1), . . . , UN(YN)`
+```text
+N-dimensional vector, (U_{1}(Y_{1}), . . . , U_{N} (Y_{N} )
+```
+
+- **原始转写:** `N-dimensional vector, (U1(Y1),..., UN(YN)`
 - **英文上下文:** well-beings of the members of the household can be collected together so that they themselves form household’s well-being is dependent in some way on this vector. That is, we say that the well-being of the
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. mathematical-expression · PDF p.921 · `high`
 
 $$
-W(U_{1}(Y_{1}), . . . , U_{N} (Y_{N} ))
+W(U_{1}(Y_{1}),..., U_{N} (Y_{N} ))
 $$
 
-- **原始转写:** `W(U1(Y1), . . . , UN(YN))`
+- **原始转写:** `W(U1(Y1),..., UN(YN))`
 - **英文上下文:** household’s well-being is dependent in some way on this vector. That is, we say that the well-being of the tion W. (Utilitarian philosophers have argued that W is simply the sum of the Ui.) We also make the natural
 - **转写说明:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.921 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 U_{i}).
-$$
+```
 
 - **原始转写:** `Ui).`
 - **英文上下文:** (which is certainly the case if W is the sum of the Ui).
@@ -794,12 +798,14 @@ $$
 
 ### F8. mathematical-expression · PDF p.921 · `low`
 
-$$
-Y_{1}, . . . , Y_{N} ). Y
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `Y1, . . . , YN). Y`
-- **英文上下文:** Let Y denote the sequence (Y1, . . . , YN). Y is a point in
+```text
+Y_{1}, . . . , Y_{N} ). Y
+```
+
+- **原始转写:** `Y1,..., YN). Y`
+- **英文上下文:** Let Y denote the sequence (Y1,..., YN). Y is a point in
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F9. mathematical-expression · PDF p.921 · `high`
@@ -814,9 +820,11 @@ $$
 
 ### F10. inequality · PDF p.922 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P (\ge 0
-$$
+```
 
 - **原始转写:** `P (⩾0`
 - **英文上下文:** plicity, a static, deterministic world. Let P (⩾0) be the
@@ -824,9 +832,11 @@ $$
 
 ### F11. inequality · PDF p.922 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M (\ge 0
-$$
+```
 
 - **原始转写:** `M (⩾0`
 - **英文上下文:** vector of market prices and let M (⩾0) be the vector
@@ -854,9 +864,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.922 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Y_{i}. (Thus, X(j) =
-$$
+```
 
 - **原始转写:** `Yi. (Thus, X(j) =`
 - **英文上下文:** tionships explain why Becky’s father’s skills as a lawyer Social Equilibrium Yi(j) is the
@@ -884,22 +896,26 @@ $$
 
 ### F17. mathematical-expression · PDF p.923 · `low`
 
-$$
-(X_{1}, . . . ,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(X1, . . . ,`
-- **英文上下文:** holds. That is, it is a function of the sequence (X1, . . . ,
+```text
+(X_{1}, . . . ,
+```
+
+- **原始转写:** `(X1,...,`
+- **英文上下文:** holds. That is, it is a function of the sequence (X1,...,
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F18. mathematical-expression · PDF p.923 · `low`
 
-$$
-X_{h - 1} ,X_{h + 1} , . . . ,X_{H} )
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `Xh-1,Xh+1, . . . ,XH)`
-- **英文上下文:** that Fh depends on the consumptions of other households. That is, it is a function of the sequence (X1, . . . , this sequence, which consists of every household’s consumption vector except h’s, by X-h. Formally, Fh
+```text
+X_{h - 1} ,X_{h + 1} , . . . ,X_{H} )
+```
+
+- **原始转写:** `Xh-1,Xh+1,...,XH)`
+- **英文上下文:** that Fh depends on the consumptions of other households. That is, it is a function of the sequence (X1,..., this sequence, which consists of every household’s consumption vector except h’s, by X-h. Formally, Fh
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F19. mathematical-expression · PDF p.923 · `high`
@@ -925,18 +941,20 @@ $$
 ### F21. mathematical-expression · PDF p.923 · `medium`
 
 $$
-(X\frac{\ast}{1}, . . . , X\frac{\ast}{H})
+(X\frac{\ast}{1},..., X\frac{\ast}{H})
 $$
 
-- **原始转写:** `(X1∗, . . . , XH∗)`
+- **原始转写:** `(X1∗,..., XH∗)`
 - **英文上下文:** that give rise to those very feedbacks. We call any such state of affairs a social equilibrium. Formally, a a social equilibrium if, for every h, the choice X∗ hof
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F22. mathematical-expression · PDF p.923 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F_{h}(X^{\ast}
-$$
+```
 
 - **原始转写:** `Fh(X∗`
 - **英文上下文:** choices of Xh in its feasible set Fh(X∗
@@ -944,9 +962,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.923 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{- h}.
-$$
+```
 
 - **原始转写:** `-h).`
 - **英文上下文:** household h maximizes the well-being Wh(Xh) over all choices of Xh in its feasible set Fh(X∗
@@ -954,9 +974,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.924 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 W_{h}(X^{′}
-$$
+```
 
 - **原始转写:** `Wh(X′`
 - **英文上下文:** equilibria here. of Xh in Jh for which Wh(Xh) is greater than or equal to h) is convex). Assume also that for every household h, the feasible set Fh (recall that this is a subset
@@ -964,9 +986,11 @@ $$
 
 ### F25. inequality · PDF p.924 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P^{\ast} (\ge 0
-$$
+```
 
 - **原始转写:** `P∗(⩾0`
 - **英文上下文:** tor P∗(⩾0) and a consumption vector X∗
@@ -1015,11 +1039,11 @@ $$
 ### F30. mathematical-expression · PDF p.925 · `high`
 
 $$
-V(W_{1}, . . . , W_{H} )
+V(W_{1},..., W_{H} )
 $$
 
-- **原始转写:** `V(W1, . . . , WH)`
-- **英文上下文:** well-being, we write it as V(W1, . . . , WH). It is natural to
+- **原始转写:** `V(W1,..., WH)`
+- **英文上下文:** well-being, we write it as V(W1,..., WH). It is natural to
 - **转写说明:** clean mathematical typography
 
 ### F31. mathematical-expression · PDF p.925 · `high`
@@ -1035,11 +1059,11 @@ $$
 ### F32. mathematical-expression · PDF p.925 · `high`
 
 $$
-(T_{1}, . . . , T_{H} )
+(T_{1},..., T_{H} )
 $$
 
-- **原始转写:** `(T1, . . . , TH)`
-- **英文上下文:** for the sequence (T1, . . . , TH). Whether or not a partic-
+- **原始转写:** `(T1,..., TH)`
+- **英文上下文:** for the sequence (T1,..., TH). Whether or not a partic-
 - **转写说明:** clean mathematical typography
 
 ### F33. mathematical-expression · PDF p.925 · `medium`
@@ -1074,29 +1098,35 @@ $$
 
 ### F36. equation-or-identity · PDF p.925 · `low`
 
-$$
-X^{\ast} = (X\frac{\ast}{1}, . . . , X^{\ast}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `X∗= (X1∗, . . . , X∗`
+```text
+X^{\ast} = (X\frac{\ast}{1}, . . . , X^{\ast}
+```
+
+- **原始转写:** `X∗= (X1∗,..., X∗`
 - **英文上下文:** Households go second, reacting to decisions made by the government. Imagine that a social equilibrium H) is reached and that the equilibrium is unique. (We assume that if there are multiple equilib-
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F37. mathematical-expression · PDF p.925 · `low`
 
-$$
-), . . . , W(_{1}X\frac{\ast}{H})).
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `1), . . . , W(XH∗)).`
+```text
+), . . . , W(_{1}X\frac{\ast}{H})).
+```
+
+- **原始转写:** `1),..., W(XH∗)).`
 - **英文上下文:** from KT in such a way as to maximize the resulting social well-being V(W(X∗ The public policy problem we have just designed, involving as it does a double optimization, is techni-
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F38. mathematical-expression · PDF p.925 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 V(W(X^{\ast}
-$$
+```
 
 - **原始转写:** `V(W(X∗`
 - **英文上下文:** social well-being V(W(X∗
@@ -1115,7 +1145,7 @@ $$
 ### F40. inequality · PDF p.926 · `high`
 
 $$
-W^{′}(X_{h}) >
+W^{\\text{prime}}(X_{h}) >
 $$
 
 - **原始转写:** `W′(Xh) >`
@@ -1125,7 +1155,7 @@ $$
 ### F41. inequality · PDF p.926 · `high`
 
 $$
-W^{′′} (X_{h}) <
+W^{\\text{prime} \\text{prime} } (X_{h}) <
 $$
 
 - **原始转写:** `W′′(Xh) <`
@@ -1134,9 +1164,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.926 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{h}))
-$$
+```
 
 - **原始转写:** `Xh))`
 - **英文上下文:** X is more Xh, with expected value μ, which is assumed to be
@@ -1144,9 +1176,11 @@ $$
 
 ### F43. inequality · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 W(\mu ) > E(W(
-$$
+```
 
 - **原始转写:** `W(μ) > E(W(`
 - **英文上下文:** strict concavity of W implies that W(μ) > E(W(˜
@@ -1154,9 +1188,11 @@ $$
 
 ### F44. definition · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{h})). So ¯\mu
-$$
+```
 
 - **原始转写:** `Xh)). So ¯μ`
 - **英文上下文:** with mean equal to that sure level. In short, h is risk averse. Define a number ¯μ by W(μ)¯ = E(W(˜ is the level of production that achieves the expected well-being. This will be less than μ, and so μ -μ¯ is a
@@ -1164,9 +1200,11 @@ $$
 
 ### F45. definition · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = E(W(
-$$
+```
 
 - **原始转写:** `= E(W(`
 - **英文上下文:** averse. Define a number ¯μ by W(μ)¯ = E(W(˜
@@ -1175,7 +1213,7 @@ $$
 ### F46. mathematical-expression · PDF p.927 · `high`
 
 $$
--XW^{′′} (X)/W^{′}(X)
+-XW^{\\text{prime} \\text{prime} } (X)/W^{\\text{prime}}(X)
 $$
 
 - **原始转写:** `-XW′′(X)/W′(X)`
@@ -1194,9 +1232,11 @@ $$
 
 ### F48. equation-or-identity · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{h} = \mu +
-$$
+```
 
 - **原始转写:** `Xh = μ +`
 - **英文上下文:** Xh = μ + ˜εh, where ˜εh is a random vari-
@@ -1204,9 +1244,11 @@ $$
 
 ### F49. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{h ′} )/H
-$$
+```
 
 - **原始转写:** `εh′)/H`
 - **英文上下文:** ˜εh′)/H, and if there is no agreement, then it
@@ -1214,9 +1256,11 @@ $$
 
 ### F50. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mu + (
-$$
+```
 
 - **原始转写:** `μ + (`
 - **英文上下文:** participating in the agreement, then Y˜h(t) will be ˜εh′)/H, and if there is no agreement, then it for each t ⩾0, the expected well-being of h at time t and divided it by (1 + δ)t. Then we added these
@@ -1234,9 +1278,11 @@ $$
 
 ### F52. integral · PDF p.927 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \int\frac{\infty}{0}E(W(Y˜_{h}(t)))/(1 + \delta )^{t} t
-$$
+```
 
 - **原始转写:** `∞0E(W(Y˜h(t)))/(1 + δ)t t`
 - **英文上下文:** participating in the agreement, then Y˜h(t) will be ˜εh′)/H, and if there is no agreement, then it for each t ⩾0, the expected well-being of h at time t and divided it by (1 + δ)t. Then we added these
@@ -1245,18 +1291,20 @@ $$
 ### F53. inequality · PDF p.927 · `high`
 
 $$
-X_{h ′} /H)) > E(W(
+X_{h \\text{prime} } /H)) > E(W(
 $$
 
 - **原始转写:** `Xh′/H)) > E(W(`
-- **英文上下文:** XH, which is an improvement on self-sufficiency ˜ because E(W( Xh)). The problem is
+- **英文上下文:** XH, which is an improvement on self-sufficiency ˜ because E(W(Xh)). The problem is
 - **转写说明:** clean mathematical typography
 
 ### F54. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E(W(
-$$
+```
 
 - **原始转写:** `E(W(`
 - **英文上下文:** ˜ Xh′/H)) > E(W(˜ Xh)). The problem is that, without an enforcement mechanism, the agree-
@@ -1279,7 +1327,7 @@ $$
 $$
 
 - **原始转写:** `δ < LW(B) -W`
-- **英文上下文:** H B + (H -1)A . (1)
+- **英文上下文:** H B + (H -1)A. (1)
 - **转写说明:** clean mathematical typography
 
 ### F57. inequality · PDF p.928 · `high`
@@ -1289,7 +1337,7 @@ $$
 $$
 
 - **原始转写:** `δ > LW(B) -W`
-- **英文上下文:** H B + (H -1)A . (2)
+- **英文上下文:** H B + (H -1)A. (2)
 - **转写说明:** clean mathematical typography
 
 ### F58. mathematical-expression · PDF p.928 · `high`
@@ -1314,9 +1362,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.928 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 be E(W( X_{h ′} /H)) -E(W(˜
-$$
+```
 
 - **原始转写:** `be E(W(Xh′/H)) -E(W(˜`
 - **英文上下文:** ˜ when people have reasons to value the future benefits Xh)). In order to simplify
@@ -1324,12 +1374,14 @@ $$
 
 ### F61. mathematical-expression · PDF p.928 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{h ′} /H)) -E(W(X˜_{h}))
-$$
+```
 
 - **原始转写:** `Xh′/H)) -E(W(X˜h))`
-- **英文上下文:** Xh′/H)) -E(W(˜ be E(W( In the above analysis, we allowed for the possibility as L. Household h can then calculate that the expected
+- **英文上下文:** Xh′/H)) -E(W(˜ be E(W(In the above analysis, we allowed for the possibility as L. Household h can then calculate that the expected
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F62. mathematical-expression · PDF p.928 · `high`
@@ -1385,7 +1437,7 @@ $$
 ### F67. inequality · PDF p.930 · `high`
 
 $$
-W^{′}(X) > 0 and W^{′′} (X) < 0. The parameter \delta
+W^{\\text{prime}}(X) > 0 \text{and} W^{\\text{prime} \\text{prime} } (X) < 0. The parameter \delta
 $$
 
 - **原始转写:** `W′(X) > 0 and W′′(X) < 0. The parameter δ`
@@ -1395,7 +1447,7 @@ $$
 ### F68. mathematical-expression · PDF p.930 · `high`
 
 $$
--XW^{′′} (X)/W^{′}(X)
+-XW^{\\text{prime} \\text{prime} } (X)/W^{\\text{prime}}(X)
 $$
 
 - **原始转写:** `-XW′′(X)/W′(X)`
@@ -1455,7 +1507,7 @@ $$
 ### F74. equation-or-identity · PDF p.931 · `high`
 
 $$
-X(t) = X(0)e^{(r - \delta )t/\alpha} .
+X(t) = X(0)e^{(r - \delta )t/\alpha}.
 $$
 
 - **原始转写:** `X(t) = X(0)e(r-δ)t/α.`
@@ -1475,7 +1527,7 @@ $$
 ### F76. mathematical-expression · PDF p.931 · `high`
 
 $$
-W^{′}(X(t))K(t)e^{- \delta t} \to 0 as t \to \infty
+W^{\\text{prime}}(X(t))K(t)e^{- \delta t} \to 0 as t \to \infty
 $$
 
 - **原始转写:** `W′(X(t))K(t)e-δt→0 as t →∞`
@@ -1601,7 +1653,7 @@ $$
 
 **中文导读：** 这是“数学与经济推理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If F is a convex set and W is a concave function of Y , those conditions are both necessary and sufficient.
+> If F is a convex set and W is a concave function of Y, those conditions are both necessary and sufficient.
 
 ### T4. 理论陈述 · PDF p.918-933 · `medium`
 
@@ -1655,25 +1707,25 @@ $$
 
 **中文导读：** 这是“数学与经济推理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, the strict concavity of W implies that W(μ) > E (W( ˜ put this in words: h ’s well-being at the average level of production is greater than the expectation of h ’s wellbeing if the production is random.
+> However, the strict concavity of W implies that W(μ) > E (W(˜ put this in words: h ’s well-being at the average level of production is greater than the expectation of h ’s wellbeing if the production is random.
 
 ### T13. 理论陈述 · PDF p.918-933 · `high`
 
 **中文导读：** 这是“数学与经济推理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> With enough households and enough independence of their risk, the law of large numbers [III.71 §4] practically guarantees that equal sharing among those households will provide each one with the average μ .
+> With enough households and enough independence of their risk, the law of large numbers [III.71 §4] practically guarantees that equal sharing among those households will provide each one with the average μ.
 
 ### T14. 理论陈述 · PDF p.918-933 · `medium`
 
 **中文导读：** 这是“数学与经济推理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This implies that X ∗ ( 0 ) e (r - δ)t/α is the unique optimum.
+> This implies that X ∗ (0) e (r - δ)t/α is the unique optimum.
 
 ### T15. 理论陈述 · PDF p.918-933 · `medium`
 
 **中文导读：** 这是“数学与经济推理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that the optimum maize consumption declines over time at the rate γ/α .
+> It can be shown that the optimum maize consumption declines over time at the rate γ/α.
 
 ### T16. 定理 · PDF p.918-933 · `high`
 

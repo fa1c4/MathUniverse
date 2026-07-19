@@ -185,16 +185,16 @@ formula_confidence:
 - **英文术语:** infinite
 - **证据位置:** PDF p.575-577; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“无限”： one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n ! n ! x n is perconvergence。
+**中文结构化表述：** 当满足以下条件时，称该对象为“无限”： one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n! n! x n is perconvergence。
 
 **原文严谨表述：**
 
-> (Usually, but not always, these sets are infinite: for a finite set the corresponding “power series” has only finitely many nonzero terms and is therefore a polynomial.) ∞ n = 0 a n x n is called formal when one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n ! n ! x n is perconvergence.
+> (Usually, but not always, these sets are infinite: for a finite set the corresponding “power series” has only finitely many nonzero terms and is therefore a polynomial.) ∞ n = 0 a n x n is called formal when one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n! n! x n is perconvergence.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.575 · `high`
 
@@ -289,7 +289,7 @@ $$
 ### F10. mathematical-expression · PDF p.576 · `high`
 
 $$
-x^{age ( person )} ,
+x^{age ( person )},
 $$
 
 - **原始转写:** `xage(person),`
@@ -298,9 +298,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) =
-$$
+```
 
 - **原始转写:** `f (x) =`
 - **英文上下文:** \sum xage(person), persons which is a natural extension of the caveman’s formula
@@ -328,9 +330,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.576 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = |A|_{x} \cdot |B|_{x}.
-$$
+```
 
 - **原始转写:** `= |A|x · |B|x.`
 - **英文上下文:** a∈A b∈B A = {φ} ∪1A ∪2A, |A|x = 1 + x|A|x + x2|A|x,
@@ -339,7 +343,7 @@ $$
 ### F15. equation-or-identity · PDF p.576 · `high`
 
 $$
-f^{′}(1)/f(1) and \sigma ^{2} = f^{′′} (1)/f(1)+\mu -\mu ^{2}
+f^{\\text{prime}}(1)/f(1) \text{and} \sigma ^{2} = f^{\\text{prime} \\text{prime} } (1)/f(1)+\mu -\mu ^{2}
 $$
 
 - **原始转写:** `f′(1)/f(1) and σ2= f′′(1)/f(1)+μ-μ2`
@@ -348,19 +352,23 @@ $$
 
 ### F16. mathematical-expression · PDF p.576 · `high`
 
-$$
-(a_{1} \cdot \cdot \cdot a_{r} ) is x^{a 1 +\cdot \cdot \cdot + a k}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(a1 · · · ar ) is xa1+···+ak`
+```text
+(a_{1} \cdot \cdot \cdot a_{r} ) is x^{a 1 +\cdot \cdot \cdot + a k}
+```
+
+- **原始转写:** `(a1 · · · ar) is xa1+···+ak`
 - **英文上下文:** the weight of 1221 is x6, and, in general, the weight of The general scenario is that we have an interesting (finite or infinite) combinatorial set, let us call it A, and a certain numerical attribute, α : A →N, which assigns
 - **转写说明:** clean mathematical typography
 
 ### F17. mathematical-expression · PDF p.576 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , \alpha : A \to \mathbb{N}
-$$
+```
 
 - **原始转写:** `, α : A →N`
 - **英文上下文:** a certain numerical attribute, α : A →N, which assigns
@@ -373,13 +381,13 @@ A = {\phi } \cup 1A \cup 2A,
 $$
 
 - **原始转写:** `A = {φ} ∪1A ∪2A,`
-- **英文上下文:** b∈B = |A|x · |B|x. |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2 .
+- **英文上下文:** b∈B = |A|x · |B|x. |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2.
 - **转写说明:** clean mathematical typography
 
 ### F19. equation-or-identity · PDF p.576 · `high`
 
 $$
-f(x) =_{a \in A} x^{\alpha (a)} .
+f(x) =_{a \in A} x^{\alpha (a)}.
 $$
 
 - **原始转写:** `f(x) =a∈Axα(a).`
@@ -403,7 +411,7 @@ $$
 $$
 
 - **原始转写:** `|A|x = 1 + x|A|x + x2|A|x,`
-- **英文上下文:** = |A|x · |B|x. A = {φ} ∪1A ∪2A, 1 -x -x2 . |A|x =
+- **英文上下文:** = |A|x · |B|x. A = {φ} ∪1A ∪2A, 1 -x -x2. |A|x =
 - **转写说明:** clean mathematical typography
 
 ### F22. equation-or-identity · PDF p.576 · `high`
@@ -418,21 +426,23 @@ $$
 
 ### F23. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A|_{x} =
-$$
+```
 
 - **原始转写:** `|A|x =`
-- **英文上下文:** |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2 . L = {φ} ∪([L] × L), |L|x = 1 + x|L|2
+- **英文上下文:** |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2. L = {φ} ∪([L] × L), |L|x = 1 + x|L|2
 - **转写说明:** expression appears truncated
 
 ### F24. mathematical-expression · PDF p.576 · `high`
 
 $$
-1 -x -x^{2} .
+1 -x -x^{2}.
 $$
 
-- **原始转写:** `1 -x -x2 .`
+- **原始转写:** `1 -x -x2.`
 - **英文上下文:** A = {φ} ∪1A ∪2A, |A|x = 1 + x|A|x + x2|A|x, |A|x = L = {φ} ∪([L] × L),
 - **转写说明:** clean mathematical typography
 
@@ -468,22 +478,26 @@ $$
 
 ### F28. mathematical-expression · PDF p.576 · `high`
 
-$$
-[ [ ] [ [ ] [ ] ] ] is x^{5}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `[ [ ] [ [ ] [ ] ] ] is x5`
-- **英文上下文:** number of bracket pairs [ ]. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
+```text
+[ [ ] [ [ ] [ ] ] ] is x^{5}
+```
+
+- **原始转写:** `[[] [[] []]] is x5`
+- **英文上下文:** number of bracket pairs []. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
 - **转写说明:** clean mathematical typography
 
 ### F29. mathematical-expression · PDF p.576 · `medium`
 
-$$
-[ ] is x
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `[ ] is x`
-- **英文上下文:** number of bracket pairs [ ]. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
+```text
+[ ] is x
+```
+
+- **原始转写:** `[] is x`
+- **英文上下文:** number of bracket pairs []. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F30. equation-or-identity · PDF p.576 · `high`
@@ -503,14 +517,16 @@ L = {\phi } \cup ([L] \times L),
 $$
 
 - **原始转写:** `L = {φ} ∪([L] × L),`
-- **英文上下文:** 1 -x -x2 . |A|x = |L|x = 1 + x|L|2 x,
+- **英文上下文:** 1 -x -x2. |A|x = |L|x = 1 + x|L|2 x,
 - **转写说明:** clean mathematical typography
 
 ### F32. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (if A \cap B = \varnothing
-$$
+```
 
 - **原始转写:** `(if A ∩B = ∅`
 - **英文上下文:** (if A ∩B = ∅) and
@@ -563,7 +579,7 @@ $$
 $$
 
 - **原始转写:** `|L|x =1 -1 -4x`
-- **英文上下文:** expression √ . 2x
+- **英文上下文:** expression √. 2x
 - **转写说明:** clean mathematical typography
 
 ### F38. mathematical-expression · PDF p.577 · `medium`
@@ -572,18 +588,18 @@ $$
 [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]
 $$
 
-- **原始转写:** `[ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]`
-- **英文上下文:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [ ], while L2’s are [ ] and [ [ ] [ [ ] ] ]. This process continues until we have reached φ down every
+- **原始转写:** `[[] []] [[]] [[] [[]]]`
+- **英文上下文:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [], while L2’s are [] and [[] [[]]]. This process continues until we have reached φ down every
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F39. equation-or-identity · PDF p.577 · `high`
 
 $$
-L_{1} = [ ] [ ] and L_{2} = [ [ ] ] [ [ ] [ [ ] ] ]. Then L_{1}
+L_{1} = [ ] [ ] \text{and} L_{2} = [ [ ] ] [ [ ] [ [ ] ] ]. \text{then} L_{1}
 $$
 
-- **原始转写:** `L1 = [ ] [ ] and L2 = [ [ ] ] [ [ ] [ [ ] ] ]. Then L1`
-- **英文上下文:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [ ], while L2’s are [ ] and [ [ ] [ [ ] ] ]. This process continues until we have reached φ down every
+- **原始转写:** `L1 = [] [] and L2 = [[]] [[] [[]]]. Then L1`
+- **英文上下文:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [], while L2’s are [] and [[] [[]]]. This process continues until we have reached φ down every
 - **转写说明:** clean mathematical typography
 
 ### F40. equation-or-identity · PDF p.577 · `high`
@@ -598,9 +614,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.577 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (k-1)m+
-$$
+```
 
 - **原始转写:** `(k-1)m+`
 - **英文上下文:** number of complete k-ary trees with (k-1)m+1 leaves
@@ -623,19 +641,19 @@ $$
 
 **中文导读：** 这是“Weight Enumeration”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, ∑ x age ( person ) , f (x) = persons which is a natural extension of the caveman’s formula of naive counting.
+> That is, ∑ x age (person), f (x) = persons which is a natural extension of the caveman’s formula of naive counting.
 
 ### T2. 公式性陈述 · PDF p.575-577 · `medium`
 
 **中文导读：** 这是“Weight Enumeration”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Here we allow 0 as a natural number.) Then the weight enumerator of A with respect to α is defined by the formula ∑ x α(a) . f(x) = a ∈ A We shall also use the notation | A | x for f(x) .
+> (Here we allow 0 as a natural number.) Then the weight enumerator of A with respect to α is defined by the formula ∑ x α(a). f(x) = a ∈ A We shall also use the notation | A | x for f(x).
 
 ### T3. 公式性陈述 · PDF p.575-577 · `medium`
 
 **中文导读：** 这是“Weight Enumeration”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Even if one does not, then it is still often possible to get a “nice” formula for a n , or, failing this, to extract the asymptotics.
+> Even if one does not, then it is still often possible to get a “nice” formula for a n, or, failing this, to extract the asymptotics.
 
 ### T4. 定理 · PDF p.575-577 · `high`
 
@@ -647,7 +665,7 @@ $$
 
 **中文导读：** 这是“Weight Enumeration”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More than 200 years ago, lagrange [VI.22] devised a beautiful and extremely useful formula for extracting the coefficients of the generating function from the equation it satisfies, now called the Lagrange inversion formula .
+> More than 200 years ago, lagrange [VI.22] devised a beautiful and extremely useful formula for extracting the coefficients of the generating function from the equation it satisfies, now called the Lagrange inversion formula.
 
 ### T6. 公式性陈述 · PDF p.575-577 · `medium`
 

@@ -1161,7 +1161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity , which means that adding zero to any number leaves that number unchanged.
+> However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity, which means that adding zero to any number leaves that number unchanged.
 
 ### D3. 域
 
@@ -1172,7 +1172,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This fact, together with some basic properties of the arithmetical operations, means that Q is a field .
+> This fact, together with some basic properties of the arithmetical operations, means that Q is a field.
 
 ### D4. 数
 
@@ -1183,18 +1183,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, the squares of the numbers 1, 1.4, 1.41, 1.414, 1.4142, 1.41421, . . . , get as close as you like to 2, if you go far enough along the sequence, which is what we mean by saying that the square root of 2 is the infinite decimal 1 .
+> For example, the squares of the numbers 1, 1.4, 1.41, 1.414, 1.4142, 1.41421,..., get as close as you like to 2, if you go far enough along the sequence, which is what we mean by saying that the square root of 2 is the infinite decimal 1.
 
 ### D5. argument
 
 - **英文术语:** argument
 - **证据位置:** PDF p.39-70; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“argument”： z = r e i θ with r > 0, then r is called the modulus of z , denoted by | z | , and θ is the argument of z 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“argument”： z = r e i θ with r > 0, then r is called the modulus of z, denoted by | z |, and θ is the argument of z 。
 
 **原文严谨表述：**
 
-> If z = r e i θ with r > 0, then r is called the modulus of z , denoted by | z | , and θ is the argument of z .
+> If z = r e i θ with r > 0, then r is called the modulus of z, denoted by | z |, and θ is the argument of z.
 
 ### D6. 数
 
@@ -1223,11 +1223,11 @@ formula_confidence:
 - **英文术语:** Abelian
 - **证据位置:** PDF p.39-70; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“Abelian”： it is commutative then the group is called Abelian , after the Norwegian mathematician niels henrik abel [VI.33]。
+**中文结构化表述：** 当满足以下条件时，称该对象为“Abelian”： it is commutative then the group is called Abelian, after the Norwegian mathematician niels henrik abel [VI.33]。
 
 **原文严谨表述：**
 
-> However, if it is commutative then the group is called Abelian , after the Norwegian mathematician niels henrik abel [VI.33].
+> However, if it is commutative then the group is called Abelian, after the Norwegian mathematician niels henrik abel [VI.33].
 
 ### D9. define
 
@@ -1238,7 +1238,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is the existence of these inverses that allows us to define subtraction and division: x - y means x + ( - y) and x/y means x · ( 1 /y) .
+> It is the existence of these inverses that allows us to define subtraction and division: x - y means x + (- y) and x/y means x · (1 /y).
 
 ### D10. 域
 
@@ -1249,7 +1249,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This produces an extended field F ′ , which consists of everything that one can produce from this root and from elements of F using addition and multiplication.
+> This produces an extended field F ′, which consists of everything that one can produce from this root and from elements of F using addition and multiplication.
 
 ### D11. 域
 
@@ -1260,7 +1260,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we do so, then we obtain a new field, which, like C , consists of all combinations of the form a + b i, but now a and b belong to F 3 .
+> If we do so, then we obtain a new field, which, like C, consists of all combinations of the form a + b i, but now a and b belong to F 3.
 
 ### D12. 有理数
 
@@ -1271,7 +1271,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Another example is the √ field Q ( 2 ) , which consists of all numbers of the form √ 2, where now a and b are rational numbers.
+> Another example is the √ field Q (2), which consists of all numbers of the form √ 2, where now a and b are rational numbers.
 
 ### D13. scalars
 
@@ -1282,7 +1282,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The latter are known as scalars .
+> The latter are known as scalars.
 
 ### D14. 线性 combination
 
@@ -1293,7 +1293,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If every vector is a linear combination then we say that the vectors v 1 , v 2 , . . . , v n span V , and if no vector is a linear combination in more than one way then we say that they are independent .
+> If every vector is a linear combination then we say that the vectors v 1, v 2,..., v n span V, and if no vector is a linear combination in more than one way then we say that they are independent.
 
 ### D15. 数
 
@@ -1304,7 +1304,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The number of elements in a basis is called the dimension of V .
+> The number of elements in a basis is called the dimension of V.
 
 ### D16. 无限 dimensional
 
@@ -1315,7 +1315,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A vector space that does not have a finite basis is called infinite dimensional .
+> A vector space that does not have a finite basis is called infinite dimensional.
 
 ### D17. 整数
 
@@ -1337,7 +1337,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, the group Z 2 , which consists of all pairs of integers (x, y) , with addition defined by the obvious rule (x, y) + (x ′ , y ′ ) = (x + x ′ , y + y ′ ) , is a “product” of two copies of the group Z .
+> For instance, the group Z 2, which consists of all pairs of integers (x, y), with addition defined by the obvious rule (x, y) + (x ′, y ′) = (x + x ′, y + y ′), is a “product” of two copies of the group Z.
 
 ### D19. equivalent
 
@@ -1359,7 +1359,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The inverse of P is then Q .) In what sense does this mean that we have a field?
+> The inverse of P is then Q.) In what sense does this mean that we have a field?
 
 ### D21. 相等
 
@@ -1403,7 +1403,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (It is called a left coset of H .) There is a natural candidate for a binary operation ∗ on the set of all left cosets: g 1 H ∗ g 2 H = g 1 g 2 H .
+> (It is called a left coset of H.) There is a natural candidate for a binary operation ∗ on the set of all left cosets: g 1 H ∗ g 2 H = g 1 g 2 H.
 
 ### D25. 正态 subgroup
 
@@ -1414,7 +1414,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It turns out that this is not always the case: one needs the additional assumption that H is a normal subgroup , which means that if h is any element of H , then ghg - 1 is an element of H for every element g of G .
+> It turns out that this is not always the case: one needs the additional assumption that H is a normal subgroup, which means that if h is any element of H, then ghg - 1 is an element of H for every element g of G.
 
 ### D26. 正态 subgroup
 
@@ -1425,7 +1425,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Elements of the form ghg - 1 are called conjugates of h ; thus, a normal subgroup is a subgroup that is “closed under conjugation.” If H is a normal subgroup, then the set of left cosets forms a group under the binary operation just defined.
+> Elements of the form ghg - 1 are called conjugates of h; thus, a normal subgroup is a subgroup that is “closed under conjugation.” If H is a normal subgroup, then the set of left cosets forms a group under the binary operation just defined.
 
 ### D27. 所有
 
@@ -1436,7 +1436,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This group is written G/H and is called the quotient of G by H .
+> This group is written G/H and is called the quotient of G by H.
 
 ### D28. 正态 subgroup
 
@@ -1458,7 +1458,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> They are called simple groups .
+> They are called simple groups.
 
 ### D30. 向量空间
 
@@ -1469,7 +1469,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A function that preserves structure is called a homomorphism , though homomorphisms of particular mathematical structures often have their own names: for example, a homomorphism of vector spaces is called a linear map.
+> A function that preserves structure is called a homomorphism, though homomorphisms of particular mathematical structures often have their own names: for example, a homomorphism of vector spaces is called a linear map.
 
 ### D31. 代数结构
 
@@ -1480,7 +1480,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The proof depends on the fact that the zero in Y has no multiplicative inverse.) In general, if there is an isomorphism between two algebraic structures X and Y , then X and Y are said to be isomorphic (coming from the Greek words for “same” and “shape”).
+> (The proof depends on the fact that the zero in Y has no multiplicative inverse.) In general, if there is an isomorphism between two algebraic structures X and Y, then X and Y are said to be isomorphic (coming from the Greek words for “same” and “shape”).
 
 ### D32. 代数结构
 
@@ -1502,7 +1502,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> What is absolutely not essential is the nature of the objects that have the structure: for example, one group might consist of certain complex numbers, another of integers modulo a prime p , and a third of rotations of a geometrical figure, and they could all turn out to be isomorphic.
+> What is absolutely not essential is the nature of the objects that have the structure: for example, one group might consist of certain complex numbers, another of integers modulo a prime p, and a third of rotations of a geometrical figure, and they could all turn out to be isomorphic.
 
 ### D34. 伽罗瓦群
 
@@ -1513,7 +1513,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The automorphism groups associated with certain field extensions are called Galois groups , and are a vital component of the proof of the insolubility of the quintic [V.21], as well as large parts of algebraic number theory [IV.1].
+> The automorphism groups associated with certain field extensions are called Galois groups, and are a vital component of the proof of the insolubility of the quintic [V.21], as well as large parts of algebraic number theory [IV.1].
 
 ### D35. additive identity
 
@@ -1535,7 +1535,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For this reason they are called linear maps , as was mentioned in the previous subsection.
+> For this reason they are called linear maps, as was mentioned in the previous subsection.
 
 ### D37. 定义
 
@@ -1546,7 +1546,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Some Fundamental Mathematical Definitions These numbers can be written in an array, as follows: ⎞ ⎛ a 11 a 12 a 1 n · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ a 21 a 22 a 2 n · · · . ... ... ... ... a m 2 a mn a m 1 · · · An array like this is called a matrix .
+> Some Fundamental Mathematical Definitions These numbers can be written in an array, as follows: ⎞ ⎛ a 11 a 12 a 1 n · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ a 21 a 22 a 2 n · · ·............. a m 2 a mn a m 1 · · · An array like this is called a matrix.
 
 ### D38. product
 
@@ -1557,18 +1557,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This matrix P is called the product of A and B and is written AB .
+> This matrix P is called the product of A and B and is written AB.
 
 ### D39. scalars
 
 - **英文术语:** scalars
 - **证据位置:** PDF p.39-70; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“scalars”： V is n dimensional and the scalars come from the field F , then this group is called GL n ( F ) 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“scalars”： V is n dimensional and the scalars come from the field F, then this group is called GL n (F) 。
 
 **原文严谨表述：**
 
-> If V is n dimensional and the scalars come from the field F , then this group is called GL n ( F ) .
+> If V is n dimensional and the scalars come from the field F, then this group is called GL n (F).
 
 ### D40. 数
 
@@ -1579,7 +1579,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> At the bottom we have real numbers, denoted by x and y .
+> At the bottom we have real numbers, denoted by x and y.
 
 ### D41. eigenvalue
 
@@ -1590,7 +1590,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The scalar in question is called the eigenvalue corresponding to v .
+> The scalar in question is called the eigenvalue corresponding to v.
 
 ### D42. 分析
 
@@ -1612,7 +1612,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Moreover, it gives us a way to define what we mean by the “exact length”: suppose that, as we take more and more points, we find that the approximate lengths, in the sense just defined, approach some number l .
+> Moreover, it gives us a way to define what we mean by the “exact length”: suppose that, as we take more and more points, we find that the approximate lengths, in the sense just defined, approach some number l.
 
 ### D44. 在
 
@@ -1645,7 +1645,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> What does it mean to say that these numbers approach a specified real number l ?
+> What does it mean to say that these numbers approach a specified real number l?
 
 ### D47. 数
 
@@ -1678,7 +1678,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It means that from some point onwards, all the a n are δ -close to l .
+> It means that from some point onwards, all the a n are δ -close to l.
 
 ### D50. close
 
@@ -1711,7 +1711,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Any sequence that has a limit is called convergent .
+> Any sequence that has a limit is called convergent.
 
 ### D53. 数
 
@@ -1733,7 +1733,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The statement “ x 2 = π 2 to within an accuracy of ϵ ” means that | x 2 - π 2 | < ϵ .
+> The statement “ x 2 = π 2 to within an accuracy of ϵ ” means that | x 2 - π 2 | < ϵ.
 
 ### D55. 连续在
 
@@ -1744,7 +1744,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that f is continuous at a if ∀ ϵ > 0 ∃ δ > 0 ( | x - a | < δ ⇒| f(x) - f (a) | < ϵ).
+> We say that f is continuous at a if ∀ ϵ > 0 ∃ δ > 0 (| x - a | < δ ⇒| f(x) - f (a) | < ϵ).
 
 ### D56. 连续在
 
@@ -1755,7 +1755,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The function f is said to be continuous if it is continuous at every a .
+> The function f is said to be continuous if it is continuous at every a.
 
 ### D57. 一般
 
@@ -1788,7 +1788,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It means that you can make ϵ(h)/h as small as you like if you make h small enough.) The reason these ideas can be generalized is that the notion of a linear map is much more general than simply a function from R to R of the form g(x) = mx + c .
+> It means that you can make ϵ(h)/h as small as you like if you make h small enough.) The reason these ideas can be generalized is that the notion of a linear map is much more general than simply a function from R to R of the form g(x) = mx + c.
 
 ### D60. differentiable
 
@@ -1799,7 +1799,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u ( x + h ) = u ( x ) + T( h ) + ϵ ( h ) holds, with ϵ ( h ) small relative to h .
+> Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u (x + h) = u (x) + T(h) + ϵ (h) holds, with ϵ (h) small relative to h.
 
 ### D61. 方程
 
@@ -1821,7 +1821,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The symbol Δ , defined by Δ f = ∂ 2 f ∂x 2 + ∂ 2 f ∂y 2 + ∂ 2 f ∂z 2 , is known as the Laplacian .
+> The symbol Δ, defined by Δ f = ∂ 2 f ∂x 2 + ∂ 2 f ∂y 2 + ∂ 2 f ∂z 2, is known as the Laplacian.
 
 ### D63. distance
 
@@ -1832,7 +1832,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since h and x are both distances, v 2 has dimensions of ( distance / time ) 2 , which means that v represents a speed, which is, in fact, the speed of propagation of the wave.
+> Since h and x are both distances, v 2 has dimensions of (distance / time) 2, which means that v represents a speed, which is, in fact, the speed of propagation of the wave.
 
 ### D64. d’Alembertian
 
@@ -1843,7 +1843,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Similar considerations yield the three-dimensional wave equation, which is, as one might now expect, ∂ 2 h ∂t 2 = ∂ 2 h ∂x 2 + ∂ 2 h ∂y 2 + ∂ 2 h ∂z 2 , v 2 or, more concisely, ∂ 2 h ∂t 2 = Δ h. v 2 One can be more concise still and write this equation as □ 2 h = 0, where □ 2 h is shorthand for ∂ 2 h Δ h - 1 ∂t 2 . v 2 The operation □ 2 is called the d’Alembertian , after d’alembert [VI.20], who was the first to formulate the wave equation.
+> Similar considerations yield the three-dimensional wave equation, which is, as one might now expect, ∂ 2 h ∂t 2 = ∂ 2 h ∂x 2 + ∂ 2 h ∂y 2 + ∂ 2 h ∂z 2, v 2 or, more concisely, ∂ 2 h ∂t 2 = Δ h. v 2 One can be more concise still and write this equation as □ 2 h = 0, where □ 2 h is shorthand for ∂ 2 h Δ h - 1 ∂t 2. v 2 The operation □ 2 is called the d’Alembertian, after d’alembert [VI.20], who was the first to formulate the wave equation.
 
 ### D65. 积分
 
@@ -1854,7 +1854,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here, integration simply means the opposite of differentiation: to find the integral of a function f is to find a function g such that g ′ (t) = f(t) .
+> Here, integration simply means the opposite of differentiation: to find the integral of a function f is to find a function g such that g ′ (t) = f(t).
 
 ### D66. 函数
 
@@ -1876,7 +1876,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, this does not remove the difficulty, since Φ(t) is defined as the integral of e - t 2 / 2 .) In order to define integration in situations like this where antidifferentiation runs into difficulties, we must fall back on messy approximations of the kind discussed earlier.
+> However, this does not remove the difficulty, since Φ(t) is defined as the integral of e - t 2 / 2.) In order to define integration in situations like this where antidifferentiation runs into difficulties, we must fall back on messy approximations of the kind discussed earlier.
 
 ### D68. 积分
 
@@ -1887,7 +1887,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This process is what is known as (Riemann) integration .
+> This process is what is known as (Riemann) integration.
 
 ### D69. 连续
 
@@ -1898,7 +1898,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More precisely, if f is continuous and x a f(t) d t for some a , then F can F(x) is defined to be be differentiated and F ′ (x) = f(x) .
+> More precisely, if f is continuous and x a f(t) d t for some a, then F can F(x) is defined to be be differentiated and F ′ (x) = f(x).
 
 ### D70. holomorphic
 
@@ -1909,7 +1909,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Functions of this kind are called holomorphic .
+> Functions of this kind are called holomorphic.
 
 ### D71. 定义
 
@@ -1920,7 +1920,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> At first, there seems to be nothing special about such functions, since the definition of a derivative in this context is no different from the definition for functions of a real variable: if f is a function then the derivative f ′ (z) at a complex number z is defined to be the limit as h tends to zero of (f(z + h) - f(z))/h .
+> At first, there seems to be nothing special about such functions, since the definition of a derivative in this context is no different from the definition for functions of a real variable: if f is a function then the derivative f ′ (z) at a complex number z is defined to be the limit as h tends to zero of (f(z + h) - f(z))/h.
 
 ### D72. 线性近似
 
@@ -1931,7 +1931,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Recall from that section that differentiation means linear approximation .
+> Recall from that section that differentiation means linear approximation.
 
 ### D73. approximate
 
@@ -1942,7 +1942,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In the case of a complex function, this means that we would like to approximate it by functions of the form g(w) = λw + μ , where λ and μ are complex numbers.
+> In the case of a complex function, this means that we would like to approximate it by functions of the form g(w) = λw + μ, where λ and μ are complex numbers.
 
 ### D74. tions
 
@@ -1964,7 +1964,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain , which means an open set [III.90] with no holes in it.
+> It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain, which means an open set [III.90] with no holes in it.
 
 ### D76. expansion
 
@@ -1975,7 +1975,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is called the Taylor expansion of f .
+> This is called the Taylor expansion of f.
 
 ### D77. equivalent
 
@@ -1997,7 +1997,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These maps all leave the origin fixed, but if we want we can incorporate translations and consider a larger group that consists of all transformations of the form x ↦ T x + b , where b is a fixed vector and T is an invertible linear map.
+> These maps all leave the origin fixed, but if we want we can incorporate translations and consider a larger group that consists of all transformations of the form x ↦ T x + b, where b is a fixed vector and T is an invertible linear map.
 
 ### D79. affine
 
@@ -2030,7 +2030,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> So in that case we say that the two shapes are equivalent .
+> So in that case we say that the two shapes are equivalent.
 
 ### D82. equivalent
 
@@ -2063,7 +2063,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here the universe is no longer R n but the n - dimensional sphere S n , which is defined to be the surface of the (n + 1 ) -dimensional ball of radius 1, or, to put it more algebraically, the set of all points (x 1 , x 2 , . . . , x n + 1 ) in R n + 1 such that x 2 1 + x 2 2 + · · · + x 2 n + 1 = 1.
+> Here the universe is no longer R n but the n - dimensional sphere S n, which is defined to be the surface of the (n + 1) -dimensional ball of radius 1, or, to put it more algebraically, the set of all points (x 1, x 2,..., x n + 1) in R n + 1 such that x 2 1 + x 2 2 + · · · + x 2 n + 1 = 1.
 
 ### D85. rotation
 
@@ -2074,7 +2074,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The appropriate group of transformations is SO ( 3 ) : the group that consists of all rotations about axes that go through the origin.
+> The appropriate group of transformations is SO (3) : the group that consists of all rotations about axes that go through the origin.
 
 ### D86. distance
 
@@ -2085,7 +2085,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The distance between two points x and y is defined to be the length of the shortest path from x to y that lies entirely in S 2 .
+> The distance between two points x and y is defined to be the length of the shortest path from x to y that lies entirely in S 2.
 
 ### D87. 射影特殊线性群
 
@@ -2096,7 +2096,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The group of transformations that produces hyperbolic geometry is called PSL 2 ( R ) , the projective special linear group in two dimensions.
+> The group of transformations that produces hyperbolic geometry is called PSL 2 (R), the projective special linear group in two dimensions.
 
 ### D88. metry
 
@@ -2151,7 +2151,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The first is that the set of points is the ordinary plane, together with a “line at infinity.” The group of transformations consists of functions known as projections .
+> The first is that the set of points is the ordinary plane, together with a “line at infinity.” The group of transformations consists of functions known as projections.
 
 ### D93. 射影特殊线性群
 
@@ -2162,7 +2162,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This group is called the projective special linear group PSL 3 ( R ) , and it is the three-dimensional equivalent of PSL 2 ( R ) , which we have already met.
+> This group is called the projective special linear group PSL 3 (R), and it is the three-dimensional equivalent of PSL 2 (R), which we have already met.
 
 ### D94. transpose
 
@@ -2173,7 +2173,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The transpose of a matrix A is the matrix B defined by B ij = A ji .) A point (t, x, y, z) is said to be spacelike if - t 2 + x 2 + y 2 + z 2 > 0, and timelike if - t 2 + x 2 + y 2 + z 2 < 0.
+> (The transpose of a matrix A is the matrix B defined by B ij = A ji.) A point (t, x, y, z) is said to be spacelike if - t 2 + x 2 + y 2 + z 2 > 0, and timelike if - t 2 + x 2 + y 2 + z 2 < 0.
 
 ### D95. 流形
 
@@ -2195,7 +2195,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The object we have just defined, the 3 -sphere S 3 , can also be described in what is known as an intrinsic way: that is, without reference to some surrounding space.
+> The object we have just defined, the 3 -sphere S 3, can also be described in what is known as an intrinsic way: that is, without reference to some surrounding space.
 
 ### D97. 一般
 
@@ -2206,7 +2206,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A different and more general approach is to use what is called an atlas .
+> A different and more general approach is to use what is called an atlas.
 
 ### D98. overlaps
 
@@ -2261,7 +2261,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Manifolds with this property are called differentiable manifolds : manifolds for which the transition functions are continuous but not necessarily differentiable are called topological manifolds .
+> Manifolds with this property are called differentiable manifolds : manifolds for which the transition functions are continuous but not necessarily differentiable are called topological manifolds.
 
 ### D103. intrinsic
 
@@ -2294,7 +2294,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We have just defined a Riemannian metric, which is usually denoted by d x 2 + d y 2 .
+> We have just defined a Riemannian metric, which is usually denoted by d x 2 + d y 2.
 
 ### D106. distance
 
@@ -2305,7 +2305,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is how we define the square of the distance between (x, y) and (x + d x, y + d y) .
+> This is how we define the square of the distance between (x, y) and (x + d x, y + d y).
 
 ### D107. 黎曼 metric
 
@@ -2332,7 +2332,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.40 · `medium`
 
@@ -2356,9 +2356,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.41 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (p/q)^{2} =
-$$
+```
 
 - **原始转写:** `(p/q)2=`
 - **英文上下文:** such that (p/q)2= 2. The Pythagorean theorem about
@@ -2366,9 +2368,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.41 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} = -
-$$
+```
 
 - **原始转写:** `x2= -`
 - **英文上下文:** tion x2= -1, which has no real solution since the
@@ -2397,7 +2401,7 @@ $$
 ### F7. equation-or-identity · PDF p.41 · `high`
 
 $$
-a^{2} + b^{2} and \theta = \tan^{- 1} (b/a)
+a^{2} + b^{2} \text{and} \theta = \tan^{- 1} (b/a)
 $$
 
 - **原始转写:** `a2+ b2and θ = tan-1(b/a)`
@@ -2406,9 +2410,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.41 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a, b). If r =
-$$
+```
 
 - **原始转写:** `(a, b). If r =`
 - **英文上下文:** √ a2+ b2and θ = tan-1(b/a), then
@@ -2426,9 +2432,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.42 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^{2} + b^{2} =
-$$
+```
 
 - **原始转写:** `a2+ b2=`
 - **英文上下文:** by θ. In particular, if a2+ b2= 1, then multiplying by
@@ -2446,9 +2454,11 @@ $$
 
 ### F12. inequality · PDF p.42 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta < 2\pi
-$$
+```
 
 - **原始转写:** `⩽θ < 2π`
 - **英文上下文:** usually understood that 0 ⩽θ < 2π, or sometimes that
@@ -2456,9 +2466,11 @@ $$
 
 ### F13. definition · PDF p.42 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z = x +
-$$
+```
 
 - **原始转写:** `z = x +`
 - **英文上下文:** -π ⩽θ < π.) One final useful definition: if z = x + iy
@@ -2506,9 +2518,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.42 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 from_{2} f(A) and f(C).)
-$$
+```
 
 - **原始转写:** `2from f(A) and f(C).)`
 - **英文上下文:** as zero is useful for the algebra of integer addition.) opposite side.
@@ -2606,9 +2620,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}) + y =
-$$
+```
 
 - **原始转写:** `x2) + y =`
 - **英文上下文:** equation (d2y/dx2) + y = 0, and happen to know (or
@@ -2626,9 +2642,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} +1 =
-$$
+```
 
 - **原始转写:** `x2+1 =`
 - **英文上下文:** in which again the equation x2+1 = 0 has no solution.
@@ -2636,9 +2654,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a + b\mathbb{Q}(
-$$
+```
 
 - **原始转写:** `a + b Q(`
 - **英文上下文:** √ an arbitrary polynomial of degree 3 has the form the four basic polynomials 1, x, x2, and x3. slightly more complicated example is Q(γ), where γ is
@@ -2656,9 +2676,11 @@ $$
 
 ### F33. mathematical-expression · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} -x -
-$$
+```
 
 - **原始转写:** `x3-x -`
 - **英文上下文:** a root of the polynomial x3-x -1. A typical element
@@ -2676,9 +2698,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \gamma ^{3} -\gamma -1 =
-$$
+```
 
 - **原始转写:** `γ3-γ -1 =`
 - **英文上下文:** γ3-γ -1 = 0), just as i2can be replaced by -1 in the
@@ -2726,9 +2750,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a + b)v = av + bv and a(v + w) =
-$$
+```
 
 - **原始转写:** `(a + b)v = av + bv and a(v + w) =`
 - **英文上下文:** and y stand for the unit vectors in directions X and Y, a(bv) and (ab)v are always equal. We also need two respectively, so their Cartesian coordinates are (1, 0)
@@ -2757,48 +2783,50 @@ $$
 ### F43. mathematical-expression · PDF p.45 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
-- **英文上下文:** space of all sequences (x1, . . . , xn) of n real num-
+- **原始转写:** `(x1,..., xn)`
+- **英文上下文:** space of all sequences (x1,..., xn) of n real num-
 - **转写说明:** clean mathematical typography
 
 ### F44. mathematical-expression · PDF p.45 · `high`
 
 $$
-(y_{1}, . . . , y_{n})
+(y_{1},..., y_{n})
 $$
 
-- **原始转写:** `(y1, . . . , yn)`
-- **英文上下文:** bers. To add this to a sequence (y1, . . . , yn) one sim-
+- **原始转写:** `(y1,..., yn)`
+- **英文上下文:** bers. To add this to a sequence (y1,..., yn) one sim-
 - **转写说明:** clean mathematical typography
 
 ### F45. mathematical-expression · PDF p.45 · `high`
 
 $$
-(x_{1} + y_{1}, . . . , x_{n} + y_{n})
+(x_{1} + y_{1},..., x_{n} + y_{n})
 $$
 
-- **原始转写:** `(x1 + y1, . . . , xn + yn)`
-- **英文上下文:** space of all sequences (x1, . . . , xn) of n real numbers. To add this to a sequence (y1, . . . , yn) one simto multiply it by a scalar c one forms the sequence (cx1, . . . , cxn). This vector space is denoted Rn. Thus,
+- **原始转写:** `(x1 + y1,..., xn + yn)`
+- **英文上下文:** space of all sequences (x1,..., xn) of n real numbers. To add this to a sequence (y1,..., yn) one simto multiply it by a scalar c one forms the sequence (cx1,..., cxn). This vector space is denoted Rn. Thus,
 - **转写说明:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.45 · `high`
 
 $$
-(cx_{1}, . . . , cx_{n})
+(cx_{1},..., cx_{n})
 $$
 
-- **原始转写:** `(cx1, . . . , cxn)`
-- **英文上下文:** (cx1, . . . , cxn). This vector space is denoted Rn. Thus,
+- **原始转写:** `(cx1,..., cxn)`
+- **英文上下文:** (cx1,..., cxn). This vector space is denoted Rn. Thus,
 - **转写说明:** clean mathematical typography
 
 ### F47. equation-or-identity · PDF p.45 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x+2y =
-$$
+```
 
 - **原始转写:** `x+2y =`
 - **英文上下文:** pose one is presented with the two equations 3x+2y =
@@ -2806,9 +2834,11 @@ $$
 
 ### F48. equation-or-identity · PDF p.45 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x -y =
-$$
+```
 
 - **原始转写:** `x -y =`
 - **英文上下文:** 6 and x -y = 7. The usual way to solve such a pair of
@@ -2851,7 +2881,7 @@ a_{1}v_{1} + a_{2}v_{2} + \cdot \cdot \cdot + a_{n}v_{n}
 $$
 
 - **原始转写:** `a1v1 + a2v2 + · · · + anvn`
-- **英文上下文:** tors v1, v2, . . . , vn with the following property: every vector in V can be written in exactly one way as a are two ways in which this can fail: there may be a vector that cannot be written as a linear combination
+- **英文上下文:** tors v1, v2,..., vn with the following property: every vector in V can be written in exactly one way as a are two ways in which this can fail: there may be a vector that cannot be written as a linear combination
 - **转写说明:** clean mathematical typography
 
 ### F53. definition · PDF p.45 · `high`
@@ -2861,7 +2891,7 @@ a_{1} = a_{2} = \cdot \cdot \cdot = a_{n} = 0.
 $$
 
 - **原始转写:** `a1 = a2 = · · · = an = 0.`
-- **英文上下文:** they are independent. An equivalent definition is that v1, v2, . . . , vn are independent if the only way of writ- The number of elements in a basis is called the dimension of V. It is not immediately obvious that there could
+- **英文上下文:** they are independent. An equivalent definition is that v1, v2,..., vn are independent if the only way of writ- The number of elements in a basis is called the dimension of V. It is not immediately obvious that there could
 - **转写说明:** clean mathematical typography
 
 ### F54. mathematical-expression · PDF p.45 · `medium`
@@ -2906,9 +2936,11 @@ $$
 
 ### F58. equation-or-identity · PDF p.46 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x, y) + (x^{′}, y^{′}) =
-$$
+```
 
 - **原始转写:** `(x, y) + (x′, y′) =`
 - **英文上下文:** which consists of all pairs of integers (x, y), with addiing substructures abound in analysis and geometry as well. For example, the plane R2is not a particularly (x + x′, y + y′), is a “product” of two copies of the
@@ -2917,7 +2949,7 @@ $$
 ### F59. mathematical-expression · PDF p.46 · `high`
 
 $$
-(x + x^{′}, y + y^{′})
+(x + x^{\\text{prime}}, y + y^{\\text{prime}})
 $$
 
 - **原始转写:** `(x + x′, y + y′)`
@@ -3007,7 +3039,7 @@ $$
 ### F68. equation-or-identity · PDF p.47 · `high`
 
 $$
-(T^{i}, R^{j})(T^{i ′} , R^{j ′} ) = (T^{i + ( - 1 ) j i ′} , R^{j + j ′} ).
+(T^{i}, R^{j})(T^{i \\text{prime} }, R^{j \\text{prime} } ) = (T^{i + ( - 1 ) j i \\text{prime} }, R^{j + j \\text{prime} } ).
 $$
 
 - **原始转写:** `(Ti, Rj)(Ti′, Rj′) = (Ti+(-1)ji′, Rj+j′).`
@@ -3037,7 +3069,7 @@ $$
 ### F71. mathematical-expression · PDF p.47 · `high`
 
 $$
-\mathbb{F} \times \mathbb{F}^{′}
+\mathbb{F} \times \mathbb{F}^{\\text{prime}}
 $$
 
 - **原始转写:** `F × F′`
@@ -3127,7 +3159,7 @@ $$
 ### F80. definition · PDF p.47 · `high`
 
 $$
-\mathbb{F} =\mathbb{F}^{′} =\mathbb{R}
+\mathbb{F} =\mathbb{F}^{\\text{prime}} =\mathbb{R}
 $$
 
 - **原始转写:** `F = F′= R`
@@ -3146,9 +3178,11 @@ $$
 
 ### F82. mathematical-expression · PDF p.47 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} -x -
-$$
+```
 
 - **原始转写:** `x3-x -`
 - **英文上下文:** nomial x3-x -1 as “equivalent” to the zero polyno-
@@ -3186,9 +3220,11 @@ $$
 
 ### F86. mathematical-expression · PDF p.48 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{3} -
-$$
+```
 
 - **原始转写:** `(x3-`
 - **英文上下文:** replaced x3x2by (x + 1)x2the difference was (x3-
@@ -3196,9 +3232,11 @@ $$
 
 ### F87. mathematical-expression · PDF p.48 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x -1)x^{2}
-$$
+```
 
 - **原始转写:** `x -1)x2`
 - **英文上下文:** x -1)x2. Therefore, what our process amounts to is
@@ -3256,9 +3294,11 @@ $$
 
 ### F93. equation-or-identity · PDF p.48 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 PQ+R(x^{3}-x -1) =
-$$
+```
 
 - **原始转写:** `PQ+R(x3-x -1) =`
 - **英文上下文:** such that PQ+R(x3-x -1) = 1. The reason we obtain
@@ -3327,7 +3367,7 @@ $$
 ### F100. mathematical-expression · PDF p.49 · `high`
 
 $$
-P + Q and P^{′}+ Q^{′}
+P + Q \text{and} P^{\\text{prime}}+ Q^{\\text{prime}}
 $$
 
 - **原始转写:** `P + Q and P′+ Q′`
@@ -3337,7 +3377,7 @@ $$
 ### F101. definition · PDF p.49 · `high`
 
 $$
-(x^{′}, y^{′})
+(x^{\\text{prime}}, y^{\\text{prime}})
 $$
 
 - **原始转写:** `(x′, y′)`
@@ -3347,7 +3387,7 @@ $$
 ### F102. mathematical-expression · PDF p.49 · `high`
 
 $$
-x -x^{′}
+x -x^{\\text{prime}}
 $$
 
 - **原始转写:** `x -x′`
@@ -3357,7 +3397,7 @@ $$
 ### F103. mathematical-expression · PDF p.49 · `high`
 
 $$
-y -y^{′}
+y -y^{\\text{prime}}
 $$
 
 - **原始转写:** `y -y′`
@@ -3427,7 +3467,7 @@ $$
 ### F110. equation-or-identity · PDF p.50 · `high`
 
 $$
-f (a)f (b) = f(c) whenever ab = c,
+f (a)f (b) = f(c) \text{\text{whenever}} ab = c,
 $$
 
 - **原始转写:** `f (a)f (b) = f(c) whenever ab = c,`
@@ -3487,7 +3527,7 @@ $$
 ### F116. equation-or-identity · PDF p.50 · `high`
 
 $$
-and f(a)f(b) f(a) = + f(c) f(b) whenever = f(c) whenever ab = c a + b = c
+\text{and} f(a)f(b) f(a) = + f(c) f(b) \text{\text{whenever}} = f(c) \text{\text{whenever}} ab = c a + b = c
 $$
 
 - **原始转写:** `and f(a)f(b) f(a) = + f(c) f(b) whenever = f(c) whenever ab = c a + b = c`
@@ -3537,7 +3577,7 @@ $$
 ### F121. equation-or-identity · PDF p.50 · `high`
 
 $$
-Since f and g a = g(u), b = g(v), and d = g(w).
+\text{since} f \text{and} g a = g(u), b = g(v), \text{and} d = g(w).
 $$
 
 - **原始转写:** `Since f and g a = g(u), b = g(v), and d = g(w).`
@@ -3556,9 +3596,11 @@ $$
 
 ### F123. equation-or-identity · PDF p.50 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w f(a) = u, f(b) = v, and f(d) =
-$$
+```
 
 - **原始转写:** `w f(a) = u, f(b) = v, and f(d) =`
 - **英文上下文:** u, v, and w are elements of Y with uv = w, then we must show that example. Let X and Y be groups and let f : X →Y be the homomorphism. But then f(c) = f(d), which implies that c = d (just f preserves the structure of X, since whenever ab = c,
@@ -3567,7 +3609,7 @@ $$
 ### F124. equation-or-identity · PDF p.50 · `high`
 
 $$
-c = ab. Then w = uv = f(a)f(b) = f(c), since f
+c = ab. \text{then} w = uv = f(a)f(b) = f(c), \text{since} f
 $$
 
 - **原始转写:** `c = ab. Then w = uv = f(a)f(b) = f(c), since f`
@@ -3616,9 +3658,11 @@ $$
 
 ### F129. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2). If f :
-$$
+```
 
 - **原始转写:** `2). If f :`
 - **英文上下文:** √ To illustrate, let us take the example of Q(
@@ -3646,9 +3690,11 @@ $$
 
 ### F132. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(2) = f(1 + 1) =
-$$
+```
 
 - **原始转写:** `f(2) = f(1 + 1) =`
 - **英文上下文:** tiplicative identity.) It follows that f(2) = f(1 + 1) =
@@ -3656,9 +3702,11 @@ $$
 
 ### F133. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (1) + f(1) = 1 + 1 =
-$$
+```
 
 - **原始转写:** `f (1) + f(1) = 1 + 1 =`
 - **英文上下文:** f (1) + f(1) = 1 + 1 = 2. Continuing like this, we
@@ -3676,11 +3724,13 @@ $$
 
 ### F135. equation-or-identity · PDF p.51 · `low`
 
-$$
-f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =`
+```text
+f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =
+```
+
+- **原始转写:** `f (-n) f(n) = - +f(n) f(= --n) =n. Finally, f(n + f(p/q) (-n)) = = f(f (p)/f (q)0) = 0, so =`
 - **英文上下文:** f (1) + f(1) = 1 + 1 = 2. Continuing like this, we can show that f(n) = n for every positive integer n. p/q when p and q are integers with q ̸= 0. So f takes every rational number to itself. What can we say about
 - **转写说明:** expression appears truncated
 
@@ -3716,12 +3766,14 @@ $$
 
 ### F139. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2) = f(2) = 2,
-$$
+```
 
 - **原始转写:** `2) = f(2) = 2,`
-- **英文上下文:** 2) = f( 2 · f ( √
+- **英文上下文:** 2) = f(2 · f (√
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F140. equation-or-identity · PDF p.51 · `high`
@@ -3746,9 +3798,11 @@ $$
 
 ### F142. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(a+b
-$$
+```
 
 - **原始转写:** `f(a+b`
 - **英文上下文:** is the “trivial” one, f(a+b
@@ -3756,9 +3810,11 @@ $$
 
 ### F143. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2) = a+b 2) = a -b
-$$
+```
 
 - **原始转写:** `2) = a+b2) = a -b`
 - **英文上下文:** √ is the more interesting one, f(a + b This observation demonstrates that there is no alge-
@@ -3771,7 +3827,7 @@ f : V \to W
 $$
 
 - **原始转写:** `f : V →W`
-- **英文上下文:** W has a basis w1, . . . , wm, and that f : V →W is the lin-
+- **英文上下文:** W has a basis w1,..., wm, and that f : V →W is the lin-
 - **转写说明:** clean mathematical typography
 
 ### F145. mathematical-expression · PDF p.51 · `high`
@@ -3786,22 +3842,24 @@ $$
 
 ### F146. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{n}f(v_{n}) a_{1}f(v_{1})+\cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `anf(vn) a1f(v1)+· · ·+`
-- **英文上下文:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1, . . . , wm:
+- **英文上下文:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1,..., wm:
 - **转写说明:** expression appears truncated
 
 ### F147. mathematical-expression · PDF p.51 · `high`
 
 $$
-f(v_{1}), . . . , f(v_{n})
+f(v_{1}),..., f(v_{n})
 $$
 
-- **原始转写:** `f(v1), . . . , f(vn)`
-- **英文上下文:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1, . . . , wm:
+- **原始转写:** `f(v1),..., f(vn)`
+- **英文上下文:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1,..., wm:
 - **转写说明:** clean mathematical typography
 
 ### F148. mathematical-expression · PDF p.51 · `high`
@@ -3817,11 +3875,11 @@ $$
 ### F149. equation-or-identity · PDF p.51 · `high`
 
 $$
-f(v_{j}) = a_{1 j} w_{1} + \cdot \cdot \cdot + a_{mj} w_{m} .
+f(v_{j}) = a_{1 j} w_{1} + \cdot \cdot \cdot + a_{mj} w_{m}.
 $$
 
 - **原始转写:** `f(vj) = a1jw1 + · · · + amjwm.`
-- **英文上下文:** a linear combination of the basis vectors w1, . . . , wm: that is, it can be written in the form Thus, to specify an individual f(vj) needs m numbers, the scalars a1j, . . . , amj. Since there are n different vec-
+- **英文上下文:** a linear combination of the basis vectors w1,..., wm: that is, it can be written in the form Thus, to specify an individual f(vj) needs m numbers, the scalars a1j,..., amj. Since there are n different vec-
 - **转写说明:** clean mathematical typography
 
 ### F150. mathematical-expression · PDF p.52 · `medium`
@@ -3831,7 +3889,7 @@ $$
 $$
 
 - **原始转写:** `· · ·· · ·`
-- **英文上下文:** a12 a1n representation theory [IV.9 §§5,6]). .
+- **英文上下文:** a12 a1n representation theory [IV.9 §§5,6])..
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F151. definition · PDF p.52 · `medium`
@@ -3851,7 +3909,7 @@ h(x) = f(x) + g(x)
 $$
 
 - **原始转写:** `h(x) = f(x) + g(x)`
-- **英文上下文:** are functions, then their sum is the function h defined the linear map from U to W obtained by doing first g, then f . If the matrices of f and g, relative to certain number then af is the function k defined by the for-
+- **英文上下文:** are functions, then their sum is the function h defined the linear map from U to W obtained by doing first g, then f. If the matrices of f and g, relative to certain number then af is the function k defined by the for-
 - **转写说明:** clean mathematical typography
 
 ### F153. equation-or-identity · PDF p.52 · `high`
@@ -3866,9 +3924,11 @@ $$
 
 ### F154. mathematical-expression · PDF p.52 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + 3x +
-$$
+```
 
 - **原始转写:** `x2+ 3x +`
 - **英文上下文:** the polynomial x2+ 3x + 2 as a linear combination of
@@ -3887,7 +3947,7 @@ $$
 ### F156. mathematical-expression · PDF p.52 · `high`
 
 $$
-af^{′} + bg^{′}
+af^{\\text{prime}} + bg^{\\text{prime}}
 $$
 
 - **原始转写:** `af′+ bg′`
@@ -3897,7 +3957,7 @@ $$
 ### F157. mathematical-expression · PDF p.52 · `high`
 
 $$
-(af + bg)^{′}
+(af + bg)^{\\text{prime}}
 $$
 
 - **原始转写:** `(af + bg)′`
@@ -3911,14 +3971,16 @@ $$
 $$
 
 - **原始转写:** `(af + bg) = a Df + b Dg.`
-- **英文上下文:** write Df for the derivative of f: then we are saying that of linear combinations of the basis vectors w1, . . . , wm of W. A second example uses integration. Let V be another
+- **英文上下文:** write Df for the derivative of f: then we are saying that of linear combinations of the basis vectors w1,..., wm of W. A second example uses integration. Let V be another
 - **转写说明:** clean mathematical typography
 
 ### F159. matrix · PDF p.52 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{i 1} b_{1 j} +
-$$
+```
 
 - **原始转写:** `ai1b1j +`
 - **英文上下文:** row i and column j of the matrix P of fg is ai1b1j +
@@ -3940,7 +4002,7 @@ $$
 (Tf )(x) = u(x, y)f (y) dy.
 $$
 
-- **原始转写:** `(Tf )(x) =u(x, y)f (y) dy.`
+- **原始转写:** `(Tf)(x) =u(x, y)f (y) dy.`
 - **英文上下文:** “general” and “linear”; some of the most important and kernels (which should not be confused with kernels of
 - **转写说明:** clean mathematical typography
 
@@ -3956,9 +4018,11 @@ $$
 
 ### F163. equation-or-identity · PDF p.52 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 fg(v) =
-$$
+```
 
 - **原始转写:** `fg(v) =`
 - **英文上下文:** exists a linear map g : V →V such that fg(v) =
@@ -4017,7 +4081,7 @@ $$
 ### F169. equation-or-identity · PDF p.53 · `high`
 
 $$
-f(x) = e^{x}, then f^{′}(x) = f(x)
+f(x) = e^{x}, \text{then} f^{\\text{prime}}(x) = f(x)
 $$
 
 - **原始转写:** `f(x) = ex, then f′(x) = f(x)`
@@ -4027,7 +4091,7 @@ $$
 ### F170. equation-or-identity · PDF p.53 · `high`
 
 $$
-f^{′}(x) = f(x)
+f^{\\text{prime}}(x) = f(x)
 $$
 
 - **原始转写:** `f′(x) = f(x)`
@@ -4036,9 +4100,11 @@ $$
 
 ### F171. equation-or-identity · PDF p.53 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(x) =
-$$
+```
 
 - **原始转写:** `g(x) =`
 - **英文上下文:** tor with eigenvalue 1. More generally, if g(x) = eλx,
@@ -4047,7 +4113,7 @@ $$
 ### F172. equation-or-identity · PDF p.53 · `high`
 
 $$
-g^{′}(x) = \lambda e^{\lambda x} = \lambda g(x), so g
+g^{\\text{prime}}(x) = \lambda e^{\lambda x} = \lambda g(x), so g
 $$
 
 - **原始转写:** `g′(x) = λeλx= λg(x), so g`
@@ -4106,9 +4172,11 @@ $$
 
 ### F178. mathematical-expression · PDF p.54 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |a_{n} -l|
-$$
+```
 
 - **原始转写:** `|an -l|`
 - **英文上下文:** |an -l|, the difference between an and l, is less than δ.
@@ -4116,9 +4184,11 @@ $$
 
 ### F179. inequality · PDF p.54 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \forall n \ge N a_{n} is \delta -close to l.
-$$
+```
 
 - **原始转写:** `∀n ⩾Nan is δ-close to l.`
 - **英文上下文:** to l.” One sometimes says that this happens as n tends demanded by mathematics, we need to know how to ∃N ∀n ⩾N
@@ -4137,7 +4207,7 @@ $$
 ### F181. inequality · PDF p.54 · `high`
 
 $$
-\forall n \ge N |a_{n} -l| < \delta .
+\forall n \ge N |a_{n} -l| < \delta.
 $$
 
 - **原始转写:** `∀n ⩾N|an -l| < δ.`
@@ -4206,9 +4276,11 @@ $$
 
 ### F188. mathematical-expression · PDF p.55 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |x -\pi |
-$$
+```
 
 - **原始转写:** `|x -π|`
 - **英文上下文:** there is a positive number δ such that if |x -π| is less
@@ -4216,9 +4288,11 @@ $$
 
 ### F189. mathematical-expression · PDF p.55 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |x^{2} -\pi ^{2}|
-$$
+```
 
 - **原始转写:** `|x2-π2|`
 - **英文上下文:** than δ then |x2-π2| is less than ϵ.” Earlier, we found
@@ -4227,7 +4301,7 @@ $$
 ### F190. mathematical-expression · PDF p.55 · `high`
 
 $$
-10^{- 101} .
+10^{- 101}.
 $$
 
 - **原始转写:** `10-101.`
@@ -4236,9 +4310,11 @@ $$
 
 ### F191. equation-or-identity · PDF p.55 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) =
-$$
+```
 
 - **原始转写:** `f (x) =`
 - **英文上下文:** What we have just shown is that the function f (x) =
@@ -4257,7 +4333,7 @@ $$
 ### F193. equation-or-identity · PDF p.55 · `high`
 
 $$
-x^{2} = \pi ^{2} + 2\delta \pi + \delta ^{2}. Since \delta is small, so is 2\delta \pi + \delta ^{2},
+x^{2} = \pi ^{2} + 2\delta \pi + \delta ^{2}. \text{since} \delta is small, so is 2\delta \pi + \delta ^{2},
 $$
 
 - **原始转写:** `x2= π2+ 2δπ + δ2. Since δ is small, so is 2δπ + δ2,`
@@ -4306,9 +4382,11 @@ $$
 
 ### F198. mathematical-expression · PDF p.55 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |x-a|
-$$
+```
 
 - **原始转写:** `|x-a|`
 - **英文上下文:** X. In other words, we replace differences such as |x-a|
@@ -4357,7 +4435,7 @@ $$
 ### F203. equation-or-identity · PDF p.56 · `high`
 
 $$
-f^{′}(a) = m
+f^{\\text{prime}}(a) = m
 $$
 
 - **原始转写:** `f′(a) = m`
@@ -4447,7 +4525,7 @@ $$
 ### F212. equation-or-identity · PDF p.56 · `high`
 
 $$
-m = f^{′}(a)
+m = f^{\\text{prime}}(a)
 $$
 
 - **原始转写:** `m = f′(a)`
@@ -4466,9 +4544,11 @@ $$
 
 ### F214. mathematical-expression · PDF p.56 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ϵ(h)/h \to
-$$
+```
 
 - **原始转写:** `ϵ(h)/h →`
 - **英文上下文:** is small compared with h. That is, ϵ(h)/h →0 as h →
@@ -4476,9 +4556,11 @@ $$
 
 ### F215. equation-or-identity · PDF p.56 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ⎟⎟⎠=
-$$
+```
 
 - **原始转写:** `⎟⎟⎠=`
 - **英文上下文:** ⎜⎜⎝ ⎟⎟⎠.
@@ -4486,9 +4568,11 @@ $$
 
 ### F216. equation-or-identity · PDF p.56 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 h = l =
-$$
+```
 
 - **原始转写:** `h = l =`
 - **英文上下文:** setting h = l = 0, from which it follows that the rate
@@ -4517,7 +4601,7 @@ $$
 ### F219. mathematical-expression · PDF p.57 · `medium`
 
 $$
-(h, k, l), and p for x for (p, q, r) (x, y, z), u(x) for (u, v, w), h for
+(h, k, l), \text{and} p \text{for} x \text{for} (p, q, r) (x, y, z), u(x) \text{for} (u, v, w), h \text{for}
 $$
 
 - **原始转写:** `(h, k, l), and p for x for (p, q, r) (x, y, z), u(x) for (u, v, w), h for`
@@ -4557,7 +4641,7 @@ $$
 ### F223. mathematical-expression · PDF p.57 · `high`
 
 $$
-(x^{′}, y^{′}, z^{′})
+(x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **原始转写:** `(x′, y′, z′)`
@@ -4641,7 +4725,7 @@ $$
 $$
 
 - **原始转写:** `∂x2 + ∂2f`
-- **英文上下文:** symbol Δ, defined by Δf =∂2f ∂y2 + ∂2f ∂z2 ,
+- **英文上下文:** symbol Δ, defined by Δf =∂2f ∂y2 + ∂2f ∂z2,
 - **转写说明:** clean mathematical typography
 
 ### F232. definition · PDF p.57 · `high`
@@ -4661,23 +4745,23 @@ $$
 $$
 
 - **原始转写:** `∂y2 + ∂2f`
-- **英文上下文:** Δf =∂2f ∂x2 + ∂2f ∂z2 , is known as the Laplacian. What information does Δf
+- **英文上下文:** Δf =∂2f ∂x2 + ∂2f ∂z2, is known as the Laplacian. What information does Δf
 - **转写说明:** clean mathematical typography
 
 ### F234. mathematical-expression · PDF p.57 · `high`
 
 $$
-\partial z_{2} ,
+\partial z_{2},
 $$
 
-- **原始转写:** `∂z2 ,`
+- **原始转写:** `∂z2,`
 - **英文上下文:** ∂x2 + ∂2f ∂y2 + ∂2f is known as the Laplacian. What information does Δf give us about a function f? The answer is that it cap-
 - **转写说明:** clean mathematical typography
 
 ### F235. mathematical-expression · PDF p.57 · `high`
 
 $$
-(f^{′}(x)-f^{′}(x-h))/h
+(f^{\\text{prime}}(x)-f^{\\text{prime}}(x-h))/h
 $$
 
 - **原始转写:** `(f′(x)-f′(x-h))/h`
@@ -4711,7 +4795,7 @@ $$
 $$
 
 - **原始转写:** `∂T∂t= κ`
-- **英文上下文:** ∂x2 + ∂2T ∂y2 + ∂2T . ∂z2
+- **英文上下文:** ∂x2 + ∂2T ∂y2 + ∂2T. ∂z2
 - **转写说明:** clean mathematical typography
 
 ### F239. mathematical-expression · PDF p.57 · `high`
@@ -4721,13 +4805,13 @@ $$
 $$
 
 - **原始转写:** `∂z2`
-- **英文上下文:** ∂t= κ . Here, T(x, y, z, t) is a function that specifies the temperature at the point (x, y, z) at time t.
+- **英文上下文:** ∂t= κ. Here, T(x, y, z, t) is a function that specifies the temperature at the point (x, y, z) at time t.
 - **转写说明:** clean mathematical typography
 
 ### F240. mathematical-expression · PDF p.57 · `high`
 
 $$
-f^{′}(x -h)
+f^{\\text{prime}}(x -h)
 $$
 
 - **原始转写:** `f′(x -h)`
@@ -4737,7 +4821,7 @@ $$
 ### F241. mathematical-expression · PDF p.57 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **原始转写:** `f′(x)`
@@ -4747,7 +4831,7 @@ $$
 ### F242. mathematical-expression · PDF p.57 · `high`
 
 $$
-(f (x+h)-f (x))/h and (f (x)-f(x-h))/h
+(f (x+h)-f (x))/h \text{and} (f (x)-f(x-h))/h
 $$
 
 - **原始转写:** `(f (x+h)-f (x))/h and (f (x)-f(x-h))/h`
@@ -4761,7 +4845,7 @@ $$
 $$
 
 - **原始转写:** `-f(x) -f(x -h)`
-- **英文上下文:** the earlier expression, then we obtain f(x + h) -f(x) , h
+- **英文上下文:** the earlier expression, then we obtain f(x + h) -f(x), h
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F244. mathematical-expression · PDF p.57 · `high`
@@ -4771,14 +4855,16 @@ f(x + h) -f(x)
 $$
 
 - **原始转写:** `f(x + h) -f(x)`
-- **英文上下文:** tively, and if we substitute these approximations into the earlier expression, then we obtain -f(x) -f(x -h) ,
+- **英文上下文:** tively, and if we substitute these approximations into the earlier expression, then we obtain -f(x) -f(x -h),
 - **转写说明:** clean mathematical typography
 
 ### F245. mathematical-expression · PDF p.57 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (f (x+h)-2f(x)+f(x-h))/h_{2}(f(x^{2}. Dividing + h)+
-$$
+```
 
 - **原始转写:** `(f (x+h)-2f(x)+f(x-h))/h2(f(x2. Dividing + h)+`
 - **英文上下文:** h
@@ -4786,9 +4872,11 @@ $$
 
 ### F246. mathematical-expression · PDF p.58 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x -h)) -f (x)
-$$
+```
 
 - **原始转写:** `f (x -h)) -f (x)`
 - **英文上下文:** f (x -h)) -f (x): that is, the difference between the
@@ -4811,16 +4899,16 @@ $$
 $$
 
 - **原始转写:** `∂∂t2h2 = ∂2h`
-- **英文上下文:** indeed—for example, if that speed is thirty miles per motion of a vibrating string that connects two points ∂x2 . v2
+- **英文上下文:** indeed—for example, if that speed is thirty miles per motion of a vibrating string that connects two points ∂x2. v2
 - **转写说明:** clean mathematical typography
 
 ### F249. mathematical-expression · PDF p.58 · `high`
 
 $$
-\partial x_{2} .
+\partial x_{2}.
 $$
 
-- **原始转写:** `∂x2 .`
+- **原始转写:** `∂x2.`
 - **英文上下文:** ∂2h ∂t2 = ∂2h v2
 - **转写说明:** clean mathematical typography
 
@@ -4846,9 +4934,11 @@ $$
 
 ### F252. mathematical-expression · PDF p.58 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x is f(x + h) \approx f(x) + hf^{′}(x) +
-$$
+```
 
 - **原始转写:** `x is f(x + h) ≈f(x) + hf′(x) +`
 - **英文上下文:** ratic ones: the best quadratic approximation for a funcage height on either side: if the string lies above the tangent line at x, then there will be an upwards force, 2h2f ′′(x), an approximation that one can check is
@@ -4857,7 +4947,7 @@ $$
 ### F253. mathematical-expression · PDF p.58 · `high`
 
 $$
-h_{2}^{2}f ′′(x)
+h_{2}^{2}f \\text{prime} \\text{prime} (x)
 $$
 
 - **原始转写:** `2h2f ′′(x)`
@@ -4871,7 +4961,7 @@ $$
 $$
 
 - **原始转写:** `∂y2 + ∂2h`
-- **英文上下文:** ∂t2 = ∂2h ∂x2 + ∂2h ∂z2 , v2
+- **英文上下文:** ∂t2 = ∂2h ∂x2 + ∂2h ∂z2, v2
 - **转写说明:** clean mathematical typography
 
 ### F255. mathematical-expression · PDF p.58 · `high`
@@ -4881,7 +4971,7 @@ $$
 $$
 
 - **原始转写:** `∂x2 + ∂2h`
-- **英文上下文:** ∂2h ∂t2 = ∂2h ∂y2 + ∂2h ∂z2 ,
+- **英文上下文:** ∂2h ∂t2 = ∂2h ∂y2 + ∂2h ∂z2,
 - **转写说明:** clean mathematical typography
 
 ### F256. equation-or-identity · PDF p.58 · `high`
@@ -4891,14 +4981,16 @@ $$
 $$
 
 - **原始转写:** `∂∂t2h2 = Δh.`
-- **英文上下文:** ∂z2 , v2 ∂2h
+- **英文上下文:** ∂z2, v2 ∂2h
 - **转写说明:** clean mathematical typography
 
 ### F257. equation-or-identity · PDF p.58 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , \Delta f =
-$$
+```
 
 - **原始转写:** `, Δf =`
 - **英文上下文:** equation, Δf = 0. Intuitively speaking, this says of a
@@ -4906,9 +4998,11 @@ $$
 
 ### F258. equation-or-identity · PDF p.58 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 □^{2}h =
-$$
+```
 
 - **原始转写:** `□2h =`
 - **英文上下文:** as □2h = 0, where □2h is shorthand for
@@ -4917,10 +5011,10 @@ $$
 ### F259. mathematical-expression · PDF p.58 · `high`
 
 $$
-\Delta h - 1\partial \partial t^{2}h_{2} .
+\Delta h - 1\partial \partial t^{2}h_{2}.
 $$
 
-- **原始转写:** `Δh -1∂∂t2h2 .`
+- **原始转写:** `Δh -1∂∂t2h2.`
 - **英文上下文:** ∂t2 = Δh. v2 Integration
 - **转写说明:** clean mathematical typography
 
@@ -4957,7 +5051,7 @@ $$
 ### F263. equation-or-identity · PDF p.59 · `high`
 
 $$
-g^{′}(t) = f(t)
+g^{\\text{prime}}(t) = f(t)
 $$
 
 - **原始转写:** `g′(t) = f(t)`
@@ -4966,9 +5060,11 @@ $$
 
 ### F264. mathematical-expression · PDF p.59 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,^{- t 2 / 2}
-$$
+```
 
 - **原始转写:** `-t2/2,`
 - **英文上下文:** heard of a function Φ(t) that differentiates to e-t2/2,
@@ -4976,9 +5072,11 @@ $$
 
 ### F265. mathematical-expression · PDF p.59 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2)/
-$$
+```
 
 - **原始转写:** `2)/`
 - **英文上下文:** √ 2 differentiates to from which it follows that Φ(t
@@ -4986,9 +5084,11 @@ $$
 
 ### F266. definition · PDF p.59 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 .)^{- t 2 / 2}
-$$
+```
 
 - **原始转写:** `-t2/2.)`
 - **英文上下文:** Φ(t) is defined as the integral of e-t2/2.)
@@ -5016,9 +5116,11 @@ $$
 
 ### F269. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 and \mu = f(z) -zf^{′}(z).) \lambda = f^{′}(z)
-$$
+```
 
 - **原始转写:** `and μ = f(z) -zf′(z).) λ = f′(z)`
 - **英文上下文:** complex numbers. (The approximation near z will be deduce from the context that an ordinary “x” denotes We have been at pains to distinguish integration from Let us regard this situation geometrically. If λ ̸= 0
@@ -5027,7 +5129,7 @@ $$
 ### F270. equation-or-identity · PDF p.60 · `high`
 
 $$
-g(w) = f(z) + f^{′}(z)(w -z)
+g(w) = f(z) + f^{\\text{prime}}(z)(w -z)
 $$
 
 - **原始转写:** `g(w) = f(z) + f′(z)(w -z)`
@@ -5037,7 +5139,7 @@ $$
 ### F271. equation-or-identity · PDF p.60 · `high`
 
 $$
-\lambda ̸= 0
+\lambda \ne 0
 $$
 
 - **原始转写:** `λ ̸= 0`
@@ -5057,7 +5159,7 @@ $$
 ### F273. equation-or-identity · PDF p.60 · `high`
 
 $$
-F^{′}(x) = f(x)
+F^{\\text{prime}}(x) = f(x)
 $$
 
 - **原始转写:** `F′(x) = f(x)`
@@ -5087,7 +5189,7 @@ $$
 ### F276. mathematical-expression · PDF p.60 · `high`
 
 $$
-u(x + iy) + iv(x + iy), where x and y
+u(x + iy) + iv(x + iy), \text{where} x \text{and} y
 $$
 
 - **原始转写:** `u(x + iy) + iv(x + iy), where x and y`
@@ -5116,9 +5218,11 @@ $$
 
 ### F279. matrix · PDF p.60 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{a b}
-$$
+```
 
 - **原始转写:** `(a b`
 - **英文上下文:** is therefore not continuous. The integral J(x) of this The matrix of an expansion and rotation always has the function is 0 when x < 0 and x when x ⩾0, and for almost all values of x we have J′(x) = H(x). However,
@@ -5126,9 +5230,11 @@ $$
 
 ### F280. mathematical-expression · PDF p.60 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{- b a}
-$$
+```
 
 - **原始转写:** `-b a)`
 - **英文上下文:** -b a), from which we deduce that
@@ -5137,7 +5243,7 @@ $$
 ### F281. equation-or-identity · PDF p.60 · `high`
 
 $$
-J^{′}(x) = H(x)
+J^{\\text{prime}}(x) = H(x)
 $$
 
 - **原始转写:** `J′(x) = H(x)`
@@ -5167,18 +5273,20 @@ $$
 ### F284. mathematical-expression · PDF p.60 · `medium`
 
 $$
-\partial x .
+\partial x.
 $$
 
-- **原始转写:** `∂x .`
+- **原始转写:** `∂x.`
 - **英文上下文:** ∂u and ∂y ∂2u
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F285. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 J^{′}(0) =
-$$
+```
 
 - **原始转写:** `J′(0) =`
 - **英文上下文:** differentiable there and one cannot say that J′(0) =
@@ -5211,14 +5319,16 @@ $$
 $$
 
 - **原始转写:** `∂∂x2u2 + ∂2u`
-- **英文上下文:** ∂x . ∂y ∂2v
+- **英文上下文:** ∂x. ∂y ∂2v
 - **转写说明:** clean mathematical typography
 
 ### F289. mathematical-expression · PDF p.60 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial x\partial y-
-$$
+```
 
 - **原始转写:** `∂x∂y-`
 - **英文上下文:** ∂2v ∂y∂x= 0. ∂y2 =
@@ -5226,9 +5336,11 @@ $$
 
 ### F290. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial y2 =
-$$
+```
 
 - **原始转写:** `∂y2 =`
 - **英文上下文:** ∂y∂x= 0. ∂x∂y-
@@ -5237,7 +5349,7 @@ $$
 ### F291. definition · PDF p.60 · `high`
 
 $$
-f^{′}(z)
+f^{\\text{prime}}(z)
 $$
 
 - **原始转写:** `f′(z)`
@@ -5257,7 +5369,7 @@ $$
 ### F293. inequality · PDF p.61 · `high`
 
 $$
-f where f(x) = 0 when x < 0 and f (x) = x^{2}
+f \text{where} f(x) = 0 when x < 0 \text{and} f (x) = x^{2}
 $$
 
 - **原始转写:** `f where f(x) = 0 when x < 0 and f (x) = x2`
@@ -5267,20 +5379,22 @@ $$
 ### F294. equation-or-identity · PDF p.61 · `high`
 
 $$
-z_{0}, z_{1}, . . . , z_{n} with z_{0} = u and z_{n} = w
+z_{0}, z_{1},..., z_{n} with z_{0} = u \text{and} z_{n} = w
 $$
 
-- **原始转写:** `z0, z1, . . . , zn with z0 = u and zn = w`
+- **原始转写:** `z0, z1,..., zn with z0 = u and zn = w`
 - **英文上下文:** method is as follows. Let w be another complex number and let us try to work out F(w). We take a sequence all small. We can then approximate F(zi+1) -F(zi) by (zi+1 -zi)f(zi). It follows that F(w) -F(u), which
 - **转写说明:** clean mathematical typography
 
 ### F295. mathematical-expression · PDF p.61 · `high`
 
-$$
-|z_{1} -z_{0}|, |z_{2} -z_{1}|, . . . , |z_{n} -z_{n - 1} |
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `|z1 -z0|, |z2 -z1|, . . . , |zn -zn-1|`
+```text
+|z_{1} -z_{0}|, |z_{2} -z_{1}|, . . . , |z_{n} -z_{n - 1} |
+```
+
+- **原始转写:** `|z1 -z0|, |z2 -z1|,..., |zn -zn-1|`
 - **英文上下文:** method is as follows. Let w be another complex number and let us try to work out F(w). We take a sequence all small. We can then approximate F(zi+1) -F(zi) by (zi+1 -zi)f(zi). It follows that F(w) -F(u), which
 - **转写说明:** clean mathematical typography
 
@@ -5301,7 +5415,7 @@ F(w) -F(u)
 $$
 
 - **原始转写:** `F(w) -F(u)`
-- **英文上下文:** with the differences |z1 -z0|, |z2 -z1|, . . . , |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
+- **英文上下文:** with the differences |z1 -z0|, |z2 -z1|,..., |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F298. mathematical-expression · PDF p.61 · `high`
@@ -5311,7 +5425,7 @@ $$
 $$
 
 - **原始转写:** `(zi+1 -zi)f(zi)`
-- **英文上下文:** with the differences |z1 -z0|, |z2 -z1|, . . . , |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
+- **英文上下文:** with the differences |z1 -z0|, |z2 -z1|,..., |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
 - **转写说明:** clean mathematical typography
 
 ### F299. mathematical-expression · PDF p.61 · `high`
@@ -5427,18 +5541,20 @@ $$
 ### F310. definition · PDF p.63 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n + 1} ) in\mathbb{R}^{n + 1}
+(x_{1}, x_{2},..., x_{n + 1} ) in\mathbb{R}^{n + 1}
 $$
 
-- **原始转写:** `(x1, x2, . . . , xn+1) in Rn+1`
+- **原始转写:** `(x1, x2,..., xn+1) in Rn+1`
 - **英文上下文:** defined to be the surface of the (n + 1)-dimensional ball of radius 1, or, to put it more algebraically, the three-dimensional ball is two dimensional, so this set is n dimensional. We shall discuss the case n = 2
 - **转写说明:** clean mathematical typography
 
 ### F311. definition · PDF p.63 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +_{1} x\frac{2}{2}+ \cdot \cdot \cdot + x\frac{2}{n}_{+ 1} =
-$$
+```
 
 - **原始转写:** `1+ x22+ · · · + xn2+1=`
 - **英文上下文:** defined to be the surface of the (n + 1)-dimensional ball of radius 1, or, to put it more algebraically, the three-dimensional ball is two dimensional, so this set is n dimensional. We shall discuss the case n = 2
@@ -5446,9 +5562,11 @@ $$
 
 ### F312. transform · PDF p.63 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (3):
-$$
+```
 
 - **原始转写:** `(3):`
 - **英文上下文:** The appropriate group of transformations is SO(3):
@@ -5466,19 +5584,23 @@ $$
 
 ### F314. mathematical-expression · PDF p.64 · `low`
 
-$$
-)_{- 5 2} and (\frac{-}{5}\frac{3 1}{-}_{2})
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `-5 2) and ( -53 1 -2)`
+```text
+)_{- 5 2} and (\frac{-}{5}\frac{3 1}{-}_{2})
+```
+
+- **原始转写:** `-5 2) and (-53 1 -2)`
 - **英文上下文:** c d) with determinant [III.15] odd. For example, a typical hyperbolic line takes the c d), the corresponding trans-
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F315. matrix · PDF p.64 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{3 - 1}
-$$
+```
 
 - **原始转写:** `(3 -1`
 - **英文上下文:** regards each matrix A as equivalent to -A: for example, to be the length of the shortest path from x to y that lies entirely in S2. (If x and y are opposite each other, To get from this group to the geometry one must first
@@ -5496,9 +5618,11 @@ $$
 
 ### F317. equation-or-identity · PDF p.64 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z = x +
-$$
+```
 
 - **原始转写:** `z = x +`
 - **英文上下文:** is, the set of all complex numbers z = x + iy such that
@@ -5506,9 +5630,11 @@ $$
 
 ### F318. inequality · PDF p.64 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y > 0. Given a matrix (^{a b}
-$$
+```
 
 - **原始转写:** `y > 0. Given a matrix (a b`
 - **英文上下文:** is, the set of all complex numbers z = x + iy such that triangle with three right angles. The smaller a triangle, the flatter it becomes, and so the closer the sum of its formation is the one that takes the point z to the point
@@ -5516,12 +5642,14 @@ $$
 
 ### F319. mathematical-expression · PDF p.64 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{c d}
-$$
+```
 
 - **原始转写:** `c d)`
-- **英文上下文:** -5 2) and ( -3 1 5 -2) are equivalent.
+- **英文上下文:** -5 2) and (-3 1 5 -2) are equivalent.
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F320. mathematical-expression · PDF p.64 · `high`
@@ -5536,9 +5664,11 @@ $$
 
 ### F321. equation-or-identity · PDF p.64 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ad -bc =
-$$
+```
 
 - **原始转写:** `ad -bc =`
 - **英文上下文:** formation.) The condition ad -bc = 1 can be used
@@ -5566,9 +5696,11 @@ $$
 
 ### F324. mathematical-expression · PDF p.65 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z + 1)/(z +
-$$
+```
 
 - **原始转写:** `z + 1)/(z +`
 - **英文上下文:** takes z to -(iz + 1)/(z + i) maps the unit disk to the
@@ -5576,9 +5708,11 @@ $$
 
 ### F325. mathematical-expression · PDF p.65 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi -\alpha -
-$$
+```
 
 - **原始转写:** `π -α -`
 - **英文上下文:** hyperbolic triangle with angles α, β, and γ is π -α -
@@ -5667,7 +5801,7 @@ $$
 ### F334. mathematical-expression · PDF p.66 · `high`
 
 $$
-(t, x, y, z) and (t^{′}, x^{′}, y^{′}, z^{′})
+(t, x, y, z) \text{and} (t^{\\text{prime}}, x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **原始转写:** `(t, x, y, z) and (t′, x′, y′, z′)`
@@ -5677,7 +5811,7 @@ $$
 ### F335. mathematical-expression · PDF p.66 · `high`
 
 $$
--(t -t^{′})^{2} + (x -x^{′})^{2} + (y -y^{′})^{2} + (z -z^{′})^{2},
+-(t -t^{\\text{prime}})^{2} + (x -x^{\\text{prime}})^{2} + (y -y^{\\text{prime}})^{2} + (z -z^{\\text{prime}})^{2},
 $$
 
 - **原始转写:** `-(t -t′)2+ (x -x′)2+ (y -y′)2+ (z -z′)2,`
@@ -5687,7 +5821,7 @@ $$
 ### F336. mathematical-expression · PDF p.66 · `high`
 
 $$
-(t -t^{′})^{2}
+(t -t^{\\text{prime}})^{2}
 $$
 
 - **原始转写:** `(t -t′)2`
@@ -5726,9 +5860,11 @@ $$
 
 ### F340. equation-or-identity · PDF p.66 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 B_{ij} = A_{ji} .)
-$$
+```
 
 - **原始转写:** `Bij = Aji.)`
 - **英文上下文:** A second view of the projective plane is that it is the set of all lines in R3that go through the origin. Since a A point (t, x, y, z) is said to be spacelike if -t2+ line is determined by the two points where it intersects
@@ -5736,9 +5872,11 @@ $$
 
 ### F341. mathematical-expression · PDF p.66 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -t^{2} +
-$$
+```
 
 - **原始转写:** `-t2+`
 - **英文上下文:** A point (t, x, y, z) is said to be spacelike if -t2+
@@ -5746,9 +5884,11 @@ $$
 
 ### F342. inequality · PDF p.66 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} + z^{2} > 0, and timelike if -t^{2} + x^{2} + y^{2} +
-$$
+```
 
 - **原始转写:** `x2+ y2+ z2> 0, and timelike if -t2+ x2+ y2+`
 - **英文上下文:** A point (t, x, y, z) is said to be spacelike if -t2+ line is determined by the two points where it intersects the unit sphere, one can regard this set as a sphere, but z2< 0. If -t2+ x2+ y2+ z2= 0, then the point
@@ -5756,9 +5896,11 @@ $$
 
 ### F343. equation-or-identity · PDF p.66 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -t^{2} + x^{2} + y^{2} + z^{2} =
-$$
+```
 
 - **原始转写:** `-t2+ x2+ y2+ z2=`
 - **英文上下文:** z2< 0. If -t2+ x2+ y2+ z2= 0, then the point
@@ -5786,9 +5928,11 @@ $$
 
 ### F346. equation-or-identity · PDF p.68 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}+y^{2}+z^{2} =
-$$
+```
 
 - **原始转写:** `x2+y2+z2=`
 - **英文上下文:** the simple formula x2+y2+z2= 1 and the torus by the
@@ -5806,9 +5950,11 @@ $$
 
 ### F348. equation-or-identity · PDF p.68 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (r -2)^{2}+z^{2} =
-$$
+```
 
 - **原始转写:** `(r -2)2+z2=`
 - **英文上下文:** (r -2)2+z2= 1, where r is shorthand for
@@ -5827,7 +5973,7 @@ $$
 ### F350. mathematical-expression · PDF p.69 · `medium`
 
 $$
-(1, 0, 0) and (0, 1, 0)
+(1, 0, 0) \text{and} (0, 1, 0)
 $$
 
 - **原始转写:** `(1, 0, 0) and (0, 1, 0)`
@@ -5867,7 +6013,7 @@ $$
 ### F354. mathematical-expression · PDF p.69 · `high`
 
 $$
-x(t)+x^{′}(t)\delta t and y(t +\delta t)
+x(t)+x^{\\text{prime}}(t)\delta t \text{and} y(t +\delta t)
 $$
 
 - **原始转写:** `x(t)+x′(t)δt and y(t +δt)`
@@ -5877,7 +6023,7 @@ $$
 ### F355. mathematical-expression · PDF p.69 · `high`
 
 $$
-y(t)+y^{′}(t)\delta t
+y(t)+y^{\\text{prime}}(t)\delta t
 $$
 
 - **原始转写:** `y(t)+y′(t)δt`
@@ -5886,9 +6032,11 @@ $$
 
 ### F356. mathematical-expression · PDF p.69 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x(t), y(t))x and_{′}(t)_{2} (x(t+ y_{′} +(t) \delta t), y(t_{2} + \delta t)) is approxi-
-$$
+```
 
 - **原始转写:** `(x(t), y(t))x and′(t)2 (x(t+ y′ +(t) δt), y(t2 + δt)) is approxi-`
 - **英文上下文:** approximately x(t)+x′(t)δt and y(t +δt) is approximately y(t)+y′(t)δt. Therefore, the distance between mately δt rem. Therefore, letting δt go to zero and integrating
@@ -5897,7 +6045,7 @@ $$
 ### F357. mathematical-expression · PDF p.69 · `high`
 
 $$
-x^{′}(t)^{2} + y^{′}(t)^{2}dt
+x^{\\text{prime}}(t)^{2} + y^{\\text{prime}}(t)^{2}dt
 $$
 
 - **原始转写:** `x′(t)2+ y′(t)2dt`
@@ -5907,20 +6055,20 @@ $$
 ### F358. mathematical-expression · PDF p.70 · `high`
 
 $$
-x^{′}(t) and y^{′}(t) as dx/dt and dy/dt
+x^{\\text{prime}}(t) \text{and} y^{\\text{prime}}(t) as dx/dt \text{and} dy/dt
 $$
 
 - **原始转写:** `x′(t) and y′(t) as dx/dt and dy/dt`
-- **英文上下文:** to specify the squared distance between the points for the length of the path. Notice that if we write (x1, . . . , xn) and (x1 + dx1, . . . , xn + dxn). The num- \int
+- **英文上下文:** to specify the squared distance between the points for the length of the path. Notice that if we write (x1,..., xn) and (x1 + dx1,..., xn + dxn). The num- \int
 - **转写说明:** clean mathematical typography
 
 ### F359. mathematical-expression · PDF p.70 · `high`
 
 $$
-(x_{1}, . . . , x_{n}) and (x_{1} + dx_{1}, . . . , x_{n} + dx_{n})
+(x_{1},..., x_{n}) \text{and} (x_{1} + dx_{1},..., x_{n} + dx_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn) and (x1 + dx1, . . . , xn + dxn)`
+- **原始转写:** `(x1,..., xn) and (x1 + dx1,..., xn + dxn)`
 - **英文上下文:** for the length of the path. Notice that if we write x′(t) and y′(t) as dx/dt and dy/dt, then we can \int
 - **转写说明:** clean mathematical typography
 
@@ -5931,7 +6079,7 @@ x^{2} + dy^{2}
 $$
 
 - **原始转写:** `x2+ dy2`
-- **英文上下文:** \int x′(t)2+ y′(t)2dt as bers Fij(x1, . . . , xn) form an n×n matrix that depends rewrite
+- **英文上下文:** \int x′(t)2+ y′(t)2dt as bers Fij(x1,..., xn) form an n×n matrix that depends rewrite
 - **转写说明:** clean mathematical typography
 
 ### F361. mathematical-expression · PDF p.70 · `medium`
@@ -5947,40 +6095,40 @@ $$
 ### F362. mathematical-expression · PDF p.70 · `high`
 
 $$
-F_{ij} (x_{1}, . . . , x_{n})
+F_{ij} (x_{1},..., x_{n})
 $$
 
-- **原始转写:** `Fij(x1, . . . , xn)`
+- **原始转写:** `Fij(x1,..., xn)`
 - **英文上下文:** x′(t)2+ y′(t)2dt as dx2+ dy2, which is rewrite \int
 - **转写说明:** clean mathematical typography
 
 ### F363. matrix · PDF p.70 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
-- **英文上下文:** on the point (x1, . . . , xn). This matrix is required to be
+- **原始转写:** `(x1,..., xn)`
+- **英文上下文:** on the point (x1,..., xn). This matrix is required to be
 - **转写说明:** clean mathematical typography
 
 ### F364. mathematical-expression · PDF p.70 · `high`
 
 $$
-F_{ji} (x_{1}, . . . , x_{n})
+F_{ji} (x_{1},..., x_{n})
 $$
 
-- **原始转写:** `Fji(x1, . . . , xn)`
-- **英文上下文:** should always equal Fji(x1, . . . , xn), and the expression
+- **原始转写:** `Fji(x1,..., xn)`
+- **英文上下文:** should always equal Fji(x1,..., xn), and the expression
 - **转写说明:** clean mathematical typography
 
 ### F365. definition · PDF p.70 · `high`
 
 $$
-(x_{1}, . . . , x_{n}).
+(x_{1},..., x_{n}).
 $$
 
-- **原始转写:** `(x1, . . . , xn).`
+- **原始转写:** `(x1,..., xn).`
 - **英文上下文:** positive. It should also depend smoothly on the point between the point (x, y) and the infinitesimally close point (x + dx, y + dy). Finally, now that we know how to define many differ-
 - **转写说明:** clean mathematical typography
 
@@ -5991,7 +6139,7 @@ $$
 $$
 
 - **原始转写:** `(x + dx, y + dy).`
-- **英文上下文:** between the point (x, y) and the infinitesimally close (x1, . . . , xn). Finally, now that we know how to define many differ- If we want to, we can now prove that the shortest path
+- **英文上下文:** between the point (x, y) and the infinitesimally close (x1,..., xn). Finally, now that we know how to define many differ- If we want to, we can now prove that the shortest path
 - **转写说明:** clean mathematical typography
 
 ### F367. mathematical-expression · PDF p.70 · `high`
@@ -6026,9 +6174,11 @@ $$
 
 ### F370. mathematical-expression · PDF p.70 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y^{2})/(1-x^{2}-y^{2})
-$$
+```
 
 - **原始转写:** `y2)/(1-x2-y2)`
 - **英文上下文:** given by the expression (dx2+dy2)/(1-x2-y2). This
@@ -6037,7 +6187,7 @@ $$
 ### F371. mathematical-expression · PDF p.70 · `high`
 
 $$
-1x -^{′}(t)x(t)^{2}+_{2} y-^{′}y(t)(t)_{2}^{2} dt.
+1x -^{\\text{prime}}(t)x(t)^{2}+_{2} y-^{\\text{prime}}y(t)(t)_{2}^{2} dt.
 $$
 
 - **原始转写:** `1x -′(t)x(t)2+2 y-′y(t)(t)22 dt.`
@@ -6057,7 +6207,7 @@ $$
 ### F373. mathematical-expression · PDF p.70 · `high`
 
 $$
-E(x, y) and G(x, y) to be 1/(1 -x^{2} -y^{2}) and F(x, y)
+E(x, y) \text{and} G(x, y) to be 1/(1 -x^{2} -y^{2}) \text{and} F(x, y)
 $$
 
 - **原始转写:** `E(x, y) and G(x, y) to be 1/(1 -x2-y2) and F(x, y)`
@@ -6077,10 +6227,10 @@ $$
 ### F375. equation-or-identity · PDF p.70 · `high`
 
 $$
-F_{i,j = 1 ij} (x_{1}, . . . , x_{n}) dx_{i} dx_{j}.
+F_{i,j = 1 ij} (x_{1},..., x_{n}) dx_{i} dx_{j}.
 $$
 
-- **原始转写:** `i,j=1Fij(x1, . . . , xn) dxi dxj.`
+- **原始转写:** `i,j=1Fij(x1,..., xn) dxi dxj.`
 - **英文上下文:** \sum The previous article introduced many concepts that The General Goals of Mathematical Research
 - **转写说明:** clean mathematical typography
 
@@ -6091,7 +6241,7 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity , which means that adding zero to any number leaves that number unchanged.
+> However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity, which means that adding zero to any number leaves that number unchanged.
 
 ### T2. 定理 · PDF p.39-70 · `high`
 
@@ -6109,7 +6259,7 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The operation has the following useful properties: it is associative , the trivial symmetry is an identity element , and every symmetry has an inverse [I.2 §2.4].
+> The operation has the following useful properties: it is associative, the trivial symmetry is an identity element, and every symmetry has an inverse [I.2 §2.4].
 
 ### T5. 公式性陈述 · PDF p.39-70 · `medium`
 
@@ -6121,19 +6271,19 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But one final property, known as the distributive law , does this, and thereby gives fields their special character.
+> But one final property, known as the distributive law, does this, and thereby gives fields their special character.
 
 ### T7. 公式性陈述 · PDF p.39-70 · `medium`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Addition of vectors must be commutative and associative, with an identity (the zero vector ) and an inverse for each v (written - v ).
+> Addition of vectors must be commutative and associative, with an identity (the zero vector) and an inverse for each v (written - v).
 
 ### T8. 理论陈述 · PDF p.39-70 · `high`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Scalar multiplication must obey a sort of associative law, namely that a(b v ) and (ab) v are always equal.
+> Scalar multiplication must obey a sort of associative law, namely that a(b v) and (ab) v are always equal.
 
 ### T9. 理论陈述 · PDF p.39-70 · `medium`
 
@@ -6145,19 +6295,19 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As for fields, the fundamental theorem of algebra [V.13] tells us that every polynomial equation has a solution in C .
+> As for fields, the fundamental theorem of algebra [V.13] tells us that every polynomial equation has a solution in C.
 
 ### T11. 公式性陈述 · PDF p.39-70 · `medium`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Geometrically, this says that you can produce any symmetry by either rotating through a multiple of 90 ◦ or reflecting and then rotating.) This suggests that we might be able to regard D 4 as a product of the group { I, T, T 2 , T 3 } , consisting of four rotations, with the group { I, R } , consisting of the identity I and the reflection R .
+> (Geometrically, this says that you can produce any symmetry by either rotating through a multiple of 90 ◦ or reflecting and then rotating.) This suggests that we might be able to regard D 4 as a product of the group {I, T, T 2, T 3}, consisting of four rotations, with the group {I, R}, consisting of the identity I and the reflection R.
 
 ### T12. 公式性陈述 · PDF p.39-70 · `medium`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, suppose we tried to define a binary operation “ ◦ ” on Q by the natural-looking formula a b ◦ c d = a + c b + d .
+> For example, suppose we tried to define a binary operation “ ◦ ” on Q by the natural-looking formula a b ◦ c d = a + c b + d.
 
 ### T13. 公式性陈述 · PDF p.39-70 · `medium`
 
@@ -6169,7 +6319,7 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Thus, although the formula defines a perfectly good binary operation on the set of expressions of the form a b , it does not make any sense as a binary operation on the set of rational numbers .
+> Thus, although the formula defines a perfectly good binary operation on the set of expressions of the form a b, it does not make any sense as a binary operation on the set of rational numbers.
 
 ### T15. 公式性陈述 · PDF p.39-70 · `medium`
 
@@ -6181,19 +6331,19 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let X and Y be groups and let f : X → Y be the function that takes every element of X to the identity element e of Y .
+> Let X and Y be groups and let f : X → Y be the function that takes every element of X to the identity element e of Y.
 
 ### T17. 理论陈述 · PDF p.39-70 · `medium`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But then f(c) = f(d) , which implies that c = d (just apply the function g to f(c) and f(d) ).
+> But then f(c) = f(d), which implies that c = d (just apply the function g to f(c) and f(d)).
 
 ### T18. 公式性陈述 · PDF p.39-70 · `medium`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This follows easily from the fact that 1 is the only multiplicative identity.) It follows that f( 2 ) = f( 1 + 1 ) = f ( 1 ) + f( 1 ) = 1 + 1 = 2.
+> (This follows easily from the fact that 1 is the only multiplicative identity.) It follows that f(2) = f(1 + 1) = f (1) + f(1) = 1 + 1 = 2.
 
 ### T19. 公式性陈述 · PDF p.39-70 · `medium`
 
@@ -6205,19 +6355,19 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These can be made into vector spaces in a simple way: if f and g are functions, then their sum is the function h defined by the formula h(x) = f(x) + g(x) , and if a is a real number then af is the function k defined by the formula k(x) = af (x) .
+> These can be made into vector spaces in a simple way: if f and g are functions, then their sum is the function h defined by the formula h(x) = f(x) + g(x), and if a is a real number then af is the function k defined by the formula k(x) = af (x).
 
 ### T21. 公式性陈述 · PDF p.39-70 · `medium`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The functions involved have to have certain properties for the definition to work, but let us ignore the technicalities.) Then we can define a linear map T on the space V by the formula (Tf )(x) = u(x, y)f (y) d y.
+> (The functions involved have to have certain properties for the definition to work, but let us ignore the technicalities.) Then we can define a linear map T on the space V by the formula (Tf)(x) = u(x, y)f (y) d y.
 
 ### T22. 理论陈述 · PDF p.39-70 · `medium`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Then x 2 - π 2 = 2 δπ + δ 2 , and an easy calculation shows that this has modulus less than 10 - 100 if δ has modulus less than 10 - 101 .
+> Then x 2 - π 2 = 2 δπ + δ 2, and an easy calculation shows that this has modulus less than 10 - 100 if δ has modulus less than 10 - 101.
 
 ### T23. 理论陈述 · PDF p.39-70 · `medium`
 
@@ -6235,13 +6385,13 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Alternatively, we can write u ( x + h ) = u ( x ) + T( h ) + ϵ ( h ), a formula that is closely analogous to our earlier formula g(x + h) = g(x) + mh + ϵ(h) .
+> Alternatively, we can write u (x + h) = u (x) + T(h) + ϵ (h), a formula that is closely analogous to our earlier formula g(x + h) = g(x) + mh + ϵ(h).
 
 ### T26. 公式性陈述 · PDF p.39-70 · `medium`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u ( x + h ) = u ( x ) + T( h ) + ϵ ( h ) holds, with ϵ ( h ) small relative to h .
+> Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u (x + h) = u (x) + T(h) + ϵ (h) holds, with ϵ (h) small relative to h.
 
 ### T27. 公式性陈述 · PDF p.39-70 · `medium`
 
@@ -6253,25 +6403,25 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (If one substitutes - h for h in the above expression, one obtains the more usual formula, but this one is more convenient here.) The derivatives f ′ (x) and f ′ (x - h) can themselves be approximated by (f (x + h) - f (x))/h and (f (x) - f(x - h))/h , respectively, and if we substitute these approximations into the earlier expression, then we obtain f(x + h) - f(x) - f(x) - f(x - h) , h h h which equals (f (x + h) - 2 f(x) + f(x - h))/h 2 .
+> (If one substitutes - h for h in the above expression, one obtains the more usual formula, but this one is more convenient here.) The derivatives f ′ (x) and f ′ (x - h) can themselves be approximated by (f (x + h) - f (x))/h and (f (x) - f(x - h))/h, respectively, and if we substitute these approximations into the earlier expression, then we obtain f(x + h) - f(x) - f(x) - f(x - h), h h h which equals (f (x + h) - 2 f(x) + f(x - h))/h 2.
 
 ### T29. 理论陈述 · PDF p.39-70 · `medium`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If f is a function of just one variable x , this says that the second derivative of f is zero, which implies that f is of the form ax + b .
+> If f is a function of just one variable x, this says that the second derivative of f is zero, which implies that f is of the form ax + b.
 
 ### T30. 公式性陈述 · PDF p.39-70 · `medium`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In a typical question, one is given an explicit formula for the speed at time t —something like at + u , for example—and in order to work out how far the car has gone one “integrates” this function to obtain 2 at 2 + ut for the distance traveled at time the formula 1 t .
+> In a typical question, one is given an explicit formula for the speed at time t —something like at + u, for example—and in order to work out how far the car has gone one “integrates” this function to obtain 2 at 2 + ut for the distance traveled at time the formula 1 t.
 
 ### T31. 定理 · PDF p.39-70 · `high`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We have been at pains to distinguish integration from antidifferentiation, but a famous theorem, known as the fundamental theorem of calculus , asserts that the two procedures do, in fact, give the same answer, at least when the function in question has certain continuity properties that all “sensible” functions have.
+> We have been at pains to distinguish integration from antidifferentiation, but a famous theorem, known as the fundamental theorem of calculus, asserts that the two procedures do, in fact, give the same answer, at least when the function in question has certain continuity properties that all “sensible” functions have.
 
 ### T32. 理论陈述 · PDF p.39-70 · `medium`
 
@@ -6295,7 +6445,7 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain , which means an open set [III.90] with no holes in it.
+> It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain, which means an open set [III.90] with no holes in it.
 
 ### T36. 定理 · PDF p.39-70 · `high`
 
@@ -6307,13 +6457,13 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, if f is defined and differentiable everywhere on an open disk of radius R about w , then it will be given by a formula of the form ∞ ∑ a n (z - w) n , f(z) = n = 0 valid everywhere in that disk.
+> That is, if f is defined and differentiable everywhere on an open disk of radius R about w, then it will be given by a formula of the form ∞ ∑ a n (z - w) n, f(z) = n = 0 valid everywhere in that disk.
 
 ### T38. 定理 · PDF p.39-70 · `high`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Finally, we mention a theorem of liouville [VI.39], which states that if f is a holomorphic function defined on the whole complex plane, and if f is bounded (that is, if there is some constant C such that | f (z) | ⩽ C for every complex number z ), then f must be constant.
+> Finally, we mention a theorem of liouville [VI.39], which states that if f is a holomorphic function defined on the whole complex plane, and if f is bounded (that is, if there is some constant C such that | f (z) | ⩽ C for every complex number z), then f must be constant.
 
 ### T39. 定理 · PDF p.39-70 · `high`
 
@@ -6337,13 +6487,13 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is a beautiful theorem that gives a precise expression to this: if we switch to radians, and if we have a spherical triangle with angles α , β , and γ , then its area is α + β + γ - π .
+> There is a beautiful theorem that gives a precise expression to this: if we switch to radians, and if we have a spherical triangle with angles α, β, and γ, then its area is α + β + γ - π.
 
 ### T43. 公式性陈述 · PDF p.39-70 · `medium`
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (For example, this formula tells us that the triangle with three angles of 1 2 π has area 1 2 π , which indeed it does as the surface area of a ball of radius 1 is 4 π and this triangle occupies one-eighth of the surface.) 6.6 Hyperbolic Geometry So far, the idea of defining geometries with reference to sets of transformations may look like nothing more than a useful way to view the subject, a unified approach to what would otherwise be rather differentlooking aspects.
+> (For example, this formula tells us that the triangle with three angles of 1 2 π has area 1 2 π, which indeed it does as the surface area of a ball of radius 1 is 4 π and this triangle occupies one-eighth of the surface.) 6.6 Hyperbolic Geometry So far, the idea of defining geometries with reference to sets of transformations may look like nothing more than a useful way to view the subject, a unified approach to what would otherwise be rather differentlooking aspects.
 
 ### T44. 理论陈述 · PDF p.39-70 · `medium`
 
@@ -6355,7 +6505,7 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A Lorentz transformation is a linear map from R 4 to R 4 that preserves these “generalized distances.” Letting g be the linear map that sends (t, x, y, z) to ( - t, x, y, z) and letting G be the corresponding matrix (which has - 1 , 1 , 1 , 1 down the diagonal and 0 everywhere else), we can define a Lorentz transformation abstractly as one whose matrix Λ satisfies Λ T GΛ = G , where I is the 4 × 4 identity matrix and Λ T is the transpose of Λ .
+> A Lorentz transformation is a linear map from R 4 to R 4 that preserves these “generalized distances.” Letting g be the linear map that sends (t, x, y, z) to (- t, x, y, z) and letting G be the corresponding matrix (which has - 1, 1, 1, 1 down the diagonal and 0 everywhere else), we can define a Lorentz transformation abstractly as one whose matrix Λ satisfies Λ T GΛ = G, where I is the 4 × 4 identity matrix and Λ T is the transpose of Λ.
 
 ### T46. 定理 · PDF p.39-70 · `high`
 
@@ -6373,7 +6523,7 @@ $$
 
 **中文导读：** 这是“Some Fundamental Mathematical Definitions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, while the 2-sphere is described by the simple formula x 2 + y 2 + z 2 = 1 and the torus by the slightly more complicated and more artificial formula ∫ (r - 2 ) 2 + z 2 = 1, where r is shorthand for x 2 + y 2 , it is not easy to come up with a formula that describes a two-holed torus.
+> For example, while the 2-sphere is described by the simple formula x 2 + y 2 + z 2 = 1 and the torus by the slightly more complicated and more artificial formula ∫ (r - 2) 2 + z 2 = 1, where r is shorthand for x 2 + y 2, it is not easy to come up with a formula that describes a two-holed torus.
 
 ### T49. 定理 · PDF p.39-70 · `high`
 

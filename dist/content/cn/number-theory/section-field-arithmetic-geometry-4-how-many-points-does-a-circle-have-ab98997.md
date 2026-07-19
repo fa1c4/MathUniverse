@@ -134,7 +134,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> So we might be inclined to think that V( F p ) consists of p + 1 points: namely, the points P m for each m ∈ F p , together with ( 1 , 0 ) .
+> So we might be inclined to think that V(F p) consists of p + 1 points: namely, the points P m for each m ∈ F p, together with (1, 0).
 
 ### D2. Definition 2
 
@@ -145,29 +145,31 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We might declare that L 2 is tangent to V ; but this means that V would have multiple tangents at ( 1 , 0 ) , since the vertical line x = 1 should surely still be considered a tangent.
+> We might declare that L 2 is tangent to V; but this means that V would have multiple tangents at (1, 0), since the vertical line x = 1 should surely still be considered a tangent.
 
 ### D3. Definition 3
 
 - **英文术语:** Definition 3
 - **证据位置:** PDF p.402-403; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：p ≡ 1 ( mod 4 ) , in which case there are exactly two such m 。
+**中文结构化表述：** 的充要条件为：p ≡ 1 (mod 4), in which case there are exactly two such m 。
 
 **原文严谨表述：**
 
-> It follows from basic number theory that the equation m 2 + 1 = 0 has a solution in F p if and only if p ≡ 1 ( mod 4 ) , in which case there are exactly two such m .
+> It follows from basic number theory that the equation m 2 + 1 = 0 has a solution in F p if and only if p ≡ 1 (mod 4), in which case there are exactly two such m.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** x2+ y2= 1 is considered over a finite field Fp.
@@ -225,9 +227,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 m^{2} + 1 =
-$$
+```
 
 - **原始转写:** `m2+ 1 =`
 - **英文上下文:** equation m2+ 1 = 0 has a solution in Fp if and only
@@ -235,9 +239,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p \equiv 1 (
-$$
+```
 
 - **原始转写:** `p ≡1 (`
 - **英文上下文:** if p ≡1 (mod 4), in which case there are exactly two
@@ -255,9 +261,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p \equiv 3 (
-$$
+```
 
 - **原始转写:** `p ≡3 (`
 - **英文上下文:** such m. So, if p ≡3 (mod 4), then every line Lm inter-
@@ -305,9 +313,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.402 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |V(\mathbb{F}_{p})|
-$$
+```
 
 - **原始转写:** `|V(Fp)|`
 - **英文上下文:** We conclude that |V(Fp)| is equal to 2 when p = 2,
@@ -345,9 +355,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 3y^{2} =
-$$
+```
 
 - **原始转写:** `3y2=`
 - **英文上下文:** 3y2= 1 over Fp? What about x2+ y2= 0?
@@ -376,21 +388,21 @@ $$
 ### F22. equation-or-identity · PDF p.402 · `high`
 
 $$
-F_{1}(x_{1}, . . . , x_{n}) = 0, F_{2}(x_{1}, . . . , x_{n}) = 0, . . . ,
+F_{1}(x_{1},..., x_{n}) = 0, F_{2}(x_{1},..., x_{n}) = 0,...,
 $$
 
-- **原始转写:** `F1(x1, . . . , xn) = 0, F2(x1, . . . , xn) = 0, . . . ,`
+- **原始转写:** `F1(x1,..., xn) = 0, F2(x1,..., xn) = 0,...,`
 - **英文上下文:** gent to V; but this means that V would have multiple at a single point. (10)
 - **转写说明:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.402 · `high`
 
 $$
-N_{2}(X), N_{3}(X), N_{5}(X), . . . , where N_{p}(X)
+N_{2}(X), N_{3}(X), N_{5}(X),..., \text{where} N_{p}(X)
 $$
 
-- **原始转写:** `N2(X), N3(X), N5(X), . . . , where Np(X)`
-- **英文上下文:** cients. Then one can associate with F a list of integers What is the geometric story here? Consider the intersection of the line L2, that is, the line y = 2(x -1), of solutions to (10) with x1, . . . , xn ∈Fp. This list of
+- **原始转写:** `N2(X), N3(X), N5(X),..., where Np(X)`
+- **英文上下文:** cients. Then one can associate with F a list of integers What is the geometric story here? Consider the intersection of the line L2, that is, the line y = 2(x -1), of solutions to (10) with x1,..., xn ∈Fp. This list of
 - **转写说明:** clean mathematical typography
 
 ### F24. equation-or-identity · PDF p.402 · `high`
@@ -406,21 +418,23 @@ $$
 ### F25. mathematical-expression · PDF p.402 · `high`
 
 $$
-x_{1}, . . . , x_{n} \in \mathbb{F}_{p}
+x_{1},..., x_{n} \in \mathbb{F}_{p}
 $$
 
-- **原始转写:** `x1, . . . , xn ∈Fp`
-- **英文上下文:** of solutions to (10) with x1, . . . , xn ∈Fp. This list of
+- **原始转写:** `x1,..., xn ∈Fp`
+- **英文上下文:** of solutions to (10) with x1,..., xn ∈Fp. This list of
 - **转写说明:** clean mathematical typography
 
 ### F26. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}+(2(x-1))^{2} = 1, so 5x^{2}-8x+3 = 0. Since 5 =
-$$
+```
 
 - **原始转写:** `x2+(2(x-1))2= 1, so 5x2-8x+3 = 0. Since 5 =`
-- **英文上下文:** of solutions to (10) with x1, . . . , xn ∈Fp. This list of with V. If (x, y) belongs to this intersection, then integers turns out to contain a surprising amount of geometric information about the scheme X; even for
+- **英文上下文:** of solutions to (10) with x1,..., xn ∈Fp. This list of with V. If (x, y) belongs to this intersection, then integers turns out to contain a surprising amount of geometric information about the scheme X; even for
 - **转写说明:** expression appears truncated
 
 ### F27. equation-or-identity · PDF p.402 · `high`
@@ -450,13 +464,13 @@ $$
 
 **中文导读：** 这是“How Many Points Does a Circle Have?”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Computing P m for various m , we quickly discover the problem; when m is 2 or 3, the formula for P m does not make sense, because the denominator m 2 + 1 is zero!
+> Computing P m for various m, we quickly discover the problem; when m is 2 or 3, the formula for P m does not make sense, because the denominator m 2 + 1 is zero!
 
 ### T2. 理论陈述 · PDF p.402-403 · `medium`
 
 **中文导读：** 这是“How Many Points Does a Circle Have?”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since 5 = 0 and 8 = 3 in F 5 , this equation can be written as 3 - 3 x = 0; in other words, x = 1, which in turn implies that y = 0.
+> Since 5 = 0 and 8 = 3 in F 5, this equation can be written as 3 - 3 x = 0; in other words, x = 1, which in turn implies that y = 0.
 
 
 ## 数学概念清单

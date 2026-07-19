@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Free and Bound Variables：complete mathematical theory card
+# Free and Bound Variables: complete mathematical theory card
 
 > 中文: **Free and Bound Variables**
 
@@ -131,31 +131,31 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 变量
 - **Evidence:** PDF p.38-39; confidence `medium`
 
-3.4 Free and Bound Variables Suppose we say something like, “At time t the speed of the projectile is v .” The letters t and v stand for real numbers, and they are called variables , because in the back of our mind is the idea that they are changing.
+3.4 Free and Bound Variables Suppose we say something like, “At time t the speed of the projectile is v.” The letters t and v stand for real numbers, and they are called variables, because in the back of our mind is the idea that they are changing.
 
 ### D2. a free variable
 
 - **Chinese term:** 自由变量
 - **Evidence:** PDF p.38-39; confidence `high`
 
-A variable such as m , which denotes a specific object, is called a free variable.
+A variable such as m, which denotes a specific object, is called a free variable.
 
 ### D3. a bound variable
 
 - **Chinese term:** 约束变量
 - **Evidence:** PDF p.38-39; confidence `high`
 
-A variable like a and b , of the kind that does not denote a specific object, is called a bound variable, or sometimes a dummy variable.
+A variable like a and b, of the kind that does not denote a specific object, is called a bound variable, or sometimes a dummy variable.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.38 · `high`
 
 $$
-ab = m \Rightarrow ((a = 1) ∨(b = 1)).
+ab = m \Rightarrow ((a = 1) \lor (b = 1)).
 $$
 
 - **Source transcription:** `ab = m ⇒((a = 1) ∨(b = 1)).`
@@ -165,7 +165,7 @@ $$
 ### F2. equation-or-identity · PDF p.38 · `high`
 
 $$
-cd = m \Rightarrow ((c = 1) ∨(d = 1)).
+cd = m \Rightarrow ((c = 1) \lor (d = 1)).
 $$
 
 - **Source transcription:** `cd = m ⇒((c = 1) ∨(d = 1)).`

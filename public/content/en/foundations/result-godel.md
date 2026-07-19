@@ -24,18 +24,15 @@ objects:
 - modus
 - ponens
 - theorem
-- self-
-- reference
-- principle of induc-
-- tion
+- selfreference
+- principle of induction
 - incompleteness theorems
 - is
 - Gödel numbering
 - cannot
 - recursive set
 - categorical
-- non-
-- standard models of arithmetic
+- nonstandard models of arithmetic
 - See
 key_ideas: []
 questions:
@@ -68,18 +65,15 @@ keywords:
 - modus
 - ponens
 - theorem
-- self-
-- reference
-- principle of induc-
-- tion
+- selfreference
+- principle of induction
 - incompleteness theorems
 - is
 - Gödel numbering
 - cannot
 - recursive set
 - categorical
-- non-
-- standard models of arithmetic
+- nonstandard models of arithmetic
 - See
 source_synopsis_en: This result entry situates Gödel's Theorem in its mathematical setting. It records whether the item is
   a theorem, conjecture, paradox, or problem, why it matters, and which concepts and fields it connects.
@@ -272,7 +266,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Gödel’s Theorem：complete mathematical theory card
+# Gödel’s Theorem: complete mathematical theory card
 
 > 中文: **哥德尔不完备定理**
 
@@ -293,26 +287,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Gödel numbering
 - **Evidence:** PDF p.723-725; confidence `medium`
 
-The first is Gödel numbering , which is a means of encoding each formula or sequence of formulas as a natural number in a systematic and mechanical way.
+The first is Gödel numbering, which is a means of encoding each formula or sequence of formulas as a natural number in a systematic and mechanical way.
 
 ### D2. Formulas
 
 - **Chinese term:** 公式
 - **Evidence:** PDF p.723-725; confidence `medium`
 
-It can be shown that there is a two-variable formula π(x, y) such that π(m, n) holds if and only if “ n is a proof of m ,” which is a shorthand way of saying that m is the Gödel number of a formula φ and n is the Gödel number of a string of formulas that constitutes a proof of φ .
+It can be shown that there is a two-variable formula π(x, y) such that π(m, n) holds if and only if “ n is a proof of m,” which is a shorthand way of saying that m is the Gödel number of a formula φ and n is the Gödel number of a string of formulas that constitutes a proof of φ.
 
 ### D3. is
 
 - **Chinese term:** 是
 - **Evidence:** PDF p.723-725; confidence `medium`
 
-Slightly more elaborately, there is a formula ω(x, y) such that ω(m, n) holds if and only if m is the Gödel number of a formula φ that has one free variable and n is the Gödel number of a proof of φ(m) .
+Slightly more elaborately, there is a formula ω(x, y) such that ω(m, n) holds if and only if m is the Gödel number of a formula φ that has one free variable and n is the Gödel number of a proof of φ(m).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.723 · `high`
 
@@ -337,7 +331,7 @@ $$
 ### F3. equation-or-identity · PDF p.724 · `high`
 
 $$
-x + 0 = x and x + s(y) = s(x + y)
+x + 0 = x \text{and} x + s(y) = s(x + y)
 $$
 
 - **Source transcription:** `x + 0 = x and x + s(y) = s(x + y)`
@@ -367,18 +361,20 @@ $$
 ### F6. mathematical-expression · PDF p.724 · `medium`
 
 $$
-(\forall y)(\neg (\pi (m, y))), where m
+(\forall y)(\neg (\pi (m, y))), \text{where} m
 $$
 
 - **Source transcription:** `(∀y)(¬(π(m, y))), where m`
-- **Context:** consistency of the axioms as a first-order formula: “If Peano’s axioms are consistent, then . . . .” However, since we accept the existence of the natural numbers, ber of the formula 0 = s(0) (or any other contradiction).
+- **Context:** consistency of the axioms as a first-order formula: “If Peano’s axioms are consistent, then....” However, since we accept the existence of the natural numbers, ber of the formula 0 = s(0) (or any other contradiction).
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F7. equation-or-identity · PDF p.724 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = s(0)
-$$
+```
 
 - **Source transcription:** `= s(0)`
 - **Context:** ber of the formula 0 = s(0) (or any other contradiction).
@@ -397,7 +393,7 @@ $$
 ### F9. mathematical-expression · PDF p.724 · `medium`
 
 $$
-(\forall y)(\neg \omega (x, y)). If \phi
+(\forall y)(\neg \omega (x, y)). \text{if} \phi
 $$
 
 - **Source transcription:** `(∀y)(¬ω(x, y)). If φ`
@@ -427,7 +423,7 @@ Gödel’s Theorem Axioms for the natural numbers were given by peano [VI.62] (s
 
 ### T3. Axiom · PDF p.723-725 · `high`
 
-(The last two can be defined in terms of the others by inductive axioms: for example, the rules x + 0 = x and x + s(y) = s(x + y) define addition.) The crucial axiom is the principle of induction , which asserts that if P(n) is a formula such that P( 0 ) is true and P(n) implies P(s(n)) for all n , then P(n) is true for all n .
+(The last two can be defined in terms of the others by inductive axioms: for example, the rules x + 0 = x and x + s(y) = s(x + y) define addition.) The crucial axiom is the principle of induction, which asserts that if P(n) is a formula such that P(0) is true and P(n) implies P(s(n)) for all n, then P(n) is true for all n.
 
 ### T4. Theorem · PDF p.723-725 · `high`
 
@@ -435,39 +431,39 @@ The first theorem states the following.
 
 ### T5. Formula / identity · PDF p.723-725 · `medium`
 
-The first is Gödel numbering , which is a means of encoding each formula or sequence of formulas as a natural number in a systematic and mechanical way.
+The first is Gödel numbering, which is a means of encoding each formula or sequence of formulas as a natural number in a systematic and mechanical way.
 
 ### T6. Formula / identity · PDF p.723-725 · `medium`
 
-It can be shown that there is a two-variable formula π(x, y) such that π(m, n) holds if and only if “ n is a proof of m ,” which is a shorthand way of saying that m is the Gödel number of a formula φ and n is the Gödel number of a string of formulas that constitutes a proof of φ .
+It can be shown that there is a two-variable formula π(x, y) such that π(m, n) holds if and only if “ n is a proof of m,” which is a shorthand way of saying that m is the Gödel number of a formula φ and n is the Gödel number of a string of formulas that constitutes a proof of φ.
 
 ### T7. Formula / identity · PDF p.723-725 · `medium`
 
-Slightly more elaborately, there is a formula ω(x, y) such that ω(m, n) holds if and only if m is the Gödel number of a formula φ that has one free variable and n is the Gödel number of a proof of φ(m) .
+Slightly more elaborately, there is a formula ω(x, y) such that ω(m, n) holds if and only if m is the Gödel number of a formula φ that has one free variable and n is the Gödel number of a proof of φ(m).
 
 ### T8. Formula / identity · PDF p.723-725 · `medium`
 
-For example, φ(x) might be the formula ( ∃ y)y 2 = x , in which case x is the free variable.
+For example, φ(x) might be the formula (∃ y)y 2 = x, in which case x is the free variable.
 
 ### T9. Formula / identity · PDF p.723-725 · `medium`
 
-For this choice of φ , the number n would be the Gödel number of a proof that the Gödel number of φ was a perfect square.) Now let ψ(x) be the formula ( ∀ y)( ¬ ω(x, y)) .
+For this choice of φ, the number n would be the Gödel number of a proof that the Gödel number of φ was a perfect square.) Now let ψ(x) be the formula (∀ y)(¬ ω(x, y)).
 
 ### T10. Formula / identity · PDF p.723-725 · `medium`
 
-If φ is a formula (with one free variable) with Gödel number m , then ψ(m) tells us that there is no proof of φ(m) .
+If φ is a formula (with one free variable) with Gödel number m, then ψ(m) tells us that there is no proof of φ(m).
 
 ### T11. Formula / identity · PDF p.723-725 · `medium`
 
-(It tells us this indirectly: what it actually says is that there is no y that is the Gödel number of such a proof.) Let p be the Gödel number of ψ itself, and let ζ be the formula ψ(p) .
+(It tells us this indirectly: what it actually says is that there is no y that is the Gödel number of such a proof.) Let p be the Gödel number of ψ itself, and let ζ be the formula ψ(p).
 
 ### T12. Formula / identity · PDF p.723-725 · `medium`
 
-The formula ζ is carefully devised so that it asserts its own unprovability, since ψ(p) tells us that there is no proof of the formula φ(p) , where φ is the formula with Gödel number p .
+The formula ζ is carefully devised so that it asserts its own unprovability, since ψ(p) tells us that there is no proof of the formula φ(p), where φ is the formula with Gödel number p.
 
 ### T13. Axiom · PDF p.723-725 · `medium`
 
-That is, it is not an argument that starts from the Peano axioms and uses the rules of inference of the kind we discussed earlier.) Gödel numbering also allowed Gödel to consider the consistency of the axioms as a first-order formula: namely ( ∀ y)( ¬ (π(m, y))) , where m is the Gödel number of the formula 0 = s( 0 ) (or any other contradiction).
+That is, it is not an argument that starts from the Peano axioms and uses the rules of inference of the kind we discussed earlier.) Gödel numbering also allowed Gödel to consider the consistency of the axioms as a first-order formula: namely (∀ y)(¬ (π(m, y))), where m is the Gödel number of the formula 0 = s(0) (or any other contradiction).
 
 ### T14. Theorem · PDF p.723-725 · `high`
 
@@ -479,7 +475,7 @@ Thus, completeness cannot be restored simply by adding a true but unprovable sta
 
 ### T16. Formula / identity · PDF p.723-725 · `medium`
 
-(This is needed to construct the formula π(x, y) at the start of the proof.) Indeed, we can deduce from this that (as subsequently pointed out by turing [VI.94]) the true statements about the natural numbers cannot be mechanically recognized (that is, their Gödel numbers do not form a recursive set ).
+(This is needed to construct the formula π(x, y) at the start of the proof.) Indeed, we can deduce from this that (as subsequently pointed out by turing [VI.94]) the true statements about the natural numbers cannot be mechanically recognized (that is, their Gödel numbers do not form a recursive set).
 
 ### T17. Theorem · PDF p.723-725 · `high`
 
@@ -534,7 +530,7 @@ The Goldbach Conjecture See problems and results in additive number theory [V.27
 - **Graph node:** `concept-peano-axioms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 724
-> Axioms for the natural numbers were given by peano [VI.62] (see the peano axioms [III.67]). The nonlogical symbols are zero, the “successor function” s , addi-
+> Axioms for the natural numbers were given by peano [VI.62] (see the peano axioms [III.67]). The nonlogical symbols are zero, the “successor function” s, addi-
 
 ### R2. Ramsey Theory (IV.19 §2.2)
 

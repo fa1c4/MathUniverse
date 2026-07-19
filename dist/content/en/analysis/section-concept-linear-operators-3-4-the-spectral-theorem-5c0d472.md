@@ -137,7 +137,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Spectral Theorem：complete mathematical theory card
+# The Spectral Theorem: complete mathematical theory card
 
 > 中文: **The Spectral Theorem**
 
@@ -158,12 +158,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 正态
 - **Evidence:** PDF p.263; confidence `high`
 
-An operator with this property is called normal .
+An operator with this property is called normal.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.263 · `high`
 
@@ -188,7 +188,7 @@ Normal operators are important because of the famous spectral theorem.
 
 ### T3. Theorem · PDF p.263 · `high`
 
-If T is a normal operator on a finitedimensional space H , then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T .
+If T is a normal operator on a finitedimensional space H, then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T.
 
 ### T4. Theorem · PDF p.263 · `high`
 
@@ -196,7 +196,7 @@ This is an extremely useful theorem in linear algebra.
 
 ### T5. Theorem · PDF p.263 · `high`
 
-In general, if T is a normal operator on a Hilbert space H , then the spectral theorem tells us that there is something like a “basis” for H , with respect to which T is a multiplier.
+In general, if T is a normal operator on a Hilbert space H, then the spectral theorem tells us that there is something like a “basis” for H, with respect to which T is a multiplier.
 
 
 ## Mathematical concept inventory
@@ -212,7 +212,7 @@ In general, if T is a normal operator on a Hilbert space H , then the spectral t
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 263
-> dimensional space H , then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T . In other words, there is a basis of H consisting
+> dimensional space H, then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T. In other words, there is a basis of H consisting
 
 ### R2. Measures (III.55)
 
@@ -220,7 +220,7 @@ In general, if T is a normal operator on a Hilbert space H , then the spectral t
 - **Graph node:** `concept-measures`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 263
-> tions that are square-integrable with respect to some measure [III.55], and the map φTφ - 1 is a multiplier on H ′ .
+> tions that are square-integrable with respect to some measure [III.55], and the map φTφ - 1 is a multiplier on H ′.
 
 
 ## Verification boundary

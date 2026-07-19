@@ -175,7 +175,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Then X 1 + · · · + X n has mean 0 and variance n .
+> Then X 1 + · · · + X n has mean 0 and variance n.
 
 ### D3. Definition 3
 
@@ -186,7 +186,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> (The variance is n because the X i are independent.) Therefore, Y n = (X 1 + · · · + X n )/ √ n has mean 0 and variance 1.
+> (The variance is n because the X i are independent.) Therefore, Y n = (X 1 + · · · + X n)/ √ n has mean 0 and variance 1.
 
 ### D4. Definition 4
 
@@ -216,7 +216,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“中心极限定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The central limit theorem states that, regardless of the distribution of the X i , the random variable Y n converges to a standard normal distribution.
+> The central limit theorem states that, regardless of the distribution of the X i, the random variable Y n converges to a standard normal distribution.
 
 
 ## 数学概念清单

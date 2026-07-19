@@ -108,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Beyond Black-Scholes：complete mathematical theory card
+# Beyond Black-Scholes: complete mathematical theory card
 
 > 中文: **Beyond Black-Scholes**
 
@@ -136,7 +136,7 @@ Such models are called stochastic volatility models.
 - **Chinese term:** such 模型的例子
 - **Evidence:** PDF p.936; confidence `medium`
 
-An example of such a model is known as the variance gamma model .
+An example of such a model is known as the variance gamma model.
 
 
 ## Formulae and mathematical expressions

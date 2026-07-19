@@ -161,7 +161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Finding this configuration would mean finding the roots of ∇ E( x ) , by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy.
+> Finding this configuration would mean finding the roots of ∇ E(x), by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy.
 
 ### D3. Definition 3
 
@@ -183,7 +183,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The union of the boundaries, x ∂(R x ) , called a Voronoi surface , consists of triangles and pieces of planes and has the property that each point on the surface is equidistant from at least two atom positions.
+> The union of the boundaries, x ∂(R x), called a Voronoi surface, consists of triangles and pieces of planes and has the property that each point on the surface is equidistant from at least two atom positions.
 
 ### D5. tones
 
@@ -194,12 +194,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The DNA double helix is wound around proteins called histones , which consist of about two hundred base pairs each, yielding chromatin, which is a sequence of such DNA-wrapped histones connected by short segments of DNA.
+> The DNA double helix is wound around proteins called histones, which consist of about two hundred base pairs each, yielding chromatin, which is a sequence of such DNA-wrapped histones connected by short segments of DNA.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.864 · `high`
 

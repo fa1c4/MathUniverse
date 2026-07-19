@@ -154,7 +154,7 @@ relations:
 
 ### PDF p.571 / book p.548
 
-> The modularity of affine function [IV.1 §8] algebra characters, as well as that of, for example, lattice theta functions, are all special cases of Zhu’s theoj(τ) = q-1 + (744+)196 884q + 21 493 760q2 rem, which places these modularities in a much broader + 864 299 970q3 + · · · , (10) context. the generator of all modular functions for SL2(Z).
+> The modularity of affine function [IV.1 §8] algebra characters, as well as that of, for example, lattice theta functions, are all special cases of Zhu’s theoj(τ) = q-1 + (744+)196 884q + 21 493 760q2 rem, which places these modularities in a much broader + 864 299 970q3 + · · ·, (10) context. the generator of all modular functions for SL2(Z).
 
 ## 关联知识卡
 

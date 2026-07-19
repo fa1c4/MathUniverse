@@ -23,8 +23,7 @@ objects:
 - Differential Forms
 - in Algebraic Topology
 - Morse Theory
-- Character-
-- istic Classes
+- Characteristic Classes
 key_ideas: []
 questions:
 - Can two spaces be continuously deformed into one another?
@@ -52,8 +51,7 @@ keywords:
 - Differential Forms
 - in Algebraic Topology
 - Morse Theory
-- Character-
-- istic Classes
+- Characteristic Classes
 source_synopsis_en: ''
 outline: []
 parent: field-algebraic-topology
@@ -117,7 +115,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Conclusion：complete mathematical theory card
+# Conclusion: complete mathematical theory card
 
 > 中文: **Conclusion**
 

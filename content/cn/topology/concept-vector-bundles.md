@@ -156,7 +156,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Moreover, for every sufficiently small region U of X , the inverse image of U is homeomorphic to R n × U (this property is called local triviality ).
+> Moreover, for every sufficiently small region U of X, the inverse image of U is homeomorphic to R n × U (this property is called local triviality).
 
 ### D2. trivial bundle
 
@@ -167,7 +167,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> The most obvious vector bundle of rank n over X is the space R n × X with the map p(v, x) = x ; this is called the trivial bundle .
+> The most obvious vector bundle of rank n over X is the space R n × X with the map p(v, x) = x; this is called the trivial bundle.
 
 
 ## 完整公式与数学表达式

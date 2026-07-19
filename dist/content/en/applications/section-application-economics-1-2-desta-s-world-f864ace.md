@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Desta’s World：complete mathematical theory card
+# Desta’s World: complete mathematical theory card
 
 > 中文: **Desta’s World**
 

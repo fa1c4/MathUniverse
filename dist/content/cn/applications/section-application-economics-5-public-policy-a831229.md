@@ -132,7 +132,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Whether or not a particular choice of vectors G and I is actually feasible for the government will depend on T , so we define K T to be the set of feasible pairs of vectors ( G , I ) , given the choice of T .
+> Whether or not a particular choice of vectors G and I is actually feasible for the government will depend on T, so we define K T to be the set of feasible pairs of vectors (G, I), given the choice of T.
 
 ### D2. Definition 2
 
@@ -143,7 +143,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that the social equilibrium cannot be guaranteed to depend continuously on G , I , and T , as was shown by Mirrlees in 1984.
+> This means that the social equilibrium cannot be guaranteed to depend continuously on G, I, and T, as was shown by Mirrlees in 1984.
 
 ### D3. Definition 3
 
@@ -159,7 +159,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.925 · `high`
 
@@ -174,11 +174,11 @@ $$
 ### F2. mathematical-expression · PDF p.925 · `high`
 
 $$
-V(W_{1}, . . . , W_{H} )
+V(W_{1},..., W_{H} )
 $$
 
-- **原始转写:** `V(W1, . . . , WH)`
-- **英文上下文:** well-being, we write it as V(W1, . . . , WH). It is natural to
+- **原始转写:** `V(W1,..., WH)`
+- **英文上下文:** well-being, we write it as V(W1,..., WH). It is natural to
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.925 · `high`
@@ -194,11 +194,11 @@ $$
 ### F4. mathematical-expression · PDF p.925 · `high`
 
 $$
-(T_{1}, . . . , T_{H} )
+(T_{1},..., T_{H} )
 $$
 
-- **原始转写:** `(T1, . . . , TH)`
-- **英文上下文:** for the sequence (T1, . . . , TH). Whether or not a partic-
+- **原始转写:** `(T1,..., TH)`
+- **英文上下文:** for the sequence (T1,..., TH). Whether or not a partic-
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.925 · `medium`
@@ -233,29 +233,35 @@ $$
 
 ### F8. equation-or-identity · PDF p.925 · `low`
 
-$$
-X^{\ast} = (X\frac{\ast}{1}, . . . , X^{\ast}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `X∗= (X1∗, . . . , X∗`
+```text
+X^{\ast} = (X\frac{\ast}{1}, . . . , X^{\ast}
+```
+
+- **原始转写:** `X∗= (X1∗,..., X∗`
 - **英文上下文:** Households go second, reacting to decisions made by the government. Imagine that a social equilibrium H) is reached and that the equilibrium is unique. (We assume that if there are multiple equilib-
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F9. mathematical-expression · PDF p.925 · `low`
 
-$$
-), . . . , W(_{1}X\frac{\ast}{H})).
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `1), . . . , W(XH∗)).`
+```text
+), . . . , W(_{1}X\frac{\ast}{H})).
+```
+
+- **原始转写:** `1),..., W(XH∗)).`
 - **英文上下文:** from KT in such a way as to maximize the resulting social well-being V(W(X∗ The public policy problem we have just designed, involving as it does a double optimization, is techni-
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F10. mathematical-expression · PDF p.925 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 V(W(X^{\ast}
-$$
+```
 
 - **原始转写:** `V(W(X∗`
 - **英文上下文:** social well-being V(W(X∗

@@ -217,7 +217,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Such sets are called moduli spaces .
+> Such sets are called moduli spaces.
 
 
 ## 完整公式与数学表达式

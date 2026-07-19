@@ -127,7 +127,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Cauchy：complete mathematical theory card
+# Cauchy: complete mathematical theory card
 
 > 中文: **Cauchy**
 
@@ -167,7 +167,7 @@ Cauchy gives a detailed argument for the existence of this limit, using his theo
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.146 · `high`
 
@@ -202,7 +202,7 @@ $$
 ### F4. equation-or-identity · PDF p.146 · `high`
 
 $$
-z = b^{′′}
+z = b^{\\text{prime} \\text{prime} }
 $$
 
 - **Source transcription:** `z = b′′`
@@ -212,7 +212,7 @@ $$
 ### F5. equation-or-identity · PDF p.146 · `high`
 
 $$
-z = b^{′}
+z = b^{\\text{prime}}
 $$
 
 - **Source transcription:** `z = b′`
@@ -222,7 +222,7 @@ $$
 ### F6. mathematical-expression · PDF p.146 · `high`
 
 $$
-\phi _{b ′}^{′}(z) dz
+\phi _{b \\text{prime} }^{\\text{prime}}(z) dz
 $$
 
 - **Source transcription:** `b′ φ′(z) dz`
@@ -232,7 +232,7 @@ $$
 ### F7. mathematical-expression · PDF p.146 · `high`
 
 $$
-\phi (b^{′′}) -\phi (b^{′})
+\phi (b^{\\text{prime} \\text{prime} }) -\phi (b^{\\text{prime}})
 $$
 
 - **Source transcription:** `φ(b′′) -φ(b′)`
@@ -241,9 +241,11 @@ $$
 
 ### F8. definition · PDF p.146 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (X - Sx =_{n - 1} (x)f (x_{1} -_{n -}x_{1})_{0})f (x_{0}) + (x_{2} -x_{1})f (x_{1}) + \cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `(X - Sx =n-1 (x)f (x1 -n-x1)0)f (x0) + (x2 -x1)f (x1) + · · · +`
 - **Context:** He then defined the definite integral as the limit of the as conversational, or heuristic: given variable approach a fixed value indefinitely, in large. Cauchy gives a detailed argument for the exis-

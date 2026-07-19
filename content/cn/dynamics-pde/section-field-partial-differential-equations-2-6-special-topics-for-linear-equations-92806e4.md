@@ -229,7 +229,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A function u that is localized in space (for example, by being bounded in the L 2 ( R d ) -norm) and that satisfies this equation is mapped by the linear operator - Δ + V to the function λu : we say that u is an eigenfunction with eigenvalue λ .
+> A function u that is localized in space (for example, by being bounded in the L 2 (R d) -norm) and that satisfies this equation is mapped by the linear operator - Δ + V to the function λu : we say that u is an eigenfunction with eigenvalue λ.
 
 ### D2. 约束 states
 
@@ -245,7 +245,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.494 · `high`
 
@@ -279,9 +279,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.495 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial _{t}\psi + \Delta \psi =
-$$
+```
 
 - **原始转写:** `∂tψ + Δψ =`
 - **英文上下文:** Schrödinger equation i∂tψ + Δψ = 0. A typical prob-
@@ -300,7 +302,7 @@ $$
 ### F6. mathematical-expression · PDF p.495 · `high`
 
 $$
-t \to \infty .
+t \to \infty.
 $$
 
 - **原始转写:** `t →∞.`
@@ -370,7 +372,7 @@ $$
 
 **中文导读：** 这是“Special Topics for Linear Equations”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another example in a similar spirit is Holmgren’s theorem , which asserts that solutions to a linear PDE (9) that has realanalytic coefficients and data are unique, even in the class of smooth functions.
+> Another example in a similar spirit is Holmgren’s theorem, which asserts that solutions to a linear PDE (9) that has realanalytic coefficients and data are unique, even in the class of smooth functions.
 
 
 ## 数学概念清单

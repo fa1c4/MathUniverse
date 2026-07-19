@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Truth in Advertising: Closer to True Image Compression：complete mathematical theory card
+# Truth in Advertising: Closer to True Image Compression: complete mathematical theory card
 
 > 中文: **Truth in Advertising: Closer to True Image Compression**
 
@@ -130,7 +130,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.881 · `high`
 
@@ -144,9 +144,11 @@ $$
 
 ### F2. inequality · PDF p.882 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f^_{n}| \le C[1 + |n|]^{- 1}
-$$
+```
 
 - **Source transcription:** `|f^n| ⩽C[1 + |n|]-1`
 - **Context:** form |f^n| ⩽C[1 + |n|]-1. If there were no discontinu-
@@ -174,9 +176,11 @@ $$
 
 ### F5. transform · PDF p.882 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |a_{n}|
-$$
+```
 
 - **Source transcription:** `|an|`
 - **Context:** absolute values |an|. Thus, changing phases in Fourier

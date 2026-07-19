@@ -24,10 +24,8 @@ objects:
 - only
 - central limit theorem
 - line
-- what-
-- ever
-- com-
-- plex projective
+- whatever
+- complex projective
 - space
 key_ideas: []
 questions:
@@ -58,10 +56,8 @@ keywords:
 - only
 - central limit theorem
 - line
-- what-
-- ever
-- com-
-- plex projective
+- whatever
+- complex projective
 - space
 source_synopsis_en: ''
 outline: []
@@ -145,7 +141,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Normal Distribution and the Central Limit Theorem：complete mathematical theory card
+# The Normal Distribution and the Central Limit Theorem: complete mathematical theory card
 
 > 中文: **The Normal Distribution and the Central Limit Theorem**
 
@@ -166,14 +162,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.289-290; confidence `medium`
 
-If n is large and you plot the formula k points (k, p k ) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np .
+If n is large and you plot the formula k points (k, p k) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.289-290; confidence `medium`
 
-To put this differently, if you toss a biased coin a large number of times, then the number of heads, minus its mean and divided by its standard deviation, is close to a standard normal random variable. √ 2 π) e - x 2 / 2 occurs in a huge variety The function ( 1 / of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics.
+To put this differently, if you toss a biased coin a large number of times, then the number of heads, minus its mean and divided by its standard deviation, is close to a standard normal random variable. √ 2 π) e - x 2 / 2 occurs in a huge variety The function (1 / of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics.
 
 ### D3. Definition 3
 
@@ -194,19 +190,19 @@ We could model this as the result of adding two independent normal distributions
 - **Chinese term:** ever
 - **Evidence:** PDF p.289-290; confidence `medium`
 
-(with finite mean μ and nonzero finite variance σ 2 ), we have √ lim n →∞ P (X 1 + · · · + X n ⩽ nμ + nσx) x 2 π e - y 2 / 2 d y √ = -∞ for every real number x .
+(with finite mean μ and nonzero finite variance σ 2), we have √ lim n →∞ P (X 1 + · · · + X n ⩽ nμ + nσx) x 2 π e - y 2 / 2 d y √ = -∞ for every real number x.
 
 ### D6. Definition 6
 
 - **Chinese term:** Definition 6
 - **Evidence:** PDF p.289-290; confidence `medium`
 
-This rescales X 1 +· · ·+ X n to have mean 0 and variance 1, and the probability ⩽ x .
+This rescales X 1 +· · ·+ X n to have mean 0 and variance 1, and the probability ⩽ x.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.289 · `high`
 
@@ -261,7 +257,7 @@ $$
 ### F6. mathematical-expression · PDF p.289 · `high`
 
 $$
-2\pi e^{- x 2 / 2} .
+2\pi e^{- x 2 / 2}.
 $$
 
 - **Source transcription:** `2πe-x2/2.`
@@ -270,9 +266,11 @@ $$
 
 ### F7. probability · PDF p.289 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** 2πe-x2/2. √ This is the density function of a famous distribution known as the standard normal distribution on R. It is
@@ -280,9 +278,11 @@ $$
 
 ### F8. probability · PDF p.289 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2\pi )e^{- x 2 / 2}
-$$
+```
 
 - **Source transcription:** `2π)e-x2/2`
 - **Context:** a standard normal random variable. √ The function (1/ of mathematical contexts, from probability theory to
@@ -290,9 +290,11 @@ $$
 
 ### F9. transform · PDF p.289 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1/
-$$
+```
 
 - **Source transcription:** `(1/`
 - **Context:** √ 2π)e-x2/2occurs in a huge variety of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics. Why
@@ -340,9 +342,11 @@ $$
 
 ### F14. inequality · PDF p.290 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{n \to \infty}(X_{1} + \cdot \cdot \cdot + X_{n} \le n\mu +
-$$
+```
 
 - **Source transcription:** `n→∞P(X1 + · · · + Xn ⩽nμ +`
 - **Context:** to add one “point at infinity” for each possible slope lim nσx) that a line can have. With an appropriate topology, this
@@ -350,9 +354,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.290 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n\sigma x)
-$$
+```
 
 - **Source transcription:** `nσx)`
 - **Context:** lim n→∞P(X1 + · · · + Xn ⩽nμ + that a line can have. With an appropriate topology, this x
@@ -370,9 +376,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.290 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}n\sigma ,
-$$
+```
 
 - **Source transcription:** `√nσ,`
 - **Context:** · · · + Xn is nμ and its standard deviation is√nσ,
@@ -390,9 +398,11 @@ $$
 
 ### F19. probability · PDF p.290 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (X_{1} +\cdot \cdot \cdot +X_{n} -n\mu )/\sqrt{}n\sigma
-$$
+```
 
 - **Source transcription:** `(X1 +· · ·+Xn -nμ)/√nσ`
 - **Context:** so another way of thinking about this is to let Yn = site points identified. It is then not hard to see that any two lines meet in exactly one point (since any to have mean 0 and variance 1, and the probability
@@ -411,30 +421,32 @@ $$
 ### F21. limit · PDF p.290 · `high`
 
 $$
-(z_{1}, z_{2}, . . . , z_{n + 1} )
+(z_{1}, z_{2},..., z_{n + 1} )
 $$
 
-- **Source transcription:** `(z1, z2, . . . , zn+1)`
+- **Source transcription:** `(z1, z2,..., zn+1)`
 - **Context:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **Transcription note:** clean mathematical typography
 
 ### F22. limit · PDF p.290 · `high`
 
-$$
-(z_{1}, z_{2}, . . . , z_{n + 1} ) z^{i} is 0, with
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(z1, z2, . . . , zn+1) zi is 0, with`
+```text
+(z_{1}, z_{2}, . . . , z_{n + 1} ) z^{i} is 0, with
+```
+
+- **Source transcription:** `(z1, z2,..., zn+1) zi is 0, with`
 - **Context:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **Transcription note:** clean mathematical typography
 
 ### F23. limit · PDF p.290 · `high`
 
 $$
-(\lambda z_{1}, \lambda z_{2}, . . . , \lambda z_{n + 1} )
+(\lambda z_{1}, \lambda z_{2},..., \lambda z_{n + 1} )
 $$
 
-- **Source transcription:** `(λz1, λz2, . . . , λzn+1)`
+- **Source transcription:** `(λz1, λz2,..., λzn+1)`
 - **Context:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **Transcription note:** clean mathematical typography
 
@@ -470,9 +482,11 @@ $$
 
 ### F27. inequality · PDF p.290 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{n \to \infty}(X \le ^{1}
-$$
+```
 
 - **Source transcription:** `n→∞P(X ⩽1`
 - **Context:** √ 2πe-y2/2 dy. 2n + 1
@@ -480,9 +494,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.290 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n_{2} + 1 nx) =_{-\infty}
-$$
+```
 
 - **Source transcription:** `2n + 1nx) =-∞`
 - **Context:** 2πe-y2/2 dy. n→∞P(X ⩽1 an example is q(x1, x2, x3) = x2 the coefficients 1, -3, and 4 are integers, but the idea
@@ -495,7 +511,7 @@ q(x_{1}, x_{2}, x_{3}) = x^{2}
 $$
 
 - **Source transcription:** `q(x1, x2, x3) = x2`
-- **Context:** degree 2 in some finite set of unknowns x1, x2, . . . , xn: -∞ the coefficients 1, -3, and 4 are integers, but the idea generalizes straightforwardly from Z to any ring R.
+- **Context:** degree 2 in some finite set of unknowns x1, x2,..., xn: -∞ the coefficients 1, -3, and 4 are integers, but the idea generalizes straightforwardly from Z to any ring R.
 - **Transcription note:** clean mathematical typography
 
 
@@ -503,19 +519,19 @@ $$
 
 ### T1. Theorem · PDF p.289-290 · `high`
 
-the Central Limit Theorem As we have seen, for the binomial distribution with parameters n and p , the probability p k is given by the n p k ( 1 - p) n - k .
+the Central Limit Theorem As we have seen, for the binomial distribution with parameters n and p, the probability p k is given by the n p k (1 - p) n - k.
 
 ### T2. Formula / identity · PDF p.289-290 · `medium`
 
-If n is large and you plot the formula k points (k, p k ) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np .
+If n is large and you plot the formula k points (k, p k) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np.
 
 ### T3. Formula / identity · PDF p.289-290 · `medium`
 
-If we do this, then the twodimensional “density function” is given by the formula ( 1 / 2 π) e - x 2 / 2 e - y 2 / 2 , which can conveniently be written as ( 1 / 2 π) e - r 2 / 2 , where r denotes the length of (x, y) .
+If we do this, then the twodimensional “density function” is given by the formula (1 / 2 π) e - x 2 / 2 e - y 2 / 2, which can conveniently be written as (1 / 2 π) e - r 2 / 2, where r denotes the length of (x, y).
 
 ### T4. Theorem · PDF p.289-290 · `high`
 
-The central limit theorem states that, for any sequence of independent and identically distributed random variables X 1 , X 2 , . . .
+The central limit theorem states that, for any sequence of independent and identically distributed random variables X 1, X 2,...
 
 ### T5. Theorem · PDF p.289-290 · `high`
 

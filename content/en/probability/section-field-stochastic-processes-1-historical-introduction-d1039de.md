@@ -163,7 +163,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Historical Introduction：complete mathematical theory card
+# Historical Introduction: complete mathematical theory card
 
 > 中文: **Historical Introduction**
 
@@ -184,26 +184,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** diffusion constant
 - **Evidence:** PDF p.670-671; confidence `medium`
 
-He worked out that if a Brownian particle starts at the origin, then after a fixed time t its position should be randomly distributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t , where σ 2 is a constant, called the diffusion constant , that measures how quickly the distribution spreads out with time.
+He worked out that if a Brownian particle starts at the origin, then after a fixed time t its position should be randomly distributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t, where σ 2 is a constant, called the diffusion constant, that measures how quickly the distribution spreads out with time.
 
 ### D2. property
 
 - **Chinese term:** 性质
 - **Evidence:** PDF p.670-671; confidence `medium`
 
-Bachelier pointed out what we call today the Markov property of Brownian motion: if we wish to predict the displacement after time t of a Brownian particle, then knowledge of the path followed by the particle before time t does not help us any more than just knowing the position at time t .
+Bachelier pointed out what we call today the Markov property of Brownian motion: if we wish to predict the displacement after time t of a Brownian particle, then knowledge of the path followed by the particle before time t does not help us any more than just knowing the position at time t.
 
 ### D3. sample path
 
 - **Chinese term:** sample path
 - **Evidence:** PDF p.670-671; confidence `high`
 
-For fixed ω , the function that takes t to B t (ω) is called a sample path .
+For fixed ω, the function that takes t to B t (ω) is called a sample path.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.670 · `high`
 
@@ -244,7 +244,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-concept-probability-distributions-4-random-variables-mean-and-variance-b470cd0`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 670
-> tion of the particle at time t will be a random variable [III.71 §4] B t . But these random variables will depend on each other: if you know where the particle is at time t ,
+> tion of the particle at time t will be a random variable [III.71 §4] B t. But these random variables will depend on each other: if you know where the particle is at time t,
 
 ### R3. The Normal Distribution and the Central Limit Theorem (III.71 §5)
 
@@ -252,7 +252,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-concept-probability-distributions-5-the-normal-distribution-and-the-central-limit-th-f28336a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 670
-> tributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t , where σ 2 is a constant, called the diffusion constant ,
+> tributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t, where σ 2 is a constant, called the diffusion constant,
 
 
 ## Verification boundary

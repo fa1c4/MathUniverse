@@ -111,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# How Many Points Does a Circle Have?：complete mathematical theory card
+# How Many Points Does a Circle Have?: complete mathematical theory card
 
 > 中文: **How Many Points Does a Circle Have?**
 
@@ -132,32 +132,34 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.402-403; confidence `medium`
 
-So we might be inclined to think that V( F p ) consists of p + 1 points: namely, the points P m for each m ∈ F p , together with ( 1 , 0 ) .
+So we might be inclined to think that V(F p) consists of p + 1 points: namely, the points P m for each m ∈ F p, together with (1, 0).
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.402-403; confidence `medium`
 
-We might declare that L 2 is tangent to V ; but this means that V would have multiple tangents at ( 1 , 0 ) , since the vertical line x = 1 should surely still be considered a tangent.
+We might declare that L 2 is tangent to V; but this means that V would have multiple tangents at (1, 0), since the vertical line x = 1 should surely still be considered a tangent.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.402-403; confidence `medium`
 
-It follows from basic number theory that the equation m 2 + 1 = 0 has a solution in F p if and only if p ≡ 1 ( mod 4 ) , in which case there are exactly two such m .
+It follows from basic number theory that the equation m 2 + 1 = 0 has a solution in F p if and only if p ≡ 1 (mod 4), in which case there are exactly two such m.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** x2+ y2= 1 is considered over a finite field Fp.
@@ -215,9 +217,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 m^{2} + 1 =
-$$
+```
 
 - **Source transcription:** `m2+ 1 =`
 - **Context:** equation m2+ 1 = 0 has a solution in Fp if and only
@@ -225,9 +229,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p \equiv 1 (
-$$
+```
 
 - **Source transcription:** `p ≡1 (`
 - **Context:** if p ≡1 (mod 4), in which case there are exactly two
@@ -245,9 +251,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p \equiv 3 (
-$$
+```
 
 - **Source transcription:** `p ≡3 (`
 - **Context:** such m. So, if p ≡3 (mod 4), then every line Lm inter-
@@ -295,9 +303,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.402 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |V(\mathbb{F}_{p})|
-$$
+```
 
 - **Source transcription:** `|V(Fp)|`
 - **Context:** We conclude that |V(Fp)| is equal to 2 when p = 2,
@@ -335,9 +345,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 3y^{2} =
-$$
+```
 
 - **Source transcription:** `3y2=`
 - **Context:** 3y2= 1 over Fp? What about x2+ y2= 0?
@@ -366,21 +378,21 @@ $$
 ### F22. equation-or-identity · PDF p.402 · `high`
 
 $$
-F_{1}(x_{1}, . . . , x_{n}) = 0, F_{2}(x_{1}, . . . , x_{n}) = 0, . . . ,
+F_{1}(x_{1},..., x_{n}) = 0, F_{2}(x_{1},..., x_{n}) = 0,...,
 $$
 
-- **Source transcription:** `F1(x1, . . . , xn) = 0, F2(x1, . . . , xn) = 0, . . . ,`
+- **Source transcription:** `F1(x1,..., xn) = 0, F2(x1,..., xn) = 0,...,`
 - **Context:** gent to V; but this means that V would have multiple at a single point. (10)
 - **Transcription note:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.402 · `high`
 
 $$
-N_{2}(X), N_{3}(X), N_{5}(X), . . . , where N_{p}(X)
+N_{2}(X), N_{3}(X), N_{5}(X),..., \text{where} N_{p}(X)
 $$
 
-- **Source transcription:** `N2(X), N3(X), N5(X), . . . , where Np(X)`
-- **Context:** cients. Then one can associate with F a list of integers What is the geometric story here? Consider the intersection of the line L2, that is, the line y = 2(x -1), of solutions to (10) with x1, . . . , xn ∈Fp. This list of
+- **Source transcription:** `N2(X), N3(X), N5(X),..., where Np(X)`
+- **Context:** cients. Then one can associate with F a list of integers What is the geometric story here? Consider the intersection of the line L2, that is, the line y = 2(x -1), of solutions to (10) with x1,..., xn ∈Fp. This list of
 - **Transcription note:** clean mathematical typography
 
 ### F24. equation-or-identity · PDF p.402 · `high`
@@ -396,21 +408,23 @@ $$
 ### F25. mathematical-expression · PDF p.402 · `high`
 
 $$
-x_{1}, . . . , x_{n} \in \mathbb{F}_{p}
+x_{1},..., x_{n} \in \mathbb{F}_{p}
 $$
 
-- **Source transcription:** `x1, . . . , xn ∈Fp`
-- **Context:** of solutions to (10) with x1, . . . , xn ∈Fp. This list of
+- **Source transcription:** `x1,..., xn ∈Fp`
+- **Context:** of solutions to (10) with x1,..., xn ∈Fp. This list of
 - **Transcription note:** clean mathematical typography
 
 ### F26. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}+(2(x-1))^{2} = 1, so 5x^{2}-8x+3 = 0. Since 5 =
-$$
+```
 
 - **Source transcription:** `x2+(2(x-1))2= 1, so 5x2-8x+3 = 0. Since 5 =`
-- **Context:** of solutions to (10) with x1, . . . , xn ∈Fp. This list of with V. If (x, y) belongs to this intersection, then integers turns out to contain a surprising amount of geometric information about the scheme X; even for
+- **Context:** of solutions to (10) with x1,..., xn ∈Fp. This list of with V. If (x, y) belongs to this intersection, then integers turns out to contain a surprising amount of geometric information about the scheme X; even for
 - **Transcription note:** expression appears truncated
 
 ### F27. equation-or-identity · PDF p.402 · `high`
@@ -438,11 +452,11 @@ $$
 
 ### T1. Formula / identity · PDF p.402-403 · `medium`
 
-Computing P m for various m , we quickly discover the problem; when m is 2 or 3, the formula for P m does not make sense, because the denominator m 2 + 1 is zero!
+Computing P m for various m, we quickly discover the problem; when m is 2 or 3, the formula for P m does not make sense, because the denominator m 2 + 1 is zero!
 
 ### T2. Theory statement · PDF p.402-403 · `medium`
 
-Since 5 = 0 and 8 = 3 in F 5 , this equation can be written as 3 - 3 x = 0; in other words, x = 1, which in turn implies that y = 0.
+Since 5 = 0 and 8 = 3 in F 5, this equation can be written as 3 - 3 x = 0; in other words, x = 1, which in turn implies that y = 0.
 
 
 ## Mathematical concept inventory

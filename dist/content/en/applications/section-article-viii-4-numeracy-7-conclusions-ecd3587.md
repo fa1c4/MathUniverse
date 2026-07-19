@@ -24,15 +24,12 @@ objects:
 - 'Situated Learning: Legitimate'
 - Peripheral Participation
 - History of Science
-- Street Mathe-
-- matics and School Mathematics
-- 'Trust in Numbers: The Pursuit of Objec-'
-- tivity in Science and Public Life
+- Street Mathematics and School Mathematics
+- 'Trust in Numbers: The Pursuit of Objectivity in Science and Public Life'
 - 'Mathematics in Ancient Iraq: A Social'
 - History
 - From Counting to Cuneiform
-- 'The Social Life of Numbers: A Quechua On-'
-- tology of Numbers and Philosophy of Arithmetic
+- 'The Social Life of Numbers: A Quechua Ontology of Numbers and Philosophy of Arithmetic'
 - 'Mathematics Elsewhere: An Exploration of'
 - Ideas Across Cultures
 - Knowledge and Social Imagery
@@ -44,8 +41,7 @@ objects:
 - Mathematics
 - Women, Art and Geometry in Southern
 - Africa
-- The Arts of Cal-
-- 'culation: Quantifying Thought in Early Modern Europe'
+- 'The Arts of Calculation: Quantifying Thought in Early Modern Europe'
 - Gender and Mathematics
 - 'Education: An ICMI Study in Stiftsgården Åkersberg, Höör'
 key_ideas: []
@@ -77,15 +73,12 @@ keywords:
 - 'Situated Learning: Legitimate'
 - Peripheral Participation
 - History of Science
-- Street Mathe-
-- matics and School Mathematics
-- 'Trust in Numbers: The Pursuit of Objec-'
-- tivity in Science and Public Life
+- Street Mathematics and School Mathematics
+- 'Trust in Numbers: The Pursuit of Objectivity in Science and Public Life'
 - 'Mathematics in Ancient Iraq: A Social'
 - History
 - From Counting to Cuneiform
-- 'The Social Life of Numbers: A Quechua On-'
-- tology of Numbers and Philosophy of Arithmetic
+- 'The Social Life of Numbers: A Quechua Ontology of Numbers and Philosophy of Arithmetic'
 - 'Mathematics Elsewhere: An Exploration of'
 - Ideas Across Cultures
 - Knowledge and Social Imagery
@@ -97,8 +90,7 @@ keywords:
 - Mathematics
 - Women, Art and Geometry in Southern
 - Africa
-- The Arts of Cal-
-- 'culation: Quantifying Thought in Early Modern Europe'
+- 'The Arts of Calculation: Quantifying Thought in Early Modern Europe'
 - Gender and Mathematics
 - 'Education: An ICMI Study in Stiftsgården Åkersberg, Höör'
 - Sweden, 1993
@@ -167,7 +159,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Conclusions：complete mathematical theory card
+# Conclusions: complete mathematical theory card
 
 > 中文: **Conclusions**
 

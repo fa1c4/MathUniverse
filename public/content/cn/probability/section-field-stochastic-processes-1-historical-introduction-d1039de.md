@@ -183,7 +183,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> He worked out that if a Brownian particle starts at the origin, then after a fixed time t its position should be randomly distributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t , where σ 2 is a constant, called the diffusion constant , that measures how quickly the distribution spreads out with time.
+> He worked out that if a Brownian particle starts at the origin, then after a fixed time t its position should be randomly distributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t, where σ 2 is a constant, called the diffusion constant, that measures how quickly the distribution spreads out with time.
 
 ### D2. 性质
 
@@ -194,7 +194,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Bachelier pointed out what we call today the Markov property of Brownian motion: if we wish to predict the displacement after time t of a Brownian particle, then knowledge of the path followed by the particle before time t does not help us any more than just knowing the position at time t .
+> Bachelier pointed out what we call today the Markov property of Brownian motion: if we wish to predict the displacement after time t of a Brownian particle, then knowledge of the path followed by the particle before time t does not help us any more than just knowing the position at time t.
 
 ### D3. sample path
 
@@ -205,12 +205,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For fixed ω , the function that takes t to B t (ω) is called a sample path .
+> For fixed ω, the function that takes t to B t (ω) is called a sample path.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.670 · `high`
 

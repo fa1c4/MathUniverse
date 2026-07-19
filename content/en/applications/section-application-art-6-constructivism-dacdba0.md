@@ -22,14 +22,11 @@ objects:
 - Head No. 2
 - constructivism
 - Realistic Manifesto
-- 'Circle: Inter-'
-- national Survey of Constructive Art
+- 'Circle: International Survey of Constructive Art'
 - Circle
-- Realistic Man-
-- ifesto
+- Realistic Manifesto
 - Allure de la Fonction Elliptique
-- Intersection of Two Hyperbolic Parabo-
-- loids
+- Intersection of Two Hyperbolic Paraboloids
 - Stringed Figure No. 1
 key_ideas: []
 questions:
@@ -58,14 +55,11 @@ keywords:
 - Head No. 2
 - constructivism
 - Realistic Manifesto
-- 'Circle: Inter-'
-- national Survey of Constructive Art
+- 'Circle: International Survey of Constructive Art'
 - Circle
-- Realistic Man-
-- ifesto
+- Realistic Manifesto
 - Allure de la Fonction Elliptique
-- Intersection of Two Hyperbolic Parabo-
-- loids
+- Intersection of Two Hyperbolic Paraboloids
 - Stringed Figure No. 1
 source_synopsis_en: ''
 outline: []
@@ -130,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Constructivism：complete mathematical theory card
+# Constructivism: complete mathematical theory card
 
 > 中文: **Constructivism**
 

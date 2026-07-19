@@ -205,7 +205,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Fundamental Theorem of Arithmetic：complete mathematical theory card
+# The Fundamental Theorem of Arithmetic: complete mathematical theory card
 
 > 中文: **算术基本定理**
 
@@ -226,7 +226,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.722-723; confidence `medium`
 
-These prime numbers are known as the prime factors of the original number and the product itself is the prime factorization .
+These prime numbers are known as the prime factors of the original number and the product itself is the prime factorization.
 
 ### D2. Definition 2
 
@@ -238,23 +238,27 @@ In practice, what this means is that we generate a sequence of numbers, where ea
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5)
-$$
+```
 
 - **Source transcription:** `-5)`
-- **Context:** √ that the important property that Z( is an appropriate analogue of the following basic principle for integers: that if m and n are integers, then
+- **Context:** √ that the important property that Z(is an appropriate analogue of the following basic principle for integers: that if m and n are integers, then
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F2. inequality · PDF p.723 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le r < |m|
-$$
+```
 
 - **Source transcription:** `⩽r < |m|`
 - **Context:** one can write n = qm + r with 0 ⩽r < |m|. This fact
@@ -272,9 +276,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.723 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2 \times 2 \times 2 \times 3 \times 7.
-$$
+```
 
 - **Source transcription:** `= 2 × 2 × 2 × 3 × 7.`
 - **Context:** we have shown that 168 = 2 × 2 × 2 × 3 × 7.
@@ -282,9 +288,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a + b \mathbb{Z}(
-$$
+```
 
 - **Source transcription:** `a + b Z(`
 - **Context:** have more than one prime factorization. This structure, √ -5, where a and b are integers. Such numbers can be added and multiplied just like ordinary integers.
@@ -292,9 +300,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 + 3 -5) + (6 -7
-$$
+```
 
 - **Source transcription:** `(1 + 3-5) + (6 -7`
 - **Context:** √ -5) = 7 -4 -5
@@ -302,9 +312,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.723 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5) = 7 -4
-$$
+```
 
 - **Source transcription:** `-5) = 7 -4`
 - **Context:** (1 + 3 -5) + (6 -7 -5 and
@@ -312,9 +324,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 + 3
-$$
+```
 
 - **Source transcription:** `(1 + 3`
 - **Context:** -5)(6 -7 -5) √
@@ -322,9 +336,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5)(6 -7 -5)
-$$
+```
 
 - **Source transcription:** `-5)(6 -7-5)`
 - **Context:** √ (1 + 3
@@ -332,9 +348,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5)^{2}
-$$
+```
 
 - **Source transcription:** `-5)2`
 - **Context:** √ -5 + 18 -5 -21(
@@ -342,19 +360,23 @@ $$
 
 ### F11. equation-or-identity · PDF p.723 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 === 6 111 6 - + 11 +7 11-5- +5 21. \times 5
-$$
+```
 
 - **Source transcription:** `=== 6 111 6 - + 11 +7 11-5- +5 21. × 5`
-- **Context:** -5 + 18 -5 -21( In this structure, we can regard a number x = a + √
+- **Context:** -5 + 18 -5 -21(In this structure, we can regard a number x = a + √
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5 + 18 -5 -21(
-$$
+```
 
 - **Source transcription:** `-5 + 18-5 -21(`
 - **Context:** √ -5)2 = 6 -7
@@ -362,9 +384,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.723 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = a +
-$$
+```
 
 - **Source transcription:** `x = a +`
 - **Context:** In this structure, we can regard a number x = a +
@@ -372,9 +396,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 either as 2 \times 3 or as (-1 +5 and 1-
-$$
+```
 
 - **Source transcription:** `either as 2 × 3 or as (-1 +5 and 1-`
 - **Context:** √ other primes are 1+ -5)(1 - -5), so 6 has two
@@ -382,9 +408,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.723 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5)(1 - -5)
-$$
+```
 
 - **Source transcription:** `-5)(1 --5)`
 - **Context:** √ either as 2 × 3 or as (1 + different prime factorizations. For a further discussion of this point see algebraic numbers [IV.1 §§4-8].
@@ -407,11 +435,11 @@ It is possible to show in a rather precise way that the fundamental theorem of a
 
 ### T4. Theorem · PDF p.722-723 · `high`
 
-What this example shows is that any proof of the fundamental theorem of arithmetic must use some feature √ of Z , the set of integers, that is lacking in Z ( - 5 ) .
+What this example shows is that any proof of the fundamental theorem of arithmetic must use some feature √ of Z, the set of integers, that is lacking in Z (- 5).
 
 ### T5. Theory statement · PDF p.722-723 · `medium`
 
-It turns out √ that the important property that Z ( - 5 ) does not have is an appropriate analogue of the following basic principle for integers: that if m and n are integers, then one can write n = qm + r with 0 ⩽ r < | m | .
+It turns out √ that the important property that Z (- 5) does not have is an appropriate analogue of the following basic principle for integers: that if m and n are integers, then one can write n = qm + r with 0 ⩽ r < | m |.
 
 ### T6. Theorem · PDF p.722-723 · `high`
 
@@ -439,7 +467,7 @@ The Fundamental Theorem of Calculus See some fundamental mathematical definition
 - **Graph node:** `concept-euclidean-algorithm`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 723
-> one can write n = qm + r with 0 ⩽ r < | m | . This fact underlies euclid’s algorithm [III.22], which plays an important role in the most commonly given proof of
+> one can write n = qm + r with 0 ⩽ r < | m |. This fact underlies euclid’s algorithm [III.22], which plays an important role in the most commonly given proof of
 
 ### R3. Rings and Fields (IV.1 §4)
 

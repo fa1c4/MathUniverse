@@ -161,7 +161,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Final Remarks”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal .
+> The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal.
 
 
 ## 数学概念清单

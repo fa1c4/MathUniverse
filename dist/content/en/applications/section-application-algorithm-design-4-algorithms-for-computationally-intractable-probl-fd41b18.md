@@ -112,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algorithms for Computationally Intractable Problems：complete mathematical theory card
+# Algorithms for Computationally Intractable Problems: complete mathematical theory card
 
 > 中文: **Algorithms for Computationally Intractable Problems**
 

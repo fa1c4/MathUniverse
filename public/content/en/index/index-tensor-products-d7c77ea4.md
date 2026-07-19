@@ -131,7 +131,7 @@ relations:
 
 ### PDF p.324 / book p.301
 
-> Topological Spaces 301 extend this to linear combinations of such elements in III.89 Tensor Products a consistent way.) It is not hard to show that if U and V are finite dimen- If U, V, and W are vector spaces [I.3 §2.3] over some sional, with bases u1, . . . , um and v1, . . . , vn, then the field, then a bilinear map from U × V to W is a map φ vectors ui ⊗vj form a basis for U ⊗V.
+> Topological Spaces 301 extend this to linear combinations of such elements in III.89 Tensor Products a consistent way.) It is not hard to show that if U and V are finite dimen- If U, V, and W are vector spaces [I.3 §2.3] over some sional, with bases u1,..., um and v1,..., vn, then the field, then a bilinear map from U × V to W is a map φ vectors ui ⊗vj form a basis for U ⊗V.
 
 ## Linked knowledge cards
 

@@ -576,16 +576,16 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.154 · `high`
 
 $$
-a_{1}, a_{2}, . . . , a_{n + 1}
+a_{1}, a_{2},..., a_{n + 1}
 $$
 
-- **原始转写:** `a1, a2, . . . , an+1`
-- **英文上下文:** geometric progression a1, a2, . . . , an+1, we have
+- **原始转写:** `a1, a2,..., an+1`
+- **英文上下文:** geometric progression a1, a2,..., an+1, we have
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.154 · `high`
@@ -600,9 +600,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.156 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + 10x =
-$$
+```
 
 - **原始转写:** `x2+ 10x =`
 - **英文上下文:** Consider, for instance, the equation x2+ 10x =
@@ -640,9 +642,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.157 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (y/a)^{m} = (x/b)^{n} (m, n \ne
-$$
+```
 
 - **原始转写:** `(y/a)m= (x/b)n(m, n ≠`
 - **英文上下文:** in the work of Fermat, as can be seen in his calculation of the area enclosed by a generalized hyperbola its asymptotes. The quadratic hyperbola (i.e., a figure represented by
@@ -680,19 +684,23 @@ $$
 
 ### F11. mathematical-expression · PDF p.158 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2k)^{2}
-$$
+```
 
 - **原始转写:** `2k)2`
-- **英文上下文:** in which AB represents the unit length. surface is 2πx(k2/x) = π( Although the proof was Euclid-like in appearance is independent of x and equal to the area of a circle
+- **英文上下文:** in which AB represents the unit length. surface is 2πx(k2/x) = π(Although the proof was Euclid-like in appearance is independent of x and equal to the area of a circle
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F12. equation-or-identity · PDF p.158 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi x(k^{2}/x) = \pi (
-$$
+```
 
 - **原始转写:** `πx(k2/x) = π(`
 - **英文上下文:** √ in which AB represents the unit length. 2k)2, a constant value that Although the proof was Euclid-like in appearance
@@ -741,7 +749,7 @@ $$
 
 **中文导读：** 这是“The Development of the Idea of Proof”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since the emphasis on the use of logic and reason in constructing an argument was well-entrenched in other spheres of public life in ancient Greece—such as politics, rhetoric, and law—much earlier than the fifth century b.c.e. , it is possible that it is in those domains that the origins of mathematical proof are to be found.
+> Since the emphasis on the use of logic and reason in constructing an argument was well-entrenched in other spheres of public life in ancient Greece—such as politics, rhetoric, and law—much earlier than the fifth century b.c.e., it is possible that it is in those domains that the origins of mathematical proof are to be found.
 
 ### T3. 公理 · PDF p.152-165 · `medium`
 
@@ -765,13 +773,13 @@ $$
 
 **中文导读：** 这是“The Development of the Idea of Proof”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An D A E F B C Figure 1 Proposition I.37 of Euclid’s Elements .
+> An D A E F B C Figure 1 Proposition I.37 of Euclid’s Elements.
 
 ### T7. 理论陈述 · PDF p.152-165 · `medium`
 
 **中文导读：** 这是“The Development of the Idea of Proof”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A B C G D E F L K H Figure 2 Proposition IX.35 of Euclid’s Elements . example is proposition I.1: “On a given finite straight line to construct an equilateral triangle.” The same six parts of the proof and the diagram invariably appear in propositions of this kind as well.
+> A B C G D E F L K H Figure 2 Proposition IX.35 of Euclid’s Elements. example is proposition I.1: “On a given finite straight line to construct an equilateral triangle.” The same six parts of the proof and the diagram invariably appear in propositions of this kind as well.
 
 ### T8. 理论陈述 · PDF p.152-165 · `medium`
 
@@ -783,7 +791,7 @@ $$
 
 **中文导读：** 这是“The Development of the Idea of Proof”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In more modern terms, an equivalent to this theorem would state that, given a geometric progression a 1 , a 2 , . . . , a n + 1 , we have (a n + 1 - a 1 ) : (a 1 + a 2 + · · · + a n ) = (a 2 - a 1 ) : a 1 .
+> In more modern terms, an equivalent to this theorem would state that, given a geometric progression a 1, a 2,..., a n + 1, we have (a n + 1 - a 1) : (a 1 + a 2 + · · · + a n) = (a 2 - a 1) : a 1.
 
 ### T10. 理论陈述 · PDF p.152-165 · `medium`
 
@@ -819,7 +827,7 @@ $$
 
 **中文导读：** 这是“The Development of the Idea of Proof”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Origins of Modern Mathematics A O R E K S H D B F L M G Q P C Figure 3 Proposition XII.2 of Euclid’s Elements . ple states that, given two unequal magnitudes of the same kind, A , B (be they two lengths, two areas, or two volumes), with A greater than B , and if we subtract from A a magnitude which is greater than A/ 2, and from the remainder we subtract a magnitude that is greater than its half, and if this process is iterated a sufficient number of times, then we will eventually remain with a magnitude that is smaller than B .
+> The Origins of Modern Mathematics A O R E K S H D B F L M G Q P C Figure 3 Proposition XII.2 of Euclid’s Elements. ple states that, given two unequal magnitudes of the same kind, A, B (be they two lengths, two areas, or two volumes), with A greater than B, and if we subtract from A a magnitude which is greater than A/ 2, and from the remainder we subtract a magnitude that is greater than its half, and if this process is iterated a sufficient number of times, then we will eventually remain with a magnitude that is smaller than B.
 
 ### T16. 理论陈述 · PDF p.152-165 · `medium`
 
@@ -849,7 +857,7 @@ $$
 
 **中文导读：** 这是“The Development of the Idea of Proof”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Fermat made use of proposition IX.35 of the Elements (mentioned above), which comprises an expression for the sum of any number of quantities in a geometric progression, namely (in more modern notation): (a n + 1 - a 1 ) : (a 1 + a 2 + · · · + a n ) = (a 2 - a 1 ) : a 1 .
+> Fermat made use of proposition IX.35 of the Elements (mentioned above), which comprises an expression for the sum of any number of quantities in a geometric progression, namely (in more modern notation): (a n + 1 - a 1) : (a 1 + a 2 + · · · + a n) = (a 2 - a 1) : a 1.
 
 ### T21. 理论陈述 · PDF p.152-165 · `medium`
 

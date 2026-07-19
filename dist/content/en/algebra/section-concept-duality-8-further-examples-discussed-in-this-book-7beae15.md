@@ -182,7 +182,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Further Examples Discussed in This Book：complete mathematical theory card
+# Further Examples Discussed in This Book: complete mathematical theory card
 
 > 中文: **Further Examples Discussed in This Book**
 

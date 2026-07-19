@@ -197,7 +197,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The difference P j + 1 (f) - P j (f) of the two approximation functions, over all of [ 0 , 1 ] , consists of a juxtaposition of such up-and-down (or down-and-up) step functions, and can therefore be written as a sum of translates of the same up-and-down function, with appropriate coefficients: 2 j - 1 ∑ a j,k U j (x - 2 - j k), P j + 1 (f)(x) - P j (f)(x) = k = 0 where ⎧ ⎪⎪⎪⎨ for x between 0 and 2 - (j + 1 ) , for x between 2 - (j + 1 ) and 2 × 2 - (j + 1 ) , U j (x) = - 1 ⎪⎪⎪⎩ for all other x.
+> The difference P j + 1 (f) - P j (f) of the two approximation functions, over all of [0, 1], consists of a juxtaposition of such up-and-down (or down-and-up) step functions, and can therefore be written as a sum of translates of the same up-and-down function, with appropriate coefficients: 2 j - 1 ∑ a j,k U j (x - 2 - j k), P j + 1 (f)(x) - P j (f)(x) = k = 0 where ⎧ ⎪⎪⎪⎨ for x between 0 and 2 - (j + 1), for x between 2 - (j + 1) and 2 × 2 - (j + 1), U j (x) = - 1 ⎪⎪⎪⎩ for all other x.
 
 ### D2. 具有
 
@@ -219,18 +219,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The functions H( 2 j x - k) constitute an orthogonal set of functions, meaning H( 2 j x - k)H( 2 j ′ x - k ′ ) d x is that the inner product zero except when j = j ′ and k = k ′ ; if we define H j,k (x) = 2 j/ 2 H( 2 j x - k) , then we also have that [H j,k (x)] 2 d x = 1.
+> The functions H(2 j x - k) constitute an orthogonal set of functions, meaning H(2 j x - k)H(2 j ′ x - k ′) d x is that the inner product zero except when j = j ′ and k = k ′; if we define H j,k (x) = 2 j/ 2 H(2 j x - k), then we also have that [H j,k (x)] 2 d x = 1.
 
 ### D4. order
 
 - **英文术语:** of order
 - **证据位置:** PDF p.874-878; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“order”： ∥ f - A N f ∥ 2 ⩽ CN - L for all functions f in F , where C typically depends on f but must be independent of N 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“order”： ∥ f - A N f ∥ 2 ⩽ CN - L for all functions f in F, where C typically depends on f but must be independent of N 。
 
 **原文严谨表述：**
 
-> An approximation scheme is said to be of order L for a class of functions F if ∥ f - A N f ∥ 2 ⩽ CN - L for all functions f in F , where C typically depends on f but must be independent of N .
+> An approximation scheme is said to be of order L for a class of functions F if ∥ f - A N f ∥ 2 ⩽ CN - L for all functions f in F, where C typically depends on f but must be independent of N.
 
 ### D5. Definition 5
 
@@ -241,7 +241,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In the Haar case, applied to functions f that differ from zero only between 0 and 1, the building blocks consist of the function ϕ that takes the value 1 on [ 0 , 1 ] and 0 outside, together with the families { H j,k ; k = 0 , . . . , 2 j - 1 } for j = 0 , 1 , 2 , . . . .
+> In the Haar case, applied to functions f that differ from zero only between 0 and 1, the building blocks consist of the function ϕ that takes the value 1 on [0, 1] and 0 outside, together with the families {H j,k; k = 0,..., 2 j - 1} for j = 0, 1, 2,....
 
 ### D6. Haar wavelet
 
@@ -254,16 +254,16 @@ formula_confidence:
 
 > This means or ∥ f - A Haar N that approximation by Haar wavelets is a first-order approximation scheme.
 
-### D7. 2 j/ 2 ψ( 2 j x - K
+### D7. 2 j/ 2 ψ(2 j x - K
 
-- **英文术语:** 2 j/ 2 ψ( 2 j x - k
+- **英文术语:** 2 j/ 2 ψ(2 j x - k
 - **证据位置:** PDF p.874-878; confidence `high`
 
-**中文结构化表述：** “2 j/ 2 ψ( 2 j x - K”按英文陈述中的等式、集合或公理条件定义。
+**中文结构化表述：** “2 j/ 2 ψ(2 j x - K”按英文陈述中的等式、集合或公理条件定义。
 
 **原文严谨表述：**
 
-> As in the case of H , ψ j,k (x) is defined to be 2 j/ 2 ψ( 2 j x - k) .
+> As in the case of H, ψ j,k (x) is defined to be 2 j/ 2 ψ(2 j x - k).
 
 ### D8. orthonormality
 
@@ -274,7 +274,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The basis part means that every function can be written as a (possibly infinite) linear combination of the ψ j,k ; the orthonormality means that the ψ j,k are orthogonal to each other, except if they are equal, in which case their inner product is 1.
+> The basis part means that every function can be written as a (possibly infinite) linear combination of the ψ j,k; the orthonormality means that the ψ j,k are orthogonal to each other, except if they are equal, in which case their inner product is 1.
 
 ### D9. biorthogonal
 
@@ -285,12 +285,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such wavelet bases are called biorthogonal .
+> Such wavelet bases are called biorthogonal.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.875 · `high`
 
@@ -305,7 +305,7 @@ $$
 ### F2. definition · PDF p.875 · `high`
 
 $$
-H(2^{j}x -k)H(2^{j ′} x -k^{′}) dx
+H(2^{j}x -k)H(2^{j \\text{prime} } x -k^{\\text{prime}}) dx
 $$
 
 - **原始转写:** `H(2jx -k)H(2j′x -k′) dx`
@@ -315,7 +315,7 @@ $$
 ### F3. definition · PDF p.875 · `high`
 
 $$
-k = k^{′}
+k = k^{\\text{prime}}
 $$
 
 - **原始转写:** `k = k′`
@@ -325,7 +325,7 @@ $$
 ### F4. definition · PDF p.875 · `high`
 
 $$
-j = j^{′}
+j = j^{\\text{prime}}
 $$
 
 - **原始转写:** `j = j′`
@@ -338,8 +338,8 @@ $$
 P_{3}(f )
 $$
 
-- **原始转写:** `P3(f )`
-- **英文上下文:** mation P3(f ), which is constant on every interval between
+- **原始转写:** `P3(f)`
+- **英文上下文:** mation P3(f), which is constant on every interval between
 - **转写说明:** clean mathematical typography
 
 ### F6. definition · PDF p.875 · `high`
@@ -349,7 +349,7 @@ H_{j,k} (x) = 2^{j/ 2} H(2^{j}x -k)
 $$
 
 - **原始转写:** `Hj,k(x) = 2j/2H(2jx -k)`
-- **英文上下文:** that the inner product zero except when j = j′and k = k′; if we define [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f ) that appear when we write
+- **英文上下文:** that the inner product zero except when j = j′and k = k′; if we define [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f) that appear when we write
 - **转写说明:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.875 · `high`
@@ -359,17 +359,17 @@ $$
 $$
 
 - **原始转写:** `(l + 1)/`
-- **英文上下文:** l/8 and (l + 1)/8, with l = 0, 1, . . . , 7, and exactly equal to
+- **英文上下文:** l/8 and (l + 1)/8, with l = 0, 1,..., 7, and exactly equal to
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.875 · `high`
 
 $$
-l = 0, 1, . . . ,
+l = 0, 1,...,
 $$
 
-- **原始转写:** `l = 0, 1, . . . ,`
-- **英文上下文:** l/8 and (l + 1)/8, with l = 0, 1, . . . , 7, and exactly equal to
+- **原始转写:** `l = 0, 1,...,`
+- **英文上下文:** l/8 and (l + 1)/8, with l = 0, 1,..., 7, and exactly equal to
 - **转写说明:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.875 · `high`
@@ -388,8 +388,8 @@ $$
 w_{j,k} (f )
 $$
 
-- **原始转写:** `wj,k(f )`
-- **英文上下文:** wavelet coefficients wj,k(f ) that appear when we write
+- **原始转写:** `wj,k(f)`
+- **英文上下文:** wavelet coefficients wj,k(f) that appear when we write
 - **转写说明:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.875 · `high`
@@ -398,8 +398,8 @@ $$
 P_{j + 1} (f )(x) -P_{j}(f )(x)
 $$
 
-- **原始转写:** `Pj+1(f )(x) -Pj(f )(x)`
-- **英文上下文:** [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f ) that appear when we write f as a linear combination by the formula wj,k(f ) =
+- **原始转写:** `Pj+1(f)(x) -Pj(f)(x)`
+- **英文上下文:** [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f) that appear when we write f as a linear combination by the formula wj,k(f) =
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.875 · `high`
@@ -418,8 +418,8 @@ $$
 w_{k j,k} (f )H_{j,k} (x)
 $$
 
-- **原始转写:** `kwj,k(f )Hj,k(x)`
-- **英文上下文:** [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f ) that appear when we write f as a linear combination by the formula wj,k(f ) =
+- **原始转写:** `kwj,k(f)Hj,k(x)`
+- **英文上下文:** [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f) that appear when we write f as a linear combination by the formula wj,k(f) =
 - **转写说明:** clean mathematical typography
 
 ### F14. mathematical-expression · PDF p.875 · `medium`
@@ -439,17 +439,19 @@ f(x)H_{j,k} (x) dx.
 $$
 
 - **原始转写:** `f(x)Hj,k(x) dx.`
-- **英文上下文:** f as a linear combination by the formula wj,k(f ) = Haar wavelets are a good tool for exposition, but for most applications, including image compression, they
+- **英文上下文:** f as a linear combination by the formula wj,k(f) = Haar wavelets are a good tool for exposition, but for most applications, including image compression, they
 - **转写说明:** clean mathematical typography
 
 ### F16. equation-or-identity · PDF p.875 · `low`
 
-$$
-w_{j,k} (f ) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `wj,k(f ) =`
-- **英文上下文:** kwj,k(f )Hj,k(x) are given f as a linear combination f(x)Hj,k(x) dx. Haar wavelets are a good tool for exposition, but for
+```text
+w_{j,k} (f ) =
+```
+
+- **原始转写:** `wj,k(f) =`
+- **英文上下文:** kwj,k(f)Hj,k(x) are given f as a linear combination f(x)Hj,k(x) dx. Haar wavelets are a good tool for exposition, but for
 - **转写说明:** expression appears truncated
 
 ### F17. mathematical-expression · PDF p.875 · `high`
@@ -464,9 +466,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.875 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{j + 1} (f)(x) -P_{j}(f)(x) =
-$$
+```
 
 - **原始转写:** `Pj+1(f)(x) -Pj(f)(x) =`
 - **英文上下文:** \sum aj,kUj(x -2-jk), k=0 where
@@ -488,14 +492,14 @@ $$
 P_{j}(f )
 $$
 
-- **原始转写:** `Pj(f )`
-- **英文上下文:** (i.e., as the j in Pj(f ) increases), the difference between
+- **原始转写:** `Pj(f)`
+- **英文上下文:** (i.e., as the j in Pj(f) increases), the difference between
 - **转写说明:** clean mathematical typography
 
 ### F21. mathematical-expression · PDF p.875 · `medium`
 
 $$
-for x x between 2 between 0 and 2^{- (j + 1 ) -}and 2^{(j + 1 )} \times , 2^{- (j + 1 )} ,
+\text{for} x x between 2 between 0 \text{and} 2^{- (j + 1 ) -}\text{and} 2^{(j + 1 )} \times, 2^{- (j + 1 )},
 $$
 
 - **原始转写:** `for x x between 2 between 0 and 2-(j+1)-and 2(j+1) ×, 2-(j+1),`
@@ -504,9 +508,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.875 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 U_{j}(x) =
-$$
+```
 
 - **原始转写:** `Uj(x) =`
 - **英文上下文:** for x between 0 and 2-(j+1), for x between 2-(j+1)and 2 × 2-(j+1), -1 ⎪⎪⎪⎩
@@ -528,7 +534,7 @@ $$
 P_{J}(f)(x)-P_{0}(f )(x)
 $$
 
-- **原始转写:** `PJ(f)(x)-P0(f )(x)`
+- **原始转写:** `PJ(f)(x)-P0(f)(x)`
 - **英文上下文:** combination of the functions H(2jx -k), with k ranging from 0 to 2j-1; adding many such differences, for combination of the collection of functions H(2jx -k), with j ranging from 0 to J -1 and k ranging from 0 to
 - **转写说明:** clean mathematical typography
 
@@ -548,15 +554,17 @@ $$
 f -P_{0}(f )
 $$
 
-- **原始转写:** `f -P0(f )`
-- **英文上下文:** and closer to f; one finds that f -P0(f ) (i.e., the dif-
+- **原始转写:** `f -P0(f)`
+- **英文上下文:** and closer to f; one finds that f -P0(f) (i.e., the dif-
 - **转写说明:** clean mathematical typography
 
 ### F27. equation-or-identity · PDF p.875 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥f -A_{N} f ∥_{2} =
-$$
+```
 
 - **原始转写:** `∥f -ANf ∥2 =`
 - **英文上下文:** Then one examines how the distance ∥f -ANf ∥2 =
@@ -564,12 +572,14 @@ $$
 
 ### F28. mathematical-expression · PDF p.875 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x) -A_{N} f(x)|^{2}dx]^{1 / 2}
-$$
+```
 
 - **原始转写:** `|f(x) -ANf(x)|2dx]1/2`
-- **英文上下文:** by the L2-norm (though other norms can also be used). Then one examines how the distance ∥f -ANf ∥2 = [ ity. An approximation scheme is said to be of order L
+- **英文上下文:** by the L2-norm (though other norms can also be used). Then one examines how the distance ∥f -ANf ∥2 = [ity. An approximation scheme is said to be of order L
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F29. inequality · PDF p.875 · `high`
@@ -584,9 +594,11 @@ $$
 
 ### F30. mathematical-expression · PDF p.876 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [k2^{- 3} , (k + 1)2^{- 3} )
-$$
+```
 
 - **原始转写:** `[k2-3, (k + 1)2-3)`
 - **英文上下文:** [k2-3, (k + 1)2-3). The best approximation of f by a piecewise-constant function is shown in (b); the best by a continuous
@@ -608,8 +620,8 @@ $$
 (f )∥_{2}
 $$
 
-- **原始转写:** `(f )∥2`
-- **英文上下文:** x j (f ), the
+- **原始转写:** `(f)∥2`
+- **英文上下文:** x j (f), the
 - **转写说明:** clean mathematical typography
 
 ### F33. mathematical-expression · PDF p.876 · `high`
@@ -625,7 +637,7 @@ $$
 ### F34. mathematical-expression · PDF p.876 · `high`
 
 $$
-C^{′}2^{- 2 j} .
+C^{\\text{prime}}2^{- 2 j}.
 $$
 
 - **原始转写:** `C′2-2j.`
@@ -638,25 +650,27 @@ $$
 (f )
 $$
 
-- **原始转写:** `(f )`
-- **英文上下文:** (f )∥2 j
+- **原始转写:** `(f)`
+- **英文上下文:** (f)∥2 j
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F36. inequality · PDF p.876 · `high`
 
 $$
-L -1 and N \ge N_{0}, then A_{N} p = p.
+L -1 \text{and} N \ge N_{0}, \text{then} A_{N} p = p.
 $$
 
 - **原始转写:** `L -1 and N ⩾N0, then ANp = p.`
-- **英文上下文:** some N0 such that if p is any polynomial of degree at to a higher-order approximation scheme like this, then the difference Pj+1(f )(x)-Pj(f )(x) would be so small In the Haar case, applied to functions f that differ
+- **英文上下文:** some N0 such that if p is any polynomial of degree at to a higher-order approximation scheme like this, then the difference Pj+1(f)(x)-Pj(f)(x) would be so small In the Haar case, applied to functions f that differ
 - **转写说明:** clean mathematical typography
 
 ### F37. equation-or-identity · PDF p.876 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {H_{j,k} ; k =
-$$
+```
 
 - **原始转写:** `{Hj,k; k =`
 - **英文上下文:** and 0 outside, together with the families {Hj,k; k =
@@ -664,11 +678,13 @@ $$
 
 ### F38. equation-or-identity · PDF p.876 · `low`
 
-$$
-0, . . . , 2^{j} -1} for j = 0, 1, 2, . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `0, . . . , 2j-1} for j = 0, 1, 2, . . .`
+```text
+0, . . . , 2^{j} -1} for j = 0, 1, 2, . . .
+```
+
+- **原始转写:** `0,..., 2j-1} for j = 0, 1, 2,...`
 - **英文上下文:** and 0 outside, together with the families {Hj,k; k = points where the function was not as smooth, and so only in those places would a contribution be needed PHaar
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -685,10 +701,10 @@ $$
 ### F40. mathematical-expression · PDF p.876 · `high`
 
 $$
-H_{0 , 0} , H_{1 , 0} , H_{1 , 1} , H_{2 , 0} , . . . , H_{j - 1 , 2 j - 1 - 1}
+H_{0, 0}, H_{1, 0}, H_{1, 1}, H_{2, 0},..., H_{j - 1, 2 j - 1 - 1}
 $$
 
-- **原始转写:** `H0,0, H1,0, H1,1, H2,0, . . . , Hj-1,2j-1-1`
+- **原始转写:** `H0,0, H1,0, H1,1, H2,0,..., Hj-1,2j-1-1`
 - **英文上下文:** first 1 + 20+ 21+ · · · + 2j-1= 2jbuilding blocks ϕ, This is a powerful motivation to develop a framework similar to that for Haar, but with fancier “genwavelets are orthogonal to each other, this is also the
 - **转写说明:** clean mathematical typography
 
@@ -699,14 +715,16 @@ $$
 $$
 
 - **原始转写:** `(f) = AHaar`
-- **英文上下文:** successive Pj(f ) associated with higher-order approxest to f , so that PHaar . Figure 7 shows (for j
+- **英文上下文:** successive Pj(f) associated with higher-order approxest to f, so that PHaar. Figure 7 shows (for j
 - **转写说明:** clean mathematical typography
 
 ### F42. equation-or-identity · PDF p.876 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 j = 3) both A^{Haar}
-$$
+```
 
 - **原始转写:** `j = 3) both AHaar`
 - **英文上下文:** imation schemes. This can be done, and was done in an 2j f and APL 2j f, which is the best approx-
@@ -714,18 +732,20 @@ $$
 
 ### F43. equation-or-identity · PDF p.876 · `low`
 
-$$
-k2^{- j} , k = 0, 1, . . . , 2^{j}-
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `k2-j, k = 0, 1, . . . , 2j-`
-- **英文上下文:** with breakpoints at k2-j, k = 0, 1, . . . , 2j-1. It turns out
+```text
+k2^{- j} , k = 0, 1, . . . , 2^{j}-
+```
+
+- **原始转写:** `k2-j, k = 0, 1,..., 2j-`
+- **英文上下文:** with breakpoints at k2-j, k = 0, 1,..., 2j-1. It turns out
 - **转写说明:** expression appears truncated
 
 ### F44. inequality · PDF p.876 · `high`
 
 $$
-f ∥_{2} \le CN^{- 1} for N = 2^{j}(f)∥^{2} \le C2^{- j} ,
+f ∥_{2} \le CN^{- 1} \text{for} N = 2^{j}(f)∥^{2} \le C2^{- j},
 $$
 
 - **原始转写:** `f ∥2 ⩽CN-1for N = 2j(f)∥2 ⩽C2-j,`
@@ -765,21 +785,21 @@ $$
 ### F48. inequality · PDF p.876 · `high`
 
 $$
-f_{N}∥_{2} \le CN^{- 2} for N = 2^{j}
+f_{N}∥_{2} \le CN^{- 2} \text{for} N = 2^{j}
 $$
 
 - **原始转写:** `Nf∥2 ⩽CN-2 for N = 2j`
-- **英文上下文:** piecewise-linear functions is a second-order scheme: ψj,k are again normalized translates and dilates of a for smooth f , ∥f -APL single function; this is due to our using systematically
+- **英文上下文:** piecewise-linear functions is a second-order scheme: ψj,k are again normalized translates and dilates of a for smooth f, ∥f -APL single function; this is due to our using systematically
 - **转写说明:** clean mathematical typography
 
 ### F49. mathematical-expression · PDF p.876 · `medium`
 
 $$
-f , ∥f -A
+f, ∥f -A
 $$
 
-- **原始转写:** `f , ∥f -A`
-- **英文上下文:** for smooth f , ∥f -APL
+- **原始转写:** `f, ∥f -A`
+- **英文上下文:** for smooth f, ∥f -APL
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F50. mathematical-expression · PDF p.877 · `high`
@@ -795,18 +815,20 @@ $$
 ### F51. mathematical-expression · PDF p.877 · `high`
 
 $$
-\psi _{j ′ ,k} (x)P_{j}(f )(x) dx
+\psi _{j \\text{prime},k} (x)P_{j}(f )(x) dx
 $$
 
-- **原始转写:** `ψj′,k(x)Pj(f )(x) dx`
+- **原始转写:** `ψj′,k(x)Pj(f)(x) dx`
 - **英文上下文:** all polynomials of degree less than L. If the functions ψj,k are orthogonal, then 0 whenever j′ >
 - **转写说明:** clean mathematical typography
 
 ### F52. equation-or-identity · PDF p.877 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi _{j,k} (x) =
-$$
+```
 
 - **原始转写:** `ψj,k(x) =`
 - **英文上下文:** Figure 8 Six different choices of ψ for which the ψj,k(x) =
@@ -845,7 +867,7 @@ $$
 ### F56. equation-or-identity · PDF p.877 · `medium`
 
 $$
-\psi _{j,k} (x)p(x) dx = 0 for suﬃciently large j
+\psi _{j,k} (x)p(x) dx = 0 \text{for} sufficiently large j
 $$
 
 - **原始转写:** `ψj,k(x)p(x) dx = 0 for sufficiently large j`
@@ -854,11 +876,13 @@ $$
 
 ### F57. equation-or-identity · PDF p.877 · `low`
 
-$$
-x^{l}\psi (x) dx = 0 for l = 0, 1, . . . , L -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `xlψ(x) dx = 0 for l = 0, 1, . . . , L -`
+```text
+x^{l}\psi (x) dx = 0 for l = 0, 1, . . . , L -
+```
+
+- **原始转写:** `xlψ(x) dx = 0 for l = 0, 1,..., L -`
 - **英文上下文:** for all polynomials p of degree less than L. By scaling and translating, this reduces to the requirement requirement is met, ψ is said to have L vanishing moments.
 - **转写说明:** expression appears truncated
 
@@ -895,7 +919,7 @@ $$
 ### F61. mathematical-expression · PDF p.877 · `high`
 
 $$
-\psi ^{[ 4 ]} , \psi ^{[ 6 ]}
+\psi ^{[ 4 ]}, \psi ^{[ 6 ]}
 $$
 
 - **原始转写:** `ψ[4], ψ[6]`
@@ -905,7 +929,7 @@ $$
 ### F62. mathematical-expression · PDF p.877 · `high`
 
 $$
-P_{j + 1 ,k}
+P_{j + 1,k}
 $$
 
 - **原始转写:** `Pj+1,k`
@@ -914,9 +938,11 @@ $$
 
 ### F63. mathematical-expression · PDF p.877 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi ^{[ 2 n]} .)
-$$
+```
 
 - **原始转写:** `ψ[2n].)`
 - **英文上下文:** erally, 2n finer-level numbers are used for ψ[2n].)
@@ -925,7 +951,7 @@ $$
 ### F64. equation-or-identity · PDF p.877 · `high`
 
 $$
-\psi _{-\infty j,k} (x)\psi _{j ′ ,k ′} (x) dx = 0 unless j = j^{′} and k = k^{′}.
+\psi _{-\infty j,k} (x)\psi _{j \\text{prime},k \\text{prime} } (x) dx = 0 unless j = j^{\\text{prime}} \text{and} k = k^{\\text{prime}}.
 $$
 
 - **原始转写:** `-∞ψj,k(x)ψj′,k′(x) dx = 0 unless j = j′and k = k′.`
@@ -934,9 +960,11 @@ $$
 
 ### F65. mathematical-expression · PDF p.878 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi ^{[ 4 ]} , \psi ^{[ 6 ]} , \psi ^{[ 12 ]} , \psi ^{[}
-$$
+```
 
 - **原始转写:** `ψ[4], ψ[6], ψ[12], ψ[`
 - **英文上下文:** their power: the wavelets ψ[4], ψ[6], ψ[12], ψ[M], and
@@ -949,13 +977,13 @@ $$
 
 **中文导读：** 这是“Wavelet Transforms of Functions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It follows that each difference P j + 1 (f)(x) - P j (f )(x) is a linear combination of the functions H( 2 j x - k) , with k ranging from 0 to 2 j - 1; adding many such differences, for successive j , shows that P J (f)(x) - P 0 (f )(x) is a linear combination of the collection of functions H( 2 j x - k) , with j ranging from 0 to J - 1 and k ranging from 0 to 2 j - 1.
+> It follows that each difference P j + 1 (f)(x) - P j (f)(x) is a linear combination of the functions H(2 j x - k), with k ranging from 0 to 2 j - 1; adding many such differences, for successive j, shows that P J (f)(x) - P 0 (f)(x) is a linear combination of the collection of functions H(2 j x - k), with j ranging from 0 to J - 1 and k ranging from 0 to 2 j - 1.
 
 ### T2. 公式性陈述 · PDF p.874-878 · `medium`
 
 **中文导读：** 这是“Wavelet Transforms of Functions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A consequence of this is that the wavelet coefficients w j,k (f ) that appear when we write the “ j th layer” P j + 1 (f )(x) - P j (f )(x) of the function k w j,k (f )H j,k (x) are given f as a linear combination by the formula w j,k (f ) = f(x)H j,k (x) d x .
+> A consequence of this is that the wavelet coefficients w j,k (f) that appear when we write the “ j th layer” P j + 1 (f)(x) - P j (f)(x) of the function k w j,k (f)H j,k (x) are given f as a linear combination by the formula w j,k (f) = f(x)H j,k (x) d x.
 
 
 ## 数学概念清单
@@ -985,7 +1013,7 @@ $$
 - **Con — Con-** · PDF p.878
 - **tinuous wavelet 族 — tinuous wavelet families** · PDF p.878
 - **wavelet frames — wavelet frames** · PDF p.878
-- **2 j/ 2 ψ( 2 j x - K — 2 j/ 2 ψ( 2 j x - k** · PDF p.874
+- **2 j/ 2 ψ(2 j x - K — 2 j/ 2 ψ(2 j x - k** · PDF p.874
 
 ## 展开的原书交叉引用
 

@@ -266,7 +266,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js . ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s) . n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ , which correspond to the zeros (and single pole) of ζ .
+> Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js. ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s). n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ, which correspond to the zeros (and single pole) of ζ.
 
 ### D3. Definition 3
 
@@ -277,18 +277,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To locate zeros of the complex function ζ(s) , a realvalued function g(t) is constructed with the property that ζ( 1 2 + i t) = 0 if and only if g(t) = 0.
+> To locate zeros of the complex function ζ(s), a realvalued function g(t) is constructed with the property that ζ(1 2 + i t) = 0 if and only if g(t) = 0.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x) =
-$$
+```
 
 - **原始转写:** `(x) =`
 - **英文上下文:** rithmically and that li(x) =
@@ -316,9 +318,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (s) =
-$$
+```
 
 - **原始转写:** `ζ(s) =`
 - **英文上下文:** assumes that the Riemann zeta function ζ(s) =
@@ -326,9 +330,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {_{1}x}x^{- s - 1} dx, with {x}
-$$
+```
 
 - **原始转写:** `1{x}x-s-1 dx, with {x}`
 - **英文上下文:** This continuation may be seen quite concretely via the ∞ identity ζ(s) = s/(s -1) -s the fractional part of x (so that {x} = x -[x]): note
@@ -367,7 +373,7 @@ $$
 ### F9. equation-or-identity · PDF p.379 · `low`
 
 $$
-\zeta (s) ̸=
+\zeta (s) \ne
 $$
 
 - **原始转写:** `ζ(s) ̸=`
@@ -386,9 +392,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi (10^{22} ) =
-$$
+```
 
 - **原始转写:** `π(1022) =`
 - **英文上下文:** strength of the approximation li(x) to π(x) is uncanny. For example, take x = 1022. We have
@@ -406,9 +414,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n^{- s} =
-$$
+```
 
 - **原始转写:** `n-s=`
 - **英文上下文:** \sum p-js ζ(s) =
@@ -437,7 +447,7 @@ $$
 ### F16. equation-or-identity · PDF p.380 · `high`
 
 $$
-(^{j}1^{=} -^{0}p^{- s} )^{- 1} ,
+(^{j}1^{=} -^{0}p^{- s} )^{- 1},
 $$
 
 - **原始转写:** `(j1= -0p-s)-1,`
@@ -466,9 +476,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta \zeta (s)^{′}(s)= -
-$$
+```
 
 - **原始转写:** `ζζ(s)′(s)= -`
 - **英文上下文:** \sum ps-1= - p prime
@@ -476,12 +488,14 @@ $$
 
 ### F20. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p^{s} -1= -
-$$
+```
 
 - **原始转写:** `ps-1= -`
-- **英文上下文:** pjs . ζ(s)= - p prime
+- **英文上下文:** pjs. ζ(s)= - p prime
 - **转写说明:** expression appears truncated
 
 ### F21. equation-or-identity · PDF p.380 · `high`
@@ -516,9 +530,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Lambda (n) =
-$$
+```
 
 - **原始转写:** `Λ(n) =`
 - **英文上下文:** prime p and an integer j ⩾1, and Λ(n) = 0 if n is not
@@ -526,21 +542,23 @@ $$
 
 ### F25. equation-or-identity · PDF p.380 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -\zeta ^{′}(s)
-$$
+```
 
 - **原始转写:** `= -ζ′(s)`
-- **英文上下文:** ∞ \sum Λ(n) ζ(s) .
+- **英文上下文:** ∞ \sum Λ(n) ζ(s).
 - **转写说明:** clean mathematical typography
 
 ### F26. mathematical-expression · PDF p.380 · `medium`
 
 $$
-\Lambda (n) \zeta (s) .
+\Lambda (n) \zeta (s).
 $$
 
-- **原始转写:** `Λ(n)ζ(s) .`
+- **原始转写:** `Λ(n)ζ(s).`
 - **英文上下文:** \sum = -ζ′(s) ns n=1
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -551,7 +569,7 @@ n=1
 $$
 
 - **原始转写:** `n=1`
-- **英文上下文:** ζ(s) . ns \sum Λ(n)
+- **英文上下文:** ζ(s). ns \sum Λ(n)
 - **转写说明:** clean mathematical typography
 
 ### F28. mathematical-expression · PDF p.380 · `high`
@@ -577,7 +595,7 @@ $$
 ### F30. mathematical-expression · PDF p.380 · `high`
 
 $$
-\zeta ^{′}/\zeta
+\zeta ^{\\text{prime}}/\zeta
 $$
 
 - **原始转写:** `ζ′/ζ`
@@ -606,9 +624,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (x) = x -
-$$
+```
 
 - **原始转写:** `ψ(x) = x -`
 - **英文上下文:** ρ-log(2π) -1 2log(1 -x-2) ρ √
@@ -656,9 +676,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (1 -s) = 2(2\pi )^{- s} \cos(^{1}
-$$
+```
 
 - **原始转写:** `ζ(1 -s) = 2(2π)-scos(1`
 - **英文上下文:** ρ and 1 -ρ, which follows from Riemann’s functional logarithm, absolute value, and square root, yet it is 2πs)Γ (s)ζ(s), perequivalent to the Riemann hypothesis.
@@ -666,9 +688,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi s)Γ (s)\zeta (s)_{2}
-$$
+```
 
 - **原始转写:** `2πs)Γ (s)ζ(s)`
 - **英文上下文:** logarithm, absolute value, and square root, yet it is equation ζ(1 -s) = 2(2π)-scos(1 equivalent to the Riemann hypothesis. haps provides some heuristic support for the Riemann
@@ -736,9 +760,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.381 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (^{1}
-$$
+```
 
 - **原始转写:** `ζ(1`
 - **英文上下文:** To locate zeros of the complex function ζ(s), a realvalued function g(t) is constructed with the property 2+ it) = 0 if and only if g(t) = 0. By looking at sign changes for g(t) for 0 < t < T, we can get a lower
@@ -746,9 +772,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.381 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(t) =
-$$
+```
 
 - **原始转写:** `g(t) =`
 - **英文上下文:** 2+ it) = 0 if and only if g(t) = 0. By looking at
@@ -796,9 +824,11 @@ $$
 
 ### F52. mathematical-expression · PDF p.382 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (j/100, (j + 1)/100]
-$$
+```
 
 - **原始转写:** `(j/100, (j + 1)/100]`
 - **英文上下文:** interval (j/100, (j + 1)/100] we can compute the pro-
@@ -817,7 +847,7 @@ $$
 ### F54. mathematical-expression · PDF p.382 · `high`
 
 $$
-m^{- 3 / 4} .
+m^{- 3 / 4}.
 $$
 
 - **原始转写:** `m-3/4.`
@@ -837,7 +867,7 @@ $$
 ### F56. mathematical-expression · PDF p.382 · `high`
 
 $$
-x^{1 / 4} ,
+x^{1 / 4},
 $$
 
 - **原始转写:** `x1/4,`
@@ -861,13 +891,13 @@ $$
 
 **中文导读：** 这是“The Riemann Hypothesis and the Distribution of the Primes”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Sixty years later, riemann [VI.49] showed how Gauss’s conjecture can be proved if one n n - s assumes that the Riemann zeta function ζ(s) = has no zeros in the complex half-plane where the real part of s is greater than 1 2 .
+> Sixty years later, riemann [VI.49] showed how Gauss’s conjecture can be proved if one n n - s assumes that the Riemann zeta function ζ(s) = has no zeros in the complex half-plane where the real part of s is greater than 1 2.
 
 ### T2. 公式性陈述 · PDF p.379-382 · `medium`
 
 **中文导读：** 这是“The Riemann Hypothesis and the Distribution of the Primes”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (For a brief description of the process of analytic continuation, see some fundamental mathematical definitions [I.3 §5.6].) This continuation may be seen quite concretely via the ∞ 1 { x } x - s - 1 d x , with { x } identity ζ(s) = s/(s - 1 ) - s the fractional part of x (so that { x } = x - [x] ): note that this integral converges quite nicely in the halfplane Re s > 0.
+> (For a brief description of the process of analytic continuation, see some fundamental mathematical definitions [I.3 §5.6].) This continuation may be seen quite concretely via the ∞ 1 {x} x - s - 1 d x, with {x} identity ζ(s) = s/(s - 1) - s the fractional part of x (so that {x} = x - [x]): note that this integral converges quite nicely in the halfplane Re s > 0.
 
 ### T3. 猜想 · PDF p.379-382 · `high`
 
@@ -879,19 +909,19 @@ $$
 
 **中文导读：** 这是“The Riemann Hypothesis and the Distribution of the Primes”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The symmetry with ρ and 1 - ρ , which follows from Riemann’s functional equation ζ( 1 - s) = 2 ( 2 π) - s cos ( 1 2 πs)Γ (s)ζ(s) , perhaps provides some heuristic support for the Riemann hypothesis.) The connection to prime numbers begins with the fundamental theorem of arithmetic [V.14], which yields the identity ∞ ∞ ∑ ∑ n - s = p - js ζ(s) = n = 1 p prime j = 0 ( 1 - p - s ) - 1 , = p prime a product that converges when Re s > 1.
+> (The symmetry with ρ and 1 - ρ, which follows from Riemann’s functional equation ζ(1 - s) = 2 (2 π) - s cos (1 2 πs)Γ (s)ζ(s), perhaps provides some heuristic support for the Riemann hypothesis.) The connection to prime numbers begins with the fundamental theorem of arithmetic [V.14], which yields the identity ∞ ∞ ∑ ∑ n - s = p - js ζ(s) = n = 1 p prime j = 0 (1 - p - s) - 1, = p prime a product that converges when Re s > 1.
 
 ### T5. 公式性陈述 · PDF p.379-382 · `medium`
 
 **中文导读：** 这是“The Riemann Hypothesis and the Distribution of the Primes”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js . ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s) . n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ , which correspond to the zeros (and single pole) of ζ .
+> Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js. ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s). n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ, which correspond to the zeros (and single pole) of ζ.
 
 ### T6. 公式性陈述 · PDF p.379-382 · `medium`
 
 **中文导读：** 这是“The Riemann Hypothesis and the Distribution of the Primes”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, as Riemann showed, we have the following beautiful formula: ∑ x ρ ρ - log ( 2 π) - 1 2 log ( 1 - x - 2 ) ψ(x) = x - ρ if x itself is not a prime or prime power, and where the sum over the nontrivial zeros ρ of ζ is to be understood in the symmetric sense where we sum over those ρ with | Im ρ | < T and let T →∞ .
+> In fact, as Riemann showed, we have the following beautiful formula: ∑ x ρ ρ - log (2 π) - 1 2 log (1 - x - 2) ψ(x) = x - ρ if x itself is not a prime or prime power, and where the sum over the nontrivial zeros ρ of ζ is to be understood in the symmetric sense where we sum over those ρ with | Im ρ | < T and let T →∞.
 
 ### T7. 定理 · PDF p.379-382 · `high`
 
@@ -903,13 +933,13 @@ $$
 
 **中文导读：** 这是“The Riemann Hypothesis and the Distribution of the Primes”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In addition, we can use the so-called argument principle from complex analysis to count the exact number of zeros with 0 < Im ρ < T .
+> In addition, we can use the so-called argument principle from complex analysis to count the exact number of zeros with 0 < Im ρ < T.
 
 ### T9. 定理 · PDF p.379-382 · `high`
 
 **中文导读：** 这是“The Riemann Hypothesis and the Distribution of the Primes”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If p n is the n th prime, then the prime number theorem implies that p n ∼ n log n as n →∞ .
+> If p n is the n th prime, then the prime number theorem implies that p n ∼ n log n as n →∞.
 
 ### T10. 猜想 · PDF p.379-382 · `high`
 

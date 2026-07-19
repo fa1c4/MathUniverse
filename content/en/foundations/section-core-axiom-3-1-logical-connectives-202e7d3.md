@@ -105,7 +105,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Logical Connectives：complete mathematical theory card
+# Logical Connectives: complete mathematical theory card
 
 > 中文: **Logical Connectives**
 
@@ -133,14 +133,14 @@ If P and Q are statements (note here the mathematical habit of representing not 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.36-37; confidence `medium`
 
-The mathematical use is illustrated by the tiresome joke of responding, “Yes please,” to a question such as, “Would you like your coffee with or without sugar?” The symbol for “or,” if one wishes to use a symbol, is “ ∨ ,” and the statement P ∨ Q is true if and only if P is true or Q is true.
+The mathematical use is illustrated by the tiresome joke of responding, “Yes please,” to a question such as, “Would you like your coffee with or without sugar?” The symbol for “or,” if one wishes to use a symbol, is “ ∨,” and the statement P ∨ Q is true if and only if P is true or Q is true.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.36-37; confidence `medium`
 
-A third important connective is “implies,” which is usually written “ ⇒ .” The statement P ⇒ Q means, roughly speaking, that Q is a consequence of P , and is sometimes read as “if P then Q .” However, as with “or,” this does not mean quite what it would in English.
+A third important connective is “implies,” which is usually written “ ⇒.” The statement P ⇒ Q means, roughly speaking, that Q is a consequence of P, and is sometimes read as “if P then Q.” However, as with “or,” this does not mean quite what it would in English.
 
 
 ## Formulae and mathematical expressions

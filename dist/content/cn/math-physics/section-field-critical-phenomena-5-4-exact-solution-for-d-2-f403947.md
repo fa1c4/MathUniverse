@@ -145,7 +145,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In the latter, known as the Curie-Weiss model , each spin interacts equally with all the other spins, or, put another way, each spin feels the mean field of all the other spins.
+> In the latter, known as the Curie-Weiss model, each spin interacts equally with all the other spins, or, put another way, each spin feels the mean field of all the other spins.
 
 ### D3. Definition 3
 
@@ -156,12 +156,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In each of these modifications, the critical exponents take on the so-called mean-field values β = 1 2 , γ = 1 , δ = 3 .
+> In each of these modifications, the critical exponents take on the so-called mean-field values β = 1 2, γ = 1, δ = 3.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.691 · `high`
 

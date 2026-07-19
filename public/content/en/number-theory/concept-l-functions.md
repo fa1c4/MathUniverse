@@ -24,8 +24,7 @@ objects:
 - multiplicative
 - complex
 - any
-- meromorphic continua-
-- tion
+- meromorphic continuation
 - not
 - functional equation
 key_ideas: []
@@ -59,8 +58,7 @@ keywords:
 - multiplicative
 - complex
 - any
-- meromorphic continua-
-- tion
+- meromorphic continuation
 - not
 - functional equation
 source_synopsis_en: L-Functions is presented as a central concept associated with Number Theory. The knowledge card records
@@ -288,7 +286,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# L-Functions：complete mathematical theory card
+# L-Functions: complete mathematical theory card
 
 > 中文: **L 函数**
 
@@ -309,14 +307,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Dirichlet series
 - **Evidence:** PDF p.251-252; confidence `medium`
 
-Given a sequence a 1 , a 2 , a 3 , . . . , we define the Dirichlet series L(s) = a 1 1 s + a 2 2 s + a 3 3 s + · · · ∑ a n /n s . = n ⩾ 1 Here, s could be a positive integer, or a real number, for example.
+Given a sequence a 1, a 2, a 3,..., we define the Dirichlet series L(s) = a 1 1 s + a 2 2 s + a 3 3 s + · · · ∑ a n /n s. = n ⩾ 1 Here, s could be a positive integer, or a real number, for example.
 
 ### D2. multiplicative
 
 - **Chinese term:** multiplicative
 - **Evidence:** PDF p.251-252; confidence `medium`
 
-The existence of such an expansion is closely related to, but a little stronger than, the property that the sequence a 1 , a 2 , . . . should a m a n be multiplicative , which means that a mn = whenever m and n are coprime.
+The existence of such an expansion is closely related to, but a little stronger than, the property that the sequence a 1, a 2,... should a m a n be multiplicative, which means that a mn = whenever m and n are coprime.
 
 ### D3. tion
 
@@ -342,7 +340,7 @@ One basic example of this phenomenon is the birch-swinnerton-dyer conjecture [V.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.251 · `high`
 
@@ -366,12 +364,14 @@ $$
 
 ### F3. equation-or-identity · PDF p.251 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (12) =
-$$
+```
 
 - **Source transcription:** `ζ(12) =`
-- **Context:** 691π12 638 512 875. Thus, even a sequence as simple as 1, 1, 1, . . . leads us to some natural questions that cry out to be answered.
+- **Context:** 691π12 638 512 875. Thus, even a sequence as simple as 1, 1, 1,... leads us to some natural questions that cry out to be answered.
 - **Transcription note:** expression appears truncated
 
 ### F4. mathematical-expression · PDF p.251 · `medium`
@@ -386,9 +386,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.251 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (s) =
-$$
+```
 
 - **Source transcription:** `ζ(s) =`
 - **Context:** expressed as an infinite product over primes ζ(s) =
@@ -397,10 +399,10 @@ $$
 ### F6. mathematical-expression · PDF p.251 · `high`
 
 $$
-2, 6.023 \times 10^{23} , . . . .
+2, 6.023 \times 10^{23},....
 $$
 
-- **Source transcription:** `2, 6.023 × 1023, . . . .`
+- **Source transcription:** `2, 6.023 × 1023,....`
 - **Context:** Suppose we are given a sequence of numbers such as √ π, How can we package up this sequence into one object
 - **Transcription note:** clean mathematical typography
 
@@ -421,7 +423,7 @@ $$
 $$
 
 - **Source transcription:** `1s + a2`
-- **Context:** sequence a1, a2, a3, . . . , we define the Dirichlet series L(s) =a1 2s + a3 3s + · · ·
+- **Context:** sequence a1, a2, a3,..., we define the Dirichlet series L(s) =a1 2s + a3 3s + · · ·
 - **Transcription note:** clean mathematical typography
 
 ### F9. definition · PDF p.251 · `high`
@@ -431,7 +433,7 @@ L(s) =a^{1}
 $$
 
 - **Source transcription:** `L(s) =a1`
-- **Context:** very fruitful in number theory and elsewhere. Given a sequence a1, a2, a3, . . . , we define the Dirichlet series 1s + a2 2s + a3
+- **Context:** very fruitful in number theory and elsewhere. Given a sequence a1, a2, a3,..., we define the Dirichlet series 1s + a2 2s + a3
 - **Transcription note:** clean mathematical typography
 
 ### F10. mathematical-expression · PDF p.251 · `high`
@@ -451,7 +453,7 @@ a_{n \ge 1 n}/n^{s}.3^{s} + \cdot \cdot \cdot
 $$
 
 - **Source transcription:** `n⩾1an/ns.3s + · · ·`
-- **Context:** 1s + a2 2s + a3 Here, s could be a positive integer, or a real number, for example. As long as our sequence a1, a2, . . . does not
+- **Context:** 1s + a2 2s + a3 Here, s could be a positive integer, or a real number, for example. As long as our sequence a1, a2,... does not
 - **Transcription note:** expression appears truncated
 
 ### F12. inequality · PDF p.251 · `high`
@@ -486,9 +488,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.251 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (s) =
-$$
+```
 
 - **Source transcription:** `ζ(s) =`
 - **Context:** the famous riemann zeta function [IV.2 §3] ζ(s) =
@@ -546,11 +550,13 @@ $$
 
 ### F21. mathematical-expression · PDF p.252 · `low`
 
-$$
-a_{1}, a_{2}, . . . .)
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `a1, a2, . . . .)`
+```text
+a_{1}, a_{2}, . . . .)
+```
+
+- **Source transcription:** `a1, a2,....)`
 - **Context:** the time of writing it remains open. is the Dirichlet series associated with the series of III.48 There are many examples of Dirichlet series arising
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -576,9 +582,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.252 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 R_{\theta}R_{\varphi} =
-$$
+```
 
 - **Source transcription:** `RθRϕ =`
 - **Context:** by θ, then the group operation is given by RθRϕ =
@@ -599,11 +607,11 @@ $$
 
 ### T1. Conjecture · PDF p.251-252 · `high`
 
-While on the subject of meromorphic continuation, we should briefly mention the riemann hypothesis [V.26], a conjecture which states that, once one has extended ζ(s) to a function on the whole complex plane, the complex numbers s such that 0 < Re (s) < 1 and ζ(s) = 0 all have real part equal to 1 2 .
+While on the subject of meromorphic continuation, we should briefly mention the riemann hypothesis [V.26], a conjecture which states that, once one has extended ζ(s) to a function on the whole complex plane, the complex numbers s such that 0 < Re (s) < 1 and ζ(s) = 0 all have real part equal to 1 2.
 
 ### T2. Formula / identity · PDF p.251-252 · `medium`
 
-The final property we shall emphasize is that there is a relatively simple formula relating ζ(s) and ζ( 1 - s) .
+The final property we shall emphasize is that there is a relatively simple formula relating ζ(s) and ζ(1 - s).
 
 ### T3. Theorem · PDF p.251-252 · `high`
 
@@ -649,7 +657,7 @@ Much is known about this conjecture, and it has been vastly generalized by work 
 - **Graph node:** `concept-elliptic-curves`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 252
-> (1) defines an elliptic curve [III.21], and associated with it there is a natural sequence a 1 , a 2 , . . . (where a n is
+> (1) defines an elliptic curve [III.21], and associated with it there is a natural sequence a 1, a 2,... (where a n is
 
 ### R3. Generating Functions (III.32)
 
@@ -665,7 +673,7 @@ Much is known about this conjecture, and it has been vastly generalized by work 
 - **Graph node:** `section-field-analytic-number-theory-3-the-analysis-in-analytic-number-theory-2e2ebee`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 251
-> a n = 1 for all n , then the resulting function L(s) is the famous riemann zeta function [IV.2 §3] ζ(s) = 1 - s + 2 - s + 3 - s + · · · , which converges when s > 1 and
+> a n = 1 for all n, then the resulting function L(s) is the famous riemann zeta function [IV.2 §3] ζ(s) = 1 - s + 2 - s + 3 - s + · · ·, which converges when s > 1 and
 
 ### R5. Primes in Arithmetic Progressions (IV.2 §4)
 

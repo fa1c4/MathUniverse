@@ -125,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Wavelets and Function Properties：complete mathematical theory card
+# Wavelets and Function Properties: complete mathematical theory card
 
 > 中文: **Wavelets and Function Properties**
 
@@ -153,12 +153,12 @@ This is called linear approximation, because the collection of all functions of 
 - **Chinese term:** 非线性
 - **Evidence:** PDF p.878-880; confidence `high`
 
-For this reason, A N f is called a nonlinear approximation of f .
+For this reason, A N f is called a nonlinear approximation of f.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.878 · `high`
 
@@ -172,9 +172,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.878 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 3)\pi ^{- 1 / 4} (1 -4x^{2})e^{- 2 x 2} ;
-$$
+```
 
 - **Source transcription:** `3)π-1/4(1 -4x2)e-2x2;`
 - **Context:** √ 2/ ψ(x) = (2
@@ -182,9 +184,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.878 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (x) = (2
-$$
+```
 
 - **Source transcription:** `ψ(x) = (2`
 - **Context:** 3)π-1/4(1 -4x2)e-2x2; 2/
@@ -217,7 +221,7 @@ $$
 $$
 
 - **Source transcription:** `ψ[MH]`
-- **Context:** approximated by finite linear combinations of Mexican hat ; the graph of ψ[MH]is at the bottom of the j,l figure. Adding finer scales leads to increased precision. Left:
+- **Context:** approximated by finite linear combinations of Mexican hat; the graph of ψ[MH]is at the bottom of the j,l figure. Adding finer scales leads to increased precision. Left:
 - **Transcription note:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.879 · `high`

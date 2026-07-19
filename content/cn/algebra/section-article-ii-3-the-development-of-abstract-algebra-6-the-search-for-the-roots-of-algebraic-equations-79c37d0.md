@@ -192,12 +192,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call y a radical .
+> We call y a radical.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.124 · `high`
 
@@ -211,9 +211,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{4} -1 =
-$$
+```
 
 - **原始转写:** `x4-1 =`
 - **英文上下文:** and x4-1 = 0, respectively. It was thus natural to
@@ -221,9 +223,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{n} -1 =
-$$
+```
 
 - **原始转写:** `xn-1 =`
 - **英文上下文:** equation xn-1 = 0 and ask for what values n the
@@ -231,9 +235,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + ax^{2} + bx + c =
-$$
+```
 
 - **原始转写:** `x3+ ax2+ bx + c =`
 - **英文上下文:** cubic of the form x3+ ax2+ bx + c = 0 could always
@@ -241,9 +247,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + px + q =
-$$
+```
 
 - **原始转写:** `x3+ px + q =`
 - **英文上下文:** x3+ px + q = 0 and that the roots of this could be
@@ -311,9 +319,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.125 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) =
-$$
+```
 
 - **原始转写:** `f (x) =`
 - **英文上下文:** tion f (x) = 0 of degree n was reducible over its domain
@@ -331,9 +341,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.125 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + 1 = (x +
-$$
+```
 
 - **原始转写:** `x2+ 1 = (x +`
 - **英文上下文:** √ -1)(x - -1). Thus, if we take all
@@ -341,9 +353,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.125 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -1)(x -
-$$
+```
 
 - **原始转写:** `-1)(x -`
 - **英文上下文:** √ x2+ 1 = (x + -1). Thus, if we take all
@@ -378,7 +392,7 @@ $$
 
 **中文导读：** 这是“The Search for the Roots of Algebraic Equations”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> When there is such a formula, one says that the equation is solvable by radicals .
+> When there is such a formula, one says that the equation is solvable by radicals.
 
 ### T4. 公式性陈述 · PDF p.124-125 · `medium`
 

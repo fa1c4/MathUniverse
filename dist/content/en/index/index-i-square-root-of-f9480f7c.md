@@ -27,7 +27,7 @@ value: 1.25
 color: '#38bdf8'
 keywords:
 - -的i (平方根
-- i (square root of -
+- i (square root of …
 - '1'
 source_synopsis_en: 'Printed index entry from The Princeton Companion to Mathematics; source pages: 1.'
 outline: []

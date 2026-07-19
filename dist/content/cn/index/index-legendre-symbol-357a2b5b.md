@@ -81,7 +81,7 @@ relations:
 
 ### PDF p.362 / book p.339
 
-> If q is prime, then another χ(pm) log p. important example is the Legendre symbol ( q· ): one sets p prime,pm⩽xm⩾1 ( nq ) to be 0 if n is a multiple of q, 1 if n is a quadratic We approach these sums much as we did before, obtainresidue mod q, and -1 if n is a quadratic nonresidue ing an explicit formula, analogous to (7), (10), now inmod q.
+> If q is prime, then another χ(pm) log p. important example is the Legendre symbol (q·): one sets p prime,pm⩽xm⩾1 (nq) to be 0 if n is a multiple of q, 1 if n is a quadratic We approach these sums much as we did before, obtainresidue mod q, and -1 if n is a quadratic nonresidue ing an explicit formula, analogous to (7), (10), now inmod q.
 
 ### PDF p.742 / book p.719
 

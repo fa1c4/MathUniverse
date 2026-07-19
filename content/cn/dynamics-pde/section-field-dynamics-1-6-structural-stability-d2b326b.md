@@ -169,7 +169,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Well, if we apply F , then we change x to 4 x( 1 - x) , which means that y = - 4 x + 2 changes F(x) to - 4 F(x) + 2 = - 16 x( 1 - x) + 2.
+> Well, if we apply F, then we change x to 4 x(1 - x), which means that y = - 4 x + 2 changes F(x) to - 4 F(x) + 2 = - 16 x(1 - x) + 2.
 
 ### D4. 动力系统
 
@@ -207,7 +207,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.520 · `high`
 
@@ -231,9 +231,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(x) =
-$$
+```
 
 - **原始转写:** `F(x) =`
 - **英文上下文:** tem given by the real quadratic polynomial F(x) =
@@ -251,9 +253,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y = -4x +
-$$
+```
 
 - **原始转写:** `y = -4x +`
 - **英文上下文:** y = -4x + 2. How could we describe the system in
@@ -265,15 +269,17 @@ $$
 to -4F(x)- +16 2x( = -1 -16x)x( +1 2 - ===x) y ( y 16 +- = -_{2}x4 2. But-x^{2} +2-4.x 216+)_{2}x2 changes +-2 2 F(x)
 $$
 
-- **原始转写:** `to -4F(x)- +16 2x( = -1 -16x)x( +1 2 - ===x) y ( y 16 +- = -2x4 2. But-x2 +2-4.x 216+)2x2 changes +-2 2 F(x)`
+- **原始转写:** `to -4F(x)- +16 2x(= -1 -16x)x(+1 2 - ===x) y (y 16 +- = -2x4 2. But-x2 +2-4.x 216+)2x2 changes +-2 2 F(x)`
 - **英文上下文:** terms of y? Well, if we apply F, then we change x to of each system in the family, but also the structure of a arbitrarily close to a0 for which the corresponding system has a different qualitative behavior.
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Q(y) = y^{2} -
-$$
+```
 
 - **原始转写:** `Q(y) = y2-`
 - **英文上下文:** to y, namely Q(y) = y2-2. Since the change of vari-
@@ -281,9 +287,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.520 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -4x +
-$$
+```
 
 - **原始转写:** `-4x +`
 - **英文上下文:** ables from x to -4x + 2 is continuous and invertible,
@@ -301,9 +309,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y_{k} = -4x_{k}+
-$$
+```
 
 - **原始转写:** `yk = -4xk+`
 - **英文上下文:** under Q. That is, for every k we have yk = -4xk+2. The

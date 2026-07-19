@@ -143,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Gaps between Primes Revisited：complete mathematical theory card
+# Gaps between Primes Revisited: complete mathematical theory card
 
 > 中文: **Gaps between Primes Revisited**
 
@@ -164,7 +164,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.367-368; confidence `medium`
 
-This has recently been extended to support the prediction that, as we vary x from X to 2 X , the number of primes in the interval [x, x + y] is normally distributed with x + y mean ( 1 / log t) d t and variance ( 1 - δ)y/ log x , x where δ is some constant strictly between 0 and 1 and we take y to be x δ .
+This has recently been extended to support the prediction that, as we vary x from X to 2 X, the number of primes in the interval [x, x + y] is normally distributed with x + y mean (1 / log t) d t and variance (1 - δ)y/ log x, x where δ is some constant strictly between 0 and 1 and we take y to be x δ.
 
 ### D2. repel
 
@@ -176,13 +176,15 @@ This means that there are far fewer pairs of zeros of ζ(s) that are close toget
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.367 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [x, x+\lambda
-$$
+```
 
 - **Source transcription:** `[x, x+λ`
 - **Context:** tion of intervals [x, x+λ log x] which contain exactly k
@@ -230,9 +232,11 @@ $$
 
 ### F6. inequality · PDF p.367 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y >\sqrt{}x
-$$
+```
 
 - **Source transcription:** `y >√x`
 - **Context:** When y >√x the Riemann zeta function supplies
@@ -240,9 +244,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.367 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [x, x + y)
-$$
+```
 
 - **Source transcription:** `[x, x + y)`
 - **Context:** [x, x + y) via the explicit formula (7). Indeed, when we
@@ -275,14 +281,16 @@ $$
 $$
 
 - **Source transcription:** `< γ1 < γ2 < · · ·`
-- **Context:** 2± iγn with 0 < γ1 < γ2 < · · · . This sum is domi-
+- **Context:** 2± iγn with 0 < γ1 < γ2 < · · ·. This sum is domi-
 - **Transcription note:** expression appears truncated
 
 ### F11. mathematical-expression · PDF p.367 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\gamma _{j} -\gamma _{k}|
-$$
+```
 
 - **Source transcription:** `|γj -γk|`
 - **Context:** for which |γj -γk| is small (in which case there is lit-
@@ -310,9 +318,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + r \times (-1) +
-$$
+```
 
 - **Source transcription:** `+ r × (-1) +`
 - **Context:** divide m. We have now counted 1 + r × (-1) +
@@ -330,9 +340,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\zeta (^{1}
-$$
+```
 
 - **Source transcription:** `|ζ(1`
 - **Context:** big does ζ(s) get on the \int of (m, n). Expanding this sum with the binomial the- 2+ it)| gets larger than
@@ -340,9 +352,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \chi _{m} (n) = 1 if (n, m) =
-$$
+```
 
 - **Source transcription:** `χm(n) = 1 if (n, m) =`
 - **Context:** orem we may reexpress this identity as follows. Let close to T, and that it gets no larger than log T. However, it is unclear, even if we do not insist on a rigorous proof, whether the true maximal order is nearer the
@@ -367,7 +381,7 @@ When y > √ x the Riemann zeta function supplies information on the distributio
 
 ### T2. Formula / identity · PDF p.367-368 · `medium`
 
-Indeed, when we compute the “variance” 2 X (15) ∑ log p - y d x X X p prime , x < p ⩽ x + y using the explicit formula we obtain a sum of terms 2 X x i (γ j - γ k ) d x .
+Indeed, when we compute the “variance” 2 X (15) ∑ log p - y d x X X p prime, x < p ⩽ x + y using the explicit formula we obtain a sum of terms 2 X x i (γ j - γ k) d x.
 
 
 ## Mathematical concept inventory

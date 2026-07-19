@@ -145,7 +145,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Euclidean Geometry：complete mathematical theory card
+# Euclidean Geometry: complete mathematical theory card
 
 > 中文: **欧氏几何**
 
@@ -165,7 +165,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.62 · `high`
 
@@ -201,7 +201,7 @@ For example, the theorem that the three angles of a triangle add up to 180 ◦ b
 - **Graph node:** `concept-determinants`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 62
-> always the same as d(x, y) . It is a rotation if its determinant [III.15] is 1. The only other possibility for the determinant of a distance-preserving map is - 1. Maps
+> always the same as d(x, y). It is a rotation if its determinant [III.15] is 1. The only other possibility for the determinant of a distance-preserving map is - 1. Maps
 
 ### R2. Metric Spaces (III.56)
 

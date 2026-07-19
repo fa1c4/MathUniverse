@@ -18,8 +18,7 @@ summary_en: Within “Set Theory,” this section develops the topic's definitio
   every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- weakly com-
-- pact
+- weakly compact
 - measurable
 - cardinals
 - inaccessible
@@ -46,8 +45,7 @@ keywords:
 - IV.22 §6
 - 集合论
 - Set Theory
-- weakly com-
-- pact
+- weakly compact
 - measurable
 - cardinals
 - inaccessible
@@ -114,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Large Cardinals：complete mathematical theory card
+# Large Cardinals: complete mathematical theory card
 
 > 中文: **Large Cardinals**
 
@@ -135,14 +133,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** inaccessible
 - **Evidence:** PDF p.650-651; confidence `high`
 
-A cardinal κ with those properties is called inaccessible .
+A cardinal κ with those properties is called inaccessible.
 
 ### D2. cardinals
 
 - **Chinese term:** 基数
 - **Evidence:** PDF p.650-651; confidence `medium`
 
-The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact .
+The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact.
 
 
 ## Formulae and mathematical expressions
@@ -161,7 +159,7 @@ So, why do we not add to ZFC the axiom that says that there is a cardinal κ suc
 
 ### T3. Axiom · PDF p.650-651 · `high`
 
-This axiom, with the further requirement that κ be regular , that is, not the limit of fewer than κ smaller cardinals, was proposed in 1930 by sierpi´nski [VI.77] and tarski [VI.87], and it is the first of the largecardinal axioms .
+This axiom, with the further requirement that κ be regular, that is, not the limit of fewer than κ smaller cardinals, was proposed in 1930 by sierpi´nski [VI.77] and tarski [VI.87], and it is the first of the largecardinal axioms.
 
 ### T4. Theorem · PDF p.650-651 · `high`
 
@@ -173,7 +171,7 @@ The natural generalization of the theorem to ω 1 turns out to be false.
 
 ### T6. Theorem · PDF p.650-651 · `high`
 
-The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact .
+The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact.
 
 ### T7. Theorem · PDF p.650-651 · `high`
 

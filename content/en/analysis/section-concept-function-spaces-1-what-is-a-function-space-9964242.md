@@ -154,7 +154,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# What Is a Function Space?：complete mathematical theory card
+# What Is a Function Space?: complete mathematical theory card
 
 > 中文: **What Is a Function Space?**
 
@@ -174,7 +174,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.233 · `high`
 
@@ -198,9 +198,11 @@ $$
 
 ### F3. definition · PDF p.233 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |x -y|
-$$
+```
 
 - **Source transcription:** `|x -y|`
 - **Context:** of magnitude to define a distance |x -y| between two
@@ -232,7 +234,7 @@ It is common, though not universal, for the norm to be defined by a simple formu
 - **Graph node:** `concept-banach-spaces`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 233
-> qualitatively and quantitatively. Formally, a function space is a normed space [III.62] X , the elements of which are functions (with some fixed
+> qualitatively and quantitatively. Formally, a function space is a normed space [III.62] X, the elements of which are functions (with some fixed
 > are not just normed spaces but also banach spaces [III.62]. The norm ∥ f ∥ X of a function f in X is the function space’s way of measuring how large f is. It is com-
 
 ### R2. High-Dimensional Geometry and Its Probabilistic Analogues (IV.26)

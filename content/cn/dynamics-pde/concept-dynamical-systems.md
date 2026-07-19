@@ -171,7 +171,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> In particular, some of the most interesting dynamical systems, both discrete ones and continuous ones, exhibit an extreme sensitivity to initial conditions, which is known as chaos .
+> In particular, some of the most interesting dynamical systems, both discrete ones and continuous ones, exhibit an extreme sensitivity to initial conditions, which is known as chaos.
 
 ### D3. Definition 3
 

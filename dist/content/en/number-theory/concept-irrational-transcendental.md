@@ -18,8 +18,7 @@ intuition: ''
 objects:
 - Ben Green
 - transcendental
-- alge-
-- braic
+- algebraic
 - configuration
 - two-dimensional Ising model with zero potential
 - phase transition
@@ -51,8 +50,7 @@ keywords:
 - Number Theory
 - Ben Green
 - transcendental
-- alge-
-- braic
+- algebraic
 - configuration
 - two-dimensional Ising model with zero potential
 - phase transition
@@ -158,7 +156,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Irrational and Transcendental Numbers：complete mathematical theory card
+# Irrational and Transcendental Numbers: complete mathematical theory card
 
 > 中文: **无理数与超越数**
 
@@ -179,7 +177,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.245-246; confidence `medium`
 
-Suppose √ 2 = a/b ; since common factors can be canceled, that we may assume that a and b have no common factor; we have a 2 = 2 b 2 , which means that a must be even; write a = 2 c ; but then 4 c 2 = 2 b 2 , which implies that 2 c 2 = b 2 , and hence b must be even too; this, however, is contrary to our assumption that a and b were coprime.
+Suppose √ 2 = a/b; since common factors can be canceled, that we may assume that a and b have no common factor; we have a 2 = 2 b 2, which means that a must be even; write a = 2 c; but then 4 c 2 = 2 b 2, which implies that 2 c 2 = b 2, and hence b must be even too; this, however, is contrary to our assumption that a and b were coprime.
 
 ### D2. braic
 
@@ -198,13 +196,15 @@ For instance, it is by no means the case that all transcendental numbers are ver
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.245 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 +
-$$
+```
 
 - **Source transcription:** `2(1 +`
 - **Context:** √ sense, the most irrational number is τ =1 5), the golden ratio, because the best rational approximations
@@ -262,9 +262,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.245 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -2 =
-$$
+```
 
 - **Source transcription:** `x2-2 =`
 - **Context:** scendental, since it solves x2-2 = 0, and neither is
@@ -273,10 +275,10 @@ $$
 ### F8. inequality · PDF p.245 · `high`
 
 $$
-\kappa == 0^{n \ge}.1100010000000000000000010^{1}10^{- n !} . . .
+\kappa == 0^{n \ge}.1100010000000000000000010^{1}10^{- n !}...
 $$
 
-- **Source transcription:** `κ == 0n⩾.1100010000000000000000010110-n! . . .`
+- **Source transcription:** `κ == 0n⩾.1100010000000000000000010110-n!...`
 - **Context:** tal, of which \sum is a well-known example. This is not algebraic, because it can be approximated by rationals more accurately
 - **Transcription note:** clean mathematical typography
 
@@ -293,10 +295,10 @@ $$
 ### F10. mathematical-expression · PDF p.245 · `medium`
 
 $$
-\approx 0.577215 . . . .
+\approx 0.577215....
 $$
 
-- **Source transcription:** `≈0.577215 . . . .`
+- **Source transcription:** `≈0.577215....`
 - **Context:** 1 +1 n-log n γ = lim n→∞
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -307,7 +309,7 @@ n-\log n
 $$
 
 - **Source transcription:** `n-log n`
-- **Context:** 2+ · · · + 1 1 +1 ≈0.577215 . . . . γ = lim
+- **Context:** 2+ · · · + 1 1 +1 ≈0.577215.... γ = lim
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F12. limit · PDF p.245 · `high`
@@ -317,7 +319,7 @@ $$
 $$
 
 - **Source transcription:** `γ = limn→∞`
-- **Context:** n-log n ≈0.577215 . . . . It is known that ζ(3) = 1+2-3+3-3+· · · is irrational. Almost certainly, ζ(5), ζ(7), ζ(9), . . . are all irrational
+- **Context:** n-log n ≈0.577215.... It is known that ζ(3) = 1+2-3+3-3+· · · is irrational. Almost certainly, ζ(5), ζ(7), ζ(9),... are all irrational
 - **Transcription note:** clean mathematical typography
 
 ### F13. equation-or-identity · PDF p.245 · `low`
@@ -333,11 +335,11 @@ $$
 ### F14. mathematical-expression · PDF p.245 · `medium`
 
 $$
-\zeta (5), \zeta (7), \zeta (9), . . .
+\zeta (5), \zeta (7), \zeta (9),...
 $$
 
-- **Source transcription:** `ζ(5), ζ(7), ζ(9), . . .`
-- **Context:** Almost certainly, ζ(5), ζ(7), ζ(9), . . . are all irrational
+- **Source transcription:** `ζ(5), ζ(7), ζ(9),...`
+- **Context:** Almost certainly, ζ(5), ζ(7), ζ(9),... are all irrational
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F15. equation-or-identity · PDF p.245 · `high`
@@ -382,9 +384,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.245 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 q + 1+
-$$
+```
 
 - **Source transcription:** `q + 1+`
 - **Context:** q! j!= (q + 1)(q + 2)+ · · · j⩾q+1
@@ -402,9 +406,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.245 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 j!=
-$$
+```
 
 - **Source transcription:** `j!=`
 - **Context:** \sum q! q + 1+ (q + 1)(q + 2)+ · · ·
@@ -443,11 +449,11 @@ $$
 ### F25. mathematical-expression · PDF p.246 · `medium`
 
 $$
-\zeta (2), \zeta (4), . . .
+\zeta (2), \zeta (4),...
 $$
 
-- **Source transcription:** `ζ(2), ζ(4), . . .`
-- **Context:** numbers ζ(2), ζ(4), . . . are all transcendental.
+- **Source transcription:** `ζ(2), ζ(4),...`
+- **Context:** numbers ζ(2), ζ(4),... are all transcendental.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F26. mathematical-expression · PDF p.246 · `medium`
@@ -465,7 +471,7 @@ $$
 
 ### T1. Theory statement · PDF p.245-246 · `medium`
 
-Suppose √ 2 = a/b ; since common factors can be canceled, that we may assume that a and b have no common factor; we have a 2 = 2 b 2 , which means that a must be even; write a = 2 c ; but then 4 c 2 = 2 b 2 , which implies that 2 c 2 = b 2 , and hence b must be even too; this, however, is contrary to our assumption that a and b were coprime.
+Suppose √ 2 = a/b; since common factors can be canceled, that we may assume that a and b have no common factor; we have a 2 = 2 b 2, which means that a must be even; write a = 2 c; but then 4 c 2 = 2 b 2, which implies that 2 c 2 = b 2, and hence b must be even too; this, however, is contrary to our assumption that a and b were coprime.
 
 ### T2. Theory statement · PDF p.245-246 · `medium`
 
@@ -477,15 +483,15 @@ Mathematical Concepts The principle used here, that a nonzero integer must have 
 
 ### T4. Theorem · PDF p.245-246 · `high`
 
-An early one is the Gel’fond-Schneider theorem, which says that α β is transcendental if α ≠ 0 , 1 is algebraic, and if β is √ √ 2 is tranalgebraic but not rational.
+An early one is the Gel’fond-Schneider theorem, which says that α β is transcendental if α ≠ 0, 1 is algebraic, and if β is √ √ 2 is tranalgebraic but not rational.
 
 ### T5. Theorem · PDF p.245-246 · `high`
 
-There is also the six-exponentials theorem , which states that if x 1 , x 2 are two linearly independent complex numbers, and if y 1 , y 2 , y 3 are three linearly independent complex numbers, then at least one of the six numbers e x 1 y 1 , e x 1 y 2 , e x 1 y 3 , e x 2 y 1 , e x 2 y 2 , e x 2 y 3 is transcendental.
+There is also the six-exponentials theorem, which states that if x 1, x 2 are two linearly independent complex numbers, and if y 1, y 2, y 3 are three linearly independent complex numbers, then at least one of the six numbers e x 1 y 1, e x 1 y 2, e x 1 y 3, e x 2 y 1, e x 2 y 2, e x 2 y 3 is transcendental.
 
 ### T6. Conjecture · PDF p.245-246 · `high`
 
-Related to this is the (as yet unsolved) four-exponentials conjecture : if x 1 and x 2 are two linearly independent complex numbers, and if y 1 and y 2 are linearly independent, then at least one of the four exponentials e x 1 y 1 , e x 1 y 2 , e x 2 y 1 , e x 2 y 2 is transcendental.
+Related to this is the (as yet unsolved) four-exponentials conjecture : if x 1 and x 2 are two linearly independent complex numbers, and if y 1 and y 2 are linearly independent, then at least one of the four exponentials e x 1 y 1, e x 1 y 2, e x 2 y 1, e x 2 y 2 is transcendental.
 
 
 ## Mathematical concept inventory

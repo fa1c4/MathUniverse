@@ -83,7 +83,7 @@ relations:
 
 ## 关联知识卡
 
-- **Noncompact Groups, Groups in Characteristic p , and Lie Algebras** (IV.9 §4) → `section-field-representation-theory-4-noncompact-groups-groups-in-characteristic-p-and-9d85cef` · PDF p.451
+- **Noncompact Groups, Groups in Characteristic p, and Lie Algebras** (IV.9 §4) → `section-field-representation-theory-4-noncompact-groups-groups-in-characteristic-p-and-9d85cef` · PDF p.451
 - **Interlude: The Philosophical Lessons of “The Character Table Is Square”** (IV.9 §5) → `section-field-representation-theory-5-interlude-the-philosophical-lessons-of-the-chara-c35d4e8` · PDF p.452
 
 ## 说明

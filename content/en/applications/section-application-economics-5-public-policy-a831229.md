@@ -109,7 +109,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Public Policy：complete mathematical theory card
+# Public Policy: complete mathematical theory card
 
 > 中文: **Public Policy**
 
@@ -130,14 +130,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** K T
 - **Evidence:** PDF p.924-925; confidence `medium`
 
-Whether or not a particular choice of vectors G and I is actually feasible for the government will depend on T , so we define K T to be the set of feasible pairs of vectors ( G , I ) , given the choice of T .
+Whether or not a particular choice of vectors G and I is actually feasible for the government will depend on T, so we define K T to be the set of feasible pairs of vectors (G, I), given the choice of T.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.924-925; confidence `medium`
 
-This means that the social equilibrium cannot be guaranteed to depend continuously on G , I , and T , as was shown by Mirrlees in 1984.
+This means that the social equilibrium cannot be guaranteed to depend continuously on G, I, and T, as was shown by Mirrlees in 1984.
 
 ### D3. Definition 3
 
@@ -149,7 +149,7 @@ This in turn means that standard techniques are not suitable for the government�
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.925 · `high`
 
@@ -164,11 +164,11 @@ $$
 ### F2. mathematical-expression · PDF p.925 · `high`
 
 $$
-V(W_{1}, . . . , W_{H} )
+V(W_{1},..., W_{H} )
 $$
 
-- **Source transcription:** `V(W1, . . . , WH)`
-- **Context:** well-being, we write it as V(W1, . . . , WH). It is natural to
+- **Source transcription:** `V(W1,..., WH)`
+- **Context:** well-being, we write it as V(W1,..., WH). It is natural to
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.925 · `high`
@@ -184,11 +184,11 @@ $$
 ### F4. mathematical-expression · PDF p.925 · `high`
 
 $$
-(T_{1}, . . . , T_{H} )
+(T_{1},..., T_{H} )
 $$
 
-- **Source transcription:** `(T1, . . . , TH)`
-- **Context:** for the sequence (T1, . . . , TH). Whether or not a partic-
+- **Source transcription:** `(T1,..., TH)`
+- **Context:** for the sequence (T1,..., TH). Whether or not a partic-
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.925 · `medium`
@@ -223,29 +223,35 @@ $$
 
 ### F8. equation-or-identity · PDF p.925 · `low`
 
-$$
-X^{\ast} = (X\frac{\ast}{1}, . . . , X^{\ast}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `X∗= (X1∗, . . . , X∗`
+```text
+X^{\ast} = (X\frac{\ast}{1}, . . . , X^{\ast}
+```
+
+- **Source transcription:** `X∗= (X1∗,..., X∗`
 - **Context:** Households go second, reacting to decisions made by the government. Imagine that a social equilibrium H) is reached and that the equilibrium is unique. (We assume that if there are multiple equilib-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F9. mathematical-expression · PDF p.925 · `low`
 
-$$
-), . . . , W(_{1}X\frac{\ast}{H})).
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `1), . . . , W(XH∗)).`
+```text
+), . . . , W(_{1}X\frac{\ast}{H})).
+```
+
+- **Source transcription:** `1),..., W(XH∗)).`
 - **Context:** from KT in such a way as to maximize the resulting social well-being V(W(X∗ The public policy problem we have just designed, involving as it does a double optimization, is techni-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F10. mathematical-expression · PDF p.925 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 V(W(X^{\ast}
-$$
+```
 
 - **Source transcription:** `V(W(X∗`
 - **Context:** social well-being V(W(X∗

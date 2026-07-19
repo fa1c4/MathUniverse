@@ -187,7 +187,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such integers are called discrete invariants .
+> Such integers are called discrete invariants.
 
 ### D2. 亏格
 
@@ -220,12 +220,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This means that y takes two different values for each x , the positive and negative square roots of x(x - 1 )(x - 2 ) , but if one moves x about, one can let y vary in a continuous way.) The sphere minus two slits is topologically like a cylinder, hence the complex cubic is glued together from two cylinders.
+> (This means that y takes two different values for each x, the positive and negative square roots of x(x - 1)(x - 2), but if one moves x about, one can let y vary in a continuous way.) The sphere minus two slits is topologically like a cylinder, hence the complex cubic is glued together from two cylinders.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.393 · `high`
 
@@ -259,9 +259,11 @@ $$
 
 ### F4. inequality · PDF p.393 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le x \le +\infty
-$$
+```
 
 - **原始转写:** `⩽x ⩽+∞`
 - **英文上下文:** 0 ⩽x ⩽1 and the half line 2 ⩽x ⩽+∞from the Rie-
@@ -310,7 +312,7 @@ $$
 ### F9. mathematical-expression · PDF p.393 · `medium`
 
 $$
-f(x), where f
+f(x), \text{where} f
 $$
 
 - **原始转写:** `f(x), where f`
@@ -339,9 +341,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x, y) \mapsto (-x, \pm
-$$
+```
 
 - **原始转写:** `(x, y) ↦(-x, ±`
 - **英文上下文:** tic curve y2 not form a separate family. One can move continuously from any hyperelliptic curve to a general curve of the (An unusual feature of elliptic curves is that they all
@@ -364,7 +368,7 @@ $$
 
 **中文导读：** 这是“Classification of Curves”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The polynomial map t ↦ (t, t 2 ) , with its inverse (x, y) ↦ x , shows that this parabola is isomorphic to a line, so again has genus 0.
+> The polynomial map t ↦ (t, t 2), with its inverse (x, y) ↦ x, shows that this parabola is isomorphic to a line, so again has genus 0.
 
 
 ## 数学概念清单

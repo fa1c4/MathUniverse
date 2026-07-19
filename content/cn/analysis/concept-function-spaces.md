@@ -335,7 +335,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Function Spaces C 0 [ - 1 , 1 ] 2.1 This space consists of all continuous functions [I.3 §5.2] from [ - 1 , 1 ] to R , and is sometimes denoted C[ - 1 , 1 ] .
+> Function Spaces C 0 [- 1, 1] 2.1 This space consists of all continuous functions [I.3 §5.2] from [- 1, 1] to R, and is sometimes denoted C[- 1, 1].
 
 ### D2. supremum norm
 
@@ -346,7 +346,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Formally, it is defined to be sup {| f(x) | : x ∈ [ - 1 , 1 ] } , but for continuous functions on [ - 1 , 1 ] the two definitions are equivalent.) The supremum norm is the norm associated with uniform convergence: a sequence f 1 , f 2 , . . . converges uniformly to f if and only if ∥ f n - f ∥ ∞ tends to 0 as n tends to ∞ .
+> (Formally, it is defined to be sup {| f(x) | : x ∈ [- 1, 1]}, but for continuous functions on [- 1, 1] the two definitions are equivalent.) The supremum norm is the norm associated with uniform convergence: a sequence f 1, f 2,... converges uniformly to f if and only if ∥ f n - f ∥ ∞ tends to 0 as n tends to ∞.
 
 ### D3. norm
 
@@ -357,7 +357,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Instead, the right norm here is the C 1 - norm ∥ f ∥ C 1 [ - 1 , 1 ] , which is defined to be ∥ f ∥ ∞ + ∥ f ′ ∥ ∞ .
+> Instead, the right norm here is the C 1 - norm ∥ f ∥ C 1 [- 1, 1], which is defined to be ∥ f ∥ ∞ + ∥ f ′ ∥ ∞.
 
 ### D4. much
 
@@ -390,12 +390,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The space L ∞ [ - 1 , 1 ] consists of those measurable functions f for which ∥ f ∥ ∞ is finite.
+> The space L ∞ [- 1, 1] consists of those measurable functions f for which ∥ f ∥ ∞ is finite.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.233 · `high`
 
@@ -419,9 +419,11 @@ $$
 
 ### F3. definition · PDF p.233 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |x -y|
-$$
+```
 
 - **原始转写:** `|x -y|`
 - **英文上下文:** of magnitude to define a distance |x -y| between two
@@ -459,9 +461,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.234 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|
-$$
+```
 
 - **原始转写:** `|f(x)|`
 - **英文上下文:** of x for which |f(x)| is very large, then ∥f∥∞is very
@@ -499,9 +503,11 @@ $$
 
 ### F11. definition · PDF p.234 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le p < \infty
-$$
+```
 
 - **原始转写:** `⩽p < ∞`
 - **英文上下文:** This is defined for 1 ⩽p < ∞and for any measurable f.
@@ -600,7 +606,7 @@ $$
 ### F21. definition · PDF p.234 · `high`
 
 $$
-∥f∥_{C 1 [ - 1 , 1 ]}
+∥f∥_{C 1 [ - 1, 1 ]}
 $$
 
 - **原始转写:** `∥f∥C1[-1,1]`
@@ -610,7 +616,7 @@ $$
 ### F22. definition · PDF p.234 · `high`
 
 $$
-∥f ∥_{\infty} + ∥f^{′}∥_{\infty} .
+∥f ∥_{\infty} + ∥f^{\\text{prime}}∥_{\infty}.
 $$
 
 - **原始转写:** `∥f ∥∞+ ∥f′∥∞.`
@@ -620,7 +626,7 @@ $$
 ### F23. inequality · PDF p.234 · `high`
 
 $$
-∥f∥_{W k,p [ - 1 , 1 ]} , deﬁned for 1 \le p \le \infty and k \ge
+∥f∥_{W k,p [ - 1, 1 ]}, defined \text{for} 1 \le p \le \infty \text{and} k \ge
 $$
 
 - **原始转写:** `∥f∥W k,p[-1,1], defined for 1 ⩽p ⩽∞and k ⩾`
@@ -629,12 +635,14 @@ $$
 
 ### F24. equation-or-identity · PDF p.234 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥f∥_{W k,p [ - 1 , 1 ]} =
-$$
+```
 
 - **原始转写:** `∥f∥W k,p[-1,1] =`
-- **英文上下文:** djf . dxj p
+- **英文上下文:** djf. dxj p
 - **转写说明:** expression appears truncated
 
 ### F25. equation-or-identity · PDF p.234 · `high`
@@ -670,7 +678,7 @@ $$
 ### F28. mathematical-expression · PDF p.234 · `high`
 
 $$
-C^{0 ,\alpha} [-1, 1]
+C^{0,\alpha} [-1, 1]
 $$
 
 - **原始转写:** `C0,α[-1, 1]`
@@ -679,9 +687,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.234 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = |x|
-$$
+```
 
 - **原始转写:** `f(x) = |x|`
 - **英文上下文:** the function f(x) = |x| is not differentiable at zero,
@@ -690,7 +700,7 @@ $$
 ### F30. mathematical-expression · PDF p.234 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **原始转写:** `f′(x)`
@@ -710,7 +720,7 @@ $$
 ### F32. mathematical-expression · PDF p.234 · `high`
 
 $$
-f^{′}(0)
+f^{\\text{prime}}(0)
 $$
 
 - **原始转写:** `f′(0)`
@@ -720,7 +730,7 @@ $$
 ### F33. mathematical-expression · PDF p.234 · `high`
 
 $$
-W^{1 , \infty} [-1, 1]
+W^{1, \infty} [-1, 1]
 $$
 
 - **原始转写:** `W1,∞[-1, 1]`
@@ -740,7 +750,7 @@ $$
 ### F35. inequality · PDF p.235 · `high`
 
 $$
-∥f∥_{\infty} \le ∥f∥_{W 1 , 1 [ - 1 , 1 ]} ,
+∥f∥_{\infty} \le ∥f∥_{W 1, 1 [ - 1, 1 ]},
 $$
 
 - **原始转写:** `∥f∥∞⩽∥f∥W 1,1[-1,1],`
@@ -749,9 +759,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.235 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f^{′}(x)|
-$$
+```
 
 - **原始转写:** `|f′(x)|`
 - **英文上下文:** which tells us that if the integrals of |f(x)| and |f′(x)|
@@ -759,9 +771,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.235 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|
-$$
+```
 
 - **原始转写:** `|f(x)|`
 - **英文上下文:** which tells us that if the integrals of |f(x)| and |f′(x)|
@@ -769,9 +783,11 @@ $$
 
 ### F38. definition · PDF p.235 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥f∥_{1}).
-$$
+```
 
 - **原始转写:** `∥f∥1).`
 - **英文上下文:** are both finite, then f must be bounded (which is a far stronger integrability condition than the finiteness Another very useful concept is that of duality [III.19]. Given a function space X, one can define the
@@ -779,9 +795,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.235 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega : X \to \mathbb{R} (or \omega : X \to \mathbb{C}
-$$
+```
 
 - **原始转写:** `ω : X →R (or ω : X →C`
 - **英文上下文:** cisely all maps ω : X →R (or ω : X →C, if the function
@@ -813,7 +831,7 @@ $$
 \omega (f ) = f(x)g(x) dx
 $$
 
-- **原始转写:** `ω(f ) =f(x)g(x) dx`
+- **原始转写:** `ω(f) =f(x)g(x) dx`
 - **英文上下文:** that every linear functional ω on the space Lp[-1, 1] is of the form -1 for some function g in Lq[-1, 1], where q is the dual
 - **转写说明:** clean mathematical typography
 
@@ -840,7 +858,7 @@ $$
 ### F45. mathematical-expression · PDF p.235 · `high`
 
 $$
-N \to \infty .
+N \to \infty.
 $$
 
 - **原始转写:** `N →∞.`
@@ -890,7 +908,7 @@ $$
 ### F50. mathematical-expression · PDF p.235 · `high`
 
 $$
-T^{\ast} : Y^{\ast} \to X^{\ast} ,
+T^{\ast} : Y^{\ast} \to X^{\ast},
 $$
 
 - **原始转写:** `T∗: Y∗→X∗,`
@@ -979,9 +997,11 @@ $$
 
 ### F59. inequality · PDF p.236 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le p, q, r \le \infty
-$$
+```
 
 - **原始转写:** `⩽p, q, r ⩽∞`
 - **英文上下文:** ing statement. Let 1 ⩽p, q, r ⩽∞satisfy the equation
@@ -1000,7 +1020,7 @@ $$
 ### F61. equation-or-identity · PDF p.236 · `high`
 
 $$
-1/p + 1/q = 1/r + 1, let f and g
+1/p + 1/q = 1/r + 1, let f \text{and} g
 $$
 
 - **原始转写:** `1/p + 1/q = 1/r + 1, let f and g`
@@ -1024,7 +1044,7 @@ f \ast g(x)_{1} =_{/r}
 $$
 
 - **原始转写:** `f ∗g(x)1 =/r`
-- **英文上下文:** The gamma function, written Γ , is a function that -∞f(y)g(x -y) dy. Then |f ∗g(x)|rdx values, but that makes sense for any real number, and
+- **英文上下文:** The gamma function, written Γ, is a function that -∞f(y)g(x -y) dy. Then |f ∗g(x)|rdx values, but that makes sense for any real number, and
 - **转写说明:** clean mathematical typography
 
 ### F64. mathematical-expression · PDF p.236 · `high`
@@ -1034,7 +1054,7 @@ f(y)g(x_{-\infty} -y) dy
 $$
 
 - **原始转写:** `-∞f(y)g(x -y) dy`
-- **英文上下文:** ∞ The gamma function, written Γ , is a function that and g: that is, f ∗g(x) = agrees with the factorial function at positive integer
+- **英文上下文:** ∞ The gamma function, written Γ, is a function that and g: that is, f ∗g(x) = agrees with the factorial function at positive integer
 - **转写说明:** clean mathematical typography
 
 ### F65. mathematical-expression · PDF p.236 · `high`
@@ -1094,17 +1114,17 @@ $$
 $$
 
 - **原始转写:** `|g(x)|qdx`
-- **英文上下文:** 1/q |f(x)|pdx sons it is natural to define Γ so that Γ (n) = (n-1)! for .
+- **英文上下文:** 1/q |f(x)|pdx sons it is natural to define Γ so that Γ (n) = (n-1)! for.
 - **转写说明:** clean mathematical typography
 
 ### F71. equation-or-identity · PDF p.236 · `high`
 
 $$
-n = 2, 3, . . .
+n = 2, 3,...
 $$
 
-- **原始转写:** `n = 2, 3, . . .`
-- **英文上下文:** n = 2, 3, . . . . Let us start by writing
+- **原始转写:** `n = 2, 3,...`
+- **英文上下文:** n = 2, 3,.... Let us start by writing
 - **转写说明:** clean mathematical typography
 
 
@@ -1120,25 +1140,25 @@ $$
 
 **中文导读：** 这是“函数空间”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, one basic result about L 2 [ - 1 , 1 ] is the Plancherel theorem , which asserts, among other things, that there are numbers (a n ) ∞ n =-∞ such that f - N ∑ a n e π i nx → 0 as N →∞ . n =- N This shows that any function in L 2 [ - 1 , 1 ] can be approximated to any desired accuracy in L 2 by a trigonometric polynomial : that is, an expression of the N n =- N a n e π i nx .
+> For instance, one basic result about L 2 [- 1, 1] is the Plancherel theorem, which asserts, among other things, that there are numbers (a n) ∞ n =-∞ such that f - N ∑ a n e π i nx → 0 as N →∞. n =- N This shows that any function in L 2 [- 1, 1] can be approximated to any desired accuracy in L 2 by a trigonometric polynomial : that is, an expression of the N n =- N a n e π i nx.
 
 ### T3. 公式性陈述 · PDF p.233-236 · `medium`
 
 **中文导读：** 这是“函数空间”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is given by the formula f(n) ˆ = 1 f(x) e - π i nx d x. - 1 One can regard this result as saying that the functions e π i nx form a very good basis for L 2 [ - 1 , 1 ] .
+> It is given by the formula f(n) ˆ = 1 f(x) e - π i nx d x. - 1 One can regard this result as saying that the functions e π i nx form a very good basis for L 2 [- 1, 1].
 
 ### T4. 定理 · PDF p.233-236 · `high`
 
 **中文导读：** 这是“函数空间”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Mathematical Concepts true if one replaces the interval [ - 1 , 1 ] by a set of infinite measure, such as the real line R .) These inclusions cannot be reversed; however, one does have the Sobolev embedding theorem , which allows one to “trade” regularity for integrability.
+> Mathematical Concepts true if one replaces the interval [- 1, 1] by a set of infinite measure, such as the real line R.) These inclusions cannot be reversed; however, one does have the Sobolev embedding theorem, which allows one to “trade” regularity for integrability.
 
 ### T5. 公式性陈述 · PDF p.233-236 · `medium`
 
 **中文导读：** 这是“函数空间”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Similarly, one can often analyze a continuous linear operator T : X → Y from one function space to another by first considering the adjoint operator T ∗ : Y ∗ → X ∗ , defined for all linear functionals ω : Y → R by letting T ∗ ω be the functional on X defined by the formula T ∗ ω(x) = ω(Tx) .
+> Similarly, one can often analyze a continuous linear operator T : X → Y from one function space to another by first considering the adjoint operator T ∗ : Y ∗ → X ∗, defined for all linear functionals ω : Y → R by letting T ∗ ω be the functional on X defined by the formula T ∗ ω(x) = ω(Tx).
 
 
 ## 数学概念清单

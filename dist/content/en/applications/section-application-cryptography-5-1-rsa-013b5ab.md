@@ -176,7 +176,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# RSA：complete mathematical theory card
+# RSA: complete mathematical theory card
 
 > 中文: **RSA**
 
@@ -204,12 +204,12 @@ The values N and e are called the public parameters because it does not matter i
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.914; confidence `high`
 
-Next, he computes H(x) , which is defined to be x e mod N , that is, the remainder when x e is divided by N .
+Next, he computes H(x), which is defined to be x e mod N, that is, the remainder when x e is divided by N.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.914 · `high`
 
@@ -244,7 +244,7 @@ $$
 ### F4. mathematical-expression · PDF p.914 · `medium`
 
 $$
-de \equiv 1 mod (P -1)(Q -1).
+de \equiv 1 \operatorname{mod} (P -1)(Q -1).
 $$
 
 - **Source transcription:** `de ≡1mod (P -1)(Q -1).`
@@ -256,7 +256,7 @@ $$
 
 ### T1. Theorem · PDF p.914 · `high`
 
-Indeed, the significance of the number (P - 1 )(Q - 1 ) is that it equals φ(N) , the number of integers less than N and coprime to N . euler’s theorem [III.58] states that x φ(N) ≡ 1 mod N whenever x is coprime to N .
+Indeed, the significance of the number (P - 1)(Q - 1) is that it equals φ(N), the number of integers less than N and coprime to N. euler’s theorem [III.58] states that x φ(N) ≡ 1 mod N whenever x is coprime to N.
 
 ### T2. Theorem · PDF p.914 · `high`
 
@@ -279,7 +279,7 @@ This assumption was needed when we applied Euler’s theorem, and if it does not
 - **Graph node:** `concept-euclidean-algorithm`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 914
-> To do this efficiently, Alice can use euclid’s algorithm [III.22]. Notice, however, that this would not be possible if she did not know the values of P and Q . In
+> To do this efficiently, Alice can use euclid’s algorithm [III.22]. Notice, however, that this would not be possible if she did not know the values of P and Q. In
 
 ### R2. Modular Arithmetic (III.58)
 
@@ -287,7 +287,7 @@ This assumption was needed when we applied Euler’s theorem, and if it does not
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 914
-> is that it equals φ(N) , the number of integers less than N and coprime to N . euler’s theorem [III.58] states that x φ(N) ≡ 1 mod N whenever x is coprime
+> is that it equals φ(N), the number of integers less than N and coprime to N. euler’s theorem [III.58] states that x φ(N) ≡ 1 mod N whenever x is coprime
 
 ### R3. Distinguishing Prime Numbers from Composite Numbers (IV.3 §2)
 

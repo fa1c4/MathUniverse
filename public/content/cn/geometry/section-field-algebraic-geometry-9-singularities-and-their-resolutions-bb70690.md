@@ -161,7 +161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such points are called smooth .
+> Such points are called smooth.
 
 ### D2. singular
 
@@ -172,28 +172,30 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Points that are not smooth are called singular .
+> Points that are not smooth are called singular.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.391 · `high`
 
 $$
-f(x_{1}, . . . , x_{n})
+f(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `f(x1, . . . , xn)`
-- **英文上下文:** is, functions f(x1, . . . , xn) that can be written as “poly-
+- **原始转写:** `f(x1,..., xn)`
+- **英文上下文:** is, functions f(x1,..., xn) that can be written as “poly-
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(0) =
-$$
+```
 
 - **原始转写:** `f(0) =`
 - **英文上下文:** we shall assume that f(0) = 0. Two functions f, g
@@ -212,11 +214,11 @@ $$
 ### F4. equation-or-identity · PDF p.391 · `high`
 
 $$
-f(\phi _{1}(x), . . . , \phi _{n}(x)) = g(x).
+f(\phi _{1}(x),..., \phi _{n}(x)) = g(x).
 $$
 
-- **原始转写:** `f(φ1(x), . . . , φn(x)) = g(x).`
-- **英文上下文:** are considered to be equivalent if there is a coordinate change xi ↦φi(x), where each φi is given by a power In the one-variable case, any f can be written as f = xm(am + am+1x + · · · ),
+- **原始转写:** `f(φ1(x),..., φn(x)) = g(x).`
+- **英文上下文:** are considered to be equivalent if there is a coordinate change xi ↦φi(x), where each φi is given by a power In the one-variable case, any f can be written as f = xm(am + am+1x + · · ·),
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.391 · `high`
@@ -225,18 +227,20 @@ $$
 f = x^{m} (a_{m} + a_{m + 1} x + \cdot \cdot \cdot ),
 $$
 
-- **原始转写:** `f = xm(am + am+1x + · · · ),`
-- **英文上下文:** series, such that f(φ1(x), . . . , φn(x)) = g(x). In the one-variable case, any f can be written as where am ≠0. The (inverse of the) substitution x ↦xm√am + am+1x + · · ·
+- **原始转写:** `f = xm(am + am+1x + · · ·),`
+- **英文上下文:** series, such that f(φ1(x),..., φn(x)) = g(x). In the one-variable case, any f can be written as where am ≠0. The (inverse of the) substitution x ↦xm√am + am+1x + · · ·
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \mapsto x^{m}\sqrt{}a_{m} + a_{m + 1} x + \cdot \cdot \cdot
-$$
+```
 
 - **原始转写:** `x ↦xm√am + am+1x + · · ·`
-- **英文上下文:** f = xm(am + am+1x + · · · ), where am ≠0. The (inverse of the) substitution then shows that f is equivalent to xm. The functions xmare inequivalent for different values of m, so in this
+- **英文上下文:** f = xm(am + am+1x + · · ·), where am ≠0. The (inverse of the) substitution then shows that f is equivalent to xm. The functions xmare inequivalent for different values of m, so in this
 - **转写说明:** expression appears truncated
 
 ### F7. equation-or-identity · PDF p.391 · `high`
@@ -271,9 +275,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ax+by +cx^{2}+gxy +ey^{2}+\cdot \cdot \cdot =
-$$
+```
 
 - **原始转写:** `ax+by +cx2+gxy +ey2+· · · =`
 - **英文上下文:** dominate. If we have only linear terms ax + by = 0, we get a line through the origin, and an algebraic curve ax + by = 0, at least for very small values of x and y. The study of a curve near another point with coordin-
@@ -281,9 +287,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ax + by =
-$$
+```
 
 - **原始转写:** `ax + by =`
 - **英文上下文:** ax + by = 0, at least for very small values of x and y.
@@ -321,9 +329,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(f) =
-$$
+```
 
 - **原始转写:** `L(f) =`
 - **英文上下文:** the hyperplane L(f) = 0. This is the so-called implicit
@@ -341,19 +351,23 @@ $$
 
 ### F17. equation-or-identity · PDF p.391 · `high`
 
-$$
-= (yy + + x1 + - xx^{2}+ x^{3} + \cdot \cdot \cdot )^{2} -z^{3}.
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= (yy + + x1 + - xx2+ x3+ · · · )2-z3.`
+```text
+= (yy + + x1 + - xx^{2}+ x^{3} + \cdot \cdot \cdot )^{2} -z^{3}.
+```
+
+- **原始转写:** `= (yy + + x1 + - xx2+ x3+ · · ·)2-z3.`
 - **英文上下文:** -z3 g(x, y, z) = It has singular points not just at 0, but everywhere along the curve y + (x/(1 -x)) = z = 0. On the other
 - **转写说明:** clean mathematical typography
 
 ### F18. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(x, y, z) =
-$$
+```
 
 - **原始转写:** `g(x, y, z) =`
 - **英文上下文:** x -z3 y + 1 -x
@@ -361,9 +375,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y + (x/(1 -x)) = z =
-$$
+```
 
 - **原始转写:** `y + (x/(1 -x)) = z =`
 - **英文上下文:** along the curve y + (x/(1 -x)) = z = 0. On the other
@@ -376,7 +392,7 @@ f + ϵg
 $$
 
 - **原始转写:** `f + ϵg`
-- **英文上下文:** functions of the form f + ϵg as perturbations of f .
+- **英文上下文:** functions of the form f + ϵg as perturbations of f.
 - **转写说明:** clean mathematical typography
 
 ### F21. mathematical-expression · PDF p.392 · `high`
@@ -551,9 +567,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.392 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{2} + v^{2} =
-$$
+```
 
 - **原始转写:** `u2+ v2=`
 - **英文上下文:** the circle u2+ v2= 1 in the (w = 0)-plane.
@@ -571,12 +589,14 @@ $$
 
 ### F40. equation-or-identity · PDF p.392 · `low`
 
-$$
-f(x_{1}, . . . , x_{n}) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `f(x1, . . . , xn) =`
-- **英文上下文:** a degree-d polynomial f(x1, . . . , xn) = 0. The set of
+```text
+f(x_{1}, . . . , x_{n}) =
+```
+
+- **原始转写:** `f(x1,..., xn) =`
+- **英文上下文:** a degree-d polynomial f(x1,..., xn) = 0. The set of
 - **转写说明:** expression appears truncated
 
 
@@ -586,13 +606,13 @@ $$
 
 **中文导读：** 这是“Singularities and Their Resolutions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is the so-called implicit function theorem .
+> This is the so-called implicit function theorem.
 
 ### T2. 理论陈述 · PDF p.390-392 · `medium`
 
 **中文导读：** 这是“Singularities and Their Resolutions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The (inverse of the) substitution x ↦ x m √ a m + a m + 1 x + · · · then shows that f is equivalent to x m .
+> The (inverse of the) substitution x ↦ x m √ a m + a m + 1 x + · · · then shows that f is equivalent to x m.
 
 
 ## 数学概念清单

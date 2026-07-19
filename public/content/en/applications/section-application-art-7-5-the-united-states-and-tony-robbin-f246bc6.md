@@ -112,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The United States and Tony Robbin：complete mathematical theory card
+# The United States and Tony Robbin: complete mathematical theory card
 
 > 中文: **The United States and Tony Robbin**
 

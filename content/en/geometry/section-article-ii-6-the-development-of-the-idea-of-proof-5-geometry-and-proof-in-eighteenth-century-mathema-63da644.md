@@ -119,7 +119,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Geometry and Proof in Eighteenth-Century Mathematics：complete mathematical theory card
+# Geometry and Proof in Eighteenth-Century Mathematics: complete mathematical theory card
 
 > 中文: **Geometry and Proof in Eighteenth-Century Mathematics**
 

@@ -22,13 +22,11 @@ objects:
 - all
 - definable
 - real
-- gener-
-- alized continuum hypothesis
+- generalized continuum hypothesis
 - inner model theory
 - constructible
 - closure
-- transitive clo-
-- sure
+- transitive closure
 - inner models
 - forcing
 key_ideas: []
@@ -58,13 +56,11 @@ keywords:
 - all
 - definable
 - real
-- gener-
-- alized continuum hypothesis
+- generalized continuum hypothesis
 - inner model theory
 - constructible
 - closure
-- transitive clo-
-- sure
+- transitive closure
 - inner models
 - forcing
 source_synopsis_en: ''
@@ -149,7 +145,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Constructible Universe：complete mathematical theory card
+# The Constructible Universe: complete mathematical theory card
 
 > 中文: **The Constructible Universe**
 
@@ -170,31 +166,31 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** constructible 宇宙
 - **Evidence:** PDF p.646-647; confidence `medium`
 
-Gödel’s model is known as the constructible universe and is represented by the letter L .
+Gödel’s model is known as the constructible universe and is represented by the letter L.
 
 ### D2. all
 
 - **Chinese term:** 所有
 - **Evidence:** PDF p.646-647; confidence `medium`
 
-That is, L α + 1 consists of all sets of the form { a : a ∈ L α and ϕ(a) holds in L α } , where ϕ(x) is a formula of the language of set theory that may mention elements of L α .
+That is, L α + 1 consists of all sets of the form {a : a ∈ L α and ϕ(a) holds in L α}, where ϕ(x) is a formula of the language of set theory that may mention elements of L α.
 
 ### D3. closure
 
 - **Chinese term:** closure
 - **Evidence:** PDF p.646-647; confidence `medium`
 
-This model, called L(A) , is built in the same way as L , but instead of beginning with the empty set one begins with the transitive closure of A , which consists of A , the elements of A , the elements of the elements of A , and so on.
+This model, called L(A), is built in the same way as L, but instead of beginning with the empty set one begins with the transitive closure of A, which consists of A, the elements of A, the elements of the elements of A, and so on.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.647 · `high`
 
 $$
-\aleph _{\alpha + 1} .
+\aleph _{\alpha + 1}.
 $$
 
 - **Source transcription:** `ℵα+1.`
@@ -223,9 +219,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.647 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {a : a \in
-$$
+```
 
 - **Source transcription:** `{a : a ∈`
 - **Context:** That is, Lα+1 consists of all sets of the form {a : a ∈
@@ -256,11 +254,11 @@ $$
 
 ### T1. Formula / identity · PDF p.646-647 · `medium`
 
-That is, L α + 1 consists of all sets of the form { a : a ∈ L α and ϕ(a) holds in L α } , where ϕ(x) is a formula of the language of set theory that may mention elements of L α .
+That is, L α + 1 consists of all sets of the form {a : a ∈ L α and ϕ(a) holds in L α}, where ϕ(x) is a formula of the language of set theory that may mention elements of L α.
 
 ### T2. Formula / identity · PDF p.646-647 · `medium`
 
-The verification of AC is based on the fact that every element of L is defined at some stage α , and so it is uniquely determined by a formula and some ordinals.
+The verification of AC is based on the fact that every element of L is defined at some stage α, and so it is uniquely determined by a formula and some ordinals.
 
 ### T3. Theory statement · PDF p.646-647 · `medium`
 
@@ -268,15 +266,15 @@ This shows that if ZF (i.e., ZFC minus AC) is consistent, then so is ZFC.
 
 ### T4. Theorem · PDF p.646-647 · `high`
 
-Then, with the help of the Löwenheim-Skolem theorem, one can show that there is a countable subset X of L β that contains r and satisfies the same axioms as L β .
+Then, with the help of the Löwenheim-Skolem theorem, one can show that there is a countable subset X of L β that contains r and satisfies the same axioms as L β.
 
 ### T5. Formula / identity · PDF p.646-647 · `medium`
 
-And then one shows that X must be isomorphic to L α for some countable ordinal α , via an isomorphism that is the identity on r ; this finishes the proof that r appears at a countable stage.
+And then one shows that X must be isomorphic to L α for some countable ordinal α, via an isomorphism that is the identity on r; this finishes the proof that r appears at a countable stage.
 
 ### T6. Conjecture · PDF p.646-647 · `high`
 
-He showed that in L a well-known conjecture called Suslin’s hypothesis was false (see section 10 below) and isolated two important combinatorial principles, known as ♦ (diamond) and □ (square), that hold in L .
+He showed that in L a well-known conjecture called Suslin’s hypothesis was false (see section 10 below) and isolated two important combinatorial principles, known as ♦ (diamond) and □ (square), that hold in L.
 
 
 ## Mathematical concept inventory

@@ -23,8 +23,7 @@ objects:
 - ought not
 - general concepts
 - conceptual approach
-- indepen-
-- dent
+- independent
 - nonconstructive
 - basis theorem
 - Burali-Forti paradox
@@ -76,8 +75,7 @@ keywords:
 - ought not
 - general concepts
 - conceptual approach
-- indepen-
-- dent
+- independent
 - nonconstructive
 - basis theorem
 - Burali-Forti paradox
@@ -156,8 +154,7 @@ keywords:
 - 'Gnomes in the Fog: The Reception of'
 - Brouwer’s Intuitionism in the 1920s
 - 'Intuitionism: An Introduction'
-- Grundlagen der Math-
-- ematik
+- Grundlagen der Math ematik
 - 'From Hilbert to Brouwer: The Debate'
 - on the Foundations of Mathematics in the 1920s
 - History
@@ -174,13 +171,11 @@ keywords:
 - On Brouwer
 - Mystic, Geometer, and Intuitionist
 - The Life of L. E. J. Brouwer
-- The Dawning Rev-
-- olution
+- The Dawning Revolution
 - Hope and Disillusion
 - 'From Frege to Gödel: A Source'
 - Book in Mathematical Logic
-- Principia Math-
-- ematica
+- Principia Mathematica
 - Notices
 - of the American Mathematical Society
 - axiom of choice
@@ -629,7 +624,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Crisis in the Foundations of Mathematics：complete mathematical theory card
+# The Crisis in the Foundations of Mathematics: complete mathematical theory card
 
 > 中文: **The Crisis in the Foundations of Mathematics**
 
@@ -671,21 +666,21 @@ It is worth mentioning that, in preferring infinite series as the key means for 
 - **Chinese term:** comprehension 原理
 - **Evidence:** PDF p.165-180; confidence `high`
 
-This is called the comprehension principle , and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
+This is called the comprehension principle, and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
 
 ### D5. successor
 
 - **Chinese term:** successor
 - **Evidence:** PDF p.165-180; confidence `high`
 
-(The function σ is called the successor function .) His idea was to characterize N as minimal, but in his procedure the set N is first introduced by appeal to a totality of sets that should already include N itself.
+(The function σ is called the successor function.) His idea was to characterize N as minimal, but in his procedure the set N is first introduced by appeal to a totality of sets that should already include N itself.
 
 ### D6. lexicographic order
 
 - **Chinese term:** lexicographic order
 - **Evidence:** PDF p.165-180; confidence `medium`
 
-(This is known as the lexicographic order .) Richard’s idea was to apply to this list a diagonal process, of the kind used by Cantor to prove that R is not countable [III.11].
+(This is known as the lexicographic order.) Richard’s idea was to apply to this list a diagonal process, of the kind used by Cantor to prove that R is not countable [III.11].
 
 ### D7. means
 
@@ -741,7 +736,7 @@ The main goal was to establish, by means of syntactic consistency proofs, the lo
 - **Chinese term:** metamathematics
 - **Evidence:** PDF p.165-180; confidence `medium`
 
-Axiomatics, logic, and formalization made it possible to study mathematical theories from a purely mathematical standpoint (hence the name metamathematics ), and Hilbert hoped to establish the consistency of the theories by employing very weak means.
+Axiomatics, logic, and formalization made it possible to study mathematical theories from a purely mathematical standpoint (hence the name metamathematics), and Hilbert hoped to establish the consistency of the theories by employing very weak means.
 
 ### D15. sequence
 
@@ -767,7 +762,7 @@ The metatheory of a formal system studies properties such as consistency, comple
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.167 · `high`
 
@@ -852,18 +847,20 @@ $$
 ### F9. equation-or-identity · PDF p.173 · `high`
 
 $$
-K =_{n = 0} (2(n- +1) 1^{n})_{2} .
+K =_{n = 0} (2(n- +1) 1^{n})_{2}.
 $$
 
-- **Source transcription:** `K =n=0(2(n- +1) 1n)2 .`
+- **Source transcription:** `K =n=0(2(n- +1) 1n)2.`
 - **Context:** ∞ \sum It is not known whether K is transcendental, so if p is the statement “Catalan’s constant is transcendental,”
 - **Transcription note:** clean mathematical typography
 
 ### F10. recurrence · PDF p.173 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{n + 1} = (x^{2}
-$$
+```
 
 - **Source transcription:** `xn+1 = (x2`
 - **Context:** such as the recurrence relation xn+1 = (x2
@@ -871,9 +868,11 @@ $$
 
 ### F11. recurrence · PDF p.173 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +_{n} 2)/2x_{n}
-$$
+```
 
 - **Source transcription:** `n+ 2)/2xn`
 - **Context:** be produced. One way to produce them is to give a rule, such as the recurrence relation xn+1 = (x2 (and the initial condition x1 = 2). But another is to make less rigidly determined choices that obey certain
@@ -891,9 +890,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.174 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** when x < 0 and f(x) = 1 when x ⩾0? For Brouwer,
@@ -954,11 +955,11 @@ To put it another way: Kronecker was drawing attention to the problem that, very
 
 ### T11. Theorem · PDF p.165-180 · `high`
 
-Later on, in around 1890, Hilbert’s work on invariant theory led to a debate about his purely existential proof of another basic result, the basis theorem , which states (in modern terminology) that every ideal in a polynomial ring is finitely generated.
+Later on, in around 1890, Hilbert’s work on invariant theory led to a debate about his purely existential proof of another basic result, the basis theorem, which states (in modern terminology) that every ideal in a polynomial ring is finitely generated.
 
 ### T12. Axiom · PDF p.165-180 · `high`
 
-Those two problems, and the axiom of choice [III.1] employed by Hilbert’s young colleague Zermelo to show that R (the continuum ) can be well-ordered, are quintessential examples of the traits (i)-(iv) that were listed above.
+Those two problems, and the axiom of choice [III.1] employed by Hilbert’s young colleague Zermelo to show that R (the continuum) can be well-ordered, are quintessential examples of the traits (i)-(iv) that were listed above.
 
 ### T13. Theory statement · PDF p.165-180 · `medium`
 
@@ -966,7 +967,7 @@ From Riemann to Hilbert, many authors accepted the principle that, given any wel
 
 ### T14. Theory statement · PDF p.165-180 · `medium`
 
-This is called the comprehension principle , and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
+This is called the comprehension principle, and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
 
 ### T15. Theory statement · PDF p.165-180 · `high`
 
@@ -978,7 +979,7 @@ The Zermelo-Russell paradox shows that the comprehension principle is contradict
 
 ### T17. Theory statement · PDF p.165-180 · `medium`
 
-The comprehension principle yields the existence of the set R = { x : x ∉ x } , but this leads quickly to a contradiction: if R ∈ R , then R ∉ R (by the definition of R ), and similarly, if R ∉ R , then R ∈ R .
+The comprehension principle yields the existence of the set R = {x : x ∉ x}, but this leads quickly to a contradiction: if R ∈ R, then R ∉ R (by the definition of R), and similarly, if R ∉ R, then R ∈ R.
 
 ### T18. Axiom · PDF p.165-180 · `high`
 
@@ -1002,7 +1003,7 @@ As a particular example, he cited cauchy ’s [VI.29] proof of the fundamental t
 
 ### T23. Theory statement · PDF p.165-180 · `medium`
 
-Poincaré’s idea of abolishing impredicative definitions became important for Russell, who incorporated it as the “vicious circle principle” in his influential theory of types .
+Poincaré’s idea of abolishing impredicative definitions became important for Russell, who incorporated it as the “vicious circle principle” in his influential theory of types.
 
 ### T24. Axiom · PDF p.165-180 · `high`
 
@@ -1030,7 +1031,7 @@ Recall from section 2.1 that the association between sets and their defining pro
 
 ### T30. Axiom · PDF p.165-180 · `high`
 
-The axiom of choice (AC) is the principle that, given any infinite family of disjoint nonempty sets, there is a set, known as a choice set , that contains exactly one element from each set in the family.
+The axiom of choice (AC) is the principle that, given any infinite family of disjoint nonempty sets, there is a set, known as a choice set, that contains exactly one element from each set in the family.
 
 ### T31. Theorem · PDF p.165-180 · `high`
 
@@ -1074,7 +1075,7 @@ From 1907, Brouwer rejected the principle of the excluded middle (PEM), which he
 
 ### T41. Theory statement · PDF p.165-180 · `medium`
 
-PEM is the logical principle that the statement p ∨¬ p (that is, either p or not p ) must always be true, whatever the proposition p may be.
+PEM is the logical principle that the statement p ∨¬ p (that is, either p or not p) must always be true, whatever the proposition p may be.
 
 ### T42. Theorem · PDF p.165-180 · `high`
 
@@ -1332,7 +1333,7 @@ Mathematical Concepts III.1 The Axiom of Choice
 - **Graph node:** `concept-countability`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 169
-> to this list a diagonal process, of the kind used by Cantor to prove that R is not countable [III.11]. Let the definable numbers be a 1 , a 2 , a 3 , . . . . Define a new num-
+> to this list a diagonal process, of the kind used by Cantor to prove that R is not countable [III.11]. Let the definable numbers be a 1, a 2, a 3,.... Define a new num-
 
 ### R9. Irrational and Transcendental Numbers (III.41)
 

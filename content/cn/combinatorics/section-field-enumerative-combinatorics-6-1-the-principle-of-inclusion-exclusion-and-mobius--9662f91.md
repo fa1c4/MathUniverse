@@ -135,13 +135,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.583 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-1)^{| S |} |A_{S}|.
-$$
+```
 
 - **原始转写:** `(-1)|S||AS|.`
 - **英文上下文:** Then the number of good people (without sins) is \sum S For example, if the set A is the set of all permutations
@@ -150,10 +152,10 @@ $$
 ### F2. mathematical-expression · PDF p.583 · `medium`
 
 $$
-\pi of {1, . . . , n}
+\pi of {1,..., n}
 $$
 
-- **原始转写:** `π of {1, . . . , n}`
+- **原始转写:** `π of {1,..., n}`
 - **英文上下文:** S For example, if the set A is the set of all permutations then |AS| = (n -|S|)!, and we get that the number of derangements (permutations without fixed points) is
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -210,18 +212,20 @@ $$
 ### F8. mathematical-expression · PDF p.584 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **原始转写:** `{1, 2, . . . , n}`
-- **英文上下文:** set of entries is {1, 2, . . . , n}. For example, there are two
+- **原始转写:** `{1, 2,..., n}`
+- **英文上下文:** set of entries is {1, 2,..., n}. For example, there are two
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F9. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n = 4: f_{4} = 1, f_{31} = 3, f_{22} =
-$$
+```
 
 - **原始转写:** `n = 4: f4 = 1, f31 = 3, f22 =`
 - **英文上下文:** shape λ. For example, for n = 4: f4 = 1, f31 = 3, f22 =
@@ -229,9 +233,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2, f_{211} =
-$$
+```
 
 - **原始转写:** `2, f211 =`
 - **英文上下文:** 2, f211 = 3, and f1111 = 1. The sum of the squares of
@@ -239,9 +245,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f_{1111} =
-$$
+```
 
 - **原始转写:** `f1111 =`
 - **英文上下文:** 2, f211 = 3, and f1111 = 1. The sum of the squares of
@@ -249,9 +257,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +^{2} 3^{2} + 2^{2} + 3^{2} + 1^{2} = 24 =
-$$
+```
 
 - **原始转写:** `2+ 32+ 22+ 32+ 12= 24 =`
 - **英文上下文:** these numbers is 12+ 32+ 22+ 32+ 12= 24 = 4!.

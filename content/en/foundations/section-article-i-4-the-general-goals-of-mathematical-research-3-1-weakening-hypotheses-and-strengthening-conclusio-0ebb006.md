@@ -113,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Weakening Hypotheses and Strengthening Conclusions：complete mathematical theory card
+# Weakening Hypotheses and Strengthening Conclusions: complete mathematical theory card
 
 > 中文: **Weakening Hypotheses and Strengthening Conclusions**
 
@@ -133,7 +133,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.78 · `high`
 
@@ -187,19 +187,23 @@ $$
 
 ### F6. mathematical-expression · PDF p.78 · `medium`
 
-$$
-, 2, . . . , p -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, 2, . . . , p -`
-- **Context:** that the numbers 1, 2, . . . , p -1 form a group [I.3 §2.1]
+```text
+, 2, . . . , p -
+```
+
+- **Source transcription:** `, 2,..., p -`
+- **Context:** that the numbers 1, 2,..., p -1 form a group [I.3 §2.1]
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F7. inequality · PDF p.78 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le a \le p-
-$$
+```
 
 - **Source transcription:** `⩽a ⩽p-`
 - **Context:** next step is to note that if 1 ⩽a ⩽p-1 then the powers
@@ -212,7 +216,7 @@ $$
 $$
 
 - **Source transcription:** `×999×998×`
-- **Context:** from the sequence a1, a2, . . . , a1000 is 1000×999×998×
+- **Context:** from the sequence a1, a2,..., a1000 is 1000×999×998×
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F9. mathematical-expression · PDF p.78 · `medium`

@@ -108,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Percolation：complete mathematical theory card
+# Percolation: complete mathematical theory card
 
 > 中文: **Percolation**
 
@@ -129,12 +129,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.685; confidence `medium`
 
-A d -dimensional medium can be modeled with the help of the infinite d -dimensional lattice Z d , which consists of all points x of the form (x 1 , . . . , x d ) , where each x i is an integer.
+A d -dimensional medium can be modeled with the help of the infinite d -dimensional lattice Z d, which consists of all points x of the form (x 1,..., x d), where each x i is an integer.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.685 · `high`
 
@@ -159,11 +159,11 @@ $$
 ### F3. mathematical-expression · PDF p.685 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **Source transcription:** `(x1, . . . , xd)`
-- **Context:** (x1, . . . , xd), where each xi is an integer. This set can
+- **Source transcription:** `(x1,..., xd)`
+- **Context:** (x1,..., xd), where each xi is an integer. This set can
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.685 · `medium`

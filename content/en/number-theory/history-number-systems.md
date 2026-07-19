@@ -17,8 +17,7 @@ summary_en: This historical article traces the development of From Numbers to Nu
 intuition: ''
 objects:
 - Fernando Q. Gouvêa
-- sexagesimal place-
-- value system
+- sexagesimal place value system
 - decimal
 - finite
 - designed
@@ -44,8 +43,7 @@ objects:
 - Math through the
 - 'Ages: A Gentle History for Teachers and Others'
 - Numbers
-- The History of Mathe-
-- 'matics: A Reader'
+- 'The History of Mathematics: A Reader'
 key_ideas: []
 questions:
 - Do integer solutions exist?
@@ -70,8 +68,7 @@ keywords:
 - 数论
 - Number Theory
 - Fernando Q. Gouvêa
-- sexagesimal place-
-- value system
+- sexagesimal place value system
 - decimal
 - finite
 - designed
@@ -97,10 +94,8 @@ keywords:
 - Math through the
 - 'Ages: A Gentle History for Teachers and Others'
 - Numbers
-- The History of Mathe-
-- 'matics: A Reader'
-- Mathemat-
-- ics Teaching
+- 'The History of Mathematics: A Reader'
+- Mathematics Teaching
 - The Mathematics of Plato’s Academy
 - '-adic Numbers: An Introduction'
 - A History of Mathematics
@@ -289,7 +284,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# From Numbers to Number Systems：complete mathematical theory card
+# From Numbers to Number Systems: complete mathematical theory card
 
 > 中文: **From Numbers to Number Systems**
 
@@ -310,14 +305,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.100-106; confidence `medium`
 
-So something like 1 , 20 means one sixty and twenty units, that is, 1 × 60 + 20 = 80.
+So something like 1, 20 means one sixty and twenty units, that is, 1 × 60 + 20 = 80.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.100-106; confidence `medium`
 
-Then, for example, 1;24,36 means 1 + 24 60 + 36 60 2 , which we would more usually write as 141 100 , or 1 .
+Then, for example, 1;24,36 means 1 + 24 60 + 36 60 2, which we would more usually write as 141 100, or 1.
 
 ### D3. value system
 
@@ -338,7 +333,7 @@ In other words, it must be possible to choose a unit length so that each of our 
 - **Chinese term:** alogos
 - **Evidence:** PDF p.100-106; confidence `medium`
 
-From the beginning, “irrational” ( alogos in Greek) could mean both “without a ratio” and “unreasonable.” Inevitably, this austere theoretical system was somewhat disconnected from the everyday needs of people who needed to measure things such as lengths and angles.
+From the beginning, “irrational” (alogos in Greek) could mean both “without a ratio” and “unreasonable.” Inevitably, this austere theoretical system was somewhat disconnected from the everyday needs of people who needed to measure things such as lengths and angles.
 
 ### D6. Definition 6
 
@@ -364,13 +359,15 @@ But these were by no means the only systems around.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.100 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 60+20 =
-$$
+```
 
 - **Source transcription:** `×60+20 =`
 - **Context:** twenty units, that is, 1×60+20 = 80. The same system
@@ -388,9 +385,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.103 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (20- 200)+(
-$$
+```
 
 - **Source transcription:** `(20-200)+(`
 - **Context:** √ 200-10) = 10. In the second part of the book, which deals with geometry and measurement,
@@ -398,9 +397,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.103 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 200-10) =
-$$
+```
 
 - **Source transcription:** `200-10) =`
 - **Context:** 200-10) = 10. In the second part of
@@ -408,9 +409,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.104 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + x -
-$$
+```
 
 - **Source transcription:** `x2+ x -`
 - **Context:** -3 is a root of x2+ x -6 really means that 3 is a root
@@ -418,9 +421,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.104 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -x -
-$$
+```
 
 - **Source transcription:** `x2-x -`
 - **Context:** of the associated polynomial x2-x -6, obtained by
@@ -438,9 +443,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.104 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} = 15x +
-$$
+```
 
 - **Source transcription:** `x3= 15x +`
 - **Context:** solution. But the equation x3= 15x + 4 clearly did

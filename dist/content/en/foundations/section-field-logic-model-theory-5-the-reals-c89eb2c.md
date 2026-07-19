@@ -124,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Reals：complete mathematical theory card
+# The Reals: complete mathematical theory card
 
 > 中文: **The Reals**
 
@@ -159,7 +159,7 @@ An ordered field that satisfies the intermediate-value property is called a real
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.666-668; confidence `medium`
 
-Then K 2 φ if and only if R 2 φ .
+Then K 2 φ if and only if R 2 φ.
 
 ### D4. Definition 4
 
@@ -173,7 +173,7 @@ But the very simple nature of quantifier-free sentences in L or means that K 2 �
 - **Chinese term:** real closed
 - **Evidence:** PDF p.666-668; confidence `medium`
 
-Since φ and ψ are equivalent in all real closed fields, it follows that K 2 φ if and only if R 2 φ .
+Since φ and ψ are equivalent in all real closed fields, it follows that K 2 φ if and only if R 2 φ.
 
 ### D6. real closed
 
@@ -187,14 +187,14 @@ By the completeness theorem, φ is true in every real closed field if and only i
 - **Chinese term:** definable
 - **Evidence:** PDF p.666-668; confidence `high`
 
-A subset X of M is called definable , with respect to some language L that describes M , if there is an L -formula φ with a free variable x such that X = { x ∈ M : φ(x) } .
+A subset X of M is called definable, with respect to some language L that describes M, if there is an L -formula φ with a free variable x such that X = {x ∈ M : φ(x)}.
 
 ### D8. semialgebraic
 
 - **Chinese term:** semialgebraic
 - **Evidence:** PDF p.666-668; confidence `medium`
 
-If K is an ordered field, we say that X ⊆ K n is semialgebraic if it is a finite Boolean combination of sets of the form { x ∈ K n : p(x) = 0 } { x ∈ K n : q(x) > 0 } , and where p, q ∈ K[X 1 , . . . , X n ] .
+If K is an ordered field, we say that X ⊆ K n is semialgebraic if it is a finite Boolean combination of sets of the form {x ∈ K n : p(x) = 0} {x ∈ K n : q(x) > 0}, and where p, q ∈ K[X 1,..., X n].
 
 ### D9. definable
 
@@ -208,7 +208,7 @@ We say that R ∗ is o-minimal if every subset of R definable using L ∗ -formu
 - **Chinese term:** definable
 - **Evidence:** PDF p.666-668; confidence `medium`
 
-To explain this, we inductively define a collection of basic sets called cells as follows. • A subset X of R is a cell if and only if it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R , then the graph of f (which is a subset of R n + 1 ) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X , then { (x, y) : x ∈ X and f(x) > y > g(x) } is a cell, as are { (x, y) : x ∈ X and f(x) > y } and { (x, y) : x ∈ X and y > f(x) } .
+To explain this, we inductively define a collection of basic sets called cells as follows. • A subset X of R is a cell if and only if it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R, then the graph of f (which is a subset of R n + 1) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X, then {(x, y) : x ∈ X and f(x) > y > g(x)} is a cell, as are {(x, y) : x ∈ X and f(x) > y} and {(x, y) : x ∈ X and y > f(x)}.
 
 ### D11. exponential variety
 
@@ -220,7 +220,7 @@ We say that R n is an exponential variety if it is the zero set of a finite syst
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.666 · `high`
 
@@ -245,7 +245,7 @@ $$
 ### F3. inequality · PDF p.666 · `high`
 
 $$
-\forall x\forall y (x > 0 ∧y > 0) \to x \cdot y > 0;
+\forall x\forall y (x > 0 \land y > 0) \to x \cdot y > 0;
 $$
 
 - **Source transcription:** `∀x∀y (x > 0 ∧y > 0) →x · y > 0;`
@@ -255,7 +255,7 @@ $$
 ### F4. inequality · PDF p.666 · `high`
 
 $$
-a < b and p(a) < 0 <
+a < b \text{and} p(a) < 0 <
 $$
 
 - **Source transcription:** `a < b and p(a) < 0 <`
@@ -265,7 +265,7 @@ $$
 ### F5. inequality · PDF p.666 · `high`
 
 $$
-a < c < b and p(c) = 0.
+a < c < b \text{and} p(c) = 0.
 $$
 
 - **Source transcription:** `a < c < b and p(c) = 0.`
@@ -274,9 +274,11 @@ $$
 
 ### F6. inequality · PDF p.666 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \forall d_{0} \cdot \cdot \cdot \forall \sumd_{n}\forall d_{i}aa\forall _{i}b< 0 <
-$$
+```
 
 - **Source transcription:** `∀d0 · · · ∀ \sumdn∀diaa∀ib< 0 <`
 - **Context:** then ¬φ is true in R, so for the same reason ¬φ has a proof. Therefore, to decide whether φ is true, one can dibi→∃c dici= 0
@@ -289,7 +291,7 @@ d_{i}b^{i}\to \exists c d_{i}c^{i} = 0
 $$
 
 - **Source transcription:** `dibi→∃cdici= 0`
-- **Context:** \sum diai< 0 < , real closed fields until one proves either φ or ¬φ.
+- **Context:** \sum diai< 0 <, real closed fields until one proves either φ or ¬φ.
 - **Transcription note:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.666 · `high`
@@ -335,11 +337,11 @@ $$
 ### F12. mathematical-expression · PDF p.667 · `high`
 
 $$
-p, q \in K[X_{1}, . . . , X_{n}]
+p, q \in K[X_{1},..., X_{n}]
 $$
 
-- **Source transcription:** `p, q ∈K[X1, . . . , Xn]`
-- **Context:** where p, q ∈K[X1, . . . , Xn]. By quantifier elimination,
+- **Source transcription:** `p, q ∈K[X1,..., Xn]`
+- **Context:** where p, q ∈K[X1,..., Xn]. By quantifier elimination,
 - **Transcription note:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.667 · `high`
@@ -359,7 +361,7 @@ x \in \mathbb{R}^{n} : \forall ϵ > 0 \exists y \in A
 $$
 
 - **Source transcription:** `x ∈Rn: ∀ϵ > 0 ∃y ∈A`
-- **Context:** n \sum (xi -yi)2< ϵ .
+- **Context:** n \sum (xi -yi)2< ϵ.
 - **Transcription note:** clean mathematical typography
 
 ### F15. inequality · PDF p.667 · `high`
@@ -424,9 +426,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.667 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{R}^{n} : (x, a) \in X}
-$$
+```
 
 - **Source transcription:** `Rn: (x, a) ∈X}`
 - **Context:** Rn: (x, a) ∈X}. Then there are only finitely many
@@ -444,9 +448,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.667 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {(x, y, z) : x = \exp(y)^{2} -z^{3} ∧
-$$
+```
 
 - **Source transcription:** `{(x, y, z) : x = exp(y)2-z3∧`
 - **Context:** true. We say that Rnis an exponential variety if it is the zero set of a finite system of exponential terms. exp(exp(z)) = y -x} is an exponential variety. Theorem. Every Lexp-definable subset of Rnis of the
@@ -454,9 +460,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.667 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (z)) = y -x}
-$$
+```
 
 - **Source transcription:** `(z)) = y -x}`
 - **Context:** exp(exp(z)) = y -x} is an exponential variety.
@@ -475,7 +483,7 @@ $$
 ### F26. mathematical-expression · PDF p.667 · `high`
 
 $$
-V \subseteq \mathbb{R}^{n + m} .
+V \subseteq \mathbb{R}^{n + m}.
 $$
 
 - **Source transcription:** `V ⊆Rn+m.`
@@ -494,9 +502,11 @@ $$
 
 ### F28. inequality · PDF p.667 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \in X and f(x) > y > g(x) x \in X}, then {(x, y) :
-$$
+```
 
 - **Source transcription:** `x ∈X and f(x) > y > g(x) x ∈X}, then {(x, y) :`
 - **Context:** • If X is a cell in Rnand f and g are continuous definable functions from X to R such that Cells are topologically simple definable sets that play the role of open intervals in R. It is not hard to see
@@ -514,9 +524,11 @@ $$
 
 ### F30. inequality · PDF p.667 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X{(x, y) and y > f(x) : x \in X and}. f(x) > y} and {(x, y) : x \in
-$$
+```
 
 - **Source transcription:** `X{(x, y) and y > f(x) : x ∈X and}. f(x) > y} and {(x, y) : x ∈`
 - **Context:** • If X is a cell in Rnand f and g are continuous definable functions from X to R such that Cells are topologically simple definable sets that play the role of open intervals in R. It is not hard to see
@@ -535,10 +547,10 @@ $$
 ### F32. probability · PDF p.668 · `high`
 
 $$
-\mathbb{Q}(\lambda _{1}, . . . , \lambda _{n}, e^{\lambda 1} , . . . , e^{\lambda n} )
+\mathbb{Q}(\lambda _{1},..., \lambda _{n}, e^{\lambda 1},..., e^{\lambda n} )
 $$
 
-- **Source transcription:** `Q(λ1, . . . , λn, eλ1, . . . , eλn)`
+- **Source transcription:** `Q(λ1,..., λn, eλ1,..., eλn)`
 - **Context:** bers that are linearly independent over Q. Then the field sets of vertices. The argument above shows that with probability 1 least n.
 - **Transcription note:** clean mathematical typography
 
@@ -555,7 +567,7 @@ An amazing result of Tarski shows that this is the only obstruction to quantifie
 
 ### T3. Axiom · PDF p.666-668 · `medium`
 
-Some of the properties of R that we can formalize in L or include: (i) the axioms for ordered fields, such as the sentence ∀ x ∀ y (x > 0 ∧ y > 0 ) → x · y > 0; (ii) the intermediate-value property for polynomials, which states that if p(x) is a polynomial and there exist a and b such that a < b and p(a) < 0 < p(b) , then there exists a real number c such that a < c < b and p(c) = 0.
+Some of the properties of R that we can formalize in L or include: (i) the axioms for ordered fields, such as the sentence ∀ x ∀ y (x > 0 ∧ y > 0) → x · y > 0; (ii) the intermediate-value property for polynomials, which states that if p(x) is a polynomial and there exist a and b such that a < b and p(a) < 0 < p(b), then there exists a real number c such that a < c < b and p(c) = 0.
 
 ### T4. Theorem · PDF p.666-668 · `high`
 
@@ -575,11 +587,11 @@ By the completeness theorem, φ is true in every real closed field if and only i
 
 ### T8. Corollary · PDF p.666-668 · `medium`
 
-Indeed, if φ is true in R , then by the corollary above, it is true in every real closed field, so it has a proof.
+Indeed, if φ is true in R, then by the corollary above, it is true in every real closed field, so it has a proof.
 
 ### T9. Formula / identity · PDF p.666-668 · `medium`
 
-A subset X of M is called definable , with respect to some language L that describes M , if there is an L -formula φ with a free variable x such that X = { x ∈ M : φ(x) } .
+A subset X of M is called definable, with respect to some language L that describes M, if there is an L -formula φ with a free variable x such that X = {x ∈ M : φ(x)}.
 
 ### T10. Theorem · PDF p.666-668 · `high`
 

@@ -92,7 +92,7 @@ relations:
 
 ### PDF p.242 / book p.219
 
-> If in the context of planar domains, is captured by Marc v = (v1, . . . , vn) and w = (w1, . . . , wn) are two such Kac’s well-known question, “Can one hear the shape of sequences, then their scalar product, denoted ⟨v, w⟩, a drum?” For manifolds it begins with the Weyl formula is the sum v1w1 + v2w2 + · · · + vnwn.
+> If in the context of planar domains, is captured by Marc v = (v1,..., vn) and w = (w1,..., wn) are two such Kac’s well-known question, “Can one hear the shape of sequences, then their scalar product, denoted ⟨v, w⟩, a drum?” For manifolds it begins with the Weyl formula is the sum v1w1 + v2w2 + · · · + vnwn.
 
 ### PDF p.860 / book p.837
 

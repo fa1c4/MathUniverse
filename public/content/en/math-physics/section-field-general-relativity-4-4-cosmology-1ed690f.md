@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - cosmology
 - Copernican principle
-- cos-
-- mological constant
+- cosmological constant
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -47,8 +46,7 @@ keywords:
 - General Relativity and the Einstein Equations
 - cosmology
 - Copernican principle
-- cos-
-- mological constant
+- cosmological constant
 source_synopsis_en: ''
 outline: []
 parent: section-field-general-relativity-4-the-dynamics-of-general-relativity-cc45fb0
@@ -113,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Cosmology：complete mathematical theory card
+# Cosmology: complete mathematical theory card
 
 > 中文: **Cosmology**
 
@@ -134,19 +132,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 宇宙学
 - **Evidence:** PDF p.515; confidence `medium`
 
-The study of this latter problem is known as cosmology .
+The study of this latter problem is known as cosmology.
 
 ### D2. mological constant
 
 - **Chinese term:** mological constant
 - **Evidence:** PDF p.515; confidence `medium`
 
-The constant Λ is known as the cosmological constant .
+The constant Λ is known as the cosmological constant.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.515 · `medium`
 
@@ -163,7 +161,7 @@ $$
 
 ### T1. Theory statement · PDF p.515 · `medium`
 
-This is sometimes known as the Copernican principle .
+This is sometimes known as the Copernican principle.
 
 
 ## Mathematical concept inventory

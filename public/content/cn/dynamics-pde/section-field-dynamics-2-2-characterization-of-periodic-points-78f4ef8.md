@@ -141,18 +141,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The answer depends crucially on a number ρ , called the multiplier of the fixed point, which is defined to be F ′ (z 0 ) .
+> The answer depends crucially on a number ρ, called the multiplier of the fixed point, which is defined to be F ′ (z 0).
 
 ### D2. attracting
 
 - **英文术语:** attracting
 - **证据位置:** PDF p.522; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“attracting”： | ρ | < 1, then nearby points will get closer to z 0 , in which case z 0 is called an attracting fixed point。
+**中文结构化表述：** 当满足以下条件时，称该对象为“attracting”： | ρ | < 1, then nearby points will get closer to z 0, in which case z 0 is called an attracting fixed point。
 
 **原文严谨表述：**
 
-> If | ρ | < 1, then nearby points will get closer to z 0 , in which case z 0 is called an attracting fixed point.
+> If | ρ | < 1, then nearby points will get closer to z 0, in which case z 0 is called an attracting fixed point.
 
 ### D3. super-attracting
 
@@ -163,7 +163,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If ρ = 0, then this happens very quickly and z 0 is called super-attracting .
+> If ρ = 0, then this happens very quickly and z 0 is called super-attracting.
 
 ### D4. repelling
 
@@ -174,7 +174,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If | ρ | > 1, then nearby points get farther away and z 0 is called repelling .
+> If | ρ | > 1, then nearby points get farther away and z 0 is called repelling.
 
 ### D5. indifferent
 
@@ -196,17 +196,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For this reason we define its multiplier by ρ = (F k ) ′ (z 0 ) .
+> For this reason we define its multiplier by ρ = (F k) ′ (z 0).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.522 · `high`
 
 $$
-(F^{k})^{′}(z_{0}) =^{k - 1}
+(F^{k})^{\\text{prime}}(z_{0}) =^{k - 1}
 $$
 
 - **原始转写:** `(Fk)′(z0) =k-1`
@@ -216,7 +216,7 @@ $$
 ### F2. equation-or-identity · PDF p.522 · `high`
 
 $$
-F_{j = 0}^{′}(z_{j})
+F_{j = 0}^{\\text{prime}}(z_{j})
 $$
 
 - **原始转写:** `j=0F′(zj)`
@@ -236,7 +236,7 @@ $$
 ### F4. definition · PDF p.522 · `high`
 
 $$
-F^{′}(z_{0})
+F^{\\text{prime}}(z_{0})
 $$
 
 - **原始转写:** `F′(z0)`
@@ -246,7 +246,7 @@ $$
 ### F5. equation-or-identity · PDF p.522 · `high`
 
 $$
-F(z_{0}) + F^{′}(z_{0})(z -z_{0}) = z_{0} + \rho (z -z_{0})
+F(z_{0}) + F^{\\text{prime}}(z_{0})(z -z_{0}) = z_{0} + \rho (z -z_{0})
 $$
 
 - **原始转写:** `F(z0) + F′(z0)(z -z0) = z0 + ρ(z -z0)`
@@ -295,9 +295,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.522 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\rho | =
-$$
+```
 
 - **原始转写:** `|ρ| =`
 - **英文上下文:** repelling. Finally, if |ρ| = 1, then one says that z0 is
@@ -320,7 +322,7 @@ $$
 
 **中文导读：** 这是“Characterization of Periodic Points”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This formula also implies that a super-attracting periodic orbit must contain a critical point (that is, a point where the derivative of F is zero): if (F k ) ′ (z 0 ) = 0, then at least one F ′ (z j ) must be 0.
+> This formula also implies that a super-attracting periodic orbit must contain a critical point (that is, a point where the derivative of F is zero): if (F k) ′ (z 0) = 0, then at least one F ′ (z j) must be 0.
 
 
 ## 数学概念清单

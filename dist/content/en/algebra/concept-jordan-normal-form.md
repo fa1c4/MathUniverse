@@ -16,8 +16,7 @@ summary_en: Jordan Normal Form is presented as a central concept associated with
   role, motivating questions, representative structure, and links to neighboring topics.
 intuition: ''
 objects:
-- characteristic polyno-
-- mial
+- characteristic polynomial
 - any
 - nilpotent
 - can
@@ -54,8 +53,7 @@ keywords:
 - III.43
 - 代数
 - Algebra
-- characteristic polyno-
-- mial
+- characteristic polynomial
 - any
 - nilpotent
 - can
@@ -183,7 +181,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Jordan Normal Form：complete mathematical theory card
+# Jordan Normal Form: complete mathematical theory card
 
 > 中文: **若尔当标准形**
 
@@ -211,28 +209,28 @@ Saying that such a basis exists is the same as saying that there is a basis cons
 - **Chinese term:** nilpotent
 - **Evidence:** PDF p.246-248; confidence `medium`
 
-The same argument shows that any matrix A such that A k = 0 for some k (such matrices are called nilpotent ) must fail to be diagonalizable, unless A is itself the zero matrix.
+The same argument shows that any matrix A such that A k = 0 for some k (such matrices are called nilpotent) must fail to be diagonalizable, unless A is itself the zero matrix.
 
 ### D3. generalized eigenvector
 
 - **Chinese term:** generalized eigenvector
 - **Evidence:** PDF p.246-248; confidence `medium`
 
-Mathematical Concepts which consists of all generalized eigenvectors with eigenvalue λ .
+Mathematical Concepts which consists of all generalized eigenvectors with eigenvalue λ.
 
 ### D4. Jordan normal form
 
 - **Chinese term:** 若尔当标准形
 - **Evidence:** PDF p.246-248; confidence `high`
 
-The way of breaking up the space is called Jordan normal form , which we shall now describe in more detail.
+The way of breaking up the space is called Jordan normal form, which we shall now describe in more detail.
 
 ### D5. block
 
 - **Chinese term:** block
 - **Evidence:** PDF p.246-248; confidence `medium`
 
-Of course, we have to consider eigenvalues other than zero: accordingly, we define a block to be any matrix of the form ⎛ ⎞ λ · · · ⎜⎜⎜⎜⎜⎜⎜⎝ ⎟⎟⎟⎟⎟⎟⎟⎠ λ · · · λ · · · . ... ... ... ... ... ... λ · · · Note that this matrix A , with λI subtracted, is precisely the matrix above, so that (A - λI) n is indeed zero.
+Of course, we have to consider eigenvalues other than zero: accordingly, we define a block to be any matrix of the form ⎛ ⎞ λ · · · ⎜⎜⎜⎜⎜⎜⎜⎝ ⎟⎟⎟⎟⎟⎟⎟⎠ λ · · · λ · · ·................... λ · · · Note that this matrix A, with λI subtracted, is precisely the matrix above, so that (A - λI) n is indeed zero.
 
 ### D6. block
 
@@ -244,7 +242,7 @@ Note that a block of size 1 simply consists of an eigenvector.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. matrix · PDF p.247 · `high`
 
@@ -278,9 +276,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.247 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (A -\lambda I)x =
-$$
+```
 
 - **Source transcription:** `(A -λI)x =`
 - **Context:** vector x such that (A -λI)x = 0, or equivalently that
@@ -313,7 +313,7 @@ $$
 $$
 
 - **Source transcription:** `· · ·· · ·· · ·`
-- **Context:** ⎛ ⎞ . ...
+- **Context:** ⎛ ⎞....
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F8. mathematical-expression · PDF p.247 · `medium`
@@ -353,7 +353,7 @@ $$
 $$
 
 - **Source transcription:** `· · ·`
-- **Context:** ... Although this matrix is not diagonalizable, its behavior is at least very easy to understand.
+- **Context:**... Although this matrix is not diagonalizable, its behavior is at least very easy to understand.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F12. matrix · PDF p.247 · `high`
@@ -368,9 +368,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.247 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T^{2}(1, 0) =
-$$
+```
 
 - **Source transcription:** `T2(1, 0) =`
 - **Context:** “nearly” an eigenvector, since we do have T2(1, 0) =
@@ -383,14 +385,16 @@ $$
 $$
 
 - **Source transcription:** `· · ·· · ·`
-- **Context:** ⎛ B1 . ...
+- **Context:** ⎛ B1....
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F15. equation-or-identity · PDF p.248 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(A) =
-$$
+```
 
 - **Source transcription:** `P(A) =`
 - **Context:** degree polynomial P(t) such that P(A) = 0) is easy
@@ -451,15 +455,15 @@ $$
 
 ### T1. Theorem · PDF p.246-248 · `high`
 
-If we have a matrix A , then its characteristic polynomial , namely det (A - tI) , certainly has a root, by the fundamental theorem of algebra [V.13].
+If we have a matrix A, then its characteristic polynomial, namely det (A - tI), certainly has a root, by the fundamental theorem of algebra [V.13].
 
 ### T2. Theory statement · PDF p.246-248 · `medium`
 
-The same argument shows that any matrix A such that A k = 0 for some k (such matrices are called nilpotent ) must fail to be diagonalizable, unless A is itself the zero matrix.
+The same argument shows that any matrix A such that A k = 0 for some k (such matrices are called nilpotent) must fail to be diagonalizable, unless A is itself the zero matrix.
 
 ### T3. Theorem · PDF p.246-248 · `high`
 
-The Jordan normal form theorem tells us that every matrix can be decomposed into such blocks: that is, a matrix is in Jordan normal form if it is of the form ⎞ ⎛ B 1 · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ B 2 · · · . ... ... ... ...
+The Jordan normal form theorem tells us that every matrix can be decomposed into such blocks: that is, a matrix is in Jordan normal form if it is of the form ⎞ ⎛ B 1 · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ B 2 · · ·.............
 
 ### T4. Theorem · PDF p.246-248 · `high`
 
@@ -493,7 +497,7 @@ For example, there is an analogue of the theorem that applies to Abelian groups,
 - **Occurrences:** 2
 - **Evidence PDF pages:** 246
 > Suppose that you are presented with an n × n real or complex matrix [I.3 §4.2] A and would like to understand it. You might ask how it behaves as a linear map
-> stand it. You might ask how it behaves as a linear map [I.3 §4.2] on R n or C n , or you might wish to know what the powers of A are. In general, answering these ques-
+> stand it. You might ask how it behaves as a linear map [I.3 §4.2] on R n or C n, or you might wish to know what the powers of A are. In general, answering these ques-
 
 ### R2. Eigenvalues and Eigenvectors (I.3 §4.3)
 
@@ -509,7 +513,7 @@ For example, there is an analogue of the theorem that applies to Abelian groups,
 - **Graph node:** `result-fundamental-algebra`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 247
-> mial , namely det (A - tI) , certainly has a root, by the fundamental theorem of algebra [V.13]. If λ is such a root, then standard facts from linear algebra tell us
+> mial, namely det (A - tI), certainly has a root, by the fundamental theorem of algebra [V.13]. If λ is such a root, then standard facts from linear algebra tell us
 
 
 ## Verification boundary

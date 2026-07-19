@@ -164,26 +164,26 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.186 · `high`
 
 $$
-x = (x^{1}, . . . , x^{m} )
+x = (x^{1},..., x^{m} )
 $$
 
-- **原始转写:** `x = (x1, . . . , xm)`
-- **英文上下文:** a way that any two systems x = (x1, . . . , xm) and
+- **原始转写:** `x = (x1,..., xm)`
+- **英文上下文:** a way that any two systems x = (x1,..., xm) and
 - **转写说明:** clean mathematical typography
 
 ### F2. definition · PDF p.186 · `high`
 
 $$
-y = (y^{1}, . . . , y^{m} )
+y = (y^{1},..., y^{m} )
 $$
 
-- **原始转写:** `y = (y1, . . . , ym)`
-- **英文上下文:** y = (y1, . . . , ym) that are defined on overlapping sets
+- **原始转写:** `y = (y1,..., ym)`
+- **英文上下文:** y = (y1,..., ym) that are defined on overlapping sets
 - **转写说明:** clean mathematical typography
 
 ### F3. inequality · PDF p.186 · `high`
@@ -199,18 +199,20 @@ $$
 ### F4. equation-or-identity · PDF p.186 · `high`
 
 $$
-z = (z^{1}, . . . , z^{n})
+z = (z^{1},..., z^{n})
 $$
 
-- **原始转写:** `z = (z1, . . . , zn)`
-- **英文上下文:** and for each local coordinate system z = (z1, . . . , zn)
+- **原始转写:** `z = (z1,..., zn)`
+- **英文上下文:** and for each local coordinate system z = (z1,..., zn)
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.186 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 /\partial z^{a b})
-$$
+```
 
 - **原始转写:** `a/∂zb)`
 - **英文上下文:** f =f˜ det(∂z˜a/∂zb). Note that if we replace all complex

@@ -19,8 +19,7 @@ summary_en: Within “Mathematical Biology,” this section develops the topic's
 intuition: ''
 objects:
 - Voronoi surface
-- his-
-- tones
+- histones
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -45,8 +44,7 @@ keywords:
 - 数学生物学
 - Mathematical Biology
 - Voronoi surface
-- his-
-- tones
+- histones
 source_synopsis_en: ''
 outline: []
 parent: application-biology
@@ -128,7 +126,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Geometry and Topology of Macromolecules：complete mathematical theory card
+# The Geometry and Topology of Macromolecules: complete mathematical theory card
 
 > 中文: **The Geometry and Topology of Macromolecules**
 
@@ -156,7 +154,7 @@ Suppose we have a protein that consists of N atoms.
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.864-866; confidence `medium`
 
-Finding this configuration would mean finding the roots of ∇ E( x ) , by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy.
+Finding this configuration would mean finding the roots of ∇ E(x), by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy.
 
 ### D3. Definition 3
 
@@ -170,19 +168,19 @@ Now let R x denote the intersection of all such open half-spaces as y ranges ove
 - **Chinese term:** Voronoi surface
 - **Evidence:** PDF p.864-866; confidence `medium`
 
-The union of the boundaries, x ∂(R x ) , called a Voronoi surface , consists of triangles and pieces of planes and has the property that each point on the surface is equidistant from at least two atom positions.
+The union of the boundaries, x ∂(R x), called a Voronoi surface, consists of triangles and pieces of planes and has the property that each point on the surface is equidistant from at least two atom positions.
 
 ### D5. tones
 
 - **Chinese term:** tones
 - **Evidence:** PDF p.864-866; confidence `medium`
 
-The DNA double helix is wound around proteins called histones , which consist of about two hundred base pairs each, yielding chromatin, which is a sequence of such DNA-wrapped histones connected by short segments of DNA.
+The DNA double helix is wound around proteins called histones, which consist of about two hundred base pairs each, yielding chromatin, which is a sequence of such DNA-wrapped histones connected by short segments of DNA.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.864 · `high`
 
@@ -253,7 +251,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-core-algorithm-2-3-the-newton-raphson-method-recurrence-formulas-65af597`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 864
-> configuration would mean finding the roots of ∇ E( x ) , by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy. Again this is
+> configuration would mean finding the roots of ∇ E(x), by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy. Again this is
 
 
 ## Verification boundary

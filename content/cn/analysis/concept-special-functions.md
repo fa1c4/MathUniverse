@@ -273,7 +273,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The reader is invited to verify that, if we define Q n inductively by setting Q 0 (x) = 1 and Q 1 (x) = x , and using the “three-term recurrence relation” (n + 1 )Q n + 1 (x) - ( 2 n + 1 )xQ n (x) + nQ n - 1 (x) = 0 , then Q n ( 1 ) = 1 and Q n is a polynomial that satisfies Legendre’s equation (5) (with l = n ), from which it follows that Q n is the Legendre polynomial of degree n .
+> The reader is invited to verify that, if we define Q n inductively by setting Q 0 (x) = 1 and Q 1 (x) = x, and using the “three-term recurrence relation” (n + 1)Q n + 1 (x) - (2 n + 1)xQ n (x) + nQ n - 1 (x) = 0, then Q n (1) = 1 and Q n is a polynomial that satisfies Legendre’s equation (5) (with l = n), from which it follows that Q n is the Legendre polynomial of degree n.
 
 ### D3. tion
 
@@ -284,7 +284,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then, if we write Q(x) = (x - α 1 )(x - α 2 ) · · · (x - α m ), we know that P(x)Q(x) does not change sign on [ - 1 , 1 ] and so P n (x)Q(x) d x ≠ 0 . - 1 By equation (8) this means that the degree m of Q is at least n and so (since a polynomial of degree n can have at most n zeros) P n must have exactly n distinct zeros and they must all lie in the interval [ - 1 , 1 ] . gauss [VI.26] made use of these facts to obtain a powerful method of numerical integration.
+> Then, if we write Q(x) = (x - α 1)(x - α 2) · · · (x - α m), we know that P(x)Q(x) does not change sign on [- 1, 1] and so P n (x)Q(x) d x ≠ 0. - 1 By equation (8) this means that the degree m of Q is at least n and so (since a polynomial of degree n can have at most n zeros) P n must have exactly n distinct zeros and they must all lie in the interval [- 1, 1]. gauss [VI.26] made use of these facts to obtain a powerful method of numerical integration.
 
 ### D4. 椭圆函数
 
@@ -306,17 +306,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The function E(x) = ( 2 π) - 1 / 2 e - x 2 / 2 is called the Gaussian or normal function and appears in probability and the study of diffusion processes (see [III.71 §5] and [IV.24]).
+> The function E(x) = (2 π) - 1 / 2 e - x 2 / 2 is called the Gaussian or normal function and appears in probability and the study of diffusion processes (see [III.71 §5] and [IV.24]).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.313 · `high`
 
 $$
-f^{′}(x) = 1/x
+f^{\\text{prime}}(x) = 1/x
 $$
 
 - **原始转写:** `f′(x) = 1/x`
@@ -336,7 +336,7 @@ $$
 ### F3. equation-or-identity · PDF p.313 · `high`
 
 $$
-f(x) = P(x)/Q(x), where P and Q
+f(x) = P(x)/Q(x), \text{where} P \text{and} Q
 $$
 
 - **原始转写:** `f(x) = P(x)/Q(x), where P and Q`
@@ -346,7 +346,7 @@ $$
 ### F4. equation-or-identity · PDF p.313 · `high`
 
 $$
-x(Q(x)P^{′}(x) -P(x)Q^{′}(x)) = Q(x)^{2}.
+x(Q(x)P^{\\text{prime}}(x) -P(x)Q^{\\text{prime}}(x)) = Q(x)^{2}.
 $$
 
 - **原始转写:** `x(Q(x)P′(x) -P(x)Q′(x)) = Q(x)2.`
@@ -355,9 +355,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Q(0) =
-$$
+```
 
 - **原始转写:** `Q(0) =`
 - **英文上下文:** By comparing coefficients we can show that Q(0) =
@@ -365,9 +367,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(0) =
-$$
+```
 
 - **原始转写:** `P(0) =`
 - **英文上下文:** P(0) = 0, which shows that, contrary to our assump-
@@ -375,9 +379,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(x) =
-$$
+```
 
 - **原始转写:** `F(x) =`
 - **英文上下文:** x tdt. Further study shows that the function F has many useful properties. For example, using the substitution
@@ -395,9 +401,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.313 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 tdt +
-$$
+```
 
 - **原始转写:** `tdt +`
 - **英文上下文:** ab a tdt F(ab) =
@@ -405,9 +413,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(ab) =
-$$
+```
 
 - **原始转写:** `F(ab) =`
 - **英文上下文:** tdt + tdt a
@@ -415,9 +425,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = F(a)t +dt F(b), +
-$$
+```
 
 - **原始转写:** `= F(a)t +dt F(b), +`
 - **英文上下文:** a b and, using the formula for differentiating an inverse function, we find that F-1is the solution of the differ-
@@ -426,7 +438,7 @@ $$
 ### F12. equation-or-identity · PDF p.313 · `high`
 
 $$
-g^{′}(x) = g(x).
+g^{\\text{prime}}(x) = g(x).
 $$
 
 - **原始转写:** `g′(x) = g(x).`
@@ -465,9 +477,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Γ (1) =
-$$
+```
 
 - **原始转写:** `Γ (1) =`
 - **英文上下文:** integers n ⩾1 (since Γ (1) = 1). As one might expect
@@ -485,9 +499,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{l}(1) =
-$$
+```
 
 - **原始转写:** `Pl(1) =`
 - **英文上下文:** such that Pl(1) = 1. We call Pl the lth Legendre polyno-
@@ -505,12 +521,14 @@ $$
 
 ### F20. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (r, \theta ) =
-$$
+```
 
 - **原始转写:** `ψ(r, θ) =`
-- **英文上下文:** \sum Pn(cos θ) An .
+- **英文上下文:** \sum Pn(cos θ) An.
 - **转写说明:** expression appears truncated
 
 ### F21. equation-or-identity · PDF p.314 · `high`
@@ -520,14 +538,16 @@ r_{n = 0}^{n + 1}
 $$
 
 - **原始转写:** `n=0rn+1`
-- **英文上下文:** An . (x2-1)v′ n(x) = 2nxv(x).
+- **英文上下文:** An. (x2-1)v′ n(x) = 2nxv(x).
 - **转写说明:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.314 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (r, \theta ) \to
-$$
+```
 
 - **原始转写:** `φ(r, θ) →`
 - **英文上下文:** we also demand that φ(r, θ) →0 as r →∞. Notice that
@@ -565,9 +585,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Q_{n}(1) =
-$$
+```
 
 - **原始转写:** `Qn(1) =`
 - **英文上下文:** then Qn(1) = 1 and Qn is a polynomial that satis-
@@ -595,9 +617,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.314 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 0.
-$$
+```
 
 - **原始转写:** `= 0.`
 - **英文上下文:** sin θ ∂ψ r2 ∂ψ (2) fies Legendre’s equation (5) (with l = n), from which it
@@ -626,7 +650,7 @@ $$
 ### F32. equation-or-identity · PDF p.314 · `high`
 
 $$
-(x^{2} -1)v\frac{′}{n}(x) = 2nxv(x).
+(x^{2} -1)v\frac{\\text{prime} }{n}(x) = 2nxv(x).
 $$
 
 - **原始转写:** `(x2-1)vn′(x) = 2nxv(x).`
@@ -635,9 +659,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r (r 2R^{′}(r)) = -
-$$
+```
 
 - **原始转写:** `r (r 2R′(r)) = -`
 - **英文上下文:** d Differentiating both sides of this equation n + 1 times dθ (sin θΘ′(θ)). (3) R(r)
@@ -646,7 +672,7 @@ $$
 ### F34. mathematical-expression · PDF p.314 · `high`
 
 $$
-\theta (\sin \theta Θ^{′}(\theta )). (3)
+\theta (\sin \theta Θ^{\\text{prime}}(\theta )). (3)
 $$
 
 - **原始转写:** `θ (sin θΘ′(θ)). (3)`
@@ -675,9 +701,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v_{n}(x) =
-$$
+```
 
 - **原始转写:** `vn(x) =`
 - **英文上下文:** dre’s equation (5) with l = n. Differentiating vn(x) =
@@ -696,7 +724,7 @@ $$
 ### F39. equation-or-identity · PDF p.314 · `high`
 
 $$
-r (r 2R^{′}(r)) = k
+r (r 2R^{\\text{prime}}(r)) = k
 $$
 
 - **原始转写:** `r (r 2R′(r)) = k`
@@ -726,7 +754,7 @@ $$
 ### F42. equation-or-identity · PDF p.314 · `high`
 
 $$
-R(r) = r^{l} whenever l(l + 1) = k
+R(r) = r^{l} \text{\text{whenever}} l(l + 1) = k
 $$
 
 - **原始转写:** `R(r) = rlwhenever l(l + 1) = k`
@@ -755,9 +783,11 @@ $$
 
 ### F45. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{n}(x) =
-$$
+```
 
 - **原始转写:** `Pn(x) =`
 - **英文上下文:** dx (x2 -1)n. 2nn!v(n) (x) = n
@@ -765,9 +795,11 @@ $$
 
 ### F46. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x) =
-$$
+```
 
 - **原始转写:** `(x) =`
 - **英文上下文:** 2nn!v(n) Pn(x) = n 2nn!
@@ -776,7 +808,7 @@ $$
 ### F47. equation-or-identity · PDF p.314 · `high`
 
 $$
-\sin \theta Θ(\theta ) \theta (\sin \theta Θ^{′}(\theta )) = -l(l + 1).
+\sin \theta Θ(\theta ) \theta (\sin \theta Θ^{\\text{prime}}(\theta )) = -l(l + 1).
 $$
 
 - **原始转写:** `sin θΘ(θ)θ (sin θΘ′(θ)) = -l(l + 1).`
@@ -796,7 +828,7 @@ $$
 ### F49. equation-or-identity · PDF p.314 · `high`
 
 $$
-\theta , y(x) = Θ(\theta )
+\theta, y(x) = Θ(\theta )
 $$
 
 - **原始转写:** `θ, y(x) = Θ(θ)`
@@ -805,9 +837,11 @@ $$
 
 ### F50. mathematical-expression · PDF p.314 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x ((1 -x^{2})P ′
-$$
+```
 
 - **原始转写:** `x ((1 -x2)P ′`
 - **英文上下文:** 2nn! d n(x)) + n(n + 1)Pn(x) = 0. (6)
@@ -816,7 +850,7 @@ $$
 ### F51. equation-or-identity · PDF p.314 · `high`
 
 $$
-(1 -x^{2})y^{′′} (x) -2xy^{′}(x) + l(l + 1)y(x) = 0.
+(1 -x^{2})y^{\\text{prime} \\text{prime} } (x) -2xy^{\\text{prime}}(x) + l(l + 1)y(x) = 0.
 $$
 
 - **原始转写:** `(1 -x2)y′′(x) -2xy′(x) + l(l + 1)y(x) = 0.`
@@ -825,9 +859,11 @@ $$
 
 ### F52. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x))_{n} + n(n + 1)P_{n}(x) = 0.
-$$
+```
 
 - **原始转写:** `n(x)) + n(n + 1)Pn(x) = 0.`
 - **英文上下文:** d dx ((1 -x2)P ′ (6)
@@ -905,9 +941,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.315 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x))_{n}P_{m} (x) dx
-$$
+```
 
 - **原始转写:** `n(x))Pm(x) dx`
 - **英文上下文:** d dx ((1 -x2)P ′ = -1
@@ -915,9 +953,11 @@ $$
 
 ### F61. equation-or-identity · PDF p.315 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = [(1 -x^{2})P\frac{′}{n}(x)P_{m} (x)]^{1}
-$$
+```
 
 - **原始转写:** `= [(1 -x2)Pn′(x)Pm(x)]1`
 - **英文上下文:** = -1 (1 -x2)P′
@@ -926,7 +966,7 @@ $$
 ### F62. mathematical-expression · PDF p.315 · `high`
 
 $$
-(1 -x^{2})P\frac{′}{n}(x)P\frac{′}{m}(x) dx
+(1 -x^{2})P\frac{\\text{prime} }{n}(x)P\frac{\\text{prime} }{m}(x) dx
 $$
 
 - **原始转写:** `(1 -x2)Pn′(x)P ′m(x) dx`
@@ -946,7 +986,7 @@ $$
 ### F64. mathematical-expression · PDF p.315 · `high`
 
 $$
-(1 -x^{2})P\frac{′}{n}(x)P\frac{′}{m}(x) dx.
+(1 -x^{2})P\frac{\\text{prime} }{n}(x)P\frac{\\text{prime} }{m}(x) dx.
 $$
 
 - **原始转写:** `(1 -x2)Pn′(x)Pm ′(x) dx.`
@@ -955,9 +995,11 @@ $$
 
 ### F65. equation-or-identity · PDF p.315 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{j} =
-$$
+```
 
 - **原始转写:** `aj =`
 - **英文上下文:** R(x) = R(x1)e1(x) + R(x2)e2(x) + · · · + R(xn+1)en+1(x). -1ej(x) dx, then R(x) dx = a1R(x1)+a2R(x2)+· · ·+an+1R(xn+1).
@@ -1005,9 +1047,11 @@ $$
 
 ### F70. equation-or-identity · PDF p.315 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = m(m + 1)
-$$
+```
 
 - **原始转写:** `= m(m + 1)`
 - **英文上下文:** n(n + 1) -1 Pn(x)Pm(x) dx,
@@ -1095,9 +1139,11 @@ $$
 
 ### F79. equation-or-identity · PDF p.315 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{n}(x)Q(x) dx =
-$$
+```
 
 - **原始转写:** `Pn(x)Q(x) dx =`
 - **英文上下文:** n-1 \sum ar Pn(x)Pr (x) dx = 0.
@@ -1115,9 +1161,11 @@ $$
 
 ### F81. definition · PDF p.315 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Q), P_{n + 1} (x_{j}) =
-$$
+```
 
 - **原始转写:** `Q), Pn+1(xj) =`
 - **英文上下文:** particular, to Q), Pn+1(xj) = 0 by the definition of xj,
@@ -1145,9 +1193,11 @@ $$
 
 ### F84. definition · PDF p.315 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(x) dx =
-$$
+```
 
 - **原始转写:** `P(x) dx =`
 - **英文上下文:** particular, to Q), Pn+1(xj) = 0 by the definition of xj, and the approximation (9) is an equality for R. Thus, Pn+1(x)Q(x) dx + R(x) dx
@@ -1155,9 +1205,11 @@ $$
 
 ### F85. mathematical-expression · PDF p.315 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{n + 1} (x)Q(x) dx +
-$$
+```
 
 - **原始转写:** `Pn+1(x)Q(x) dx +`
 - **英文上下文:** and the approximation (9) is an equality for R. Thus, P(x) dx = R(x) dx -1
@@ -1170,7 +1222,7 @@ $$
 $$
 
 - **原始转写:** `[-1, 1]`
-- **英文上下文:** the interval [-1, 1] are α1, . . . , αm. Then, if we write
+- **英文上下文:** the interval [-1, 1] are α1,..., αm. Then, if we write
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F87. equation-or-identity · PDF p.315 · `high`
@@ -1180,14 +1232,16 @@ Q(x) = (x -\alpha _{1})(x -\alpha _{2}) \cdot \cdot \cdot (x -\alpha _{m} ),
 $$
 
 - **原始转写:** `Q(x) = (x -α1)(x -α2) · · · (x -αm),`
-- **英文上下文:** Suppose that the points where Pn(x) changes sign in the interval [-1, 1] are α1, . . . , αm. Then, if we write we know that P(x)Q(x) does not change sign on [-1, 1] and so
+- **英文上下文:** Suppose that the points where Pn(x) changes sign in the interval [-1, 1] are α1,..., αm. Then, if we write we know that P(x)Q(x) does not change sign on [-1, 1] and so
 - **转写说明:** clean mathematical typography
 
 ### F88. equation-or-identity · PDF p.315 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 0^{n}\frac{j}{n}_{j}\frac{=}{+}_{=}^{+} +\frac{1}{1}_{1}^{1}aa_{j j}^{n j = + 1}(PP(x^{1}a_{n +}^{j}R(x_{j 1}).(x_{j}^{j}))Q(x_{j}) + R(x_{j}))
-$$
+```
 
 - **原始转写:** `= 0nnjj==++ +1111aanj=+jj1(PP(x1anj+R(xj1).(xjj))Q(xj) + R(xj))`
 - **英文上下文:** -1 We have shown that the “quadrature formula” (9) is actually exact for all polynomials of degree at most
@@ -1216,11 +1270,11 @@ $$
 ### F91. mathematical-expression · PDF p.315 · `high`
 
 $$
-x_{1}, x_{2}, . . . , x_{n + 1}
+x_{1}, x_{2},..., x_{n + 1}
 $$
 
-- **原始转写:** `x1, x2, . . . , xn+1`
-- **英文上下文:** x1, x2, . . . , xn+1 are distinct points on [-1, 1]. If we set
+- **原始转写:** `x1, x2,..., xn+1`
+- **英文上下文:** x1, x2,..., xn+1 are distinct points on [-1, 1]. If we set
 - **转写说明:** clean mathematical typography
 
 ### F92. equation-or-identity · PDF p.315 · `high`
@@ -1230,27 +1284,29 @@ e_{j}(x) =_{i \ne j} xx_{j} - -xx_{i}^{i}
 $$
 
 - **原始转写:** `ej(x) =i≠jxxj - -xxii`
-- **英文上下文:** x1, x2, . . . , xn+1 are distinct points on [-1, 1]. If we set III. Mathematical Concepts then ej(x) is a polynomial of degree n that takes the
+- **英文上下文:** x1, x2,..., xn+1 are distinct points on [-1, 1]. If we set III. Mathematical Concepts then ej(x) is a polynomial of degree n that takes the
 - **转写说明:** clean mathematical typography
 
 ### F93. equation-or-identity · PDF p.316 · `high`
 
 $$
-(z_{n =-\infty m =-\infty} -n -mi)^{3} .
+(z_{n =-\infty m =-\infty} -n -mi)^{3}.
 $$
 
-- **原始转写:** `n=-∞m=-∞(z -n -mi)3 .`
+- **原始转写:** `n=-∞m=-∞(z -n -mi)3.`
 - **英文上下文:** \sum F(z) = F(z + 1) = F(z), F(z + i) = F(z)
 - **转写说明:** clean mathematical typography
 
 ### F94. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(z) =
-$$
+```
 
 - **原始转写:** `F(z) =`
-- **英文上下文:** \sum (z -n -mi)3 . n=-∞
+- **英文上下文:** \sum (z -n -mi)3. n=-∞
 - **转写说明:** expression appears truncated
 
 ### F95. equation-or-identity · PDF p.316 · `high`
@@ -1265,9 +1321,11 @@ $$
 
 ### F96. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2} + \pi ) =
-$$
+```
 
 - **原始转写:** `2(x + π) =`
 - **英文上下文:** cosec2(x + π) = cosec2(x) and is periodic with period
@@ -1276,7 +1334,7 @@ $$
 ### F97. mathematical-expression · PDF p.316 · `high`
 
 $$
-\cos^{r n - r} \theta \sin^{r} \theta ,
+\cos^{r n - r} \theta \sin^{r} \theta,
 $$
 
 - **原始转写:** `rcosn-rθ sinrθ,`
@@ -1305,9 +1363,11 @@ $$
 
 ### F100. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n\theta + i \sin n\theta =
-$$
+```
 
 - **原始转写:** `nθ + i sin nθ =`
 - **英文上下文:** n ircosn-rθ sinrθ, r r=0
@@ -1326,7 +1386,7 @@ $$
 ### F102. mathematical-expression · PDF p.316 · `high`
 
 $$
-(^{⌊ n/ 2 ⌋}-1)^{r} \cos^{n - 2 r} \theta \sin^{2 r} \theta .
+(^{⌊ n/ 2 ⌋}-1)^{r} \cos^{n - 2 r} \theta \sin^{2 r} \theta.
 $$
 
 - **原始转写:** `⌊n/2⌋(-1)rcosn-2rθ sin2rθ.`
@@ -1365,9 +1425,11 @@ $$
 
 ### F106. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta ^{2} = 1 -
-$$
+```
 
 - **原始转写:** `2θ = 1 -`
 - **英文上下文:** Since sin2θ = 1 -cos2θ, we have
@@ -1445,9 +1507,11 @@ $$
 
 ### F114. definition · PDF p.316 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 h(x + \pi ) = h(x) and h(^{1}
-$$
+```
 
 - **原始转写:** `h(x + π) = h(x) and h(1`
 - **英文上下文:** is well-defined for each real x that is not a multiple of noticeable only after a time of the order x1/2.” Living 2π -x) = h(1
@@ -1455,9 +1519,11 @@ $$
 
 ### F115. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi _{2} -x) =
-$$
+```
 
 - **原始转写:** `2π -x) =`
 - **英文上下文:** noticeable only after a time of the order x1/2.” Living π. Note also that h(x + π) = h(x) and h(1 h(1 cells depend on diffusion processes and the result just
@@ -1559,7 +1625,7 @@ $$
 f (x) =\frac{1}{4}(f(\frac{1}{2}x) + f(\frac{1}{2}(x + \pi ))).
 $$
 
-- **原始转写:** `f (x) =14(f( 12x) + f( 12(x + π))).`
+- **原始转写:** `f (x) =14(f(12x) + f(12(x + π))).`
 - **英文上下文:** calculations show that tion of elementary functions (such as quotients of poly- (10) nomials, trigonometric functions, and exponential
 - **转写说明:** clean mathematical typography
 
@@ -1575,9 +1641,11 @@ $$
 
 ### F127. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) = 0. Thuscosec_{2}x =
-$$
+```
 
 - **原始转写:** `f (x) = 0. Thuscosec2x =`
 - **英文上下文:** for all 0 < x < π, and repeated applications show that We have been able to look at only a few properties small sample shows how much interesting mathemat- (x -nπ)2
@@ -1600,7 +1668,7 @@ $$
 
 **中文导读：** 这是“特殊函数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By comparing coefficients we can show that Q( 0 ) = P( 0 ) = 0, which shows that, contrary to our assumptions, both P(x) and Q(x) are divisible by x .
+> By comparing coefficients we can show that Q(0) = P(0) = 0, which shows that, contrary to our assumptions, both P(x) and Q(x) are divisible by x.
 
 ### T2. 定理 · PDF p.313-317 · `high`
 
@@ -1618,43 +1686,43 @@ $$
 
 **中文导读：** 这是“特殊函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, using the substitution u = t/a , we find that ab a t d t + t d t F(ab) = a a b t d t + u d u = = F(a) + F(b), and, using the formula for differentiating an inverse function, we find that F - 1 is the solution of the differential equation g ′ (x) = g(x).
+> For example, using the substitution u = t/a, we find that ab a t d t + t d t F(ab) = a a b t d t + u d u = = F(a) + F(b), and, using the formula for differentiating an inverse function, we find that F - 1 is the solution of the differential equation g ′ (x) = g(x).
 
 ### T5. 理论陈述 · PDF p.313-317 · `medium`
 
 **中文导读：** 这是“特殊函数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> At a more advanced level, integration by parts shows that the gamma function [III.31] (introduced by euler [VI.19]) ∞ t x - 1 e - t d t, Γ (x) = defined for all x > 0, has the property that Γ (x) = (x - 1 )Γ (x - 1 ) for all x > 1, and therefore Γ (n) = (n - 1 ) ! for all integers n ⩾ 1 (since Γ ( 1 ) = 1).
+> At a more advanced level, integration by parts shows that the gamma function [III.31] (introduced by euler [VI.19]) ∞ t x - 1 e - t d t, Γ (x) = defined for all x > 0, has the property that Γ (x) = (x - 1)Γ (x - 1) for all x > 1, and therefore Γ (n) = (n - 1)! for all integers n ⩾ 1 (since Γ (1) = 1).
 
 ### T6. 公式性陈述 · PDF p.313-317 · `medium`
 
 **中文导读：** 这是“特殊函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Putting all this information together, n we obtain Rodriguez’s formula d d x (x 2 - 1 ) n .
+> Putting all this information together, n we obtain Rodriguez’s formula d d x (x 2 - 1) n.
 
 ### T7. 公式性陈述 · PDF p.313-317 · `medium`
 
 **中文导读：** 这是“特殊函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Thus, P(x) d x = P n + 1 (x)Q(x) d x + R(x) d x - 1 - 1 - 1 n + 1 ∑ a j R(x j ) = 0 + j = 1 n + 1 ∑ a j (P n + 1 (x j )Q(x j ) + R(x j )) = j = 1 n + 1 ∑ a j P(x j ). = j = 1 We have shown that the “quadrature formula” (9) is actually exact for all polynomials of degree at most 2 n + 1, provided we choose the x j to be the numbers suggested by Gauss.
+> Thus, P(x) d x = P n + 1 (x)Q(x) d x + R(x) d x - 1 - 1 - 1 n + 1 ∑ a j R(x j) = 0 + j = 1 n + 1 ∑ a j (P n + 1 (x j)Q(x j) + R(x j)) = j = 1 n + 1 ∑ a j P(x j). = j = 1 We have shown that the “quadrature formula” (9) is actually exact for all polynomials of degree at most 2 n + 1, provided we choose the x j to be the numbers suggested by Gauss.
 
 ### T8. 公式性陈述 · PDF p.313-317 · `medium`
 
 **中文导读：** 这是“特殊函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Consider de Moivre’s formula cos nθ + i sin nθ = ( cos θ + i sin θ) n .
+> Consider de Moivre’s formula cos nθ + i sin nθ = (cos θ + i sin θ) n.
 
 ### T9. 理论陈述 · PDF p.313-317 · `medium`
 
 **中文导读：** 这是“特殊函数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (10) A single application of (10) shows that | f(x) | < 2 K for all 0 < x < π , and repeated applications show that f (x) = 0.
+> (10) A single application of (10) shows that | f(x) | < 2 K for all 0 < x < π, and repeated applications show that f (x) = 0.
 
 ### T10. 定理 · PDF p.313-317 · `high`
 
 **中文导读：** 这是“特殊函数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Statisticians constantly use the related error function x exp ( - t 2 ) d t. erf (x) = π 1 / 2 There is a famous theorem of liouville [VI.39] that shows that erf (x) cannot be expressed as a composition of elementary functions (such as quotients of polynomials, trigonometric functions, and exponential functions [III.25]).
+> Statisticians constantly use the related error function x exp (- t 2) d t. erf (x) = π 1 / 2 There is a famous theorem of liouville [VI.39] that shows that erf (x) cannot be expressed as a composition of elementary functions (such as quotients of polynomials, trigonometric functions, and exponential functions [III.25]).
 
 
 ## 数学概念清单

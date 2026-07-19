@@ -25,8 +25,7 @@ objects:
 - index
 - adjoint equation
 - topological invariant
-- polyno-
-- mial
+- polynomial
 - either
 - or
 - square-integrable
@@ -40,10 +39,8 @@ objects:
 - Euler characteristic
 - Communications in Pure and Applied Mathematics
 - Annals of Mathematics
-- Topological Methods in Algebraic Ge-
-- ometry
-- Advances in Mathemat-
-- ics
+- Topological Methods in Algebraic Geometry
+- Advances in Mathematics
 key_ideas: []
 questions:
 - Can two spaces be continuously deformed into one another?
@@ -76,8 +73,7 @@ keywords:
 - index
 - adjoint equation
 - topological invariant
-- polyno-
-- mial
+- polynomial
 - either
 - or
 - square-integrable
@@ -91,10 +87,8 @@ keywords:
 - Euler characteristic
 - Communications in Pure and Applied Mathematics
 - Annals of Mathematics
-- Topological Methods in Algebraic Ge-
-- ometry
-- Advances in Mathemat-
-- ics
+- Topological Methods in Algebraic Geometry
+- Advances in Mathematics
 source_synopsis_en: This result entry situates Atiyah–Singer Index Theorem in its mathematical setting. It records whether
   the item is a theorem, conjecture, paradox, or problem, why it matters, and which concepts and fields it connects.
 outline:
@@ -399,7 +393,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Atiyah-Singer Index Theorem：complete mathematical theory card
+# The Atiyah-Singer Index Theorem: complete mathematical theory card
 
 > 中文: **阿蒂亚-辛格指标定理**
 
@@ -434,14 +428,14 @@ This means that continuous variations in the coefficients of an elliptic equatio
 - **Chinese term:** square-integrable
 - **Evidence:** PDF p.704-707; confidence `medium`
 
-Let us also agree to consider only solutions f of the equation or its adjoint that are square-integrable , which means that | f(x) | 2 d x < ∞ .
+Let us also agree to consider only solutions f of the equation or its adjoint that are square-integrable, which means that | f(x) | 2 d x < ∞.
 
 ### D4. Bott invariant
 
 - **Chinese term:** Bott invariant
 - **Evidence:** PDF p.704-707; confidence `medium`
 
-Furthermore, Bott’s theorem asserts that, provided that k ⩾ n , one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
+Furthermore, Bott’s theorem asserts that, provided that k ⩾ n, one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
 
 ### D5. index
 
@@ -453,7 +447,7 @@ The Atiyah- Singer index theorem then gives a means to generalize the Riemann-Ro
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.704 · `high`
 
@@ -518,7 +512,7 @@ $$
 ### F7. mathematical-expression · PDF p.705 · `medium`
 
 $$
-\xi -\eta ,
+\xi -\eta,
 $$
 
 - **Source transcription:** `ξ -η,`
@@ -537,9 +531,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.705 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \xi = \eta =
-$$
+```
 
 - **Source transcription:** `ξ = η =`
 - **Context:** bol is zero only when ξ = η = 0; thus, the second
@@ -548,7 +544,7 @@ $$
 ### F10. inequality · PDF p.705 · `high`
 
 $$
-|f(x)|^{2}dx < \infty .
+|f(x)|^{2}dx < \infty.
 $$
 
 - **Source transcription:** `|f(x)|2dx < ∞.`
@@ -612,7 +608,7 @@ $$
 $$
 
 - **Source transcription:** `ξ1a1(x) + · · · + iξnan(x)`
-- **Context:** cients aj and b are complex matrix-valued functions. It is elliptic if its symbol is an invertible matrix for every nonzero vector ξ = (ξ1, . . . , ξn) and every x. The regularity theorem applies
+- **Context:** cients aj and b are complex matrix-valued functions. It is elliptic if its symbol is an invertible matrix for every nonzero vector ξ = (ξ1,..., ξn) and every x. The regularity theorem applies
 - **Transcription note:** clean mathematical typography
 
 ### F17. mathematical-expression · PDF p.705 · `high`
@@ -628,11 +624,11 @@ $$
 ### F18. mathematical-expression · PDF p.705 · `high`
 
 $$
-(\xi _{1}, . . . , \xi _{n})
+(\xi _{1},..., \xi _{n})
 $$
 
-- **Source transcription:** `(ξ1, . . . , ξn)`
-- **Context:** (ξ1, . . . , ξn) and every x. The regularity theorem applies
+- **Source transcription:** `(ξ1,..., ξn)`
+- **Context:** (ξ1,..., ξn) and every x. The regularity theorem applies
 - **Transcription note:** clean mathematical typography
 
 ### F19. equation-or-identity · PDF p.705 · `high`
@@ -657,9 +653,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.705 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 - \partial (a^{\ast}
-$$
+```
 
 - **Source transcription:** `-∂(a∗`
 - **Context:** dent solutions of the equation minus the number of linearly independent solutions of the adjoint equation (a∗ nf) + b∗f = 0.
@@ -677,9 +675,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.705 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial x_{1 1} f) -\cdot \cdot \cdot -
-$$
+```
 
 - **Source transcription:** `∂x11f) -· · · -`
 - **Context:** (a∗ nf) + b∗f = 0. ∂xn The reason for introducing the Fredholm index is
@@ -717,9 +717,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.706 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S^{2 n - 1} \to
-$$
+```
 
 - **Source transcription:** `S2n-1→`
 - **Context:** S2n-1→GLk(C). Furthermore, Bott’s theorem asserts
@@ -727,9 +729,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.706 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n = k =
-$$
+```
 
 - **Source transcription:** `n = k =`
 - **Context:** n = k = 1, where we are dealing with maps from the
@@ -767,9 +771,11 @@ $$
 
 ### F32. equation-or-identity · PDF p.706 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = x +
-$$
+```
 
 - **Source transcription:** `z = x +`
 - **Context:** able z = x + iy. There is a counterpart to this equation
@@ -790,7 +796,7 @@ $$
 
 ### T1. Theorem · PDF p.704-707 · `high`
 
-The Atiyah-Singer Index Theorem Nigel Higson and John Roe Elliptic Equations The Atiyah-Singer index theorem is concerned with the existence and uniqueness of solutions to linear partial differential equations of elliptic type .
+The Atiyah-Singer Index Theorem Nigel Higson and John Roe Elliptic Equations The Atiyah-Singer index theorem is concerned with the existence and uniqueness of solutions to linear partial differential equations of elliptic type.
 
 ### T2. Theorem · PDF p.704-707 · `high`
 
@@ -798,11 +804,11 @@ For example, the first equation has an infinitedimensional set of bounded soluti
 
 ### T3. Theorem · PDF p.704-707 · `high`
 
-The fundamental regularity theorem , which is proved using fourier analysis [III.27], states that an elliptic partial differential equation (subject to suitable boundary conditions, if needed) has a finite-dimensional solution space.
+The fundamental regularity theorem, which is proved using fourier analysis [III.27], states that an elliptic partial differential equation (subject to suitable boundary conditions, if needed) has a finite-dimensional solution space.
 
 ### T4. Theorem · PDF p.704-707 · `high`
 
-The regularity theorem applies in this generality, and it allows us to form the Fredholm index of an elliptic equation (with suitable boundary conditions), which is the number of linearly independent solutions of the equation minus the number of linearly independent solutions of the adjoint equation - ∂ ∂ (a ∗ (a ∗ n f) + b ∗ f = 0 .
+The regularity theorem applies in this generality, and it allows us to form the Fredholm index of an elliptic equation (with suitable boundary conditions), which is the number of linearly independent solutions of the equation minus the number of linearly independent solutions of the adjoint equation - ∂ ∂ (a ∗ (a ∗ n f) + b ∗ f = 0.
 
 ### T5. Theorem · PDF p.704-707 · `high`
 
@@ -818,15 +824,15 @@ A remarkable theorem of Bott provides the answer.
 
 ### T8. Theorem · PDF p.704-707 · `high`
 
-The Bott periodicity theorem associates an integer, which we shall call the Bott invariant , with each map V.2.
+The Bott periodicity theorem associates an integer, which we shall call the Bott invariant, with each map V.2.
 
 ### T9. Theorem · PDF p.704-707 · `high`
 
-The Atiyah-Singer Index Theorem S 2 n - 1 → GL k ( C ) .
+The Atiyah-Singer Index Theorem S 2 n - 1 → GL k (C).
 
 ### T10. Theorem · PDF p.704-707 · `high`
 
-Furthermore, Bott’s theorem asserts that, provided that k ⩾ n , one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
+Furthermore, Bott’s theorem asserts that, provided that k ⩾ n, one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
 
 ### T11. Theorem · PDF p.704-707 · `high`
 
@@ -834,7 +840,7 @@ The index theorem for equations of the type that we are considering in this sect
 
 ### T12. Formula / identity · PDF p.704-707 · `medium`
 
-For instance, in the case of the simple example (1) considered above, the symbol i ξ + x corresponds to the identity map from the unit circle in (x, ξ) -space to the unit circle in C .
+For instance, in the case of the simple example (1) considered above, the symbol i ξ + x corresponds to the identity map from the unit circle in (x, ξ) -space to the unit circle in C.
 
 ### T13. Theorem · PDF p.704-707 · `high`
 
@@ -940,7 +946,7 @@ For example, Hitchin used a more refined application of the Atiyah-Singer index 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 704
-> eral solution g(x + i y) of the second equation, g must be a holomorphic function [I.3 §5.6] of the complex variable z = x + i y , and it was already known in the
+> eral solution g(x + i y) of the second equation, g must be a holomorphic function [I.3 §5.6] of the complex variable z = x + i y, and it was already known in the
 > dimensional set of bounded solutions, but liouville’s theorem [I.3 §5.6] in complex analysis asserts that the only bounded solutions of the second equation are the
 
 ### R2. Manifolds and Differential Geometry (I.3 §6.9)
@@ -965,7 +971,7 @@ For example, Hitchin used a more refined application of the Atiyah-Singer index 
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 705
-> tal regularity theorem , which is proved using fourier analysis [III.27], states that an elliptic partial differential equation (subject to suitable boundary conditions,
+> tal regularity theorem, which is proved using fourier analysis [III.27], states that an elliptic partial differential equation (subject to suitable boundary conditions,
 
 ### R5. Complex Manifolds and Hermitian Structure (III.6 §2)
 
@@ -989,7 +995,7 @@ For example, Hitchin used a more refined application of the Atiyah-Singer index 
 - **Graph node:** `concept-riemann-surfaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 706
-> able z = x + i y . There is a counterpart to this equation on any riemann surface [III.79], and the Atiyah-Singer index formula, applied in this instance, is equivalent to
+> able z = x + i y. There is a counterpart to this equation on any riemann surface [III.79], and the Atiyah-Singer index formula, applied in this instance, is equivalent to
 
 ### R8. K -Theory and Generalized Cohomology Theories (IV.6 §6)
 

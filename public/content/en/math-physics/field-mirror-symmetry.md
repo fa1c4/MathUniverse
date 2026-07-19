@@ -30,8 +30,7 @@ objects:
 - Hamiltonian Formulation
 - replace the Poisson bracket
 - by
-- commu-
-- tator bracket
+- commutator bracket
 - Schrödinger equation
 - all
 - 'Example: The Simple Harmonic Oscillator'
@@ -43,8 +42,7 @@ objects:
 - higher
 - Feynman diagrams
 - String Theory
-- string coupling con-
-- stant
+- string coupling constant
 - auxiliary
 key_ideas: []
 questions:
@@ -83,8 +81,7 @@ keywords:
 - Hamiltonian Formulation
 - replace the Poisson bracket
 - by
-- commu-
-- tator bracket
+- commutator bracket
 - Schrödinger equation
 - all
 - 'Example: The Simple Harmonic Oscillator'
@@ -96,8 +93,7 @@ keywords:
 - higher
 - Feynman diagrams
 - String Theory
-- string coupling con-
-- stant
+- string coupling constant
 - auxiliary
 - this
 - sigma
@@ -123,8 +119,7 @@ keywords:
 - particle
 - only
 - minimal surfaces
-- Gromov-Witten invari-
-- ants
+- Gromov-Witten invariants
 - orbifold
 - theory
 - untwisted sector
@@ -132,13 +127,11 @@ keywords:
 - brane
 - objects
 - morphisms
-- homologi-
-- cal mirror symmetry conjecture
+- homological mirror symmetry conjecture
 - Fukaya category
 - relationships
 - complex
-- differ-
-- ent
+- different
 source_synopsis_en: This branch survey maps the central objects, questions, methods, and representative results of Mirror
   Symmetry. It also shows how the field interacts with the wider landscape of Mathematical Physics and other branches.
 outline:
@@ -811,7 +804,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mirror Symmetry：complete mathematical theory card
+# Mirror Symmetry: complete mathematical theory card
 
 > 中文: **镜像对称**
 
@@ -832,49 +825,49 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** this
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-This means that in some appropriate coordinate, F ∼- x , so V(x) = kx 2 / 2, for some k .
+This means that in some appropriate coordinate, F ∼- x, so V(x) = kx 2 / 2, for some k.
 
 ### D2. simple harmonic oscillator
 
 - **Chinese term:** simple harmonic oscillator
 - **Evidence:** PDF p.546-562; confidence `high`
 
-This model is called the simple harmonic oscillator .
+This model is called the simple harmonic oscillator.
 
 ### D3. The Least Action Principle
 
 - **Chinese term:** Least Action 原理
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle .
+2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle.
 
 ### D4. ent
 
 - **Chinese term:** ent
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-We denote position by x , which is shorthand for a three-component position vector, and we denote time derivatives by dots, so acceleration is denoted by ¨ x.
+We denote position by x, which is shorthand for a three-component position vector, and we denote time derivatives by dots, so acceleration is denoted by ¨ x.
 
 ### D5. action
 
 - **Chinese term:** action
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-The quantity S(x) , which is known as the action , equals the kinetic energy minus the potential energy.
+The quantity S(x), which is known as the action, equals the kinetic energy minus the potential energy.
 
 ### D6. all
 
 - **Chinese term:** 所有
 - **Evidence:** PDF p.546-562; confidence `high`
 
-(In the example L = 1 already considered, we find that p = m x ˙ , or ˙ x = p/m .) Now let us consider the function H = p x ˙ - L , which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x .
+(In the example L = 1 already considered, we find that p = m x ˙, or ˙ x = p/m.) Now let us consider the function H = p x ˙ - L, which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x.
 
 ### D7. Poisson bracket
 
 - **Chinese term:** Poisson bracket
 - **Evidence:** PDF p.546-562; confidence `high`
 
-More generally, one can consider the time derivative of some quantity f(x, p) constructed from p and x and prove—using the chain rule and the equations of motion—that ∂H ∂p - ∂f ∂H f ˙ = ∂f ∂x = { H, f } . ∂x ∂p The term in the middle is called the Poisson bracket of H and f , denoted { H, f } .
+More generally, one can consider the time derivative of some quantity f(x, p) constructed from p and x and prove—using the chain rule and the equations of motion—that ∂H ∂p - ∂f ∂H f ˙ = ∂f ∂x = {H, f}. ∂x ∂p The term in the middle is called the Poisson bracket of H and f, denoted {H, f}.
 
 ### D8. theory
 
@@ -888,21 +881,21 @@ Electricity and magnetism is a “field theory,” which means that the degrees 
 - **Chinese term:** 薛定谔方程
 - **Evidence:** PDF p.546-562; confidence `high`
 
-(5) This is called the Schrödinger equation .
+(5) This is called the Schrödinger equation.
 
 ### D10. ent
 
 - **Chinese term:** ent
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-Now the relation [x, p] = i ℏ means that we should represent p as the operator - i ℏ ( d / d x) .
+Now the relation [x, p] = i ℏ means that we should represent p as the operator - i ℏ (d / d x).
 
 ### D11. occupation
 
 - **Chinese term:** occupation
 - **Evidence:** PDF p.546-562; confidence `high`
 
-6 The basis { Ψ n } is called the occupation has energy 1 number basis, since the interpretation is that Ψ n has n energy “quanta” above the ground state.
+6 The basis {Ψ n} is called the occupation has energy 1 number basis, since the interpretation is that Ψ n has n energy “quanta” above the ground state.
 
 ### D12. model
 
@@ -923,7 +916,7 @@ Since the Hamiltonian governs time evolution according to equation (5), this mea
 - **Chinese term:** action
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-We call such a term a “correlation function.” If Φ = φ 1 (x 1 ) · · · φ n (x n ) , the answer will depend on the action of the theory, the fields φ i , and the space-time points x i .
+We call such a term a “correlation function.” If Φ = φ 1 (x 1) · · · φ n (x n), the answer will depend on the action of the theory, the fields φ i, and the space-time points x i.
 
 ### D15. Symmetry
 
@@ -944,21 +937,21 @@ The surfaces are called worldsheets.
 - **Chinese term:** partition 函数
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-(For the moment, we deliberately neglect to notate the dependence on the points x i .) One special correlation function is ⟨ 1 ⟩ , which we call the partition function and denote by Z .
+(For the moment, we deliberately neglect to notate the dependence on the points x i.) One special correlation function is ⟨ 1 ⟩, which we call the partition function and denote by Z.
 
 ### D18. theory
 
 - **Chinese term:** 理论
 - **Evidence:** PDF p.546-562; confidence `high`
 
-Such a theory is called a sigma model .
+Such a theory is called a sigma model.
 
 ### D19. instantons
 
 - **Chinese term:** instantons
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-The nonconstant minima of the Euclidean action are called instantons .
+The nonconstant minima of the Euclidean action are called instantons.
 
 ### D20. Definition 20
 
@@ -972,21 +965,21 @@ Such trajectories occur and are known as “quantum tunneling.” Lesson.
 - **Chinese term:** this
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-In this setup, we say that the Calabi-Yau manifolds M and W are “mirror pairs” if Q(M) is equivalent to Q(W) .
+In this setup, we say that the Calabi-Yau manifolds M and W are “mirror pairs” if Q(M) is equivalent to Q(W).
 
 ### D22. topological twisting
 
 - **Chinese term:** topological twisting
 - **Evidence:** PDF p.546-562; confidence `high`
 
-The distillation procedure is called topological twisting , and the resulting “topological field theory” has correlation functions that are independent of the positions of points.
+The distillation procedure is called topological twisting, and the resulting “topological field theory” has correlation functions that are independent of the positions of points.
 
 ### D23. number
 
 - **Chinese term:** 数
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-We could choose the lattice to consist of multiples of some other real number r , but since any two such lattices differ only by an overall scaling of R , we would effectively get the same space.
+We could choose the lattice to consist of multiples of some other real number r, but since any two such lattices differ only by an overall scaling of R, we would effectively get the same space.
 
 ### D24. torus
 
@@ -1000,21 +993,21 @@ This space is called a torus and has the same topology as any two-dimensional su
 - **Chinese term:** 辛 parameter
 - **Evidence:** PDF p.546-562; confidence `high`
 
-The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter .
+The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter.
 
 ### D26. two
 
 - **Chinese term:** 二
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-The cohomology group H(δ) is formed as the quotient H(δ) = ker (δ)/ image (δ) , which means that we identify any two vectors u and v satisfying δu = δv = 0, so long as the difference u - v can be written as δw for some w .
+The cohomology group H(δ) is formed as the quotient H(δ) = ker (δ)/ image (δ), which means that we identify any two vectors u and v satisfying δu = δv = 0, so long as the difference u - v can be written as δw for some w.
 
 ### D27. this
 
 - **Chinese term:** this
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-This means that the value of a field operator φ(z) at one point is identified with its value φ(z ′ ) at another.
+This means that the value of a field operator φ(z) at one point is identified with its value φ(z ′) at another.
 
 ### D28. Path-Integral Formulation
 
@@ -1028,28 +1021,28 @@ In the path-integral formulation, this means that the correlation functions are 
 - **Chinese term:** ent
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-The requirement that these eigenfunctions are invariant under the translation x → x + 2 πR means that the eigenvalues of momentum are “quantized,” and have the form p = n/R .
+The requirement that these eigenfunctions are invariant under the translation x → x + 2 πR means that the eigenvalues of momentum are “quantized,” and have the form p = n/R.
 
 ### D30. Definition 30
 
 - **Chinese term:** Definition 30
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-We say that k = k i labels the “class” of the map ϕ .
+We say that k = k i labels the “class” of the map ϕ.
 
 ### D31. ants
 
 - **Chinese term:** ants
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-A k The coefficients n k are called Gromov-Witten invariants .
+A k The coefficients n k are called Gromov-Witten invariants.
 
 ### D32. Definition 32
 
 - **Chinese term:** Definition 32
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-A A B The first equality means we should rewrite ρ in terms of τ , and the second says that the answer should be 11.
+A A B The first equality means we should rewrite ρ in terms of τ, and the second says that the answer should be 11.
 
 ### D33. this
 
@@ -1063,7 +1056,7 @@ This is defined as follows.
 - **Chinese term:** untwisted sector
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-This is known as the untwisted sector , and Ψ 0 is the ground state of the untwisted sector.
+This is known as the untwisted sector, and Ψ 0 is the ground state of the untwisted sector.
 
 ### D35. all
 
@@ -1077,21 +1070,21 @@ Strings with ends are called “open strings,” while “closed strings” refe
 - **Chinese term:** topological twisting
 - **Evidence:** PDF p.546-562; confidence `high`
 
-A boundary condition that preserves supersymmetry and allows a chosen topological twisting is called a brane .
+A boundary condition that preserves supersymmetry and allows a chosen topological twisting is called a brane.
 
 ### D37. morphisms
 
 - **Chinese term:** morphisms
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-A category is a way of talking about structure: it consists of objects , and for any pair of objects there is a space of morphisms from one object to the other.
+A category is a way of talking about structure: it consists of objects, and for any pair of objects there is a space of morphisms from one object to the other.
 
 ### D38. cal mirror symmetry conjecture
 
 - **Chinese term:** cal 镜像对称猜想
 - **Evidence:** PDF p.546-562; confidence `high`
 
-The mathematical translation of this statement is called the homological mirror symmetry conjecture , due to Kontsevich.
+The mathematical translation of this statement is called the homological mirror symmetry conjecture, due to Kontsevich.
 
 ### D39. morphisms
 
@@ -1112,14 +1105,14 @@ The notion of a category with morphisms that have a cohomology and compose only 
 - **Chinese term:** 复解析
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-For the complex circle, the space of tangent vectors at (x, y) consists of all multiples of the vector ( - y, x) , an assignment which is clearly complex analytic.
+For the complex circle, the space of tangent vectors at (x, y) consists of all multiples of the vector (- y, x), an assignment which is clearly complex analytic.
 
 ### D42. relationships
 
 - **Chinese term:** relationships
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-The equivalence of categories means that not only is there a corresponding Lagrangian A-brane of M for every complex B-brane of W , but that the relationships , or morphisms, between branes are also in correspondence.
+The equivalence of categories means that not only is there a corresponding Lagrangian A-brane of M for every complex B-brane of W, but that the relationships, or morphisms, between branes are also in correspondence.
 
 ### D43. number
 
@@ -1133,7 +1126,7 @@ The equivalence of categories means that not only is there a corresponding Lagra
 - **Chinese term:** 辛 parameter
 - **Evidence:** PDF p.546-562; confidence `medium`
 
-This means that a Lagrangian brane of slope m on the torus with symplectic parameter ρ should correspond to a complex vector bundle with slope m in the mirror torus with complex parameter ρ .
+This means that a Lagrangian brane of slope m on the torus with symplectic parameter ρ should correspond to a complex vector bundle with slope m in the mirror torus with complex parameter ρ.
 
 ### D45. this
 
@@ -1152,7 +1145,7 @@ Beyond physics, the rich texture of mirror symmetry means that there is interest
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. transform · PDF p.547 · `high`
 
@@ -1176,9 +1169,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S(x) =_{2} mx˙^{2} -V(x)] dt.
-$$
+```
 
 - **Source transcription:** `S(x) =2mx˙2 -V(x)] dt.`
 - **Context:** Branches of Mathematics form the quantity Here and below, the notation x may represent more than one coordinate. If x is used as a point in space-
@@ -1186,9 +1181,11 @@ $$
 
 ### F4. transform · PDF p.547 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h(p)/(^ 2 +
-$$
+```
 
 - **Source transcription:** `h(p)/(^2 +`
 - **Context:** the function which has h(p)/(^2 + ip) as its Fourier
@@ -1246,9 +1243,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + \nabla V(x) =
-$$
+```
 
 - **Source transcription:** `+ ∇V(x) =`
 - **Context:** equation can be written mx¨ + ∇V(x) = 0. Stationary
@@ -1306,9 +1305,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = p/m.)
-$$
+```
 
 - **Source transcription:** `x = p/m.)`
 - **Context:** already considered, we find that p = mx˙, or ˙x = p/m.)
@@ -1387,7 +1388,7 @@ $$
 ### F24. equation-or-identity · PDF p.548 · `high`
 
 $$
-x = \partial H/\partial p and ˙p = -\partial H/\partial x
+x = \partial H/\partial p \text{and} ˙p = -\partial H/\partial x
 $$
 
 - **Source transcription:** `x = ∂H/∂p and ˙p = -∂H/∂x`
@@ -1406,9 +1407,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.548 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -\nabla V
-$$
+```
 
 - **Source transcription:** `= -∇V`
 - **Context:** p˙ = -∇V. Using the first equation to replace p by mx˙
@@ -1457,17 +1460,17 @@ $$
 ### F31. definition · PDF p.548 · `medium`
 
 $$
-H and f , denoted {H, f}.
+H \text{and} f, denoted {H, f}.
 $$
 
-- **Source transcription:** `H and f , denoted {H, f}.`
+- **Source transcription:** `H and f, denoted {H, f}.`
 - **Context:** The term in the middle is called the Poisson bracket of B are not fundamental as they are derived from the electromagnetic potential A = (φ, A) by the equations E = ∇φ -˙
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F32. equation-or-identity · PDF p.548 · `high`
 
 $$
-A = (\phi , A)
+A = (\phi, A)
 $$
 
 - **Source transcription:** `A = (φ, A)`
@@ -1486,12 +1489,14 @@ $$
 
 ### F34. equation-or-identity · PDF p.548 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E = \nabla \phi -
-$$
+```
 
 - **Source transcription:** `E = ∇φ -`
-- **Context:** H and f , denoted {H, f}. electromagnetic potential A = (φ, A) by the equations Lesson. The Hamiltonian controls time dependence of A, vary A by δA, and set δS = 0, then you recover
+- **Context:** H and f, denoted {H, f}. electromagnetic potential A = (φ, A) by the equations Lesson. The Hamiltonian controls time dependence of A, vary A by δA, and set δS = 0, then you recover
 - **Transcription note:** expression appears truncated
 
 ### F35. mathematical-expression · PDF p.548 · `high`
@@ -1516,9 +1521,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.548 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {x, p} =
-$$
+```
 
 - **Source transcription:** `{x, p} =`
 - **Context:** functions (not uniquely determined) obeying {x, p} =
@@ -1536,9 +1543,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.548 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (m|x|^{2}
-$$
+```
 
 - **Source transcription:** `(m|x|2`
 - **Context:** varying θ is d(m|x|2 ˙θ)/dt = 0, so in this case it is
@@ -1577,28 +1586,30 @@ $$
 ### F43. mathematical-expression · PDF p.549 · `high`
 
 $$
-(c_{0}, c_{1}, . . . )
+(c_{0}, c_{1},... )
 $$
 
-- **Source transcription:** `(c0, c1, . . . )`
-- **Context:** dimensional vector (c0, c1, . . . ). The spatial dependence
+- **Source transcription:** `(c0, c1,...)`
+- **Context:** dimensional vector (c0, c1,...). The spatial dependence
 - **Transcription note:** clean mathematical typography
 
 ### F44. mathematical-expression · PDF p.549 · `high`
 
 $$
-(c_{0}(t), c_{1}(t), . . . )
+(c_{0}(t), c_{1}(t),... )
 $$
 
-- **Source transcription:** `(c0(t), c1(t), . . . )`
-- **Context:** (c0(t), c1(t), . . . ), which looks a lot like an infinite set of
+- **Source transcription:** `(c0(t), c1(t),...)`
+- **Context:** (c0(t), c1(t),...), which looks a lot like an infinite set of
 - **Transcription note:** clean mathematical typography
 
 ### F45. transform · PDF p.549 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi (\theta , t) =
-$$
+```
 
 - **Source transcription:** `φ(θ, t) =`
 - **Context:** has the Fourier expansion φ(θ, t) =
@@ -1617,7 +1628,7 @@ $$
 ### F47. transform · PDF p.549 · `high`
 
 $$
-2\pi [(\phi )^{2} -(\phi ^{′})^{2}] d\theta dt,
+2\pi [(\phi )^{2} -(\phi ^{\\text{prime}})^{2}] d\theta dt,
 $$
 
 - **Source transcription:** `2π [(φ)2-(φ′)2] dθ dt,`
@@ -1627,7 +1638,7 @@ $$
 ### F48. transform · PDF p.549 · `high`
 
 $$
-\phi ^{′} = \partial \phi /\partial \theta
+\phi ^{\\text{prime}} = \partial \phi /\partial \theta
 $$
 
 - **Source transcription:** `φ′= ∂φ/∂θ`
@@ -1647,18 +1658,20 @@ $$
 ### F50. equation-or-identity · PDF p.549 · `high`
 
 $$
-{\cdot , \cdot } by i/ℏ[\cdot , \cdot ], where [A, B] = AB-BA
+{\cdot, \cdot } by i/ℏ[\cdot, \cdot ], \text{where} [A, B] = AB-BA
 $$
 
-- **Source transcription:** `{· , ·} by i/ℏ[· , ·], where [A, B] = AB-BA`
+- **Source transcription:** `{·, ·} by i/ℏ[·, ·], where [A, B] = AB-BA`
 - **Context:** tors [III.50] acting on a hilbert space [III.37] according to the following rule: replace the Poisson bracket tator bracket and ℏis Planck’s constant. Thus, for example, we get from equation (1) the relation [x, p] = iℏ.
 - **Transcription note:** clean mathematical typography
 
 ### F51. equation-or-identity · PDF p.549 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [x, p] =
-$$
+```
 
 - **Source transcription:** `[x, p] =`
 - **Context:** ple, we get from equation (1) the relation [x, p] = iℏ.
@@ -1686,9 +1699,11 @@ $$
 
 ### F54. mathematical-expression · PDF p.549 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 px/ℏ)
-$$
+```
 
 - **Source transcription:** `px/ℏ)`
 - **Context:** ∼exp(ipx/ℏ). Unfortunately, this is not square-
@@ -1746,9 +1761,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S(x)/ℏ),
-$$
+```
 
 - **Source transcription:** `S(x)/ℏ),`
 - **Context:** Each path x(t) is weighted by the factor exp(iS(x)/ℏ),
@@ -1756,9 +1773,11 @@ $$
 
 ### F61. equation-or-identity · PDF p.550 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (iS/ℏ) = \cos(S/ℏ) + i \sin(S/ℏ)
-$$
+```
 
 - **Source transcription:** `(iS/ℏ) = cos(S/ℏ) + i sin(S/ℏ)`
 - **Context:** square of its absolute value. principle (see operator algebras [IV.15 §1.3]). changes appreciably when we vary x(t), then the real 2.2.2
@@ -1766,9 +1785,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [H, A] =
-$$
+```
 
 - **Source transcription:** `[H, A] =`
 - **Context:** [H, A] = 0. That is, A commutes with the Hamiltonian,
@@ -1806,9 +1827,11 @@ $$
 
 ### F66. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a\Psi _{0} =
-$$
+```
 
 - **Source transcription:** `aΨ0 =`
 - **Context:** lowest energy, this state must obey aΨ0 = 0. One then
@@ -1856,9 +1879,11 @@ $$
 
 ### F71. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [a, a^{†}] =
-$$
+```
 
 - **Source transcription:** `[a, a†] =`
 - **Context:** 5. Here is the calculation: [a, a†] = 1 and H = a†a +1
@@ -1867,7 +1892,7 @@ $$
 ### F72. equation-or-identity · PDF p.550 · `high`
 
 $$
-[H, a^{†}] = a^{†} and [H, a] = -a
+[H, a^{†}] = a^{†} \text{and} [H, a] = -a
 $$
 
 - **Source transcription:** `[H, a†] = a†and [H, a] = -a`
@@ -1896,9 +1921,11 @@ $$
 
 ### F75. definition · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2 k}x\exp^{2} + \lambda x(-\frac{1}{2}^{3}x. The^{2} +
-$$
+```
 
 - **Source transcription:** `x2kxexp2 + λx(-123x. The2 +`
 - **Context:** defined by x and p. Path-Integral Formulation
@@ -1916,9 +1943,11 @@ $$
 
 ### F77. mathematical-expression · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \lambda x^{3})
-$$
+```
 
 - **Source transcription:** `λx3)`
 - **Context:** λx3) dx, which we denote by ⟨xk⟩. The value at λ = 0
@@ -1931,7 +1960,7 @@ $$
 $$
 
 - **Source transcription:** `λx3+λ2x6/2+· · ·`
-- **Context:** λx3+λ2x6/2+· · · , and evaluate each term by the same
+- **Context:** λx3+λ2x6/2+· · ·, and evaluate each term by the same
 - **Transcription note:** expression appears truncated
 
 ### F79. equation-or-identity · PDF p.551 · `high`
@@ -1966,12 +1995,14 @@ $$
 
 ### F82. transform · PDF p.551 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \exp(-\frac{1}{2}x^{2} + Jx) dx =
-$$
+```
 
 - **Source transcription:** `exp(-12x2 + Jx) dx =`
-- **Context:** we quantize the real field φ, the Fourier components 7. Consider exp(-1 2(x + J)2) exp( 1
+- **Context:** we quantize the real field φ, the Fourier components 7. Consider exp(-1 2(x + J)2) exp(1
 - **Transcription note:** expression appears truncated
 
 ### F83. mathematical-expression · PDF p.551 · `high`
@@ -1980,7 +2011,7 @@ $$
 (-\frac{1}{2}(x + J)^{2}) \exp(\frac{1}{2}J^{2}) dx
 $$
 
-- **Source transcription:** `(-12(x + J)2) exp( 12J2) dx`
+- **Source transcription:** `(-12(x + J)2) exp(12J2) dx`
 - **Context:** 2x2 + Jx) dx = exp(-1 √ 2π exp(1
 - **Transcription note:** clean mathematical typography
 
@@ -2017,7 +2048,7 @@ $$
 ### F87. equation-or-identity · PDF p.552 · `high`
 
 $$
-Z = ⟨1⟩= [D\varphi ]e^{i S(\varphi )/ ℏ} ,
+Z = \langle 1\rangle = [D\varphi ]e^{i S(\varphi )/ ℏ},
 $$
 
 - **Source transcription:** `Z = ⟨1⟩=[Dϕ]eiS(ϕ)/ℏ,`
@@ -2036,9 +2067,11 @@ $$
 
 ### F89. mathematical-expression · PDF p.552 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S/ℏ)
-$$
+```
 
 - **Source transcription:** `S/ℏ)`
 - **Context:** of fields. Each path is weighted by exp(iS/ℏ), where S is
@@ -2047,7 +2080,7 @@ $$
 ### F90. equation-or-identity · PDF p.552 · `high`
 
 $$
-⟨\Phi ⟩_{A} = ⟨\Phi ˜⟩_{B}.
+\langle \Phi \rangle _{A} = \langle \Phi ˜\rangle _{B}.
 $$
 
 - **Source transcription:** `⟨Φ⟩A = ⟨Φ˜⟩B.`
@@ -2166,9 +2199,11 @@ $$
 
 ### F102. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \delta ◦\delta =
-$$
+```
 
 - **Source transcription:** `δ ◦δ =`
 - **Context:** tion δ ◦δ = 0. We think of this equation as the state-
@@ -2196,9 +2231,11 @@ $$
 
 ### F105. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H(\delta ) =
-$$
+```
 
 - **Source transcription:** `H(δ) =`
 - **Context:** is formed as the quotient H(δ) = ker(δ)/ image(δ),
@@ -2216,9 +2253,11 @@ $$
 
 ### F107. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \delta u = \delta v =
-$$
+```
 
 - **Source transcription:** `δu = δv =`
 - **Context:** v satisfying δu = δv = 0, so long as the difference
@@ -2227,7 +2266,7 @@ $$
 ### F108. mathematical-expression · PDF p.554 · `high`
 
 $$
-\phi (z^{′})
+\phi (z^{\\text{prime}})
 $$
 
 - **Source transcription:** `φ(z′)`
@@ -2286,9 +2325,11 @@ $$
 
 ### F114. transform · PDF p.555 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varphi (\theta ) = mR\theta + x +
-$$
+```
 
 - **Source transcription:** `ϕ(θ) = mRθ + x +`
 - **Context:** winding piece, mRθ, plus an honest Fourier series (no n≠0cnexp(inθ). Here we have singled out the constant mode x = c0 of the Fourier series. We have expanded just the θ depend-
@@ -2297,7 +2338,7 @@ $$
 ### F115. mathematical-expression · PDF p.555 · `medium`
 
 $$
-(m, n) ↔(n, m)
+(m, n) \leftrightarrow (n, m)
 $$
 
 - **Source transcription:** `(m, n) ↔(n, m)`
@@ -2317,7 +2358,7 @@ $$
 ### F117. mathematical-expression · PDF p.555 · `medium`
 
 $$
-R ↔ 1/R
+R \leftrightarrow 1/R
 $$
 
 - **Source transcription:** `R ↔1/R`
@@ -2336,9 +2377,11 @@ $$
 
 ### F119. equation-or-identity · PDF p.555 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H = (mR)^{2} + ˙x^{2} +
-$$
+```
 
 - **Source transcription:** `H = (mR)2+ ˙x2+`
 - **Context:** puted as in section 2.1.3: \sum |c˙n|2+ n2|cn|2. n
@@ -2376,9 +2419,11 @@ $$
 
 ### F123. equation-or-identity · PDF p.555 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{n} [Re(c˙_{n}) -in Re(c_{n})]/
-$$
+```
 
 - **Source transcription:** `n= [Re(c˙n) -in Re(cn)]/`
 - **Context:** √ 9. Each a† 2n is a raising operator, and similarly for the imaginary parts of the cn.
@@ -2396,9 +2441,11 @@ $$
 
 ### F125. mathematical-expression · PDF p.556 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z \to z+
-$$
+```
 
 - **Source transcription:** `z →z+`
 - **Context:** z →z+iR2. As discussed in section 4.1.1 above, the lat-
@@ -2427,7 +2474,7 @@ $$
 ### F128. mathematical-expression · PDF p.556 · `high`
 
 $$
-\tau ←\to \rho .
+\tau ←\to \rho.
 $$
 
 - **Source transcription:** `τ ←→ρ.`
@@ -2447,7 +2494,7 @@ $$
 ### F130. mathematical-expression · PDF p.556 · `medium`
 
 $$
-(\tau ). \tau ,
+(\tau ). \tau,
 $$
 
 - **Source transcription:** `(τ). τ,`
@@ -2707,7 +2754,7 @@ $$
 ### F156. equation-or-identity · PDF p.559 · `high`
 
 $$
-m^{′}= d^{′}/r^{′}
+m^{\\text{prime}}= d^{\\text{prime}}/r^{\\text{prime}}
 $$
 
 - **Source transcription:** `m′= d′/r′`
@@ -2716,9 +2763,11 @@ $$
 
 ### F157. mathematical-expression · PDF p.559 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |dr^{′} -rd^{′}|
-$$
+```
 
 - **Source transcription:** `|dr′-rd′|`
 - **Context:** that have zero length. They are therefore the points of intersection. It is an easy exercise to show that there On the mirror side, we again have a torus, but with a complex parameter τ, and for the two tori to be mir-
@@ -2736,9 +2785,11 @@ $$
 
 ### F159. mathematical-expression · PDF p.560 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |dr^{′} -
-$$
+```
 
 - **Source transcription:** `|dr′-`
 - **Context:** roch formula [V.31] counts this number as |dr′-
@@ -2746,9 +2797,11 @@ $$
 
 ### F160. mathematical-expression · PDF p.560 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 rd^{′}|
-$$
+```
 
 - **Source transcription:** `rd′|`
 - **Context:** rd′|. This is the same result as for our A-model calcu-
@@ -2769,11 +2822,11 @@ $$
 
 ### T1. Formula / identity · PDF p.546-562 · `high`
 
-(A reader familiar with physical theories may wish to skip the next section and refer back as needed.) Theories of Physics 2.1 Formulations of Mechanics and Action Principles 2.1.1 Newtonian Physics Newton’s second law states that a particle moving through space accelerates 1 in proportion to the force it experiences: F = m x ¨ .
+(A reader familiar with physical theories may wish to skip the next section and refer back as needed.) Theories of Physics 2.1 Formulations of Mechanics and Action Principles 2.1.1 Newtonian Physics Newton’s second law states that a particle moving through space accelerates 1 in proportion to the force it experiences: F = m x ¨.
 
 ### T2. Formula / identity · PDF p.546-562 · `medium`
 
-2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle .
+2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle.
 
 ### T3. Theory statement · PDF p.546-562 · `medium`
 
@@ -2785,11 +2838,11 @@ The equations ˙ x = ∂H/∂p and ˙ p = - ∂H/∂x are the equations of motio
 
 ### T5. Formula / identity · PDF p.546-562 · `medium`
 
-Notice that when we plug the coordinates x and p themselves into the bracket, we derive the identity { x, p } = - 1 .
+Notice that when we plug the coordinates x and p themselves into the bracket, we derive the identity {x, p} = - 1.
 
 ### T6. Theory statement · PDF p.546-562 · `medium`
 
-If you rewrite S in terms of A , vary A by δ A , and set δS = 0, then you recover Maxwell’s equations from the least action principle.
+If you rewrite S in terms of A, vary A by δ A, and set δS = 0, then you recover Maxwell’s equations from the least action principle.
 
 ### T7. Theory statement · PDF p.546-562 · `medium`
 
@@ -2801,15 +2854,15 @@ This is a form of Heisenberg’s uncertainty principle (see operator algebras [I
 
 ### T9. Corollary · PDF p.546-562 · `medium`
 
-As the field 1 always gets mapped to 1, we derive the corollary that the partition functions must be equal: Z A = Z B .
+As the field 1 always gets mapped to 1, we derive the corollary that the partition functions must be equal: Z A = Z B.
 
 ### T10. Conjecture · PDF p.546-562 · `high`
 
-For Calabi-Yau manifolds, such maps should be discrete, and it is a conjecture, true in all known cases, that they are finite in number if we fix the class, k .
+For Calabi-Yau manifolds, such maps should be discrete, and it is a conjecture, true in all known cases, that they are finite in number if we fix the class, k.
 
 ### T11. Conjecture · PDF p.546-562 · `high`
 
-The mathematical translation of this statement is called the homological mirror symmetry conjecture , due to Kontsevich.
+The mathematical translation of this statement is called the homological mirror symmetry conjecture, due to Kontsevich.
 
 ### T12. Conjecture · PDF p.546-562 · `high`
 
@@ -2829,7 +2882,7 @@ It is a theorem that the basic bundles are classified by their IV.16.
 
 ### T16. Formula / identity · PDF p.546-562 · `medium`
 
-In fact, the minimum-energy open strings between two complex analytic bundles of slope m and m ′ correspond to complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ | .
+In fact, the minimum-energy open strings between two complex analytic bundles of slope m and m ′ correspond to complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ |.
 
 ### T17. Conjecture · PDF p.546-562 · `high`
 
@@ -2948,7 +3001,7 @@ It is an appealing proposition, and making it precise mathematics will be diffic
 - **Occurrences:** 2
 - **Evidence PDF pages:** 546, 548
 > College students sometimes exploit the equivalence defined by fourier transforms [III.27] to solve differential equations. Basically, the Fourier transform is
-> nate, θ . At any fixed point in time we can use fourier series [III.27] to write the scalar field as φ(θ) =
+> nate, θ. At any fixed point in time we can use fourier series [III.27] to write the scalar field as φ(θ) =
 
 ### R3. Topological Spaces (III.90)
 
@@ -3013,7 +3066,7 @@ It is an appealing proposition, and making it precise mathematics will be diffic
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-10-riemannian-metrics-47fe301`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 549
-> work as a field theory. For a space-time M , the field is the riemannian metric [I.3 §6.10] on space-time. The metric is what determines the lengths of paths between
+> work as a field theory. For a space-time M, the field is the riemannian metric [I.3 §6.10] on space-time. The metric is what determines the lengths of paths between
 
 ### R11. Hamiltonians (III.35)
 
@@ -3021,7 +3074,7 @@ It is an appealing proposition, and making it precise mathematics will be diffic
 - **Graph node:** `concept-hamiltonians`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 547
-> Now let us consider the function H = p x ˙ - L , which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x .
+> Now let us consider the function H = p x ˙ - L, which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x.
 
 ### R12. Hilbert Spaces (III.37)
 
@@ -3053,7 +3106,7 @@ It is an appealing proposition, and making it precise mathematics will be diffic
 - **Graph node:** `concept-riemann-surfaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 552
-> metry is the physical theory whose fields are maps ϕ from a two-dimensional riemann surface [III.79] Σ to some target space, M . Such a theory is called a sigma
+> metry is the physical theory whose fields are maps ϕ from a two-dimensional riemann surface [III.79] Σ to some target space, M. Such a theory is called a sigma
 
 ### R16. Categories (III.8)
 
@@ -3061,7 +3114,7 @@ It is an appealing proposition, and making it precise mathematics will be diffic
 - **Graph node:** `concept-categories`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 559
-> boundary theory, one appeals to the mathematical notion of a category [III.8]. A category is a way of talking about structure: it consists of objects , and for
+> boundary theory, one appeals to the mathematical notion of a category [III.8]. A category is a way of talking about structure: it consists of objects, and for
 
 ### R17. Symplectic Manifolds (III.88)
 
@@ -3069,7 +3122,7 @@ It is an appealing proposition, and making it precise mathematics will be diffic
 - **Graph node:** `concept-symplectic-manifolds`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 554
-> sional spaces. The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter .
+> sional spaces. The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter.
 
 ### R18. Compactness and Compactification (III.9)
 
@@ -3077,7 +3130,7 @@ It is an appealing proposition, and making it precise mathematics will be diffic
 - **Graph node:** `concept-compactness`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 549
-> we identified x and x + 2 πR , for some number (radius) R > 0. Topologically, this compactifies [III.9] R to a circle, but note that Ψ will be single-valued only if
+> we identified x and x + 2 πR, for some number (radius) R > 0. Topologically, this compactifies [III.9] R to a circle, but note that Ψ will be single-valued only if
 
 ### R19. General Relativity and the Einstein Equations (IV.13)
 
@@ -3085,7 +3138,7 @@ It is an appealing proposition, and making it precise mathematics will be diffic
 - **Graph node:** `field-general-relativity`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 549
-> an interpretation as simple harmonic oscillators. Even general relativity [IV.13] fits into this framework as a field theory. For a space-time M , the field is
+> an interpretation as simple harmonic oscillators. Even general relativity [IV.13] fits into this framework as a field theory. For a space-time M, the field is
 
 ### R20. Einstein, 1905 (IV.13 §1.1)
 
@@ -3149,7 +3202,7 @@ It is an appealing proposition, and making it precise mathematics will be diffic
 - **Graph node:** `result-riemann-roch`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 560
-> complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ | . This is the same result as for our A-model calcu-
+> complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ |. This is the same result as for our A-model calcu-
 
 
 ## Verification boundary

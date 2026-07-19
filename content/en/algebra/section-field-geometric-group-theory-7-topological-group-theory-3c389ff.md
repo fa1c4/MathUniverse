@@ -18,8 +18,7 @@ summary_en: Within “Geometric and Combinatorial Group Theory,” this section 
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- topo-
-- logical group theory
+- topological group theory
 - two-dimensional complex
 - vertices
 - edges
@@ -65,8 +64,7 @@ keywords:
 - IV.10 §7
 - 几何与组合群论
 - Geometric and Combinatorial Group Theory
-- topo-
-- logical group theory
+- topological group theory
 - two-dimensional complex
 - vertices
 - edges
@@ -245,7 +243,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Topological Group Theory：complete mathematical theory card
+# Topological Group Theory: complete mathematical theory card
 
 > 中文: **Topological Group Theory**
 
@@ -266,7 +264,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** vertices
 - **Evidence:** PDF p.464-466; confidence `medium`
 
-Such spaces consist of points, called vertices , some of which are linked by directed paths, called edges , or 1 -cells .
+Such spaces consist of points, called vertices, some of which are linked by directed paths, called edges, or 1 -cells.
 
 ### D2. Definition 2
 
@@ -280,24 +278,24 @@ The constructions of K(P) and M establish the more difficult implication of the 
 - **Chinese term:** 分类空间
 - **Evidence:** PDF p.464-466; confidence `high`
 
-If the fundamental group is Γ , then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ ).
+If the fundamental group is Γ, then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ).
 
 ### D4. stabilizer
 
 - **Chinese term:** stabilizer
 - **Evidence:** PDF p.464-466; confidence `medium`
 
-A group Γ can be expressed as an amalgamated free product A ∗ C B if and only if it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A , B , C (where A and B are the stabilizers of adjacent vertices and intersect in C , which is the edge stabilizer).
+A group Γ can be expressed as an amalgamated free product A ∗ C B if and only if it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A, B, C (where A and B are the stabilizers of adjacent vertices and intersect in C, which is the edge stabilizer).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b | a^{2}, b^{3}, (ab)^{3}⟩
+\langle a, b | a^{2}, b^{3}, (ab)^{3}\rangle
 $$
 
 - **Source transcription:** `⟨a, b | a2, b3, (ab)3⟩`
@@ -307,17 +305,17 @@ $$
 ### F2. mathematical-expression · PDF p.464 · `high`
 
 $$
-P \equiv ⟨a_{1}, . . . , a_{2} | r_{1}, . . . , r_{m} ⟩
+P \equiv \langle a_{1},..., a_{2} | r_{1},..., r_{m} \rangle
 $$
 
-- **Source transcription:** `P ≡⟨a1, . . . , a2 | r1, . . . , rm⟩`
+- **Source transcription:** `P ≡⟨a1,..., a2 | r1,..., rm⟩`
 - **Context:** Let us change perspective now and look at the symdifficult. The construction of K(P) is the beginning of topoa topologist. Instead of interpreting P as a recipe for
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.464 · `high`
 
 $$
-P \equiv ⟨a, b | aba^{- 1} b^{- 1} ⟩of\mathbb{Z}^{2}.
+P \equiv \langle a, b | aba^{- 1} b^{- 1} \rangle of\mathbb{Z}^{2}.
 $$
 
 - **Source transcription:** `P ≡⟨a, b | aba-1b-1⟩of Z2.`
@@ -347,7 +345,7 @@ $$
 ### F6. mathematical-expression · PDF p.464 · `high`
 
 $$
-a, b, a^{- 1} , b^{- 1}
+a, b, a^{- 1}, b^{- 1}
 $$
 
 - **Source transcription:** `a, b, a-1, b-1`
@@ -356,18 +354,20 @@ $$
 
 ### F7. mathematical-expression · PDF p.464 · `high`
 
-$$
-P \equiv ⟨a_{1}, . . . , a_{n} |
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `P ≡⟨a1, . . . , an |`
-- **Context:** presentations: given a presentation P ≡⟨a1, . . . , an |
+```text
+P \equiv ⟨a_{1}, . . . , a_{n} |
+```
+
+- **Source transcription:** `P ≡⟨a1,..., an |`
+- **Context:** presentations: given a presentation P ≡⟨a1,..., an |
 - **Transcription note:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b | aba^{- 1} b^{- 1} ⟩
+\langle a, b | aba^{- 1} b^{- 1} \rangle
 $$
 
 - **Source transcription:** `⟨a, b | aba-1b-1⟩`
@@ -377,7 +377,7 @@ $$
 ### F9. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a | a^{2}⟩
+\langle a | a^{2}\rangle
 $$
 
 - **Source transcription:** `⟨a | a2⟩`
@@ -387,7 +387,7 @@ $$
 ### F10. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b, c, d | aba^{- 1} b^{- 1} , cdc^{- 1} d⟩
+\langle a, b, c, d | aba^{- 1} b^{- 1}, cdc^{- 1} d\rangle
 $$
 
 - **Source transcription:** `⟨a, b, c, d | aba-1b-1, cdc-1d⟩`
@@ -417,7 +417,7 @@ $$
 ### F13. mathematical-expression · PDF p.465 · `medium`
 
 $$
-⟨A | r⟩
+\langle A | r\rangle
 $$
 
 - **Source transcription:** `⟨A | r⟩`
@@ -461,7 +461,7 @@ $$
 $$
 
 - **Source transcription:** `γ-1`
-- **Context:** provide the appropriate higher-dimensional analogue shortest word in the free group on S that is equal to for graphs of groups. 1γ2 in Γ .
+- **Context:** provide the appropriate higher-dimensional analogue shortest word in the free group on S that is equal to for graphs of groups. 1γ2 in Γ.
 - **Transcription note:** clean mathematical typography
 
 
@@ -469,7 +469,7 @@ $$
 
 ### T1. Theorem · PDF p.464-466 · `high`
 
-The Seifert-van Kampen theorem (mentioned earlier) implies that the fundamental group of K(P) is the group presented by P .
+The Seifert-van Kampen theorem (mentioned earlier) implies that the fundamental group of K(P) is the group presented by P.
 
 ### T2. Theorem · PDF p.464-466 · `high`
 
@@ -516,7 +516,7 @@ The constructions of K(P) and M establish the more difficult implication of the 
 - **Occurrences:** 2
 - **Evidence PDF pages:** 465
 > of a compact space (a complex or manifold, perhaps) whose universal cover is contractible [IV.6 §2]? This is a natural question from the point of view of topology
-> because a space with a contractible universal cover is, up to homotopy [IV.6 §2], completely determined by its fundamental group. If the fundamental group is Γ ,
+> because a space with a contractible universal cover is, up to homotopy [IV.6 §2], completely determined by its fundamental group. If the fundamental group is Γ,
 
 ### R2. Curvature (III.13)
 
@@ -532,7 +532,7 @@ The constructions of K(P) and M establish the more difficult implication of the 
 - **Graph node:** `concept-graphs`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 464
-> group, we can embed K(P) in R 5 (just as one can embed a finite graph [III.34] in R 3 ) and consider the compact four-dimensional manifold M obtained by taking all
+> group, we can embed K(P) in R 5 (just as one can embed a finite graph [III.34] in R 3) and consider the compact four-dimensional manifold M obtained by taking all
 
 ### R4. Metric Spaces (III.56)
 
@@ -548,7 +548,7 @@ The constructions of K(P) and M establish the more difficult implication of the 
 - **Graph node:** `concept-topological-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 464
-> constructing a group, we regard it as a recipe for constructing a topological space [III.90], or more specifically a two-dimensional complex . Such spaces consist
+> constructing a group, we regard it as a recipe for constructing a topological space [III.90], or more specifically a two-dimensional complex. Such spaces consist
 
 ### R6. Universal Covers (III.93)
 

@@ -223,7 +223,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For this reason they are called linear maps , as was mentioned in the previous subsection.
+> For this reason they are called linear maps, as was mentioned in the previous subsection.
 
 ### D2. 矩阵
 
@@ -234,7 +234,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Some Fundamental Mathematical Definitions These numbers can be written in an array, as follows: ⎞ ⎛ a 11 a 12 a 1 n · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ a 21 a 22 a 2 n · · · . ... ... ... ... a m 2 a mn a m 1 · · · An array like this is called a matrix .
+> Some Fundamental Mathematical Definitions These numbers can be written in an array, as follows: ⎞ ⎛ a 11 a 12 a 1 n · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ a 21 a 22 a 2 n · · ·............. a m 2 a mn a m 1 · · · An array like this is called a matrix.
 
 ### D3. product
 
@@ -245,18 +245,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This matrix P is called the product of A and B and is written AB .
+> This matrix P is called the product of A and B and is written AB.
 
 ### D4. 所有
 
 - **英文术语:** all
 - **证据位置:** PDF p.51-53; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“所有”： V is n dimensional and the scalars come from the field F , then this group is called GL n ( F ) 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“所有”： V is n dimensional and the scalars come from the field F, then this group is called GL n (F) 。
 
 **原文严谨表述：**
 
-> If V is n dimensional and the scalars come from the field F , then this group is called GL n ( F ) .
+> If V is n dimensional and the scalars come from the field F, then this group is called GL n (F).
 
 ### D5. Definition 5
 
@@ -267,12 +267,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> At the bottom we have real numbers, denoted by x and y .
+> At the bottom we have real numbers, denoted by x and y.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.51 · `high`
 
@@ -321,7 +321,7 @@ f : V \to W
 $$
 
 - **原始转写:** `f : V →W`
-- **英文上下文:** W has a basis w1, . . . , wm, and that f : V →W is the lin-
+- **英文上下文:** W has a basis w1,..., wm, and that f : V →W is the lin-
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.51 · `high`
@@ -336,22 +336,24 @@ $$
 
 ### F7. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{n}f(v_{n}) a_{1}f(v_{1})+\cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `anf(vn) a1f(v1)+· · ·+`
-- **英文上下文:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1, . . . , wm:
+- **英文上下文:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1,..., wm:
 - **转写说明:** expression appears truncated
 
 ### F8. mathematical-expression · PDF p.51 · `high`
 
 $$
-f(v_{1}), . . . , f(v_{n})
+f(v_{1}),..., f(v_{n})
 $$
 
-- **原始转写:** `f(v1), . . . , f(vn)`
-- **英文上下文:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1, . . . , wm:
+- **原始转写:** `f(v1),..., f(vn)`
+- **英文上下文:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1,..., wm:
 - **转写说明:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.51 · `high`
@@ -367,11 +369,11 @@ $$
 ### F10. equation-or-identity · PDF p.51 · `high`
 
 $$
-f(v_{j}) = a_{1 j} w_{1} + \cdot \cdot \cdot + a_{mj} w_{m} .
+f(v_{j}) = a_{1 j} w_{1} + \cdot \cdot \cdot + a_{mj} w_{m}.
 $$
 
 - **原始转写:** `f(vj) = a1jw1 + · · · + amjwm.`
-- **英文上下文:** a linear combination of the basis vectors w1, . . . , wm: that is, it can be written in the form Thus, to specify an individual f(vj) needs m numbers, the scalars a1j, . . . , amj. Since there are n different vec-
+- **英文上下文:** a linear combination of the basis vectors w1,..., wm: that is, it can be written in the form Thus, to specify an individual f(vj) needs m numbers, the scalars a1j,..., amj. Since there are n different vec-
 - **转写说明:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.52 · `medium`
@@ -381,7 +383,7 @@ $$
 $$
 
 - **原始转写:** `· · ·· · ·`
-- **英文上下文:** a12 a1n representation theory [IV.9 §§5,6]). .
+- **英文上下文:** a12 a1n representation theory [IV.9 §§5,6])..
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F12. definition · PDF p.52 · `medium`
@@ -401,7 +403,7 @@ h(x) = f(x) + g(x)
 $$
 
 - **原始转写:** `h(x) = f(x) + g(x)`
-- **英文上下文:** are functions, then their sum is the function h defined the linear map from U to W obtained by doing first g, then f . If the matrices of f and g, relative to certain number then af is the function k defined by the for-
+- **英文上下文:** are functions, then their sum is the function h defined the linear map from U to W obtained by doing first g, then f. If the matrices of f and g, relative to certain number then af is the function k defined by the for-
 - **转写说明:** clean mathematical typography
 
 ### F14. equation-or-identity · PDF p.52 · `high`
@@ -416,9 +418,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.52 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + 3x +
-$$
+```
 
 - **原始转写:** `x2+ 3x +`
 - **英文上下文:** the polynomial x2+ 3x + 2 as a linear combination of
@@ -437,7 +441,7 @@ $$
 ### F17. mathematical-expression · PDF p.52 · `high`
 
 $$
-af^{′} + bg^{′}
+af^{\\text{prime}} + bg^{\\text{prime}}
 $$
 
 - **原始转写:** `af′+ bg′`
@@ -447,7 +451,7 @@ $$
 ### F18. mathematical-expression · PDF p.52 · `high`
 
 $$
-(af + bg)^{′}
+(af + bg)^{\\text{prime}}
 $$
 
 - **原始转写:** `(af + bg)′`
@@ -461,14 +465,16 @@ $$
 $$
 
 - **原始转写:** `(af + bg) = a Df + b Dg.`
-- **英文上下文:** write Df for the derivative of f: then we are saying that of linear combinations of the basis vectors w1, . . . , wm of W. A second example uses integration. Let V be another
+- **英文上下文:** write Df for the derivative of f: then we are saying that of linear combinations of the basis vectors w1,..., wm of W. A second example uses integration. Let V be another
 - **转写说明:** clean mathematical typography
 
 ### F20. matrix · PDF p.52 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{i 1} b_{1 j} +
-$$
+```
 
 - **原始转写:** `ai1b1j +`
 - **英文上下文:** row i and column j of the matrix P of fg is ai1b1j +
@@ -490,7 +496,7 @@ $$
 (Tf )(x) = u(x, y)f (y) dy.
 $$
 
-- **原始转写:** `(Tf )(x) =u(x, y)f (y) dy.`
+- **原始转写:** `(Tf)(x) =u(x, y)f (y) dy.`
 - **英文上下文:** “general” and “linear”; some of the most important and kernels (which should not be confused with kernels of
 - **转写说明:** clean mathematical typography
 
@@ -506,9 +512,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.52 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 fg(v) =
-$$
+```
 
 - **原始转写:** `fg(v) =`
 - **英文上下文:** exists a linear map g : V →V such that fg(v) =
@@ -551,13 +559,13 @@ $$
 
 **中文导读：** 这是“Linear Maps and Matrices”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These can be made into vector spaces in a simple way: if f and g are functions, then their sum is the function h defined by the formula h(x) = f(x) + g(x) , and if a is a real number then af is the function k defined by the formula k(x) = af (x) .
+> These can be made into vector spaces in a simple way: if f and g are functions, then their sum is the function h defined by the formula h(x) = f(x) + g(x), and if a is a real number then af is the function k defined by the formula k(x) = af (x).
 
 ### T2. 公式性陈述 · PDF p.51-53 · `medium`
 
 **中文导读：** 这是“Linear Maps and Matrices”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The functions involved have to have certain properties for the definition to work, but let us ignore the technicalities.) Then we can define a linear map T on the space V by the formula (Tf )(x) = u(x, y)f (y) d y.
+> (The functions involved have to have certain properties for the definition to work, but let us ignore the technicalities.) Then we can define a linear map T on the space V by the formula (Tf)(x) = u(x, y)f (y) d y.
 
 
 ## 数学概念清单

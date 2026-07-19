@@ -18,8 +18,7 @@ summary_en: Within “The Development of Abstract Algebra,” this section devel
   and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- Modern Algebra and the Rise of Mathe-
-- matical Structures
+- Modern Algebra and the Rise of Mathematical Structures
 - Galois Theory
 - The Thirteen Books of Euclid’s Elements
 - 'Lengths, Widths, Surfaces: A Portrait of Old'
@@ -32,12 +31,9 @@ objects:
 - of Science
 - The History of Modern Mathematics
 - Une Introduction à l’histoire de l’algèbre
-- Résolution des équations des Mésopotamiens à la Renais-
-- sance
-- A History of Algebra from al-
-- Khw¯arizm¯ı to Emmy Noether
-- The Genesis of the Abstract Group Con-
-- 'cept: A Contribution to the History of the Origin of Abstract'
+- Résolution des équations des Mésopotamiens à la Renaissance
+- A History of Algebra from al-Khw¯arizm¯ı to Emmy Noether
+- 'The Genesis of the Abstract Group Concept: A Contribution to the History of the Origin of Abstract'
 - Group Theory
 key_ideas: []
 questions:
@@ -62,8 +58,7 @@ keywords:
 - II.3 §9
 - 抽象代数的发展
 - The Development of Abstract Algebra
-- Modern Algebra and the Rise of Mathe-
-- matical Structures
+- Modern Algebra and the Rise of Mathematical Structures
 - Galois Theory
 - The Thirteen Books of Euclid’s Elements
 - 'Lengths, Widths, Surfaces: A Portrait of Old'
@@ -76,12 +71,9 @@ keywords:
 - of Science
 - The History of Modern Mathematics
 - Une Introduction à l’histoire de l’algèbre
-- Résolution des équations des Mésopotamiens à la Renais-
-- sance
-- A History of Algebra from al-
-- Khw¯arizm¯ı to Emmy Noether
-- The Genesis of the Abstract Group Con-
-- 'cept: A Contribution to the History of the Origin of Abstract'
+- Résolution des équations des Mésopotamiens à la Renaissance
+- A History of Algebra from al-Khw¯arizm¯ı to Emmy Noether
+- 'The Genesis of the Abstract Group Concept: A Contribution to the History of the Origin of Abstract'
 - Group Theory
 source_synopsis_en: ''
 outline: []
@@ -162,7 +154,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Modern Algebra：complete mathematical theory card
+# Modern Algebra: complete mathematical theory card
 
 > 中文: **Modern Algebra**
 

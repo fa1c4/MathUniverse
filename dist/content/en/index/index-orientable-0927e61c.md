@@ -116,7 +116,7 @@ relations:
 
 ### PDF p.186 / book p.163
 
-> Such a manifold is orientable if you point comes back to a new vector at the same point. can choose coordinate systems at each point in such (A good example to think about is a path on a sphere a way that any two systems x = (x1, . . . , xm) and that goes from the North Pole to the equator, then a y = (y1, . . . , ym) that are defined on overlapping sets quarter of the way around the equator, then back to give rise to a positive Jacobian: det(∂yi/∂xj) > 0.
+> Such a manifold is orientable if you point comes back to a new vector at the same point. can choose coordinate systems at each point in such (A good example to think about is a path on a sphere a way that any two systems x = (x1,..., xm) and that goes from the North Pole to the equator, then a y = (y1,..., ym) that are defined on overlapping sets quarter of the way around the equator, then back to give rise to a positive Jacobian: det(∂yi/∂xj) > 0.
 
 ### PDF p.422 / book p.399
 

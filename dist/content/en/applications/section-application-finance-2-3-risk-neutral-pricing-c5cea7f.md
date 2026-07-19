@@ -23,8 +23,7 @@ objects:
 - equivalent
 - risk neutral
 - only
-- vari-
-- ance gamma model
+- variance gamma model
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -53,8 +52,7 @@ keywords:
 - equivalent
 - risk neutral
 - only
-- vari-
-- ance gamma model
+- variance gamma model
 source_synopsis_en: ''
 outline: []
 parent: section-application-finance-2-derivatives-pricing-1553829
@@ -150,7 +148,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Risk-Neutral Pricing：complete mathematical theory card
+# Risk-Neutral Pricing: complete mathematical theory card
 
 > 中文: **Risk-Neutral Pricing**
 
@@ -178,14 +176,14 @@ After all, why buy shares if their mean return is no better than that of a bond 
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.935-936; confidence `medium`
 
-Two measures with the same sets of measure zero are said to be equivalent .
+Two measures with the same sets of measure zero are said to be equivalent.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.935-936; confidence `medium`
 
-This means that we can change the term μ .
+This means that we can change the term μ.
 
 ### D4. Definition 4
 
@@ -199,12 +197,12 @@ This means that we can change the term μ .
 - **Chinese term:** risk neutral
 - **Evidence:** PDF p.935-936; confidence `medium`
 
-(An investor who does not demand such compensation is said to be risk neutral .) However, now that we are measuring expectations differently, we have managed to build an equivalent model in which this is no longer the case.
+(An investor who does not demand such compensation is said to be risk neutral.) However, now that we are measuring expectations differently, we have managed to build an equivalent model in which this is no longer the case.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.935 · `high`
 

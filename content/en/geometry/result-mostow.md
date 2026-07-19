@@ -30,8 +30,7 @@ objects:
 - Mathématiciens, Nice, 1970
 - Proceedings of the
 - International Congress of Mathematicians, Vancouver
-- Strong Rigidity of Locally Symmet-
-- ric Spaces
+- Strong Rigidity of Locally Symmetric Spaces
 - Three-Dimensional Geometry and
 - Topology
 - verified
@@ -75,8 +74,7 @@ keywords:
 - Mathématiciens, Nice, 1970
 - Proceedings of the
 - International Congress of Mathematicians, Vancouver
-- Strong Rigidity of Locally Symmet-
-- ric Spaces
+- Strong Rigidity of Locally Symmetric Spaces
 - Three-Dimensional Geometry and
 - Topology
 - verified
@@ -402,7 +400,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mostow’s Strong Rigidity Theorem：complete mathematical theory card
+# Mostow’s Strong Rigidity Theorem: complete mathematical theory card
 
 > 中文: **Mostow 强刚性定理**
 
@@ -418,19 +416,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 ## Rigorous definitions and definitional statements
 
-### D1. SL 2 ( R
+### D1. SL 2 (R
 
-- **Chinese term:** SL 2 ( R
+- **Chinese term:** SL 2 (R
 - **Evidence:** PDF p.734-736; confidence `high`
 
-The group of all such linear maps is called SL 2 ( R ) .
+The group of all such linear maps is called SL 2 (R).
 
-### D2. SL 2 ( Z
+### D2. SL 2 (Z
 
-- **Chinese term:** SL 2 ( Z
+- **Chinese term:** SL 2 (Z
 - **Evidence:** PDF p.734-736; confidence `high`
 
-The group of all these maps is called SL 2 ( Z ) .
+The group of all these maps is called SL 2 (Z).
 
 ### D3. Definition 3
 
@@ -451,18 +449,20 @@ Given a manifold with a metric, we say that it is locally V.24.
 - **Chinese term:** 基本
 - **Evidence:** PDF p.734-736; confidence `medium`
 
-In general, given a Lie group G and a discrete subgroup Γ , we say that Γ is a cocompact lattice if there is a compact fundamental domain for Γ in G .
+In general, given a Lie group G and a discrete subgroup Γ, we say that Γ is a cocompact lattice if there is a compact fundamental domain for Γ in G.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.735 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}\mathbb{Z})\
-$$
+```
 
 - **Source transcription:** `2(Z)\`
 - **Context:** SL2(Z)\ SL2(R)/ SO(2). (This is notation for the set
@@ -515,7 +515,7 @@ H^{n}/Γ
 $$
 
 - **Source transcription:** `Hn/Γ`
-- **Context:** Hn/Γ , then how many ways are there of giving X this
+- **Context:** Hn/Γ, then how many ways are there of giving X this
 - **Transcription note:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.735 · `high`
@@ -525,7 +525,7 @@ H^{2}/Γ
 $$
 
 - **Source transcription:** `H2/Γ`
-- **Context:** the quotient H2/Γ , which is analogous to the quotient
+- **Context:** the quotient H2/Γ, which is analogous to the quotient
 - **Transcription note:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.735 · `high`
@@ -570,9 +570,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.735 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{n}\mathbb{R}))
-$$
+```
 
 - **Source transcription:** `n(R))`
 - **Context:** simple way from a lie group [III.48 §1] (such as SLn(R))
@@ -610,9 +612,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.736 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Γ \G/K
-$$
+```
 
 - **Source transcription:** `Γ \G/K`
 - **Context:** symmetric space is a quotient Γ \G/K, where G is the
@@ -631,7 +635,7 @@ A typical rigidity theorem is a statement that some class of objects is much sma
 
 ### T3. Theory statement · PDF p.734-736 · `medium`
 
-(This is notation for the set SL 2 ( R ) , with two maps A and B considered equivalent if B can be expressed as A multiplied by a product of matrices from SO ( 2 ) and SL 2 ( Z ) .) In higher dimensions, a similar discussion shows that one can identify the space of flat metrics on the n -dimensional torus T n with SL n ( Z ) \ SL n ( R )/ SO (n) .
+(This is notation for the set SL 2 (R), with two maps A and B considered equivalent if B can be expressed as A multiplied by a product of matrices from SO (2) and SL 2 (Z).) In higher dimensions, a similar discussion shows that one can identify the space of flat metrics on the n -dimensional torus T n with SL n (Z) \ SL n (R)/ SO (n).
 
 ### T4. Theorem · PDF p.734-736 · `high`
 
@@ -659,11 +663,11 @@ The work of cartan [VI.69] shows that the resulting isometry groups are exactly 
 
 ### T10. Theorem · PDF p.734-736 · `high`
 
-Cartan’s theorem has the consequence that any compact locally symmetric space is a quotient Γ \ G/K , where G is the isometry group of the universal cover and K is the (necessarily compact) set of isometries that fix a specified point.
+Cartan’s theorem has the consequence that any compact locally symmetric space is a quotient Γ \ G/K, where G is the isometry group of the universal cover and K is the (necessarily compact) set of isometries that fix a specified point.
 
 ### T11. Theorem · PDF p.734-736 · `high`
 
-Mostow’s theorem says the same here as it said for H n /Γ : given such a manifold, there is only one way to realize it as Γ \ G/K .
+Mostow’s theorem says the same here as it said for H n /Γ : given such a manifold, there is only one way to realize it as Γ \ G/K.
 
 ### T12. Theorem · PDF p.734-736 · `high`
 
@@ -692,8 +696,8 @@ Another point worth making is that Mostow’s proof is at least as surprising as
 - **Topology — 拓扑** · PDF p.736
 - **verified — verified** · PDF p.736
 - **much — much** · PDF p.736
-- **SL 2 ( R — SL 2 ( R** · PDF p.734
-- **SL 2 ( Z — SL 2 ( Z** · PDF p.734
+- **SL 2 (R — SL 2 (R** · PDF p.734
+- **SL 2 (Z — SL 2 (Z** · PDF p.734
 
 ## Expanded source cross-references
 
@@ -703,7 +707,7 @@ Another point worth making is that Mostow’s proof is at least as surprising as
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-3-3-quotients-95f999b`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 734, 735
-> dimensional torus T 2 is to view it as the quotient [I.3 §3.3] of R 2 by a discrete subgroup, or lattice , that is isomorphic to Z 2 . In fact, it is not too hard to see that
+> dimensional torus T 2 is to view it as the quotient [I.3 §3.3] of R 2 by a discrete subgroup, or lattice, that is isomorphic to Z 2. In fact, it is not too hard to see that
 > or more, this curvature must be negative, which implies that the surface is a quotient [I.3 §3.3] of the hyperbolic plane [I.3 §6.6] H 2 by a group Γ that acts on H 2
 
 ### R2. Lie Groups (III.48 §1)
@@ -712,8 +716,8 @@ Another point worth making is that Mostow’s proof is at least as surprising as
 - **Graph node:** `section-concept-lie-theory-1-lie-groups-cacc2b5`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 735, 736
-> difficult to see, as the space is not constructed in any simple way from a lie group [III.48 §1] (such as SL n ( R ) ) and its subgroups. We will not describe this construc-
-> etry groups are exactly the semisimple lie groups [III.48 §1]. We will not say precisely what these are, but they include the classical matrix groups such as SL n ( R ) ,
+> difficult to see, as the space is not constructed in any simple way from a lie group [III.48 §1] (such as SL n (R)) and its subgroups. We will not describe this construc-
+> etry groups are exactly the semisimple lie groups [III.48 §1]. We will not say precisely what these are, but they include the classical matrix groups such as SL n (R),
 
 ### R3. Moduli Spaces (IV.8)
 
@@ -770,7 +774,7 @@ Another point worth making is that Mostow’s proof is at least as surprising as
 - **Graph node:** `concept-metric-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 734
-> A flat metric on an n -dimensional manifold [I.3 §6.9] is a metric [III.56] that is locally isometric to the usual metric on the Euclidean space R n . In other words, every
+> A flat metric on an n -dimensional manifold [I.3 §6.9] is a metric [III.56] that is locally isometric to the usual metric on the Euclidean space R n. In other words, every
 
 ### R10. Homotopy Groups (IV.6 §2)
 
@@ -778,7 +782,7 @@ Another point worth making is that Mostow’s proof is at least as surprising as
 - **Graph node:** `section-field-algebraic-topology-2-homotopy-groups-5b70090`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 735
-> completely determines the group Γ up to isomorphism: it is just the fundamental group [IV.6 §2] of M . The result we have just stated tells us that this purely topo-
+> completely determines the group Γ up to isomorphism: it is just the fundamental group [IV.6 §2] of M. The result we have just stated tells us that this purely topo-
 
 ### R11. Dimension 3 (IV.7 §2.4)
 

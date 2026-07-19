@@ -149,7 +149,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction：complete mathematical theory card
+# Introduction: complete mathematical theory card
 
 > 中文: **Introduction**
 
@@ -170,7 +170,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** sample 含义
 - **Evidence:** PDF p.939-941; confidence `medium`
 
-An obvious way of doing this is to use the sample mean (x 1 + x 2 + · · · + x n )/n .
+An obvious way of doing this is to use the sample mean (x 1 + x 2 + · · · + x n)/n.
 
 ### D2. trimmed
 
@@ -205,25 +205,27 @@ Mathematical Statistics means, then your guess for θ n will be the number of ti
 - **Chinese term:** 概率分布
 - **Evidence:** PDF p.939-941; confidence `high`
 
-This function P(x) is called a probability distribution .
+This function P(x) is called a probability distribution.
 
 ### D7. probability distribution
 
 - **Chinese term:** 概率分布
 - **Evidence:** PDF p.939-941; confidence `high`
 
-You are given the probability distribution P(x) and a subset A ⊂X , and you must compute or approximate P(A) , which is defined to be the sum of P(x) for x in A .
+You are given the probability distribution P(x) and a subset A ⊂X, and you must compute or approximate P(A), which is defined to be the sum of P(x) for x in A.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.939 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x_{1} + x_{2} +
-$$
+```
 
 - **Source transcription:** `(x1 + x2 +`
 - **Context:** way of doing this is to use the sample mean (x1 + x2 +
@@ -231,9 +233,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.939 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \cdot \cdot \cdot + x_{n})/n
-$$
+```
 
 - **Source transcription:** `· · · + xn)/n`
 - **Context:** · · · + xn)/n. However, modern statisticians use many
@@ -242,11 +246,11 @@ $$
 ### F3. mathematical-expression · PDF p.939 · `high`
 
 $$
-(\theta _{1}, . . . , \theta _{100} )
+(\theta _{1},..., \theta _{100} )
 $$
 
-- **Source transcription:** `(θ1, . . . , θ100)`
-- **Context:** mate be for the sequence (θ1, . . . , θ100)? If you use the
+- **Source transcription:** `(θ1,..., θ100)`
+- **Context:** mate be for the sequence (θ1,..., θ100)? If you use the
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.940 · `high`

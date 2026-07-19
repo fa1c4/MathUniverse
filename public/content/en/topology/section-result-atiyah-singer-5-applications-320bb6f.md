@@ -21,10 +21,8 @@ objects:
 - Euler characteristic
 - Communications in Pure and Applied Mathematics
 - Annals of Mathematics
-- Topological Methods in Algebraic Ge-
-- ometry
-- Advances in Mathemat-
-- ics
+- Topological Methods in Algebraic Geometry
+- Advances in Mathematics
 key_ideas: []
 questions:
 - Can two spaces be continuously deformed into one another?
@@ -51,10 +49,8 @@ keywords:
 - Euler characteristic
 - Communications in Pure and Applied Mathematics
 - Annals of Mathematics
-- Topological Methods in Algebraic Ge-
-- ometry
-- Advances in Mathemat-
-- ics
+- Topological Methods in Algebraic Geometry
+- Advances in Mathematics
 source_synopsis_en: ''
 outline: []
 parent: result-atiyah-singer
@@ -164,7 +160,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Applications：complete mathematical theory card
+# Applications: complete mathematical theory card
 
 > 中文: **Applications**
 
@@ -190,7 +186,7 @@ The Atiyah- Singer index theorem then gives a means to generalize the Riemann-Ro
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.706 · `high`
 
@@ -284,7 +280,7 @@ For example, Hitchin used a more refined application of the Atiyah-Singer index 
 - **Graph node:** `concept-riemann-surfaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 706
-> able z = x + i y . There is a counterpart to this equation on any riemann surface [III.79], and the Atiyah-Singer index formula, applied in this instance, is equivalent to
+> able z = x + i y. There is a counterpart to this equation on any riemann surface [III.79], and the Atiyah-Singer index formula, applied in this instance, is equivalent to
 
 ### R3. The Riemann-Roch Theorem (V.31)
 

@@ -217,7 +217,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Banach-Tarski Paradox：complete mathematical theory card
+# The Banach-Tarski Paradox: complete mathematical theory card
 
 > 中文: **巴拿赫-塔斯基悖论**
 
@@ -245,7 +245,7 @@ Körner The Banach-Tarski paradox states that there is a way of decomposing a th
 - **Chinese term:** exactly 一 representative
 - **Evidence:** PDF p.707-708; confidence `medium`
 
-We say that l θ and l φ belong to the same equivalence class if θ - φ is a rational multiple of π , and we consider a set E that is the union of a set of l θ containing exactly one representative from each equivalence class.
+We say that l θ and l φ belong to the same equivalence class if θ - φ is a rational multiple of π, and we consider a set E that is the union of a set of l θ containing exactly one representative from each equivalence class.
 
 ### D3. is
 
@@ -257,7 +257,7 @@ However, most mathematicians would agree that the natural moral to draw from our
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.707 · `high`
 
@@ -276,14 +276,16 @@ E_{n} = {l_{\theta + 2 \pi x n} : l_{\theta} \in E},
 $$
 
 - **Source transcription:** `En = {lθ+2πxn : lθ ∈E},`
-- **Context:** merate the rationals x with 0 ⩽x < 1 as a sequence x1, x2, . . . . If we write then each En is obtained from E by a rotation about the origin (through an angle 2πxn), the En are disjoint (as
+- **Context:** merate the rationals x with 0 ⩽x < 1 as a sequence x1, x2,.... If we write then each En is obtained from E by a rotation about the origin (through an angle 2πxn), the En are disjoint (as
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.707 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 D_{\ast} (as E
-$$
+```
 
 - **Source transcription:** `D∗(as E`
 - **Context:** lence class), and the union of the En is D∗(as E contains
@@ -382,7 +384,7 @@ $$
 ### F13. mathematical-expression · PDF p.708 · `high`
 
 $$
-a, a^{- 1} ,
+a, a^{- 1},
 $$
 
 - **Source transcription:** `a, a-1,`
@@ -391,9 +393,11 @@ $$
 
 ### F14. definition · PDF p.708 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(x) =
-$$
+```
 
 - **Source transcription:** `F(x) =`
 - **Context:** b, or b-1. Define F(x) = 1 if x = e or the shortest form
@@ -412,10 +416,10 @@ $$
 ### F16. definition · PDF p.708 · `high`
 
 $$
-N_{2}(E), N_{3}(E), N_{5}(E), . . .
+N_{2}(E), N_{3}(E), N_{5}(E),...
 $$
 
-- **Source transcription:** `N2(E), N3(E), N5(E), . . .`
+- **Source transcription:** `N2(E), N3(E), N5(E),...`
 - **Context:** [IV.2 §3], but it is defined in terms of a series of num- We see that F(x) ⩾0 for all x ∈G, and the reader can check, by going through cases, that number Np(E) is the number of points on the elliptic
 - **Transcription note:** clean mathematical typography
 

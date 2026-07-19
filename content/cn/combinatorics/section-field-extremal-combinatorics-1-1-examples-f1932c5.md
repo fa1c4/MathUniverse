@@ -189,7 +189,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.585 · `high`
 
@@ -208,7 +208,7 @@ $$
 $$
 
 - **原始转写:** `⌊n/2⌋`
-- **英文上下文:** maximum is . Notice that a simple construction proves that this maximum can be achieved. Indeed, let z1 = z2 = · · · = zn and choose all sums of precisely
+- **英文上下文:** maximum is. Notice that a simple construction proves that this maximum can be achieved. Indeed, let z1 = z2 = · · · = zn and choose all sums of precisely
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F3. equation-or-identity · PDF p.585 · `high`
@@ -243,9 +243,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.586 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A| |B|
-$$
+```
 
 - **原始转写:** `|A| |B|`
 - **英文上下文:** of “combinatorial rectangle.” This set has size |A| |B|
@@ -273,9 +275,11 @@ $$
 
 ### F9. definition · PDF p.586 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d_{S}(A, B) = |S \cap (A \times B)|/|A| |B|,
-$$
+```
 
 - **原始转写:** `dS(A, B) = |S ∩(A × B)|/|A| |B|,`
 - **英文上下文:** define an obvious notion of the density dS(A, B) of S in ties. Although combinatorics is probably as old as the human ability to count, the field has experienced which measures what proportion of the elements of
@@ -284,7 +288,7 @@ $$
 ### F10. equation-or-identity · PDF p.586 · `high`
 
 $$
-d_{S}(A, B) if |A| = |B| = k
+d_{S}(A, B) \text{if} |A| = |B| = k
 $$
 
 - **原始转写:** `dS(A, B) if |A| = |B| = k`
@@ -298,13 +302,13 @@ $$
 
 **中文导读：** 这是“Examples”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In this case, X is a set of children and R is the relation “is friends with.” This mathematical fact is a special case of Ramsey’s theorem , which was proved by the economist and mathematician Frank Plumpton Ramsey in 1930.
+> In this case, X is a set of children and R is the relation “is friends with.” This mathematical fact is a special case of Ramsey’s theorem, which was proved by the economist and mathematician Frank Plumpton Ramsey in 1930.
 
 ### T2. 定理 · PDF p.585-586 · `high`
 
 **中文导读：** 这是“Examples”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Ramsey’s theorem led to the development of Ramsey theory, a branch of extremal combinatorics , which will be discussed in the next section.
+> Ramsey’s theorem led to the development of Ramsey theory, a branch of extremal combinatorics, which will be discussed in the next section.
 
 ### T3. 定理 · PDF p.585-586 · `high`
 
@@ -322,7 +326,7 @@ $$
 
 **中文导读：** 这是“Examples”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is a consequence of König’s theorem , which is a basic result in graph theory.
+> This is a consequence of König’s theorem, which is a basic result in graph theory.
 
 ### T6. 理论陈述 · PDF p.585-586 · `medium`
 
@@ -334,7 +338,7 @@ $$
 
 **中文导读：** 这是“Examples”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For any two finite subsets A, B ⊂ Z we can think of the Cartesian product A × B as a sort of “combinatorial rectangle.” This set has size | A | | B | (where | X | denotes the size of a set X ), and we can define an obvious notion of the density d S (A, B) of S in A × B by the formula d S (A, B) = | S ∩ (A × B) | / | A | | B | , which measures what proportion of the elements of A × B belong to S .
+> For any two finite subsets A, B ⊂ Z we can think of the Cartesian product A × B as a sort of “combinatorial rectangle.” This set has size | A | | B | (where | X | denotes the size of a set X), and we can define an obvious notion of the density d S (A, B) of S in A × B by the formula d S (A, B) = | S ∩ (A × B) | / | A | | B |, which measures what proportion of the elements of A × B belong to S.
 
 ### T8. 定理 · PDF p.585-586 · `high`
 

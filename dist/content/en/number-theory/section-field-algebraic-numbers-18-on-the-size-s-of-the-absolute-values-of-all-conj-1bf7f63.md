@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# On the Size(s) of the Absolute Values of All Conjugates of an Algebraic Integer：complete mathematical theory card
+# On the Size(s) of the Absolute Values of All Conjugates of an Algebraic Integer: complete mathematical theory card
 
 > 中文: **On the Size(s) of the Absolute Values of All Conjugates of an Algebraic Integer**
 
@@ -126,16 +126,16 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.353 · `high`
 
 $$
-a_{j}(Θ_{1}, Θ_{2}, . . . , Θ_{n})
+a_{j}(Θ_{1}, Θ_{2},..., Θ_{n})
 $$
 
-- **Source transcription:** `aj(Θ1, Θ2, . . . , Θn)`
-- **Context:** ordinary integers aj(Θ1, Θ2, . . . , Θn), where the num-
+- **Source transcription:** `aj(Θ1, Θ2,..., Θn)`
+- **Context:** ordinary integers aj(Θ1, Θ2,..., Θn), where the num-
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.354 · `high`

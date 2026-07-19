@@ -206,7 +206,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.236 · `high`
 
@@ -215,7 +215,7 @@ $$
 $$
 
 - **原始转写:** `Γ (s) =xs-1e-xdx,`
-- **英文上下文:** texts, is n .) From this definition, it might appear to be ∞ (1)
+- **英文上下文:** texts, is n.) From this definition, it might appear to be ∞ (1)
 - **转写说明:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.236 · `high`
@@ -240,9 +240,11 @@ $$
 
 ### F4. inequality · PDF p.236 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (s) \le -
-$$
+```
 
 - **原始转写:** `(s) ⩽-`
 - **英文上下文:** our attention to values of s with -2 < Re(s) ⩽-1, and
@@ -270,22 +272,26 @@ $$
 
 ### F7. definition · PDF p.236 · `medium`
 
-$$
-, -1, -2, . . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, -1, -2, . . . .`
-- **英文上下文:** not hard to see that Γ , as we have defined it, has simple it is perhaps also intended to convey some alarm at the rapidity with which n! grows. An obsolete nota- There are in fact many functions that share the use-
+```text
+, -1, -2, . . . .
+```
+
+- **原始转写:** `, -1, -2,....`
+- **英文上下文:** not hard to see that Γ, as we have defined it, has simple it is perhaps also intended to convey some alarm at the rapidity with which n! grows. An obsolete nota- There are in fact many functions that share the use-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F8. equation-or-identity · PDF p.236 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (2\pi s) =
-$$
+```
 
 - **原始转写:** `(2πs) =`
-- **英文上下文:** ful properties of Γ . (For instance, because cos(2πs) =
+- **英文上下文:** ful properties of Γ. (For instance, because cos(2πs) =
 - **转写说明:** expression appears truncated
 
 ### F9. mathematical-expression · PDF p.236 · `high`
@@ -300,9 +306,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.236 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (2\pi n) =
-$$
+```
 
 - **原始转写:** `(2πn) =`
 - **英文上下文:** cos(2π(s + 1)) for any s, and cos(2πn) = 1 for every
@@ -331,18 +339,20 @@ $$
 ### F13. definition · PDF p.237 · `high`
 
 $$
-F(s) = (s-1)F(s-1) and F(n) = (n-1)
+F(s) = (s-1)F(s-1) \text{and} F(n) = (n-1)
 $$
 
 - **原始转写:** `F(s) = (s-1)F(s-1) and F(n) = (n-1)`
-- **英文上下文:** integer n, the function F(s) = Γ (s) cos(2πs) also has Nevertheless, for a variety of reasons, the function Γ , as we have defined it, is the most natural meromorphic
+- **英文上下文:** integer n, the function F(s) = Γ (s) cos(2πs) also has Nevertheless, for a variety of reasons, the function Γ, as we have defined it, is the most natural meromorphic
 - **转写说明:** clean mathematical typography
 
 ### F14. equation-or-identity · PDF p.237 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(n) = (n-1)!.)
-$$
+```
 
 - **原始转写:** `F(n) = (n-1)!.)`
 - **英文上下文:** the property F(s) = (s-1)F(s-1) and F(n) = (n-1)!.)
@@ -351,7 +361,7 @@ $$
 ### F15. equation-or-identity · PDF p.237 · `high`
 
 $$
-\zeta (s) = (1 -p^{- s} )^{- 1} ,
+\zeta (s) = (1 -p^{- s} )^{- 1},
 $$
 
 - **原始转写:** `ζ(s) =(1 -p-s)-1,`
@@ -391,28 +401,30 @@ $$
 ### F19. equation-or-identity · PDF p.237 · `high`
 
 $$
-f (x + 1) = xf(x), f(1) = 1, and \log f
+f (x + 1) = xf(x), f(1) = 1, \text{and} \log f
 $$
 
 - **原始转写:** `f (x + 1) = xf(x), f(1) = 1, and log f`
-- **英文上下文:** interpolation of the factorial function to all positive real values. In fact, if f : (0, ∞) →(0, ∞) is such that There are many interesting formulas involving Γ , such as Γ (s)Γ (1 -s) = π/ sin(πs). There is also the
+- **英文上下文:** interpolation of the factorial function to all positive real values. In fact, if f : (0, ∞) →(0, ∞) is such that There are many interesting formulas involving Γ, such as Γ (s)Γ (1 -s) = π/ sin(πs). There is also the
 - **转写说明:** clean mathematical typography
 
 ### F20. equation-or-identity · PDF p.237 · `high`
 
 $$
-f = Γ .
+f = Γ.
 $$
 
-- **原始转写:** `f = Γ .`
-- **英文上下文:** interpolation of the factorial function to all positive real values. In fact, if f : (0, ∞) →(0, ∞) is such that There are many interesting formulas involving Γ , such as Γ (s)Γ (1 -s) = π/ sin(πs). There is also the
+- **原始转写:** `f = Γ.`
+- **英文上下文:** interpolation of the factorial function to all positive real values. In fact, if f : (0, ∞) →(0, ∞) is such that There are many interesting formulas involving Γ, such as Γ (s)Γ (1 -s) = π/ sin(πs). There is also the
 - **转写说明:** clean mathematical typography
 
 ### F21. mathematical-expression · PDF p.237 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n -1)
-$$
+```
 
 - **原始转写:** `n -1)`
 - **英文上下文:** which tells us that log(n!) is about n(log n -1). Stir-
@@ -425,14 +437,16 @@ $$
 $$
 
 - **原始转写:** `Γ (s)Γ (1 -s) = π/ sin(πs)`
-- **英文上下文:** f = Γ . There are many interesting formulas involving Γ , lent to the fact that the area under the “normal distri- √
+- **英文上下文:** f = Γ. There are many interesting formulas involving Γ, lent to the fact that the area under the “normal distri- √
 - **转写说明:** clean mathematical typography
 
 ### F23. equation-or-identity · PDF p.237 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{2} = \sqrt{}\pi
-$$
+```
 
 - **原始转写:** `2) = √π`
 - **英文上下文:** 2) = √π, which is essentially equiva-
@@ -440,19 +454,23 @@ $$
 
 ### F24. mathematical-expression · PDF p.237 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Γ (^{1}
-$$
+```
 
 - **原始转写:** `Γ (1`
-- **英文上下文:** f = Γ . There are many interesting formulas involving Γ , lent to the fact that the area under the “normal distri- √
+- **英文上下文:** f = Γ. There are many interesting formulas involving Γ, lent to the fact that the area under the “normal distri- √
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F25. mathematical-expression · PDF p.237 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2\pi )e^{- x 2 / 2}
-$$
+```
 
 - **原始转写:** `2π)e-x2/2`
 - **英文上下文:** lent to the fact that the area under the “normal distri- √ bution curve” h(x) = (1/ seen by making the substitution x = u2/2 in (1)). A
@@ -460,9 +478,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.237 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 h(x) = (1/
-$$
+```
 
 - **原始转写:** `h(x) = (1/`
 - **英文上下文:** √ 2π)e-x2/2is 1 (this can be seen by making the substitution x = u2/2 in (1)). A very important result concerning Γ is the Weierstrass
@@ -490,9 +510,11 @@ $$
 
 ### F29. mathematical-expression · PDF p.237 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{2} \log z -z + 1
-$$
+```
 
 - **原始转写:** `2) log z -z + 1`
 - **英文上下文:** Stirling’s formula states that log Γ (z) = (z -1 2log 2π + E, where the error E is at most C(δ)/|z|. Here, C(δ)
@@ -500,9 +522,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.237 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Γ (z) = (z -^{1}
-$$
+```
 
 - **原始转写:** `Γ (z) = (z -1`
 - **英文上下文:** from the negative real axis, where the poles are.) Then Stirling’s formula states that 2) log z -z + 1 2log 2π + E,
@@ -550,9 +574,11 @@ $$
 
 ### F35. mathematical-expression · PDF p.237 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 C(\delta )/|z|
-$$
+```
 
 - **原始转写:** `C(δ)/|z|`
 - **英文上下文:** where the error E is at most C(δ)/|z|. Here, C(δ)
@@ -575,7 +601,7 @@ n-\log n
 $$
 
 - **原始转写:** `n-log n`
-- **英文上下文:** 2+ · · · + 1 1 +1 . γ = lim
+- **英文上下文:** 2+ · · · + 1 1 +1. γ = lim
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F38. limit · PDF p.237 · `high`
@@ -585,7 +611,7 @@ $$
 $$
 
 - **原始转写:** `γ = limn→∞`
-- **英文上下文:** n-log n . This formula makes it clear that Γ never vanishes, and that it has simple poles at 0 and the negative integers.
+- **英文上下文:** n-log n. This formula makes it clear that Γ never vanishes, and that it has simple poles at 0 and the negative integers.
 - **转写说明:** clean mathematical typography
 
 ### F39. inequality · PDF p.237 · `high`
@@ -601,7 +627,7 @@ $$
 ### F40. inequality · PDF p.237 · `high`
 
 $$
-|Γ (\sigma + it)| \le C(\alpha , \beta )|t|^{\beta - 1} e^{- \pi | t | / 2}
+|Γ (\sigma + it)| \le C(\alpha, \beta )|t|^{\beta - 1} e^{- \pi | t | / 2}
 $$
 
 - **原始转写:** `|Γ (σ + it)| ⩽C(α, β)|t|β-1e-π|t|/2`
@@ -620,9 +646,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.237 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** form of the unarguably natural function f(x) = e-x.
@@ -675,7 +703,7 @@ $$
 
 **中文导读：** 这是“伽马函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But the second one is simply the formula for Γ (s - 1 ) , so we have shown that Γ (s) = (s - 1 )Γ (s - 1 ) , which is just what we need if we want to think of Γ (s) as something like (s - 1 ) !.
+> But the second one is simply the formula for Γ (s - 1), so we have shown that Γ (s) = (s - 1)Γ (s - 1), which is just what we need if we want to think of Γ (s) as something like (s - 1)!.
 
 ### T2. 公式性陈述 · PDF p.236-237 · `medium`
 
@@ -687,7 +715,7 @@ $$
 
 **中文导读：** 这是“伽马函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A very important result concerning Γ is the Weierstrass product expansion, which states that ∞ 1 + z Γ (z) = z e γz e - z/n n n = 1 for all complex z , where γ is Euler’s constant: 2 + · · · + 1 1 + 1 n - log n . γ = lim n →∞ This formula makes it clear that Γ never vanishes, and that it has simple poles at 0 and the negative integers.
+> A very important result concerning Γ is the Weierstrass product expansion, which states that ∞ 1 + z Γ (z) = z e γz e - z/n n n = 1 for all complex z, where γ is Euler’s constant: 2 + · · · + 1 1 + 1 n - log n. γ = lim n →∞ This formula makes it clear that Γ never vanishes, and that it has simple poles at 0 and the negative integers.
 
 ### T4. 公式性陈述 · PDF p.236-237 · `medium`
 
@@ -705,7 +733,7 @@ $$
 
 **中文导读：** 这是“伽马函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This second condition keeps z away from the negative real axis, where the poles are.) Then Stirling’s formula states that log Γ (z) = (z - 1 2 ) log z - z + 1 2 log 2 π + E, where the error E is at most C(δ)/ | z | .
+> (This second condition keeps z away from the negative real axis, where the poles are.) Then Stirling’s formula states that log Γ (z) = (z - 1 2) log z - z + 1 2 log 2 π + E, where the error E is at most C(δ)/ | z |.
 
 
 ## 数学概念清单

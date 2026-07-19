@@ -115,7 +115,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Equivalence Principle：complete mathematical theory card
+# The Equivalence Principle: complete mathematical theory card
 
 > 中文: **The Equivalence Principle**
 
@@ -135,7 +135,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.509 · `high`
 
@@ -170,7 +170,7 @@ $$
 ### F4. equation-or-identity · PDF p.509 · `high`
 
 $$
-f = -m\nabla \phi ,
+f = -m\nabla \phi,
 $$
 
 - **Source transcription:** `f = -m∇φ,`
@@ -180,7 +180,7 @@ $$
 ### F5. equation-or-identity · PDF p.509 · `high`
 
 $$
-t= -\nabla \phi .
+t= -\nabla \phi.
 $$
 
 - **Source transcription:** `t= -∇φ.`
@@ -196,15 +196,15 @@ $$
 
 ### T2. Theory statement · PDF p.509 · `medium`
 
-This aspect is what he called the equivalence principle .
+This aspect is what he called the equivalence principle.
 
 ### T3. Theory statement · PDF p.509 · `medium`
 
-The easiest setting in which to understand this principle is that of the “test particle” with velocity v (t) in a fixed gravitational field φ .
+The easiest setting in which to understand this principle is that of the “test particle” with velocity v (t) in a fixed gravitational field φ.
 
 ### T4. Theory statement · PDF p.509 · `high`
 
-In this case, we have that the classical gravitational force is given by f = - m ∇ φ , and we may rewrite Newton’s second law m( d v / d t) = f as d v d t = -∇ φ.
+In this case, we have that the classical gravitational force is given by f = - m ∇ φ, and we may rewrite Newton’s second law m(d v / d t) = f as d v d t = -∇ φ.
 
 
 ## Mathematical concept inventory

@@ -22,8 +22,7 @@ objects:
 - its modified argument
 - dense
 - rationally
-- irra-
-- tionally indifferent
+- irrationally indifferent
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -51,8 +50,7 @@ keywords:
 - its modified argument
 - dense
 - rationally
-- irra-
-- tionally indifferent
+- irrationally indifferent
 source_synopsis_en: ''
 outline: []
 parent: field-dynamics
@@ -180,7 +178,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Holomorphic Dynamics：complete mathematical theory card
+# Holomorphic Dynamics: complete mathematical theory card
 
 > 中文: **Holomorphic Dynamics**
 
@@ -201,25 +199,27 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.520-522; confidence `medium`
 
-Complex numbers are typically denoted by z .
+Complex numbers are typically denoted by z.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.520-522; confidence `medium`
 
-From now on, when we say “the point θ ,” we shall mean the point e 2 π i θ , and when we say “argument” we shall mean modified argument.
+From now on, when we say “the point θ,” we shall mean the point e 2 π i θ, and when we say “argument” we shall mean modified argument.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.521 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, 2\pi )
-$$
+```
 
 - **Source transcription:** `[0, 2π)`
 - **Context:** lie in the interval [0, 2π). When we square this number,
@@ -258,11 +258,11 @@ $$
 ### F5. equation-or-identity · PDF p.521 · `high`
 
 $$
-P_{′}(z)= zP^{′}(z) -P(z)
+P_{\\text{prime}}(z)= zP^{\\text{prime}}(z) -P(z)
 $$
 
 - **Source transcription:** `P′(z)= zP ′(z) -P(z)`
-- **Context:** sponding Newton function NP is a rational function, given by the formula NP(z) = z -P(z) .
+- **Context:** sponding Newton function NP is a rational function, given by the formula NP(z) = z -P(z).
 - **Transcription note:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.521 · `high`
@@ -272,7 +272,7 @@ N_{P}(z) = z -P(z)
 $$
 
 - **Source transcription:** `NP(z) = z -P(z)`
-- **Context:** given by the formula P′(z)= zP ′(z) -P(z) . P′(z)
+- **Context:** given by the formula P′(z)= zP ′(z) -P(z). P′(z)
 - **Transcription note:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.521 · `medium`
@@ -288,18 +288,20 @@ $$
 ### F8. mathematical-expression · PDF p.521 · `high`
 
 $$
-P^{′}(z)
+P^{\\text{prime}}(z)
 $$
 
 - **Source transcription:** `P′(z)`
-- **Context:** NP(z) = z -P(z) . To apply Newton’s method, one iterates this rational function.
+- **Context:** NP(z) = z -P(z). To apply Newton’s method, one iterates this rational function.
 - **Transcription note:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.521 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Q_{0}(0) =
-$$
+```
 
 - **Source transcription:** `Q0(0) =`
 - **Context:** asymptotically stable fixed point, Q0(0) = 0. For any
@@ -307,9 +309,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.521 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |z_{k}|
-$$
+```
 
 - **Source transcription:** `|zk|`
 - **Context:** unit circle the distance |zk| between the iterates zk and
@@ -327,9 +331,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.521 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta _{0}^{k} = \theta _{0}(
-$$
+```
 
 - **Source transcription:** `kθ0 = θ0(`
 - **Context:** odic with period k, we must have 2kθ0 = θ0(mod 1):
@@ -407,9 +413,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.521 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, 1)
-$$
+```
 
 - **Source transcription:** `[0, 1)`
 - **Context:** back into the interval [0, 1).) The points of period 4
@@ -417,9 +425,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.521 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{15} 1
-$$
+```
 
 - **Source transcription:** `15= 1`
 - **Context:** 15= 1
@@ -427,9 +437,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.521 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{15} 2
-$$
+```
 
 - **Source transcription:** `15= 2`
 - **Context:** 15= 2
@@ -448,7 +460,7 @@ $$
 ### F24. definition · PDF p.522 · `high`
 
 $$
-\rho = (F^{k})^{′}(z_{0})
+\rho = (F^{k})^{\\text{prime}}(z_{0})
 $$
 
 - **Source transcription:** `ρ = (Fk)′(z0)`
@@ -467,9 +479,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.522 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (F^{k})^{′}(z_{0}) =
-$$
+```
 
 - **Source transcription:** `(Fk)′(z0) =`
 - **Context:** is zero): if (Fk)′(z0) = 0, then at least one F′(zj) must
@@ -478,7 +492,7 @@ $$
 ### F27. mathematical-expression · PDF p.522 · `high`
 
 $$
-F^{′}(z_{j})
+F^{\\text{prime}}(z_{j})
 $$
 
 - **Source transcription:** `F′(zj)`
@@ -488,11 +502,11 @@ $$
 ### F28. equation-or-identity · PDF p.522 · `high`
 
 $$
-\theta _{0} = 0.0100011011000001010011100101110111 . . . ,
+\theta _{0} = 0.0100011011000001010011100101110111...,
 $$
 
-- **Source transcription:** `θ0 = 0.0100011011000001010011100101110111 . . . ,`
-- **Context:** θ0 = 0.0100011011000001010011100101110111 . . . ,
+- **Source transcription:** `θ0 = 0.0100011011000001010011100101110111...,`
+- **Context:** θ0 = 0.0100011011000001010011100101110111...,
 - **Transcription note:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.522 · `high`
@@ -510,7 +524,7 @@ $$
 
 ### T1. Formula / identity · PDF p.520-522 · `medium`
 
-Given any polynomial P , the corresponding Newton function N P is a rational function, given by the formula P ′ (z) = zP ′ (z) - P(z) N P (z) = z - P(z) P ′ (z) To apply Newton’s method, one iterates this rational function.
+Given any polynomial P, the corresponding Newton function N P is a rational function, given by the formula P ′ (z) = zP ′ (z) - P(z) N P (z) = z - P(z) P ′ (z) To apply Newton’s method, one iterates this rational function.
 
 
 ## Mathematical concept inventory
@@ -530,7 +544,7 @@ Given any polynomial P , the corresponding Newton function N P is a rational fun
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-1-5-the-complex-numbers-7e0e4cc`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 520
-> morphic function [I.3 §5.6] of the complex numbers [I.3 §1.5]. Complex numbers are typically denoted by z . In this article, we shall consider iterations of complex
+> morphic function [I.3 §5.6] of the complex numbers [I.3 §1.5]. Complex numbers are typically denoted by z. In this article, we shall consider iterations of complex
 
 ### R2. Holomorphic Functions (I.3 §5.6)
 
@@ -538,7 +552,7 @@ Given any polynomial P , the corresponding Newton function N P is a rational fun
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 520
-> ical systems where the map to be iterated is a holomorphic function [I.3 §5.6] of the complex numbers [I.3 §1.5]. Complex numbers are typically denoted by z .
+> ical systems where the map to be iterated is a holomorphic function [I.3 §5.6] of the complex numbers [I.3 §1.5]. Complex numbers are typically denoted by z.
 
 ### R3. The Exponential and Logarithmic Functions (III.25)
 

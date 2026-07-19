@@ -21,18 +21,14 @@ objects:
 - be
 - Brownian excursion
 - rescaled height
-- critical phenom-
-- ena
+- critical phenomena
 - Annals of
 - Probability
-- Annales Scien-
-- tifiques de l’École Normale Supérieure (3
+- Annales Scientifiques de l’École Normale Supérieure (3
 - Convergence of Probability Measures
-- Brownian Motion and Martingales in Analy-
-- sis
-- Investigations on the Theory of the Brown-
+- Brownian Motion and Martingales in Analysis
+- Investigations on the Theory of the Brownian Movement
 - phase transitions
-- ian Movement
 - Continuous Martingales and
 - Brownian Motion
 - Multidimensional
@@ -66,18 +62,14 @@ keywords:
 - be
 - Brownian excursion
 - rescaled height
-- critical phenom-
-- ena
+- critical phenomena
 - Annals of
 - Probability
-- Annales Scien-
-- tifiques de l’École Normale Supérieure (3
+- Annales Scientifiques de l’École Normale Supérieure (3
 - Convergence of Probability Measures
-- Brownian Motion and Martingales in Analy-
-- sis
-- Investigations on the Theory of the Brown-
+- Brownian Motion and Martingales in Analysis
+- Investigations on the Theory of the Brownian Movement
 - phase transitions
-- ian Movement
 - Continuous Martingales and
 - Brownian Motion
 - Multidimensional
@@ -179,7 +171,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Random Trees：complete mathematical theory card
+# Random Trees: complete mathematical theory card
 
 > 中文: **Random Trees**
 
@@ -200,19 +192,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.678-680; confidence `high`
 
-It is called the Galton-Watson tree with offspring distribution μ .
+It is called the Galton-Watson tree with offspring distribution μ.
 
 ### D2. θ n
 
 - **Chinese term:** θ N
 - **Evidence:** PDF p.678-680; confidence `high`
 
-The conditioned tree is called θ n .
+The conditioned tree is called θ n.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.679 · `high`
 
@@ -246,9 +238,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.679 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 /\sqrt{}x_{2} -x_{1}
-$$
+```
 
 - **Source transcription:** `/√x2 -x1`
 - **Context:** priately, by dividing by 1/√x2 -x1. Also, if the path
@@ -266,9 +260,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.680 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sigma /2\sqrt{}n
-$$
+```
 
 - **Source transcription:** `σ/2√n`
 - **Context:** tree to be its original height multiplied by σ/2√n. The
@@ -293,7 +289,7 @@ A famous theorem of Aldous gives the asymptotic behavior of the contour function
 
 ### T2. Theorem · PDF p.678-680 · `high`
 
-Aldous’s theorem states that the limiting distribution of the contour function C θ n (rescaled in time by √ 2 n , the factor 1 / 2 n and in space by the factor 1 / like the rescaling in section 3) is a Brownian excursion.
+Aldous’s theorem states that the limiting distribution of the contour function C θ n (rescaled in time by √ 2 n, the factor 1 / 2 n and in space by the factor 1 / like the rescaling in section 3) is a Brownian excursion.
 
 ### T3. Theorem · PDF p.678-680 · `high`
 
@@ -333,7 +329,7 @@ Many interesting functions of the tree can be rewritten in terms of the contour 
 - **Graph node:** `section-field-critical-phenomena-2-branching-processes-7211a94`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 678
-> than 1. A particular case of this process is discussed in [IV.25 §2].) The genealogical tree, which we shall denote by θ , is
+> than 1. A particular case of this process is discussed in [IV.25 §2].) The genealogical tree, which we shall denote by θ, is
 
 ### R2. The Ising Model (IV.25 §5)
 

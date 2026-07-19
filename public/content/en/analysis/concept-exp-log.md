@@ -183,7 +183,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Exponential and Logarithmic Functions：complete mathematical theory card
+# The Exponential and Logarithmic Functions: complete mathematical theory card
 
 > 中文: **指数函数与对数函数**
 
@@ -204,21 +204,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** a的powers
 - **Evidence:** PDF p.222-225; confidence `high`
 
-This product is called “ a to the m ,” and numbers of the form a m are called the powers of a .
+This product is called “ a to the m,” and numbers of the form a m are called the powers of a.
 
 ### D2. exponentiation
 
 - **Chinese term:** 幂运算
 - **Evidence:** PDF p.222-225; confidence `medium`
 
-The process of raising a number to a power is known as exponentiation .
+The process of raising a number to a power is known as exponentiation.
 
 ### D3. number m
 
 - **Chinese term:** 数 M
 - **Evidence:** PDF p.222-225; confidence `high`
 
-(The number m is called the exponent .) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
+(The number m is called the exponent.) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
 
 ### D4. 2 3 / 2 to √ be 8
 
@@ -232,7 +232,7 @@ It turns out to be convenient to take 2 3 / 2 to be positive, so we define 2 3 /
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.222-225; confidence `high`
 
-It follows that as we choose fractions p/q and r/s that are closer and closer together, so the resulting numbers 2 p/q and 2 r/s converge to some √ 2 . limit, and this limit we call 2 The Exponential Function One of the hallmarks of a truly important concept in mathematics is that it can be defined in many different but equivalent ways.
+It follows that as we choose fractions p/q and r/s that are closer and closer together, so the resulting numbers 2 p/q and 2 r/s converge to some √ 2. limit, and this limit we call 2 The Exponential Function One of the hallmarks of a truly important concept in mathematics is that it can be defined in many different but equivalent ways.
 
 ### D6. Definition 6
 
@@ -246,14 +246,14 @@ There is yet another way to define the exponential 2 should function, and this o
 - **Chinese term:** then
 - **Evidence:** PDF p.222-225; confidence `medium`
 
-If x is any real number, then n ) n also converges to a limit, and this we define ( 1 + x to be exp (x) .
+If x is any real number, then n) n also converges to a limit, and this we define (1 + x to be exp (x).
 
 ### D8. then
 
 - **Chinese term:** then
 - **Evidence:** PDF p.222-225; confidence `medium`
 
-Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y) .
+Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y).
 
 ### D9. Definition 9
 
@@ -265,7 +265,7 @@ Because the vertical line through 1 is tangent to the circle, this means that th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.222 · `high`
 
@@ -283,7 +283,7 @@ $$
 2^{7} === 2 ( 22_{3} \times \times \times 2 2 2 \times \times _{4} 2. 2 \times ) \times 2 \times (2 2 \times \times 2 2 \times \times 2 2 \times 2)
 $$
 
-- **Source transcription:** `27=== 2 ( 223 × ×× 2 2 2 × ×4 2. 2 ×) × 2 × (2 2 × × 2 2 × × 2 2 × 2)`
+- **Source transcription:** `27=== 2 (223 × ×× 2 2 2 × ×4 2. 2 ×) × 2 × (2 2 × × 2 2 × × 2 2 × 2)`
 - **Context:** Exponentiation am+n= am· an
 - **Transcription note:** clean mathematical typography
 
@@ -349,9 +349,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.223 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{0} 1.
-$$
+```
 
 - **Source transcription:** `0= 1.`
 - **Context:** Dividing both sides by 2 gives the answer 20= 1.
@@ -359,9 +361,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x) =
-$$
+```
 
 - **Source transcription:** `(x) =`
 - **Context:** not the best, is that exp(x) = ex, where e is a number
@@ -369,9 +373,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(t + u) =
-$$
+```
 
 - **Source transcription:** `f(t + u) =`
 - **Context:** we are given is the fundamental property f(t + u) =
@@ -379,9 +385,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(1) =
-$$
+```
 
 - **Source transcription:** `f(1) =`
 - **Context:** f (t)f (u) together with one value, f(1) = 2, to get us
@@ -390,7 +398,7 @@ $$
 ### F13. equation-or-identity · PDF p.223 · `high`
 
 $$
-f^{′}(x) = f(x)
+f^{\\text{prime}}(x) = f(x)
 $$
 
 - **Source transcription:** `f′(x) = f(x)`
@@ -444,7 +452,7 @@ $$
 $$
 
 - **Source transcription:** `+ x3`
-- **Context:** chosen in textbooks, is as the limit of a power series: exp(x) = 1 + x +x2 3!+ · · · , known as the Taylor series of exp(x). It is not immedi-
+- **Context:** chosen in textbooks, is as the limit of a power series: exp(x) = 1 + x +x2 3!+ · · ·, known as the Taylor series of exp(x). It is not immedi-
 - **Transcription note:** clean mathematical typography
 
 ### F19. definition · PDF p.223 · `high`
@@ -454,24 +462,26 @@ $$
 $$
 
 - **Source transcription:** `(x) = 1 + x +x2`
-- **Context:** A third way to define exp(x), and one that is often chosen in textbooks, is as the limit of a power series: 2!+ x3 3!+ · · · ,
+- **Context:** A third way to define exp(x), and one that is often chosen in textbooks, is as the limit of a power series: 2!+ x3 3!+ · · ·,
 - **Transcription note:** clean mathematical typography
 
 ### F20. definition · PDF p.223 · `high`
 
 $$
-+ \cdot \cdot \cdot ,
++ \cdot \cdot \cdot,
 $$
 
-- **Source transcription:** `+ · · · ,`
+- **Source transcription:** `+ · · ·,`
 - **Context:** exp(x) = 1 + x +x2 2!+ x3 known as the Taylor series of exp(x). It is not immediately obvious that the right-hand side of this definition
 - **Transcription note:** clean mathematical typography
 
 ### F21. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x+y) =
-$$
+```
 
 - **Source transcription:** `(x+y) =`
 - **Context:** yields the basic properties exp(x+y) = exp(x) exp(y),
@@ -480,7 +490,7 @@ $$
 ### F22. definition · PDF p.223 · `high`
 
 $$
-(0) = 1, and (d/dx) \exp(x) = \exp(x).
+(0) = 1, \text{and} (d/dx) \exp(x) = \exp(x).
 $$
 
 - **Source transcription:** `(0) = 1, and (d/dx) exp(x) = exp(x).`
@@ -504,7 +514,7 @@ $$
 $$
 
 - **Source transcription:** `1 + z +z2`
-- **Context:** Extending the Definition to Complex Numbers 2!+ z3 3!+ · · · .
+- **Context:** Extending the Definition to Complex Numbers 2!+ z3 3!+ · · ·.
 - **Transcription note:** clean mathematical typography
 
 ### F25. mathematical-expression · PDF p.224 · `high`
@@ -514,24 +524,26 @@ $$
 $$
 
 - **Source transcription:** `+ z3`
-- **Context:** Complex Numbers 1 + z +z2 3!+ · · · . 1 -θ2
+- **Context:** Complex Numbers 1 + z +z2 3!+ · · ·. 1 -θ2
 - **Transcription note:** clean mathematical typography
 
 ### F26. mathematical-expression · PDF p.224 · `high`
 
 $$
-+ \cdot \cdot \cdot .
++ \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `+ · · · .`
+- **Source transcription:** `+ · · ·.`
 - **Context:** 1 + z +z2 2!+ z3 1 -θ2 2!+ θ4
 - **Transcription note:** clean mathematical typography
 
 ### F27. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{120}^{120}
-$$
+```
 
 - **Source transcription:** `120)120`
 - **Context:** 120)120, which is approximately 2.707. If you
@@ -539,9 +551,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 +
-$$
+```
 
 - **Source transcription:** `(1 +`
 - **Context:** we obtain 120)120, which is approximately 2.707. If you compounded it daily, you could increase this to approximately 2.718, which is suspiciously close to e. In fact,
@@ -554,7 +568,7 @@ $$
 $$
 
 - **Source transcription:** `+ θ5`
-- **Context:** 2!+ θ4 θ -θ3 4!+ · · · + i ,
+- **Context:** 2!+ θ4 θ -θ3 4!+ · · · + i,
 - **Transcription note:** clean mathematical typography
 
 ### F30. mathematical-expression · PDF p.224 · `high`
@@ -564,7 +578,7 @@ $$
 $$
 
 - **Source transcription:** `1 -θ2`
-- **Context:** 2!+ z3 3!+ · · · . 2!+ θ4 θ -θ3
+- **Context:** 2!+ z3 3!+ · · ·. 2!+ θ4 θ -θ3
 - **Transcription note:** clean mathematical typography
 
 ### F31. mathematical-expression · PDF p.224 · `high`
@@ -574,7 +588,7 @@ $$
 $$
 
 - **Source transcription:** `+ θ4`
-- **Context:** 3!+ · · · . 1 -θ2 θ -θ3 3!+ θ5
+- **Context:** 3!+ · · ·. 1 -θ2 θ -θ3 3!+ θ5
 - **Transcription note:** clean mathematical typography
 
 ### F32. mathematical-expression · PDF p.224 · `high`
@@ -589,12 +603,14 @@ $$
 
 ### F33. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + \cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `+ · · · +`
-- **Context:** θ -θ3 3!+ θ5 , 5!-· · ·
+- **Context:** θ -θ3 3!+ θ5, 5!-· · ·
 - **Transcription note:** expression appears truncated
 
 ### F34. mathematical-expression · PDF p.224 · `medium`
@@ -604,14 +620,16 @@ $$
 $$
 
 - **Source transcription:** `-· · ·`
-- **Context:** 4!+ · · · + i ,
+- **Context:** 4!+ · · · + i,
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F35. definition · PDF p.224 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 +^{1}
-$$
+```
 
 - **Source transcription:** `(1 +1`
 - **Context:** e can be defined as the limit, as n tends to infinity, of and sin(θ), tells us that exp(iθ) = cos(θ) + i sin(θ), n)n. the formula for the point with argument θ on the unit
@@ -619,9 +637,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{n}^{n}.
-$$
+```
 
 - **Source transcription:** `n)n.`
 - **Context:** and sin(θ), tells us that exp(iθ) = cos(θ) + i sin(θ), the number (1 +1 the formula for the point with argument θ on the unit It is not instantly obvious that this expression really
@@ -629,9 +649,11 @@ $$
 
 ### F37. limit · PDF p.224 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\pi ) = -1 and \sin(\pi ) = 0).
-$$
+```
 
 - **Source transcription:** `(π) = -1 and sin(π) = 0).`
 - **Context:** n)m as n tends to infinity is 1, while for any of (1 +1 fixed n, the limit as m tends to infinity is ∞. When it This formula is so striking that one feels that it ought
@@ -639,9 +661,11 @@ $$
 
 ### F38. definition · PDF p.224 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 +^{x}
-$$
+```
 
 - **Source transcription:** `(1 +x`
 - **Context:** algebraic manipulations. And indeed there is a good n)n also converges to a limit, and this we define n tends to infinity. Let us concentrate just on the case Here is a sketch of an argument that shows that if
@@ -669,9 +693,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.224 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (y) =
-$$
+```
 
 - **Source transcription:** `(y) =`
 - **Context:** one, namely exp(x) exp(y) = exp(x + y). Let us take
@@ -694,7 +720,7 @@ $$
 $$
 
 - **Source transcription:** `1 +x`
-- **Context:** n 1 +y , 1 + iπ/n? On the Argand diagram this number is very
+- **Context:** n 1 +y, 1 + iπ/n? On the Argand diagram this number is very
 - **Transcription note:** clean mathematical typography
 
 ### F44. mathematical-expression · PDF p.224 · `high`
@@ -704,7 +730,7 @@ $$
 $$
 
 - **Source transcription:** `1 +y`
-- **Context:** n 1 +x ,
+- **Context:** n 1 +x,
 - **Transcription note:** clean mathematical typography
 
 ### F45. mathematical-expression · PDF p.224 · `high`
@@ -714,7 +740,7 @@ n+ xy
 $$
 
 - **Source transcription:** `n+ xy`
-- **Context:** the number is very close indeed to a number that lies on n+ y 1 +x .
+- **Context:** the number is very close indeed to a number that lies on n+ y 1 +x.
 - **Transcription note:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.224 · `high`
@@ -729,9 +755,11 @@ $$
 
 ### F47. mathematical-expression · PDF p.224 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y/n is smaller than 1 + x/n + xy/n + y/n_{2}, and + xy/n (1 +^{2} xy/nto 1 +_{2} x/n)_{n} +
-$$
+```
 
 - **Source transcription:** `y/n is smaller than 1 + x/n + xy/n + y/n2, and + xy/n (1 +2 xy/nto 1 +2 x/n)n +`
 - **Context:** n2 of a number on the circle is the length of the circular arc is almost straight). Therefore, multiplication by 1 + be shown to converge to 1 (as here the increase in n
@@ -744,7 +772,7 @@ $$
 $$
 
 - **Source transcription:** `1 +x + y`
-- **Context:** argument can be used to justify the formula exp(iθ) = n cos(θ) + i sin(θ). .
+- **Context:** argument can be used to justify the formula exp(iθ) = n cos(θ) + i sin(θ)..
 - **Transcription note:** clean mathematical typography
 
 ### F49. mathematical-expression · PDF p.224 · `high`
@@ -754,14 +782,16 @@ $$
 $$
 
 - **Source transcription:** `(θ) + i sin(θ).`
-- **Context:** n 1 +x + y .
+- **Context:** n 1 +x + y.
 - **Transcription note:** clean mathematical typography
 
 ### F50. equation-or-identity · PDF p.225 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (z + w) =
-$$
+```
 
 - **Source transcription:** `(z + w) =`
 - **Context:** We know already that exp(z + w) = exp(z) exp(w), so
@@ -769,9 +799,11 @@ $$
 
 ### F51. definition · PDF p.225 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \exp(b) (s) + \log(t). Write s = \exp(a) and t =
-$$
+```
 
 - **Source transcription:** `exp(b)(s) + log(t). Write s = exp(a) and t =`
 - **Context:** Mathematical Concepts Let us use the first definition of log to see why log(st) The result follows. In general, the properties of log closely follow those
@@ -779,9 +811,11 @@ $$
 
 ### F52. mathematical-expression · PDF p.225 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (w) -1)/w
-$$
+```
 
 - **Source transcription:** `(w) -1)/w`
 - **Context:** zero of exp(z)(exp(w) -1)/w. It is therefore enough
@@ -790,10 +824,10 @@ $$
 ### F53. definition · PDF p.225 · `high`
 
 $$
-\log(st)(s) = === a \log \log a, \log +(( b.\exp\exp(t)(a)(a = + b \exp b)), and(b))
+\log(st)(s) = === a \log \log a, \log +(( b.\exp\exp(t)(a)(a = + b \exp b)), \text{and}(b))
 $$
 
-- **Source transcription:** `log(st)(s) = === a log log a, log +(( b.expexp(t)(a)(a = + b exp b)), and(b))`
+- **Source transcription:** `log(st)(s) = === a log log a, log +((b.expexp(t)(a)(a = + b exp b)), and(b))`
 - **Context:** Mathematical Concepts Let us use the first definition of log to see why log(st) The result follows. In general, the properties of log closely follow those
 - **Transcription note:** clean mathematical typography
 
@@ -829,9 +863,11 @@ $$
 
 ### F57. inequality · PDF p.225 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta < 2\pi ,
-$$
+```
 
 - **Source transcription:** `⩽θ < 2π,`
 - **Context:** vention is to write z = reiθwith r > 0 and 0 ⩽θ < 2π,
@@ -849,32 +885,34 @@ $$
 
 ### F59. equation-or-identity · PDF p.225 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (t) =
-$$
+```
 
 - **Source transcription:** `(t) =`
-- **Context:** dx x . 2x2 + 1 3x3 -· · · .
+- **Context:** dx x. 2x2 + 1 3x3 -· · ·.
 - **Transcription note:** expression appears truncated
 
 ### F60. definition · PDF p.225 · `high`
 
 $$
-x_{2}^{2} +\frac{1}{3}x^{3} -\cdot \cdot \cdot .
+x_{2}^{2} +\frac{1}{3}x^{3} -\cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `2x2 + 13x3 -· · · .`
-- **Context:** x . log(t) = (iii) If |x| < 1 then log(1 + x) = x -1 This defines log(t) for 0 < t < 2. If t ⩾2 then
+- **Source transcription:** `2x2 + 13x3 -· · ·.`
+- **Context:** x. log(t) = (iii) If |x| < 1 then log(1 + x) = x -1 This defines log(t) for 0 < t < 2. If t ⩾2 then
 - **Transcription note:** clean mathematical typography
 
 ### F61. definition · PDF p.225 · `high`
 
 $$
-|x| < 1 then \log(1 + x) = x -^{1}
+|x| < 1 \text{then} \log(1 + x) = x -^{1}
 $$
 
 - **Source transcription:** `|x| < 1 then log(1 + x) = x -1`
-- **Context:** 2x2 + 1 3x3 -· · · . This defines log(t) for 0 < t < 2. If t ⩾2 then log(t) can be defined as -log(1/t).
+- **Context:** 2x2 + 1 3x3 -· · ·. This defines log(t) for 0 < t < 2. If t ⩾2 then log(t) can be defined as -log(1/t).
 - **Transcription note:** clean mathematical typography
 
 ### F62. definition · PDF p.225 · `medium`
@@ -889,9 +927,11 @@ $$
 
 ### F63. equation-or-identity · PDF p.225 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (st) =
-$$
+```
 
 - **Source transcription:** `(st) =`
 - **Context:** functional equation for exp, namely log(st) = log(s) +
@@ -902,15 +942,15 @@ $$
 
 ### T1. Formula / identity · PDF p.222-225 · `medium`
 
-(The number m is called the exponent .) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
+(The number m is called the exponent.) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
 
 ### T2. Theory statement · PDF p.222-225 · `medium`
 
-A similar argument shows that 2 0 should be defined to be 1: if we wish to keep the fundamental property, then 2 = 2 1 = 2 1 + 0 = 2 1 · 2 0 = 2 · 2 0 .
+A similar argument shows that 2 0 should be defined to be 1: if we wish to keep the fundamental property, then 2 = 2 1 = 2 1 + 0 = 2 1 · 2 0 = 2 · 2 0.
 
 ### T3. Theory statement · PDF p.222-225 · `medium`
 
-Let us see how the first property can in principle be √ 2 .
+Let us see how the first property can in principle be √ 2.
 
 ### T4. Theory statement · PDF p.222-225 · `medium`
 
@@ -918,15 +958,15 @@ It can be shown that if two rational numbers p/q and r/s are very close to each 
 
 ### T5. Theory statement · PDF p.222-225 · `medium`
 
-Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y) .
+Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y).
 
 ### T6. Formula / identity · PDF p.222-225 · `medium`
 
-Setting z = i θ , for a real number θ , and splitting the resulting expression into its real and imaginary parts, we obtain 1 - θ 2 2! + θ 4 θ - θ 3 3! + θ 5 4! + · · · + i , 5! -· · · which, using the power-series expansions for cos (θ) and sin (θ) , tells us that exp ( i θ) = cos (θ) + i sin (θ) , the formula for the point with argument θ on the unit circle in the complex plane.
+Setting z = i θ, for a real number θ, and splitting the resulting expression into its real and imaginary parts, we obtain 1 - θ 2 2! + θ 4 θ - θ 3 3! + θ 5 4! + · · · + i, 5! -· · · which, using the power-series expansions for cos (θ) and sin (θ), tells us that exp (i θ) = cos (θ) + i sin (θ), the formula for the point with argument θ on the unit circle in the complex plane.
 
 ### T7. Formula / identity · PDF p.222-225 · `medium`
 
-In particular, if we take θ = π , we obtain the famous formula e i π = - 1 (since cos (π) = - 1 and sin (π) = 0).
+In particular, if we take θ = π, we obtain the famous formula e i π = - 1 (since cos (π) = - 1 and sin (π) = 0).
 
 ### T8. Formula / identity · PDF p.222-225 · `medium`
 
@@ -934,7 +974,7 @@ This formula is so striking that one feels that it ought to hold for a good reas
 
 ### T9. Formula / identity · PDF p.222-225 · `medium`
 
-The same argument can be used to justify the formula exp ( i θ) = cos (θ) + i sin (θ) .
+The same argument can be used to justify the formula exp (i θ) = cos (θ) + i sin (θ).
 
 ### T10. Theorem · PDF p.222-225 · `high`
 
@@ -962,7 +1002,7 @@ Remarkably, this difficulty, far from being a blow to mathematics, is an entirel
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-2-continuity-64b0827`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 223
-> f(s) is less than f(t) . Alternatively, one can assume that f is continuous [I.3 §5.2]. Let us see how the first property can in principle be
+> f(s) is less than f(t). Alternatively, one can assume that f is continuous [I.3 §5.2]. Let us see how the first property can in principle be
 
 ### R2. C*-Algebras (III.12)
 
@@ -970,7 +1010,7 @@ Remarkably, this difficulty, far from being a blow to mathematics, is an entirel
 - **Graph node:** `concept-c-star-algebras`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 225
-> iting arguments. So, for example, if x is an element of a banach algebra [III.12] A , then exp (x) makes sense. (Here, the power series definition is the easiest, though
+> iting arguments. So, for example, if x is an element of a banach algebra [III.12] A, then exp (x) makes sense. (Here, the power series definition is the easiest, though
 
 
 ## Verification boundary

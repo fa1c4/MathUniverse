@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - field
 - unless those parts interact
-- distribu-
-- tive law
+- distributive law
 - abstractly
 - linear combination
 - basis vectors
@@ -54,8 +53,7 @@ keywords:
 - Some Fundamental Mathematical Definitions
 - field
 - unless those parts interact
-- distribu-
-- tive law
+- distributive law
 - abstractly
 - linear combination
 - basis vectors
@@ -151,7 +149,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Fields：complete mathematical theory card
+# Fields: complete mathematical theory card
 
 > 中文: **Fields**
 
@@ -172,33 +170,33 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.43-44; confidence `medium`
 
-It is the existence of these inverses that allows us to define subtraction and division: x - y means x + ( - y) and x/y means x · ( 1 /y) .
+It is the existence of these inverses that allows us to define subtraction and division: x - y means x + (- y) and x/y means x · (1 /y).
 
 ### D2. field
 
 - **Chinese term:** 域
 - **Evidence:** PDF p.43-44; confidence `medium`
 
-This produces an extended field F ′ , which consists of everything that one can produce from this root and from elements of F using addition and multiplication.
+This produces an extended field F ′, which consists of everything that one can produce from this root and from elements of F using addition and multiplication.
 
 ### D3. field
 
 - **Chinese term:** 域
 - **Evidence:** PDF p.43-44; confidence `medium`
 
-If we do so, then we obtain a new field, which, like C , consists of all combinations of the form a + b i, but now a and b belong to F 3 .
+If we do so, then we obtain a new field, which, like C, consists of all combinations of the form a + b i, but now a and b belong to F 3.
 
 ### D4. field
 
 - **Chinese term:** 域
 - **Evidence:** PDF p.43-44; confidence `medium`
 
-Another example is the √ field Q ( 2 ) , which consists of all numbers of the form √ 2, where now a and b are rational numbers.
+Another example is the √ field Q (2), which consists of all numbers of the form √ 2, where now a and b are rational numbers.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.43 · `high`
 
@@ -292,9 +290,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}) + y =
-$$
+```
 
 - **Source transcription:** `x2) + y =`
 - **Context:** equation (d2y/dx2) + y = 0, and happen to know (or
@@ -312,9 +312,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} +1 =
-$$
+```
 
 - **Source transcription:** `x2+1 =`
 - **Context:** in which again the equation x2+1 = 0 has no solution.
@@ -322,9 +324,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a + b\mathbb{Q}(
-$$
+```
 
 - **Source transcription:** `a + b Q(`
 - **Context:** √ an arbitrary polynomial of degree 3 has the form the four basic polynomials 1, x, x2, and x3. slightly more complicated example is Q(γ), where γ is
@@ -342,9 +346,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} -x -
-$$
+```
 
 - **Source transcription:** `x3-x -`
 - **Context:** a root of the polynomial x3-x -1. A typical element
@@ -362,9 +368,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \gamma ^{3} -\gamma -1 =
-$$
+```
 
 - **Source transcription:** `γ3-γ -1 =`
 - **Context:** γ3-γ -1 = 0), just as i2can be replaced by -1 in the
@@ -389,7 +397,7 @@ Both addition and multiplication are commutative and associative, and both have 
 
 ### T2. Theory statement · PDF p.43-44 · `high`
 
-But one final property, known as the distributive law , does this, and thereby gives fields their special character.
+But one final property, known as the distributive law, does this, and thereby gives fields their special character.
 
 
 ## Mathematical concept inventory

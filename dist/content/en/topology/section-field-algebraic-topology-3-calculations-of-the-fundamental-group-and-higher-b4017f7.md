@@ -242,7 +242,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Calculations of the Fundamental Group and Higher Homotopy Groups：complete mathematical theory card
+# Calculations of the Fundamental Group and Higher Homotopy Groups: complete mathematical theory card
 
 > 中文: **Calculations of the Fundamental Group and Higher Homotopy Groups**
 
@@ -262,7 +262,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.411 · `high`
 
@@ -357,7 +357,7 @@ $$
 ### F10. mathematical-expression · PDF p.412 · `high`
 
 $$
-\pi _{2}(S^{2}) ≊
+\pi _{2}(S^{2}) \cong
 $$
 
 - **Source transcription:** `π2(S2) ≊`
@@ -396,9 +396,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.412 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |z_{1}|^{2} + |z_{2}|^{2} =
-$$
+```
 
 - **Source transcription:** `|z1|2+ |z2|2=`
 - **Context:** numbers (z1, z2) such that |z1|2+ |z2|2= 1. This we
@@ -416,9 +418,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.412 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z_{1} = x_{1} +
-$$
+```
 
 - **Source transcription:** `z1 = x1 +`
 - **Context:** do by setting z1 = x1 + ix2 and z2 = x3 + ix4. We then
@@ -426,9 +430,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.412 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z_{2} = x_{3} +
-$$
+```
 
 - **Source transcription:** `z2 = x3 +`
 - **Context:** do by setting z1 = x1 + ix2 and z2 = x3 + ix4. We then
@@ -501,7 +507,7 @@ In the article on quaternions in this volume [III.76], it is shown that each uni
 - **Graph node:** `concept-division-algebras`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 412
-> points (x 1 , x 2 , x 3 , x 4 ) in S 3 as unit quaternions. In the article on quaternions in this volume [III.76], it is shown that each unit quaternion can be associated with a rota-
+> points (x 1, x 2, x 3, x 4) in S 3 as unit quaternions. In the article on quaternions in this volume [III.76], it is shown that each unit quaternion can be associated with a rota-
 
 ### R6. Presenting Groups (IV.10 §2)
 

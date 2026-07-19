@@ -21,11 +21,9 @@ objects:
 - Weil number
 - Langlands program
 - Shimura varieties
-- Com-
-- panion to Mathematics
+- Companion to Mathematics
 - Basic Texts
-- 'The Higher Arithmetic: An Introduc-'
-- tion to the Theory of Numbers
+- 'The Higher Arithmetic: An Introduction to the Theory of Numbers'
 - Disquisitiones Arithmeticae
 - An Introduction to the
 - Theory of Numbers
@@ -55,11 +53,9 @@ keywords:
 - Weil number
 - Langlands program
 - Shimura varieties
-- Com-
-- panion to Mathematics
+- Companion to Mathematics
 - Basic Texts
-- 'The Higher Arithmetic: An Introduc-'
-- tion to the Theory of Numbers
+- 'The Higher Arithmetic: An Introduction to the Theory of Numbers'
 - Disquisitiones Arithmeticae
 - An Introduction to the
 - Theory of Numbers
@@ -128,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Weil Numbers：complete mathematical theory card
+# Weil Numbers: complete mathematical theory card
 
 > 中文: **Weil Numbers**
 
@@ -148,12 +144,12 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.354 · `high`
 
 $$
-|\omega \omega ^{′}|, where \omega ^{′}
+|\omega \omega ^{\\text{prime}}|, \text{where} \omega ^{\\text{prime}}
 $$
 
 - **Source transcription:** `|ωω′|, where ω′`
@@ -183,7 +179,7 @@ $$
 ### F4. equation-or-identity · PDF p.354 · `high`
 
 $$
-\omega \omega ^{′}= \pm p
+\omega \omega ^{\\text{prime}}= \pm p
 $$
 
 - **Source transcription:** `ωω′= ±p`
@@ -202,9 +198,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.354 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega = -1 +
-$$
+```
 
 - **Source transcription:** `ω = -1 +`
 - **Context:** concrete example, the Gaussian integer ω = -1 + i and
@@ -212,9 +210,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.354 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega = -1 -
-$$
+```
 
 - **Source transcription:** `ω = -1 -`
 - **Context:** Basic Texts its complex conjugate) ¯ First, I list three classics that require a minimum of absolute value 2) that control the number of solutions
@@ -249,7 +249,7 @@ By Kronecker’s theorem, which we have just described, the Weil numbers of abso
 
 ### T2. Formula / identity · PDF p.354 · `medium`
 
-Specifically, the number of solutions of that equation over a field of order 2 ν is given by the formula 2 ν - ( - 1 - i ) ν - ( - 1 + i ) ν (which is an ordinary integer).
+Specifically, the number of solutions of that equation over a field of order 2 ν is given by the formula 2 ν - (- 1 - i) ν - (- 1 + i) ν (which is an ordinary integer).
 
 
 ## Mathematical concept inventory

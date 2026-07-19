@@ -124,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Most Shapes Are Algebraic：complete mathematical theory card
+# Most Shapes Are Algebraic: complete mathematical theory card
 
 > 中文: **Most Shapes Are Algebraic**
 
@@ -145,18 +145,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** semialgebraic
 - **Evidence:** PDF p.387; confidence `medium`
 
-Shapes described by polynomial inequalities are called semialgebraic , and every polyhedron is semialgebraic.
+Shapes described by polynomial inequalities are called semialgebraic, and every polyhedron is semialgebraic.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.387 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le x \le a
-$$
+```
 
 - **Source transcription:** `⩽x ⩽a`
 - **Context:** inequalities. For instance, the inequalities 0 ⩽x ⩽a
@@ -164,9 +166,11 @@ $$
 
 ### F2. inequality · PDF p.387 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le y \le b
-$$
+```
 
 - **Source transcription:** `⩽y ⩽b`
 - **Context:** and 0 ⩽y ⩽b together describe a rectangle with side
@@ -194,9 +198,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.387 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x -_{120}^{1} x^{5} -
-$$
+```
 
 - **Source transcription:** `x -1120x5 -`
 - **Context:** large. For instance, the degree-7 Taylor polynomial 6x3 + 5040x7 differs from sin x by an error of at most 0.1 for -π <
@@ -204,9 +210,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.387 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{6}^{3} +
-$$
+```
 
 - **Source transcription:** `6x3 +`
 - **Context:** nomial if we concentrate on values of x that are not too large. For instance, the degree-7 Taylor polynomial 120x5 - x -1

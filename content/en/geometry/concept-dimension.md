@@ -34,13 +34,11 @@ objects:
 - size
 - without
 - define
-- self-
-- similar
+- selfsimilar
 - Cantor set
 - square
 - squares
-- -dimensional Hausdorffmea-
-- sure
+- -dimensional Hausdorffmeasure
 - Hausdorffdimension
 - Koch
 - snowflake
@@ -86,13 +84,11 @@ keywords:
 - size
 - without
 - define
-- self-
-- similar
+- selfsimilar
 - Cantor set
 - square
 - squares
-- -dimensional Hausdorffmea-
-- sure
+- -dimensional Hausdorffmeasure
 - Hausdorffdimension
 - Koch
 - snowflake
@@ -323,7 +319,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Dimension：complete mathematical theory card
+# Dimension: complete mathematical theory card
 
 > 中文: **维数**
 
@@ -365,7 +361,7 @@ We therefore have to decide what we mean by a “natural” coordinate system.
 - **Chinese term:** dimensional
 - **Evidence:** PDF p.203-207; confidence `medium`
 
-A finite set is zero dimensional, and in general we say that X is at most d dimensional if between any two points in X there is a barrier that is at most (d - 1 ) dimensional.
+A finite set is zero dimensional, and in general we say that X is at most d dimensional if between any two points in X there is a barrier that is at most (d - 1) dimensional.
 
 ### D5. inductive
 
@@ -386,7 +382,7 @@ We say that a set X is at most d dimensional if, however you cover X with a fini
 - **Chinese term:** 一
 - **Evidence:** PDF p.203-207; confidence `medium`
 
-On the other hand, the n th homology group of the n -sphere itself is Z , which says that one can classify the maps from the n -sphere to itself by means of an integer parameter.
+On the other hand, the n th homology group of the n -sphere itself is Z, which says that one can classify the maps from the n -sphere to itself by means of an integer parameter.
 
 ### D8. homological
 
@@ -400,14 +396,14 @@ The homological dimension of a structure X is defined to be the largest n for wh
 - **Chinese term:** 大小
 - **Evidence:** PDF p.203-207; confidence `medium`
 
-In general, X n is a union of closed intervals, and X n + 1 is what you get by removing the middle thirds of each of these intervals—so X n + 1 consists of twice as many intervals as X n , but they are a third of the size.
+In general, X n is a union of closed intervals, and X n + 1 is what you get by removing the middle thirds of each of these intervals—so X n + 1 consists of twice as many intervals as X n, but they are a third of the size.
 
 ### D10. Cantor set
 
 - **Chinese term:** Cantor 集合
 - **Evidence:** PDF p.203-207; confidence `medium`
 
-Since the Cantor set is contained in every X n , its measure must be smaller than ( 2 3 ) n , whatever n is, which means that it must be zero.
+Since the Cantor set is contained in every X n, its measure must be smaller than (2 3) n, whatever n is, which means that it must be zero.
 
 ### D11. Cantor set
 
@@ -428,7 +424,7 @@ That is, the Cantor set consists of two copies of itself, each scaled down by a 
 - **Chinese term:** 是
 - **Evidence:** PDF p.203-207; confidence `medium`
 
-This means that d should be log 2 / log 3, which is roughly 0 .
+This means that d should be log 2 / log 3, which is roughly 0.
 
 ### D14. L the length of the curve
 
@@ -449,12 +445,12 @@ In general, we define the d -dimensional Hausdorffmeasure in a similar way, but 
 - **Chinese term:** Hausdorffdimension
 - **Evidence:** PDF p.203-207; confidence `high`
 
-(For instance, the c -dimensional Hausdorffmeasure of a smooth surface is 0 if c < 2 and infinite if c > 2.) This d is called the Hausdorffdimension of the set X .
+(For instance, the c -dimensional Hausdorffmeasure of a smooth surface is 0 if c < 2 and infinite if c > 2.) This d is called the Hausdorffdimension of the set X.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.204 · `high`
 
@@ -479,21 +475,23 @@ $$
 ### F3. equation-or-identity · PDF p.204 · `high`
 
 $$
-\pi = 3.141592653 . . .
+\pi = 3.141592653...
 $$
 
-- **Source transcription:** `π = 3.141592653 . . .`
-- **Context:** instance, from the two numbers π = 3.141592653 . . .
+- **Source transcription:** `π = 3.141592653...`
+- **Context:** instance, from the two numbers π = 3.141592653...
 - **Transcription note:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.204 · `high`
 
-$$
-= 2.718281828 . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= 2.718281828 . . .`
-- **Context:** and e = 2.718281828 . . . you can form the number
+```text
+= 2.718281828 . . .
+```
+
+- **Source transcription:** `= 2.718281828...`
+- **Context:** and e = 2.718281828... you can form the number
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.204 · `medium`
@@ -508,21 +506,25 @@ $$
 
 ### F6. mathematical-expression · PDF p.206 · `low`
 
-$$
-]_{3}, [ 2_{9} ], and [\frac{8}{9}, 1].
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `3], [ 29], and [ 89, 1].`
+```text
+]_{3}, [ 2_{9} ], and [\frac{8}{9}, 1].
+```
+
+- **Source transcription:** `3], [29], and [89, 1].`
 - **Context:** 3, 1]. Next, you 9, 1 3can 3belongs to the Cantor set.) Indeed,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F7. mathematical-expression · PDF p.206 · `low`
 
-$$
-[0,\frac{1}{9}], [ 2
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `[0,19], [ 2`
+```text
+[0,\frac{1}{9}], [ 2
+```
+
+- **Source transcription:** `[0,19], [2`
 - **Context:** tures such as rings [III.81 §1] or groups [I.3 §2.1]. This to produce a set X2, so X2 is the union of the intervals is a very good example of geometrical ideas having an algebraic payoff.
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -538,9 +540,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.206 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{n} is (^{2}
-$$
+```
 
 - **Source transcription:** `Xn is (2`
 - **Context:** To justify the second, note that the total length of the It may look as though we still have to decide in advance whether we will talk about length, area, or volthird of Xn-1 to produce Xn). Since the Cantor set is
@@ -548,9 +552,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.206 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{3}^{n}
-$$
+```
 
 - **Source transcription:** `3)n`
 - **Context:** 3can 3belongs to the Cantor set.) Indeed, 3)n, whatever n is, which means that it must be
@@ -568,19 +574,23 @@ $$
 
 ### F12. mathematical-expression · PDF p.206 · `low`
 
-$$
-]_{3} and [\frac{2}{3}, 1]
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `3] and [ 23, 1]`
-- **Context:** 3themselves. So X1 is the union of the closed intervals [0,1 9, 1 3], [ 2
+```text
+]_{3} and [\frac{2}{3}, 1]
+```
+
+- **Source transcription:** `3] and [23, 1]`
+- **Context:** 3themselves. So X1 is the union of the closed intervals [0,1 9, 1 3], [2
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F13. mathematical-expression · PDF p.206 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0,^{1}
-$$
+```
 
 - **Source transcription:** `[0,1`
 - **Context:** union of the closed intervals [0,1
@@ -595,7 +605,7 @@ And again it can be shown that this definition assigns the “correct” dimensi
 
 ### T2. Theory statement · PDF p.203-207 · `medium`
 
-If X is a manifold of dimension less than n , then it can be shown that the n th homology group is trivial: in a sense, there is not enough room in X to define any map that is interestingly different from a constant map.
+If X is a manifold of dimension less than n, then it can be shown that the n th homology group is trivial: in a sense, there is not enough room in X to define any map that is interestingly different from a constant map.
 
 ### T3. Theory statement · PDF p.203-207 · `medium`
 
@@ -650,7 +660,7 @@ Therefore, the fact that the Cantor set has dimension greater than 0 implies tha
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 204
-> sion leads to the definition of a manifold , a very important concept that is discussed in [I.3 §6.9] and also in differential topology [IV.7]. This is based on the
+> sion leads to the definition of a manifold, a very important concept that is discussed in [I.3 §6.9] and also in differential topology [IV.7]. This is based on the
 
 ### R3. Countable and Uncountable Sets (III.11)
 

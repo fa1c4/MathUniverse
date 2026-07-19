@@ -159,7 +159,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Robertson-Seymour Theorem：complete mathematical theory card
+# The Robertson-Seymour Theorem: complete mathematical theory card
 
 > 中文: **Robertson-Seymour 定理**
 
@@ -180,7 +180,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Bruce Reed
 - **Evidence:** PDF p.748-749; confidence `medium`
 
-The Robertson-Seymour Theorem Bruce Reed A graph G is a mathematical structure that consists of a set V(G) of vertices and a set E(G) of edges , where each edge links a pair of vertices.
+The Robertson-Seymour Theorem Bruce Reed A graph G is a mathematical structure that consists of a set V(G) of vertices and a set E(G) of edges, where each edge links a pair of vertices.
 
 ### D2. complete graphs
 
@@ -201,35 +201,35 @@ Deleting an edge means what one would guess: for example, if you delete an edge 
 - **Chinese term:** connected
 - **Evidence:** PDF p.748-749; confidence `high`
 
-It is not hard to check that a graph H is a minor of G if and only if we can find a collection of disjoint subsets of G , one for each vertex of H , with the following properties: they should be connected , which means that any two vertices in one of the subsets are joined to each other by a path in that subset, and for any pair of vertices in H that are linked by an edge in H the two corresponding subsets of G should be linked by an edge.
+It is not hard to check that a graph H is a minor of G if and only if we can find a collection of disjoint subsets of G, one for each vertex of H, with the following properties: they should be connected, which means that any two vertices in one of the subsets are joined to each other by a path in that subset, and for any pair of vertices in H that are linked by an edge in H the two corresponding subsets of G should be linked by an edge.
 
 ### D5. graph
 
 - **Chinese term:** 图
 - **Evidence:** PDF p.748-749; confidence `medium`
 
-For example, a graph has a 3-cycle (or triangle ) as a minor if and only if it contains a cycle.
+For example, a graph has a 3-cycle (or triangle) as a minor if and only if it contains a cycle.
 
 ### D6. complete bipartite
 
 - **Chinese term:** complete bipartite
 - **Evidence:** PDF p.748-749; confidence `high`
 
-One form that this theorem takes is the following statement: a graph is planar if and only if it does not have either K 5 or K 3 , 3 as a minor, where K 5 denotes the complete graph of order 5, and K 3 , 3 denotes the complete bipartite graph that consists of two sets of three vertices, with every vertex in one set joined to every vertex in the other set.
+One form that this theorem takes is the following statement: a graph is planar if and only if it does not have either K 5 or K 3, 3 as a minor, where K 5 denotes the complete graph of order 5, and K 3, 3 denotes the complete bipartite graph that consists of two sets of three vertices, with every vertex in one set joined to every vertex in the other set.
 
 ### D7. graph
 
 - **Chinese term:** 图
 - **Evidence:** PDF p.748-749; confidence `medium`
 
-In other words, for any minor-closed class G there exist graphs G 1 , . . . , G k such that a graph G belongs to the family G if and only if G does not have any G i as a minor.
+In other words, for any minor-closed class G there exist graphs G 1,..., G k such that a graph G belongs to the family G if and only if G does not have any G i as a minor.
 
 ### D8. graph
 
 - **Chinese term:** 图
 - **Evidence:** PDF p.748-749; confidence `medium`
 
-There is also a pleasant form of the theorem (which is easily seen to be equivalent) that says that the class of all graphs is “wellquasi-ordered” by the minor relation: this means that given any sequence G 1 , G 2 , . . . of graphs there must exist one that is a minor of a later one.
+There is also a pleasant form of the theorem (which is easily seen to be equivalent) that says that the class of all graphs is “wellquasi-ordered” by the minor relation: this means that given any sequence G 1, G 2,... of graphs there must exist one that is a minor of a later one.
 
 ### D9. graph
 
@@ -247,7 +247,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Theorem · PDF p.748-749 · `high`
 
-The Robertson-Seymour Theorem Bruce Reed A graph G is a mathematical structure that consists of a set V(G) of vertices and a set E(G) of edges , where each edge links a pair of vertices.
+The Robertson-Seymour Theorem Bruce Reed A graph G is a mathematical structure that consists of a set V(G) of vertices and a set E(G) of edges, where each edge links a pair of vertices.
 
 ### T2. Theorem · PDF p.748-749 · `high`
 
@@ -255,7 +255,7 @@ Now, there is a theorem of Kuratowski that tells us which graphs are planar.
 
 ### T3. Theorem · PDF p.748-749 · `high`
 
-One form that this theorem takes is the following statement: a graph is planar if and only if it does not have either K 5 or K 3 , 3 as a minor, where K 5 denotes the complete graph of order 5, and K 3 , 3 denotes the complete bipartite graph that consists of two sets of three vertices, with every vertex in one set joined to every vertex in the other set.
+One form that this theorem takes is the following statement: a graph is planar if and only if it does not have either K 5 or K 3, 3 as a minor, where K 5 denotes the complete graph of order 5, and K 3, 3 denotes the complete bipartite graph that consists of two sets of three vertices, with every vertex in one set joined to every vertex in the other set.
 
 ### T4. Theorem · PDF p.748-749 · `high`
 
@@ -275,7 +275,7 @@ It states that for any minor-closed class of graphs, there is a finite set of fo
 
 ### T8. Theorem · PDF p.748-749 · `high`
 
-There is also a pleasant form of the theorem (which is easily seen to be equivalent) that says that the class of all graphs is “wellquasi-ordered” by the minor relation: this means that given any sequence G 1 , G 2 , . . . of graphs there must exist one that is a minor of a later one.
+There is also a pleasant form of the theorem (which is easily seen to be equivalent) that says that the class of all graphs is “wellquasi-ordered” by the minor relation: this means that given any sequence G 1, G 2,... of graphs there must exist one that is a minor of a later one.
 
 ### T9. Theorem · PDF p.748-749 · `high`
 

@@ -191,7 +191,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 1 In general, the determination of rational solutions to a polynomial equation like (2) is called a Diophantine problem .
+> 1 In general, the determination of rational solutions to a polynomial equation like (2) is called a Diophantine problem.
 
 ### D2. Diophantine 问题
 
@@ -202,7 +202,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Exercise: why does our argument not obtain a contradiction from the solution x = y = z = 0? to find some solutions.) We call the problem of solving a polynomial equation over R a Diophantine problem over R .
+> Exercise: why does our argument not obtain a contradiction from the solution x = y = z = 0? to find some solutions.) We call the problem of solving a polynomial equation over R a Diophantine problem over R.
 
 ### D3. Diophantine 问题
 
@@ -213,12 +213,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The aggregate we make of all these Diophantine problems is called a scheme .
+> The aggregate we make of all these Diophantine problems is called a scheme.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.395 · `high`
 
@@ -302,9 +302,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.396 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = y = z =
-$$
+```
 
 - **原始转写:** `x = y = z =`
 - **英文上下文:** Suppose we consider the equation 1. Exercise: why does our argument not obtain a contradiction from Geometry without Geometry x2+ y2= 1.

@@ -147,7 +147,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.157 · `high`
 
@@ -161,9 +161,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.157 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (y/a)^{m} = (x/b)^{n} (m, n \ne
-$$
+```
 
 - **原始转写:** `(y/a)m= (x/b)n(m, n ≠`
 - **英文上下文:** in the work of Fermat, as can be seen in his calculation of the area enclosed by a generalized hyperbola its asymptotes. The quadratic hyperbola (i.e., a figure represented by
@@ -201,19 +203,23 @@ $$
 
 ### F6. mathematical-expression · PDF p.158 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2k)^{2}
-$$
+```
 
 - **原始转写:** `2k)2`
-- **英文上下文:** in which AB represents the unit length. surface is 2πx(k2/x) = π( Although the proof was Euclid-like in appearance is independent of x and equal to the area of a circle
+- **英文上下文:** in which AB represents the unit length. surface is 2πx(k2/x) = π(Although the proof was Euclid-like in appearance is independent of x and equal to the area of a circle
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F7. equation-or-identity · PDF p.158 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi x(k^{2}/x) = \pi (
-$$
+```
 
 - **原始转写:** `πx(k2/x) = π(`
 - **英文上下文:** √ in which AB represents the unit length. 2k)2, a constant value that Although the proof was Euclid-like in appearance
@@ -256,7 +262,7 @@ $$
 
 **中文导读：** 这是“Seventeenth-Century Mathematics”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Fermat made use of proposition IX.35 of the Elements (mentioned above), which comprises an expression for the sum of any number of quantities in a geometric progression, namely (in more modern notation): (a n + 1 - a 1 ) : (a 1 + a 2 + · · · + a n ) = (a 2 - a 1 ) : a 1 .
+> Fermat made use of proposition IX.35 of the Elements (mentioned above), which comprises an expression for the sum of any number of quantities in a geometric progression, namely (in more modern notation): (a n + 1 - a 1) : (a 1 + a 2 + · · · + a n) = (a 2 - a 1) : a 1.
 
 ### T2. 理论陈述 · PDF p.157-159 · `medium`
 

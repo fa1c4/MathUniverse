@@ -148,7 +148,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> For example, in the space C[ 0 , 1 ] of continuous real-valued functions on [ 0 , 1 ] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2 .
+> For example, in the space C[0, 1] of continuous real-valued functions on [0, 1] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2.
 
 ### D2. tive 决定性
 
@@ -183,7 +183,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Projective Sets and Descriptive Set Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, in the space C[ 0 , 1 ] of continuous real-valued functions on [ 0 , 1 ] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2 .
+> For example, in the space C[0, 1] of continuous real-valued functions on [0, 1] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2.
 
 ### T2. 公理 · PDF p.654-655 · `high`
 
@@ -201,7 +201,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Projective Sets and Descriptive Set Theory”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, since every uncountable perfect set has the same cardinality as R , it implies that there is no projective counterexample to CH.
+> In particular, since every uncountable perfect set has the same cardinality as R, it implies that there is no projective counterexample to CH.
 
 
 ## 数学概念清单

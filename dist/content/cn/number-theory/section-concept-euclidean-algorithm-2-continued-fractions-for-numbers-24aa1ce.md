@@ -155,11 +155,11 @@ formula_confidence:
 - **英文术语:** continued fraction
 - **证据位置:** PDF p.215-216; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“continued fraction”： the algorithm stops after k steps, then we can put these expressions together to get what is called the continued fraction for m/n : m n = q 1 + . q 2 + q 3 + ... + 1 q k For example, 70 = 2 + 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“continued fraction”： the algorithm stops after k steps, then we can put these expressions together to get what is called the continued fraction for m/n : m n = q 1 +. q 2 + q 3 +... + 1 q k For example, 70 = 2 + 。
 
 **原文严谨表述：**
 
-> If the algorithm stops after k steps, then we can put these expressions together to get what is called the continued fraction for m/n : m n = q 1 + . q 2 + q 3 + ... + 1 q k For example, 70 = 2 + .
+> If the algorithm stops after k steps, then we can put these expressions together to get what is called the continued fraction for m/n : m n = q 1 +. q 2 + q 3 +... + 1 q k For example, 70 = 2 +.
 
 ### D2. partial 商
 
@@ -170,7 +170,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The numbers 3, 7, 15, and so on, that appear in the fraction are called the partial quotients of π .
+> The numbers 3, 7, 15, and so on, that appear in the fraction are called the partial quotients of π.
 
 ### D3. 数 φ
 
@@ -181,38 +181,40 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we call the number φ , then φ - 1 is 1 /( 1 + 1 /( 1 + .. . )) .
+> If we call the number φ, then φ - 1 is 1 /(1 + 1 /(1 +...)).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.215 · `high`
 
 $$
-/70 = 2.35714 . . .
+/70 = 2.35714...
 $$
 
-- **原始转写:** `/70 = 2.35714 . . .`
-- **英文上下文:** from the ratio 165/70 = 2.35714 . . . without refer-
+- **原始转写:** `/70 = 2.35714...`
+- **英文上下文:** from the ratio 165/70 = 2.35714... without refer-
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.215 · `high`
 
 $$
-1/0.35714 . . . = 2.
+1/0.35714... = 2.
 $$
 
-- **原始转写:** `1/0.35714 . . . = 2.`
-- **英文上下文:** 1/0.35714 . . . = 2.8. Again we subtract offthe largest
+- **原始转写:** `1/0.35714... = 2.`
+- **英文上下文:** 1/0.35714... = 2.8. Again we subtract offthe largest
 - **转写说明:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.215 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 /0.25 =
-$$
+```
 
 - **原始转写:** `/0.25 =`
 - **英文上下文:** rocal of 0.8 is 1.25, so q3 = 1 and then, finally, 1/0.25 =
@@ -221,41 +223,43 @@ $$
 ### F4. equation-or-identity · PDF p.215 · `high`
 
 $$
-\pi = 3.14159265 . . .
+\pi = 3.14159265...
 $$
 
-- **原始转写:** `π = 3.14159265 . . .`
-- **英文上下文:** is π = 3.14159265 . . . , we start by subtracting 3, then
+- **原始转写:** `π = 3.14159265...`
+- **英文上下文:** is π = 3.14159265..., we start by subtracting 3, then
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.215 · `medium`
 
 $$
-/0.14159 . . .
+/0.14159...
 $$
 
-- **原始转写:** `/0.14159 . . .`
-- **英文上下文:** take the reciprocal of what is left: 1/0.14159 . . .
+- **原始转写:** `/0.14159...`
+- **英文上下文:** take the reciprocal of what is left: 1/0.14159...
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F6. equation-or-identity · PDF p.215 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi = 3 +
-$$
+```
 
 - **原始转写:** `π = 3 +`
-- **英文上下文:** . (7) 7 + 15+
+- **英文上下文:**. (7) 7 + 15+
 - **转写说明:** expression appears truncated
 
 ### F7. mathematical-expression · PDF p.215 · `high`
 
 $$
-1+ ...
+1+...
 $$
 
-- **原始转写:** `1+ ...`
-- **英文上下文:** 1+ ...
+- **原始转写:** `1+...`
+- **英文上下文:** 1+...
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.215 · `high`
@@ -265,7 +269,7 @@ n= q_{1} + 1
 $$
 
 - **原始转写:** `n= q1 + 1`
-- **英文上下文:** the ratio m/n. The equation (1) can be written n= q1 + r1 m F ,
+- **英文上下文:** the ratio m/n. The equation (1) can be written n= q1 + r1 m F,
 - **转写说明:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.215 · `high`
@@ -315,16 +319,16 @@ F = q_{2} +r^{2}
 $$
 
 - **原始转写:** `F = q2 +r2`
-- **英文上下文:** F , where F = n/r1. Now equation (2) expresses F as . r1
+- **英文上下文:** F, where F = n/r1. Now equation (2) expresses F as. r1
 - **转写说明:** clean mathematical typography
 
 ### F14. mathematical-expression · PDF p.215 · `medium`
 
 $$
-3, 22/7, 333/106, 355/113, . . . .
+3, 22/7, 333/106, 355/113,....
 $$
 
-- **原始转写:** `3, 22/7, 333/106, 355/113, . . . .`
+- **原始转写:** `3, 22/7, 333/106, 355/113,....`
 - **英文上下文:** at different levels thus generate a sequence of rational approximations: the sequence for π begins Whatever positive real number x we start with, the sequence of continued-fraction approximations will
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -341,21 +345,23 @@ $$
 ### F16. definition · PDF p.215 · `high`
 
 $$
-n= q^{1} +q_{2} +_{q 3 +} ... +_{1}
+n= q^{1} +q_{2} +_{q 3 +}... +_{1}
 $$
 
-- **原始转写:** `n= q1 +q2 +q3+ ... + 1`
+- **原始转写:** `n= q1 +q2 +q3+... + 1`
 - **英文上下文:** get what is called the continued fraction for m/n: m qk For example,
 - **转写说明:** clean mathematical typography
 
 ### F17. equation-or-identity · PDF p.215 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 70 = 2 +
-$$
+```
 
 - **原始转写:** `70= 2 +`
-- **英文上下文:** qk For example, . 2 +
+- **英文上下文:** qk For example,. 2 +
 - **转写说明:** expression appears truncated
 
 ### F18. mathematical-expression · PDF p.216 · `medium`
@@ -370,9 +376,11 @@ $$
 
 ### F19. inequality · PDF p.216 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le 1
-$$
+```
 
 - **原始转写:** `⩽1`
 - **英文上下文:** denominator q; specifically, it is always true that example, the exponential function [III.25] has the x -p infinite series
@@ -385,7 +393,7 @@ x -p
 $$
 
 - **原始转写:** `x -p`
-- **英文上下文:** example, the exponential function [III.25] has the ⩽1 infinite series q2 .
+- **英文上下文:** example, the exponential function [III.25] has the ⩽1 infinite series q2.
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F21. mathematical-expression · PDF p.216 · `medium`
@@ -454,8 +462,8 @@ $$
 ...^{1 +}
 $$
 
-- **原始转写:** `1+ ...`
-- **英文上下文:** 1+ ...
+- **原始转写:** `1+...`
+- **英文上下文:** 1+...
 - **转写说明:** clean mathematical typography
 
 ### F28. mathematical-expression · PDF p.216 · `high`
@@ -471,7 +479,7 @@ $$
 ### F29. equation-or-identity · PDF p.216 · `high`
 
 $$
-\phi -1= \phi ,
+\phi -1= \phi,
 $$
 
 - **原始转写:** `φ -1= φ,`
@@ -480,9 +488,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.216 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi ^{2} -\phi =
-$$
+```
 
 - **原始转写:** `φ2-φ =`
 - **英文上下文:** which in turn implies that φ2-φ = 1. The roots of
@@ -490,9 +500,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.216 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi /4 =
-$$
+```
 
 - **原始转写:** `π/4 =`
 - **英文上下文:** then tan x is not. But tan π/4 = 1 (which certainly is
@@ -500,32 +512,38 @@ $$
 
 ### F32. equation-or-identity · PDF p.216 · `low`
 
-$$
-5)/2 = 1.618 . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `5)/2 = 1.618 . . .`
+```text
+5)/2 = 1.618 . . .
+```
+
+- **原始转写:** `5)/2 = 1.618...`
 - **英文上下文:** √ then tan x is not. But tan π/4 = 1 (which certainly is this quadratic equation are (1 +
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F33. mathematical-expression · PDF p.216 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 -
-$$
+```
 
 - **原始转写:** `(1 -`
-- **英文上下文:** rational), so π/4 cannot be. 5)/2 = -0.618 . . . . Since the number we are trying to find is positive, it is the first of these roots: the III.23
+- **英文上下文:** rational), so π/4 cannot be. 5)/2 = -0.618.... Since the number we are trying to find is positive, it is the first of these roots: the III.23
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F34. equation-or-identity · PDF p.216 · `low`
 
-$$
-5)/2 = -0.618 . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `5)/2 = -0.618 . . .`
-- **英文上下文:** 5)/2 = -0.618 . . . . Since the number we are try-
+```text
+5)/2 = -0.618 . . .
+```
+
+- **原始转写:** `5)/2 = -0.618...`
+- **英文上下文:** 5)/2 = -0.618.... Since the number we are try-
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F35. equation-or-identity · PDF p.216 · `high`
@@ -545,7 +563,7 @@ $$
 
 **中文导读：** 这是“Continued Fractions for Numbers”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> During the 1500 years following Euclid, it was realized by mathematicians of the Indian and Arabic schools that the application of the Euclidean algorithm to a pair of integers m and n could be encoded in a formula for the ratio m/n .
+> During the 1500 years following Euclid, it was realized by mathematicians of the Indian and Arabic schools that the application of the Euclidean algorithm to a pair of integers m and n could be encoded in a formula for the ratio m/n.
 
 ### T2. 理论陈述 · PDF p.215-216 · `medium`
 

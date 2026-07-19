@@ -18,8 +18,7 @@ summary_en: Within “Computational Complexity,” this section develops the top
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- computational complex-
-- ity
+- computational complexity
 - complexity theory
 - intrinsic complexity
 - intrinsically
@@ -57,8 +56,7 @@ keywords:
 - IV.20 §2.2
 - 计算复杂性
 - Computational Complexity
-- computational complex-
-- ity
+- computational complexity
 - complexity theory
 - intrinsic complexity
 - intrinsically
@@ -139,7 +137,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Intrinsic Complexity of Problems：complete mathematical theory card
+# Intrinsic Complexity of Problems: complete mathematical theory card
 
 > 中文: **Intrinsic Complexity of Problems**
 
@@ -167,12 +165,12 @@ But does that mean that the task of primality testing is intrinsically hard?
 - **Chinese term:** 复杂性在多数
 - **Evidence:** PDF p.601-602; confidence `medium`
 
-If T : N → N is some integer function, we say that the task has complexity at most T if there is an algorithm M that solves the task such that T M ⩽ T (i.e., T M (n) ⩽ T(n) for every n ).
+If T : N → N is some integer function, we say that the task has complexity at most T if there is an algorithm M that solves the task such that T M ⩽ T (i.e., T M (n) ⩽ T(n) for every n).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.602 · `high`
 
@@ -196,9 +194,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.602 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n).
-$$
+```
 
 - **Source transcription:** `n).`
 - **Context:** an algorithm M that solves the task such that TM ⩽T efficient algorithms. Understanding it is the major goal of computational complexity theory. Here is a formal If you want to show that a computational task is not
@@ -236,9 +236,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.602 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M(x) =
-$$
+```
 
 - **Source transcription:** `M(x) =`
 - **Context:** nating in polynomial time, such that M(x) = 1 if and

@@ -169,7 +169,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A subgroup Γ ⊂ PSL 2 ( R ) that acts on H in such a way that the quotient H /Γ is a Riemann surface (technically, the action should have no fixed points and should be properly discontinuous) is known as a fuchsian group [III.28].
+> A subgroup Γ ⊂ PSL 2 (R) that acts on H in such a way that the quotient H /Γ is a Riemann surface (technically, the action should have no fixed points and should be properly discontinuous) is known as a fuchsian group [III.28].
 
 ### D3. Definition 3
 
@@ -180,12 +180,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that our objects are genusg surfaces X plus a set of generators A i , B i of π 1 (X) , which give an isomorphism between π 1 (X) and Γ g , up to conjugation.
+> This means that our objects are genusg surfaces X plus a set of generators A i, B i of π 1 (X), which give an isomorphism between π 1 (X) and Γ g, up to conjugation.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.439 · `high`
 
@@ -194,7 +194,7 @@ X = H/Γ
 $$
 
 - **原始转写:** `X = H/Γ`
-- **英文上下文:** H, so it is represented as a quotient X = H/Γ , where Γ
+- **英文上下文:** H, so it is represented as a quotient X = H/Γ, where Γ
 - **转写说明:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.439 · `high`
@@ -209,12 +209,14 @@ $$
 
 ### F3. equation-or-identity · PDF p.440 · `low`
 
-$$
-A_{i}, B_{i} (i = 1, . . . , g
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `Ai, Bi (i = 1, . . . , g`
-- **英文上下文:** Γg, with 2g generators Ai, Bi (i = 1, . . . , g) and one rela-
+```text
+A_{i}, B_{i} (i = 1, . . . , g
+```
+
+- **原始转写:** `Ai, Bi (i = 1,..., g`
+- **英文上下文:** Γg, with 2g generators Ai, Bi (i = 1,..., g) and one rela-
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F4. mathematical-expression · PDF p.440 · `high`
@@ -269,9 +271,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.440 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pm Id) A_{i}, B_{i} \in
-$$
+```
 
 - **原始转写:** `± Id) Ai, Bi ∈`
 - **英文上下文:** (up to ± Id) Ai, Bi ∈PSL2(R) satisfying the commuta-
@@ -284,13 +288,13 @@ $$
 
 **中文导读：** 这是“Higher-Genus Moduli Spaces and Teichmüller Spaces”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To construct the space M g , we return to the uniformization theorem.
+> To construct the space M g, we return to the uniformization theorem.
 
 ### T2. 公式性陈述 · PDF p.439-440 · `medium`
 
 **中文导读：** 这是“Higher-Genus Moduli Spaces and Teichmüller Spaces”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Moduli Spaces Γ g , with 2 g generators A i , B i ( i = 1 , . . . , g ) and one relation: that the product of all commutators A i B i A - 1 i B - 1 i is the identity.
+> Moduli Spaces Γ g, with 2 g generators A i, B i (i = 1,..., g) and one relation: that the product of all commutators A i B i A - 1 i B - 1 i is the identity.
 
 
 ## 数学概念清单

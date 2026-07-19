@@ -153,18 +153,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The most telling integer quantity attached to a number α = x + yτ d in R d is its norm N(α) , which is defined to be the product αα ′ .
+> The most telling integer quantity attached to a number α = x + yτ d in R d is its norm N(α), which is defined to be the product αα ′.
 
 ### D2. Definition 2
 
 - **英文术语:** Definition 2
 - **证据位置:** PDF p.342-343; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1 )Y 2 = ± 1 (12) following the two cases。
+**中文结构化表述：** 的充要条件为：N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1)Y 2 = ± 1 (12) following the two cases。
 
 **原文严谨表述：**
 
-> In fact, an element α ∈ R d is a unit if and only if N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1 )Y 2 = ± 1 (12) following the two cases.
+> In fact, an element α ∈ R d is a unit if and only if N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1)Y 2 = ± 1 (12) following the two cases.
 
 ### D3. 基本 unit
 
@@ -175,7 +175,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The ones that are greater than 1 are powers of a smallest such unit, ε d , and this is called the fundamental unit .
+> The ones that are greater than 1 are powers of a smallest such unit, ε d, and this is called the fundamental unit.
 
 ### D4. 基本 unit
 
@@ -186,7 +186,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, when d = 2 the fundamental unit, ε 2 , √ 2, and when d = 5 it is the golden mean, ε 5 = is 1 + √ 2 ( 1 + 5 ) .
+> For example, when d = 2 the fundamental unit, ε 2, √ 2, and when d = 5 it is the golden mean, ε 5 = is 1 + √ 2 (1 + 5).
 
 ### D5. Definition 5
 
@@ -197,18 +197,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, taking powers of the golden mean, we get √ √ ε 5 = 1 5 = 1 ε 2 2 ( 1 + 5 ), 2 ( 3 + 5 ), √ √ 5 = 1 ε 3 ε 4 5 = 2 + 5 , 2 ( 7 + 3 5 ), √ 5 = 1 ε 5 2 ( 11 + 5 5 ), all of which are units in R 5 .
+> For example, taking powers of the golden mean, we get √ √ ε 5 = 1 5 = 1 ε 2 2 (1 + 5), 2 (3 + 5), √ √ 5 = 1 ε 3 ε 4 5 = 2 + 5, 2 (7 + 3 5), √ 5 = 1 ε 5 2 (11 + 5 5), all of which are units in R 5.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.342 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -_{2}^{d}\tau (1^{d} +, whiled)
-$$
+```
 
 - **原始转写:** `d= -2τ(1d +, whiled)`
 - **英文上下文:** √ d, so obviously τ′ d= 1
@@ -216,9 +218,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{d} 1 d) = 1 -\tau _{d}
-$$
+```
 
 - **原始转写:** `d= 1d) = 1 -τd`
 - **英文上下文:** d) √
@@ -226,9 +230,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.342 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 - \alpha \mapsto \alpha ^{′}
-$$
+```
 
 - **原始转写:** `2(1 - α ↦α′`
 - **英文上下文:** d) √
@@ -247,7 +253,7 @@ $$
 ### F5. mathematical-expression · PDF p.342 · `high`
 
 $$
-d and x^{2}+xy-^{1}
+d \text{and} x^{2}+xy-^{1}
 $$
 
 - **原始转写:** `d and x2+xy-1`
@@ -286,9 +292,11 @@ $$
 
 ### F9. inequality · PDF p.343 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (if d < -
-$$
+```
 
 - **原始转写:** `(if d < -`
 - **英文上下文:** (if d < -3 the only ones are ±1) but when d is positive,
@@ -296,9 +304,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.343 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 +
-$$
+```
 
 - **原始转写:** `2(1 +`
 - **英文上下文:** is 1 + √ 5). Since any power of a unit is again a unit, we immediately have a machine for producing infinitely
@@ -316,9 +326,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.343 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{5} 2 +
-$$
+```
 
 - **原始转写:** `5= 2 +`
 - **英文上下文:** ε3 ε4 5, 2(7 + 3
@@ -357,7 +369,7 @@ $$
 ### F16. inequality · PDF p.343 · `high`
 
 $$
-\varepsilon _{d} > d^{d \eta} .
+\varepsilon _{d} > d^{d \eta}.
 $$
 
 - **原始转写:** `εd > ddη.`
@@ -371,7 +383,7 @@ $$
 
 **中文导读：** 这是“The Rings R d of Quadratic Integers”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This equals x 2 - dy 2 when √ √ 4 (d - 1 )y 2 when τ d = 1 d and x 2 + xy - 1 2 ( 1 + d) . τ d = The norm turns out to be multiplicative , meaning that N(αβ) = N(α)N(β) , as you can directly check by multiplying out the formula for the norm of each factor and comparing with the norm of the product.
+> This equals x 2 - dy 2 when √ √ 4 (d - 1)y 2 when τ d = 1 d and x 2 + xy - 1 2 (1 + d). τ d = The norm turns out to be multiplicative, meaning that N(αβ) = N(α)N(β), as you can directly check by multiplying out the formula for the norm of each factor and comparing with the norm of the product.
 
 ### T2. 理论陈述 · PDF p.342-343 · `medium`
 
@@ -383,7 +395,7 @@ $$
 
 **中文导读：** 这是“The Rings R d of Quadratic Integers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, there is a deep theorem of Hua (1942) that tells √ d (for a proof of it along with a us that ε d < ( 4 e 2 d) historical discussion of such estimates, see chapters 3 and 8 in Narkiewicz (1973)).
+> For example, there is a deep theorem of Hua (1942) that tells √ d (for a proof of it along with a us that ε d < (4 e 2 d) historical discussion of such estimates, see chapters 3 and 8 in Narkiewicz (1973)).
 
 ### T4. 定理 · PDF p.342-343 · `high`
 

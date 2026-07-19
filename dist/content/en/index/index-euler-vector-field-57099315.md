@@ -72,7 +72,7 @@ No stable sentence match was found; the printed page references are retained.
 
 ## Linked knowledge cards
 
-- **Noncompact Groups, Groups in Characteristic p , and Lie Algebras** (IV.9 §4) → `section-field-representation-theory-4-noncompact-groups-groups-in-characteristic-p-and-9d85cef` · PDF p.450
+- **Noncompact Groups, Groups in Characteristic p, and Lie Algebras** (IV.9 §4) → `section-field-representation-theory-4-noncompact-groups-groups-in-characteristic-p-and-9d85cef` · PDF p.450
 
 ## Note
 

@@ -132,7 +132,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.887 · `high`
 
@@ -147,18 +147,20 @@ $$
 ### F2. equation-or-identity · PDF p.887 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **原始转写:** `x = (xr , r ∈R)`
-- **英文上下文:** x = (xr , r ∈R), and we can think of this sequence
+- **原始转写:** `x = (xr, r ∈R)`
+- **英文上下文:** x = (xr, r ∈R), and we can think of this sequence
 - **转写说明:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A_{jr} =
-$$
+```
 
 - **原始转写:** `Ajr =`
 - **英文上下文:** link 5. In general, since Ajr = 1 when a route r passes
@@ -166,12 +168,14 @@ $$
 
 ### F4. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y_{j} =
-$$
+```
 
 - **原始转写:** `yj =`
-- **英文上下文:** use it, is \sum Ajr xr , j ∈J.
+- **英文上下文:** use it, is \sum Ajr xr, j ∈J.
 - **转写说明:** expression appears truncated
 
 ### F5. mathematical-expression · PDF p.887 · `high`
@@ -181,7 +185,7 @@ j_{r \in R} \in J.
 $$
 
 - **原始转写:** `r∈Rj ∈J.`
-- **英文上下文:** yj = Ajr xr , Again, the numbers (yj, j ∈J) can be thought of as forming a vector. The above equations can then be
+- **英文上下文:** yj = Ajr xr, Again, the numbers (yj, j ∈J) can be thought of as forming a vector. The above equations can then be
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.887 · `high`

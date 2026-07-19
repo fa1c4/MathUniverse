@@ -138,7 +138,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.543 · `high`
 
@@ -187,7 +187,7 @@ $$
 
 **中文导读：** 这是“Atkinson’s Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 4.1 Atkinson’s Theorem Consider the two systems of linear equations ⎧ ⎫ ⎧ ⎫ ⎨ ⎬ ⎨ ⎬ 2 x + y = 0 2 .
+> 4.1 Atkinson’s Theorem Consider the two systems of linear equations ⎧ ⎫ ⎧ ⎫ ⎨ ⎬ ⎨ ⎬ 2 x + y = 0 2.
 
 ### T2. 定理 · PDF p.543-544 · `high`
 
@@ -205,7 +205,7 @@ $$
 
 **中文导读：** 这是“Atkinson’s Theorem”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This implies that any operator that is sufficiently close to a Fredholm operator is itself a Fredholm operator with the same index, and that if T is a Fredholm operator and K is a compact operator, then T + K is a Fredholm operator with the same index as T .
+> This implies that any operator that is sufficiently close to a Fredholm operator is itself a Fredholm operator with the same index, and that if T is a Fredholm operator and K is a compact operator, then T + K is a Fredholm operator with the same index as T.
 
 ### T5. 定理 · PDF p.543-544 · `high`
 

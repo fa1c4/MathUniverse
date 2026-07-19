@@ -146,12 +146,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z ), and let x be the integer between X and 2 X such that x ≡- a p ( mod p) for every p ⩽ z .
+> Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z), and let x be the integer between X and 2 X such that x ≡- a p (mod p) for every p ⩽ z.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.364 · `high`
 
@@ -185,9 +185,11 @@ $$
 
 ### F4. inequality · PDF p.364 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le y(x^{x + y} +t y)^{Re}t_{Re (\rho )}^{\rho (\rho ) - 1 -} d^{1}td_{-}t_{1}.
-$$
+```
 
 - **原始转写:** `⩽y(x x+y +t y)Retρ(ρ)-Re1-(ρ)d1td-t1.`
 - **英文上下文:** x+y (x + y)ρ-xρ 2, it has been shown that (14) holds for y
@@ -235,9 +237,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [x, x + \lambda
-$$
+```
 
 - **原始转写:** `[x, x + λ`
 - **英文上下文:** intervals [x, x + λ log x] containing exactly k primes
@@ -255,9 +259,11 @@ $$
 
 ### F11. probability · PDF p.365 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (p_{n \to \infty n + 1} -p_{n})/(\log p_{n})^{2} =
-$$
+```
 
 - **原始转写:** `n→∞(pn+1 -pn)/(log pn)2=`
 - **英文上下文:** shall see, is supported by other considerations. By looking at the tail of this distribution, Cramér conjecthe evidence we have seems to support this (see table 2). The Gauss-Cramér model does have a big drawback:
@@ -265,9 +271,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n \equiv a_{p} (
-$$
+```
 
 - **原始转写:** `n ≡ap (`
 - **英文上下文:** least one of the congruences n ≡ap (mod p). Now let
@@ -275,9 +283,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \equiv -a_{p} (
-$$
+```
 
 - **原始转写:** `x ≡-ap (`
 - **英文上下文:** x ≡-ap (mod p) for every p ⩽z. (This integer exists,
@@ -285,9 +295,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 m -x \equiv a_{p} (
-$$
+```
 
 - **原始转写:** `m -x ≡ap (`
 - **英文上下文:** integer less than y, so m -x ≡ap (mod p) for some
@@ -315,9 +327,11 @@ $$
 
 ### F17. inequality · PDF p.365 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le j \le n
-$$
+```
 
 - **原始转写:** `⩽j ⩽n`
 - **英文上下文:** that n! + j is composite for 2 ⩽j ⩽n, as it is divisi-
@@ -330,7 +344,7 @@ $$
 
 **中文导读：** 这是“Primes in Short Intervals”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we attempt to prove (14) using the same methods we used in the proof of the prime number theorem, we find ourselves bounding differences between ρ th powers as follows: = x + y (x + y) ρ - x ρ t ρ - 1 d t ρ x x + y t Re (ρ) - 1 d t ⩽ x ⩽ y(x + y) Re (ρ) - 1 .
+> If we attempt to prove (14) using the same methods we used in the proof of the prime number theorem, we find ourselves bounding differences between ρ th powers as follows: = x + y (x + y) ρ - x ρ t ρ - 1 d t ρ x x + y t Re (ρ) - 1 d t ⩽ x ⩽ y(x + y) Re (ρ) - 1.
 
 ### T2. 猜想 · PDF p.364-365 · `high`
 
@@ -342,25 +356,25 @@ $$
 
 **中文导读：** 这是“Primes in Short Intervals”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> And in fact, if one corrects the model to account for divisibility by small primes, one is led to conjecture that lim sup n →∞ (p n + 1 - p n )/( log p n ) 2 is greater than 9 Finding large gaps between primes is equivalent to finding long sequences of composite numbers.
+> And in fact, if one corrects the model to account for divisibility by small primes, one is led to conjecture that lim sup n →∞ (p n + 1 - p n)/(log p n) 2 is greater than 9 Finding large gaps between primes is equivalent to finding long sequences of composite numbers.
 
 ### T4. 定理 · PDF p.364-365 · `high`
 
 **中文导读：** 这是“Primes in Short Intervals”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z ), and let x be the integer between X and 2 X such that x ≡- a p ( mod p) for every p ⩽ z .
+> Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z), and let x be the integer between X and 2 X such that x ≡- a p (mod p) for every p ⩽ z.
 
 ### T5. 定理 · PDF p.364-365 · `high`
 
 **中文导读：** 这是“Primes in Short Intervals”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This integer exists, by the Chinese remainder theorem .) If m is an integer between x + 1 and x + y , then m - x is a positive integer less than y , so m - x ≡ a p ( mod p) for some prime p ⩽ z .
+> (This integer exists, by the Chinese remainder theorem.) If m is an integer between x + 1 and x + y, then m - x is a positive integer less than y, so m - x ≡ a p (mod p) for some prime p ⩽ z.
 
 ### T6. 猜想 · PDF p.364-365 · `high`
 
 **中文导读：** 这是“Primes in Short Intervals”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Using this basic idea, it can be shown that there are infinitely many primes p n for which p n + 1 - p n is about ( log p n )( log log p n ) , which is significantly larger than the average but nowhere close to Cramér’s conjecture.
+> Using this basic idea, it can be shown that there are infinitely many primes p n for which p n + 1 - p n is about (log p n)(log log p n), which is significantly larger than the average but nowhere close to Cramér’s conjecture.
 
 
 ## 数学概念清单

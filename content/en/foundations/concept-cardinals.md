@@ -18,8 +18,7 @@ intuition: ''
 objects:
 - category
 - objects
-- mor-
-- phisms
+- morphisms
 - composition
 - composite
 key_ideas: []
@@ -47,8 +46,7 @@ keywords:
 - Foundations, Logic & Set Theory
 - category
 - objects
-- mor-
-- phisms
+- morphisms
 - composition
 - composite
 source_synopsis_en: Cardinals is presented as a central concept associated with Foundations, Logic & Set Theory. The knowledge
@@ -142,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Cardinals：complete mathematical theory card
+# Cardinals: complete mathematical theory card
 
 > 中文: **基数**
 
@@ -163,7 +161,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.188; confidence `medium`
 
-In fact, their cardinality is denoted by 2 ℵ 0 .
+In fact, their cardinality is denoted by 2 ℵ 0.
 
 
 ## Formulae and mathematical expressions

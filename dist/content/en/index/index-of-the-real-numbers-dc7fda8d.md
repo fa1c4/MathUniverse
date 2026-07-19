@@ -85,7 +85,7 @@ relations:
 
 ### PDF p.659 / book p.636
 
-> (If we did, then it If φ is a formula with free variables x1, . . . , xn, and would be much easier to define “<” above.) a1, . . . , an are real numbers, then we write Rexp 2 • Quantifiers range over elements of the structure, φ(a1, . . . , an) if the formula φ is true for the particand not subsets.
+> (If we did, then it If φ is a formula with free variables x1,..., xn, and would be much easier to define “<” above.) a1,..., an are real numbers, then we write Rexp 2 • Quantifiers range over elements of the structure, φ(a1,..., an) if the formula φ is true for the particand not subsets.
 
 ## Linked knowledge cards
 

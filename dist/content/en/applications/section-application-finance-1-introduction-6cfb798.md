@@ -121,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction：complete mathematical theory card
+# Introduction: complete mathematical theory card
 
 > 中文: **Introduction**
 
@@ -149,18 +149,20 @@ In this context, “making money” is defined to mean making more money than co
 - **Chinese term:** strike
 - **Evidence:** PDF p.933; confidence `high`
 
-The pre-agreed price is called the strike .
+The pre-agreed price is called the strike.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.933 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{, €} FX_{$ , ¥} FX_{¥ , €} .
-$$
+```
 
 - **Source transcription:** `,€ = FX$,¥FX¥,€.`
 - **Context:** simple relationship between the three foreign exchange (FX) rates: Of course, occasional anomalies and exceptions to this relationship can occur, but these will be spotted

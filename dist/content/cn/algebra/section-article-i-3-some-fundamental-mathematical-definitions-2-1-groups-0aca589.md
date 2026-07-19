@@ -182,22 +182,24 @@ formula_confidence:
 - **英文术语:** Abelian
 - **证据位置:** PDF p.42-43; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“Abelian”： it is commutative then the group is called Abelian , after the Norwegian mathematician niels henrik abel [VI.33]。
+**中文结构化表述：** 当满足以下条件时，称该对象为“Abelian”： it is commutative then the group is called Abelian, after the Norwegian mathematician niels henrik abel [VI.33]。
 
 **原文严谨表述：**
 
-> However, if it is commutative then the group is called Abelian , after the Norwegian mathematician niels henrik abel [VI.33].
+> However, if it is commutative then the group is called Abelian, after the Norwegian mathematician niels henrik abel [VI.33].
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.42 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 from_{2} f(A) and f(C).)
-$$
+```
 
 - **原始转写:** `2from f(A) and f(C).)`
 - **英文上下文:** as zero is useful for the algebra of integer addition.) opposite side.
@@ -210,7 +212,7 @@ $$
 
 **中文导读：** 这是“Groups”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The operation has the following useful properties: it is associative , the trivial symmetry is an identity element , and every symmetry has an inverse [I.2 §2.4].
+> The operation has the following useful properties: it is associative, the trivial symmetry is an identity element, and every symmetry has an inverse [I.2 §2.4].
 
 
 ## 数学概念清单

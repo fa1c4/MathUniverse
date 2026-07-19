@@ -19,8 +19,7 @@ summary_en: Within “The Development of Rigor in Mathematical Analysis,” this
 intuition: ''
 objects:
 - not
-- arithme-
-- tization
+- arithmetization
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -45,8 +44,7 @@ keywords:
 - 数学分析严谨性的发展
 - The Development of Rigor in Mathematical Analysis
 - not
-- arithme-
-- tization
+- arithmetization
 source_synopsis_en: ''
 outline: []
 parent: article-ii-5-the-development-of-rigor-in-mathematical-analysi
@@ -112,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Weierstrass and His School：complete mathematical theory card
+# Weierstrass and His School: complete mathematical theory card
 
 > 中文: **Weierstrass and His School**
 
@@ -140,12 +138,12 @@ Thus, in Weierstrass’s approach, a polynomial (called an integer rational func
 - **Chinese term:** 非
 - **Evidence:** PDF p.148-150; confidence `medium`
 
-The limit definition given by Weierstrass has thoroughly modern features: That a variable quantity x becomes infinitely small simultaneously with another quantity y means: “After the assumption of an arbitrarily small quantity ϵ a bound δ for x may be found, such that for every value of x for which | x | < δ , the corresponding value of | y | will be less than ϵ .” Weierstrass (1988, p.
+The limit definition given by Weierstrass has thoroughly modern features: That a variable quantity x becomes infinitely small simultaneously with another quantity y means: “After the assumption of an arbitrarily small quantity ϵ a bound δ for x may be found, such that for every value of x for which | x | < δ, the corresponding value of | y | will be less than ϵ.” Weierstrass (1988, p.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.149 · `high`
 
@@ -189,9 +187,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.149 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** an everywhere-continuous but nowhere-differentiable bncos(anx), which is uniformly convergent for b < 1 but fails to be differentiable at any x if ab > 1 +3
@@ -200,7 +200,7 @@ $$
 ### F6. inequality · PDF p.149 · `high`
 
 $$
-x if ab > 1 +^{3}
+x \text{if} ab > 1 +^{3}
 $$
 
 - **Source transcription:** `x if ab > 1 +3`

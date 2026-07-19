@@ -260,7 +260,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call our choice of truth values for p , q , and r a satisfying assignment for the formula, and we say that the formula is satisfiable .
+> We call our choice of truth values for p, q, and r a satisfying assignment for the formula, and we say that the formula is satisfiable.
 
 ### D4. propositions
 
@@ -271,7 +271,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In their turn, these subformulas were disjunctions of propositions or their negations, which are called literals .
+> In their turn, these subformulas were disjunctions of propositions or their negations, which are called literals.
 
 ### D5. clauses 该 contain 在多数三 literals的conjunction
 
@@ -282,7 +282,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The conjunction of some formulas φ 1 , . . . , φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k .) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
+> (The conjunction of some formulas φ 1,..., φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k.) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
 
 ### D6. conjunction
 
@@ -304,28 +304,30 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that S is polynomial-time reducible to T if there exists a polynomial-time computable function h : I → I such that x ∈ S if and only if h(x) ∈ T .
+> We say that S is polynomial-time reducible to T if there exists a polynomial-time computable function h : I → I such that x ∈ S if and only if h(x) ∈ T.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.605 · `medium`
 
 $$
-(p ∨q ∨r)¯ ∧( ¯p ∨q) ∧(p ∨q¯ ∨r) ∧( ¯p ∨r).
+(p \lor q \lor r)¯ \land ( ¯p \lor q) \land (p \lor q¯ \lor r) \land ( ¯p \lor r).
 $$
 
-- **原始转写:** `(p ∨q ∨r)¯ ∧( ¯p ∨q) ∧(p ∨q¯ ∨r) ∧( ¯p ∨r).`
+- **原始转写:** `(p ∨q ∨r)¯ ∧(¯p ∨q) ∧(p ∨q¯ ∨r) ∧(¯p ∨r).`
 - **英文上下文:** First, here is a famous problem in NP, called SAT. Consider the logical formula Here, p, q, and r are propositions, each of which can be true or false. The symbols “∨” and “∧” stand for OR
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.605 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 their disjunction is \phi _{1} ∨\cdot \cdot \cdot ∨\phi _{k}.) \phi ^{1} ∧\cdot \cdot \cdot ∧\phi ^{k} and
-$$
+```
 
 - **原始转写:** `their disjunction is φ1 ∨· · · ∨φk.) φ1 ∧· · · ∧φk and`
 - **英文上下文:** mulas were disjunctions of propositions or their negations, which are called literals. (The conjunction of some 3SAT: given a propositional formula that consists of a conjunction of clauses that contain at most three literals
@@ -378,7 +380,7 @@ $$
 
 **中文导读：** 这是“Reducibility and NP-Completeness”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Consider the logical formula (p ∨ q ∨ r) ¯ ∧ ( ¯ p ∨ q) ∧ (p ∨ q ¯ ∨ r) ∧ ( ¯ p ∨ r). ¯ Here, p , q , and r are propositions , each of which can be true or false.
+> Consider the logical formula (p ∨ q ∨ r) ¯ ∧ (¯ p ∨ q) ∧ (p ∨ q ¯ ∨ r) ∧ (¯ p ∨ r). ¯ Here, p, q, and r are propositions, each of which can be true or false.
 
 ### T2. 理论陈述 · PDF p.605-607 · `medium`
 
@@ -396,7 +398,7 @@ $$
 
 **中文导读：** 这是“Reducibility and NP-Completeness”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We call our choice of truth values for p , q , and r a satisfying assignment for the formula, and we say that the formula is satisfiable .
+> We call our choice of truth values for p, q, and r a satisfying assignment for the formula, and we say that the formula is satisfiable.
 
 ### T5. 公式性陈述 · PDF p.605-607 · `medium`
 
@@ -408,37 +410,37 @@ $$
 
 **中文导读：** 这是“Reducibility and NP-Completeness”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the example above, the formula was a conjunction of subformulas, called clauses .
+> In the example above, the formula was a conjunction of subformulas, called clauses.
 
 ### T7. 公式性陈述 · PDF p.605-607 · `medium`
 
 **中文导读：** 这是“Reducibility and NP-Completeness”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The conjunction of some formulas φ 1 , . . . , φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k .) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
+> (The conjunction of some formulas φ 1,..., φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k.) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
 
 ### T8. 公式性陈述 · PDF p.605-607 · `medium`
 
 **中文导读：** 这是“Reducibility and NP-Completeness”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Notice that SAT and 3SAT are in NP , since it is an easy matter to check whether a given truth assignment to the variables is a satisfying assignment for the formula.
+> Notice that SAT and 3SAT are in NP, since it is an easy matter to check whether a given truth assignment to the variables is a satisfying assignment for the formula.
 
 ### T9. 公式性陈述 · PDF p.605-607 · `medium`
 
 **中文导读：** 这是“Reducibility and NP-Completeness”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We shall need 3 n propositions, which we shall call R 1 , . . . , R n , B 1 , . . . , B n , and G 1 , . . . , G n , and we would like to define a logical formula in such a way that a satisfying assignment of the formula will correspond to a 3-coloring of the graph.
+> We shall need 3 n propositions, which we shall call R 1,..., R n, B 1,..., B n, and G 1,..., G n, and we would like to define a logical formula in such a way that a satisfying assignment of the formula will correspond to a 3-coloring of the graph.
 
 ### T10. 定理 · PDF p.605-607 · `high`
 
 **中文导读：** 这是“Reducibility and NP-Completeness”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors. this is that if membership of S cannot be decided in polynomial time, then neither can membership of T .
+> Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors. this is that if membership of S cannot be decided in polynomial time, then neither can membership of T.
 
 ### T11. 定理 · PDF p.605-607 · `high`
 
 **中文导读：** 这是“Reducibility and NP-Completeness”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Famous examples include the existence of “zero-knowledge proofs,” established first for 3-coloring (see section 6.3.2), and the so-called PCP theorem , established first for 3SAT (see section 6.3.3).
+> Famous examples include the existence of “zero-knowledge proofs,” established first for 3-coloring (see section 6.3.2), and the so-called PCP theorem, established first for 3SAT (see section 6.3.3).
 
 
 ## 数学概念清单
@@ -474,7 +476,7 @@ $$
 - **reducible — reducible** · PDF p.606
 - **given 有限 — given a finite** · PDF p.606
 - **会存在 exist — does there exist a** · PDF p.606
-- **? 该是 — ? That is** · PDF p.606
+- **? 该是 —? That is** · PDF p.606
 - **edges 该 visits each vertex的能够一 find cycle — can one find a cycle of edges that visits each vertex of** · PDF p.606
 - **图 exactly once? — the graph exactly once?** · PDF p.606
 - **given — given** · PDF p.607

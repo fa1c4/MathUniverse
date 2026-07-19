@@ -128,7 +128,7 @@ relations:
 
 ### PDF p.326 / book p.303
 
-> See sets of the form compactness and compactification [III.9] for more information. {(z1, z2) : f1(z1, z2) = f2(z1, z2) = · · · = fk(z1, z2) = 0}, III.91 Transforms where f1, . . . , fk are polynomials.
+> See sets of the form compactness and compactification [III.9] for more information. {(z1, z2) : f1(z1, z2) = f2(z1, z2) = · · · = fk(z1, z2) = 0}, III.91 Transforms where f1,..., fk are polynomials.
 
 ## 关联知识卡
 

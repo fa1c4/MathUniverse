@@ -855,7 +855,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Roughly speaking, combinatorial group theory is the study of groups defined in terms of presentations , that is, by means of generators and relations.
+> Roughly speaking, combinatorial group theory is the study of groups defined in terms of presentations, that is, by means of generators and relations.
 
 ### D2. 与
 
@@ -910,7 +910,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> When we talk about “the product” of some elements of Γ , it sounds as though we are referring to another element of Γ , but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a , b , and c as generators in the set S .
+> When we talk about “the product” of some elements of Γ, it sounds as though we are referring to another element of Γ, but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a, b, and c as generators in the set S.
 
 ### D7. 自由群
 
@@ -932,7 +932,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One is to imitate the above discussion of the free group itself, except that now we say that two words are equivalent if you can get from one to the other by inserting or deleting not just inverse pairs but also one of the words a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , or (bc) 3 .
+> One is to imitate the above discussion of the free group itself, except that now we say that two words are equivalent if you can get from one to the other by inserting or deleting not just inverse pairs but also one of the words a 2, b 2, c 2, (ab) 6, (ac) 6, or (bc) 3.
 
 ### D9. presentation
 
@@ -943,7 +943,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then any choice of path-connected open subset U ⊂ X such that the images of U cover all of X gives rise to a presentation Γ = ⟨ S | R ⟩ , where S = { γ ∈ Γ | γ(U) ∩ U ̸= ∅} and R consists of all words w ∈ F(S) of length at most 3 such that w = 1 in Γ .
+> Then any choice of path-connected open subset U ⊂ X such that the images of U cover all of X gives rise to a presentation Γ = ⟨ S | R ⟩, where S = {γ ∈ Γ | γ(U) ∩ U ̸= ∅} and R consists of all words w ∈ F(S) of length at most 3 such that w = 1 in Γ.
 
 ### D10. 词语问题
 
@@ -987,7 +987,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The first method that is taught in a typical course on group theory is to take the Cartesian product G 1 × G 2 : a typical element has the form (g, h) with g ∈ G 1 and h ∈ G 2 , and the product of (g, h) with (g ′ , h ′ ) is defined to be (gg ′ , hh ′ ) .
+> The first method that is taught in a typical course on group theory is to take the Cartesian product G 1 × G 2 : a typical element has the form (g, h) with g ∈ G 1 and h ∈ G 2, and the product of (g, h) with (g ′, h ′) is defined to be (gg ′, hh ′).
 
 ### D14. presentation
 
@@ -998,7 +998,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (These are the standard pros and cons of defining an object by means of a universal property.) In the present setting, existence is easily established using presentations: let ⟨ A 1 | R 1 ⟩ be a presentation of Γ 1 and let ⟨ A 2 | R 2 ⟩ be a presentation of Γ 2 , with A 1 and A 2 disjoint, and then define Γ 1 ∗ Γ 2 to be ⟨ A 1 ⊔ A 2 | R 1 ⊔ R 2 ⟩ (where ⊔ denotes a union of disjoint sets).
+> (These are the standard pros and cons of defining an object by means of a universal property.) In the present setting, existence is easily established using presentations: let ⟨ A 1 | R 1 ⟩ be a presentation of Γ 1 and let ⟨ A 2 | R 2 ⟩ be a presentation of Γ 2, with A 1 and A 2 disjoint, and then define Γ 1 ∗ Γ 2 to be ⟨ A 1 ⊔ A 2 | R 1 ⊔ R 2 ⟩ (where ⊔ denotes a union of disjoint sets).
 
 ### D15. 自由 product
 
@@ -1020,7 +1020,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This group is called the amalgamated free product of Γ 1 and Γ 2 along A 1 and A 2 .
+> This group is called the amalgamated free product of Γ 1 and Γ 2 along A 1 and A 2.
 
 ### D17. stable letter
 
@@ -1031,7 +1031,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Thus, given Γ = ⟨ A | R ⟩ , we introduce a symbol t ∉ A (usually called the stable letter ), we choose for each b ∈ B 1 words b, ˆ b ˜ ∈ F(A) with b ˆ = b and b ˜ = ψ(b) in Γ , and we define Γ ∗ ψ = ⟨ A, t | R, t bt ˆ - 1 b ˜ - 1 (b ∈ B 1 ) ⟩ .
+> Thus, given Γ = ⟨ A | R ⟩, we introduce a symbol t ∉ A (usually called the stable letter), we choose for each b ∈ B 1 words b, ˆ b ˜ ∈ F(A) with b ˆ = b and b ˜ = ψ(b) in Γ, and we define Γ ∗ ψ = ⟨ A, t | R, t bt ˆ - 1 b ˜ - 1 (b ∈ B 1) ⟩.
 
 ### D18. HNN extension
 
@@ -1053,7 +1053,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 5.1 The Burnside Problem Given an exponent m , one clarifies the problem at hand by considering the free Burnside group B n,m given by the presentation ⟨ a 1 , . . . , a n | R m ⟩ , where R m consists of all m th powers in the free group F(a 1 , . . . , a n ) .
+> 5.1 The Burnside Problem Given an exponent m, one clarifies the problem at hand by considering the free Burnside group B n,m given by the presentation ⟨ a 1,..., a n | R m ⟩, where R m consists of all m th powers in the free group F(a 1,..., a n).
 
 ### D20. 有限生成地
 
@@ -1064,7 +1064,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Therefore, there exists a finitely generated infinite group with all elements of the same finite order if and only if, for suitable values of n and m , the group B n,m is infinite.
+> Therefore, there exists a finitely generated infinite group with all elements of the same finite order if and only if, for suitable values of n and m, the group B n,m is infinite.
 
 ### D21. Hopfian
 
@@ -1086,7 +1086,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (If you want to convince yourself how useful this lemma is, set p = 3 and try to prove directly that c is not equal to the identity in the group B just defined.) 5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite , which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
+> (If you want to convince yourself how useful this lemma is, set p = 3 and try to prove directly that c is not equal to the identity in the group B just defined.) 5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite, which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
 
 ### D23. recursively enumerable
 
@@ -1097,7 +1097,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (If you have no idea what this means, even roughly, then you might like to read the insolubility of the halting problem [V.20] before continuing with this section.) A set S of words over a finite alphabet A is called recursively enumerable if there is some algorithm (or more formally, Turing machine) that can produce a complete list of the elements of S .
+> (If you have no idea what this means, even roughly, then you might like to read the insolubility of the halting problem [V.20] before continuing with this section.) A set S of words over a finite alphabet A is called recursively enumerable if there is some algorithm (or more formally, Turing machine) that can produce a complete list of the elements of S.
 
 ### D24. given
 
@@ -1108,7 +1108,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The elements of S need not be listed in a sensible order, so having an algorithm that produces an exhaustive list of S does not mean that one can use the algorithm to determine that some given word w does not belong to S : if you imagine standing by your computer as it enumerates S , there will not in general come a time when you can say to yourself, “If it was going to appear, then it would have done so by now,” and therefore be certain that it is not in S .
+> The elements of S need not be listed in a sensible order, so having an algorithm that produces an exhaustive list of S does not mean that one can use the algorithm to determine that some given word w does not belong to S : if you imagine standing by your computer as it enumerates S, there will not in general come a time when you can say to yourself, “If it was going to appear, then it would have done so by now,” and therefore be certain that it is not in S.
 
 ### D25. recursively enumerable
 
@@ -1130,18 +1130,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group .
+> Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group.
 
 ### D27. Britton’s lemma
 
 - **英文术语:** Britton’s lemma
 - **证据位置:** PDF p.454-471; confidence `medium`
 
-**中文结构化表述：** Britton’s lemma 的充要条件为：m ∈ S , and by definition there is no algorithm to decide if m ∈ S , so we cannot decide which of the w m are relations。
+**中文结构化表述：** Britton’s lemma 的充要条件为：m ∈ S, and by definition there is no algorithm to decide if m ∈ S, so we cannot decide which of the w m are relations。
 
 **原文严谨表述：**
 
-> Britton’s lemma tells us that the word w m = t(b m ab - m )t - 1 (b m a - 1 b - m ) equals 1 ∈ J if and only if m ∈ S , and by definition there is no algorithm to decide if m ∈ S , so we cannot decide which of the w m are relations.
+> Britton’s lemma tells us that the word w m = t(b m ab - m)t - 1 (b m a - 1 b - m) equals 1 ∈ J if and only if m ∈ S, and by definition there is no algorithm to decide if m ∈ S, so we cannot decide which of the w m are relations.
 
 ### D28. 词语问题
 
@@ -1152,7 +1152,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In particular, it contains a copy of Γ , and hence has an unsolvable word problem, which means that it cannot be a free group.
+> In particular, it contains a copy of Γ, and hence has an unsolvable word problem, which means that it cannot be a free group.
 
 ### D29. vertices
 
@@ -1163,7 +1163,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such spaces consist of points, called vertices , some of which are linked by directed paths, called edges , or 1 -cells .
+> Such spaces consist of points, called vertices, some of which are linked by directed paths, called edges, or 1 -cells.
 
 ### D30. 有限生成地表述
 
@@ -1181,22 +1181,22 @@ formula_confidence:
 - **英文术语:** classifying space
 - **证据位置:** PDF p.454-471; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“分类空间”： the fundamental group is Γ , then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ )。
+**中文结构化表述：** 当满足以下条件时，称该对象为“分类空间”： the fundamental group is Γ, then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ)。
 
 **原文严谨表述：**
 
-> If the fundamental group is Γ , then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ ).
+> If the fundamental group is Γ, then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ).
 
 ### D32. amalgamated 自由 product
 
 - **英文术语:** amalgamated free product
 - **证据位置:** PDF p.454-471; confidence `medium`
 
-**中文结构化表述：** amalgamated 自由 product 的充要条件为：it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A , B , C (where A and B are the stabilizers of adjacent vertices and intersect in C , which is the edge stabilizer)。
+**中文结构化表述：** amalgamated 自由 product 的充要条件为：it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A, B, C (where A and B are the stabilizers of adjacent vertices and intersect in C, which is the edge stabilizer)。
 
 **原文严谨表述：**
 
-> A group Γ can be expressed as an amalgamated free product A ∗ C B if and only if it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A , B , C (where A and B are the stabilizers of adjacent vertices and intersect in C , which is the edge stabilizer).
+> A group Γ can be expressed as an amalgamated free product A ∗ C B if and only if it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A, B, C (where A and B are the stabilizers of adjacent vertices and intersect in C, which is the edge stabilizer).
 
 ### D33. 与
 
@@ -1218,7 +1218,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In the second strand, one regards finitely generated groups as geometric objects in their own right equipped with word metrics , which are defined as follows.
+> In the second strand, one regards finitely generated groups as geometric objects in their own right equipped with word metrics, which are defined as follows.
 
 ### D35. 自由群
 
@@ -1229,7 +1229,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> At the other extreme, if Γ is a free group with two generators a and b , say, then f(r) is exponentially large, since all sequences of length r that consist of a s and b s (and not their inverses) give different elements of Γ .
+> At the other extreme, if Γ is a free group with two generators a and b, say, then f(r) is exponentially large, since all sequences of length r that consist of a s and b s (and not their inverses) give different elements of Γ.
 
 ### D36. nilpotent
 
@@ -1251,7 +1251,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The largest such area, over all closed paths of length l , is defined to be Fill M (l) .
+> The largest such area, over all closed paths of length l, is defined to be Fill M (l).
 
 ### D38. 关系
 
@@ -1262,7 +1262,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b , a , b , a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a , a - 1 .
+> The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b, a, b, a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a, a - 1.
 
 ### D39. isoperimetric inequalities
 
@@ -1273,7 +1273,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Results bounding the Dehn function are called isoperimetric inequalities .
+> Results bounding the Dehn function are called isoperimetric inequalities.
 
 ### D40. isoperimetric 谱
 
@@ -1284,7 +1284,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The set of all such numbers, which can be shown to be countable, is known as the isoperimetric spectrum , denoted IP, and it is now largely understood.
+> The set of all such numbers, which can be shown to be countable, is known as the isoperimetric spectrum, denoted IP, and it is now largely understood.
 
 ### D41. 有限生成地表述
 
@@ -1311,15 +1311,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.455 · `high`
 
 $$
-Γ = ⟨a_{1}, . . . , a_{n} | r_{1}, . . . , r_{m} ⟩
+Γ = \langle a_{1},..., a_{n} | r_{1},..., r_{m} \rangle
 $$
 
-- **原始转写:** `Γ = ⟨a1, . . . , an | r1, . . . , rm⟩`
+- **原始转写:** `Γ = ⟨a1,..., an | r1,..., rm⟩`
 - **英文上下文:** sion, I will postpone them to the next section, but I strongly advise the reader who is unfamiliar with the to pause and read that section before continuing with this one.
 - **转写说明:** clean mathematical typography
 
@@ -1335,9 +1335,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.455 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (\gamma ) =
-$$
+```
 
 - **原始转写:** `φ(γ) =`
 - **英文上下文:** tive homomorphism φ : Γ →Γ such that φ(γ) = 1 for
@@ -1376,7 +1378,7 @@ $$
 ### F7. mathematical-expression · PDF p.456 · `high`
 
 $$
-abcc^{- 1} ac and abab^{- 1} bc
+abcc^{- 1} ac \text{and} abab^{- 1} bc
 $$
 
 - **原始转写:** `abcc-1ac and abab-1bc`
@@ -1406,7 +1408,7 @@ $$
 ### F10. mathematical-expression · PDF p.456 · `medium`
 
 $$
-{\alpha , \beta , \gamma }
+{\alpha, \beta, \gamma }
 $$
 
 - **原始转写:** `{α, β, γ}`
@@ -1435,9 +1437,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \beta ^{2} = \gamma ^{2} =
-$$
+```
 
 - **原始转写:** `β2= γ2=`
 - **英文上下文:** nal position: that is, α2= 1. Likewise, β2= γ2= 1. One
@@ -1466,7 +1470,7 @@ $$
 ### F16. equation-or-identity · PDF p.456 · `high`
 
 $$
-Γ_{\Delta} = ⟨\alpha , \beta , \gamma | \alpha ^{2}, \beta ^{2}, \gamma ^{2}, (\alpha \beta )^{6}, (\alpha \gamma )^{6}, (\beta \gamma )^{3}⟩.
+Γ_{\Delta} = \langle \alpha, \beta, \gamma | \alpha ^{2}, \beta ^{2}, \gamma ^{2}, (\alpha \beta )^{6}, (\alpha \gamma )^{6}, (\beta \gamma )^{3}\rangle.
 $$
 
 - **原始转写:** `ΓΔ = ⟨α, β, γ | α2, β2, γ2, (αβ)6, (αγ)6, (βγ)3⟩.`
@@ -1505,9 +1509,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \beta ^{2} = \gamma ^{2} = (\beta \gamma )^{3} =
-$$
+```
 
 - **原始转写:** `β2= γ2= (βγ)3=`
 - **英文上下文:** β2= γ2= (βγ)3= 1, we can show that
@@ -1555,9 +1561,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \alpha ^{2} = \beta ^{2} = \gamma ^{2} = (\alpha \beta )^{6} = (\alpha \gamma )^{6} = (\beta \gamma )^{3} =
-$$
+```
 
 - **原始转写:** `α2= β2= γ2= (αβ)6= (αγ)6= (βγ)3=`
 - **英文上下文:** can be written in the form sε1 1sε2 n, where each si is an element of S and each εi is 1 or -1. We then call
@@ -1566,7 +1574,7 @@ $$
 ### F26. mathematical-expression · PDF p.457 · `medium`
 
 $$
-⟨S | R⟩
+\langle S | R\rangle
 $$
 
 - **原始转写:** `⟨S | R⟩`
@@ -1575,9 +1583,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.457 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^{2} = b^{2} = c^{2} = (ab)^{6} =
-$$
+```
 
 - **原始转写:** `a2= b2= c2= (ab)6=`
 - **英文上下文:** that satisfies the relations a2= b2= c2= (ab)6=
@@ -1585,9 +1595,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.457 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (ac)a_{2}, b\frac{6}{2}, c= (bc)_{2}, (ab)_{6}^{3}=, (ac) 1, which we denote by_{6}, (bc)_{3}⟩. G = ⟨a, b, c |
-$$
+```
 
 - **原始转写:** `(ac)a2, b62, c= (bc)2, (ab)36=, (ac) 1, which we denote by6, (bc)3⟩. G = ⟨a, b, c |`
 - **英文上下文:** build the “freest” group with generators a, b, and c that satisfies the relations a2= b2= c2= (ab)6= There are two ways of going about this task. One is to imitate the above discussion of the free group itself,
@@ -1596,7 +1608,7 @@ $$
 ### F29. definition · PDF p.457 · `high`
 
 $$
-a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, or (bc)^{3}
+a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, \text{or} (bc)^{3}
 $$
 
 - **原始转写:** `a2, b2, c2, (ab)6, (ac)6, or (bc)3`
@@ -1606,7 +1618,7 @@ $$
 ### F30. equation-or-identity · PDF p.457 · `high`
 
 $$
-\Phi (a) = a, \Phi (b) = b, and \Phi (c) = c
+\Phi (a) = a, \Phi (b) = b, \text{and} \Phi (c) = c
 $$
 
 - **原始转写:** `Φ(a) = a, Φ(b) = b, and Φ(c) = c`
@@ -1636,7 +1648,7 @@ $$
 ### F33. mathematical-expression · PDF p.457 · `medium`
 
 $$
-F(S)/⟨⟨R⟩⟩
+F(S)/\langle \langle R\rangle \rangle
 $$
 
 - **原始转写:** `F(S)/⟨⟨R⟩⟩`
@@ -1645,9 +1657,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.457 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (ac)^{6} = (bc)^{3} =
-$$
+```
 
 - **原始转写:** `(ac)6= (bc)3=`
 - **英文上下文:** (ac)6= (bc)3= 1. This quotient itself is the group we
@@ -1656,7 +1670,7 @@ $$
 ### F35. equation-or-identity · PDF p.457 · `high`
 
 $$
-G = ⟨a, b, c | a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, (bc)^{3}⟩
+G = \langle a, b, c | a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, (bc)^{3}\rangle
 $$
 
 - **原始转写:** `G = ⟨a, b, c | a2, b2, c2, (ab)6, (ac)6, (bc)3⟩`
@@ -1666,7 +1680,7 @@ $$
 ### F36. mathematical-expression · PDF p.457 · `high`
 
 $$
-F(S)/⟨⟨R⟩⟩to Γ_{\Delta}
+F(S)/\langle \langle R\rangle \rangle to Γ_{\Delta}
 $$
 
 - **原始转写:** `F(S)/⟨⟨R⟩⟩to ΓΔ`
@@ -1680,14 +1694,16 @@ R \subset F(S)
 $$
 
 - **原始转写:** `R ⊂F(S)`
-- **英文上下文:** ates Γ , together with a set R ⊂F(S) of relations, such
+- **英文上下文:** ates Γ, together with a set R ⊂F(S) of relations, such
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F38. equation-or-identity · PDF p.458 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 U = (-^{1}
-$$
+```
 
 - **原始转写:** `U = (-1`
 - **英文上下文:** cover the whole of the real line, say U = (-1
@@ -1716,7 +1732,7 @@ $$
 ### F41. mathematical-expression · PDF p.458 · `high`
 
 $$
-⟨\alpha _{0}, \alpha _{1} | \alpha ^{2}
+\langle \alpha _{0}, \alpha _{1} | \alpha ^{2}
 $$
 
 - **原始转写:** `⟨α0, α1 | α2`
@@ -1726,7 +1742,7 @@ $$
 ### F42. equation-or-identity · PDF p.458 · `high`
 
 $$
-Γ = ⟨S | R⟩, where S = {\gamma \in Γ | \gamma (U) \cap U ̸= \varnothing }
+Γ = \langle S | R\rangle, \text{where} S = {\gamma \in Γ | \gamma (U) \cap U \ne \varnothing }
 $$
 
 - **原始转写:** `Γ = ⟨S | R⟩, where S = {γ ∈Γ | γ(U) ∩U ̸= ∅}`
@@ -1746,28 +1762,30 @@ $$
 ### F44. equation-or-identity · PDF p.458 · `high`
 
 $$
-a_{i i + 1} a_{i}a\frac{-}{i}\frac{2}{+}_{1}, i = 1, . . . , n⟩,
+a_{i i + 1} a_{i}a\frac{-}{i}\frac{2}{+}_{1}, i = 1,..., n\rangle,
 $$
 
-- **原始转写:** `iai+1aia-i+21, i = 1, . . . , n⟩,`
-- **英文上下文:** about finitely presented groups. For example, he gave Gn = ⟨a1, . . . , an | a-1 a simple formula for associating with a knot diagram where we interpret i+1 as 1 when i = n. One of G3 and
+- **原始转写:** `iai+1aia-i+21, i = 1,..., n⟩,`
+- **英文上下文:** about finitely presented groups. For example, he gave Gn = ⟨a1,..., an | a-1 a simple formula for associating with a knot diagram where we interpret i+1 as 1 when i = n. One of G3 and
 - **转写说明:** clean mathematical typography
 
 ### F45. equation-or-identity · PDF p.458 · `high`
 
 $$
-G_{n} = ⟨a_{1}, . . . , a_{n} | a^{- 1}
+G_{n} = \langle a_{1},..., a_{n} | a^{- 1}
 $$
 
-- **原始转写:** `Gn = ⟨a1, . . . , an | a-1`
-- **英文上下文:** he was wrestling with could be “reduced” to questions about finitely presented groups. For example, he gave iai+1aia-2 i+1, i = 1, . . . , n⟩,
+- **原始转写:** `Gn = ⟨a1,..., an | a-1`
+- **英文上下文:** he was wrestling with could be “reduced” to questions about finitely presented groups. For example, he gave iai+1aia-2 i+1, i = 1,..., n⟩,
 - **转写说明:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.458 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ⟨a_{1}, a_{2}, a_{3}, a_{4}, a_{5} |
-$$
+```
 
 - **原始转写:** `⟨a1, a2, a3, a4, a5 |`
 - **英文上下文:** products (words) in the given generators. But as we begin to do so we hit a problem: we do not want to list any element more than once and in order to avoid redundancy we have to know which pairs of words
@@ -1816,7 +1834,7 @@ $$
 ### F51. definition · PDF p.459 · `high`
 
 $$
-(g^{′}, h^{′})
+(g^{\\text{prime}}, h^{\\text{prime}})
 $$
 
 - **原始转写:** `(g′, h′)`
@@ -1826,7 +1844,7 @@ $$
 ### F52. mathematical-expression · PDF p.459 · `high`
 
 $$
-(gg^{′}, hh^{′})
+(gg^{\\text{prime}}, hh^{\\text{prime}})
 $$
 
 - **原始转写:** `(gg′, hh′)`
@@ -1896,7 +1914,7 @@ $$
 ### F59. equation-or-identity · PDF p.459 · `high`
 
 $$
-S = UTU^{- 1} .
+S = UTU^{- 1}.
 $$
 
 - **原始转写:** `S = UTU-1.`
@@ -1926,7 +1944,7 @@ $$
 ### F62. equation-or-identity · PDF p.459 · `high`
 
 $$
-\Phi ◦i_{j} = \phi _{j} for j = 1, 2.
+\Phi ◦i_{j} = \phi _{j} \text{for} j = 1, 2.
 $$
 
 - **原始转写:** `Φ ◦ij = φj for j = 1, 2.`
@@ -1945,9 +1963,11 @@ $$
 
 ### F64. mathematical-expression · PDF p.459 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Γ_{2}.)
-$$
+```
 
 - **原始转写:** `Γ2.)`
 - **英文上下文:** behaves like φ2 on the copy of Γ2.)
@@ -1956,7 +1976,7 @@ $$
 ### F65. mathematical-expression · PDF p.459 · `high`
 
 $$
-⟨A_{1} | R_{1}⟩
+\langle A_{1} | R_{1}\rangle
 $$
 
 - **原始转写:** `⟨A1 | R1⟩`
@@ -1966,7 +1986,7 @@ $$
 ### F66. mathematical-expression · PDF p.459 · `high`
 
 $$
-⟨A_{2} | R_{2}⟩
+\langle A_{2} | R_{2}\rangle
 $$
 
 - **原始转写:** `⟨A2 | R2⟩`
@@ -1976,7 +1996,7 @@ $$
 ### F67. definition · PDF p.459 · `high`
 
 $$
-⟨A_{1}⊔A_{2} | R_{1}⊔R_{2}⟩
+\langle A_{1}⊔A_{2} | R_{1}⊔R_{2}\rangle
 $$
 
 - **原始转写:** `⟨A1⊔A2 | R1⊔R2⟩`
@@ -1995,9 +2015,11 @@ $$
 
 ### F69. equation-or-identity · PDF p.459 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{1} = a_{1}b_{1}a^{′}
-$$
+```
 
 - **原始转写:** `1) = a1b1a′`
 - **英文上下文:** way: for example, (a1b1a2)(a′ 1b′ 2b′ 1, where
@@ -2005,9 +2027,11 @@ $$
 
 ### F70. mathematical-expression · PDF p.459 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a_{1}b_{1}a_{2})(a^{′}
-$$
+```
 
 - **原始转写:** `(a1b1a2)(a′`
 - **英文上下文:** way: for example, (a1b1a2)(a′
@@ -2015,9 +2039,11 @@ $$
 
 ### F71. equation-or-identity · PDF p.459 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{2} a_{2}a^{′}
-$$
+```
 
 - **原始转写:** `2= a2a′`
 - **英文上下文:** 1, where a′ 1, except that if a2a′ 1= 1 then the product
@@ -2025,9 +2051,11 @@ $$
 
 ### F72. equation-or-identity · PDF p.459 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{2} b_{1}b^{′}
-$$
+```
 
 - **原始转写:** `2= b1b′`
 - **英文上下文:** cancels down to a1b′ 2, where b′ 1. Free products occur naturally in topology: if one has
@@ -2056,7 +2084,7 @@ $$
 ### F75. equation-or-identity · PDF p.460 · `high`
 
 $$
-Γ = ⟨A | R⟩
+Γ = \langle A | R\rangle
 $$
 
 - **原始转写:** `Γ = ⟨A | R⟩`
@@ -2095,28 +2123,32 @@ $$
 
 ### F79. definition · PDF p.460 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b \in B_{1} words b,^b˜ \in F(A) with b^ = b
-$$
+```
 
 - **原始转写:** `b ∈B1 words b,^b˜ ∈F(A) with b^ = b`
-- **英文上下文:** and π1(X2, p2). The Seifert-van Kampen theorem tells duce a symbol t ∉A (usually called the stable letter), we one how to present the fundamental group of a space and b˜ = ψ(b) in Γ , and we define
+- **英文上下文:** and π1(X2, p2). The Seifert-van Kampen theorem tells duce a symbol t ∉A (usually called the stable letter), we one how to present the fundamental group of a space and b˜ = ψ(b) in Γ, and we define
 - **转写说明:** clean mathematical typography
 
 ### F80. definition · PDF p.460 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \psi (b)
-$$
+```
 
 - **原始转写:** `= ψ(b)`
-- **英文上下文:** and b˜ = ψ(b) in Γ , and we define
+- **英文上下文:** and b˜ = ψ(b) in Γ, and we define
 - **转写说明:** clean mathematical typography
 
 ### F81. equation-or-identity · PDF p.460 · `high`
 
 $$
-Γ \ast _{\psi} = ⟨A, t | R, tbt^^{- 1} b˜^{- 1} (b \in B_{1})⟩.
+Γ \ast _{\psi} = \langle A, t | R, tbt^{- 1} \widetilde b^{- 1} (b \in B_{1})\rangle.
 $$
 
 - **原始转写:** `Γ ∗ψ = ⟨A, t | R, tbt^-1b˜-1(b ∈B1)⟩.`
@@ -2126,7 +2158,7 @@ $$
 ### F82. equation-or-identity · PDF p.460 · `high`
 
 $$
-tbt^^{- 1} =b
+tbt^{- 1} =b
 $$
 
 - **原始转写:** `tbt^-1=b`
@@ -2135,9 +2167,11 @@ $$
 
 ### F83. equation-or-identity · PDF p.460 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 tbt^{- 1} =
-$$
+```
 
 - **原始转写:** `tbt-1=`
 - **英文上下文:** b ∈B1 (which we can think of as saying that tbt-1=
@@ -2156,7 +2190,7 @@ $$
 ### F85. mathematical-expression · PDF p.460 · `high`
 
 $$
-tbt^{- 1} ,
+tbt^{- 1},
 $$
 
 - **原始转写:** `tbt-1,`
@@ -2166,7 +2200,7 @@ $$
 ### F86. equation-or-identity · PDF p.460 · `high`
 
 $$
-Γ_{2} = ⟨S_{2} | R_{2}⟩
+Γ_{2} = \langle S_{2} | R_{2}\rangle
 $$
 
 - **原始转写:** `Γ2 = ⟨S2 | R2⟩`
@@ -2176,7 +2210,7 @@ $$
 ### F87. mathematical-expression · PDF p.460 · `high`
 
 $$
-⟨S_{1} | R_{1}⟩
+\langle S_{1} | R_{1}\rangle
 $$
 
 - **原始转写:** `⟨S1 | R1⟩`
@@ -2186,7 +2220,7 @@ $$
 ### F88. mathematical-expression · PDF p.460 · `high`
 
 $$
-⟨S_{1} ⊔S_{2} | R_{1} ⊔R_{2} ⊔T⟩.
+\langle S_{1} ⊔S_{2} | R_{1} ⊔R_{2} ⊔T\rangle.
 $$
 
 - **原始转写:** `⟨S1 ⊔S2 | R1 ⊔R2 ⊔T⟩.`
@@ -2196,7 +2230,7 @@ $$
 ### F89. mathematical-expression · PDF p.460 · `high`
 
 $$
-t^{- 1} b^{′}t
+t^{- 1} b^{\\text{prime}}t
 $$
 
 - **原始转写:** `t-1b′t`
@@ -2205,9 +2239,11 @@ $$
 
 ### F90. equation-or-identity · PDF p.460 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T = {u_{a}v^{- 1}
-$$
+```
 
 - **原始转写:** `T = {uav-1`
 - **英文上下文:** of B1 (in which case we can replace it by ψ(b)), or one of the form t-1b′t, where b′represents an element of | a ∈A1}, where ua is some word a
@@ -2215,9 +2251,11 @@ $$
 
 ### F91. mathematical-expression · PDF p.460 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 | a \in A_{1}}, where u_{a}
-$$
+```
 
 - **原始转写:** `| a ∈A1}, where ua`
 - **英文上下文:** of the form t-1b′t, where b′represents an element of Here, T = {uav-1 a B2 (in which case we can replace it by ψ-1(b′)). Thus,
@@ -2226,7 +2264,7 @@ $$
 ### F92. mathematical-expression · PDF p.460 · `high`
 
 $$
-\psi ^{- 1} (b^{′})
+\psi ^{- 1} (b^{\\text{prime}})
 $$
 
 - **原始转写:** `ψ-1(b′)`
@@ -2316,11 +2354,11 @@ $$
 ### F101. equation-or-identity · PDF p.461 · `high`
 
 $$
-\Sigma _{2} = {s_{2}, s_{3}, . . . }
+\Sigma _{2} = {s_{2}, s_{3},... }
 $$
 
-- **原始转写:** `Σ2 = {s2, s3, . . . }`
-- **英文上下文:** Similarly, if we let Σ2 = {s2, s3, . . . } (so it is Σ1 with the
+- **原始转写:** `Σ2 = {s2, s3,...}`
+- **英文上下文:** Similarly, if we let Σ2 = {s2, s3,...} (so it is Σ1 with the
 - **转写说明:** clean mathematical typography
 
 ### F102. equation-or-identity · PDF p.461 · `high`
@@ -2376,7 +2414,7 @@ $$
 ### F107. mathematical-expression · PDF p.461 · `high`
 
 $$
-\mathbb{Z}_{p \in P p}, where P
+\mathbb{Z}_{p \in P p}, \text{where} P
 $$
 
 - **原始转写:** `p∈PZp, where P`
@@ -2386,21 +2424,21 @@ $$
 ### F108. mathematical-expression · PDF p.461 · `high`
 
 $$
-⟨a_{1}, . . . , a_{n} | R_{m} ⟩
+\langle a_{1},..., a_{n} | R_{m} \rangle
 $$
 
-- **原始转写:** `⟨a1, . . . , an | Rm⟩`
-- **英文上下文:** the presentation ⟨a1, . . . , an | Rm⟩, where Rm consists
+- **原始转写:** `⟨a1,..., an | Rm⟩`
+- **英文上下文:** the presentation ⟨a1,..., an | Rm⟩, where Rm consists
 - **转写说明:** clean mathematical typography
 
 ### F109. mathematical-expression · PDF p.461 · `high`
 
 $$
-F(a_{1}, . . . , a_{n})
+F(a_{1},..., a_{n})
 $$
 
-- **原始转写:** `F(a1, . . . , an)`
-- **英文上下文:** of all mth powers in the free group F(a1, . . . , an). It is
+- **原始转写:** `F(a1,..., an)`
+- **英文上下文:** of all mth powers in the free group F(a1,..., an). It is
 - **转写说明:** clean mathematical typography
 
 ### F110. mathematical-expression · PDF p.461 · `high`
@@ -2416,21 +2454,21 @@ $$
 ### F111. mathematical-expression · PDF p.461 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . ) to (a_{2}, a_{3}, a_{4}, . . . )
+(a_{1}, a_{2}, a_{3},... ) to (a_{2}, a_{3}, a_{4},... )
 $$
 
-- **原始转写:** `(a1, a2, a3, . . . ) to (a2, a3, a4, . . . )`
-- **英文上下文:** the group consisting of all infinite sequences of integers (under pointwise addition), since the function that homomorphism that contains (1, 0, 0, . . . ) in its kernel. But is there a finitely presented example? The answer
+- **原始转写:** `(a1, a2, a3,...) to (a2, a3, a4,...)`
+- **英文上下文:** the group consisting of all infinite sequences of integers (under pointwise addition), since the function that homomorphism that contains (1, 0, 0,...) in its kernel. But is there a finitely presented example? The answer
 - **转写说明:** clean mathematical typography
 
 ### F112. mathematical-expression · PDF p.461 · `medium`
 
 $$
-(1, 0, 0, . . . )
+(1, 0, 0,... )
 $$
 
-- **原始转写:** `(1, 0, 0, . . . )`
-- **英文上下文:** homomorphism that contains (1, 0, 0, . . . ) in its kernel.
+- **原始转写:** `(1, 0, 0,...)`
+- **英文上下文:** homomorphism that contains (1, 0, 0,...) in its kernel.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F113. mathematical-expression · PDF p.461 · `high`
@@ -2456,7 +2494,7 @@ $$
 ### F115. equation-or-identity · PDF p.462 · `high`
 
 $$
-homomorphism \psi : B \to BB = ⟨a, t | ta^{- p} t^{- 1} a^{p + 1} ⟩. The
+homomorphism \psi : B \to BB = \langle a, t | ta^{- p} t^{- 1} a^{p + 1} \rangle. The
 $$
 
 - **原始转写:** `homomorphism ψ : B → BB = ⟨a, t | ta-pt-1ap+1⟩. The`
@@ -2586,7 +2624,7 @@ $$
 ### F128. equation-or-identity · PDF p.462 · `low`
 
 $$
-\pi (c) ̸=
+\pi (c) \ne
 $$
 
 - **原始转写:** `π(c) ̸=`
@@ -2606,7 +2644,7 @@ $$
 ### F130. inequality · PDF p.462 · `low`
 
 $$
-m > n and \pi ◦\psi ^{n}(c_{n}) = \pi (c) ̸=
+m > n \text{and} \pi ◦\psi ^{n}(c_{n}) = \pi (c) \ne
 $$
 
 - **原始转写:** `m > n and π ◦ψn(cn) = π(c) ̸=`
@@ -2615,9 +2653,11 @@ $$
 
 ### F131. mathematical-expression · PDF p.462 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c \ne 1:
-$$
+```
 
 - **原始转写:** `c ≠1:`
 - **英文上下文:** Britton’s lemma actually tells us more than that c ≠1:
@@ -2636,7 +2676,7 @@ $$
 ### F133. equation-or-identity · PDF p.463 · `high`
 
 $$
-Γ = ⟨A | R⟩
+Γ = \langle A | R\rangle
 $$
 
 - **原始转写:** `Γ = ⟨A | R⟩`
@@ -2646,17 +2686,17 @@ $$
 ### F134. mathematical-expression · PDF p.463 · `high`
 
 $$
-{a_{1}, . . . , a_{n}}
+{a_{1},..., a_{n}}
 $$
 
-- **原始转写:** `{a1, . . . , an}`
-- **英文上下文:** {a1, . . . , an} and no ai equals the identity in Γ . For each
+- **原始转写:** `{a1,..., an}`
+- **英文上下文:** {a1,..., an} and no ai equals the identity in Γ. For each
 - **转写说明:** clean mathematical typography
 
 ### F135. equation-or-identity · PDF p.463 · `high`
 
 $$
-Q = ⟨a_{1}, a_{2}, \cdot \cdot \cdot | a^{n}
+Q = \langle a_{1}, a_{2}, \cdot \cdot \cdot | a^{n}
 $$
 
 - **原始转写:** `Q = ⟨a1, a2, · · · | an`
@@ -2665,9 +2705,11 @@ $$
 
 ### F136. inequality · PDF p.463 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{n} a_{n - 1} \forall n \ge 2⟩.
-$$
+```
 
 - **原始转写:** `n= an-1 ∀n ⩾2⟩.`
 - **英文上下文:** corresponds to the fraction 1/n!: Q = ⟨a1, a2, · · · | an Higman’s theorem tells us that Q can be embedded in a finitely presented group, but no truly explicit
@@ -2676,17 +2718,17 @@ $$
 ### F137. definition · PDF p.463 · `high`
 
 $$
-⟨A, s, t | R, t^{- 1} (s^{i}a_{i}s^{- i} )t(s^{i}ws^{- i} ), i = 1, . . . , n⟩.
+\langle A, s, t | R, t^{- 1} (s^{i}a_{i}s^{- i} )t(s^{i}ws^{- i} ), i = 1,..., n\rangle.
 $$
 
-- **原始转写:** `⟨A, s, t | R, t-1(siais-i)t(siws-i), i = 1, . . . , n⟩.`
+- **原始转写:** `⟨A, s, t | R, t-1(siais-i)t(siws-i), i = 1,..., n⟩.`
 - **英文上下文:** word w made out of the letters in A and their inverses, define a group Γw to have presentation It is not hard to show that if w = 1 in Γ then Γw is the free group generated by s and t. If w ̸= 1, then Γw is
 - **转写说明:** clean mathematical typography
 
 ### F138. equation-or-identity · PDF p.463 · `high`
 
 $$
-J = ⟨a, b, t | t(b^{n}ab^{- n} )t^{- 1} = b^{n}ab^{- n} \forall n \in S⟩.
+J = \langle a, b, t | t(b^{n}ab^{- n} )t^{- 1} = b^{n}ab^{- n} \forall n \in S\rangle.
 $$
 
 - **原始转写:** `J = ⟨a, b, t | t(bnab-n)t-1= bnab-n∀n ∈S⟩.`
@@ -2716,7 +2758,7 @@ $$
 ### F141. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b | a^{2}, b^{3}, (ab)^{3}⟩
+\langle a, b | a^{2}, b^{3}, (ab)^{3}\rangle
 $$
 
 - **原始转写:** `⟨a, b | a2, b3, (ab)3⟩`
@@ -2726,17 +2768,17 @@ $$
 ### F142. mathematical-expression · PDF p.464 · `high`
 
 $$
-P \equiv ⟨a_{1}, . . . , a_{2} | r_{1}, . . . , r_{m} ⟩
+P \equiv \langle a_{1},..., a_{2} | r_{1},..., r_{m} \rangle
 $$
 
-- **原始转写:** `P ≡⟨a1, . . . , a2 | r1, . . . , rm⟩`
+- **原始转写:** `P ≡⟨a1,..., a2 | r1,..., rm⟩`
 - **英文上下文:** Let us change perspective now and look at the symdifficult. The construction of K(P) is the beginning of topoa topologist. Instead of interpreting P as a recipe for
 - **转写说明:** clean mathematical typography
 
 ### F143. mathematical-expression · PDF p.464 · `high`
 
 $$
-P \equiv ⟨a, b | aba^{- 1} b^{- 1} ⟩of\mathbb{Z}^{2}.
+P \equiv \langle a, b | aba^{- 1} b^{- 1} \rangle of\mathbb{Z}^{2}.
 $$
 
 - **原始转写:** `P ≡⟨a, b | aba-1b-1⟩of Z2.`
@@ -2766,7 +2808,7 @@ $$
 ### F146. mathematical-expression · PDF p.464 · `high`
 
 $$
-a, b, a^{- 1} , b^{- 1}
+a, b, a^{- 1}, b^{- 1}
 $$
 
 - **原始转写:** `a, b, a-1, b-1`
@@ -2775,18 +2817,20 @@ $$
 
 ### F147. mathematical-expression · PDF p.464 · `high`
 
-$$
-P \equiv ⟨a_{1}, . . . , a_{n} |
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `P ≡⟨a1, . . . , an |`
-- **英文上下文:** presentations: given a presentation P ≡⟨a1, . . . , an |
+```text
+P \equiv ⟨a_{1}, . . . , a_{n} |
+```
+
+- **原始转写:** `P ≡⟨a1,..., an |`
+- **英文上下文:** presentations: given a presentation P ≡⟨a1,..., an |
 - **转写说明:** clean mathematical typography
 
 ### F148. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b | aba^{- 1} b^{- 1} ⟩
+\langle a, b | aba^{- 1} b^{- 1} \rangle
 $$
 
 - **原始转写:** `⟨a, b | aba-1b-1⟩`
@@ -2796,7 +2840,7 @@ $$
 ### F149. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a | a^{2}⟩
+\langle a | a^{2}\rangle
 $$
 
 - **原始转写:** `⟨a | a2⟩`
@@ -2806,7 +2850,7 @@ $$
 ### F150. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b, c, d | aba^{- 1} b^{- 1} , cdc^{- 1} d⟩
+\langle a, b, c, d | aba^{- 1} b^{- 1}, cdc^{- 1} d\rangle
 $$
 
 - **原始转写:** `⟨a, b, c, d | aba-1b-1, cdc-1d⟩`
@@ -2836,7 +2880,7 @@ $$
 ### F153. mathematical-expression · PDF p.465 · `medium`
 
 $$
-⟨A | r⟩
+\langle A | r\rangle
 $$
 
 - **原始转写:** `⟨A | r⟩`
@@ -2880,14 +2924,16 @@ $$
 $$
 
 - **原始转写:** `γ-1`
-- **英文上下文:** provide the appropriate higher-dimensional analogue shortest word in the free group on S that is equal to for graphs of groups. 1γ2 in Γ .
+- **英文上下文:** provide the appropriate higher-dimensional analogue shortest word in the free group on S that is equal to for graphs of groups. 1γ2 in Γ.
 - **转写说明:** clean mathematical typography
 
 ### F158. mathematical-expression · PDF p.466 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P \equiv ⟨a, b |
-$$
+```
 
 - **原始转写:** `P ≡⟨a, b |`
 - **英文上下文:** by thinking again about the presentation P ≡⟨a, b |
@@ -2896,7 +2942,7 @@ $$
 ### F159. mathematical-expression · PDF p.466 · `high`
 
 $$
-aba^{- 1} b^{- 1} ⟩
+aba^{- 1} b^{- 1} \rangle
 $$
 
 - **原始转写:** `aba-1b-1⟩`
@@ -2926,7 +2972,7 @@ $$
 ### F162. inequality · PDF p.466 · `high`
 
 $$
-cd(x, x^{′}) -ϵ \le
+cd(x, x^{\\text{prime}}) -ϵ \le
 $$
 
 - **原始转写:** `cd(x, x′) -ϵ ⩽`
@@ -2946,7 +2992,7 @@ $$
 ### F164. inequality · PDF p.466 · `high`
 
 $$
-d(\phi (x), \phi (x^{′})) \le Cd(x, x^{′}) + ϵ
+d(\phi (x), \phi (x^{\\text{prime}})) \le Cd(x, x^{\\text{prime}}) + ϵ
 $$
 
 - **原始转写:** `d(φ(x), φ(x′)) ⩽Cd(x, x′) + ϵ`
@@ -2955,9 +3001,11 @@ $$
 
 ### F165. inequality · PDF p.466 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d(\phi (x), y) \le C^{′}:
-$$
+```
 
 - **原始转写:** `d(φ(x), y) ⩽C′:`
 - **英文上下文:** factor. Second, there is a constant C′such that for every it forms a copy of Z2, and one can thereby see the large-scale geometry of Z2laid out for us. We can make this says that φ is a “quasi-surjection” in the sense that
@@ -2995,9 +3043,11 @@ $$
 
 ### F169. definition · PDF p.466 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x, y) to (⌊x⌋, ⌊y⌋) (where ⌊x⌋
-$$
+```
 
 - **原始转写:** `(x, y) to (⌊x⌋, ⌊y⌋) (where ⌊x⌋`
 - **英文上下文:** defined earlier. In this case the map φ : R2→Z2 involves the two main (intertwined) strands of geometric group theory. In the first and more classical strand, largest integer less than or equal to x) is easily seen to
@@ -3006,7 +3056,7 @@ $$
 ### F170. mathematical-expression · PDF p.466 · `high`
 
 $$
-(x^{′}, y^{′})
+(x^{\\text{prime}}, y^{\\text{prime}})
 $$
 
 - **原始转写:** `(x′, y′)`
@@ -3016,7 +3066,7 @@ $$
 ### F171. mathematical-expression · PDF p.466 · `high`
 
 $$
-(⌊x⌋, ⌊y⌋) and (⌊x^{′}⌋, ⌊y^{′}⌋)
+(⌊x⌋, ⌊y⌋) \text{and} (⌊x^{\\text{prime}}⌋, ⌊y^{\\text{prime}}⌋)
 $$
 
 - **原始转写:** `(⌊x⌋, ⌊y⌋) and (⌊x′⌋, ⌊y′⌋)`
@@ -3045,9 +3095,11 @@ $$
 
 ### F174. mathematical-expression · PDF p.467 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \alpha (0).)
-$$
+```
 
 - **原始转写:** `α(0).)`
 - **英文上下文:** element α of ΓΔ to the point of Z2nearest α(0).)
@@ -3066,7 +3118,7 @@ $$
 ### F176. equation-or-identity · PDF p.467 · `high`
 
 $$
-G_{0} = G and G_{i + 1} = [G, G_{i}]
+G_{0} = G \text{and} G_{i + 1} = [G, G_{i}]
 $$
 
 - **原始转写:** `G0 = G and Gi+1 = [G, Gi]`
@@ -3076,7 +3128,7 @@ $$
 ### F177. equation-or-identity · PDF p.468 · `high`
 
 $$
-Γ = ⟨a, b | b^{2}a, baba⟩.
+Γ = \langle a, b | b^{2}a, baba\rangle.
 $$
 
 - **原始转写:** `Γ = ⟨a, b | b2a, baba⟩.`
@@ -3095,19 +3147,23 @@ $$
 
 ### F179. equation-or-identity · PDF p.468 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aba^{2}b =
-$$
+```
 
 - **原始转写:** `aba2b =`
-- **英文上下文:** Cayley graph. Since aba2b = 1 in the group Γ , we
+- **英文上下文:** Cayley graph. Since aba2b = 1 in the group Γ, we
 - **转写说明:** expression appears truncated
 
 ### F180. equation-or-identity · PDF p.468 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aba^{2}b =
-$$
+```
 
 - **原始转写:** `aba2b =`
 - **英文上下文:** aba2b = 1). The equalities in the proof can be thought
@@ -3166,7 +3222,7 @@ $$
 ### F186. equation-or-identity · PDF p.468 · `high`
 
 $$
-Γ = ⟨A | R⟩
+Γ = \langle A | R\rangle
 $$
 
 - **原始转写:** `Γ = ⟨A | R⟩`
@@ -3175,9 +3231,11 @@ $$
 
 ### F187. mathematical-expression · PDF p.468 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f, g : [0, \infty ) \to [0, \infty )
-$$
+```
 
 - **原始转写:** `f, g : [0, ∞) →[0, ∞)`
 - **英文上下文:** geometric group theory: given two monotone functions can do other than repeatedly insert or remove the given relations r ∈R. aba2b = a(b2a)ba2b = ab(baba)ab
@@ -3186,7 +3244,7 @@ $$
 ### F188. inequality · PDF p.468 · `high`
 
 $$
-C > 0 such that f (l) \le Cg(Cl+C)+Cl+C
+C > 0 \text{such that} f (l) \le Cg(Cl+C)+Cl+C
 $$
 
 - **原始转写:** `C > 0 such that f (l) ⩽Cg(Cl+C)+Cl+C`
@@ -3205,9 +3263,11 @@ $$
 
 ### F190. mathematical-expression · PDF p.469 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, \infty ).
-$$
+```
 
 - **原始转写:** `[0, ∞).`
 - **英文上下文:** this relation to include functions from N to [0, ∞).
@@ -3216,7 +3276,7 @@ $$
 ### F191. mathematical-expression · PDF p.469 · `high`
 
 $$
-⟨a, b | aba^{- 1} bab^{- 1} a^{- 1} b^{- 2} ⟩.
+\langle a, b | aba^{- 1} bab^{- 1} a^{- 1} b^{- 2} \rangle.
 $$
 
 - **原始转写:** `⟨a, b | aba-1bab-1a-1b-2⟩.`
@@ -3275,9 +3335,11 @@ $$
 
 ### F197. mathematical-expression · PDF p.469 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {1} \cup [2, \infty )
-$$
+```
 
 - **原始转写:** `{1} ∪[2, ∞)`
 - **英文上下文:** son proved that the closure of IP is {1} ∪[2, ∞). The
@@ -3285,9 +3347,11 @@ $$
 
 ### F198. mathematical-expression · PDF p.470 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \delta (n) \to
-$$
+```
 
 - **原始转写:** `δ(n) →`
 - **英文上下文:** δ(n) →0 as n →∞, such that any side of a triangle in
@@ -3316,7 +3380,7 @@ $$
 ### F201. definition · PDF p.470 · `high`
 
 $$
-G^{(n)} = [G^{(n - 1 )} , G^{(n - 1 )} ]
+G^{(n)} = [G^{(n - 1 )}, G^{(n - 1 )} ]
 $$
 
 - **原始转写:** `G(n)= [G(n-1), G(n-1)]`
@@ -3376,7 +3440,7 @@ $$
 ### F207. equation-or-identity · PDF p.471 · `high`
 
 $$
-(xy \ne yx) ∨(yz \ne zy) ∨(xz = zx) ∨(y = 1).
+(xy \ne yx) \lor (yz \ne zy) \lor (xz = zx) \lor (y = 1).
 $$
 
 - **原始转写:** `(xy ≠yx) ∨(yz ≠zy) ∨(xz = zx) ∨(y = 1).`
@@ -3408,31 +3472,31 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We then call a product of this kind a relation if it is equal to the identity in Γ .
+> We then call a product of this kind a relation if it is equal to the identity in Γ.
 
 ### T5. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> When we talk about “the product” of some elements of Γ , it sounds as though we are referring to another element of Γ , but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a , b , and c as generators in the set S .
+> When we talk about “the product” of some elements of Γ, it sounds as though we are referring to another element of Γ, but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a, b, and c as generators in the set S.
 
 ### T6. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The identity is the “empty word.” This is the free group on three generators a , b , and c .
+> The identity is the “empty word.” This is the free group on three generators a, b, and c.
 
 ### T7. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Moreover, we require that all of a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , and (bc) 3 must map to the identity element in G .
+> Moreover, we require that all of a 2, b 2, c 2, (ab) 6, (ac) 6, and (bc) 3 must map to the identity element in G.
 
 ### T8. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Now let us record two pieces of data: the only elements of D (apart from the identity) that fail to move U completely offitself are α 0 and α 1 , and, among all products of length at most 3 in those two letters, the only nontrivial ones that act as the identity on R are α 2 0 and α 2 1 .
+> Now let us record two pieces of data: the only elements of D (apart from the identity) that fail to move U completely offitself are α 0 and α 1, and, among all products of length at most 3 in those two letters, the only nontrivial ones that act as the identity on R are α 2 0 and α 2 1.
 
 ### T9. 定理 · PDF p.454-471 · `high`
 
@@ -3462,13 +3526,13 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The set of elements of the form (g, e) (where e is the identity of G 2 ) is a copy of G 1 inside G 1 × G 2 , and similarly the set of elements of the form (e, h) is a copy of G 2 .
+> The set of elements of the form (g, e) (where e is the identity of G 2) is a copy of G 1 inside G 1 × G 2, and similarly the set of elements of the form (e, h) is a copy of G 2.
 
 ### T14. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More intuitively, one can define Γ 1 ∗ Γ 2 to be the set of alternating sequences a 1 b 1 · · · a n b n with each a i belonging to Γ 1 and each b j belonging to Γ 2 , with the extra condition that none of the a i and b j equals the identity, except possibly a 1 or b n .
+> More intuitively, one can define Γ 1 ∗ Γ 2 to be the set of alternating sequences a 1 b 1 · · · a n b n with each a i belonging to Γ 1 and each b j belonging to Γ 2, with the extra condition that none of the a i and b j equals the identity, except possibly a 1 or b n.
 
 ### T15. 定理 · PDF p.454-471 · `high`
 
@@ -3480,25 +3544,25 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If some other group contains copies of Γ 1 and Γ 2 , then the intersection of those copies must contain the identity element.
+> If some other group contains copies of Γ 1 and Γ 2, then the intersection of those copies must contain the identity element.
 
 ### T17. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, if you take an element γ of Γ and regard it as an element of Γ ∗ ψ , you should not be able to use t and the relations in Γ ∗ ψ to cancel γ down to the identity.
+> That is, if you take an element γ of Γ and regard it as an element of Γ ∗ ψ, you should not be able to use t and the relations in Γ ∗ ψ to cancel γ down to the identity.
 
 ### T18. 引理 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is proved with the help of the following more general result known as Britton’s lemma .
+> This is proved with the help of the following more general result known as Britton’s lemma.
 
 ### T19. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Then the only circumstances under which it can give rise to the identity in the group Γ ∗ ψ are if either it does not involve t and represents the identity in Γ or it involves t but can be simplified in an obvious way by containing a “pinch.” A pinch is a subword of the form tbt - 1 , where b is a word in F(A) that represents an element of B 1 (in which case we can replace it by ψ(b) ), or one of the form t - 1 b ′ t , where b ′ represents an element of B 2 (in which case we can replace it by ψ - 1 (b ′ ) ).
+> Then the only circumstances under which it can give rise to the identity in the group Γ ∗ ψ are if either it does not involve t and represents the identity in Γ or it involves t but can be simplified in an obvious way by containing a “pinch.” A pinch is a subword of the form tbt - 1, where b is a word in F(A) that represents an element of B 1 (in which case we can replace it by ψ(b)), or one of the form t - 1 b ′ t, where b ′ represents an element of B 2 (in which case we can replace it by ψ - 1 (b ′)).
 
 ### T20. 公式性陈述 · PDF p.454-471 · `medium`
 
@@ -3510,31 +3574,31 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If g 1 , . . . , g n belong to Γ 1 but not to A 1 and h 1 , . . . , h n belong to Γ 2 but not to A 2 , then the word g 1 h 1 g 2 h 2 · · · g n h n cannot equal the identity in Γ 1 ∗ A 1 = A 2 Γ 2 .
+> If g 1,..., g n belong to Γ 1 but not to A 1 and h 1,..., h n belong to Γ 2 but not to A 2, then the word g 1 h 1 g 2 h 2 · · · g n h n cannot equal the identity in Γ 1 ∗ A 1 = A 2 Γ 2.
 
 ### T22. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, suppose that in the amalgamated free product Γ 1 ∗ A 1 = A 2 Γ 2 we can find an element g of Γ 1 that generates an infinite group that intersects A 1 in the identity and an element h of Γ 2 that does the same for A 2 .
+> For example, suppose that in the amalgamated free product Γ 1 ∗ A 1 = A 2 Γ 2 we can find an element g of Γ 1 that generates an infinite group that intersects A 1 in the identity and an element h of Γ 2 that does the same for A 2.
 
 ### T23. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 5.2 Every Countable Group Can Be Embedded in a Finitely Generated Group Given a countable group G we can list its elements, g 0 , g 1 , g 2 , . . . , taking g 0 to be the identity.
+> 5.2 Every Countable Group Can Be Embedded in a Finitely Generated Group Given a countable group G we can list its elements, g 0, g 1, g 2,..., taking g 0 to be the identity.
 
 ### T24. 引理 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The homomorphism ψ : B → B defined by t ↦ t , a ↦ a p is clearly a surjection but its kernel contains, for example, the element c = ata - 1 t - 1 a - 2 tat - 1 a , which does not contain a pinch and is therefore not equal to the identity, by Britton’s lemma.
+> The homomorphism ψ : B → B defined by t ↦ t, a ↦ a p is clearly a surjection but its kernel contains, for example, the element c = ata - 1 t - 1 a - 2 tat - 1 a, which does not contain a pinch and is therefore not equal to the identity, by Britton’s lemma.
 
 ### T25. 引理 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (If you want to convince yourself how useful this lemma is, set p = 3 and try to prove directly that c is not equal to the identity in the group B just defined.) 5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite , which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
+> (If you want to convince yourself how useful this lemma is, set p = 3 and try to prove directly that c is not equal to the identity in the group B just defined.) 5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite, which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
 
 ### T26. 引理 · PDF p.454-471 · `medium`
 
@@ -3558,7 +3622,7 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group .
+> Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group.
 
 ### T30. 定理 · PDF p.454-471 · `high`
 
@@ -3576,13 +3640,13 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is the HNN extension of the free group F(a, b) associated with the identity map L → L , where L is the subgroup generated by { b n ab - n : n ∈ S } .
+> This is the HNN extension of the free group F(a, b) associated with the identity map L → L, where L is the subgroup generated by {b n ab - n : n ∈ S}.
 
 ### T33. 引理 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Britton’s lemma tells us that the word w m = t(b m ab - m )t - 1 (b m a - 1 b - m ) equals 1 ∈ J if and only if m ∈ S , and by definition there is no algorithm to decide if m ∈ S , so we cannot decide which of the w m are relations.
+> Britton’s lemma tells us that the word w m = t(b m ab - m)t - 1 (b m a - 1 b - m) equals 1 ∈ J if and only if m ∈ S, and by definition there is no algorithm to decide if m ∈ S, so we cannot decide which of the w m are relations.
 
 ### T34. 定理 · PDF p.454-471 · `high`
 
@@ -3594,13 +3658,13 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics proof becomes almost trivial: Higman tells us that J can be embedded in a finitely presented group Γ , and it is a relatively straightforward exercise to show that if one cannot decide which words in the generators of J represent the identity, then one cannot decide for arbitrary words in the generators of Γ either.
+> Branches of Mathematics proof becomes almost trivial: Higman tells us that J can be embedded in a finitely presented group Γ, and it is a relatively straightforward exercise to show that if one cannot decide which words in the generators of J represent the identity, then one cannot decide for arbitrary words in the generators of Γ either.
 
 ### T36. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, suppose that Γ = ⟨ A | R ⟩ is a finitely presented group with an unsolvable word problem, where A = { a 1 , . . . , a n } and no a i equals the identity in Γ .
+> For example, suppose that Γ = ⟨ A | R ⟩ is a finitely presented group with an unsolvable word problem, where A = {a 1,..., a n} and no a i equals the identity in Γ.
 
 ### T37. 理论陈述 · PDF p.454-471 · `medium`
 
@@ -3624,7 +3688,7 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Seifert-van Kampen theorem (mentioned earlier) implies that the fundamental group of K(P) is the group presented by P .
+> The Seifert-van Kampen theorem (mentioned earlier) implies that the fundamental group of K(P) is the group presented by P.
 
 ### T41. 定理 · PDF p.454-471 · `high`
 
@@ -3642,25 +3706,25 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A fundamental fact, discovered independently by many people and often called the Milnor-Švarc lemma , provides a crucial link between the two main strands of geometric group theory.
+> A fundamental fact, discovered independently by many people and often called the Milnor-Švarc lemma, provides a crucial link between the two main strands of geometric group theory.
 
 ### T44. 引理 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Milnor-Švarc lemma states that if a group Γ acts “properly discontinuously” as a set of isometries of a length space X , and if the quotient is compact, then Γ is finitely generated and quasi-isometric to X (for any choice of word metric).
+> The Milnor-Švarc lemma states that if a group Γ acts “properly discontinuously” as a set of isometries of a length space X, and if the quotient is compact, then Γ is finitely generated and quasi-isometric to X (for any choice of word metric).
 
 ### T45. 定理 · PDF p.454-471 · `high`
 
 **中文导读：** 这是“几何与组合群论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> At the heart of this result is Gromov’s polynomialgrowth theorem , a landmark theorem published in IV.
+> At the heart of this result is Gromov’s polynomialgrowth theorem, a landmark theorem published in IV.
 
 ### T46. 定理 · PDF p.454-471 · `high`
 
 **中文导读：** 这是“几何与组合群论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This theorem concerns the number of points within a distance r of the identity in a finitely generated group Γ .
+> This theorem concerns the number of points within a distance r of the identity in a finitely generated group Γ.
 
 ### T47. 公式性陈述 · PDF p.454-471 · `medium`
 
@@ -3672,7 +3736,7 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If G is not Abelian, then [G, G] forms a group G 1 that contains other elements besides the identity, but it may be that [G, G 1 ] is trivial.
+> If G is not Abelian, then [G, G] forms a group G 1 that contains other elements besides the identity, but it may be that [G, G 1] is trivial.
 
 ### T49. 定理 · PDF p.454-471 · `high`
 
@@ -3696,7 +3760,7 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we wish to know whether a word w equals the identity in Γ and do not have any further insight into the nature of Γ , then there is not much we can do other than repeatedly insert or remove the given relations r ∈ R .
+> If we wish to know whether a word w equals the identity in Γ and do not have any further insight into the nature of Γ, then there is not much we can do other than repeatedly insert or remove the given relations r ∈ R.
 
 ### T53. 公式性陈述 · PDF p.454-471 · `medium`
 
@@ -3708,19 +3772,19 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since aba 2 b = 1 in the group Γ , we obtain a cycle in this graph if we start at the identity and go along edges labeled a , b , a , a , b , in that order (in which case we visit the vertices 1, a , ab , aba , aba 2 , aba 2 b = 1).
+> Since aba 2 b = 1 in the group Γ, we obtain a cycle in this graph if we start at the identity and go along edges labeled a, b, a, a, b, in that order (in which case we visit the vertices 1, a, ab, aba, aba 2, aba 2 b = 1).
 
 ### T55. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b , a , b , a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a , a - 1 .
+> The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b, a, b, a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a, a - 1.
 
 ### T56. 公式性陈述 · PDF p.454-471 · `medium`
 
 **中文导读：** 这是“几何与组合群论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Thus, the difficulty of demonstrating that a word w equals the identity is intimately connected with the area of w , denoted Area (w) , which can be thought of algebraically as the smallest sequence of relations you need to insert and delete to turn w into the identity, or geometrically as the smallest number of faces you need to make a disk that fills the cycle represented by w .
+> Thus, the difficulty of demonstrating that a word w equals the identity is intimately connected with the area of w, denoted Area (w), which can be thought of algebraically as the smallest sequence of relations you need to insert and delete to turn w into the identity, or geometrically as the smallest number of faces you need to make a disk that fills the cycle represented by w.
 
 ### T57. 公式性陈述 · PDF p.454-471 · `medium`
 
@@ -3732,7 +3796,7 @@ $$
 
 **中文导读：** 这是“几何与组合群论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The filling theorem relates them precisely: it states that if M is a smooth compact manifold, then Fill M (l) ≃ δ Γ (l) , where Γ is the fundamental group π 1 M of M .
+> The filling theorem relates them precisely: it states that if M is a smooth compact manifold, then Fill M (l) ≃ δ Γ (l), where Γ is the fundamental group π 1 M of M.
 
 ### T59. 定理 · PDF p.454-471 · `high`
 

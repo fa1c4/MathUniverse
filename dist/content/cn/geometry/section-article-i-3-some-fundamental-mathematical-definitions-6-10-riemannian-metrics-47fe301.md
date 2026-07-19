@@ -211,7 +211,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We have just defined a Riemannian metric, which is usually denoted by d x 2 + d y 2 .
+> We have just defined a Riemannian metric, which is usually denoted by d x 2 + d y 2.
 
 ### D4. define
 
@@ -222,7 +222,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is how we define the square of the distance between (x, y) and (x + d x, y + d y) .
+> This is how we define the square of the distance between (x, y) and (x + d x, y + d y).
 
 ### D5. 黎曼 metric
 
@@ -249,7 +249,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.69 · `high`
 
@@ -264,7 +264,7 @@ $$
 ### F2. mathematical-expression · PDF p.69 · `medium`
 
 $$
-(1, 0, 0) and (0, 1, 0)
+(1, 0, 0) \text{and} (0, 1, 0)
 $$
 
 - **原始转写:** `(1, 0, 0) and (0, 1, 0)`
@@ -304,7 +304,7 @@ $$
 ### F6. mathematical-expression · PDF p.69 · `high`
 
 $$
-x(t)+x^{′}(t)\delta t and y(t +\delta t)
+x(t)+x^{\\text{prime}}(t)\delta t \text{and} y(t +\delta t)
 $$
 
 - **原始转写:** `x(t)+x′(t)δt and y(t +δt)`
@@ -314,7 +314,7 @@ $$
 ### F7. mathematical-expression · PDF p.69 · `high`
 
 $$
-y(t)+y^{′}(t)\delta t
+y(t)+y^{\\text{prime}}(t)\delta t
 $$
 
 - **原始转写:** `y(t)+y′(t)δt`
@@ -323,9 +323,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.69 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x(t), y(t))x and_{′}(t)_{2} (x(t+ y_{′} +(t) \delta t), y(t_{2} + \delta t)) is approxi-
-$$
+```
 
 - **原始转写:** `(x(t), y(t))x and′(t)2 (x(t+ y′ +(t) δt), y(t2 + δt)) is approxi-`
 - **英文上下文:** approximately x(t)+x′(t)δt and y(t +δt) is approximately y(t)+y′(t)δt. Therefore, the distance between mately δt rem. Therefore, letting δt go to zero and integrating
@@ -334,7 +336,7 @@ $$
 ### F9. mathematical-expression · PDF p.69 · `high`
 
 $$
-x^{′}(t)^{2} + y^{′}(t)^{2}dt
+x^{\\text{prime}}(t)^{2} + y^{\\text{prime}}(t)^{2}dt
 $$
 
 - **原始转写:** `x′(t)2+ y′(t)2dt`
@@ -344,20 +346,20 @@ $$
 ### F10. mathematical-expression · PDF p.70 · `high`
 
 $$
-x^{′}(t) and y^{′}(t) as dx/dt and dy/dt
+x^{\\text{prime}}(t) \text{and} y^{\\text{prime}}(t) as dx/dt \text{and} dy/dt
 $$
 
 - **原始转写:** `x′(t) and y′(t) as dx/dt and dy/dt`
-- **英文上下文:** to specify the squared distance between the points for the length of the path. Notice that if we write (x1, . . . , xn) and (x1 + dx1, . . . , xn + dxn). The num- \int
+- **英文上下文:** to specify the squared distance between the points for the length of the path. Notice that if we write (x1,..., xn) and (x1 + dx1,..., xn + dxn). The num- \int
 - **转写说明:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.70 · `high`
 
 $$
-(x_{1}, . . . , x_{n}) and (x_{1} + dx_{1}, . . . , x_{n} + dx_{n})
+(x_{1},..., x_{n}) \text{and} (x_{1} + dx_{1},..., x_{n} + dx_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn) and (x1 + dx1, . . . , xn + dxn)`
+- **原始转写:** `(x1,..., xn) and (x1 + dx1,..., xn + dxn)`
 - **英文上下文:** for the length of the path. Notice that if we write x′(t) and y′(t) as dx/dt and dy/dt, then we can \int
 - **转写说明:** clean mathematical typography
 
@@ -368,7 +370,7 @@ x^{2} + dy^{2}
 $$
 
 - **原始转写:** `x2+ dy2`
-- **英文上下文:** \int x′(t)2+ y′(t)2dt as bers Fij(x1, . . . , xn) form an n×n matrix that depends rewrite
+- **英文上下文:** \int x′(t)2+ y′(t)2dt as bers Fij(x1,..., xn) form an n×n matrix that depends rewrite
 - **转写说明:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.70 · `medium`
@@ -384,40 +386,40 @@ $$
 ### F14. mathematical-expression · PDF p.70 · `high`
 
 $$
-F_{ij} (x_{1}, . . . , x_{n})
+F_{ij} (x_{1},..., x_{n})
 $$
 
-- **原始转写:** `Fij(x1, . . . , xn)`
+- **原始转写:** `Fij(x1,..., xn)`
 - **英文上下文:** x′(t)2+ y′(t)2dt as dx2+ dy2, which is rewrite \int
 - **转写说明:** clean mathematical typography
 
 ### F15. matrix · PDF p.70 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
-- **英文上下文:** on the point (x1, . . . , xn). This matrix is required to be
+- **原始转写:** `(x1,..., xn)`
+- **英文上下文:** on the point (x1,..., xn). This matrix is required to be
 - **转写说明:** clean mathematical typography
 
 ### F16. mathematical-expression · PDF p.70 · `high`
 
 $$
-F_{ji} (x_{1}, . . . , x_{n})
+F_{ji} (x_{1},..., x_{n})
 $$
 
-- **原始转写:** `Fji(x1, . . . , xn)`
-- **英文上下文:** should always equal Fji(x1, . . . , xn), and the expression
+- **原始转写:** `Fji(x1,..., xn)`
+- **英文上下文:** should always equal Fji(x1,..., xn), and the expression
 - **转写说明:** clean mathematical typography
 
 ### F17. definition · PDF p.70 · `high`
 
 $$
-(x_{1}, . . . , x_{n}).
+(x_{1},..., x_{n}).
 $$
 
-- **原始转写:** `(x1, . . . , xn).`
+- **原始转写:** `(x1,..., xn).`
 - **英文上下文:** positive. It should also depend smoothly on the point between the point (x, y) and the infinitesimally close point (x + dx, y + dy). Finally, now that we know how to define many differ-
 - **转写说明:** clean mathematical typography
 
@@ -428,7 +430,7 @@ $$
 $$
 
 - **原始转写:** `(x + dx, y + dy).`
-- **英文上下文:** between the point (x, y) and the infinitesimally close (x1, . . . , xn). Finally, now that we know how to define many differ- If we want to, we can now prove that the shortest path
+- **英文上下文:** between the point (x, y) and the infinitesimally close (x1,..., xn). Finally, now that we know how to define many differ- If we want to, we can now prove that the shortest path
 - **转写说明:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.70 · `high`
@@ -463,9 +465,11 @@ $$
 
 ### F22. mathematical-expression · PDF p.70 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y^{2})/(1-x^{2}-y^{2})
-$$
+```
 
 - **原始转写:** `y2)/(1-x2-y2)`
 - **英文上下文:** given by the expression (dx2+dy2)/(1-x2-y2). This
@@ -474,7 +478,7 @@ $$
 ### F23. mathematical-expression · PDF p.70 · `high`
 
 $$
-1x -^{′}(t)x(t)^{2}+_{2} y-^{′}y(t)(t)_{2}^{2} dt.
+1x -^{\\text{prime}}(t)x(t)^{2}+_{2} y-^{\\text{prime}}y(t)(t)_{2}^{2} dt.
 $$
 
 - **原始转写:** `1x -′(t)x(t)2+2 y-′y(t)(t)22 dt.`
@@ -494,7 +498,7 @@ $$
 ### F25. mathematical-expression · PDF p.70 · `high`
 
 $$
-E(x, y) and G(x, y) to be 1/(1 -x^{2} -y^{2}) and F(x, y)
+E(x, y) \text{and} G(x, y) to be 1/(1 -x^{2} -y^{2}) \text{and} F(x, y)
 $$
 
 - **原始转写:** `E(x, y) and G(x, y) to be 1/(1 -x2-y2) and F(x, y)`
@@ -514,10 +518,10 @@ $$
 ### F27. equation-or-identity · PDF p.70 · `high`
 
 $$
-F_{i,j = 1 ij} (x_{1}, . . . , x_{n}) dx_{i} dx_{j}.
+F_{i,j = 1 ij} (x_{1},..., x_{n}) dx_{i} dx_{j}.
 $$
 
-- **原始转写:** `i,j=1Fij(x1, . . . , xn) dxi dxj.`
+- **原始转写:** `i,j=1Fij(x1,..., xn) dxi dxj.`
 - **英文上下文:** \sum The previous article introduced many concepts that The General Goals of Mathematical Research
 - **转写说明:** clean mathematical typography
 

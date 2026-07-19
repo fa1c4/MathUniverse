@@ -138,7 +138,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Knots and Links：complete mathematical theory card
+# Knots and Links: complete mathematical theory card
 
 > 中文: **Knots and Links**
 

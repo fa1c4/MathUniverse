@@ -156,7 +156,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, one could define a number n to be divisible by a number m if and only if there exists an integer q such that qm = n .
+> For example, one could define a number n to be divisible by a number m if and only if there exists an integer q such that qm = n.
 
 ### D3. Definition 3
 
@@ -172,7 +172,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.141 · `high`
 
@@ -246,9 +246,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.142 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = 2x +
-$$
+```
 
 - **原始转写:** `x = 2x +`
 - **英文上下文:** (x +dx)2, and so on) shows that dy/dx = 2x +dx. We
@@ -257,21 +259,21 @@ $$
 ### F9. mathematical-expression · PDF p.142 · `high`
 
 $$
-f_{2} ′′(a)(x -a)^{2} + \cdot \cdot \cdot .
+f_{2} \\text{prime} \\text{prime} (a)(x -a)^{2} + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `2f ′′(a)(x -a)2 + · · · .`
+- **原始转写:** `2f ′′(a)(x -a)2 + · · ·.`
 - **英文上下文:** “ultimate” values of ratios of the form dy/dx when the quantities in both numerator and denominator f (x) = f(a) + f′(a)(x -a) +1 approach or actually reach 0. This phrasing uses, once
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.142 · `high`
 
 $$
-f (x) = f(a) + f^{′}(a)(x -a) +^{1}
+f (x) = f(a) + f^{\\text{prime}}(a)(x -a) +^{1}
 $$
 
 - **原始转写:** `f (x) = f(a) + f′(a)(x -a) +1`
-- **英文上下文:** the quantities in both numerator and denominator 2f ′′(a)(x -a)2 + · · · . approach or actually reach 0. This phrasing uses, once For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **英文上下文:** the quantities in both numerator and denominator 2f ′′(a)(x -a)2 + · · ·. approach or actually reach 0. This phrasing uses, once For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **转写说明:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.142 · `high`
@@ -281,7 +283,7 @@ x = x -x^{3}/
 $$
 
 - **原始转写:** `x = x -x3/`
-- **英文上下文:** For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **英文上下文:** For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.142 · `high`
@@ -291,7 +293,7 @@ $$
 $$
 
 - **原始转写:** `+ x5/`
-- **英文上下文:** For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **英文上下文:** For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **转写说明:** clean mathematical typography
 
 
@@ -301,19 +303,19 @@ $$
 
 **中文导读：** 这是“Background”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These conclusions are usually framed as theorems , which are statements of fact, accompanied by an argument, or proof, that the theorem is indeed true.
+> These conclusions are usually framed as theorems, which are statements of fact, accompanied by an argument, or proof, that the theorem is indeed true.
 
 ### T2. 理论陈述 · PDF p.140-142 · `medium`
 
 **中文导读：** 这是“Background”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Using this definition, we can give a more precise proof: if n is divisible by 6, then n = 6 q for some q , and therefore n = 2 ( 3 q) , which proves that n is divisible by 2.
+> Using this definition, we can give a more precise proof: if n is divisible by 6, then n = 6 q for some q, and therefore n = 2 (3 q), which proves that n is divisible by 2.
 
 ### T3. 理论陈述 · PDF p.140-142 · `medium`
 
 **中文导读：** 这是“Background”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, if you want to work out the derivative of y = x 2 , the calculation corresponding to the one just given (expanding (x + d x) 2 , and so on) shows that d y/ d x = 2 x + d x .
+> For instance, if you want to work out the derivative of y = x 2, the calculation corresponding to the one just given (expanding (x + d x) 2, and so on) shows that d y/ d x = 2 x + d x.
 
 
 ## 数学概念清单

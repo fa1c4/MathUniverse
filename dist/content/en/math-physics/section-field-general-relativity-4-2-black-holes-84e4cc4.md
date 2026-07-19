@@ -117,7 +117,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Black Holes：complete mathematical theory card
+# Black Holes: complete mathematical theory card
 
 > 中文: **Black Holes**
 
@@ -145,12 +145,12 @@ In general, the set of points that cannot send signals to null infinity I + is k
 - **Chinese term:** event horizon
 - **Evidence:** PDF p.514; confidence `medium`
 
-Thus, the region 0 < r < 2 m is the black hole region of M , and H + is known as the event horizon .
+Thus, the region 0 < r < 2 m is the black hole region of M, and H + is known as the event horizon.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.514 · `medium`
 
@@ -244,9 +244,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.514 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 m \to 0 as r \to 0.)
-$$
+```
 
 - **Source transcription:** `m →0 as r →0.)`
 - **Context:** is again of the form (22), but with m = m(r) such that not be continued indefinitely. They thus “observe” the breakdown of the geometry of the space-time metric. From the theoretical point of view, a natural problem

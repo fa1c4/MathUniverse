@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.608 / book p.585
 
-> (f1, f2, . . . ), let us define S(f) to be the function that We do not quite know that, but we do know that if it takes n to S(fn). is false then “the polynomial-time hierarchy collapses.” This is an important definition because of the fol- Roughly speaking, this means that a whole system of lowing fact: if there is a polynomial-time algorithm for complexity classes, which appear to be distinct, would computing f , then the function S(f) is bounded above in fact all be the same, which would be very unexpected. by…
+> (f1, f2,...), let us define S(f) to be the function that We do not quite know that, but we do know that if it takes n to S(fn). is false then “the polynomial-time hierarchy collapses.” This is an important definition because of the fol- Roughly speaking, this means that a whole system of lowing fact: if there is a polynomial-time algorithm for complexity classes, which appear to be distinct, would computing f, then the function S(f) is bounded above in fact all be the same, which would be very unexpected. by…
 
 ## 关联知识卡
 

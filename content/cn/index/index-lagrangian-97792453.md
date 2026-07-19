@@ -127,7 +127,7 @@ relations:
 
 ### PDF p.280 / book p.257
 
-> From the discus- Lagrangian L by the formulasion in the previous section we know that these contours are perpendicular to the gradients of F and G, L(x1, . . . , xn, λ1, . . . , λm) respectively (at the point in question).
+> From the discus- Lagrangian L by the formulasion in the previous section we know that these contours are perpendicular to the gradients of F and G, L(x1,..., xn, λ1,..., λm) respectively (at the point in question).
 
 ### PDF p.334 / book p.311
 

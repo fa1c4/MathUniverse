@@ -136,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Continued Fractions for Numbers：complete mathematical theory card
+# Continued Fractions for Numbers: complete mathematical theory card
 
 > 中文: **Continued Fractions for Numbers**
 
@@ -157,52 +157,54 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** continued fraction
 - **Evidence:** PDF p.215-216; confidence `high`
 
-If the algorithm stops after k steps, then we can put these expressions together to get what is called the continued fraction for m/n : m n = q 1 + . q 2 + q 3 + ... + 1 q k For example, 70 = 2 + .
+If the algorithm stops after k steps, then we can put these expressions together to get what is called the continued fraction for m/n : m n = q 1 +. q 2 + q 3 +... + 1 q k For example, 70 = 2 +.
 
 ### D2. partial quotients
 
 - **Chinese term:** partial 商
 - **Evidence:** PDF p.215-216; confidence `medium`
 
-The numbers 3, 7, 15, and so on, that appear in the fraction are called the partial quotients of π .
+The numbers 3, 7, 15, and so on, that appear in the fraction are called the partial quotients of π.
 
 ### D3. the number φ
 
 - **Chinese term:** 数 φ
 - **Evidence:** PDF p.215-216; confidence `medium`
 
-If we call the number φ , then φ - 1 is 1 /( 1 + 1 /( 1 + .. . )) .
+If we call the number φ, then φ - 1 is 1 /(1 + 1 /(1 +...)).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.215 · `high`
 
 $$
-/70 = 2.35714 . . .
+/70 = 2.35714...
 $$
 
-- **Source transcription:** `/70 = 2.35714 . . .`
-- **Context:** from the ratio 165/70 = 2.35714 . . . without refer-
+- **Source transcription:** `/70 = 2.35714...`
+- **Context:** from the ratio 165/70 = 2.35714... without refer-
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.215 · `high`
 
 $$
-1/0.35714 . . . = 2.
+1/0.35714... = 2.
 $$
 
-- **Source transcription:** `1/0.35714 . . . = 2.`
-- **Context:** 1/0.35714 . . . = 2.8. Again we subtract offthe largest
+- **Source transcription:** `1/0.35714... = 2.`
+- **Context:** 1/0.35714... = 2.8. Again we subtract offthe largest
 - **Transcription note:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.215 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 /0.25 =
-$$
+```
 
 - **Source transcription:** `/0.25 =`
 - **Context:** rocal of 0.8 is 1.25, so q3 = 1 and then, finally, 1/0.25 =
@@ -211,41 +213,43 @@ $$
 ### F4. equation-or-identity · PDF p.215 · `high`
 
 $$
-\pi = 3.14159265 . . .
+\pi = 3.14159265...
 $$
 
-- **Source transcription:** `π = 3.14159265 . . .`
-- **Context:** is π = 3.14159265 . . . , we start by subtracting 3, then
+- **Source transcription:** `π = 3.14159265...`
+- **Context:** is π = 3.14159265..., we start by subtracting 3, then
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.215 · `medium`
 
 $$
-/0.14159 . . .
+/0.14159...
 $$
 
-- **Source transcription:** `/0.14159 . . .`
-- **Context:** take the reciprocal of what is left: 1/0.14159 . . .
+- **Source transcription:** `/0.14159...`
+- **Context:** take the reciprocal of what is left: 1/0.14159...
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F6. equation-or-identity · PDF p.215 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi = 3 +
-$$
+```
 
 - **Source transcription:** `π = 3 +`
-- **Context:** . (7) 7 + 15+
+- **Context:**. (7) 7 + 15+
 - **Transcription note:** expression appears truncated
 
 ### F7. mathematical-expression · PDF p.215 · `high`
 
 $$
-1+ ...
+1+...
 $$
 
-- **Source transcription:** `1+ ...`
-- **Context:** 1+ ...
+- **Source transcription:** `1+...`
+- **Context:** 1+...
 - **Transcription note:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.215 · `high`
@@ -255,7 +259,7 @@ n= q_{1} + 1
 $$
 
 - **Source transcription:** `n= q1 + 1`
-- **Context:** the ratio m/n. The equation (1) can be written n= q1 + r1 m F ,
+- **Context:** the ratio m/n. The equation (1) can be written n= q1 + r1 m F,
 - **Transcription note:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.215 · `high`
@@ -305,16 +309,16 @@ F = q_{2} +r^{2}
 $$
 
 - **Source transcription:** `F = q2 +r2`
-- **Context:** F , where F = n/r1. Now equation (2) expresses F as . r1
+- **Context:** F, where F = n/r1. Now equation (2) expresses F as. r1
 - **Transcription note:** clean mathematical typography
 
 ### F14. mathematical-expression · PDF p.215 · `medium`
 
 $$
-3, 22/7, 333/106, 355/113, . . . .
+3, 22/7, 333/106, 355/113,....
 $$
 
-- **Source transcription:** `3, 22/7, 333/106, 355/113, . . . .`
+- **Source transcription:** `3, 22/7, 333/106, 355/113,....`
 - **Context:** at different levels thus generate a sequence of rational approximations: the sequence for π begins Whatever positive real number x we start with, the sequence of continued-fraction approximations will
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -331,21 +335,23 @@ $$
 ### F16. definition · PDF p.215 · `high`
 
 $$
-n= q^{1} +q_{2} +_{q 3 +} ... +_{1}
+n= q^{1} +q_{2} +_{q 3 +}... +_{1}
 $$
 
-- **Source transcription:** `n= q1 +q2 +q3+ ... + 1`
+- **Source transcription:** `n= q1 +q2 +q3+... + 1`
 - **Context:** get what is called the continued fraction for m/n: m qk For example,
 - **Transcription note:** clean mathematical typography
 
 ### F17. equation-or-identity · PDF p.215 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 70 = 2 +
-$$
+```
 
 - **Source transcription:** `70= 2 +`
-- **Context:** qk For example, . 2 +
+- **Context:** qk For example,. 2 +
 - **Transcription note:** expression appears truncated
 
 ### F18. mathematical-expression · PDF p.216 · `medium`
@@ -360,9 +366,11 @@ $$
 
 ### F19. inequality · PDF p.216 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le 1
-$$
+```
 
 - **Source transcription:** `⩽1`
 - **Context:** denominator q; specifically, it is always true that example, the exponential function [III.25] has the x -p infinite series
@@ -375,7 +383,7 @@ x -p
 $$
 
 - **Source transcription:** `x -p`
-- **Context:** example, the exponential function [III.25] has the ⩽1 infinite series q2 .
+- **Context:** example, the exponential function [III.25] has the ⩽1 infinite series q2.
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F21. mathematical-expression · PDF p.216 · `medium`
@@ -444,8 +452,8 @@ $$
 ...^{1 +}
 $$
 
-- **Source transcription:** `1+ ...`
-- **Context:** 1+ ...
+- **Source transcription:** `1+...`
+- **Context:** 1+...
 - **Transcription note:** clean mathematical typography
 
 ### F28. mathematical-expression · PDF p.216 · `high`
@@ -461,7 +469,7 @@ $$
 ### F29. equation-or-identity · PDF p.216 · `high`
 
 $$
-\phi -1= \phi ,
+\phi -1= \phi,
 $$
 
 - **Source transcription:** `φ -1= φ,`
@@ -470,9 +478,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.216 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi ^{2} -\phi =
-$$
+```
 
 - **Source transcription:** `φ2-φ =`
 - **Context:** which in turn implies that φ2-φ = 1. The roots of
@@ -480,9 +490,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.216 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi /4 =
-$$
+```
 
 - **Source transcription:** `π/4 =`
 - **Context:** then tan x is not. But tan π/4 = 1 (which certainly is
@@ -490,32 +502,38 @@ $$
 
 ### F32. equation-or-identity · PDF p.216 · `low`
 
-$$
-5)/2 = 1.618 . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `5)/2 = 1.618 . . .`
+```text
+5)/2 = 1.618 . . .
+```
+
+- **Source transcription:** `5)/2 = 1.618...`
 - **Context:** √ then tan x is not. But tan π/4 = 1 (which certainly is this quadratic equation are (1 +
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F33. mathematical-expression · PDF p.216 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 -
-$$
+```
 
 - **Source transcription:** `(1 -`
-- **Context:** rational), so π/4 cannot be. 5)/2 = -0.618 . . . . Since the number we are trying to find is positive, it is the first of these roots: the III.23
+- **Context:** rational), so π/4 cannot be. 5)/2 = -0.618.... Since the number we are trying to find is positive, it is the first of these roots: the III.23
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F34. equation-or-identity · PDF p.216 · `low`
 
-$$
-5)/2 = -0.618 . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `5)/2 = -0.618 . . .`
-- **Context:** 5)/2 = -0.618 . . . . Since the number we are try-
+```text
+5)/2 = -0.618 . . .
+```
+
+- **Source transcription:** `5)/2 = -0.618...`
+- **Context:** 5)/2 = -0.618.... Since the number we are try-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F35. equation-or-identity · PDF p.216 · `high`
@@ -533,7 +551,7 @@ $$
 
 ### T1. Formula / identity · PDF p.215-216 · `medium`
 
-During the 1500 years following Euclid, it was realized by mathematicians of the Indian and Arabic schools that the application of the Euclidean algorithm to a pair of integers m and n could be encoded in a formula for the ratio m/n .
+During the 1500 years following Euclid, it was realized by mathematicians of the Indian and Arabic schools that the application of the Euclidean algorithm to a pair of integers m and n could be encoded in a formula for the ratio m/n.
 
 ### T2. Theory statement · PDF p.215-216 · `medium`
 

@@ -102,8 +102,7 @@ keywords:
 - unitary representation
 - positive
 - definite
-- GNS con-
-- struction
+- GNS construction
 - negative
 - trace
 - invariant subspace
@@ -112,8 +111,7 @@ keywords:
 - irreducible
 - commutant
 - algebra
-- unitary rep-
-- resentation
+- unitary representation
 - von Neumann algebra
 - components
 - do
@@ -136,10 +134,8 @@ keywords:
 - continuous
 - inner automorphisms
 - modular function
-- approxi-
-- mately finite dimensional
-- mod-
-- ule
+- approximately finite dimensional
+- module
 - subfactor
 - theory
 - algebraic
@@ -147,8 +143,7 @@ keywords:
 - spectral radius
 - spectral radius formula
 - normal
-- -alge-
-- bra
+- -algebra
 - -identity
 - projection
 - generated
@@ -165,8 +160,7 @@ keywords:
 - The CAR Algebra
 - Group
 - -Algebras
-- regular repre-
-- sentation
+- regular representation
 - The Irrational Rotation Algebra
 - universal example
 - two
@@ -184,11 +178,9 @@ keywords:
 - symbol
 - winding number
 - -theory
-- Baum-
-- Connes conjecture
+- Baum-Connes conjecture
 - more powerful
-- noncommutative geom-
-- etry
+- noncommutative geometry
 - metric
 - cyclic cohomology
 - Noncommutative Geometry
@@ -793,7 +785,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Operator Algebras：complete mathematical theory card
+# Operator Algebras: complete mathematical theory card
 
 > 中文: **算子代数**
 
@@ -814,21 +806,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 是
 - **Evidence:** PDF p.533-546; confidence `medium`
 
-On the other hand, for a general function f , solutions exist if and only if the single linear con- 0 f (y) d y = 0 is satisfied.
+On the other hand, for a general function f, solutions exist if and only if the single linear con- 0 f (y) d y = 0 is satisfied.
 
 ### D2. operators
 
 - **Chinese term:** 算子
 - **Evidence:** PDF p.533-546; confidence `medium`
 
-( Unitary means that U is invertible and preserves the lengths of vectors: ∥ Uv ∥= ∥ v ∥ for all vectors v .) Hilbert obtained an analogous theory for all symmetric integral operators.
+(Unitary means that U is invertible and preserves the lengths of vectors: ∥ Uv ∥= ∥ v ∥ for all vectors v.) Hilbert obtained an analogous theory for all symmetric integral operators.
 
 ### D3. square-integrable
 
 - **Chinese term:** square-integrable
 - **Evidence:** PDF p.533-546; confidence `medium`
 
-Such functions are called such that square-integrable , and the collection of all of them is denoted L 2 [ 0 , 1 ] .
+Such functions are called such that square-integrable, and the collection of all of them is denoted L 2 [0, 1].
 
 ### D4. spectral theorem
 
@@ -842,7 +834,7 @@ Such functions are called such that square-integrable , and the collection of al
 - **Chinese term:** unitary
 - **Evidence:** PDF p.533-546; confidence `medium`
 
-The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf )(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
+The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf)(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
 
 ### D6. state
 
@@ -863,35 +855,35 @@ A measurement of an observable quantity will produce a determinate outcome if an
 - **Chinese term:** unitary 表示
 - **Evidence:** PDF p.533-546; confidence `medium`
 
-More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g , one for each g ∈ G , satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1 , g 2 ∈ G .
+More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g, one for each g ∈ G, satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1, g 2 ∈ G.
 
 ### D9. positive
 
 - **Chinese term:** positive
 - **Evidence:** PDF p.533-546; confidence `high`
 
-A function defined on G and having this positivity property is said to be positive definite .
+A function defined on G and having this positivity property is said to be positive definite.
 
 ### D10. is
 
 - **Chinese term:** 是
 - **Evidence:** PDF p.533-546; confidence `medium`
 
-We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1 , g 2 ⟩= σ(g - 1 1 g 2 ).
+We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1, g 2 ⟩= σ(g - 1 1 g 2).
 
 ### D11. trace class
 
 - **Chinese term:** trace class
 - **Evidence:** PDF p.533-546; confidence `medium`
 
-An operator T is said to be of trace class if, for every two sequences { u j } and { v j } of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j , v j ⟩ is absolutely convergent.
+An operator T is said to be of trace class if, for every two sequences {u j} and {v j} of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j, v j ⟩ is absolutely convergent.
 
 ### D12. invariant subspace
 
 - **Chinese term:** invariant subspace
 - **Evidence:** PDF p.533-546; confidence `medium`
 
-If a closed subspace H 0 of H is mapped into itself by all the operators U g , then it is said to be an invariant subspace for the representation.
+If a closed subspace H 0 of H is mapped into itself by all the operators U g, then it is said to be an invariant subspace for the representation.
 
 ### D13. subrepresentation
 
@@ -905,14 +897,14 @@ A subspace H 0 is invariant for a representation, and so determines a subreprese
 - **Chinese term:** unitary 表示
 - **Evidence:** PDF p.533-546; confidence `high`
 
-2.2 Factors The commutant of an isotypical unitary representation is called a factor .
+2.2 Factors The commutant of an isotypical unitary representation is called a factor.
 
 ### D15. von Neumann algebra
 
 - **Chinese term:** von Neumann 代数
 - **Evidence:** PDF p.533-546; confidence `medium`
 
-Concretely, a factor is a von Neumann algebra M whose center , the set of all operators in M that commute with every member of M , consists of nothing more than scalar multiples of the identity operator.
+Concretely, a factor is a von Neumann algebra M whose center, the set of all operators in M that commute with every member of M, consists of nothing more than scalar multiples of the identity operator.
 
 ### D16. irreducible
 
@@ -947,7 +939,7 @@ A linear functional φ : M → C is called a state if it is positive in the sens
 - **Chinese term:** 模 automorphisms
 - **Evidence:** PDF p.533-546; confidence `medium`
 
-The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M .
+The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M.
 
 ### D21. commutative
 
@@ -968,14 +960,14 @@ The identity operator on a Hilbert space is compact if and only if that Hilbert 
 - **Chinese term:** canonical anticommutation
 - **Evidence:** PDF p.533-546; confidence `high`
 
-A This is called the CAR algebra , because it contains elements that represent the canonical anticommutation relations that arise in quantum theory.
+A This is called the CAR algebra, because it contains elements that represent the canonical anticommutation relations that arise in quantum theory.
 
 ### D24. unitary representation
 
 - **Chinese term:** unitary 表示
 - **Evidence:** PDF p.533-546; confidence `high`
 
-Group C ∗ -Algebras 3.2.3 If G is a group and g ↦ U g is a unitary representation of G on a Hilbert space H , we can consider the smallest C ∗ -algebra of operators on H containing all the U g ; this is called the C ∗ -algebra generated by the representation.
+Group C ∗ -Algebras 3.2.3 If G is a group and g ↦ U g is a unitary representation of G on a Hilbert space H, we can consider the smallest C ∗ -algebra of operators on H containing all the U g; this is called the C ∗ -algebra generated by the representation.
 
 ### D25. -theory
 
@@ -1003,7 +995,7 @@ This means that the homogeneous equation Tu = 0 admits only finitely many linear
 - **Chinese term:** 弗雷德霍姆算子
 - **Evidence:** PDF p.533-546; confidence `high`
 
-The index of a Fredholm operator is defined to be the integer difference index (T) = dim ( ker (T)) - dim ( coker (T)).
+The index of a Fredholm operator is defined to be the integer difference index (T) = dim (ker (T)) - dim (coker (T)).
 
 ### D29. operators
 
@@ -1036,7 +1028,7 @@ This follows from the fact that two Fredholm operators are connected by a path o
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.533 · `high`
 
@@ -1045,7 +1037,7 @@ kk\frac{11}{21}uu\frac{1}{1} + + k k\frac{12}{22}uu\frac{2}{2} + \cdot \cdot \cd
 $$
 
 - **Source transcription:** `kk1121uu11 + + k k1222uu22 + · · · + + · · · + k k12nnuunn = = f f12,,`
-- **Context:** ness of solutions more precise, consider a general system of linear equations of the form ... kn1u1 + kn2u2 + · · · + knnun = fn
+- **Context:** ness of solutions more precise, consider a general system of linear equations of the form... kn1u1 + kn2u2 + · · · + knnun = fn
 - **Transcription note:** clean mathematical typography
 
 ### F2. matrix · PDF p.533 · `high`
@@ -1055,7 +1047,7 @@ k_{n 1} u_{1} + k_{n 2} u_{2} + \cdot \cdot \cdot + k_{nn} u_{n} = f_{n}
 $$
 
 - **Source transcription:** `kn1u1 + kn2u2 + · · · + knnun = fn`
-- **Context:** k21u1 + k22u2 + · · · + k2nun = f2, ... consisting of n equations in n unknowns. The scalars kji form a matrix of coefficients and the problem is to
+- **Context:** k21u1 + k22u2 + · · · + k2nun = f2,... consisting of n equations in n unknowns. The scalars kji form a matrix of coefficients and the problem is to
 - **Transcription note:** clean mathematical typography
 
 ### F3. matrix · PDF p.533 · `high`
@@ -1160,9 +1152,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.533 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f \equiv 0),
-$$
+```
 
 - **Source transcription:** `f ≡0),`
 - **Context:** is a constant. Thus in the homogeneous case (f ≡0),
@@ -1210,9 +1204,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k(x, y) =
-$$
+```
 
 - **Source transcription:** `k(x, y) =`
 - **Context:** The analogue of the symmetry condition k(x, y) =
@@ -1241,7 +1237,7 @@ $$
 ### F21. equation-or-identity · PDF p.534 · `high`
 
 $$
-⟨Tu, v⟩= ⟨u, Tv⟩
+\langle Tu, v\rangle = \langle u, Tv\rangle
 $$
 
 - **Source transcription:** `⟨Tu, v⟩= ⟨u, Tv⟩`
@@ -1251,10 +1247,10 @@ $$
 ### F22. mathematical-expression · PDF p.534 · `high`
 
 $$
-u_{1}(y), u_{2}(y), . . .
+u_{1}(y), u_{2}(y),...
 $$
 
-- **Source transcription:** `u1(y), u2(y), . . .`
+- **Source transcription:** `u1(y), u2(y),...`
 - **Context:** ric integral operators. He showed that there exist funcproduct). A simple example of a self-adjoint operator is the multiplication operator by a real-valued function such that
 - **Transcription note:** clean mathematical typography
 
@@ -1290,9 +1286,11 @@ $$
 
 ### F26. matrix · PDF p.534 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k_{jj} .)
-$$
+```
 
 - **Source transcription:** `kjj.)`
 - **Context:** the matrix entry kjj.)
@@ -1331,21 +1329,21 @@ $$
 ### F30. equation-or-identity · PDF p.534 · `high`
 
 $$
-(2k\pi y), k = 0, 1, 2, . . .
+(2k\pi y), k = 0, 1, 2,...
 $$
 
-- **Source transcription:** `(2kπy), k = 0, 1, 2, . . .`
-- **Context:** the eigenfunctions are cos(2kπy), k = 0, 1, 2, . . . , and
+- **Source transcription:** `(2kπy), k = 0, 1, 2,...`
+- **Context:** the eigenfunctions are cos(2kπy), k = 0, 1, 2,..., and
 - **Transcription note:** clean mathematical typography
 
 ### F31. equation-or-identity · PDF p.534 · `high`
 
 $$
-(2k\pi y), k = 1, 2, . . .
+(2k\pi y), k = 1, 2,...
 $$
 
-- **Source transcription:** `(2kπy), k = 1, 2, . . .`
-- **Context:** sin(2kπy), k = 1, 2, . . . . In this case, the theory of
+- **Source transcription:** `(2kπy), k = 1, 2,...`
+- **Context:** sin(2kπy), k = 1, 2,.... In this case, the theory of
 - **Transcription note:** clean mathematical typography
 
 ### F32. mathematical-expression · PDF p.534 · `high`
@@ -1380,9 +1378,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(y) =
-$$
+```
 
 - **Source transcription:** `u(y) =`
 - **Context:** every y, which implies that u(y) = 0 for every y not
@@ -1390,9 +1390,11 @@ $$
 
 ### F36. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |u(y)|^{2}dy =
-$$
+```
 
 - **Source transcription:** `|u(y)|2dy =`
 - **Context:** From Integral Equations to Functional Analysis |u(y)|2dy < ∞. Such functions are called
@@ -1454,18 +1456,18 @@ $$
 (Uf )(y) = f(\phi ^{- 1} (y)),
 $$
 
-- **Source transcription:** `(Uf )(y) = f(φ-1(y)),`
+- **Source transcription:** `(Uf)(y) = f(φ-1(y)),`
 - **Context:** the circle. The rearrangement rule gives rise to a unitary operator U on H by means of the formula where φ is the function describing the rearrangement. Von Neumann’s ergodic theorem asserts that if no non-
 - **Transcription note:** clean mathematical typography
 
 ### F43. mathematical-expression · PDF p.535 · `medium`
 
 $$
-00100110010110100100 \cdot \cdot \cdot .
+00100110010110100100 \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `00100110010110100100 · · · .`
-- **Context:** or not there is a piece on the square. This produces a succession of readings R1, R2, R3, . . . like this: We might expect that over time, the average number of positive readings Rj = 1 will converge to the num-
+- **Source transcription:** `00100110010110100100 · · ·.`
+- **Context:** or not there is a piece on the square. This produces a succession of readings R1, R2, R3,... like this: We might expect that over time, the average number of positive readings Rj = 1 will converge to the num-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F44. equation-or-identity · PDF p.535 · `high`
@@ -1541,17 +1543,17 @@ $$
 ### F51. equation-or-identity · PDF p.536 · `high`
 
 $$
-{(n +\frac{1}{2})ℏ(k/m)^{1 / 2} : n = 0, 1, 2, . . . }.
+{(n +\frac{1}{2})ℏ(k/m)^{1 / 2} : n = 0, 1, 2,... }.
 $$
 
-- **Source transcription:** `{(n +12)ℏ(k/m)1/2 : n = 0, 1, 2, . . . }.`
+- **Source transcription:** `{(n +12)ℏ(k/m)1/2 : n = 0, 1, 2,...}.`
 - **Context:** 2x2, 2m
 - **Transcription note:** clean mathematical typography
 
 ### F52. definition · PDF p.537 · `high`
 
 $$
-\sigma : g \mapsto ⟨U_{g}v, v⟩
+\sigma : g \mapsto \langle U_{g}v, v\rangle
 $$
 
 - **Source transcription:** `σ : g ↦⟨Ugv, v⟩`
@@ -1570,29 +1572,35 @@ $$
 
 ### F54. mathematical-expression · PDF p.537 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {-1, -\frac{1}{4}, -^{1}
-$$
+```
 
 - **Source transcription:** `{-1, -14, -1`
-- **Context:** ferential operator. It can be shown that the eigenvalues of this operator form a sequence proportional 9, . . . }. A hydrogen atom, when disturbed, may release a photon, resulting in a drop in its total
+- **Context:** ferential operator. It can be shown that the eigenvalues of this operator form a sequence proportional 9,...}. A hydrogen atom, when disturbed, may release a photon, resulting in a drop in its total
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F55. mathematical-expression · PDF p.537 · `low`
 
-$$
-, . . ._{9} }
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `9, . . . }`
-- **Context:** 9, . . . }. A hydrogen atom, when disturbed,
+```text
+, . . ._{9} }
+```
+
+- **Source transcription:** `9,...}`
+- **Context:** 9,...}. A hydrogen atom, when disturbed,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F56. equation-or-identity · PDF p.537 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{g 1} a_{g 2} \sigma (g\frac{-}{1}^{1}g_{2}) =
-$$
+```
 
 - **Source transcription:** `ag1 ag2σ(g1-1g2) =`
 - **Context:** \sum agUgv ⩾0,
@@ -1600,9 +1608,11 @@ $$
 
 ### F57. definition · PDF p.537 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \ge 0,
-$$
+```
 
 - **Source transcription:** `⩾0,`
 - **Context:** 1g2) = agUgv g1,g2∈G for any scalars ag ∈C. A function defined on G and
@@ -1641,7 +1651,7 @@ $$
 ### F61. definition · PDF p.537 · `high`
 
 $$
-⟨g_{1}, g_{2}⟩= \sigma (g\frac{-}{1}^{1}g_{2}).
+\langle g_{1}, g_{2}\rangle = \sigma (g\frac{-}{1}^{1}g_{2}).
 $$
 
 - **Source transcription:** `⟨g1, g2⟩= σ(g1-1g2).`
@@ -1661,7 +1671,7 @@ $$
 ### F63. equation-or-identity · PDF p.537 · `high`
 
 $$
-U_{s}U_{t} = U_{s + t} .
+U_{s}U_{t} = U_{s + t}.
 $$
 
 - **Source transcription:** `UsUt = Us+t.`
@@ -1710,9 +1720,11 @@ $$
 
 ### F68. equation-or-identity · PDF p.538 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (A)) =
-$$
+```
 
 - **Source transcription:** `(A)) =`
 - **Context:** nant by the formula det(exp(A)) = exp(tr(A)) (because
@@ -1751,7 +1763,7 @@ $$
 ### F72. equation-or-identity · PDF p.538 · `high`
 
 $$
-⟨_{j = 1}Tu_{j}, v_{j}⟩
+\langle _{j = 1}Tu_{j}, v_{j}\rangle
 $$
 
 - **Source transcription:** `j=1⟨Tuj, vj⟩`
@@ -1761,7 +1773,7 @@ $$
 ### F73. equation-or-identity · PDF p.538 · `high`
 
 $$
-⟨_{j = 1}Tu_{j}, u_{j}⟩
+\langle _{j = 1}Tu_{j}, u_{j}\rangle
 $$
 
 - **Source transcription:** `j=1⟨Tuj, uj⟩`
@@ -1780,9 +1792,11 @@ $$
 
 ### F75. mathematical-expression · PDF p.538 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {u_{j}}).
-$$
+```
 
 - **Source transcription:** `{uj}).`
 - **Context:** choice of orthonormal basis {uj}).
@@ -1800,9 +1814,11 @@ $$
 
 ### F77. equation-or-identity · PDF p.538 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Tu(y) =
-$$
+```
 
 - **Source transcription:** `Tu(y) =`
 - **Context:** class operators. If k(y, x) is a smooth function, then theory can be thought of as the study of the ways in k(y, x)u(x) dx is of trace which unitary representations can be decomposed into
@@ -1840,9 +1856,11 @@ $$
 
 ### F81. mathematical-expression · PDF p.538 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T_{n}v \to
-$$
+```
 
 - **Source transcription:** `Tnv →`
 - **Context:** operators in a von Neumann algebra M, and if Tnv →
@@ -1861,20 +1879,20 @@ $$
 ### F83. mathematical-expression · PDF p.539 · `medium`
 
 $$
-{0, 1, . . . , n}.
+{0, 1,..., n}.
 $$
 
-- **Source transcription:** `{0, 1, . . . , n}.`
+- **Source transcription:** `{0, 1,..., n}.`
 - **Context:** structure of the (isomorphism classes of) subrepresentations is the same as the order structure of the integers Murray and von Neumann showed that the only order structures that can arise from factors are the following
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F84. mathematical-expression · PDF p.539 · `high`
 
 $$
-{[00,, 1 1], 2 or, . . . , n [0, \infty }] or; {0, 1, 2, . . . , \infty };
+{[00,, 1 1], 2 \text{or},..., n [0, \infty }] \text{or}; {0, 1, 2,..., \infty };
 $$
 
-- **Source transcription:** `{[00,, 1 1], 2 or, . . . , n [0, ∞}] or; {0, 1, 2, . . . , ∞};`
+- **Source transcription:** `{[00,, 1 1], 2 or,..., n [0, ∞}] or; {0, 1, 2,..., ∞};`
 - **Context:** very simple ones: Type I, The type of a factor is determined from the order structure of its projections according to this table.
 - **Transcription note:** clean mathematical typography
 
@@ -1901,7 +1919,7 @@ $$
 ### F87. mathematical-expression · PDF p.539 · `high`
 
 $$
-[g^{′}]
+[g^{\\text{prime}}]
 $$
 
 - **Source transcription:** `[g′]`
@@ -1921,7 +1939,7 @@ $$
 ### F89. mathematical-expression · PDF p.539 · `high`
 
 $$
-[gg^{′}]
+[gg^{\\text{prime}}]
 $$
 
 - **Source transcription:** `[gg′]`
@@ -1960,9 +1978,11 @@ $$
 
 ### F93. equation-or-identity · PDF p.540 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi (T^{\ast} T) =
-$$
+```
 
 - **Source transcription:** `φ(T∗T) =`
 - **Context:** which φ(T∗T) = 0 implies T = 0. If φ is a state, then
@@ -1971,7 +1991,7 @@ $$
 ### F94. equation-or-identity · PDF p.540 · `high`
 
 $$
-⟨T_{1}, T_{2}⟩= \phi (T\frac{\ast}{1}T_{2})
+\langle T_{1}, T_{2}\rangle = \phi (T\frac{\ast}{1}T_{2})
 $$
 
 - **Source transcription:** `⟨T1, T2⟩= φ(T1∗T2)`
@@ -2030,9 +2050,11 @@ $$
 
 ### F100. equation-or-identity · PDF p.540 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{g} U_{g - 1}
-$$
+```
 
 - **Source transcription:** `g= Ug-1`
 - **Context:** n→∞TVn, TV = lim
@@ -2080,9 +2102,11 @@ $$
 
 ### F105. mathematical-expression · PDF p.540 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S : [g] \mapsto
-$$
+```
 
 - **Source transcription:** `S : [g] ↦`
 - **Context:** difference is unimportant, because the map S : [g] ↦
@@ -2130,9 +2154,11 @@ $$
 
 ### F110. mathematical-expression · PDF p.541 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {t \in \mathbb{R} : T \mapsto U_{t}TU_{- t}
-$$
+```
 
 - **Source transcription:** `{t ∈R : T ↦UtTU-t`
 - **Context:** the modular group of a type III factor is much more complex. For example, the set is a subgroup of R and an invariant of M that can be used to distinguish between uncountably many
@@ -2170,9 +2196,11 @@ $$
 
 ### F114. equation-or-identity · PDF p.541 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r(T) =
-$$
+```
 
 - **Source transcription:** `r(T) =`
 - **Context:** further in the same direction. It asserts that r(T) =
@@ -2180,9 +2208,11 @@ $$
 
 ### F115. equation-or-identity · PDF p.541 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥_{n \to \infty}T^{n} ∥^{1 /n} . If T is normal (TT^{\ast} = T^{\ast} T
-$$
+```
 
 - **Source transcription:** `n→∞∥Tn∥1/n. If T is normal (TT∗= T∗T`
 - **Context:** The remarkable spectral radius formula goes much further in the same direction. It asserts that r(T) = particular if T is self-adjoint, then it may be shown that ∥Tn∥= ∥T∥n. As a result, the spectral radius of T is
@@ -2220,9 +2250,11 @@ $$
 
 ### F119. equation-or-identity · PDF p.541 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 uu^{\ast} = u^{\ast}u =
-$$
+```
 
 - **Source transcription:** `uu∗= u∗u =`
 - **Context:** satisfies uu∗= u∗u = 1, and a projection p satisfies
@@ -2270,9 +2302,11 @@ $$
 
 ### F124. equation-or-identity · PDF p.542 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥f∥=
-$$
+```
 
 - **Source transcription:** `∥f∥=`
 - **Context:** ited from the usual ones on C) and a norm ∥f∥=
@@ -2301,10 +2335,10 @@ $$
 ### F127. mathematical-expression · PDF p.542 · `high`
 
 $$
-M_{1}(\mathbb{C}) \to M_{2}(\mathbb{C}) \to M_{3}(\mathbb{C}) \to \cdot \cdot \cdot ,
+M_{1}(\mathbb{C}) \to M_{2}(\mathbb{C}) \to M_{3}(\mathbb{C}) \to \cdot \cdot \cdot,
 $$
 
-- **Source transcription:** `M1(C) →M2(C) →M3(C) →· · · ,`
+- **Source transcription:** `M1(C) →M2(C) →M3(C) →· · ·,`
 - **Context:** Further Examples of C∗-Algebras The Compact Operators
 - **Transcription note:** clean mathematical typography
 
@@ -2321,7 +2355,7 @@ $$
 ### F129. definition · PDF p.542 · `medium`
 
 $$
-S \mapsto ⟨Sv, v⟩
+S \mapsto \langle Sv, v\rangle
 $$
 
 - **Source transcription:** `S ↦⟨Sv, v⟩`
@@ -2350,9 +2384,11 @@ $$
 
 ### F132. mathematical-expression · PDF p.542 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A_{i}.)
-$$
+```
 
 - **Source transcription:** `Ai.)`
 - **Context:** morphisms Ai →Ai+1 as well as on the algebras Ai.)
@@ -2371,11 +2407,11 @@ $$
 ### F134. mathematical-expression · PDF p.542 · `high`
 
 $$
-M_{1}(\mathbb{C}) \to M_{2}(\mathbb{C}) \to M_{4}(\mathbb{C}) \to \cdot \cdot \cdot ,
+M_{1}(\mathbb{C}) \to M_{2}(\mathbb{C}) \to M_{4}(\mathbb{C}) \to \cdot \cdot \cdot,
 $$
 
-- **Source transcription:** `M1(C) →M2(C) →M4(C) →· · · ,`
-- **Context:** . The CAR Algebra
+- **Source transcription:** `M1(C) →M2(C) →M4(C) →· · ·,`
+- **Context:**. The CAR Algebra
 - **Transcription note:** clean mathematical typography
 
 ### F135. inequality · PDF p.542 · `high`
@@ -2451,7 +2487,7 @@ $$
 ### F142. definition · PDF p.543 · `high`
 
 $$
-C(S^{1}) ≊C\frac{\ast}{r}(\mathbb{Z})
+C(S^{1}) \cong C\frac{\ast}{r}(\mathbb{Z})
 $$
 
 - **Source transcription:** `C(S1) ≊Cr∗(Z)`
@@ -2461,10 +2497,10 @@ $$
 ### F143. mathematical-expression · PDF p.543 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . ) to (0, a_{1}, a_{2}, . . . )
+(a_{1}, a_{2}, a_{3},... ) to (0, a_{1}, a_{2},... )
 $$
 
-- **Source transcription:** `(a1, a2, a3, . . . ) to (0, a1, a2, . . . )`
+- **Source transcription:** `(a1, a2, a3,...) to (0, a1, a2,...)`
 - **Context:** but in general this need not be so. The unilateral shift operator S, which maps the infinite “row vec- The equation Su = 0 has only the zero solution, but the equation Su = v has a solution only if the first
 - **Transcription note:** clean mathematical typography
 
@@ -2630,9 +2666,11 @@ $$
 
 ### F160. equation-or-identity · PDF p.544 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(z) =
-$$
+```
 
 - **Source transcription:** `f(z) =`
 - **Context:** ent, beyond the essential spectrum, is needed to clasof coefficients {bn}∞ sify essentially normal operators. In fact, it follows eas- ∞
@@ -2760,9 +2798,11 @@ $$
 
 ### F173. mathematical-expression · PDF p.546 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(p)^ :
-$$
+```
 
 - **Source transcription:** `f(p)^:`
 - **Context:** derivative f′(x) relates in a very simple way to f(p)^:
@@ -2771,7 +2811,7 @@ $$
 ### F174. mathematical-expression · PDF p.546 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **Source transcription:** `f′(x)`
@@ -2780,9 +2820,11 @@ $$
 
 ### F175. mathematical-expression · PDF p.546 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 pf(p)^
-$$
+```
 
 - **Source transcription:** `pf(p)^`
 - **Context:** it is ipf(p)^, where i is the imaginary number
@@ -2791,7 +2833,7 @@ $$
 ### F176. equation-or-identity · PDF p.546 · `high`
 
 $$
-f^{′}(x) + 2f(x) = h(x), where h(x)
+f^{\\text{prime}}(x) + 2f(x) = h(x), \text{where} h(x)
 $$
 
 - **Source transcription:** `f′(x) + 2f(x) = h(x), where h(x)`
@@ -2800,9 +2842,11 @@ $$
 
 ### F177. transform · PDF p.546 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 pf(p)^ + 2 f(p)^ =
-$$
+```
 
 - **Source transcription:** `pf(p)^ + 2 f(p)^ =`
 - **Context:** to its Fourier transform equation ipf(p)^ + 2 f(p)^ =
@@ -2817,7 +2861,7 @@ The general theorem illustrated by our particular numerical example above is tha
 
 ### T2. Theory statement · PDF p.533-546 · `medium`
 
-Now if K is such a matrix, then a standard result from linear algebra asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K , or equivalently that there is a unitary matrix U such that U - 1 TU is diagonal.
+Now if K is such a matrix, then a standard result from linear algebra asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K, or equivalently that there is a unitary matrix U such that U - 1 TU is diagonal.
 
 ### T3. Theorem · PDF p.533-546 · `high`
 
@@ -2829,15 +2873,15 @@ Hilbert’s result is now called the spectral theorem for symmetric integral ope
 
 ### T5. Formula / identity · PDF p.533-546 · `medium`
 
-A simple example of a self-adjoint operator is the multiplication operator by a real-valued function m(y) ; this is the operator M defined by the formula (Mu)(y) = m(y)u(y) .
+A simple example of a self-adjoint operator is the multiplication operator by a real-valued function m(y); this is the operator M defined by the formula (Mu)(y) = m(y)u(y).
 
 ### T6. Theorem · PDF p.533-546 · `high`
 
-(The finite-dimensional counterpart to a multiplication operator is a diagonal matrix K , which multiplies the j th component of the vector by the matrix entry k jj .) Hilbert’s spectral theorem for symmetric integral operators tells us that every such operator can be given a particularly nice form: with respect to a suitable “basis” of L 2 [ 0 , 1 ] , namely a basis of eigenfunctions, it will have an infinite diagonal matrix.
+(The finite-dimensional counterpart to a multiplication operator is a diagonal matrix K, which multiplies the j th component of the vector by the matrix entry k jj.) Hilbert’s spectral theorem for symmetric integral operators tells us that every such operator can be given a particularly nice form: with respect to a suitable “basis” of L 2 [0, 1], namely a basis of eigenfunctions, it will have an infinite diagonal matrix.
 
 ### T7. Theory statement · PDF p.533-546 · `medium`
 
-This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y , which implies that u(y) = 0 for every y not | u(y) | 2 d y = 0.
+This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y, which implies that u(y) = 0 for every y not | u(y) | 2 d y = 0.
 
 ### T8. Formula / identity · PDF p.533-546 · `medium`
 
@@ -2853,11 +2897,11 @@ As a result of this, the spectral theorem for bounded self-adjoint operators is 
 
 ### T11. Formula / identity · PDF p.533-546 · `medium`
 
-The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf )(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
+The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf)(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
 
 ### T12. Theorem · PDF p.533-546 · `high`
 
-Von Neumann’s ergodic theorem asserts that if no nonconstant function in H is fixed by U (this is one way of saying that the rearrangement rule is “sufficiently complicated”), then, for every function f ∈ H , the limit n ∑ U j f lim n n →∞ j = 1 exists and is equal to the constant function whose value everywhere is the average value of f .
+Von Neumann’s ergodic theorem asserts that if no nonconstant function in H is fixed by U (this is one way of saying that the rearrangement rule is “sufficiently complicated”), then, for every function f ∈ H, the limit n ∑ U j f lim n n →∞ j = 1 exists and is equal to the constant function whose value everywhere is the average value of f.
 
 ### T13. Theorem · PDF p.533-546 · `high`
 
@@ -2865,7 +2909,7 @@ Operator Algebras Von Neumann’s theorem can be deduced from a spectral theorem
 
 ### T14. Formula / identity · PDF p.533-546 · `medium`
 
-This in turn ( 1 /n) is easily proved using the formula for the sum of a geon j = 1 z j = z( 1 - z n )/( 1 - z) .
+This in turn (1 /n) is easily proved using the formula for the sum of a geon j = 1 z j = z(1 - z n)/(1 - z).
 
 ### T15. Theory statement · PDF p.533-546 · `medium`
 
@@ -2873,7 +2917,7 @@ This in turn ( 1 /n) is easily proved using the formula for the sum of a geon j 
 
 ### T16. Theory statement · PDF p.533-546 · `medium`
 
-This is the uncertainty principle .
+This is the uncertainty principle.
 
 ### T17. Theorem · PDF p.533-546 · `high`
 
@@ -2881,7 +2925,7 @@ This theorem allows one to determine explicitly the observable operators for sim
 
 ### T18. Theory statement · PDF p.533-546 · `medium`
 
-It can be shown that the eigenvalues of this operator form a sequence proportional to {- 1 , - 1 4 , - 1 9 , . . . } .
+It can be shown that the eigenvalues of this operator form a sequence proportional to {- 1, - 1 4, - 1 9,...}.
 
 ### T19. Theory statement · PDF p.533-546 · `high`
 
@@ -2889,27 +2933,27 @@ However, quantum systems evolve in time, just as classical systems do: to descri
 
 ### T20. Theory statement · PDF p.533-546 · `high`
 
-Because the passage of s units of time followed by t further units is the same as the passage of s + t units, the unitary operators U t satisfy the group law U s U t = U s + t .
+Because the passage of s units of time followed by t further units is the same as the passage of s + t units, the unitary operators U t satisfy the group law U s U t = U s + t.
 
 ### T21. Theorem · PDF p.533-546 · `high`
 
-An important theorem of Marshall Stone asserts that there is a one-to-one correspondence between unitary groups { U t } and self-adjoint operators E given by the formula d U t i E = t (U t - I). = lim d t t → 0 t = 0 The quantum law of motion is that the generator E corresponding in this way to time evolution is the operator associated with the observable “total energy.” When E is realized as a differential operator on a Hilbert space of functions (as in the examples above), this statement becomes a differential equation, the Schrödinger equation .
+An important theorem of Marshall Stone asserts that there is a one-to-one correspondence between unitary groups {U t} and self-adjoint operators E given by the formula d U t i E = t (U t - I). = lim d t t → 0 t = 0 The quantum law of motion is that the generator E corresponding in this way to time evolution is the operator associated with the observable “total energy.” When E is realized as a differential operator on a Hilbert space of functions (as in the examples above), this statement becomes a differential equation, the Schrödinger equation.
 
 ### T22. Theory statement · PDF p.533-546 · `high`
 
-1.4 The GNS Construction The time-evolution operators U t of quantum mechanics satisfy the law U s U t = U s + t .
+1.4 The GNS Construction The time-evolution operators U t of quantum mechanics satisfy the law U s U t = U s + t.
 
 ### T23. Theory statement · PDF p.533-546 · `high`
 
-More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g , one for each g ∈ G , satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1 , g 2 ∈ G .
+More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g, one for each g ∈ G, satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1, g 2 ∈ G.
 
 ### T24. Theory statement · PDF p.533-546 · `high`
 
-The law U g 1 g 2 = U g 1 U g 2 implies that σ has an important positivity property, namely ∑ ∑ a g 1 a g 2 σ(g - 1 1 g 2 ) = a g U g v ⩾ 0 , g 1 ,g 2 ∈ G for any scalars a g ∈ C .
+The law U g 1 g 2 = U g 1 U g 2 implies that σ has an important positivity property, namely ∑ ∑ a g 1 a g 2 σ(g - 1 1 g 2) = a g U g v ⩾ 0, g 1,g 2 ∈ G for any scalars a g ∈ C.
 
 ### T25. Formula / identity · PDF p.533-546 · `medium`
 
-We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1 , g 2 ⟩= σ(g - 1 1 g 2 ).
+We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1, g 2 ⟩= σ(g - 1 1 g 2).
 
 ### T26. Axiom · PDF p.533-546 · `high`
 
@@ -2917,7 +2961,7 @@ Second, the completeness axiom [III.62] of Hilbert space theory may not be satis
 
 ### T27. Formula / identity · PDF p.533-546 · `medium`
 
-In fact, the trace is related to the determinant by the formula det ( exp (A)) = exp ( tr (A)) (because of the invariance properties of trace and determinant, it is enough to check this for diagonal matrices, where it is easy).
+In fact, the trace is related to the determinant by the formula det (exp (A)) = exp (tr (A)) (because of the invariance properties of trace and determinant, it is enough to check this for diagonal matrices, where it is easy).
 
 ### T28. Formula / identity · PDF p.533-546 · `medium`
 
@@ -2925,7 +2969,7 @@ In fact, the trace is related to the determinant by the formula det ( exp (A)) =
 
 ### T29. Formula / identity · PDF p.533-546 · `medium`
 
-Concretely, a factor is a von Neumann algebra M whose center , the set of all operators in M that commute with every member of M , consists of nothing more than scalar multiples of the identity operator.
+Concretely, a factor is a von Neumann algebra M whose center, the set of all operators in M that commute with every member of M, consists of nothing more than scalar multiples of the identity operator.
 
 ### T30. Theorem · PDF p.533-546 · `high`
 
@@ -2933,7 +2977,7 @@ Any subrepresentation of an isotypical representation of type II can be divided 
 
 ### T31. Theory statement · PDF p.533-546 · `high`
 
-Then there is a natural representation of G on H derived from the group multiplication law, called the regular representation : given an element g of G , the corresponding unitary map U g is the linear operator that takes each basis vector [g ′ ] in ℓ 2 (G) to the basis vector [gg ′ ] .
+Then there is a natural representation of G on H derived from the group multiplication law, called the regular representation : given an element g of G, the corresponding unitary map U g is the linear operator that takes each basis vector [g ′] in ℓ 2 (G) to the basis vector [gg ′].
 
 ### T32. Theory statement · PDF p.533-546 · `medium`
 
@@ -2941,27 +2985,27 @@ It can be shown that this factor is of type II.
 
 ### T33. Formula / identity · PDF p.533-546 · `medium`
 
-There is a simple explicit formula for the real-valued dimension of a subrepresentation corresponding to an orthogonal projection P ∈ M .
+There is a simple explicit formula for the real-valued dimension of a subrepresentation corresponding to an orthogonal projection P ∈ M.
 
 ### T34. Formula / identity · PDF p.533-546 · `medium`
 
-If φ is a state, then the formula ⟨ T 1 , T 2 ⟩= φ(T ∗ 1 T 2 ) defines an inner product on the vector space M .
+If φ is a state, then the formula ⟨ T 1, T 2 ⟩= φ(T ∗ 1 T 2) defines an inner product on the vector space M.
 
 ### T35. Formula / identity · PDF p.533-546 · `medium`
 
-Indeed, a vector V ∈ H M is a limit V = lim n →∞ V n of elements in M , and we can apply an operator T ∈ M to the vector V using the formula n →∞ TV n , TV = lim where on the right-hand side we use multiplication in the algebra M .
+Indeed, a vector V ∈ H M is a limit V = lim n →∞ V n of elements in M, and we can apply an operator T ∈ M to the vector V using the formula n →∞ TV n, TV = lim where on the right-hand side we use multiplication in the algebra M.
 
 ### T36. Formula / identity · PDF p.533-546 · `medium`
 
-Next, the adjoint operation equips the Hilbert space H M with a natural “antilinear” operator S : H M → H M by the formula 1 S(V) = V ∗ .
+Next, the adjoint operation equips the Hilbert space H M with a natural “antilinear” operator S : H M → H M by the formula 1 S(V) = V ∗.
 
 ### T37. Theorem · PDF p.533-546 · `high`
 
-The important theorem of Minoru Tomita and Masamichi Takesaki asserts that, as long as the original state φ satisfies a continuity condition, the complex powers U t = (S ∗ S) i t have the property that U t MU - t = M , for all t .
+The important theorem of Minoru Tomita and Masamichi Takesaki asserts that, as long as the original state φ satisfies a continuity condition, the complex powers U t = (S ∗ S) i t have the property that U t MU - t = M, for all t.
 
 ### T38. Formula / identity · PDF p.533-546 · `medium`
 
-The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M .
+The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M.
 
 ### T39. Formula / identity · PDF p.533-546 · `medium`
 
@@ -2981,15 +3025,15 @@ The remarkable spectral radius formula goes much further in the same direction.
 
 ### T43. Theory statement · PDF p.533-546 · `medium`
 
-It asserts that r(T) = lim n →∞ ∥ T n ∥ 1 /n .
+It asserts that r(T) = lim n →∞ ∥ T n ∥ 1 /n.
 
 ### T44. Formula / identity · PDF p.533-546 · `medium`
 
-A detailed definition would be out of place here, but it is worth mentioning that a crucial condition relating norm, multiplication, and ∗ -operation is ∥ a ∗ a ∥= ∥ a ∥ 2 , a ∈ A, called the C ∗ -identity for A .
+A detailed definition would be out of place here, but it is worth mentioning that a crucial condition relating norm, multiplication, and ∗ -operation is ∥ a ∗ a ∥= ∥ a ∥ 2, a ∈ A, called the C ∗ -identity for A.
 
 ### T45. Theory statement · PDF p.533-546 · `medium`
 
-A basic result of Gelfand and Naimark asserts that every commutative C ∗ -algebra is isomorphic to some C(X) .
+A basic result of Gelfand and Naimark asserts that every commutative C ∗ -algebra is isomorphic to some C(X).
 
 ### T46. Theorem · PDF p.533-546 · `high`
 
@@ -3001,11 +3045,11 @@ For example, a modern proof of the spectral theorem might proceed as follows.
 
 ### T48. Theorem · PDF p.533-546 · `high`
 
-By the Gelfand-Naimark theorem, A is isomorphic to C(X) for some space X , which may in fact be identified with the spectrum of T .
+By the Gelfand-Naimark theorem, A is isomorphic to C(X) for some space X, which may in fact be identified with the spectrum of T.
 
 ### T49. Formula / identity · PDF p.533-546 · `medium`
 
-If v is a unit vector in H , then the formula S ↦⟨ Sv, v ⟩ defines a state φ on A .
+If v is a unit vector in H, then the formula S ↦⟨ Sv, v ⟩ defines a state φ on A.
 
 ### T50. Theory statement · PDF p.533-546 · `medium`
 
@@ -3013,11 +3057,11 @@ A small additional argument shows that T is unitarily equivalent to this multipl
 
 ### T51. Theorem · PDF p.533-546 · `high`
 
-Since the Gelfand-Naimark theorem tells us that any self-adjoint element of a C ∗ -algebra A sits inside an algebra isomorphic to the continuous functions on the spectrum of a , we conclude that if a ∈ A is selfadjoint, and if f is a continuous function defined on the spectrum of a , then an operator f(a) exists in A .
+Since the Gelfand-Naimark theorem tells us that any self-adjoint element of a C ∗ -algebra A sits inside an algebra isomorphic to the continuous functions on the spectrum of a, we conclude that if a ∈ A is selfadjoint, and if f is a continuous function defined on the spectrum of a, then an operator f(a) exists in A.
 
 ### T52. Formula / identity · PDF p.533-546 · `medium`
 
-The path t ↦ e ta , 0 ⩽ t ⩽ 1, is then a continuous path of unitaries in A connecting u to the identity.
+The path t ↦ e ta, 0 ⩽ t ⩽ 1, is then a continuous path of unitaries in A connecting u to the identity.
 
 ### T53. Formula / identity · PDF p.533-546 · `medium`
 
@@ -3029,15 +3073,15 @@ The identity operator on a Hilbert space is compact if and only if that Hilbert 
 
 ### T55. Theorem · PDF p.533-546 · `high`
 
-Since this is a commutative group, its C ∗ -algebra is also commutative, and thus it is isomorphic to C(X) for a suitable X , by the Gelfand-Naimark theorem.
+Since this is a commutative group, its C ∗ -algebra is also commutative, and thus it is isomorphic to C(X) for a suitable X, by the Gelfand-Naimark theorem.
 
 ### T56. Theory statement · PDF p.533-546 · `medium`
 
-It can be shown that the irrational rotation algebra is simple , which implies that any pair of unitaries U , V satisfying the commutation relation above will generate IV.
+It can be shown that the irrational rotation algebra is simple, which implies that any pair of unitaries U, V satisfying the commutation relation above will generate IV.
 
 ### T57. Theorem · PDF p.533-546 · `high`
 
-4.1 Atkinson’s Theorem Consider the two systems of linear equations ⎧ ⎫ ⎧ ⎫ ⎨ ⎬ ⎨ ⎬ 2 x + y = 0 2 .
+4.1 Atkinson’s Theorem Consider the two systems of linear equations ⎧ ⎫ ⎧ ⎫ ⎨ ⎬ ⎨ ⎬ 2 x + y = 0 2.
 
 ### T58. Theorem · PDF p.533-546 · `high`
 
@@ -3049,7 +3093,7 @@ Atkinson’s theorem asserts that an operator T is Fredholm if and only if it is
 
 ### T60. Theory statement · PDF p.533-546 · `medium`
 
-This implies that any operator that is sufficiently close to a Fredholm operator is itself a Fredholm operator with the same index, and that if T is a Fredholm operator and K is a compact operator, then T + K is a Fredholm operator with the same index as T .
+This implies that any operator that is sufficiently close to a Fredholm operator is itself a Fredholm operator with the same index, and that if T is a Fredholm operator and K is a compact operator, then T + K is a Fredholm operator with the same index as T.
 
 ### T61. Theorem · PDF p.533-546 · `high`
 
@@ -3089,7 +3133,7 @@ One might argue that the restriction to normal operators in this theorem is inap
 
 ### T70. Theorem · PDF p.533-546 · `high`
 
-In fact, it follows easily from Atkinson’s theorem that if essentially normal operators T 1 and T 2 are to be essentially equivalent, then not only must they have the same essential spectrum but also, for every λ not in the essential spectrum, the Fredholm index of T 1 - λI must be equal to the Fredholm index of T 2 - λI .
+In fact, it follows easily from Atkinson’s theorem that if essentially normal operators T 1 and T 2 are to be essentially equivalent, then not only must they have the same essential spectrum but also, for every λ not in the essential spectrum, the Fredholm index of T 1 - λI must be equal to the Fredholm index of T 2 - λI.
 
 ### T71. Theorem · PDF p.533-546 · `high`
 
@@ -3101,7 +3145,7 @@ Remember that, according to the Gelfand-Naimark theorem, the study of (suitable)
 
 ### T73. Conjecture · PDF p.533-546 · `high`
 
-Branches of Mathematics principal organizing problem in this area is the Baum- Connes conjecture , which proposes a description of the K -theory of group C ∗ -algebras in terms of invariants familiar in algebraic topology.
+Branches of Mathematics principal organizing problem in this area is the Baum- Connes conjecture, which proposes a description of the K -theory of group C ∗ -algebras in terms of invariants familiar in algebraic topology.
 
 ### T74. Conjecture · PDF p.533-546 · `high`
 
@@ -3113,11 +3157,11 @@ The Gelfand- Naimark theorem can be viewed as one expression of this idea of pas
 
 ### T76. Formula / identity · PDF p.533-546 · `medium`
 
-Mirror Symmetry points on the circle can be recovered from C(S 1 ) and D by the formula d(p, q) = max {| f(p) - f(q) | : ∥ Df - fD ∥ ⩽ 1 } .
+Mirror Symmetry points on the circle can be recovered from C(S 1) and D by the formula d(p, q) = max {| f(p) - f(q) | : ∥ Df - fD ∥ ⩽ 1}.
 
 ### T77. Theorem · PDF p.533-546 · `high`
 
-We now have two kinds of “noncommutative algebraic topology,” namely K -theory and a new variant of homology called cyclic cohomology ; the connection between the two is provided by a very general index theorem.
+We now have two kinds of “noncommutative algebraic topology,” namely K -theory and a new variant of homology called cyclic cohomology; the connection between the two is provided by a very general index theorem.
 
 ### T78. Theorem · PDF p.533-546 · `high`
 
@@ -3261,9 +3305,9 @@ What does the spectral theorem say?
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-3-eigenvalues-and-eigenvectors-49008f3`
 - **Occurrences:** 3
 - **Evidence PDF pages:** 534
-> asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K , or equivalently that there is a unitary matrix U such that U - 1 TU is diago-
-> function u(y) to the function yu(y) . This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for
-> has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y , which implies that u(y) = 0 for every y not
+> asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K, or equivalently that there is a unitary matrix U such that U - 1 TU is diago-
+> function u(y) to the function yu(y). This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for
+> has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y, which implies that u(y) = 0 for every y not
 
 ### R2. Topology (I.3 §6.4)
 
@@ -3280,7 +3324,7 @@ What does the spectral theorem say?
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 537
-> satisfy the law U s U t = U s + t . More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g , one for each g ∈ G , sat-
+> satisfy the law U s U t = U s + t. More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g, one for each g ∈ G, sat-
 
 ### R4. Vector Spaces (I.3 §2.3)
 
@@ -3296,7 +3340,7 @@ What does the spectral theorem say?
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-3-3-quotients-95f999b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 546
-> cal picture to which they apply is the quotient space [I.3 §3.3] of the circle by the group of rotations through multiples of θ . Classical methods of geometry and
+> cal picture to which they apply is the quotient space [I.3 §3.3] of the circle by the group of rotations through multiples of θ. Classical methods of geometry and
 
 ### R6. Homomorphisms, Isomorphisms, and Automorphisms (I.3 §4.1)
 
@@ -3304,7 +3348,7 @@ What does the spectral theorem say?
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-1-homomorphisms-isomorphisms-and-automorphisms-6e68d91`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 533
-> when a solution does exist. To use a more technical vocabulary, the dimension of the kernel [I.3 §4.1] of the matrix K = { k ji } is equal to the dimension of its
+> when a solution does exist. To use a more technical vocabulary, the dimension of the kernel [I.3 §4.1] of the matrix K = {k ji} is equal to the dimension of its
 
 ### R7. Determinants (III.15)
 
@@ -3320,7 +3364,7 @@ What does the spectral theorem say?
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 534
-> sin ( 2 kπy) , k = 1 , 2 , . . . . In this case, the theory of fourier series [III.27] tells us that a general function f (y) on [ 0 , 1 ] can be expanded as the sum of a series
+> sin (2 kπy), k = 1, 2,.... In this case, the theory of fourier series [III.27] tells us that a general function f (y) on [0, 1] can be expanded as the sum of a series
 
 ### R9. Hilbert Spaces (III.37)
 
@@ -3328,7 +3372,7 @@ What does the spectral theorem say?
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 534
-> these operators are best viewed as linear transformations on the hilbert space [III.37] of all functions u(y) | u(y) | 2 d y < ∞ . Such functions are called
+> these operators are best viewed as linear transformations on the hilbert space [III.37] of all functions u(y) | u(y) | 2 d y < ∞. Such functions are called
 
 ### R10. Knot Polynomials (III.44)
 
@@ -3360,7 +3404,7 @@ What does the spectral theorem say?
 - **Graph node:** `concept-spectrum`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 535
-> To make this statement precise, we need the notion of the spectrum [III.86] of an operator T . This is the set of complex numbers λ for which the operator T - λI
+> To make this statement precise, we need the notion of the spectrum [III.86] of an operator T. This is the set of complex numbers λ for which the operator T - λI
 
 ### R14. Compactness and Compactification (III.9)
 
@@ -3400,7 +3444,7 @@ What does the spectral theorem say?
 - **Graph node:** `field-algebraic-topology`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 545
-> algebraic topology [IV.6], notably K -theory . Remember that, according to the Gelfand-Naimark theorem,
+> algebraic topology [IV.6], notably K -theory. Remember that, according to the Gelfand-Naimark theorem,
 
 ### R19. Homotopy Groups (IV.6 §2)
 

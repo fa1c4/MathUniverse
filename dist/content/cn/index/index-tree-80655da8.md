@@ -81,7 +81,7 @@ relations:
 
 ### PDF p.465 / book p.442
 
-> If the fundamental group is Γ , theory of groups acting on trees, which subsumes the then such a space is called a classifying space for Γ and theory of amalgamated free products and HNN extenits homotopy-invariant properties provide a rich array sions, whose potency we saw earlier.
+> If the fundamental group is Γ, theory of groups acting on trees, which subsumes the then such a space is called a classifying space for Γ and theory of amalgamated free products and HNN extenits homotopy-invariant properties provide a rich array sions, whose potency we saw earlier.
 
 ### PDF p.869 / book p.846
 

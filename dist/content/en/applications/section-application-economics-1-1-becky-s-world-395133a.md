@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Becky’s World：complete mathematical theory card
+# Becky’s World: complete mathematical theory card
 
 > 中文: **Becky’s World**
 

@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Some Problems in Classical and Contemporary Arithmetic Geometry：complete mathematical theory card
+# Some Problems in Classical and Contemporary Arithmetic Geometry: complete mathematical theory card
 
 > 中文: **Some Problems in Classical and Contemporary Arithmetic Geometry**
 

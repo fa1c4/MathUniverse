@@ -113,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Critical Exponents：complete mathematical theory card
+# Critical Exponents: complete mathematical theory card
 
 > 中文: **Critical Exponents**
 
@@ -134,19 +134,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 数 ξ(P
 - **Evidence:** PDF p.686; confidence `high`
 
-The number ξ(p) is called the correlation length .
+The number ξ(p) is called the correlation length.
 
 ### D2. scaling relations
 
 - **Chinese term:** 标度关系
 - **Evidence:** PDF p.686; confidence `medium`
 
-In view of this, it is important to be aware of a prediction from theoretical physics that the exponents are not independent, but are related to each other by what are called scaling relations .
+In view of this, it is important to be aware of a prediction from theoretical physics that the exponents are not independent, but are related to each other by what are called scaling relations.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.686 · `high`
 
@@ -161,7 +161,7 @@ $$
 ### F2. mathematical-expression · PDF p.686 · `high`
 
 $$
-k \to \infty .
+k \to \infty.
 $$
 
 - **Source transcription:** `k →∞.`
@@ -191,20 +191,20 @@ $$
 ### F5. mathematical-expression · PDF p.686 · `high`
 
 $$
-|x -y| \to \infty ,
+|x -y| \to \infty,
 $$
 
 - **Source transcription:** `|x -y| →∞,`
-- **Context:** τpc(x, y) ∼C |x -y|d-2+η , γ + 2β = β(δ + 1), dν = γ + 2β.
+- **Context:** τpc(x, y) ∼C |x -y|d-2+η, γ + 2β = β(δ + 1), dν = γ + 2β.
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.686 · `high`
 
 $$
-|x -y|^{d - 2 + \eta} ,
+|x -y|^{d - 2 + \eta},
 $$
 
-- **Source transcription:** `|x -y|d-2+η ,`
+- **Source transcription:** `|x -y|d-2+η,`
 - **Context:** c, τpc(x, y) ∼C as |x -y| →∞, γ + 2β = β(δ + 1),
 - **Transcription note:** clean mathematical typography
 
@@ -215,13 +215,13 @@ $$
 $$
 
 - **Source transcription:** `τpc(x, y) ∼C`
-- **Context:** as p →pc, |x -y|d-2+η , as |x -y| →∞,
+- **Context:** as p →pc, |x -y|d-2+η, as |x -y| →∞,
 - **Transcription note:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.686 · `high`
 
 $$
-d\nu = \gamma + 2\beta .
+d\nu = \gamma + 2\beta.
 $$
 
 - **Source transcription:** `dν = γ + 2β.`
@@ -231,7 +231,7 @@ $$
 ### F9. equation-or-identity · PDF p.686 · `high`
 
 $$
-\gamma = (2 -\eta )\nu ,
+\gamma = (2 -\eta )\nu,
 $$
 
 - **Source transcription:** `γ = (2 -η)ν,`
@@ -245,7 +245,7 @@ $$
 $$
 
 - **Source transcription:** `γ + 2β = β(δ + 1),`
-- **Context:** |x -y|d-2+η , as |x -y| →∞, dν = γ + 2β. Universality
+- **Context:** |x -y|d-2+η, as |x -y| →∞, dν = γ + 2β. Universality
 - **Transcription note:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.686 · `high`
@@ -271,7 +271,7 @@ $$
 ### F13. mathematical-expression · PDF p.686 · `high`
 
 $$
-\chi (p) ∼C(p_{c} -p)^{- \gamma} ,
+\chi (p) ∼C(p_{c} -p)^{- \gamma},
 $$
 
 - **Source transcription:** `χ(p) ∼C(pc -p)-γ,`
@@ -293,11 +293,11 @@ $$
 
 ### T1. Theory statement · PDF p.686 · `high`
 
-At the critical point, this exponential decay is predicted to be replaced by a power-law decay involving a number δ , which is another critical exponent: P k (p c ) ∼ Ck - 1 /δ as k →∞ .
+At the critical point, this exponential decay is predicted to be replaced by a power-law decay involving a number δ, which is another critical exponent: P k (p c) ∼ Ck - 1 /δ as k →∞.
 
 ### T2. Theory statement · PDF p.686 · `high`
 
-It is predicted that τ p c (x, y) decays instead via a power law, traditionally written in the form τ p c (x, y) ∼ C | x - y | d - 2 + η , as | x - y | →∞ , for yet another critical exponent η .
+It is predicted that τ p c (x, y) decays instead via a power law, traditionally written in the form τ p c (x, y) ∼ C | x - y | d - 2 + η, as | x - y | →∞, for yet another critical exponent η.
 
 
 ## Mathematical concept inventory

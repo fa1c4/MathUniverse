@@ -35,8 +35,7 @@ objects:
 - density
 - probability density
 - random variable
-- expo-
-- nential distribution with parameter
+- exponential distribution with parameter
 - distribution
 - memorylessness
 - independent
@@ -88,8 +87,7 @@ keywords:
 - density
 - probability density
 - random variable
-- expo-
-- nential distribution with parameter
+- exponential distribution with parameter
 - distribution
 - memorylessness
 - independent
@@ -100,8 +98,7 @@ keywords:
 - standard deviation
 - numbers
 - sample average
-- weak law of large num-
-- bers
+- weak law of large numbers
 - strong law of large numbers
 - standard normal distribution
 - Gaussian distribution
@@ -109,10 +106,8 @@ keywords:
 - only
 - central limit theorem
 - line
-- what-
-- ever
-- com-
-- plex projective
+- whatever
+- complex projective
 - space
 source_synopsis_en: Probability Distributions is presented as a central concept associated with Probability & Statistics.
   The knowledge card records its mathematical role, motivating questions, representative structure, and links to neighboring
@@ -277,7 +272,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Probability Distributions：complete mathematical theory card
+# Probability Distributions: complete mathematical theory card
 
 > 中文: **概率分布**
 
@@ -298,14 +293,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** binomial 分布
 - **Evidence:** PDF p.286-290; confidence `high`
 
-So, the probability n p k ( 1 - p) n - k . of having exactly k successes is p k = k This is called the binomial distribution with parameters n and p .
+So, the probability n p k (1 - p) n - k. of having exactly k successes is p k = k This is called the binomial distribution with parameters n and p.
 
 ### D2. geometric distribution
 
 - **Chinese term:** 几何分布
 - **Evidence:** PDF p.286-290; confidence `high`
 
-It is called the geometric distribution of parameter p .
+It is called the geometric distribution of parameter p.
 
 ### D3. sample space
 
@@ -319,14 +314,14 @@ The obvious sample space to take consists of a circular disk, the points of whic
 - **Chinese term:** 概率分布
 - **Evidence:** PDF p.286-290; confidence `medium`
 
-The function P itself is known as a probability measure or probability distribution .
+The function P itself is known as a probability measure or probability distribution.
 
 ### D5. nential distribution with parameter
 
 - **Chinese term:** nential 分布 parameter
 - **Evidence:** PDF p.286-290; confidence `high`
 
-Probability Distributions [a, b] , we now calculate b b λ e - λx d x = e - λa - e - λb . f (x) d x = a a The resulting probability distribution is called the exponential distribution with parameter λ .
+Probability Distributions [a, b], we now calculate b b λ e - λx d x = e - λa - e - λb. f (x) d x = a a The resulting probability distribution is called the exponential distribution with parameter λ.
 
 ### D6. probability space
 
@@ -340,14 +335,14 @@ Random Variables, Mean, and Variance Given a probability space, an event is defi
 - **Chinese term:** 随机变量
 - **Evidence:** PDF p.286-290; confidence `high`
 
-P (X = k) = p k = k A function like this is called a random variable .
+P (X = k) = p k = k A function like this is called a random variable.
 
 ### D8. random variable
 
 - **Chinese term:** 随机变量
 - **Evidence:** PDF p.286-290; confidence `medium`
 
-Associated with a random variable X are two important numbers that begin to characterize it, called the mean or expectation E (X) and the variance var (X) .
+Associated with a random variable X are two important numbers that begin to characterize it, called the mean or expectation E (X) and the variance var (X).
 
 ### D9. mean
 
@@ -361,7 +356,7 @@ The mean tells us how big X is on average.
 - **Chinese term:** 标准偏差
 - **Evidence:** PDF p.286-290; confidence `medium`
 
-The variance, or more precisely its square root, ∫ var (X) , tells us how far the standard deviation σ = away X lies, typically, from its mean.
+The variance, or more precisely its square root, ∫ var (X), tells us how far the standard deviation σ = away X lies, typically, from its mean.
 
 ### D11. mean
 
@@ -389,35 +384,35 @@ Then in the first situation, the variance will be small, since almost everybody�
 - **Chinese term:** sample average
 - **Evidence:** PDF p.286-290; confidence `medium`
 
-It follows that if all the X i have the same distribution with mean μ and variance σ 2 , then the variance of the sample average ¯ X = n - 1 (X 1 + · · · + X n ) is n - 2 (nσ 2 ) = σ 2 /n , which tends to zero as n tends to infinity.
+It follows that if all the X i have the same distribution with mean μ and variance σ 2, then the variance of the sample average ¯ X = n - 1 (X 1 + · · · + X n) is n - 2 (nσ 2) = σ 2 /n, which tends to zero as n tends to infinity.
 
 ### D15. sample average
 
 - **Chinese term:** sample average
 - **Evidence:** PDF p.286-290; confidence `medium`
 
-Thus, the sample average “converges in probability” to the mean μ .
+Thus, the sample average “converges in probability” to the mean μ.
 
 ### D16. numbers
 
 - **Chinese term:** 数
 - **Evidence:** PDF p.286-290; confidence `high`
 
-This result is called the weak law of large numbers .
+This result is called the weak law of large numbers.
 
 ### D17. points
 
 - **Chinese term:** 点
 - **Evidence:** PDF p.286-290; confidence `medium`
 
-If n is large and you plot the formula k points (k, p k ) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np .
+If n is large and you plot the formula k points (k, p k) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np.
 
 ### D18. standard deviation
 
 - **Chinese term:** 标准偏差
 - **Evidence:** PDF p.286-290; confidence `medium`
 
-To put this differently, if you toss a biased coin a large number of times, then the number of heads, minus its mean and divided by its standard deviation, is close to a standard normal random variable. √ 2 π) e - x 2 / 2 occurs in a huge variety The function ( 1 / of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics.
+To put this differently, if you toss a biased coin a large number of times, then the number of heads, minus its mean and divided by its standard deviation, is close to a standard normal random variable. √ 2 π) e - x 2 / 2 occurs in a huge variety The function (1 / of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics.
 
 ### D19. distribution
 
@@ -438,28 +433,28 @@ We could model this as the result of adding two independent normal distributions
 - **Chinese term:** variance
 - **Evidence:** PDF p.286-290; confidence `medium`
 
-(with finite mean μ and nonzero finite variance σ 2 ), we have √ lim n →∞ P (X 1 + · · · + X n ⩽ nμ + nσx) x 2 π e - y 2 / 2 d y √ = -∞ for every real number x .
+(with finite mean μ and nonzero finite variance σ 2), we have √ lim n →∞ P (X 1 + · · · + X n ⩽ nμ + nσx) x 2 π e - y 2 / 2 d y √ = -∞ for every real number x.
 
 ### D22. variance
 
 - **Chinese term:** variance
 - **Evidence:** PDF p.286-290; confidence `medium`
 
-This rescales X 1 +· · ·+ X n to have mean 0 and variance 1, and the probability ⩽ x .
+This rescales X 1 +· · ·+ X n to have mean 0 and variance 1, and the probability ⩽ x.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. probability · PDF p.286 · `medium`
 
 $$
-{0, 1, 2, . . . , n}
+{0, 1, 2,..., n}
 $$
 
-- **Source transcription:** `{0, 1, 2, . . . , n}`
-- **Context:** space the set {0, 1, 2, . . . , n}. The probability that the
+- **Source transcription:** `{0, 1, 2,..., n}`
+- **Context:** space the set {0, 1, 2,..., n}. The probability that the
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.286 · `medium`
@@ -475,7 +470,7 @@ $$
 ### F3. mathematical-expression · PDF p.286 · `high`
 
 $$
-2^{- n} .
+2^{- n}.
 $$
 
 - **Source transcription:** `2-n.`
@@ -495,7 +490,7 @@ $$
 ### F5. mathematical-expression · PDF p.286 · `high`
 
 $$
-p^{k}(1 -p)^{n - k} .
+p^{k}(1 -p)^{n - k}.
 $$
 
 - **Source transcription:** `pk(1 -p)n-k.`
@@ -564,9 +559,11 @@ $$
 
 ### F12. probability · PDF p.287 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ])_{2} =_{1 / 3} 1 dx = 1
-$$
+```
 
 - **Source transcription:** `2]) =1/31 dx = 1`
 - **Context:** integral P([1 3, 1 6. More generally, the probability associated with an interval [a, b] will just
@@ -574,9 +571,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.287 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P([^{1}
-$$
+```
 
 - **Source transcription:** `P([1`
 - **Context:** 2] say, by calculating the 1/2 3, 1 1/31 dx = 1
@@ -624,9 +623,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.287 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,^{- \lambda x}
-$$
+```
 
 - **Source transcription:** `-λx,`
 - **Context:** stant λ. Consider the density function f(x) = λe-λx,
@@ -655,7 +656,7 @@ $$
 ### F21. mathematical-expression · PDF p.288 · `high`
 
 $$
-p^{k}(1 -p)^{n - k} .
+p^{k}(1 -p)^{n - k}.
 $$
 
 - **Source transcription:** `pk(1 -p)n-k.`
@@ -665,7 +666,7 @@ $$
 ### F22. equation-or-identity · PDF p.288 · `high`
 
 $$
-\lambda e^{- \lambda x} dx = e^{- \lambda a} -e^{- \lambda b} .
+\lambda e^{- \lambda x} dx = e^{- \lambda a} -e^{- \lambda b}.
 $$
 
 - **Source transcription:** `λe-λxdx = e-λa-e-λb.`
@@ -674,9 +675,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(X = k) = p_{k} =
-$$
+```
 
 - **Source transcription:** `P(X = k) = pk =`
 - **Context:** n pk(1 -p)n-k. k P(A) = P(X ∈A) = P({ω ∈Ω : X(ω) ∈A}).
@@ -684,9 +687,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) dx =
-$$
+```
 
 - **Source transcription:** `f (x) dx =`
 - **Context:** b λe-λxdx = e-λa-e-λb. a
@@ -724,9 +729,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G(t) =
-$$
+```
 
 - **Source transcription:** `G(t) =`
 - **Context:** [III.25], that is, functions of the form G(t) = e-λtfor
@@ -744,9 +751,11 @@ $$
 
 ### F30. probability · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(X_{1} \in
-$$
+```
 
 - **Source transcription:** `P(X1 ∈`
 - **Context:** for all i has probability given by the product P(X1 ∈
@@ -754,9 +763,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A_{1}) \times \cdot \cdot \cdot \times P(X_{n} \in A_{n})
-$$
+```
 
 - **Source transcription:** `A1) × · · · × P(Xn ∈An)`
 - **Context:** 0f (x) dx, from which it is easy to deduce that equal f (x) = λe-λx. Ai.
@@ -765,7 +776,7 @@ $$
 ### F32. equation-or-identity · PDF p.288 · `high`
 
 $$
-f (x) = \lambda e^{- \lambda x} .
+f (x) = \lambda e^{- \lambda x}.
 $$
 
 - **Source transcription:** `f (x) = λe-λx.`
@@ -794,9 +805,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E(X) =
-$$
+```
 
 - **Source transcription:** `E(X) =`
 - **Context:** \sum (k -μ)2pk, kpk, var(X) =
@@ -804,9 +817,11 @@ $$
 
 ### F36. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (X) =
-$$
+```
 
 - **Source transcription:** `(X) =`
 - **Context:** E(X) = kpk, k
@@ -824,9 +839,11 @@ $$
 
 ### F38. probability · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{2} 1]
-$$
+```
 
 - **Source transcription:** `2, 1]`
 - **Context:** the probability space is the interval [0, 1] with the uniform distribution, then the interval [1 where μ = E(X). The mean tells us how big X is on represents a randomly chosen number between 0 and
@@ -864,9 +881,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{k} =
-$$
+```
 
 - **Source transcription:** `pk =`
 - **Context:** n pk(1 -p)n-k, and we described that ple take an exam and you are told that their average k
@@ -875,11 +894,11 @@ $$
 ### F43. probability · PDF p.288 · `medium`
 
 $$
-{0, 1, 2, . . . , n}.
+{0, 1, 2,..., n}.
 $$
 
-- **Source transcription:** `{0, 1, 2, . . . , n}.`
-- **Context:** as a distribution on the sample space {0, 1, 2, . . . , n}.
+- **Source transcription:** `{0, 1, 2,..., n}.`
+- **Context:** as a distribution on the sample space {0, 1, 2,..., n}.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F44. mathematical-expression · PDF p.289 · `high`
@@ -935,7 +954,7 @@ $$
 ### F49. mathematical-expression · PDF p.289 · `high`
 
 $$
-2\pi e^{- x 2 / 2} .
+2\pi e^{- x 2 / 2}.
 $$
 
 - **Source transcription:** `2πe-x2/2.`
@@ -944,9 +963,11 @@ $$
 
 ### F50. probability · PDF p.289 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** 2πe-x2/2. √ This is the density function of a famous distribution known as the standard normal distribution on R. It is
@@ -954,9 +975,11 @@ $$
 
 ### F51. equation-or-identity · PDF p.289 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , then_{2} E(X) =
-$$
+```
 
 - **Source transcription:** `2, then E(X) =`
 - **Context:** ber of heads in n tosses, that is, if X is binomially distributed with parameters n and1 2n. The variance of X is1
@@ -974,12 +997,14 @@ $$
 
 ### F53. probability · PDF p.289 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (X_{1}+\cdot \cdot \cdot +X_{n}) = var(X_{1})+\cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `(X1+· · ·+Xn) = var(X1)+· · ·+`
-- **Context:** with experience. More generally, if X1, X2, . . . , Xn are independent ranvar(Xn). It follows that if all the Xi have the same distribution with mean μ and variance σ2, then the vari-
+- **Context:** with experience. More generally, if X1, X2,..., Xn are independent ranvar(Xn). It follows that if all the Xi have the same distribution with mean μ and variance σ2, then the vari-
 - **Transcription note:** expression appears truncated
 
 ### F54. mathematical-expression · PDF p.289 · `high`
@@ -994,9 +1019,11 @@ $$
 
 ### F55. probability · PDF p.289 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2\pi )e^{- x 2 / 2}
-$$
+```
 
 - **Source transcription:** `2π)e-x2/2`
 - **Context:** a standard normal random variable. √ The function (1/ of mathematical contexts, from probability theory to
@@ -1004,9 +1031,11 @@ $$
 
 ### F56. transform · PDF p.289 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1/
-$$
+```
 
 - **Source transcription:** `(1/`
 - **Context:** √ 2π)e-x2/2occurs in a huge variety of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics. Why
@@ -1034,9 +1063,11 @@ $$
 
 ### F59. probability · PDF p.289 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X -\mu |
-$$
+```
 
 - **Source transcription:** `X -μ|`
 - **Context:** infinity. This observation can be used to prove that, for any ϵ > 0, the probability that |¯ tends to zero as n tends to infinity. Thus, the sample average “converges in probability” to the mean μ.
@@ -1084,9 +1115,11 @@ $$
 
 ### F64. inequality · PDF p.290 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{n \to \infty}(X_{1} + \cdot \cdot \cdot + X_{n} \le n\mu +
-$$
+```
 
 - **Source transcription:** `n→∞P(X1 + · · · + Xn ⩽nμ +`
 - **Context:** to add one “point at infinity” for each possible slope lim nσx) that a line can have. With an appropriate topology, this
@@ -1094,9 +1127,11 @@ $$
 
 ### F65. mathematical-expression · PDF p.290 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n\sigma x)
-$$
+```
 
 - **Source transcription:** `nσx)`
 - **Context:** lim n→∞P(X1 + · · · + Xn ⩽nμ + that a line can have. With an appropriate topology, this x
@@ -1114,9 +1149,11 @@ $$
 
 ### F67. mathematical-expression · PDF p.290 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}n\sigma ,
-$$
+```
 
 - **Source transcription:** `√nσ,`
 - **Context:** · · · + Xn is nμ and its standard deviation is√nσ,
@@ -1134,9 +1171,11 @@ $$
 
 ### F69. probability · PDF p.290 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (X_{1} +\cdot \cdot \cdot +X_{n} -n\mu )/\sqrt{}n\sigma
-$$
+```
 
 - **Source transcription:** `(X1 +· · ·+Xn -nμ)/√nσ`
 - **Context:** so another way of thinking about this is to let Yn = site points identified. It is then not hard to see that any two lines meet in exactly one point (since any to have mean 0 and variance 1, and the probability
@@ -1155,30 +1194,32 @@ $$
 ### F71. limit · PDF p.290 · `high`
 
 $$
-(z_{1}, z_{2}, . . . , z_{n + 1} )
+(z_{1}, z_{2},..., z_{n + 1} )
 $$
 
-- **Source transcription:** `(z1, z2, . . . , zn+1)`
+- **Source transcription:** `(z1, z2,..., zn+1)`
 - **Context:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **Transcription note:** clean mathematical typography
 
 ### F72. limit · PDF p.290 · `high`
 
-$$
-(z_{1}, z_{2}, . . . , z_{n + 1} ) z^{i} is 0, with
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(z1, z2, . . . , zn+1) zi is 0, with`
+```text
+(z_{1}, z_{2}, . . . , z_{n + 1} ) z^{i} is 0, with
+```
+
+- **Source transcription:** `(z1, z2,..., zn+1) zi is 0, with`
 - **Context:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **Transcription note:** clean mathematical typography
 
 ### F73. limit · PDF p.290 · `high`
 
 $$
-(\lambda z_{1}, \lambda z_{2}, . . . , \lambda z_{n + 1} )
+(\lambda z_{1}, \lambda z_{2},..., \lambda z_{n + 1} )
 $$
 
-- **Source transcription:** `(λz1, λz2, . . . , λzn+1)`
+- **Source transcription:** `(λz1, λz2,..., λzn+1)`
 - **Context:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **Transcription note:** clean mathematical typography
 
@@ -1214,9 +1255,11 @@ $$
 
 ### F77. inequality · PDF p.290 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{n \to \infty}(X \le ^{1}
-$$
+```
 
 - **Source transcription:** `n→∞P(X ⩽1`
 - **Context:** √ 2πe-y2/2 dy. 2n + 1
@@ -1224,9 +1267,11 @@ $$
 
 ### F78. equation-or-identity · PDF p.290 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n_{2} + 1 nx) =_{-\infty}
-$$
+```
 
 - **Source transcription:** `2n + 1nx) =-∞`
 - **Context:** 2πe-y2/2 dy. n→∞P(X ⩽1 an example is q(x1, x2, x3) = x2 the coefficients 1, -3, and 4 are integers, but the idea
@@ -1239,7 +1284,7 @@ q(x_{1}, x_{2}, x_{3}) = x^{2}
 $$
 
 - **Source transcription:** `q(x1, x2, x3) = x2`
-- **Context:** degree 2 in some finite set of unknowns x1, x2, . . . , xn: -∞ the coefficients 1, -3, and 4 are integers, but the idea generalizes straightforwardly from Z to any ring R.
+- **Context:** degree 2 in some finite set of unknowns x1, x2,..., xn: -∞ the coefficients 1, -3, and 4 are integers, but the idea generalizes straightforwardly from Z to any ring R.
 - **Transcription note:** clean mathematical typography
 
 
@@ -1251,19 +1296,19 @@ Therefore, this formula gives us the distribution of the number of experiments u
 
 ### T2. Formula / identity · PDF p.286-290 · `medium`
 
-If X is a random variable and it takes values in a set Y , then the distribution of X is the function P defined on subsets of Y by the formula P(A) = P (X ∈ A) = P ( { ω ∈ Ω : X(ω) ∈ A } ).
+If X is a random variable and it takes values in a set Y, then the distribution of X is the function P defined on subsets of Y by the formula P(A) = P (X ∈ A) = P ({ω ∈ Ω : X(ω) ∈ A}).
 
 ### T3. Formula / identity · PDF p.286-290 · `medium`
 
-It is not hard to derive the following useful alternative formula for the variance: var (X) = E (X 2 ) - E (X) 2 .
+It is not hard to derive the following useful alternative formula for the variance: var (X) = E (X 2) - E (X) 2.
 
 ### T4. Theory statement · PDF p.286-290 · `high`
 
-This result is called the weak law of large numbers .
+This result is called the weak law of large numbers.
 
 ### T5. Theory statement · PDF p.286-290 · `high`
 
-There is also a strong law of large numbers , which states that, with probability 1, the sample average of the first n variables converges to μ as n tends to infinity.
+There is also a strong law of large numbers, which states that, with probability 1, the sample average of the first n variables converges to μ as n tends to infinity.
 
 ### T6. Theory statement · PDF p.286-290 · `high`
 
@@ -1271,19 +1316,19 @@ As its name suggests, the strong law is stronger than the weak law, in the sense
 
 ### T7. Theorem · PDF p.286-290 · `high`
 
-Mathematical Concepts The Normal Distribution and the Central Limit Theorem As we have seen, for the binomial distribution with parameters n and p , the probability p k is given by the n p k ( 1 - p) n - k .
+Mathematical Concepts The Normal Distribution and the Central Limit Theorem As we have seen, for the binomial distribution with parameters n and p, the probability p k is given by the n p k (1 - p) n - k.
 
 ### T8. Formula / identity · PDF p.286-290 · `medium`
 
-If n is large and you plot the formula k points (k, p k ) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np .
+If n is large and you plot the formula k points (k, p k) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np.
 
 ### T9. Formula / identity · PDF p.286-290 · `medium`
 
-If we do this, then the twodimensional “density function” is given by the formula ( 1 / 2 π) e - x 2 / 2 e - y 2 / 2 , which can conveniently be written as ( 1 / 2 π) e - r 2 / 2 , where r denotes the length of (x, y) .
+If we do this, then the twodimensional “density function” is given by the formula (1 / 2 π) e - x 2 / 2 e - y 2 / 2, which can conveniently be written as (1 / 2 π) e - r 2 / 2, where r denotes the length of (x, y).
 
 ### T10. Theorem · PDF p.286-290 · `high`
 
-The central limit theorem states that, for any sequence of independent and identically distributed random variables X 1 , X 2 , . . .
+The central limit theorem states that, for any sequence of independent and identically distributed random variables X 1, X 2,...
 
 ### T11. Theorem · PDF p.286-290 · `high`
 
@@ -1358,7 +1403,7 @@ Then, by the central limit theorem, x √ 2 π e - y 2 / 2 d y. n →∞ P (X �
 - **Graph node:** `concept-exp-log`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 288
-> that have this property are exponential functions [III.25], that is, functions of the form G(t) = e - λt for some positive λ . Since 1 - G(t) represents the proba-
+> that have this property are exponential functions [III.25], that is, functions of the form G(t) = e - λt for some positive λ. Since 1 - G(t) represents the proba-
 
 ### R3. The Fourier Transform (III.27)
 

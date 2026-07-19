@@ -173,7 +173,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.536 · `high`
 
@@ -218,31 +218,35 @@ $$
 ### F5. equation-or-identity · PDF p.536 · `high`
 
 $$
-{(n +\frac{1}{2})ℏ(k/m)^{1 / 2} : n = 0, 1, 2, . . . }.
+{(n +\frac{1}{2})ℏ(k/m)^{1 / 2} : n = 0, 1, 2,... }.
 $$
 
-- **原始转写:** `{(n +12)ℏ(k/m)1/2 : n = 0, 1, 2, . . . }.`
+- **原始转写:** `{(n +12)ℏ(k/m)1/2 : n = 0, 1, 2,...}.`
 - **英文上下文:** 2x2, 2m
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.537 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {-1, -\frac{1}{4}, -^{1}
-$$
+```
 
 - **原始转写:** `{-1, -14, -1`
-- **英文上下文:** ferential operator. It can be shown that the eigenvalues of this operator form a sequence proportional 9, . . . }. A hydrogen atom, when disturbed, may release a photon, resulting in a drop in its total
+- **英文上下文:** ferential operator. It can be shown that the eigenvalues of this operator form a sequence proportional 9,...}. A hydrogen atom, when disturbed, may release a photon, resulting in a drop in its total
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F7. mathematical-expression · PDF p.537 · `low`
 
-$$
-, . . ._{9} }
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `9, . . . }`
-- **英文上下文:** 9, . . . }. A hydrogen atom, when disturbed,
+```text
+, . . ._{9} }
+```
+
+- **原始转写:** `9,...}`
+- **英文上下文:** 9,...}. A hydrogen atom, when disturbed,
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F8. mathematical-expression · PDF p.537 · `high`
@@ -268,7 +272,7 @@ $$
 ### F10. equation-or-identity · PDF p.537 · `high`
 
 $$
-U_{s}U_{t} = U_{s + t} .
+U_{s}U_{t} = U_{s + t}.
 $$
 
 - **原始转写:** `UsUt = Us+t.`
@@ -308,7 +312,7 @@ $$
 
 **中文导读：** 这是“Operators and Quantum Theory”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is the uncertainty principle .
+> This is the uncertainty principle.
 
 ### T3. 定理 · PDF p.536-537 · `high`
 
@@ -320,7 +324,7 @@ $$
 
 **中文导读：** 这是“Operators and Quantum Theory”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that the eigenvalues of this operator form a sequence proportional to {- 1 , - 1 4 , - 1 9 , . . . } .
+> It can be shown that the eigenvalues of this operator form a sequence proportional to {- 1, - 1 4, - 1 9,...}.
 
 ### T5. 理论陈述 · PDF p.536-537 · `high`
 
@@ -332,13 +336,13 @@ $$
 
 **中文导读：** 这是“Operators and Quantum Theory”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Because the passage of s units of time followed by t further units is the same as the passage of s + t units, the unitary operators U t satisfy the group law U s U t = U s + t .
+> Because the passage of s units of time followed by t further units is the same as the passage of s + t units, the unitary operators U t satisfy the group law U s U t = U s + t.
 
 ### T7. 定理 · PDF p.536-537 · `high`
 
 **中文导读：** 这是“Operators and Quantum Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An important theorem of Marshall Stone asserts that there is a one-to-one correspondence between unitary groups { U t } and self-adjoint operators E given by the formula d U t i E = t (U t - I). = lim d t t → 0 t = 0 The quantum law of motion is that the generator E corresponding in this way to time evolution is the operator associated with the observable “total energy.” When E is realized as a differential operator on a Hilbert space of functions (as in the examples above), this statement becomes a differential equation, the Schrödinger equation .
+> An important theorem of Marshall Stone asserts that there is a one-to-one correspondence between unitary groups {U t} and self-adjoint operators E given by the formula d U t i E = t (U t - I). = lim d t t → 0 t = 0 The quantum law of motion is that the generator E corresponding in this way to time evolution is the operator associated with the observable “total energy.” When E is realized as a differential operator on a Hilbert space of functions (as in the examples above), this statement becomes a differential equation, the Schrödinger equation.
 
 
 ## 数学概念清单

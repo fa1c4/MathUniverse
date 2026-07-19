@@ -223,7 +223,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The sphere and the torus are examples of compact orientable surfaces , which means, roughly speaking, two-dimensional shapes that occupy a finite portion of space and have no boundary.
+> The sphere and the torus are examples of compact orientable surfaces, which means, roughly speaking, two-dimensional shapes that occupy a finite portion of space and have no boundary.
 
 ### D2. triangulation
 
@@ -256,7 +256,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means a function φ , the domain of which is the set of all objects of the kind one is studying, with the property that if X and Y are equivalent objects, then φ(X) = φ(Y) .
+> This means a function φ, the domain of which is the set of all objects of the kind one is studying, with the property that if X and Y are equivalent objects, then φ(X) = φ(Y).
 
 ### D5. fine
 
@@ -274,11 +274,11 @@ formula_confidence:
 - **英文术语:** teristic
 - **证据位置:** PDF p.76-77; confidence `medium`
 
-**中文结构化表述：** teristic 的充要条件为：it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2 , 0 , - 2 , - 4 , . . . ), and two compact orientable surfaces with the same Euler characteristic are equivalent。
+**中文结构化表述：** teristic 的充要条件为：it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2, 0, - 2, - 4,...), and two compact orientable surfaces with the same Euler characteristic are equivalent。
 
 **原文严谨表述：**
 
-> To be precise, k is the Euler characteristic of a compact orientable surface if and only if it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2 , 0 , - 2 , - 4 , . . . ), and two compact orientable surfaces with the same Euler characteristic are equivalent.
+> To be precise, k is the Euler characteristic of a compact orientable surface if and only if it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2, 0, - 2, - 4,...), and two compact orientable surfaces with the same Euler characteristic are equivalent.
 
 ### D7. 亏格
 
@@ -294,13 +294,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.77 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 V -E +F =
-$$
+```
 
 - **原始转写:** `V -E +F =`
 - **英文上下文:** Euler’s theorem tells us that V -E +F = 2 regardless
@@ -319,11 +321,11 @@ $$
 ### F3. mathematical-expression · PDF p.77 · `medium`
 
 $$
-2, 0, -2, -4, . . .
+2, 0, -2, -4,...
 $$
 
-- **原始转写:** `2, 0, -2, -4, . . .`
-- **英文上下文:** 2, 0, -2, -4, . . . ), and two compact orientable surfaces
+- **原始转写:** `2, 0, -2, -4,...`
+- **英文上下文:** 2, 0, -2, -4,...), and two compact orientable surfaces
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F4. equation-or-identity · PDF p.77 · `high`
@@ -367,7 +369,7 @@ $$
 
 **中文导读：** 这是“Equivalence, Nonequivalence, and Invariants”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Moreover, the formula is still valid if the surface we triangulate is not a sphere but another shape that is topologically equivalent to the sphere, since triangulations can be continuously deformed without V , E , or F changing.
+> Moreover, the formula is still valid if the surface we triangulate is not a sphere but another shape that is topologically equivalent to the sphere, since triangulations can be continuously deformed without V, E, or F changing.
 
 ### T6. 定理 · PDF p.76-77 · `high`
 

@@ -165,7 +165,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Discovering Patterns：complete mathematical theory card
+# Discovering Patterns: complete mathematical theory card
 
 > 中文: **Discovering Patterns**
 
@@ -193,12 +193,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.81-83; confidence `medium`
 
-(iv) There is a 24 × 24 matrix M with determinant [III.15] equal to 1 such that Λ consists of all integer combinations of the columns of M .
+(iv) There is a 24 × 24 matrix M with determinant [III.15] equal to 1 such that Λ consists of all integer combinations of the columns of M.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.82 · `medium`
 
@@ -243,7 +243,7 @@ In twenty-four dimensions it can be shown that there is a lattice Λ with the fo
 
 ### T3. Formula / identity · PDF p.81-83 · `medium`
 
-(This number equals 2 22 · 3 9 · 5 4 · 7 2 · 11 · 13 · 23.) If you take the quotient [I.3 §3.3] of its symmetry group by the subgroup consisting of the identity and minus the identity, then you obtain the Conway group Co 1 , which is one of the famous sporadic simple groups [V.7].
+(This number equals 2 22 · 3 9 · 5 4 · 7 2 · 11 · 13 · 23.) If you take the quotient [I.3 §3.3] of its symmetry group by the subgroup consisting of the identity and minus the identity, then you obtain the Conway group Co 1, which is one of the famous sporadic simple groups [V.7].
 
 ### T4. Theory statement · PDF p.81-83 · `medium`
 
@@ -276,7 +276,7 @@ These facts about the Leech lattice illustrate a general principle of mathematic
 - **Graph node:** `concept-determinants`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 82
-> (iv) There is a 24 × 24 matrix M with determinant [III.15] equal to 1 such that Λ consists of all integer combinations of the columns of M .
+> (iv) There is a 24 × 24 matrix M with determinant [III.15] equal to 1 such that Λ consists of all integer combinations of the columns of M.
 
 ### R3. The Classification of Finite Simple Groups (V.7)
 
@@ -284,7 +284,7 @@ These facts about the Leech lattice illustrate a general principle of mathematic
 - **Graph node:** `result-finite-simple-groups`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 82
-> you obtain the Conway group Co 1 , which is one of the famous sporadic simple groups [V.7]. The existence of so many symmetries makes it easier still to determine
+> you obtain the Conway group Co 1, which is one of the famous sporadic simple groups [V.7]. The existence of so many symmetries makes it easier still to determine
 
 
 ## Verification boundary

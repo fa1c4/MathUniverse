@@ -96,7 +96,7 @@ relations:
 
 ### PDF p.542 / book p.519
 
-> One can also view K as a “limit” of matrix structs X as the collection of all algebra homomoralgebras phisms ξ : A →C, and the Gelfand transform then M1(C) →M2(C) →M3(C) →· · · ,associates with a ∈A the function ξ →ξ(a) from X to C. where each matrix algebra is included in the next by The Gelfand-Naimark theorem is a foundational A 0 result of operator theory.
+> One can also view K as a “limit” of matrix structs X as the collection of all algebra homomoralgebras phisms ξ : A →C, and the Gelfand transform then M1(C) →M2(C) →M3(C) →· · ·,associates with a ∈A the function ξ →ξ(a) from X to C. where each matrix algebra is included in the next by The Gelfand-Naimark theorem is a foundational A 0 result of operator theory.
 
 ## Linked knowledge cards
 

@@ -160,12 +160,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An operator with this property is called normal .
+> An operator with this property is called normal.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.263 · `high`
 
@@ -196,7 +196,7 @@ $$
 
 **中文导读：** 这是“The Spectral Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If T is a normal operator on a finitedimensional space H , then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T .
+> If T is a normal operator on a finitedimensional space H, then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T.
 
 ### T4. 定理 · PDF p.263 · `high`
 
@@ -208,7 +208,7 @@ $$
 
 **中文导读：** 这是“The Spectral Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In general, if T is a normal operator on a Hilbert space H , then the spectral theorem tells us that there is something like a “basis” for H , with respect to which T is a multiplier.
+> In general, if T is a normal operator on a Hilbert space H, then the spectral theorem tells us that there is something like a “basis” for H, with respect to which T is a multiplier.
 
 
 ## 数学概念清单

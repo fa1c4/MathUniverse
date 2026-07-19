@@ -184,7 +184,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Rings and Fields：complete mathematical theory card
+# Rings and Fields: complete mathematical theory card
 
 > 中文: **Rings and Fields**
 
@@ -205,25 +205,27 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 域
 - **Evidence:** PDF p.340-342; confidence `medium`
 
-If such a ring R has the further property that it is closed under division by nonzero elements (i.e., if a/b is again in R whenever a and b are, and b ̸= 0), then we say that R is a field .
+If such a ring R has the further property that it is closed under division by nonzero elements (i.e., if a/b is again in R whenever a and b are, and b ̸= 0), then we say that R is a field.
 
 ### D2. Gaussian integers
 
 - **Chinese term:** Gaussian 整数
 - **Evidence:** PDF p.340-342; confidence `medium`
 
-For example, when d = - 1 the corresponding ring R - 1 , usually referred to as the ring of Gaussian integers , consists of the set of complex numbers whose real and imaginary parts are ordinary integers.
+For example, when d = - 1 the corresponding ring R - 1, usually referred to as the ring of Gaussian integers, consists of the set of complex numbers whose real and imaginary parts are ordinary integers.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.341 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -2 + i -1 +
-$$
+```
 
 - **Source transcription:** `-2 + i-1 +`
 - **Context:** IV. Branches of Mathematics + i 1 + i
@@ -231,9 +233,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.341 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1 + i 2 +
-$$
+```
 
 - **Source transcription:** `1 + i2 +`
 - **Context:** -1 + i + i -2 -1
@@ -251,9 +255,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.341 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -2 - i -1 -
-$$
+```
 
 - **Source transcription:** `-2 - i-1 -`
 - **Context:** -2 -1 - i 1 - i
@@ -261,9 +267,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.341 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1 - i 2 -
-$$
+```
 
 - **Source transcription:** `1 - i2 -`
 - **Context:** -1 - i - i Figure 2 The Gaussian integers are the vertices of this lattice of squares tiling the complex plane.
@@ -272,11 +280,11 @@ $$
 ### F6. mathematical-expression · PDF p.341 · `medium`
 
 $$
-{0, \pm 1, \pm 2, . . . }
+{0, \pm 1, \pm 2,... }
 $$
 
-- **Source transcription:** `{0, ±1, ±2, . . . }`
-- **Context:** integers, {0, ±1, ±2, . . . } is our “founding example” of a
+- **Source transcription:** `{0, ±1, ±2,...}`
+- **Context:** integers, {0, ±1, ±2,...} is our “founding example” of a
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F7. mathematical-expression · PDF p.341 · `high`
@@ -321,9 +329,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha ^{′} = u -
-$$
+```
 
 - **Source transcription:** `α′= u -`
 - **Context:** to what we may call its algebraic conjugate α′= u -
@@ -341,9 +351,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.342 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 -
-$$
+```
 
 - **Source transcription:** `2(1 -`
 - **Context:** √ and ±1 -3); multiplication by any of these units v
@@ -351,9 +363,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \tau _{d} =
-$$
+```
 
 - **Source transcription:** `τd =`
 - **Context:** quadratic irrationalities τd: if d is not congruent to 1 factorize as products of irreducible elements in Rd? We if d is congruent to 1 modulo 4, then τd =1 will see shortly that if a prime number does factorize
@@ -385,14 +399,14 @@ $$
 13172952 = = = = = ( ( ( ( (11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),
 $$
 
-- **Source transcription:** `13172952 = = = = = ( ( ( ( (11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),`
-- **Context:** out the algebraic conjugate of a polynomial expression like αβ + 2γ2, where α, β, and γ are numbers in Rd, ... τd =
+- **Source transcription:** `13172952 = = = = = (((((11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),`
+- **Context:** out the algebraic conjugate of a polynomial expression like αβ + 2γ2, where α, β, and γ are numbers in Rd,... τd =
 - **Transcription note:** clean mathematical typography
 
 ### F18. mathematical-expression · PDF p.342 · `high`
 
 $$
-\alpha ^{′}\beta ^{′}+ 2\gamma ^{′ 2} .
+\alpha ^{\\text{prime}}\beta ^{\\text{prime}}+ 2\gamma ^{\\text{prime} 2}.
 $$
 
 - **Source transcription:** `α′β′+ 2γ′2.`
@@ -442,7 +456,7 @@ $$
 ### F23. equation-or-identity · PDF p.342 · `high`
 
 $$
-N(\alpha ) = \alpha \alpha ^{′} = \pm
+N(\alpha ) = \alpha \alpha ^{\\text{prime}} = \pm
 $$
 
 - **Source transcription:** `N(α) = αα′= ±`
@@ -452,7 +466,7 @@ $$
 ### F24. equation-or-identity · PDF p.342 · `high`
 
 $$
-\beta = 1/\alpha ,
+\beta = 1/\alpha,
 $$
 
 - **Source transcription:** `β = 1/α,`
@@ -508,7 +522,7 @@ In general, an elementary computable rule that says which primes split and which
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-2-fields-ac3af6f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 341
-> b ̸= 0), then we say that R is a field . (These concepts are discussed further in fields [I.3 §2.2] and rings, ideals, and modules [III.81].) The ring Z of ordinary
+> b ̸= 0), then we say that R is a field. (These concepts are discussed further in fields [I.3 §2.2] and rings, ideals, and modules [III.81].) The ring Z of ordinary
 
 ### R2. Rings, Ideals, and Modules (III.81)
 
@@ -516,7 +530,7 @@ In general, an elementary computable rule that says which primes split and which
 - **Graph node:** `concept-rings-ideals-modules`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 341
-> are discussed further in fields [I.3 §2.2] and rings, ideals, and modules [III.81].) The ring Z of ordinary integers, { 0 , ± 1 , ± 2 , . . . } is our “founding example” of a
+> are discussed further in fields [I.3 §2.2] and rings, ideals, and modules [III.81].) The ring Z of ordinary integers, {0, ± 1, ± 2,...} is our “founding example” of a
 
 ### R3. The Fundamental Theorem of Arithmetic (V.14)
 

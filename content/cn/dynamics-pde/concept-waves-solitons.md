@@ -265,7 +265,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Palais John Scott Russell and the Great Wave of Translation To the world at large, John Scott Russell is known as the naval architect who designed The Great Eastern , a steamship larger than any built before.
+> Palais John Scott Russell and the Great Wave of Translation To the world at large, John Scott Russell is known as the naval architect who designed The Great Eastern, a steamship larger than any built before.
 
 ### D2. dispersion 关系
 
@@ -276,7 +276,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is called the dispersion relation of (1): with the help of the Fourier transform it is not hard to show that every solution is a superposition of solutions of the form e i (kx - ωt) , and the dispersion relation tells us how the “wave number” k is related to the “angular frequency” ω in each of these elementary solutions.
+> This is called the dispersion relation of (1): with the help of the Fourier transform it is not hard to show that every solution is a superposition of solutions of the form e i (kx - ωt), and the dispersion relation tells us how the “wave number” k is related to the “angular frequency” ω in each of these elementary solutions.
 
 ### D3. dispersive
 
@@ -287,7 +287,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For this reason, the equation (1) is called dispersive .
+> For this reason, the equation (1) is called dispersive.
 
 ### D4. inviscid Burgers
 
@@ -298,7 +298,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Therefore, if 1 2 u(x, t) 2 ] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law .
+> Therefore, if 1 2 u(x, t) 2] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law.
 
 ### D5. 一般 conservation law
 
@@ -309,7 +309,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is known as the general conservation law .
+> This is known as the general conservation law.
 
 ### D6. 非线性 Waves与Solitons
 
@@ -342,7 +342,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In the pure-mathematics community it is usually called the Trotter product formula , while in the applied-mathematics and numerical-analysis communities it is called splitstepping .
+> In the pure-mathematics community it is usually called the Trotter product formula, while in the applied-mathematics and numerical-analysis communities it is called splitstepping.
 
 ### D9. soliton 解
 
@@ -353,12 +353,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One can check that KdV is satisfied for u(x, t) of this form and arbitrary A 1 , A 2 , a 1 , a 2 , d 1 , d 2 , provided that we define A 3 = ((a 2 - a 1 )/(a 1 + a 2 )) 2 A 1 A 2 , and solutions of KdV arising in this way are called the KdV 2 -soliton solutions .
+> One can check that KdV is satisfied for u(x, t) of this form and arbitrary A 1, A 2, a 1, a 2, d 1, d 2, provided that we define A 3 = ((a 2 - a 1)/(a 1 + a 2)) 2 A 1 A 2, and solutions of KdV arising in this way are called the KdV 2 -soliton solutions.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.258 · `high`
 
@@ -383,7 +383,7 @@ $$
 ### F3. mathematical-expression · PDF p.258 · `high`
 
 $$
-\partial u/\partial x and u_{xxx}
+\partial u/\partial x \text{and} u_{xxx}
 $$
 
 - **原始转写:** `∂u/∂x and uxxx`
@@ -452,9 +452,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial ^{2}u/\partial \xi \partial \eta =
-$$
+```
 
 - **原始转写:** `∂2u/∂ξ∂η =`
 - **英文上下文:** ∂2u/∂ξ∂η = 0, which clearly has the general solu-
@@ -473,7 +475,7 @@ $$
 ### F12. equation-or-identity · PDF p.259 · `high`
 
 $$
-u(\xi , \eta ) = F(\xi ) + G(\eta )
+u(\xi, \eta ) = F(\xi ) + G(\eta )
 $$
 
 - **原始转写:** `u(ξ, η) = F(ξ) + G(η)`
@@ -482,9 +484,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{2}^{2})
-$$
+```
 
 - **原始转写:** `2u2)`
 - **英文上下文:** (2) The term uux can be rewritten as (∂/∂x)(1 of t. The derivative of this function is equation (2) tells us is equal to
@@ -542,28 +546,32 @@ $$
 
 ### F19. mathematical-expression · PDF p.259 · `low`
 
-$$
-\partial x (^{1}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `∂x ( 1`
+```text
+\partial x (^{1}
+```
+
+- **原始转写:** `∂x (1`
 - **英文上下文:** ∞ ∂ 2u2) dx, -
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F20. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{-\infty 2}^{2}) dx,
-$$
+```
 
 - **原始转写:** `-∞2u2) dx,`
-- **英文上下文:** ∂ ∂x ( 1 which equals [-1 -∞. Therefore, if 1
+- **英文上下文:** ∂ ∂x (1 which equals [-1 -∞. Therefore, if 1
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F21. equation-or-identity · PDF p.259 · `high`
 
 $$
-u(x, t) =\frac{1}{2}[u_{0}(x -ct) + u_{0}(x + ct)]_{x x - + ct ct} v_{0}(\xi ) d\xi ,
+u(x, t) =\frac{1}{2}[u_{0}(x -ct) + u_{0}(x + ct)]_{x x - + ct ct} v_{0}(\xi ) d\xi,
 $$
 
 - **原始转写:** `u(x, t) =12[u0(x -ct) + u0(x + ct)] xx-+ctctv0(ξ) dξ,`
@@ -572,9 +580,11 @@ $$
 
 ### F22. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [-^{1}
-$$
+```
 
 - **原始转写:** `[-1`
 - **英文上下文:** - -∞ -∞. Therefore, if 1 2u(x, t)2]∞
@@ -582,9 +592,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x, t)_{2}^{2}]^{\infty} 1
-$$
+```
 
 - **原始转写:** `2u(x, t)2]∞ 1`
 - **英文上下文:** -∞ which equals [-1 2u(x, t)2 ∞
@@ -602,9 +614,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(u) = -(^{1}
-$$
+```
 
 - **原始转写:** `F(u) = -(1`
 - **英文上下文:** partial derivatives with respect to x. This is known as the general conservation law. For example, taking 2u2+δ2uxx) gives rise to the KdV equation.) The inviscid Burgers equation (and other conserva-
@@ -612,9 +626,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{2}^{2}+\delta ^{2}u_{xx} )
-$$
+```
 
 - **原始转写:** `2u2+δ2uxx)`
 - **英文上下文:** 2u2+δ2uxx) gives rise to the KdV equation.)
@@ -623,7 +639,7 @@ $$
 ### F27. equation-or-identity · PDF p.259 · `high`
 
 $$
-u_{0}(x) = F(x) + G(x), u^{′}
+u_{0}(x) = F(x) + G(x), u^{\\text{prime}}
 $$
 
 - **原始转写:** `u0(x) = F(x) + G(x), u′`
@@ -632,9 +648,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 cGF^{′}(x)_{′}(x) +. G^{′}(x), while v_{0}(x) = u_{t}(x, 0) = -cF^{0 ′}(x)(x) = +
-$$
+```
 
 - **原始转写:** `cGF′(x)′(x) +. G′(x), while v0(x) = ut(x, 0) = -cF0′(x)(x) = +`
 - **英文上下文:** easy exercise to derive d’Alembert’s solution using the following hint: since u0(x) = F(x) + G(x), u′ The next equation to think about is ut = -uxxx,
@@ -663,7 +681,7 @@ $$
 ### F31. equation-or-identity · PDF p.259 · `high`
 
 $$
-u_{t} = -u_{xxx} ,
+u_{t} = -u_{xxx},
 $$
 
 - **原始转写:** `ut = -uxxx,`
@@ -693,7 +711,7 @@ $$
 ### F34. equation-or-identity · PDF p.259 · `high`
 
 $$
-(d/ds)u(x(s), t(s)) = u_{x}x^{′}+ u_{t}t^{′}
+(d/ds)u(x(s), t(s)) = u_{x}x^{\\text{prime}}+ u_{t}t^{\\text{prime}}
 $$
 
 - **原始转写:** `(d/ds)u(x(s), t(s)) = uxx′+ utt′`
@@ -732,9 +750,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x, t) =
-$$
+```
 
 - **原始转写:** `u(x, t) =`
 - **英文上下文:** “plane-wave” solution of the form u(x, t) = ei(kx-ωt). If
@@ -743,7 +763,7 @@ $$
 ### F39. equation-or-identity · PDF p.259 · `high`
 
 $$
-t= x^{′}(s)
+t= x^{\\text{prime}}(s)
 $$
 
 - **原始转写:** `t= x′(s)`
@@ -753,7 +773,7 @@ $$
 ### F40. equation-or-identity · PDF p.259 · `high`
 
 $$
-t_{′}(s)= -u^{t}
+t_{\\text{prime}}(s)= -u^{t}
 $$
 
 - **原始转写:** `t′(s)= -ut`
@@ -762,9 +782,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.259 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = u(x(s), t(s)) = u_{0}(x_{0}),
-$$
+```
 
 - **原始转写:** `= u(x(s), t(s)) = u0(x0),`
 - **英文上下文:** t′(s)= -ut dx ux so the characteristic curve is a straight line of slope
@@ -773,7 +795,7 @@ $$
 ### F42. definition · PDF p.259 · `high`
 
 $$
--i\omega e^{i (kx - \omega t)} = ik^{3}e^{i (kx - \omega t)} ,
+-i\omega e^{i (kx - \omega t)} = ik^{3}e^{i (kx - \omega t)},
 $$
 
 - **原始转写:** `-iωei(kx-ωt)= ik3ei(kx-ωt),`
@@ -902,9 +924,11 @@ $$
 
 ### F55. mathematical-expression · PDF p.260 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -t)^{- 1}
-$$
+```
 
 - **原始转写:** `-t)-1`
 - **英文上下文:** ux) blows up like the function (TB -t)-1, while at the
@@ -912,9 +936,11 @@ $$
 
 ### F56. mathematical-expression · PDF p.260 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -t)^{- 5} .
-$$
+```
 
 - **原始转写:** `-t)-5.`
 - **英文上下文:** same place uxxx blows up like the function (TB -t)-5.
@@ -932,9 +958,11 @@ $$
 
 ### F58. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -cf^{′} + 6ff^{′} + f^{′′′} =
-$$
+```
 
 - **原始转写:** `-cf′+ 6ff′+ f′′′=`
 - **英文上下文:** differential equation -cf′+ 6ff′+ f′′′= 0. If we add
@@ -953,7 +981,7 @@ $$
 ### F60. mathematical-expression · PDF p.261 · `high`
 
 $$
-a^{- 1} .
+a^{- 1}.
 $$
 
 - **原始转写:** `a-1.`
@@ -972,9 +1000,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x, t)u(x, t) = 2(\partial ^{2}/\partial x^{2}) \log K(x, t)(a(x, where - K(x, t)4a^{2}t + \delta )) = (, or1 +
-$$
+```
 
 - **原始转写:** `u(x, t)u(x, t) = 2(∂2/∂x2) log K(x, t)(a(x, where - K(x, t)4a2t + δ)) = (, or1 +`
 - **英文上下文:** Next, following Toda, we will “derive”1the 2-soliton solutions of KdV. Rewrite the 1-soliton solution as e2a(x-4a2t+δ)). We now try to generalize, looking for solutions of the form u(x, t) = 2(∂2/∂x2) log K(x, t),
@@ -982,9 +1012,11 @@ $$
 
 ### F63. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )^{2 a(x - 4 a 2 t + \delta )}
-$$
+```
 
 - **原始转写:** `2a(x-4a2t+δ))`
 - **英文上下文:** e2a(x-4a2t+δ)). We now try to generalize, looking for
@@ -992,9 +1024,11 @@ $$
 
 ### F64. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \eta with_{i} = a K(x, t)_{i}(x - =4a 1_{2} + A_{1}e u(x, t)^{2 \eta 1}+ A_{2} =e^{2} 2^{\eta 2}(\partial + A^{2}/\partial x_{3}e^{2}\frac{2}{(\eta})^{1} \log^{+ \eta 2} K(x, t)^{)}, where,
-$$
+```
 
 - **原始转写:** `ηwithi = a K(x, t)i(x - =4a 12 + A1e u(x, t)2η1+ A2 =e2 2η2(∂+ A2/∂x3e2(η2)1 log+η2 K(x, t)), where,`
 - **英文上下文:** u(x, t) = 2(∂2/∂x2) log K(x, t), where K(x, t) = (1 + e2a(x-4a2t+δ)). We now try to generalize, looking for it + di), and we shall choose the Ai and di by substituting into KdV and seeing what works. One
@@ -1022,9 +1056,11 @@ $$
 
 ### F67. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x, 0) =
-$$
+```
 
 - **原始转写:** `u(x, 0) =`
 - **英文上下文:** and used the initial condition u(x, 0) = cos(πx). With
@@ -1043,10 +1079,10 @@ $$
 ### F69. equation-or-identity · PDF p.261 · `high`
 
 $$
-u(x, t) = 123[ +\cosh 4 \cosh(3x -(2x36 -t)8 +t) 3 \cosh + \cosh(x(4 -x -2864t)]t)_{2} .
+u(x, t) = 123[ +\cosh 4 \cosh(3x -(2x36 -t)8 +t) 3 \cosh + \cosh(x(4 -x -2864t)]t)_{2}.
 $$
 
-- **原始转写:** `u(x, t) = 123[ +cosh 4 cosh(3x -(2x36 -t)8 +t) 3 cosh + cosh(x(4 -x -2864t)]t)2 .`
+- **原始转写:** `u(x, t) = 123[+cosh 4 cosh(3x -(2x36 -t)8 +t) 3 cosh + cosh(x(4 -x -2864t)]t)2.`
 - **英文上下文:** It can now be shown that for these choices of a1 and a2, In particular, u(x, 0) = 6 sech2(x), u(x, t) is asymptotically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
 - **转写说明:** clean mathematical typography
 
@@ -1062,9 +1098,11 @@ $$
 
 ### F71. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2}-16t+^{1}
-$$
+```
 
 - **原始转写:** `2(x-16t+1`
 - **英文上下文:** ically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
@@ -1072,9 +1110,11 @@ $$
 
 ### F72. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2}-4t-\phi )+
-$$
+```
 
 - **原始转写:** `2(x-4t-φ)+`
 - **英文上下文:** ically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
@@ -1082,9 +1122,11 @@ $$
 
 ### F73. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi )_{2}
-$$
+```
 
 - **原始转写:** `2φ)`
 - **英文上下文:** In particular, u(x, 0) = 6 sech2(x), u(x, t) is asymptotically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1 when t is large and negative, and u(x, t) is asymptotically equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -1092,9 +1134,11 @@ $$
 
 ### F74. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2}-16t-^{1}
-$$
+```
 
 - **原始转写:** `2(x-16t-1`
 - **英文上下文:** cally equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -1102,9 +1146,11 @@ $$
 
 ### F75. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2}-4t+\phi )+
-$$
+```
 
 - **原始转写:** `2(x-4t+φ)+`
 - **英文上下文:** cally equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -1112,9 +1158,11 @@ $$
 
 ### F76. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \log_{3}(3).^{2} \phi )
-$$
+```
 
 - **原始转写:** `3log(3).2φ)`
 - **英文上下文:** when t is large and negative, and u(x, t) is asymptotically equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1 Note what this says. If we follow the evolution from -T to T (where T is large and positive), we first see the
@@ -1122,9 +1170,11 @@ $$
 
 ### F77. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x)^{2}),
-$$
+```
 
 - **原始转写:** `2(x)),`
 - **英文上下文:** merge into a single lump (with the shape 6 sech2(x)),
@@ -1143,25 +1193,25 @@ $$
 
 **中文导读：** 这是“线性与非线性波、孤子”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If the initial shape of the wave is u(x, 0 ) = u 0 (x) and its initial velocity is u t (x, 0 ) = v(x, 0 ) = v 0 (x) , then an easy algebraic computation gives the following very explicit formula: u(x, t) = 1 2 [u 0 (x - ct) + u 0 (x + ct)] x + ct + 1 v 0 (ξ) d ξ, 2 c x - ct known as “d’Alembert’s solution” of the Cauchy problem for the wave equation.
+> If the initial shape of the wave is u(x, 0) = u 0 (x) and its initial velocity is u t (x, 0) = v(x, 0) = v 0 (x), then an easy algebraic computation gives the following very explicit formula: u(x, t) = 1 2 [u 0 (x - ct) + u 0 (x + ct)] x + ct + 1 v 0 (ξ) d ξ, 2 c x - ct known as “d’Alembert’s solution” of the Cauchy problem for the wave equation.
 
 ### T3. 理论陈述 · PDF p.257-262 · `high`
 
 **中文导读：** 这是“线性与非线性波、孤子”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Therefore, if 1 2 u(x, t) 2 ] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law .
+> Therefore, if 1 2 u(x, t) 2] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law.
 
 ### T4. 理论陈述 · PDF p.257-262 · `high`
 
 **中文导读：** 这是“线性与非线性波、孤子”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is known as the general conservation law .
+> This is known as the general conservation law.
 
 ### T5. 公式性陈述 · PDF p.257-262 · `medium`
 
 **中文导读：** 这是“线性与非线性波、孤子”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the pure-mathematics community it is usually called the Trotter product formula , while in the applied-mathematics and numerical-analysis communities it is called splitstepping .
+> In the pure-mathematics community it is usually called the Trotter product formula, while in the applied-mathematics and numerical-analysis communities it is called splitstepping.
 
 ### T6. 公式性陈述 · PDF p.257-262 · `medium`
 

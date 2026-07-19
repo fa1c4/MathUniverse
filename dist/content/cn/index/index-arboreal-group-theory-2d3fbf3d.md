@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.465 / book p.442
 
-> (This theory and of invariants for the group Γ (getting away from the its extensions often go under the heading of arboreal gross dependence that K(P) has on P rather than Γ ). group theory.) If our earlier discussion of how hard it is to recognize A tree is a connected graph that has no circuits in it. Γ from P has left you very skeptical about whether this It is helpful to regard it as a metric space [III.56] in dependence can actually be removed, then your skepwhich each edge has length 1.
+> (This theory and of invariants for the group Γ (getting away from the its extensions often go under the heading of arboreal gross dependence that K(P) has on P rather than Γ). group theory.) If our earlier discussion of how hard it is to recognize A tree is a connected graph that has no circuits in it. Γ from P has left you very skeptical about whether this It is helpful to regard it as a metric space [III.56] in dependence can actually be removed, then your skepwhich each edge has length 1.
 
 ## 关联知识卡
 

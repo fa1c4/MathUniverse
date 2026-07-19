@@ -339,23 +339,23 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A subset of a ring with that closure property is called an ideal .
+> A subset of a ring with that closure property is called an ideal.
 
 ### D6. principal ideal
 
 - **英文术语:** principal ideal
 - **证据位置:** PDF p.79-81; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“principal ideal”： the ideal is of the form (γ) for some number γ , then it is called a principal ideal 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“principal ideal”： the ideal is of the form (γ) for some number γ, then it is called a principal ideal 。
 
 **原文严谨表述：**
 
-> If the ideal is of the form (γ) for some number γ , then it is called a principal ideal .
+> If the ideal is of the form (γ) for some number γ, then it is called a principal ideal.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.80 · `high`
 
@@ -389,9 +389,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.80 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r^{1 . 4} =
-$$
+```
 
 - **原始转写:** `r1.4=`
 - **英文上下文:** of doing it is to let r = 25/7, so that r1.4= 2, and find
@@ -409,9 +411,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.81 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 3 or as (1 +
-$$
+```
 
 - **原始转写:** `× 3 or as (1 +`
 - **英文上下文:** -5) × (1 - -5). Since √
@@ -419,9 +423,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.81 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -5) \times (1 - -5)
-$$
+```
 
 - **原始转写:** `-5) × (1 --5)`
 - **英文上下文:** √ ten either as 2 × 3 or as (1 +
@@ -429,9 +435,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.81 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -5, or 1 -
-$$
+```
 
 - **原始转写:** `-5, or 1 -`
 - **英文上下文:** √ none of the numbers 2, 3, 1 + -5 can be decomposed further, the number 6 has two genuinely

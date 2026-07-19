@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.239 / book p.216
 
-> For instance, in classical physics, the Hamiltonian mirror symmetry [IV.16 §§2.1.3, 2.2.1], and symplecis a function (q, p) →H(q, p) of the positions q and tic manifolds [III.88 §2.1]. momenta p of the system, which then evolve according to Hamilton’s equations: III.36 The Heat Equation dq ∂H dp Igor Rodnianski = , = -∂H . dt ∂p dt ∂q The heat equation was first proposed by fourier In (nonrelativistic) quantum mechanics, the Hamilto- [VI.25] as a mathematical description of the transnian H becomes a linear…
+> For instance, in classical physics, the Hamiltonian mirror symmetry [IV.16 §§2.1.3, 2.2.1], and symplecis a function (q, p) →H(q, p) of the positions q and tic manifolds [III.88 §2.1]. momenta p of the system, which then evolve according to Hamilton’s equations: III.36 The Heat Equation dq ∂H dp Igor Rodnianski =, = -∂H. dt ∂p dt ∂q The heat equation was first proposed by fourier In (nonrelativistic) quantum mechanics, the Hamilto- [VI.25] as a mathematical description of the transnian H becomes a linear…
 
 ## 关联知识卡
 

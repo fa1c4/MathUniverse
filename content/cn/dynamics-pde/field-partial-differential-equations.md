@@ -1134,7 +1134,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Equations that obey this property are known as homogeneous linear equations .
+> Equations that obey this property are known as homogeneous linear equations.
 
 ### D3. homogeneous 线性
 
@@ -1145,7 +1145,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If the space of solutions is an affine space (that is, a translate of a vector space) rather than a vector space, we say that the PDE is an inhomogeneous linear equation ; a good example is Poisson’s equation : Δ u = f, (6) where f : R 3 → R is a function that is given to us and u : R 3 → R is the unknown function.
+> If the space of solutions is an affine space (that is, a translate of a vector space) rather than a vector space, we say that the PDE is an inhomogeneous linear equation; a good example is Poisson’s equation : Δ u = f, (6) where f : R 3 → R is a function that is given to us and u : R 3 → R is the unknown function.
 
 ### D4. homogeneous 线性
 
@@ -1156,7 +1156,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Equations that are neither homogeneous linear nor inhomogeneous linear are known as nonlinear .
+> Equations that are neither homogeneous linear nor inhomogeneous linear are known as nonlinear.
 
 ### D5. differential 算子
 
@@ -1167,7 +1167,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that they can be expressed in the form P [u] = 0 , (8) where P is a differential operator that involves linear combinations, with constant real or complex coefficients, of mixed partial derivatives of u .
+> This means that they can be expressed in the form P [u] = 0, (8) where P is a differential operator that involves linear combinations, with constant real or complex coefficients, of mixed partial derivatives of u.
 
 ### D6. constant-coefficient 线性 differential
 
@@ -1178,7 +1178,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Such operators are called constant-coefficient linear differential operators .) For instance, in the case of the Laplace equation (1), P is simply the Laplacian Δ , while for the wave equation (3), P is the d’Alembertian P = □ = - ∂ 2 t + ∂ 2 1 + ∂ 2 2 + ∂ 2 3 .
+> (Such operators are called constant-coefficient linear differential operators.) For instance, in the case of the Laplace equation (1), P is simply the Laplacian Δ, while for the wave equation (3), P is the d’Alembertian P = □ = - ∂ 2 t + ∂ 2 1 + ∂ 2 2 + ∂ 2 3.
 
 ### D7. 函数
 
@@ -1189,7 +1189,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Roughly speaking, this means that if you translate a function u , then you translate P u in the same way.
+> Roughly speaking, this means that if you translate a function u, then you translate P u in the same way.
 
 ### D8. 与
 
@@ -1200,7 +1200,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More precisely, if v(x) is defined to be u(x - a) (so the value of u at x becomes the value of v at x + a ; note that x and a belong to R 3 here), then P v(x) is equal to P u(x - a) .
+> More precisely, if v(x) is defined to be u(x - a) (so the value of u at x becomes the value of v at x + a; note that x and a belong to R 3 here), then P v(x) is equal to P u(x - a).
 
 ### D9. 函数
 
@@ -1222,7 +1222,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that the Laplacian commutes with all the rigid motions of the Euclidean space R 3 , while the d’Alembertian commutes with the corresponding class of Poincaré transformations of Minkowski spacetime.
+> This means that the Laplacian commutes with all the rigid motions of the Euclidean space R 3, while the d’Alembertian commutes with the corresponding class of Poincaré transformations of Minkowski spacetime.
 
 ### D11. tions
 
@@ -1244,7 +1244,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> They are also ∈ Galilean invariant , which means, in the particular case of the Schrödinger equation (4), that whenever u = u(t, x) is a solution so is the function u v (t, x) = e i (x · v) e i t | v | 2 (t, x - vt) for any vector v ∈ R 3 .
+> They are also ∈ Galilean invariant, which means, in the particular case of the Schrödinger equation (4), that whenever u = u(t, x) is a solution so is the function u v (t, x) = e i (x · v) e i t | v | 2 (t, x - vt) for any vector v ∈ R 3.
 
 ### D13. constant-coefficient inhomogeneous 线性
 
@@ -1255,7 +1255,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear equation , which means that it takes the form P [u] = f for some constant-coefficient linear differential operator P and known function f .
+> Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear equation, which means that it takes the form P [u] = f for some constant-coefficient linear differential operator P and known function f.
 
 ### D14. 线性方程变量 coefficients
 
@@ -1266,7 +1266,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Equations like this are called linear equations with variable coefficients .
+> Equations like this are called linear equations with variable coefficients.
 
 ### D15. 系统
 
@@ -1284,11 +1284,11 @@ formula_confidence:
 - **英文术语:** function
 - **证据位置:** PDF p.478-506; confidence `medium`
 
-**中文结构化表述：** 函数 的充要条件为：its real and imaginary parts u 1 , u 2 satisfy the system (12)。
+**中文结构化表述：** 函数 的充要条件为：its real and imaginary parts u 1, u 2 satisfy the system (12)。
 
 **原文严谨表述：**
 
-> It was observed by cauchy [VI.29] that a complex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1 , u 2 satisfy the system (12).
+> It was observed by cauchy [VI.29] that a complex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1, u 2 satisfy the system (12).
 
 ### D17. underdetermined
 
@@ -1321,7 +1321,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S) , which is called the euler characteristic [I.4 §2.2] of the surface S .
+> This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S), which is called the euler characteristic [I.4 §2.2] of the surface S.
 
 ### D20. 控制理论
 
@@ -1332,7 +1332,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The mathematical theory dealing with these types of issues is called control theory .
+> The mathematical theory dealing with these types of issues is called control theory.
 
 ### D21. 方程
 
@@ -1376,7 +1376,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> As a special example of (19) consider the scalar equation in two space dimensions, ∂ t u + u∂ x u = 0 , u( 0 , x) = u 0 (x), (21) which is called the Burgers equation .
+> As a special example of (19) consider the scalar equation in two space dimensions, ∂ t u + u∂ x u = 0, u(0, x) = u 0 (x), (21) which is called the Burgers equation.
 
 ### D25. Hamiltonian 系统
 
@@ -1409,7 +1409,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Otherwise, we say that the IVP (28) is characteristic .
+> Otherwise, we say that the IVP (28) is characteristic.
 
 ### D28. noncharacteristic
 
@@ -1420,7 +1420,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that the system is noncharacteristic at a point x 0 of H if we can use the initial data to determine formally all the other higher partial derivatives of u at x 0 , in terms of the data.
+> We say that the system is noncharacteristic at a point x 0 of H if we can use the initial data to determine formally all the other higher partial derivatives of u at x 0, in terms of the data.
 
 ### D29. noncharacteristic
 
@@ -1431,7 +1431,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0 , u 1 ) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0 .
+> Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0, u 1) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0.
 
 ### D30. bicharacteristic 曲线
 
@@ -1464,7 +1464,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A fundamental feature of this equation is finite speed of propagation , which means, roughly speaking, that if at some time t a solution u is zero outside some bounded set, then the same must be true at all later times.
+> A fundamental feature of this equation is finite speed of propagation, which means, roughly speaking, that if at some time t a solution u is zero outside some bounded set, then the same must be true at all later times.
 
 ### D33. 未来
 
@@ -1475,7 +1475,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means a hypersurface ψ(t, x) = 0 such that at every point p = (t 0 , x 0 ) that belongs to it the normal vector at p lies inside the light cone (either in the future direction or in the past direction).
+> This means a hypersurface ψ(t, x) = 0 such that at every point p = (t 0, x 0) that belongs to it the normal vector at p lies inside the light cone (either in the future direction or in the past direction).
 
 ### D34. 函数
 
@@ -1508,7 +1508,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The equations modeled by the Laplace equation are called elliptic , while those modeled by the wave equation are called hyperbolic .
+> The equations modeled by the Laplace equation are called elliptic, while those modeled by the wave equation are called hyperbolic.
 
 ### D37. dispersive
 
@@ -1519,7 +1519,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The general classes of equations that they resemble are called parabolic and dispersive , respectively.
+> The general classes of equations that they resemble are called parabolic and dispersive, respectively.
 
 ### D38. characteristic
 
@@ -1574,7 +1574,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that for any smooth initial data u 0 , u 1 we can find a unique solution of the equation, which depends continuously on u 0 , u 1 .
+> This means that for any smooth initial data u 0, u 1 we can find a unique solution of the equation, which depends continuously on u 0, u 1.
 
 ### D43. hyperbolic
 
@@ -1585,7 +1585,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One of the most useful classes of hyperbolic equations, which includes most of the important known examples, consists of equations of the form d ∑ A 0 (t, x, u)∂ t u + A i (t, x, u)∂ i u = F(t, x, u), i = 1 u | H = u 0 , (42) where all the coefficients A 0 , A 1 , . . . , A d are symmetric N × N matrices and H is given by ψ(t, x) = 0.
+> One of the most useful classes of hyperbolic equations, which includes most of the important known examples, consists of equations of the form d ∑ A 0 (t, x, u)∂ t u + A i (t, x, u)∂ i u = F(t, x, u), i = 1 u | H = u 0, (42) where all the coefficients A 0, A 1,..., A d are symmetric N × N matrices and H is given by ψ(t, x) = 0.
 
 ### D44. symmetric hyperbolic
 
@@ -1596,7 +1596,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A system (42) that satisfies these conditions is called symmetric hyperbolic .
+> A system (42) that satisfies these conditions is called symmetric hyperbolic.
 
 ### D45. symmetric hyperbolic
 
@@ -1618,7 +1618,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By “point” we mean that p is a spacetime point (t, x) ∈ R 1 + d .
+> By “point” we mean that p is a spacetime point (t, x) ∈ R 1 + d.
 
 ### D47. eigenfunction
 
@@ -1629,7 +1629,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A function u that is localized in space (for example, by being bounded in the L 2 ( R d ) -norm) and that satisfies this equation is mapped by the linear operator - Δ + V to the function λu : we say that u is an eigenfunction with eigenvalue λ .
+> A function u that is localized in space (for example, by being bounded in the L 2 (R d) -norm) and that satisfies this equation is mapped by the linear operator - Δ + V to the function λu : we say that u is an eigenfunction with eigenvalue λ.
 
 ### D48. 约束 states
 
@@ -1651,7 +1651,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, the solution to the IVP for the heat equation in R 1 + d , that is, the problem of finding a function u that + satisfies - ∂ t u + Δ u = 0 , u( 0 , x) = u 0 (x), for t ⩾ 0, is given by R d E d (t, x - y)u 0 (y) d y u(t, x) = for a certain function E d , which is called the fundamental solution of the heat operator - ∂ t + Δ .
+> For example, the solution to the IVP for the heat equation in R 1 + d, that is, the problem of finding a function u that + satisfies - ∂ t u + Δ u = 0, u(0, x) = u 0 (x), for t ⩾ 0, is given by R d E d (t, x - y)u 0 (y) d y u(t, x) = for a certain function E d, which is called the fundamental solution of the heat operator - ∂ t + Δ.
 
 ### D50. 分布
 
@@ -1662,7 +1662,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (48) In the language of distribution theory [III.18], formula (48) means that E d , as a distribution, satisfies the equation ( - ∂ t + Δ )E d = δ 0 , where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
+> (48) In the language of distribution theory [III.18], formula (48) means that E d, as a distribution, satisfies the equation (- ∂ t + Δ)E d = δ 0, where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
 
 ### D51. qualitative
 
@@ -1673,7 +1673,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (51) Thus we obtain the qualitative fact that, on average (in a mean-square sense), u has “two more degrees of regularity” than f .
+> (51) Thus we obtain the qualitative fact that, on average (in a mean-square sense), u has “two more degrees of regularity” than f.
 
 ### D52. tions
 
@@ -1695,7 +1695,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It was riemann [VI.49] who first had the idea of trying to use this fact to solve the Dirichlet problem: in order to find a solution u to the problem u | ∂D = u 0 , Δ u = 0 , one should find (by some means other than solving the Dirichlet problem) a function u that minimizes the Dirichlet integral while equaling u 0 on ∂D .
+> It was riemann [VI.49] who first had the idea of trying to use this fact to solve the Dirichlet problem: in order to find a solution u to the problem u | ∂D = u 0, Δ u = 0, one should find (by some means other than solving the Dirichlet problem) a function u that minimizes the Dirichlet integral while equaling u 0 on ∂D.
 
 ### D54. strictly hyperbolic
 
@@ -1706,7 +1706,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Today we have a satisfactory theory of global solutions to a large class of hyperbolic systems of one-dimensional “conservation laws.” These systems, for which the above-mentioned theory applies, are called strictly hyperbolic .
+> Today we have a satisfactory theory of global solutions to a large class of hyperbolic systems of one-dimensional “conservation laws.” These systems, for which the above-mentioned theory applies, are called strictly hyperbolic.
 
 ### D55. 方程
 
@@ -1739,7 +1739,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In other words, if T : R 1 + 3 → R 1 + 3 is a function that does not change the metric and we define a new function by ψ(t, x) = φ(T(t, x)) , then L [φ] = L [ψ] and S [φ] = S [ψ] .
+> In other words, if T : R 1 + 3 → R 1 + 3 is a function that does not change the metric and we define a new function by ψ(t, x) = φ(T(t, x)), then L [φ] = L [ψ] and S [φ] = S [ψ].
 
 ### D58. compact variation
 
@@ -1750,18 +1750,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To deal with this problem, we define a compact variation of φ to be a smooth oneparameter family of functions φ (s) : R 1 + 3 → R , defined for each s in some interval ( - ϵ, ϵ) , such that φ ( 0 ) (x) = R 3 and φ (s) (x) = φ(x) for φ(x) for every x ∈ every (s, x) outside some bounded subset of R 1 + 3 .
+> To deal with this problem, we define a compact variation of φ to be a smooth oneparameter family of functions φ (s) : R 1 + 3 → R, defined for each s in some interval (- ϵ, ϵ), such that φ (0) (x) = R 3 and φ (s) (x) = φ(x) for φ(x) for every x ∈ every (s, x) outside some bounded subset of R 1 + 3.
 
 ### D59. compact variation
 
 - **英文术语:** compact variation
 - **证据位置:** PDF p.478-506; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“compact variation”：, for any compact variation φ (s) of φ , we have d d s S [φ (s) ] = 0 . s = 0 The variational principle。
+**中文结构化表述：** 当满足以下条件时，称该对象为“compact variation”：, for any compact variation φ (s) of φ, we have d d s S [φ (s)] = 0. s = 0 The variational principle。
 
 **原文严谨表述：**
 
-> A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ , we have d d s S [φ (s) ] = 0 . s = 0 The variational principle.
+> A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ, we have d d s S [φ (s)] = 0. s = 0 The variational principle.
 
 ### D60. total 能量
 
@@ -1772,7 +1772,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E( 0 ), (57) where the quantity E(t) , which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t .
+> (The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E(0), (57) where the quantity E(t), which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t.
 
 ### D61. 初始 data
 
@@ -1783,7 +1783,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Indeed, if the energy of the initial data at t = 0 is finite (that is, if E( 0 ) < ∞ ), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E( 0 ). Σ t i = 1 We say that the energy identity (57) is coercive , which means that it leads to an absolute bound on all solutions with finite initial energy.
+> Indeed, if the energy of the initial data at t = 0 is finite (that is, if E(0) < ∞), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E(0). Σ t i = 1 We say that the energy identity (57) is coercive, which means that it leads to an absolute bound on all solutions with finite initial energy.
 
 ### D62. supercritical
 
@@ -1816,7 +1816,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, one can assume that they are stationary (that is, that they do not depend on the time variable), spherically symmetric, self-similar (which means that u(t, x) depends only on x/t a ), or traveling waves (which means that u(t, x) depends only on x - vt for some fixed velocity vector v ).
+> For instance, one can assume that they are stationary (that is, that they do not depend on the time variable), spherically symmetric, self-similar (which means that u(t, x) depends only on x/t a), or traveling waves (which means that u(t, x) depends only on x - vt for some fixed velocity vector v).
 
 ### D65. 与
 
@@ -1865,7 +1865,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.479 · `high`
 
@@ -1879,9 +1879,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.479 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v(t, x_{1}, x_{2}, x_{3}) =
-$$
+```
 
 - **原始转写:** `v(t, x1, x2, x3) =`
 - **英文上下文:** a solution of (3), for example, then v(t, x1, x2, x3) =
@@ -1909,9 +1911,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.479 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial _{t}u =
-$$
+```
 
 - **原始转写:** `∂tu =`
 - **英文上下文:** is independent of t, then ∂tu = 0, so u must satisfy (1).
@@ -1969,9 +1973,11 @@ $$
 
 ### F11. definition · PDF p.479 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =\Delta \partial u(x\frac{2}{1}u(x^{1}, x_{1}^{2}, x, x_{2}^{3}, x)_{3} ) + \partial ^{2}
-$$
+```
 
 - **原始转写:** `=Δ ∂u(x12u(x1, x12, x, x23, x)3) + ∂2`
 - **英文上下文:** that transforms functions u = u(x1, x2, x3) defined from R3to R according to the rule 2u(x1, x2, x3) + ∂2 3u(x1, x2, x3),
@@ -2019,9 +2025,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.479 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -\partial \frac{2}{t}u + c^{2}\Delta u -
-$$
+```
 
 - **原始转写:** `-∂t2u + c2Δu -`
 - **英文上下文:** A further example is the Klein-Gordon equation mc2 u = 0. (5)
@@ -2139,9 +2147,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.480 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 0.
-$$
+```
 
 - **原始转写:** `= 0.`
 - **英文上下文:** similar in many respects. The Laplacian is fundamen- ∂2u (7) + ∂2
@@ -2190,7 +2200,7 @@ $$
 ### F33. equation-or-identity · PDF p.480 · `high`
 
 $$
-P = (t, x_{1}, x_{2}, x_{3}) and Q(s, y_{1}, y_{2}, y_{3})
+P = (t, x_{1}, x_{2}, x_{3}) \text{and} Q(s, y_{1}, y_{2}, y_{3})
 $$
 
 - **原始转写:** `P = (t, x1, x2, x3) and Q(s, y1, y2, y3)`
@@ -2249,9 +2259,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.481 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P[0] =
-$$
+```
 
 - **原始转写:** `P[0] =`
 - **英文上下文:** particular, if P[0] = 0 (as is the case in our example),
@@ -2269,9 +2281,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.481 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 e^{i (x \cdot v)} e^{i t | v | 2} (t, x-vt) u^{v}(t, x) =
-$$
+```
 
 - **原始转写:** `ei(x·v)eit|v|2(t, x-vt) uv(t, x) =`
 - **英文上下文:** Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear
@@ -2414,7 +2428,7 @@ P[u] =_{i = 1}
 $$
 
 - **原始转写:** `P[u] =i=1`
-- **英文上下文:** (1 + |∂u|2)1/2 ∂iu , where |∂u|2= (∂1u)2+(∂2u)2. Operators such as these are clearly not linear. However, because they are ulti-
+- **英文上下文:** (1 + |∂u|2)1/2 ∂iu, where |∂u|2= (∂1u)2+(∂2u)2. Operators such as these are clearly not linear. However, because they are ulti-
 - **转写说明:** clean mathematical typography
 
 ### F56. mathematical-expression · PDF p.481 · `high`
@@ -2424,13 +2438,13 @@ $$
 $$
 
 - **原始转写:** `∂i(1 + |∂u|2)1/2 ∂iu`
-- **英文上下文:** relevant operator for (7) is given by the formula \sum , P[u] =
+- **英文上下文:** relevant operator for (7) is given by the formula \sum, P[u] =
 - **转写说明:** clean mathematical typography
 
 ### F57. equation-or-identity · PDF p.481 · `high`
 
 $$
-n(x)\cdot \nabla _{x}u(x) = u_{1}(x) on \partial D, where n(x)
+n(x)\cdot \nabla _{x}u(x) = u_{1}(x) on \partial D, \text{where} n(x)
 $$
 
 - **原始转写:** `n(x)·∇xu(x) = u1(x) on ∂D, where n(x)`
@@ -2479,9 +2493,11 @@ $$
 
 ### F62. definition · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{t} -\partial \frac{2}{x}u =
-$$
+```
 
 - **原始转写:** `tu -∂x2u =`
 - **英文上下文:** in R × (R3\ D) with a boundary condition on D. dimensional Laplacian Δ. One can define a similar type ∂1u2 -∂2u1 = 0, ∂1u1 + ∂2u2 = 0,
@@ -2559,9 +2575,11 @@ $$
 
 ### F70. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(a) = u(b) =
-$$
+```
 
 - **原始转写:** `u(a) = u(b) =`
 - **英文上下文:** dition u(a) = u(b) = 0 is what tells us that the two
@@ -2659,9 +2677,11 @@ $$
 
 ### F80. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mathbb{R}^{+} \times \mathbb{R}^{3} =
-$$
+```
 
 - **原始转写:** `R+× R3=`
 - **英文上下文:** tion fails if one replaces the future domain R+× R3=
@@ -2679,9 +2699,11 @@ $$
 
 ### F82. inequality · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {(t, x) : t < 0, x \in \mathbb{R}^{3}}. \mathbb{R}^{-} \times \mathbb{R}^{3} =
-$$
+```
 
 - **原始转写:** `{(t, x) : t < 0, x ∈R3}. R-× R3=`
 - **英文上下文:** tion fails if one replaces the future domain R+× R3= plex function w(x+iy) = u1(x, y)+iu2(x, y) is holoparts u1, u2 satisfy the system (12). This system can A similar formulation of the IVP holds for the Schrö-
@@ -2699,9 +2721,11 @@ $$
 
 ### F84. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{u 2}, and P
-$$
+```
 
 - **原始转写:** `u2), and P`
 - **英文上下文:** ∂1u1 + ∂2u2 = 0, (12) ∂2). ∂1
@@ -2709,9 +2733,11 @@ $$
 
 ### F85. matrix · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{- \partial 2 \partial 1}
-$$
+```
 
 - **原始转写:** `(-∂2 ∂1`
 - **英文上下文:** not a scalar differential operator, but rather a matrix of the wave equation (3) we need to specify not just the initial position u(0, x) = u0(x) on the initial time sur- The system (12) contains two equations and two
@@ -2719,9 +2745,11 @@ $$
 
 ### F86. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{\partial 2}.
-$$
+```
 
 - **原始转写:** `∂2).`
 - **英文上下文:** (12) u2), and P is ∂1
@@ -2739,9 +2767,11 @@ $$
 
 ### F88. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 0 \times D)
-$$
+```
 
 - **原始转写:** `0 × D)`
 - **英文上下文:** 0 × D) and Dirichlet or Neumann data (on the spatial
@@ -2759,12 +2789,14 @@ $$
 
 ### F90. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P^{2}[u] = P[P[u]] =
-$$
+```
 
 - **原始转写:** `P2[u] = P[P[u]] =`
-- **英文上下文:** Δu1 . Δu2
+- **英文上下文:** Δu1. Δu2
 - **转写说明:** expression appears truncated
 
 ### F91. mathematical-expression · PDF p.482 · `high`
@@ -2799,9 +2831,11 @@ $$
 
 ### F94. matrix · PDF p.483 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 when_{2} \alpha =
-$$
+```
 
 - **原始转写:** `2when α =`
 - **英文上下文:** γαγβ+ γβγα= -2mαβI. Here, I is the unit 4 × 4 matrix and mαβ=1 β = 1, -1 2when α = β ̸= 1, and 0 otherwise. Using
@@ -2820,7 +2854,7 @@ $$
 ### F96. equation-or-identity · PDF p.483 · `low`
 
 $$
-\alpha = \beta ̸=
+\alpha = \beta \ne
 $$
 
 - **原始转写:** `α = β ̸=`
@@ -3014,7 +3048,7 @@ s u = \partial _{1}u
 $$
 
 - **原始转写:** `s u = ∂1u`
-- **英文上下文:** dx1 + ∂2udx2 d ds ,
+- **英文上下文:** dx1 + ∂2udx2 d ds,
 - **转写说明:** clean mathematical typography
 
 ### F116. equation-or-identity · PDF p.485 · `high`
@@ -3029,9 +3063,11 @@ $$
 
 ### F117. equation-or-identity · PDF p.485 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x(s) =
-$$
+```
 
 - **原始转写:** `x(s) =`
 - **英文上下文:** stant along any parametrized curve of the form x(s) =
@@ -3180,7 +3216,7 @@ $$
 ### F132. definition · PDF p.486 · `high`
 
 $$
-a^{1}(x, u(x)) = 1 and a^{2}(x, u(x)) = u(x)
+a^{1}(x, u(x)) = 1 \text{and} a^{2}(x, u(x)) = u(x)
 $$
 
 - **原始转写:** `a1(x, u(x)) = 1 and a2(x, u(x)) = u(x)`
@@ -3269,9 +3305,11 @@ $$
 
 ### F141. equation-or-identity · PDF p.486 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial _{t}u = |
-$$
+```
 
 - **原始转写:** `∂tu = |`
 - **英文上下文:** instance, the eikonal equation ∂tu = |Du| is a special
@@ -3279,9 +3317,11 @@ $$
 
 ### F142. equation-or-identity · PDF p.486 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (d/ds)u(s, x(s)) =
-$$
+```
 
 - **原始转写:** `(d/ds)u(s, x(s)) =`
 - **英文上下文:** For any given solution u of (21) and any characteristic with (24) the ODE system principle, knowing the solutions to (22) should allow us to determine the solutions to (21). However, this argu-
@@ -3379,9 +3419,11 @@ $$
 
 ### F152. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x, u) =
-$$
+```
 
 - **原始转写:** `f (x, u) =`
 - **英文上下文:** lytic, as is certainly the case for our function f (x, u) =
@@ -3389,9 +3431,11 @@ $$
 
 ### F153. mathematical-expression · PDF p.487 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{3} -u + 1 +
-$$
+```
 
 - **原始转写:** `u3-u + 1 +`
 - **英文上下文:** u3-u + 1 + sin x, then there will be some neighbor-
@@ -3419,9 +3463,11 @@ $$
 
 ### F156. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x -x_{0})\partial _{x}u =
-$$
+```
 
 - **原始转写:** `(x -x0)∂xu =`
 - **英文上下文:** down in the case of the scalar equation (x -x0)∂xu =
@@ -3449,9 +3495,11 @@ $$
 
 ### F159. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x_{0}) =
-$$
+```
 
 - **原始转写:** `u(x0) =`
 - **英文上下文:** determine ∂xu(x0) from the initial condition u(x0) =
@@ -3459,9 +3507,11 @@ $$
 
 ### F160. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{0})\partial _{x}u = f(x, u)
-$$
+```
 
 - **原始转写:** `u0)∂xu = f(x, u)`
 - **英文上下文:** u0)∂xu = f(x, u). An obvious condition that allows us
@@ -3570,10 +3620,10 @@ $$
 ### F171. inequality · PDF p.487 · `high`
 
 $$
-u(x) == u(x_{0}^{k \ge 0}) + \partial _{x}u(x_{0})(x_{x} -(xx_{0 0})(x) -x_{0})_{2} + \cdot \cdot \cdot .
+u(x) == u(x_{0}^{k \ge 0}) + \partial _{x}u(x_{0})(x_{x} -(xx_{0 0})(x) -x_{0})_{2} + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `u(x) == u(xk⩾00) + ∂xu(x0)(xx -(xx00)(x) -x0)2 + · · · .`
+- **原始转写:** `u(x) == u(xk⩾00) + ∂xu(x0)(xx -(xx00)(x) -x0)2 + · · ·.`
 - **英文上下文:** k!∂k xu(x0)(x -x0)k 2!∂2 IV.
 - **转写说明:** clean mathematical typography
 
@@ -3689,12 +3739,14 @@ $$
 
 ### F183. equation-or-identity · PDF p.488 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 k -1 =
-$$
+```
 
 - **原始转写:** `k -1 =`
-- **英文上下文:** Γ , and since k -1 = 0 we must specify the restriction
+- **英文上下文:** Γ, and since k -1 = 0 we must specify the restriction
 - **转写说明:** expression appears truncated
 
 ### F184. mathematical-expression · PDF p.488 · `high`
@@ -3719,12 +3771,14 @@ $$
 
 ### F186. matrix · PDF p.488 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = f (x, u(x)),
-$$
+```
 
 - **原始转写:** `= f (x, u(x)),`
-- **英文上下文:** We denote by n(s) = (n1(s), n2(s)) a unit normal to Γ . by the inverse matrix A-1. u|Γ = u0, (30)
+- **英文上下文:** We denote by n(s) = (n1(s), n2(s)) a unit normal to Γ. by the inverse matrix A-1. u|Γ = u0, (30)
 - **转写说明:** clean mathematical typography
 
 ### F187. matrix · PDF p.488 · `high`
@@ -3760,7 +3814,7 @@ $$
 ### F190. matrix · PDF p.488 · `high`
 
 $$
-A^{- 1} .
+A^{- 1}.
 $$
 
 - **原始转写:** `A-1.`
@@ -3779,9 +3833,11 @@ $$
 
 ### F192. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = a^{1}(x(s), u(x(s))),
-$$
+```
 
 - **原始转写:** `= a1(x(s), u(x(s))),`
 - **英文上下文:** dx1 ⎪⎪⎪⎬ ds x(0) = p.
@@ -3799,9 +3855,11 @@ $$
 
 ### F194. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = a^{2}(x(s), u(x(s))),
-$$
+```
 
 - **原始转写:** `= a2(x(s), u(x(s))),`
 - **英文上下文:** ⎪⎪⎪⎭ dx2 ds One can prove the following fact:
@@ -3814,7 +3872,7 @@ a_{i,j = 1}^{ij} (x)\partial _{i}\psi (x)\partial _{j}\psi (x) = 0
 $$
 
 - **原始转写:** `i,j=1aij(x)∂iψ(x)∂jψ(x) = 0`
-- **英文上下文:** d \sum for every x in H . Example. If the coefficients a of (32) satisfy the condi-
+- **英文上下文:** d \sum for every x in H. Example. If the coefficients a of (32) satisfy the condi-
 - **转写说明:** clean mathematical typography
 
 ### F196. mathematical-expression · PDF p.489 · `high`
@@ -3860,7 +3918,7 @@ $$
 ### F200. matrix · PDF p.489 · `high`
 
 $$
-hwith_{12}(\partial u) h^{11} =(\partial u) h =_{21}^{i,j}(\partial u) 1^{= 1} +^{, 2} = -h (\partial _{2}^{ij}(\partial u)\partial u)\partial _{1}^{2}u\partial , h^{i}\partial _{2}^{j 22}uu(\partial u) = 0, = 1 + (\partial _{1}u)^{2},
+hwith_{12}(\partial u) h^{11} =(\partial u) h =_{21}^{i,j}(\partial u) 1^{= 1} +^{, 2} = -h (\partial _{2}^{ij}(\partial u)\partial u)\partial _{1}^{2}u\partial, h^{i}\partial _{2}^{j 22}uu(\partial u) = 0, = 1 + (\partial _{1}u)^{2},
 $$
 
 - **原始转写:** `hwith12(∂u) h11 =(∂u) h =21i,j(∂u) 1=1 +,2 = -h (∂ij2(∂u)∂u)∂12u∂, hi∂2j22uu(∂u) = 0, = 1 + (∂1u)2,`
@@ -3874,7 +3932,7 @@ a^{1}(p, u(p))n_{1}(p) + a_{2}(p, u(p))n_{2}(p) \ne 0
 $$
 
 - **原始转写:** `a1(p, u(p))n1(p) + a2(p, u(p))n2(p) ≠0`
-- **英文上下文:** then you travel along a characteristic curve. Conversely, if the nondegeneracy condition (31) is satisfied at some point p = x(0) ∈Γ , then we can
+- **英文上下文:** then you travel along a characteristic curve. Conversely, if the nondegeneracy condition (31) is satisfied at some point p = x(0) ∈Γ, then we can
 - **转写说明:** clean mathematical typography
 
 ### F202. equation-or-identity · PDF p.489 · `high`
@@ -3884,14 +3942,16 @@ p = x(0) \in Γ
 $$
 
 - **原始转写:** `p = x(0) ∈Γ`
-- **英文上下文:** is satisfied at some point p = x(0) ∈Γ , then we can
+- **英文上下文:** is satisfied at some point p = x(0) ∈Γ, then we can
 - **转写说明:** clean mathematical typography
 
 ### F203. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (x^{1}, x^{2}) =
-$$
+```
 
 - **原始转写:** `ψ(x1, x2) =`
 - **英文上下文:** curve Γ is given by the equation ψ(x1, x2) = 0, with
@@ -3940,7 +4000,7 @@ $$
 ### F208. mathematical-expression · PDF p.489 · `high`
 
 $$
-\mathbb{R}^{1 + d} .
+\mathbb{R}^{1 + d}.
 $$
 
 - **原始转写:** `R1+d.`
@@ -3959,9 +4019,11 @@ $$
 
 ### F210. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (t, x) =
-$$
+```
 
 - **原始转写:** `ψ(t, x) =`
 - **英文上下文:** All hypersurfaces of the form ψ(t, x) = 0 for which
@@ -3989,9 +4051,11 @@ $$
 
 ### F213. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (x) =
-$$
+```
 
 - **原始转写:** `ψ(x) =`
 - **英文上下文:** equation ψ(x) = 0, where ψ is a function with non-
@@ -4009,9 +4073,11 @@ $$
 
 ### F215. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n_{i} = \partial _{i}\psi /|\partial \psi |
-$$
+```
 
 - **原始转写:** `ni = ∂iψ/|∂ψ|`
 - **英文上下文:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for
@@ -4029,12 +4095,14 @@ $$
 
 ### F217. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n_{d}(x)\partial n[u](x)u(x)_{d}u(x) = u = on_{0}(x), n H^{1}(x)\partial :^{1} u(x) + n^{2}(x)\partial ^{2}u(x) + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `nd(x)∂ n[u](x)u(x)du(x) = u = on0(x), n H1(x)∂ :1u(x) + n2(x)∂2u(x) + · · · +`
-- **英文上下文:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for (32) we prescribe the values of u and its normal derivan[u](x) = u1(x), x ∈H .
+- **英文上下文:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for (32) we prescribe the values of u and its normal derivan[u](x) = u1(x), x ∈H.
 - **转写说明:** expression appears truncated
 
 ### F218. equation-or-identity · PDF p.489 · `high`
@@ -4044,24 +4112,26 @@ n[u](x) = u_{1}(x),
 $$
 
 - **原始转写:** `n[u](x) = u1(x),`
-- **英文上下文:** nd(x)∂du(x) on H : u(x) = u0(x), x ∈H . IV.
+- **英文上下文:** nd(x)∂du(x) on H : u(x) = u0(x), x ∈H. IV.
 - **转写说明:** clean mathematical typography
 
 ### F219. mathematical-expression · PDF p.489 · `high`
 
 $$
-x \in H .
+x \in H.
 $$
 
-- **原始转写:** `x ∈H .`
+- **原始转写:** `x ∈H.`
 - **英文上下文:** u(x) = u0(x), n[u](x) = u1(x), IV. Branches of Mathematics
 - **转写说明:** clean mathematical typography
 
 ### F220. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi _{+}(t, x) =
-$$
+```
 
 - **原始转写:** `ψ+(t, x) =`
 - **英文上下文:** tion. As particular solutions of (37) we find ψ+(t, x) =
@@ -4069,9 +4139,11 @@ $$
 
 ### F221. equation-or-identity · PDF p.490 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (t -t_{0}) + |x -x_{0}| and \psi _{-}(t, x) = (t -t_{0}) -|x -x_{0}|,
-$$
+```
 
 - **原始转写:** `(t -t0) + |x -x0| and ψ-(t, x) = (t -t0) -|x -x0|,`
 - **英文上下文:** Partial Differential Equations In particular, if there are no such characteristic hypersurfaces, then any solution of the equation must be whose level surfaces ψ± = 0 correspond to forward and
@@ -4090,7 +4162,7 @@ $$
 ### F223. equation-or-identity · PDF p.490 · `high`
 
 $$
-(t -t_{0})\omega = (x -x_{0}), for \omega \in \mathbb{R}^{3}
+(t -t_{0})\omega = (x -x_{0}), \text{for} \omega \in \mathbb{R}^{3}
 $$
 
 - **原始转写:** `(t -t0)ω = (x -x0), for ω ∈R3`
@@ -4099,9 +4171,11 @@ $$
 
 ### F224. equation-or-identity · PDF p.490 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\omega | =
-$$
+```
 
 - **原始转写:** `|ω| =`
 - **英文上下文:** with |ω| = 1, and are precisely the (t, x) components
@@ -4159,12 +4233,14 @@ $$
 
 ### F230. series-or-sum · PDF p.490 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a^{00} )^{- 1} \suma^{ij} (x)\partial _{i}\psi \partial _{j}\psi
-$$
+```
 
 - **原始转写:** `(a00)-1 \sumaij(x)∂iψ∂jψ`
-- **英文上下文:** 1/2 smooth there. Moreover, the solution is real analytic if ∂tψ = ± .
+- **英文上下文:** 1/2 smooth there. Moreover, the solution is real analytic if ∂tψ = ±.
 - **转写说明:** clean mathematical typography
 
 ### F231. equation-or-identity · PDF p.490 · `high`
@@ -4174,7 +4250,7 @@ $$
 $$
 
 - **原始转写:** `∂tψ = ±`
-- **英文上下文:** (a00)-1 \sum aij(x)∂iψ∂jψ . (40)
+- **英文上下文:** (a00)-1 \sum aij(x)∂iψ∂jψ. (40)
 - **转写说明:** clean mathematical typography
 
 ### F232. equation-or-identity · PDF p.490 · `high`
@@ -4200,7 +4276,7 @@ $$
 ### F234. equation-or-identity · PDF p.491 · `medium`
 
 $$
-\psi (t, x) = 0 such that at every point p = (t_{0}, x_{0})
+\psi (t, x) = 0 \text{such that} at \text{every} point p = (t_{0}, x_{0})
 $$
 
 - **原始转写:** `ψ(t, x) = 0 such that at every point p = (t0, x0)`
@@ -4214,7 +4290,7 @@ $$
 $$
 
 - **原始转写:** `|∂iψ(p)|2`
-- **英文上下文:** d \sum |∂tψ(p)| > .
+- **英文上下文:** d \sum |∂tψ(p)| >.
 - **转写说明:** clean mathematical typography
 
 ### F236. inequality · PDF p.491 · `high`
@@ -4239,9 +4315,11 @@ $$
 
 ### F238. equation-or-identity · PDF p.491 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x) =
-$$
+```
 
 - **原始转写:** `u(x) =`
 - **英文上下文:** of finding solutions works: look for a formal expansion αCα(x -x0)α by determining the constants Cα recursively from simple algebraic formulas arising from the equation and initial conditions on
@@ -4270,11 +4348,11 @@ $$
 ### F241. mathematical-expression · PDF p.491 · `high`
 
 $$
-x_{0} \in H .
+x_{0} \in H.
 $$
 
-- **原始转写:** `x0 ∈H .`
-- **英文上下文:** H . More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small It turns out, however, that the analyticity conditions required by the CK theorem are much too restrictive,
+- **原始转写:** `x0 ∈H.`
+- **英文上下文:** H. More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small It turns out, however, that the analyticity conditions required by the CK theorem are much too restrictive,
 - **转写说明:** clean mathematical typography
 
 ### F242. equation-or-identity · PDF p.491 · `high`
@@ -4329,9 +4407,11 @@ $$
 
 ### F247. equation-or-identity · PDF p.492 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (t, x) =
-$$
+```
 
 - **原始转写:** `ψ(t, x) =`
 - **英文上下文:** spacelike hypersurface ψ(t, x) = 0 (see (41)). However,
@@ -4374,17 +4454,19 @@ n[u]|_{\partial D} = f
 $$
 
 - **原始转写:** `n[u]|∂D = f`
-- **英文上下文:** n[u]|∂D = f , where n is the exterior unit normal to the
+- **英文上下文:** n[u]|∂D = f, where n is the exterior unit normal to the
 - **转写说明:** clean mathematical typography
 
 ### F252. definition · PDF p.492 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A^{0}(t, x, u)\partial _{t}u +
-$$
+```
 
 - **原始转写:** `A0(t, x, u)∂tu +`
-- **英文上下文:** n[u]|∂D = f , where n is the exterior unit normal to the boundary. This problem is well-posed for all continuous functions f defined on ∂D with zero mean average. A typical problem of general theory is to classify
+- **英文上下文:** n[u]|∂D = f, where n is the exterior unit normal to the boundary. This problem is well-posed for all continuous functions f defined on ∂D with zero mean average. A typical problem of general theory is to classify
 - **转写说明:** expression appears truncated
 
 ### F253. equation-or-identity · PDF p.492 · `high`
@@ -4409,9 +4491,11 @@ $$
 
 ### F255. matrix · PDF p.492 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A^{0}(t, x, u)\partial _{t}\psi (t, x) +
-$$
+```
 
 - **原始转写:** `A0(t, x, u)∂tψ(t, x) +`
 - **英文上下文:** system is well-posed provided that the matrix ing general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are
@@ -4430,7 +4514,7 @@ $$
 ### F257. mathematical-expression · PDF p.492 · `high`
 
 $$
-\forall \xi \in \mathbb{R}^{N} .
+\forall \xi \in \mathbb{R}^{N}.
 $$
 
 - **原始转写:** `∀ξ ∈RN.`
@@ -4440,7 +4524,7 @@ $$
 ### F258. inequality · PDF p.492 · `high`
 
 $$
-(A^{0}\xi , \xi ) \ge c|\xi |^{2}
+(A^{0}\xi, \xi ) \ge c|\xi |^{2}
 $$
 
 - **原始转写:** `(A0ξ, ξ) ⩾c|ξ|2`
@@ -4449,9 +4533,11 @@ $$
 
 ### F259. equation-or-identity · PDF p.493 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial ^{\alpha}F_{\alpha \beta} =
-$$
+```
 
 - **原始转写:** `∂αFαβ =`
 - **英文上下文:** tions [IV.13 §1.1] ∂αFαβ = 0 or the Yang-Mills equa-
@@ -4459,9 +4545,11 @@ $$
 
 ### F260. equation-or-identity · PDF p.493 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 D^{\alpha}F_{\alpha \beta} =
-$$
+```
 
 - **原始转写:** `DαFαβ =`
 - **英文上下文:** tions DαFαβ = 0. Finally, the Einstein equations (14) are
@@ -4479,9 +4567,11 @@ $$
 
 ### F262. mathematical-expression · PDF p.493 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A^{0}(t, x, u_{(n - 1 )} )\partial _{t}u_{(n)} +
-$$
+```
 
 - **原始转写:** `A0(t, x, u(n-1))∂tu(n) +`
 - **英文上下文:** d \sum Ai(t, x, u(n-1))∂iu(n) i=1
@@ -4489,9 +4579,11 @@ $$
 
 ### F263. equation-or-identity · PDF p.493 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = F(t, x, u_{i = 1}A_{i}(t, x, u_{(n - 1 )}),_{(n - 1 )} )\partial _{i}u_{(n)}
-$$
+```
 
 - **原始转写:** `= F(t, x, ui=1Ai(t, x, u(n-1)),(n-1))∂iu(n)`
 - **英文上下文:** \sum A0(t, x, u(n-1))∂tu(n) + u(n)|H = u0. Notice that at each stage of the iteration we have to
@@ -4630,7 +4722,7 @@ $$
 ### F277. mathematical-expression · PDF p.493 · `high`
 
 $$
-(t, x) \in \mathbb{R}^{1 + d} .
+(t, x) \in \mathbb{R}^{1 + d}.
 $$
 
 - **原始转写:** `(t, x) ∈R1+d.`
@@ -4699,9 +4791,11 @@ $$
 
 ### F284. equation-or-identity · PDF p.495 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial _{t}\psi + \Delta \psi =
-$$
+```
 
 - **原始转写:** `∂tψ + Δψ =`
 - **英文上下文:** Schrödinger equation i∂tψ + Δψ = 0. A typical prob-
@@ -4720,7 +4814,7 @@ $$
 ### F286. mathematical-expression · PDF p.495 · `high`
 
 $$
-t \to \infty .
+t \to \infty.
 $$
 
 - **原始转写:** `t →∞.`
@@ -4804,7 +4898,7 @@ $$
 $$
 
 - **原始转写:** `-∂tu + Δu = 0,`
-- **英文上下文:** , that is, the problem of finding a function u that + u(0, x) = u0(x), Rd Ed(t, x -y)u0(y) dy
+- **英文上下文:**, that is, the problem of finding a function u that + u(0, x) = u0(x), Rd Ed(t, x -y)u0(y) dy
 - **转写说明:** clean mathematical typography
 
 ### F295. mathematical-expression · PDF p.496 · `high`
@@ -4819,9 +4913,11 @@ $$
 
 ### F296. equation-or-identity · PDF p.496 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(t, x) =
-$$
+```
 
 - **原始转写:** `u(t, x) =`
 - **英文上下文:** u(0, x) = u0(x), Rd Ed(t, x -y)u0(y) dy 0(Rd+1), we (48)
@@ -4839,9 +4935,11 @@ $$
 
 ### F298. equation-or-identity · PDF p.496 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E_{d}(t, x) =
-$$
+```
 
 - **原始转写:** `Ed(t, x) =`
 - **英文上下文:** and when t > 0 it is given by the formula Ed(t, x) =
@@ -4870,7 +4968,7 @@ $$
 ### F301. inequality · PDF p.496 · `high`
 
 $$
-(-\partial _{t} + \Delta )E = 0 in both regions t < 0 and t > 0,
+(-\partial _{t} + \Delta )E = 0 in both regions t < 0 \text{and} t > 0,
 $$
 
 - **原始转写:** `(-∂t + Δ)E = 0 in both regions t < 0 and t > 0,`
@@ -4949,9 +5047,11 @@ $$
 
 ### F309. equation-or-identity · PDF p.496 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial _{t} -\Delta u =
-$$
+```
 
 - **原始转写:** `∂t -Δu =`
 - **英文上下文:** ∂t -Δu = 0 in one space dimension, with initial con-
@@ -5030,7 +5130,7 @@ $$
 ### F317. mathematical-expression · PDF p.496 · `high`
 
 $$
-\mathbb{R}^{1 + d} .
+\mathbb{R}^{1 + d}.
 $$
 
 - **原始转写:** `R1+d.`
@@ -5039,9 +5139,11 @@ $$
 
 ### F318. transform · PDF p.497 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(t, x):
-$$
+```
 
 - **原始转写:** `u(t, x):`
 - **英文上下文:** the help of the inverse Fourier transform, we derive a +∞ eixξe-t|ξ|2u^0(ξ) dξ.
@@ -5049,9 +5151,11 @@ $$
 
 ### F319. transform · PDF p.497 · `high`
 
-$$
-e^{+\infty i x\xi} e^{- t | \xi | 2} u^_{0}(\xi ) d\xi .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+e^{+\infty i x\xi} e^{- t | \xi | 2} u^_{0}(\xi ) d\xi.
+```
 
 - **原始转写:** `+∞eixξe-t|ξ|2u^0(ξ) dξ.`
 - **英文上下文:** the help of the inverse Fourier transform, we derive a formula for u(t, x): u(t, x) = (2π)-1 -∞
@@ -5079,9 +5183,11 @@ $$
 
 ### F322. equation-or-identity · PDF p.497 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{t} + \Delta u =
-$$
+```
 
 - **原始转写:** `tu + Δu =`
 - **英文上下文:** tu + Δu = 0 in three dimensions, subject
@@ -5089,9 +5195,11 @@ $$
 
 ### F323. equation-or-identity · PDF p.497 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{\mathbb{R} d}\partial ^{2}u(x)|^{2} dx =
-$$
+```
 
 - **原始转写:** `Rd |∂2u(x)|2 dx =`
 - **英文上下文:** tity (which is a very simple example of a so-called Bochner-type identity): Rd |Δu(x)|2 dx. The left-hand side is shorthand for
@@ -5109,9 +5217,11 @@ $$
 
 ### F325. equation-or-identity · PDF p.497 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(0, x) = u_{0}, \partial _{t}u(0, x) =
-$$
+```
 
 - **原始转写:** `u(0, x) = u0, ∂tu(0, x) =`
 - **英文上下文:** Similar formulas can be derived for our other basic evolution equations. For example, in the case of the wave that R3 eixξ cos(t|ξ|)u^0(ξ) dξ.
@@ -5119,9 +5229,11 @@ $$
 
 ### F326. mathematical-expression · PDF p.497 · `high`
 
-$$
-e_{\mathbb{R} 3}^{i x\xi} \cos(t|\xi |)u^_{0}(\xi ) d\xi .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+e_{\mathbb{R} 3}^{i x\xi} \cos(t|\xi |)u^_{0}(\xi ) d\xi.
+```
 
 - **原始转写:** `R3 eixξ cos(t|ξ|)u^0(ξ) dξ.`
 - **英文上下文:** to the initial data u(0, x) = u0, ∂tu(0, x) = 0, we find that u(t, x) = (2π)-3 (49)
@@ -5154,7 +5266,7 @@ $$
 $$
 
 - **原始转写:** `(4πt)-1`
-- **英文上下文:** After some work, one can reexpress formula (49) in the form u0(y) da(y) ,
+- **英文上下文:** After some work, one can reexpress formula (49) in the form u0(y) da(y),
 - **转写说明:** clean mathematical typography
 
 ### F330. mathematical-expression · PDF p.497 · `high`
@@ -5164,7 +5276,7 @@ u_{0}(y) da(y)
 $$
 
 - **原始转写:** `u0(y) da(y)`
-- **英文上下文:** form (4πt)-1 , (50)
+- **英文上下文:** form (4πt)-1, (50)
 - **转写说明:** clean mathematical typography
 
 ### F331. equation-or-identity · PDF p.497 · `high`
@@ -5174,7 +5286,7 @@ u(t, x) = \partial _{t}
 $$
 
 - **原始转写:** `u(t, x) = ∂t`
-- **英文上下文:** , (50) |x-y|=t where da is the area element of the sphere |x-y| = t of
+- **英文上下文:**, (50) |x-y|=t where da is the area element of the sphere |x-y| = t of
 - **转写说明:** clean mathematical typography
 
 ### F332. mathematical-expression · PDF p.497 · `high`
@@ -5210,7 +5322,7 @@ $$
 ### F335. inequality · PDF p.497 · `high`
 
 $$
-|_{\mathbb{R} d}f(x)|^{2} dx < \infty .
+|_{\mathbb{R} d}f(x)|^{2} dx < \infty.
 $$
 
 - **原始转写:** `Rd |f(x)|2 dx < ∞.`
@@ -5229,9 +5341,11 @@ $$
 
 ### F337. mathematical-expression · PDF p.497 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{L 2 ( \mathbb{R} 3 )}
-$$
+```
 
 - **原始转写:** `L2(R3),`
 - **英文上下文:** the L2bound R3 |u(t, x)|2 dx ⩽C∥u0∥2 while the possibility of obtaining such a bound from (50) seems unlikely since the formula involves a deriva-
@@ -5240,7 +5354,7 @@ $$
 ### F338. inequality · PDF p.497 · `high`
 
 $$
-B_{a} = {|x -x_{0}| \le a}, then u(t, x)
+B_{a} = {|x -x_{0}| \le a}, \text{then} u(t, x)
 $$
 
 - **原始转写:** `Ba = {|x -x0| ⩽a}, then u(t, x)`
@@ -5299,9 +5413,11 @@ $$
 
 ### F344. equation-or-identity · PDF p.498 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{Dr} 1
-$$
+```
 
 - **原始转写:** `Dr= 1`
 - **英文上下文:** d \sum |∇u|2=1 ∥u∥2
@@ -5349,11 +5465,13 @@ $$
 
 ### F349. equation-or-identity · PDF p.499 · `low`
 
-$$
-∥v∥_{C 1 (} ¯_{D)} =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `∥v∥C1( ¯D) =`
+```text
+∥v∥_{C 1 (} ¯_{D)} =
+```
+
+- **原始转写:** `∥v∥C1(¯D) =`
 - **英文上下文:** of continuously differentiable functions on D¯, where the norm of a function v is (|v(x)| + |∂v(x)|). x∈D
 - **转写说明:** expression appears truncated
 
@@ -5364,14 +5482,16 @@ $$
 $$
 
 - **原始转写:** `x∈D(|v(x)| + |∂v(x)|).`
-- **英文上下文:** the norm of a function v is ∥v∥C1( ¯D) = sup In particular, the Dirichlet norm ∥v∥Dr is finite when v belongs to this space. In fact, Riemann chose X =
+- **英文上下文:** the norm of a function v is ∥v∥C1(¯D) = sup In particular, the Dirichlet norm ∥v∥Dr is finite when v belongs to this space. In fact, Riemann chose X =
 - **转写说明:** clean mathematical typography
 
 ### F351. equation-or-identity · PDF p.499 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial _{t}u + u\partial _{x}u =
-$$
+```
 
 - **原始转写:** `∂tu + u∂xu =`
 - **英文上下文:** tion (21). As we have seen, solutions to ∂tu + u∂xu =
@@ -5469,9 +5589,11 @@ $$
 
 ### F361. equation-or-identity · PDF p.500 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial _{t}u + u\partial _{x}u =
-$$
+```
 
 - **原始转写:** `∂tu + u∂xu =`
 - **英文上下文:** example, the Burgers equation (21), ∂tu + u∂xu = 0. If
@@ -5489,9 +5611,11 @@ $$
 
 ### F363. transform · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S[\phi ] =
-$$
+```
 
 - **原始转写:** `S[φ] =`
 - **英文上下文:** integral: R3+1 L[φ]. Notice that both L[φ] and S[φ] are invariant under translations and Lorentz transformations. In other
@@ -5509,9 +5633,11 @@ $$
 
 ### F365. definition · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S\psi (t, x)[\psi ]. = \phi (T(t, x)), then L[\phi ] = L[\psi ] and S[\phi ] =
-$$
+```
 
 - **原始转写:** `Sψ(t, x)[ψ]. = φ(T(t, x)), then L[φ] = L[ψ] and S[φ] =`
 - **英文上下文:** words, if T : R1+3→R1+3is a function that does not change the metric and we define a new function by We shall consider a function φ that minimizes the action integral. From this we wish to deduce that the
@@ -5519,9 +5645,11 @@ $$
 
 ### F366. mathematical-expression · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial _{t} -\Delta , (1/
-$$
+```
 
 - **原始转写:** `∂t -Δ, (1/`
 - **英文上下文:** sponding differential operators ∂t -Δ, (1/i)∂t -Δ, and
@@ -5529,9 +5657,11 @@ $$
 
 ### F367. mathematical-expression · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )\partial _{t} -\Delta
-$$
+```
 
 - **原始转写:** `)∂t -Δ`
 - **英文上下文:** sponding differential operators ∂t -Δ, (1/i)∂t -Δ, and
@@ -5559,9 +5689,11 @@ $$
 
 ### F370. equation-or-identity · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi ^{( 0 )} (x) =
-$$
+```
 
 - **原始转写:** `φ(0)(x) =`
 - **英文上下文:** for each s in some interval (-ϵ, ϵ), such that φ(0)(x) =
@@ -5590,7 +5722,7 @@ $$
 ### F373. definition · PDF p.501 · `high`
 
 $$
-\mathbb{R}^{3} and \phi ^{(s)} (x) = \phi (x)
+\mathbb{R}^{3} \text{and} \phi ^{(s)} (x) = \phi (x)
 $$
 
 - **原始转写:** `R3and φ(s)(x) = φ(x)`
@@ -5649,9 +5781,11 @@ $$
 
 ### F379. equation-or-identity · PDF p.501 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{s = 0} 0.
-$$
+```
 
 - **原始转写:** `s=0= 0.`
 - **英文上下文:** d dsS[φ(s)] The variational principle. The variational principle, or principle of least action, states that an acceptable
@@ -5660,7 +5794,7 @@ $$
 ### F380. definition · PDF p.501 · `high`
 
 $$
-L[\phi ] =_{\mu ,\nu = 0} m^{\mu \nu} \partial _{\mu}\phi \partial _{\nu}\phi -V(\phi ),
+L[\phi ] =_{\mu,\nu = 0} m^{\mu \nu} \partial _{\mu}\phi \partial _{\nu}\phi -V(\phi ),
 $$
 
 - **原始转写:** `L[φ] =μ,ν=0mμν∂μφ∂νφ -V(φ),`
@@ -5670,7 +5804,7 @@ $$
 ### F381. equation-or-identity · PDF p.501 · `high`
 
 $$
-□\phi -V^{′}(\phi ) = 0,
+□\phi -V^{\\text{prime}}(\phi ) = 0,
 $$
 
 - **原始转写:** `□φ -V′(φ) = 0,`
@@ -5679,9 +5813,11 @@ $$
 
 ### F382. equation-or-identity · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 V(\phi ) =
-$$
+```
 
 - **原始转写:** `V(φ) =`
 - **英文上下文:** some real function of φ such as, for example, V(φ) =
@@ -5690,7 +5826,7 @@ $$
 ### F383. matrix · PDF p.501 · `high`
 
 $$
-x^{\mu}, \mu = 0, 1, 2, 3, and m^{\mu \nu} = m_{\mu \nu} ,
+x^{\mu}, \mu = 0, 1, 2, 3, \text{and} m^{\mu \nu} = m_{\mu \nu},
 $$
 
 - **原始转写:** `xμ, μ = 0, 1, 2, 3, and mμν= mμν,`
@@ -5719,9 +5855,11 @@ $$
 
 ### F386. mathematical-expression · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [_{\mathbb{R} 3 + 1}-m^{\mu \nu} \partial _{\mu}
-$$
+```
 
 - **原始转写:** `R3+1[-mμν∂μ`
 - **英文上下文:** d φ∂νφ -V′(φ)˙ dsS(s)
@@ -5730,7 +5868,7 @@ $$
 ### F387. mathematical-expression · PDF p.501 · `high`
 
 $$
-\phi \partial _{\nu}\phi -V^{′}(\phi )
+\phi \partial _{\nu}\phi -V^{\\text{prime}}(\phi )
 $$
 
 - **原始转写:** `φ∂νφ -V′(φ)`
@@ -5750,7 +5888,7 @@ $$
 ### F389. equation-or-identity · PDF p.501 · `high`
 
 $$
-\phi [_{\mathbb{R} 3 + 1}^{s = 0}□\phi -V^{′}(\phi )].
+\phi [_{\mathbb{R} 3 + 1}^{s = 0}□\phi -V^{\\text{prime}}(\phi )].
 $$
 
 - **原始转写:** `s=0R3+1φ[□φ -V′(φ)].`
@@ -5770,7 +5908,7 @@ $$
 ### F391. mathematical-expression · PDF p.501 · `high`
 
 $$
-c \to \infty .
+c \to \infty.
 $$
 
 - **原始转写:** `c →∞.`
@@ -5850,7 +5988,7 @@ $$
 ### F399. equation-or-identity · PDF p.502 · `high`
 
 $$
-□\phi -V^{′}(\phi ) = 0, and take V(\phi )
+□\phi -V^{\\text{prime}}(\phi ) = 0, \text{and} take V(\phi )
 $$
 
 - **原始转写:** `□φ -V′(φ) = 0, and take V(φ)`
@@ -5899,9 +6037,11 @@ $$
 
 ### F404. equation-or-identity · PDF p.502 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E(t) =
-$$
+```
 
 - **原始转写:** `E(t) =`
 - **英文上下文:** The Issue of Criticality Rd(2-1|∂φ|2 + |φ|p+1) dx,
@@ -5909,9 +6049,11 @@ $$
 
 ### F405. equation-or-identity · PDF p.503 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L^{c}, c = d-2+(4/(1-p)), with d
-$$
+```
 
 - **原始转写:** `Lc, c = d-2+(4/(1-p)), with d`
 - **英文上下文:** responding to the volume element dx = dx1dx2· · · dxd, which scales like Ld. We say that the equation is
@@ -5939,9 +6081,11 @@ $$
 
 ### F408. equation-or-identity · PDF p.503 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 □\phi -\phi ^{5} =
-$$
+```
 
 - **原始转写:** `□φ -φ5=`
 - **英文上下文:** if c > 0. Thus, for example, □φ -φ5= 0 is critical in
@@ -5949,9 +6093,11 @@ $$
 
 ### F409. equation-or-identity · PDF p.503 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r = |x|
-$$
+```
 
 - **原始转写:** `r = |x|`
 - **英文上下文:** as functions of t and r = |x|, effectively reducing the
@@ -5969,9 +6115,11 @@ $$
 
 ### F411. equation-or-identity · PDF p.504 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{t} + uu_{x} =
-$$
+```
 
 - **原始转写:** `ut + uux =`
 - **英文上下文:** by the simple-minded Burgers equation ut + uux =
@@ -5979,9 +6127,11 @@ $$
 
 ### F412. equation-or-identity · PDF p.504 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{t} + uu_{x} + u_{xxx} =
-$$
+```
 
 - **原始转写:** `ut + uux + uxxx =`
 - **英文上下文:** equation ut + uux + uxxx = 0. The nonlinear Schrö-
@@ -5990,7 +6140,7 @@ $$
 ### F413. mathematical-expression · PDF p.504 · `high`
 
 $$
-N \to \infty .
+N \to \infty.
 $$
 
 - **原始转写:** `N →∞.`
@@ -6010,7 +6160,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the case of the wave equation, the Euclidean distance has to be replaced by the spacetime distance between points (which would be called events in the language of relativity): if P = (t, x 1 , x 2 , x 3 ) and Q(s, y 1 , y 2 , y 3 ) , then the distance between them is given by the formula d M (P, Q) 2 = - (t - s) 2 + (x 1 - y 1 ) 2 + (x 2 - y 2 ) 2 + (x 3 - y 3 ) 2 .
+> In the case of the wave equation, the Euclidean distance has to be replaced by the spacetime distance between points (which would be called events in the language of relativity): if P = (t, x 1, x 2, x 3) and Q(s, y 1, y 2, y 3), then the distance between them is given by the formula d M (P, Q) 2 = - (t - s) 2 + (x 1 - y 1) 2 + (x 2 - y 2) 2 + (x 3 - y 3) 2.
 
 ### T3. 理论陈述 · PDF p.478-506 · `medium`
 
@@ -6022,13 +6172,13 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, the relevant operator for (7) is given by the formula ∑ ∂ i ( 1 + | ∂u | 2 ) 1 / 2 ∂ i u , P [u] = i = 1 where | ∂u | 2 = (∂ 1 u) 2 + (∂ 2 u) 2 .
+> For instance, the relevant operator for (7) is given by the formula ∑ ∂ i (1 + | ∂u | 2) 1 / 2 ∂ i u, P [u] = i = 1 where | ∂u | 2 = (∂ 1 u) 2 + (∂ 2 u) 2.
 
 ### T5. 理论陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A basic result in PDEs asserts that if the domain D has a sufficiently smooth boundary, then there is exactly one solution to the problem (10) for any prescribed function u 0 on the boundary ∂D .
+> A basic result in PDEs asserts that if the domain D has a sufficiently smooth boundary, then there is exactly one solution to the problem (10) for any prescribed function u 0 on the boundary ∂D.
 
 ### T6. 理论陈述 · PDF p.478-506 · `medium`
 
@@ -6052,7 +6202,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S) , which is called the euler characteristic [I.4 §2.2] of the surface S .
+> This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S), which is called the euler characteristic [I.4 §2.2] of the surface S.
 
 ### T10. 猜想 · PDF p.478-506 · `high`
 
@@ -6088,7 +6238,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Nevertheless, ODEs are simpler to deal with, and the fundamental theorem of ODEs, which we will discuss later in this section, allows us to solve (18) at least locally and for a small interval in s .
+> Nevertheless, ODEs are simpler to deal with, and the fundamental theorem of ODEs, which we will discuss later in this section, allows us to solve (18) at least locally and for a small interval in s.
 
 ### T16. 理论陈述 · PDF p.478-506 · `medium`
 
@@ -6106,7 +6256,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Therefore, one can in principle determine u(x) with the help of the Taylor series ∑ k ! ∂ k x u(x 0 )(x - x 0 ) k u(x) = k ⩾ 0 = u(x 0 ) + ∂ x u(x 0 )(x - x 0 ) + 1 x (x 0 )(x - x 0 ) 2 + · · · .
+> Therefore, one can in principle determine u(x) with the help of the Taylor series ∑ k! ∂ k x u(x 0)(x - x 0) k u(x) = k ⩾ 0 = u(x 0) + ∂ x u(x 0)(x - x 0) + 1 x (x 0)(x - x 0) 2 + · · ·.
 
 ### T19. 理论陈述 · PDF p.478-506 · `medium`
 
@@ -6118,13 +6268,13 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is, however, a very important theorem, called the Cauchy-Kovalevskaya theorem , which asserts that if the function f is real analytic, as is certainly the case for our function f (x, u) = u 3 - u + 1 + sin x , then there will be some neighborhood J of x 0 where the Taylor series converges to a real-analytic solution u of the equation.
+> There is, however, a very important theorem, called the Cauchy-Kovalevskaya theorem, which asserts that if the function f is real analytic, as is certainly the case for our function f (x, u) = u 3 - u + 1 + sin x, then there will be some neighborhood J of x 0 where the Taylor series converges to a real-analytic solution u of the equation.
 
 ### T21. 定理 · PDF p.478-506 · `high`
 
 **中文导读：** 这是“偏微分方程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If both a and f are also real analytic, the Cauchy-Kovalevskaya theorem applies again and we obtain a unique, real-analytic solution of (28) in a small neighborhood of x 0 .
+> If both a and f are also real analytic, the Cauchy-Kovalevskaya theorem applies again and we obtain a unique, real-analytic solution of (28) in a small neighborhood of x 0.
 
 ### T22. 定理 · PDF p.478-506 · `high`
 
@@ -6136,7 +6286,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The proof of the theorem is based on the Picard iteration method .
+> The proof of the theorem is based on the Picard iteration method.
 
 ### T24. 公式性陈述 · PDF p.478-506 · `medium`
 
@@ -6166,7 +6316,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0 , u 1 ) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0 .
+> Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0, u 1) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0.
 
 ### T29. 理论陈述 · PDF p.478-506 · `medium`
 
@@ -6178,7 +6328,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The general principle here is that singularities propagate along characteristic hypersurfaces of a PDE .
+> The general principle here is that singularities propagate along characteristic hypersurfaces of a PDE.
 
 ### T31. 公式性陈述 · PDF p.478-506 · `medium`
 
@@ -6202,7 +6352,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (ii) According to the principle, it follows that any solution of the equation Δ u = f , satisfying the boundary condition u | ∂D = u 0 with a boundary value u 0 that merely has to be continuous, is automatically smooth everywhere in the interior of D provided that f itself is smooth there.
+> (ii) According to the principle, it follows that any solution of the equation Δ u = f, satisfying the boundary condition u | ∂D = u 0 with a boundary value u 0 that merely has to be continuous, is automatically smooth everywhere in the interior of D provided that f itself is smooth there.
 
 ### T35. 理论陈述 · PDF p.478-506 · `medium`
 
@@ -6232,19 +6382,19 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the special case of linear equations, an important companion theorem, due to Holmgren, asserts that the analytic solution given by the CK theorem is unique in the class of all smooth solutions and smooth noncharacteristic hypersurfaces H .
+> In the special case of linear equations, an important companion theorem, due to Holmgren, asserts that the analytic solution given by the CK theorem is unique in the class of all smooth solutions and smooth noncharacteristic hypersurfaces H.
 
 ### T40. 定理 · PDF p.478-506 · `high`
 
 **中文导读：** 这是“偏微分方程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The CK theorem shows that, given the noncharacteristic condition and the analyticity assumptions, the following straightforward way of finding solutions works: look for a formal expansion α C α (x - x 0 ) α by determining the of the kind u(x) = constants C α recursively from simple algebraic formulas arising from the equation and initial conditions on H .
+> The CK theorem shows that, given the noncharacteristic condition and the analyticity assumptions, the following straightforward way of finding solutions works: look for a formal expansion α C α (x - x 0) α by determining the of the kind u(x) = constants C α recursively from simple algebraic formulas arising from the equation and initial conditions on H.
 
 ### T41. 定理 · PDF p.478-506 · `high`
 
 **中文导读：** 这是“偏微分方程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small neighborhood of x 0 ∈H .
+> More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small neighborhood of x 0 ∈H.
 
 ### T42. 定理 · PDF p.478-506 · `high`
 
@@ -6256,7 +6406,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But this, according to our heuristic principle (which can easily be made rigorous in this case), must be real analytic everywhere in the interior of B , contradicting our assumptions about the initial data.
+> But this, according to our heuristic principle (which can easily be made rigorous in this case), must be real analytic everywhere in the interior of B, contradicting our assumptions about the initial data.
 
 ### T44. 定理 · PDF p.478-506 · `high`
 
@@ -6268,7 +6418,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As a consequence of our propagation-of-singularities principle, we deduce, heuristically at least, the following general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are smooth (or real analytic) in the interior of D , whatever the degree of smoothness of the boundary conditions.
+> As a consequence of our propagation-of-singularities principle, we deduce, heuristically at least, the following general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are smooth (or real analytic) in the interior of D, whatever the degree of smoothness of the boundary conditions.
 
 ### T46. 定理 · PDF p.478-506 · `high`
 
@@ -6310,13 +6460,13 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The formula allows us to conclude that if the initial data at t = 0 is zero outside a ball B a (x 0 ) of radius a > 0 centered at x 0 ∈ R 3 , then at time t > 0 the solution u is zero outside the ball B a + ct (x 0 ) .
+> The formula allows us to conclude that if the initial data at t = 0 is zero outside a ball B a (x 0) of radius a > 0 centered at x 0 ∈ R 3, then at time t > 0 the solution u is zero outside the ball B a + ct (x 0).
 
 ### T53. 理论陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, one can show that if the coefficients a ij and f are smooth (or real analytic), then the solution u must be smooth (or real analytic in x ) for t > t 0 even if the initial data u 0 is not smooth, which is consistent with our propagation-of-singularities principle.
+> For example, one can show that if the coefficients a ij and f are smooth (or real analytic), then the solution u must be smooth (or real analytic in x) for t > t 0 even if the initial data u 0 is not smooth, which is consistent with our propagation-of-singularities principle.
 
 ### T54. 定理 · PDF p.478-506 · `high`
 
@@ -6328,7 +6478,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another example in a similar spirit is Holmgren’s theorem , which asserts that solutions to a linear PDE (9) that has realanalytic coefficients and data are unique, even in the class of smooth functions.
+> Another example in a similar spirit is Holmgren’s theorem, which asserts that solutions to a linear PDE (9) that has realanalytic coefficients and data are unique, even in the class of smooth functions.
 
 ### T56. 定理 · PDF p.478-506 · `high`
 
@@ -6346,49 +6496,49 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This function can be defined explicitly: when t ⩽ 0 it is 0, and when t > 0 it is given by the formula E d (t, x) = ( 4 πt) - d/ 2 e -| x | 2 / 4 t .
+> This function can be defined explicitly: when t ⩽ 0 it is 0, and when t > 0 it is given by the formula E d (t, x) = (4 πt) - d/ 2 e -| x | 2 / 4 t.
 
 ### T59. 公式性陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (48) In the language of distribution theory [III.18], formula (48) means that E d , as a distribution, satisfies the equation ( - ∂ t + Δ )E d = δ 0 , where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
+> (48) In the language of distribution theory [III.18], formula (48) means that E d, as a distribution, satisfies the equation (- ∂ t + Δ)E d = δ 0, where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
 
 ### T60. 公式性陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This can be solved by a simple integration, which results in the formula ˆ u(t, ξ) = ˆ u 0 (ξ) e - t | ξ | 2 .
+> This can be solved by a simple integration, which results in the formula ˆ u(t, ξ) = ˆ u 0 (ξ) e - t | ξ | 2.
 
 ### T61. 公式性陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, any function that is smooth and has compact support in R 1 + d . the help of the inverse Fourier transform, we derive a formula for u(t, x) : +∞ e i xξ e - t | ξ | 2 u ˆ 0 (ξ) d ξ. u(t, x) = ( 2 π) - 1 -∞ Similar formulas can be derived for our other basic evolution equations.
+> That is, any function that is smooth and has compact support in R 1 + d. the help of the inverse Fourier transform, we derive a formula for u(t, x) : +∞ e i xξ e - t | ξ | 2 u ˆ 0 (ξ) d ξ. u(t, x) = (2 π) - 1 -∞ Similar formulas can be derived for our other basic evolution equations.
 
 ### T62. 公式性陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, in the case of the wave equation - ∂ 2 t u + Δ u = 0 in three dimensions, subject to the initial data u( 0 , x) = u 0 , ∂ t u( 0 , x) = 0, we find that R 3 e i xξ cos (t | ξ | ) u ˆ 0 (ξ) d ξ. u(t, x) = ( 2 π) - 3 After some work, one can reexpress formula (49) in the form ( 4 πt) - 1 u 0 (y) d a(y) u(t, x) = ∂ t | x - y |= t where d a is the area element of the sphere | x - y | = t of radius t centered at x .
+> For example, in the case of the wave equation - ∂ 2 t u + Δ u = 0 in three dimensions, subject to the initial data u(0, x) = u 0, ∂ t u(0, x) = 0, we find that R 3 e i xξ cos (t | ξ |) u ˆ 0 (ξ) d ξ. u(t, x) = (2 π) - 3 After some work, one can reexpress formula (49) in the form (4 πt) - 1 u 0 (y) d a(y) u(t, x) = ∂ t | x - y |= t where d a is the area element of the sphere | x - y | = t of radius t centered at x.
 
 ### T63. 公式性陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is the well-known Kirchhoff formula .
+> This is the well-known Kirchhoff formula.
 
 ### T64. 公式性陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Using the Plancherel identity it is very easy to deduce from (49) the L 2 bound R 3 | u(t, x) | 2 d x ⩽ C ∥ u 0 ∥ 2 L 2 ( R 3 ) , while the possibility of obtaining such a bound from (50) seems unlikely since the formula involves a derivative.
+> Using the Plancherel identity it is very easy to deduce from (49) the L 2 bound R 3 | u(t, x) | 2 d x ⩽ C ∥ u 0 ∥ 2 L 2 (R 3), while the possibility of obtaining such a bound from (50) seems unlikely since the formula involves a derivative.
 
 ### T65. 公式性陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, we can see immediately from the formula that if u 0 is zero outside the ball B a = {| x - x 0 | ⩽ a } , then u(t, x) is zero outside the ball B a +| t | for any time t .
+> Indeed, we can see immediately from the formula that if u 0 is zero outside the ball B a = {| x - x 0 | ⩽ a}, then u(t, x) is zero outside the ball B a +| t | for any time t.
 
 ### T66. 公式性陈述 · PDF p.478-506 · `medium`
 
@@ -6412,19 +6562,19 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The best-known examples are energy estimates , the maximum principle , and monotonicity arguments .
+> The best-known examples are energy estimates, the maximum principle, and monotonicity arguments.
 
 ### T70. 公式性陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The simplest example of the first type is the following identity (which is a very simple example of a so-called Bochner-type identity ): R d | ∂ 2 u(x) | 2 d x = R d | Δ u(x) | 2 d x.
+> The simplest example of the first type is the following identity (which is a very simple example of a so-called Bochner-type identity): R d | ∂ 2 u(x) | 2 d x = R d | Δ u(x) | 2 d x.
 
 ### T71. 公式性陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The left-hand side is shorthand for (49) ∑ | ∂ i ∂ j u(x) | 2 d x R d 1 ⩽ i,j ⩽ d and the identity holds for all functions u that are twice continuously differentiable and tend to zero as , (50) | x | →∞ .
+> The left-hand side is shorthand for (49) ∑ | ∂ i ∂ j u(x) | 2 d x R d 1 ⩽ i,j ⩽ d and the identity holds for all functions u that are twice continuously differentiable and tend to zero as, (50) | x | →∞.
 
 ### T72. 公式性陈述 · PDF p.478-506 · `medium`
 
@@ -6436,13 +6586,13 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As a consequence of the Bochner identity, we obtain the a priori estimate that if u is a smooth solution to the Poisson equation (6) with square-integrable data f , and if it tends to zero at infinity, then the square integral of its second derivatives is bounded: R d | ∂ 2 u(x) | 2 d x ⩽ R d | f(x) | 2 d x < ∞ .
+> As a consequence of the Bochner identity, we obtain the a priori estimate that if u is a smooth solution to the Poisson equation (6) with square-integrable data f, and if it tends to zero at infinity, then the square integral of its second derivatives is bounded: R d | ∂ 2 u(x) | 2 d x ⩽ R d | f(x) | 2 d x < ∞.
 
 ### T74. 公式性陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Bochner identity can be extended to more general Riemannian manifolds than R d , although one then picks up some additional lower-order terms involving the curvature of those manifolds.
+> The Bochner identity can be extended to more general Riemannian manifolds than R d, although one then picks up some additional lower-order terms involving the curvature of those manifolds.
 
 ### T75. 理论陈述 · PDF p.478-506 · `medium`
 
@@ -6472,7 +6622,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The best way to introduce generalized solutions in PDEs and explain why they are important is through the Dirichlet principle .
+> The best way to introduce generalized solutions in PDEs and explain why they are important is through the Dirichlet principle.
 
 ### T80. 公式性陈述 · PDF p.478-506 · `medium`
 
@@ -6484,13 +6634,13 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Integrating this by parts (the first term with respect to t and the second with respect to x ) one obtains the following formulation: R 1 + 1 u∂ t φ + 1 R 1 + 1 u 2 ∂ x φ = 0 0 ( R 1 + 1 ). ∀ φ ∈ C ∞ It can be shown that, under additional conditions called entropy conditions , the IVP for the Burgers equation admits a unique generalized solution that is global : that is, valid for every t ∈ R .
+> Integrating this by parts (the first term with respect to t and the second with respect to x) one obtains the following formulation: R 1 + 1 u∂ t φ + 1 R 1 + 1 u 2 ∂ x φ = 0 0 (R 1 + 1). ∀ φ ∈ C ∞ It can be shown that, under additional conditions called entropy conditions, the IVP for the Burgers equation admits a unique generalized solution that is global : that is, valid for every t ∈ R.
 
 ### T82. 理论陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ , we have d d s S [φ (s) ] = 0 . s = 0 The variational principle.
+> A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ, we have d d s S [φ (s)] = 0. s = 0 The variational principle.
 
 ### T83. 理论陈述 · PDF p.478-506 · `medium`
 
@@ -6502,7 +6652,7 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The variational principle enables us to associate with the given Lagrangian a system of PDEs, obtained from the fact that φ is stationary, called the Euler-Lagrange (55) equations .
+> The variational principle enables us to associate with the given Lagrangian a system of PDEs, obtained from the fact that φ is stationary, called the Euler-Lagrange (55) equations.
 
 ### T85. 理论陈述 · PDF p.478-506 · `medium`
 
@@ -6544,13 +6694,13 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E( 0 ), (57) where the quantity E(t) , which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t .
+> (The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E(0), (57) where the quantity E(t), which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t.
 
 ### T92. 公式性陈述 · PDF p.478-506 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, if the energy of the initial data at t = 0 is finite (that is, if E( 0 ) < ∞ ), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E( 0 ). Σ t i = 1 We say that the energy identity (57) is coercive , which means that it leads to an absolute bound on all solutions with finite initial energy.
+> Indeed, if the energy of the initial data at t = 0 is finite (that is, if E(0) < ∞), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E(0). Σ t i = 1 We say that the energy identity (57) is coercive, which means that it leads to an absolute bound on all solutions with finite initial energy.
 
 ### T93. 理论陈述 · PDF p.478-506 · `medium`
 
@@ -6562,13 +6712,13 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In principle, 20 the equations of continuum mechanics, such as the Navier-Stokes equations, could be derived by letting the number of particles N →∞ .
+> In principle, 20 the equations of continuum mechanics, such as the Navier-Stokes equations, could be derived by letting the number of particles N →∞.
 
 ### T95. 猜想 · PDF p.478-506 · `high`
 
 **中文导读：** 这是“偏微分方程”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> They can be used to construct nontrivial stationary solutions to the corresponding stationary systems, in the limit as t →∞ , or to produce foliations with remarkable properties, such as one that was used recently in the proof of a famous conjecture of Penrose.
+> They can be used to construct nontrivial stationary solutions to the corresponding stationary systems, in the limit as t →∞, or to produce foliations with remarkable properties, such as one that was used recently in the proof of a famous conjecture of Penrose.
 
 ### T96. 猜想 · PDF p.478-506 · `high`
 

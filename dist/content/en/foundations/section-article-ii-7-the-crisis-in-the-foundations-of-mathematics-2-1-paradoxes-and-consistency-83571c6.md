@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Paradoxes and Consistency：complete mathematical theory card
+# Paradoxes and Consistency: complete mathematical theory card
 
 > 中文: **Paradoxes and Consistency**
 
@@ -127,7 +127,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.168-169; confidence `high`
 
-This is called the comprehension principle , and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
+This is called the comprehension principle, and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
 
 
 ## Formulae and mathematical expressions
@@ -142,7 +142,7 @@ From Riemann to Hilbert, many authors accepted the principle that, given any wel
 
 ### T2. Theory statement · PDF p.168-169 · `medium`
 
-This is called the comprehension principle , and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
+This is called the comprehension principle, and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
 
 ### T3. Theory statement · PDF p.168-169 · `high`
 
@@ -154,7 +154,7 @@ The Zermelo-Russell paradox shows that the comprehension principle is contradict
 
 ### T5. Theory statement · PDF p.168-169 · `medium`
 
-The comprehension principle yields the existence of the set R = { x : x ∉ x } , but this leads quickly to a contradiction: if R ∈ R , then R ∉ R (by the definition of R ), and similarly, if R ∉ R , then R ∈ R .
+The comprehension principle yields the existence of the set R = {x : x ∉ x}, but this leads quickly to a contradiction: if R ∈ R, then R ∉ R (by the definition of R), and similarly, if R ∉ R, then R ∈ R.
 
 ### T6. Axiom · PDF p.168-169 · `high`
 

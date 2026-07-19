@@ -212,7 +212,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We start with the usual (x, y) coordinate plane and the square in it with vertices at ( 0 , 0 ) , ( 1 , 0 ) , ( 1 , 1 ) , and ( 0 , 1 ) , which consists of the points whose coordinates satisfy 0 ⩽ x ⩽ 1, 0 ⩽ y ⩽ 1.
+> We start with the usual (x, y) coordinate plane and the square in it with vertices at (0, 0), (1, 0), (1, 1), and (0, 1), which consists of the points whose coordinates satisfy 0 ⩽ x ⩽ 1, 0 ⩽ y ⩽ 1.
 
 ### D2. Definition 2
 
@@ -245,7 +245,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that the points (x, y) and (x ′ , y ′ ) correspond to the same point in a certain new figure if x - x ′ and y - y ′ are both integers.
+> We say that the points (x, y) and (x ′, y ′) correspond to the same point in a certain new figure if x - x ′ and y - y ′ are both integers.
 
 ### D5. locally Euclidean
 
@@ -256,7 +256,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In mathematical language we say that the geometry on the torus is induced from the geometry on the plane, and therefore that it is locally Euclidean .
+> In mathematical language we say that the geometry on the torus is induced from the geometry on the plane, and therefore that it is locally Euclidean.
 
 ### D6. Möbius 变换
 
@@ -267,7 +267,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Take the group of what are called Möbius transformations , which 4 , 1 ) ? are maps of the form z ↦ (az + b)/(cz + d) .
+> Take the group of what are called Möbius transformations, which 4, 1)? are maps of the form z ↦ (az + b)/(cz + d).
 
 ### D7. disk 模型
 
@@ -278,17 +278,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The disk model is defined by means of a riemannian metric [I.3 §6.10] on D , the differential of which is given by | d z | ∫ 1 -| z | 2 . d s = The elements of G move figures around in D in a way that preserves hyperbolic distances.
+> The disk model is defined by means of a riemannian metric [I.3 §6.10] on D, the differential of which is given by | d z | ∫ 1 -| z | 2. d s = The elements of G move figures around in D in a way that preserves hyperbolic distances.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.231 · `high`
 
 $$
-(m, n) + (m^{′}, n^{′})
+(m, n) + (m^{\\text{prime}}, n^{\\text{prime}})
 $$
 
 - **原始转写:** `(m, n) + (m′, n′)`
@@ -298,7 +298,7 @@ $$
 ### F2. mathematical-expression · PDF p.231 · `high`
 
 $$
-(m + m^{′}, n + n^{′}).
+(m + m^{\\text{prime}}, n + n^{\\text{prime}}).
 $$
 
 - **原始转写:** `(m + m′, n + n′).`
@@ -337,9 +337,11 @@ $$
 
 ### F6. inequality · PDF p.231 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n \le y \le n+
-$$
+```
 
 - **原始转写:** `n ⩽y ⩽n+`
 - **英文上下文:** n ⩽y ⩽n+1. As m and n run through all the integers,
@@ -348,7 +350,7 @@ $$
 ### F7. mathematical-expression · PDF p.231 · `high`
 
 $$
-(x^{′}, y^{′})
+(x^{\\text{prime}}, y^{\\text{prime}})
 $$
 
 - **原始转写:** `(x′, y′)`
@@ -358,7 +360,7 @@ $$
 ### F8. mathematical-expression · PDF p.231 · `high`
 
 $$
-x -x^{′}
+x -x^{\\text{prime}}
 $$
 
 - **原始转写:** `x -x′`
@@ -368,7 +370,7 @@ $$
 ### F9. mathematical-expression · PDF p.231 · `high`
 
 $$
-y -y^{′}
+y -y^{\\text{prime}}
 $$
 
 - **原始转写:** `y -y′`
@@ -387,11 +389,13 @@ $$
 
 ### F11. mathematical-expression · PDF p.231 · `low`
 
-$$
-,_{4} 0) and (\frac{1}{4}, 1)
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `4, 0) and ( 14, 1)`
+```text
+,_{4} 0) and (\frac{1}{4}, 1)
+```
+
+- **原始转写:** `4, 0) and (14, 1)`
 - **英文上下文:** is an integer. So our new space looks a lot like our original square. But what about the points (1 They correspond to the same point in our new space, as do any corresponding pairs of points on the upper and
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -408,18 +412,20 @@ $$
 ### F13. mathematical-expression · PDF p.232 · `high`
 
 $$
-1| -|dz|z|_{2} .
+1| -|dz|z|_{2}.
 $$
 
-- **原始转写:** `1| -|dz|z|2 .`
+- **原始转写:** `1| -|dz|z|2.`
 - **英文上下文:** of which is given by with any possible conformal structure. ds = by poincaré [VI.61] in 1881, who discovered them in
 - **转写说明:** clean mathematical typography
 
 ### F14. inequality · PDF p.232 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n > 2),
-$$
+```
 
 - **原始转写:** `n > 2),`
 - **英文上下文:** tion starting with a regular 4n-sided figure (with n > 2),
@@ -432,7 +438,7 @@ $$
 
 **中文导读：** 这是“富克斯群”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The fundamental importance of Fuchsian groups derives from the uniformization theorem , which says that all but the simplest Riemann surfaces arise from some Fuchsian group in the fashion described above.
+> The fundamental importance of Fuchsian groups derives from the uniformization theorem, which says that all but the simplest Riemann surfaces arise from some Fuchsian group in the fashion described above.
 
 ### T2. 猜想 · PDF p.231-233 · `high`
 

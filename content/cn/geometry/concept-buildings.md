@@ -239,7 +239,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If n is the dimension of the vector space and K is the field of scalars, then it is denoted by GL n (K) , and if we pick a basis for the vector space, then each group element can be written as an n × n matrix whose determinant [III.15] is nonzero.
+> If n is the dimension of the vector space and K is the field of scalars, then it is denoted by GL n (K), and if we pick a basis for the vector space, then each group element can be written as an n × n matrix whose determinant [III.15] is nonzero.
 
 ### D2. Definition 2
 
@@ -261,7 +261,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The group O (n) consists of all linear transformations α of an n -dimensional real inner-product space such that ⟨ αv, αw ⟩= ⟨ v, w ⟩ for any two vectors v and w (or in matrix terms all real matrices A such that AA T = I ); more generally, one can define many similar subgroups of GL n (K) by taking all linear maps that preserve certain forms, such as bilinear or sesquilinear forms.
+> The group O (n) consists of all linear transformations α of an n -dimensional real inner-product space such that ⟨ αv, αw ⟩= ⟨ v, w ⟩ for any two vectors v and w (or in matrix terms all real matrices A such that AA T = I); more generally, one can define many similar subgroups of GL n (K) by taking all linear maps that preserve certain forms, such as bilinear or sesquilinear forms.
 
 ### D4. Definition 4
 
@@ -272,7 +272,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These subgroups are called classical groups .
+> These subgroups are called classical groups.
 
 ### D5. vertices
 
@@ -283,7 +283,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It consists of a collection of points called vertices ; as in a graph, some pairs of vertices form edges ; however, it is then possible for triples of vertices to form two-dimensional faces , and for sets of k vertices to form (k - 1 ) -dimensional “simplexes.” (The geometrical meaning of the word “simplex” is a convex hull of a finite set of points in general position: for instance, a three-dimensional simplex is a tetrahedron.) All faces of simplexes must also be included, so for example three vertices cannot form a two-dimensional face unless each pair is joined by an edge.
+> It consists of a collection of points called vertices; as in a graph, some pairs of vertices form edges; however, it is then possible for triples of vertices to form two-dimensional faces, and for sets of k vertices to form (k - 1) -dimensional “simplexes.” (The geometrical meaning of the word “simplex” is a convex hull of a finite set of points in general position: for instance, a three-dimensional simplex is a tetrahedron.) All faces of simplexes must also be included, so for example three vertices cannot form a two-dimensional face unless each pair is joined by an edge.
 
 ### D6. chambers
 
@@ -294,7 +294,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These simplexes are called chambers .
+> These simplexes are called chambers.
 
 ### D7. apartments
 
@@ -305,17 +305,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This surface is topologically equivalent to a sphere, as are all apartments of this building: such buildings are called spherical .
+> This surface is topologically equivalent to a sphere, as are all apartments of this building: such buildings are called spherical.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.185 · `high`
 
 $$
-A_{n - 1} .
+A_{n - 1}.
 $$
 
 - **原始转写:** `An-1.`
@@ -325,7 +325,7 @@ $$
 ### F2. mathematical-expression · PDF p.185 · `high`
 
 $$
-A \cap A^{′}
+A \cap A^{\\text{prime}}
 $$
 
 - **原始转写:** `A ∩A′`

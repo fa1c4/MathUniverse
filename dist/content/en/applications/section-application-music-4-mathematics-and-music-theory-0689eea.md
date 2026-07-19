@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - Modulor
 - atonal set theory
-- transfor-
-- mation network
+- transformation network
 - not
 - Generalized Musical
 - Intervals and Transformations
@@ -50,8 +49,7 @@ keywords:
 - Mathematics and Music
 - Modulor
 - atonal set theory
-- transfor-
-- mation network
+- transformation network
 - not
 - Generalized Musical
 - Intervals and Transformations
@@ -135,7 +133,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics and Music Theory：complete mathematical theory card
+# Mathematics and Music Theory: complete mathematical theory card
 
 > 中文: **Mathematics and Music Theory**
 
@@ -182,7 +180,7 @@ He develops a model called the generalized interval system (GIS), which consists
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. transform · PDF p.965 · `high`
 

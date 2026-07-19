@@ -140,7 +140,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that the system is noncharacteristic at a point x 0 of H if we can use the initial data to determine formally all the other higher partial derivatives of u at x 0 , in terms of the data.
+> We say that the system is noncharacteristic at a point x 0 of H if we can use the initial data to determine formally all the other higher partial derivatives of u at x 0, in terms of the data.
 
 ### D2. characteristic
 
@@ -151,7 +151,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0 , u 1 ) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0 .
+> Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0, u 1) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0.
 
 ### D3. characteristic
 
@@ -178,16 +178,18 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. matrix · PDF p.488 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = f (x, u(x)),
-$$
+```
 
 - **原始转写:** `= f (x, u(x)),`
-- **英文上下文:** We denote by n(s) = (n1(s), n2(s)) a unit normal to Γ . by the inverse matrix A-1. u|Γ = u0, (30)
+- **英文上下文:** We denote by n(s) = (n1(s), n2(s)) a unit normal to Γ. by the inverse matrix A-1. u|Γ = u0, (30)
 - **转写说明:** clean mathematical typography
 
 ### F2. matrix · PDF p.488 · `high`
@@ -223,7 +225,7 @@ $$
 ### F5. matrix · PDF p.488 · `high`
 
 $$
-A^{- 1} .
+A^{- 1}.
 $$
 
 - **原始转写:** `A-1.`
@@ -242,9 +244,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = a^{1}(x(s), u(x(s))),
-$$
+```
 
 - **原始转写:** `= a1(x(s), u(x(s))),`
 - **英文上下文:** dx1 ⎪⎪⎪⎬ ds x(0) = p.
@@ -262,9 +266,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = a^{2}(x(s), u(x(s))),
-$$
+```
 
 - **原始转写:** `= a2(x(s), u(x(s))),`
 - **英文上下文:** ⎪⎪⎪⎭ dx2 ds One can prove the following fact:
@@ -277,7 +283,7 @@ a_{i,j = 1}^{ij} (x)\partial _{i}\psi (x)\partial _{j}\psi (x) = 0
 $$
 
 - **原始转写:** `i,j=1aij(x)∂iψ(x)∂jψ(x) = 0`
-- **英文上下文:** d \sum for every x in H . Example. If the coefficients a of (32) satisfy the condi-
+- **英文上下文:** d \sum for every x in H. Example. If the coefficients a of (32) satisfy the condi-
 - **转写说明:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.489 · `high`
@@ -323,7 +329,7 @@ $$
 ### F15. matrix · PDF p.489 · `high`
 
 $$
-hwith_{12}(\partial u) h^{11} =(\partial u) h =_{21}^{i,j}(\partial u) 1^{= 1} +^{, 2} = -h (\partial _{2}^{ij}(\partial u)\partial u)\partial _{1}^{2}u\partial , h^{i}\partial _{2}^{j 22}uu(\partial u) = 0, = 1 + (\partial _{1}u)^{2},
+hwith_{12}(\partial u) h^{11} =(\partial u) h =_{21}^{i,j}(\partial u) 1^{= 1} +^{, 2} = -h (\partial _{2}^{ij}(\partial u)\partial u)\partial _{1}^{2}u\partial, h^{i}\partial _{2}^{j 22}uu(\partial u) = 0, = 1 + (\partial _{1}u)^{2},
 $$
 
 - **原始转写:** `hwith12(∂u) h11 =(∂u) h =21i,j(∂u) 1=1 +,2 = -h (∂ij2(∂u)∂u)∂12u∂, hi∂2j22uu(∂u) = 0, = 1 + (∂1u)2,`
@@ -337,7 +343,7 @@ a^{1}(p, u(p))n_{1}(p) + a_{2}(p, u(p))n_{2}(p) \ne 0
 $$
 
 - **原始转写:** `a1(p, u(p))n1(p) + a2(p, u(p))n2(p) ≠0`
-- **英文上下文:** then you travel along a characteristic curve. Conversely, if the nondegeneracy condition (31) is satisfied at some point p = x(0) ∈Γ , then we can
+- **英文上下文:** then you travel along a characteristic curve. Conversely, if the nondegeneracy condition (31) is satisfied at some point p = x(0) ∈Γ, then we can
 - **转写说明:** clean mathematical typography
 
 ### F17. equation-or-identity · PDF p.489 · `high`
@@ -347,14 +353,16 @@ p = x(0) \in Γ
 $$
 
 - **原始转写:** `p = x(0) ∈Γ`
-- **英文上下文:** is satisfied at some point p = x(0) ∈Γ , then we can
+- **英文上下文:** is satisfied at some point p = x(0) ∈Γ, then we can
 - **转写说明:** clean mathematical typography
 
 ### F18. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (x^{1}, x^{2}) =
-$$
+```
 
 - **原始转写:** `ψ(x1, x2) =`
 - **英文上下文:** curve Γ is given by the equation ψ(x1, x2) = 0, with
@@ -403,7 +411,7 @@ $$
 ### F23. mathematical-expression · PDF p.489 · `high`
 
 $$
-\mathbb{R}^{1 + d} .
+\mathbb{R}^{1 + d}.
 $$
 
 - **原始转写:** `R1+d.`
@@ -422,9 +430,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (t, x) =
-$$
+```
 
 - **原始转写:** `ψ(t, x) =`
 - **英文上下文:** All hypersurfaces of the form ψ(t, x) = 0 for which
@@ -452,9 +462,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (x) =
-$$
+```
 
 - **原始转写:** `ψ(x) =`
 - **英文上下文:** equation ψ(x) = 0, where ψ is a function with non-
@@ -472,9 +484,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n_{i} = \partial _{i}\psi /|\partial \psi |
-$$
+```
 
 - **原始转写:** `ni = ∂iψ/|∂ψ|`
 - **英文上下文:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for
@@ -492,12 +506,14 @@ $$
 
 ### F32. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n_{d}(x)\partial n[u](x)u(x)_{d}u(x) = u = on_{0}(x), n H^{1}(x)\partial :^{1} u(x) + n^{2}(x)\partial ^{2}u(x) + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `nd(x)∂ n[u](x)u(x)du(x) = u = on0(x), n H1(x)∂ :1u(x) + n2(x)∂2u(x) + · · · +`
-- **英文上下文:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for (32) we prescribe the values of u and its normal derivan[u](x) = u1(x), x ∈H .
+- **英文上下文:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for (32) we prescribe the values of u and its normal derivan[u](x) = u1(x), x ∈H.
 - **转写说明:** expression appears truncated
 
 ### F33. equation-or-identity · PDF p.489 · `high`
@@ -507,24 +523,26 @@ n[u](x) = u_{1}(x),
 $$
 
 - **原始转写:** `n[u](x) = u1(x),`
-- **英文上下文:** nd(x)∂du(x) on H : u(x) = u0(x), x ∈H . IV.
+- **英文上下文:** nd(x)∂du(x) on H : u(x) = u0(x), x ∈H. IV.
 - **转写说明:** clean mathematical typography
 
 ### F34. mathematical-expression · PDF p.489 · `high`
 
 $$
-x \in H .
+x \in H.
 $$
 
-- **原始转写:** `x ∈H .`
+- **原始转写:** `x ∈H.`
 - **英文上下文:** u(x) = u0(x), n[u](x) = u1(x), IV. Branches of Mathematics
 - **转写说明:** clean mathematical typography
 
 ### F35. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi _{+}(t, x) =
-$$
+```
 
 - **原始转写:** `ψ+(t, x) =`
 - **英文上下文:** tion. As particular solutions of (37) we find ψ+(t, x) =
@@ -532,9 +550,11 @@ $$
 
 ### F36. equation-or-identity · PDF p.490 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (t -t_{0}) + |x -x_{0}| and \psi _{-}(t, x) = (t -t_{0}) -|x -x_{0}|,
-$$
+```
 
 - **原始转写:** `(t -t0) + |x -x0| and ψ-(t, x) = (t -t0) -|x -x0|,`
 - **英文上下文:** Partial Differential Equations In particular, if there are no such characteristic hypersurfaces, then any solution of the equation must be whose level surfaces ψ± = 0 correspond to forward and
@@ -553,7 +573,7 @@ $$
 ### F38. equation-or-identity · PDF p.490 · `high`
 
 $$
-(t -t_{0})\omega = (x -x_{0}), for \omega \in \mathbb{R}^{3}
+(t -t_{0})\omega = (x -x_{0}), \text{for} \omega \in \mathbb{R}^{3}
 $$
 
 - **原始转写:** `(t -t0)ω = (x -x0), for ω ∈R3`
@@ -562,9 +582,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.490 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\omega | =
-$$
+```
 
 - **原始转写:** `|ω| =`
 - **英文上下文:** with |ω| = 1, and are precisely the (t, x) components
@@ -622,12 +644,14 @@ $$
 
 ### F45. series-or-sum · PDF p.490 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a^{00} )^{- 1} \suma^{ij} (x)\partial _{i}\psi \partial _{j}\psi
-$$
+```
 
 - **原始转写:** `(a00)-1 \sumaij(x)∂iψ∂jψ`
-- **英文上下文:** 1/2 smooth there. Moreover, the solution is real analytic if ∂tψ = ± .
+- **英文上下文:** 1/2 smooth there. Moreover, the solution is real analytic if ∂tψ = ±.
 - **转写说明:** clean mathematical typography
 
 ### F46. equation-or-identity · PDF p.490 · `high`
@@ -637,7 +661,7 @@ $$
 $$
 
 - **原始转写:** `∂tψ = ±`
-- **英文上下文:** (a00)-1 \sum aij(x)∂iψ∂jψ . (40)
+- **英文上下文:** (a00)-1 \sum aij(x)∂iψ∂jψ. (40)
 - **转写说明:** clean mathematical typography
 
 ### F47. equation-or-identity · PDF p.490 · `high`
@@ -667,7 +691,7 @@ $$
 
 **中文导读：** 这是“The Initial Value Problem for PDEs”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0 , u 1 ) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0 .
+> Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0, u 1) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0.
 
 ### T2. 理论陈述 · PDF p.488-490 · `medium`
 
@@ -679,7 +703,7 @@ $$
 
 **中文导读：** 这是“The Initial Value Problem for PDEs”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The general principle here is that singularities propagate along characteristic hypersurfaces of a PDE .
+> The general principle here is that singularities propagate along characteristic hypersurfaces of a PDE.
 
 ### T4. 公式性陈述 · PDF p.488-490 · `medium`
 
@@ -703,7 +727,7 @@ $$
 
 **中文导读：** 这是“The Initial Value Problem for PDEs”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (ii) According to the principle, it follows that any solution of the equation Δ u = f , satisfying the boundary condition u | ∂D = u 0 with a boundary value u 0 that merely has to be continuous, is automatically smooth everywhere in the interior of D provided that f itself is smooth there.
+> (ii) According to the principle, it follows that any solution of the equation Δ u = f, satisfying the boundary condition u | ∂D = u 0 with a boundary value u 0 that merely has to be continuous, is automatically smooth everywhere in the interior of D provided that f itself is smooth there.
 
 ### T8. 理论陈述 · PDF p.488-490 · `medium`
 

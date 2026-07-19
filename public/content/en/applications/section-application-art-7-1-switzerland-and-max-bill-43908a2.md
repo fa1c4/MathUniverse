@@ -121,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Switzerland and Max Bill：complete mathematical theory card
+# Switzerland and Max Bill: complete mathematical theory card
 
 > 中文: **Switzerland and Max Bill**
 

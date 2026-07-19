@@ -25,8 +25,7 @@ objects:
 - incompatible
 - Statistical Decision Theory and Bayesian
 - Analysis
-- Theory of Point Esti-
-- mation
+- Theory of Point Estimation
 - Testing Statistical
 - Hypotheses
 - minimax
@@ -61,8 +60,7 @@ keywords:
 - incompatible
 - Statistical Decision Theory and Bayesian
 - Analysis
-- Theory of Point Esti-
-- mation
+- Theory of Point Estimation
 - Testing Statistical
 - Hypotheses
 - minimax
@@ -132,7 +130,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# A Bit More Theory：complete mathematical theory card
+# A Bit More Theory: complete mathematical theory card
 
 > 中文: **A Bit More Theory**
 
@@ -153,28 +151,28 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** affine
 - **Evidence:** PDF p.943-944; confidence `medium`
 
-For example, linear changes of units correspond to the affine group , which consists of transformations of the form x ↦ ax + b .
+For example, linear changes of units correspond to the affine group, which consists of transformations of the form x ↦ ax + b.
 
 ### D2. invariant
 
 - **Chinese term:** 不变量
 - **Evidence:** PDF p.943-944; confidence `medium`
 
-The family P θ (x) is said to be invariant under G if for each element g of G the transformed distribution P θ (xg) is equal to a distribution P θ ¯ (x) for some other θ ¯ in Θ .
+The family P θ (x) is said to be invariant under G if for each element g of G the transformed distribution P θ (xg) is equal to a distribution P θ ¯ (x) for some other θ ¯ in Θ.
 
 ### D3. equivariant
 
 - **Chinese term:** equivariant
 - **Evidence:** PDF p.943-944; confidence `high`
 
-An estimator θ ˆ is called equivariant if θ(xg) ˆ = θ(x) ¯ˆ .
+An estimator θ ˆ is called equivariant if θ(xg) ˆ = θ(x) ¯ˆ.
 
 ### D4. minimax
 
 - **Chinese term:** minimax
 - **Evidence:** PDF p.943-944; confidence `high`
 
-An estimator θ ˆ is called minimax if it minimizes the maximum risk over all θ .
+An estimator θ ˆ is called minimax if it minimizes the maximum risk over all θ.
 
 ### D5. minimax
 
@@ -186,7 +184,7 @@ For example, the vector of means is a minimax estimator in normal location probl
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. probability · PDF p.943 · `high`
 
@@ -200,9 +198,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.943 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(\theta ,\theta (x))^
-$$
+```
 
 - **Source transcription:** `L(θ,θ(x))^`
 - **Context:** function L(θ,θ(x))^. It is natural to consider how the
@@ -241,11 +241,11 @@ $$
 ### F6. inequality · PDF p.943 · `high`
 
 $$
--\infty < \theta _{1} < \infty , 0 < \theta _{2} < \infty ,
+-\infty < \theta _{1} < \infty, 0 < \theta _{2} < \infty,
 $$
 
 - **Source transcription:** `-∞< θ1 < ∞, 0 < θ2 < ∞,`
-- **Context:** , 2πθ2 is invariant under ax+b transformations: if you change
+- **Context:**, 2πθ2 is invariant under ax+b transformations: if you change
 - **Transcription note:** clean mathematical typography
 
 ### F7. transform · PDF p.943 · `high`
@@ -270,9 +270,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.943 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta (xg)^ =\theta (x)¯^
-$$
+```
 
 - **Source transcription:** `θ(xg)^ =θ(x)¯^`
 - **Context:** if θ(xg)^ =θ(x)¯^. This is a formal way of saying that
@@ -283,7 +285,7 @@ $$
 
 ### T1. Formula / identity · PDF p.943-944 · `medium`
 
-For example, the family of normal distributions - (x - θ 1 ) 2 exp 2 θ 2 , -∞ < θ 1 < ∞ , 0 < θ 2 < ∞ , 2 πθ 2 is invariant under ax + b transformations: if you change x to ax + b , then after some easy manipulations you can rewrite the resulting modified formula in the form exp [ - (x - φ 1 ) 2 / 2 φ 2 2 πφ 2 2 ]/ 2 for some new parameters φ 1 and φ 2 .
+For example, the family of normal distributions - (x - θ 1) 2 exp 2 θ 2, -∞ < θ 1 < ∞, 0 < θ 2 < ∞, 2 πθ 2 is invariant under ax + b transformations: if you change x to ax + b, then after some easy manipulations you can rewrite the resulting modified formula in the form exp [- (x - φ 1) 2 / 2 φ 2 2 πφ 2 2]/ 2 for some new parameters φ 1 and φ 2.
 
 ### T2. Theorem · PDF p.943-944 · `high`
 

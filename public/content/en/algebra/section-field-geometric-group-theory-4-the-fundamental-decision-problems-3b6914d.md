@@ -143,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Fundamental Decision Problems：complete mathematical theory card
+# The Fundamental Decision Problems: complete mathematical theory card
 
 > 中文: **The Fundamental Decision Problems**
 
@@ -169,7 +169,7 @@ There was one relation for each crossing in the diagram and he argued that the r
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.458 · `high`
 
@@ -184,7 +184,7 @@ $$
 ### F2. equation-or-identity · PDF p.459 · `high`
 
 $$
-S = UTU^{- 1} .
+S = UTU^{- 1}.
 $$
 
 - **Source transcription:** `S = UTU-1.`

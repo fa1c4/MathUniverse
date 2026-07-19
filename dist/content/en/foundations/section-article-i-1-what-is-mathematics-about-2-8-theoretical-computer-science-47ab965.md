@@ -118,7 +118,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Theoretical Computer Science：complete mathematical theory card
+# Theoretical Computer Science: complete mathematical theory card
 
 > 中文: **Theoretical Computer Science**
 

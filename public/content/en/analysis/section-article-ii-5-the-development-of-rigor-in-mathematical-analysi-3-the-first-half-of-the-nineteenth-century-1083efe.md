@@ -105,7 +105,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The First Half of the Nineteenth Century：complete mathematical theory card
+# The First Half of the Nineteenth Century: complete mathematical theory card
 
 > 中文: **The First Half of the Nineteenth Century**
 

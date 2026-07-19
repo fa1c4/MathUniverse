@@ -19,11 +19,9 @@ summary_en: Within “The Language and Grammar of Mathematics,” this section d
 intuition: ''
 objects:
 - relation
-- equiva-
-- lence relations
+- equivalence relations
 - similar
-- con-
-- gruent
+- congruent
 - equivalence classes
 - reflexive
 - symmetric
@@ -52,11 +50,9 @@ keywords:
 - 数学的语言与语法
 - The Language and Grammar of Mathematics
 - relation
-- equiva-
-- lence relations
+- equivalence relations
 - similar
-- con-
-- gruent
+- congruent
 - equivalence classes
 - reflexive
 - symmetric
@@ -171,7 +167,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Relations：complete mathematical theory card
+# Relations: complete mathematical theory card
 
 > 中文: **Relations**
 
@@ -192,14 +188,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** similar
 - **Evidence:** PDF p.34-35; confidence `medium`
 
-So there is no symbol for “less than”: instead, it is combined with the previous word “is” to make the phrase “is less than,” which is Figure 1 Similar shapes. denoted by the symbol “ < .” The grammatical rules for this symbol are once again simple.
+So there is no symbol for “less than”: instead, it is combined with the previous word “is” to make the phrase “is less than,” which is Figure 1 Similar shapes. denoted by the symbol “ <.” The grammatical rules for this symbol are once again simple.
 
 ### D2. relation
 
 - **Chinese term:** 关系
 - **Evidence:** PDF p.34-35; confidence `high`
 
-A mathematical “object” that behaves like this is called a relation , though it might be more accurate to call it a potential relationship.
+A mathematical “object” that behaves like this is called a relation, though it might be more accurate to call it a potential relationship.
 
 ### D3. relation
 
@@ -213,41 +209,43 @@ Two shapes are said to be similar if one can be transformed into the other by a 
 - **Chinese term:** 等价性 classes
 - **Evidence:** PDF p.34-35; confidence `medium`
 
-The answer is that they both take a set (in the first case the set of all geometrical shapes, and in the second the set of all whole numbers) and split it into parts, called equivalence classes , where each part consists of objects that one wishes to regard as essentially the same.
+The answer is that they both take a set (in the first case the set of all geometrical shapes, and in the second the set of all whole numbers) and split it into parts, called equivalence classes, where each part consists of objects that one wishes to regard as essentially the same.
 
 ### D5. relation
 
 - **Chinese term:** 关系
 - **Evidence:** PDF p.34-35; confidence `high`
 
-An alternative definition of what it means for a relation ∼ , defined on a set A , to be an equivalence relation is that it has the following three properties.
+An alternative definition of what it means for a relation ∼, defined on a set A, to be an equivalence relation is that it has the following three properties.
 
 ### D6. reflexive
 
 - **Chinese term:** reflexive
 - **Evidence:** PDF p.34-35; confidence `medium`
 
-First, it is reflexive , which means that x ∼ x for every x in A .
+First, it is reflexive, which means that x ∼ x for every x in A.
 
 ### D7. symmetric
 
 - **Chinese term:** symmetric
 - **Evidence:** PDF p.34-35; confidence `medium`
 
-Second, it is symmetric , which means that if x and y are elements of A and x ∼ y , then it must also be the case that y ∼ x .
+Second, it is symmetric, which means that if x and y are elements of A and x ∼ y, then it must also be the case that y ∼ x.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.35 · `low`
 
-$$
-{. . . , -16, -9, -2, 5, 12, 19, . . . }).
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `{. . . , -16, -9, -2, 5, 12, 19, . . . }).`
+```text
+{. . . , -16, -9, -2, 5, 12, 19, . . . }).
+```
+
+- **Source transcription:** `{..., -16, -9, -2, 5, 12, 19,...}).`
 - **Context:** that leave a given remainder when you divide by m (for example, if m = 7 then one of the equivalence classes An alternative definition of what it means for a relation ∼, defined on a set A, to be an equivalence relation
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 

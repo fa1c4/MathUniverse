@@ -17,8 +17,7 @@ summary_en: Rings, Ideals, and Modules is presented as a central concept associa
 intuition: ''
 objects:
 - ideal
-- alge-
-- braic varieties
+- algebraic varieties
 - basis
 - P(α)v
 key_ideas: []
@@ -45,8 +44,7 @@ keywords:
 - 代数
 - Algebra
 - ideal
-- alge-
-- braic varieties
+- algebraic varieties
 - basis
 - P(α)v
 source_synopsis_en: Rings, Ideals, and Modules is presented as a central concept associated with Algebra. The knowledge card
@@ -265,7 +263,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Rings, Ideals, and Modules：complete mathematical theory card
+# Rings, Ideals, and Modules: complete mathematical theory card
 
 > 中文: **环、理想与模**
 
@@ -307,31 +305,31 @@ To get an idea of how this is done, consider the ring Z [X] of all polynomials w
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.307-308; confidence `medium`
 
-Here is an √ example: in the ring Z [ - 3 ] , which consists of all com- √ - 3, where a and b are integers, plex numbers a + b the number 4 may be factorized as 2 × 2 and also as √ √ - 3 ) × ( 1 - - 3 ) .
+Here is an √ example: in the ring Z [- 3], which consists of all com- √ - 3, where a and b are integers, plex numbers a + b the number 4 may be factorized as 2 × 2 and also as √ √ - 3) × (1 - - 3).
 
 ### D5. Definition 5
 
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.307-308; confidence `high`
 
-This can be turned into a module over Z , with addition given by the group operation and scalar multiplication defined in the obvious way: for instance, 3 g means g + g + g , and - 2 g means the inverse of g + g .
+This can be turned into a module over Z, with addition given by the group operation and scalar multiplication defined in the obvious way: for instance, 3 g means g + g + g, and - 2 g means the inverse of g + g.
 
 ### D6. P(α)v
 
 - **Chinese term:** P(α)v
 - **Evidence:** PDF p.307-308; confidence `high`
 
-This can be made into a module over the ring C [X] : if v ∈ V and P is a complex polynomial, then Pv is defined to be P(α)v .
+This can be made into a module over the ring C [X] : if v ∈ V and P is a complex polynomial, then Pv is defined to be P(α)v.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.307 · `high`
 
 $$
-\phi : R \to R^{′}
+\phi : R \to R^{\\text{prime}}
 $$
 
 - **Source transcription:** `φ : R →R′`
@@ -341,7 +339,7 @@ $$
 ### F2. equation-or-identity · PDF p.307 · `high`
 
 $$
-r \phi (a) = \phi (b) = 0, then \phi (a + b) = 0. Also, if
+r \phi (a) = \phi (b) = 0, \text{then} \phi (a + b) = 0. Also, \text{if}
 $$
 
 - **Source transcription:** `r φ(a) = φ(b) = 0, then φ(a + b) = 0. Also, if`
@@ -351,7 +349,7 @@ $$
 ### F3. equation-or-identity · PDF p.307 · `high`
 
 $$
-R, then \phi (ra) = \phi (r)\phi (a) = 0.
+R, \text{then} \phi (ra) = \phi (r)\phi (a) = 0.
 $$
 
 - **Source transcription:** `R, then φ(ra) = φ(r)φ(a) = 0.`
@@ -370,9 +368,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.308 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -3) \times (1 - -3).
-$$
+```
 
 - **Source transcription:** `-3) × (1 --3).`
 - **Context:** √ algebraic equations. In a similar way, algebraic geom- (1 + etry, which was once understood as the study of alge-
@@ -380,9 +380,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.308 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 +
-$$
+```
 
 - **Source transcription:** `(1 +`
 - **Context:** -3) × (1 - -3). etry, which was once understood as the study of algebraic varieties, or solution sets of algebraic equations
@@ -390,9 +392,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.308 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x + y)^{2} =
-$$
+```
 
 - **Source transcription:** `(x + y)2=`
 - **Context:** tions x + y = 0 and (x + y)2= 0. The two equations
@@ -400,9 +404,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.308 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x + y =
-$$
+```
 
 - **Source transcription:** `x + y =`
 - **Context:** tions x + y = 0 and (x + y)2= 0. The two equations
@@ -467,7 +473,7 @@ Sometimes the assumptions that multiplication is commutative and has an identity
 
 ### T2. Theorem · PDF p.307-308 · `high`
 
-(For instance, if P is the polynomial x 2 + 1, then Pv = α 2 v + v .) Applying general structural results about modules to this example, one obtains a proof of the jordan normal form theorem [III.43].
+(For instance, if P is the polynomial x 2 + 1, then Pv = α 2 v + v.) Applying general structural results about modules to this example, one obtains a proof of the jordan normal form theorem [III.43].
 
 
 ## Mathematical concept inventory
@@ -510,7 +516,7 @@ Sometimes the assumptions that multiplication is commutative and has an identity
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 307
-> elements of A as “equivalent” if they “differ by an element of B .” If A is a group or a vector space [I.3 §2.3], then B will be a subgroup or a subspace. However, the
+> elements of A as “equivalent” if they “differ by an element of B.” If A is a group or a vector space [I.3 §2.3], then B will be a subgroup or a subspace. However, the
 
 ### R5. Quotients (I.3 §3.3)
 

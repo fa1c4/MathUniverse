@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Branching Processes：complete mathematical theory card
+# Branching Processes: complete mathematical theory card
 
 > 中文: **Branching Processes**
 
@@ -143,12 +143,12 @@ If p = 0, then no offspring are born, and the family tree always consists of the
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. probability · PDF p.681 · `high`
 
 $$
-p^{10} (1 -p)^{12} .
+p^{10} (1 -p)^{12}.
 $$
 
 - **Source transcription:** `p10(1 -p)12.`
@@ -157,9 +157,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.681 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta (0) =
-$$
+```
 
 - **Source transcription:** `θ(0) =`
 - **Context:** between the two extremes θ(0) = 0 and θ(1) = 1?
@@ -167,9 +169,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.681 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta (1) =
-$$
+```
 
 - **Source transcription:** `θ(1) =`
 - **Context:** between the two extremes θ(0) = 0 and θ(1) = 1?

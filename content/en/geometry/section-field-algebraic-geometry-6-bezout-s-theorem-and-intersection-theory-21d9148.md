@@ -21,8 +21,7 @@ objects:
 - exactly
 - with multiplicity
 - Intersection theory
-- hypersur-
-- faces
+- hypersurfaces
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -49,8 +48,7 @@ keywords:
 - exactly
 - with multiplicity
 - Intersection theory
-- hypersur-
-- faces
+- hypersurfaces
 source_synopsis_en: ''
 outline: []
 parent: field-algebraic-geometry
@@ -131,7 +129,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Bézout’s Theorem and Intersection Theory：complete mathematical theory card
+# Bézout’s Theorem and Intersection Theory: complete mathematical theory card
 
 > 中文: **Bézout’s Theorem and Intersection Theory**
 
@@ -151,7 +149,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.388 · `high`
 

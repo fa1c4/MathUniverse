@@ -143,7 +143,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is known as a prior probability distribution π(θ) , which gives different weights to different values of the parameter θ .
+> This is known as a prior probability distribution π(θ), which gives different weights to different values of the parameter θ.
 
 ### D2. posterior 分布
 
@@ -159,7 +159,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.943 · `medium`
 
@@ -173,9 +173,11 @@ $$
 
 ### F2. probability · PDF p.943 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta ^_{Bayes} (x) = \theta \pi (\theta |x).
-$$
+```
 
 - **原始转写:** `θ^Bayes(x) =θ π(θ|x).`
 - **英文上下文:** of θ with respect to the posterior distribution π(θ|x) gives a Bayes estimator: For the squared-error loss function, all Bayes estimators are admissible, and, in the converse direction, any
@@ -188,7 +190,7 @@ $$
 
 **中文导读：** 这是“Bayesian Statistics”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Once the prior distribution π(θ) has been specified, the observation x and Bayes’s theorem combine to give a posterior distribution for θ , here denoted π(θ | x) .
+> Once the prior distribution π(θ) has been specified, the observation x and Bayes’s theorem combine to give a posterior distribution for θ, here denoted π(θ | x).
 
 
 ## 数学概念清单

@@ -168,7 +168,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algebra：complete mathematical theory card
+# Algebra: complete mathematical theory card
 
 > 中文: **代数**
 

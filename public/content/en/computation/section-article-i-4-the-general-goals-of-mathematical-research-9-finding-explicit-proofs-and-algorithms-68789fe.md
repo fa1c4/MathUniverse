@@ -305,7 +305,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Finding Explicit Proofs and Algorithms：complete mathematical theory card
+# Finding Explicit Proofs and Algorithms: complete mathematical theory card
 
 > 中文: **Finding Explicit Proofs and Algorithms**
 
@@ -326,7 +326,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** convex
 - **Evidence:** PDF p.94-96; confidence `high`
 
-A shape K is called convex if, given any two points x and y in K , the line segment joining x to y lies entirely inside K .
+A shape K is called convex if, given any two points x and y in K, the line segment joining x to y lies entirely inside K.
 
 ### D2. Definition 2
 
@@ -338,13 +338,15 @@ However, the ratio of the volume of an n -dimensional sphere to that of an n -di
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{5}-x -13 =
-$$
+```
 
 - **Source transcription:** `x5-x -13 =`
 - **Context:** There is no doubt that the equation x5-x -13 = 0 has
@@ -352,9 +354,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = x^{5} -x -
-$$
+```
 
 - **Source transcription:** `f(x) = x5-x -`
 - **Context:** a solution. After all, if we set f(x) = x5-x -13, then
@@ -362,9 +366,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(2) =
-$$
+```
 
 - **Source transcription:** `f(2) =`
 - **Context:** f (1) = -13 and f(2) = 17, so somewhere between 1
@@ -372,9 +378,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (1) = -
-$$
+```
 
 - **Source transcription:** `f (1) = -`
 - **Context:** f (1) = -13 and f(2) = 17, so somewhere between 1
@@ -392,9 +400,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -x -13 =
-$$
+```
 
 - **Source transcription:** `x2-x -13 =`
 - **Context:** tion had been x2-x -13 = 0, then we could have
@@ -402,9 +412,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 53)/
-$$
+```
 
 - **Source transcription:** `53)/`
 - **Context:** √ 53)/2 and (1 - (they are (1 + dental and demonstrated that it is easy to construct
@@ -412,9 +424,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 +
-$$
+```
 
 - **Source transcription:** `(1 +`
 - **Context:** 53)/2 and (1 - 53)/2). However, there dental and demonstrated that it is easy to construct is no similar formula for quintic equations. (See the
@@ -422,9 +436,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.94 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 53)/2 and (1 -
-$$
+```
 
 - **Source transcription:** `53)/2 and (1 -`
 - **Context:** √ 53)/2). However, there (they are (1 +
@@ -453,7 +469,7 @@ $$
 ### F12. mathematical-expression · PDF p.95 · `high`
 
 $$
-K_{i + 1} .
+K_{i + 1}.
 $$
 
 - **Source transcription:** `Ki+1.`
@@ -473,18 +489,20 @@ $$
 ### F14. mathematical-expression · PDF p.95 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn)`
-- **Context:** for each point (x1, . . . , xn), whether or not that point
+- **Source transcription:** `(x1,..., xn)`
+- **Context:** for each point (x1,..., xn), whether or not that point
 - **Transcription note:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.96 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \ast (y \ast
-$$
+```
 
 - **Source transcription:** `x ∗(y ∗`
 - **Context:** a binary operation [I.2 §2.4] “∗” states that x ∗(y ∗
@@ -492,9 +510,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.96 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z) = (x\ast y)\ast z
-$$
+```
 
 - **Source transcription:** `z) = (x∗y)∗z`
 - **Context:** z) = (x∗y)∗z. One often describes this law informally
@@ -515,11 +535,11 @@ $$
 
 ### T1. Formula / identity · PDF p.94-96 · `medium`
 
-If the equation had been x 2 - x - 13 = 0, then we could have used an argument of a very different sort: the formula for quadratic equations tells us that there are precisely two solutions, and it even tells us what they are √ √ 53 )/ 2 and ( 1 - 53 )/ 2).
+If the equation had been x 2 - x - 13 = 0, then we could have used an argument of a very different sort: the formula for quadratic equations tells us that there are precisely two solutions, and it even tells us what they are √ √ 53)/ 2 and (1 - 53)/ 2).
 
 ### T2. Formula / identity · PDF p.94-96 · `medium`
 
-However, there (they are ( 1 + is no similar formula for quintic equations.
+However, there (they are (1 + is no similar formula for quintic equations.
 
 ### T3. Formula / identity · PDF p.94-96 · `medium`
 
@@ -573,7 +593,7 @@ The more random steps of this kind that are taken, the less can be said about wh
 - **Graph node:** `section-core-algorithm-2-3-the-newton-raphson-method-recurrence-formulas-65af597`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 94
-> to 1 . 71 than to 1 . 72). And in fact there are much better ways, such as newton’s method [II.4 §2.3], of approximating solutions. For many purposes, a pretty formula
+> to 1. 71 than to 1. 72). And in fact there are much better ways, such as newton’s method [II.4 §2.3], of approximating solutions. For many purposes, a pretty formula
 
 ### R4. Countable and Uncountable Sets (III.11)
 

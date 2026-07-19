@@ -175,7 +175,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.627 · `high`
 
@@ -228,7 +228,7 @@ $$
 
 **中文导读：** 这是“The Need for Numerical Computation”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here are three more examples of problems that can be solved in principle by a finite sequence of elementary operations, like finding the roots of p .
+> Here are three more examples of problems that can be solved in principle by a finite sequence of elementary operations, like finding the roots of p.
 
 
 ## 数学概念清单

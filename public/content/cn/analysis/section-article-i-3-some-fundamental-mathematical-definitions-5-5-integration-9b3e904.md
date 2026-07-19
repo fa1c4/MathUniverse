@@ -152,7 +152,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here, integration simply means the opposite of differentiation: to find the integral of a function f is to find a function g such that g ′ (t) = f(t) .
+> Here, integration simply means the opposite of differentiation: to find the integral of a function f is to find a function g such that g ′ (t) = f(t).
 
 ### D2. Definition 2
 
@@ -174,7 +174,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, this does not remove the difficulty, since Φ(t) is defined as the integral of e - t 2 / 2 .) In order to define integration in situations like this where antidifferentiation runs into difficulties, we must fall back on messy approximations of the kind discussed earlier.
+> However, this does not remove the difficulty, since Φ(t) is defined as the integral of e - t 2 / 2.) In order to define integration in situations like this where antidifferentiation runs into difficulties, we must fall back on messy approximations of the kind discussed earlier.
 
 ### D4. 积分
 
@@ -185,7 +185,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This process is what is known as (Riemann) integration .
+> This process is what is known as (Riemann) integration.
 
 ### D5. be differentiated与F ′ (x) = f(x
 
@@ -196,12 +196,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More precisely, if f is continuous and x a f(t) d t for some a , then F can F(x) is defined to be be differentiated and F ′ (x) = f(x) .
+> More precisely, if f is continuous and x a f(t) d t for some a, then F can F(x) is defined to be be differentiated and F ′ (x) = f(x).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.59 · `high`
 
@@ -226,7 +226,7 @@ $$
 ### F3. equation-or-identity · PDF p.59 · `high`
 
 $$
-g^{′}(t) = f(t)
+g^{\\text{prime}}(t) = f(t)
 $$
 
 - **原始转写:** `g′(t) = f(t)`
@@ -235,9 +235,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.59 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,^{- t 2 / 2}
-$$
+```
 
 - **原始转写:** `-t2/2,`
 - **英文上下文:** heard of a function Φ(t) that differentiates to e-t2/2,
@@ -245,9 +247,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.59 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2)/
-$$
+```
 
 - **原始转写:** `2)/`
 - **英文上下文:** √ 2 differentiates to from which it follows that Φ(t
@@ -255,9 +259,11 @@ $$
 
 ### F6. definition · PDF p.59 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 .)^{- t 2 / 2}
-$$
+```
 
 - **原始转写:** `-t2/2.)`
 - **英文上下文:** Φ(t) is defined as the integral of e-t2/2.)
@@ -285,9 +291,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 and \mu = f(z) -zf^{′}(z).) \lambda = f^{′}(z)
-$$
+```
 
 - **原始转写:** `and μ = f(z) -zf′(z).) λ = f′(z)`
 - **英文上下文:** complex numbers. (The approximation near z will be deduce from the context that an ordinary “x” denotes We have been at pains to distinguish integration from Let us regard this situation geometrically. If λ ̸= 0
@@ -296,7 +304,7 @@ $$
 ### F10. equation-or-identity · PDF p.60 · `high`
 
 $$
-g(w) = f(z) + f^{′}(z)(w -z)
+g(w) = f(z) + f^{\\text{prime}}(z)(w -z)
 $$
 
 - **原始转写:** `g(w) = f(z) + f′(z)(w -z)`
@@ -306,7 +314,7 @@ $$
 ### F11. equation-or-identity · PDF p.60 · `high`
 
 $$
-\lambda ̸= 0
+\lambda \ne 0
 $$
 
 - **原始转写:** `λ ̸= 0`
@@ -326,7 +334,7 @@ $$
 ### F13. equation-or-identity · PDF p.60 · `high`
 
 $$
-F^{′}(x) = f(x)
+F^{\\text{prime}}(x) = f(x)
 $$
 
 - **原始转写:** `F′(x) = f(x)`
@@ -356,7 +364,7 @@ $$
 ### F16. mathematical-expression · PDF p.60 · `high`
 
 $$
-u(x + iy) + iv(x + iy), where x and y
+u(x + iy) + iv(x + iy), \text{where} x \text{and} y
 $$
 
 - **原始转写:** `u(x + iy) + iv(x + iy), where x and y`
@@ -375,9 +383,11 @@ $$
 
 ### F18. matrix · PDF p.60 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{a b}
-$$
+```
 
 - **原始转写:** `(a b`
 - **英文上下文:** is therefore not continuous. The integral J(x) of this The matrix of an expansion and rotation always has the function is 0 when x < 0 and x when x ⩾0, and for almost all values of x we have J′(x) = H(x). However,
@@ -386,7 +396,7 @@ $$
 ### F19. equation-or-identity · PDF p.60 · `high`
 
 $$
-J^{′}(x) = H(x)
+J^{\\text{prime}}(x) = H(x)
 $$
 
 - **原始转写:** `J′(x) = H(x)`
@@ -395,9 +405,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 J^{′}(0) =
-$$
+```
 
 - **原始转写:** `J′(0) =`
 - **英文上下文:** differentiable there and one cannot say that J′(0) =
@@ -420,13 +432,13 @@ $$
 
 **中文导读：** 这是“Integration”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In a typical question, one is given an explicit formula for the speed at time t —something like at + u , for example—and in order to work out how far the car has gone one “integrates” this function to obtain 2 at 2 + ut for the distance traveled at time the formula 1 t .
+> In a typical question, one is given an explicit formula for the speed at time t —something like at + u, for example—and in order to work out how far the car has gone one “integrates” this function to obtain 2 at 2 + ut for the distance traveled at time the formula 1 t.
 
 ### T2. 定理 · PDF p.58-60 · `high`
 
 **中文导读：** 这是“Integration”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We have been at pains to distinguish integration from antidifferentiation, but a famous theorem, known as the fundamental theorem of calculus , asserts that the two procedures do, in fact, give the same answer, at least when the function in question has certain continuity properties that all “sensible” functions have.
+> We have been at pains to distinguish integration from antidifferentiation, but a famous theorem, known as the fundamental theorem of calculus, asserts that the two procedures do, in fact, give the same answer, at least when the function in question has certain continuity properties that all “sensible” functions have.
 
 
 ## 数学概念清单

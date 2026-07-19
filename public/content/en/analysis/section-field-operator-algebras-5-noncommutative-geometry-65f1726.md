@@ -19,8 +19,7 @@ summary_en: Within “Operator Algebras,” this section develops the topic's de
 intuition: ''
 objects:
 - more powerful
-- noncommutative geom-
-- etry
+- noncommutative geometry
 - metric
 - cyclic cohomology
 - Noncommutative Geometry
@@ -51,8 +50,7 @@ keywords:
 - 算子代数
 - Operator Algebras
 - more powerful
-- noncommutative geom-
-- etry
+- noncommutative geometry
 - metric
 - cyclic cohomology
 - -Algebras by Example
@@ -155,7 +153,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Noncommutative Geometry：complete mathematical theory card
+# Noncommutative Geometry: complete mathematical theory card
 
 > 中文: **Noncommutative Geometry**
 
@@ -175,7 +173,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.545 · `high`
 
@@ -239,9 +237,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.546 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(p)^ :
-$$
+```
 
 - **Source transcription:** `f(p)^:`
 - **Context:** derivative f′(x) relates in a very simple way to f(p)^:
@@ -250,7 +250,7 @@ $$
 ### F8. mathematical-expression · PDF p.546 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **Source transcription:** `f′(x)`
@@ -259,9 +259,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.546 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 pf(p)^
-$$
+```
 
 - **Source transcription:** `pf(p)^`
 - **Context:** it is ipf(p)^, where i is the imaginary number
@@ -270,7 +272,7 @@ $$
 ### F10. equation-or-identity · PDF p.546 · `high`
 
 $$
-f^{′}(x) + 2f(x) = h(x), where h(x)
+f^{\\text{prime}}(x) + 2f(x) = h(x), \text{where} h(x)
 $$
 
 - **Source transcription:** `f′(x) + 2f(x) = h(x), where h(x)`
@@ -279,9 +281,11 @@ $$
 
 ### F11. transform · PDF p.546 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 pf(p)^ + 2 f(p)^ =
-$$
+```
 
 - **Source transcription:** `pf(p)^ + 2 f(p)^ =`
 - **Context:** to its Fourier transform equation ipf(p)^ + 2 f(p)^ =
@@ -296,11 +300,11 @@ The Gelfand- Naimark theorem can be viewed as one expression of this idea of pas
 
 ### T2. Formula / identity · PDF p.545-546 · `medium`
 
-Mirror Symmetry points on the circle can be recovered from C(S 1 ) and D by the formula d(p, q) = max {| f(p) - f(q) | : ∥ Df - fD ∥ ⩽ 1 } .
+Mirror Symmetry points on the circle can be recovered from C(S 1) and D by the formula d(p, q) = max {| f(p) - f(q) | : ∥ Df - fD ∥ ⩽ 1}.
 
 ### T3. Theorem · PDF p.545-546 · `high`
 
-We now have two kinds of “noncommutative algebraic topology,” namely K -theory and a new variant of homology called cyclic cohomology ; the connection between the two is provided by a very general index theorem.
+We now have two kinds of “noncommutative algebraic topology,” namely K -theory and a new variant of homology called cyclic cohomology; the connection between the two is provided by a very general index theorem.
 
 ### T4. Theorem · PDF p.545-546 · `high`
 
@@ -327,7 +331,7 @@ What does the spectral theorem say?
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-3-3-quotients-95f999b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 546
-> cal picture to which they apply is the quotient space [I.3 §3.3] of the circle by the group of rotations through multiples of θ . Classical methods of geometry and
+> cal picture to which they apply is the quotient space [I.3 §3.3] of the circle by the group of rotations through multiples of θ. Classical methods of geometry and
 
 ### R2. Homology Groups and the Cohomology Ring (IV.6 §4)
 

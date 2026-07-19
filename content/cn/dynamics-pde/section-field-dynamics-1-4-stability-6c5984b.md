@@ -159,7 +159,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Since G( 0 ) = 0, this orbit has period 1, and we call it a fixed point .
+> Since G(0) = 0, this orbit has period 1, and we call it a fixed point.
 
 
 ## 完整公式与数学表达式

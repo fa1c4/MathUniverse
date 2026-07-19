@@ -155,7 +155,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, linear changes of units correspond to the affine group , which consists of transformations of the form x ↦ ax + b .
+> For example, linear changes of units correspond to the affine group, which consists of transformations of the form x ↦ ax + b.
 
 ### D2. 不变量
 
@@ -166,7 +166,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The family P θ (x) is said to be invariant under G if for each element g of G the transformed distribution P θ (xg) is equal to a distribution P θ ¯ (x) for some other θ ¯ in Θ .
+> The family P θ (x) is said to be invariant under G if for each element g of G the transformed distribution P θ (xg) is equal to a distribution P θ ¯ (x) for some other θ ¯ in Θ.
 
 ### D3. equivariant
 
@@ -177,7 +177,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An estimator θ ˆ is called equivariant if θ(xg) ˆ = θ(x) ¯ˆ .
+> An estimator θ ˆ is called equivariant if θ(xg) ˆ = θ(x) ¯ˆ.
 
 ### D4. minimax
 
@@ -188,7 +188,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An estimator θ ˆ is called minimax if it minimizes the maximum risk over all θ .
+> An estimator θ ˆ is called minimax if it minimizes the maximum risk over all θ.
 
 ### D5. minimax
 
@@ -204,7 +204,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. probability · PDF p.943 · `high`
 
@@ -218,9 +218,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.943 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(\theta ,\theta (x))^
-$$
+```
 
 - **原始转写:** `L(θ,θ(x))^`
 - **英文上下文:** function L(θ,θ(x))^. It is natural to consider how the
@@ -259,11 +261,11 @@ $$
 ### F6. inequality · PDF p.943 · `high`
 
 $$
--\infty < \theta _{1} < \infty , 0 < \theta _{2} < \infty ,
+-\infty < \theta _{1} < \infty, 0 < \theta _{2} < \infty,
 $$
 
 - **原始转写:** `-∞< θ1 < ∞, 0 < θ2 < ∞,`
-- **英文上下文:** , 2πθ2 is invariant under ax+b transformations: if you change
+- **英文上下文:**, 2πθ2 is invariant under ax+b transformations: if you change
 - **转写说明:** clean mathematical typography
 
 ### F7. transform · PDF p.943 · `high`
@@ -288,9 +290,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.943 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta (xg)^ =\theta (x)¯^
-$$
+```
 
 - **原始转写:** `θ(xg)^ =θ(x)¯^`
 - **英文上下文:** if θ(xg)^ =θ(x)¯^. This is a formal way of saying that
@@ -303,7 +307,7 @@ $$
 
 **中文导读：** 这是“A Bit More Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the family of normal distributions - (x - θ 1 ) 2 exp 2 θ 2 , -∞ < θ 1 < ∞ , 0 < θ 2 < ∞ , 2 πθ 2 is invariant under ax + b transformations: if you change x to ax + b , then after some easy manipulations you can rewrite the resulting modified formula in the form exp [ - (x - φ 1 ) 2 / 2 φ 2 2 πφ 2 2 ]/ 2 for some new parameters φ 1 and φ 2 .
+> For example, the family of normal distributions - (x - θ 1) 2 exp 2 θ 2, -∞ < θ 1 < ∞, 0 < θ 2 < ∞, 2 πθ 2 is invariant under ax + b transformations: if you change x to ax + b, then after some easy manipulations you can rewrite the resulting modified formula in the form exp [- (x - φ 1) 2 / 2 φ 2 2 πφ 2 2]/ 2 for some new parameters φ 1 and φ 2.
 
 ### T2. 定理 · PDF p.943-944 · `high`
 

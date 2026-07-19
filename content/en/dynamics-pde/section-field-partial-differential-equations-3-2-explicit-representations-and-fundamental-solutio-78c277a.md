@@ -146,7 +146,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Explicit Representations and Fundamental Solutions：complete mathematical theory card
+# Explicit Representations and Fundamental Solutions: complete mathematical theory card
 
 > 中文: **Explicit Representations and Fundamental Solutions**
 
@@ -162,24 +162,24 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 ## Rigorous definitions and definitional statements
 
-### D1. certain function E d , which
+### D1. certain function E d, which
 
 - **Chinese term:** certain 函数 E D，which
 - **Evidence:** PDF p.496-497; confidence `high`
 
-For example, the solution to the IVP for the heat equation in R 1 + d , that is, the problem of finding a function u that + satisfies - ∂ t u + Δ u = 0 , u( 0 , x) = u 0 (x), for t ⩾ 0, is given by R d E d (t, x - y)u 0 (y) d y u(t, x) = for a certain function E d , which is called the fundamental solution of the heat operator - ∂ t + Δ .
+For example, the solution to the IVP for the heat equation in R 1 + d, that is, the problem of finding a function u that + satisfies - ∂ t u + Δ u = 0, u(0, x) = u 0 (x), for t ⩾ 0, is given by R d E d (t, x - y)u 0 (y) d y u(t, x) = for a certain function E d, which is called the fundamental solution of the heat operator - ∂ t + Δ.
 
 ### D2. formula
 
 - **Chinese term:** 公式
 - **Evidence:** PDF p.496-497; confidence `medium`
 
-(48) In the language of distribution theory [III.18], formula (48) means that E d , as a distribution, satisfies the equation ( - ∂ t + Δ )E d = δ 0 , where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
+(48) In the language of distribution theory [III.18], formula (48) means that E d, as a distribution, satisfies the equation (- ∂ t + Δ)E d = δ 0, where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.496 · `high`
 
@@ -198,7 +198,7 @@ $$
 $$
 
 - **Source transcription:** `-∂tu + Δu = 0,`
-- **Context:** , that is, the problem of finding a function u that + u(0, x) = u0(x), Rd Ed(t, x -y)u0(y) dy
+- **Context:**, that is, the problem of finding a function u that + u(0, x) = u0(x), Rd Ed(t, x -y)u0(y) dy
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.496 · `high`
@@ -213,9 +213,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.496 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(t, x) =
-$$
+```
 
 - **Source transcription:** `u(t, x) =`
 - **Context:** u(0, x) = u0(x), Rd Ed(t, x -y)u0(y) dy 0(Rd+1), we (48)
@@ -273,9 +275,11 @@ $$
 
 ### F10. transform · PDF p.497 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(t, x):
-$$
+```
 
 - **Source transcription:** `u(t, x):`
 - **Context:** the help of the inverse Fourier transform, we derive a +∞ eixξe-t|ξ|2u^0(ξ) dξ.
@@ -283,9 +287,11 @@ $$
 
 ### F11. transform · PDF p.497 · `high`
 
-$$
-e^{+\infty i x\xi} e^{- t | \xi | 2} u^_{0}(\xi ) d\xi .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+e^{+\infty i x\xi} e^{- t | \xi | 2} u^_{0}(\xi ) d\xi.
+```
 
 - **Source transcription:** `+∞eixξe-t|ξ|2u^0(ξ) dξ.`
 - **Context:** the help of the inverse Fourier transform, we derive a formula for u(t, x): u(t, x) = (2π)-1 -∞
@@ -313,9 +319,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.497 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{t} + \Delta u =
-$$
+```
 
 - **Source transcription:** `tu + Δu =`
 - **Context:** tu + Δu = 0 in three dimensions, subject
@@ -323,9 +331,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.497 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(0, x) = u_{0}, \partial _{t}u(0, x) =
-$$
+```
 
 - **Source transcription:** `u(0, x) = u0, ∂tu(0, x) =`
 - **Context:** Similar formulas can be derived for our other basic evolution equations. For example, in the case of the wave that R3 eixξ cos(t|ξ|)u^0(ξ) dξ.
@@ -333,9 +343,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.497 · `high`
 
-$$
-e_{\mathbb{R} 3}^{i x\xi} \cos(t|\xi |)u^_{0}(\xi ) d\xi .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+e_{\mathbb{R} 3}^{i x\xi} \cos(t|\xi |)u^_{0}(\xi ) d\xi.
+```
 
 - **Source transcription:** `R3 eixξ cos(t|ξ|)u^0(ξ) dξ.`
 - **Context:** to the initial data u(0, x) = u0, ∂tu(0, x) = 0, we find that u(t, x) = (2π)-3 (49)
@@ -358,7 +370,7 @@ $$
 $$
 
 - **Source transcription:** `(4πt)-1`
-- **Context:** After some work, one can reexpress formula (49) in the form u0(y) da(y) ,
+- **Context:** After some work, one can reexpress formula (49) in the form u0(y) da(y),
 - **Transcription note:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.497 · `high`
@@ -368,7 +380,7 @@ u_{0}(y) da(y)
 $$
 
 - **Source transcription:** `u0(y) da(y)`
-- **Context:** form (4πt)-1 , (50)
+- **Context:** form (4πt)-1, (50)
 - **Transcription note:** clean mathematical typography
 
 ### F20. equation-or-identity · PDF p.497 · `high`
@@ -378,7 +390,7 @@ u(t, x) = \partial _{t}
 $$
 
 - **Source transcription:** `u(t, x) = ∂t`
-- **Context:** , (50) |x-y|=t where da is the area element of the sphere |x-y| = t of
+- **Context:**, (50) |x-y|=t where da is the area element of the sphere |x-y| = t of
 - **Transcription note:** clean mathematical typography
 
 ### F21. equation-or-identity · PDF p.497 · `high`
@@ -403,9 +415,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.497 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{L 2 ( \mathbb{R} 3 )}
-$$
+```
 
 - **Source transcription:** `L2(R3),`
 - **Context:** the L2bound R3 |u(t, x)|2 dx ⩽C∥u0∥2 while the possibility of obtaining such a bound from (50) seems unlikely since the formula involves a deriva-
@@ -414,7 +428,7 @@ $$
 ### F24. inequality · PDF p.497 · `high`
 
 $$
-B_{a} = {|x -x_{0}| \le a}, then u(t, x)
+B_{a} = {|x -x_{0}| \le a}, \text{then} u(t, x)
 $$
 
 - **Source transcription:** `Ba = {|x -x0| ⩽a}, then u(t, x)`
@@ -436,35 +450,35 @@ $$
 
 ### T1. Formula / identity · PDF p.496-497 · `medium`
 
-This function can be defined explicitly: when t ⩽ 0 it is 0, and when t > 0 it is given by the formula E d (t, x) = ( 4 πt) - d/ 2 e -| x | 2 / 4 t .
+This function can be defined explicitly: when t ⩽ 0 it is 0, and when t > 0 it is given by the formula E d (t, x) = (4 πt) - d/ 2 e -| x | 2 / 4 t.
 
 ### T2. Formula / identity · PDF p.496-497 · `medium`
 
-(48) In the language of distribution theory [III.18], formula (48) means that E d , as a distribution, satisfies the equation ( - ∂ t + Δ )E d = δ 0 , where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
+(48) In the language of distribution theory [III.18], formula (48) means that E d, as a distribution, satisfies the equation (- ∂ t + Δ)E d = δ 0, where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
 
 ### T3. Formula / identity · PDF p.496-497 · `medium`
 
-This can be solved by a simple integration, which results in the formula ˆ u(t, ξ) = ˆ u 0 (ξ) e - t | ξ | 2 .
+This can be solved by a simple integration, which results in the formula ˆ u(t, ξ) = ˆ u 0 (ξ) e - t | ξ | 2.
 
 ### T4. Formula / identity · PDF p.496-497 · `medium`
 
-That is, any function that is smooth and has compact support in R 1 + d . the help of the inverse Fourier transform, we derive a formula for u(t, x) : +∞ e i xξ e - t | ξ | 2 u ˆ 0 (ξ) d ξ. u(t, x) = ( 2 π) - 1 -∞ Similar formulas can be derived for our other basic evolution equations.
+That is, any function that is smooth and has compact support in R 1 + d. the help of the inverse Fourier transform, we derive a formula for u(t, x) : +∞ e i xξ e - t | ξ | 2 u ˆ 0 (ξ) d ξ. u(t, x) = (2 π) - 1 -∞ Similar formulas can be derived for our other basic evolution equations.
 
 ### T5. Formula / identity · PDF p.496-497 · `medium`
 
-For example, in the case of the wave equation - ∂ 2 t u + Δ u = 0 in three dimensions, subject to the initial data u( 0 , x) = u 0 , ∂ t u( 0 , x) = 0, we find that R 3 e i xξ cos (t | ξ | ) u ˆ 0 (ξ) d ξ. u(t, x) = ( 2 π) - 3 After some work, one can reexpress formula (49) in the form ( 4 πt) - 1 u 0 (y) d a(y) u(t, x) = ∂ t | x - y |= t where d a is the area element of the sphere | x - y | = t of radius t centered at x .
+For example, in the case of the wave equation - ∂ 2 t u + Δ u = 0 in three dimensions, subject to the initial data u(0, x) = u 0, ∂ t u(0, x) = 0, we find that R 3 e i xξ cos (t | ξ |) u ˆ 0 (ξ) d ξ. u(t, x) = (2 π) - 3 After some work, one can reexpress formula (49) in the form (4 πt) - 1 u 0 (y) d a(y) u(t, x) = ∂ t | x - y |= t where d a is the area element of the sphere | x - y | = t of radius t centered at x.
 
 ### T6. Formula / identity · PDF p.496-497 · `medium`
 
-This is the well-known Kirchhoff formula .
+This is the well-known Kirchhoff formula.
 
 ### T7. Formula / identity · PDF p.496-497 · `medium`
 
-Using the Plancherel identity it is very easy to deduce from (49) the L 2 bound R 3 | u(t, x) | 2 d x ⩽ C ∥ u 0 ∥ 2 L 2 ( R 3 ) , while the possibility of obtaining such a bound from (50) seems unlikely since the formula involves a derivative.
+Using the Plancherel identity it is very easy to deduce from (49) the L 2 bound R 3 | u(t, x) | 2 d x ⩽ C ∥ u 0 ∥ 2 L 2 (R 3), while the possibility of obtaining such a bound from (50) seems unlikely since the formula involves a derivative.
 
 ### T8. Formula / identity · PDF p.496-497 · `medium`
 
-Indeed, we can see immediately from the formula that if u 0 is zero outside the ball B a = {| x - x 0 | ⩽ a } , then u(t, x) is zero outside the ball B a +| t | for any time t .
+Indeed, we can see immediately from the formula that if u 0 is zero outside the ball B a = {| x - x 0 | ⩽ a}, then u(t, x) is zero outside the ball B a +| t | for any time t.
 
 ### T9. Formula / identity · PDF p.496-497 · `medium`
 
@@ -480,7 +494,7 @@ There are two possible types of constructions: those in physical space, which mi
 - **Kirchhoff — Kirchhoff** · PDF p.497
 - **formula — 公式** · PDF p.497
 - **parametrices — parametrices** · PDF p.497
-- **certain function E d , which — certain 函数 E D，which** · PDF p.496
+- **certain function E d, which — certain 函数 E D，which** · PDF p.496
 
 ## Expanded source cross-references
 
@@ -490,7 +504,7 @@ There are two possible types of constructions: those in physical space, which mi
 - **Graph node:** `concept-distributions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 496
-> (48) In the language of distribution theory [III.18], formula (48) means that E d , as a distribution, satisfies
+> (48) In the language of distribution theory [III.18], formula (48) means that E d, as a distribution, satisfies
 
 ### R2. The Fourier Transform (III.27)
 

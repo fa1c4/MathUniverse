@@ -25,8 +25,7 @@ objects:
 - conjugate
 - dynamical system
 - robust
-- struc-
-- turally stable
+- structurally stable
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -57,8 +56,7 @@ keywords:
 - conjugate
 - dynamical system
 - robust
-- struc-
-- turally stable
+- structurally stable
 source_synopsis_en: ''
 outline: []
 parent: section-field-dynamics-1-introduction-ad94eaa
@@ -125,7 +123,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Structural Stability：complete mathematical theory card
+# Structural Stability: complete mathematical theory card
 
 > 中文: **Structural Stability**
 
@@ -160,7 +158,7 @@ Roughly speaking, this means that there is a continuous change of variables that
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.520; confidence `medium`
 
-Well, if we apply F , then we change x to 4 x( 1 - x) , which means that y = - 4 x + 2 changes F(x) to - 4 F(x) + 2 = - 16 x( 1 - x) + 2.
+Well, if we apply F, then we change x to 4 x(1 - x), which means that y = - 4 x + 2 changes F(x) to - 4 F(x) + 2 = - 16 x(1 - x) + 2.
 
 ### D4. dynamical system
 
@@ -186,7 +184,7 @@ The boundaries that separate these regions form what is called the bifurcation s
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.520 · `high`
 
@@ -210,9 +208,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(x) =
-$$
+```
 
 - **Source transcription:** `F(x) =`
 - **Context:** tem given by the real quadratic polynomial F(x) =
@@ -230,9 +230,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y = -4x +
-$$
+```
 
 - **Source transcription:** `y = -4x +`
 - **Context:** y = -4x + 2. How could we describe the system in
@@ -244,15 +246,17 @@ $$
 to -4F(x)- +16 2x( = -1 -16x)x( +1 2 - ===x) y ( y 16 +- = -_{2}x4 2. But-x^{2} +2-4.x 216+)_{2}x2 changes +-2 2 F(x)
 $$
 
-- **Source transcription:** `to -4F(x)- +16 2x( = -1 -16x)x( +1 2 - ===x) y ( y 16 +- = -2x4 2. But-x2 +2-4.x 216+)2x2 changes +-2 2 F(x)`
+- **Source transcription:** `to -4F(x)- +16 2x(= -1 -16x)x(+1 2 - ===x) y (y 16 +- = -2x4 2. But-x2 +2-4.x 216+)2x2 changes +-2 2 F(x)`
 - **Context:** terms of y? Well, if we apply F, then we change x to of each system in the family, but also the structure of a arbitrarily close to a0 for which the corresponding system has a different qualitative behavior.
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Q(y) = y^{2} -
-$$
+```
 
 - **Source transcription:** `Q(y) = y2-`
 - **Context:** to y, namely Q(y) = y2-2. Since the change of vari-
@@ -260,9 +264,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.520 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -4x +
-$$
+```
 
 - **Source transcription:** `-4x +`
 - **Context:** ables from x to -4x + 2 is continuous and invertible,
@@ -280,9 +286,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y_{k} = -4x_{k}+
-$$
+```
 
 - **Source transcription:** `yk = -4xk+`
 - **Context:** under Q. That is, for every k we have yk = -4xk+2. The

@@ -139,7 +139,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Averages：complete mathematical theory card
+# Averages: complete mathematical theory card
 
 > 中文: **Averages**
 
@@ -165,7 +165,7 @@ However, that is by no means the only context in which estimates can be interest
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.87 · `high`
 
@@ -182,7 +182,7 @@ $$
 
 ### T1. Theorem · PDF p.86-87 · `high`
 
-With the help of the prime number theorem, one can show that the order of magnitude of k is log n/ log log n , which is much bigger than log log n .
+With the help of the prime number theorem, one can show that the order of magnitude of k is log n/ log log n, which is much bigger than log log n.
 
 
 ## Mathematical concept inventory
@@ -198,7 +198,7 @@ With the help of the prime number theorem, one can show that the order of magnit
 - **Occurrences:** 2
 - **Evidence PDF pages:** 87
 > In fact, much more is known than this. If all you know about a random variable [III.71 §4] is its average, then a great deal of its behavior is not determined,
-> ∫ [III.71 §4] of ω(n) , showing that it is about Then Erd˝os and Kac went even further and gave a pre-
+> ∫ [III.71 §4] of ω(n), showing that it is about Then Erd˝os and Kac went even further and gave a pre-
 
 ### R2. The Normal Distribution and the Central Limit Theorem (III.71 §5)
 

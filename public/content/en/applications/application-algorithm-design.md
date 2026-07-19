@@ -18,8 +18,7 @@ intuition: ''
 objects:
 - Jon Kleinberg
 - efficient
-- traveling salesman prob-
-- lem
+- traveling salesman problem
 - minimum spanning tree
 - problem
 - brute-force search
@@ -71,8 +70,7 @@ keywords:
 - Applications & Interdisciplinary Mathematics
 - Jon Kleinberg
 - efficient
-- traveling salesman prob-
-- lem
+- traveling salesman problem
 - minimum spanning tree
 - problem
 - brute-force search
@@ -109,8 +107,7 @@ keywords:
 - Distributed Algorithms
 - ACM
 - SIGACT News
-- Proceedings of the 24th ACM Sympo-
-- sium on Theory of Computing
+- Proceedings of the 24th ACM Symposium on Theory of Computing
 - a matrix M with one row and one column for each page under consideration
 source_synopsis_en: This application article explains how mathematical structures and methods enter Mathematics of Algorithm
   Design. It links abstract ideas to modeling, inference, computation, or practical decision making.
@@ -348,7 +345,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Mathematics of Algorithm Design：complete mathematical theory card
+# The Mathematics of Algorithm Design: complete mathematical theory card
 
 > 中文: **算法设计的数学**
 
@@ -411,7 +408,7 @@ In other words, an algorithm to rank Web pages is really providing a definition 
 - **Chinese term:** each page under consideration的matrix M 一 row与一 column
 - **Evidence:** PDF p.894-901; confidence `medium`
 
-Suppose we define a matrix M with one row and one column for each page under consideration; the (i, j) entry equals 1 if page i links to page j , and it equals 0 otherwise.
+Suppose we define a matrix M with one row and one column for each page under consideration; the (i, j) entry equals 1 if page i links to page j, and it equals 0 otherwise.
 
 ### D8. complex
 
@@ -423,7 +420,7 @@ This gives us a potentially very complicated geometric object, constructed by ap
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.896 · `medium`
 
@@ -457,19 +454,23 @@ $$
 
 ### F4. matrix · PDF p.899 · `low`
 
-$$
-a = (M^{T}(M(M^{T}(M \cdot \cdot \cdot (M^{T}(Ma_{0})) \cdot \cdot \cdot )))) =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `a = (MT(M(MT(M · · · (MT(Ma0)) · · · )))) =`
+```text
+a = (M^{T}(M(M^{T}(M \cdot \cdot \cdot (M^{T}(Ma_{0})) \cdot \cdot \cdot )))) =
+```
+
+- **Source transcription:** `a = (MT(M(MT(M · · · (MT(Ma0)) · · ·)))) =`
 - **Context:** the transpose of the matrix M.) Running these updates n times each from starting vectors a0 and h0, we (MTM)na0. This is the power-iteration method for computing the principal eigenvector of MTM, in which
 - **Transcription note:** expression appears truncated
 
 ### F5. mathematical-expression · PDF p.899 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M)^{n}a_{0}
-$$
+```
 
 - **Source transcription:** `M)na0`
 - **Context:** (MTM)na0. This is the power-iteration method for
@@ -492,7 +493,7 @@ The TSP is a natural candidate for such a conjecture; after decades of failed at
 
 ### T4. Conjecture · PDF p.894-901 · `high`
 
-It is a major open problem to decide whether or not these problems have efficient algorithms; the deeply held sense that they do not has become the P versus NP conjecture , which has begun to appear on lists of the most prominent problems in mathematics.
+It is a major open problem to decide whether or not these problems have efficient algorithms; the deeply held sense that they do not has become the P versus NP conjecture, which has begun to appear on lists of the most prominent problems in mathematics.
 
 ### T5. Theory statement · PDF p.894-901 · `medium`
 

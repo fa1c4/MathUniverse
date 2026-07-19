@@ -295,7 +295,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> So, the probability n p k ( 1 - p) n - k . of having exactly k successes is p k = k This is called the binomial distribution with parameters n and p .
+> So, the probability n p k (1 - p) n - k. of having exactly k successes is p k = k This is called the binomial distribution with parameters n and p.
 
 ### D2. 几何分布
 
@@ -306,7 +306,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is called the geometric distribution of parameter p .
+> It is called the geometric distribution of parameter p.
 
 ### D3. sample 空间
 
@@ -328,7 +328,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The function P itself is known as a probability measure or probability distribution .
+> The function P itself is known as a probability measure or probability distribution.
 
 ### D5. nential 分布 parameter
 
@@ -339,7 +339,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Probability Distributions [a, b] , we now calculate b b λ e - λx d x = e - λa - e - λb . f (x) d x = a a The resulting probability distribution is called the exponential distribution with parameter λ .
+> Probability Distributions [a, b], we now calculate b b λ e - λx d x = e - λa - e - λb. f (x) d x = a a The resulting probability distribution is called the exponential distribution with parameter λ.
 
 ### D6. 概率空间
 
@@ -361,7 +361,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> P (X = k) = p k = k A function like this is called a random variable .
+> P (X = k) = p k = k A function like this is called a random variable.
 
 ### D8. 随机变量
 
@@ -372,7 +372,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Associated with a random variable X are two important numbers that begin to characterize it, called the mean or expectation E (X) and the variance var (X) .
+> Associated with a random variable X are two important numbers that begin to characterize it, called the mean or expectation E (X) and the variance var (X).
 
 ### D9. 含义
 
@@ -394,7 +394,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The variance, or more precisely its square root, ∫ var (X) , tells us how far the standard deviation σ = away X lies, typically, from its mean.
+> The variance, or more precisely its square root, ∫ var (X), tells us how far the standard deviation σ = away X lies, typically, from its mean.
 
 ### D11. 含义
 
@@ -438,7 +438,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It follows that if all the X i have the same distribution with mean μ and variance σ 2 , then the variance of the sample average ¯ X = n - 1 (X 1 + · · · + X n ) is n - 2 (nσ 2 ) = σ 2 /n , which tends to zero as n tends to infinity.
+> It follows that if all the X i have the same distribution with mean μ and variance σ 2, then the variance of the sample average ¯ X = n - 1 (X 1 + · · · + X n) is n - 2 (nσ 2) = σ 2 /n, which tends to zero as n tends to infinity.
 
 ### D15. sample average
 
@@ -449,7 +449,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Thus, the sample average “converges in probability” to the mean μ .
+> Thus, the sample average “converges in probability” to the mean μ.
 
 ### D16. 数
 
@@ -460,7 +460,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This result is called the weak law of large numbers .
+> This result is called the weak law of large numbers.
 
 ### D17. 点
 
@@ -471,7 +471,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If n is large and you plot the formula k points (k, p k ) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np .
+> If n is large and you plot the formula k points (k, p k) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np.
 
 ### D18. 标准偏差
 
@@ -482,7 +482,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To put this differently, if you toss a biased coin a large number of times, then the number of heads, minus its mean and divided by its standard deviation, is close to a standard normal random variable. √ 2 π) e - x 2 / 2 occurs in a huge variety The function ( 1 / of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics.
+> To put this differently, if you toss a biased coin a large number of times, then the number of heads, minus its mean and divided by its standard deviation, is close to a standard normal random variable. √ 2 π) e - x 2 / 2 occurs in a huge variety The function (1 / of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics.
 
 ### D19. 分布
 
@@ -515,7 +515,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (with finite mean μ and nonzero finite variance σ 2 ), we have √ lim n →∞ P (X 1 + · · · + X n ⩽ nμ + nσx) x 2 π e - y 2 / 2 d y √ = -∞ for every real number x .
+> (with finite mean μ and nonzero finite variance σ 2), we have √ lim n →∞ P (X 1 + · · · + X n ⩽ nμ + nσx) x 2 π e - y 2 / 2 d y √ = -∞ for every real number x.
 
 ### D22. variance
 
@@ -526,21 +526,21 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This rescales X 1 +· · ·+ X n to have mean 0 and variance 1, and the probability ⩽ x .
+> This rescales X 1 +· · ·+ X n to have mean 0 and variance 1, and the probability ⩽ x.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. probability · PDF p.286 · `medium`
 
 $$
-{0, 1, 2, . . . , n}
+{0, 1, 2,..., n}
 $$
 
-- **原始转写:** `{0, 1, 2, . . . , n}`
-- **英文上下文:** space the set {0, 1, 2, . . . , n}. The probability that the
+- **原始转写:** `{0, 1, 2,..., n}`
+- **英文上下文:** space the set {0, 1, 2,..., n}. The probability that the
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.286 · `medium`
@@ -556,7 +556,7 @@ $$
 ### F3. mathematical-expression · PDF p.286 · `high`
 
 $$
-2^{- n} .
+2^{- n}.
 $$
 
 - **原始转写:** `2-n.`
@@ -576,7 +576,7 @@ $$
 ### F5. mathematical-expression · PDF p.286 · `high`
 
 $$
-p^{k}(1 -p)^{n - k} .
+p^{k}(1 -p)^{n - k}.
 $$
 
 - **原始转写:** `pk(1 -p)n-k.`
@@ -645,9 +645,11 @@ $$
 
 ### F12. probability · PDF p.287 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ])_{2} =_{1 / 3} 1 dx = 1
-$$
+```
 
 - **原始转写:** `2]) =1/31 dx = 1`
 - **英文上下文:** integral P([1 3, 1 6. More generally, the probability associated with an interval [a, b] will just
@@ -655,9 +657,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.287 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P([^{1}
-$$
+```
 
 - **原始转写:** `P([1`
 - **英文上下文:** 2] say, by calculating the 1/2 3, 1 1/31 dx = 1
@@ -705,9 +709,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.287 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,^{- \lambda x}
-$$
+```
 
 - **原始转写:** `-λx,`
 - **英文上下文:** stant λ. Consider the density function f(x) = λe-λx,
@@ -736,7 +742,7 @@ $$
 ### F21. mathematical-expression · PDF p.288 · `high`
 
 $$
-p^{k}(1 -p)^{n - k} .
+p^{k}(1 -p)^{n - k}.
 $$
 
 - **原始转写:** `pk(1 -p)n-k.`
@@ -746,7 +752,7 @@ $$
 ### F22. equation-or-identity · PDF p.288 · `high`
 
 $$
-\lambda e^{- \lambda x} dx = e^{- \lambda a} -e^{- \lambda b} .
+\lambda e^{- \lambda x} dx = e^{- \lambda a} -e^{- \lambda b}.
 $$
 
 - **原始转写:** `λe-λxdx = e-λa-e-λb.`
@@ -755,9 +761,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(X = k) = p_{k} =
-$$
+```
 
 - **原始转写:** `P(X = k) = pk =`
 - **英文上下文:** n pk(1 -p)n-k. k P(A) = P(X ∈A) = P({ω ∈Ω : X(ω) ∈A}).
@@ -765,9 +773,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) dx =
-$$
+```
 
 - **原始转写:** `f (x) dx =`
 - **英文上下文:** b λe-λxdx = e-λa-e-λb. a
@@ -805,9 +815,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G(t) =
-$$
+```
 
 - **原始转写:** `G(t) =`
 - **英文上下文:** [III.25], that is, functions of the form G(t) = e-λtfor
@@ -825,9 +837,11 @@ $$
 
 ### F30. probability · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(X_{1} \in
-$$
+```
 
 - **原始转写:** `P(X1 ∈`
 - **英文上下文:** for all i has probability given by the product P(X1 ∈
@@ -835,9 +849,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A_{1}) \times \cdot \cdot \cdot \times P(X_{n} \in A_{n})
-$$
+```
 
 - **原始转写:** `A1) × · · · × P(Xn ∈An)`
 - **英文上下文:** 0f (x) dx, from which it is easy to deduce that equal f (x) = λe-λx. Ai.
@@ -846,7 +862,7 @@ $$
 ### F32. equation-or-identity · PDF p.288 · `high`
 
 $$
-f (x) = \lambda e^{- \lambda x} .
+f (x) = \lambda e^{- \lambda x}.
 $$
 
 - **原始转写:** `f (x) = λe-λx.`
@@ -875,9 +891,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E(X) =
-$$
+```
 
 - **原始转写:** `E(X) =`
 - **英文上下文:** \sum (k -μ)2pk, kpk, var(X) =
@@ -885,9 +903,11 @@ $$
 
 ### F36. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (X) =
-$$
+```
 
 - **原始转写:** `(X) =`
 - **英文上下文:** E(X) = kpk, k
@@ -905,9 +925,11 @@ $$
 
 ### F38. probability · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{2} 1]
-$$
+```
 
 - **原始转写:** `2, 1]`
 - **英文上下文:** the probability space is the interval [0, 1] with the uniform distribution, then the interval [1 where μ = E(X). The mean tells us how big X is on represents a randomly chosen number between 0 and
@@ -945,9 +967,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p_{k} =
-$$
+```
 
 - **原始转写:** `pk =`
 - **英文上下文:** n pk(1 -p)n-k, and we described that ple take an exam and you are told that their average k
@@ -956,11 +980,11 @@ $$
 ### F43. probability · PDF p.288 · `medium`
 
 $$
-{0, 1, 2, . . . , n}.
+{0, 1, 2,..., n}.
 $$
 
-- **原始转写:** `{0, 1, 2, . . . , n}.`
-- **英文上下文:** as a distribution on the sample space {0, 1, 2, . . . , n}.
+- **原始转写:** `{0, 1, 2,..., n}.`
+- **英文上下文:** as a distribution on the sample space {0, 1, 2,..., n}.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F44. mathematical-expression · PDF p.289 · `high`
@@ -1016,7 +1040,7 @@ $$
 ### F49. mathematical-expression · PDF p.289 · `high`
 
 $$
-2\pi e^{- x 2 / 2} .
+2\pi e^{- x 2 / 2}.
 $$
 
 - **原始转写:** `2πe-x2/2.`
@@ -1025,9 +1049,11 @@ $$
 
 ### F50. probability · PDF p.289 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** 2πe-x2/2. √ This is the density function of a famous distribution known as the standard normal distribution on R. It is
@@ -1035,9 +1061,11 @@ $$
 
 ### F51. equation-or-identity · PDF p.289 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , then_{2} E(X) =
-$$
+```
 
 - **原始转写:** `2, then E(X) =`
 - **英文上下文:** ber of heads in n tosses, that is, if X is binomially distributed with parameters n and1 2n. The variance of X is1
@@ -1055,12 +1083,14 @@ $$
 
 ### F53. probability · PDF p.289 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (X_{1}+\cdot \cdot \cdot +X_{n}) = var(X_{1})+\cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `(X1+· · ·+Xn) = var(X1)+· · ·+`
-- **英文上下文:** with experience. More generally, if X1, X2, . . . , Xn are independent ranvar(Xn). It follows that if all the Xi have the same distribution with mean μ and variance σ2, then the vari-
+- **英文上下文:** with experience. More generally, if X1, X2,..., Xn are independent ranvar(Xn). It follows that if all the Xi have the same distribution with mean μ and variance σ2, then the vari-
 - **转写说明:** expression appears truncated
 
 ### F54. mathematical-expression · PDF p.289 · `high`
@@ -1075,9 +1105,11 @@ $$
 
 ### F55. probability · PDF p.289 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2\pi )e^{- x 2 / 2}
-$$
+```
 
 - **原始转写:** `2π)e-x2/2`
 - **英文上下文:** a standard normal random variable. √ The function (1/ of mathematical contexts, from probability theory to
@@ -1085,9 +1117,11 @@ $$
 
 ### F56. transform · PDF p.289 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1/
-$$
+```
 
 - **原始转写:** `(1/`
 - **英文上下文:** √ 2π)e-x2/2occurs in a huge variety of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics. Why
@@ -1115,9 +1149,11 @@ $$
 
 ### F59. probability · PDF p.289 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X -\mu |
-$$
+```
 
 - **原始转写:** `X -μ|`
 - **英文上下文:** infinity. This observation can be used to prove that, for any ϵ > 0, the probability that |¯ tends to zero as n tends to infinity. Thus, the sample average “converges in probability” to the mean μ.
@@ -1165,9 +1201,11 @@ $$
 
 ### F64. inequality · PDF p.290 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{n \to \infty}(X_{1} + \cdot \cdot \cdot + X_{n} \le n\mu +
-$$
+```
 
 - **原始转写:** `n→∞P(X1 + · · · + Xn ⩽nμ +`
 - **英文上下文:** to add one “point at infinity” for each possible slope lim nσx) that a line can have. With an appropriate topology, this
@@ -1175,9 +1213,11 @@ $$
 
 ### F65. mathematical-expression · PDF p.290 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n\sigma x)
-$$
+```
 
 - **原始转写:** `nσx)`
 - **英文上下文:** lim n→∞P(X1 + · · · + Xn ⩽nμ + that a line can have. With an appropriate topology, this x
@@ -1195,9 +1235,11 @@ $$
 
 ### F67. mathematical-expression · PDF p.290 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sqrt{}n\sigma ,
-$$
+```
 
 - **原始转写:** `√nσ,`
 - **英文上下文:** · · · + Xn is nμ and its standard deviation is√nσ,
@@ -1215,9 +1257,11 @@ $$
 
 ### F69. probability · PDF p.290 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (X_{1} +\cdot \cdot \cdot +X_{n} -n\mu )/\sqrt{}n\sigma
-$$
+```
 
 - **原始转写:** `(X1 +· · ·+Xn -nμ)/√nσ`
 - **英文上下文:** so another way of thinking about this is to let Yn = site points identified. It is then not hard to see that any two lines meet in exactly one point (since any to have mean 0 and variance 1, and the probability
@@ -1236,30 +1280,32 @@ $$
 ### F71. limit · PDF p.290 · `high`
 
 $$
-(z_{1}, z_{2}, . . . , z_{n + 1} )
+(z_{1}, z_{2},..., z_{n + 1} )
 $$
 
-- **原始转写:** `(z1, z2, . . . , zn+1)`
+- **原始转写:** `(z1, z2,..., zn+1)`
 - **英文上下文:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **转写说明:** clean mathematical typography
 
 ### F72. limit · PDF p.290 · `high`
 
-$$
-(z_{1}, z_{2}, . . . , z_{n + 1} ) z^{i} is 0, with
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(z1, z2, . . . , zn+1) zi is 0, with`
+```text
+(z_{1}, z_{2}, . . . , z_{n + 1} ) z^{i} is 0, with
+```
+
+- **原始转写:** `(z1, z2,..., zn+1) zi is 0, with`
 - **英文上下文:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **转写说明:** clean mathematical typography
 
 ### F73. limit · PDF p.290 · `high`
 
 $$
-(\lambda z_{1}, \lambda z_{2}, . . . , \lambda z_{n + 1} )
+(\lambda z_{1}, \lambda z_{2},..., \lambda z_{n + 1} )
 $$
 
-- **原始转写:** `(λz1, λz2, . . . , λzn+1)`
+- **原始转写:** `(λz1, λz2,..., λzn+1)`
 - **英文上下文:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **转写说明:** clean mathematical typography
 
@@ -1295,9 +1341,11 @@ $$
 
 ### F77. inequality · PDF p.290 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{n \to \infty}(X \le ^{1}
-$$
+```
 
 - **原始转写:** `n→∞P(X ⩽1`
 - **英文上下文:** √ 2πe-y2/2 dy. 2n + 1
@@ -1305,9 +1353,11 @@ $$
 
 ### F78. equation-or-identity · PDF p.290 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n_{2} + 1 nx) =_{-\infty}
-$$
+```
 
 - **原始转写:** `2n + 1nx) =-∞`
 - **英文上下文:** 2πe-y2/2 dy. n→∞P(X ⩽1 an example is q(x1, x2, x3) = x2 the coefficients 1, -3, and 4 are integers, but the idea
@@ -1320,7 +1370,7 @@ q(x_{1}, x_{2}, x_{3}) = x^{2}
 $$
 
 - **原始转写:** `q(x1, x2, x3) = x2`
-- **英文上下文:** degree 2 in some finite set of unknowns x1, x2, . . . , xn: -∞ the coefficients 1, -3, and 4 are integers, but the idea generalizes straightforwardly from Z to any ring R.
+- **英文上下文:** degree 2 in some finite set of unknowns x1, x2,..., xn: -∞ the coefficients 1, -3, and 4 are integers, but the idea generalizes straightforwardly from Z to any ring R.
 - **转写说明:** clean mathematical typography
 
 
@@ -1336,25 +1386,25 @@ $$
 
 **中文导读：** 这是“概率分布”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If X is a random variable and it takes values in a set Y , then the distribution of X is the function P defined on subsets of Y by the formula P(A) = P (X ∈ A) = P ( { ω ∈ Ω : X(ω) ∈ A } ).
+> If X is a random variable and it takes values in a set Y, then the distribution of X is the function P defined on subsets of Y by the formula P(A) = P (X ∈ A) = P ({ω ∈ Ω : X(ω) ∈ A}).
 
 ### T3. 公式性陈述 · PDF p.286-290 · `medium`
 
 **中文导读：** 这是“概率分布”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is not hard to derive the following useful alternative formula for the variance: var (X) = E (X 2 ) - E (X) 2 .
+> It is not hard to derive the following useful alternative formula for the variance: var (X) = E (X 2) - E (X) 2.
 
 ### T4. 理论陈述 · PDF p.286-290 · `high`
 
 **中文导读：** 这是“概率分布”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This result is called the weak law of large numbers .
+> This result is called the weak law of large numbers.
 
 ### T5. 理论陈述 · PDF p.286-290 · `high`
 
 **中文导读：** 这是“概率分布”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is also a strong law of large numbers , which states that, with probability 1, the sample average of the first n variables converges to μ as n tends to infinity.
+> There is also a strong law of large numbers, which states that, with probability 1, the sample average of the first n variables converges to μ as n tends to infinity.
 
 ### T6. 理论陈述 · PDF p.286-290 · `high`
 
@@ -1366,25 +1416,25 @@ $$
 
 **中文导读：** 这是“概率分布”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Mathematical Concepts The Normal Distribution and the Central Limit Theorem As we have seen, for the binomial distribution with parameters n and p , the probability p k is given by the n p k ( 1 - p) n - k .
+> Mathematical Concepts The Normal Distribution and the Central Limit Theorem As we have seen, for the binomial distribution with parameters n and p, the probability p k is given by the n p k (1 - p) n - k.
 
 ### T8. 公式性陈述 · PDF p.286-290 · `medium`
 
 **中文导读：** 这是“概率分布”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If n is large and you plot the formula k points (k, p k ) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np .
+> If n is large and you plot the formula k points (k, p k) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np.
 
 ### T9. 公式性陈述 · PDF p.286-290 · `medium`
 
 **中文导读：** 这是“概率分布”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we do this, then the twodimensional “density function” is given by the formula ( 1 / 2 π) e - x 2 / 2 e - y 2 / 2 , which can conveniently be written as ( 1 / 2 π) e - r 2 / 2 , where r denotes the length of (x, y) .
+> If we do this, then the twodimensional “density function” is given by the formula (1 / 2 π) e - x 2 / 2 e - y 2 / 2, which can conveniently be written as (1 / 2 π) e - r 2 / 2, where r denotes the length of (x, y).
 
 ### T10. 定理 · PDF p.286-290 · `high`
 
 **中文导读：** 这是“概率分布”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The central limit theorem states that, for any sequence of independent and identically distributed random variables X 1 , X 2 , . . .
+> The central limit theorem states that, for any sequence of independent and identically distributed random variables X 1, X 2,...
 
 ### T11. 定理 · PDF p.286-290 · `high`
 

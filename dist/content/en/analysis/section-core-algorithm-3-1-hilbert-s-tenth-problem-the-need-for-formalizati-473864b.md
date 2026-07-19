@@ -139,7 +139,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Hilbert’s Tenth Problem: The Need for Formalization：complete mathematical theory card
+# Hilbert’s Tenth Problem: The Need for Formalization: complete mathematical theory card
 
 > 中文: **Hilbert’s Tenth Problem: The Need for Formalization**
 
@@ -160,12 +160,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.133-134; confidence `medium`
 
-However, this is by no means always the case: consider, for instance, the Fermat equation x n + y n = z n (n ⩾ 3 ) .
+However, this is by no means always the case: consider, for instance, the Fermat equation x n + y n = z n (n ⩾ 3).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.134 · `high`
 
@@ -234,7 +234,7 @@ $$
 - **Graph node:** `result-fermat-last`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 134
-> (n ⩾ 3 ) . (Even before the solution of fermat’s last theorem [V.10] an algorithm was known for determining for any specific n whether this equation had
+> (n ⩾ 3). (Even before the solution of fermat’s last theorem [V.10] an algorithm was known for determining for any specific n whether this equation had
 
 
 ## Verification boundary

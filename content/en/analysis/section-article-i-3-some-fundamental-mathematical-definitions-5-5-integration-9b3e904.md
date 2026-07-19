@@ -22,8 +22,7 @@ objects:
 - integration
 - integral
 - the fundamental theorem of calculus
-- Cauchy-
-- Riemann equations
+- Cauchy-Riemann equations
 - Heaviside step function
 - be differentiated and F ′ (x) = f(x
 key_ideas: []
@@ -53,8 +52,7 @@ keywords:
 - integration
 - integral
 - the fundamental theorem of calculus
-- Cauchy-
-- Riemann equations
+- Cauchy-Riemann equations
 - Heaviside step function
 - be differentiated and F ′ (x) = f(x
 source_synopsis_en: ''
@@ -131,7 +129,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Integration：complete mathematical theory card
+# Integration: complete mathematical theory card
 
 > 中文: **Integration**
 
@@ -152,7 +150,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 积分
 - **Evidence:** PDF p.58-60; confidence `medium`
 
-Here, integration simply means the opposite of differentiation: to find the integral of a function f is to find a function g such that g ′ (t) = f(t) .
+Here, integration simply means the opposite of differentiation: to find the integral of a function f is to find a function g such that g ′ (t) = f(t).
 
 ### D2. Definition 2
 
@@ -166,26 +164,26 @@ It is known that there is no nice function (which means, roughly speaking, a fun
 - **Chinese term:** 积分
 - **Evidence:** PDF p.58-60; confidence `high`
 
-However, this does not remove the difficulty, since Φ(t) is defined as the integral of e - t 2 / 2 .) In order to define integration in situations like this where antidifferentiation runs into difficulties, we must fall back on messy approximations of the kind discussed earlier.
+However, this does not remove the difficulty, since Φ(t) is defined as the integral of e - t 2 / 2.) In order to define integration in situations like this where antidifferentiation runs into difficulties, we must fall back on messy approximations of the kind discussed earlier.
 
 ### D4. integration
 
 - **Chinese term:** 积分
 - **Evidence:** PDF p.58-60; confidence `medium`
 
-This process is what is known as (Riemann) integration .
+This process is what is known as (Riemann) integration.
 
 ### D5. be differentiated and F ′ (x) = f(x
 
 - **Chinese term:** be differentiated与F ′ (x) = f(x
 - **Evidence:** PDF p.58-60; confidence `high`
 
-More precisely, if f is continuous and x a f(t) d t for some a , then F can F(x) is defined to be be differentiated and F ′ (x) = f(x) .
+More precisely, if f is continuous and x a f(t) d t for some a, then F can F(x) is defined to be be differentiated and F ′ (x) = f(x).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.59 · `high`
 
@@ -210,7 +208,7 @@ $$
 ### F3. equation-or-identity · PDF p.59 · `high`
 
 $$
-g^{′}(t) = f(t)
+g^{\\text{prime}}(t) = f(t)
 $$
 
 - **Source transcription:** `g′(t) = f(t)`
@@ -219,9 +217,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.59 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,^{- t 2 / 2}
-$$
+```
 
 - **Source transcription:** `-t2/2,`
 - **Context:** heard of a function Φ(t) that differentiates to e-t2/2,
@@ -229,9 +229,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.59 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2)/
-$$
+```
 
 - **Source transcription:** `2)/`
 - **Context:** √ 2 differentiates to from which it follows that Φ(t
@@ -239,9 +241,11 @@ $$
 
 ### F6. definition · PDF p.59 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 .)^{- t 2 / 2}
-$$
+```
 
 - **Source transcription:** `-t2/2.)`
 - **Context:** Φ(t) is defined as the integral of e-t2/2.)
@@ -269,9 +273,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 and \mu = f(z) -zf^{′}(z).) \lambda = f^{′}(z)
-$$
+```
 
 - **Source transcription:** `and μ = f(z) -zf′(z).) λ = f′(z)`
 - **Context:** complex numbers. (The approximation near z will be deduce from the context that an ordinary “x” denotes We have been at pains to distinguish integration from Let us regard this situation geometrically. If λ ̸= 0
@@ -280,7 +286,7 @@ $$
 ### F10. equation-or-identity · PDF p.60 · `high`
 
 $$
-g(w) = f(z) + f^{′}(z)(w -z)
+g(w) = f(z) + f^{\\text{prime}}(z)(w -z)
 $$
 
 - **Source transcription:** `g(w) = f(z) + f′(z)(w -z)`
@@ -290,7 +296,7 @@ $$
 ### F11. equation-or-identity · PDF p.60 · `high`
 
 $$
-\lambda ̸= 0
+\lambda \ne 0
 $$
 
 - **Source transcription:** `λ ̸= 0`
@@ -310,7 +316,7 @@ $$
 ### F13. equation-or-identity · PDF p.60 · `high`
 
 $$
-F^{′}(x) = f(x)
+F^{\\text{prime}}(x) = f(x)
 $$
 
 - **Source transcription:** `F′(x) = f(x)`
@@ -340,7 +346,7 @@ $$
 ### F16. mathematical-expression · PDF p.60 · `high`
 
 $$
-u(x + iy) + iv(x + iy), where x and y
+u(x + iy) + iv(x + iy), \text{where} x \text{and} y
 $$
 
 - **Source transcription:** `u(x + iy) + iv(x + iy), where x and y`
@@ -359,9 +365,11 @@ $$
 
 ### F18. matrix · PDF p.60 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{a b}
-$$
+```
 
 - **Source transcription:** `(a b`
 - **Context:** is therefore not continuous. The integral J(x) of this The matrix of an expansion and rotation always has the function is 0 when x < 0 and x when x ⩾0, and for almost all values of x we have J′(x) = H(x). However,
@@ -370,7 +378,7 @@ $$
 ### F19. equation-or-identity · PDF p.60 · `high`
 
 $$
-J^{′}(x) = H(x)
+J^{\\text{prime}}(x) = H(x)
 $$
 
 - **Source transcription:** `J′(x) = H(x)`
@@ -379,9 +387,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 J^{′}(0) =
-$$
+```
 
 - **Source transcription:** `J′(0) =`
 - **Context:** differentiable there and one cannot say that J′(0) =
@@ -402,11 +412,11 @@ $$
 
 ### T1. Formula / identity · PDF p.58-60 · `medium`
 
-In a typical question, one is given an explicit formula for the speed at time t —something like at + u , for example—and in order to work out how far the car has gone one “integrates” this function to obtain 2 at 2 + ut for the distance traveled at time the formula 1 t .
+In a typical question, one is given an explicit formula for the speed at time t —something like at + u, for example—and in order to work out how far the car has gone one “integrates” this function to obtain 2 at 2 + ut for the distance traveled at time the formula 1 t.
 
 ### T2. Theorem · PDF p.58-60 · `high`
 
-We have been at pains to distinguish integration from antidifferentiation, but a famous theorem, known as the fundamental theorem of calculus , asserts that the two procedures do, in fact, give the same answer, at least when the function in question has certain continuity properties that all “sensible” functions have.
+We have been at pains to distinguish integration from antidifferentiation, but a famous theorem, known as the fundamental theorem of calculus, asserts that the two procedures do, in fact, give the same answer, at least when the function in question has certain continuity properties that all “sensible” functions have.
 
 
 ## Mathematical concept inventory

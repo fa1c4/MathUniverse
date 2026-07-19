@@ -650,7 +650,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Equations that obey this property are known as homogeneous linear equations .
+> Equations that obey this property are known as homogeneous linear equations.
 
 ### D3. homogeneous 线性
 
@@ -661,7 +661,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If the space of solutions is an affine space (that is, a translate of a vector space) rather than a vector space, we say that the PDE is an inhomogeneous linear equation ; a good example is Poisson’s equation : Δ u = f, (6) where f : R 3 → R is a function that is given to us and u : R 3 → R is the unknown function.
+> If the space of solutions is an affine space (that is, a translate of a vector space) rather than a vector space, we say that the PDE is an inhomogeneous linear equation; a good example is Poisson’s equation : Δ u = f, (6) where f : R 3 → R is a function that is given to us and u : R 3 → R is the unknown function.
 
 ### D4. homogeneous 线性
 
@@ -672,7 +672,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Equations that are neither homogeneous linear nor inhomogeneous linear are known as nonlinear .
+> Equations that are neither homogeneous linear nor inhomogeneous linear are known as nonlinear.
 
 ### D5. differential 算子
 
@@ -683,7 +683,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that they can be expressed in the form P [u] = 0 , (8) where P is a differential operator that involves linear combinations, with constant real or complex coefficients, of mixed partial derivatives of u .
+> This means that they can be expressed in the form P [u] = 0, (8) where P is a differential operator that involves linear combinations, with constant real or complex coefficients, of mixed partial derivatives of u.
 
 ### D6. constant-coefficient 线性 differential
 
@@ -694,7 +694,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Such operators are called constant-coefficient linear differential operators .) For instance, in the case of the Laplace equation (1), P is simply the Laplacian Δ , while for the wave equation (3), P is the d’Alembertian P = □ = - ∂ 2 t + ∂ 2 1 + ∂ 2 2 + ∂ 2 3 .
+> (Such operators are called constant-coefficient linear differential operators.) For instance, in the case of the Laplace equation (1), P is simply the Laplacian Δ, while for the wave equation (3), P is the d’Alembertian P = □ = - ∂ 2 t + ∂ 2 1 + ∂ 2 2 + ∂ 2 3.
 
 ### D7. Definition 7
 
@@ -705,7 +705,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Roughly speaking, this means that if you translate a function u , then you translate P u in the same way.
+> Roughly speaking, this means that if you translate a function u, then you translate P u in the same way.
 
 ### D8. 与
 
@@ -716,7 +716,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More precisely, if v(x) is defined to be u(x - a) (so the value of u at x becomes the value of v at x + a ; note that x and a belong to R 3 here), then P v(x) is equal to P u(x - a) .
+> More precisely, if v(x) is defined to be u(x - a) (so the value of u at x becomes the value of v at x + a; note that x and a belong to R 3 here), then P v(x) is equal to P u(x - a).
 
 ### D9. 与
 
@@ -738,7 +738,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that the Laplacian commutes with all the rigid motions of the Euclidean space R 3 , while the d’Alembertian commutes with the corresponding class of Poincaré transformations of Minkowski spacetime.
+> This means that the Laplacian commutes with all the rigid motions of the Euclidean space R 3, while the d’Alembertian commutes with the corresponding class of Poincaré transformations of Minkowski spacetime.
 
 ### D11. Definition 11
 
@@ -760,7 +760,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> They are also ∈ Galilean invariant , which means, in the particular case of the Schrödinger equation (4), that whenever u = u(t, x) is a solution so is the function u v (t, x) = e i (x · v) e i t | v | 2 (t, x - vt) for any vector v ∈ R 3 .
+> They are also ∈ Galilean invariant, which means, in the particular case of the Schrödinger equation (4), that whenever u = u(t, x) is a solution so is the function u v (t, x) = e i (x · v) e i t | v | 2 (t, x - vt) for any vector v ∈ R 3.
 
 ### D13. constant-coefficient inhomogeneous 线性
 
@@ -771,7 +771,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear equation , which means that it takes the form P [u] = f for some constant-coefficient linear differential operator P and known function f .
+> Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear equation, which means that it takes the form P [u] = f for some constant-coefficient linear differential operator P and known function f.
 
 ### D14. 线性方程变量 coefficients
 
@@ -782,7 +782,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Equations like this are called linear equations with variable coefficients .
+> Equations like this are called linear equations with variable coefficients.
 
 ### D15. 系统
 
@@ -800,11 +800,11 @@ formula_confidence:
 - **英文术语:** system
 - **证据位置:** PDF p.479-484; confidence `medium`
 
-**中文结构化表述：** 系统 的充要条件为：its real and imaginary parts u 1 , u 2 satisfy the system (12)。
+**中文结构化表述：** 系统 的充要条件为：its real and imaginary parts u 1, u 2 satisfy the system (12)。
 
 **原文严谨表述：**
 
-> It was observed by cauchy [VI.29] that a complex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1 , u 2 satisfy the system (12).
+> It was observed by cauchy [VI.29] that a complex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1, u 2 satisfy the system (12).
 
 ### D17. underdetermined
 
@@ -837,7 +837,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S) , which is called the euler characteristic [I.4 §2.2] of the surface S .
+> This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S), which is called the euler characteristic [I.4 §2.2] of the surface S.
 
 ### D20. 控制理论
 
@@ -848,12 +848,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The mathematical theory dealing with these types of issues is called control theory .
+> The mathematical theory dealing with these types of issues is called control theory.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.479 · `high`
 
@@ -867,9 +867,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.479 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v(t, x_{1}, x_{2}, x_{3}) =
-$$
+```
 
 - **原始转写:** `v(t, x1, x2, x3) =`
 - **英文上下文:** a solution of (3), for example, then v(t, x1, x2, x3) =
@@ -897,9 +899,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.479 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial _{t}u =
-$$
+```
 
 - **原始转写:** `∂tu =`
 - **英文上下文:** is independent of t, then ∂tu = 0, so u must satisfy (1).
@@ -957,9 +961,11 @@ $$
 
 ### F11. definition · PDF p.479 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =\Delta \partial u(x\frac{2}{1}u(x^{1}, x_{1}^{2}, x, x_{2}^{3}, x)_{3} ) + \partial ^{2}
-$$
+```
 
 - **原始转写:** `=Δ ∂u(x12u(x1, x12, x, x23, x)3) + ∂2`
 - **英文上下文:** that transforms functions u = u(x1, x2, x3) defined from R3to R according to the rule 2u(x1, x2, x3) + ∂2 3u(x1, x2, x3),
@@ -1007,9 +1013,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.479 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -\partial \frac{2}{t}u + c^{2}\Delta u -
-$$
+```
 
 - **原始转写:** `-∂t2u + c2Δu -`
 - **英文上下文:** A further example is the Klein-Gordon equation mc2 u = 0. (5)
@@ -1127,9 +1135,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.480 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 0.
-$$
+```
 
 - **原始转写:** `= 0.`
 - **英文上下文:** similar in many respects. The Laplacian is fundamen- ∂2u (7) + ∂2
@@ -1178,7 +1188,7 @@ $$
 ### F33. equation-or-identity · PDF p.480 · `high`
 
 $$
-P = (t, x_{1}, x_{2}, x_{3}) and Q(s, y_{1}, y_{2}, y_{3})
+P = (t, x_{1}, x_{2}, x_{3}) \text{and} Q(s, y_{1}, y_{2}, y_{3})
 $$
 
 - **原始转写:** `P = (t, x1, x2, x3) and Q(s, y1, y2, y3)`
@@ -1237,9 +1247,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.481 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P[0] =
-$$
+```
 
 - **原始转写:** `P[0] =`
 - **英文上下文:** particular, if P[0] = 0 (as is the case in our example),
@@ -1257,9 +1269,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.481 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 e^{i (x \cdot v)} e^{i t | v | 2} (t, x-vt) u^{v}(t, x) =
-$$
+```
 
 - **原始转写:** `ei(x·v)eit|v|2(t, x-vt) uv(t, x) =`
 - **英文上下文:** Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear
@@ -1402,7 +1416,7 @@ P[u] =_{i = 1}
 $$
 
 - **原始转写:** `P[u] =i=1`
-- **英文上下文:** (1 + |∂u|2)1/2 ∂iu , where |∂u|2= (∂1u)2+(∂2u)2. Operators such as these are clearly not linear. However, because they are ulti-
+- **英文上下文:** (1 + |∂u|2)1/2 ∂iu, where |∂u|2= (∂1u)2+(∂2u)2. Operators such as these are clearly not linear. However, because they are ulti-
 - **转写说明:** clean mathematical typography
 
 ### F56. mathematical-expression · PDF p.481 · `high`
@@ -1412,13 +1426,13 @@ $$
 $$
 
 - **原始转写:** `∂i(1 + |∂u|2)1/2 ∂iu`
-- **英文上下文:** relevant operator for (7) is given by the formula \sum , P[u] =
+- **英文上下文:** relevant operator for (7) is given by the formula \sum, P[u] =
 - **转写说明:** clean mathematical typography
 
 ### F57. equation-or-identity · PDF p.481 · `high`
 
 $$
-n(x)\cdot \nabla _{x}u(x) = u_{1}(x) on \partial D, where n(x)
+n(x)\cdot \nabla _{x}u(x) = u_{1}(x) on \partial D, \text{where} n(x)
 $$
 
 - **原始转写:** `n(x)·∇xu(x) = u1(x) on ∂D, where n(x)`
@@ -1467,9 +1481,11 @@ $$
 
 ### F62. definition · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{t} -\partial \frac{2}{x}u =
-$$
+```
 
 - **原始转写:** `tu -∂x2u =`
 - **英文上下文:** in R × (R3\ D) with a boundary condition on D. dimensional Laplacian Δ. One can define a similar type ∂1u2 -∂2u1 = 0, ∂1u1 + ∂2u2 = 0,
@@ -1547,9 +1563,11 @@ $$
 
 ### F70. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(a) = u(b) =
-$$
+```
 
 - **原始转写:** `u(a) = u(b) =`
 - **英文上下文:** dition u(a) = u(b) = 0 is what tells us that the two
@@ -1647,9 +1665,11 @@ $$
 
 ### F80. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mathbb{R}^{+} \times \mathbb{R}^{3} =
-$$
+```
 
 - **原始转写:** `R+× R3=`
 - **英文上下文:** tion fails if one replaces the future domain R+× R3=
@@ -1667,9 +1687,11 @@ $$
 
 ### F82. inequality · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {(t, x) : t < 0, x \in \mathbb{R}^{3}}. \mathbb{R}^{-} \times \mathbb{R}^{3} =
-$$
+```
 
 - **原始转写:** `{(t, x) : t < 0, x ∈R3}. R-× R3=`
 - **英文上下文:** tion fails if one replaces the future domain R+× R3= plex function w(x+iy) = u1(x, y)+iu2(x, y) is holoparts u1, u2 satisfy the system (12). This system can A similar formulation of the IVP holds for the Schrö-
@@ -1687,9 +1709,11 @@ $$
 
 ### F84. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{u 2}, and P
-$$
+```
 
 - **原始转写:** `u2), and P`
 - **英文上下文:** ∂1u1 + ∂2u2 = 0, (12) ∂2). ∂1
@@ -1697,9 +1721,11 @@ $$
 
 ### F85. matrix · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{- \partial 2 \partial 1}
-$$
+```
 
 - **原始转写:** `(-∂2 ∂1`
 - **英文上下文:** not a scalar differential operator, but rather a matrix of the wave equation (3) we need to specify not just the initial position u(0, x) = u0(x) on the initial time sur- The system (12) contains two equations and two
@@ -1707,9 +1733,11 @@ $$
 
 ### F86. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{\partial 2}.
-$$
+```
 
 - **原始转写:** `∂2).`
 - **英文上下文:** (12) u2), and P is ∂1
@@ -1727,9 +1755,11 @@ $$
 
 ### F88. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 0 \times D)
-$$
+```
 
 - **原始转写:** `0 × D)`
 - **英文上下文:** 0 × D) and Dirichlet or Neumann data (on the spatial
@@ -1747,12 +1777,14 @@ $$
 
 ### F90. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P^{2}[u] = P[P[u]] =
-$$
+```
 
 - **原始转写:** `P2[u] = P[P[u]] =`
-- **英文上下文:** Δu1 . Δu2
+- **英文上下文:** Δu1. Δu2
 - **转写说明:** expression appears truncated
 
 ### F91. mathematical-expression · PDF p.482 · `high`
@@ -1787,9 +1819,11 @@ $$
 
 ### F94. matrix · PDF p.483 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 when_{2} \alpha =
-$$
+```
 
 - **原始转写:** `2when α =`
 - **英文上下文:** γαγβ+ γβγα= -2mαβI. Here, I is the unit 4 × 4 matrix and mαβ=1 β = 1, -1 2when α = β ̸= 1, and 0 otherwise. Using
@@ -1808,7 +1842,7 @@ $$
 ### F96. equation-or-identity · PDF p.483 · `low`
 
 $$
-\alpha = \beta ̸=
+\alpha = \beta \ne
 $$
 
 - **原始转写:** `α = β ̸=`
@@ -1908,7 +1942,7 @@ $$
 
 **中文导读：** 这是“Basic Definitions and Examples”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the case of the wave equation, the Euclidean distance has to be replaced by the spacetime distance between points (which would be called events in the language of relativity): if P = (t, x 1 , x 2 , x 3 ) and Q(s, y 1 , y 2 , y 3 ) , then the distance between them is given by the formula d M (P, Q) 2 = - (t - s) 2 + (x 1 - y 1 ) 2 + (x 2 - y 2 ) 2 + (x 3 - y 3 ) 2 .
+> In the case of the wave equation, the Euclidean distance has to be replaced by the spacetime distance between points (which would be called events in the language of relativity): if P = (t, x 1, x 2, x 3) and Q(s, y 1, y 2, y 3), then the distance between them is given by the formula d M (P, Q) 2 = - (t - s) 2 + (x 1 - y 1) 2 + (x 2 - y 2) 2 + (x 3 - y 3) 2.
 
 ### T3. 理论陈述 · PDF p.479-484 · `medium`
 
@@ -1920,13 +1954,13 @@ $$
 
 **中文导读：** 这是“Basic Definitions and Examples”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, the relevant operator for (7) is given by the formula ∑ ∂ i ( 1 + | ∂u | 2 ) 1 / 2 ∂ i u , P [u] = i = 1 where | ∂u | 2 = (∂ 1 u) 2 + (∂ 2 u) 2 .
+> For instance, the relevant operator for (7) is given by the formula ∑ ∂ i (1 + | ∂u | 2) 1 / 2 ∂ i u, P [u] = i = 1 where | ∂u | 2 = (∂ 1 u) 2 + (∂ 2 u) 2.
 
 ### T5. 理论陈述 · PDF p.479-484 · `medium`
 
 **中文导读：** 这是“Basic Definitions and Examples”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A basic result in PDEs asserts that if the domain D has a sufficiently smooth boundary, then there is exactly one solution to the problem (10) for any prescribed function u 0 on the boundary ∂D .
+> A basic result in PDEs asserts that if the domain D has a sufficiently smooth boundary, then there is exactly one solution to the problem (10) for any prescribed function u 0 on the boundary ∂D.
 
 ### T6. 理论陈述 · PDF p.479-484 · `medium`
 
@@ -1950,7 +1984,7 @@ $$
 
 **中文导读：** 这是“Basic Definitions and Examples”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S) , which is called the euler characteristic [I.4 §2.2] of the surface S .
+> This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S), which is called the euler characteristic [I.4 §2.2] of the surface S.
 
 ### T10. 猜想 · PDF p.479-484 · `high`
 

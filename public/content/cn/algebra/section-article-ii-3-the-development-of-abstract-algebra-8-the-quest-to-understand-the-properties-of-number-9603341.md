@@ -258,12 +258,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If a and m are integers with m ⩾ 2, then we say that a is a quadratic residue mod m if the equation x 2 = a has a solution mod m ; that is, if there is an integer x such that x 2 is congruent to a mod m .
+> If a and m are integers with m ⩾ 2, then we say that a is a quadratic residue mod m if the equation x 2 = a has a solution mod m; that is, if there is an integer x such that x 2 is congruent to a mod m.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.127 · `high`
 
@@ -277,9 +277,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.127 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + 2 + 3
-$$
+```
 
 - **原始转写:** `= 1 + 2 + 3`
 - **英文上下文:** ber, which is a positive integer, such as 6 = 1 + 2 + 3
@@ -287,9 +289,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.127 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + 2 + 4 + 7 +
-$$
+```
 
 - **原始转写:** `= 1 + 2 + 4 + 7 +`
 - **英文上下文:** and 28 = 1 + 2 + 4 + 7 + 14, which is the sum of its
@@ -348,7 +352,7 @@ $$
 ### F9. equation-or-identity · PDF p.128 · `high`
 
 $$
-(a, b, c, d) = a+bi+cj+dk, where a, b, c, and d
+(a, b, c, d) = a+bi+cj+dk, \text{where} a, b, c, \text{and} d
 $$
 
 - **原始转写:** `(a, b, c, d) = a+bi+cj+dk, where a, b, c, and d`
@@ -357,29 +361,35 @@ $$
 
 ### F10. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (- -1, 0, 1, 0) = -
-$$
+```
 
 - **原始转写:** `(--1, 0, 1, 0) = -`
-- **英文上下文:** √ out in 1930 in van der Waerden’s classic textbook Mod- -1+j and ( -1, 0, 1, 0) =
+- **英文上下文:** √ out in 1930 in van der Waerden’s classic textbook Mod- -1+j and (-1, 0, 1, 0) =
 - **转写说明:** expression appears truncated
 
 ### F11. mathematical-expression · PDF p.128 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -1+
-$$
+```
 
 - **原始转写:** `-1+`
-- **英文上下文:** -1+j and ( -1, 0, 1, 0) = is 1 + j2= 1 + (-1) = 0. In other words, the complex erne Algebra, codified the structurally oriented “mod-
+- **英文上下文:** -1+j and (-1, 0, 1, 0) = is 1 + j2= 1 + (-1) = 0. In other words, the complex erne Algebra, codified the structurally oriented “mod-
 - **转写说明:** expression appears truncated
 
 ### F12. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -1+j and ( -1, 0, 1, 0) =
-$$
+```
 
 - **原始转写:** `-1+j and (-1, 0, 1, 0) =`
 - **英文上下文:** (- -1, 0, 1, 0) = - -1+j is 1 + j2= 1 + (-1) = 0. In other words, the complex
@@ -387,9 +397,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{2} 1 + (-1) =
-$$
+```
 
 - **原始转写:** `2= 1 + (-1) =`
 - **英文上下文:** is 1 + j2= 1 + (-1) = 0. In other words, the complex
@@ -426,7 +438,7 @@ $$
 
 **中文导读：** 这是“The Quest to Understand the Properties of “Numbers””条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By 1796, Gauss had come up with the first rigorous proof of the theorem (he would ultimately give eight different proofs of it), and by the 1820s he was asking the analogous question for the case of two biquadratic equivalences x 4 ≡ p (mod q ) and y 4 ≡ q (mod p ).
+> By 1796, Gauss had come up with the first rigorous proof of the theorem (he would ultimately give eight different proofs of it), and by the 1820s he was asking the analogous question for the case of two biquadratic equivalences x 4 ≡ p (mod q) and y 4 ≡ q (mod p).
 
 
 ## 数学概念清单

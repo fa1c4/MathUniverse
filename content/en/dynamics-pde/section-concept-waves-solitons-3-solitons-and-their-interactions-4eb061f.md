@@ -25,8 +25,7 @@ objects:
 - soliton
 - Here we have a nonlinear physical process in which
 - interacting localized pulses do not scatter irreversibly
-- Outline of a Theory of the KdV Equa-
-- tion in Recent Mathematical Methods in Nonlinear Wave
+- Outline of a Theory of the KdV Equation in Recent Mathematical Methods in Nonlinear Wave
 - Propagation
 - Bulletin of the
 - American Mathematical Society
@@ -66,8 +65,7 @@ keywords:
 - soliton
 - Here we have a nonlinear physical process in which
 - interacting localized pulses do not scatter irreversibly
-- Outline of a Theory of the KdV Equa-
-- tion in Recent Mathematical Methods in Nonlinear Wave
+- Outline of a Theory of the KdV Equation in Recent Mathematical Methods in Nonlinear Wave
 - Propagation
 - Bulletin of the
 - American Mathematical Society
@@ -142,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Solitons and Their Interactions：complete mathematical theory card
+# Solitons and Their Interactions: complete mathematical theory card
 
 > 中文: **Solitons and Their Interactions**
 
@@ -163,18 +161,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** soliton 解
 - **Evidence:** PDF p.260-262; confidence `high`
 
-One can check that KdV is satisfied for u(x, t) of this form and arbitrary A 1 , A 2 , a 1 , a 2 , d 1 , d 2 , provided that we define A 3 = ((a 2 - a 1 )/(a 1 + a 2 )) 2 A 1 A 2 , and solutions of KdV arising in this way are called the KdV 2 -soliton solutions .
+One can check that KdV is satisfied for u(x, t) of this form and arbitrary A 1, A 2, a 1, a 2, d 1, d 2, provided that we define A 3 = ((a 2 - a 1)/(a 1 + a 2)) 2 A 1 A 2, and solutions of KdV arising in this way are called the KdV 2 -soliton solutions.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -cf^{′} + 6ff^{′} + f^{′′′} =
-$$
+```
 
 - **Source transcription:** `-cf′+ 6ff′+ f′′′=`
 - **Context:** differential equation -cf′+ 6ff′+ f′′′= 0. If we add
@@ -193,7 +193,7 @@ $$
 ### F3. mathematical-expression · PDF p.261 · `high`
 
 $$
-a^{- 1} .
+a^{- 1}.
 $$
 
 - **Source transcription:** `a-1.`
@@ -212,9 +212,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x, t)u(x, t) = 2(\partial ^{2}/\partial x^{2}) \log K(x, t)(a(x, where - K(x, t)4a^{2}t + \delta )) = (, or1 +
-$$
+```
 
 - **Source transcription:** `u(x, t)u(x, t) = 2(∂2/∂x2) log K(x, t)(a(x, where - K(x, t)4a2t + δ)) = (, or1 +`
 - **Context:** Next, following Toda, we will “derive”1the 2-soliton solutions of KdV. Rewrite the 1-soliton solution as e2a(x-4a2t+δ)). We now try to generalize, looking for solutions of the form u(x, t) = 2(∂2/∂x2) log K(x, t),
@@ -222,9 +224,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )^{2 a(x - 4 a 2 t + \delta )}
-$$
+```
 
 - **Source transcription:** `2a(x-4a2t+δ))`
 - **Context:** e2a(x-4a2t+δ)). We now try to generalize, looking for
@@ -232,9 +236,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \eta with_{i} = a K(x, t)_{i}(x - =4a 1_{2} + A_{1}e u(x, t)^{2 \eta 1}+ A_{2} =e^{2} 2^{\eta 2}(\partial + A^{2}/\partial x_{3}e^{2}\frac{2}{(\eta})^{1} \log^{+ \eta 2} K(x, t)^{)}, where,
-$$
+```
 
 - **Source transcription:** `ηwithi = a K(x, t)i(x - =4a 12 + A1e u(x, t)2η1+ A2 =e2 2η2(∂+ A2/∂x3e2(η2)1 log+η2 K(x, t)), where,`
 - **Context:** u(x, t) = 2(∂2/∂x2) log K(x, t), where K(x, t) = (1 + e2a(x-4a2t+δ)). We now try to generalize, looking for it + di), and we shall choose the Ai and di by substituting into KdV and seeing what works. One
@@ -262,9 +268,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x, 0) =
-$$
+```
 
 - **Source transcription:** `u(x, 0) =`
 - **Context:** and used the initial condition u(x, 0) = cos(πx). With
@@ -283,10 +291,10 @@ $$
 ### F12. equation-or-identity · PDF p.261 · `high`
 
 $$
-u(x, t) = 123[ +\cosh 4 \cosh(3x -(2x36 -t)8 +t) 3 \cosh + \cosh(x(4 -x -2864t)]t)_{2} .
+u(x, t) = 123[ +\cosh 4 \cosh(3x -(2x36 -t)8 +t) 3 \cosh + \cosh(x(4 -x -2864t)]t)_{2}.
 $$
 
-- **Source transcription:** `u(x, t) = 123[ +cosh 4 cosh(3x -(2x36 -t)8 +t) 3 cosh + cosh(x(4 -x -2864t)]t)2 .`
+- **Source transcription:** `u(x, t) = 123[+cosh 4 cosh(3x -(2x36 -t)8 +t) 3 cosh + cosh(x(4 -x -2864t)]t)2.`
 - **Context:** It can now be shown that for these choices of a1 and a2, In particular, u(x, 0) = 6 sech2(x), u(x, t) is asymptotically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
 - **Transcription note:** clean mathematical typography
 
@@ -302,9 +310,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2}-16t+^{1}
-$$
+```
 
 - **Source transcription:** `2(x-16t+1`
 - **Context:** ically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
@@ -312,9 +322,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2}-4t-\phi )+
-$$
+```
 
 - **Source transcription:** `2(x-4t-φ)+`
 - **Context:** ically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
@@ -322,9 +334,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi )_{2}
-$$
+```
 
 - **Source transcription:** `2φ)`
 - **Context:** In particular, u(x, 0) = 6 sech2(x), u(x, t) is asymptotically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1 when t is large and negative, and u(x, t) is asymptotically equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -332,9 +346,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2}-16t-^{1}
-$$
+```
 
 - **Source transcription:** `2(x-16t-1`
 - **Context:** cally equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -342,9 +358,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2}-4t+\phi )+
-$$
+```
 
 - **Source transcription:** `2(x-4t+φ)+`
 - **Context:** cally equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -352,9 +370,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \log_{3}(3).^{2} \phi )
-$$
+```
 
 - **Source transcription:** `3log(3).2φ)`
 - **Context:** when t is large and negative, and u(x, t) is asymptotically equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1 Note what this says. If we follow the evolution from -T to T (where T is large and positive), we first see the
@@ -362,9 +382,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x)^{2}),
-$$
+```
 
 - **Source transcription:** `2(x)),`
 - **Context:** merge into a single lump (with the shape 6 sech2(x)),

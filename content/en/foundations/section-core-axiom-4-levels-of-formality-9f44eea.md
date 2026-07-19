@@ -107,7 +107,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Levels of Formality：complete mathematical theory card
+# Levels of Formality: complete mathematical theory card
 
 > 中文: **Levels of Formality**
 
@@ -140,7 +140,7 @@ It means that there exists an element x of A such that every element y of A is e
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.39 · `high`
 
@@ -175,7 +175,7 @@ $$
 ### F4. inequality · PDF p.39 · `high`
 
 $$
-\forall y \in A (y > x) ∨(y = x).
+\forall y \in A (y > x) \lor (y = x).
 $$
 
 - **Source transcription:** `∀y ∈A(y > x) ∨(y = x).`
@@ -184,19 +184,23 @@ $$
 
 ### F5. mathematical-expression · PDF p.39 · `low`
 
-$$
-(18) \forall A[( \subset \exists \Rightarrow n\mathbb{N}( \in \exists x\mathbb{N} \in nA \in \forall A)y \in A
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(18) ∀A[( ⊂∃⇒nN( ∈∃xN ∈nA ∈ ∀A)y ∈A`
+```text
+(18) \forall A[( \subset \exists \Rightarrow n\mathbb{N}( \in \exists x\mathbb{N} \in nA \in \forall A)y \in A
+```
+
+- **Source transcription:** `(18) ∀A[(⊂∃⇒nN(∈∃xN ∈nA ∈ ∀A)y ∈A`
 - **Context:** of positive integers. Thus, it can be written symbolically as follows: (y > x) ∨(y = x))]. Here we have two very different modes of presenta-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. inequality · PDF p.39 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (y > x) ∨(y = x))].
-$$
+```
 
 - **Source transcription:** `(y > x) ∨(y = x))].`
 - **Context:** n ∈A) ⇒(∃x ∈A ∀y ∈A Here we have two very different modes of presentation of the same mathematical fact. Obviously (15) is

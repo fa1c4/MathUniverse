@@ -152,7 +152,7 @@ relations:
 
 ### PDF p.76 / book p.53
 
-> The octahedron can be defined as the set of all also lie theory [III.48]. points (x, y, z) in R3 such that |x| + |y| + |z| ⩽1, and the analogue of this in n dimensions is the set of all 2.2 Equivalence, Nonequivalence, and Invariants points (x1, x2, . . . , xn) such that |x1| + · · · + |xn| ⩽1.
+> The octahedron can be defined as the set of all also lie theory [III.48]. points (x, y, z) in R3 such that |x| + |y| + |z| ⩽1, and the analogue of this in n dimensions is the set of all 2.2 Equivalence, Nonequivalence, and Invariants points (x1, x2,..., xn) such that |x1| + · · · + |xn| ⩽1.
 
 ### PDF p.77 / book p.54
 

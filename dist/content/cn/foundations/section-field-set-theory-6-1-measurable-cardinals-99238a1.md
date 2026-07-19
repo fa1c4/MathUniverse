@@ -186,7 +186,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such a cardinal is called measurable .
+> Such a cardinal is called measurable.
 
 ### D2. inner 模型纲领
 
@@ -197,12 +197,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This work is known as the inner model program .
+> This work is known as the inner model program.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.651 · `medium`
 
@@ -325,13 +325,13 @@ $$
 
 **中文导读：** 这是“Measurable Cardinals”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, there are largecardinal axioms A 1 and A 2 such that the consistency of ZFC plus ϕ implies that of ZFC plus A 1 and is implied by the consistency of ZFC plus A 2 .
+> That is, there are largecardinal axioms A 1 and A 2 such that the consistency of ZFC plus ϕ implies that of ZFC plus A 1 and is implied by the consistency of ZFC plus A 2.
 
 ### T6. 定理 · PDF p.651-652 · `high`
 
 **中文导读：** 这是“Measurable Cardinals”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, if the lower bound for a sentence ϕ is greater than the upper bound for another sentence ψ , then we can conclude, via Gödel’s incompleteness theorem, that ψ does not imply ϕ .
+> Indeed, if the lower bound for a sentence ϕ is greater than the upper bound for another sentence ψ, then we can conclude, via Gödel’s incompleteness theorem, that ψ does not imply ϕ.
 
 
 ## 数学概念清单

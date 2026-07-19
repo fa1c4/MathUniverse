@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - channel
 - input
-- out-
-- put
+- output
 - letters
 - alphabet
 key_ideas: []
@@ -49,8 +48,7 @@ keywords:
 - Reliable Transmission of Information
 - channel
 - input
-- out-
-- put
+- output
 - letters
 - alphabet
 source_synopsis_en: ''
@@ -117,7 +115,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Channel and Errors：complete mathematical theory card
+# Channel and Errors: complete mathematical theory card
 
 > 中文: **Channel and Errors**
 
@@ -138,19 +136,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** alphabet
 - **Evidence:** PDF p.902-903; confidence `high`
 
-The input consists of a sequence of elements from some finite set: by analogy with the English-language example, these elements are called letters and the finite set, which is typically denoted Σ , is called an alphabet .
+The input consists of a sequence of elements from some finite set: by analogy with the English-language example, these elements are called letters and the finite set, which is typically denoted Σ, is called an alphabet.
 
 ### D2. alphabet
 
 - **Chinese term:** alphabet
 - **Evidence:** PDF p.902-903; confidence `medium`
 
-In most communication scenarios, the alphabet is the “binary alphabet” that consists just of the “letters” 0 and 1, which are known as bits .
+In most communication scenarios, the alphabet is the “binary alphabet” that consists just of the “letters” 0 and 1, which are known as bits.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.902 · `medium`
 

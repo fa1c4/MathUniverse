@@ -18,12 +18,10 @@ summary_en: Within “Computational Complexity,” this section develops the top
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- polynomial-
-- time reducibility
+- polynomialtime reducibility
 - propositions
 - satisfying assignment
-- satisfi-
-- able
+- satisfiable
 - given a propositional formula, is it satisfiable?
 - clauses
 - literals
@@ -71,12 +69,10 @@ keywords:
 - IV.20 §4
 - 计算复杂性
 - Computational Complexity
-- polynomial-
-- time reducibility
+- polynomialtime reducibility
 - propositions
 - satisfying assignment
-- satisfi-
-- able
+- satisfiable
 - given a propositional formula, is it satisfiable?
 - clauses
 - literals
@@ -216,7 +212,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Reducibility and NP-Completeness：complete mathematical theory card
+# Reducibility and NP-Completeness: complete mathematical theory card
 
 > 中文: **Reducibility and NP-Completeness**
 
@@ -251,21 +247,21 @@ Similarly, one can check that all the other subformulas are true, which means th
 - **Chinese term:** satisfying assignment
 - **Evidence:** PDF p.605-607; confidence `medium`
 
-We call our choice of truth values for p , q , and r a satisfying assignment for the formula, and we say that the formula is satisfiable .
+We call our choice of truth values for p, q, and r a satisfying assignment for the formula, and we say that the formula is satisfiable.
 
 ### D4. propositions
 
 - **Chinese term:** propositions
 - **Evidence:** PDF p.605-607; confidence `medium`
 
-In their turn, these subformulas were disjunctions of propositions or their negations, which are called literals .
+In their turn, these subformulas were disjunctions of propositions or their negations, which are called literals.
 
 ### D5. conjunction of clauses that contain at most three literals
 
 - **Chinese term:** clauses 该 contain 在多数三 literals的conjunction
 - **Evidence:** PDF p.605-607; confidence `medium`
 
-(The conjunction of some formulas φ 1 , . . . , φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k .) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
+(The conjunction of some formulas φ 1,..., φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k.) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
 
 ### D6. conjunction
 
@@ -279,28 +275,30 @@ Alternatively, we can allow multiple colors and finish by picking one of the ass
 - **Chinese term:** polynomial-time
 - **Evidence:** PDF p.605-607; confidence `high`
 
-We say that S is polynomial-time reducible to T if there exists a polynomial-time computable function h : I → I such that x ∈ S if and only if h(x) ∈ T .
+We say that S is polynomial-time reducible to T if there exists a polynomial-time computable function h : I → I such that x ∈ S if and only if h(x) ∈ T.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.605 · `medium`
 
 $$
-(p ∨q ∨r)¯ ∧( ¯p ∨q) ∧(p ∨q¯ ∨r) ∧( ¯p ∨r).
+(p \lor q \lor r)¯ \land ( ¯p \lor q) \land (p \lor q¯ \lor r) \land ( ¯p \lor r).
 $$
 
-- **Source transcription:** `(p ∨q ∨r)¯ ∧( ¯p ∨q) ∧(p ∨q¯ ∨r) ∧( ¯p ∨r).`
+- **Source transcription:** `(p ∨q ∨r)¯ ∧(¯p ∨q) ∧(p ∨q¯ ∨r) ∧(¯p ∨r).`
 - **Context:** First, here is a famous problem in NP, called SAT. Consider the logical formula Here, p, q, and r are propositions, each of which can be true or false. The symbols “∨” and “∧” stand for OR
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.605 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 their disjunction is \phi _{1} ∨\cdot \cdot \cdot ∨\phi _{k}.) \phi ^{1} ∧\cdot \cdot \cdot ∧\phi ^{k} and
-$$
+```
 
 - **Source transcription:** `their disjunction is φ1 ∨· · · ∨φk.) φ1 ∧· · · ∧φk and`
 - **Context:** mulas were disjunctions of propositions or their negations, which are called literals. (The conjunction of some 3SAT: given a propositional formula that consists of a conjunction of clauses that contain at most three literals
@@ -351,7 +349,7 @@ $$
 
 ### T1. Formula / identity · PDF p.605-607 · `medium`
 
-Consider the logical formula (p ∨ q ∨ r) ¯ ∧ ( ¯ p ∨ q) ∧ (p ∨ q ¯ ∨ r) ∧ ( ¯ p ∨ r). ¯ Here, p , q , and r are propositions , each of which can be true or false.
+Consider the logical formula (p ∨ q ∨ r) ¯ ∧ (¯ p ∨ q) ∧ (p ∨ q ¯ ∨ r) ∧ (¯ p ∨ r). ¯ Here, p, q, and r are propositions, each of which can be true or false.
 
 ### T2. Theory statement · PDF p.605-607 · `medium`
 
@@ -363,7 +361,7 @@ Similarly, one can check that all the other subformulas are true, which means th
 
 ### T4. Formula / identity · PDF p.605-607 · `medium`
 
-We call our choice of truth values for p , q , and r a satisfying assignment for the formula, and we say that the formula is satisfiable .
+We call our choice of truth values for p, q, and r a satisfying assignment for the formula, and we say that the formula is satisfiable.
 
 ### T5. Formula / identity · PDF p.605-607 · `medium`
 
@@ -371,27 +369,27 @@ SAT : given a propositional formula, is it satisfiable?
 
 ### T6. Formula / identity · PDF p.605-607 · `medium`
 
-In the example above, the formula was a conjunction of subformulas, called clauses .
+In the example above, the formula was a conjunction of subformulas, called clauses.
 
 ### T7. Formula / identity · PDF p.605-607 · `medium`
 
-(The conjunction of some formulas φ 1 , . . . , φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k .) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
+(The conjunction of some formulas φ 1,..., φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k.) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
 
 ### T8. Formula / identity · PDF p.605-607 · `medium`
 
-Notice that SAT and 3SAT are in NP , since it is an easy matter to check whether a given truth assignment to the variables is a satisfying assignment for the formula.
+Notice that SAT and 3SAT are in NP, since it is an easy matter to check whether a given truth assignment to the variables is a satisfying assignment for the formula.
 
 ### T9. Formula / identity · PDF p.605-607 · `medium`
 
-We shall need 3 n propositions, which we shall call R 1 , . . . , R n , B 1 , . . . , B n , and G 1 , . . . , G n , and we would like to define a logical formula in such a way that a satisfying assignment of the formula will correspond to a 3-coloring of the graph.
+We shall need 3 n propositions, which we shall call R 1,..., R n, B 1,..., B n, and G 1,..., G n, and we would like to define a logical formula in such a way that a satisfying assignment of the formula will correspond to a 3-coloring of the graph.
 
 ### T10. Theorem · PDF p.605-607 · `high`
 
-Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors. this is that if membership of S cannot be decided in polynomial time, then neither can membership of T .
+Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors. this is that if membership of S cannot be decided in polynomial time, then neither can membership of T.
 
 ### T11. Theorem · PDF p.605-607 · `high`
 
-Famous examples include the existence of “zero-knowledge proofs,” established first for 3-coloring (see section 6.3.2), and the so-called PCP theorem , established first for 3SAT (see section 6.3.3).
+Famous examples include the existence of “zero-knowledge proofs,” established first for 3-coloring (see section 6.3.2), and the so-called PCP theorem, established first for 3SAT (see section 6.3.3).
 
 
 ## Mathematical concept inventory
@@ -427,7 +425,7 @@ Famous examples include the existence of “zero-knowledge proofs,” establishe
 - **reducible — reducible** · PDF p.606
 - **given a finite — given 有限** · PDF p.606
 - **does there exist a — 会存在 exist** · PDF p.606
-- **? That is — ? 该是** · PDF p.606
+- **? That is —? 该是** · PDF p.606
 - **can one find a cycle of edges that visits each vertex of — edges 该 visits each vertex的能够一 find cycle** · PDF p.606
 - **the graph exactly once? — 图 exactly once?** · PDF p.606
 - **given — given** · PDF p.607
@@ -453,7 +451,7 @@ Famous examples include the existence of “zero-knowledge proofs,” establishe
 - **Graph node:** `concept-graphs`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 606
-> Traveling salesman problem : given a finite graph [III.34] G , does there exist a Hamilton cycle ? That is, can one find a cycle of edges that visits each vertex of
+> Traveling salesman problem : given a finite graph [III.34] G, does there exist a Hamilton cycle? That is, can one find a cycle of edges that visits each vertex of
 
 ### R2. The Four-Color Theorem (V.12)
 
@@ -461,7 +459,7 @@ Famous examples include the existence of “zero-knowledge proofs,” establishe
 - **Graph node:** `result-four-color`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 606
-> ship of S . An equivalent, and important, way of saying 3. Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors.
+> ship of S. An equivalent, and important, way of saying 3. Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors.
 
 
 ## Verification boundary

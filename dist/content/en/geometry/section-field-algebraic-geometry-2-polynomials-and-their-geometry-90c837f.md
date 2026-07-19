@@ -111,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Polynomials and Their Geometry：complete mathematical theory card
+# Polynomials and Their Geometry: complete mathematical theory card
 
 > 中文: **Polynomials and Their Geometry**
 
@@ -132,25 +132,27 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.386-387; confidence `medium`
 
-In general, one can use n variables, in which case they are frequently denoted by x 1 , x 2 , . . . , x n , and we write f(x 1 , . . . , x n ) , f ( x ) or simply f to denote an unspecified polynomial.
+In general, one can use n variables, in which case they are frequently denoted by x 1, x 2,..., x n, and we write f(x 1,..., x n), f (x) or simply f to denote an unspecified polynomial.
 
 ### D2. zero
 
 - **Chinese term:** zero
 - **Evidence:** PDF p.386-387; confidence `high`
 
-The set of common zeros of a system of polynomial equations in any number of variables is called an algebraic set .
+The set of common zeros of a system of polynomial equations in any number of variables is called an algebraic set.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.386 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} -x +
-$$
+```
 
 - **Source transcription:** `x3-x +`
 - **Context:** such as x3-x + 4, but we can use two or three vari-
@@ -199,10 +201,10 @@ $$
 ### F6. mathematical-expression · PDF p.386 · `high`
 
 $$
-f(x_{1}, . . . , x_{n}),
+f(x_{1},..., x_{n}),
 $$
 
-- **Source transcription:** `f(x1, . . . , xn),`
+- **Source transcription:** `f(x1,..., xn),`
 - **Context:** (which has degree 10 in three variables). In general, one can use n variables, in which case they are frequently and work with it. This equation is also something a f (x) or simply f to denote an unspecified polynomial.
 - **Transcription note:** clean mathematical typography
 
@@ -218,9 +220,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.386 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y -mx -b =
-$$
+```
 
 - **Source transcription:** `y -mx -b =`
 - **Context:** for the line L and the circle C: as y -mx -b = 0 and
@@ -228,9 +232,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.386 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} -r^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2-r2=`
 - **Context:** x2+ y2-r2= 0. We can then describe L and C as zero

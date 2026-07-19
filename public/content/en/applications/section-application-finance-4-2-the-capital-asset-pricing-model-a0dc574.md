@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Capital Asset Pricing Model：complete mathematical theory card
+# The Capital Asset Pricing Model: complete mathematical theory card
 
 > 中文: **The Capital Asset Pricing Model**
 

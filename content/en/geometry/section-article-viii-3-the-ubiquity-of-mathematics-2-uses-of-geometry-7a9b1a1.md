@@ -164,7 +164,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Uses of Geometry：complete mathematical theory card
+# Uses of Geometry: complete mathematical theory card
 
 > 中文: **Uses of Geometry**
 
@@ -192,7 +192,7 @@ Therefore, at least somewhere had to go first, which means that parts of the wor
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.1000-1002; confidence `medium`
 
-This means that for each point (x, y) in the unit circle we must pick some w such that cos w = x and sin w = y .
+This means that for each point (x, y) in the unit circle we must pick some w such that cos w = x and sin w = y.
 
 ### D3. Definition 3
 
@@ -225,7 +225,7 @@ This is convenient for slot machines: it means that you can have a slot into whi
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.1001 · `high`
 

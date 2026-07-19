@@ -130,7 +130,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Vectors, Tensors, and Equations in General Coordinates：complete mathematical theory card
+# Vectors, Tensors, and Equations in General Coordinates: complete mathematical theory card
 
 > 中文: **Vectors, Tensors, and Equations in General Coordinates**
 
@@ -156,7 +156,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.509 · `high`
 
@@ -180,9 +180,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.509 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v(f) =
-$$
+```
 
 - **Source transcription:** `v(f) =`
 - **Context:** (using Einstein’s summation convention) by v(f) =
@@ -194,7 +196,7 @@ $$
 v(f ) = v^{\mu ¯}\partial _{\mu ¯}f
 $$
 
-- **Source transcription:** `v(f ) = vμ¯∂μ¯f`
+- **Source transcription:** `v(f) = vμ¯∂μ¯f`
 - **Context:** tor field v as a first-order differential operator defined (using Einstein’s summation convention) by v(f) = functions f. The chain rule then gives us our answer: vμ¯=∂x¯μ¯
 - **Transcription note:** clean mathematical typography
 
@@ -215,7 +217,7 @@ v^{\mu ¯} =\partial x\partial x¯\frac{\mu}{\nu}^{¯} v^{\nu}.
 $$
 
 - **Source transcription:** `vμ¯=∂x∂x¯νμ¯ vν.`
-- **Context:** vμ∂μf. So we seek vμ¯such that v(f ) = vμ¯∂μ¯f for all functions f. The chain rule then gives us our answer: (14) What about tensors, such as the stress-energy-mo-
+- **Context:** vμ∂μf. So we seek vμ¯such that v(f) = vμ¯∂μ¯f for all functions f. The chain rule then gives us our answer: (14) What about tensors, such as the stress-energy-mo-
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.510 · `high`
@@ -235,7 +237,7 @@ $$
 $$
 
 - **Source transcription:** `∂xν∂xμ`
-- **Context:** qfrom R4.) Again, the chain rule gives us the answer: metric η by a general map Tμ¯ν¯ = Tμν ∂x¯μ¯ .
+- **Context:** qfrom R4.) Again, the chain rule gives us the answer: metric η by a general map Tμ¯ν¯ = Tμν ∂x¯μ¯.
 - **Transcription note:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.510 · `high`
@@ -245,16 +247,16 @@ T_{\mu ¯ \nu ¯} = T_{\mu \nu}
 $$
 
 - **Source transcription:** `Tμ¯ν¯ = Tμν`
-- **Context:** ∂xν ∂xμ ∂x¯μ¯ . ∂x¯ν¯
+- **Context:** ∂xν ∂xμ ∂x¯μ¯. ∂x¯ν¯
 - **Transcription note:** clean mathematical typography
 
 ### F10. mathematical-expression · PDF p.510 · `high`
 
 $$
-\partial x¯^{\nu} \partial x¯^{\mu ¯} .
+\partial x¯^{\nu} \partial x¯^{\mu ¯}.
 $$
 
-- **Source transcription:** `∂x¯ν∂x¯μ¯ .`
+- **Source transcription:** `∂x¯ν∂x¯μ¯.`
 - **Context:** ∂xμ Tμ¯ν¯ = Tμν Classically, we write In other words, we replace η by a symmetric covariant
 - **Transcription note:** clean mathematical typography
 
@@ -271,41 +273,43 @@ $$
 ### F12. mathematical-expression · PDF p.510 · `medium`
 
 $$
-g(\cdot , \cdot )
+g(\cdot, \cdot )
 $$
 
-- **Source transcription:** `g(· , ·)`
-- **Context:** ear form g(· , ·) can be diagonalized to the Minkowski
+- **Source transcription:** `g(·, ·)`
+- **Context:** ear form g(·, ·) can be diagonalized to the Minkowski
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F13. definition · PDF p.510 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \eta _{00} = -1, \eta _{0 i} = 0, \eta _{ij} = 1 if i = j, and \eta _{ij} =
-$$
+```
 
 - **Source transcription:** `η00 = -1, η0i = 0, ηij = 1 if i = j, and ηij =`
-- **Context:** Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors vq at a point q as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **Context:** Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors vq at a point q as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **Transcription note:** expression appears truncated
 
 ### F14. mathematical-expression · PDF p.510 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **Source transcription:** `⟨· , ·⟩`
-- **Context:** i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **Source transcription:** `⟨·, ·⟩`
+- **Context:** i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F15. equation-or-identity · PDF p.510 · `high`
 
 $$
-i ̸= j
+i \ne j
 $$
 
 - **Source transcription:** `i ̸= j`
-- **Context:** i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **Context:** i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **Transcription note:** clean mathematical typography
 
 ### F16. definition · PDF p.510 · `high`
@@ -315,7 +319,7 @@ $$
 $$
 
 - **Source transcription:** `γ(s) = (x0(s), x1(s), x2(s), x3(s))`
-- **Context:** as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us refer to the Minkowski metric as η. Following the above, the formula (7), but with ⟨γ˙, ˙γ⟩replaced by gμν ˙xμx˙ν.
+- **Context:** as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us refer to the Minkowski metric as η. Following the above, the formula (7), but with ⟨γ˙, ˙γ⟩replaced by gμν ˙xμx˙ν.
 - **Transcription note:** clean mathematical typography
 
 

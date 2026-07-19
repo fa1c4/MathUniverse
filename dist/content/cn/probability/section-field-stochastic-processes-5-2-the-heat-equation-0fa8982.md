@@ -154,7 +154,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To find a solution to this equation with initial value f means to find a continuous function u(t, x) , defined for every t ⩾ 0 and x ∈ R d , that solves the partial differential equation ∂u ∂t = 1 2 Δ u whenever t > 0, and that satisfies the condition u( 0 , x) = f(x) for every x .
+> To find a solution to this equation with initial value f means to find a continuous function u(t, x), defined for every t ⩾ 0 and x ∈ R d, that solves the partial differential equation ∂u ∂t = 1 2 Δ u whenever t > 0, and that satisfies the condition u(0, x) = f(x) for every x.
 
 ### D2. f(B t的expected 值
 
@@ -165,7 +165,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The factor 1 2 in this equation is not important but it makes the probabilistic interpretation easier to express.) The heat equation also has a simple solution in terms of Brownian motion: u(t, x) is defined to be the expected value of f(B t ) when B t is a Brownian motion that starts at x .
+> (The factor 1 2 in this equation is not important but it makes the probabilistic interpretation easier to express.) The heat equation also has a simple solution in terms of Brownian motion: u(t, x) is defined to be the expected value of f(B t) when B t is a Brownian motion that starts at x.
 
 ### D3. Definition 3
 
@@ -181,7 +181,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.677 · `high`
 
@@ -270,7 +270,7 @@ $$
 
 **中文导读：** 这是“The Heat Equation”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The preceding probabilistic representation is quite easy to derive since one can write down an explicit formula for the expectation of f(B t ) in terms of the Gaussian density function.
+> The preceding probabilistic representation is quite easy to derive since one can write down an explicit formula for the expectation of f(B t) in terms of the Gaussian density function.
 
 ### T2. 公式性陈述 · PDF p.677 · `medium`
 

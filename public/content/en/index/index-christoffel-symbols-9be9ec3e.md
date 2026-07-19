@@ -103,7 +103,7 @@ relations:
 
 ### PDF p.334 / book p.311
 
-> As in the previous calculation, we then work, to read explicitly compute this derivative: m df (uk0)′′ + Γ ij(uik 0)′(uj0)′ = 0 (k = 1, . . . , m) (0) = Lvw′ + Lzw dx = (-(Lv)′ + Lz)w dx. i,j=1 dt I I Here, Lv and Lz stand for the partial derivatives ∂L/∂v for certain expressions Γij,k called Christoffel symbols, and ∂L/∂z, evaluated at (u′0, u0, x).
+> As in the previous calculation, we then work, to read explicitly compute this derivative: m df (uk0)′′ + Γ ij(uik 0)′(uj0)′ = 0 (k = 1,..., m) (0) = Lvw′ + Lzw dx = (-(Lv)′ + Lz)w dx. i,j=1 dt I I Here, Lv and Lz stand for the partial derivatives ∂L/∂v for certain expressions Γij,k called Christoffel symbols, and ∂L/∂z, evaluated at (u′0, u0, x).
 
 ## Linked knowledge cards
 

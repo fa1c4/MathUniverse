@@ -271,7 +271,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Distributions：complete mathematical theory card
+# Distributions: complete mathematical theory card
 
 > 中文: **广义函数**
 
@@ -299,12 +299,12 @@ The smooth classes of functions are very restrictive in their membership: this m
 - **Chinese term:** generalized 解
 - **Evidence:** PDF p.207-210; confidence `medium`
 
-More generally, distribution theory (together with related concepts, such as that of a weak derivative ) gives an important (though certainly not the only) means to define generalized solutions of both linear and nonlinear PDEs.
+More generally, distribution theory (together with related concepts, such as that of a weak derivative) gives an important (though certainly not the only) means to define generalized solutions of both linear and nonlinear PDEs.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.207 · `high`
 
@@ -349,7 +349,7 @@ $$
 ### F5. inequality · PDF p.208 · `high`
 
 $$
-f(x) = 0 whenever x > 1 -\delta or x < -1 + \delta
+f(x) = 0 \text{\text{whenever}} x > 1 -\delta \text{or} x < -1 + \delta
 $$
 
 - **Source transcription:** `f(x) = 0 whenever x > 1 -δ or x < -1 + δ`
@@ -419,7 +419,7 @@ $$
 ### F12. equation-or-identity · PDF p.208 · `high`
 
 $$
-f(x) ̸= g(x)
+f(x) \ne g(x)
 $$
 
 - **Source transcription:** `f(x) ̸= g(x)`
@@ -429,7 +429,7 @@ $$
 ### F13. equation-or-identity · PDF p.208 · `high`
 
 $$
-⟨gf, g \in L⟩=^{2}[-1, 1]
+\langle gf, g \in L\rangle =^{2}[-1, 1]
 $$
 
 - **Source transcription:** `⟨gf, g ∈L⟩=2[-1, 1]`
@@ -459,7 +459,7 @@ $$
 ### F16. mathematical-expression · PDF p.208 · `medium`
 
 $$
-f \mapsto ⟨f, g⟩
+f \mapsto \langle f, g\rangle
 $$
 
 - **Source transcription:** `f ↦⟨f, g⟩`
@@ -479,11 +479,11 @@ $$
 ### F18. equation-or-identity · PDF p.208 · `high`
 
 $$
-\phi (f ) = ⟨f, g⟩
+\phi (f ) = \langle f, g\rangle
 $$
 
-- **Source transcription:** `φ(f ) = ⟨f, g⟩`
-- **Context:** that φ(f ) = ⟨f, g⟩for every f. This is a special case of
+- **Source transcription:** `φ(f) = ⟨f, g⟩`
+- **Context:** that φ(f) = ⟨f, g⟩for every f. This is a special case of
 - **Transcription note:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.209 · `high`
@@ -498,9 +498,11 @@ $$
 
 ### F20. definition · PDF p.209 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f \mapsto ⟨\mu , f⟩=
-$$
+```
 
 - **Source transcription:** `f ↦⟨μ, f⟩=`
 - **Context:** linear functional on C0[-1, 1] defined by f ↦⟨μ, f⟩=
@@ -519,7 +521,7 @@ $$
 ### F22. equation-or-identity · PDF p.209 · `high`
 
 $$
-⟨f^{′}, g⟩= f^{′}(x)g(x) dx
+\langle f^{\\text{prime}}, g\rangle = f^{\\text{prime}}(x)g(x) dx
 $$
 
 - **Source transcription:** `⟨f′, g⟩=f′(x)g(x) dx`
@@ -528,9 +530,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.209 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = - f(x)g^{′}(x) dx = -⟨f, g^{′}⟩.
-$$
+```
 
 - **Source transcription:** `= -f(x)g′(x) dx = -⟨f, g′⟩.`
 - **Context:** f′(x)g(x) dx -1 Note that if g is a test function, then so is g′. We can
@@ -559,7 +563,7 @@ $$
 ### F26. equation-or-identity · PDF p.209 · `high`
 
 $$
-⟨\mu ^{′}, g⟩= -⟨\mu , g^{′}⟩
+\langle \mu ^{\\text{prime}}, g\rangle = -\langle \mu, g^{\\text{prime}}\rangle
 $$
 
 - **Source transcription:** `⟨μ′, g⟩= -⟨μ, g′⟩`
@@ -568,9 +572,11 @@ $$
 
 ### F27. probability · PDF p.209 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , g_{0}⟩= -⟨\delta _{0}, g^{′}⟩= -g^{′}(0).
-$$
+```
 
 - **Source transcription:** `0, g⟩= -⟨δ0, g′⟩= -g′(0).`
 - **Context:** cation for the differentiation of the Dirac distribution: ⟨δ′ More formally, what we have done here is to compute the adjoint of the differentiation operation (as
@@ -599,7 +605,7 @@ $$
 ### F30. equation-or-identity · PDF p.209 · `high`
 
 $$
-⟨\delta _{0}, g⟩= g(0)
+\langle \delta _{0}, g\rangle = g(0)
 $$
 
 - **Source transcription:** `⟨δ0, g⟩= g(0)`
@@ -609,7 +615,7 @@ $$
 ### F31. mathematical-expression · PDF p.209 · `high`
 
 $$
-g^{′}(0)
+g^{\\text{prime}}(0)
 $$
 
 - **Source transcription:** `g′(0)`
@@ -619,7 +625,7 @@ $$
 ### F32. mathematical-expression · PDF p.209 · `high`
 
 $$
-⟨-\delta ^{′}
+\langle -\delta ^{\\text{prime}}
 $$
 
 - **Source transcription:** `⟨-δ′`
@@ -628,9 +634,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.209 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , g_{0}⟩= g^{′}(0)
-$$
+```
 
 - **Source transcription:** `0, g⟩= g′(0)`
 - **Context:** 0, g⟩= g′(0). (The reason for the minus sign
@@ -679,7 +687,7 @@ $$
 ### F38. probability · PDF p.209 · `high`
 
 $$
-f^{′} = g
+f^{\\text{prime}} = g
 $$
 
 - **Source transcription:** `f′= g`
@@ -689,7 +697,7 @@ $$
 ### F39. probability · PDF p.209 · `high`
 
 $$
-⟨f_{n}, g⟩\to ⟨\mu , g⟩
+\langle f_{n}, g\rangle \to \langle \mu, g\rangle
 $$
 
 - **Source transcription:** `⟨fn, g⟩→⟨μ, g⟩`
@@ -698,9 +706,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.210 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varphi _{- 1} =
-$$
+```
 
 - **Source transcription:** `-1ϕ =`
 - **Context:** -1ϕ = 1, then the test func-
@@ -719,7 +729,7 @@ $$
 ### F42. probability · PDF p.210 · `high`
 
 $$
-(x)_{n} = n^{2}\varphi ^{′}(nx)
+(x)_{n} = n^{2}\varphi ^{\\text{prime}}(nx)
 $$
 
 - **Source transcription:** `n(x) = n2ϕ′(nx)`
@@ -728,9 +738,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.210 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g_{n}(x) =
-$$
+```
 
 - **Source transcription:** `gn(x) =`
 - **Context:** the functions gn(x) = cos(nx)ϕ(x) converge weakly
@@ -741,11 +753,11 @@ $$
 
 ### T1. Theorem · PDF p.207-210 · `medium`
 
-Another of the Riesz representation theorems says that every continuous linear functional on C 0 [ - 1 , 1 ] arises in this way, so one could in principle define a finite Borel measure to be a continuous linear functional on C 0 [ - 1 , 1 ] .
+Another of the Riesz representation theorems says that every continuous linear functional on C 0 [- 1, 1] arises in this way, so one could in principle define a finite Borel measure to be a continuous linear functional on C 0 [- 1, 1].
 
 ### T2. Formula / identity · PDF p.207-210 · `medium`
 
-We can therefore generalize this formula to arbitrary distributions by defining ⟨ μ ′ , g ⟩= -⟨ μ, g ′ ⟩ .
+We can therefore generalize this formula to arbitrary distributions by defining ⟨ μ ′, g ⟩= -⟨ μ, g ′ ⟩.
 
 ### T3. Formula / identity · PDF p.207-210 · `medium`
 
@@ -753,7 +765,7 @@ For instance, the Fourier transform of the Dirac delta δ 0 is the constant func
 
 ### T4. Lemma · PDF p.207-210 · `medium`
 
-On the other hand, the functions g n (x) = cos (nx)ϕ(x) converge weakly to zero (this is a variant of the Riemann-Lebesgue lemma ).
+On the other hand, the functions g n (x) = cos (nx)ϕ(x) converge weakly to zero (this is a variant of the Riemann-Lebesgue lemma).
 
 ### T5. Theorem · PDF p.207-210 · `high`
 
@@ -801,7 +813,7 @@ One advantage of working with distributions instead of smoother functions is tha
 - **Occurrences:** 2
 - **Evidence PDF pages:** 208, 209
 > tions that differ on a set of measure zero have the same lebesgue integral [III.55], so integration does make sense.
-> The class C 0 [ - 1 , 1 ] ∗ of finite Borel measures. finite Borel measure [III.55] μ gives rise to a continuous linear functional on C 0 [ - 1 , 1 ] defined by f ↦⟨ μ, f ⟩=
+> The class C 0 [- 1, 1] ∗ of finite Borel measures. finite Borel measure [III.55] μ gives rise to a continuous linear functional on C 0 [- 1, 1] defined by f ↦⟨ μ, f ⟩=
 
 ### R2. Functions (I.2 §2.2)
 
@@ -817,7 +829,7 @@ One advantage of working with distributions instead of smoother functions is tha
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 208
-> view, the object in question is really an equivalence class [I.2 §2.3] of functions.) Since a singleton { x } has measure zero, we can change the value of f(x) with-
+> view, the object in question is really an equivalence class [I.2 §2.3] of functions.) Since a singleton {x} has measure zero, we can change the value of f(x) with-
 
 ### R4. Function Spaces (III.29)
 

@@ -313,7 +313,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The existence of this limit uses the continuity of ω .) The object ω , which continuously assigns 2 a cotangent vector to each point in R n , is called a 1 -form , and (7) leads to a recipe for integrating any 1-form ω on a path γ .
+> The existence of this limit uses the continuity of ω.) The object ω, which continuously assigns 2 a cotangent vector to each point in R n, is called a 1 -form, and (7) leads to a recipe for integrating any 1-form ω on a path γ.
 
 ### D2. closed
 
@@ -324,7 +324,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A 1-form whose integral against every sufficiently small 4 closed curve vanishes is called closed , while a 1-form that can be written as d f for some continuously differentiable function is called exact .
+> A 1-form whose integral against every sufficiently small 4 closed curve vanishes is called closed, while a 1-form that can be written as d f for some continuously differentiable function is called exact.
 
 ### D3. tractible
 
@@ -335,7 +335,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The precise condition needed is that the curve should be contractible , which means that it can be continuously shrunk down to a point. Δ x i and Δ t are related by the approximation Δ x i ≈ γ ′ (t i ) Δ t i .
+> The precise condition needed is that the curve should be contractible, which means that it can be continuously shrunk down to a point. Δ x i and Δ t are related by the approximation Δ x i ≈ γ ′ (t i) Δ t i.
 
 ### D4. form
 
@@ -346,7 +346,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Adding a pair of forms is easy: if ω and η are two k -forms and φ : [ 0 , 1 ] k → R n is a continuously differentiable function, then φ (ω + η) is defined to be φ ω + φ η .
+> Adding a pair of forms is easy: if ω and η are two k -forms and φ : [0, 1] k → R n is a continuously differentiable function, then φ (ω + η) is defined to be φ ω + φ η.
 
 ### D5. form
 
@@ -357,12 +357,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To see what this might mean, and in particular to see why d ω is a (k + 1 ) -form, let us think how we might answer a question of the following kind.
+> To see what this might mean, and in particular to see why d ω is a (k + 1) -form, let us think how we might answer a question of the following kind.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.198 · `high`
 
@@ -436,9 +436,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.198 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Delta x_{i} (or
-$$
+```
 
 - **原始转写:** `Δxi (or`
 - **英文上下文:** xi+1 to be to the right of xi, so the displacement Δxi (or
@@ -447,10 +449,10 @@ $$
 ### F9. equation-or-identity · PDF p.198 · `high`
 
 $$
-x_{0} = a, x_{1}, x_{2}, . . . , x_{n} = b
+x_{0} = a, x_{1}, x_{2},..., x_{n} = b
 $$
 
-- **原始转写:** `x0 = a, x1, x2, . . . , xn = b`
+- **原始转写:** `x0 = a, x1, x2,..., xn = b`
 - **英文上下文:** ing the work required to move from a to b, we arbiclosely related to each other in single-variable calculus; indeed, the fundamental theorem of calculus b
 - **转写说明:** clean mathematical typography
 
@@ -506,9 +508,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.198 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) dx =
-$$
+```
 
 - **原始转写:** `f(x) dx =`
 - **英文上下文:** backtracking eventually cancels itself out; regardless f (x) dx = - f(x) dx, (2)
@@ -526,9 +530,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.198 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) dx = -
-$$
+```
 
 - **原始转写:** `f (x) dx = -`
 - **英文上下文:** b backtracking eventually cancels itself out; regardless f(x) dx = f(x) dx,
@@ -546,9 +552,11 @@ $$
 
 ### F19. integral · PDF p.199 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) dx, \int\frac{n}{i}_{=}-_{0}1|\Delta x_{i}|
-$$
+```
 
 - **原始转写:** `f(x) dx,ni=-01|Δxi|`
 - **英文上下文:** limit is the signed definite integral b path (which controls the amount of backtracking involved) stays bounded. In particular, in the case when
@@ -576,9 +584,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.199 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \gamma (0) =
-$$
+```
 
 - **原始转写:** `γ(0) =`
 - **英文上下文:** γ from the unit interval [0, 1] to Rnsuch that γ(0) =
@@ -661,16 +671,16 @@ x_{0} = \gamma (t_{0}), x_{1} = \gamma (t_{1}), x_{2} = \gamma (t_{2}),
 $$
 
 - **原始转写:** `x0 = γ(t0), x1 = γ(t1), x2 = γ(t2),`
-- **英文上下文:** As in the one-dimensional case, we will need to approximate the continuous path γ by a discrete path . . . , xn = γ(tn), where γ(t0) = a and γ(tn) = b. Again, we allow some
+- **英文上下文:** As in the one-dimensional case, we will need to approximate the continuous path γ by a discrete path..., xn = γ(tn), where γ(t0) = a and γ(tn) = b. Again, we allow some
 - **转写说明:** clean mathematical typography
 
 ### F31. equation-or-identity · PDF p.199 · `high`
 
 $$
-. . . , x_{n} = \gamma (t_{n}),
+..., x_{n} = \gamma (t_{n}),
 $$
 
-- **原始转写:** `. . . , xn = γ(tn),`
+- **原始转写:** `..., xn = γ(tn),`
 - **英文上下文:** approximate the continuous path γ by a discrete path x0 = γ(t0), x1 = γ(t1), x2 = γ(t2), where γ(t0) = a and γ(tn) = b. Again, we allow some backtracking: ti+1 is not necessarily larger than ti. The
 - **转写说明:** clean mathematical typography
 
@@ -766,9 +776,11 @@ $$
 
 ### F41. inequality · PDF p.199 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{0 \le i \le n - 1}\Delta x_{i}|
-$$
+```
 
 - **原始转写:** `0⩽i⩽n-1 |Δxi|`
 - **英文上下文:** step size sup0⩽i⩽n-1 |Δxi| of the path converges to
@@ -776,9 +788,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.199 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \frac{n}{i}_{= 0}^{- 1} |\Delta x_{i}|
-$$
+```
 
 - **原始转写:** `in=-01|Δxi|`
 - **英文上下文:** the right-hand side of (7) converges if the maximum step size sup0⩽i⩽n-1 |Δxi| of the path converges to
@@ -786,9 +800,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.200 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\omega _{1} + \omega _{2}) =
-$$
+```
 
 - **原始转写:** `(ω1 + ω2) =`
 - **英文上下文:** for instance, the identity it is not true for general domains. In modern terminol- ω1 + ω2,
@@ -796,9 +812,11 @@ $$
 
 ### F44. mathematical-expression · PDF p.200 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega _{1} +
-$$
+```
 
 - **原始转写:** `ω1 +`
 - **英文上下文:** it is not true for general domains. In modern terminol- (ω1 + ω2) = ω2, ogy, this demonstrates that the de Rham cohomology
@@ -806,9 +824,11 @@ $$
 
 ### F45. equation-or-identity · PDF p.200 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega _{\gamma 1 + \gamma 2} = \omega +
-$$
+```
 
 - **原始转写:** `γ1+γ2ω =ω +`
 - **英文上下文:** identity which we denote by γ1 γ2
@@ -836,9 +856,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.200 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f (x + v) -f(v) -df_{x}(v)|/|v| \to 0 as v \to 0.)
-$$
+```
 
 - **原始转写:** `|f (x + v) -f(v) -dfx(v)|/|v| →0 as v →0.)`
 - **英文上下文:** for all infinitesimal v. (More rigorously, the condition ented curves as continuously differentiable functions γ from the interval [0, 1] to Rn. It is thus natural to The fundamental theorem of calculus (1) now gener-
@@ -866,9 +888,11 @@ $$
 
 ### F51. equation-or-identity · PDF p.200 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d_{\gamma}f =
-$$
+```
 
 - **原始转写:** `γdf =`
 - **英文上下文:** that one can cut up more general surfaces into pieces point b. In particular, if γ is closed, then that can be parametrized using “nice” domains such that in order to interpret the left-hand side of the above
@@ -917,7 +941,7 @@ $$
 ### F56. mathematical-expression · PDF p.201 · `high`
 
 $$
-\gamma ^{′}(t_{i})\Delta t_{i}
+\gamma ^{\\text{prime}}(t_{i})\Delta t_{i}
 $$
 
 - **原始转写:** `γ′(ti)Δti`
@@ -977,7 +1001,7 @@ $$
 ### F62. mathematical-expression · PDF p.201 · `high`
 
 $$
-\omega \approx \omega _{x i} (\Delta x_{1 ,i} ∧\Delta x_{2 ,i} ),
+\omega \approx \omega _{x i} (\Delta x_{1,i} \land \Delta x_{2,i} ),
 $$
 
 - **原始转写:** `ω ≈ωxi(Δx1,i ∧Δx2,i),`
@@ -986,9 +1010,11 @@ $$
 
 ### F63. equation-or-identity · PDF p.201 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Delta _{2}x, where x = \phi (t x_{1}, x, t_{2} +) and \Delta _{1}x \Delta , x_{1} +x and \Delta _{2}x \Delta , x_{2}x + \Delta _{1}x +
-$$
+```
 
 - **原始转写:** `Δ2x, where x = φ(t x1, x, t2 +) and Δ1x Δ, x1 +x and Δ2x Δ, x2x + Δ1x +`
 - **英文上下文:** it is approximately linear at small distance scales, so this region is approximately an oriented parallelogram infinitesimal vectors Δ1x =∂φ
@@ -1056,9 +1082,11 @@ $$
 
 ### F70. inequality · PDF p.201 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le k \le n
-$$
+```
 
 - **原始转写:** `⩽k ⩽n`
 - **英文上下文:** manifold (such as Rn) for any 0 ⩽k ⩽n and inte-
@@ -1067,7 +1095,7 @@ $$
 ### F71. mathematical-expression · PDF p.201 · `high`
 
 $$
-\omega _{x}(\Delta _{1}x ∧\Delta _{2}x)
+\omega _{x}(\Delta _{1}x \land \Delta _{2}x)
 $$
 
 - **原始转写:** `ωx(Δ1x ∧Δ2x)`
@@ -1087,7 +1115,7 @@ $$
 ### F73. mathematical-expression · PDF p.201 · `high`
 
 $$
-\Delta x_{1}∧\cdot \cdot \cdot ∧\Delta x_{k}
+\Delta x_{1}\land \cdot \cdot \cdot \land \Delta x_{k}
 $$
 
 - **原始转写:** `Δx1∧· · ·∧Δxk`
@@ -1097,7 +1125,7 @@ $$
 ### F74. mathematical-expression · PDF p.201 · `high`
 
 $$
-k \ne k^{′}
+k \ne k^{\\text{prime}}
 $$
 
 - **原始转写:** `k ≠k′`
@@ -1107,7 +1135,7 @@ $$
 ### F75. equation-or-identity · PDF p.201 · `high`
 
 $$
-\omega _{x}(\Delta _{2}x ∧\Delta _{1}x) = -\omega _{x}(\Delta _{1}x ∧\Delta _{2}x).
+\omega _{x}(\Delta _{2}x \land \Delta _{1}x) = -\omega _{x}(\Delta _{1}x \land \Delta _{2}x).
 $$
 
 - **原始转写:** `ωx(Δ2x ∧Δ1x) = -ωx(Δ1x ∧Δ2x).`
@@ -1117,21 +1145,21 @@ $$
 ### F76. mathematical-expression · PDF p.201 · `high`
 
 $$
-(f , g) \mapsto f + g,
+(f, g) \mapsto f + g,
 $$
 
-- **原始转写:** `(f , g) ↦f + g,`
-- **英文上下文:** perform on scalar functions: addition (f , g) ↦f + g,
+- **原始转写:** `(f, g) ↦f + g,`
+- **英文上下文:** perform on scalar functions: addition (f, g) ↦f + g,
 - **转写说明:** clean mathematical typography
 
 ### F77. mathematical-expression · PDF p.201 · `medium`
 
 $$
-(f , g) \mapsto fg
+(f, g) \mapsto fg
 $$
 
-- **原始转写:** `(f , g) ↦fg`
-- **英文上下文:** pointwise product (f , g) ↦fg, and differentiation
+- **原始转写:** `(f, g) ↦fg`
+- **英文上下文:** pointwise product (f, g) ↦fg, and differentiation
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F78. equation-or-identity · PDF p.201 · `high`
@@ -1177,7 +1205,7 @@ $$
 ### F82. equation-or-identity · PDF p.202 · `high`
 
 $$
-(\omega ∧\eta ) = (d\omega ) ∧\eta + (-1)^{k}\omega ∧(d\eta ).
+(\omega \land \eta ) = (d\omega ) \land \eta + (-1)^{k}\omega \land (d\eta ).
 $$
 
 - **原始转写:** `(ω ∧η) = (dω) ∧η + (-1)kω ∧(dη).`
@@ -1227,7 +1255,7 @@ $$
 ### F87. mathematical-expression · PDF p.202 · `high`
 
 $$
-\Delta x_{1} ∧\cdot \cdot \cdot ∧\Delta x_{k + l}
+\Delta x_{1} \land \cdot \cdot \cdot \land \Delta x_{k + l}
 $$
 
 - **原始转写:** `Δx1 ∧· · · ∧Δxk+l`
@@ -1237,7 +1265,7 @@ $$
 ### F88. mathematical-expression · PDF p.202 · `high`
 
 $$
-\cdot \cdot \cdot ∧\Delta x_{k} and \Delta x_{k + 1} ∧\cdot \cdot \cdot ∧\Delta x_{k + l}
+\cdot \cdot \cdot \land \Delta x_{k} \text{and} \Delta x_{k + 1} \land \cdot \cdot \cdot \land \Delta x_{k + l}
 $$
 
 - **原始转写:** `· · · ∧Δxk and Δxk+1 ∧· · · ∧Δxk+l`
@@ -1277,7 +1305,7 @@ $$
 ### F92. equation-or-identity · PDF p.202 · `high`
 
 $$
-d_{S}\omega = 0 whenever S
+d_{S}\omega = 0 \text{\text{whenever}} S
 $$
 
 - **原始转写:** `Sdω = 0 whenever S`
@@ -1287,7 +1315,7 @@ $$
 ### F93. equation-or-identity · PDF p.202 · `high`
 
 $$
-\omega ∧\eta = (-1)^{kl} \eta ∧\omega ,
+\omega \land \eta = (-1)^{kl} \eta \land \omega,
 $$
 
 - **原始转写:** `ω ∧η = (-1)klη ∧ω,`
@@ -1336,9 +1364,11 @@ $$
 
 ### F98. definition · PDF p.203 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 D\Phi (x)(v), where D\Phi : T_{x}X \to T_{\Phi (x)} Y \Phi ^{\ast}v =
-$$
+```
 
 - **原始转写:** `DΦ(x)(v), where DΦ : TxX →TΦ(x)Y Φ∗v =`
 - **英文上下文:** Φ∗v ∈TΦ(x)Y based at Φ(x); informally speaking, Φ∗v can be defined by requiring the infinitesimal approxitive of the several-variable map Φ at x. Finally, any k-dimensional oriented manifold S in X also pushes
@@ -1396,9 +1426,11 @@ $$
 
 ### F104. equation-or-identity · PDF p.203 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \nabla \times \nabla f =
-$$
+```
 
 - **原始转写:** `∇× ∇f =`
 - **英文上下文:** implies that ∇× ∇f = 0 and ∇· (∇× X) for any suit-
@@ -1447,11 +1479,11 @@ $$
 ### F109. mathematical-expression · PDF p.203 · `high`
 
 $$
-x_{1}, x_{2}, . . . , x_{n} :\mathbb{R}^{n} \to \mathbb{R}.
+x_{1}, x_{2},..., x_{n} :\mathbb{R}^{n} \to \mathbb{R}.
 $$
 
-- **原始转写:** `x1, x2, . . . , xn : Rn→R.`
-- **英文上下文:** ferential forms and the Lebesgue (or Riemann) integral. On the Euclidean space Rnone has the n stan- Their derivatives dx1, . . . , dxn are then 1-forms on Rn. Taking their wedge product, one obtains an n-form
+- **原始转写:** `x1, x2,..., xn : Rn→R.`
+- **英文上下文:** ferential forms and the Lebesgue (or Riemann) integral. On the Euclidean space Rnone has the n stan- Their derivatives dx1,..., dxn are then 1-forms on Rn. Taking their wedge product, one obtains an n-form
 - **转写说明:** clean mathematical typography
 
 ### F110. definition · PDF p.203 · `high`
@@ -1467,7 +1499,7 @@ $$
 ### F111. mathematical-expression · PDF p.203 · `high`
 
 $$
-x_{1} ∧\cdot \cdot \cdot ∧
+x_{1} \land \cdot \cdot \cdot \land
 $$
 
 - **原始转写:** `x1 ∧· · · ∧`
@@ -1487,7 +1519,7 @@ $$
 ### F113. equation-or-identity · PDF p.203 · `high`
 
 $$
-\Phi ^{\ast}(\omega ∧\eta ) = (\Phi ^{\ast}\omega ) ∧(\Phi ^{\ast}\eta ),
+\Phi ^{\ast}(\omega \land \eta ) = (\Phi ^{\ast}\omega ) \land (\Phi ^{\ast}\eta ),
 $$
 
 - **原始转写:** `Φ∗(ω ∧η) = (Φ∗ω) ∧(Φ∗η),`
@@ -1496,9 +1528,11 @@ $$
 
 ### F114. equation-or-identity · PDF p.203 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) dx_{1} ∧\cdot \cdot \cdot ∧dx_{n} =
-$$
+```
 
 - **原始转写:** `f(x) dx1 ∧· · · ∧dxn =`
 - **英文上下文:** form f(x) dx1 ∧· · · ∧dxn. If Ω is any open bounded domain in Rn, we then have the identity f (x) dx, Ω
@@ -1541,31 +1575,31 @@ $$
 
 **中文导读：** 这是“微分形式与积分”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These three concepts of integration are of course closely related to each other in single-variable calculus; indeed, the fundamental theorem of calculus b [I.3 §5.5] relates the signed definite integral a f(x) d x to any one of the indefinite integrals F = f by the formula b f(x) d x = F(b) - F(a), (1) a while the signed and unsigned integrals are related by the simple identity a b f (x) d x = - f(x) d x = f(x) d x, (2) a b [a,b] which is valid whenever a ⩽ b .
+> These three concepts of integration are of course closely related to each other in single-variable calculus; indeed, the fundamental theorem of calculus b [I.3 §5.5] relates the signed definite integral a f(x) d x to any one of the indefinite integrals F = f by the formula b f(x) d x = F(b) - F(a), (1) a while the signed and unsigned integrals are related by the simple identity a b f (x) d x = - f(x) d x = f(x) d x, (2) a b [a,b] which is valid whenever a ⩽ b.
 
 ### T2. 定理 · PDF p.198-203 · `high`
 
 **中文导读：** 这是“微分形式与积分”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The integration-offorms concept is of fundamental importance in differential topology, geometry, and physics, and also yields one of the most important examples of cohomology [IV.6 §4], namely de Rham cohomology , which (roughly speaking) measures the extent to which the fundamental theorem of calculus fails in higher dimensions and on general manifolds.
+> The integration-offorms concept is of fundamental importance in differential topology, geometry, and physics, and also yields one of the most important examples of cohomology [IV.6 §4], namely de Rham cohomology, which (roughly speaking) measures the extent to which the fundamental theorem of calculus fails in higher dimensions and on general manifolds.
 
 ### T3. 公式性陈述 · PDF p.198-203 · `medium`
 
 **中文导读：** 这是“微分形式与积分”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, in the case when a = b , so that all paths are closed (i.e., x 0 = x n ), we see that the signed definite integral is zero: a f(x) d x = 0 . a From this informal definition of the signed definite integral it is obvious that we have the concatenation formula b c c f(x) d x = f(x) d x + f(x) d x a a b regardless of the relative position of the real numbers a , b , and c .
+> In particular, in the case when a = b, so that all paths are closed (i.e., x 0 = x n), we see that the signed definite integral is zero: a f(x) d x = 0. a From this informal definition of the signed definite integral it is obvious that we have the concatenation formula b c c f(x) d x = f(x) d x + f(x) d x a a b regardless of the relative position of the real numbers a, b, and c.
 
 ### T4. 公式性陈述 · PDF p.198-203 · `medium`
 
 **中文导读：** 这是“微分形式与积分”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is inputs, and returns a scalar in fact a “duality” between curves and forms; compare, for instance, the identity (ω 1 + ω 2 ) = ω 1 + ω 2 , γ γ γ which expresses (part of) the fundamental fact that integration of forms is a linear operation, with the identity ω = ω + ω, γ 1 + γ 2 γ 1 γ 2 which generalizes (6) whenever the initial point of γ 2 is the final point of γ 1 , where γ 1 + γ 2 is the concatenation of γ 1 and γ 2 .
+> There is inputs, and returns a scalar in fact a “duality” between curves and forms; compare, for instance, the identity (ω 1 + ω 2) = ω 1 + ω 2, γ γ γ which expresses (part of) the fundamental fact that integration of forms is a linear operation, with the identity ω = ω + ω, γ 1 + γ 2 γ 1 γ 2 which generalizes (6) whenever the initial point of γ 2 is the final point of γ 1, where γ 1 + γ 2 is the concatenation of γ 1 and γ 2.
 
 ### T5. 定理 · PDF p.198-203 · `high`
 
 **中文导读：** 这是“微分形式与积分”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (More rigorously, the condition is that | f (x + v) - f(v) - d f x (v) | / | v | → 0 as v → 0.) The fundamental theorem of calculus (1) now generalizes to d f = f(b) - f(a) (8) γ whenever γ is any oriented curve from a point a to a point b .
+> (More rigorously, the condition is that | f (x + v) - f(v) - d f x (v) | / | v | → 0 as v → 0.) The fundamental theorem of calculus (1) now generalizes to d f = f(b) - f(a) (8) γ whenever γ is any oriented curve from a point a to a point b.
 
 ### T6. 定理 · PDF p.198-203 · `high`
 
@@ -1577,49 +1611,49 @@ $$
 
 **中文导读：** 这是“微分形式与积分”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If the domain is a Euclidean space, or indeed any other simply connected manifold, then the answer is yes (this is a special case of the Poincaré lemma ), but it is not true for general domains.
+> If the domain is a Euclidean space, or indeed any other simply connected manifold, then the answer is yes (this is a special case of the Poincaré lemma), but it is not true for general domains.
 
 ### T8. 理论陈述 · PDF p.198-203 · `high`
 
 **中文导读：** 这是“微分形式与积分”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, if ω is a k -form and η is an l -form, the commutative law for multiplication becomes ω ∧ η = ( - 1 ) kl η ∧ ω, basically because kl swaps are needed to interchange k dimensions with l dimensions; and the derivation rule for differentiation becomes d (ω ∧ η) = ( d ω) ∧ η + ( - 1 ) k ω ∧ ( d η).
+> For instance, if ω is a k -form and η is an l -form, the commutative law for multiplication becomes ω ∧ η = (- 1) kl η ∧ ω, basically because kl swaps are needed to interchange k dimensions with l dimensions; and the derivation rule for differentiation becomes d (ω ∧ η) = (d ω) ∧ η + (- 1) k ω ∧ (d η).
 
 ### T9. 定理 · PDF p.198-203 · `high`
 
 **中文导读：** 这是“微分形式与积分”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The description given earlier of the relationship between integrating a 2-form over the surface of a sphere and integrating its derivative over the solid sphere can be thought of as a generalization of the fundamental theorem of calculus, and can itself be generalized considerably: Stokes’s theorem is the assertion that d ω = ω (12) S ∂S for any oriented manifold S and form ω , where ∂S is the oriented boundary of S (which we will not define here).
+> The description given earlier of the relationship between integrating a 2-form over the surface of a sphere and integrating its derivative over the solid sphere can be thought of as a generalization of the fundamental theorem of calculus, and can itself be generalized considerably: Stokes’s theorem is the assertion that d ω = ω (12) S ∂S for any oriented manifold S and form ω, where ∂S is the oriented boundary of S (which we will not define here).
 
 ### T10. 定理 · PDF p.198-203 · `high`
 
 **中文导读：** 这是“微分形式与积分”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed one can view this theorem as a definition of the derivative operation ω ↦ d ω ; thus, differentiation is the adjoint of the boundary operation.
+> Indeed one can view this theorem as a definition of the derivative operation ω ↦ d ω; thus, differentiation is the adjoint of the boundary operation.
 
 ### T11. 定理 · PDF p.198-203 · `high`
 
 **中文导读：** 这是“微分形式与积分”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (For instance, the identity (11) is dual to the geometric observation that the boundary ∂S of an oriented manifold itself has no boundary: ∂(∂S) = ∅ .) As a particular case of Stokes’s S d ω = 0 whenever S is a closed theorem, we see that manifold, i.e., one with no boundary.
+> (For instance, the identity (11) is dual to the geometric observation that the boundary ∂S of an oriented manifold itself has no boundary: ∂(∂S) = ∅.) As a particular case of Stokes’s S d ω = 0 whenever S is a closed theorem, we see that manifold, i.e., one with no boundary.
 
 ### T12. 定理 · PDF p.198-203 · `high`
 
 **中文导读：** 这是“微分形式与积分”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Thus, for instance, the rule (11) implies that ∇× ∇ f = 0 and ∇· ( ∇× X) for any suitably smooth scalar function f and vector field X , while various cases of Stokes’s theorem (12), with this interpretation, become the various theorems about integrals of curves and surfaces in three dimensions that you may have seen referred to as “the divergence theorem,” “Green’s theorem,” and “Stokes’s theorem” in a course on several-variable calculus.
+> Thus, for instance, the rule (11) implies that ∇× ∇ f = 0 and ∇· (∇× X) for any suitably smooth scalar function f and vector field X, while various cases of Stokes’s theorem (12), with this interpretation, become the various theorems about integrals of curves and surfaces in three dimensions that you may have seen referred to as “the divergence theorem,” “Green’s theorem,” and “Stokes’s theorem” in a course on several-variable calculus.
 
 ### T13. 公式性陈述 · PDF p.198-203 · `medium`
 
 **中文导读：** 这是“微分形式与积分”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If Ω is any open bounded domain in R n , we then have the identity f(x) d x 1 ∧· · · ∧ d x n = f (x) d x, Ω Ω where on the left-hand side we have an integral of a differential form (with Ω viewed as a positively oriented n -dimensional manifold) and on the right-hand side we have the Riemann or Lebesgue integral of f on Ω .
+> If Ω is any open bounded domain in R n, we then have the identity f(x) d x 1 ∧· · · ∧ d x n = f (x) d x, Ω Ω where on the left-hand side we have an integral of a differential form (with Ω viewed as a positively oriented n -dimensional manifold) and on the right-hand side we have the Riemann or Lebesgue integral of f on Ω.
 
 ### T14. 公式性陈述 · PDF p.198-203 · `medium`
 
 **中文导读：** 这是“微分形式与积分”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, given any k -form ω on Y , we can define the pullback Φ ∗ ω as the unique k -form on X such that we have the change-of-variables formula Φ ∗ (ω). ω = Φ(S) S In the case of 0-forms (i.e., scalar functions), the pullback Φ ∗ f : X → R of a scalar function f : Y → R is given explicitly by Φ ∗ f(x) = f(Φ(x)) , while the pullback of a 1-form ω is given explicitly by the formula (Φ ∗ ω) x (v) = ω Φ(x) (Φ ∗ v).
+> Indeed, given any k -form ω on Y, we can define the pullback Φ ∗ ω as the unique k -form on X such that we have the change-of-variables formula Φ ∗ (ω). ω = Φ(S) S In the case of 0-forms (i.e., scalar functions), the pullback Φ ∗ f : X → R of a scalar function f : Y → R is given explicitly by Φ ∗ f(x) = f(Φ(x)), while the pullback of a 1-form ω is given explicitly by the formula (Φ ∗ ω) x (v) = ω Φ(x) (Φ ∗ v).
 
 
 ## 数学概念清单

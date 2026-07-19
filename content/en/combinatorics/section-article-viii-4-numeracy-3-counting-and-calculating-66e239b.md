@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Counting and Calculating：complete mathematical theory card
+# Counting and Calculating: complete mathematical theory card
 
 > 中文: **Counting and Calculating**
 

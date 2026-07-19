@@ -167,7 +167,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Four-Dimensional Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In 1880 Washington Irving Stringham (1847-1909), in another influential article, “Regular figures in n -dimensional space,” published in the American Journal of Mathematics , extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in which polyhedra are joined by their faces so as to enclose a hyperspace.
+> In 1880 Washington Irving Stringham (1847-1909), in another influential article, “Regular figures in n -dimensional space,” published in the American Journal of Mathematics, extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in which polyhedra are joined by their faces so as to enclose a hyperspace.
 
 
 ## 数学概念清单

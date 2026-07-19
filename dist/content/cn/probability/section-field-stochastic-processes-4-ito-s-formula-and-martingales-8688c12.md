@@ -196,7 +196,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This suggests that the first sum should also converge to a limit, which indeed it does: the limit is called the stochastic integral and is t 0 f ′ (B s ) d B s .
+> This suggests that the first sum should also converge to a limit, which indeed it does: the limit is called the stochastic integral and is t 0 f ′ (B s) d B s.
 
 ### D2. Itô’S 公式
 
@@ -207,7 +207,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More precisely, one ends up with written the formula t t f ′ (B s ) d B s + 1 f ′′ (B s ) d s, f(B t ) = f(B 0 ) + (1) which is known as Itô’s formula .
+> More precisely, one ends up with written the formula t t f ′ (B s) d B s + 1 f ′′ (B s) d s, f(B t) = f(B 0) + (1) which is known as Itô’s formula.
 
 ### D3. gradient
 
@@ -229,7 +229,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To state a martingale problem for a stochastic process (X t ) t ⩾ 0 is to give a collection of martingales defined as functionals of this stochastic process—just as M f above is defined as a certain function of (B s ) s ⩾ 0 .
+> To state a martingale problem for a stochastic process (X t) t ⩾ 0 is to give a collection of martingales defined as functionals of this stochastic process—just as M f above is defined as a certain function of (B s) s ⩾ 0.
 
 ### D5. martingale 问题
 
@@ -245,26 +245,28 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **原始转写:** `f′(x)`
-- **英文上下文:** that we are told the values of f′(x) at 0, 1/n, 2/n, . . . ,
+- **英文上下文:** that we are told the values of f′(x) at 0, 1/n, 2/n,...,
 - **转写说明:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.674 · `medium`
 
-$$
-, 1/n, 2/n, . . . ,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, 1/n, 2/n, . . . ,`
-- **英文上下文:** that we are told the values of f′(x) at 0, 1/n, 2/n, . . . ,
+```text
+, 1/n, 2/n, . . . ,
+```
+
+- **原始转写:** `, 1/n, 2/n,...,`
+- **英文上下文:** that we are told the values of f′(x) at 0, 1/n, 2/n,...,
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F3. mathematical-expression · PDF p.674 · `medium`
@@ -290,7 +292,7 @@ $$
 ### F5. equation-or-identity · PDF p.674 · `high`
 
 $$
-f(x_{j + 1} ) -f(x_{j}) = (x_{j + 1} -x_{j})f^{′}(x_{j})
+f(x_{j + 1} ) -f(x_{j}) = (x_{j + 1} -x_{j})f^{\\text{prime}}(x_{j})
 $$
 
 - **原始转写:** `f(xj+1) -f(xj) = (xj+1 -xj)f′(xj)`
@@ -300,7 +302,7 @@ $$
 ### F6. mathematical-expression · PDF p.674 · `high`
 
 $$
-(x_{2 j + 1} -x_{j})^{2}f ′′(x_{j}).
+(x_{2 j + 1} -x_{j})^{2}f \\text{prime} \\text{prime} (x_{j}).
 $$
 
 - **原始转写:** `2(xj+1 -xj)2f ′′(xj).`
@@ -320,7 +322,7 @@ $$
 ### F8. mathematical-expression · PDF p.674 · `high`
 
 $$
-(1/n)f^{′}(j/n)
+(1/n)f^{\\text{prime}}(j/n)
 $$
 
 - **原始转写:** `(1/n)f′(j/n)`
@@ -340,17 +342,17 @@ $$
 ### F10. mathematical-expression · PDF p.674 · `high`
 
 $$
-+ f^{′} + \cdot \cdot \cdot + f^{′}
++ f^{\\text{prime}} + \cdot \cdot \cdot + f^{\\text{prime}}
 $$
 
 - **原始转写:** `+ f′+ · · · + f′`
-- **英文上下文:** tive f′′exists and is continuous.) Notice that in the f′(0) + f′ . example f(x) = x2just considered, f′′(x) = 2 for
+- **英文上下文:** tive f′′exists and is continuous.) Notice that in the f′(0) + f′. example f(x) = x2just considered, f′′(x) = 2 for
 - **转写说明:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(0) + f^{′}
+f^{\\text{prime}}(0) + f^{\\text{prime}}
 $$
 
 - **原始转写:** `f′(0) + f′`
@@ -369,9 +371,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.674 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f^{′′} (x) =
-$$
+```
 
 - **原始转写:** `f′′(x) =`
 - **英文上下文:** example f(x) = x2just considered, f′′(x) = 2 for
@@ -390,7 +394,7 @@ $$
 ### F15. mathematical-expression · PDF p.674 · `high`
 
 $$
-(x_{j + 1} -x_{j})f^{′}(x_{j}) +1
+(x_{j + 1} -x_{j})f^{\\text{prime}}(x_{j}) +1
 $$
 
 - **原始转写:** `(xj+1 -xj)f′(xj) +1`
@@ -400,7 +404,7 @@ $$
 ### F16. equation-or-identity · PDF p.674 · `high`
 
 $$
-(x_{j = 0 j + 1} -x_{j})^{2}f^{′′} (x_{j}).
+(x_{j = 0 j + 1} -x_{j})^{2}f^{\\text{prime} \\text{prime} } (x_{j}).
 $$
 
 - **原始转写:** `j=0(xj+1 -xj)2f′′(xj).`
@@ -414,16 +418,16 @@ j=0
 $$
 
 - **原始转写:** `j=0`
-- **英文上下文:** x0, x1, x2, . . . , xn are the positions of a random walk with step size 1/√n. Suppose that f is a function with a well-behaved derivative, and that we know the val- Now let us think about what happens to these two
+- **英文上下文:** x0, x1, x2,..., xn are the positions of a random walk with step size 1/√n. Suppose that f is a function with a well-behaved derivative, and that we know the val- Now let us think about what happens to these two
 - **转写说明:** clean mathematical typography
 
 ### F18. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(x) at x_{0}, x_{1}, . . . , x_{n - 1}
+f^{\\text{prime}}(x) at x_{0}, x_{1},..., x_{n - 1}
 $$
 
-- **原始转写:** `f′(x) at x0, x1, . . . , xn-1`
+- **原始转写:** `f′(x) at x0, x1,..., xn-1`
 - **英文上下文:** a well-behaved derivative, and that we know the val- Now let us think about what happens to these two Brownian motion Bt. A relatively straightforward argument, based on the fact that (xj+1 -xj)2is just the
 - **转写说明:** clean mathematical typography
 
@@ -460,7 +464,7 @@ $$
 ### F22. probability · PDF p.674 · `high`
 
 $$
-(x_{j + 1} -x_{j})f^{′}(x_{j})
+(x_{j + 1} -x_{j})f^{\\text{prime}}(x_{j})
 $$
 
 - **原始转写:** `(xj+1 -xj)f′(xj)`
@@ -470,7 +474,7 @@ $$
 ### F23. mathematical-expression · PDF p.674 · `high`
 
 $$
-f_{0} ′′(B_{s})
+f_{0} \\text{prime} \\text{prime} (B_{s})
 $$
 
 - **原始转写:** `0f ′′(Bs)`
@@ -480,7 +484,7 @@ $$
 ### F24. limit · PDF p.674 · `high`
 
 $$
-(x_{1} -x_{0})f^{′}(x_{0}) + (x+ \cdot \cdot \cdot +_{2} -x_{1})f (x^{′}(x_{n} -_{1})x_{n - 1} )f_{′}(x_{n - 1} ).
+(x_{1} -x_{0})f^{\\text{prime}}(x_{0}) + (x+ \cdot \cdot \cdot +_{2} -x_{1})f (x^{\\text{prime}}(x_{n} -_{1})x_{n - 1} )f_{\\text{prime}}(x_{n - 1} ).
 $$
 
 - **原始转写:** `(x1 -x0)f′(x0) + (x+ · · · +2 -x1)f (x′(xn -1)xn-1)f′(xn-1).`
@@ -490,7 +494,7 @@ $$
 ### F25. mathematical-expression · PDF p.674 · `high`
 
 $$
-f_{0} ′(B_{s})
+f_{0} \\text{prime} (B_{s})
 $$
 
 - **原始转写:** `0f ′(Bs)`
@@ -500,7 +504,7 @@ $$
 ### F26. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(B_{s}) dB_{s} +1
+f^{\\text{prime}}(B_{s}) dB_{s} +1
 $$
 
 - **原始转写:** `f′(Bs) dBs +1`
@@ -510,7 +514,7 @@ $$
 ### F27. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′′} (B_{s}) ds,
+f^{\\text{prime} \\text{prime} } (B_{s}) ds,
 $$
 
 - **原始转写:** `f′′(Bs) ds,`
@@ -519,9 +523,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.674 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(B_{t}) = f(B_{0}) +
-$$
+```
 
 - **原始转写:** `f(Bt) = f(B0) +`
 - **英文上下文:** Now it is not obvious that this will still be a good estimate. The reason is that, typically, the random walk will have gone backwards and forwards, covering the same ground several times before reaching its eventual des-
@@ -609,9 +615,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.675 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \nabla f(B_{s}) \cdot dB_{s} =
-$$
+```
 
 - **原始转写:** `∇f(Bs) · dBs =`
 - **英文上下文:** ∂f (Bs) dBj s. ∂xj
@@ -649,9 +657,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.675 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{t} f(B_{t}) -1
-$$
+```
 
 - **原始转写:** `t= f(Bt) -1`
 - **英文上下文:** chastic process t Mf Δf(Bs) ds
@@ -720,7 +730,7 @@ $$
 ### F48. equation-or-identity · PDF p.675 · `high`
 
 $$
-f^{′}(B_{s}) dB_{s} = \beta _{t}
+f^{\\text{prime}}(B_{s}) dB_{s} = \beta _{t}
 $$
 
 - **原始转写:** `f′(Bs) dBs = βt`
@@ -730,7 +740,7 @@ $$
 ### F49. mathematical-expression · PDF p.675 · `high`
 
 $$
-._{0 f ′ (B s ) 2 d s}
+._{0 f \\text{prime} (B s ) 2 d s}
 $$
 
 - **原始转写:** `0f ′(Bs)2 ds.`
@@ -740,10 +750,10 @@ $$
 ### F50. equation-or-identity · PDF p.675 · `high`
 
 $$
-x = (x_{1}, . . . , x_{d}) and y = (y_{1}, . . . , y_{d})
+x = (x_{1},..., x_{d}) \text{and} y = (y_{1},..., y_{d})
 $$
 
-- **原始转写:** `x = (x1, . . . , xd) and y = (y1, . . . , yd)`
+- **原始转写:** `x = (x1,..., xd) and y = (y1,..., yd)`
 - **英文上下文:** It is straightforward to generalize the previous derivation of Itô’s formula to multidimensional Brownian to Rdand are close together, then the first approximation to f(x) -f(y) is now
 - **转写说明:** clean mathematical typography
 
@@ -754,7 +764,7 @@ f(x) -f(y)
 $$
 
 - **原始转写:** `f(x) -f(y)`
-- **英文上下文:** motion. If x = (x1, . . . , xd) and y = (y1, . . . , yd) belong to Rdand are close together, then the first approximad \sum
+- **英文上下文:** motion. If x = (x1,..., xd) and y = (y1,..., yd) belong to Rdand are close together, then the first approximad \sum
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F52. equation-or-identity · PDF p.675 · `high`
@@ -790,25 +800,25 @@ $$
 
 **中文导读：** 这是“Itô’s Formula and Martingales”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If the derivative f ′ did not vary too rapidly, then we would expect the difference f((j + 1 )/n) - f(j/n) to be approximately ( 1 /n)f ′ (j/n) , so a good approximation ought to be n - 1 f ′ ( 0 ) + f ′ + f ′ + · · · + f ′ . n n n n the fundamental theorem of calculus [I.3 §5.5] implies that this argument is indeed correct if the derivative f ′ is continuous.
+> If the derivative f ′ did not vary too rapidly, then we would expect the difference f((j + 1)/n) - f(j/n) to be approximately (1 /n)f ′ (j/n), so a good approximation ought to be n - 1 f ′ (0) + f ′ + f ′ + · · · + f ′. n n n n the fundamental theorem of calculus [I.3 §5.5] implies that this argument is indeed correct if the derivative f ′ is continuous.
 
 ### T3. 理论陈述 · PDF p.674-675 · `medium`
 
 **中文导读：** 这是“Itô’s Formula and Martingales”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In this case, f (x j + 1 ) - f(x j ) = x 2 j + 1 - x 2 j and a simple calculation shows that this is equal to (x j + 1 - x j ) 2 x j + (x j + 1 - x j ) 2 .
+> In this case, f (x j + 1) - f(x j) = x 2 j + 1 - x 2 j and a simple calculation shows that this is equal to (x j + 1 - x j) 2 x j + (x j + 1 - x j) 2.
 
 ### T4. 理论陈述 · PDF p.674-675 · `medium`
 
 **中文导读：** 这是“Itô’s Formula and Martingales”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A relatively straightforward argument, based on the fact that (x j + 1 - x j ) 2 is just the reciprocal of the number of steps, shows that the limiting distribution of the second sum exists and is given t by the integral 1 0 f ′′ (B s ) d s .
+> A relatively straightforward argument, based on the fact that (x j + 1 - x j) 2 is just the reciprocal of the number of steps, shows that the limiting distribution of the second sum exists and is given t by the integral 1 0 f ′′ (B s) d s.
 
 ### T5. 公式性陈述 · PDF p.674-675 · `medium`
 
 **中文导读：** 这是“Itô’s Formula and Martingales”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More precisely, one ends up with written the formula t t f ′ (B s ) d B s + 1 f ′′ (B s ) d s, f(B t ) = f(B 0 ) + (1) which is known as Itô’s formula .
+> More precisely, one ends up with written the formula t t f ′ (B s) d B s + 1 f ′′ (B s) d s, f(B t) = f(B 0) + (1) which is known as Itô’s formula.
 
 ### T6. 定理 · PDF p.674-675 · `high`
 
@@ -844,7 +854,7 @@ $$
 
 **中文导读：** 这是“Itô’s Formula and Martingales”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics derivative of f , it naturally generalizes to the Laplacian Δ f (for reasons that are explained in some fundamental mathematical definitions [I.3 §5.4]), and we therefore arrive at the formula t t ∇ f(B s ) · d B s + 1 f(B t ) = f(B 0 ) + Δ f (B s ) d s.
+> Branches of Mathematics derivative of f, it naturally generalizes to the Laplacian Δ f (for reasons that are explained in some fundamental mathematical definitions [I.3 §5.4]), and we therefore arrive at the formula t t ∇ f(B s) · d B s + 1 f(B t) = f(B 0) + Δ f (B s) d s.
 
 
 ## 数学概念清单

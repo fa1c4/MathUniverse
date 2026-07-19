@@ -26,10 +26,8 @@ objects:
 - general conservation law
 - method of characteristics
 - characteristic curve
-- shock for-
-- mation
-- steepening and breaking of the wave pro-
-- file
+- shock formation
+- steepening and breaking of the wave profile
 - the “breaking time
 key_ideas: []
 questions:
@@ -62,10 +60,8 @@ keywords:
 - general conservation law
 - method of characteristics
 - characteristic curve
-- shock for-
-- mation
-- steepening and breaking of the wave pro-
-- file
+- shock formation
+- steepening and breaking of the wave profile
 - the “breaking time
 source_synopsis_en: ''
 outline: []
@@ -164,7 +160,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Some Model Equations：complete mathematical theory card
+# Some Model Equations: complete mathematical theory card
 
 > 中文: **Some Model Equations**
 
@@ -185,28 +181,28 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** dispersion 关系
 - **Evidence:** PDF p.258-260; confidence `high`
 
-This is called the dispersion relation of (1): with the help of the Fourier transform it is not hard to show that every solution is a superposition of solutions of the form e i (kx - ωt) , and the dispersion relation tells us how the “wave number” k is related to the “angular frequency” ω in each of these elementary solutions.
+This is called the dispersion relation of (1): with the help of the Fourier transform it is not hard to show that every solution is a superposition of solutions of the form e i (kx - ωt), and the dispersion relation tells us how the “wave number” k is related to the “angular frequency” ω in each of these elementary solutions.
 
 ### D2. dispersive
 
 - **Chinese term:** dispersive
 - **Evidence:** PDF p.258-260; confidence `high`
 
-For this reason, the equation (1) is called dispersive .
+For this reason, the equation (1) is called dispersive.
 
 ### D3. inviscid Burgers
 
 - **Chinese term:** inviscid Burgers
 - **Evidence:** PDF p.258-260; confidence `medium`
 
-Therefore, if 1 2 u(x, t) 2 ] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law .
+Therefore, if 1 2 u(x, t) 2] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law.
 
 ### D4. general conservation law
 
 - **Chinese term:** 一般 conservation law
 - **Evidence:** PDF p.258-260; confidence `medium`
 
-This is known as the general conservation law .
+This is known as the general conservation law.
 
 ### D5. Definition 5
 
@@ -225,7 +221,7 @@ The first time at which this sort of problem happens is called the “breaking t
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.258 · `high`
 
@@ -279,9 +275,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial ^{2}u/\partial \xi \partial \eta =
-$$
+```
 
 - **Source transcription:** `∂2u/∂ξ∂η =`
 - **Context:** ∂2u/∂ξ∂η = 0, which clearly has the general solu-
@@ -300,7 +298,7 @@ $$
 ### F8. equation-or-identity · PDF p.259 · `high`
 
 $$
-u(\xi , \eta ) = F(\xi ) + G(\eta )
+u(\xi, \eta ) = F(\xi ) + G(\eta )
 $$
 
 - **Source transcription:** `u(ξ, η) = F(ξ) + G(η)`
@@ -309,9 +307,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{2}^{2})
-$$
+```
 
 - **Source transcription:** `2u2)`
 - **Context:** (2) The term uux can be rewritten as (∂/∂x)(1 of t. The derivative of this function is equation (2) tells us is equal to
@@ -369,28 +369,32 @@ $$
 
 ### F15. mathematical-expression · PDF p.259 · `low`
 
-$$
-\partial x (^{1}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `∂x ( 1`
+```text
+\partial x (^{1}
+```
+
+- **Source transcription:** `∂x (1`
 - **Context:** ∞ ∂ 2u2) dx, -
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F16. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{-\infty 2}^{2}) dx,
-$$
+```
 
 - **Source transcription:** `-∞2u2) dx,`
-- **Context:** ∂ ∂x ( 1 which equals [-1 -∞. Therefore, if 1
+- **Context:** ∂ ∂x (1 which equals [-1 -∞. Therefore, if 1
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F17. equation-or-identity · PDF p.259 · `high`
 
 $$
-u(x, t) =\frac{1}{2}[u_{0}(x -ct) + u_{0}(x + ct)]_{x x - + ct ct} v_{0}(\xi ) d\xi ,
+u(x, t) =\frac{1}{2}[u_{0}(x -ct) + u_{0}(x + ct)]_{x x - + ct ct} v_{0}(\xi ) d\xi,
 $$
 
 - **Source transcription:** `u(x, t) =12[u0(x -ct) + u0(x + ct)] xx-+ctctv0(ξ) dξ,`
@@ -399,9 +403,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [-^{1}
-$$
+```
 
 - **Source transcription:** `[-1`
 - **Context:** - -∞ -∞. Therefore, if 1 2u(x, t)2]∞
@@ -409,9 +415,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x, t)_{2}^{2}]^{\infty} 1
-$$
+```
 
 - **Source transcription:** `2u(x, t)2]∞ 1`
 - **Context:** -∞ which equals [-1 2u(x, t)2 ∞
@@ -429,9 +437,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(u) = -(^{1}
-$$
+```
 
 - **Source transcription:** `F(u) = -(1`
 - **Context:** partial derivatives with respect to x. This is known as the general conservation law. For example, taking 2u2+δ2uxx) gives rise to the KdV equation.) The inviscid Burgers equation (and other conserva-
@@ -439,9 +449,11 @@ $$
 
 ### F22. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{2}^{2}+\delta ^{2}u_{xx} )
-$$
+```
 
 - **Source transcription:** `2u2+δ2uxx)`
 - **Context:** 2u2+δ2uxx) gives rise to the KdV equation.)
@@ -450,7 +462,7 @@ $$
 ### F23. equation-or-identity · PDF p.259 · `high`
 
 $$
-u_{0}(x) = F(x) + G(x), u^{′}
+u_{0}(x) = F(x) + G(x), u^{\\text{prime}}
 $$
 
 - **Source transcription:** `u0(x) = F(x) + G(x), u′`
@@ -459,9 +471,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 cGF^{′}(x)_{′}(x) +. G^{′}(x), while v_{0}(x) = u_{t}(x, 0) = -cF^{0 ′}(x)(x) = +
-$$
+```
 
 - **Source transcription:** `cGF′(x)′(x) +. G′(x), while v0(x) = ut(x, 0) = -cF0′(x)(x) = +`
 - **Context:** easy exercise to derive d’Alembert’s solution using the following hint: since u0(x) = F(x) + G(x), u′ The next equation to think about is ut = -uxxx,
@@ -490,7 +504,7 @@ $$
 ### F27. equation-or-identity · PDF p.259 · `high`
 
 $$
-u_{t} = -u_{xxx} ,
+u_{t} = -u_{xxx},
 $$
 
 - **Source transcription:** `ut = -uxxx,`
@@ -520,7 +534,7 @@ $$
 ### F30. equation-or-identity · PDF p.259 · `high`
 
 $$
-(d/ds)u(x(s), t(s)) = u_{x}x^{′}+ u_{t}t^{′}
+(d/ds)u(x(s), t(s)) = u_{x}x^{\\text{prime}}+ u_{t}t^{\\text{prime}}
 $$
 
 - **Source transcription:** `(d/ds)u(x(s), t(s)) = uxx′+ utt′`
@@ -559,9 +573,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x, t) =
-$$
+```
 
 - **Source transcription:** `u(x, t) =`
 - **Context:** “plane-wave” solution of the form u(x, t) = ei(kx-ωt). If
@@ -570,7 +586,7 @@ $$
 ### F35. equation-or-identity · PDF p.259 · `high`
 
 $$
-t= x^{′}(s)
+t= x^{\\text{prime}}(s)
 $$
 
 - **Source transcription:** `t= x′(s)`
@@ -580,7 +596,7 @@ $$
 ### F36. equation-or-identity · PDF p.259 · `high`
 
 $$
-t_{′}(s)= -u^{t}
+t_{\\text{prime}}(s)= -u^{t}
 $$
 
 - **Source transcription:** `t′(s)= -ut`
@@ -589,9 +605,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.259 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = u(x(s), t(s)) = u_{0}(x_{0}),
-$$
+```
 
 - **Source transcription:** `= u(x(s), t(s)) = u0(x0),`
 - **Context:** t′(s)= -ut dx ux so the characteristic curve is a straight line of slope
@@ -600,7 +618,7 @@ $$
 ### F38. definition · PDF p.259 · `high`
 
 $$
--i\omega e^{i (kx - \omega t)} = ik^{3}e^{i (kx - \omega t)} ,
+-i\omega e^{i (kx - \omega t)} = ik^{3}e^{i (kx - \omega t)},
 $$
 
 - **Source transcription:** `-iωei(kx-ωt)= ik3ei(kx-ωt),`
@@ -672,15 +690,15 @@ $$
 
 ### T1. Formula / identity · PDF p.258-260 · `medium`
 
-If the initial shape of the wave is u(x, 0 ) = u 0 (x) and its initial velocity is u t (x, 0 ) = v(x, 0 ) = v 0 (x) , then an easy algebraic computation gives the following very explicit formula: u(x, t) = 1 2 [u 0 (x - ct) + u 0 (x + ct)] x + ct + 1 v 0 (ξ) d ξ, 2 c x - ct known as “d’Alembert’s solution” of the Cauchy problem for the wave equation.
+If the initial shape of the wave is u(x, 0) = u 0 (x) and its initial velocity is u t (x, 0) = v(x, 0) = v 0 (x), then an easy algebraic computation gives the following very explicit formula: u(x, t) = 1 2 [u 0 (x - ct) + u 0 (x + ct)] x + ct + 1 v 0 (ξ) d ξ, 2 c x - ct known as “d’Alembert’s solution” of the Cauchy problem for the wave equation.
 
 ### T2. Theory statement · PDF p.258-260 · `high`
 
-Therefore, if 1 2 u(x, t) 2 ] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law .
+Therefore, if 1 2 u(x, t) 2] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law.
 
 ### T3. Theory statement · PDF p.258-260 · `high`
 
-This is known as the general conservation law .
+This is known as the general conservation law.
 
 
 ## Mathematical concept inventory
@@ -707,7 +725,7 @@ This is known as the general conservation law .
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 258
-> to think briefly about three other evolution equations. The first is the classic wave equation [I.3 §5.4] u tt - c 2 u xx = 0 .
+> to think briefly about three other evolution equations. The first is the classic wave equation [I.3 §5.4] u tt - c 2 u xx = 0.
 
 ### R2. The Fourier Transform (III.27)
 
@@ -715,7 +733,7 @@ This is known as the general conservation law .
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 259
-> stants x 0 and t 0 ). Such equations can be solved using the fourier transform [III.27]. Let us try to find a “plane-wave” solution of the form u(x, t) = e i (kx - ωt) . If
+> stants x 0 and t 0). Such equations can be solved using the fourier transform [III.27]. Let us try to find a “plane-wave” solution of the form u(x, t) = e i (kx - ωt). If
 
 
 ## Verification boundary

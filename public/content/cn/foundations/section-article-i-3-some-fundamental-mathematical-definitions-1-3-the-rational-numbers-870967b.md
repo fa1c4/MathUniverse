@@ -137,7 +137,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> This fact, together with some basic properties of the arithmetical operations, means that Q is a field .
+> This fact, together with some basic properties of the arithmetical operations, means that Q is a field.
 
 
 ## 完整公式与数学表达式

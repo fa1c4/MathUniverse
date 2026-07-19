@@ -168,7 +168,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Projective Space：complete mathematical theory card
+# Projective Space: complete mathematical theory card
 
 > 中文: **射影空间**
 
@@ -194,12 +194,12 @@ Taking the third definition, a line in the projective plane is defined to be a g
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.290 · `medium`
 
 $$
-(x, y, z) and (\lambda x, \lambda y, \lambda z)
+(x, y, z) \text{and} (\lambda x, \lambda y, \lambda z)
 $$
 
 - **Source transcription:** `(x, y, z) and (λx, λy, λz)`

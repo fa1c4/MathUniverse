@@ -32,11 +32,9 @@ objects:
 - pseudorandom functions can be
 - constructed given any pseudorandom generator
 - derandomized
-- pseudo-
-- random
+- pseudorandom
 - all
-- pri-
-- vacy
+- privacy
 - resilience
 - protocols
 - any
@@ -79,11 +77,9 @@ keywords:
 - pseudorandom functions can be
 - constructed given any pseudorandom generator
 - derandomized
-- pseudo-
-- random
+- pseudorandom
 - all
-- pri-
-- vacy
+- privacy
 - resilience
 - protocols
 - any
@@ -154,7 +150,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Pseudorandomness：complete mathematical theory card
+# Pseudorandomness: complete mathematical theory card
 
 > 中文: **Pseudorandomness**
 
@@ -182,21 +178,21 @@ When should we say that a mathematical or physical object behaves randomly?
 - **Chinese term:** pseudorandom
 - **Evidence:** PDF p.623-624; confidence `medium`
 
-In that case, we say that P n is pseudorandom .
+In that case, we say that P n is pseudorandom.
 
 ### D3. pseudorandom generator
 
 - **Chinese term:** pseudorandom generator
 - **Evidence:** PDF p.623-624; confidence `high`
 
-If this distribution is pseudorandom, then φ is called a pseudorandom generator .
+If this distribution is pseudorandom, then φ is called a pseudorandom generator.
 
 ### D4. stretch measure
 
 - **Chinese term:** stretch measure
 - **Evidence:** PDF p.623-624; confidence `high`
 
-The random string x is called the seed , and if the generator stretches m -bit long seeds into strings of length n = ℓ(m) , then we call the function ℓ the stretch measure of the generator.
+The random string x is called the seed, and if the generator stretches m -bit long seeds into strings of length n = ℓ(m), then we call the function ℓ the stretch measure of the generator.
 
 ### D5. pseudorandom generator
 
@@ -215,13 +211,15 @@ But this means we can compute f (x) deterministically and efficiently by taking 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. probability · PDF p.623 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** one of the probability that f(x) = 1 when x is chosen
@@ -249,9 +247,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.623 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \to {_{n}0, 1}
-$$
+```
 
 - **Source transcription:** `n →{0, 1}`
 - **Context:** function f : In →{0, 1} and consider two experiments:
@@ -289,9 +289,11 @@ $$
 
 ### F8. inequality · PDF p.624 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) > 2^{ϵn} ,
-$$
+```
 
 - **Source transcription:** `) > 2ϵn,`
 - **Context:** Theorem. If, for some constant ϵ > 0, S(SAT) > 2ϵn,
@@ -299,9 +301,11 @@ $$
 
 ### F9. inequality · PDF p.624 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ϵ > 0, S(
-$$
+```
 
 - **Source transcription:** `ϵ > 0, S(`
 - **Context:** Theorem. If, for some constant ϵ > 0, S(SAT) > 2ϵn,
@@ -309,9 +313,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.624 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ℓ(m) =
-$$
+```
 
 - **Source transcription:** `ℓ(m) =`
 - **Context:** 15. In other words, if you can achieve a stretch measure ℓ(m) =
@@ -346,7 +352,7 @@ Computational Complexity Theorem.
 
 ### T2. Theorem · PDF p.623-624 · `high`
 
-15 This theorem converts computational difficulty, or hardness , into pseudorandomness, and vice versa.
+15 This theorem converts computational difficulty, or hardness, into pseudorandomness, and vice versa.
 
 ### T3. Theorem · PDF p.623-624 · `high`
 

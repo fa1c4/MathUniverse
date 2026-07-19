@@ -92,7 +92,7 @@ relations:
   count: 1
 ---
 
-# 域 ( 物理)
+# 域 (物理)
 
 > English: **fields (in physics)**
 

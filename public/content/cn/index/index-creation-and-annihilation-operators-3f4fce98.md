@@ -81,7 +81,7 @@ relations:
 
 ### PDF p.551 / book p.528
 
-> Branches of Mathematics is easily calculated.7 For small λ we expand eλx3 as 1 + cn act as harmonic oscillators, and we have written an λx3+λ2x6/2+· · · , and evaluate each term by the same for the associated creation and annihilation operators. methods as for λ = 0.
+> Branches of Mathematics is easily calculated.7 For small λ we expand eλx3 as 1 + cn act as harmonic oscillators, and we have written an λx3+λ2x6/2+· · ·, and evaluate each term by the same for the associated creation and annihilation operators. methods as for λ = 0.
 
 ## 关联知识卡
 

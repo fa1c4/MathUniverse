@@ -36,8 +36,7 @@ objects:
 - Euclidean Divisions
 - Euclidean division
 - quotient
-- remain-
-- der
+- remainder
 - Generalizations
 - Gaussian
 - integers
@@ -89,8 +88,7 @@ keywords:
 - Euclidean Divisions
 - Euclidean division
 - quotient
-- remain-
-- der
+- remainder
 - Generalizations
 - Gaussian
 - integers
@@ -102,8 +100,7 @@ keywords:
 - method
 - quadratic
 - complex
-- domain of attrac-
-- tion
+- domain of attraction
 - fractal sets
 - Recurrence Formulas
 - Newton-Raphson method
@@ -118,10 +115,8 @@ keywords:
 - projection functions
 - formal
 - substitution
-- recursive func-
-- tions
-- primi-
-- definition
+- recursive functions
+- primidefinition
 - tive recursion
 - Primitive Recursive Functions
 - primitive recursive function
@@ -139,8 +134,7 @@ keywords:
 - decision problem
 - The Tower of Hanoi
 - The Extended Euclid Algorithm
-- Bé-
-- zout’s lemma
+- Bézout’s lemma
 - extended Euclid algorithm
 - complexity
 - time complexity
@@ -494,7 +488,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algorithms：complete mathematical theory card
+# Algorithms: complete mathematical theory card
 
 > 中文: **算法**
 
@@ -522,21 +516,21 @@ It is not easy to give a precise definition of the word “algorithm.” One can
 - **Chinese term:** Encyclopédie
 - **Evidence:** PDF p.129-140; confidence `medium`
 
-Algorithms the seventeenth century, according to d’alembert ’s [VI.20] Encyclopédie , the word was used in a more general sense, referring not just to arithmetic but also to methods in algebra and to other calculational procedures such as “the algorithm of the integral calculus” or “the algorithm of sines.” Gradually, the term came to mean any process of systematic calculation that could be carried out by means of very precise rules.
+Algorithms the seventeenth century, according to d’alembert ’s [VI.20] Encyclopédie, the word was used in a more general sense, referring not just to arithmetic but also to methods in algebra and to other calculational procedures such as “the algorithm of the integral calculus” or “the algorithm of sines.” Gradually, the term came to mean any process of systematic calculation that could be carried out by means of very precise rules.
 
 ### D3. greatest common divisor
 
 - **Chinese term:** greatest common divisor
 - **Evidence:** PDF p.129-140; confidence `high`
 
-(Sometimes the greatest common divisor is known as the highest common factor (hcf).) When one first meets the concept of the greatest common divisor of a and b , it is usually defined to be the largest positive integer that is a divisor (or factor) of both a and b .
+(Sometimes the greatest common divisor is known as the highest common factor (hcf).) When one first meets the concept of the greatest common divisor of a and b, it is usually defined to be the largest positive integer that is a divisor (or factor) of both a and b.
 
 ### D4. tions
 
 - **Chinese term:** tions
 - **Evidence:** PDF p.129-140; confidence `medium`
 
-It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a ); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b , which implies that the gcd of a and b is the same as the gcd of a - b and b .
+It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b, which implies that the gcd of a and b is the same as the gcd of a - b and b.
 
 ### D5. iteration
 
@@ -550,7 +544,7 @@ Since the iterative procedure just described produces exactly such a strictly de
 - **Chinese term:** quotient
 - **Evidence:** PDF p.129-140; confidence `high`
 
-The basic fact underlying this procedure is that if a and b are two positive integers then there are (unique) integers q and r such that 0 ⩽ r < b. a = bq + r and The number q is called the quotient and r is the remainder .
+The basic fact underlying this procedure is that if a and b are two positive integers then there are (unique) integers q and r such that 0 ⩽ r < b. a = bq + r and The number q is called the quotient and r is the remainder.
 
 ### D7. tion
 
@@ -571,21 +565,21 @@ It is easy to check that the process will stop if and only if the ratio a/b is a
 - **Chinese term:** 复
 - **Evidence:** PDF p.129-140; confidence `medium`
 
-We define the domain of attraction , denoted A(z) , to be the set of all complex numbers z 0 such that the resulting sequence does indeed converge to z .
+We define the domain of attraction, denoted A(z), to be the set of all complex numbers z 0 such that the resulting sequence does indeed converge to z.
 
 ### D10. Definition 10
 
 - **Chinese term:** Definition 10
 - **Evidence:** PDF p.129-140; confidence `medium`
 
-Note that if a 0 is close to √ c , then c/a 0 is also close, √ c lies between them, and a 1 = 1 2 (a 0 + c/a 0 ) is their arithmetic mean.
+Note that if a 0 is close to √ c, then c/a 0 is also close, √ c lies between them, and a 1 = 1 2 (a 0 + c/a 0) is their arithmetic mean.
 
 ### D11. tion
 
 - **Chinese term:** tion
 - **Evidence:** PDF p.129-140; confidence `medium`
 
-However, this is by no means always the case: consider, for instance, the Fermat equation x n + y n = z n (n ⩾ 3 ) .
+However, this is by no means always the case: consider, for instance, the Fermat equation x n + y n = z n (n ⩾ 3).
 
 ### D12. Recursive Functions
 
@@ -599,28 +593,28 @@ Roughly speaking, a recursive function is one that can be calculated by means of
 - **Chinese term:** 函数
 - **Evidence:** PDF p.129-140; confidence `medium`
 
-To give an idea of what this means, let us consider addition and multiplication as functions from N × N to N .
+To give an idea of what this means, let us consider addition and multiplication as functions from N × N to N.
 
 ### D14. function
 
 - **Chinese term:** 函数
 - **Evidence:** PDF p.129-140; confidence `medium`
 
-We can define the function “prod” in terms of the function “sum” by means of the following two rules: prod ( 1 , y) equals y and prod (x + 1 , y) equals sum ( prod (x, y), y) .
+We can define the function “prod” in terms of the function “sum” by means of the following two rules: prod (1, y) equals y and prod (x + 1, y) equals sum (prod (x, y), y).
 
 ### D15. substitution
 
 - **Chinese term:** substitution
 - **Evidence:** PDF p.129-140; confidence `medium`
 
-For example, (x + y) 2 = prod ( sum (x, y), sum (x, y)) , so we can obtain the function (x, y) ↦ (x + y) 2 from the functions “sum” and “prod” by means of substitution.
+For example, (x + y) 2 = prod (sum (x, y), sum (x, y)), so we can obtain the function (x, y) ↦ (x + y) 2 from the functions “sum” and “prod” by means of substitution.
 
 ### D16. tive recursion
 
 - **Chinese term:** tive 递归
 - **Evidence:** PDF p.129-140; confidence `high`
 
-The second method of construction is called primitive recursion .
+The second method of construction is called primitive recursion.
 
 ### D17. all
 
@@ -662,7 +656,7 @@ If one is trying to decide whether a sequence of zeros and ones is actually rand
 - **Chinese term:** 递归
 - **Evidence:** PDF p.129-140; confidence `medium`
 
-The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2 , but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
+The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2, but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
 
 ### D23. Definition 23
 
@@ -676,17 +670,17 @@ This was the first of several “constructivist” schools, for which an object 
 - **Chinese term:** ineffective
 - **Evidence:** PDF p.129-140; confidence `medium`
 
-(Of course, we now know that it has no nontrivial solutions, but the Mordell conjecture was proved before Fermat’s last theorem, and it has many other consequences.) However, Faltings’s proof is ineffective , which means that it does not give any information about how many solutions there are (except that there are not infinitely many), or how large they can be, so one cannot use a computer to find them all and know that one has finished the job.
+(Of course, we now know that it has no nontrivial solutions, but the Mordell conjecture was proved before Fermat’s last theorem, and it has many other consequences.) However, Faltings’s proof is ineffective, which means that it does not give any information about how many solutions there are (except that there are not infinitely many), or how large they can be, so one cannot use a computer to find them all and know that one has finished the job.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.130 · `medium`
 
 $$
-b (or a);
+b (\text{or} a);
 $$
 
 - **Source transcription:** `b (or a);`
@@ -696,7 +690,7 @@ $$
 ### F2. mathematical-expression · PDF p.130 · `medium`
 
 $$
-a -b and b.
+a -b \text{and} b.
 $$
 
 - **Source transcription:** `a -b and b.`
@@ -705,9 +699,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.130 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{1} = b_{1} = b),
-$$
+```
 
 - **Source transcription:** `a1 = b1 = b),`
 - **Context:** course, if they are equal then we just set a1 = b1 = b),
@@ -805,9 +801,11 @@ $$
 
 ### F13. inequality · PDF p.132 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le _{71}\pi \le 3 + 1
-$$
+```
 
 - **Source transcription:** `71⩽π ⩽3 + 1`
 - **Context:** ninety-six-sided polygons, obtaining the estimates 3 +10 7. This process clearly involves iteration, but is it right
@@ -885,9 +883,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.132 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} -2x -5 =
-$$
+```
 
 - **Source transcription:** `x3-2x -5 =`
 - **Context:** erence to the example x3-2x -5 = 0. His explanation
@@ -915,9 +915,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.132 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p^{3} + 6p^{2} + 10p -1 =
-$$
+```
 
 - **Source transcription:** `p3+ 6p2+ 10p -1 =`
 - **Context:** be p3+ 6p2+ 10p -1 = 0. Because x is close to 2, p is
@@ -945,9 +947,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.133 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y -f(a) =
-$$
+```
 
 - **Source transcription:** `y -f(a) =`
 - **Context:** point of x-coordinate a has the equation y -f(a) =
@@ -956,7 +960,7 @@ $$
 ### F28. mathematical-expression · PDF p.133 · `high`
 
 $$
-f^{′}(a)(x -a)
+f^{\\text{prime}}(a)(x -a)
 $$
 
 - **Source transcription:** `f′(a)(x -a)`
@@ -966,7 +970,7 @@ $$
 ### F29. mathematical-expression · PDF p.133 · `high`
 
 $$
-a -f (a)/f^{′}(a)
+a -f (a)/f^{\\text{prime}}(a)
 $$
 
 - **Source transcription:** `a -f (a)/f′(a)`
@@ -986,7 +990,7 @@ $$
 ### F31. recurrence · PDF p.133 · `high`
 
 $$
-a_{n + 1} = a_{n} -ff(a_{′}(a\frac{n}{n})).
+a_{n + 1} = a_{n} -ff(a_{\\text{prime}}(a\frac{n}{n})).
 $$
 
 - **Source transcription:** `an+1 = an -ff(a′(ann)).`
@@ -995,9 +999,11 @@ $$
 
 ### F32. equation-or-identity · PDF p.133 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) =
-$$
+```
 
 - **Source transcription:** `f (x) =`
 - **Context:** As an example, let us consider the function f (x) =
@@ -1015,9 +1021,11 @@ $$
 
 ### F34. recurrence · PDF p.133 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{n + 1} =
-$$
+```
 
 - **Source transcription:** `an+1 =`
 - **Context:** the recurrence formula an+1 =
@@ -1106,20 +1114,20 @@ $$
 ### F43. definition · PDF p.134 · `high`
 
 $$
-(x_{1}, . . . , x_{n}) in\mathbb{N}^{n}
+(x_{1},..., x_{n}) in\mathbb{N}^{n}
 $$
 
-- **Source transcription:** `(x1, . . . , xn) in Nn`
-- **Context:** Another rough definition of a recursive function is as follows: a recursive function is one that has an induc- φ(1, x2, . . . , xn) = ψ(x2, . . . , xn)
+- **Source transcription:** `(x1,..., xn) in Nn`
+- **Context:** Another rough definition of a recursive function is as follows: a recursive function is one that has an induc- φ(1, x2,..., xn) = ψ(x2,..., xn)
 - **Transcription note:** clean mathematical typography
 
 ### F44. definition · PDF p.134 · `high`
 
 $$
-(x_{1}, . . . , x_{n}) \mapsto \phi (\psi _{1}(x_{1}, . . . , x_{n}), . . . , \psi _{m} (x_{1}, . . . , x_{n})).
+(x_{1},..., x_{n}) \mapsto \phi (\psi _{1}(x_{1},..., x_{n}),..., \psi _{m} (x_{1},..., x_{n})).
 $$
 
-- **Source transcription:** `(x1, . . . , xn) ↦φ(ψ1(x1, . . . , xn), . . . , ψm(x1, . . . , xn)).`
+- **Source transcription:** `(x1,..., xn) ↦φ(ψ1(x1,..., xn),..., ψm(x1,..., xn)).`
 - **Context:** one defines an n-ary function by peano [VI.62] tried to formalize mathematical reason- 1931 and 1936, gödel [VI.92], church [VI.89], and so we can obtain the function (x, y) ↦(x + y)2
 - **Transcription note:** clean mathematical typography
 
@@ -1166,11 +1174,11 @@ $$
 ### F49. equation-or-identity · PDF p.134 · `high`
 
 $$
-\phi (1, x_{2}, . . . , x_{n}) = \psi (x_{2}, . . . , x_{n})
+\phi (1, x_{2},..., x_{n}) = \psi (x_{2},..., x_{n})
 $$
 
-- **Source transcription:** `φ(1, x2, . . . , xn) = ψ(x2, . . . , xn)`
-- **Context:** follows: a recursive function is one that has an inducktakes a sequence (x1, . . . , xn) in Nn and
+- **Source transcription:** `φ(1, x2,..., xn) = ψ(x2,..., xn)`
+- **Context:** follows: a recursive function is one that has an inducktakes a sequence (x1,..., xn) in Nn and
 - **Transcription note:** clean mathematical typography
 
 ### F50. mathematical-expression · PDF p.135 · `high`
@@ -1186,17 +1194,17 @@ $$
 ### F51. equation-or-identity · PDF p.135 · `high`
 
 $$
-\phi (k + 1, x^{2}=, . . . , x \mu (k, \phi (k, x^{n})_{2} , . . . , x_{n}), x_{2}, . . . , x_{n}).
+\phi (k + 1, x^{2}=,..., x \mu (k, \phi (k, x^{n})_{2},..., x_{n}), x_{2},..., x_{n}).
 $$
 
-- **Source transcription:** `φ(k + 1, x2=, . . . , x μ(k, φ(k, xn)2, . . . , xn), x2, . . . , xn).`
+- **Source transcription:** `φ(k + 1, x2=,..., x μ(k, φ(k, xn)2,..., xn), x2,..., xn).`
 - **Context:** and In other words, ψ tells you the “initial values” of φ (the values when the first coordinate is 1) and μ tells
 - **Transcription note:** clean mathematical typography
 
 ### F52. equation-or-identity · PDF p.135 · `high`
 
 $$
-A(4, y + 1) = 2^{A( 4 ,y)} ,
+A(4, y + 1) = 2^{A( 4,y)},
 $$
 
 - **Source transcription:** `A(4, y + 1) = 2A(4,y),`
@@ -1225,9 +1233,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.135 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 16, A(4, 4) = 2^{16}
-$$
+```
 
 - **Source transcription:** `= 16, A(4, 4) = 216`
 - **Context:** of height y. We have A(4, 1) = 2, A(4, 2) = 22= 4, A(4, 3) = 24 = 65 536, and A(4, 5) = 265 536, which is too large a number for its
@@ -1246,10 +1256,10 @@ $$
 ### F57. mathematical-expression · PDF p.135 · `high`
 
 $$
-\phi (k + 1, x_{2}, . . . , x_{n})
+\phi (k + 1, x_{2},..., x_{n})
 $$
 
-- **Source transcription:** `φ(k + 1, x2, . . . , xn)`
+- **Source transcription:** `φ(k + 1, x2,..., xn)`
 - **Context:** In other words, ψ tells you the “initial values” of φ (the values when the first coordinate is 1) and μ tells uct example was simpler because we did not have a dependence on k.)
 - **Transcription note:** clean mathematical typography
 
@@ -1266,10 +1276,10 @@ $$
 ### F59. mathematical-expression · PDF p.135 · `high`
 
 $$
-\phi (k, x_{2}, . . . , x_{n}), x_{2}, . . . , x_{n} and k
+\phi (k, x_{2},..., x_{n}), x_{2},..., x_{n} \text{and} k
 $$
 
-- **Source transcription:** `φ(k, x2, . . . , xn), x2, . . . , xn and k`
+- **Source transcription:** `φ(k, x2,..., xn), x2,..., xn and k`
 - **Context:** In other words, ψ tells you the “initial values” of φ (the values when the first coordinate is 1) and μ tells uct example was simpler because we did not have a dependence on k.)
 - **Transcription note:** clean mathematical typography
 
@@ -1296,40 +1306,42 @@ $$
 ### F62. mathematical-expression · PDF p.135 · `high`
 
 $$
-g(x_{1}, . . . , x_{n})
+g(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `g(x1, . . . , xn)`
-- **Context:** by taking g(x1, . . . , xn) to be the smallest y such that
+- **Source transcription:** `g(x1,..., xn)`
+- **Context:** by taking g(x1,..., xn) to be the smallest y such that
 - **Transcription note:** clean mathematical typography
 
 ### F63. equation-or-identity · PDF p.135 · `low`
 
-$$
-f(x_{1}, . . . , x_{n}, y) =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `f(x1, . . . , xn, y) =`
-- **Context:** f(x1, . . . , xn, y) = 0. (If there is no such y, one regards
+```text
+f(x_{1}, . . . , x_{n}, y) =
+```
+
+- **Source transcription:** `f(x1,..., xn, y) =`
+- **Context:** f(x1,..., xn, y) = 0. (If there is no such y, one regards
 - **Transcription note:** expression appears truncated
 
 ### F64. definition · PDF p.135 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn)`
-- **Context:** g as undefined for (x1, . . . , xn). We shall ignore this
+- **Source transcription:** `(x1,..., xn)`
+- **Context:** g as undefined for (x1,..., xn). We shall ignore this
 - **Transcription note:** clean mathematical typography
 
 ### F65. recurrence · PDF p.135 · `medium`
 
 $$
-(iii)(ii) A( A(x, A(xand1 y >, y)+ 11), y = = 1. 2 for every y+1 +) = 2 for every A(x, A(x x; y+;1, y)) whenever x > 1
+(iii)(ii) A( A(x, A(xand1 y >, y)+ 11), y = = 1. 2 \text{\text{for} \text{every}} y+1 +) = 2 \text{\text{for} \text{every}} A(x, A(x x; y+;1, y)) \text{\text{whenever}} x > 1
 $$
 
-- **Source transcription:** `(iii)(ii) A( A(x, A(xand1 y >, y)+ 11), y = = 1. 2 for every y+1 +) = 2 for every A(x, A(x x; y+;1, y)) whenever x > 1`
+- **Source transcription:** `(iii)(ii) A(A(x, A(xand1 y >, y)+ 11), y = = 1. 2 for every y+1 +) = 2 for every A(x, A(x x; y+;1, y)) whenever x > 1`
 - **Context:** lar. It is the function A(x, y) that is determined by the following recurrence rules: For example, A(2, y + 1) = A(1, A(2, y)) = A(2, y) + 2. From this and the fact that A(2, 1) = 2 it follows that
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -1345,9 +1357,11 @@ $$
 
 ### F67. equation-or-identity · PDF p.135 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A(2, 1) =
-$$
+```
 
 - **Source transcription:** `A(2, 1) =`
 - **Context:** From this and the fact that A(2, 1) = 2 it follows that
@@ -1395,9 +1409,11 @@ $$
 
 ### F72. recurrence · PDF p.136 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = n \cdot (n -1)
-$$
+```
 
 - **Source transcription:** `= n · (n -1)`
 - **Context:** the recurrence relation n! = n · (n -1)! and the ini-
@@ -1405,9 +1421,11 @@ $$
 
 ### F73. equation-or-identity · PDF p.136 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n) =
-$$
+```
 
 - **Source transcription:** `(n) =`
 - **Context:** the result of a procedure that leads to n!, then fact(n) =
@@ -1446,7 +1464,7 @@ $$
 ### F77. definition · PDF p.137 · `high`
 
 $$
-(u^{′}, v^{′})
+(u^{\\text{prime}}, v^{\\text{prime}})
 $$
 
 - **Source transcription:** `(u′, v′)`
@@ -1455,9 +1473,11 @@ $$
 
 ### F78. definition · PDF p.137 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{′}b+v^{′}r =
-$$
+```
 
 - **Source transcription:** `u′b+v′r =`
 - **Context:** II. The Origins of Modern Mathematics can be defined using recursion. Suppose we can find a d. Since a = qb + r, we can substitute r = a -qb into this equation and deduce that d = u′b + v′(a -qb) =
@@ -1485,9 +1505,11 @@ $$
 
 ### F81. equation-or-identity · PDF p.137 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v_{′}a+(u_{′}-v_{′}q)b d = u^{′}b + v^{′}(a -qb) =
-$$
+```
 
 - **Source transcription:** `v′a+(u′-v′q)b d = u′b + v′(a -qb) =`
 - **Context:** pair (u′, v′) that works for b and r: that is, u′b+v′r = d. Since a = qb + r, we can substitute r = a -qb into we have ua + vb = d. Since a pair (u, v) that works for a and b can be easily calculated from a pair (u′, v′)
@@ -1496,7 +1518,7 @@ $$
 ### F82. equation-or-identity · PDF p.137 · `high`
 
 $$
-u = v^{′}and v = u^{′}-v^{′}q,
+u = v^{\\text{prime}}\text{and} v = u^{\\text{prime}}-v^{\\text{prime}}q,
 $$
 
 - **Source transcription:** `u = v′and v = u′-v′q,`
@@ -1545,9 +1567,11 @@ $$
 
 ### F87. inequality · PDF p.137 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le r < b
-$$
+```
 
 - **Source transcription:** `⩽r < b`
 - **Context:** can write a = qb + r with 0 ⩽r < b. The algo-
@@ -1555,9 +1579,11 @@ $$
 
 ### F88. equation-or-identity · PDF p.137 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a, b) =
-$$
+```
 
 - **Source transcription:** `(a, b) =`
 - **Context:** rithm depended on the observation that gcd(a, b) =
@@ -1615,9 +1641,11 @@ $$
 
 ### F94. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 5 \times 38 -9 \times
-$$
+```
 
 - **Source transcription:** `= 5 × 38 -9 ×`
 - **Context:** Rearranging this, we find that 1 = 5 × 38 -9 × 21, and
@@ -1635,9 +1663,11 @@ $$
 
 ### F96. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (n) =
-$$
+```
 
 - **Source transcription:** `f (n) =`
 - **Context:** between 1030and 1031have f (n) = 0. There does not
@@ -1645,9 +1675,11 @@ $$
 
 ### F97. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a = 38, b =
-$$
+```
 
 - **Source transcription:** `a = 38, b =`
 - **Context:** set a = 38, b = 21, and find integers u and v such that
@@ -1655,9 +1687,11 @@ $$
 
 ### F98. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 38u + 21v =
-$$
+```
 
 - **Source transcription:** `38u + 21v =`
 - **Context:** 38u + 21v = 1. We begin by writing down the first step
@@ -1675,9 +1709,11 @@ $$
 
 ### F100. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 38 -
-$$
+```
 
 - **Source transcription:** `= 38 -`
 - **Context:** This tells us that 17 = 38 -21. Now we write down the
@@ -1705,9 +1741,11 @@ $$
 
 ### F103. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2\times 21-
-$$
+```
 
 - **Source transcription:** `= 2×21-`
 - **Context:** Rearranging this, we discover that 4 = 2×21-38. Now
@@ -1758,15 +1796,15 @@ $$
 
 ### T1. Theory statement · PDF p.129-140 · `medium`
 
-It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a ); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b , which implies that the gcd of a and b is the same as the gcd of a - b and b .
+It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b, which implies that the gcd of a and b is the same as the gcd of a - b and b.
 
 ### T2. Theory statement · PDF p.129-140 · `medium`
 
-It is the following fundamental fact about the positive integers, sometimes known as the well-ordering principle .
+It is the following fundamental fact about the positive integers, sometimes known as the well-ordering principle.
 
 ### T3. Theory statement · PDF p.129-140 · `medium`
 
-As Euclid noticed ( Elements , Book X, proposition 2), one may also carry out the procedure on pairs of numbers a and b that are not necessarily integers.
+As Euclid noticed (Elements, Book X, proposition 2), one may also carry out the procedure on pairs of numbers a and b that are not necessarily integers.
 
 ### T4. Formula / identity · PDF p.129-140 · `medium`
 
@@ -1778,11 +1816,11 @@ What we now call the Newton-Raphson method springs from this simple formula.
 
 ### T6. Formula / identity · PDF p.129-140 · `medium`
 
-One starts with an initial approximation a 0 = a and then defines successive approximations using the recurrence formula a n + 1 = a n - f(a n ) f ′ (a n ) .
+One starts with an initial approximation a 0 = a and then defines successive approximations using the recurrence formula a n + 1 = a n - f(a n) f ′ (a n).
 
 ### T7. Formula / identity · PDF p.129-140 · `medium`
 
-Here, Newton’s method provides a sequence of approximations of the square root √ c of c , given by 2 (a n + c/a n ) (which the recurrence formula a n + 1 = we obtain by substituting x 2 + c for f in the general formula above).
+Here, Newton’s method provides a sequence of approximations of the square root √ c of c, given by 2 (a n + c/a n) (which the recurrence formula a n + 1 = we obtain by substituting x 2 + c for f in the general formula above).
 
 ### T8. Theorem · PDF p.129-140 · `high`
 
@@ -1790,11 +1828,11 @@ Here, Newton’s method provides a sequence of approximations of the square root
 
 ### T9. Theory statement · PDF p.129-140 · `medium`
 
-Since you also know the “base case” prod ( 1 , y) , a simple inductive argument shows that these simple rules completely determine the function “prod.” We have just seen how one function can be “recursively defined” in terms of another.
+Since you also know the “base case” prod (1, y), a simple inductive argument shows that these simple rules completely determine the function “prod.” We have just seen how one function can be “recursively defined” in terms of another.
 
 ### T10. Theory statement · PDF p.129-140 · `medium`
 
-It can be shown that for every primitive recursive function φ there is some x such that the function A(x, y) grows faster than φ(y) .
+It can be shown that for every primitive recursive function φ there is some x such that the function A(x, y) grows faster than φ(y).
 
 ### T11. Theory statement · PDF p.129-140 · `medium`
 
@@ -1806,7 +1844,7 @@ The first is iteration : one computes the first terms, then one obtains succeedi
 
 ### T13. Lemma · PDF p.129-140 · `medium`
 
-An important extension of Euclid’s algorithm is Bé- zout’s lemma , which states that for any pair of positive integers (a, b) there exist (not necessarily positive) integers u and v such that ua + vb = d = gcd (a, b).
+An important extension of Euclid’s algorithm is Bé- zout’s lemma, which states that for any pair of positive integers (a, b) there exist (not necessarily positive) integers u and v such that ua + vb = d = gcd (a, b).
 
 ### T14. Lemma · PDF p.129-140 · `medium`
 
@@ -1818,7 +1856,7 @@ This implies that the number of divisions needed is never more than log φ a + 1
 
 ### T16. Theory statement · PDF p.129-140 · `high`
 
-The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2 , but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
+The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2, but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
 
 ### T17. Theory statement · PDF p.129-140 · `medium`
 
@@ -1834,7 +1872,7 @@ For example, mordell’s conjecture [V.29], proposed in 1922 and finally proved 
 
 ### T20. Conjecture · PDF p.129-140 · `high`
 
-(Of course, we now know that it has no nontrivial solutions, but the Mordell conjecture was proved before Fermat’s last theorem, and it has many other consequences.) However, Faltings’s proof is ineffective , which means that it does not give any information about how many solutions there are (except that there are not infinitely many), or how large they can be, so one cannot use a computer to find them all and know that one has finished the job.
+(Of course, we now know that it has no nontrivial solutions, but the Mordell conjecture was proved before Fermat’s last theorem, and it has many other consequences.) However, Faltings’s proof is ineffective, which means that it does not give any information about how many solutions there are (except that there are not infinitely many), or how large they can be, so one cannot use a computer to find them all and know that one has finished the job.
 
 ### T21. Conjecture · PDF p.129-140 · `high`
 
@@ -1984,7 +2022,7 @@ And does a proof that relies on a computer really tell us why the theorem is tru
 - **Graph node:** `concept-pi`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 132
-> Algorithms the eighteenth century (see [III.70]). Let us see how Archimedes, in the third century b.c.e. , obtained the
+> Algorithms the eighteenth century (see [III.70]). Let us see how Archimedes, in the third century b.c.e., obtained the
 
 ### R6. Quantum Computation (III.74)
 
@@ -2000,7 +2038,7 @@ And does a proof that relies on a computer really tell us why the theorem is tru
 - **Graph node:** `section-concept-rings-ideals-modules-1-rings-f9476d9`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 131
-> tion, and multiplication. For example, there is a variant of it that applies to the ring [III.81 §1] Z [i] of Gaussian integers , that is, numbers of the form a + b i, where a
+> tion, and multiplication. For example, there is a variant of it that applies to the ring [III.81 §1] Z [i] of Gaussian integers, that is, numbers of the form a + b i, where a
 
 ### R8. Dynamics (IV.14)
 
@@ -2008,7 +2046,7 @@ And does a proof that relies on a computer really tell us why the theorem is tru
 - **Graph node:** `field-dynamics`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 133
-> called fractal sets . Newton’s method and fractal sets are discussed further in dynamics [IV.14]. 2.3.2
+> called fractal sets. Newton’s method and fractal sets are discussed further in dynamics [IV.14]. 2.3.2
 
 ### R9. Computational Complexity (IV.20)
 
@@ -2064,7 +2102,7 @@ And does a proof that relies on a computer really tell us why the theorem is tru
 - **Graph node:** `result-fermat-last`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 134
-> (n ⩾ 3 ) . (Even before the solution of fermat’s last theorem [V.10] an algorithm was known for determining for any specific n whether this equation had
+> (n ⩾ 3). (Even before the solution of fermat’s last theorem [V.10] an algorithm was known for determining for any specific n whether this equation had
 
 ### R16. The Four-Color Theorem (V.12)
 

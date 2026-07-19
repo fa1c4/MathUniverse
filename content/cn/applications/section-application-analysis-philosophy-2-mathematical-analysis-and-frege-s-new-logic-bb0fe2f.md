@@ -192,7 +192,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Thus “ → ” means “if . . . , then . . . ,” “ ∀ ” means “for every,” and “ ∃ ” means “there is.”) This style of logical analysis is the invention of Frege.
+> (Thus “ → ” means “if..., then...,” “ ∀ ” means “for every,” and “ ∃ ” means “there is.”) This style of logical analysis is the invention of Frege.
 
 ### D3. 非
 
@@ -208,12 +208,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.953 · `high`
 
 $$
-f(x) = \sin x + \cos x or f(x, y) = x^{2} + y^{2}
+f(x) = \sin x + \cos x \text{or} f(x, y) = x^{2} + y^{2}
 $$
 
 - **原始转写:** `f(x) = sin x + cos x or f(x, y) = x2+ y2`
@@ -222,9 +222,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.955 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \forall \exists \forall x(y(x(RectangleSquare\exists x(Square(x)(x) \to (x) & DrawsRectangle & Draws(y, x))).(x))(y, x)) \to
-$$
+```
 
 - **原始转写:** `∀∃∀x(y(x(RectangleSquare∃x(Square(x)(x) →(x) & DrawsRectangle & Draws(y, x))).(x))(y, x)) →`
 - **英文上下文:** ing relations. The example just given would appear textbook-style as follows: In words this would amount to the following. For every x, if x is a square, then x is a rectangle. Therefore,
@@ -232,9 +234,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.955 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x) ↔Animal(x) & Rational(x).
-$$
+```
 
 - **原始转写:** `(x) ↔Animal(x) & Rational(x).`
 - **英文上下文:** of “language-using.” In present-day textbook notation (writing “↔” for “if and only if”), this would be But Aristotle, with no theory of relations, was unable to analyze the notion of Mother (respectively, Father)
@@ -242,9 +246,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.956 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x) ↔Female(x) & \exists y Parent(x, y).
-$$
+```
 
 - **原始转写:** `(x) ↔Female(x) & ∃y Parent(x, y).`
 - **英文上下文:** to whom or which the property of nonexistence may be ascribed. Russell cites Alexius Meinong (a student of Husserl’s teacher Franz Brentano) as a philosopher A mother is a female who is someone’s parent, and
@@ -257,7 +263,7 @@ $$
 
 **中文导读：** 这是“Mathematical Analysis and Frege’s New Logic”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The eighteenth-century notion of “function” had been that of an operation applying to one or more real numbers as inputs or “arguments” and yielding a real number as output or “value,” according to a certain formula , such as f(x) = sin x + cos x or f(x, y) = x 2 + y 2 .
+> The eighteenth-century notion of “function” had been that of an operation applying to one or more real numbers as inputs or “arguments” and yielding a real number as output or “value,” according to a certain formula, such as f(x) = sin x + cos x or f(x, y) = x 2 + y 2.
 
 ### T2. 公式性陈述 · PDF p.953-956 · `medium`
 

@@ -199,7 +199,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Functions of this kind are called holomorphic .
+> Functions of this kind are called holomorphic.
 
 ### D2. tion
 
@@ -210,7 +210,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> At first, there seems to be nothing special about such functions, since the definition of a derivative in this context is no different from the definition for functions of a real variable: if f is a function then the derivative f ′ (z) at a complex number z is defined to be the limit as h tends to zero of (f(z + h) - f(z))/h .
+> At first, there seems to be nothing special about such functions, since the definition of a derivative in this context is no different from the definition for functions of a real variable: if f is a function then the derivative f ′ (z) at a complex number z is defined to be the limit as h tends to zero of (f(z + h) - f(z))/h.
 
 ### D3. ear 近似
 
@@ -221,7 +221,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Recall from that section that differentiation means linear approximation .
+> Recall from that section that differentiation means linear approximation.
 
 ### D4. tion
 
@@ -232,7 +232,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In the case of a complex function, this means that we would like to approximate it by functions of the form g(w) = λw + μ , where λ and μ are complex numbers.
+> In the case of a complex function, this means that we would like to approximate it by functions of the form g(w) = λw + μ, where λ and μ are complex numbers.
 
 ### D5. tion
 
@@ -254,7 +254,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain , which means an open set [III.90] with no holes in it.
+> It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain, which means an open set [III.90] with no holes in it.
 
 ### D7. expansion
 
@@ -265,12 +265,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is called the Taylor expansion of f .
+> This is called the Taylor expansion of f.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.60 · `medium`
 
@@ -284,9 +284,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.60 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{- b a}
-$$
+```
 
 - **原始转写:** `-b a)`
 - **英文上下文:** -b a), from which we deduce that
@@ -315,10 +317,10 @@ $$
 ### F5. mathematical-expression · PDF p.60 · `medium`
 
 $$
-\partial x .
+\partial x.
 $$
 
-- **原始转写:** `∂x .`
+- **原始转写:** `∂x.`
 - **英文上下文:** ∂u and ∂y ∂2u
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -339,14 +341,16 @@ $$
 $$
 
 - **原始转写:** `∂∂x2u2 + ∂2u`
-- **英文上下文:** ∂x . ∂y ∂2v
+- **英文上下文:** ∂x. ∂y ∂2v
 - **转写说明:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.60 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial x\partial y-
-$$
+```
 
 - **原始转写:** `∂x∂y-`
 - **英文上下文:** ∂2v ∂y∂x= 0. ∂y2 =
@@ -354,9 +358,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial y2 =
-$$
+```
 
 - **原始转写:** `∂y2 =`
 - **英文上下文:** ∂y∂x= 0. ∂x∂y-
@@ -365,7 +371,7 @@ $$
 ### F10. definition · PDF p.60 · `high`
 
 $$
-f^{′}(z)
+f^{\\text{prime}}(z)
 $$
 
 - **原始转写:** `f′(z)`
@@ -385,7 +391,7 @@ $$
 ### F12. inequality · PDF p.61 · `high`
 
 $$
-f where f(x) = 0 when x < 0 and f (x) = x^{2}
+f \text{where} f(x) = 0 when x < 0 \text{and} f (x) = x^{2}
 $$
 
 - **原始转写:** `f where f(x) = 0 when x < 0 and f (x) = x2`
@@ -395,20 +401,22 @@ $$
 ### F13. equation-or-identity · PDF p.61 · `high`
 
 $$
-z_{0}, z_{1}, . . . , z_{n} with z_{0} = u and z_{n} = w
+z_{0}, z_{1},..., z_{n} with z_{0} = u \text{and} z_{n} = w
 $$
 
-- **原始转写:** `z0, z1, . . . , zn with z0 = u and zn = w`
+- **原始转写:** `z0, z1,..., zn with z0 = u and zn = w`
 - **英文上下文:** method is as follows. Let w be another complex number and let us try to work out F(w). We take a sequence all small. We can then approximate F(zi+1) -F(zi) by (zi+1 -zi)f(zi). It follows that F(w) -F(u), which
 - **转写说明:** clean mathematical typography
 
 ### F14. mathematical-expression · PDF p.61 · `high`
 
-$$
-|z_{1} -z_{0}|, |z_{2} -z_{1}|, . . . , |z_{n} -z_{n - 1} |
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `|z1 -z0|, |z2 -z1|, . . . , |zn -zn-1|`
+```text
+|z_{1} -z_{0}|, |z_{2} -z_{1}|, . . . , |z_{n} -z_{n - 1} |
+```
+
+- **原始转写:** `|z1 -z0|, |z2 -z1|,..., |zn -zn-1|`
 - **英文上下文:** method is as follows. Let w be another complex number and let us try to work out F(w). We take a sequence all small. We can then approximate F(zi+1) -F(zi) by (zi+1 -zi)f(zi). It follows that F(w) -F(u), which
 - **转写说明:** clean mathematical typography
 
@@ -429,7 +437,7 @@ F(w) -F(u)
 $$
 
 - **原始转写:** `F(w) -F(u)`
-- **英文上下文:** with the differences |z1 -z0|, |z2 -z1|, . . . , |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
+- **英文上下文:** with the differences |z1 -z0|, |z2 -z1|,..., |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F17. mathematical-expression · PDF p.61 · `high`
@@ -439,7 +447,7 @@ $$
 $$
 
 - **原始转写:** `(zi+1 -zi)f(zi)`
-- **英文上下文:** with the differences |z1 -z0|, |z2 -z1|, . . . , |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
+- **英文上下文:** with the differences |z1 -z0|, |z2 -z1|,..., |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
 - **转写说明:** clean mathematical typography
 
 ### F18. mathematical-expression · PDF p.61 · `high`
@@ -547,7 +555,7 @@ $$
 
 **中文导读：** 这是“Holomorphic Functions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain , which means an open set [III.90] with no holes in it.
+> It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain, which means an open set [III.90] with no holes in it.
 
 ### T5. 定理 · PDF p.60-61 · `high`
 
@@ -559,13 +567,13 @@ $$
 
 **中文导读：** 这是“Holomorphic Functions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, if f is defined and differentiable everywhere on an open disk of radius R about w , then it will be given by a formula of the form ∞ ∑ a n (z - w) n , f(z) = n = 0 valid everywhere in that disk.
+> That is, if f is defined and differentiable everywhere on an open disk of radius R about w, then it will be given by a formula of the form ∞ ∑ a n (z - w) n, f(z) = n = 0 valid everywhere in that disk.
 
 ### T7. 定理 · PDF p.60-61 · `high`
 
 **中文导读：** 这是“Holomorphic Functions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Finally, we mention a theorem of liouville [VI.39], which states that if f is a holomorphic function defined on the whole complex plane, and if f is bounded (that is, if there is some constant C such that | f (z) | ⩽ C for every complex number z ), then f must be constant.
+> Finally, we mention a theorem of liouville [VI.39], which states that if f is a holomorphic function defined on the whole complex plane, and if f is bounded (that is, if there is some constant C such that | f (z) | ⩽ C for every complex number z), then f must be constant.
 
 ### T8. 定理 · PDF p.60-61 · `high`
 

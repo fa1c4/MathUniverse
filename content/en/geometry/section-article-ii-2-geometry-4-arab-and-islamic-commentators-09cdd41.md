@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Arab and Islamic Commentators：complete mathematical theory card
+# Arab and Islamic Commentators: complete mathematical theory card
 
 > 中文: **Arab and Islamic Commentators**
 

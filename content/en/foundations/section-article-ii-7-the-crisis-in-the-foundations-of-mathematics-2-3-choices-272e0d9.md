@@ -157,7 +157,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Choices：complete mathematical theory card
+# Choices: complete mathematical theory card
 
 > 中文: **Choices**
 
@@ -191,7 +191,7 @@ Recall from section 2.1 that the association between sets and their defining pro
 
 ### T3. Axiom · PDF p.170-172 · `high`
 
-The axiom of choice (AC) is the principle that, given any infinite family of disjoint nonempty sets, there is a set, known as a choice set , that contains exactly one element from each set in the family.
+The axiom of choice (AC) is the principle that, given any infinite family of disjoint nonempty sets, there is a set, known as a choice set, that contains exactly one element from each set in the family.
 
 ### T4. Theorem · PDF p.170-172 · `high`
 

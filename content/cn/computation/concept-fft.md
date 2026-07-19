@@ -180,7 +180,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Given a function g defined on Z N we define the discrete Fourier transform of g to be the function ˆ g , also defined on Z N , which is given by the formula g(r) ˆ = N - 1 ∑ g(n)ω - rn , (1) n ∈ Z N where we are writing ω for e 2 π i /N , so that ω - rn = e - 2 π i rn/N .
+> Given a function g defined on Z N we define the discrete Fourier transform of g to be the function ˆ g, also defined on Z N, which is given by the formula g(r) ˆ = N - 1 ∑ g(n)ω - rn, (1) n ∈ Z N where we are writing ω for e 2 π i /N, so that ω - rn = e - 2 π i rn/N.
 
 ### D2. convolution
 
@@ -202,7 +202,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If a = (a 0 , a 1 , a 2 , . . . , a m ) and b = (b 0 , b 1 , b 2 , . . . , b n ) are two sequences, then their convolution is the sequence c = (c 0 , c 1 , c 2 , . . . , c m + n ) , where each c r is defined to be a 0 b r + a 1 b r - 1 + · · · + a r b 0 .
+> If a = (a 0, a 1, a 2,..., a m) and b = (b 0, b 1, b 2,..., b n) are two sequences, then their convolution is the sequence c = (c 0, c 1, c 2,..., c m + n), where each c r is defined to be a 0 b r + a 1 b r - 1 + · · · + a r b 0.
 
 ### D4. Definition 4
 
@@ -213,12 +213,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This sequence is denoted by a ∗ b .
+> This sequence is denoted by a ∗ b.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.225 · `high`
 
@@ -262,9 +262,11 @@ $$
 
 ### F5. inequality · PDF p.226 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le n \le 3,
-$$
+```
 
 - **原始转写:** `⩽n ⩽3,`
 - **英文上下文:** For instance, if we set h(n) = g(2n) for 0 ⩽n ⩽3,
@@ -293,7 +295,7 @@ $$
 ### F8. definition · PDF p.226 · `high`
 
 $$
-N^{- 1} \int\frac{N}{n}\frac{-}{=}\frac{1}{0}f(n/N)e^{- 2 \pi i rn/N} . If f
+N^{- 1} \int\frac{N}{n}\frac{-}{=}\frac{1}{0}f(n/N)e^{- 2 \pi i rn/N}. \text{if} f
 $$
 
 - **原始转写:** `N-1Nn=-01f(n/N)e-2πirn/N. If f`
@@ -303,7 +305,7 @@ $$
 ### F9. mathematical-expression · PDF p.226 · `medium`
 
 $$
-h(r)^ .
+h(r)^.
 $$
 
 - **原始转写:** `h(r)^.`
@@ -333,7 +335,7 @@ $$
 ### F12. transform · PDF p.226 · `high`
 
 $$
-g(n)\omega _{n \in \mathbb{Z} N}^{- rn} ,
+g(n)\omega _{n \in \mathbb{Z} N}^{- rn},
 $$
 
 - **原始转写:** `n∈ZNg(n)ω-rn,`
@@ -352,9 +354,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.226 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega ^{- rn} =
-$$
+```
 
 - **原始转写:** `ω-rn=`
 - **英文上下文:** where we are writing ω for e2πi/N, so that ω-rn=
@@ -407,37 +411,39 @@ g(0) + \omega ^{- r} g(1) + \omega ^{- 2 r} g(2) + \cdot \cdot \cdot + \omega ^{
 $$
 
 - **原始转写:** `g(0) + ω-rg(1) + ω-2rg(2) + · · · + ω-7rg(7)`
-- **英文上下文:** are then lated in a similar way. Another calculation that becomes easy is the convolution of two sequences, which is defined as follows. If a = (a0, a1, a2, . . . , am) and b =
+- **英文上下文:** are then lated in a similar way. Another calculation that becomes easy is the convolution of two sequences, which is defined as follows. If a = (a0, a1, a2,..., am) and b =
 - **转写说明:** clean mathematical typography
 
 ### F20. equation-or-identity · PDF p.226 · `low`
 
-$$
-a = (a_{0}, a_{1}, a_{2}, . . . , a_{m} ) and b =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `a = (a0, a1, a2, . . . , am) and b =`
-- **英文上下文:** g(0) + ω-rg(1) + ω-2rg(2) + · · · + ω-7rg(7) easy is the convolution of two sequences, which is for each r between 0 and 7. Now a sum like this can be (b0, b1, b2, . . . , bn) are two sequences, then their convo-
+```text
+a = (a_{0}, a_{1}, a_{2}, . . . , a_{m} ) and b =
+```
+
+- **原始转写:** `a = (a0, a1, a2,..., am) and b =`
+- **英文上下文:** g(0) + ω-rg(1) + ω-2rg(2) + · · · + ω-7rg(7) easy is the convolution of two sequences, which is for each r between 0 and 7. Now a sum like this can be (b0, b1, b2,..., bn) are two sequences, then their convo-
 - **转写说明:** expression appears truncated
 
 ### F21. mathematical-expression · PDF p.226 · `high`
 
 $$
-(b_{0}, b_{1}, b_{2}, . . . , b_{n})
+(b_{0}, b_{1}, b_{2},..., b_{n})
 $$
 
-- **原始转写:** `(b0, b1, b2, . . . , bn)`
-- **英文上下文:** (b0, b1, b2, . . . , bn) are two sequences, then their convo-
+- **原始转写:** `(b0, b1, b2,..., bn)`
+- **英文上下文:** (b0, b1, b2,..., bn) are two sequences, then their convo-
 - **转写说明:** clean mathematical typography
 
 ### F22. equation-or-identity · PDF p.226 · `high`
 
 $$
-each c_{r} c = (c_{0}, c_{1}, c_{2}, . . . , c_{m + n} ), where
+each c_{r} c = (c_{0}, c_{1}, c_{2},..., c_{m + n} ), \text{where}
 $$
 
-- **原始转写:** `each cr c = (c0, c1, c2, . . . , cm+n), where`
-- **英文上下文:** (b0, b1, b2, . . . , bn) are two sequences, then their convorewritten as g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6) This sequence is denoted by a ∗b. One of the most
+- **原始转写:** `each cr c = (c0, c1, c2,..., cm+n), where`
+- **英文上下文:** (b0, b1, b2,..., bn) are two sequences, then their convorewritten as g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6) This sequence is denoted by a ∗b. One of the most
 - **转写说明:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.226 · `high`
@@ -447,7 +453,7 @@ a_{0}b_{r} + a_{1}b_{r - 1} + \cdot \cdot \cdot + a_{r} b_{0}.
 $$
 
 - **原始转写:** `a0br + a1br-1 + · · · + ar b0.`
-- **英文上下文:** (b0, b1, b2, . . . , bn) are two sequences, then their convorewritten as g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6) This sequence is denoted by a ∗b. One of the most
+- **英文上下文:** (b0, b1, b2,..., bn) are two sequences, then their convorewritten as g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6) This sequence is denoted by a ∗b. One of the most
 - **转写说明:** clean mathematical typography
 
 ### F24. definition · PDF p.226 · `high`
@@ -457,14 +463,16 @@ g(+0 \omega ) +^{-} \omega ^{r}(g(^{- 2 r}1g() +2 \omega ) +^{-} \omega ^{2 r -}
 $$
 
 - **原始转写:** `g(+0 ω) +- ωr(g(-2r1g() +2 ω) +- ω2r-g(4r3g() +4 ω) +- ω4r-g(6r5g() +6 ω)-6rg(7)),`
-- **英文上下文:** lution is the sequence c = (c0, c1, c2, . . . , cm+n), where each cr is defined to be a0br + a1br-1 + · · · + ar b0. important properties of Fourier transforms is that they g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6)
+- **英文上下文:** lution is the sequence c = (c0, c1, c2,..., cm+n), where each cr is defined to be a0br + a1br-1 + · · · + ar b0. important properties of Fourier transforms is that they g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6)
 - **转写说明:** clean mathematical typography
 
 ### F25. mathematical-expression · PDF p.227 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r \mapsto a(r)^ b(r)^
-$$
+```
 
 - **原始转写:** `r ↦a(r)^b(r)^`
 - **英文上下文:** function r ↦a(r)^b(r)^. Therefore, to work out a∗b we
@@ -507,19 +515,19 @@ $$
 
 **中文导读：** 这是“快速傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Fast Fourier Transform The r th Fourier coefficient of f is given by the formula f(x) e - 2 π i rx d x. f (r) ˆ = If we do not have an explicit formula for the integral (as would be the case, for instance, if f were derived from some physical signal rather than a mathematical formula), then we will want to approximate this integral numerically, and a natural way to do that is to discretize it: that is, turn it into a sum of the form N - 1 N - 1 n = 0 f(n/N) e - 2 π i rn/N .
+> The Fast Fourier Transform The r th Fourier coefficient of f is given by the formula f(x) e - 2 π i rx d x. f (r) ˆ = If we do not have an explicit formula for the integral (as would be the case, for instance, if f were derived from some physical signal rather than a mathematical formula), then we will want to approximate this integral numerically, and a natural way to do that is to discretize it: that is, turn it into a sum of the form N - 1 N - 1 n = 0 f(n/N) e - 2 π i rn/N.
 
 ### T2. 公式性陈述 · PDF p.225-227 · `medium`
 
 **中文导读：** 这是“快速傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Given a function g defined on Z N we define the discrete Fourier transform of g to be the function ˆ g , also defined on Z N , which is given by the formula g(r) ˆ = N - 1 ∑ g(n)ω - rn , (1) n ∈ Z N where we are writing ω for e 2 π i /N , so that ω - rn = e - 2 π i rn/N .
+> Given a function g defined on Z N we define the discrete Fourier transform of g to be the function ˆ g, also defined on Z N, which is given by the formula g(r) ˆ = N - 1 ∑ g(n)ω - rn, (1) n ∈ Z N where we are writing ω for e 2 π i /N, so that ω - rn = e - 2 π i rn/N.
 
 ### T3. 公式性陈述 · PDF p.225-227 · `medium`
 
 **中文导读：** 这是“快速傅里叶变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we think of h as being defined on Z 4 , then this is precisely the formula for h(r) ˆ .
+> If we think of h as being defined on Z 4, then this is precisely the formula for h(r) ˆ.
 
 ### T4. 公式性陈述 · PDF p.225-227 · `medium`
 

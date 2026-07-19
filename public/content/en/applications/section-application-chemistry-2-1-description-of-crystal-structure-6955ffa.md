@@ -21,10 +21,8 @@ objects:
 - Crystal structure
 - space groups
 - Bravais lattices
-- crys-
-- tallographic point groups
-- quasi-
-- crystals
+- crystallographic point groups
+- quasicrystals
 - Pisot number
 - Salem number
 - hierarchy
@@ -62,10 +60,8 @@ keywords:
 - Crystal structure
 - space groups
 - Bravais lattices
-- crys-
-- tallographic point groups
-- quasi-
-- crystals
+- crystallographic point groups
+- quasicrystals
 - Pisot number
 - Salem number
 - hierarchy
@@ -220,7 +216,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Description of Crystal Structure：complete mathematical theory card
+# Description of Crystal Structure: complete mathematical theory card
 
 > 中文: **Description of Crystal Structure**
 
@@ -241,7 +237,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** decagonal quasicrystals
 - **Evidence:** PDF p.851-853; confidence `medium`
 
-The Fourier transform of such a 3D structure with atoms placed in the rhombohedral cells explains the observed diffraction patterns of 3D quasicrystals, while Penrose’s 2D pattern corresponds to decagonal quasicrystals , which consist of stacked layers of the 2D pattern and which have been experimentally observed.
+The Fourier transform of such a 3D structure with atoms placed in the rhombohedral cells explains the observed diffraction patterns of 3D quasicrystals, while Penrose’s 2D pattern corresponds to decagonal quasicrystals, which consist of stacked layers of the 2D pattern and which have been experimentally observed.
 
 ### D2. Definition 2
 
@@ -269,12 +265,12 @@ The region surrounding a given site consists of all points that are closer to th
 - **Chinese term:** Delaunay triangulation
 - **Evidence:** PDF p.851-853; confidence `high`
 
-The geometric dual of the Voronoi diagram, a system of triangles with the sites as vertices, is called the Delaunay triangulation .
+The geometric dual of the Voronoi diagram, a system of triangles with the sites as vertices, is called the Delaunay triangulation.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.851 · `high`
 
@@ -283,17 +279,17 @@ $$
 $$
 
 - **Source transcription:** `|θi| < 1,`
-- **Context:** that if θ2, . . . , θm are the other roots, then |θi| < 1,
+- **Context:** that if θ2,..., θm are the other roots, then |θi| < 1,
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.851 · `high`
 
 $$
-i = 2, . . . , m
+i = 2,..., m
 $$
 
-- **Source transcription:** `i = 2, . . . , m`
-- **Context:** i = 2, . . . , m. A real quadratic algebraic integer
+- **Source transcription:** `i = 2,..., m`
+- **Context:** i = 2,..., m. A real quadratic algebraic integer
 - **Transcription note:** clean mathematical typography
 
 
@@ -301,7 +297,7 @@ $$
 
 ### T1. Theory statement · PDF p.851-853 · `medium`
 
-Information can be stored in a device which has two or more clearly identifiable states that are metastable .
+Information can be stored in a device which has two or more clearly identifiable states that are metastable.
 
 
 ## Mathematical concept inventory
@@ -357,7 +353,7 @@ Information can be stored in a device which has two or more clearly identifiable
 - **Graph node:** `section-field-algebraic-numbers-11-algebraic-numbers-and-algebraic-integers-48954fc`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 851
-> i = 2 , . . . , m . A real quadratic algebraic integer [IV.1 §11] greater than 1 and of degree 2 or 3 is a Pisot number if its norm is equal to ± 1. The golden ratio is
+> i = 2,..., m. A real quadratic algebraic integer [IV.1 §11] greater than 1 and of degree 2 or 3 is a Pisot number if its norm is equal to ± 1. The golden ratio is
 
 ### R5. The Geometry and Topology of Macromolecules (VII.2 §5)
 

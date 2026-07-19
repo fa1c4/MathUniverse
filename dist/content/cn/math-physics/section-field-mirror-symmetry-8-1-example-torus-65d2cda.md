@@ -157,12 +157,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that a Lagrangian brane of slope m on the torus with symplectic parameter ρ should correspond to a complex vector bundle with slope m in the mirror torus with complex parameter ρ .
+> This means that a Lagrangian brane of slope m on the torus with symplectic parameter ρ should correspond to a complex vector bundle with slope m in the mirror torus with complex parameter ρ.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.559 · `high`
 
@@ -177,7 +177,7 @@ $$
 ### F2. equation-or-identity · PDF p.559 · `high`
 
 $$
-m^{′}= d^{′}/r^{′}
+m^{\\text{prime}}= d^{\\text{prime}}/r^{\\text{prime}}
 $$
 
 - **原始转写:** `m′= d′/r′`
@@ -186,9 +186,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.559 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |dr^{′} -rd^{′}|
-$$
+```
 
 - **原始转写:** `|dr′-rd′|`
 - **英文上下文:** that have zero length. They are therefore the points of intersection. It is an easy exercise to show that there On the mirror side, we again have a torus, but with a complex parameter τ, and for the two tori to be mir-
@@ -206,9 +208,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.560 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |dr^{′} -
-$$
+```
 
 - **原始转写:** `|dr′-`
 - **英文上下文:** roch formula [V.31] counts this number as |dr′-
@@ -216,9 +220,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.560 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 rd^{′}|
-$$
+```
 
 - **原始转写:** `rd′|`
 - **英文上下文:** rd′|. This is the same result as for our A-model calcu-
@@ -243,7 +249,7 @@ $$
 
 **中文导读：** 这是“Example: Torus”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, the minimum-energy open strings between two complex analytic bundles of slope m and m ′ correspond to complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ | .
+> In fact, the minimum-energy open strings between two complex analytic bundles of slope m and m ′ correspond to complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ |.
 
 ### T4. 猜想 · PDF p.559-560 · `high`
 

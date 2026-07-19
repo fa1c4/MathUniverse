@@ -155,15 +155,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.516 · `high`
 
 $$
-∥_{j \ne i}rr_{j}^{j} - -rr_{i}^{i}∥^{3} .
+∥_{j \ne i}rr_{j}^{j} - -rr_{i}^{i}∥^{3}.
 $$
 
-- **原始转写:** `j≠i∥rrjj - -rrii∥3 .`
+- **原始转写:** `j≠i∥rrjj - -rrii∥3.`
 - **英文上下文:** Two Basic Examples \sum rj(t) -ri(t)
 - **转写说明:** clean mathematical typography
 
@@ -184,24 +184,26 @@ $$
 $$
 
 - **原始转写:** `i(t) = g`
-- **英文上下文:** rj(t) -ri(t) mir′′ mimj ∥rj(t) -ri(t)∥3 ,
+- **英文上下文:** rj(t) -ri(t) mir′′ mimj ∥rj(t) -ri(t)∥3,
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.516 · `high`
 
 $$
-∥_{j \ne i}r_{j}(t) -r_{i}(t)∥^{3} ,
+∥_{j \ne i}r_{j}(t) -r_{i}(t)∥^{3},
 $$
 
-- **原始转写:** `j≠i∥rj(t) -ri(t)∥3 ,`
+- **原始转写:** `j≠i∥rj(t) -ri(t)∥3,`
 - **英文上下文:** i(t) = g mimj
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** that is, a solution to the equation f(x) = 0. Newton’s
@@ -210,7 +212,7 @@ $$
 ### F6. definition · PDF p.517 · `high`
 
 $$
-N_{f} (x) = x -ff(x)_{′}(x).
+N_{f} (x) = x -ff(x)_{\\text{prime}}(x).
 $$
 
 - **原始转写:** `Nf (x) = x -ff(x)′(x).`
@@ -249,9 +251,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (If f^{′}(x) =
-$$
+```
 
 - **原始转写:** `(If f′(x) =`
 - **英文上下文:** (If f′(x) = 0, then this tangent line is horizontal and
@@ -259,12 +263,14 @@ $$
 
 ### F11. equation-or-identity · PDF p.517 · `low`
 
-$$
-x_{0}, x_{1}, x_{2}, . . . , where x_{1} = N_{f} (x_{0}), x_{2} =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `x0, x1, x2, . . . , where x1 = Nf (x0), x2 =`
-- **英文上下文:** we start with some value x0 and form the sequence obtained by repeated application of Nf , that is, the Nf (x1), and so on, we can expect that this sequence will converge to a zero of f. And this is true: if the
+```text
+x_{0}, x_{1}, x_{2}, . . . , where x_{1} = N_{f} (x_{0}), x_{2} =
+```
+
+- **原始转写:** `x0, x1, x2,..., where x1 = Nf (x0), x2 =`
+- **英文上下文:** we start with some value x0 and form the sequence obtained by repeated application of Nf, that is, the Nf (x1), and so on, we can expect that this sequence will converge to a zero of f. And this is true: if the
 - **转写说明:** expression appears truncated
 
 ### F12. mathematical-expression · PDF p.517 · `high`
@@ -284,13 +290,13 @@ $$
 
 **中文导读：** 这是“Two Basic Examples”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Each body is represented by a single point, namely its center of mass, and the motion is determined by Newton’s universal law of gravitation —also called the inverse square law .
+> Each body is represented by a single point, namely its center of mass, and the motion is determined by Newton’s universal law of gravitation —also called the inverse square law.
 
 ### T2. 理论陈述 · PDF p.516-517 · `high`
 
 **中文导读：** 这是“Two Basic Examples”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since a unit vector in the direction from r i to r j is ( r j - r i )/ ∥ r j - r i ∥ , we obtain a force of ∑ r j - r i g m i m j ∥ r j - r i ∥ 3 . j ≠ i (There is a cube on the bottom rather than a square in order to compensate for the magnitude of r j - r i .) A solution to the N -body problem is a set of differentiable vector functions ( r 1 (t), . . . , r N (t)) , depending on time t , that satisfy the N differential equations ∑ r j (t) - r i (t) m i r ′′ i (t) = g m i m j ∥ r j (t) - r i (t) ∥ 3 , j ≠ i which result from Newton’s second law, which states that force = mass × acceleration.
+> Since a unit vector in the direction from r i to r j is (r j - r i)/ ∥ r j - r i ∥, we obtain a force of ∑ r j - r i g m i m j ∥ r j - r i ∥ 3. j ≠ i (There is a cube on the bottom rather than a square in order to compensate for the magnitude of r j - r i.) A solution to the N -body problem is a set of differentiable vector functions (r 1 (t),..., r N (t)), depending on time t, that satisfy the N differential equations ∑ r j (t) - r i (t) m i r ′′ i (t) = g m i m j ∥ r j (t) - r i (t) ∥ 3, j ≠ i which result from Newton’s second law, which states that force = mass × acceleration.
 
 
 ## 数学概念清单

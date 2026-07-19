@@ -127,23 +127,25 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.428 · `high`
 
 $$
-(x_{1}, . . . , x_{n + 1} )
+(x_{1},..., x_{n + 1} )
 $$
 
-- **原始转写:** `(x1, . . . , xn+1)`
-- **英文上下文:** the set of points (x1, . . . , xn+1) in the Euclidean space
+- **原始转写:** `(x1,..., xn+1)`
+- **英文上下文:** the set of points (x1,..., xn+1) in the Euclidean space
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.428 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + \cdot \cdot \cdot +_{1} x\frac{2}{n}_{+ 1} =
-$$
+```
 
 - **原始转写:** `1+ · · · + xn2+1=`
 - **英文上下文:** of any dimension if you can find the required disk. The Rnsuch that x2 problem is to find the disk. Figure 13 is a drawing of a product manifold, Sn× Sn. This is the set of pairs of
@@ -162,30 +164,30 @@ $$
 ### F4. equation-or-identity · PDF p.428 · `high`
 
 $$
-y = (1, 0, . . . )
+y = (1, 0,... )
 $$
 
-- **原始转写:** `y = (1, 0, . . . )`
-- **英文上下文:** the form (x, y) with y = (1, 0, . . . ) and the other con-
+- **原始转写:** `y = (1, 0,...)`
+- **英文上下文:** the form (x, y) with y = (1, 0,...) and the other con-
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.428 · `high`
 
 $$
-x = (1, 0, . . . )
+x = (1, 0,... )
 $$
 
-- **原始转写:** `x = (1, 0, . . . )`
-- **英文上下文:** sisting of all points (x, y) with x = (1, 0, . . . ). Let us
+- **原始转写:** `x = (1, 0,...)`
+- **英文上下文:** sisting of all points (x, y) with x = (1, 0,...). Let us
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.428 · `medium`
 
 $$
-((1, 0, . . . ), (1, 0, . . . )).
+((1, 0,... ), (1, 0,... )).
 $$
 
-- **原始转写:** `((1, 0, . . . ), (1, 0, . . . )).`
+- **原始转写:** `((1, 0,...), (1, 0,...)).`
 - **英文上下文:** ular interest here is the fact that SR and SL intersect in direction that is parallel to the disk itself will help, for any such wiggle only changes the position of the inter- By the way, in the n = 1 case, the space S1× S1is
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -201,9 +203,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.428 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n-(n+2) = n-
-$$
+```
 
 - **原始转写:** `n-(n+2) = n-`
 - **英文上下文:** there are 2n-(n+2) = n-2 remaining dimensions to
@@ -212,7 +216,7 @@ $$
 ### F9. mathematical-expression · PDF p.428 · `high`
 
 $$
-S^{n} \times S^{n} ,
+S^{n} \times S^{n},
 $$
 
 - **原始转写:** `Sn×Sn,`

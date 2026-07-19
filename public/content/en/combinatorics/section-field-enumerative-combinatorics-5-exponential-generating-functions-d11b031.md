@@ -18,8 +18,7 @@ summary_en: Within “Enumerative and Algebraic Combinatorics,” this section d
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- ordinary generating func-
-- tions
+- ordinary generating functions
 - sets
 - exponential generating
 - function
@@ -40,8 +39,7 @@ objects:
 - labeled
 - equivalent
 - orbits
-- up-
-- down
+- updown
 - zigzag
 key_ideas: []
 questions:
@@ -66,8 +64,7 @@ keywords:
 - IV.18 §5
 - 枚举与代数组合
 - Enumerative and Algebraic Combinatorics
-- ordinary generating func-
-- tions
+- ordinary generating functions
 - sets
 - exponential generating
 - function
@@ -88,8 +85,7 @@ keywords:
 - labeled
 - equivalent
 - orbits
-- up-
-- down
+- updown
 - zigzag
 source_synopsis_en: ''
 outline: []
@@ -157,7 +153,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Exponential Generating Functions：complete mathematical theory card
+# Exponential Generating Functions: complete mathematical theory card
 
 > 中文: **Exponential Generating Functions**
 
@@ -178,33 +174,33 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** irreducible
 - **Evidence:** PDF p.580-582; confidence `high`
 
-The EGF of a sequence { a(n) } ∞ n = 0 is defined to be ∞ ∑ a(n) x n . n ! n = 0 Labeled objects can be often viewed as sets of smaller irreducible objects.
+The EGF of a sequence {a(n)} ∞ n = 0 is defined to be ∞ ∑ a(n) x n. n! n = 0 Labeled objects can be often viewed as sets of smaller irreducible objects.
 
 ### D2. Québecoise
 
 - **Chinese term:** Québecoise
 - **Evidence:** PDF p.580-582; confidence `medium`
 
-It was fully “categorized” by means of Joyal’s theory of species, which grew to be a beautiful theory of enumeration in the hands of the école Québecoise (the Labelle and Bergeron frères , Leroux, and others).
+It was fully “categorized” by means of Joyal’s theory of species, which grew to be a beautiful theory of enumeration in the hands of the école Québecoise (the Labelle and Bergeron frères, Leroux, and others).
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.580-582; confidence `medium`
 
-Branches of Mathematics same as (a 2 , a 3 , . . . , a n , a 1 ) , which is the same as (a 3 , . . . , a n , a 1 , a 2 ) , etc., which means that we can pick the first entry arbitrarily, after which we have (n - 1 ) ! choices for placing the remaining entries.
+Branches of Mathematics same as (a 2, a 3,..., a n, a 1), which is the same as (a 3,..., a n, a 1, a 2), etc., which means that we can pick the first entry arbitrarily, after which we have (n - 1)! choices for placing the remaining entries.
 
 ### D4. zigzag
 
 - **Chinese term:** zigzag
 - **Evidence:** PDF p.580-582; confidence `high`
 
-A permutation of a 1 · · · a n is called up-down (or sometimes zigzag ) if a 1 < a 2 > a 3 < a 4 > a 5 < · · · .
+A permutation of a 1 · · · a n is called up-down (or sometimes zigzag) if a 1 < a 2 > a 3 < a 4 > a 5 < · · ·.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.580 · `high`
 
@@ -218,9 +214,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c(n) =
-$$
+```
 
 - **Source transcription:** `c(n) =`
 - **Context:** \sum n a(k)b(n -k), k
@@ -268,9 +266,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n! x^{n} =
-$$
+```
 
 - **Source transcription:** `n!xn =`
 - **Context:** a(k) xk b(n -k) (n -k)!xn-k k!
@@ -303,7 +303,7 @@ b(n(n - -k)k)!x^{n - k}
 $$
 
 - **Source transcription:** `b(n(n - -k)k)!xn-k`
-- **Context:** \sum a(k) . =
+- **Context:** \sum a(k). =
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.580 · `high`
@@ -328,9 +328,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.580 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (A)]^{k}/k
-$$
+```
 
 - **Source transcription:** `(A)]k/k`
 - **Context:** objects is [EGF(A)]k/k!, since there are exactly k! ways
@@ -379,21 +381,21 @@ $$
 ### F18. mathematical-expression · PDF p.581 · `high`
 
 $$
-(a_{2}, a_{3}, . . . , a_{n}, a_{1})
+(a_{2}, a_{3},..., a_{n}, a_{1})
 $$
 
-- **Source transcription:** `(a2, a3, . . . , an, a1)`
-- **Context:** IV. Branches of Mathematics (a3, . . . , an, a1, a2), etc., which means that we can pick the first entry arbitrarily, after which we have (n -1)!
+- **Source transcription:** `(a2, a3,..., an, a1)`
+- **Context:** IV. Branches of Mathematics (a3,..., an, a1, a2), etc., which means that we can pick the first entry arbitrarily, after which we have (n -1)!
 - **Transcription note:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.581 · `high`
 
 $$
-(a_{3}, . . . , a_{n}, a_{1}, a_{2})
+(a_{3},..., a_{n}, a_{1}, a_{2})
 $$
 
-- **Source transcription:** `(a3, . . . , an, a1, a2)`
-- **Context:** (a3, . . . , an, a1, a2), etc., which means that we can pick
+- **Source transcription:** `(a3,..., an, a1, a2)`
+- **Context:** (a3,..., an, a1, a2), etc., which means that we can pick
 - **Transcription note:** clean mathematical typography
 
 ### F20. mathematical-expression · PDF p.581 · `medium`
@@ -408,9 +410,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n_{n = 1} -1)!x_{n} =
-$$
+```
 
 - **Source transcription:** `n=1(n -1)!xn=`
 - **Context:** \sum n=1 = -log(1 -x) = log(1 -x)-1.
@@ -418,9 +422,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.581 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -^{n =}\log^{1}(1 -x) = \log(1 -x)^{- 1} .
-$$
+```
 
 - **Source transcription:** `= -n=log1(1 -x) = log(1 -x)-1.`
 - **Context:** n! n=1 Using the fundamental theorem, we get that the EGF of permutations is
@@ -438,9 +444,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\log(1 -x)^{- 1} ) = (1 -x)^{- 1} =
-$$
+```
 
 - **Source transcription:** `(log(1 -x)-1) = (1 -x)-1=`
 - **Context:** \sum n! xn= n!xn,
@@ -459,11 +467,11 @@ $$
 ### F26. mathematical-expression · PDF p.581 · `high`
 
 $$
-A, {A_{1}, . . . , A_{r} }
+A, {A_{1},..., A_{r} }
 $$
 
-- **Source transcription:** `A, {A1, . . . , Ar }`
-- **Context:** disjoint nonempty subsets of A, {A1, . . . , Ar }, such that
+- **Source transcription:** `A, {A1,..., Ar}`
+- **Context:** disjoint nonempty subsets of A, {A1,..., Ar}, such that
 - **Transcription note:** clean mathematical typography
 
 ### F27. mathematical-expression · PDF p.581 · `medium`
@@ -499,11 +507,11 @@ $$
 ### F30. mathematical-expression · PDF p.581 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **Source transcription:** `{1, . . . , n}`
-- **Context:** {1, . . . , n} with exactly k cycles, which we shall denote
+- **Source transcription:** `{1,..., n}`
+- **Context:** {1,..., n} with exactly k cycles, which we shall denote
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F31. equation-or-identity · PDF p.581 · `high`
@@ -518,9 +526,11 @@ $$
 
 ### F32. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 C_{n}(\alpha ) =
-$$
+```
 
 - **Source transcription:** `Cn(α) =`
 - **Context:** the generating function is Cn(α) =
@@ -569,7 +579,7 @@ $$
 ### F37. equation-or-identity · PDF p.581 · `high`
 
 $$
-b(n)_{n = 0}x^{n} = e^{e x - 1} ,
+b(n)_{n = 0}x^{n} = e^{e x - 1},
 $$
 
 - **Source transcription:** `n=0b(n)xn= eex-1,`
@@ -588,9 +598,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\alpha \cdot \log(1 -x)^{- 1} ) = (1 -x)^{- \alpha} =
-$$
+```
 
 - **Source transcription:** `(α · log(1 -x)-1) = (1 -x)-α=`
 - **Context:** (α)n (1) n!xn, n=0
@@ -628,9 +640,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.581 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-1)^{[}
-$$
+```
 
 - **Source transcription:** `(-1)[`
 - **Context:** tively, with weight (-1)[length/2]. Hence the left-hand
@@ -643,47 +657,47 @@ a_{1} < \cdot \cdot \cdot < a_{k},
 $$
 
 - **Source transcription:** `a1 < · · · < ak,`
-- **Context:** side is the weighted EGF for ordered pairs of increasing sequences b1 < · · · < br ,
+- **Context:** side is the weighted EGF for ordered pairs of increasing sequences b1 < · · · < br,
 - **Transcription note:** clean mathematical typography
 
 ### F45. inequality · PDF p.581 · `high`
 
 $$
-b_{1} < \cdot \cdot \cdot < b_{r} ,
+b_{1} < \cdot \cdot \cdot < b_{r},
 $$
 
-- **Source transcription:** `b1 < · · · < br ,`
+- **Source transcription:** `b1 < · · · < br,`
 - **Context:** sequences a1 < · · · < ak,
 - **Transcription note:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.581 · `high`
 
 $$
-(n -1)!, since (a_{1}, a_{2}, . . . , a_{n})
+(n -1)!, \text{since} (a_{1}, a_{2},..., a_{n})
 $$
 
-- **Source transcription:** `(n -1)!, since (a1, a2, . . . , an)`
+- **Source transcription:** `(n -1)!, since (a1, a2,..., an)`
 - **Context:** disjoint union of cycles, so the atomic objects are now cycles. How many n-cycles are there? The answer IV. Branches of Mathematics
 - **Transcription note:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.582 · `high`
 
 $$
-{a_{1}, . . . , a_{k}} and {b_{1}, . . . , b_{r} }
+{a_{1},..., a_{k}} \text{and} {b_{1},..., b_{r} }
 $$
 
-- **Source transcription:** `{a1, . . . , ak} and {b1, . . . , br }`
-- **Context:** such that k and r have the same parity, the sets mers was Pólya’s initial motivation (see mathematics and chemistry [VII.1 §2.3]). of the two sets is {1, 2, . . . , k + r}. There is a killer
+- **Source transcription:** `{a1,..., ak} and {b1,..., br}`
+- **Context:** such that k and r have the same parity, the sets mers was Pólya’s initial motivation (see mathematics and chemistry [VII.1 §2.3]). of the two sets is {1, 2,..., k + r}. There is a killer
 - **Transcription note:** clean mathematical typography
 
 ### F48. mathematical-expression · PDF p.582 · `high`
 
 $$
-{1, 2, . . . , k + r}
+{1, 2,..., k + r}
 $$
 
-- **Source transcription:** `{1, 2, . . . , k + r}`
-- **Context:** of the two sets is {1, 2, . . . , k + r}. There is a killer
+- **Source transcription:** `{1, 2,..., k + r}`
+- **Context:** of the two sets is {1, 2,..., k + r}. There is a killer
 - **Transcription note:** clean mathematical typography
 
 ### F49. inequality · PDF p.582 · `high`
@@ -699,20 +713,20 @@ $$
 ### F50. inequality · PDF p.582 · `high`
 
 $$
-b_{1} < \cdot \cdot \cdot < b_{r - 1} .
+b_{1} < \cdot \cdot \cdot < b_{r - 1}.
 $$
 
 - **Source transcription:** `b1 < · · · < br-1.`
-- **Context:** count these equivalence classes. But what is the equiva1 < · · · < ak < br , alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural
+- **Context:** count these equivalence classes. But what is the equiva1 < · · · < ak < br, alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural
 - **Transcription note:** clean mathematical typography
 
 ### F51. inequality · PDF p.582 · `high`
 
 $$
-a_{1} < \cdot \cdot \cdot < a_{k} < b_{r} ,
+a_{1} < \cdot \cdot \cdot < a_{k} < b_{r},
 $$
 
-- **Source transcription:** `a1 < · · · < ak < br ,`
+- **Source transcription:** `a1 < · · · < ak < br,`
 - **Context:** If ak < br then map the pair to count these equivalence classes. But what is the equivb1 < · · · < br-1. alence? The answer is that there is always a symme-
 - **Transcription note:** clean mathematical typography
 
@@ -729,7 +743,7 @@ $$
 ### F53. inequality · PDF p.582 · `high`
 
 $$
-a_{1} < \cdot \cdot \cdot < a_{k - 1} ,
+a_{1} < \cdot \cdot \cdot < a_{k - 1},
 $$
 
 - **Source transcription:** `a1 < · · · < ak-1,`
@@ -748,9 +762,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.582 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-1)^{2} \cdot (-1)^{4} =
-$$
+```
 
 - **Source transcription:** `(-1)2· (-1)4=`
 - **Context:** whose sign is (-1)2· (-1)4= 1, goes to the pair
@@ -758,9 +774,11 @@ $$
 
 ### F56. equation-or-identity · PDF p.582 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-1)^{2} \cdot (-1)^{3} = -
-$$
+```
 
 - **Source transcription:** `(-1)2· (-1)3= -`
 - **Context:** whose sign is (-1)2· (-1)3= -1 (and vice versa).
@@ -793,7 +811,7 @@ a_{3} < a_{4} > a_{5} < \cdot \cdot \cdot
 $$
 
 - **Source transcription:** `a3 < a4 > a5 < · · ·`
-- **Context:** a3 < a4 > a5 < · · · . Let an be the number of up-down
+- **Context:** a3 < a4 > a5 < · · ·. Let an be the number of up-down
 - **Transcription note:** expression appears truncated
 
 ### F60. equation-or-identity · PDF p.582 · `high`
@@ -831,7 +849,7 @@ $$
 
 ### T1. Theorem · PDF p.580-582 · `high`
 
-Summing from k = 0 to k = ∞ we get the “fundamental theorem of exponential generating functions.” If B is a labeled combinatorial family that can be viewed as sets of “connected components” that belong to a combinatorial family A , then EGF (B) = exp [ EGF (A)].
+Summing from k = 0 to k = ∞ we get the “fundamental theorem of exponential generating functions.” If B is a labeled combinatorial family that can be viewed as sets of “connected components” that belong to a combinatorial family A, then EGF (B) = exp [EGF (A)].
 
 ### T2. Theorem · PDF p.580-582 · `high`
 
@@ -839,15 +857,15 @@ This useful theorem was part of the physics folklore for many years, and was als
 
 ### T3. Theorem · PDF p.580-582 · `high`
 
-A(x) = 0 + n = 1 It follows immediately from the fundamental theorem that ∞ ∑ b(n) x n = e e x - 1 , n ! n = 0 an identity of Bell.
+A(x) = 0 + n = 1 It follows immediately from the fundamental theorem that ∞ ∑ b(n) x n = e e x - 1, n! n = 0 an identity of Bell.
 
 ### T4. Formula / identity · PDF p.580-582 · `medium`
 
-How about an EGF-style proof of Levi Ben Gerson’s celebrated formula for the number of permutations on n objects, n !
+How about an EGF-style proof of Levi Ben Gerson’s celebrated formula for the number of permutations on n objects, n!
 
 ### T5. Theorem · PDF p.580-582 · `high`
 
-Using the fundamental theorem, we get that the EGF of permutations is ∞ ∞ ∑ ∑ n ! exp ( log ( 1 - x) - 1 ) = ( 1 - x) - 1 = x n = n ! x n , n = 0 n = 0 and voilà we have a beautiful new proof that the number of permutations on n objects is n !.
+Using the fundamental theorem, we get that the EGF of permutations is ∞ ∞ ∑ ∑ n! exp (log (1 - x) - 1) = (1 - x) - 1 = x n = n! x n, n = 0 n = 0 and voilà we have a beautiful new proof that the number of permutations on n objects is n!.
 
 ### T6. Theorem · PDF p.580-582 · `high`
 
@@ -855,7 +873,7 @@ The fundamental theorem of exponential generating functions carries over word-fo
 
 ### T7. Theorem · PDF p.580-582 · `high`
 
-About ten years ago (Ehrenpreis and Zeilberger 1994) I used this technique to give a combinatorial proof of the Pythagorean theorem in the form sin 2 z + cos 2 z = 1 .
+About ten years ago (Ehrenpreis and Zeilberger 1994) I used this technique to give a combinatorial proof of the Pythagorean theorem in the form sin 2 z + cos 2 z = 1.
 
 
 ## Mathematical concept inventory

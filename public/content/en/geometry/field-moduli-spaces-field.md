@@ -37,12 +37,10 @@ objects:
 - any
 - line bundle
 - degree
-- winding num-
-- bers
+- winding numbers
 - twice
 - Euler class
-- iso-
-- morphism
+- isomorphism
 - equal
 - Teichmüller spaces
 - intrinsic
@@ -90,12 +88,10 @@ keywords:
 - any
 - line bundle
 - degree
-- winding num-
-- bers
+- winding numbers
 - twice
 - Euler class
-- iso-
-- morphism
+- isomorphism
 - equal
 - Teichmüller spaces
 - intrinsic
@@ -153,9 +149,7 @@ keywords:
 - School on Algebraic Geometry, Trieste, 1999
 - all
 - Bulletin of the American Mathematical Society
-- 'Algebraic Geometry, Oslo, 1970: Pro-'
-- ceedings of the Fifth Nordic Summer School in Mathemat-
-- ics
+- 'Algebraic Geometry, Oslo, 1970: Proceedings of the Fifth Nordic Summer School in Mathematics'
 - conjugacy classes
 - internal
 - externally
@@ -812,7 +806,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Moduli Spaces：complete mathematical theory card
+# Moduli Spaces: complete mathematical theory card
 
 > 中文: **模空间理论**
 
@@ -861,49 +855,49 @@ What is important about this is that we already know what it means for two point
 - **Chinese term:** 连续
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-Put more abstractly, we have an intuitive notion of what it means for a collection of lines through the origin to depend continuously on some parameters, and this notion is captured precisely by the geometry of RP 1 : for instance, if you tell me you have a continuous 37-parameter family of lines in R 2 , this is the same as saying that you have a continuous map from R 37 to RP 1 , which sends a point v ∈ R 37 to a line L(v) ∈ RP 1 .
+Put more abstractly, we have an intuitive notion of what it means for a collection of lines through the origin to depend continuously on some parameters, and this notion is captured precisely by the geometry of RP 1 : for instance, if you tell me you have a continuous 37-parameter family of lines in R 2, this is the same as saying that you have a continuous map from R 37 to RP 1, which sends a point v ∈ R 37 to a line L(v) ∈ RP 1.
 
 ### D6. differentiable
 
 - **Chinese term:** differentiable
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-This means that if L(c) is not close to the x -axis, then the function x ↦ θ(L(x)) is differentiable at x = c , and similarly for φ and the y -axis.
+This means that if L(c) is not close to the x -axis, then the function x ↦ θ(L(x)) is differentiable at x = c, and similarly for φ and the y -axis.
 
 ### D7. pullbacks
 
 - **Chinese term:** pullbacks
 - **Evidence:** PDF p.431-442; confidence `high`
 
-The functions x ↦ θ(L(x)) and ↦ φ(L(x)) are called pullbacks , because they are the result of converting, or “pulling back,” θ and φ from functions defined on RP 1 to functions defined on C .
+The functions x ↦ θ(L(x)) and ↦ φ(L(x)) are called pullbacks, because they are the result of converting, or “pulling back,” θ and φ from functions defined on RP 1 to functions defined on C.
 
 ### D8. differentiable
 
 - **Chinese term:** differentiable
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-We say that RP 1 (with its differentiable structure) is the moduli space of (differentiably varying families of) lines in R 2 .
+We say that RP 1 (with its differentiable structure) is the moduli space of (differentiably varying families of) lines in R 2.
 
 ### D9. differentiable family of lines
 
 - **Chinese term:** 直线的differentiable family
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-This means that RP 1 carries the universal differentiable family of lines .
+This means that RP 1 carries the universal differentiable family of lines.
 
 ### D10. degree
 
 - **Chinese term:** degree
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-(If it goes backwards n times, then we say that the degree is - n .) Another way to think of the degree is as the number of times a typical point in S 1 is passed by f(x) as x goes around the circle, where we count this as + 1 if it is passed in the counterclockwise direction and - 1 if it is passed in the clockwise direction.
+(If it goes backwards n times, then we say that the degree is - n.) Another way to think of the degree is as the number of times a typical point in S 1 is passed by f(x) as x goes around the circle, where we count this as + 1 if it is passed in the counterclockwise direction and - 1 if it is passed in the clockwise direction.
 
 ### D11. degree
 
 - **Chinese term:** degree
 - **Evidence:** PDF p.431-442; confidence `high`
 
-The degree of the resulting composite map will be twice the number of times that γ , and hence C , winds around 0, so half this number is defined to be the winding number of γ .
+The degree of the resulting composite map will be twice the number of times that γ, and hence C, winds around 0, so half this number is defined to be the winding number of γ.
 
 ### D12. equal
 
@@ -924,28 +918,28 @@ To this end, we say that two Riemann surfaces X and Y are (conformally, or holom
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-For example, we can look at a quotient of C by Z , which means that we regard two complex numbers z and w as equivalent if z - w is an integer.
+For example, we can look at a quotient of C by Z, which means that we regard two complex numbers z and w as equivalent if z - w is an integer.
 
 ### D15. discrete
 
 - **Chinese term:** 离散
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-Second, it is discrete , which means that there is a constant d > 0 such that the distance between any two points in L is at least d .
+Second, it is discrete, which means that there is a constant d > 0 such that the distance between any two points in L is at least d.
 
 ### D16. elliptic curve
 
 - **Chinese term:** 椭圆曲线
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-We say that a marked elliptic curve is an elliptic curve E, e together with the choice of an oriented basis ω 1 , ω 2 for the associated lattice (fundamental group) L of E .
+We say that a marked elliptic curve is an elliptic curve E, e together with the choice of an oriented basis ω 1, ω 2 for the associated lattice (fundamental group) L of E.
 
 ### D17. surface bundle
 
 - **Chinese term:** surface bundle
 - **Evidence:** PDF p.431-442; confidence `high`
 
-The result is called a Riemann surface bundle .
+The result is called a Riemann surface bundle.
 
 ### D18. continuous
 
@@ -959,49 +953,49 @@ We define a continuous or IV.
 - **Chinese term:** universal
 - **Evidence:** PDF p.431-442; confidence `high`
 
-This family is called the universal family , since by the theorem any family is “deduced” (or pulled back) from this one universal example.
+This family is called the universal family, since by the theorem any family is “deduced” (or pulled back) from this one universal example.
 
 ### D20. oriented
 
 - **Chinese term:** oriented
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-If the two bases are oriented , then this matrix will have determinant 1, which means that it is an element a b A = ∈ SL 2 ( Z ) c d IV.8.
+If the two bases are oriented, then this matrix will have determinant 1, which means that it is an element a b A = ∈ SL 2 (Z) c d IV.8.
 
 ### D21. elliptic curve
 
 - **Chinese term:** 椭圆曲线
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-That is, the group SL 2 ( Z ) is acting on the upper halfplane by linear fractional (or Möbius) transformations with integer coefficients, and two points in the upper half-plane correspond to the same elliptic curve if one can be turned into the other by means of such a transformation.
+That is, the group SL 2 (Z) is acting on the upper halfplane by linear fractional (or Möbius) transformations with integer coefficients, and two points in the upper half-plane correspond to the same elliptic curve if one can be turned into the other by means of such a transformation.
 
 ### D22. coarse moduli space
 
 - **Chinese term:** coarse 模空间空间
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-This already qualifies M 1 , 1 as the coarse moduli space for elliptic curves, which means it is as good a moduli space as we can hope for.
+This already qualifies M 1, 1 as the coarse moduli space for elliptic curves, which means it is as good a moduli space as we can hope for.
 
 ### D23. point
 
 - **Chinese term:** 点
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-This means that the quotient H / PSL 2 ( Z ) naturally comes with conical singularities at the points corresponding to these two orbits: one looks like a cone with angle π , and the other like a cone with angle 2 3 π .
+This means that the quotient H / PSL 2 (Z) naturally comes with conical singularities at the points corresponding to these two orbits: one looks like a cone with angle π, and the other like a cone with angle 2 3 π.
 
 ### D24. elliptic curve
 
 - **Chinese term:** 椭圆曲线
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-This means that we are looking at the family of elliptic curves over the circle where each member of the family is a copy of the elliptic curve E( i ) , but these copies twist by 90 ◦ as we go around the circle.
+This means that we are looking at the family of elliptic curves over the circle where each member of the family is a copy of the elliptic curve E(i), but these copies twist by 90 ◦ as we go around the circle.
 
 ### D25. elliptic curve
 
 - **Chinese term:** 椭圆曲线
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-It is easy to see that there is no way to capture this family of elliptic curves by means of a map from S 1 to the space M 1 , 1 .
+It is easy to see that there is no way to capture this family of elliptic curves by means of a map from S 1 to the space M 1, 1.
 
 ### D26. Riemann
 
@@ -1015,42 +1009,42 @@ This means we consider not “bare” Riemann surfaces, but Riemann surfaces tog
 - **Chinese term:** 连续
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-A subgroup Γ ⊂ PSL 2 ( R ) that acts on H in such a way that the quotient H /Γ is a Riemann surface (technically, the action should have no fixed points and should be properly discontinuous) is known as a fuchsian group [III.28].
+A subgroup Γ ⊂ PSL 2 (R) that acts on H in such a way that the quotient H /Γ is a Riemann surface (technically, the action should have no fixed points and should be properly discontinuous) is known as a fuchsian group [III.28].
 
 ### D28. morphism
 
 - **Chinese term:** morphism
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-This means that our objects are genusg surfaces X plus a set of generators A i , B i of π 1 (X) , which give an isomorphism between π 1 (X) and Γ g , up to conjugation.
+This means that our objects are genusg surfaces X plus a set of generators A i, B i of π 1 (X), which give an isomorphism between π 1 (X) and Γ g, up to conjugation.
 
 ### D29. point
 
 - **Chinese term:** 点
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-This machine is known as the “functor of points of M .” Similarly, a complex manifold M provides a machine that assigns to any other complex manifold S the set of complex-analytic maps from S to M .
+This machine is known as the “functor of points of M.” Similarly, a complex manifold M provides a machine that assigns to any other complex manifold S the set of complex-analytic maps from S to M.
 
 ### D30. Definition 30
 
 - **Chinese term:** Definition 30
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-Ignoring the Fuchsian condition for a moment, this means finding 2 g real matrices (up to ± Id) A i , B i ∈ PSL 2 ( R ) satisfying the commutator relation of Γ g .
+Ignoring the Fuchsian condition for a moment, this means finding 2 g real matrices (up to ± Id) A i, B i ∈ PSL 2 (R) satisfying the commutator relation of Γ g.
 
 ### D31. representation variety
 
 - **Chinese term:** 表示 variety
 - **Evidence:** PDF p.431-442; confidence `medium`
 
-Once we have described the space of all representations of Γ g into PSL 2 ( R ) , we can then single out Teichmüller space as the subset of the representation variety that consists of Fuchsian representations of Γ g into PSL 2 ( R ) .
+Once we have described the space of all representations of Γ g into PSL 2 (R), we can then single out Teichmüller space as the subset of the representation variety that consists of Fuchsian representations of Γ g into PSL 2 (R).
 
 ### D32. elliptic curve
 
 - **Chinese term:** 椭圆曲线
 - **Evidence:** PDF p.431-442; confidence `high`
 
-(The mapping class group is defined as the group of all self-diffeomorphisms of a genusg surface—remember that all such surfaces are topologically the same—modulo those diffeomorphisms that act trivially on the fundamental group.) As in the case of elliptic curves, Riemann surfaces with automorphisms correspond to points in T g fixed by some subgroup of MCG g , and give rise to singular points in the quotient M g = T g / MCG g .
+(The mapping class group is defined as the group of all self-diffeomorphisms of a genusg surface—remember that all such surfaces are topologically the same—modulo those diffeomorphisms that act trivially on the fundamental group.) As in the case of elliptic curves, Riemann surfaces with automorphisms correspond to points in T g fixed by some subgroup of MCG g, and give rise to singular points in the quotient M g = T g / MCG g.
 
 ### D33. moduli space
 
@@ -1062,7 +1056,7 @@ It turns out that there is no moduli space for this problem, even in the coarse 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.432 · `high`
 
@@ -1076,9 +1070,11 @@ $$
 
 ### F2. inequality · PDF p.432 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta < \pi
-$$
+```
 
 - **Source transcription:** `⩽θ < π`
 - **Context:** of θ are those for which 0 ⩽θ < π, and that for every
@@ -1086,9 +1082,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.432 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, \pi ).
-$$
+```
 
 - **Source transcription:** `[0, π).`
 - **Context:** correspondence with the half-open interval [0, π).
@@ -1116,9 +1114,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.432 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, \pi )
-$$
+```
 
 - **Source transcription:** `[0, π)`
 - **Context:** interval [0, π) so that π becomes close to 0.
@@ -1196,9 +1196,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.433 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 C \subset \mathbb{R}^{2}\
-$$
+```
 
 - **Source transcription:** `C ⊂R2\`
 - **Context:** differentiable curve C ⊂R2\0 the map c ↦L(c) comes
@@ -1237,7 +1239,7 @@ $$
 ### F18. definition · PDF p.433 · `medium`
 
 $$
-x \mapsto \theta (L(x)) and \mapsto \phi (L(x))
+x \mapsto \theta (L(x)) \text{and} \mapsto \phi (L(x))
 $$
 
 - **Source transcription:** `x ↦θ(L(x)) and ↦φ(L(x))`
@@ -1247,7 +1249,7 @@ $$
 ### F19. mathematical-expression · PDF p.433 · `medium`
 
 $$
-x \mapsto \theta (L(x)) and x \mapsto \phi (L(x))
+x \mapsto \theta (L(x)) \text{and} x \mapsto \phi (L(x))
 $$
 
 - **Source transcription:** `x ↦θ(L(x)) and x ↦φ(L(x))`
@@ -1347,7 +1349,7 @@ $$
 ### F29. mathematical-expression · PDF p.434 · `high`
 
 $$
-CP^{2} (or CP^{n}).
+CP^{2} (\text{or} CP^{n}).
 $$
 
 - **Source transcription:** `CP2(or CPn).`
@@ -1396,9 +1398,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.435 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v = 1 +
-$$
+```
 
 - **Source transcription:** `v = 1 +`
 - **Context:** and v = i, but u = 1 and v = 1 + i would do just as
@@ -1536,9 +1540,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.437 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {X_{s}, s \in
-$$
+```
 
 - **Source transcription:** `{Xs, s ∈`
 - **Context:** complex-analytic family of Riemann surfaces {Xs, s ∈
@@ -1586,9 +1592,11 @@ $$
 
 ### F53. mathematical-expression · PDF p.438 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\omega ^{′}
-$$
+```
 
 - **Source transcription:** `(ω′`
 - **Context:** Z. Similarly, given any two oriented bases (ω1, ω2) by some complex number λ of modulus 1. It is easy to 1, ω′ 2) of a lattice L, which can be thought of
@@ -1606,9 +1614,11 @@ $$
 
 ### F55. matrix · PDF p.438 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{1} a\omega _{1} + b\omega _{2}
-$$
+```
 
 - **Source transcription:** `1= aω1 + bω2`
 - **Context:** tion that sends L to itself is multiplication by λ = -1. matrix A ∈SL2(Z) such that ω′ Note that this is the same -1 that we quotiented out ω′
@@ -1626,9 +1636,11 @@ $$
 
 ### F57. equation-or-identity · PDF p.438 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{2} c\omega _{1} + d\omega _{2}
-$$
+```
 
 - **Source transcription:** `2= cω1 + dω2`
 - **Context:** 2= cω1 + dω2. If we now consider the normal-
@@ -1637,7 +1649,7 @@ $$
 ### F58. transform · PDF p.438 · `high`
 
 $$
-\omega _{′} = \omega \frac{′}{1}/\omega (1_{′}, \omega ) and (1, \omega ^{′}), where \omega = \omega _{1}/\omega _{2} and
+\omega _{\\text{prime}} = \omega \frac{\\text{prime} }{1}/\omega (1_{\\text{prime}}, \omega ) \text{and} (1, \omega ^{\\text{prime}}), \text{where} \omega = \omega _{1}/\omega _{2} \text{and}
 $$
 
 - **Source transcription:** `ω′= ω′1/ω (1′, ω) and (1, ω′), where ω = ω1/ω2 and`
@@ -1657,7 +1669,7 @@ $$
 ### F60. equation-or-identity · PDF p.438 · `high`
 
 $$
-\omega ^{′}=a\omega c\omega + + d b.
+\omega ^{\\text{prime}}=a\omega c\omega + + d b.
 $$
 
 - **Source transcription:** `ω′=aωcω + + d b.`
@@ -1686,9 +1698,11 @@ $$
 
 ### F63. mathematical-expression · PDF p.438 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}\mathbb{Z})/{\pm
-$$
+```
 
 - **Source transcription:** `2(Z)/{±`
 - **Context:** fact get an action of PSL2(Z) = SL2(Z)/{± Id} on H.
@@ -1696,9 +1710,11 @@ $$
 
 ### F64. equation-or-identity · PDF p.438 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}\mathbb{Z}) =
-$$
+```
 
 - **Source transcription:** `2(Z) =`
 - **Context:** fact get an action of PSL2(Z) = SL2(Z)/{± Id} on H.
@@ -1716,9 +1732,11 @@ $$
 
 ### F66. equation-or-identity · PDF p.438 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{1 , 1} H/
-$$
+```
 
 - **Source transcription:** `1,1 = H/`
 - **Context:** even complex-analytic, space M1,1 = H/ PSL2(Z) whose
@@ -1756,9 +1774,11 @@ $$
 
 ### F70. mathematical-expression · PDF p.439 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S^{1} \to {
-$$
+```
 
 - **Source transcription:** `S1→{`
 - **Context:** H). But the constant map S1→{i} ∈M1,1 classifies
@@ -1781,7 +1801,7 @@ X = H/Γ
 $$
 
 - **Source transcription:** `X = H/Γ`
-- **Context:** H, so it is represented as a quotient X = H/Γ , where Γ
+- **Context:** H, so it is represented as a quotient X = H/Γ, where Γ
 - **Transcription note:** clean mathematical typography
 
 ### F73. mathematical-expression · PDF p.439 · `high`
@@ -1806,12 +1826,14 @@ $$
 
 ### F75. equation-or-identity · PDF p.440 · `low`
 
-$$
-A_{i}, B_{i} (i = 1, . . . , g
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `Ai, Bi (i = 1, . . . , g`
-- **Context:** Γg, with 2g generators Ai, Bi (i = 1, . . . , g) and one rela-
+```text
+A_{i}, B_{i} (i = 1, . . . , g
+```
+
+- **Source transcription:** `Ai, Bi (i = 1,..., g`
+- **Context:** Γg, with 2g generators Ai, Bi (i = 1,..., g) and one rela-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F76. mathematical-expression · PDF p.440 · `high`
@@ -1866,9 +1888,11 @@ $$
 
 ### F81. mathematical-expression · PDF p.440 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pm Id) A_{i}, B_{i} \in
-$$
+```
 
 - **Source transcription:** `± Id) Ai, Bi ∈`
 - **Context:** (up to ± Id) Ai, Bi ∈PSL2(R) satisfying the commuta-
@@ -1886,9 +1910,11 @@ $$
 
 ### F83. mathematical-expression · PDF p.440 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (Γ_{g},
-$$
+```
 
 - **Source transcription:** `(Γg,`
 - **Context:** to obtain the representation variety Rep(Γg, PSL2(R)).
@@ -1896,9 +1922,11 @@ $$
 
 ### F84. mathematical-expression · PDF p.440 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}\mathbb{R})).
-$$
+```
 
 - **Source transcription:** `2(R)).`
 - **Context:** to obtain the representation variety Rep(Γg, PSL2(R)).
@@ -1937,7 +1965,7 @@ $$
 ### F88. mathematical-expression · PDF p.441 · `high`
 
 $$
-\pi _{1}(X) ≊Γ_{g}
+\pi _{1}(X) \cong Γ_{g}
 $$
 
 - **Source transcription:** `π1(X) ≊Γg`
@@ -1946,9 +1974,11 @@ $$
 
 ### F89. inequality · PDF p.441 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Γ_{g} \simeq \pi _{1}(X) (g >
-$$
+```
 
 - **Source transcription:** `Γg ≃π1(X) (g >`
 - **Context:** that the fundamental group Γg ≃π1(X) (g > 1) is no
@@ -1967,7 +1997,7 @@ $$
 ### F91. definition · PDF p.441 · `high`
 
 $$
-H = T_{1 , 1}
+H = T_{1, 1}
 $$
 
 - **Source transcription:** `H = T1,1`
@@ -1996,9 +2026,11 @@ $$
 
 ### F94. equation-or-identity · PDF p.441 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = T_{g g}/ MCG_{g}.
-$$
+```
 
 - **Source transcription:** `g = Tg/ MCGg.`
 - **Context:** correspond to points in Tg fixed by some subgroup of MCGg, and give rise to singular points in the quotient Representation varieties, or moduli spaces of representations, are an important and concrete class of mod-
@@ -2006,9 +2038,11 @@ $$
 
 ### F95. equation-or-identity · PDF p.441 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = A_{1 , 1 1}
-$$
+```
 
 - **Source transcription:** `1,1 = A1`
 - **Context:** elliptic curves M1,1 = A1. The good news—the Torelli
@@ -2017,7 +2051,7 @@ $$
 ### F96. equation-or-identity · PDF p.441 · `high`
 
 $$
-H = T_{1 , 1}
+H = T_{1, 1}
 $$
 
 - **Source transcription:** `H = T1,1`
@@ -2036,9 +2070,11 @@ $$
 
 ### F98. mathematical-expression · PDF p.442 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}\mathbb{Z})).
-$$
+```
 
 - **Source transcription:** `2(Z)).`
 - **Context:** (such as H) by arithmetic groups (such as PSL2(Z)).
@@ -2053,7 +2089,7 @@ An important step toward this classification is the uniformization theorem [V.34
 
 ### T2. Theory statement · PDF p.431-442 · `medium`
 
-This states that any simply connected Riemann surface is holomorphically isomorphic to one of the following three: the Riemann sphere CP 1 , the complex plane C , or the upper half-plane H (equivalently, the unit disk D ).
+This states that any simply connected Riemann surface is holomorphically isomorphic to one of the following three: the Riemann sphere CP 1, the complex plane C, or the upper half-plane H (equivalently, the unit disk D).
 
 ### T3. Theorem · PDF p.431-442 · `high`
 
@@ -2065,11 +2101,11 @@ For instance, any compact [III.9] Riemann surface of genus zero is simply connec
 
 ### T5. Formula / identity · PDF p.431-442 · `medium`
 
-In fact, since L ⊂ C is a subgroup of the Abelian group C , the elliptic curve E = C /L is naturally an Abelian group, with e as its identity element.
+In fact, since L ⊂ C is a subgroup of the Abelian group C, the elliptic curve E = C /L is naturally an Abelian group, with e as its identity element.
 
 ### T6. Formula / identity · PDF p.431-442 · `medium`
 
-We saw earlier that an elliptic curve is defined by a lattice L and an identity e .
+We saw earlier that an elliptic curve is defined by a lattice L and an identity e.
 
 ### T7. Theory statement · PDF p.431-442 · `medium`
 
@@ -2089,11 +2125,11 @@ At the other extreme, we could take S = H itself, mapping S to H by the identity
 
 ### T11. Theorem · PDF p.431-442 · `high`
 
-This family is called the universal family , since by the theorem any family is “deduced” (or pulled back) from this one universal example.
+This family is called the universal family, since by the theorem any family is “deduced” (or pulled back) from this one universal example.
 
 ### T12. Formula / identity · PDF p.431-442 · `medium`
 
-It is given by the formula ω ′ = aω + b cω + d .
+It is given by the formula ω ′ = aω + b cω + d.
 
 ### T13. Formula / identity · PDF p.431-442 · `medium`
 
@@ -2101,19 +2137,19 @@ However, the two special points i and e 2 π i / 6 are preserved by integer Möb
 
 ### T14. Theorem · PDF p.431-442 · `high`
 
-To construct the space M g , we return to the uniformization theorem.
+To construct the space M g, we return to the uniformization theorem.
 
 ### T15. Formula / identity · PDF p.431-442 · `medium`
 
-Moduli Spaces Γ g , with 2 g generators A i , B i ( i = 1 , . . . , g ) and one relation: that the product of all commutators A i B i A - 1 i B - 1 i is the identity.
+Moduli Spaces Γ g, with 2 g generators A i, B i (i = 1,..., g) and one relation: that the product of all commutators A i B i A - 1 i B - 1 i is the identity.
 
 ### T16. Lemma · PDF p.431-442 · `medium`
 
-A curious discovery of category theory (the Yoneda lemma ) is that for very general reasons (having nothing to do with geometry), these machines (or functors) uniquely determine M as a space, or a complex manifold.
+A curious discovery of category theory (the Yoneda lemma) is that for very general reasons (having nothing to do with geometry), these machines (or functors) uniquely determine M as a space, or a complex manifold.
 
 ### T17. Theorem · PDF p.431-442 · `high`
 
-The good news—the Torelli theorem—is that by assigning to each Riemann surface X its Jacobian we embed M g as a closed, complexanalytic subset of A g .
+The good news—the Torelli theorem—is that by assigning to each Riemann surface X its Jacobian we embed M g as a closed, complexanalytic subset of A g.
 
 ### T18. Conjecture · PDF p.431-442 · `high`
 
@@ -2229,7 +2265,7 @@ This is an extremely exciting and active area of mathematics, which counts among
 - **Graph node:** `section-field-algebraic-topology-5-vector-bundles-and-characteristic-classes-fb52129`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 433, 434
-> Moreover, this line bundle is embedded in the “trivial” vector bundle [IV.6 §5] X × R 2 , which is the constant assignment that takes each x to the plane R 2 . In the
+> Moreover, this line bundle is embedded in the “trivial” vector bundle [IV.6 §5] X × R 2, which is the constant assignment that takes each x to the plane R 2. In the
 > Euler class of the bundle. This is the first example of a characteristic class [IV.6 §5] for vector bundles. It demonstrates that if we understand the topology of
 
 ### R3. Relations (I.2 §2.3)
@@ -2262,7 +2298,7 @@ This is an extremely exciting and active area of mathematics, which counts among
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 434
-> and algebra on the surface X . In particular, they enable us to define holomorphic [I.3 §5.6] (complex-analytic) and meromorphic functions [V.31] on open subsets
+> and algebra on the surface X. In particular, they enable us to define holomorphic [I.3 §5.6] (complex-analytic) and meromorphic functions [V.31] on open subsets
 
 ### R7. Manifolds and Differential Geometry (I.3 §6.9)
 
@@ -2310,7 +2346,7 @@ This is an extremely exciting and active area of mathematics, which counts among
 - **Graph node:** `concept-modular-forms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 442
-> (such as H ) by arithmetic groups (such as PSL 2 ( Z ) ). modular forms [III.59] and automorphic forms are special functions on these moduli spaces, described
+> (such as H) by arithmetic groups (such as PSL 2 (Z)). modular forms [III.59] and automorphic forms are special functions on these moduli spaces, described
 
 ### R13. Projective Space (III.72)
 
@@ -2318,7 +2354,7 @@ This is an extremely exciting and active area of mathematics, which counts among
 - **Graph node:** `concept-projective-space`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 434
-> izing X as the set of solutions to polynomial equations in complex projective space [III.72] CP 2 (or CP n ). In order to speak of a classification problem, let alone
+> izing X as the set of solutions to polynomial equations in complex projective space [III.72] CP 2 (or CP n). In order to speak of a classification problem, let alone
 
 ### R14. Riemann Surfaces (III.79)
 
@@ -2366,7 +2402,7 @@ This is an extremely exciting and active area of mathematics, which counts among
 - **Graph node:** `concept-universal-covers`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 435
-> half-plane H (equivalently, the unit disk D ). Since the universal covering space [III.93] of any Riemann surface is a simply connected Riemann surface, the
+> half-plane H (equivalently, the unit disk D). Since the universal covering space [III.93] of any Riemann surface is a simply connected Riemann surface, the
 
 ### R20. Algebraic Numbers (IV.1)
 
@@ -2382,7 +2418,7 @@ This is an extremely exciting and active area of mathematics, which counts among
 - **Graph node:** `section-field-algebraic-numbers-8-the-elliptic-modular-function-and-the-unique-fac-c158d23`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 438
-> fies it with the complex plane C itself. To see this one uses the classical modular function [IV.1 §8] j(z) , a complex-analytic function on H which is invariant
+> fies it with the complex plane C itself. To see this one uses the classical modular function [IV.1 §8] j(z), a complex-analytic function on H which is invariant
 
 ### R22. Where VOAs Come From (IV.17 §2)
 
@@ -2406,7 +2442,7 @@ This is an extremely exciting and active area of mathematics, which counts among
 - **Graph node:** `field-algebraic-topology`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 431
-> etry [IV.4], differential geometry, and algebraic topology [IV.6]. (Moduli spaces in topology are often referred to as classifying spaces .) The basic idea is to
+> etry [IV.4], differential geometry, and algebraic topology [IV.6]. (Moduli spaces in topology are often referred to as classifying spaces.) The basic idea is to
 
 ### R25. Homotopy Groups (IV.6 §2)
 
@@ -2414,7 +2450,7 @@ This is an extremely exciting and active area of mathematics, which counts among
 - **Graph node:** `section-field-algebraic-topology-2-homotopy-groups-5b70090`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 436
-> order. From the geometric point of view of the elliptic curve E , L is the fundamental group [IV.6 §2] of E , and the orientation condition says that we generate L
+> order. From the geometric point of view of the elliptic curve E, L is the fundamental group [IV.6 §2] of E, and the orientation condition says that we generate L
 
 ### R26. Homology Groups and the Cohomology Ring (IV.6 §4)
 
@@ -2422,7 +2458,7 @@ This is an extremely exciting and active area of mathematics, which counts among
 - **Graph node:** `section-field-algebraic-topology-4-homology-groups-and-the-cohomology-ring-66693a7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 434
-> invariant of φ . What it does depend on is the class that φ belongs to in the first cohomology group [IV.6 §4] of X , H 1 (X, Z ) . Equivalently, to any line bundle on a
+> invariant of φ. What it does depend on is the class that φ belongs to in the first cohomology group [IV.6 §4] of X, H 1 (X, Z). Equivalently, to any line bundle on a
 
 ### R27. Fermat’s Last Theorem (V.10)
 
@@ -2438,7 +2474,7 @@ This is an extremely exciting and active area of mathematics, which counts among
 - **Graph node:** `result-riemann-roch`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 434
-> us to define holomorphic [I.3 §5.6] (complex-analytic) and meromorphic functions [V.31] on open subsets of X . To be precise, X is a two-dimensional manifold,
+> us to define holomorphic [I.3 §5.6] (complex-analytic) and meromorphic functions [V.31] on open subsets of X. To be precise, X is a two-dimensional manifold,
 
 ### R29. The Uniformization Theorem (V.34)
 

@@ -144,7 +144,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Development of Perspective：complete mathematical theory card
+# Development of Perspective: complete mathematical theory card
 
 > 中文: **Development of Perspective**
 

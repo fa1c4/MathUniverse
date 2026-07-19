@@ -20,12 +20,10 @@ summary_en: Within “General Relativity and the Einstein Equations,” this sec
   in the book.
 intuition: ''
 objects:
-- Ein-
-- stein summation convention
+- Einstein summation convention
 - conservation of
 - stress-energy-momentum
-- con-
-- servation of total energy
+- conservation of total energy
 - conservation of total momentum
 - relativistic Euler equations
 - covariant 2 -tensors
@@ -53,12 +51,10 @@ keywords:
 - IV.13 §2
 - 广义相对论与爱因斯坦方程
 - General Relativity and the Einstein Equations
-- Ein-
-- stein summation convention
+- Einstein summation convention
 - conservation of
 - stress-energy-momentum
-- con-
-- servation of total energy
+- conservation of total energy
 - conservation of total momentum
 - relativistic Euler equations
 - covariant 2 -tensors
@@ -129,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Relativistic Dynamics and the Unification of Energy, Momentum, and Stress：complete mathematical theory card
+# Relativistic Dynamics and the Unification of Energy, Momentum, and Stress: complete mathematical theory card
 
 > 中文: **Relativistic Dynamics and the Unification of Energy, Momentum, and Stress**
 
@@ -150,33 +146,33 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** stress-energy-momentum
 - **Evidence:** PDF p.508-509; confidence `medium`
 
-Now, instead of particles we consider matter fields ; the unification of dynamical concepts encompasses what is known as stress , and its complete expression is embodied by the so-called stress-energy-momentum tensor T .
+Now, instead of particles we consider matter fields; the unification of dynamical concepts encompasses what is known as stress, and its complete expression is embodied by the so-called stress-energy-momentum tensor T.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.508-509; confidence `medium`
 
-By R 4 q we mean the space of vectors at q .
+By R 4 q we mean the space of vectors at q.
 
 ### D3. covariant 2 -tensors
 
 - **Chinese term:** covariant 2 -tensors
 - **Evidence:** PDF p.508-509; confidence `medium`
 
-(In Minkowski coordinates, we often identify R 4 with R 4 q , but it will be important to distinguish between the two when considering arbitrary coordinates in section 3.2.) Bilinear maps of the form (9) are known as covariant 2 -tensors .
+(In Minkowski coordinates, we often identify R 4 with R 4 q, but it will be important to distinguish between the two when considering arbitrary coordinates in section 3.2.) Bilinear maps of the form (9) are known as covariant 2 -tensors.
 
 ### D4. a perfect fluid
 
 - **Chinese term:** perfect fluid
 - **Evidence:** PDF p.508-509; confidence `medium`
 
-If the only matter present is described by what is known as a perfect fluid , then the components of T are given by T 00 = (ρ + p)u 0 u 0 - p, T 0 i = (ρ + p)u i u 0 , T ij = (ρ + p)u i u j + pδ ij , where u is the 4-velocity, a timelike vector normalized such that ⟨ u , u ⟩= - c 2 , ρ is the mass-energy , p is the pressure , and where δ ij = 1 if i = j , 0 if i ̸= j , and i and j range over 1, 2, 3.
+If the only matter present is described by what is known as a perfect fluid, then the components of T are given by T 00 = (ρ + p)u 0 u 0 - p, T 0 i = (ρ + p)u i u 0, T ij = (ρ + p)u i u j + pδ ij, where u is the 4-velocity, a timelike vector normalized such that ⟨ u, u ⟩= - c 2, ρ is the mass-energy, p is the pressure, and where δ ij = 1 if i = j, 0 if i ̸= j, and i and j range over 1, 2, 3.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.508 · `high`
 
@@ -191,7 +187,7 @@ $$
 ### F2. equation-or-identity · PDF p.508 · `high`
 
 $$
-T(w, ˜w) =_{\alpha ,\beta = 0}
+T(w, ˜w) =_{\alpha,\beta = 0}
 $$
 
 - **Source transcription:** `T(w, ˜w) =α,β=0`
@@ -290,9 +286,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.509 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T_{t = t 2 0 \alpha} dx^{1} dx^{2} dx^{3} =
-$$
+```
 
 - **Source transcription:** `t=t2T0α dx1dx2dx3=`
 - **Context:** one assumes that Tαβ is compactly supported, then, integrating between t = t1 and t = t2, one obtains t=t1 With respect to the chosen Lorentz frame, the zeroth
@@ -317,11 +315,11 @@ of Energy, Momentum, and Stress Besides the space-time concept and its geometriz
 
 ### T2. Theory statement · PDF p.508-509 · `high`
 
-This relation arises naturally when one attempts to generalize Newton’s second law m( d v / d t) = f to a relation between 4-vectors in Minkowski space.
+This relation arises naturally when one attempts to generalize Newton’s second law m(d v / d t) = f to a relation between 4-vectors in Minkowski space.
 
 ### T3. Formula / identity · PDF p.508-509 · `medium`
 
-For each point q ∈ R 3 + 1 , the stress-energy-momentum tensor field T gives us a map T : R 4 q × R 4 (9) q → R defined by the formula ∑ T αβ w α ˜ w β .
+For each point q ∈ R 3 + 1, the stress-energy-momentum tensor field T gives us a map T : R 4 q × R 4 (9) q → R defined by the formula ∑ T αβ w α ˜ w β.
 
 ### T4. Theorem · PDF p.508-509 · `high`
 
@@ -329,7 +327,7 @@ Integrating (10) between homologous hypersurfaces and applying the Minkowski-spa
 
 ### T5. Theory statement · PDF p.508-509 · `high`
 
-In the case of a perfect fluid, if we close the system (10) by adjoining a conservation law for particle number ∇ α (n u α ) = 0 and postulate constitutive relations between ρ , p , particle number density n , and entropy per particle s , compatible with the laws of thermodynamics, then we arrive at the so-called relativistic Euler equations .
+In the case of a perfect fluid, if we close the system (10) by adjoining a conservation law for particle number ∇ α (n u α) = 0 and postulate constitutive relations between ρ, p, particle number density n, and entropy per particle s, compatible with the laws of thermodynamics, then we arrive at the so-called relativistic Euler equations.
 
 
 ## Mathematical concept inventory

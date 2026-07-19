@@ -208,7 +208,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle .
+> This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle.
 
 
 ## 完整公式与数学表达式
@@ -221,7 +221,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“The Local-Global Principle”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle .
+> This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle.
 
 ### T2. 理论陈述 · PDF p.266-267 · `medium`
 

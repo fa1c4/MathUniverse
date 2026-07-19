@@ -179,7 +179,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The “Analysis” in Analytic Number Theory：complete mathematical theory card
+# The “Analysis” in Analytic Number Theory: complete mathematical theory card
 
 > 中文: **The “Analysis” in Analytic Number Theory**
 
@@ -226,13 +226,15 @@ Here, the word “elementary” does not mean “easy” but merely that the pro
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (s) =
-$$
+```
 
 - **Source transcription:** `ζ(s) =`
 - **Context:** for which ζ(s) = 0. Riemann’s deep work gave birth to
@@ -240,9 +242,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -\zeta \zeta (s)^{′}(s)=
-$$
+```
 
 - **Source transcription:** `-ζζ(s)′(s)=`
 - **Context:** \sum ps-1= p prime
@@ -250,12 +254,14 @@ $$
 
 ### F3. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p^{s} -1=
-$$
+```
 
 - **Source transcription:** `ps-1=`
-- **Context:** pms . ζ(s)= p prime
+- **Context:** pms. ζ(s)= p prime
 - **Transcription note:** expression appears truncated
 
 ### F4. inequality · PDF p.359 · `high`
@@ -341,7 +347,7 @@ $$
 ### F12. equation-or-identity · PDF p.359 · `high`
 
 $$
-y = x/p^{m} ,
+y = x/p^{m},
 $$
 
 - **Source transcription:** `y = x/pm,`
@@ -355,7 +361,7 @@ $$
 $$
 
 - **Source transcription:** `ζ(s) =n⩾1`
-- **Context:** \sum ns . It can be shown quite easily that this sum converges whenever the real part of s is greater than 1, as we
+- **Context:** \sum ns. It can be shown quite easily that this sum converges whenever the real part of s is greater than 1, as we
 - **Transcription note:** clean mathematical typography
 
 ### F14. inequality · PDF p.359 · `high`
@@ -381,7 +387,7 @@ $$
 ### F16. inequality · PDF p.359 · `high`
 
 $$
-p primep_{m} \le , mx\ge 1
+p primep_{m} \le, mx\ge 1
 $$
 
 - **Source transcription:** `p primepm⩽, mx⩾1`
@@ -391,7 +397,7 @@ $$
 ### F17. inequality · PDF p.359 · `high`
 
 $$
-\zeta ^{p prime , m \ge 1 ′}(s)
+\zeta ^{p \text{prime}, m \ge 1 \\text{prime} }(s)
 $$
 
 - **Source transcription:** `p prime, m⩾1ζ′(s)`
@@ -400,9 +406,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.359 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = - 1
-$$
+```
 
 - **Source transcription:** `= -1`
 - **Context:** xs ζ′(s) sds. (6)
@@ -450,9 +458,11 @@ $$
 
 ### F23. definition · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = 1.)
-$$
+```
 
 - **Source transcription:** `z = 1.)`
 - **Context:** phic function that is defined everywhere except z = 1.)
@@ -461,11 +471,11 @@ $$
 ### F24. mathematical-expression · PDF p.360 · `medium`
 
 $$
--2, -4, . . .
+-2, -4,...
 $$
 
-- **Source transcription:** `-2, -4, . . .`
-- **Context:** Re(s) < 0 lie at the negative even integers -2, -4, . . .
+- **Source transcription:** `-2, -4,...`
+- **Context:** Re(s) < 0 lie at the negative even integers -2, -4,...
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F25. inequality · PDF p.360 · `high`
@@ -475,7 +485,7 @@ $$
 $$
 
 - **Source transcription:** `(s) <`
-- **Context:** Re(s) < 0 lie at the negative even integers -2, -4, . . .
+- **Context:** Re(s) < 0 lie at the negative even integers -2, -4,...
 - **Transcription note:** clean mathematical typography
 
 ### F26. inequality · PDF p.360 · `high`
@@ -501,7 +511,7 @@ $$
 ### F28. probability · PDF p.360 · `high`
 
 $$
-(\zeta ^{′}(s)/\zeta (s))(x^{s}/s)
+(\zeta ^{\\text{prime}}(s)/\zeta (s))(x^{s}/s)
 $$
 
 - **Source transcription:** `(ζ′(s)/ζ(s))(xs/s)`
@@ -511,7 +521,7 @@ $$
 ### F29. mathematical-expression · PDF p.360 · `high`
 
 $$
-f^{′}(s)/f(s)
+f^{\\text{prime}}(s)/f(s)
 $$
 
 - **Source transcription:** `f′(s)/f(s)`
@@ -521,31 +531,33 @@ $$
 ### F30. mathematical-expression · PDF p.360 · `high`
 
 $$
-\rho -\zeta ^{′}(0)
+\rho -\zeta ^{\\text{prime}}(0)
 $$
 
 - **Source transcription:** `ρ-ζ′(0)`
-- **Context:** \sum xρ ζ(0) . (7)
+- **Context:** \sum xρ ζ(0). (7)
 - **Transcription note:** clean mathematical typography
 
 ### F31. mathematical-expression · PDF p.360 · `medium`
 
 $$
-\zeta (0) .
+\zeta (0).
 $$
 
-- **Source transcription:** `ζ(0) .`
+- **Source transcription:** `ζ(0).`
 - **Context:** xρ ρ-ζ′(0) (7) log p = x -
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F32. inequality · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{p prime , m \ge 1} = x -
-$$
+```
 
 - **Source transcription:** `p prime, m⩾1 p = x -`
-- **Context:** ζ(0) . (7) ρ:ζ(ρ)=0 weil [VI.93] got hold of Riemann’s unpublished notes
+- **Context:** ζ(0). (7) ρ:ζ(ρ)=0 weil [VI.93] got hold of Riemann’s unpublished notes
 - **Transcription note:** expression appears truncated
 
 ### F33. equation-or-identity · PDF p.360 · `high`
@@ -570,9 +582,11 @@ $$
 
 ### F35. inequality · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le
-$$
+```
 
 - **Source transcription:** `⩽`
 - **Context:** 2. 2, crowding closer and closer together as xρ
@@ -580,9 +594,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.360 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |Imx^{1}(\rho )^{/ 2}|.
-$$
+```
 
 - **Source transcription:** `|Imx1(ρ)/2|.`
 - **Context:** xρ ρ \sum
@@ -600,19 +616,23 @@ $$
 
 ### F38. mathematical-expression · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \log^{2}x).
-$$
+```
 
 - **Source transcription:** `x log2x).`
-- **Context:** \sum √ log p = x + O( (9)
+- **Context:** \sum √ log p = x + O((9)
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F39. inequality · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{p \le x} = x + O(
-$$
+```
 
 - **Source transcription:** `p⩽x p = x + O(`
 - **Context:** √ x log2x).
@@ -620,9 +640,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \xi (s) =
-$$
+```
 
 - **Source transcription:** `ξ(s) =`
 - **Context:** He determined that this can be done by taking ξ(s) =
@@ -630,29 +652,35 @@ $$
 
 ### F41. mathematical-expression · PDF p.360 · `low`
 
-$$
-s(s_{2} -1)\pi ^{- s/ 2} Γ ( 1
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `2s(s -1)π-s/2Γ ( 1`
+```text
+s(s_{2} -1)\pi ^{- s/ 2} Γ ( 1
+```
+
+- **Source transcription:** `2s(s -1)π-s/2Γ (1`
 - **Context:** (8) He determined that this can be done by taking ξ(s) = 2s)ζ(s). Here Γ (s) is the famous gamma function [III.31], which equals the factorial
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F42. mathematical-expression · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 s)\zeta (s)_{2}. Here Γ (s)
-$$
+```
 
 - **Source transcription:** `2s)ζ(s). Here Γ (s)`
-- **Context:** He determined that this can be done by taking ξ(s) = 2s(s -1)π-s/2Γ ( 1 gamma function [III.31], which equals the factorial This, in turn, can be “translated” into (5). In fact these
+- **Context:** He determined that this can be done by taking ξ(s) = 2s(s -1)π-s/2Γ (1 gamma function [III.31], which equals the factorial This, in turn, can be “translated” into (5). In fact these
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F43. equation-or-identity · PDF p.360 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Γ (n) = (n -1)!),
-$$
+```
 
 - **Source transcription:** `Γ (n) = (n -1)!),`
 - **Context:** function at positive integers (that is, Γ (n) = (n -1)!),
@@ -685,44 +713,48 @@ N(\log N)^{2}.
 $$
 
 - **Source transcription:** `N(log N)2.`
-- **Context:** that, for every N ⩾100, √ |log(lcm[1, 2, . . . , N]) -N| ⩽ To focus on the overcount in Gauss’s guesstimate for
+- **Context:** that, for every N ⩾100, √ |log(lcm[1, 2,..., N]) -N| ⩽ To focus on the overcount in Gauss’s guesstimate for
 - **Transcription note:** clean mathematical typography
 
 ### F47. inequality · PDF p.361 · `high`
 
 $$
-|\log(lcm[1, 2, . . . , N]) -N| \le
+|\log(lcm[1, 2,..., N]) -N| \le
 $$
 
-- **Source transcription:** `|log(lcm[1, 2, . . . , N]) -N| ⩽`
+- **Source transcription:** `|log(lcm[1, 2,..., N]) -N| ⩽`
 - **Context:** √ N(log N)2. To focus on the overcount in Gauss’s guesstimate for the number of primes up to x, we use the following
 - **Transcription note:** clean mathematical typography
 
 ### F48. inequality · PDF p.361 · `high`
 
 $$
-{primes \le x} ∼
+{\text{primes} \le x} ∼
 $$
 
 - **Source transcription:** `{primes ⩽x} ∼`
-- **Context:** x dt log t , the so-called prime number theorem, we can take the
+- **Context:** x dt log t, the so-called prime number theorem, we can take the
 - **Transcription note:** clean mathematical typography
 
 ### F49. inequality · PDF p.361 · `high`
 
-$$
-(_{2}1/ \log t)\sqrt{} dx/t - \log#{ xprimes \le x}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `2(1/ log t)√ dx/t - log#{ xprimes ⩽x}`
+```text
+(_{2}1/ \log t)\sqrt{} dx/t - \log#{ xprimes \le x}
+```
+
+- **Source transcription:** `2(1/ log t)√ dx/t - log#{xprimes ⩽x}`
 - **Context:** only if, the Riemann hypothesis is true: x \sum sin(γ log x)
 - **Transcription note:** clean mathematical typography
 
 ### F50. equation-or-identity · PDF p.361 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (s) =
-$$
+```
 
 - **Source transcription:** `(s) =`
 - **Context:** the line Re(s) = 1 do not contribute much to the for-
@@ -735,7 +767,7 @@ $$
 $$
 
 - **Source transcription:** `(γ log x)`
-- **Context:** √x/ log x \sum . (10)
+- **Context:** √x/ log x \sum. (10)
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F52. mathematical-expression · PDF p.361 · `high`
@@ -745,7 +777,7 @@ $$
 $$
 
 - **Source transcription:** `≈1 + 2`
-- **Context:** . (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
+- **Context:**. (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
 - **Transcription note:** clean mathematical typography
 
 ### F53. inequality · PDF p.361 · `high`
@@ -755,7 +787,7 @@ $$
 $$
 
 - **Source transcription:** `2+i γ>γ0`
-- **Context:** . (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
+- **Context:**. (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
 - **Transcription note:** clean mathematical typography
 
 ### F54. mathematical-expression · PDF p.361 · `medium`
@@ -765,7 +797,7 @@ $$
 $$
 
 - **Source transcription:** `ζ(s)`
-- **Context:** . (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
+- **Context:**. (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F55. mathematical-expression · PDF p.361 · `high`
@@ -781,7 +813,7 @@ $$
 ### F56. mathematical-expression · PDF p.361 · `high`
 
 $$
-x \approx 1.398 \times 10^{316} .
+x \approx 1.398 \times 10^{316}.
 $$
 
 - **Source transcription:** `x ≈1.398 × 10316.`
@@ -793,15 +825,15 @@ $$
 
 ### T1. Formula / identity · PDF p.359-361 · `medium`
 
-These analytic techniques were born in an 1859 memoir of riemann [VI.49], in which he looked at the function that appears in the formula (1) of Euler, but with one crucial difference: now he considered complex values of s .
+These analytic techniques were born in an 1859 memoir of riemann [VI.49], in which he looked at the function that appears in the formula (1) of Euler, but with one crucial difference: now he considered complex values of s.
 
 ### T2. Formula / identity · PDF p.359-361 · `medium`
 
-However, when it does converge, it equals 1 /( 1 - z) , and this formula defines a holomorphic function that is defined everywhere except z = 1.) Riemann proved the remarkable fact that confirming IV.
+However, when it does converge, it equals 1 /(1 - z), and this formula defines a holomorphic function that is defined everywhere except z = 1.) Riemann proved the remarkable fact that confirming IV.
 
 ### T3. Conjecture · PDF p.359-361 · `high`
 
-Branches of Mathematics Gauss’s conjecture for the number of primes up to x is equivalent to gaining a good understanding of the zeros of the function ζ(s) , that is, of the values of s for which ζ(s) = 0.
+Branches of Mathematics Gauss’s conjecture for the number of primes up to x is equivalent to gaining a good understanding of the zeros of the function ζ(s), that is, of the values of s for which ζ(s) = 0.
 
 ### T4. Formula / identity · PDF p.359-361 · `medium`
 
@@ -809,7 +841,7 @@ Riemann’s starting point was Euler’s formula (1).
 
 ### T5. Formula / identity · PDF p.359-361 · `medium`
 
-It is (5) not hard to prove that this formula is valid when s is complex, as long as its real part is greater than 1, so we have - 1 1 - 1 ζ(s) = . p s p prime If we take the logarithm of both sides and then differentiate, we obtain the equation ∑ ∑ ∑ - ζ ′ (s) log p log p p ms . ζ(s) = p s - 1 = p prime p prime m ⩾ 1 We need some way to distinguish between primes p ⩽ x and primes p > x ; that is, we want to count those primes p for which x/p ⩾ 1, but not those with x/p < 1.
+It is (5) not hard to prove that this formula is valid when s is complex, as long as its real part is greater than 1, so we have - 1 1 - 1 ζ(s) =. p s p prime If we take the logarithm of both sides and then differentiate, we obtain the equation ∑ ∑ ∑ - ζ ′ (s) log p log p p ms. ζ(s) = p s - 1 = p prime p prime m ⩾ 1 We need some way to distinguish between primes p ⩽ x and primes p > x; that is, we want to count those primes p for which x/p ⩾ 1, but not those with x/p < 1.
 
 ### T6. Formula / identity · PDF p.359-361 · `medium`
 
@@ -817,15 +849,15 @@ Perron’s formula, one of the big tools of analytic number theory. describes th
 
 ### T7. Formula / identity · PDF p.359-361 · `medium`
 
-We apply Perron’s formula with y = x/p m , so that we count the term corresponding to p m when p m < x , but not when p m > x .
+We apply Perron’s formula with y = x/p m, so that we count the term corresponding to p m when p m < x, but not when p m > x.
 
 ### T8. Theorem · PDF p.359-361 · `high`
 
-If you know some complex analysis, then you will know that Cauchy’s residue theorem allows one to evaluate the integral in (6) in terms of the “residues” of the integrand (ζ ′ (s)/ζ(s))(x s /s) , that is, the poles of this function.
+If you know some complex analysis, then you will know that Cauchy’s residue theorem allows one to evaluate the integral in (6) in terms of the “residues” of the integrand (ζ ′ (s)/ζ(s))(x s /s), that is, the poles of this function.
 
 ### T9. Formula / identity · PDF p.359-361 · `medium`
 
-Using these facts we can obtain the explicit formula ∑ ∑ x ρ ρ - ζ ′ ( 0 ) ζ( 0 ) .
+Using these facts we can obtain the explicit formula ∑ ∑ x ρ ρ - ζ ′ (0) ζ(0).
 
 ### T10. Formula / identity · PDF p.359-361 · `medium`
 
@@ -837,7 +869,7 @@ Riemann’s memoir gives no hint as to how he came up with such an extraordinary
 
 ### T12. Theorem · PDF p.359-361 · `high`
 
-To prove unconditionally that x d t # { primes ⩽ x } ∼ log t , the so-called prime number theorem , we can take the same approach as above but, since we are not asking for such a strong approximation to the number of primes up to x , we need to show only that the zeros near to the line Re (s) = 1 do not contribute much to the for- .
+To prove unconditionally that x d t # {primes ⩽ x} ∼ log t, the so-called prime number theorem, we can take the same approach as above but, since we are not asking for such a strong approximation to the number of primes up to x, we need to show only that the zeros near to the line Re (s) = 1 do not contribute much to the for-.
 
 ### T13. Theorem · PDF p.359-361 · `high`
 
@@ -879,7 +911,7 @@ In 1949 Selberg and Erd˝os surprised the mathematical world by giving an elemen
 - **Graph node:** `concept-gamma-function`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 360
-> 2 s)ζ(s) . Here Γ (s) is the famous gamma function [III.31], which equals the factorial function at positive integers (that is, Γ (n) = (n - 1 ) !),
+> 2 s)ζ(s). Here Γ (s) is the famous gamma function [III.31], which equals the factorial function at positive integers (that is, Γ (n) = (n - 1)!),
 
 ### R3. Computational Number Theory (IV.3)
 

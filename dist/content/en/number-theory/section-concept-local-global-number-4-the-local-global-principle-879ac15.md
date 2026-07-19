@@ -24,11 +24,8 @@ objects:
 - Journal für die
 - reine und angewandte Mathematik
 - Zahlentheorie
-- Valua-
-- tion Theory and Its Applications
-- Proceed-
-- 'ings of the 2nd Gauss Symposium. Conference A: Mathe-'
-- matics and Theoretical Physics, Munich, 1993
+- Valuation Theory and Its Applications
+- 'Proceedings of the 2nd Gauss Symposium. Conference A: Mathematics and Theoretical Physics, Munich, 1993'
 - Charlemagne and His Heritage. 1200 Years of Civilization
 - and Science in Europe
 - See
@@ -61,11 +58,8 @@ keywords:
 - Journal für die
 - reine und angewandte Mathematik
 - Zahlentheorie
-- Valua-
-- tion Theory and Its Applications
-- Proceed-
-- 'ings of the 2nd Gauss Symposium. Conference A: Mathe-'
-- matics and Theoretical Physics, Munich, 1993
+- Valuation Theory and Its Applications
+- 'Proceedings of the 2nd Gauss Symposium. Conference A: Mathematics and Theoretical Physics, Munich, 1993'
 - Charlemagne and His Heritage. 1200 Years of Civilization
 - and Science in Europe
 - See
@@ -188,7 +182,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Local-Global Principle：complete mathematical theory card
+# The Local-Global Principle: complete mathematical theory card
 
 > 中文: **The Local-Global Principle**
 
@@ -209,7 +203,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 局部—整体原则
 - **Evidence:** PDF p.266-267; confidence `medium`
 
-This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle .
+This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle.
 
 
 ## Formulae and mathematical expressions
@@ -220,7 +214,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Theory statement · PDF p.266-267 · `medium`
 
-This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle .
+This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle.
 
 ### T2. Theory statement · PDF p.266-267 · `medium`
 

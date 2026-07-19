@@ -21,8 +21,7 @@ summary_en: Within “Analysis, Mathematical and Philosophical,” this section 
 intuition: ''
 objects:
 - how
-- Philosophical Analysis in the Twenti-
-- eth Century
+- Philosophical Analysis in the Twentieth Century
 - both
 - and
 - quadrivium
@@ -50,8 +49,7 @@ keywords:
 - 数学分析与哲学
 - Analysis, Mathematical and Philosophical
 - how
-- Philosophical Analysis in the Twenti-
-- eth Century
+- Philosophical Analysis in the Twentieth Century
 - both
 - and
 - quadrivium
@@ -118,7 +116,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Philosophical Analysis and Analytic Philosophy：complete mathematical theory card
+# Philosophical Analysis and Analytic Philosophy: complete mathematical theory card
 
 > 中文: **Philosophical Analysis and Analytic Philosophy**
 

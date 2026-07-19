@@ -107,7 +107,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Burnside Problem：complete mathematical theory card
+# The Burnside Problem: complete mathematical theory card
 
 > 中文: **The Burnside Problem**
 
@@ -128,38 +128,38 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 自由 Burnside 群
 - **Evidence:** PDF p.461; confidence `medium`
 
-Given an exponent m , one clarifies the problem at hand by considering the free Burnside group B n,m given by the presentation ⟨ a 1 , . . . , a n | R m ⟩ , where R m consists of all m th powers in the free group F(a 1 , . . . , a n ) .
+Given an exponent m, one clarifies the problem at hand by considering the free Burnside group B n,m given by the presentation ⟨ a 1,..., a n | R m ⟩, where R m consists of all m th powers in the free group F(a 1,..., a n).
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.461; confidence `medium`
 
-Therefore, there exists a finitely generated infinite group with all elements of the same finite order if and only if, for suitable values of n and m , the group B n,m is infinite.
+Therefore, there exists a finitely generated infinite group with all elements of the same finite order if and only if, for suitable values of n and m, the group B n,m is infinite.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.461 · `high`
 
 $$
-⟨a_{1}, . . . , a_{n} | R_{m} ⟩
+\langle a_{1},..., a_{n} | R_{m} \rangle
 $$
 
-- **Source transcription:** `⟨a1, . . . , an | Rm⟩`
-- **Context:** the presentation ⟨a1, . . . , an | Rm⟩, where Rm consists
+- **Source transcription:** `⟨a1,..., an | Rm⟩`
+- **Context:** the presentation ⟨a1,..., an | Rm⟩, where Rm consists
 - **Transcription note:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.461 · `high`
 
 $$
-F(a_{1}, . . . , a_{n})
+F(a_{1},..., a_{n})
 $$
 
-- **Source transcription:** `F(a1, . . . , an)`
-- **Context:** of all mth powers in the free group F(a1, . . . , an). It is
+- **Source transcription:** `F(a1,..., an)`
+- **Context:** of all mth powers in the free group F(a1,..., an). It is
 - **Transcription note:** clean mathematical typography
 
 

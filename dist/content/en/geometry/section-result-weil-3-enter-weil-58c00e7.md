@@ -141,7 +141,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Enter Weil：complete mathematical theory card
+# Enter Weil: complete mathematical theory card
 
 > 中文: **Enter Weil**
 
@@ -162,12 +162,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** (ii的last part
 - **Evidence:** PDF p.754-755; confidence `medium`
 
-The last part of (ii) is known as the Riemann hypothesis, while (iii) constitutes a functional equation for the substitution t ↦ 1 /q n t .
+The last part of (ii) is known as the Riemann hypothesis, while (iii) constitutes a functional equation for the substitution t ↦ 1 /q n t.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.754 · `high`
 
@@ -192,11 +192,11 @@ $$
 ### F3. definition · PDF p.754 · `high`
 
 $$
-q^{- i/ 2} ;
+q^{- i/ 2};
 $$
 
 - **Source transcription:** `q-i/2;`
-- **Context:** P0(t)P2(t) · · · P2n(t) , where each root of each Pi(t) is a complex number of P2n-i(t) under the substitution t ↦1/qnt; defined over a subfield of C, then bi = deg Pi(t) is
+- **Context:** P0(t)P2(t) · · · P2n(t), where each root of each Pi(t) is a complex number of P2n-i(t) under the substitution t ↦1/qnt; defined over a subfield of C, then bi = deg Pi(t) is
 - **Transcription note:** clean mathematical typography
 
 ### F4. definition · PDF p.754 · `high`
@@ -244,11 +244,11 @@ $$
 
 ### T1. Formula / identity · PDF p.754-755 · `medium`
 
-The following year, in a remarkable paper in the Bulletin of the American Mathematical Society , Weil went further, studying zeta functions Z V (t) associated with higher-dimensional varieties V over finite fields, and taking as his definition the formula (1).
+The following year, in a remarkable paper in the Bulletin of the American Mathematical Society, Weil went further, studying zeta functions Z V (t) associated with higher-dimensional varieties V over finite fields, and taking as his definition the formula (1).
 
 ### T2. Theorem · PDF p.754-755 · `high`
 
-Betti numbers are a wellknown invariant from algebraic topology [IV.6]: if we return to Schmidt’s theorem (2) in the case of curves, the degrees 1, 2 g , 1 of 1 - t , P(t) , 1 - qt are precisely the Betti numbers of a complex curve of genus g .
+Betti numbers are a wellknown invariant from algebraic topology [IV.6]: if we return to Schmidt’s theorem (2) in the case of curves, the degrees 1, 2 g, 1 of 1 - t, P(t), 1 - qt are precisely the Betti numbers of a complex curve of genus g.
 
 
 ## Mathematical concept inventory
@@ -272,7 +272,7 @@ Betti numbers are a wellknown invariant from algebraic topology [IV.6]: if we re
 - **Graph node:** `field-algebraic-topology`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 755
-> the substitution t ↦ 1 /q n t . Betti numbers are a wellknown invariant from algebraic topology [IV.6]: if we return to Schmidt’s theorem (2) in the case of curves,
+> the substitution t ↦ 1 /q n t. Betti numbers are a wellknown invariant from algebraic topology [IV.6]: if we return to Schmidt’s theorem (2) in the case of curves,
 
 
 ## Verification boundary

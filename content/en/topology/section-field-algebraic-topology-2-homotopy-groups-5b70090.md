@@ -166,7 +166,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Homotopy Groups：complete mathematical theory card
+# Homotopy Groups: complete mathematical theory card
 
 > 中文: **同伦群**
 
@@ -187,28 +187,28 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.408-410; confidence `medium`
 
-If this is the case, we say that they are homotopic .
+If this is the case, we say that they are homotopic.
 
 ### D2. fundamental group
 
 - **Chinese term:** 基本群
 - **Evidence:** PDF p.408-410; confidence `medium`
 
-It is this group that we call the fundamental group of X .
+It is this group that we call the fundamental group of X.
 
 ### D3. winding number
 
 - **Chinese term:** winding 数
 - **Evidence:** PDF p.408-410; confidence `medium`
 
-This integer is known as the winding number .
+This integer is known as the winding number.
 
 ### D4. number
 
 - **Chinese term:** 数
 - **Evidence:** PDF p.408-410; confidence `high`
 
-For any natural number n , this is defined to be the set of points in R n + 1 at distance 1 from the origin.
+For any natural number n, this is defined to be the set of points in R n + 1 at distance 1 from the origin.
 
 ### D5. Definition 5
 
@@ -257,19 +257,19 @@ As then, if such a homotopy exists, we say that f 0 and f 1 are homotopic.
 - **Chinese term:** homotopy equivalent
 - **Evidence:** PDF p.408-410; confidence `medium`
 
-(Notice that if we replaced the word “homotopic” with “equal,” we would obtain the definition of a homeomorphism.) When there is a homotopy equivalence from X to Y , we say that X and Y are homotopy equivalent , and also that X and Y have the same homotopy type .
+(Notice that if we replaced the word “homotopic” with “equal,” we would obtain the definition of a homeomorphism.) When there is a homotopy equivalence from X to Y, we say that X and Y are homotopy equivalent, and also that X and Y have the same homotopy type.
 
 ### D12. homotopy equivalent
 
 - **Chinese term:** homotopy equivalent
 - **Evidence:** PDF p.408-410; confidence `medium`
 
-Indeed, they are all homotopy equivalent to a point: such spaces are called contractible , and one thinks of them as the spaces that have no hole of any sort.
+Indeed, they are all homotopy equivalent to a point: such spaces are called contractible, and one thinks of them as the spaces that have no hole of any sort.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.408 · `high`
 
@@ -283,9 +283,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.408 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{R}^{2}\{0}
-$$
+```
 
 - **Source transcription:** `R2\{0}`
 - **Context:** other hand, the fundamental group of R2\{0}, the plane
@@ -404,10 +406,10 @@ $$
 ### F14. mathematical-expression · PDF p.410 · `high`
 
 $$
-u^{2} + v^{2} , u^{2} + v^{2}
+u^{2} + v^{2}, u^{2} + v^{2}
 $$
 
-- **Source transcription:** `u2+ v2 ,u2+ v2`
+- **Source transcription:** `u2+ v2,u2+ v2`
 - **Context:** √ is trivial. The two-dimensional torus S1×S1has funda- (Note that u2+v2is never zero because the origin is not
 - **Transcription note:** clean mathematical typography
 
@@ -468,19 +470,19 @@ This shows that all the higher homotopy groups of R m are also trivial, which is
 
 ### T4. Formula / identity · PDF p.408-410 · `medium`
 
-Next, a homotopy equivalence from a space X to a space Y is a continuous map f : X → Y such that there is another continuous map g : Y → X with the property that the composition g ◦ f : X → X is homotopic to the identity map on X , and f ◦ g : Y → Y is homotopic to the identity map on Y .
+Next, a homotopy equivalence from a space X to a space Y is a continuous map f : X → Y such that there is another continuous map g : Y → X with the property that the composition g ◦ f : X → X is homotopic to the identity map on X, and f ◦ g : Y → Y is homotopic to the identity map on Y.
 
 ### T5. Formula / identity · PDF p.408-410 · `medium`
 
-Let g : Y → X be the map that takes (u, v) to v u √ √ u 2 + v 2 , . u 2 + v 2 (Note that u 2 + v 2 is never zero because the origin is not contained in Y .) Then g ◦ f is easily seen to equal the identity on the unit circle, so it is certainly homotopic to the identity.
+Let g : Y → X be the map that takes (u, v) to v u √ √ u 2 + v 2,. u 2 + v 2 (Note that u 2 + v 2 is never zero because the origin is not contained in Y.) Then g ◦ f is easily seen to equal the identity on the unit circle, so it is certainly homotopic to the identity.
 
 ### T6. Formula / identity · PDF p.408-410 · `medium`
 
-As for f ◦ g , it is given by the same formula as g itself.
+As for f ◦ g, it is given by the same formula as g itself.
 
 ### T7. Formula / identity · PDF p.408-410 · `medium`
 
-It is not hard to show that this map is homotopic to the identity on Y .
+It is not hard to show that this map is homotopic to the identity on Y.
 
 
 ## Mathematical concept inventory
@@ -504,7 +506,7 @@ It is not hard to show that this map is homotopic to the identity on Y .
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 408
-> operation turns the set of homotopy classes of loops into a group [I.3 §2.1]. It is this group that we call the fundamental group of X . It is denoted π 1 (X) .
+> operation turns the set of homotopy classes of loops into a group [I.3 §2.1]. It is this group that we call the fundamental group of X. It is denoted π 1 (X).
 
 ### R2. The Fundamental Theorem of Algebra (V.13)
 

@@ -104,11 +104,11 @@ relations:
 
 ### PDF p.281 / book p.258
 
-> One would like to say that, for every x, either 1 1 1 in the reals is well-ordered, while the set {. . . , 4, 3, 2} x = 0 or x = s(0) or x = s(s(0)) or · · · , but that is an is not.
+> One would like to say that, for every x, either 1 1 1 in the reals is well-ordered, while the set {..., 4, 3, 2} x = 0 or x = s(0) or x = s(s(0)) or · · ·, but that is an is not.
 
 ### PDF p.640 / book p.617
 
-> This is the first important property of this ordering is that each ordinal infinite ordinal number, which Cantor denoted by ω. is a well-ordered set, which means that every nonempty In other words, after 0, 1, 2, 3, . . . comes ω.
+> This is the first important property of this ordering is that each ordinal infinite ordinal number, which Cantor denoted by ω. is a well-ordered set, which means that every nonempty In other words, after 0, 1, 2, 3,... comes ω.
 
 ### PDF p.642 / book p.619
 

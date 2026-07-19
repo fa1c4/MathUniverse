@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - Trotter
 - product formula
-- split-
-- stepping
+- splitstepping
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -47,8 +46,7 @@ keywords:
 - Linear and Nonlinear Waves and Solitons
 - Trotter
 - product formula
-- split-
-- stepping
+- splitstepping
 source_synopsis_en: ''
 outline: []
 parent: section-concept-waves-solitons-2-the-korteweg-de-vries-equation-a8a4f71
@@ -114,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Split-Stepping：complete mathematical theory card
+# Split-Stepping: complete mathematical theory card
 
 > 中文: **Split-Stepping**
 
@@ -135,12 +133,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** product 公式
 - **Evidence:** PDF p.260; confidence `high`
 
-In the pure-mathematics community it is usually called the Trotter product formula , while in the applied-mathematics and numerical-analysis communities it is called splitstepping .
+In the pure-mathematics community it is usually called the Trotter product formula, while in the applied-mathematics and numerical-analysis communities it is called splitstepping.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.260 · `high`
 
@@ -204,9 +202,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.260 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -t)^{- 1}
-$$
+```
 
 - **Source transcription:** `-t)-1`
 - **Context:** ux) blows up like the function (TB -t)-1, while at the
@@ -214,9 +214,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.260 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -t)^{- 5} .
-$$
+```
 
 - **Source transcription:** `-t)-5.`
 - **Context:** same place uxxx blows up like the function (TB -t)-5.
@@ -237,7 +239,7 @@ $$
 
 ### T1. Formula / identity · PDF p.260 · `medium`
 
-In the pure-mathematics community it is usually called the Trotter product formula , while in the applied-mathematics and numerical-analysis communities it is called splitstepping .
+In the pure-mathematics community it is usually called the Trotter product formula, while in the applied-mathematics and numerical-analysis communities it is called splitstepping.
 
 
 ## Mathematical concept inventory

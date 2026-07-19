@@ -134,7 +134,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This operator is unique, and it is called the adjoint of T .
+> This operator is unique, and it is called the adjoint of T.
 
 ### D2. adjoint
 
@@ -145,7 +145,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A second property that T can have is that of equaling its own adjoint, which is the case if and only if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y .
+> A second property that T can have is that of equaling its own adjoint, which is the case if and only if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y.
 
 ### D3. self-adjoint
 
@@ -156,18 +156,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such operators are called Hermitian or, when the scalars are real, self-adjoint .
+> Such operators are called Hermitian or, when the scalars are real, self-adjoint.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.263 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ⟨Tx, y⟩=
-$$
+```
 
 - **原始转写:** `⟨Tx, y⟩=`
 - **英文上下文:** tor T∗from H to H with the property that ⟨Tx, y⟩=
@@ -176,7 +178,7 @@ $$
 ### F2. mathematical-expression · PDF p.263 · `high`
 
 $$
-⟨x, T^{\ast} y⟩
+\langle x, T^{\ast} y\rangle
 $$
 
 - **原始转写:** `⟨x, T∗y⟩`
@@ -186,7 +188,7 @@ $$
 ### F3. equation-or-identity · PDF p.263 · `high`
 
 $$
-⟨Tx, y⟩= ⟨x, Ty⟩
+\langle Tx, y\rangle = \langle x, Ty\rangle
 $$
 
 - **原始转写:** `⟨Tx, y⟩= ⟨x, Ty⟩`

@@ -215,12 +215,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More generally, in many other settings, one wants to end up with a sigma-algebra, containing all the sets one is interested in, on which we can define a countably additive measure, or “length function.” The above example is called Lebesgue measure on [ 0 , 1 ] .
+> More generally, in many other settings, one wants to end up with a sigma-algebra, containing all the sets one is interested in, on which we can define a countably additive measure, or “length function.” The above example is called Lebesgue measure on [0, 1].
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.269 · `medium`
 
@@ -245,11 +245,11 @@ $$
 ### F3. mathematical-expression · PDF p.269 · `high`
 
 $$
-[0, d_{1}], [d_{1}, d_{1}+d_{2}], . . . .
+[0, d_{1}], [d_{1}, d_{1}+d_{2}],....
 $$
 
-- **原始转写:** `[0, d1], [d1, d1+d2], . . . .`
-- **英文上下文:** the intervals to be the intervals [0, d1], [d1, d1+d2], . . . .
+- **原始转写:** `[0, d1], [d1, d1+d2],....`
+- **英文上下文:** the intervals to be the intervals [0, d1], [d1, d1+d2],....
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.269 · `medium`
@@ -264,9 +264,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.269 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0,^{1}
-$$
+```
 
 - **原始转写:** `[0,1`
 - **英文上下文:** 2, then certainly the left-to-right intervals will cover only the inter- 2]∩Q, but it is possible for the original intervals to cover all of [0, 1]∩Q, since we can just enumerate the
@@ -274,9 +276,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.269 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ]_{2}\cap \mathbb{Q}
-$$
+```
 
 - **原始转写:** `2]∩Q`
 - **英文上下文:** 2]∩Q, but it is possible for the original intervals
@@ -284,19 +288,23 @@ $$
 
 ### F7. mathematical-expression · PDF p.269 · `low`
 
-$$
-, . . ._{4} }, or\mathbb{Q}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `4, . . . }, or Q`
+```text
+, . . ._{4} }, or\mathbb{Q}
+```
+
+- **原始转写:** `4,...}, or Q`
 - **英文上下文:** 2, 1 3, 1 A natural first attempt would be to use finite unions of intervals: one could take the length of a set A to be
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F8. mathematical-expression · PDF p.269 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (b_{1} -a_{1}) +
-$$
+```
 
 - **原始转写:** `(b1 -a1) +`
 - **英文上下文:** the length of A to be the infimum of (b1 -a1) +
@@ -325,11 +333,11 @@ $$
 ### F11. mathematical-expression · PDF p.269 · `high`
 
 $$
-[a_{1}, b_{1}], [a_{2}, b_{2}], . . .
+[a_{1}, b_{1}], [a_{2}, b_{2}],...
 $$
 
-- **原始转写:** `[a1, b1], [a2, b2], . . .`
-- **英文上下文:** other words, given intervals [a1, b1], [a2, b2], . . . , with
+- **原始转写:** `[a1, b1], [a2, b2],...`
+- **英文上下文:** other words, given intervals [a1, b1], [a2, b2],..., with
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.269 · `medium`
@@ -384,9 +392,11 @@ $$
 
 ### F17. definition · PDF p.270 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, 1])
-$$
+```
 
 - **原始转写:** `[0, 1])`
 - **英文上下文:** tion f (defined on [0, 1], say, and taking values in [0, 1])

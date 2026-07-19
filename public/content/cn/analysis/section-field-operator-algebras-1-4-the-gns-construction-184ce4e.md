@@ -186,7 +186,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g , one for each g ∈ G , satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1 , g 2 ∈ G .
+> More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g, one for each g ∈ G, satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1, g 2 ∈ G.
 
 ### D2. positive
 
@@ -197,7 +197,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A function defined on G and having this positivity property is said to be positive definite .
+> A function defined on G and having this positivity property is said to be positive definite.
 
 ### D3. Definition 3
 
@@ -208,17 +208,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1 , g 2 ⟩= σ(g - 1 1 g 2 ).
+> We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1, g 2 ⟩= σ(g - 1 1 g 2).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.537 · `high`
 
 $$
-\sigma : g \mapsto ⟨U_{g}v, v⟩
+\sigma : g \mapsto \langle U_{g}v, v\rangle
 $$
 
 - **原始转写:** `σ : g ↦⟨Ugv, v⟩`
@@ -237,9 +237,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.537 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{g 1} a_{g 2} \sigma (g\frac{-}{1}^{1}g_{2}) =
-$$
+```
 
 - **原始转写:** `ag1 ag2σ(g1-1g2) =`
 - **英文上下文:** \sum agUgv ⩾0,
@@ -247,9 +249,11 @@ $$
 
 ### F4. definition · PDF p.537 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \ge 0,
-$$
+```
 
 - **原始转写:** `⩾0,`
 - **英文上下文:** 1g2) = agUgv g1,g2∈G for any scalars ag ∈C. A function defined on G and
@@ -278,7 +282,7 @@ $$
 ### F7. definition · PDF p.537 · `high`
 
 $$
-⟨g_{1}, g_{2}⟩= \sigma (g\frac{-}{1}^{1}g_{2}).
+\langle g_{1}, g_{2}\rangle = \sigma (g\frac{-}{1}^{1}g_{2}).
 $$
 
 - **原始转写:** `⟨g1, g2⟩= σ(g1-1g2).`
@@ -302,25 +306,25 @@ $$
 
 **中文导读：** 这是“The GNS Construction”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The time-evolution operators U t of quantum mechanics satisfy the law U s U t = U s + t .
+> The time-evolution operators U t of quantum mechanics satisfy the law U s U t = U s + t.
 
 ### T2. 理论陈述 · PDF p.537 · `high`
 
 **中文导读：** 这是“The GNS Construction”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g , one for each g ∈ G , satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1 , g 2 ∈ G .
+> More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g, one for each g ∈ G, satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1, g 2 ∈ G.
 
 ### T3. 理论陈述 · PDF p.537 · `high`
 
 **中文导读：** 这是“The GNS Construction”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The law U g 1 g 2 = U g 1 U g 2 implies that σ has an important positivity property, namely ∑ ∑ a g 1 a g 2 σ(g - 1 1 g 2 ) = a g U g v ⩾ 0 , g 1 ,g 2 ∈ G for any scalars a g ∈ C .
+> The law U g 1 g 2 = U g 1 U g 2 implies that σ has an important positivity property, namely ∑ ∑ a g 1 a g 2 σ(g - 1 1 g 2) = a g U g v ⩾ 0, g 1,g 2 ∈ G for any scalars a g ∈ C.
 
 ### T4. 公式性陈述 · PDF p.537 · `medium`
 
 **中文导读：** 这是“The GNS Construction”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1 , g 2 ⟩= σ(g - 1 1 g 2 ).
+> We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1, g 2 ⟩= σ(g - 1 1 g 2).
 
 ### T5. 公理 · PDF p.537 · `high`
 

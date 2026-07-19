@@ -139,7 +139,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Dynamical Systems and Chaos：complete mathematical theory card
+# Dynamical Systems and Chaos: complete mathematical theory card
 
 > 中文: **动力系统与混沌**
 
@@ -167,7 +167,7 @@ Typically, the positions and velocities of the parts of such a system at a time 
 - **Chinese term:** 离散
 - **Evidence:** PDF p.213; confidence `medium`
 
-In particular, some of the most interesting dynamical systems, both discrete ones and continuous ones, exhibit an extreme sensitivity to initial conditions, which is known as chaos .
+In particular, some of the most interesting dynamical systems, both discrete ones and continuous ones, exhibit an extreme sensitivity to initial conditions, which is known as chaos.
 
 ### D3. Definition 3
 

@@ -118,7 +118,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Where VOAs Come From：complete mathematical theory card
+# Where VOAs Come From: complete mathematical theory card
 
 > 中文: **Where VOAs Come From**
 
@@ -157,7 +157,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Theory statement · PDF p.562-563 · `medium`
 
-The electron is a particle , i.e., in principle it can be localized to a point.
+The electron is a particle, i.e., in principle it can be localized to a point.
 
 
 ## Mathematical concept inventory

@@ -18,8 +18,7 @@ summary_en: Within “Linear and Nonlinear Waves and Solitons,” this section d
   Equations & Dynamics and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- The Great East-
-- ern
+- The Great Eastern
 - The Great Eastern
 - soliton
 - KdV equation
@@ -50,8 +49,7 @@ keywords:
 - III.49 §1
 - 线性与非线性波、孤子
 - Linear and Nonlinear Waves and Solitons
-- The Great East-
-- ern
+- The Great Eastern
 - The Great Eastern
 - soliton
 - KdV equation
@@ -125,7 +123,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# John Scott Russell and the Great Wave of Translation：complete mathematical theory card
+# John Scott Russell and the Great Wave of Translation: complete mathematical theory card
 
 > 中文: **John Scott Russell and the Great Wave of Translation**
 
@@ -146,12 +144,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Great Eastern
 - **Evidence:** PDF p.257-258; confidence `medium`
 
-John Scott Russell and the Great Wave of Translation To the world at large, John Scott Russell is known as the naval architect who designed The Great Eastern , a steamship larger than any built before.
+John Scott Russell and the Great Wave of Translation To the world at large, John Scott Russell is known as the naval architect who designed The Great Eastern, a steamship larger than any built before.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.258 · `high`
 
@@ -166,7 +164,7 @@ $$
 ### F2. mathematical-expression · PDF p.258 · `high`
 
 $$
-\partial u/\partial x and u_{xxx}
+\partial u/\partial x \text{and} u_{xxx}
 $$
 
 - **Source transcription:** `∂u/∂x and uxxx`

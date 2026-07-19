@@ -178,7 +178,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Suppose √ 2 = a/b ; since common factors can be canceled, that we may assume that a and b have no common factor; we have a 2 = 2 b 2 , which means that a must be even; write a = 2 c ; but then 4 c 2 = 2 b 2 , which implies that 2 c 2 = b 2 , and hence b must be even too; this, however, is contrary to our assumption that a and b were coprime.
+> Suppose √ 2 = a/b; since common factors can be canceled, that we may assume that a and b have no common factor; we have a 2 = 2 b 2, which means that a must be even; write a = 2 c; but then 4 c 2 = 2 b 2, which implies that 2 c 2 = b 2, and hence b must be even too; this, however, is contrary to our assumption that a and b were coprime.
 
 ### D2. braic
 
@@ -205,13 +205,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.245 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 +
-$$
+```
 
 - **原始转写:** `2(1 +`
 - **英文上下文:** √ sense, the most irrational number is τ =1 5), the golden ratio, because the best rational approximations
@@ -269,9 +271,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.245 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -2 =
-$$
+```
 
 - **原始转写:** `x2-2 =`
 - **英文上下文:** scendental, since it solves x2-2 = 0, and neither is
@@ -280,10 +284,10 @@ $$
 ### F8. inequality · PDF p.245 · `high`
 
 $$
-\kappa == 0^{n \ge}.1100010000000000000000010^{1}10^{- n !} . . .
+\kappa == 0^{n \ge}.1100010000000000000000010^{1}10^{- n !}...
 $$
 
-- **原始转写:** `κ == 0n⩾.1100010000000000000000010110-n! . . .`
+- **原始转写:** `κ == 0n⩾.1100010000000000000000010110-n!...`
 - **英文上下文:** tal, of which \sum is a well-known example. This is not algebraic, because it can be approximated by rationals more accurately
 - **转写说明:** clean mathematical typography
 
@@ -300,10 +304,10 @@ $$
 ### F10. mathematical-expression · PDF p.245 · `medium`
 
 $$
-\approx 0.577215 . . . .
+\approx 0.577215....
 $$
 
-- **原始转写:** `≈0.577215 . . . .`
+- **原始转写:** `≈0.577215....`
 - **英文上下文:** 1 +1 n-log n γ = lim n→∞
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -314,7 +318,7 @@ n-\log n
 $$
 
 - **原始转写:** `n-log n`
-- **英文上下文:** 2+ · · · + 1 1 +1 ≈0.577215 . . . . γ = lim
+- **英文上下文:** 2+ · · · + 1 1 +1 ≈0.577215.... γ = lim
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F12. limit · PDF p.245 · `high`
@@ -324,7 +328,7 @@ $$
 $$
 
 - **原始转写:** `γ = limn→∞`
-- **英文上下文:** n-log n ≈0.577215 . . . . It is known that ζ(3) = 1+2-3+3-3+· · · is irrational. Almost certainly, ζ(5), ζ(7), ζ(9), . . . are all irrational
+- **英文上下文:** n-log n ≈0.577215.... It is known that ζ(3) = 1+2-3+3-3+· · · is irrational. Almost certainly, ζ(5), ζ(7), ζ(9),... are all irrational
 - **转写说明:** clean mathematical typography
 
 ### F13. equation-or-identity · PDF p.245 · `low`
@@ -340,11 +344,11 @@ $$
 ### F14. mathematical-expression · PDF p.245 · `medium`
 
 $$
-\zeta (5), \zeta (7), \zeta (9), . . .
+\zeta (5), \zeta (7), \zeta (9),...
 $$
 
-- **原始转写:** `ζ(5), ζ(7), ζ(9), . . .`
-- **英文上下文:** Almost certainly, ζ(5), ζ(7), ζ(9), . . . are all irrational
+- **原始转写:** `ζ(5), ζ(7), ζ(9),...`
+- **英文上下文:** Almost certainly, ζ(5), ζ(7), ζ(9),... are all irrational
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F15. equation-or-identity · PDF p.245 · `high`
@@ -389,9 +393,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.245 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 q + 1+
-$$
+```
 
 - **原始转写:** `q + 1+`
 - **英文上下文:** q! j!= (q + 1)(q + 2)+ · · · j⩾q+1
@@ -409,9 +415,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.245 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 j!=
-$$
+```
 
 - **原始转写:** `j!=`
 - **英文上下文:** \sum q! q + 1+ (q + 1)(q + 2)+ · · ·
@@ -450,11 +458,11 @@ $$
 ### F25. mathematical-expression · PDF p.246 · `medium`
 
 $$
-\zeta (2), \zeta (4), . . .
+\zeta (2), \zeta (4),...
 $$
 
-- **原始转写:** `ζ(2), ζ(4), . . .`
-- **英文上下文:** numbers ζ(2), ζ(4), . . . are all transcendental.
+- **原始转写:** `ζ(2), ζ(4),...`
+- **英文上下文:** numbers ζ(2), ζ(4),... are all transcendental.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F26. mathematical-expression · PDF p.246 · `medium`
@@ -474,7 +482,7 @@ $$
 
 **中文导读：** 这是“无理数与超越数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Suppose √ 2 = a/b ; since common factors can be canceled, that we may assume that a and b have no common factor; we have a 2 = 2 b 2 , which means that a must be even; write a = 2 c ; but then 4 c 2 = 2 b 2 , which implies that 2 c 2 = b 2 , and hence b must be even too; this, however, is contrary to our assumption that a and b were coprime.
+> Suppose √ 2 = a/b; since common factors can be canceled, that we may assume that a and b have no common factor; we have a 2 = 2 b 2, which means that a must be even; write a = 2 c; but then 4 c 2 = 2 b 2, which implies that 2 c 2 = b 2, and hence b must be even too; this, however, is contrary to our assumption that a and b were coprime.
 
 ### T2. 理论陈述 · PDF p.245-246 · `medium`
 
@@ -492,19 +500,19 @@ $$
 
 **中文导读：** 这是“无理数与超越数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An early one is the Gel’fond-Schneider theorem, which says that α β is transcendental if α ≠ 0 , 1 is algebraic, and if β is √ √ 2 is tranalgebraic but not rational.
+> An early one is the Gel’fond-Schneider theorem, which says that α β is transcendental if α ≠ 0, 1 is algebraic, and if β is √ √ 2 is tranalgebraic but not rational.
 
 ### T5. 定理 · PDF p.245-246 · `high`
 
 **中文导读：** 这是“无理数与超越数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is also the six-exponentials theorem , which states that if x 1 , x 2 are two linearly independent complex numbers, and if y 1 , y 2 , y 3 are three linearly independent complex numbers, then at least one of the six numbers e x 1 y 1 , e x 1 y 2 , e x 1 y 3 , e x 2 y 1 , e x 2 y 2 , e x 2 y 3 is transcendental.
+> There is also the six-exponentials theorem, which states that if x 1, x 2 are two linearly independent complex numbers, and if y 1, y 2, y 3 are three linearly independent complex numbers, then at least one of the six numbers e x 1 y 1, e x 1 y 2, e x 1 y 3, e x 2 y 1, e x 2 y 2, e x 2 y 3 is transcendental.
 
 ### T6. 猜想 · PDF p.245-246 · `high`
 
 **中文导读：** 这是“无理数与超越数”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Related to this is the (as yet unsolved) four-exponentials conjecture : if x 1 and x 2 are two linearly independent complex numbers, and if y 1 and y 2 are linearly independent, then at least one of the four exponentials e x 1 y 1 , e x 1 y 2 , e x 2 y 1 , e x 2 y 2 is transcendental.
+> Related to this is the (as yet unsolved) four-exponentials conjecture : if x 1 and x 2 are two linearly independent complex numbers, and if y 1 and y 2 are linearly independent, then at least one of the four exponentials e x 1 y 1, e x 1 y 2, e x 2 y 1, e x 2 y 2 is transcendental.
 
 
 ## 数学概念清单

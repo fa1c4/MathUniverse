@@ -133,13 +133,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.322 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +_{1} q\frac{2}{2}< r 2},
-$$
+```
 
 - **原始转写:** `1+ q22< r 2},`
 - **英文上下文:** Gromov’s Nonsqueezing Theorem C(r) = {(q, p) ∈R2n: q2 Z(r) = {(q, p) ∈R2n: q2 1+ p2
@@ -147,9 +149,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.322 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 C(r) = {(q, p) \in \mathbb{R}^{2 n} : q^{2}
-$$
+```
 
 - **原始转写:** `C(r) = {(q, p) ∈R2n: q2`
 - **英文上下文:** are volume preserving. The preservation of volume by Gromov’s Nonsqueezing Theorem 1+ q2 2< r 2},
@@ -157,9 +161,11 @@ $$
 
 ### F3. inequality · PDF p.322 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +_{1} p\frac{2}{1}< r 2}.
-$$
+```
 
 - **原始转写:** `1+ p12< r 2}.`
 - **英文上下文:** 2< r 2}, Z(r) = {(q, p) ∈R2n: q2
@@ -167,9 +173,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.322 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Z(r) = {(q, p) \in \mathbb{R}^{2 n} : q^{2}
-$$
+```
 
 - **原始转写:** `Z(r) = {(q, p) ∈R2n: q2`
 - **英文上下文:** 1+ q2 2< r 2}, 1+ p2 1< r 2}.
@@ -182,7 +190,7 @@ $$
 
 **中文导读：** 这是“Gromov’s Nonsqueezing Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One is tempted to think that if R > r , then there should still be a nonlinear symplectic embedding squeezing B(R) into Z(r) , but a remarkable theorem of Gromov from 1985 asserts that it is not possible to find such a map.
+> One is tempted to think that if R > r, then there should still be a nonlinear symplectic embedding squeezing B(R) into Z(r), but a remarkable theorem of Gromov from 1985 asserts that it is not possible to find such a map.
 
 
 ## 数学概念清单

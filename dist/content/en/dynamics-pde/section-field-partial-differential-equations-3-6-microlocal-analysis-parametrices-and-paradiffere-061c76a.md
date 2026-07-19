@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Microlocal Analysis, Parametrices, and Paradifferential Calculus：complete mathematical theory card
+# Microlocal Analysis, Parametrices, and Paradifferential Calculus: complete mathematical theory card
 
 > 中文: **Microlocal Analysis, Parametrices, and Paradifferential Calculus**
 

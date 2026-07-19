@@ -19,8 +19,7 @@ summary_en: Within “Mathematics and Art,” this section develops the topic's 
 intuition: ''
 objects:
 - cubism
-- Gestes et Opin-
-- ions du Docteur Faustroll
+- Gestes et Opinions du Docteur Faustroll
 - Cambridge Mathematical Journal
 - Die Lineale Ausdehnungslehre
 - American Journal
@@ -53,8 +52,7 @@ keywords:
 - 数学与艺术
 - Mathematics and Art
 - cubism
-- Gestes et Opin-
-- ions du Docteur Faustroll
+- Gestes et Opinions du Docteur Faustroll
 - Cambridge Mathematical Journal
 - Die Lineale Ausdehnungslehre
 - American Journal
@@ -142,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Four-Dimensional Geometry：complete mathematical theory card
+# Four-Dimensional Geometry: complete mathematical theory card
 
 > 中文: **Four-Dimensional Geometry**
 
@@ -168,7 +166,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Formula / identity · PDF p.969-970 · `medium`
 
-In 1880 Washington Irving Stringham (1847-1909), in another influential article, “Regular figures in n -dimensional space,” published in the American Journal of Mathematics , extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in which polyhedra are joined by their faces so as to enclose a hyperspace.
+In 1880 Washington Irving Stringham (1847-1909), in another influential article, “Regular figures in n -dimensional space,” published in the American Journal of Mathematics, extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in which polyhedra are joined by their faces so as to enclose a hyperspace.
 
 
 ## Mathematical concept inventory
@@ -193,7 +191,7 @@ In 1880 Washington Irving Stringham (1847-1909), in another influential article,
 - **Graph node:** `section-article-i-4-the-general-goals-of-mathematical-research-2-2-equivalence-nonequivalence-and-invariants-eb8f0ae`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 969
-> mensional space,” published in the American Journal of Mathematics , extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in
+> mensional space,” published in the American Journal of Mathematics, extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in
 
 
 ## Verification boundary

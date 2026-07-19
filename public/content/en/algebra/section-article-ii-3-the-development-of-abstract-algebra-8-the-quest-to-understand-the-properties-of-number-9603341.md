@@ -18,16 +18,13 @@ summary_en: Within “The Development of Abstract Algebra,” this section devel
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- perfect num-
-- ber
+- perfect number
 - Elements of Algebra
 - Gaussian integers
 - quadratic residue
-- Vorlesun-
-- gen über Zahlentheorie
+- Vorlesungen über Zahlentheorie
 - Lectures on Number Theory
-- Mod-
-- erne Algebra
+- Moderne Algebra
 - The Beginnings and
 - Evolution of Algebra
 key_ideas: []
@@ -53,16 +50,13 @@ keywords:
 - II.3 §8
 - 抽象代数的发展
 - The Development of Abstract Algebra
-- perfect num-
-- ber
+- perfect number
 - Elements of Algebra
 - Gaussian integers
 - quadratic residue
-- Vorlesun-
-- gen über Zahlentheorie
+- Vorlesungen über Zahlentheorie
 - Lectures on Number Theory
-- Mod-
-- erne Algebra
+- Moderne Algebra
 - The Beginnings and
 - Evolution of Algebra
 source_synopsis_en: ''
@@ -243,7 +237,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Quest to Understand the Properties of “Numbers”：complete mathematical theory card
+# The Quest to Understand the Properties of “Numbers”: complete mathematical theory card
 
 > 中文: **The Quest to Understand the Properties of “Numbers”**
 
@@ -264,12 +258,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 二次 residue
 - **Evidence:** PDF p.127-128; confidence `medium`
 
-If a and m are integers with m ⩾ 2, then we say that a is a quadratic residue mod m if the equation x 2 = a has a solution mod m ; that is, if there is an integer x such that x 2 is congruent to a mod m .
+If a and m are integers with m ⩾ 2, then we say that a is a quadratic residue mod m if the equation x 2 = a has a solution mod m; that is, if there is an integer x such that x 2 is congruent to a mod m.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.127 · `high`
 
@@ -283,9 +277,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.127 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + 2 + 3
-$$
+```
 
 - **Source transcription:** `= 1 + 2 + 3`
 - **Context:** ber, which is a positive integer, such as 6 = 1 + 2 + 3
@@ -293,9 +289,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.127 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + 2 + 4 + 7 +
-$$
+```
 
 - **Source transcription:** `= 1 + 2 + 4 + 7 +`
 - **Context:** and 28 = 1 + 2 + 4 + 7 + 14, which is the sum of its
@@ -354,7 +352,7 @@ $$
 ### F9. equation-or-identity · PDF p.128 · `high`
 
 $$
-(a, b, c, d) = a+bi+cj+dk, where a, b, c, and d
+(a, b, c, d) = a+bi+cj+dk, \text{where} a, b, c, \text{and} d
 $$
 
 - **Source transcription:** `(a, b, c, d) = a+bi+cj+dk, where a, b, c, and d`
@@ -363,29 +361,35 @@ $$
 
 ### F10. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (- -1, 0, 1, 0) = -
-$$
+```
 
 - **Source transcription:** `(--1, 0, 1, 0) = -`
-- **Context:** √ out in 1930 in van der Waerden’s classic textbook Mod- -1+j and ( -1, 0, 1, 0) =
+- **Context:** √ out in 1930 in van der Waerden’s classic textbook Mod- -1+j and (-1, 0, 1, 0) =
 - **Transcription note:** expression appears truncated
 
 ### F11. mathematical-expression · PDF p.128 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -1+
-$$
+```
 
 - **Source transcription:** `-1+`
-- **Context:** -1+j and ( -1, 0, 1, 0) = is 1 + j2= 1 + (-1) = 0. In other words, the complex erne Algebra, codified the structurally oriented “mod-
+- **Context:** -1+j and (-1, 0, 1, 0) = is 1 + j2= 1 + (-1) = 0. In other words, the complex erne Algebra, codified the structurally oriented “mod-
 - **Transcription note:** expression appears truncated
 
 ### F12. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -1+j and ( -1, 0, 1, 0) =
-$$
+```
 
 - **Source transcription:** `-1+j and (-1, 0, 1, 0) =`
 - **Context:** (- -1, 0, 1, 0) = - -1+j is 1 + j2= 1 + (-1) = 0. In other words, the complex
@@ -393,9 +397,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{2} 1 + (-1) =
-$$
+```
 
 - **Source transcription:** `2= 1 + (-1) =`
 - **Context:** is 1 + j2= 1 + (-1) = 0. In other words, the complex
@@ -422,7 +428,7 @@ He showed that, like the integers, the Gaussian integers are closed under additi
 
 ### T5. Theorem · PDF p.127-128 · `high`
 
-By 1796, Gauss had come up with the first rigorous proof of the theorem (he would ultimately give eight different proofs of it), and by the 1820s he was asking the analogous question for the case of two biquadratic equivalences x 4 ≡ p (mod q ) and y 4 ≡ q (mod p ).
+By 1796, Gauss had come up with the first rigorous proof of the theorem (he would ultimately give eight different proofs of it), and by the 1820s he was asking the analogous question for the case of two biquadratic equivalences x 4 ≡ p (mod q) and y 4 ≡ q (mod p).
 
 
 ## Mathematical concept inventory
@@ -448,7 +454,7 @@ By 1796, Gauss had come up with the first rigorous proof of the theorem (he woul
 - **Graph node:** `concept-division-algebras`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 128
-> answered it not for triples but for quadruples, the socalled quaternions [III.76], “numbers” of the form (a, b, c, d) = a + b i + c j + d k, where a , b , c , and d are real
+> answered it not for triples but for quadruples, the socalled quaternions [III.76], “numbers” of the form (a, b, c, d) = a + b i + c j + d k, where a, b, c, and d are real
 
 ### R2. Ideals (III.81 §2)
 

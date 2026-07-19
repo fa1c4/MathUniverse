@@ -125,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# What Are the Dehn Functions?：complete mathematical theory card
+# What Are the Dehn Functions?: complete mathematical theory card
 
 > 中文: **What Are the Dehn Functions?**
 
@@ -146,7 +146,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** isoperimetric 谱
 - **Evidence:** PDF p.469; confidence `medium`
 
-The set of all such numbers, which can be shown to be countable, is known as the isoperimetric spectrum , denoted IP, and it is now largely understood.
+The set of all such numbers, which can be shown to be countable, is known as the isoperimetric spectrum, denoted IP, and it is now largely understood.
 
 ### D2. Definition 2
 
@@ -158,12 +158,12 @@ A further result by the same authors and Ol’shanskii explains how fundamental 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.469 · `high`
 
 $$
-⟨a, b | aba^{- 1} bab^{- 1} a^{- 1} b^{- 2} ⟩.
+\langle a, b | aba^{- 1} bab^{- 1} a^{- 1} b^{- 2} \rangle.
 $$
 
 - **Source transcription:** `⟨a, b | aba-1bab-1a-1b-2⟩.`
@@ -182,9 +182,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.469 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {1} \cup [2, \infty )
-$$
+```
 
 - **Source transcription:** `{1} ∪[2, ∞)`
 - **Context:** son proved that the closure of IP is {1} ∪[2, ∞). The

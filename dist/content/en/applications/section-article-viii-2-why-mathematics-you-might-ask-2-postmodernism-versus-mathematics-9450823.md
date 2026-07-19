@@ -19,8 +19,7 @@ summary_en: Within ““Why Mathematics?” You Might Ask,” this section deve
 intuition: ''
 objects:
 - Of Grammatology
-- Kai KeinRe-
-- spekt
+- Kai KeinRespekt
 - Mathematics and the Roots of Postmodern Thought
 - Notices of the American
 - Mathematical Society
@@ -61,8 +60,7 @@ keywords:
 - 为什么研究数学？
 - “Why Mathematics?” You Might Ask
 - Of Grammatology
-- Kai KeinRe-
-- spekt
+- Kai KeinRespekt
 - Mathematics and the Roots of Postmodern Thought
 - Notices of the American
 - Mathematical Society
@@ -142,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Postmodernism versus Mathematics?：complete mathematical theory card
+# Postmodernism versus Mathematics?: complete mathematical theory card
 
 > 中文: **Postmodernism versus Mathematics?**
 

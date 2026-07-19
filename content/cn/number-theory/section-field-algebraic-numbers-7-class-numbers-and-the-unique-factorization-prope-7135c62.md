@@ -229,7 +229,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The first and third properties imply together that any integer combination of α and β belongs to I .) The basic example of such an ideal is the set of all multiples of some fixed, nonzero element γ of R d , where by a multiple of γ we mean the product of γ and an element of R d .
+> (The first and third properties imply together that any integer combination of α and β belongs to I.) The basic example of such an ideal is the set of all multiples of some fixed, nonzero element γ of R d, where by a multiple of γ we mean the product of γ and an element of R d.
 
 ### D2. ideal
 
@@ -251,7 +251,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> With this new notion of multiplication of ideals we can now give the general definition of what it means for a prime number p to split or to remain prime in a ring R d , the definition we promised in section 4.
+> With this new notion of multiplication of ideals we can now give the general definition of what it means for a prime number p to split or to remain prime in a ring R d, the definition we promised in section 4.
 
 ### D4. principal ideal
 
@@ -262,7 +262,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Algebraic Numbers necessarily principal ideals, this is the whole point) in R d , and if neither of these is the unit ideal ( 1 ) = R d , then we say that p splits in R d .
+> Algebraic Numbers necessarily principal ideals, this is the whole point) in R d, and if neither of these is the unit ideal (1) = R d, then we say that p splits in R d.
 
 ### D5. remains prime
 
@@ -273,7 +273,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If, on the other hand, no factorization of the ideal (p) can be made without one of the factors being the ideal ( 1 ) = R d , then we say that p remains prime in R d .
+> If, on the other hand, no factorization of the ideal (p) can be made without one of the factors being the ideal (1) = R d, then we say that p remains prime in R d.
 
 ### D6. principal ideal
 
@@ -284,7 +284,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There is also a third important definition: if the principal ideal (p) can be expressed as the square of another ideal I , then we say that p ramifies in R d .
+> There is also a third important definition: if the principal ideal (p) can be expressed as the square of another ideal I, then we say that p ramifies in R d.
 
 ### D7. ideal classes的multiplication
 
@@ -295,7 +295,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (In other words, if I ′ is in the same ideal class as I and J ′ is in the same ideal class as J ′ , then I ′ · J ′ is in the same ideal class as I · J .) We can therefore say what we mean by multiplication of ideal classes : to multiply two classes, pick an ideal from each, multiply those, and take the ideal class of the resulting product.
+> (In other words, if I ′ is in the same ideal class as I and J ′ is in the same ideal class as J ′, then I ′ · J ′ is in the same ideal class as I · J.) We can therefore say what we mean by multiplication of ideal classes : to multiply two classes, pick an ideal from each, multiply those, and take the ideal class of the resulting product.
 
 ### D8. class 数
 
@@ -306,12 +306,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> So, the obstruction to unique factorization of R d is given by the nontriviality of the group H d ; equivalently, unique factorization holds for R d if and only if its class number is 1.
+> So, the obstruction to unique factorization of R d is given by the nontriviality of the group H d; equivalently, unique factorization holds for R d if and only if its class number is 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.345 · `high`
 
@@ -406,7 +406,7 @@ $$
 ### F10. mathematical-expression · PDF p.346 · `high`
 
 $$
-I^{′}\cdot J^{′}
+I^{\\text{prime}}\cdot J^{\\text{prime}}
 $$
 
 - **原始转写:** `I′· J′`
@@ -425,9 +425,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.346 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w_{- 1} = 4, w_{- 3} =
-$$
+```
 
 - **原始转写:** `w-1 = 4, w-3 =`
 - **英文上下文:** of roots of unity in Rd, then w-1 = 4, w-3 = 6 and
@@ -446,7 +448,7 @@ $$
 ### F14. equation-or-identity · PDF p.346 · `high`
 
 $$
-N(x\alpha + y\beta ) == (x\alpha \alpha \alpha ^{′}x +^{2} y\beta )(x\alpha + (\alpha \beta ^{′}+^{′} \alpha + y\beta ^{′}\beta )xy^{′}) + \beta \beta ^{′}y^{2}.
+N(x\alpha + y\beta ) == (x\alpha \alpha \alpha ^{\\text{prime}}x +^{2} y\beta )(x\alpha + (\alpha \beta ^{\\text{prime}}+^{\\text{prime}} \alpha + y\beta ^{\\text{prime}}\beta )xy^{\\text{prime}}) + \beta \beta ^{\\text{prime}}y^{2}.
 $$
 
 - **原始转写:** `N(xα + yβ) == (xα αα′x +2 yβ)(xα+ (αβ′+′ α+ yβ′β)xy′) + ββ′y2.`
@@ -465,9 +467,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.347 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1 -2\sqrt{}p
-$$
+```
 
 - **原始转写:** `1 -2√p`
 - **英文上下文:** r < 1 there is a computable constant C(r) such that hd >1
@@ -485,9 +489,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.347 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p_{p | D} + 1 \cdot \log |D|
-$$
+```
 
 - **原始转写:** `p|Dp + 1· log |D|`
 - **英文上下文:** hd >1 if (D, 5077) = 1. It is a striking lacuna in our theory that, even today,
@@ -522,7 +528,7 @@ $$
 
 **中文导读：** 这是“Class Numbers and the Unique Factorization Property”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The set H d of ideal classes of R d , given this operation of multiplication, forms an Abelian group, in the sense that the multiplication law we have just defined is associative and commutative, and there are inverses.
+> The set H d of ideal classes of R d, given this operation of multiplication, forms an Abelian group, in the sense that the multiplication law we have just defined is associative and commutative, and there are inverses.
 
 ### T4. 公式性陈述 · PDF p.345-347 · `medium`
 
@@ -534,7 +540,7 @@ $$
 
 **中文导读：** 这是“Class Numbers and the Unique Factorization Property”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that there are only a finite number of distinct ideal classes of R d ; that is, the ideal class group H d is finite.
+> It can be shown that there are only a finite number of distinct ideal classes of R d; that is, the ideal class group H d is finite.
 
 ### T6. 公式性陈述 · PDF p.345-347 · `medium`
 
@@ -546,13 +552,13 @@ $$
 
 **中文导读：** 这是“Class Numbers and the Unique Factorization Property”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If w d denotes the number of roots of unity in R d , then w - 1 = 4, w - 3 = 6 and otherwise w d = 2, and then one has a formula of the following type: ∑ h d ± 1 ∫ n . | D | = w d n> 0 As d tends to -∞ the class number h d tends to infinity.
+> If w d denotes the number of roots of unity in R d, then w - 1 = 4, w - 3 = 6 and otherwise w d = 2, and then one has a formula of the following type: ∑ h d ± 1 ∫ n. | D | = w d n> 0 As d tends to -∞ the class number h d tends to infinity.
 
 ### T8. 猜想 · PDF p.345-347 · `high`
 
 **中文导读：** 这是“Class Numbers and the Unique Factorization Property”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Our expectations are even more precise than that, thanks to Henri Cohen and Hendrik Lenstra, who make use of certain probabilistic expectations (now known as the Cohen-Lenstra heuristics ) to conjecture that the density of positive fundamental discriminants of class number 1 among all positive fundamental discriminants is 0 .
+> Our expectations are even more precise than that, thanks to Henri Cohen and Hendrik Lenstra, who make use of certain probabilistic expectations (now known as the Cohen-Lenstra heuristics) to conjecture that the density of positive fundamental discriminants of class number 1 among all positive fundamental discriminants is 0.
 
 
 ## 数学概念清单

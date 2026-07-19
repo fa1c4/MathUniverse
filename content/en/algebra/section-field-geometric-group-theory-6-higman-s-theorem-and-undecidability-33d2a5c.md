@@ -147,7 +147,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Higman’s Theorem and Undecidability：complete mathematical theory card
+# Higman’s Theorem and Undecidability: complete mathematical theory card
 
 > 中文: **Higman’s Theorem and Undecidability**
 
@@ -168,14 +168,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** recursively enumerable
 - **Evidence:** PDF p.462-464; confidence `high`
 
-(If you have no idea what this means, even roughly, then you might like to read the insolubility of the halting problem [V.20] before continuing with this section.) A set S of words over a finite alphabet A is called recursively enumerable if there is some algorithm (or more formally, Turing machine) that can produce a complete list of the elements of S .
+(If you have no idea what this means, even roughly, then you might like to read the insolubility of the halting problem [V.20] before continuing with this section.) A set S of words over a finite alphabet A is called recursively enumerable if there is some algorithm (or more formally, Turing machine) that can produce a complete list of the elements of S.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.462-464; confidence `medium`
 
-The elements of S need not be listed in a sensible order, so having an algorithm that produces an exhaustive list of S does not mean that one can use the algorithm to determine that some given word w does not belong to S : if you imagine standing by your computer as it enumerates S , there will not in general come a time when you can say to yourself, “If it was going to appear, then it would have done so by now,” and therefore be certain that it is not in S .
+The elements of S need not be listed in a sensible order, so having an algorithm that produces an exhaustive list of S does not mean that one can use the algorithm to determine that some given word w does not belong to S : if you imagine standing by your computer as it enumerates S, there will not in general come a time when you can say to yourself, “If it was going to appear, then it would have done so by now,” and therefore be certain that it is not in S.
 
 ### D3. generated group
 
@@ -189,31 +189,31 @@ A finitely generated group is said to be recursively presentable if it has a pre
 - **Chinese term:** 有限生成地表述的if it 是 isomorphic subgroup
 - **Evidence:** PDF p.462-464; confidence `medium`
 
-Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group .
+Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group.
 
 ### D5. Definition 5
 
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.462-464; confidence `medium`
 
-Britton’s lemma tells us that the word w m = t(b m ab - m )t - 1 (b m a - 1 b - m ) equals 1 ∈ J if and only if m ∈ S , and by definition there is no algorithm to decide if m ∈ S , so we cannot decide which of the w m are relations.
+Britton’s lemma tells us that the word w m = t(b m ab - m)t - 1 (b m a - 1 b - m) equals 1 ∈ J if and only if m ∈ S, and by definition there is no algorithm to decide if m ∈ S, so we cannot decide which of the w m are relations.
 
 ### D6. group
 
 - **Chinese term:** 群
 - **Evidence:** PDF p.462-464; confidence `medium`
 
-In particular, it contains a copy of Γ , and hence has an unsolvable word problem, which means that it cannot be a free group.
+In particular, it contains a copy of Γ, and hence has an unsolvable word problem, which means that it cannot be a free group.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.463 · `high`
 
 $$
-Γ = ⟨A | R⟩
+Γ = \langle A | R\rangle
 $$
 
 - **Source transcription:** `Γ = ⟨A | R⟩`
@@ -223,17 +223,17 @@ $$
 ### F2. mathematical-expression · PDF p.463 · `high`
 
 $$
-{a_{1}, . . . , a_{n}}
+{a_{1},..., a_{n}}
 $$
 
-- **Source transcription:** `{a1, . . . , an}`
-- **Context:** {a1, . . . , an} and no ai equals the identity in Γ . For each
+- **Source transcription:** `{a1,..., an}`
+- **Context:** {a1,..., an} and no ai equals the identity in Γ. For each
 - **Transcription note:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.463 · `high`
 
 $$
-Q = ⟨a_{1}, a_{2}, \cdot \cdot \cdot | a^{n}
+Q = \langle a_{1}, a_{2}, \cdot \cdot \cdot | a^{n}
 $$
 
 - **Source transcription:** `Q = ⟨a1, a2, · · · | an`
@@ -242,9 +242,11 @@ $$
 
 ### F4. inequality · PDF p.463 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{n} a_{n - 1} \forall n \ge 2⟩.
-$$
+```
 
 - **Source transcription:** `n= an-1 ∀n ⩾2⟩.`
 - **Context:** corresponds to the fraction 1/n!: Q = ⟨a1, a2, · · · | an Higman’s theorem tells us that Q can be embedded in a finitely presented group, but no truly explicit
@@ -253,17 +255,17 @@ $$
 ### F5. definition · PDF p.463 · `high`
 
 $$
-⟨A, s, t | R, t^{- 1} (s^{i}a_{i}s^{- i} )t(s^{i}ws^{- i} ), i = 1, . . . , n⟩.
+\langle A, s, t | R, t^{- 1} (s^{i}a_{i}s^{- i} )t(s^{i}ws^{- i} ), i = 1,..., n\rangle.
 $$
 
-- **Source transcription:** `⟨A, s, t | R, t-1(siais-i)t(siws-i), i = 1, . . . , n⟩.`
+- **Source transcription:** `⟨A, s, t | R, t-1(siais-i)t(siws-i), i = 1,..., n⟩.`
 - **Context:** word w made out of the letters in A and their inverses, define a group Γw to have presentation It is not hard to show that if w = 1 in Γ then Γw is the free group generated by s and t. If w ̸= 1, then Γw is
 - **Transcription note:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.463 · `high`
 
 $$
-J = ⟨a, b, t | t(b^{n}ab^{- n} )t^{- 1} = b^{n}ab^{- n} \forall n \in S⟩.
+J = \langle a, b, t | t(b^{n}ab^{- n} )t^{- 1} = b^{n}ab^{- n} \forall n \in S\rangle.
 $$
 
 - **Source transcription:** `J = ⟨a, b, t | t(bnab-n)t-1= bnab-n∀n ∈S⟩.`
@@ -303,7 +305,7 @@ A complete answer to this question is provided by a beautiful and deep theorem p
 
 ### T3. Theorem · PDF p.462-464 · `high`
 
-Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group .
+Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group.
 
 ### T4. Theorem · PDF p.462-464 · `high`
 
@@ -315,11 +317,11 @@ The power of Higman’s theorem is illustrated by the ease with which it implies
 
 ### T6. Formula / identity · PDF p.462-464 · `medium`
 
-This is the HNN extension of the free group F(a, b) associated with the identity map L → L , where L is the subgroup generated by { b n ab - n : n ∈ S } .
+This is the HNN extension of the free group F(a, b) associated with the identity map L → L, where L is the subgroup generated by {b n ab - n : n ∈ S}.
 
 ### T7. Lemma · PDF p.462-464 · `medium`
 
-Britton’s lemma tells us that the word w m = t(b m ab - m )t - 1 (b m a - 1 b - m ) equals 1 ∈ J if and only if m ∈ S , and by definition there is no algorithm to decide if m ∈ S , so we cannot decide which of the w m are relations.
+Britton’s lemma tells us that the word w m = t(b m ab - m)t - 1 (b m a - 1 b - m) equals 1 ∈ J if and only if m ∈ S, and by definition there is no algorithm to decide if m ∈ S, so we cannot decide which of the w m are relations.
 
 ### T8. Theorem · PDF p.462-464 · `high`
 
@@ -327,11 +329,11 @@ That there exist finitely presented groups for which the word problem is unsolva
 
 ### T9. Formula / identity · PDF p.462-464 · `medium`
 
-Branches of Mathematics proof becomes almost trivial: Higman tells us that J can be embedded in a finitely presented group Γ , and it is a relatively straightforward exercise to show that if one cannot decide which words in the generators of J represent the identity, then one cannot decide for arbitrary words in the generators of Γ either.
+Branches of Mathematics proof becomes almost trivial: Higman tells us that J can be embedded in a finitely presented group Γ, and it is a relatively straightforward exercise to show that if one cannot decide which words in the generators of J represent the identity, then one cannot decide for arbitrary words in the generators of Γ either.
 
 ### T10. Formula / identity · PDF p.462-464 · `medium`
 
-For example, suppose that Γ = ⟨ A | R ⟩ is a finitely presented group with an unsolvable word problem, where A = { a 1 , . . . , a n } and no a i equals the identity in Γ .
+For example, suppose that Γ = ⟨ A | R ⟩ is a finitely presented group with an unsolvable word problem, where A = {a 1,..., a n} and no a i equals the identity in Γ.
 
 ### T11. Theory statement · PDF p.462-464 · `medium`
 

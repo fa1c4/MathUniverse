@@ -22,8 +22,7 @@ objects:
 - density
 - probability density
 - random variable
-- expo-
-- nential distribution with parameter
+- exponential distribution with parameter
 - distribution
 - memorylessness
 - independent
@@ -57,8 +56,7 @@ keywords:
 - density
 - probability density
 - random variable
-- expo-
-- nential distribution with parameter
+- exponential distribution with parameter
 - distribution
 - memorylessness
 - independent
@@ -147,7 +145,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Continuous Probability Distributions：complete mathematical theory card
+# Continuous Probability Distributions: complete mathematical theory card
 
 > 中文: **Continuous Probability Distributions**
 
@@ -168,7 +166,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** nential 分布 parameter
 - **Evidence:** PDF p.287-288; confidence `high`
 
-Probability Distributions [a, b] , we now calculate b b λ e - λx d x = e - λa - e - λb . f (x) d x = a a The resulting probability distribution is called the exponential distribution with parameter λ .
+Probability Distributions [a, b], we now calculate b b λ e - λx d x = e - λa - e - λb. f (x) d x = a a The resulting probability distribution is called the exponential distribution with parameter λ.
 
 ### D2. random variable
 
@@ -180,7 +178,7 @@ Random Variables, Mean, and Variance
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.287 · `medium`
 
@@ -194,9 +192,11 @@ $$
 
 ### F2. probability · PDF p.287 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ])_{2} =_{1 / 3} 1 dx = 1
-$$
+```
 
 - **Source transcription:** `2]) =1/31 dx = 1`
 - **Context:** integral P([1 3, 1 6. More generally, the probability associated with an interval [a, b] will just
@@ -204,9 +204,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.287 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P([^{1}
-$$
+```
 
 - **Source transcription:** `P([1`
 - **Context:** 2] say, by calculating the 1/2 3, 1 1/31 dx = 1
@@ -214,9 +216,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.287 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,^{- \lambda x}
-$$
+```
 
 - **Source transcription:** `-λx,`
 - **Context:** stant λ. Consider the density function f(x) = λe-λx,
@@ -245,7 +249,7 @@ $$
 ### F7. equation-or-identity · PDF p.288 · `high`
 
 $$
-\lambda e^{- \lambda x} dx = e^{- \lambda a} -e^{- \lambda b} .
+\lambda e^{- \lambda x} dx = e^{- \lambda a} -e^{- \lambda b}.
 $$
 
 - **Source transcription:** `λe-λxdx = e-λa-e-λb.`
@@ -254,9 +258,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) dx =
-$$
+```
 
 - **Source transcription:** `f (x) dx =`
 - **Context:** b λe-λxdx = e-λa-e-λb. a
@@ -284,9 +290,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G(t) =
-$$
+```
 
 - **Source transcription:** `G(t) =`
 - **Context:** [III.25], that is, functions of the form G(t) = e-λtfor
@@ -304,9 +312,11 @@ $$
 
 ### F13. probability · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(X_{1} \in
-$$
+```
 
 - **Source transcription:** `P(X1 ∈`
 - **Context:** for all i has probability given by the product P(X1 ∈
@@ -314,9 +324,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A_{1}) \times \cdot \cdot \cdot \times P(X_{n} \in A_{n})
-$$
+```
 
 - **Source transcription:** `A1) × · · · × P(Xn ∈An)`
 - **Context:** 0f (x) dx, from which it is easy to deduce that equal f (x) = λe-λx. Ai.
@@ -325,7 +337,7 @@ $$
 ### F15. equation-or-identity · PDF p.288 · `high`
 
 $$
-f (x) = \lambda e^{- \lambda x} .
+f (x) = \lambda e^{- \lambda x}.
 $$
 
 - **Source transcription:** `f (x) = λe-λx.`
@@ -360,7 +372,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-exp-log`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 288
-> that have this property are exponential functions [III.25], that is, functions of the form G(t) = e - λt for some positive λ . Since 1 - G(t) represents the proba-
+> that have this property are exponential functions [III.25], that is, functions of the form G(t) = e - λt for some positive λ. Since 1 - G(t) represents the proba-
 
 
 ## Verification boundary

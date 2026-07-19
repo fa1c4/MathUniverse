@@ -18,8 +18,7 @@ summary_en: Within “Differential Topology,” this section develops the topic'
   cross-reference detected in the book.
 intuition: ''
 objects:
-- inter-
-- section form
+- intersection form
 - Seiberg-Witten invariants
 key_ideas: []
 questions:
@@ -44,8 +43,7 @@ keywords:
 - IV.7 §2.5
 - 微分拓扑
 - Differential Topology
-- inter-
-- section form
+- intersection form
 - Seiberg-Witten invariants
 source_synopsis_en: ''
 outline: []
@@ -110,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Dimension 4：complete mathematical theory card
+# Dimension 4: complete mathematical theory card
 
 > 中文: **Dimension 4**
 
@@ -138,14 +136,14 @@ The case 0 excepted, the conjecture asserts that a smooth structure exists if an
 - **Chinese term:** section form
 - **Evidence:** PDF p.426-427; confidence `high`
 
-Not surprisingly, the bilinear form here is called the intersection form ; it plays a prominent role in Freedman’s classification theorems.
+Not surprisingly, the bilinear form here is called the intersection form; it plays a prominent role in Freedman’s classification theorems.
 
 ### D3. Seiberg-Witten invariants
 
 - **Chinese term:** Seiberg-Witten 不变量
 - **Evidence:** PDF p.426-427; confidence `medium`
 
-Donaldson’s invariants were recently superseded by a suite of more here computable invariants; these were proposed by Edward Witten and are called the Seiberg-Witten invariants .
+Donaldson’s invariants were recently superseded by a suite of more here computable invariants; these were proposed by Edward Witten and are called the Seiberg-Witten invariants.
 
 
 ## Formulae and mathematical expressions

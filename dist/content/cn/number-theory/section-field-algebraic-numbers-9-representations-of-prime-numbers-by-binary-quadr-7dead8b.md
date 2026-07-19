@@ -147,7 +147,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.348 · `high`
 
@@ -162,10 +162,10 @@ $$
 ### F2. mathematical-expression · PDF p.348 · `high`
 
 $$
-c, m+c, 2m+c, . . .
+c, m+c, 2m+c,...
 $$
 
-- **原始转写:** `c, m+c, 2m+c, . . .`
+- **原始转写:** `c, m+c, 2m+c,...`
 - **英文上下文:** that there are infinitely many primes in the arithmetic may be expressed as a sum of two squares, p = a2+b2 with 0 < a ⩽b, then it has only one such expression. are relatively prime. A more precise version of his result
 - **转写说明:** clean mathematical typography
 
@@ -191,9 +191,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.348 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^{2} + b^{2} = (a + ib)(a -ib), with i =
-$$
+```
 
 - **原始转写:** `a2+ b2= (a + ib)(a -ib), with i =`
 - **英文上下文:** our query: for q equal either to 4 or to an odd prime, √ -1, then we can let A(x) be the number of primes ℓ< x that are quad-
@@ -246,7 +248,7 @@ $$
 
 **中文导读：** 这是“Representations of Prime Numbers by Binary Quadratic Forms”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> My favorite elementary example of this type is the theorem due to fermat [VI.12] that if a prime number p may be expressed as a sum of two squares, p = a 2 + b 2 with 0 < a ⩽ b , then it has only one such expression.
+> My favorite elementary example of this type is the theorem due to fermat [VI.12] that if a prime number p may be expressed as a sum of two squares, p = a 2 + b 2 with 0 < a ⩽ b, then it has only one such expression.
 
 ### T2. 定理 · PDF p.348 · `high`
 

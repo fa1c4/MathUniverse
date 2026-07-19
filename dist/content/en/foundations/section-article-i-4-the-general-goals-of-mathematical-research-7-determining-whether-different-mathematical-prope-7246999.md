@@ -171,7 +171,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Determining Whether Different Mathematical Properties Are Compatible：complete mathematical theory card
+# Determining Whether Different Mathematical Properties Are Compatible: complete mathematical theory card
 
 > 中文: **Determining Whether Different Mathematical Properties Are Compatible**
 
@@ -192,26 +192,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 有限生成地生成
 - **Evidence:** PDF p.89-91; confidence `high`
 
-A group G is called finitely generated if there is some finite set { x 1 , x 2 , . . . , x k } of elements of G such that all the rest can be written as products of elements in that set.
+A group G is called finitely generated if there is some finite set {x 1, x 2,..., x k} of elements of G such that all the rest can be written as products of elements in that set.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.89-91; confidence `medium`
 
-For example, the group SL 2 ( Z ) consists of all 2 × 2 matrices ( a b c d ) such that a , b , c , and d are integers and ad - bc = 1.
+For example, the group SL 2 (Z) consists of all 2 × 2 matrices (a b c d) such that a, b, c, and d are integers and ad - bc = 1.
 
 ### D3. order of
 
 - **Chinese term:** order
 - **Evidence:** PDF p.89-91; confidence `high`
 
-The smallest such power is called the order of x .
+The smallest such power is called the order of x.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.89 · `high`
 
@@ -239,15 +239,17 @@ $$
 )(\frac{1}{0 1}^{n}) = ( 1^{m + n}
 $$
 
-- **Source transcription:** `)( 10 1 n) = ( 1 m+n`
-- **Context:** turns out to be fairly easy to prove that two elements -1 1) using matrix multiplication. (See [I.3 §3.2] for a ).)
+- **Source transcription:** `)(10 1 n) = (1 m+n`
+- **Context:** turns out to be fairly easy to prove that two elements -1 1) using matrix multiplication. (See [I.3 §3.2] for a).)
 - **Transcription note:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p(x) =
-$$
+```
 
 - **Source transcription:** `p(x) =`
 - **Context:** second, we find that p(x) = 0 when x = (3±
@@ -255,9 +257,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 5)/
-$$
+```
 
 - **Source transcription:** `5)/`
 - **Context:** √ result is to show that (1 m second, we find that p(x) = 0 when x = (3± alternative method, which uses a bit of general theory,
@@ -265,9 +269,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = (3\pm
-$$
+```
 
 - **Source transcription:** `x = (3±`
 - **Context:** second, we find that p(x) = 0 when x = (3±
@@ -285,9 +291,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.90 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{3} 64 \equiv 1
-$$
+```
 
 - **Source transcription:** `3= 64 ≡1`
 - **Context:** 4 is 3, because 41= 4, 42= 16 ≡2 and 43= 64 ≡1
@@ -295,9 +303,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.90 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{2} 16 \equiv
-$$
+```
 
 - **Source transcription:** `2= 16 ≡`
 - **Context:** 4 is 3, because 41= 4, 42= 16 ≡2 and 43= 64 ≡1
@@ -316,7 +326,7 @@ $$
 ### F11. mathematical-expression · PDF p.90 · `high`
 
 $$
-a^{- 1} ,
+a^{- 1},
 $$
 
 - **Source transcription:** `a-1,`
@@ -345,9 +355,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 abb^{- 1} a^{- 1} = aa^{- 1} =
-$$
+```
 
 - **Source transcription:** `abb-1a-1= aa-1=`
 - **Context:** two elements g and h of G), or that a function taking elements a and b of any group we have the identity complex numbers to complex numbers is holomorphic [I.3 §5.6], then as a consequence of these general
@@ -376,11 +388,11 @@ $$
 ### F17. mathematical-expression · PDF p.90 · `high`
 
 $$
-{x_{1}, x_{2}, . . . , x_{k}}
+{x_{1}, x_{2},..., x_{k}}
 $$
 
-- **Source transcription:** `{x1, x2, . . . , xk}`
-- **Context:** finite set {x1, x2, . . . , xk} of elements of G such that
+- **Source transcription:** `{x1, x2,..., xk}`
+- **Context:** finite set {x1, x2,..., xk} of elements of G such that
 - **Transcription note:** clean mathematical typography
 
 ### F18. mathematical-expression · PDF p.90 · `high`
@@ -395,9 +407,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2\times 2 matrices (^{a b}
-$$
+```
 
 - **Source transcription:** `2×2 matrices (a b`
 - **Context:** that set. For example, the group SL2(Z) consists of all since for each xi we have the choice of whether or c d) such that a, b, c, and d are integers not to include it in the product (after it has been put
@@ -405,9 +419,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ad -bc =
-$$
+```
 
 - **Source transcription:** `ad -bc =`
 - **Context:** and ad -bc = 1. This group is finitely generated: it is
@@ -419,7 +435,7 @@ $$
 ), (\frac{1}{0 1}^{- 1}), (
 $$
 
-- **Source transcription:** `), ( 10 1 -1), (`
+- **Source transcription:** `), (10 1 -1), (`
 - **Context:** a nice exercise to show that every such matrix can be built from the four matrices (1 1 G has order 2” imply the third property “G is finite.” It 1 1), and
 - **Transcription note:** clean mathematical typography
 
@@ -442,27 +458,27 @@ For instance, as we saw in section 3.2, Lagrange’s theorem can be used to prov
 
 ### T2. Theorem · PDF p.89-91 · `high`
 
-Lagrange’s theorem is a general fact about groups: that if G is a group of size n , then the size of any subgroup of G must be a factor of n .
+Lagrange’s theorem is a general fact about groups: that if G is a group of size n, then the size of any subgroup of G must be a factor of n.
 
 ### T3. Theorem · PDF p.89-91 · `high`
 
-To obtain Fermat’s little theorem, one applies Lagrange’s theorem to the particular case when G is the multiplicative group of nonzero integers mod p .
+To obtain Fermat’s little theorem, one applies Lagrange’s theorem to the particular case when G is the multiplicative group of nonzero integers mod p.
 
 ### T4. Formula / identity · PDF p.89-91 · `medium`
 
-The General Goals of Mathematical Research positive, but if we apply the quadratic formula to the √ 5 )/ 2.
+The General Goals of Mathematical Research positive, but if we apply the quadratic formula to the √ 5)/ 2.
 
 ### T5. Theorem · PDF p.89-91 · `high`
 
-An second, we find that p(x) = 0 when x = ( 3 ± alternative method, which uses a bit of general theory, is to notice that p( 1 ) is negative (in fact, it equals - 3) and that p(x) is large when x is large (because then the x 4 term is far bigger than anything else), and then to use the intermediate value theorem , the result that any continuous function that is negative somewhere and positive somewhere else must be zero somewhere in between.
+An second, we find that p(x) = 0 when x = (3 ± alternative method, which uses a bit of general theory, is to notice that p(1) is negative (in fact, it equals - 3) and that p(x) is large when x is large (because then the x 4 term is far bigger than anything else), and then to use the intermediate value theorem, the result that any continuous function that is negative somewhere and positive somewhere else must be zero somewhere in between.
 
 ### T6. Theorem · PDF p.89-91 · `high`
 
-In the second approach, we established that p had the rather general property of being negative somewhere , and used the intermediate value theorem to finish offthe argument.
+In the second approach, we established that p had the rather general property of being negative somewhere, and used the intermediate value theorem to finish offthe argument.
 
 ### T7. Formula / identity · PDF p.89-91 · `medium`
 
-If x is an element of a group G , then x is said to have finite order if there is some power of x that equals the identity.
+If x is an element of a group G, then x is said to have finite order if there is some power of x that equals the identity.
 
 ### T8. Formula / identity · PDF p.89-91 · `medium`
 
@@ -470,15 +486,15 @@ For example, in the multiplicative group of nonzero integers mod 7, the identity
 
 ### T9. Formula / identity · PDF p.89-91 · `medium`
 
-Now some groups have the very special property that there is some integer n such that x n equals the identity for every x —or, equivalently, the order of every x is a factor of n .
+Now some groups have the very special property that there is some integer n such that x n equals the identity for every x —or, equivalently, the order of every x is a factor of n.
 
 ### T10. Formula / identity · PDF p.89-91 · `medium`
 
-Writing e for the identity element, we are assuming that a 2 = e for every element a .
+Writing e for the identity element, we are assuming that a 2 = e for every element a.
 
 ### T11. Formula / identity · PDF p.89-91 · `medium`
 
-For any two elements a and b of any group we have the identity (ab) - 1 = b - 1 a - 1 (simply because abb - 1 a - 1 = aa - 1 = e ), and in our special group where all elements equal their inverses we can deduce from this that ab = ba .
+For any two elements a and b of any group we have the identity (ab) - 1 = b - 1 a - 1 (simply because abb - 1 a - 1 = aa - 1 = e), and in our special group where all elements equal their inverses we can deduce from this that ab = ba.
 
 ### T12. Formula / identity · PDF p.89-91 · `medium`
 
@@ -512,7 +528,7 @@ And to give an idea of how hard the Burnside problem is, it is still not known w
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-3-2-products-651c7fb`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 90
-> ( 1 0 - 1 1 ) using matrix multiplication. (See [I.3 §3.2] for a discussion of matrices. A first step toward proving this
+> (1 0 - 1 1) using matrix multiplication. (See [I.3 §3.2] for a discussion of matrices. A first step toward proving this
 
 ### R2. Homomorphisms, Isomorphisms, and Automorphisms (I.3 §4.1)
 

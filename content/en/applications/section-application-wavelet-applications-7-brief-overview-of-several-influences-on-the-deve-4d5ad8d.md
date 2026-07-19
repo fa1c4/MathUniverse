@@ -26,8 +26,7 @@ objects:
 - local
 - bandlimited signals
 - bandlimit
-- sam-
-- ples
+- samples
 - filtering
 - filter coefficients
 - downsampling
@@ -45,8 +44,7 @@ objects:
 - The Story of a Mathematical Technique in the Making
 - 'Wavelets: Algorithms and'
 - Applications
-- Math-
-- ematics Magazine
+- Mathematics Magazine
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -76,8 +74,7 @@ keywords:
 - local
 - bandlimited signals
 - bandlimit
-- sam-
-- ples
+- samples
 - filtering
 - filter coefficients
 - downsampling
@@ -95,8 +92,7 @@ keywords:
 - The Story of a Mathematical Technique in the Making
 - 'Wavelets: Algorithms and'
 - Applications
-- Math-
-- ematics Magazine
+- Mathematics Magazine
 source_synopsis_en: ''
 outline: []
 parent: application-wavelet-applications
@@ -228,7 +224,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Brief Overview of Several Influences on the Development of Wavelets：complete mathematical theory card
+# Brief Overview of Several Influences on the Development of Wavelets: complete mathematical theory card
 
 > 中文: **Brief Overview of Several Influences on the Development of Wavelets**
 
@@ -256,18 +252,20 @@ When examining the decay of the Fourier coefficients, we look just at a n and fo
 - **Chinese term:** coherent states
 - **Evidence:** PDF p.882-885; confidence `high`
 
-The elements of H are called states , and for certain Lie groups, if v is some fixed state, then the family of vectors { g v ; g ∈G} is called a family of coherent states .
+The elements of H are called states, and for certain Lie groups, if v is some fixed state, then the family of vectors {g v; g ∈G} is called a family of coherent states.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. transform · PDF p.882 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi _{[ Sh ]} (\xi ) =\psi ^{[ Sh ]} (\xi ) =
-$$
+```
 
 - **Source transcription:** `ψ[Sh](ξ) =ψ[Sh](ξ) =`
 - **Context:** 2j/2ψ[Sh](2jx -k) constitute an orthonormal basis for Is the smoothness reflected in the Fourier transform? ⩽|ξ| < 2π, and ^ ψ[Sh]denotes the Fourier transform of the
@@ -275,9 +273,11 @@ $$
 
 ### F2. inequality · PDF p.882 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le |\xi | < 2\pi
-$$
+```
 
 - **Source transcription:** `⩽|ξ| < 2π`
 - **Context:** ψ[Sh](ξ) = ψ[Sh](ξ) = 0 other- ψ[Sh]denotes the Fourier transform of the j,k(x) =
@@ -285,9 +285,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.882 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, 1)
-$$
+```
 
 - **Source transcription:** `[0, 1)`
 - **Context:** in the interval [0, 1) (which is then repeated at all inte-
@@ -295,9 +297,11 @@ $$
 
 ### F4. transform · PDF p.882 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x)_{j,k} =
-$$
+```
 
 - **Source transcription:** `j,k(x) =`
 - **Context:** ⩽|ξ| < 2π, and ^ ψ[Sh]denotes the Fourier transform of the
@@ -305,9 +309,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.882 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{]}2^{j}x -k)
-$$
+```
 
 - **Source transcription:** `](2jx -k)`
 - **Context:** 2j/2ψ[Sh](2jx -k) constitute an orthonormal basis for
@@ -315,9 +321,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.882 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2^{j/ 2} \psi ^{[}
-$$
+```
 
 - **Source transcription:** `2j/2ψ[`
 - **Context:** 2j/2ψ[Sh](2jx -k) constitute an orthonormal basis for
@@ -326,7 +334,7 @@ $$
 ### F7. definition · PDF p.883 · `high`
 
 $$
-g(\xi ) =f(\xi )^ if |\xi | \le \Omega /
+g(\xi ) =f(\xi )^ \text{if} |\xi | \le \Omega /
 $$
 
 - **Source transcription:** `g(ξ) =f(ξ)^ if |ξ| ⩽Ω/`
@@ -335,9 +343,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.883 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g(\xi ) =f(\xi )^ L(\xi )^
-$$
+```
 
 - **Source transcription:** `g(ξ) =f(ξ)^L(ξ)^`
 - **Context:** Equivalently, we could say that ^g(ξ) =f(ξ)^L(ξ)^, where
@@ -345,9 +355,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.883 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(\xi )^ =
-$$
+```
 
 - **Source transcription:** `L(ξ)^ =`
 - **Context:** L(ξ)^ = 1 if |ξ| ⩽Ω/2 and 0 otherwise. The next step
@@ -365,9 +377,11 @@ $$
 
 ### F11. limit · PDF p.883 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L_{n \in \mathbb{Z} n}f ((k -n)\pi /\Omega ) g(k\pi /\Omega ) =
-$$
+```
 
 - **Source transcription:** `n∈ZLnf ((k -n)π/Ω) g(kπ/Ω) =`
 - **Context:** Equivalently, we could say that ^g(ξ) =f(ξ)^L(ξ)^, where L(ξ)^ = 1 if |ξ| ⩽Ω/2 and 0 otherwise. The next step n∈ZLnak-n. On the other hand, g clearly has bandlimit Ω/2, so to characterize g it suf-
@@ -386,7 +400,7 @@ $$
 ### F13. limit · PDF p.883 · `high`
 
 $$
-a_{n} and b˜_{n} for f (n\pi /\Omega ) and g(n\pi /\Omega )
+a_{n} \text{and} \widetilde b_{n} \text{for} f (n\pi /\Omega ) \text{and} g(n\pi /\Omega )
 $$
 
 - **Source transcription:** `an and b˜n for f (nπ/Ω) and g(nπ/Ω)`
@@ -395,9 +409,11 @@ $$
 
 ### F14. limit · PDF p.883 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b˜_{k} =
-$$
+```
 
 - **Source transcription:** `b˜k =`
 - **Context:** Equivalently, we could say that ^g(ξ) =f(ξ)^L(ξ)^, where L(ξ)^ = 1 if |ξ| ⩽Ω/2 and 0 otherwise. The next step n∈ZLnak-n. On the other hand, g clearly has bandlimit Ω/2, so to characterize g it suf-
@@ -435,9 +451,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.883 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b_{k} =
-$$
+```
 
 - **Source transcription:** `bk =`
 - **Context:** multiples of 2π/Ω. In other words, we just need to know the numbers bk =b˜2k. The transition from f n∈ZLna2k-n. In the appropriate electrical engineering vocabulary, we have
@@ -475,12 +493,14 @@ $$
 
 ### F22. mathematical-expression · PDF p.883 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x)\psi _{-\infty}\frac{[}{j,k}^{Sh ]}(x) dx)_{k \in \mathbb{Z}}
-$$
+```
 
 - **Source transcription:** `-∞f(x)ψj,k[Sh](x) dx)k∈Z`
-- **Context:** L2(R), and for each f and each j the collection of inner ∞ products ( restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
+- **Context:** L2(R), and for each f and each j the collection of inner ∞ products (restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F23. mathematical-expression · PDF p.883 · `medium`
@@ -490,14 +510,16 @@ f(\xi )
 $$
 
 - **Source transcription:** `f(ξ)`
-- **Context:** L2(R), and for each f and each j the collection of inner ∞ products ( restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
+- **Context:** L2(R), and for each f and each j the collection of inner ∞ products (restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F24. inequality · PDF p.883 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le ^{j - 1}\pi ^{- 1} |\xi | < 2^{j}
-$$
+```
 
 - **Source transcription:** `j-1⩽π-1|ξ| < 2j`
 - **Context:** restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
@@ -516,7 +538,7 @@ $$
 ### F26. limit · PDF p.883 · `medium`
 
 $$
-[-\Omega , \Omega ]
+[-\Omega, \Omega ]
 $$
 
 - **Source transcription:** `[-Ω, Ω]`
@@ -526,7 +548,7 @@ $$
 ### F27. equation-or-identity · PDF p.884 · `high`
 
 $$
-W_{m,n} (t) = w(t -n\tau ) \cos(m\omega t), where w
+W_{m,n} (t) = w(t -n\tau ) \cos(m\omega t), \text{where} w
 $$
 
 - **Source transcription:** `Wm,n(t) = w(t -nτ) cos(mωt), where w`
@@ -552,7 +574,7 @@ An important general principle in Fourier analysis is that the smoothness of a f
 
 ### T2. Theory statement · PDF p.882-885 · `medium`
 
-In many applications it helps not to use the whole family of coherent states but only those coherent states that correspond to a certain kind of discrete subset of G .
+In many applications it helps not to use the whole family of coherent states but only those coherent states that correspond to a certain kind of discrete subset of G.
 
 ### T3. Theory statement · PDF p.882-885 · `medium`
 

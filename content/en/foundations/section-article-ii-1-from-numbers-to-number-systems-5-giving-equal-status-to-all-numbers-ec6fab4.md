@@ -124,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Giving Equal Status to All Numbers：complete mathematical theory card
+# Giving Equal Status to All Numbers: complete mathematical theory card
 
 > 中文: **Giving Equal Status to All Numbers**
 

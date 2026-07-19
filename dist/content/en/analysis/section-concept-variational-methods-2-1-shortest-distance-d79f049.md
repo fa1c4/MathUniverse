@@ -112,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Shortest Distance：complete mathematical theory card
+# Shortest Distance: complete mathematical theory card
 
 > 中文: **Shortest Distance**
 
@@ -132,7 +132,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.333 · `high`
 
@@ -167,7 +167,7 @@ $$
 ### F4. equation-or-identity · PDF p.333 · `high`
 
 $$
-F[u] = (1 + (u^{′})^{2})^{1 / 2} dx,
+F[u] = (1 + (u^{\\text{prime}})^{2})^{1 / 2} dx,
 $$
 
 - **Source transcription:** `F[u] =(1 + (u′)2)1/2dx,`
@@ -206,9 +206,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t)(0) =
-$$
+```
 
 - **Source transcription:** `t)(0) =`
 - **Context:** at t = 0. Therefore, (df/dt)(0) = 0. But we can explic-
@@ -216,9 +218,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t)(0)
-$$
+```
 
 - **Source transcription:** `t)(0)`
 - **Context:** itly compute (df /dt)(0) by differentiating under the
@@ -226,9 +230,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 + (u\frac{′}{0})^{2})^{1 / 2} dx = -
-$$
+```
 
 - **Source transcription:** `(1 + (u′0)2)1/2 dx = -`
 - **Context:** 0w′ everywhere on the interval I. This nonlinear ordinary (1 + (u′ 0)2)1/2
@@ -237,7 +243,7 @@ $$
 ### F11. mathematical-expression · PDF p.334 · `high`
 
 $$
-(1 + (u\frac{′}{0})^{2})^{1 / 2}
+(1 + (u\frac{\\text{prime} }{0})^{2})^{1 / 2}
 $$
 
 - **Source transcription:** `(1 + (u′0)2)1/2`
@@ -246,9 +252,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{0}2)3/2 = 0
-$$
+```
 
 - **Source transcription:** `0)2)3/2 = 0`
 - **Context:** u′′ differential equation, which often contains important (2) =
@@ -257,7 +265,7 @@ $$
 ### F13. mathematical-expression · PDF p.334 · `high`
 
 $$
-)_{0}^{2})^{1 / 2} (1 + (u^{′}
+)_{0}^{2})^{1 / 2} (1 + (u^{\\text{prime}}
 $$
 
 - **Source transcription:** `0)2)1/2(1 + (u′`
@@ -266,9 +274,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 + (u^{′}
-$$
+```
 
 - **Source transcription:** `(1 + (u′`
 - **Context:** (2) = (1 + (u′ 0)2)1/2
@@ -287,10 +297,10 @@ $$
 ### F16. mathematical-expression · PDF p.334 · `high`
 
 $$
-(1 + (u^{′})^{2})^{3 / 2} ,
+(1 + (u^{\\text{prime}})^{2})^{3 / 2},
 $$
 
-- **Source transcription:** `(1 + (u′)2)3/2 ,`
+- **Source transcription:** `(1 + (u′)2)3/2,`
 - **Context:** u′′ this fundamental law of physics. κ = 2.3
 - **Transcription note:** clean mathematical typography
 
@@ -299,7 +309,7 @@ $$
 
 ### T1. Formula / identity · PDF p.333-334 · `medium`
 
-( 1 + (u ′ ( 1 + (u ′ 0 ) 2 ) 1 / 2 I I This identity holds for all functions w with the properties specified above, and consequently ′ u ′ u ′′ 0 ) 2 ) 3 / 2 = 0 (2) = ( 1 + (u ′ ( 1 + (u ′ 0 ) 2 ) 1 / 2 everywhere on the interval I .
+(1 + (u ′ (1 + (u ′ 0) 2) 1 / 2 I I This identity holds for all functions w with the properties specified above, and consequently ′ u ′ u ′′ 0) 2) 3 / 2 = 0 (2) = (1 + (u ′ (1 + (u ′ 0) 2) 1 / 2 everywhere on the interval I.
 
 
 ## Mathematical concept inventory

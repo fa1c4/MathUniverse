@@ -129,7 +129,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Rings：complete mathematical theory card
+# Rings: complete mathematical theory card
 
 > 中文: **Rings**
 

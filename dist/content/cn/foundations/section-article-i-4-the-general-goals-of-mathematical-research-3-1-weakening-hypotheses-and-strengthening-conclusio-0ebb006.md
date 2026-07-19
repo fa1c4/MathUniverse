@@ -131,7 +131,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.78 · `high`
 
@@ -185,19 +185,23 @@ $$
 
 ### F6. mathematical-expression · PDF p.78 · `medium`
 
-$$
-, 2, . . . , p -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, 2, . . . , p -`
-- **英文上下文:** that the numbers 1, 2, . . . , p -1 form a group [I.3 §2.1]
+```text
+, 2, . . . , p -
+```
+
+- **原始转写:** `, 2,..., p -`
+- **英文上下文:** that the numbers 1, 2,..., p -1 form a group [I.3 §2.1]
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F7. inequality · PDF p.78 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le a \le p-
-$$
+```
 
 - **原始转写:** `⩽a ⩽p-`
 - **英文上下文:** next step is to note that if 1 ⩽a ⩽p-1 then the powers
@@ -210,7 +214,7 @@ $$
 $$
 
 - **原始转写:** `×999×998×`
-- **英文上下文:** from the sequence a1, a2, . . . , a1000 is 1000×999×998×
+- **英文上下文:** from the sequence a1, a2,..., a1000 is 1000×999×998×
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F9. mathematical-expression · PDF p.78 · `medium`

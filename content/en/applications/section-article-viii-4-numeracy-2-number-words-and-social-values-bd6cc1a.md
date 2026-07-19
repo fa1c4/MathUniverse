@@ -151,7 +151,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Number Words and Social Values：complete mathematical theory card
+# Number Words and Social Values: complete mathematical theory card
 
 > 中文: **Number Words and Social Values**
 
@@ -177,13 +177,15 @@ All Quechua number words are composed of a dozen basic lexemes—one to ten, hun
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.1008 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + 1 = 3).
-$$
+```
 
 - **Source transcription:** `+ 1 = 3).`
 - **Context:** • uj yunta ch’ullayuq, “one pair, possessor of one is regarded as lucky? In ancient Babylonia (modernday southern Iraq) in the second and first millennia Family relations are most clearly visible in ordinal
@@ -198,7 +200,7 @@ The principle and motivational force obtain … regardless of whether the unit t
 
 ### T2. Theory statement · PDF p.1007-1008 · `medium`
 
-And more generally, Urton shows that in Quechua, odd numbers ( ch’ulla ) are incomplete while even numbers ( ch’ullantin , “the part together with its pair”) represent the normal state of being.
+And more generally, Urton shows that in Quechua, odd numbers (ch’ulla) are incomplete while even numbers (ch’ullantin, “the part together with its pair”) represent the normal state of being.
 
 
 ## Mathematical concept inventory

@@ -211,7 +211,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.239 · `medium`
 
@@ -240,33 +240,33 @@ t= -\partial H
 $$
 
 - **原始转写:** `t= -∂H`
-- **英文上下文:** dt= ∂H dp dq ∂p ,
+- **英文上下文:** dt= ∂H dp dq ∂p,
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.239 · `medium`
 
 $$
-\partial p ,
+\partial p,
 $$
 
-- **原始转写:** `∂p ,`
-- **英文上下文:** dt= -∂H dq ∂q . In (nonrelativistic) quantum mechanics, the Hamilto-
+- **原始转写:** `∂p,`
+- **英文上下文:** dt= -∂H dq ∂q. In (nonrelativistic) quantum mechanics, the Hamilto-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F5. mathematical-expression · PDF p.239 · `medium`
 
 $$
-\partial q .
+\partial q.
 $$
 
-- **原始转写:** `∂q .`
-- **英文上下文:** dq ∂p , In (nonrelativistic) quantum mechanics, the Hamiltonian H becomes a linear operator [III.50] (which is
+- **原始转写:** `∂q.`
+- **英文上下文:** dq ∂p, In (nonrelativistic) quantum mechanics, the Hamiltonian H becomes a linear operator [III.50] (which is
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F6. equation-or-identity · PDF p.239 · `high`
 
 $$
-t \psi = H\psi .
+t \psi = H\psi.
 $$
 
 - **原始转写:** `t ψ = Hψ.`

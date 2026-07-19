@@ -218,7 +218,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Four-Color Theorem：complete mathematical theory card
+# The Four-Color Theorem: complete mathematical theory card
 
 > 中文: **四色定理**
 
@@ -239,14 +239,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** planar
 - **Evidence:** PDF p.719-721; confidence `medium`
 
-It is easy to see that the graph of any map in the plane can be drawn in such a way that no two edges cross each other: such graphs are called planar .
+It is easy to see that the graph of any map in the plane can be drawn in such a way that no two edges cross each other: such graphs are called planar.
 
 ### D2. proper
 
 - **Chinese term:** proper
 - **Evidence:** PDF p.719-721; confidence `medium`
 
-If no two vertices that are joined by an edge have the same color, then we say that the coloring is proper .
+If no two vertices that are joined by an edge have the same color, then we say that the coloring is proper.
 
 ### D3. that
 
@@ -265,13 +265,15 @@ However, this is by no means the whole story, because the list of configurations
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.720 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 V -E + F =
-$$
+```
 
 - **Source transcription:** `V -E + F =`
 - **Context:** euler’s formula [I.4 §2.2] says that V -E + F = 2 for

@@ -157,7 +157,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Other Groups：complete mathematical theory card
+# Other Groups: complete mathematical theory card
 
 > 中文: **Other Groups**
 
@@ -183,7 +183,7 @@ Since there is a so-called birthday attack that allows one to solve this problem
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.915 · `high`
 
@@ -227,9 +227,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.916 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 + 2\sqrt{}p.
-$$
+```
 
 - **Source transcription:** `p + 1 + 2√p.`
 - **Context:** over Fp will lie between p + 1 -2√p and p + 1 + 2√p.
@@ -237,9 +239,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.916 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 -2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `p + 1 -2√p`
 - **Context:** over Fp will lie between p + 1 -2√p and p + 1 + 2√p.
@@ -260,7 +264,7 @@ $$
 
 ### T1. Theory statement · PDF p.915-916 · `high`
 
-It is possible to define an “addition rule” (often called a group law ) on the points of this curve, as follows.
+It is possible to define an “addition rule” (often called a group law) on the points of this curve, as follows.
 
 ### T2. Theory statement · PDF p.915-916 · `high`
 
@@ -302,7 +306,7 @@ The graphical image for the sum of two points is no longer valid, but the algebr
 - **Graph node:** `result-weil`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 916
-> over F p will lie between p + 1 - 2 √ p and p + 1 + 2 √ p . (See the weil conjectures [V.35].) The reason this group is used is that for general
+> over F p will lie between p + 1 - 2 √ p and p + 1 + 2 √ p. (See the weil conjectures [V.35].) The reason this group is used is that for general
 
 
 ## Verification boundary

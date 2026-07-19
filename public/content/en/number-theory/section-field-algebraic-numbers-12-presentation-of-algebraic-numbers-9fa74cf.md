@@ -21,8 +21,7 @@ objects:
 - present
 - radicals
 - eventually recurrent continued fractions
-- trigono-
-- metric sums
+- trigonometric sums
 - not
 - some
 - The Icosahedron
@@ -54,8 +53,7 @@ keywords:
 - present
 - radicals
 - eventually recurrent continued fractions
-- trigono-
-- metric sums
+- trigonometric sums
 - not
 - some
 - The Icosahedron
@@ -141,7 +139,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Presentation of Algebraic Numbers：complete mathematical theory card
+# Presentation of Algebraic Numbers: complete mathematical theory card
 
 > 中文: **Presentation of Algebraic Numbers**
 
@@ -161,7 +159,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.349 · `high`
 
@@ -198,7 +196,7 @@ $$
 
 ### T1. Formula / identity · PDF p.349-350 · `medium`
 
-For example, consider the focus on iterated radical expressions, as in the famous formula for the solution to the general cubic equation X 3 = bX + c given by c c 1 / 3 1 / 3 c 2 2 - b 3 c 2 2 - b 3 , (14) X = 2 + 2 - + or the corresponding general solution to the fourthdegree equation.
+For example, consider the focus on iterated radical expressions, as in the famous formula for the solution to the general cubic equation X 3 = bX + c given by c c 1 / 3 1 / 3 c 2 2 - b 3 c 2 2 - b 3, (14) X = 2 + 2 - + or the corresponding general solution to the fourthdegree equation.
 
 
 ## Mathematical concept inventory

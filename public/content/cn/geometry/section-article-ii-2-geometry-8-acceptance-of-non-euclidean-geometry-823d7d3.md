@@ -206,7 +206,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Such curves are called geodesics .
+> Such curves are called geodesics.
 
 ### D3. Definition 3
 

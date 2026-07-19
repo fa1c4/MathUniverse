@@ -148,7 +148,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Zermelo-Fraenkel Axioms：complete mathematical theory card
+# The Zermelo-Fraenkel Axioms: complete mathematical theory card
 
 > 中文: **策梅洛-弗兰克尔公理**
 
@@ -168,12 +168,12 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.337 · `high`
 
 $$
-(\forall x)(\forall y)(\exists z)(\forall t)(t \in z ⇐\Rightarrow t = x or t = y).
+(\forall x)(\forall y)(\exists z)(\forall t)(t \in z ⇐\Rightarrow t = x \text{or} t = y).
 $$
 
 - **Source transcription:** `(∀x)(∀y)(∃z)(∀t)(t ∈z ⇐⇒t = x or t = y).`
@@ -185,7 +185,7 @@ $$
 
 ### T1. Axiom · PDF p.337-338 · `high`
 
-For example, there is an axiom that states that, given sets x and y , there exists a “pair set,” whose members are precisely x and y .
+For example, there is an axiom that states that, given sets x and y, there exists a “pair set,” whose members are precisely x and y.
 
 ### T2. Axiom · PDF p.337-338 · `high`
 
@@ -197,7 +197,7 @@ So each axiom can mention variables (which are interpreted as ranging over all s
 
 ### T4. Axiom · PDF p.337-338 · `high`
 
-For example, the pair-set axiom above would be formally written as ( ∀ x)( ∀ y)( ∃ z)( ∀ t)(t ∈ z ⇐⇒ t = x or t = y).
+For example, the pair-set axiom above would be formally written as (∀ x)(∀ y)(∃ z)(∀ t)(t ∈ z ⇐⇒ t = x or t = y).
 
 ### T5. Axiom · PDF p.337-338 · `high`
 

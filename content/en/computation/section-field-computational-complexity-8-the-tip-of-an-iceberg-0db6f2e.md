@@ -20,27 +20,22 @@ intuition: ''
 objects:
 - always
 - exact
-- average-case complex-
-- ity
+- average-case complexity
 - efficiently sampled
 - running time
 - work space
-- 'Distributed Computing: Fun-'
-- damentals, Simulations and Advanced Topics
+- 'Distributed Computing: Fundamentals, Simulations and Advanced Topics'
 - time
 - Bulletin of the European
 - Association for Theoretical Computer Science
-- Handbook of Theoretical Computer Sci-
-- distributed com-
-- ence
+- Handbook of Theoretical Computer Science
+- distributed computing
 - Algorithms and Complexity
-- puting
 - On-line Computation and
 - Competitive Analysis
 - Computers and
 - 'Intractability: A Guide to the Theory of NP-Completeness'
-- communication complex-
-- Electronic Colloquium on Computational
+- communication complex Electronic Colloquium on Computational
 - Complexity
 - Pseudorandomness
 - Tools
@@ -73,27 +68,22 @@ keywords:
 - Computational Complexity
 - always
 - exact
-- average-case complex-
-- ity
+- average-case complexity
 - efficiently sampled
 - running time
 - work space
-- 'Distributed Computing: Fun-'
-- damentals, Simulations and Advanced Topics
+- 'Distributed Computing: Fundamentals, Simulations and Advanced Topics'
 - time
 - Bulletin of the European
 - Association for Theoretical Computer Science
-- Handbook of Theoretical Computer Sci-
-- distributed com-
-- ence
+- Handbook of Theoretical Computer Science
+- distributed computing
 - Algorithms and Complexity
-- puting
 - On-line Computation and
 - Competitive Analysis
 - Computers and
 - 'Intractability: A Guide to the Theory of NP-Completeness'
-- communication complex-
-- Electronic Colloquium on Computational
+- communication complex Electronic Colloquium on Computational
 - Complexity
 - Pseudorandomness
 - Tools
@@ -101,8 +91,7 @@ keywords:
 - computational learning theory
 - spective
 - online
-- Approximation Algorithms for NP-
-- Hard Problems
+- Approximation Algorithms for NP Hard Problems
 source_synopsis_en: ''
 outline: []
 parent: field-computational-complexity
@@ -212,7 +201,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Tip of an Iceberg：complete mathematical theory card
+# The Tip of an Iceberg: complete mathematical theory card
 
 > 中文: **The Tip of an Iceberg**
 

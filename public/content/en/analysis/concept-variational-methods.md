@@ -26,8 +26,7 @@ objects:
 - system
 - Christoffel symbols
 - geodesics
-- length-
-- minimizing curves are geodesics
+- lengthminimizing curves are geodesics
 - partial
 - minimal surface
 - equation
@@ -35,8 +34,7 @@ objects:
 - a minimal surface has
 - zero mean curvature everywhere
 - variational
-- non-
-- linear Poisson equation
+- nonlinear Poisson equation
 - first
 - variation
 - second variation
@@ -77,8 +75,7 @@ keywords:
 - system
 - Christoffel symbols
 - geodesics
-- length-
-- minimizing curves are geodesics
+- lengthminimizing curves are geodesics
 - partial
 - minimal surface
 - equation
@@ -86,8 +83,7 @@ keywords:
 - a minimal surface has
 - zero mean curvature everywhere
 - variational
-- non-
-- linear Poisson equation
+- nonlinear Poisson equation
 - first
 - variation
 - second variation
@@ -249,7 +245,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Variational Methods：complete mathematical theory card
+# Variational Methods: complete mathematical theory card
 
 > 中文: **变分方法**
 
@@ -270,28 +266,28 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Euler-Lagrange 方程
 - **Evidence:** PDF p.333-336; confidence `high`
 
-This nonlinear ordinary differential equation for the function u 0 is called the Euler-Lagrange equation .
+This nonlinear ordinary differential equation for the function u 0 is called the Euler-Lagrange equation.
 
 ### D2. geodesics
 
 - **Chinese term:** geodesics
 - **Evidence:** PDF p.333-336; confidence `medium`
 
-Solutions of this system of ordinary differential equations are called geodesics .
+Solutions of this system of ordinary differential equations are called geodesics.
 
 ### D3. mean curvature
 
 - **Chinese term:** 含义曲率
 - **Evidence:** PDF p.333-336; confidence `medium`
 
-The left-hand side turns out to be a formula for (twice) the mean curvature of the graph of u 0 .
+The left-hand side turns out to be a formula for (twice) the mean curvature of the graph of u 0.
 
 ### D4. zero mean curvature everywhere
 
 - **Chinese term:** zero 含义曲率 everywhere
 - **Evidence:** PDF p.333-336; confidence `medium`
 
-Consequently, we have shown that a minimal surface has zero mean curvature everywhere .
+Consequently, we have shown that a minimal surface has zero mean curvature everywhere.
 
 ### D5. variational
 
@@ -303,7 +299,7 @@ A given PDE is called variational if it has this form.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.333 · `high`
 
@@ -358,7 +354,7 @@ $$
 ### F6. equation-or-identity · PDF p.333 · `high`
 
 $$
-F[u] = (1 + (u^{′})^{2})^{1 / 2} dx,
+F[u] = (1 + (u^{\\text{prime}})^{2})^{1 / 2} dx,
 $$
 
 - **Source transcription:** `F[u] =(1 + (u′)2)1/2dx,`
@@ -407,9 +403,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t)(0) =
-$$
+```
 
 - **Source transcription:** `t)(0) =`
 - **Context:** at t = 0. Therefore, (df/dt)(0) = 0. But we can explic-
@@ -417,9 +415,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t)(0)
-$$
+```
 
 - **Source transcription:** `t)(0)`
 - **Context:** itly compute (df /dt)(0) by differentiating under the
@@ -427,9 +427,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -(L_{v}(u\frac{′}{0}, u_{0}, x))^{′} + L_{z}(u^{′}
-$$
+```
 
 - **Source transcription:** `-(Lv(u′0, u0, x))′ + Lz(u′`
 - **Context:** that can be computed in terms of the gij. Solutions 0, u0, x). This expression 0, u0, x) = 0 (4)
@@ -437,9 +439,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , u_{0 0}, x) = 0
-$$
+```
 
 - **Source transcription:** `0, u0, x) = 0`
 - **Context:** 0, u0, x))′ + Lz(u′ -(Lv(u′ (4) 2mv2 -W(z), which
@@ -447,9 +451,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 + (u\frac{′}{0})^{2})^{1 / 2} dx = -
-$$
+```
 
 - **Source transcription:** `(1 + (u′0)2)1/2 dx = -`
 - **Context:** 0w′ everywhere on the interval I. This nonlinear ordinary (1 + (u′ 0)2)1/2
@@ -458,7 +464,7 @@ $$
 ### F16. mathematical-expression · PDF p.334 · `high`
 
 $$
-(1 + (u\frac{′}{0})^{2})^{1 / 2}
+(1 + (u\frac{\\text{prime} }{0})^{2})^{1 / 2}
 $$
 
 - **Source transcription:** `(1 + (u′0)2)1/2`
@@ -467,9 +473,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{0}2)3/2 = 0
-$$
+```
 
 - **Source transcription:** `0)2)3/2 = 0`
 - **Context:** u′′ differential equation, which often contains important (2) =
@@ -478,7 +486,7 @@ $$
 ### F18. mathematical-expression · PDF p.334 · `high`
 
 $$
-)_{0}^{2})^{1 / 2} (1 + (u^{′}
+)_{0}^{2})^{1 / 2} (1 + (u^{\\text{prime}}
 $$
 
 - **Source transcription:** `0)2)1/2(1 + (u′`
@@ -487,9 +495,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 + (u^{′}
-$$
+```
 
 - **Source transcription:** `(1 + (u′`
 - **Context:** (2) = (1 + (u′ 0)2)1/2
@@ -517,9 +527,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.334 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -_{0}W ′(u_{0}),
-$$
+```
 
 - **Source transcription:** `0= -W ′(u0),`
 - **Context:** 2mv2 -W(z), which mu′′ Systems L(u′, u, x) dx,
@@ -528,17 +540,17 @@ $$
 ### F23. mathematical-expression · PDF p.334 · `high`
 
 $$
-(1 + (u^{′})^{2})^{3 / 2} ,
+(1 + (u^{\\text{prime}})^{2})^{3 / 2},
 $$
 
-- **Source transcription:** `(1 + (u′)2)3/2 ,`
+- **Source transcription:** `(1 + (u′)2)3/2,`
 - **Context:** u′′ this fundamental law of physics. κ = 2.3
 - **Transcription note:** clean mathematical typography
 
 ### F24. equation-or-identity · PDF p.334 · `high`
 
 $$
-F[u] = L(u^{′}, u, x) dx,
+F[u] = L(u^{\\text{prime}}, u, x) dx,
 $$
 
 - **Source transcription:** `F[u] =L(u′, u, x) dx,`
@@ -547,9 +559,11 @@ $$
 
 ### F25. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -(L_{v k} (u\frac{′}{0}, u_{0}, x))^{′} + L_{z k} (u^{′}
-$$
+```
 
 - **Source transcription:** `-(Lvk(u0′, u0, x))′ + Lzk(u′`
 - **Context:** (5) I 0, u0, x) = 0, (6)
@@ -557,9 +571,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{0} u_{0}, x) = 0,
-$$
+```
 
 - **Source transcription:** `0, u0, x) = 0,`
 - **Context:** 0, u0, x))′ + Lzk(u′ -(Lvk(u′ (6) 0, u0, x). These equations form
@@ -568,7 +584,7 @@ $$
 ### F27. equation-or-identity · PDF p.334 · `high`
 
 $$
-F[u] = L(u^{′}, u, x) dx,
+F[u] = L(u^{\\text{prime}}, u, x) dx,
 $$
 
 - **Source transcription:** `F[u] =L(u′, u, x) dx,`
@@ -587,9 +603,11 @@ $$
 
 ### F29. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (u^{′}
-$$
+```
 
 - **Source transcription:** `(u′`
 - **Context:** derivatives of L with respect to the kth variables of u′ where L = L(v, z, x) is a given function, sometimes called the Lagrangian. Then F[u] can be interpreted as a system of coupled ordinary differential equations for
@@ -597,19 +615,23 @@ $$
 
 ### F30. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{0} u_{0}, x)
-$$
+```
 
 - **Source transcription:** `0, u0, x)`
-- **Context:** 0, u0, x) = 0, (6) 0, . . . , um 0).
+- **Context:** 0, u0, x) = 0, (6) 0,..., um 0).
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F31. definition · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{0} = (u^{1}
-$$
+```
 
 - **Source transcription:** `u0 = (u1`
 - **Context:** a system of coupled ordinary differential equations for the “energy” (or “action”) of a given function u defined on the interval I. For a geometric example, put
@@ -617,19 +639,23 @@ $$
 
 ### F32. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g_{ij} (z)v^{i}v^{j})^{1 / 2} ,
-$$
+```
 
 - **Source transcription:** `gij(z)vivj)1/2,`
-- **Context:** m \sum L(v, z, x) = ( i,j=1
+- **Context:** m \sum L(v, z, x) = (i,j=1
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F33. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(v, z, x) = (_{i,j = 1}
-$$
+```
 
 - **Source transcription:** `L(v, z, x) = (i,j=1`
 - **Context:** \sum gij(z)vivj)1/2, m
@@ -667,9 +693,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t)(0) =
-$$
+```
 
 - **Source transcription:** `t)(0) =`
 - **Context:** (df /dt)(0) = 0. As in the previous calculation, we then
@@ -677,9 +705,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{0}^{′}(u\frac{j}{0})^{′} = 0
-$$
+```
 
 - **Source transcription:** `0)′(uj0)′ = 0`
 - **Context:** \sum 0)′′ + (uk Γk
@@ -687,9 +717,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{0}^{′′} +
-$$
+```
 
 - **Source transcription:** `0)′′ +`
 - **Context:** m \sum 0)′ = 0 0)′(uj
@@ -697,9 +729,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (u^{k}
-$$
+```
 
 - **Source transcription:** `(uk`
 - **Context:** 0)′ = 0 0)′(uj Γk ij(ui
@@ -707,28 +741,30 @@ $$
 
 ### F41. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (u_{ij}^{i}
-$$
+```
 
 - **Source transcription:** `ij(ui`
-- **Context:** (uk Γk (k = 1, . . . , m) i,j=1
+- **Context:** (uk Γk (k = 1,..., m) i,j=1
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F42. equation-or-identity · PDF p.334 · `high`
 
 $$
-(k = 1, . . . , m)
+(k = 1,..., m)
 $$
 
-- **Source transcription:** `(k = 1, . . . , m)`
+- **Source transcription:** `(k = 1,..., m)`
 - **Context:** Γk ij(ui i,j=1 ij, called Christoffel symbols,
 - **Transcription note:** clean mathematical typography
 
 ### F43. mathematical-expression · PDF p.334 · `high`
 
 $$
-(-(L_{v})^{′}+ L_{z})w dx.
+(-(L_{v})^{\\text{prime}}+ L_{z})w dx.
 $$
 
 - **Source transcription:** `(-(Lv)′+ Lz)w dx.`
@@ -737,9 +773,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L_{v}w^{′}+ L_{z}w dx =
-$$
+```
 
 - **Source transcription:** `Lvw′+ Lzw dx =`
 - **Context:** explicitly compute this derivative: df (-(Lv)′+ Lz)w dx. dt (0) =
@@ -747,9 +785,11 @@ $$
 
 ### F45. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t (0) =
-$$
+```
 
 - **Source transcription:** `t (0) =`
 - **Context:** Lvw′+ Lzw dx = (-(Lv)′+ Lz)w dx. I
@@ -762,7 +802,7 @@ i,j=1
 $$
 
 - **Source transcription:** `i,j=1`
-- **Context:** ij(ui (k = 1, . . . , m) ij, called Christoffel symbols,
+- **Context:** ij(ui (k = 1,..., m) ij, called Christoffel symbols,
 - **Transcription note:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.334 · `medium`
@@ -777,9 +817,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , u_{0 0}, x)
-$$
+```
 
 - **Source transcription:** `0, u0, x)`
 - **Context:** and ∂L/∂z, evaluated at (u′ that can be computed in terms of the gij. Solutions 0, u0, x))′ + Lz(u′ -(Lv(u′
@@ -817,9 +859,11 @@ $$
 
 ### F52. equation-or-identity · PDF p.335 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -\nabla _{0}W(u_{0}).
-$$
+```
 
 - **Source transcription:** `0= -∇W(u0).`
 - **Context:** for which the Euler-Lagrange equation is mu′′ This is Newton’s second law of motion for a particle in Rmmoving under the influence of the potential
@@ -847,9 +891,11 @@ $$
 
 ### F55. definition · PDF p.335 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(v, z, x) =
-$$
+```
 
 - **Source transcription:** `L(v, z, x) =`
 - **Context:** A given PDE is called variational if it has this form. 2|v|2 + G(z), the corresponding Euler-Lagrange equation is the nonlinear Poisson equation
@@ -858,7 +904,7 @@ $$
 ### F56. equation-or-identity · PDF p.335 · `high`
 
 $$
-where g = G^{′} and \Delta \Delta uu = = g(u),
+\text{where} g = G^{\\text{prime}} \text{and} \Delta \Delta uu = = g(u),
 $$
 
 - **Source transcription:** `where g = G′and ΔΔuu = = g(u),`
@@ -877,9 +923,11 @@ $$
 
 ### F58. equation-or-identity · PDF p.335 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F[u] =
-$$
+```
 
 - **Source transcription:** `F[u] =`
 - **Context:** ers (or other critical points) of the functional F[u] =
@@ -1000,11 +1048,11 @@ $$
 
 ### T1. Formula / identity · PDF p.333-336 · `medium`
 
-( 1 + (u ′ ( 1 + (u ′ 0 ) 2 ) 1 / 2 I I This identity holds for all functions w with the properties specified above, and consequently ′ u ′ u ′′ 0 ) 2 ) 3 / 2 = 0 (2) = ( 1 + (u ′ ( 1 + (u ′ 0 ) 2 ) 1 / 2 everywhere on the interval I .
+(1 + (u ′ (1 + (u ′ 0) 2) 1 / 2 I I This identity holds for all functions w with the properties specified above, and consequently ′ u ′ u ′′ 0) 2) 3 / 2 = 0 (2) = (1 + (u ′ (1 + (u ′ 0) 2) 1 / 2 everywhere on the interval I.
 
 ### T2. Theory statement · PDF p.333-336 · `high`
 
-The Euler-Lagrange equation (4) is then mu ′′ 0 = - W ′ (u 0 ), which is Newton’s second law of motion .
+The Euler-Lagrange equation (4) is then mu ′′ 0 = - W ′ (u 0), which is Newton’s second law of motion.
 
 ### T3. Theory statement · PDF p.333-336 · `high`
 
@@ -1012,11 +1060,11 @@ The calculus of variations provides us with an elegant derivation of this fundam
 
 ### T4. Theory statement · PDF p.333-336 · `high`
 
-This is Newton’s second law of motion for a particle in R m moving under the influence of the potential energy W .
+This is Newton’s second law of motion for a particle in R m moving under the influence of the potential energy W.
 
 ### T5. Formula / identity · PDF p.333-336 · `medium`
 
-The left-hand side turns out to be a formula for (twice) the mean curvature of the graph of u 0 .
+The left-hand side turns out to be a formula for (twice) the mean curvature of the graph of u 0.
 
 ### T6. Theory statement · PDF p.333-336 · `medium`
 
@@ -1062,7 +1110,7 @@ Many of the objects that mathematicians consider most important have an underlyi
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 335
-> k = 1 u x k x k is the laplacian [I.3 §5.4] of u . We have shown that this important PDE is variational. This is a valuable insight, since
+> k = 1 u x k x k is the laplacian [I.3 §5.4] of u. We have shown that this important PDE is variational. This is a valuable insight, since
 
 ### R2. Riemannian Metrics (I.3 §6.10)
 
@@ -1070,7 +1118,7 @@ Many of the objects that mathematicians consider most important have an underlyi
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-10-riemannian-metrics-47fe301`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 334
-> so that F[ u ] is the length of the curve u in the riemannian metric [I.3 §6.10] determined by the g ij . When u 0 is a curve of constant unit speed, the Euler-Lagrange
+> so that F[u] is the length of the curve u in the riemannian metric [I.3 §6.10] determined by the g ij. When u 0 is a curve of constant unit speed, the Euler-Lagrange
 
 
 ## Verification boundary

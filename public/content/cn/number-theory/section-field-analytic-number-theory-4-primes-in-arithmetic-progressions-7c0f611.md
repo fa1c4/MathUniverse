@@ -216,40 +216,40 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (If you do not know what this means, see modular arithmetic [III.58].) Let us write π(x ; q, a) for this quantity.
+> (If you do not know what this means, see modular arithmetic [III.58].) Let us write π(x; q, a) for this quantity.
 
 ### D2. 二次 residue
 
 - **英文术语:** quadratic residue
 - **证据位置:** PDF p.361-364; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“二次 residue”： n is congruent mod q to a perfect square.) If q is composite, then a function known as the Legendre-Jacobi symbol ( · q ) , which generalizes the Legendre symbol, is also a character。
+**中文结构化表述：** 当满足以下条件时，称该对象为“二次 residue”： n is congruent mod q to a perfect square.) If q is composite, then a function known as the Legendre-Jacobi symbol (· q), which generalizes the Legendre symbol, is also a character。
 
 **原文严谨表述：**
 
-> (An integer n is called a quadratic residue mod q if n is congruent mod q to a perfect square.) If q is composite, then a function known as the Legendre-Jacobi symbol ( · q ) , which generalizes the Legendre symbol, is also a character.
+> (An integer n is called a quadratic residue mod q if n is congruent mod q to a perfect square.) If q is composite, then a function known as the Legendre-Jacobi symbol (· q), which generalizes the Legendre symbol, is also a character.
 
 ### D3. Definition 3
 
 - **英文术语:** Definition 3
 - **证据位置:** PDF p.361-364; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：L( 1 , ( · q )) is small。
+**中文结构化表述：** 的充要条件为：L(1, (· q)) is small。
 
 **原文严谨表述：**
 
-> Another immediately implies that L( 1 , ( · consequence is that h - q is small if and only if L( 1 , ( · q )) is small.
+> Another immediately implies that L(1, (· consequence is that h - q is small if and only if L(1, (· q)) is small.
 
 ### D4. Siegel
 
 - **英文术语:** Siegel
 - **证据位置:** PDF p.361-364; confidence `medium`
 
-**中文结构化表述：** Siegel 的充要条件为：L(s, ( · q )) has a real zero close to 1, that is, a Siegel zero β 。
+**中文结构化表述：** Siegel 的充要条件为：L(s, (· q)) has a real zero close to 1, that is, a Siegel zero β 。
 
 **原文严谨表述：**
 
-> This implies that L( 1 , ( · q )) is small if and only if L(s, ( · q )) has a real zero close to 1, that is, a Siegel zero β .
+> This implies that L(1, (· q)) is small if and only if L(s, (· q)) has a real zero close to 1, that is, a Siegel zero β.
 
 ### D5. Definition 5
 
@@ -260,7 +260,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we ask the more restricted question of when the polynomial x 2 + x + p is prime for x = 0 , 1 , 2 , . . . , p - 2, then the answer, given by Rabinowitch, is rather surprising: it happens if and only if h - q = 1, where q = 4 p - 1.
+> If we ask the more restricted question of when the polynomial x 2 + x + p is prime for x = 0, 1, 2,..., p - 2, then the answer, given by Rabinowitch, is rather surprising: it happens if and only if h - q = 1, where q = 4 p - 1.
 
 ### D6. Definition 6
 
@@ -271,12 +271,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> “Almost all” means that, out of all q less than √ x/( log x) 2 , the proportion for which (11) does not hold for every a with (a, q) = 1 tends to 0 as x →∞ .
+> “Almost all” means that, out of all q less than √ x/(log x) 2, the proportion for which (11) does not hold for every a with (a, q) = 1 tends to 0 as x →∞.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.361 · `medium`
 
@@ -291,7 +291,7 @@ $$
 ### F2. mathematical-expression · PDF p.362 · `medium`
 
 $$
-2, -1 if n \equiv 4, -i if n \equiv 3, and 1 if n \equiv
+2, -1 \text{if} n \equiv 4, -i \text{if} n \equiv 3, \text{and} 1 \text{if} n \equiv
 $$
 
 - **原始转写:** `2, -1 if n ≡4, -i if n ≡3, and 1 if n ≡`
@@ -301,28 +301,32 @@ $$
 ### F3. mathematical-expression · PDF p.362 · `high`
 
 $$
-a, a + q, a + 2q, . . . if a and q
+a, a + q, a + 2q,... \text{if} a \text{and} q
 $$
 
-- **原始转写:** `a, a + q, a + 2q, . . . if a and q`
-- **英文上下文:** indeed there can be no more than one prime in any see that this is a character, note that the powers of 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1, . . . , while the powers of have a common factor greater than 1. Let φ(q) denote
+- **原始转写:** `a, a + q, a + 2q,... if a and q`
+- **英文上下文:** indeed there can be no more than one prime in any see that this is a character, note that the powers of 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1,..., while the powers of have a common factor greater than 1. Let φ(q) denote
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.362 · `medium`
 
-$$
-, -1, -i, 1, i, -1, -i, 1, . . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, -1, -i, 1, i, -1, -i, 1, . . . .`
-- **英文上下文:** 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1, . . . , while the powers of have a common factor greater than 1. Let φ(q) denote the number of integers a, 1 ⩽a ⩽q, such that (a, q) = It can be shown that there are precisely φ(q) distinct
+```text
+, -1, -i, 1, i, -1, -i, 1, . . . .
+```
+
+- **原始转写:** `, -1, -i, 1, i, -1, -i, 1,....`
+- **英文上下文:** 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1,..., while the powers of have a common factor greater than 1. Let φ(q) denote the number of integers a, 1 ⩽a ⩽q, such that (a, q) = It can be shown that there are precisely φ(q) distinct
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F5. inequality · PDF p.362 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le a \le q
-$$
+```
 
 - **原始转写:** `⩽a ⩽q`
 - **英文上下文:** the number of integers a, 1 ⩽a ⩽q, such that (a, q) =
@@ -330,9 +334,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a, q) =
-$$
+```
 
 - **原始转写:** `(a, q) =`
 - **英文上下文:** the number of integers a, 1 ⩽a ⩽q, such that (a, q) =
@@ -340,18 +346,20 @@ $$
 
 ### F7. inequality · PDF p.362 · `high`
 
-$$
-a, a + q, a + 2q, . . . with 1 \le a < q
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `a, a + q, a + 2q, . . . with 1 ⩽a < q`
+```text
+a, a + q, a + 2q, . . . with 1 \le a < q
+```
+
+- **原始转写:** `a, a + q, a + 2q,... with 1 ⩽a < q`
 - **英文上下文:** of the infinitely many primes belong to the φ(q) arithmula, in which the sum is over all characters mod q and ¯χ(a) denotes the complex conjugate of χ(a): and (a, q) = 1. Calculation reveals that the primes seem
 - **转写说明:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.362 · `medium`
 
 $$
-n \equiv a (mod q),
+n \equiv a (\operatorname{mod} q),
 $$
 
 - **原始转写:** `n ≡a (mod q),`
@@ -360,9 +368,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (q) \chi (a)\chi (n)¯ =
-$$
+```
 
 - **原始转写:** `φ(q)χ(a)χ(n)¯ =`
 - **英文上下文:** \sum if n ≡a (mod q), otherwise. χ
@@ -371,7 +381,7 @@ $$
 ### F10. mathematical-expression · PDF p.362 · `high`
 
 $$
-x \to \infty ,
+x \to \infty,
 $$
 
 - **原始转写:** `x →∞,`
@@ -381,18 +391,20 @@ $$
 ### F11. mathematical-expression · PDF p.362 · `medium`
 
 $$
-\pi (x; q, a) ∼\pi (x)\phi (q) .
+\pi (x; q, a) ∼\pi (x)\phi (q).
 $$
 
-- **原始转写:** `π(x; q, a) ∼π(x)φ(q) .`
+- **原始转写:** `π(x; q, a) ∼π(x)φ(q).`
 - **英文上下文:** x →∞, lent to understanding the function that takes the value (11) 1 if n ≡a (mod q) and 0 otherwise. This function
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F12. mathematical-expression · PDF p.362 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n \equiv a (
-$$
+```
 
 - **原始转写:** `n ≡a (`
 - **英文上下文:** 1 if n ≡a (mod q) and 0 otherwise. This function
@@ -401,7 +413,7 @@ $$
 ### F13. inequality · PDF p.362 · `high`
 
 $$
-pp prime_{m}\equiv a (mod, m\ge q)1
+pp prime_{m}\equiv a (\operatorname{mod}, m\ge q)1
 $$
 
 - **原始转写:** `pp primem≡a (mod, m⩾ q)1`
@@ -420,9 +432,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (i) \chi (n) =
-$$
+```
 
 - **原始转写:** `(i) χ(n) =`
 - **英文上下文:** (i) χ(n) = 0 whenever n and q have a common factor
@@ -461,7 +475,7 @@ $$
 ### F19. inequality · PDF p.362 · `high`
 
 $$
-\chi (mod q) p prime, m\ge 1
+\chi (\operatorname{mod} q) p \text{prime}, m\ge 1
 $$
 
 - **原始转写:** `χ (mod q)p prime, m⩾1`
@@ -481,7 +495,7 @@ $$
 ### F21. inequality · PDF p.362 · `high`
 
 $$
-\frac{prime}{p}_{p m \le}\frac{, m}{x}_{\ge 1} \chi (p^{m} ) \log p.
+\frac{\text{prime}}{p}_{p m \le}\frac{, m}{x}_{\ge 1} \chi (p^{m} ) \log p.
 $$
 
 - **原始转写:** `p primepm⩽, mx⩾1χ(pm) log p.`
@@ -490,9 +504,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n, q) =
-$$
+```
 
 - **原始转写:** `(n, q) =`
 - **英文上下文:** (n, q) = 1 and 0 otherwise. If q is prime, then another
@@ -515,7 +531,7 @@ $$
 $$
 
 - **原始转写:** `1 -χ(p)`
-- **英文上下文:** χ(n) . (12)
+- **英文上下文:** χ(n). (12)
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F25. mathematical-expression · PDF p.362 · `medium`
@@ -525,13 +541,13 @@ $$
 $$
 
 - **原始转写:** `χ(n)`
-- **英文上下文:** \sum 1 -χ(p) .
+- **英文上下文:** \sum 1 -χ(p).
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F26. equation-or-identity · PDF p.362 · `high`
 
 $$
-q = 5. Set \chi (n) to be 0 if n \equiv 0 (mod 5), i if n \equiv
+q = 5. Set \chi (n) to be 0 \text{if} n \equiv 0 (\operatorname{mod} 5), i \text{if} n \equiv
 $$
 
 - **原始转写:** `q = 5. Set χ(n) to be 0 if n ≡0 (mod 5), i if n ≡`
@@ -550,9 +566,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(\rho , \chi ) =
-$$
+```
 
 - **原始转写:** `L(ρ, χ) =`
 - **英文上下文:** of L(ρ, χ) = 0 in the critical strip satisfy Re(ρ) =
@@ -560,9 +578,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\rho ) =
-$$
+```
 
 - **原始转写:** `(ρ) =`
 - **英文上下文:** of L(ρ, χ) = 0 in the critical strip satisfy Re(ρ) =
@@ -590,9 +610,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )x_{q}^{\beta}/\beta \phi (q).
-$$
+```
 
 - **原始转写:** `q)xβ/βφ(q).`
 - **英文上下文:** it turns out that in the explicit formula there are now two obviously large terms: x/φ(q) and -(a When (a q) = 1 it appears that they might almost cancel
@@ -620,9 +642,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{q} = -
-$$
+```
 
 - **原始转写:** `q) = -`
 - **英文上下文:** q) = -1, the same two terms tell us that
@@ -640,9 +664,11 @@ $$
 
 ### F37. definition · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ))_{q} = \pi h_{- q} /\sqrt{}q for q > 6,
-$$
+```
 
 - **原始转写:** `q)) = πh-q/√q for q > 6,`
 - **英文上下文:** and class numbers, which are defined and discussed in algebraic numbers [IV.1 §7]. Dirichlet’s class number formula states that L(1, (· where h-q is the class number of the field Q(√-q). A
@@ -650,9 +676,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(1, (^{\cdot}
-$$
+```
 
 - **原始转写:** `L(1, (·`
 - **英文上下文:** formula states that L(1, (·
@@ -660,9 +688,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.363 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mathbb{Q}(\sqrt{}-q)
-$$
+```
 
 - **原始转写:** `Q(√-q)`
 - **英文上下文:** where h-q is the class number of the field Q(√-q). A
@@ -670,9 +700,11 @@ $$
 
 ### F40. inequality · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ))_{q} \ge \pi /\sqrt{}q. Another_{q}))
-$$
+```
 
 - **原始转写:** `q)) ⩾π/√q. Anotherq))`
 - **英文上下文:** where h-q is the class number of the field Q(√-q). A class number is always a positive integer, so this result is small. The reason this gives us information about Siegel zeros is that one can show that the derivative
@@ -680,9 +712,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L^{′}(\sigma , (^{\cdot}
-$$
+```
 
 - **原始转写:** `L′(σ, (·`
 - **英文上下文:** is small. The reason this gives us information about Siegel zeros is that one can show that the derivative q)) is positive (and not too small) for real numbers σ close to 1. This implies that L(1, (·
@@ -690,9 +724,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ))_{q}
-$$
+```
 
 - **原始转写:** `q))`
 - **英文上下文:** q)) is positive (and not too small) for real numbers σ close to 1. This implies that L(1, (· if and only if L(s, (· q)) has a real zero close to 1, that
@@ -700,9 +736,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(s, (^{\cdot}
-$$
+```
 
 - **原始转写:** `L(s, (·`
 - **英文上下文:** bers σ close to 1. This implies that L(1, (· q)) is small q)) has a real zero close to 1, that is, a Siegel zero β. When h-q = 1, the link is more
@@ -710,9 +748,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 h_{- q} =
-$$
+```
 
 - **原始转写:** `h-q =`
 - **英文上下文:** is, a Siegel zero β. When h-q = 1, the link is more
@@ -720,9 +760,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.363 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -6/(\pi \sqrt{}q)
-$$
+```
 
 - **原始转写:** `-6/(π√q)`
 - **英文上下文:** imately 1-6/(π√q). (There are also more complicated
@@ -730,9 +772,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 h_{- q} .)
-$$
+```
 
 - **原始转写:** `h-q.)`
 - **英文上下文:** formulas for larger values of h-q.)
@@ -740,9 +784,11 @@ $$
 
 ### F47. inequality · PDF p.363 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \beta > 1 -c/\sqrt{}q
-$$
+```
 
 - **原始转写:** `β > 1 -c/√q`
 - **英文上下文:** numbers with β > 1 -c/√q; they can be shown to be
@@ -760,9 +806,11 @@ $$
 
 ### F49. inequality · PDF p.363 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ))_{q} \ge c_{\varepsilon}q^{- \varepsilon}
-$$
+```
 
 - **原始转写:** `q)) ⩾cεq-ε`
 - **英文上下文:** q)) ⩾cεq-ε. His proof was unsatis-
@@ -771,7 +819,7 @@ $$
 ### F50. mathematical-expression · PDF p.364 · `high`
 
 $$
-x \to \infty .
+x \to \infty.
 $$
 
 - **原始转写:** `x →∞.`
@@ -780,9 +828,11 @@ $$
 
 ### F51. inequality · PDF p.364 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 q \le x/(
-$$
+```
 
 - **原始转写:** `q ⩽x/(`
 - **英文上下文:** for “almost all” pairs q and a such that q ⩽x/(log x)2
@@ -795,24 +845,26 @@ $$
 $$
 
 - **原始转写:** `(a, q) = 1.`
-- **英文上下文:** for “almost all” pairs q and a such that q ⩽x/(log x)2 take on prime values when we substitute in an integer. To see this, note that if p divides f(m) then p also divides f (m + p), f(m + 2p), . . . . However, there
+- **英文上下文:** for “almost all” pairs q and a such that q ⩽x/(log x)2 take on prime values when we substitute in an integer. To see this, note that if p divides f(m) then p also divides f (m + p), f(m + 2p),.... However, there
 - **转写说明:** clean mathematical typography
 
 ### F53. mathematical-expression · PDF p.364 · `high`
 
 $$
-f (m + p), f(m + 2p), . . .
+f (m + p), f(m + 2p),...
 $$
 
-- **原始转写:** `f (m + p), f(m + 2p), . . .`
+- **原始转写:** `f (m + p), f(m + 2p),...`
 - **英文上下文:** and (a, q) = 1. ger. To see this, note that if p divides f(m) then p are some prime-rich polynomials, a famous example being the polynomial x2+ x + 41, which is prime for
 - **转写说明:** clean mathematical typography
 
 ### F54. mathematical-expression · PDF p.364 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + x +
-$$
+```
 
 - **原始转写:** `x2+ x +`
 - **英文上下文:** being the polynomial x2+ x + 41, which is prime for
@@ -821,11 +873,11 @@ $$
 ### F55. equation-or-identity · PDF p.364 · `high`
 
 $$
-x = 0, 1, 2, . . . ,
+x = 0, 1, 2,...,
 $$
 
-- **原始转写:** `x = 0, 1, 2, . . . ,`
-- **英文上下文:** x = 0, 1, 2, . . . , 39. There are almost certainly quadratic
+- **原始转写:** `x = 0, 1, 2,...,`
+- **英文上下文:** x = 0, 1, 2,..., 39. There are almost certainly quadratic
 - **转写说明:** clean mathematical typography
 
 ### F56. mathematical-expression · PDF p.364 · `high`
@@ -841,10 +893,10 @@ $$
 ### F57. equation-or-identity · PDF p.364 · `high`
 
 $$
-x = 0, 1, 2, . . . , p -2,
+x = 0, 1, 2,..., p -2,
 $$
 
-- **原始转写:** `x = 0, 1, 2, . . . , p -2,`
+- **原始转写:** `x = 0, 1, 2,..., p -2,`
 - **英文上下文:** might expect the number of primes between x and large. If we ask the more restricted question of when the x + y to be about y/ log x. That is, in terms of the prime-counting function π, we might expect that
 - **转写说明:** clean mathematical typography
 
@@ -860,9 +912,11 @@ $$
 
 ### F59. equation-or-identity · PDF p.364 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 4 \times 41 -1.
-$$
+```
 
 - **原始转写:** `= 4 × 41 -1.`
 - **英文上下文:** with h-q = 1, the largest of which is 163 = 4 × 41 -1.
@@ -870,9 +924,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.364 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x)^{2}.
-$$
+```
 
 - **原始转写:** `x)2.`
 - **英文上下文:** (14) should hold when |y| is a little bigger than (log x)2.
@@ -915,7 +971,7 @@ $$
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, whenever (a, q) = 1, we might conjecture that, as x →∞ , π(x ; q, a) ∼ π(x) φ(q) .
+> That is, whenever (a, q) = 1, we might conjecture that, as x →∞, π(x; q, a) ∼ π(x) φ(q).
 
 ### T2. 定理 · PDF p.361-364 · `high`
 
@@ -927,13 +983,13 @@ $$
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that there are precisely φ(q) distinct characters mod q .
+> It can be shown that there are precisely φ(q) distinct characters mod q.
 
 ### T4. 公式性陈述 · PDF p.361-364 · `medium`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Their usefulness to us comes from the properties above, together with the following formula, in which the sum is over all characters mod q and ¯ χ(a) denotes the complex conjugate of χ(a) : ⎧ ⎨ ∑ if n ≡ a ( mod q), χ(a)χ(n) ¯ = ⎩ φ(q) otherwise . χ What is this formula doing for us?
+> Their usefulness to us comes from the properties above, together with the following formula, in which the sum is over all characters mod q and ¯ χ(a) denotes the complex conjugate of χ(a) : ⎧ ⎨ ∑ if n ≡ a (mod q), χ(a)χ(n) ¯ = ⎩ φ(q) otherwise. χ What is this formula doing for us?
 
 ### T5. 公式性陈述 · PDF p.361-364 · `medium`
 
@@ -945,25 +1001,25 @@ $$
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> From the formula, it follows that ∑ log p p prime , m ⩾ 1 p m ⩽ x p m ≡ a ( mod q) ∑ ∑ χ(p m ) log p. χ(a) ¯ = φ(q) p prime , m ⩾ 1 χ ( mod q) p m ⩽ x The sum on the left-hand side is a natural adaptation of the sum we considered earlier when we were counting all primes.
+> From the formula, it follows that ∑ log p p prime, m ⩾ 1 p m ⩽ x p m ≡ a (mod q) ∑ ∑ χ(p m) log p. χ(a) ¯ = φ(q) p prime, m ⩾ 1 χ (mod q) p m ⩽ x The sum on the left-hand side is a natural adaptation of the sum we considered earlier when we were counting all primes.
 
 ### T7. 公式性陈述 · PDF p.361-364 · `medium`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> And we can estimate it if we can get good estimates for each of the sums ∑ χ(p m ) log p. p prime , m ⩾ 1 p m ⩽ x We approach these sums much as we did before, obtaining an explicit formula, analogous to (7), (10), now in terms of the zeros of the Dirichlet L -function : ∑ χ(n) .
+> And we can estimate it if we can get good estimates for each of the sums ∑ χ(p m) log p. p prime, m ⩾ 1 p m ⩽ x We approach these sums much as we did before, obtaining an explicit formula, analogous to (7), (10), now in terms of the zeros of the Dirichlet L -function : ∑ χ(n).
 
 ### T8. 公式性陈述 · PDF p.361-364 · `medium`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, it is here that the multiplicativity of χ is all-important, since it gives us a formula similar to (1): - 1 ∑ χ(n) 1 - χ(p) .
+> In particular, it is here that the multiplicativity of χ is all-important, since it gives us a formula similar to (1): - 1 ∑ χ(n) 1 - χ(p).
 
 ### T9. 公式性陈述 · PDF p.361-364 · `medium`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We also believe the “generalized Riemann hypothesis” that all zeros ρ of L(ρ, χ) = 0 in the critical strip satisfy Re (ρ) = This would imply that the number of primes up to x that are congruent to a mod q can be estimated as √ π(x ; q, a) = π(x) x log 2 (qx)). φ(q) + O( Therefore, the generalized Riemann hypothesis implies the estimate we were hoping for (formula (11)), provided that x is a little bigger than q 2 .
+> We also believe the “generalized Riemann hypothesis” that all zeros ρ of L(ρ, χ) = 0 in the critical strip satisfy Re (ρ) = This would imply that the number of primes up to x that are congruent to a mod q can be estimated as √ π(x; q, a) = π(x) x log 2 (qx)). φ(q) + O(Therefore, the generalized Riemann hypothesis implies the estimate we were hoping for (formula (11)), provided that x is a little bigger than q 2.
 
 ### T10. 定理 · PDF p.361-364 · `high`
 
@@ -975,55 +1031,55 @@ $$
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We see a new type of problem emerging here, in which we are asking for a good starting point for the range of x for which we obtain good estimates, as a function of the modulus q ; this does not have an analogy in our exploration of the prime number theorem.
+> We see a new type of problem emerging here, in which we are asking for a good starting point for the range of x for which we obtain good estimates, as a function of the modulus q; this does not have an analogy in our exploration of the prime number theorem.
 
 ### T12. 公式性陈述 · PDF p.361-364 · `medium`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If there are Siegel zeros, then we go 2 . back to the explicit formula, which is similar to (7) but now concerns zeros of L(s, χ) .
+> If there are Siegel zeros, then we go 2. back to the explicit formula, which is similar to (7) but now concerns zeros of L(s, χ).
 
 ### T13. 公式性陈述 · PDF p.361-364 · `medium`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If β is a Siegel zero, then it turns out that in the explicit formula there are now (13) two obviously large terms: x/φ(q) and - ( a q )x β /βφ(q) .
+> If β is a Siegel zero, then it turns out that in the explicit formula there are now (13) two obviously large terms: x/φ(q) and - (a q)x β /βφ(q).
 
 ### T14. 理论陈述 · PDF p.361-364 · `medium`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> When ( a q ) = 1 it appears that they might almost cancel (since β is close to 1), but with more care we obtain x β 1 - 1 x - a β = (x - x β ) + x β ∼ x( 1 - β) log x. q β This is a smaller main term than before, but it is not too hard to show that it is bigger than the contributions of all of the other zeros combined, because the Deuring-Heilbronn phenomenon implies that the Siegel zero repels those zeros, forcing them to be far to the left.
+> When (a q) = 1 it appears that they might almost cancel (since β is close to 1), but with more care we obtain x β 1 - 1 x - a β = (x - x β) + x β ∼ x(1 - β) log x. q β This is a smaller main term than before, but it is not too hard to show that it is bigger than the contributions of all of the other zeros combined, because the Deuring-Heilbronn phenomenon implies that the Siegel zero repels those zeros, forcing them to be far to the left.
 
 ### T15. 公式性陈述 · PDF p.361-364 · `medium`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Dirichlet’s class number q )) = πh - q / √ q for q > 6, formula states that L( 1 , ( · where h - q is the class number of the field Q ( √ - q) .
+> Dirichlet’s class number q)) = πh - q / √ q for q > 6, formula states that L(1, (· where h - q is the class number of the field Q (√ - q).
 
 ### T16. 理论陈述 · PDF p.361-364 · `medium`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another immediately implies that L( 1 , ( · consequence is that h - q is small if and only if L( 1 , ( · q )) is small.
+> Another immediately implies that L(1, (· consequence is that h - q is small if and only if L(1, (· q)) is small.
 
 ### T17. 理论陈述 · PDF p.361-364 · `medium`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This implies that L( 1 , ( · q )) is small if and only if L(s, ( · q )) has a real zero close to 1, that is, a Siegel zero β .
+> This implies that L(1, (· q)) is small if and only if L(s, (· q)) has a real zero close to 1, that is, a Siegel zero β.
 
 ### T18. 理论陈述 · PDF p.361-364 · `medium`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> When h - q = 1, the link is more direct: it can be shown that the Siegel zero β is approximately 1 - 6 /(π √ q) .
+> When h - q = 1, the link is more direct: it can be shown that the Siegel zero β is approximately 1 - 6 /(π √ q).
 
 ### T19. 定理 · PDF p.361-364 · `high`
 
 **中文导读：** 这是“Primes in Arithmetic Progressions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Barban-Davenport-Halberstam theorem gives a weaker result, but it is valid for the whole feasible range: for any given large x , the estimate (11) holds for “almost all” pairs q and a such that q ⩽ x/( log x) 2 and (a, q) = 1.
+> The Barban-Davenport-Halberstam theorem gives a weaker result, but it is valid for the whole feasible range: for any given large x, the estimate (11) holds for “almost all” pairs q and a such that q ⩽ x/(log x) 2 and (a, q) = 1.
 
 
 ## 数学概念清单

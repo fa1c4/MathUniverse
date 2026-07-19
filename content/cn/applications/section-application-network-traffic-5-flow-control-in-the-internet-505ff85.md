@@ -148,7 +148,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The source keeps a copy of each packet sent until it has been positively acknowledged; these copies form what is called a sliding window , and allow packets lost in transfer to be sent again by the source.
+> The source keeps a copy of each packet sent until it has been positively acknowledged; these copies form what is called a sliding window, and allow packets lost in transfer to be sent again by the source.
 
 ### D2. Definition 2
 
@@ -181,12 +181,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Therefore, if a packet has just been acknowledged and its round-trip has taken time T r , the sliding window consists of all packets sent out in the last T r time units.
+> Therefore, if a packet has just been acknowledged and its round-trip has taken time T r, the sliding window consists of all packets sent out in the last T r time units.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.892 · `high`
 
@@ -215,7 +215,7 @@ $$
 $$
 
 - **原始转写:** `2(1 -p)`
-- **英文上下文:** capacity Cj of link j, then pj will be zero; there will be no dropped packets at link j if the link is not full. And .
+- **英文上下文:** capacity Cj of link j, then pj will be zero; there will be no dropped packets at link j if the link is not full. And.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F4. equation-or-identity · PDF p.892 · `high`
@@ -235,37 +235,39 @@ p_{r} =_{j \in J}
 $$
 
 - **原始转写:** `pr =j∈J`
-- **英文上下文:** \sum pjAjr . j∈J(1-pj)Ajr ,
+- **英文上下文:** \sum pjAjr. j∈J(1-pj)Ajr,
 - **转写说明:** clean mathematical typography
 
 ### F6. matrix · PDF p.892 · `high`
 
 $$
-A = (A_{jr} , j \in J, r \in R)
+A = (A_{jr}, j \in J, r \in R)
 $$
 
-- **原始转写:** `A = (Ajr , j ∈J, r ∈R)`
-- **英文上下文:** work illustrated in figure 1. As earlier, let J be the set of directed links, let R be the set of routes, and let (The exact formula would be (1-pr ) = matrix. When a request reaches a computer in this net-
+- **原始转写:** `A = (Ajr, j ∈J, r ∈R)`
+- **英文上下文:** work illustrated in figure 1. As earlier, let J be the set of directed links, let R be the set of routes, and let (The exact formula would be (1-pr) = matrix. When a request reaches a computer in this net-
 - **转写说明:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.892 · `high`
 
 $$
-(_{j \in J}1-p_{j})^{A jr} ,
+(_{j \in J}1-p_{j})^{A jr},
 $$
 
-- **原始转写:** `j∈J(1-pj)Ajr ,`
-- **英文上下文:** pr = j∈J 2(1 -pr )
+- **原始转写:** `j∈J(1-pj)Ajr,`
+- **英文上下文:** pr = j∈J 2(1 -pr)
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.892 · `low`
 
-$$
-(1-p_{r} ) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(1-pr ) =`
-- **英文上下文:** (The exact formula would be (1-pr ) =
+```text
+(1-p_{r} ) =
+```
+
+- **原始转写:** `(1-pr) =`
+- **英文上下文:** (The exact formula would be (1-pr) =
 - **转写说明:** expression appears truncated
 
 ### F9. mathematical-expression · PDF p.892 · `high`
@@ -275,7 +277,7 @@ $$
 $$
 
 - **原始转写:** `r /Tr`
-- **英文上下文:** Since xr = cwndr /Tr , our earlier calculation of cwnd
+- **英文上下文:** Since xr = cwndr /Tr, our earlier calculation of cwnd
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.892 · `high`
@@ -284,18 +286,18 @@ $$
 x_{r} = 1 2(1 -p_{r} )
 $$
 
-- **原始转写:** `xr =12(1 -pr )`
-- **英文上下文:** j∈J(1-pj)Ajr , . Tr
+- **原始转写:** `xr =12(1 -pr)`
+- **英文上下文:** j∈J(1-pj)Ajr,. Tr
 - **转写说明:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.892 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **原始转写:** `x = (xr , r ∈R)`
-- **英文上下文:** Is it possible to choose the rates x = (xr , r ∈R) and
+- **原始转写:** `x = (xr, r ∈R)`
+- **英文上下文:** Is it possible to choose the rates x = (xr, r ∈R) and
 - **转写说明:** clean mathematical typography
 
 ### F12. equation-or-identity · PDF p.892 · `high`
@@ -311,11 +313,11 @@ $$
 ### F13. definition · PDF p.892 · `high`
 
 $$
-/T_{r r} .
+/T_{r r}.
 $$
 
-- **原始转写:** `r /Tr .`
-- **英文上下文:** it.4Finally, define a variable xr to be cwndr /Tr .
+- **原始转写:** `r /Tr.`
+- **英文上下文:** it.4Finally, define a variable xr to be cwndr /Tr.
 - **转写说明:** clean mathematical typography
 
 ### F14. inequality · PDF p.892 · `high`
@@ -340,9 +342,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.893 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x) =
-$$
+```
 
 - **原始转写:** `(x) =`
 - **英文上下文:** x 1 + u2 du. From this form, we see that its derivative with respect to x is 1/(1 + x2).
@@ -360,9 +364,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.893 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x is 1/(1 + x^{2}).
-$$
+```
 
 - **原始转写:** `x is 1/(1 + x2).`
 - **英文上下文:** arctan(x) = From this form, we see that its derivative with respect Let us sketch the relationship between the optimization problem and the equilibrium rates and drop
@@ -420,9 +426,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.893 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = (1 +_{r}^{1} )^{- 1} -
-$$
+```
 
 - **原始转写:** `= (1 +1r)-1 -`
 - **英文上下文:** ∂L 2x2 rT 2
@@ -430,9 +438,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.893 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -\mu _{j}.
-$$
+```
 
 - **原始转写:** `= -μj.`
 - **英文上下文:** μjAjr and ∂xr ∂zj
@@ -491,10 +501,10 @@ $$
 ### F31. mathematical-expression · PDF p.893 · `high`
 
 $$
-(x_{r} , r \in R), (p_{j}, j \in J)
+(x_{r}, r \in R), (p_{j}, j \in J)
 $$
 
-- **原始转写:** `(xr , r ∈R), (pj, j ∈J)`
+- **原始转写:** `(xr, r ∈R), (pj, j ∈J)`
 - **英文上下文:** We look for a maximum of L over x, z ⩾0; it turns out that this maximum is, under the identification μj = pj, rates and drop probabilities that we were looking for. For example, setting to zero the partial derivative with
 - **转写说明:** clean mathematical typography
 
@@ -505,7 +515,7 @@ $$
 
 **中文导读：** 这是“Flow Control in the Internet”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we assume that the proportions of packets dropped at links are small, then the probability that a packet is lost on route r is approximately ∑ p j A jr . p r = j ∈ J j ∈ J ( 1 - p j ) A jr , (The exact formula would be ( 1 - p r ) = but when the p j are small we can ignore their products.) Since x r = cwnd r /T r , our earlier calculation of cwnd now gives us that 2 ( 1 - p r ) x r = 1 .
+> If we assume that the proportions of packets dropped at links are small, then the probability that a packet is lost on route r is approximately ∑ p j A jr. p r = j ∈ J j ∈ J (1 - p j) A jr, (The exact formula would be (1 - p r) = but when the p j are small we can ignore their products.) Since x r = cwnd r /T r, our earlier calculation of cwnd now gives us that 2 (1 - p r) x r = 1.
 
 
 ## 数学概念清单

@@ -155,7 +155,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A fundamental feature of this equation is finite speed of propagation , which means, roughly speaking, that if at some time t a solution u is zero outside some bounded set, then the same must be true at all later times.
+> A fundamental feature of this equation is finite speed of propagation, which means, roughly speaking, that if at some time t a solution u is zero outside some bounded set, then the same must be true at all later times.
 
 ### D2. Definition 2
 
@@ -166,7 +166,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means a hypersurface ψ(t, x) = 0 such that at every point p = (t 0 , x 0 ) that belongs to it the normal vector at p lies inside the light cone (either in the future direction or in the past direction).
+> This means a hypersurface ψ(t, x) = 0 such that at every point p = (t 0, x 0) that belongs to it the normal vector at p lies inside the light cone (either in the future direction or in the past direction).
 
 ### D3. well-posed
 
@@ -193,12 +193,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.491 · `medium`
 
 $$
-\psi (t, x) = 0 such that at every point p = (t_{0}, x_{0})
+\psi (t, x) = 0 \text{such that} at \text{every} point p = (t_{0}, x_{0})
 $$
 
 - **原始转写:** `ψ(t, x) = 0 such that at every point p = (t0, x0)`
@@ -212,7 +212,7 @@ $$
 $$
 
 - **原始转写:** `|∂iψ(p)|2`
-- **英文上下文:** d \sum |∂tψ(p)| > .
+- **英文上下文:** d \sum |∂tψ(p)| >.
 - **转写说明:** clean mathematical typography
 
 ### F3. inequality · PDF p.491 · `high`
@@ -237,9 +237,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.491 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x) =
-$$
+```
 
 - **原始转写:** `u(x) =`
 - **英文上下文:** of finding solutions works: look for a formal expansion αCα(x -x0)α by determining the constants Cα recursively from simple algebraic formulas arising from the equation and initial conditions on
@@ -268,11 +270,11 @@ $$
 ### F8. mathematical-expression · PDF p.491 · `high`
 
 $$
-x_{0} \in H .
+x_{0} \in H.
 $$
 
-- **原始转写:** `x0 ∈H .`
-- **英文上下文:** H . More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small It turns out, however, that the analyticity conditions required by the CK theorem are much too restrictive,
+- **原始转写:** `x0 ∈H.`
+- **英文上下文:** H. More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small It turns out, however, that the analyticity conditions required by the CK theorem are much too restrictive,
 - **转写说明:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.491 · `high`
@@ -324,19 +326,19 @@ $$
 
 **中文导读：** 这是“The Cauchy-Kovalevskaya Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the special case of linear equations, an important companion theorem, due to Holmgren, asserts that the analytic solution given by the CK theorem is unique in the class of all smooth solutions and smooth noncharacteristic hypersurfaces H .
+> In the special case of linear equations, an important companion theorem, due to Holmgren, asserts that the analytic solution given by the CK theorem is unique in the class of all smooth solutions and smooth noncharacteristic hypersurfaces H.
 
 ### T4. 定理 · PDF p.490-491 · `high`
 
 **中文导读：** 这是“The Cauchy-Kovalevskaya Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The CK theorem shows that, given the noncharacteristic condition and the analyticity assumptions, the following straightforward way of finding solutions works: look for a formal expansion α C α (x - x 0 ) α by determining the of the kind u(x) = constants C α recursively from simple algebraic formulas arising from the equation and initial conditions on H .
+> The CK theorem shows that, given the noncharacteristic condition and the analyticity assumptions, the following straightforward way of finding solutions works: look for a formal expansion α C α (x - x 0) α by determining the of the kind u(x) = constants C α recursively from simple algebraic formulas arising from the equation and initial conditions on H.
 
 ### T5. 定理 · PDF p.490-491 · `high`
 
 **中文导读：** 这是“The Cauchy-Kovalevskaya Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small neighborhood of x 0 ∈H .
+> More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small neighborhood of x 0 ∈H.
 
 ### T6. 定理 · PDF p.490-491 · `high`
 
@@ -348,7 +350,7 @@ $$
 
 **中文导读：** 这是“The Cauchy-Kovalevskaya Theorem”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But this, according to our heuristic principle (which can easily be made rigorous in this case), must be real analytic everywhere in the interior of B , contradicting our assumptions about the initial data.
+> But this, according to our heuristic principle (which can easily be made rigorous in this case), must be real analytic everywhere in the interior of B, contradicting our assumptions about the initial data.
 
 
 ## 数学概念清单

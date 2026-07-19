@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction：complete mathematical theory card
+# Introduction: complete mathematical theory card
 
 > 中文: **Introduction**
 
@@ -131,28 +131,30 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** f的fixed 点
 - **Evidence:** PDF p.716; confidence `medium`
 
-This x we call a fixed point of f .
+This x we call a fixed point of f.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.716 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn)`
+- **Source transcription:** `(x1,..., xn)`
 - **Context:** which states that if Bnis the unit ball of Rn(that is, the and has a bottle of water with him. Prove that there is at least one moment on the journey when the volume of f is a continuous function from Bnto Bn, then f must
 - **Transcription note:** clean mathematical typography
 
 ### F2. inequality · PDF p.716 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le f(x) \le
-$$
+```
 
 - **Source transcription:** `⩽f(x) ⩽`
 - **Context:** pleted is x. Then 0 ⩽f(x) ⩽1 for every x, since the
@@ -181,7 +183,7 @@ $$
 ### F5. definition · PDF p.716 · `high`
 
 $$
-g(0) \le 0 and g(1) \ge 0.
+g(0) \le 0 \text{and} g(1) \ge 0.
 $$
 
 - **Source transcription:** `g(0) ⩽0 and g(1) ⩾0.`
@@ -190,9 +192,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.716 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g(x) =
-$$
+```
 
 - **Source transcription:** `g(x) =`
 - **Context:** some moment at which g(x) = 0, so that f(x) = x,
@@ -213,7 +217,7 @@ $$
 
 ### T1. Theorem · PDF p.716 · `high`
 
-(We deduced the result from the intermediate value theorem , a basic result in analysis that states that if g is a continuous function from [ 0 , 1 ] to R such that g( 0 ) ⩽ 0 and g( 1 ) ⩾ 0, then there must be some x such that g(x) = 0.) In general, a fixed point theorem is a theorem that asserts that a function that satisfies certain conditions must have a fixed point.
+(We deduced the result from the intermediate value theorem, a basic result in analysis that states that if g is a continuous function from [0, 1] to R such that g(0) ⩽ 0 and g(1) ⩾ 0, then there must be some x such that g(x) = 0.) In general, a fixed point theorem is a theorem that asserts that a function that satisfies certain conditions must have a fixed point.
 
 ### T2. Theorem · PDF p.716 · `high`
 

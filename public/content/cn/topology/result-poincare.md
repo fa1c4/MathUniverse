@@ -263,12 +263,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The open unit disk does not have a boundary in an intrinsic sense, but its realization as the set { (x, y) : x 2 + y 2 < 1 } has the set { (x, y) : x 2 + y 2 = 1 } as its boundary.) A manifold is called simply connected if every loop in the manifold can be continuously contracted to a point.
+> (The open unit disk does not have a boundary in an intrinsic sense, but its realization as the set {(x, y) : x 2 + y 2 < 1} has the set {(x, y) : x 2 + y 2 = 1} as its boundary.) A manifold is called simply connected if every loop in the manifold can be continuously contracted to a point.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.737 · `high`
 
@@ -282,9 +282,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.737 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {(x, y) : x^{2} +
-$$
+```
 
 - **原始转写:** `{(x, y) : x2+`
 - **英文上下文:** sense, but its realization as the set {(x, y) : x2+
@@ -302,9 +304,11 @@ $$
 
 ### F4. definition · PDF p.737 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y^{2} < 1}
-$$
+```
 
 - **原始转写:** `y2< 1}`
 - **英文上下文:** unit disk does not have a boundary in an intrinsic sense, but its realization as the set {(x, y) : x2+ boundary.) A manifold is called simply connected if every loop in the manifold can be continuously con-
@@ -317,7 +321,7 @@ $$
 
 **中文导读：** 这是“庞加莱猜想”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Poincaré conjecture is the statement that a compact [III.9] smooth n -dimensional manifold that is homotopy equivalent [IV.6 §2] to the n -sphere S n must in fact be homeomorphic to S n .
+> The Poincaré conjecture is the statement that a compact [III.9] smooth n -dimensional manifold that is homotopy equivalent [IV.6 §2] to the n -sphere S n must in fact be homeomorphic to S n.
 
 ### T2. 猜想 · PDF p.737 · `high`
 
@@ -335,7 +339,7 @@ $$
 
 **中文导读：** 这是“庞加莱猜想”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Also in 1982, William Thurston put forward his famous geometrization conjecture , which was a proposed classification of three-dimensional manifolds.
+> Also in 1982, William Thurston put forward his famous geometrization conjecture, which was a proposed classification of three-dimensional manifolds.
 
 ### T5. 猜想 · PDF p.737 · `high`
 

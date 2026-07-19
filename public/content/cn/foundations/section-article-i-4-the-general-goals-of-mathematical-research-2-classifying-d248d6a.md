@@ -184,7 +184,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that just one positive integer, n , is enough to determine the space completely.
+> This means that just one positive integer, n, is enough to determine the space completely.
 
 ### D2. 分类
 
@@ -200,16 +200,16 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.75 · `high`
 
 $$
-{0},\mathbb{F},\mathbb{F}^{2},\mathbb{F}^{3},\mathbb{F}^{4}, . . .
+{0},\mathbb{F},\mathbb{F}^{2},\mathbb{F}^{3},\mathbb{F}^{4},...
 $$
 
-- **原始转写:** `{0}, F, F2, F3, F4, . . .`
-- **英文上下文:** this case our “list” will be {0}, F, F2, F3, F4, . . . . In such
+- **原始转写:** `{0}, F, F2, F3, F4,...`
+- **英文上下文:** this case our “list” will be {0}, F, F2, F3, F4,.... In such
 - **转写说明:** clean mathematical typography
 
 
@@ -219,7 +219,7 @@ $$
 
 **中文导读：** 这是“Classifying”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n .
+> For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n.
 
 
 ## 数学概念清单

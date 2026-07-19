@@ -147,13 +147,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x+3 =
-$$
+```
 
 - **原始转写:** `x+3 =`
 - **英文上下文:** cally be ones like 2x+3 = 17. To solve simple equations
@@ -171,9 +173,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 7 + 3 =
-$$
+```
 
 - **原始转写:** `× 7 + 3 =`
 - **英文上下文:** that 2 × 7 + 3 = 17. This will obviously be true here,
@@ -181,9 +185,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x + 2y =
-$$
+```
 
 - **原始转写:** `x + 2y =`
 - **英文上下文:** unknowns, the equation 3x + 2y = 14. This equation
@@ -201,9 +207,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x + 3y =
-$$
+```
 
 - **原始转写:** `x + 3y =`
 - **英文上下文:** second equation as well, 5x + 3y = 22, say, and try to
@@ -242,11 +250,11 @@ $$
 ### F10. equation-or-identity · PDF p.72 · `high`
 
 $$
-x = 1.4142135 . . .
+x = 1.4142135...
 $$
 
-- **原始转写:** `x = 1.4142135 . . .`
-- **英文上下文:** satisfactory to say that x = 1.4142135 . . . , since this is
+- **原始转写:** `x = 1.4142135...`
+- **英文上下文:** satisfactory to say that x = 1.4142135..., since this is
 - **转写说明:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.72 · `high`
@@ -261,9 +269,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(c) =
-$$
+```
 
 - **原始转写:** `f(c) =`
 - **英文上下文:** be a c such that f(c) = 0. This result can be applied
@@ -271,9 +281,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = x^{2} -
-$$
+```
 
 - **原始转写:** `f(x) = x2-`
 - **英文上下文:** to the function f(x) = x2-2, since f(1) = -1 and
@@ -281,9 +293,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(1) = -
-$$
+```
 
 - **原始转写:** `f(1) = -`
 - **英文上下文:** to the function f(x) = x2-2, since f(1) = -1 and
@@ -291,9 +305,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(2) =
-$$
+```
 
 - **原始转写:** `f(2) =`
 - **英文上下文:** f(2) = 2. Therefore, there is some x between 1 and 2
@@ -301,9 +317,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}-2 =
-$$
+```
 
 - **原始转写:** `x2-2 =`
 - **英文上下文:** such that x2-2 = 0, that is, x2= 2. For many purposes,
@@ -311,9 +329,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -6x + 7 =
-$$
+```
 
 - **原始转写:** `x2-6x + 7 =`
 - **英文上下文:** ple, the equation x2-6x + 7 = 0. We could note that
@@ -321,9 +341,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -6x +
-$$
+```
 
 - **原始转写:** `x2-6x +`
 - **英文上下文:** x2-6x + 7 is -1 when x = 4 and 2 when x = 5 and

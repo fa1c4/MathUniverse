@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.584 / book p.561
 
-> Enumerative and Algebraic Combinatorics 561 which yields the answer: “closest integer to n!/e.” This an array of k left-justified rows with λ1 entries in the is sometimes called the “umbrella problem”: if on a first row, λ2 entries in the second row, and so on, such rainy day n absent-minded people go to a party and that every row and every column is increasing, and the leave an umbrella by the door, and if on their deparset of entries is {1, 2, . . . , n}.
+> Enumerative and Algebraic Combinatorics 561 which yields the answer: “closest integer to n!/e.” This an array of k left-justified rows with λ1 entries in the is sometimes called the “umbrella problem”: if on a first row, λ2 entries in the second row, and so on, such rainy day n absent-minded people go to a party and that every row and every column is increasing, and the leave an umbrella by the door, and if on their deparset of entries is {1, 2,..., n}.
 
 ## 关联知识卡
 

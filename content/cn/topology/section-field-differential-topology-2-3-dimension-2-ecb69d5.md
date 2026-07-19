@@ -159,7 +159,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> This sort of cutting and gluing operation is an example of what is called a surgery .
+> This sort of cutting and gluing operation is an example of what is called a surgery.
 
 ### D4. 射影 plane
 
@@ -170,7 +170,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> The manifold obtained from the surgery of a Möbius strip with a sphere is called the projective plane .
+> The manifold obtained from the surgery of a Möbius strip with a sphere is called the projective plane.
 
 ### D5. Klein bottle
 
@@ -181,7 +181,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> The one that uses the Möbius strip and the torus is called the Klein bottle .
+> The one that uses the Möbius strip and the torus is called the Klein bottle.
 
 
 ## 完整公式与数学表达式

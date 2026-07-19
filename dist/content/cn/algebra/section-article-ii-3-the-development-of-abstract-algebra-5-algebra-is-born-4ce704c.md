@@ -157,7 +157,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.123 · `high`
 
@@ -191,9 +191,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.123 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 6x^{2} + 13x -10 =
-$$
+```
 
 - **原始转写:** `6x2+ 13x -10 =`
 - **英文上下文:** 6x2+ 13x -10 = 0 has three roots: the real root 2 and
@@ -212,7 +214,7 @@ $$
 
 **中文导读：** 这是“Algebra Is Born”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the light of his law of homogeneity, then, Viète could legitimately perform the operation (A cube ) + (B plane )(A side ) (or x 3 + bx in our notation), since the dimension of ( A cube) is three, as is that of the product of the two-dimensional coefficient ( B plane) and the one-dimensional variable ( A side), but he could not legally add the threedimensional variable ( A cube) to the two-dimensional product of the one-dimensional coefficient ( B length) and the one-dimensional variable ( A side) (or, again, x 3 + bx in our notation).
+> In the light of his law of homogeneity, then, Viète could legitimately perform the operation (A cube) + (B plane)(A side) (or x 3 + bx in our notation), since the dimension of (A cube) is three, as is that of the product of the two-dimensional coefficient (B plane) and the one-dimensional variable (A side), but he could not legally add the threedimensional variable (A cube) to the two-dimensional product of the one-dimensional coefficient (B length) and the one-dimensional variable (A side) (or, again, x 3 + bx in our notation).
 
 ### T3. 理论陈述 · PDF p.122-124 · `high`
 

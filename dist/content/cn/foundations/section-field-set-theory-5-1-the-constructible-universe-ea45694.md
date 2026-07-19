@@ -171,7 +171,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Gödel’s model is known as the constructible universe and is represented by the letter L .
+> Gödel’s model is known as the constructible universe and is represented by the letter L.
 
 ### D2. 所有
 
@@ -182,7 +182,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, L α + 1 consists of all sets of the form { a : a ∈ L α and ϕ(a) holds in L α } , where ϕ(x) is a formula of the language of set theory that may mention elements of L α .
+> That is, L α + 1 consists of all sets of the form {a : a ∈ L α and ϕ(a) holds in L α}, where ϕ(x) is a formula of the language of set theory that may mention elements of L α.
 
 ### D3. closure
 
@@ -193,17 +193,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This model, called L(A) , is built in the same way as L , but instead of beginning with the empty set one begins with the transitive closure of A , which consists of A , the elements of A , the elements of the elements of A , and so on.
+> This model, called L(A), is built in the same way as L, but instead of beginning with the empty set one begins with the transitive closure of A, which consists of A, the elements of A, the elements of the elements of A, and so on.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.647 · `high`
 
 $$
-\aleph _{\alpha + 1} .
+\aleph _{\alpha + 1}.
 $$
 
 - **原始转写:** `ℵα+1.`
@@ -232,9 +232,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.647 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {a : a \in
-$$
+```
 
 - **原始转写:** `{a : a ∈`
 - **英文上下文:** That is, Lα+1 consists of all sets of the form {a : a ∈
@@ -267,13 +269,13 @@ $$
 
 **中文导读：** 这是“The Constructible Universe”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, L α + 1 consists of all sets of the form { a : a ∈ L α and ϕ(a) holds in L α } , where ϕ(x) is a formula of the language of set theory that may mention elements of L α .
+> That is, L α + 1 consists of all sets of the form {a : a ∈ L α and ϕ(a) holds in L α}, where ϕ(x) is a formula of the language of set theory that may mention elements of L α.
 
 ### T2. 公式性陈述 · PDF p.646-647 · `medium`
 
 **中文导读：** 这是“The Constructible Universe”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The verification of AC is based on the fact that every element of L is defined at some stage α , and so it is uniquely determined by a formula and some ordinals.
+> The verification of AC is based on the fact that every element of L is defined at some stage α, and so it is uniquely determined by a formula and some ordinals.
 
 ### T3. 理论陈述 · PDF p.646-647 · `medium`
 
@@ -285,19 +287,19 @@ $$
 
 **中文导读：** 这是“The Constructible Universe”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Then, with the help of the Löwenheim-Skolem theorem, one can show that there is a countable subset X of L β that contains r and satisfies the same axioms as L β .
+> Then, with the help of the Löwenheim-Skolem theorem, one can show that there is a countable subset X of L β that contains r and satisfies the same axioms as L β.
 
 ### T5. 公式性陈述 · PDF p.646-647 · `medium`
 
 **中文导读：** 这是“The Constructible Universe”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> And then one shows that X must be isomorphic to L α for some countable ordinal α , via an isomorphism that is the identity on r ; this finishes the proof that r appears at a countable stage.
+> And then one shows that X must be isomorphic to L α for some countable ordinal α, via an isomorphism that is the identity on r; this finishes the proof that r appears at a countable stage.
 
 ### T6. 猜想 · PDF p.646-647 · `high`
 
 **中文导读：** 这是“The Constructible Universe”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> He showed that in L a well-known conjecture called Suslin’s hypothesis was false (see section 10 below) and isolated two important combinatorial principles, known as ♦ (diamond) and □ (square), that hold in L .
+> He showed that in L a well-known conjecture called Suslin’s hypothesis was false (see section 10 below) and isolated two important combinatorial principles, known as ♦ (diamond) and □ (square), that hold in L.
 
 
 ## 数学概念清单

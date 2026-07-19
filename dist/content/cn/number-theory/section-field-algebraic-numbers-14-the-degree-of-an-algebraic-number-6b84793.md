@@ -148,12 +148,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics The degree of an algebraic number Θ is defined to be the smallest degree, n , of any polynomial relation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 that Θ satisfies, where the coefficients a i are rational numbers.
+> Branches of Mathematics The degree of an algebraic number Θ is defined to be the smallest degree, n, of any polynomial relation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 that Θ satisfies, where the coefficients a i are rational numbers.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.351 · `high`
 
@@ -167,12 +167,14 @@ $$
 
 ### F2. equation-or-identity · PDF p.351 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(X) = X^{n} + a_{1}X^{n - 1} + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `P(X) = Xn+ a1Xn-1+ · · · +`
-- **英文上下文:** Θn+ a1Θn-1+ · · · + an-1Θ + an = 0 that Θ satisfies, where the coefficients ai are rational numbers. The cor- . an-1X + an is unique, since if there were two of them
+- **英文上下文:** Θn+ a1Θn-1+ · · · + an-1Θ + an = 0 that Θ satisfies, where the coefficients ai are rational numbers. The cor-. an-1X + an is unique, since if there were two of them
 - **转写说明:** expression appears truncated
 
 ### F3. mathematical-expression · PDF p.351 · `high`
@@ -188,7 +190,7 @@ $$
 ### F4. mathematical-expression · PDF p.351 · `high`
 
 $$
-P^{′}(X)
+P^{\\text{prime}}(X)
 $$
 
 - **原始转写:** `P′(X)`
@@ -262,13 +264,13 @@ $$
 
 **中文导读：** 这是“The Degree of an Algebraic Number”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since the terms add up to zero, it follows that p divides C n , which implies that p divides C , which contradicts the assertion that the fraction C/D is in its lowest terms.
+> Since the terms add up to zero, it follows that p divides C n, which implies that p divides C, which contradicts the assertion that the fraction C/D is in its lowest terms.
 
 ### T2. 理论陈述 · PDF p.351 · `medium`
 
 **中文导读：** 这是“The Degree of an Algebraic Number”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (If P(X) had multiple roots, then a little elementary calculus shows that it would share a nontrivial factor with its derivative, P ′ (X) .
+> (If P(X) had multiple roots, then a little elementary calculus shows that it would share a nontrivial factor with its derivative, P ′ (X).
 
 
 ## 数学概念清单

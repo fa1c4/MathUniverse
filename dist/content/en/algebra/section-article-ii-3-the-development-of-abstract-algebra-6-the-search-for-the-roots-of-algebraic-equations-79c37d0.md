@@ -172,7 +172,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Search for the Roots of Algebraic Equations：complete mathematical theory card
+# The Search for the Roots of Algebraic Equations: complete mathematical theory card
 
 > 中文: **The Search for the Roots of Algebraic Equations**
 
@@ -193,12 +193,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** radical
 - **Evidence:** PDF p.124-125; confidence `medium`
 
-We call y a radical .
+We call y a radical.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.124 · `high`
 
@@ -212,9 +212,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{4} -1 =
-$$
+```
 
 - **Source transcription:** `x4-1 =`
 - **Context:** and x4-1 = 0, respectively. It was thus natural to
@@ -222,9 +224,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{n} -1 =
-$$
+```
 
 - **Source transcription:** `xn-1 =`
 - **Context:** equation xn-1 = 0 and ask for what values n the
@@ -232,9 +236,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + ax^{2} + bx + c =
-$$
+```
 
 - **Source transcription:** `x3+ ax2+ bx + c =`
 - **Context:** cubic of the form x3+ ax2+ bx + c = 0 could always
@@ -242,9 +248,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + px + q =
-$$
+```
 
 - **Source transcription:** `x3+ px + q =`
 - **Context:** x3+ px + q = 0 and that the roots of this could be
@@ -312,9 +320,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.125 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) =
-$$
+```
 
 - **Source transcription:** `f (x) =`
 - **Context:** tion f (x) = 0 of degree n was reducible over its domain
@@ -332,9 +342,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.125 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 1 = (x +
-$$
+```
 
 - **Source transcription:** `x2+ 1 = (x +`
 - **Context:** √ -1)(x - -1). Thus, if we take all
@@ -342,9 +354,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.125 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -1)(x -
-$$
+```
 
 - **Source transcription:** `-1)(x -`
 - **Context:** √ x2+ 1 = (x + -1). Thus, if we take all
@@ -373,7 +387,7 @@ To derive this formula, one transforms the given polynomial into one that can be
 
 ### T3. Formula / identity · PDF p.124-125 · `medium`
 
-When there is such a formula, one says that the equation is solvable by radicals .
+When there is such a formula, one says that the equation is solvable by radicals.
 
 ### T4. Formula / identity · PDF p.124-125 · `medium`
 
@@ -407,7 +421,7 @@ To put this question in equivalent algebraic terms: for which n is it possible t
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 124
-> oped by Lagrange but also developed key concepts such as modular arithmetic [III.58] and the properties of the modular “worlds” Z p , for p a prime, and, more gen-
+> oped by Lagrange but also developed key concepts such as modular arithmetic [III.58] and the properties of the modular “worlds” Z p, for p a prime, and, more gen-
 
 ### R2. The Insolubility of the Quintic (V.21)
 

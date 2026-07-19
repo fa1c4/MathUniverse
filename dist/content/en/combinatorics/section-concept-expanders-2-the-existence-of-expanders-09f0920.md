@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - not
 - expected
-- loga-
-- rithm
+- logarithm
 - strongly
 - explicit
 - discrete cube
@@ -51,8 +50,7 @@ keywords:
 - Expanders
 - not
 - expected
-- loga-
-- rithm
+- logarithm
 - strongly
 - explicit
 - discrete cube
@@ -185,7 +183,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Existence of Expanders：complete mathematical theory card
+# The Existence of Expanders: complete mathematical theory card
 
 > 中文: **The Existence of Expanders**
 
@@ -206,19 +204,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** strongly
 - **Evidence:** PDF p.220-221; confidence `medium`
 
-Graphs that can be efficiently described in this way (so that listing the neighbors of a vertex takes a time that is polynomial in the logarithm of the number of vertices) are called strongly explicit .
+Graphs that can be efficiently described in this way (so that listing the neighbors of a vertex takes a time that is polynomial in the logarithm of the number of vertices) are called strongly explicit.
 
 ### D2. the inverse of 0
 
 - **Chinese term:** 0的inverse
 - **Evidence:** PDF p.220-221; confidence `medium`
 
-This time the vertex set is Z p , and a vertex x is connected to x + 1, x - 1, and x - 1 (where this is the inverse of x mod p , and we define the inverse of 0 to be 0).
+This time the vertex set is Z p, and a vertex x is connected to x + 1, x - 1, and x - 1 (where this is the inverse of x mod p, and we define the inverse of 0 to be 0).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.220 · `high`
 
@@ -232,9 +230,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.220 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S is d|S|(n -|S|)/n
-$$
+```
 
 - **Source transcription:** `S is d|S|(n -|S|)/n`
 - **Context:** dom, then the expected number of edges leaving a set a vertex takes a time that is polynomial in the loga- 2d)|S|. Stanrithm of the number of vertices) are called strongly
@@ -242,9 +242,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.220 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d)_{2}|S|
-$$
+```
 
 - **Source transcription:** `2d)|S|`
 - **Context:** a vertex takes a time that is polynomial in the loga- S is d|S|(n -|S|)/n, which is at least (1 rithm of the number of vertices) are called strongly dard “tail estimates” are then used to prove that, for
@@ -252,9 +254,11 @@ $$
 
 ### F4. probability · PDF p.220 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c|S|
-$$
+```
 
 - **Source transcription:** `c|S|`
 - **Context:** So with high probability all sets S have at least c|S|
@@ -272,9 +276,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.220 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x, y -x), (x, y) (x +y are +1 (x, y) +, (x y, y) -y, (x +1 -, y)y, y), (x, y, (x, y +x + + x)1),,
-$$
+```
 
 - **Source transcription:** `(x, y -x), (x, y) (x +y are +1 (x, y) +, (x y, y) -y, (x +1 -, y)y, y), (x, y, (x, y +x + + x)1),,`
 - **Context:** Zm is the set of all integers mod m. The neighbors of them to be handled.) description of any expander: it merely proves that (x, y -x + 1) (all operations are mod m). Margulis’s
@@ -347,7 +353,7 @@ The proof that these graphs are expanders depends on a deep result in number the
 - **Graph node:** `section-field-computational-complexity-2-efficiency-and-complexity-6dcd541`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 220
-> that is polynomial in n . (See computational complexity [IV.20 §2] for a discussion of polynomial-time algorithms.) Descriptions of this kind are sometimes called
+> that is polynomial in n. (See computational complexity [IV.20 §2] for a discussion of polynomial-time algorithms.) Descriptions of this kind are sometimes called
 
 ### R4. Representation Theory (IV.9)
 
@@ -355,7 +361,7 @@ The proof that these graphs are expanders depends on a deep result in number the
 - **Graph node:** `field-representation-theory`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 220
-> proof that G m is an expander was based on representation theory [IV.9] and did not provide any specific bound on the expansion constant c . Gabber and Galil
+> proof that G m is an expander was based on representation theory [IV.9] and did not provide any specific bound on the expansion constant c. Gabber and Galil
 
 
 ## Verification boundary

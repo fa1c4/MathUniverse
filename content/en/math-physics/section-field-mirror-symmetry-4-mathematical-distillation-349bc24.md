@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematical Distillation：complete mathematical theory card
+# Mathematical Distillation: complete mathematical theory card
 
 > 中文: **Mathematical Distillation**
 
@@ -127,7 +127,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** topological twisting
 - **Evidence:** PDF p.553; confidence `high`
 
-The distillation procedure is called topological twisting , and the resulting “topological field theory” has correlation functions that are independent of the positions of points.
+The distillation procedure is called topological twisting, and the resulting “topological field theory” has correlation functions that are independent of the positions of points.
 
 
 ## Formulae and mathematical expressions

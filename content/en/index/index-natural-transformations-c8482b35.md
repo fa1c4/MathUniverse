@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.190 / book p.167
 
-> If x1, x2, this case, we find that the naturality condition fails. x3, · · · ∈X is a sequence of points in X, then there In the presence of natural transformations, categories must exist a subsequence xn1, xn2, xn3, . . . that is actually form a 2-category, which is a two-dimensional constant.
+> If x1, x2, this case, we find that the naturality condition fails. x3, · · · ∈X is a sequence of points in X, then there In the presence of natural transformations, categories must exist a subsequence xn1, xn2, xn3,... that is actually form a 2-category, which is a two-dimensional constant.
 
 ## Linked knowledge cards
 

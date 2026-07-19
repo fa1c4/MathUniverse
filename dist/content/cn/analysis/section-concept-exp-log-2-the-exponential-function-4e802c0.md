@@ -148,7 +148,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If x is any real number, then n ) n also converges to a limit, and this we define ( 1 + x to be exp (x) .
+> If x is any real number, then n) n also converges to a limit, and this we define (1 + x to be exp (x).
 
 ### D3. this way中的exp (x)
 
@@ -159,18 +159,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y) .
+> Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x) =
-$$
+```
 
 - **原始转写:** `(x) =`
 - **英文上下文:** not the best, is that exp(x) = ex, where e is a number
@@ -179,7 +181,7 @@ $$
 ### F2. equation-or-identity · PDF p.223 · `high`
 
 $$
-f^{′}(x) = f(x)
+f^{\\text{prime}}(x) = f(x)
 $$
 
 - **原始转写:** `f′(x) = f(x)`
@@ -203,7 +205,7 @@ $$
 $$
 
 - **原始转写:** `+ x3`
-- **英文上下文:** chosen in textbooks, is as the limit of a power series: exp(x) = 1 + x +x2 3!+ · · · , known as the Taylor series of exp(x). It is not immedi-
+- **英文上下文:** chosen in textbooks, is as the limit of a power series: exp(x) = 1 + x +x2 3!+ · · ·, known as the Taylor series of exp(x). It is not immedi-
 - **转写说明:** clean mathematical typography
 
 ### F5. definition · PDF p.223 · `high`
@@ -213,24 +215,26 @@ $$
 $$
 
 - **原始转写:** `(x) = 1 + x +x2`
-- **英文上下文:** A third way to define exp(x), and one that is often chosen in textbooks, is as the limit of a power series: 2!+ x3 3!+ · · · ,
+- **英文上下文:** A third way to define exp(x), and one that is often chosen in textbooks, is as the limit of a power series: 2!+ x3 3!+ · · ·,
 - **转写说明:** clean mathematical typography
 
 ### F6. definition · PDF p.223 · `high`
 
 $$
-+ \cdot \cdot \cdot ,
++ \cdot \cdot \cdot,
 $$
 
-- **原始转写:** `+ · · · ,`
+- **原始转写:** `+ · · ·,`
 - **英文上下文:** exp(x) = 1 + x +x2 2!+ x3 known as the Taylor series of exp(x). It is not immediately obvious that the right-hand side of this definition
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x+y) =
-$$
+```
 
 - **原始转写:** `(x+y) =`
 - **英文上下文:** yields the basic properties exp(x+y) = exp(x) exp(y),
@@ -239,7 +243,7 @@ $$
 ### F8. definition · PDF p.223 · `high`
 
 $$
-(0) = 1, and (d/dx) \exp(x) = \exp(x).
+(0) = 1, \text{and} (d/dx) \exp(x) = \exp(x).
 $$
 
 - **原始转写:** `(0) = 1, and (d/dx) exp(x) = exp(x).`
@@ -258,9 +262,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{120}^{120}
-$$
+```
 
 - **原始转写:** `120)120`
 - **英文上下文:** 120)120, which is approximately 2.707. If you
@@ -268,9 +274,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 +
-$$
+```
 
 - **原始转写:** `(1 +`
 - **英文上下文:** we obtain 120)120, which is approximately 2.707. If you compounded it daily, you could increase this to approximately 2.718, which is suspiciously close to e. In fact,
@@ -278,9 +286,11 @@ $$
 
 ### F12. definition · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 +^{1}
-$$
+```
 
 - **原始转写:** `(1 +1`
 - **英文上下文:** e can be defined as the limit, as n tends to infinity, of and sin(θ), tells us that exp(iθ) = cos(θ) + i sin(θ), n)n. the formula for the point with argument θ on the unit
@@ -288,9 +298,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{n}^{n}.
-$$
+```
 
 - **原始转写:** `n)n.`
 - **英文上下文:** and sin(θ), tells us that exp(iθ) = cos(θ) + i sin(θ), the number (1 +1 the formula for the point with argument θ on the unit It is not instantly obvious that this expression really
@@ -298,9 +310,11 @@ $$
 
 ### F14. limit · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\pi ) = -1 and \sin(\pi ) = 0).
-$$
+```
 
 - **原始转写:** `(π) = -1 and sin(π) = 0).`
 - **英文上下文:** n)m as n tends to infinity is 1, while for any of (1 +1 fixed n, the limit as m tends to infinity is ∞. When it This formula is so striking that one feels that it ought
@@ -308,9 +322,11 @@ $$
 
 ### F15. definition · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 +^{x}
-$$
+```
 
 - **原始转写:** `(1 +x`
 - **英文上下文:** algebraic manipulations. And indeed there is a good n)n also converges to a limit, and this we define n tends to infinity. Let us concentrate just on the case Here is a sketch of an argument that shows that if
@@ -338,9 +354,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (y) =
-$$
+```
 
 - **原始转写:** `(y) =`
 - **英文上下文:** one, namely exp(x) exp(y) = exp(x + y). Let us take
@@ -363,7 +381,7 @@ $$
 $$
 
 - **原始转写:** `1 +x`
-- **英文上下文:** n 1 +y , 1 + iπ/n? On the Argand diagram this number is very
+- **英文上下文:** n 1 +y, 1 + iπ/n? On the Argand diagram this number is very
 - **转写说明:** clean mathematical typography
 
 ### F21. mathematical-expression · PDF p.224 · `high`
@@ -373,7 +391,7 @@ $$
 $$
 
 - **原始转写:** `1 +y`
-- **英文上下文:** n 1 +x ,
+- **英文上下文:** n 1 +x,
 - **转写说明:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.224 · `high`
@@ -383,7 +401,7 @@ n+ xy
 $$
 
 - **原始转写:** `n+ xy`
-- **英文上下文:** the number is very close indeed to a number that lies on n+ y 1 +x .
+- **英文上下文:** the number is very close indeed to a number that lies on n+ y 1 +x.
 - **转写说明:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.224 · `high`
@@ -398,9 +416,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.224 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y/n is smaller than 1 + x/n + xy/n + y/n_{2}, and + xy/n (1 +^{2} xy/nto 1 +_{2} x/n)_{n} +
-$$
+```
 
 - **原始转写:** `y/n is smaller than 1 + x/n + xy/n + y/n2, and + xy/n (1 +2 xy/nto 1 +2 x/n)n +`
 - **英文上下文:** n2 of a number on the circle is the length of the circular arc is almost straight). Therefore, multiplication by 1 + be shown to converge to 1 (as here the increase in n
@@ -413,7 +433,7 @@ $$
 $$
 
 - **原始转写:** `1 +x + y`
-- **英文上下文:** argument can be used to justify the formula exp(iθ) = n cos(θ) + i sin(θ). .
+- **英文上下文:** argument can be used to justify the formula exp(iθ) = n cos(θ) + i sin(θ)..
 - **转写说明:** clean mathematical typography
 
 ### F26. mathematical-expression · PDF p.224 · `high`
@@ -423,7 +443,7 @@ $$
 $$
 
 - **原始转写:** `(θ) + i sin(θ).`
-- **英文上下文:** n 1 +x + y .
+- **英文上下文:** n 1 +x + y.
 - **转写说明:** clean mathematical typography
 
 
@@ -433,7 +453,7 @@ $$
 
 **中文导读：** 这是“The Exponential Function”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y) .
+> Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y).
 
 
 ## 数学概念清单

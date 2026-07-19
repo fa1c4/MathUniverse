@@ -171,7 +171,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> (This means multiplication followed by taking the remainder on division by p .
+> (This means multiplication followed by taking the remainder on division by p.
 
 
 ## 完整公式与数学表达式
@@ -184,13 +184,13 @@ formula_confidence: {}
 
 **中文导读：** 这是“Proving a More Abstract Result”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 3.2 Proving a More Abstract Result A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p , then a p - 1 leaves a remainder of 1 when you divide by p .
+> 3.2 Proving a More Abstract Result A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p, then a p - 1 leaves a remainder of 1 when you divide by p.
 
 ### T2. 定理 · PDF p.78-79 · `high`
 
 **中文导读：** 这是“Proving a More Abstract Result”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One then applies Lagrange’s theorem , which states that the size of a group is always divisible by the size of any of its subgroups.
+> One then applies Lagrange’s theorem, which states that the size of a group is always divisible by the size of any of its subgroups.
 
 ### T3. 定理 · PDF p.78-79 · `high`
 

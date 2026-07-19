@@ -140,7 +140,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Algorithms the seventeenth century, according to d’alembert ’s [VI.20] Encyclopédie , the word was used in a more general sense, referring not just to arithmetic but also to methods in algebra and to other calculational procedures such as “the algorithm of the integral calculus” or “the algorithm of sines.” Gradually, the term came to mean any process of systematic calculation that could be carried out by means of very precise rules.
+> Algorithms the seventeenth century, according to d’alembert ’s [VI.20] Encyclopédie, the word was used in a more general sense, referring not just to arithmetic but also to methods in algebra and to other calculational procedures such as “the algorithm of the integral calculus” or “the algorithm of sines.” Gradually, the term came to mean any process of systematic calculation that could be carried out by means of very precise rules.
 
 
 ## 完整公式与数学表达式

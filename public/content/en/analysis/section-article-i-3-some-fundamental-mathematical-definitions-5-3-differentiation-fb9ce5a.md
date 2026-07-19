@@ -133,7 +133,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Differentiation：complete mathematical theory card
+# Differentiation: complete mathematical theory card
 
 > 中文: **Differentiation**
 
@@ -154,24 +154,24 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 在
 - **Evidence:** PDF p.56-57; confidence `medium`
 
-It means that you can make ϵ(h)/h as small as you like if you make h small enough.) The reason these ideas can be generalized is that the notion of a linear map is much more general than simply a function from R to R of the form g(x) = mx + c .
+It means that you can make ϵ(h)/h as small as you like if you make h small enough.) The reason these ideas can be generalized is that the notion of a linear map is much more general than simply a function from R to R of the form g(x) = mx + c.
 
 ### D2. differentiable
 
 - **Chinese term:** differentiable
 - **Evidence:** PDF p.56-57; confidence `high`
 
-Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u ( x + h ) = u ( x ) + T( h ) + ϵ ( h ) holds, with ϵ ( h ) small relative to h .
+Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u (x + h) = u (x) + T(h) + ϵ (h) holds, with ϵ (h) small relative to h.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.56 · `high`
 
 $$
-f^{′}(a) = m
+f^{\\text{prime}}(a) = m
 $$
 
 - **Source transcription:** `f′(a) = m`
@@ -261,7 +261,7 @@ $$
 ### F10. equation-or-identity · PDF p.56 · `high`
 
 $$
-m = f^{′}(a)
+m = f^{\\text{prime}}(a)
 $$
 
 - **Source transcription:** `m = f′(a)`
@@ -280,9 +280,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.56 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ϵ(h)/h \to
-$$
+```
 
 - **Source transcription:** `ϵ(h)/h →`
 - **Context:** is small compared with h. That is, ϵ(h)/h →0 as h →
@@ -290,9 +292,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.56 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⎟⎟⎠=
-$$
+```
 
 - **Source transcription:** `⎟⎟⎠=`
 - **Context:** ⎜⎜⎝ ⎟⎟⎠.
@@ -300,9 +304,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.56 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h = l =
-$$
+```
 
 - **Source transcription:** `h = l =`
 - **Context:** setting h = l = 0, from which it follows that the rate
@@ -331,7 +337,7 @@ $$
 ### F17. mathematical-expression · PDF p.57 · `medium`
 
 $$
-(h, k, l), and p for x for (p, q, r) (x, y, z), u(x) for (u, v, w), h for
+(h, k, l), \text{and} p \text{for} x \text{for} (p, q, r) (x, y, z), u(x) \text{for} (u, v, w), h \text{for}
 $$
 
 - **Source transcription:** `(h, k, l), and p for x for (p, q, r) (x, y, z), u(x) for (u, v, w), h for`
@@ -447,11 +453,11 @@ We can even write down a formula for the linear function g that approximates f :
 
 ### T2. Formula / identity · PDF p.56-57 · `medium`
 
-Alternatively, we can write u ( x + h ) = u ( x ) + T( h ) + ϵ ( h ), a formula that is closely analogous to our earlier formula g(x + h) = g(x) + mh + ϵ(h) .
+Alternatively, we can write u (x + h) = u (x) + T(h) + ϵ (h), a formula that is closely analogous to our earlier formula g(x + h) = g(x) + mh + ϵ(h).
 
 ### T3. Formula / identity · PDF p.56-57 · `medium`
 
-Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u ( x + h ) = u ( x ) + T( h ) + ϵ ( h ) holds, with ϵ ( h ) small relative to h .
+Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u (x + h) = u (x) + T(h) + ϵ (h) holds, with ϵ (h) small relative to h.
 
 
 ## Mathematical concept inventory

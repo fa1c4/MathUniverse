@@ -19,8 +19,7 @@ summary_en: Within “Algebraic Geometry,” this section develops the topic's d
 intuition: ''
 objects:
 - Plane Algebraic Curves
-- A Scrap-
-- book of Complex Curve Theory
+- A Scrapbook of Complex Curve Theory
 - Complex Algebraic Curves
 - Undergraduate Algebraic Geometry
 - An Invitation
@@ -51,8 +50,7 @@ keywords:
 - 代数几何
 - Algebraic Geometry
 - Plane Algebraic Curves
-- A Scrap-
-- book of Complex Curve Theory
+- A Scrapbook of Complex Curve Theory
 - Complex Algebraic Curves
 - Undergraduate Algebraic Geometry
 - An Invitation
@@ -121,7 +119,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# So, What Is Algebraic Geometry?：complete mathematical theory card
+# So, What Is Algebraic Geometry?: complete mathematical theory card
 
 > 中文: **So, What Is Algebraic Geometry?**
 

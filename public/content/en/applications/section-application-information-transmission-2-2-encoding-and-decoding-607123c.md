@@ -19,8 +19,7 @@ summary_en: Within “Reliable Transmission of Information,” this section deve
 intuition: ''
 objects:
 - encoding
-- encod-
-- ing function
+- encoding function
 - decoding function
 key_ideas: []
 questions:
@@ -46,8 +45,7 @@ keywords:
 - 可靠信息传输
 - Reliable Transmission of Information
 - encoding
-- encod-
-- ing function
+- encoding function
 - decoding function
 source_synopsis_en: ''
 outline: []
@@ -113,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Encoding and Decoding：complete mathematical theory card
+# Encoding and Decoding: complete mathematical theory card
 
 > 中文: **Encoding and Decoding**
 
@@ -141,12 +139,12 @@ The process of modification that we choose is called the encoding of the message
 - **Chinese term:** 编码
 - **Evidence:** PDF p.903; confidence `medium`
 
-However, this is by no means the only way of doing it, so to discuss encoding we use the following general framework: if the sender has a message consisting of a sequence of k elements of Σ , then by some means or another it expands the message into a new sequence, now consisting of n elements of Σ , for some n > k .
+However, this is by no means the only way of doing it, so to discuss encoding we use the following general framework: if the sender has a message consisting of a sequence of k elements of Σ, then by some means or another it expands the message into a new sequence, now consisting of n elements of Σ, for some n > k.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.903 · `high`
 
@@ -161,21 +159,21 @@ $$
 ### F2. equation-or-identity · PDF p.903 · `high`
 
 $$
-m = (m_{1}, m_{2}, . . . , m_{k})
+m = (m_{1}, m_{2},..., m_{k})
 $$
 
-- **Source transcription:** `m = (m1, m2, . . . , mk)`
+- **Source transcription:** `m = (m1, m2,..., mk)`
 - **Context:** the set of sequences of length k with letters in Σ, and Σn for the set of sequences of length n.) Thus, to convey sender transmits over the channel not the k symbols of m but the n symbols of E(m).
 - **Transcription note:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.903 · `high`
 
 $$
-r = (r_{1}, r_{2}, . . . , r_{n})
+r = (r_{1}, r_{2},..., r_{n})
 $$
 
-- **Source transcription:** `r = (r1, r2, . . . , rn)`
-- **Context:** receiver receives a sequence r = (r1, r2, . . . , rn); its goal
+- **Source transcription:** `r = (r1, r2,..., rn)`
+- **Context:** receiver receives a sequence r = (r1, r2,..., rn); its goal
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.903 · `high`

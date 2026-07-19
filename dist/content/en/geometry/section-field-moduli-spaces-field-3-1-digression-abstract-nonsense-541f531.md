@@ -128,7 +128,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Digression: “Abstract Nonsense”：complete mathematical theory card
+# Digression: “Abstract Nonsense”: complete mathematical theory card
 
 > 中文: **Digression: “Abstract Nonsense”**
 
@@ -149,12 +149,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.440; confidence `medium`
 
-This machine is known as the “functor of points of M .” Similarly, a complex manifold M provides a machine that assigns to any other complex manifold S the set of complex-analytic maps from S to M .
+This machine is known as the “functor of points of M.” Similarly, a complex manifold M provides a machine that assigns to any other complex manifold S the set of complex-analytic maps from S to M.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.440 · `high`
 
@@ -168,9 +168,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.440 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (Γ_{g},
-$$
+```
 
 - **Source transcription:** `(Γg,`
 - **Context:** to obtain the representation variety Rep(Γg, PSL2(R)).
@@ -178,9 +180,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.440 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}\mathbb{R})).
-$$
+```
 
 - **Source transcription:** `2(R)).`
 - **Context:** to obtain the representation variety Rep(Γg, PSL2(R)).
@@ -221,7 +225,7 @@ $$
 
 ### T1. Lemma · PDF p.440 · `medium`
 
-A curious discovery of category theory (the Yoneda lemma ) is that for very general reasons (having nothing to do with geometry), these machines (or functors) uniquely determine M as a space, or a complex manifold.
+A curious discovery of category theory (the Yoneda lemma) is that for very general reasons (having nothing to do with geometry), these machines (or functors) uniquely determine M as a space, or a complex manifold.
 
 
 ## Mathematical concept inventory

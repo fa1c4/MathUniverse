@@ -183,7 +183,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Combinatorial Number Theory：complete mathematical theory card
+# Combinatorial Number Theory: complete mathematical theory card
 
 > 中文: **Combinatorial Number Theory**
 
@@ -199,17 +199,17 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 ## Rigorous definitions and definitional statements
 
-### D1. { a + b : a ∈ A
+### D1. {a + b : a ∈ A
 
-- **Chinese term:** { + B：∈
+- **Chinese term:** {+ B：∈
 - **Evidence:** PDF p.592-593; confidence `high`
 
-If A and B are two sets of integers, or more generally are two subsets of an abelian group [I.3 §2.1], then the sumset A + B is defined to be { a + b : a ∈ A, b ∈ B } .
+If A and B are two sets of integers, or more generally are two subsets of an abelian group [I.3 §2.1], then the sumset A + B is defined to be {a + b : a ∈ A, b ∈ B}.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.593 · `high`
 
@@ -224,7 +224,7 @@ $$
 ### F2. equation-or-identity · PDF p.593 · `high`
 
 $$
-a ̸= b
+a \ne b
 $$
 
 - **Source transcription:** `a ̸= b`
@@ -286,7 +286,7 @@ $$
 
 ### T1. Theorem · PDF p.592-593 · `high`
 
-For example, the Cauchy-Davenport theorem , which has numerous applications in additive number theory, is the statement that if p is a prime, and A , B are two nonempty subsets of Z p , then the size of A + B is at least the minimum of p and | A |+| B |- 1.
+For example, the Cauchy-Davenport theorem, which has numerous applications in additive number theory, is the statement that if p is a prime, and A, B are two nonempty subsets of Z p, then the size of A + B is at least the minimum of p and | A |+| B |- 1.
 
 ### T2. Theorem · PDF p.592-593 · `high`
 
@@ -315,7 +315,7 @@ This conjecture would imply the theorem of Green and Tao.
 
 ## Mathematical concept inventory
 
-- **{ a + b : a ∈ A — { + B：∈** · PDF p.592
+- **{a + b : a ∈ A — {+ B：∈** · PDF p.592
 
 ## Expanded source cross-references
 
@@ -325,7 +325,7 @@ This conjecture would imply the theorem of Green and Tao.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 592
-> sumset . If A and B are two sets of integers, or more generally are two subsets of an abelian group [I.3 §2.1], then the sumset A + B is defined to be { a + b : a ∈
+> sumset. If A and B are two sets of integers, or more generally are two subsets of an abelian group [I.3 §2.1], then the sumset A + B is defined to be {a + b : a ∈
 
 ### R2. Algebraic Numbers (IV.1)
 

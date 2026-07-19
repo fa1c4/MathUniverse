@@ -169,7 +169,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Geometry of the Word Problem：complete mathematical theory card
+# The Geometry of the Word Problem: complete mathematical theory card
 
 > 中文: **The Geometry of the Word Problem**
 
@@ -190,26 +190,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** area
 - **Evidence:** PDF p.468-469; confidence `high`
 
-The largest such area, over all closed paths of length l , is defined to be Fill M (l) .
+The largest such area, over all closed paths of length l, is defined to be Fill M (l).
 
 ### D2. of
 
 - **Chinese term:** of
 - **Evidence:** PDF p.468-469; confidence `medium`
 
-The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b , a , b , a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a , a - 1 .
+The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b, a, b, a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a, a - 1.
 
 ### D3. isoperimetric inequalities
 
 - **Chinese term:** isoperimetric inequalities
 - **Evidence:** PDF p.468-469; confidence `medium`
 
-Results bounding the Dehn function are called isoperimetric inequalities .
+Results bounding the Dehn function are called isoperimetric inequalities.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.468 · `medium`
 
@@ -223,9 +223,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.468 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aba^{2}b =
-$$
+```
 
 - **Source transcription:** `aba2b =`
 - **Context:** aba2b = 1). The equalities in the proof can be thought
@@ -284,7 +286,7 @@ $$
 ### F8. equation-or-identity · PDF p.468 · `high`
 
 $$
-Γ = ⟨A | R⟩
+Γ = \langle A | R\rangle
 $$
 
 - **Source transcription:** `Γ = ⟨A | R⟩`
@@ -293,9 +295,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.468 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f, g : [0, \infty ) \to [0, \infty )
-$$
+```
 
 - **Source transcription:** `f, g : [0, ∞) →[0, ∞)`
 - **Context:** geometric group theory: given two monotone functions can do other than repeatedly insert or remove the given relations r ∈R. aba2b = a(b2a)ba2b = ab(baba)ab
@@ -304,7 +308,7 @@ $$
 ### F10. inequality · PDF p.468 · `high`
 
 $$
-C > 0 such that f (l) \le Cg(Cl+C)+Cl+C
+C > 0 \text{such that} f (l) \le Cg(Cl+C)+Cl+C
 $$
 
 - **Source transcription:** `C > 0 such that f (l) ⩽Cg(Cl+C)+Cl+C`
@@ -323,9 +327,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.469 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, \infty ).
-$$
+```
 
 - **Source transcription:** `[0, ∞).`
 - **Context:** this relation to include functions from N to [0, ∞).
@@ -384,7 +390,7 @@ To state the filling theorem we need to think about the algebraic side as well.
 
 ### T3. Formula / identity · PDF p.468-469 · `medium`
 
-If we wish to know whether a word w equals the identity in Γ and do not have any further insight into the nature of Γ , then there is not much we can do other than repeatedly insert or remove the given relations r ∈ R .
+If we wish to know whether a word w equals the identity in Γ and do not have any further insight into the nature of Γ, then there is not much we can do other than repeatedly insert or remove the given relations r ∈ R.
 
 ### T4. Formula / identity · PDF p.468-469 · `medium`
 
@@ -392,15 +398,15 @@ In this group aba 2 b represents the identity.
 
 ### T5. Formula / identity · PDF p.468-469 · `medium`
 
-Since aba 2 b = 1 in the group Γ , we obtain a cycle in this graph if we start at the identity and go along edges labeled a , b , a , a , b , in that order (in which case we visit the vertices 1, a , ab , aba , aba 2 , aba 2 b = 1).
+Since aba 2 b = 1 in the group Γ, we obtain a cycle in this graph if we start at the identity and go along edges labeled a, b, a, a, b, in that order (in which case we visit the vertices 1, a, ab, aba, aba 2, aba 2 b = 1).
 
 ### T6. Formula / identity · PDF p.468-469 · `medium`
 
-The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b , a , b , a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a , a - 1 .
+The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b, a, b, a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a, a - 1.
 
 ### T7. Formula / identity · PDF p.468-469 · `medium`
 
-Thus, the difficulty of demonstrating that a word w equals the identity is intimately connected with the area of w , denoted Area (w) , which can be thought of algebraically as the smallest sequence of relations you need to insert and delete to turn w into the identity, or geometrically as the smallest number of faces you need to make a disk that fills the cycle represented by w .
+Thus, the difficulty of demonstrating that a word w equals the identity is intimately connected with the area of w, denoted Area (w), which can be thought of algebraically as the smallest sequence of relations you need to insert and delete to turn w into the identity, or geometrically as the smallest number of faces you need to make a disk that fills the cycle represented by w.
 
 ### T8. Formula / identity · PDF p.468-469 · `medium`
 
@@ -408,7 +414,7 @@ If the Dehn function grows rapidly, then the word problem is hard, since there a
 
 ### T9. Theorem · PDF p.468-469 · `high`
 
-The filling theorem relates them precisely: it states that if M is a smooth compact manifold, then Fill M (l) ≃ δ Γ (l) , where Γ is the fundamental group π 1 M of M .
+The filling theorem relates them precisely: it states that if M is a smooth compact manifold, then Fill M (l) ≃ δ Γ (l), where Γ is the fundamental group π 1 M of M.
 
 
 ## Mathematical concept inventory
@@ -445,7 +451,7 @@ The filling theorem relates them precisely: it states that if M is a smooth comp
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-6-hyperbolic-geometry-ff99eb2`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 468
-> most l 2 / 4 π , whereas if one performs the same experiment in hyperbolic space [I.3 §6.6], the area of the film is bounded by a linear function of l . Correspondingly,
+> most l 2 / 4 π, whereas if one performs the same experiment in hyperbolic space [I.3 §6.6], the area of the film is bounded by a linear function of l. Correspondingly,
 
 
 ## Verification boundary

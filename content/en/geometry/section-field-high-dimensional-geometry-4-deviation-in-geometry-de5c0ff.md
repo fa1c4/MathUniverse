@@ -120,7 +120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Deviation in Geometry：complete mathematical theory card
+# Deviation in Geometry: complete mathematical theory card
 
 > 中文: **Deviation in Geometry**
 
@@ -141,7 +141,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.696-698; confidence `medium`
 
-What this means is that only a small fraction of the ball lies in the residual set D .
+What this means is that only a small fraction of the ball lies in the residual set D.
 
 ### D2. Definition 2
 
@@ -155,14 +155,14 @@ To begin with, let us ask ourselves a basic question: what does it mean to choos
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.696-698; confidence `medium`
 
-It could mean many things but if we want to specify one particular meaning, then our job is to decide what the chance is that the random number will fall into each possible range a ⩽ x ⩽ b : what is the chance that it lies between 0 .
+It could mean many things but if we want to specify one particular meaning, then our job is to decide what the chance is that the random number will fall into each possible range a ⩽ x ⩽ b : what is the chance that it lies between 0.
 
 ### D4. uniform
 
 - **Chinese term:** uniform
 - **Evidence:** PDF p.696-698; confidence `high`
 
-This way of choosing a random number is called uniform .
+This way of choosing a random number is called uniform.
 
 ### D5. Definition 5
 
@@ -174,7 +174,7 @@ Just as we can use length to describe what is meant 2 (C + D) by a random number
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.696 · `high`
 
@@ -188,9 +188,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.696 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 -^{1}
-$$
+```
 
 - **Source transcription:** `(1 -1`
 - **Context:** 2(C + D) lies inside the ball of 8ε2)n times the
@@ -198,9 +200,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.696 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{8}^{2})^{n}
-$$
+```
 
 - **Source transcription:** `8ε2)n`
 - **Context:** 8ε2. So the set 1 2(C + D) lies inside the ball of 8ε2, whose volume is (1 -1
@@ -218,9 +222,11 @@ $$
 
 ### F5. inequality · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 vol(C)(C) vol vol(D)(D). Therefore, \le (1 -^{1}
-$$
+```
 
 - **Source transcription:** `vol(C)(C) vol vol(D)(D). Therefore, ⩽(1 -1`
 - **Context:** \int is at least 8ε2)nvn or, equivalently,
@@ -228,9 +234,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{8}^{2})^{n}v_{n}
-$$
+```
 
 - **Source transcription:** `8ε2)nvn`
 - **Context:** vol(C) vol(D) ⩽(1 -1 or, equivalently,
@@ -238,9 +246,11 @@ $$
 
 ### F7. inequality · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (C) vol(D) \le (1 -^{1}
-$$
+```
 
 - **Source transcription:** `(C) vol(D) ⩽(1 -1`
 - **Context:** 8ε2)nvn or, equivalently, 8ε2)2nv2 n.
@@ -248,9 +258,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{8}^{2})^{2 n} v^{2}
-$$
+```
 
 - **Source transcription:** `8ε2)2nv2`
 - **Context:** or, equivalently, vol(C) vol(D) ⩽(1 -1 n. Since the volume of C is1
@@ -258,9 +270,11 @@ $$
 
 ### F9. inequality · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (D) \le 2(1 -^{1}
-$$
+```
 
 - **Source transcription:** `(D) ⩽2(1 -1`
 - **Context:** Since the volume of C is1 2vn, we deduce that 8ε2)2nvn. 8ε2)2n by
@@ -268,9 +282,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{8}^{2})^{2 n} v_{n}.
-$$
+```
 
 - **Source transcription:** `8ε2)2nvn.`
 - **Context:** 2vn, we deduce that vol(D) ⩽2(1 -1 8ε2)2n by It is convenient to replace the factor (1 -1
@@ -278,9 +294,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{8}^{2})^{2 n}
-$$
+```
 
 - **Source transcription:** `8ε2)2n`
 - **Context:** vol(D) ⩽2(1 -1 8ε2)2nvn. It is convenient to replace the factor (1 -1 a (pretty accurate) approximation e-nε2/4, which is
@@ -329,7 +347,7 @@ A simple two-dimensional argument, pictured in figure 7, shows that in this case
 
 ### T3. Theory statement · PDF p.696-698 · `medium`
 
-In order to make use of this we apply inequality (2), which states that the volume of 1 ∫ is at least vol (C) vol (D) .
+In order to make use of this we apply inequality (2), which states that the volume of 1 ∫ is at least vol (C) vol (D).
 
 ### T4. Theory statement · PDF p.696-698 · `medium`
 

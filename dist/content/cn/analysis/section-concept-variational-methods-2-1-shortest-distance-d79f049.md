@@ -130,7 +130,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.333 · `high`
 
@@ -165,7 +165,7 @@ $$
 ### F4. equation-or-identity · PDF p.333 · `high`
 
 $$
-F[u] = (1 + (u^{′})^{2})^{1 / 2} dx,
+F[u] = (1 + (u^{\\text{prime}})^{2})^{1 / 2} dx,
 $$
 
 - **原始转写:** `F[u] =(1 + (u′)2)1/2dx,`
@@ -204,9 +204,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t)(0) =
-$$
+```
 
 - **原始转写:** `t)(0) =`
 - **英文上下文:** at t = 0. Therefore, (df/dt)(0) = 0. But we can explic-
@@ -214,9 +216,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t)(0)
-$$
+```
 
 - **原始转写:** `t)(0)`
 - **英文上下文:** itly compute (df /dt)(0) by differentiating under the
@@ -224,9 +228,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 + (u\frac{′}{0})^{2})^{1 / 2} dx = -
-$$
+```
 
 - **原始转写:** `(1 + (u′0)2)1/2 dx = -`
 - **英文上下文:** 0w′ everywhere on the interval I. This nonlinear ordinary (1 + (u′ 0)2)1/2
@@ -235,7 +241,7 @@ $$
 ### F11. mathematical-expression · PDF p.334 · `high`
 
 $$
-(1 + (u\frac{′}{0})^{2})^{1 / 2}
+(1 + (u\frac{\\text{prime} }{0})^{2})^{1 / 2}
 $$
 
 - **原始转写:** `(1 + (u′0)2)1/2`
@@ -244,9 +250,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{0}2)3/2 = 0
-$$
+```
 
 - **原始转写:** `0)2)3/2 = 0`
 - **英文上下文:** u′′ differential equation, which often contains important (2) =
@@ -255,7 +263,7 @@ $$
 ### F13. mathematical-expression · PDF p.334 · `high`
 
 $$
-)_{0}^{2})^{1 / 2} (1 + (u^{′}
+)_{0}^{2})^{1 / 2} (1 + (u^{\\text{prime}}
 $$
 
 - **原始转写:** `0)2)1/2(1 + (u′`
@@ -264,9 +272,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 + (u^{′}
-$$
+```
 
 - **原始转写:** `(1 + (u′`
 - **英文上下文:** (2) = (1 + (u′ 0)2)1/2
@@ -285,10 +295,10 @@ $$
 ### F16. mathematical-expression · PDF p.334 · `high`
 
 $$
-(1 + (u^{′})^{2})^{3 / 2} ,
+(1 + (u^{\\text{prime}})^{2})^{3 / 2},
 $$
 
-- **原始转写:** `(1 + (u′)2)3/2 ,`
+- **原始转写:** `(1 + (u′)2)3/2,`
 - **英文上下文:** u′′ this fundamental law of physics. κ = 2.3
 - **转写说明:** clean mathematical typography
 
@@ -299,7 +309,7 @@ $$
 
 **中文导读：** 这是“Shortest Distance”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> ( 1 + (u ′ ( 1 + (u ′ 0 ) 2 ) 1 / 2 I I This identity holds for all functions w with the properties specified above, and consequently ′ u ′ u ′′ 0 ) 2 ) 3 / 2 = 0 (2) = ( 1 + (u ′ ( 1 + (u ′ 0 ) 2 ) 1 / 2 everywhere on the interval I .
+> (1 + (u ′ (1 + (u ′ 0) 2) 1 / 2 I I This identity holds for all functions w with the properties specified above, and consequently ′ u ′ u ′′ 0) 2) 3 / 2 = 0 (2) = (1 + (u ′ (1 + (u ′ 0) 2) 1 / 2 everywhere on the interval I.
 
 
 ## 数学概念清单

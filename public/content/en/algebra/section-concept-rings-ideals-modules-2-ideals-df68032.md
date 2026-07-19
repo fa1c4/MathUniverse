@@ -19,8 +19,7 @@ summary_en: Within “Rings, Ideals, and Modules,” this section develops the t
 intuition: ''
 objects:
 - ideal
-- alge-
-- braic varieties
+- algebraic varieties
 key_ideas: []
 questions:
 - What structure does an object carry?
@@ -45,8 +44,7 @@ keywords:
 - 环、理想与模
 - Rings, Ideals, and Modules
 - ideal
-- alge-
-- braic varieties
+- algebraic varieties
 source_synopsis_en: ''
 outline: []
 parent: concept-rings-ideals-modules
@@ -157,7 +155,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Ideals：complete mathematical theory card
+# Ideals: complete mathematical theory card
 
 > 中文: **Ideals**
 
@@ -192,17 +190,17 @@ To get an idea of how this is done, consider the ring Z [X] of all polynomials w
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.307-308; confidence `medium`
 
-Here is an √ example: in the ring Z [ - 3 ] , which consists of all com- √ - 3, where a and b are integers, plex numbers a + b the number 4 may be factorized as 2 × 2 and also as √ √ - 3 ) × ( 1 - - 3 ) .
+Here is an √ example: in the ring Z [- 3], which consists of all com- √ - 3, where a and b are integers, plex numbers a + b the number 4 may be factorized as 2 × 2 and also as √ √ - 3) × (1 - - 3).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.307 · `high`
 
 $$
-\phi : R \to R^{′}
+\phi : R \to R^{\\text{prime}}
 $$
 
 - **Source transcription:** `φ : R →R′`
@@ -212,7 +210,7 @@ $$
 ### F2. equation-or-identity · PDF p.307 · `high`
 
 $$
-r \phi (a) = \phi (b) = 0, then \phi (a + b) = 0. Also, if
+r \phi (a) = \phi (b) = 0, \text{then} \phi (a + b) = 0. Also, \text{if}
 $$
 
 - **Source transcription:** `r φ(a) = φ(b) = 0, then φ(a + b) = 0. Also, if`
@@ -222,7 +220,7 @@ $$
 ### F3. equation-or-identity · PDF p.307 · `high`
 
 $$
-R, then \phi (ra) = \phi (r)\phi (a) = 0.
+R, \text{then} \phi (ra) = \phi (r)\phi (a) = 0.
 $$
 
 - **Source transcription:** `R, then φ(ra) = φ(r)φ(a) = 0.`
@@ -241,9 +239,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.308 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -3) \times (1 - -3).
-$$
+```
 
 - **Source transcription:** `-3) × (1 --3).`
 - **Context:** √ algebraic equations. In a similar way, algebraic geom- (1 + etry, which was once understood as the study of alge-
@@ -251,9 +251,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.308 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 +
-$$
+```
 
 - **Source transcription:** `(1 +`
 - **Context:** -3) × (1 - -3). etry, which was once understood as the study of algebraic varieties, or solution sets of algebraic equations
@@ -278,7 +280,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 307
-> elements of A as “equivalent” if they “differ by an element of B .” If A is a group or a vector space [I.3 §2.3], then B will be a subgroup or a subspace. However, the
+> elements of A as “equivalent” if they “differ by an element of B.” If A is a group or a vector space [I.3 §2.3], then B will be a subgroup or a subspace. However, the
 
 ### R2. Homomorphisms, Isomorphisms, and Automorphisms (I.3 §4.1)
 

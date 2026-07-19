@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Essentially Normal Operators：complete mathematical theory card
+# Essentially Normal Operators: complete mathematical theory card
 
 > 中文: **Essentially Normal Operators**
 
@@ -148,7 +148,7 @@ One might argue that the restriction to normal operators in this theorem is inap
 
 ### T4. Theorem · PDF p.544 · `high`
 
-In fact, it follows easily from Atkinson’s theorem that if essentially normal operators T 1 and T 2 are to be essentially equivalent, then not only must they have the same essential spectrum but also, for every λ not in the essential spectrum, the Fredholm index of T 1 - λI must be equal to the Fredholm index of T 2 - λI .
+In fact, it follows easily from Atkinson’s theorem that if essentially normal operators T 1 and T 2 are to be essentially equivalent, then not only must they have the same essential spectrum but also, for every λ not in the essential spectrum, the Fredholm index of T 1 - λI must be equal to the Fredholm index of T 2 - λI.
 
 
 ## Mathematical concept inventory

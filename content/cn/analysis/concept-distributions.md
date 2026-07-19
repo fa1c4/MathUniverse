@@ -302,12 +302,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More generally, distribution theory (together with related concepts, such as that of a weak derivative ) gives an important (though certainly not the only) means to define generalized solutions of both linear and nonlinear PDEs.
+> More generally, distribution theory (together with related concepts, such as that of a weak derivative) gives an important (though certainly not the only) means to define generalized solutions of both linear and nonlinear PDEs.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.207 · `high`
 
@@ -352,7 +352,7 @@ $$
 ### F5. inequality · PDF p.208 · `high`
 
 $$
-f(x) = 0 whenever x > 1 -\delta or x < -1 + \delta
+f(x) = 0 \text{\text{whenever}} x > 1 -\delta \text{or} x < -1 + \delta
 $$
 
 - **原始转写:** `f(x) = 0 whenever x > 1 -δ or x < -1 + δ`
@@ -422,7 +422,7 @@ $$
 ### F12. equation-or-identity · PDF p.208 · `high`
 
 $$
-f(x) ̸= g(x)
+f(x) \ne g(x)
 $$
 
 - **原始转写:** `f(x) ̸= g(x)`
@@ -432,7 +432,7 @@ $$
 ### F13. equation-or-identity · PDF p.208 · `high`
 
 $$
-⟨gf, g \in L⟩=^{2}[-1, 1]
+\langle gf, g \in L\rangle =^{2}[-1, 1]
 $$
 
 - **原始转写:** `⟨gf, g ∈L⟩=2[-1, 1]`
@@ -462,7 +462,7 @@ $$
 ### F16. mathematical-expression · PDF p.208 · `medium`
 
 $$
-f \mapsto ⟨f, g⟩
+f \mapsto \langle f, g\rangle
 $$
 
 - **原始转写:** `f ↦⟨f, g⟩`
@@ -482,11 +482,11 @@ $$
 ### F18. equation-or-identity · PDF p.208 · `high`
 
 $$
-\phi (f ) = ⟨f, g⟩
+\phi (f ) = \langle f, g\rangle
 $$
 
-- **原始转写:** `φ(f ) = ⟨f, g⟩`
-- **英文上下文:** that φ(f ) = ⟨f, g⟩for every f. This is a special case of
+- **原始转写:** `φ(f) = ⟨f, g⟩`
+- **英文上下文:** that φ(f) = ⟨f, g⟩for every f. This is a special case of
 - **转写说明:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.209 · `high`
@@ -501,9 +501,11 @@ $$
 
 ### F20. definition · PDF p.209 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f \mapsto ⟨\mu , f⟩=
-$$
+```
 
 - **原始转写:** `f ↦⟨μ, f⟩=`
 - **英文上下文:** linear functional on C0[-1, 1] defined by f ↦⟨μ, f⟩=
@@ -522,7 +524,7 @@ $$
 ### F22. equation-or-identity · PDF p.209 · `high`
 
 $$
-⟨f^{′}, g⟩= f^{′}(x)g(x) dx
+\langle f^{\\text{prime}}, g\rangle = f^{\\text{prime}}(x)g(x) dx
 $$
 
 - **原始转写:** `⟨f′, g⟩=f′(x)g(x) dx`
@@ -531,9 +533,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.209 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = - f(x)g^{′}(x) dx = -⟨f, g^{′}⟩.
-$$
+```
 
 - **原始转写:** `= -f(x)g′(x) dx = -⟨f, g′⟩.`
 - **英文上下文:** f′(x)g(x) dx -1 Note that if g is a test function, then so is g′. We can
@@ -562,7 +566,7 @@ $$
 ### F26. equation-or-identity · PDF p.209 · `high`
 
 $$
-⟨\mu ^{′}, g⟩= -⟨\mu , g^{′}⟩
+\langle \mu ^{\\text{prime}}, g\rangle = -\langle \mu, g^{\\text{prime}}\rangle
 $$
 
 - **原始转写:** `⟨μ′, g⟩= -⟨μ, g′⟩`
@@ -571,9 +575,11 @@ $$
 
 ### F27. probability · PDF p.209 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , g_{0}⟩= -⟨\delta _{0}, g^{′}⟩= -g^{′}(0).
-$$
+```
 
 - **原始转写:** `0, g⟩= -⟨δ0, g′⟩= -g′(0).`
 - **英文上下文:** cation for the differentiation of the Dirac distribution: ⟨δ′ More formally, what we have done here is to compute the adjoint of the differentiation operation (as
@@ -602,7 +608,7 @@ $$
 ### F30. equation-or-identity · PDF p.209 · `high`
 
 $$
-⟨\delta _{0}, g⟩= g(0)
+\langle \delta _{0}, g\rangle = g(0)
 $$
 
 - **原始转写:** `⟨δ0, g⟩= g(0)`
@@ -612,7 +618,7 @@ $$
 ### F31. mathematical-expression · PDF p.209 · `high`
 
 $$
-g^{′}(0)
+g^{\\text{prime}}(0)
 $$
 
 - **原始转写:** `g′(0)`
@@ -622,7 +628,7 @@ $$
 ### F32. mathematical-expression · PDF p.209 · `high`
 
 $$
-⟨-\delta ^{′}
+\langle -\delta ^{\\text{prime}}
 $$
 
 - **原始转写:** `⟨-δ′`
@@ -631,9 +637,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.209 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , g_{0}⟩= g^{′}(0)
-$$
+```
 
 - **原始转写:** `0, g⟩= g′(0)`
 - **英文上下文:** 0, g⟩= g′(0). (The reason for the minus sign
@@ -682,7 +690,7 @@ $$
 ### F38. probability · PDF p.209 · `high`
 
 $$
-f^{′} = g
+f^{\\text{prime}} = g
 $$
 
 - **原始转写:** `f′= g`
@@ -692,7 +700,7 @@ $$
 ### F39. probability · PDF p.209 · `high`
 
 $$
-⟨f_{n}, g⟩\to ⟨\mu , g⟩
+\langle f_{n}, g\rangle \to \langle \mu, g\rangle
 $$
 
 - **原始转写:** `⟨fn, g⟩→⟨μ, g⟩`
@@ -701,9 +709,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.210 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varphi _{- 1} =
-$$
+```
 
 - **原始转写:** `-1ϕ =`
 - **英文上下文:** -1ϕ = 1, then the test func-
@@ -722,7 +732,7 @@ $$
 ### F42. probability · PDF p.210 · `high`
 
 $$
-(x)_{n} = n^{2}\varphi ^{′}(nx)
+(x)_{n} = n^{2}\varphi ^{\\text{prime}}(nx)
 $$
 
 - **原始转写:** `n(x) = n2ϕ′(nx)`
@@ -731,9 +741,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.210 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g_{n}(x) =
-$$
+```
 
 - **原始转写:** `gn(x) =`
 - **英文上下文:** the functions gn(x) = cos(nx)ϕ(x) converge weakly
@@ -746,13 +758,13 @@ $$
 
 **中文导读：** 这是“广义函数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another of the Riesz representation theorems says that every continuous linear functional on C 0 [ - 1 , 1 ] arises in this way, so one could in principle define a finite Borel measure to be a continuous linear functional on C 0 [ - 1 , 1 ] .
+> Another of the Riesz representation theorems says that every continuous linear functional on C 0 [- 1, 1] arises in this way, so one could in principle define a finite Borel measure to be a continuous linear functional on C 0 [- 1, 1].
 
 ### T2. 公式性陈述 · PDF p.207-210 · `medium`
 
 **中文导读：** 这是“广义函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We can therefore generalize this formula to arbitrary distributions by defining ⟨ μ ′ , g ⟩= -⟨ μ, g ′ ⟩ .
+> We can therefore generalize this formula to arbitrary distributions by defining ⟨ μ ′, g ⟩= -⟨ μ, g ′ ⟩.
 
 ### T3. 公式性陈述 · PDF p.207-210 · `medium`
 
@@ -764,7 +776,7 @@ $$
 
 **中文导读：** 这是“广义函数”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> On the other hand, the functions g n (x) = cos (nx)ϕ(x) converge weakly to zero (this is a variant of the Riemann-Lebesgue lemma ).
+> On the other hand, the functions g n (x) = cos (nx)ϕ(x) converge weakly to zero (this is a variant of the Riemann-Lebesgue lemma).
 
 ### T5. 定理 · PDF p.207-210 · `high`
 

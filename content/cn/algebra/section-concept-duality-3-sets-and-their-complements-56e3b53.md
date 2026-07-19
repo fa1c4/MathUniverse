@@ -131,7 +131,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.211 · `medium`
 
@@ -155,9 +155,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.211 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = A \cup B
-$$
+```
 
 - **原始转写:** `= A ∪B`
 - **英文上下文:** that (Ac∩Bc)c= A ∪B. Taking complements of both
@@ -190,7 +192,7 @@ $$
 
 **中文导读：** 这是“Sets and Their Complements”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Notice that if we apply the first law to A c and B c , then we find that (A c ∩ B c ) c = A ∪ B .
+> Notice that if we apply the first law to A c and B c, then we find that (A c ∩ B c) c = A ∪ B.
 
 ### T2. 理论陈述 · PDF p.211 · `high`
 
@@ -208,13 +210,13 @@ $$
 
 **中文导读：** 这是“Sets and Their Complements”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, one useful identity is A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) .
+> For example, one useful identity is A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).
 
 ### T5. 公式性陈述 · PDF p.211 · `medium`
 
 **中文导读：** 这是“Sets and Their Complements”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Applying this to the complements of the sets and using de Morgan’s laws, it is straightforward to deduce the equally useful identity A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) .
+> Applying this to the complements of the sets and using de Morgan’s laws, it is straightforward to deduce the equally useful identity A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C).
 
 
 ## 数学概念清单

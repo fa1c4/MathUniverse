@@ -124,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Population Biology and Ecology：complete mathematical theory card
+# Population Biology and Ecology: complete mathematical theory card
 
 > 中文: **Population Biology and Ecology**
 

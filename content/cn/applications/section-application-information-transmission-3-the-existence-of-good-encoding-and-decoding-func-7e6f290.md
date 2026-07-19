@@ -195,7 +195,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The possible encoded messages are called codewords : that is, a codeword is a string of length n that arises as E(m) for some message m ∈ Σ k .
+> The possible encoded messages are called codewords : that is, a codeword is a string of length n that arises as E(m) for some message m ∈ Σ k.
 
 ### D2. Hamming distance
 
@@ -206,7 +206,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Given an alphabet Σ and two strings x = (x 1 , x 2 , . . . , x n ) and y = (y 1 , y 2 , . . . , y n ) belonging to Σ n , the Hamming distance between x and y is defined to be the number of coordinates i for which x i ̸= y i .
+> Given an alphabet Σ and two strings x = (x 1, x 2,..., x n) and y = (y 1, y 2,..., y n) belonging to Σ n, the Hamming distance between x and y is defined to be the number of coordinates i for which x i ̸= y i.
 
 ### D3. Shannon capacity
 
@@ -228,7 +228,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Note that H(α) is positive, because α and 1 - α are less than 1 and therefore have negative logarithms.) The function H is called the entropy function .
+> (Note that H(α) is positive, because α and 1 - α are less than 1 and therefore have negative logarithms.) The function H is called the entropy function.
 
 ### D5. Definition 5
 
@@ -244,22 +244,22 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.904 · `high`
 
 $$
-x = (x_{1}, x_{2}, . . . , x_{n}) and y = (y_{1}, y_{2}, . . . , y_{n})
+x = (x_{1}, x_{2},..., x_{n}) \text{and} y = (y_{1}, y_{2},..., y_{n})
 $$
 
-- **原始转写:** `x = (x1, x2, . . . , xn) and y = (y1, y2, . . . , yn)`
+- **原始转写:** `x = (x1, x2,..., xn) and y = (y1, y2,..., yn)`
 - **英文上下文:** natural in this context. Given an alphabet Σ and two and Decoding Functions belonging to Σn, the Hamming distance between x and In this section we will describe results that demonstrate
 - **转写说明:** clean mathematical typography
 
 ### F2. definition · PDF p.904 · `high`
 
 $$
-x_{i} ̸= y_{i}
+x_{i} \ne y_{i}
 $$
 
 - **原始转写:** `xi ̸= yi`
@@ -269,10 +269,10 @@ $$
 ### F3. definition · PDF p.904 · `medium`
 
 $$
-let n = 6. The strings abccad and \Sigma = { abdcaba, b, c, d} and
+let n = 6. The strings abccad \text{and} \Sigma = { abdcaba, b, c, d} \text{and}
 $$
 
-- **原始转写:** `let n = 6. The strings abccad and Σ = { abdcaba, b, c, d} and`
+- **原始转写:** `let n = 6. The strings abccad and Σ = {abdcaba, b, c, d} and`
 - **英文上下文:** y is defined to be the number of coordinates i for the existence of encoding and decoding functions that describe these results, first proved by Shannon, it will the third and sixth places and are identical otherwise,
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -358,9 +358,11 @@ $$
 
 ### F12. inequality · PDF p.905 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p < 1 -1/|\Sigma |
-$$
+```
 
 - **原始转写:** `p < 1 -1/|Σ|`
 - **英文上下文:** with p < 1 -1/|Σ|, it is easily verified that this will be
@@ -369,7 +371,7 @@ $$
 ### F13. mathematical-expression · PDF p.905 · `high`
 
 $$
-E(m^{′})
+E(m^{\\text{prime}})
 $$
 
 - **原始转写:** `E(m′)`
@@ -389,7 +391,7 @@ $$
 ### F15. mathematical-expression · PDF p.905 · `high`
 
 $$
-E(m^{′}),
+E(m^{\\text{prime}}),
 $$
 
 - **原始转写:** `E(m′),`
@@ -408,9 +410,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.905 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `+ · · · +`
 - **英文上下文:** + r If r = αn and α <1
@@ -419,7 +423,7 @@ $$
 ### F18. inequality · PDF p.905 · `high`
 
 $$
-r = \alpha n and \alpha <^{1}
+r = \alpha n \text{and} \alpha <^{1}
 $$
 
 - **原始转写:** `r = αn and α <1`
@@ -428,12 +432,14 @@ $$
 
 ### F19. equation-or-identity · PDF p.905 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =1 -\alpha
-$$
+```
 
 - **原始转写:** `=1 -α`
-- **英文上下文:** , because each term is at least r n -r
+- **英文上下文:**, because each term is at least r n -r
 - **转写说明:** clean mathematical typography
 
 ### F20. mathematical-expression · PDF p.905 · `medium`
@@ -488,9 +494,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.905 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = (n/
-$$
+```
 
 - **原始转写:** `= (n/`
 - **英文上下文:** approximation n! = (n/e)n, then we find that this is
@@ -498,9 +506,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.905 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (H(\alpha )1/\alpha (1 = - -\alpha ))\alpha \log^{n}, which is 2_{2} \alpha -(1 -^{H(\alpha )n}\alpha ) \log, where_{2}(1 -\alpha ).
-$$
+```
 
 - **原始转写:** `(H(α)1/α(1 = - -α))α logn, which is 22 α -(1 -H(α)nα) log, where2(1 -α).`
 - **英文上下文:** If we now use stirling’s formula [III.31] or the looser approximation n! = (n/e)n, then we find that this is (Note that H(α) is positive, because α and 1-α are less than 1 and therefore have negative logarithms.) The
@@ -508,9 +518,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.905 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0,^{1}
-$$
+```
 
 - **原始转写:** `[0,1`
 - **英文上下文:** uous and strictly increasing on the interval [0,1
@@ -518,9 +530,11 @@ $$
 
 ### F28. inequality · PDF p.905 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{2} = 1. So, if \alpha < 1
-$$
+```
 
 - **原始转写:** `2) = 1. So, if α < 1`
 - **英文上下文:** 2] with H(0) = 0 and H(1 2, then H(α) < 1, and therefore 2H(α)nis exponentially smaller than 2n:
@@ -528,9 +542,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.905 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H(0) = 0 and H(^{1}
-$$
+```
 
 - **原始转写:** `H(0) = 0 and H(1`
 - **英文上下文:** uous and strictly increasing on the interval [0,1 2] with 2) = 1. So, if α < 1 2, then H(α) < 1,
@@ -538,9 +554,11 @@ $$
 
 ### F30. inequality · PDF p.905 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , then_{2} H(\alpha ) < 1,
-$$
+```
 
 - **原始转写:** `2, then H(α) < 1,`
 - **英文上下文:** H(0) = 0 and H(1 2) = 1. So, if α < 1 and therefore 2H(α)nis exponentially smaller than 2n: this is what is meant by saying that the Hamming ball
@@ -619,18 +637,20 @@ $$
 ### F38. equation-or-identity · PDF p.906 · `high`
 
 $$
-m = (m_{0}, m_{1}, . . . , m_{k - 1} ) \in \Sigma ^{k}
+m = (m_{0}, m_{1},..., m_{k - 1} ) \in \Sigma ^{k}
 $$
 
-- **原始转写:** `m = (m0, m1, . . . , mk-1) ∈Σk`
-- **英文上下文:** of n distinct field elements α1, . . . , αn wide variety of channels, and for a wide variety of models of (probabilistic) error, his theory pins down the ciate with the message the polynomial M(x) = m0 +
+- **原始转写:** `m = (m0, m1,..., mk-1) ∈Σk`
+- **英文上下文:** of n distinct field elements α1,..., αn wide variety of channels, and for a wide variety of models of (probabilistic) error, his theory pins down the ciate with the message the polynomial M(x) = m0 +
 - **转写说明:** clean mathematical typography
 
 ### F39. equation-or-identity · PDF p.906 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M(x) = m_{0} +
-$$
+```
 
 - **原始转写:** `M(x) = m0 +`
 - **英文上下文:** ciate with the message the polynomial M(x) = m0 +
@@ -649,18 +669,20 @@ $$
 ### F41. equation-or-identity · PDF p.906 · `high`
 
 $$
-E(m) = M(\alpha _{1}), M(\alpha _{2}), . . . , M(\alpha _{n})
+E(m) = M(\alpha _{1}), M(\alpha _{2}),..., M(\alpha _{n})
 $$
 
-- **原始转写:** `E(m) = M(α1), M(α2), . . . , M(αn)`
+- **原始转写:** `E(m) = M(α1), M(α2),..., M(αn)`
 - **英文上下文:** ciate with the message the polynomial M(x) = m0 + capacity of the channel and shows that reliable comchannel is less than its capacity. Shannon’s proof is other words, to encode a sequence m, you treat the
 - **转写说明:** clean mathematical typography
 
 ### F42. mathematical-expression · PDF p.906 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E : {0, 1}^{k} \to
-$$
+```
 
 - **原始转写:** `E : {0, 1}k→`
 - **英文上下文:** can consider every encoding function E : {0, 1}k→
@@ -668,9 +690,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.906 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \alpha ^{3} -\alpha ^{2} + 5\alpha +
-$$
+```
 
 - **原始转写:** `α3-α2+ 5α +`
 - **英文上下文:** out 3α3-α2+ 5α + 4, you start with 3, multiply by
@@ -729,7 +753,7 @@ $$
 
 **中文导读：** 这是“The Existence of Good Encoding and Decoding Functions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (n - r) ! . = r If we now use stirling’s formula [III.31] or the looser approximation n ! = (n/ e ) n , then we find that this is about ( 1 /α( 1 - α)) n , which is 2 H(α)n , where H(α) = - α log 2 α - ( 1 - α) log 2 ( 1 - α).
+> (n - r)!. = r If we now use stirling’s formula [III.31] or the looser approximation n! = (n/ e) n, then we find that this is about (1 /α(1 - α)) n, which is 2 H(α)n, where H(α) = - α log 2 α - (1 - α) log 2 (1 - α).
 
 ### T3. 定理 · PDF p.904-906 · `high`
 

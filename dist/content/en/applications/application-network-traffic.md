@@ -39,13 +39,11 @@ objects:
 - function
 - concave
 - algorithms
-- Stud-
-- ies in the Economics of Transportation
+- Studies in the Economics of Transportation
 - Unternehmenforschung
 - American Scientist
-- Com-
-- puter Communication Review
-- Philosophical Transac-
+- Computer Communication Review
+- Philosophical Transac…
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -92,14 +90,11 @@ keywords:
 - function
 - concave
 - algorithms
-- Stud-
-- ies in the Economics of Transportation
+- Studies in the Economics of Transportation
 - Unternehmenforschung
 - American Scientist
-- Com-
-- puter Communication Review
-- Philosophical Transac-
-- tions of the Royal Society of London
+- Computer Communication Review
+- Philosophical Transactions of the Royal Society of London
 - Mathematics Unlimited—2001 and Beyond
 - IEEE Control Systems Magazine
 - Proceedings of the Institute of Civil Engineers
@@ -312,7 +307,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Mathematics of Traffic in Networks：complete mathematical theory card
+# The Mathematics of Traffic in Networks: complete mathematical theory card
 
 > 中文: **网络流量数学**
 
@@ -347,7 +342,7 @@ The result does not mean that average delays in the network will be minimal: a s
 - **Chinese term:** sliding window
 - **Evidence:** PDF p.885-894; confidence `high`
 
-The source keeps a copy of each packet sent until it has been positively acknowledged; these copies form what is called a sliding window , and allow packets lost in transfer to be sent again by the source.
+The source keeps a copy of each packet sent until it has been positively acknowledged; these copies form what is called a sliding window, and allow packets lost in transfer to be sent again by the source.
 
 ### D4. Definition 4
 
@@ -368,18 +363,20 @@ Now at any given time the sliding window consists of those packets that have bee
 - **Chinese term:** sliding window
 - **Evidence:** PDF p.885-894; confidence `medium`
 
-Therefore, if a packet has just been acknowledged and its round-trip has taken time T r , the sliding window consists of all packets sent out in the last T r time units.
+Therefore, if a packet has just been acknowledged and its round-trip has taken time T r, the sliding window consists of all packets sent out in the last T r time units.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.886 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A_{jr} =
-$$
+```
 
 - **Source transcription:** `Ajr =`
 - **Context:** defined as follows. Set Ajr = 1 if link j lies on route
@@ -388,10 +385,10 @@ $$
 ### F2. definition · PDF p.886 · `high`
 
 $$
-A = (A_{jr} , j \in J, r \in R)
+A = (A_{jr}, j \in J, r \in R)
 $$
 
-- **Source transcription:** `A = (Ajr , j ∈J, r ∈R)`
+- **Source transcription:** `A = (Ajr, j ∈J, r ∈R)`
 - **Context:** to perform well. r, and set Ajr = 0 otherwise. This defines a matrix Network Structure matrix. Each column of the matrix corresponds to one
 - **Transcription note:** clean mathematical typography
 
@@ -407,9 +404,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H_{sr} =
-$$
+```
 
 - **Source transcription:** `Hsr =`
 - **Context:** destination pair s and each route r, let Hsr = 1 if s
@@ -418,38 +417,42 @@ $$
 ### F5. equation-or-identity · PDF p.887 · `high`
 
 $$
-H = (H_{sr} , s \in S, r \in R);
+H = (H_{sr}, s \in S, r \in R);
 $$
 
-- **Source transcription:** `H = (Hsr , s ∈S, r ∈R);`
+- **Source transcription:** `H = (Hsr, s ∈S, r ∈R);`
 - **Context:** destination pair s and each route r, let Hsr = 1 if s can be served by the route r, and let Hsr = 0 otherfigure 1 gives an example. Observe that the row labeled ca has 1s for the two routes, r = ca1, ca2, that serve the
 - **Transcription note:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.887 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **Source transcription:** `x = (xr , r ∈R)`
-- **Context:** x = (xr , r ∈R), and we can think of this sequence
+- **Source transcription:** `x = (xr, r ∈R)`
+- **Context:** x = (xr, r ∈R), and we can think of this sequence
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 s(ca1) =
-$$
+```
 
 - **Source transcription:** `s(ca1) =`
-- **Context:** each route r let us write s(r) for the source-destination pair served by r: for example, in figure 1, s(ac) = ac and From the vector x = (xr , r ∈R) we can calculate the total flow from a source to a destination: for example,
+- **Context:** each route r let us write s(r) for the source-destination pair served by r: for example, in figure 1, s(ac) = ac and From the vector x = (xr, r ∈R) we can calculate the total flow from a source to a destination: for example,
 - **Transcription note:** expression appears truncated
 
 ### F8. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A_{jr} =
-$$
+```
 
 - **Source transcription:** `Ajr =`
 - **Context:** link 5. In general, since Ajr = 1 when a route r passes
@@ -458,21 +461,23 @@ $$
 ### F9. equation-or-identity · PDF p.887 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **Source transcription:** `x = (xr , r ∈R)`
-- **Context:** From the vector x = (xr , r ∈R) we can calculate the
+- **Source transcription:** `x = (xr, r ∈R)`
+- **Context:** From the vector x = (xr, r ∈R) we can calculate the
 - **Transcription note:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y_{j} =
-$$
+```
 
 - **Source transcription:** `yj =`
-- **Context:** use it, is \sum Ajr xr , j ∈J.
+- **Context:** use it, is \sum Ajr xr, j ∈J.
 - **Transcription note:** expression appears truncated
 
 ### F11. mathematical-expression · PDF p.887 · `high`
@@ -482,7 +487,7 @@ j_{r \in R} \in J.
 $$
 
 - **Source transcription:** `r∈Rj ∈J.`
-- **Context:** yj = Ajr xr , Again, the numbers (yj, j ∈J) can be thought of as forming a vector. The above equations can then be
+- **Context:** yj = Ajr xr, Again, the numbers (yj, j ∈J) can be thought of as forming a vector. The above equations can then be
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.887 · `high`
@@ -512,7 +517,7 @@ s \in S.
 $$
 
 - **Source transcription:** `s ∈S.`
-- **Context:** \sum Hsr xr , fs = r∈R
+- **Context:** \sum Hsr xr, fs = r∈R
 - **Transcription note:** clean mathematical typography
 
 ### F15. matrix · PDF p.888 · `high`
@@ -522,7 +527,7 @@ f_{s} =_{r \in R}
 $$
 
 - **Source transcription:** `fs =r∈R`
-- **Context:** Hsr xr , s ∈S. Thus the vector f = (fs, s ∈S) of source-destination flows can be expressed succinctly in matrix form as
+- **Context:** Hsr xr, s ∈S. Thus the vector f = (fs, s ∈S) of source-destination flows can be expressed succinctly in matrix form as
 - **Transcription note:** clean mathematical typography
 
 ### F16. inequality · PDF p.888 · `high`
@@ -568,10 +573,10 @@ $$
 ### F20. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j \in J j}(y_{j})A_{jr} .
+D_{j \in J j}(y_{j})A_{jr}.
 $$
 
-- **Source transcription:** `j∈JDj(yj)Ajr .`
+- **Source transcription:** `j∈JDj(yj)Ajr.`
 - **Context:** This much is fairly natural, but the function to be \sum rests on the fact that the rate of change of the integral Now the driver using route r could have used any
 - **Transcription note:** clean mathematical typography
 
@@ -608,7 +613,7 @@ $$
 ### F24. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j}(y_{j})A_{jr ′}
+D_{j}(y_{j})A_{jr \\text{prime} }
 $$
 
 - **Source transcription:** `Dj(yj)Ajr ′`
@@ -638,17 +643,17 @@ $$
 ### F27. equation-or-identity · PDF p.888 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **Source transcription:** `x = (xr , r ∈R)`
-- **Context:** a vector x = (xr , r ∈R) of nonnegative numbers
+- **Source transcription:** `x = (xr, r ∈R)`
+- **Context:** a vector x = (xr, r ∈R) of nonnegative numbers
 - **Transcription note:** clean mathematical typography
 
 ### F28. definition · PDF p.888 · `medium`
 
 $$
-L(x, y; \lambda , \mu )
+L(x, y; \lambda, \mu )
 $$
 
 - **Source transcription:** `L(x, y; λ, μ)`
@@ -658,7 +663,7 @@ $$
 ### F29. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j}(y_{j})A_{jr ′} ,
+D_{j}(y_{j})A_{jr \\text{prime} },
 $$
 
 - **Source transcription:** `Dj(yj)Ajr ′,`
@@ -737,9 +742,11 @@ $$
 
 ### F37. matrix · PDF p.889 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial x\partial L_{r} = -\lambda _{s(r)} +
-$$
+```
 
 - **Source transcription:** `∂x∂Lr= -λs(r) +`
 - **Context:** Second, \sum j∈J Note that the form of the matrix H causes the derivative
@@ -767,9 +774,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \lambda _{s(r)} =
-$$
+```
 
 - **Source transcription:** `λs(r) =`
 - **Context:** and \sum μjAjr if xr > 0
@@ -787,9 +796,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (10\times 3)+(3+50) =
-$$
+```
 
 - **Source transcription:** `(10×3)+(3+50) =`
 - **Context:** same delay, namely (10×3)+(3+50) = 83 units of time.
@@ -798,7 +809,7 @@ $$
 ### F43. inequality · PDF p.889 · `high`
 
 $$
-\lambda _{s(r)} .
+\lambda _{s(r)}.
 $$
 
 - **Source transcription:** `λs(r).`
@@ -827,9 +838,11 @@ $$
 
 ### F46. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (10\times 4)+(2+50) =
-$$
+```
 
 - **Source transcription:** `(10×4)+(2+50) =`
 - **Context:** each incur the same delay, namely (10×4)+(2+50) =
@@ -837,9 +850,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (10 \times 4) + (2 + 10) + (10 \times 4) =
-$$
+```
 
 - **Source transcription:** `(10 × 4) + (2 + 10) + (10 × 4) =`
 - **Context:** (10 × 4) + (2 + 10) + (10 × 4) = 92. Thus in figure 3(b)
@@ -848,7 +863,7 @@ $$
 ### F48. mathematical-expression · PDF p.890 · `medium`
 
 $$
-L(x, y; \lambda , \mu )
+L(x, y; \lambda, \mu )
 $$
 
 - **Source transcription:** `L(x, y; λ, μ)`
@@ -867,9 +882,11 @@ $$
 
 ### F50. equation-or-identity · PDF p.890 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial x\partial L_{r} = -\lambda _{s(r)} +
-$$
+```
 
 - **Source transcription:** `∂x∂Lr= -λs(r) +`
 - **Context:** j∈J \sum ∂L
@@ -882,7 +899,7 @@ j\in J
 $$
 
 - **Source transcription:** `j∈J`
-- **Context:** μjAjr , ∂xr ∂L = Dj(yj) + yjD′
+- **Context:** μjAjr, ∂xr ∂L = Dj(yj) + yjD′
 - **Transcription note:** clean mathematical typography
 
 ### F52. mathematical-expression · PDF p.890 · `high`
@@ -898,7 +915,7 @@ $$
 ### F53. equation-or-identity · PDF p.890 · `high`
 
 $$
-\partial L = D_{j}(y_{j}) + y_{j}D^{′}
+\partial L = D_{j}(y_{j}) + y_{j}D^{\\text{prime}}
 $$
 
 - **Source transcription:** `∂L= Dj(yj) + yjD′`
@@ -928,7 +945,7 @@ $$
 ### F56. equation-or-identity · PDF p.890 · `high`
 
 $$
-\mu _{j} = D_{j}(y_{j}) + y_{j}D^{′}
+\mu _{j} = D_{j}(y_{j}) + y_{j}D^{\\text{prime}}
 $$
 
 - **Source transcription:** `μj = Dj(yj) + yjD′`
@@ -967,9 +984,11 @@ $$
 
 ### F60. equation-or-identity · PDF p.890 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \lambda _{s(r)} =
-$$
+```
 
 - **Source transcription:** `λs(r) =`
 - **Context:** j(yj) \sum μjAjr if xr > 0
@@ -978,7 +997,7 @@ $$
 ### F61. equation-or-identity · PDF p.890 · `high`
 
 $$
-T_{j}(y_{j}) = y_{j}D\frac{′}{j}(y_{j}).
+T_{j}(y_{j}) = y_{j}D\frac{\\text{prime} }{j}(y_{j}).
 $$
 
 - **Source transcription:** `Tj(yj) = yjDj′(yj).`
@@ -1022,7 +1041,7 @@ $$
 $$
 
 - **Source transcription:** `2(1 -p)`
-- **Context:** capacity Cj of link j, then pj will be zero; there will be no dropped packets at link j if the link is not full. And .
+- **Context:** capacity Cj of link j, then pj will be zero; there will be no dropped packets at link j if the link is not full. And.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F66. equation-or-identity · PDF p.892 · `high`
@@ -1042,37 +1061,39 @@ p_{r} =_{j \in J}
 $$
 
 - **Source transcription:** `pr =j∈J`
-- **Context:** \sum pjAjr . j∈J(1-pj)Ajr ,
+- **Context:** \sum pjAjr. j∈J(1-pj)Ajr,
 - **Transcription note:** clean mathematical typography
 
 ### F68. matrix · PDF p.892 · `high`
 
 $$
-A = (A_{jr} , j \in J, r \in R)
+A = (A_{jr}, j \in J, r \in R)
 $$
 
-- **Source transcription:** `A = (Ajr , j ∈J, r ∈R)`
-- **Context:** work illustrated in figure 1. As earlier, let J be the set of directed links, let R be the set of routes, and let (The exact formula would be (1-pr ) = matrix. When a request reaches a computer in this net-
+- **Source transcription:** `A = (Ajr, j ∈J, r ∈R)`
+- **Context:** work illustrated in figure 1. As earlier, let J be the set of directed links, let R be the set of routes, and let (The exact formula would be (1-pr) = matrix. When a request reaches a computer in this net-
 - **Transcription note:** clean mathematical typography
 
 ### F69. mathematical-expression · PDF p.892 · `high`
 
 $$
-(_{j \in J}1-p_{j})^{A jr} ,
+(_{j \in J}1-p_{j})^{A jr},
 $$
 
-- **Source transcription:** `j∈J(1-pj)Ajr ,`
-- **Context:** pr = j∈J 2(1 -pr )
+- **Source transcription:** `j∈J(1-pj)Ajr,`
+- **Context:** pr = j∈J 2(1 -pr)
 - **Transcription note:** clean mathematical typography
 
 ### F70. equation-or-identity · PDF p.892 · `low`
 
-$$
-(1-p_{r} ) =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(1-pr ) =`
-- **Context:** (The exact formula would be (1-pr ) =
+```text
+(1-p_{r} ) =
+```
+
+- **Source transcription:** `(1-pr) =`
+- **Context:** (The exact formula would be (1-pr) =
 - **Transcription note:** expression appears truncated
 
 ### F71. mathematical-expression · PDF p.892 · `high`
@@ -1082,7 +1103,7 @@ $$
 $$
 
 - **Source transcription:** `r /Tr`
-- **Context:** Since xr = cwndr /Tr , our earlier calculation of cwnd
+- **Context:** Since xr = cwndr /Tr, our earlier calculation of cwnd
 - **Transcription note:** clean mathematical typography
 
 ### F72. equation-or-identity · PDF p.892 · `high`
@@ -1091,18 +1112,18 @@ $$
 x_{r} = 1 2(1 -p_{r} )
 $$
 
-- **Source transcription:** `xr =12(1 -pr )`
-- **Context:** j∈J(1-pj)Ajr , . Tr
+- **Source transcription:** `xr =12(1 -pr)`
+- **Context:** j∈J(1-pj)Ajr,. Tr
 - **Transcription note:** clean mathematical typography
 
 ### F73. equation-or-identity · PDF p.892 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **Source transcription:** `x = (xr , r ∈R)`
-- **Context:** Is it possible to choose the rates x = (xr , r ∈R) and
+- **Source transcription:** `x = (xr, r ∈R)`
+- **Context:** Is it possible to choose the rates x = (xr, r ∈R) and
 - **Transcription note:** clean mathematical typography
 
 ### F74. equation-or-identity · PDF p.892 · `high`
@@ -1118,11 +1139,11 @@ $$
 ### F75. definition · PDF p.892 · `high`
 
 $$
-/T_{r r} .
+/T_{r r}.
 $$
 
-- **Source transcription:** `r /Tr .`
-- **Context:** it.4Finally, define a variable xr to be cwndr /Tr .
+- **Source transcription:** `r /Tr.`
+- **Context:** it.4Finally, define a variable xr to be cwndr /Tr.
 - **Transcription note:** clean mathematical typography
 
 ### F76. inequality · PDF p.892 · `high`
@@ -1147,9 +1168,11 @@ $$
 
 ### F78. equation-or-identity · PDF p.893 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x) =
-$$
+```
 
 - **Source transcription:** `(x) =`
 - **Context:** x 1 + u2 du. From this form, we see that its derivative with respect to x is 1/(1 + x2).
@@ -1167,9 +1190,11 @@ $$
 
 ### F80. mathematical-expression · PDF p.893 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x is 1/(1 + x^{2}).
-$$
+```
 
 - **Source transcription:** `x is 1/(1 + x2).`
 - **Context:** arctan(x) = From this form, we see that its derivative with respect Let us sketch the relationship between the optimization problem and the equilibrium rates and drop
@@ -1227,9 +1252,11 @@ $$
 
 ### F86. equation-or-identity · PDF p.893 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = (1 +_{r}^{1} )^{- 1} -
-$$
+```
 
 - **Source transcription:** `= (1 +1r)-1 -`
 - **Context:** ∂L 2x2 rT 2
@@ -1237,9 +1264,11 @@ $$
 
 ### F87. equation-or-identity · PDF p.893 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -\mu _{j}.
-$$
+```
 
 - **Source transcription:** `= -μj.`
 - **Context:** μjAjr and ∂xr ∂zj
@@ -1298,10 +1327,10 @@ $$
 ### F93. mathematical-expression · PDF p.893 · `high`
 
 $$
-(x_{r} , r \in R), (p_{j}, j \in J)
+(x_{r}, r \in R), (p_{j}, j \in J)
 $$
 
-- **Source transcription:** `(xr , r ∈R), (pj, j ∈J)`
+- **Source transcription:** `(xr, r ∈R), (pj, j ∈J)`
 - **Context:** We look for a maximum of L over x, z ⩾0; it turns out that this maximum is, under the identification μj = pj, rates and drop probabilities that we were looking for. For example, setting to zero the partial derivative with
 - **Transcription note:** clean mathematical typography
 
@@ -1310,15 +1339,15 @@ $$
 
 ### T1. Theorem · PDF p.885-894 · `high`
 
-Its importance rests on the fact that the rate of change of the integral y j D j (u) d u with respect to y j is D j (y j ) , by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
+Its importance rests on the fact that the rate of change of the integral y j D j (u) d u with respect to y j is D j (y j), by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
 
 ### T2. Theory statement · PDF p.885-894 · `medium`
 
-Our solution for the Lagrange multipliers shows that they have a simple interpretation: μ j is the delay on link j and λ s is the minimum delay over all routes serving the node pair s .
+Our solution for the Lagrange multipliers shows that they have a simple interpretation: μ j is the delay on link j and λ s is the minimum delay over all routes serving the node pair s.
 
 ### T3. Formula / identity · PDF p.885-894 · `medium`
 
-If we assume that the proportions of packets dropped at links are small, then the probability that a packet is lost on route r is approximately ∑ p j A jr . p r = j ∈ J j ∈ J ( 1 - p j ) A jr , (The exact formula would be ( 1 - p r ) = but when the p j are small we can ignore their products.) Since x r = cwnd r /T r , our earlier calculation of cwnd now gives us that 2 ( 1 - p r ) x r = 1 .
+If we assume that the proportions of packets dropped at links are small, then the probability that a packet is lost on route r is approximately ∑ p j A jr. p r = j ∈ J j ∈ J (1 - p j) A jr, (The exact formula would be (1 - p r) = but when the p j are small we can ignore their products.) Since x r = cwnd r /T r, our earlier calculation of cwnd now gives us that 2 (1 - p r) x r = 1.
 
 
 ## Mathematical concept inventory
@@ -1374,7 +1403,7 @@ If we assume that the proportions of packets dropped at links are small, then th
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-5-integration-9b3e904`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 888
-> with respect to y j is D j (y j ) , by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
+> with respect to y j is D j (y j), by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
 
 ### R3. Graphs (III.34)
 

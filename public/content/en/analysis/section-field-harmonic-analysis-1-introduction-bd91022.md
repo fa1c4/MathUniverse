@@ -25,15 +25,13 @@ objects:
 - square integrable
 - Sobolev embedding theorem
 - Airy function
-- principle of station-
-- ary phase
+- principle of stationary phase
 - quantitative bounds
 - how
 - smallest
 - sup norm
 - -norm
-- real-vari-
-- able harmonic analysis
+- real-variable harmonic analysis
 - abstract harmonic
 - analysis
 - both
@@ -42,8 +40,7 @@ objects:
 - maps
 - operator
 - differentiation
-- inte-
-- gration
+- integration
 - pointwise product
 - convolution
 - periodic
@@ -78,15 +75,13 @@ keywords:
 - square integrable
 - Sobolev embedding theorem
 - Airy function
-- principle of station-
-- ary phase
+- principle of stationary phase
 - quantitative bounds
 - how
 - smallest
 - sup norm
 - -norm
-- real-vari-
-- able harmonic analysis
+- real-variable harmonic analysis
 - abstract harmonic
 - analysis
 - both
@@ -95,8 +90,7 @@ keywords:
 - maps
 - operator
 - differentiation
-- inte-
-- gration
+- integration
 - pointwise product
 - convolution
 - periodic
@@ -106,8 +100,7 @@ keywords:
 - infinite
 - absolutely
 - integrable
-- Fourier coef-
-- ficients
+- Fourier coefficients
 - Dirichlet summation
 source_synopsis_en: ''
 outline: []
@@ -390,7 +383,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction：complete mathematical theory card
+# Introduction: complete mathematical theory card
 
 > 中文: **Introduction**
 
@@ -411,14 +404,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** uniformly bounded
 - **Evidence:** PDF p.471-474; confidence `medium`
 
-First, a function is said to be uniformly bounded if there is some real number M such that | f (x) | ⩽ M for every x .
+First, a function is said to be uniformly bounded if there is some real number M such that | f (x) | ⩽ M for every x.
 
 ### D2. uniformly bounded
 
 - **Chinese term:** uniformly bounded
 - **Evidence:** PDF p.471-474; confidence `medium`
 
-It can often be useful to know that two functions f and g are “uniformly close,” which means that their difference f - g is uniformly bounded with a small bound M .
+It can often be useful to know that two functions f and g are “uniformly close,” which means that their difference f - g is uniformly bounded with a small bound M.
 
 ### D3. square integrable
 
@@ -432,26 +425,26 @@ Second, a function is called square integrable if the integral | f (x) | 2 d x i
 - **Chinese term:** smallest
 - **Evidence:** PDF p.471-474; confidence `medium`
 
-That is, what is the smallest M ⩾ 0 such that | f(x) | ⩽ M for all (or almost all) x ∈ R ; this number is known as the sup norm or L ∞ -norm of f , and is denoted ∥ f ∥ L ∞ .
+That is, what is the smallest M ⩾ 0 such that | f(x) | ⩽ M for all (or almost all) x ∈ R; this number is known as the sup norm or L ∞ -norm of f, and is denoted ∥ f ∥ L ∞.
 
 ### D5. convolution
 
 - **Chinese term:** convolution
 - **Evidence:** PDF p.471-474; confidence `high`
 
-The convolution, denoted f ∗ g , is defined as follows: ∞ f(y)g(x - y) d y. f ∗ g(x) = -∞ This is just a very small sample of interesting operators that one might look at.
+The convolution, denoted f ∗ g, is defined as follows: ∞ f(y)g(x - y) d y. f ∗ g(x) = -∞ This is just a very small sample of interesting operators that one might look at.
 
 ### D6. and
 
 - **Chinese term:** 与
 - **Evidence:** PDF p.471-474; confidence `medium`
 
-(The second condition means that f ˜ takes the value zero everywhere outside some interval [ - M, M] .) Given any two functions f and g in L 2 , let f ˜ and ˜ g be approximations of this kind.
+(The second condition means that f ˜ takes the value zero everywhere outside some interval [- M, M].) Given any two functions f and g in L 2, let f ˜ and ˜ g be approximations of this kind.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.472 · `high`
 
@@ -486,7 +479,7 @@ $$
 ### F4. equation-or-identity · PDF p.472 · `high`
 
 $$
-Ai(x) =_{-\infty}^{(x\xi + \xi 3 )} d\xi .
+Ai(x) =_{-\infty}^{(x\xi + \xi 3 )} d\xi.
 $$
 
 - **Source transcription:** `Ai(x) =-∞(xξ+ξ3)dξ.`
@@ -526,7 +519,7 @@ $$
 ### F8. mathematical-expression · PDF p.472 · `high`
 
 $$
-x \to +\infty ,
+x \to +\infty,
 $$
 
 - **Source transcription:** `x →+∞,`
@@ -536,7 +529,7 @@ $$
 ### F9. mathematical-expression · PDF p.472 · `high`
 
 $$
-x \to -\infty .
+x \to -\infty.
 $$
 
 - **Source transcription:** `x →-∞.`
@@ -555,9 +548,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.472 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)|^{2}dx)^{1 / 2}
-$$
+```
 
 - **Source transcription:** `|f(x)|2dx)1/2`
 - **Context:** Ai(x) = -∞ |f(x)|pdx)1/p. Similarly,
@@ -565,9 +560,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.472 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L^{2}-norm ∥f∥_{L 2} = (
-$$
+```
 
 - **Source transcription:** `L2-norm ∥f∥L2 = (`
 - **Context:** square integrable one can quantify this by introducing able harmonic analysis. There is another field called abstract harmonic analysis, which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using
@@ -585,9 +582,11 @@ $$
 
 ### F14. transform · PDF p.472 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L^{p}-norm ∥f∥_{L p} = (
-$$
+```
 
 - **Source transcription:** `Lp-norm ∥f∥Lp = (`
 - **Context:** one can quantify pth-power integrability for 0 < p < ∞ symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to rep-
@@ -595,9 +594,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.472 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)|^{p} dx)^{1 /p}
-$$
+```
 
 - **Source transcription:** `|f(x)|pdx)1/p`
 - **Context:** -∞ |f(x)|2dx)1/2; more generally
@@ -615,9 +616,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.473 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)|
-$$
+```
 
 - **Source transcription:** `|f(x)|`
 - **Context:** |f(x)| dx, its L1-norm, may well be quite small.
@@ -675,9 +678,11 @@ $$
 
 ### F23. inequality · PDF p.473 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f (x)| \le M, then |f(x)|^{2} \le M|f(x)|
-$$
+```
 
 - **Source transcription:** `|f (x)| ⩽M, then |f(x)|2⩽M|f(x)|`
 - **Context:** L∞, which follows easily from the trivial algebraic fact that is a special case of hölder’s inequality [V.19], which is one of the fundamental inequalities in harmonic
@@ -686,7 +691,7 @@ $$
 ### F24. inequality · PDF p.474 · `high`
 
 $$
-∥f \ast g∥_{L \infty} \le ∥f∥_{L 2} ∥g∥_{L 2} ,
+∥f \ast g∥_{L \infty} \le ∥f∥_{L 2} ∥g∥_{L 2},
 $$
 
 - **Source transcription:** `∥f ∗g∥L∞⩽∥f∥L2∥g∥L2,`
@@ -715,9 +720,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.474 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = 3 +
-$$
+```
 
 - **Source transcription:** `f(x) = 3 +`
 - **Context:** tion is f(x) = 3 + sin(x) -2 cos(3x). A function like
@@ -778,7 +785,7 @@ $$
 
 ### T1. Theorem · PDF p.471-474 · `high`
 
-(The answer is yes when n = 1, and no, but only just, when n = 2; this is a special case of the Sobolev embedding theorem , which is of fundamental importance in the analysis of partial differential equations [IV.12].) If so, what are the precise bounds one can obtain?
+(The answer is yes when n = 1, and no, but only just, when n = 2; this is a special case of the Sobolev embedding theorem, which is of fundamental importance in the analysis of partial differential equations [IV.12].) If so, what are the precise bounds one can obtain?
 
 ### T2. Formula / identity · PDF p.471-474 · `medium`
 
@@ -786,7 +793,7 @@ However, in many mathematical contexts one has to deal with functions that are n
 
 ### T3. Formula / identity · PDF p.471-474 · `medium`
 
-There is another field called abstract harmonic analysis , which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to representation theory and functional analysis, and will not be discussed here. answer is to focus on its properties and see what can be deduced from them: even if the solution of a differential equation cannot be described by a useful formula, one may well be able to establish certain basic facts about it and be able to derive…
+There is another field called abstract harmonic analysis, which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to representation theory and functional analysis, and will not be discussed here. answer is to focus on its properties and see what can be deduced from them: even if the solution of a differential equation cannot be described by a useful formula, one may well be able to establish certain basic facts about it and be able to derive…
 
 ### T4. Formula / identity · PDF p.471-474 · `medium`
 
@@ -798,15 +805,15 @@ It is not always easy, or even possible, to exploit this structure and formula i
 
 ### T6. Theory statement · PDF p.471-474 · `medium`
 
-In this case, one can use a technique known as the principle of stationary phase to answer both these questions affirmatively, although there is the rather surprising fact that the Airy function decays almost exponentially fast as x →+∞ , but only polynomially fast as x →-∞ .
+In this case, one can use a technique known as the principle of stationary phase to answer both these questions affirmatively, although there is the rather surprising fact that the Airy function decays almost exponentially fast as x →+∞, but only polynomially fast as x →-∞.
 
 ### T7. Formula / identity · PDF p.471-474 · `medium`
 
-This operator has a well-known (partial) inverse, integration , which takes f to the function F that is defined by the formula x f(y) d y.
+This operator has a well-known (partial) inverse, integration, which takes f to the function F that is defined by the formula x f(y) d y.
 
 ### T8. Formula / identity · PDF p.471-474 · `medium`
 
-This takes f to a function f ˆ , given by the formula ∞ f(x) ˆ = e - 2 π i xy f(y) d y. -∞ It is also of interest to consider operators that take two or more inputs.
+This takes f to a function f ˆ, given by the formula ∞ f(x) ˆ = e - 2 π i xy f(y) d y. -∞ It is also of interest to consider operators that take two or more inputs.
 
 ### T9. Theory statement · PDF p.471-474 · `medium`
 
@@ -862,7 +869,7 @@ Next, one proves that every function in a much wider class can be approximated i
 - **Graph node:** `result-inequalities`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 473, 474
-> if | f (x) | ⩽ M , then | f(x) | 2 ⩽ M | f(x) | . This inequality is a special case of hölder’s inequality [V.19], which is one of the fundamental inequalities in harmonic
+> if | f (x) | ⩽ M, then | f(x) | 2 ⩽ M | f(x) |. This inequality is a special case of hölder’s inequality [V.19], which is one of the fundamental inequalities in harmonic
 > just writes out the definition of f ∗ g(x) and applies the cauchy-schwarz inequality [V.19]. As a consequence, one can draw the qualitative conclusion that
 
 ### R2. Functions (I.2 §2.2)
@@ -903,7 +910,7 @@ Next, one proves that every function in a much wider class can be approximated i
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 473
-> A less intuitive, but particularly important, example is the fourier transform [III.27]. This takes f to a function f ˆ , given by the formula
+> A less intuitive, but particularly important, example is the fourier transform [III.27]. This takes f to a function f ˆ, given by the formula
 
 ### R7. Function Spaces (III.29)
 
@@ -951,7 +958,7 @@ Next, one proves that every function in a much wider class can be approximated i
 - **Graph node:** `concept-transforms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 473
-> referred to as an operator . (In some contexts it is also called a transform [III.91].) Operators may seem like fairly complicated mathematical objects—their inputs
+> referred to as an operator. (In some contexts it is also called a transform [III.91].) Operators may seem like fairly complicated mathematical objects—their inputs
 
 ### R13. Trigonometric Functions (III.92)
 

@@ -125,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Unitary and Orthogonal Maps：complete mathematical theory card
+# Unitary and Orthogonal Maps: complete mathematical theory card
 
 > 中文: **Unitary and Orthogonal Maps**
 
@@ -146,12 +146,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** unitary
 - **Evidence:** PDF p.263; confidence `high`
 
-If H is a real Hilbert space (as opposed to a complex one), then the word “orthogonal” is used instead of “unitary” and the corresponding Lie group is called O(n) .
+If H is a real Hilbert space (as opposed to a complex one), then the word “orthogonal” is used instead of “unitary” and the corresponding Lie group is called O(n).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.263 · `high`
 
@@ -168,7 +168,7 @@ $$
 
 ### T1. Theory statement · PDF p.263 · `medium`
 
-In particular, this implies that ∥ Tx ∥= ∥ x ∥ for every x , and therefore that T is an isometry (that is, a map that preserves distances).
+In particular, this implies that ∥ Tx ∥= ∥ x ∥ for every x, and therefore that T is an isometry (that is, a map that preserves distances).
 
 
 ## Mathematical concept inventory
@@ -185,7 +185,7 @@ In particular, this implies that ∥ Tx ∥= ∥ x ∥ for every x , and therefo
 - **Graph node:** `section-concept-lie-theory-1-lie-groups-cacc2b5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 263
-> tary maps form a group. If H is n dimensional, then this group is an important lie group [III.48 §1] called U(n) . If H is a real Hilbert space (as opposed to a com-
+> tary maps form a group. If H is n dimensional, then this group is an important lie group [III.48 §1] called U(n). If H is a real Hilbert space (as opposed to a com-
 
 
 ## Verification boundary

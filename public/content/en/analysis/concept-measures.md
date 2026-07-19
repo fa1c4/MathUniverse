@@ -194,7 +194,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Measures：complete mathematical theory card
+# Measures: complete mathematical theory card
 
 > 中文: **测度**
 
@@ -215,12 +215,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Lebesgue measure
 - **Evidence:** PDF p.269-270; confidence `high`
 
-More generally, in many other settings, one wants to end up with a sigma-algebra, containing all the sets one is interested in, on which we can define a countably additive measure, or “length function.” The above example is called Lebesgue measure on [ 0 , 1 ] .
+More generally, in many other settings, one wants to end up with a sigma-algebra, containing all the sets one is interested in, on which we can define a countably additive measure, or “length function.” The above example is called Lebesgue measure on [0, 1].
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.269 · `medium`
 
@@ -245,11 +245,11 @@ $$
 ### F3. mathematical-expression · PDF p.269 · `high`
 
 $$
-[0, d_{1}], [d_{1}, d_{1}+d_{2}], . . . .
+[0, d_{1}], [d_{1}, d_{1}+d_{2}],....
 $$
 
-- **Source transcription:** `[0, d1], [d1, d1+d2], . . . .`
-- **Context:** the intervals to be the intervals [0, d1], [d1, d1+d2], . . . .
+- **Source transcription:** `[0, d1], [d1, d1+d2],....`
+- **Context:** the intervals to be the intervals [0, d1], [d1, d1+d2],....
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.269 · `medium`
@@ -264,9 +264,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.269 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0,^{1}
-$$
+```
 
 - **Source transcription:** `[0,1`
 - **Context:** 2, then certainly the left-to-right intervals will cover only the inter- 2]∩Q, but it is possible for the original intervals to cover all of [0, 1]∩Q, since we can just enumerate the
@@ -274,9 +276,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.269 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ]_{2}\cap \mathbb{Q}
-$$
+```
 
 - **Source transcription:** `2]∩Q`
 - **Context:** 2]∩Q, but it is possible for the original intervals
@@ -284,19 +288,23 @@ $$
 
 ### F7. mathematical-expression · PDF p.269 · `low`
 
-$$
-, . . ._{4} }, or\mathbb{Q}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `4, . . . }, or Q`
+```text
+, . . ._{4} }, or\mathbb{Q}
+```
+
+- **Source transcription:** `4,...}, or Q`
 - **Context:** 2, 1 3, 1 A natural first attempt would be to use finite unions of intervals: one could take the length of a set A to be
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F8. mathematical-expression · PDF p.269 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (b_{1} -a_{1}) +
-$$
+```
 
 - **Source transcription:** `(b1 -a1) +`
 - **Context:** the length of A to be the infimum of (b1 -a1) +
@@ -325,11 +333,11 @@ $$
 ### F11. mathematical-expression · PDF p.269 · `high`
 
 $$
-[a_{1}, b_{1}], [a_{2}, b_{2}], . . .
+[a_{1}, b_{1}], [a_{2}, b_{2}],...
 $$
 
-- **Source transcription:** `[a1, b1], [a2, b2], . . .`
-- **Context:** other words, given intervals [a1, b1], [a2, b2], . . . , with
+- **Source transcription:** `[a1, b1], [a2, b2],...`
+- **Context:** other words, given intervals [a1, b1], [a2, b2],..., with
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.269 · `medium`
@@ -384,9 +392,11 @@ $$
 
 ### F17. definition · PDF p.270 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, 1])
-$$
+```
 
 - **Source transcription:** `[0, 1])`
 - **Context:** tion f (defined on [0, 1], say, and taking values in [0, 1])
@@ -452,7 +462,7 @@ This is a very useful fact, since it can be shown that every set that arises nat
 - **Graph node:** `concept-countability`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 269
-> rationals as q 1 , q 2 , . . . (see countable and uncountable sets [III.11]), and then put an interval of length 1 around q 1 , one of length 1
+> rationals as q 1, q 2,... (see countable and uncountable sets [III.11]), and then put an interval of length 1 around q 1, one of length 1
 
 ### R2. Dimension (III.17)
 

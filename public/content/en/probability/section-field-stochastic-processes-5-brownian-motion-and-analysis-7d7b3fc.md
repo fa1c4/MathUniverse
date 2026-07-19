@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Brownian Motion and Analysis：complete mathematical theory card
+# Brownian Motion and Analysis: complete mathematical theory card
 
 > 中文: **Brownian Motion and Analysis**
 

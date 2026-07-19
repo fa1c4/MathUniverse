@@ -154,7 +154,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If M is an algorithm, then we regard it as efficient if and only if it terminates in polynomial time .
+> If M is an algorithm, then we regard it as efficient if and only if it terminates in polynomial time.
 
 ### D2. Definition 2
 
@@ -165,7 +165,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that there are constants c and k such that the worst-case complexity T M always satisfies the inequality T M (n) ⩽ cn k .
+> This means that there are constants c and k such that the worst-case complexity T M always satisfies the inequality T M (n) ⩽ cn k.
 
 ### D3. Definition 3
 
@@ -176,7 +176,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A decision problem S ⊆ I is solvable in polynomial time if there is a Turing machine M , terminating in polynomial time, such that M(x) = 1 if and only if x ∈ S .
+> A decision problem S ⊆ I is solvable in polynomial time if there is a Turing machine M, terminating in polynomial time, such that M(x) = 1 if and only if x ∈ S.
 
 ### D4. Definition 4
 
@@ -192,7 +192,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.602 · `high`
 

@@ -322,7 +322,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Riemann-Roch Theorem：complete mathematical theory card
+# The Riemann-Roch Theorem: complete mathematical theory card
 
 > 中文: **黎曼-罗赫定理**
 
@@ -343,14 +343,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.746-748; confidence `medium`
 
-The definition of differentiability is a local one: a function is differentiable if and only if a certain condition holds at each point z , and the condition at z depends only on the behavior of f at points very close to z .
+The definition of differentiability is a local one: a function is differentiable if and only if a certain condition holds at each point z, and the condition at z depends only on the behavior of f at points very close to z.
 
 ### D2. holomorphic
 
 - **Chinese term:** holomorphic
 - **Evidence:** PDF p.746-748; confidence `medium`
 
-One of the most basic Riemann surfaces is the so-called Riemann sphere C ˆ , which is obtained from C by adding a “point at infinity.” A function f : C ˆ → C is said to be holomorphic if the following conditions hold: • f is differentiable at every point of C ; • f(z) tends to a limit w as z →∞ in any direction; • w is the value of f at ∞ .
+One of the most basic Riemann surfaces is the so-called Riemann sphere C ˆ, which is obtained from C by adding a “point at infinity.” A function f : C ˆ → C is said to be holomorphic if the following conditions hold: • f is differentiable at every point of C; • f(z) tends to a limit w as z →∞ in any direction; • w is the value of f at ∞.
 
 ### D3. Definition 3
 
@@ -364,14 +364,14 @@ We say that f(z) →∞ as z →∞ if we can make | f(z) | arbitrarily large by
 - **Chinese term:** meromorphic
 - **Evidence:** PDF p.746-748; confidence `medium`
 
-Note that some familiar functions such as e z are ruled out since it is possible for | z | to be large and e z to be small.) Functions with this property are called meromorphic .
+Note that some familiar functions such as e z are ruled out since it is possible for | z | to be large and e z to be small.) Functions with this property are called meromorphic.
 
 ### D5. elliptic functions
 
 - **Chinese term:** 椭圆函数
 - **Evidence:** PDF p.746-748; confidence `medium`
 
-Such functions are called elliptic functions .
+Such functions are called elliptic functions.
 
 ### D6. order
 
@@ -385,26 +385,26 @@ Near this pole, f tends to infinity at the same rate as the function 1 /z 2 does
 - **Chinese term:** simple
 - **Evidence:** PDF p.746-748; confidence `medium`
 
-Theorems and Problems As we might by now expect, this dimension turns out to be finite. riemann [VI.49] proved that if the poles are required to be simple (that is, d i = 1 for i = 1 , 2 , . . . r ), then the dimension l is at least r - g + 1, where g is the genus [III.33] of the surface, which means, roughly speaking, the number of holes it has.
+Theorems and Problems As we might by now expect, this dimension turns out to be finite. riemann [VI.49] proved that if the poles are required to be simple (that is, d i = 1 for i = 1, 2,... r), then the dimension l is at least r - g + 1, where g is the genus [III.33] of the surface, which means, roughly speaking, the number of holes it has.
 
 ### D8. Riemann’s inequality
 
 - **Chinese term:** Riemann’s inequality
 - **Evidence:** PDF p.746-748; confidence `high`
 
-This result is called Riemann’s inequality .
+This result is called Riemann’s inequality.
 
 ### D9. order
 
 - **Chinese term:** order
 - **Evidence:** PDF p.746-748; confidence `medium`
 
-One can even ask for some of the d i to be negative, interpreting a “pole of order at most d i ” to mean a zero of multiplicity at least - d i .
+One can even ask for some of the d i to be negative, interpreting a “pole of order at most d i ” to mean a zero of multiplicity at least - d i.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.746 · `high`
 
@@ -428,19 +428,23 @@ $$
 
 ### F3. equation-or-identity · PDF p.747 · `low`
 
-$$
-i = 1, 2, . . . r),
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `i = 1, 2, . . . r),`
-- **Context:** required to be simple (that is, di = 1 for i = 1, 2, . . . r),
+```text
+i = 1, 2, . . . r),
+```
+
+- **Source transcription:** `i = 1, 2,... r),`
+- **Context:** required to be simple (that is, di = 1 for i = 1, 2,... r),
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F4. mathematical-expression · PDF p.747 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r -g +
-$$
+```
 
 - **Source transcription:** `r -g +`
 - **Context:** then the dimension l is at least r -g + 1, where g is
@@ -468,9 +472,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.747 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 l = r -g +
-$$
+```
 
 - **Source transcription:** `l = r -g +`
 - **Context:** by Roch is 0, in which case l = r -g + 1. In particular,
@@ -488,9 +494,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.747 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d_{1}+\cdot \cdot \cdot +d_{r} -g+
-$$
+```
 
 - **Source transcription:** `d1+· · ·+dr -g+`
 - **Context:** l is now at least d1+· · ·+dr -g+1, with the difference
@@ -508,9 +516,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.747 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ℘(z) =z1_{2} +
-$$
+```
 
 - **Source transcription:** `℘(z) =z12 +`
 - **Context:** given by the formula \sum (z-mu-nv)2 - (mu+nv)2
@@ -518,9 +528,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.747 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (z-mu-nv)^{2} -
-$$
+```
 
 - **Source transcription:** `(z-mu-nv)2 -`
 - **Context:** ℘(z) =1 z2 + (mu+nv)2 (n,m)̸=(0,0)
@@ -539,7 +551,7 @@ $$
 ### F14. definition · PDF p.747 · `high`
 
 $$
-(n,m)̸=(0,0)
+(n,m) \ne (0,0)
 $$
 
 - **Source transcription:** `(n,m)̸=(0,0)`
@@ -569,11 +581,11 @@ Liouville’s theorem again implies that if such a function is holomorphic then 
 
 ### T3. Formula / identity · PDF p.746-748 · `medium`
 
-Weierstrass’s function (for the generators u and v ) is given by the formula ∑ ℘(z) = 1 z 2 + (z - mu - nv) 2 - (mu + nv) 2 (n,m) ̸= ( 0 , 0 ) Notice that the double periodicity is built into the definition, and that ℘ has a pole at every point in the lattice generated by u and v .
+Weierstrass’s function (for the generators u and v) is given by the formula ∑ ℘(z) = 1 z 2 + (z - mu - nv) 2 - (mu + nv) 2 (n,m) ̸= (0, 0) Notice that the double periodicity is built into the definition, and that ℘ has a pole at every point in the lattice generated by u and v.
 
 ### T4. Theorem · PDF p.746-748 · `high`
 
-The Riemann-Roch theorem is a basic tool for computing the dimensions of spaces of holomorphic or meromorphic functions on compact surfaces (which is often equivalent to requiring them to obey certain . symmetry conditions).
+The Riemann-Roch theorem is a basic tool for computing the dimensions of spaces of holomorphic or meromorphic functions on compact surfaces (which is often equivalent to requiring them to obey certain. symmetry conditions).
 
 ### T5. Theorem · PDF p.746-748 · `high`
 
@@ -646,7 +658,7 @@ Another generalization of which the same can be said is the famous atiyah-singer
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 746
-> A riemann surface [III.79] is a manifold [I.3 §6.9] that “looks locally like C ,” in the usual sense of this sort of
+> A riemann surface [III.79] is a manifold [I.3 §6.9] that “looks locally like C,” in the usual sense of this sort of
 
 ### R5. Genus (III.33)
 
@@ -670,7 +682,7 @@ Another generalization of which the same can be said is the famous atiyah-singer
 - **Graph node:** `concept-riemann-surfaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 746
-> A riemann surface [III.79] is a manifold [I.3 §6.9] that “looks locally like C ,” in the usual sense of this sort of
+> A riemann surface [III.79] is a manifold [I.3 §6.9] that “looks locally like C,” in the usual sense of this sort of
 
 ### R8. Compactness and Compactification (III.9)
 

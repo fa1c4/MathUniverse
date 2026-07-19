@@ -123,7 +123,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Curves, Surfaces, Threefolds：complete mathematical theory card
+# Curves, Surfaces, Threefolds: complete mathematical theory card
 
 > 中文: **Curves, Surfaces, Threefolds**
 
@@ -144,19 +144,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.390; confidence `high`
 
-This number d depends on X only and is called the dimension (or, to be precise, the algebraic dimension ) of X .
+This number d depends on X only and is called the dimension (or, to be precise, the algebraic dimension) of X.
 
 ### D2. a curve
 
 - **Chinese term:** 曲线
 - **Evidence:** PDF p.390; confidence `high`
 
-A variety of dimension 1 is called a curve .
+A variety of dimension 1 is called a curve.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.390 · `high`
 
@@ -180,9 +180,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.390 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{4} + y^{4} + z^{4} =
-$$
+```
 
 - **Source transcription:** `x4+ y4+ z4=`
 - **Context:** x4+ y4+ z4= 0 can be described by two indepen-

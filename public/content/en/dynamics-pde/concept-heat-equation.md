@@ -22,8 +22,7 @@ objects:
 - Gauss-Bonnet-Chern formula
 - initial distribution
 - boundary conditions
-- energy iden-
-- tities
+- energy identities
 - conservation of
 - total heat
 - Neumann
@@ -44,8 +43,7 @@ objects:
 - monotonicity
 - quasilinear
 - Gauss-Bonnet formula
-- reaction-diffusion sys-
-- tems
+- reaction-diffusion systems
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -75,8 +73,7 @@ keywords:
 - Gauss-Bonnet-Chern formula
 - initial distribution
 - boundary conditions
-- energy iden-
-- tities
+- energy identities
 - conservation of
 - total heat
 - Neumann
@@ -97,8 +94,7 @@ keywords:
 - monotonicity
 - quasilinear
 - Gauss-Bonnet formula
-- reaction-diffusion sys-
-- tems
+- reaction-diffusion systems
 - Hodge Laplacian
 - morphogenesis
 - Dirac operator
@@ -369,7 +365,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Heat Equation：complete mathematical theory card
+# The Heat Equation: complete mathematical theory card
 
 > 中文: **热方程**
 
@@ -390,14 +386,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** tities
 - **Evidence:** PDF p.239-242; confidence `medium`
 
-The first methods of this type are called energy identities .
+The first methods of this type are called energy identities.
 
 ### D2. conservation of
 
 - **Chinese term:** conservation
 - **Evidence:** PDF p.239-242; confidence `medium`
 
-The simplest two identities of this type are the conservation of total heat of an insulated body, d u(t, x ) d x = 0 , d t Ω and the energy identity, t |∇ u(s, x ) | 2 d x d s u 2 (t, x ) d x + 2 Ω Ω u 2 ( 0 , x ) d x. = Ω The second identity already captures a fundamental smoothing property of the heat equation: since all three integrands are nonnegative and the first and third integrals are finite, the average of the mean-square gradient of u is finite, even if the initial mean-square gradient is infinite, and it even decreases to zero with t .
+The simplest two identities of this type are the conservation of total heat of an insulated body, d u(t, x) d x = 0, d t Ω and the energy identity, t |∇ u(s, x) | 2 d x d s u 2 (t, x) d x + 2 Ω Ω u 2 (0, x) d x. = Ω The second identity already captures a fundamental smoothing property of the heat equation: since all three integrands are nonnegative and the first and third integrals are finite, the average of the mean-square gradient of u is finite, even if the initial mean-square gradient is infinite, and it even decreases to zero with t.
 
 ### D3. morphogenesis
 
@@ -409,7 +405,7 @@ This was suggested already in the work of turing [VI.94] in his attempt to under
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.239 · `medium`
 
@@ -443,9 +439,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.239 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = (x, y, z):
-$$
+```
 
 - **Source transcription:** `x = (x, y, z):`
 - **Context:** Ω is governed by the following classical heat equation, where u(t, x) is the temperature at time t at the point ∂ ∂t u(t, x) -Δu(t, x) = 0.
@@ -533,9 +531,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.240 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{0}(x, y, z) =
-$$
+```
 
 - **Source transcription:** `u0(x, y, z) =`
 - **Context:** \sum methods that apply to general classes of solutions Ckml sin(πkx) while also being sufficiently robust to be useful in the
@@ -573,9 +573,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.240 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(t, x, y, z) =
-$$
+```
 
 - **Source transcription:** `u(t, x, y, z) =`
 - **Context:** heat equation by a certain quantity, which may depend e-π2(k2+m2+l2)tCkml sin(πkx) on the given solution, and integrates by parts. The simk,m,l=0
@@ -614,7 +616,7 @@ $$
 ### F21. probability · PDF p.240 · `high`
 
 $$
-u^{\ast}(x) = C_{000} .
+u^{\ast}(x) = C_{000}.
 $$
 
 - **Source transcription:** `u∗(x) = C000.`
@@ -664,7 +666,7 @@ $$
 ### F26. inequality · PDF p.240 · `high`
 
 $$
-u(t,_{x \in \Omega , 0 \le t \le T} x)
+u(t,_{x \in \Omega, 0 \le t \le T} x)
 $$
 
 - **Source transcription:** `x∈Ω, 0⩽t⩽Tu(t, x)`
@@ -684,18 +686,20 @@ $$
 ### F28. inequality · PDF p.240 · `high`
 
 $$
-u(0, x),_{x \in \partial \Omega , 0 \le t \le T} u(t, x)
+u(0, x),_{x \in \partial \Omega, 0 \le t \le T} u(t, x)
 $$
 
 - **Source transcription:** `u(0, x),x∈∂Ω, 0⩽t⩽Tu(t, x)`
-- **Context:** ⩽max max ,
+- **Context:** ⩽max max,
 - **Transcription note:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.240 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(t) =
-$$
+```
 
 - **Source transcription:** `u(t) =`
 - **Context:** The solution u(t) is given by the formula u(t) =
@@ -773,9 +777,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.241 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial t u -
-$$
+```
 
 - **Source transcription:** `∂t u -`
 - **Context:** ∂ aij(x) ∂ u = 0,
@@ -783,9 +789,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.241 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 0,
-$$
+```
 
 - **Source transcription:** `= 0,`
 - **Context:** ∂t u - u ∂xi ∂xj
@@ -864,7 +872,7 @@ $$
 ### F46. mathematical-expression · PDF p.241 · `high`
 
 $$
-(4\pi t)^{n/ 2} e^{-| x - y | 2 / 4 t} .
+(4\pi t)^{n/ 2} e^{-| x - y | 2 / 4 t}.
 $$
 
 - **Source transcription:** `(4πt)n/2 e-|x-y|2/4t.`
@@ -873,9 +881,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.241 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p(t, x, y) =
-$$
+```
 
 - **Source transcription:** `p(t, x, y) =`
 - **Context:** called the heat kernel: (4πt)n/2 e-|x-y|2/4t. One of its many uses is that it allows one to construct solutions of the heat equation in the whole of space
@@ -908,17 +918,19 @@ g^{ij} (x) g(x) \partial
 $$
 
 - **Source transcription:** `gij(x) g(x) ∂`
-- **Context:** \sum ∂ \int .
+- **Context:** \sum ∂ \int.
 - **Transcription note:** clean mathematical typography
 
 ### F51. equation-or-identity · PDF p.241 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta _{M} =
-$$
+```
 
 - **Source transcription:** `ΔM =`
-- **Context:** \int . ∂xi ∂xj
+- **Context:** \int. ∂xi ∂xj
 - **Transcription note:** expression appears truncated
 
 ### F52. mathematical-expression · PDF p.241 · `high`
@@ -938,7 +950,7 @@ $$
 $$
 
 - **Source transcription:** `∂xi`
-- **Context:** . ΔM = ∂xj det g(x)
+- **Context:**. ΔM = ∂xj det g(x)
 - **Transcription note:** clean mathematical typography
 
 ### F54. inequality · PDF p.241 · `high`
@@ -963,19 +975,23 @@ $$
 
 ### F56. mathematical-expression · PDF p.241 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )]_{t}
-$$
+```
 
 - **Source transcription:** `t)]`
-- **Context:** 2Bx u(t, x) = E[u0( computed with the help of expectation value E is precisely the solution of the heat equation in Rnwith initial
+- **Context:** 2Bx u(t, x) = E[u0(computed with the help of expectation value E is precisely the solution of the heat equation in Rnwith initial
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F57. equation-or-identity · PDF p.241 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(t, x) = E[u_{0}(
-$$
+```
 
 - **Source transcription:** `u(t, x) = E[u0(`
 - **Context:** √ 2Bx t)] computed with the help of expectation value E is pre-
@@ -1018,7 +1034,7 @@ u(t, x) = E
 $$
 
 - **Source transcription:** `u(t, x) = E`
-- **Context:** t) , - which connects Brownian motion with solutions of the
+- **Context:** t), - which connects Brownian motion with solutions of the
 - **Transcription note:** clean mathematical typography
 
 ### F62. mathematical-expression · PDF p.241 · `high`
@@ -1028,7 +1044,7 @@ V(_{s} ) ds u_{0}(_{t} )
 $$
 
 - **Source transcription:** `V(s) dsu0(t)`
-- **Context:** 2Bx exp , u(t, x) = E
+- **Context:** 2Bx exp, u(t, x) = E
 - **Transcription note:** clean mathematical typography
 
 ### F63. equation-or-identity · PDF p.241 · `high`
@@ -1063,9 +1079,11 @@ $$
 
 ### F66. equation-or-identity · PDF p.242 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{- t\lambda i} \operatorname{tr} e^{- t \Delta M} =
-$$
+```
 
 - **Source transcription:** `-tλi= tr e-tΔM=`
 - **Context:** ∞ \sum p(t, x, x) dx, M
@@ -1084,7 +1102,7 @@ $$
 ### F68. mathematical-expression · PDF p.242 · `high`
 
 $$
-\Phi (+\infty , \cdot )
+\Phi (+\infty, \cdot )
 $$
 
 - **Source transcription:** `Φ(+∞, ·)`
@@ -1113,9 +1131,11 @@ $$
 
 ### F71. equation-or-identity · PDF p.242 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial u/\partial t -\Delta _{M} u = 0 with u(0, x) = u_{0}(x)
-$$
+```
 
 - **Source transcription:** `∂u/∂t -ΔMu = 0 with u(0, x) = u0(x)`
 - **Context:** where p(t, x, y) is such that any solution of the heat ble for the crucial monotonicity properties of the harmonic map heat flow, which come to light through the given by the expression
@@ -1184,10 +1204,10 @@ $$
 ### F78. equation-or-identity · PDF p.242 · `high`
 
 $$
-v = (v_{1}, . . . , v_{n}) and w = (w_{1}, . . . , w_{n})
+v = (v_{1},..., v_{n}) \text{and} w = (w_{1},..., w_{n})
 $$
 
-- **Source transcription:** `v = (v1, . . . , vn) and w = (w1, . . . , wn)`
+- **Source transcription:** `v = (v1,..., vn) and w = (w1,..., wn)`
 - **Context:** space of all real sequences of length n, as follows. If in the context of planar domains, is captured by Marc Kac’s well-known question, “Can one hear the shape of sequences, then their scalar product, denoted ⟨v, w⟩,
 - **Transcription note:** clean mathematical typography
 
@@ -1223,9 +1243,11 @@ $$
 
 ### F82. equation-or-identity · PDF p.242 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{- t\lambda i}(4\pi t)_{n/ 2} (Vol(M) + O(t))
-$$
+```
 
 - **Source transcription:** `-tλi=(4πt)n/2 (Vol(M) + O(t))`
 - **Context:** \sum the scalar product of (3, 2, -1) and (1, 4, 4) is 3 × 1 + 2 × 4 + (-1) × 4 = 7.) i=0
@@ -1233,9 +1255,11 @@ $$
 
 ### F83. equation-or-identity · PDF p.242 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2 \times 4 + (-1) \times 4 = 7.)
-$$
+```
 
 - **Source transcription:** `2 × 4 + (-1) × 4 = 7.)`
 - **Context:** e-tλi= (4πt)n/2 (Vol(M) + O(t)) i=0 ∞
@@ -1246,7 +1270,7 @@ $$
 
 ### T1. Conjecture · PDF p.239-242 · `high`
 
-Its influence has subsequently been felt in many corners of mathematics: it provides explanations for such disparate phenomena as the formation of ice (the Stefan problem ), the theory of incompressible viscous fluids (the navierstokes equation [III.23]), geometric flows (e.g., curve shortening, and the harmonic-map heat flow problem), brownian motion [IV.24], liquid filtration in porous media (the Hele-Shaw problem ), index theorems (e.g., the Gauss-Bonnet-Chern formula ), the price of stock options (the black-scholes formula [VII.9 §2]), and the topology of three-dimensional manifolds ( the poincaré conjecture [V.25]).
+Its influence has subsequently been felt in many corners of mathematics: it provides explanations for such disparate phenomena as the formation of ice (the Stefan problem), the theory of incompressible viscous fluids (the navierstokes equation [III.23]), geometric flows (e.g., curve shortening, and the harmonic-map heat flow problem), brownian motion [IV.24], liquid filtration in porous media (the Hele-Shaw problem), index theorems (e.g., the Gauss-Bonnet-Chern formula), the price of stock options (the black-scholes formula [VII.9 §2]), and the topology of three-dimensional manifolds (the poincaré conjecture [V.25]).
 
 ### T2. Theory statement · PDF p.239-242 · `medium`
 
@@ -1254,7 +1278,7 @@ The propagation of heat is based on a simple continuity principle.
 
 ### T3. Formula / identity · PDF p.239-242 · `medium`
 
-The solution u(t) is given by the formula u(t) = e - tH u 0 , where e - tH is the heat semigroup generated by H , which also takes the more explicit form ∞ ∑ e - λ n t C n ψ n ( x ). u(t, x ) = n = 0 Here the coefficients C n are the Fourier coefficients of u 0 relative to H : that is, they are the coefficients that ∞ arise when we write u 0 as a sum n = 0 C n ψ n .
+The solution u(t) is given by the formula u(t) = e - tH u 0, where e - tH is the heat semigroup generated by H, which also takes the more explicit form ∞ ∑ e - λ n t C n ψ n (x). u(t, x) = n = 0 Here the coefficients C n are the Fourier coefficients of u 0 relative to H : that is, they are the coefficients that ∞ arise when we write u 0 as a sum n = 0 C n ψ n.
 
 ### T4. Theorem · PDF p.239-242 · `high`
 
@@ -1266,15 +1290,15 @@ To derive an energy identity, one multiplies the heat equation by a certain quan
 
 ### T6. Formula / identity · PDF p.239-242 · `medium`
 
-The simplest two identities of this type are the conservation of total heat of an insulated body, d u(t, x ) d x = 0 , d t Ω and the energy identity, t |∇ u(s, x ) | 2 d x d s u 2 (t, x ) d x + 2 Ω Ω u 2 ( 0 , x ) d x. = Ω The second identity already captures a fundamental smoothing property of the heat equation: since all three integrands are nonnegative and the first and third integrals are finite, the average of the mean-square gradient of u is finite, even if the initial mean-square gradient is infinite, and it even decreases to zero with t .
+The simplest two identities of this type are the conservation of total heat of an insulated body, d u(t, x) d x = 0, d t Ω and the energy identity, t |∇ u(s, x) | 2 d x d s u 2 (t, x) d x + 2 Ω Ω u 2 (0, x) d x. = Ω The second identity already captures a fundamental smoothing property of the heat equation: since all three integrands are nonnegative and the first and third integrals are finite, the average of the mean-square gradient of u is finite, even if the initial mean-square gradient is infinite, and it even decreases to zero with t.
 
 ### T7. Theory statement · PDF p.239-242 · `medium`
 
-The second fundamental principle of the heat equation is the global maximum principle x ∈ Ω, 0 ⩽ t ⩽ T u(t, x ) max ⩽ max u( 0 , x ), x ∈ ∂Ω, 0 ⩽ t ⩽ T u(t, x ) max , which tells us the familiar fact that the hottest spot in the body, over all time, is either on its boundary or in the initial distribution.
+The second fundamental principle of the heat equation is the global maximum principle x ∈ Ω, 0 ⩽ t ⩽ T u(t, x) max ⩽ max u(0, x), x ∈ ∂Ω, 0 ⩽ t ⩽ T u(t, x) max, which tells us the familiar fact that the hottest spot in the body, over all time, is either on its boundary or in the initial distribution.
 
 ### T8. Formula / identity · PDF p.239-242 · `medium`
 
-This form of the Harnack inequality features a very important object in the study of the heat equation, called the heat kernel : ( 4 πt) n/ 2 e -| x - y | 2 / 4 t . p(t, x , y ) = One of its many uses is that it allows one to construct solutions of the heat equation in the whole of space (that is, in R n ) from initial data u 0 , by the formula u(t, x ) = R n p(t, x , y )u 0 ( y ) d y .
+This form of the Harnack inequality features a very important object in the study of the heat equation, called the heat kernel : (4 πt) n/ 2 e -| x - y | 2 / 4 t. p(t, x, y) = One of its many uses is that it allows one to construct solutions of the heat equation in the whole of space (that is, in R n) from initial data u 0, by the formula u(t, x) = R n p(t, x, y)u 0 (y) d y.
 
 ### T9. Theory statement · PDF p.239-242 · `medium`
 
@@ -1282,11 +1306,11 @@ It also shows that after a time t initial point disturbances become distributed 
 
 ### T10. Formula / identity · PDF p.239-242 · `medium`
 
-Among the most profitable applications of this relationship is the Feynman-Kac formula t √ √ 2 B x exp V( s ) d s u 0 ( u(t, x ) = E - which connects Brownian motion with solutions of the heat equation ∂ ∂t u(t, x ) - Δ u(t, x ) + V( x )u(t, x ) = 0 with initial data u 0 ( x ) .
+Among the most profitable applications of this relationship is the Feynman-Kac formula t √ √ 2 B x exp V(s) d s u 0 (u(t, x) = E - which connects Brownian motion with solutions of the heat equation ∂ ∂t u(t, x) - Δ u(t, x) + V(x)u(t, x) = 0 with initial data u 0 (x).
 
 ### T11. Theory statement · PDF p.239-242 · `medium`
 
-Under the assumption that the sectional curvature of N is nonpositive, it can be shown that the harmonic map heat flow is regular and converges, as t →+∞ , to a harmonic map between M and N , which is a critical III.37.
+Under the assumption that the sectional curvature of N is nonpositive, it can be shown that the harmonic map heat flow is regular and converges, as t →+∞, to a harmonic map between M and N, which is a critical III.37.
 
 ### T12. Theory statement · PDF p.239-242 · `medium`
 
@@ -1298,15 +1322,15 @@ This analysis shows in particular that any three-dimensional simply connected ma
 
 ### T14. Formula / identity · PDF p.239-242 · `medium`
 
-The former aspect, in the context of planar domains, is captured by Marc Kac’s well-known question, “Can one hear the shape of a drum?” For manifolds it begins with the Weyl formula ∞ ∑ e - tλ i = ( 4 πt) n/ 2 ( Vol (M) + O(t)) i = 0 as t tends to 0.
+The former aspect, in the context of planar domains, is captured by Marc Kac’s well-known question, “Can one hear the shape of a drum?” For manifolds it begins with the Weyl formula ∞ ∑ e - tλ i = (4 πt) n/ 2 (Vol (M) + O(t)) i = 0 as t tends to 0.
 
 ### T15. Formula / identity · PDF p.239-242 · `medium`
 
-The left-hand side of the identity is the trace of the heat kernel of Δ M .
+The left-hand side of the identity is the trace of the heat kernel of Δ M.
 
 ### T16. Formula / identity · PDF p.239-242 · `medium`
 
-M The right-hand side of the Weyl identity reflects the short-term asymptotics of the heat kernel p(t, x, y) .
+M The right-hand side of the Weyl identity reflects the short-term asymptotics of the heat kernel p(t, x, y).
 
 ### T17. Theorem · PDF p.239-242 · `medium`
 
@@ -1318,7 +1342,7 @@ The simplest example of this kind is the Gauss-Bonnet formula χ(M) = 2 π R, M 
 
 ### T19. Theorem · PDF p.239-242 · `high`
 
-A proof of a general atiyah-singer index theorem [V.2] involves heat flows associated with an operator given by the square of a Dirac operator .
+A proof of a general atiyah-singer index theorem [V.2] involves heat flows associated with an operator given by the square of a Dirac operator.
 
 
 ## Mathematical concept inventory
@@ -1409,7 +1433,7 @@ A proof of a general atiyah-singer index theorem [V.2] involves heat flows assoc
 - **Graph node:** `concept-hamiltonians`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 240
-> linear, self-adjoint [III.50 §3.2], nonnegative hamiltonian [III.35] H with a discrete set of eigenvalues λ n and corresponding eigenfunctions ψ n . That is, one
+> linear, self-adjoint [III.50 §3.2], nonnegative hamiltonian [III.35] H with a discrete set of eigenvalues λ n and corresponding eigenfunctions ψ n. That is, one
 
 ### R7. Hermitian and Self-Adjoint Maps (III.50 §3.2)
 
@@ -1441,7 +1465,7 @@ A proof of a general atiyah-singer index theorem [V.2] involves heat flows assoc
 - **Graph node:** `field-stochastic-processes`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 239
-> shortening, and the harmonic-map heat flow problem), brownian motion [IV.24], liquid filtration in porous media (the Hele-Shaw problem ), index theorems
+> shortening, and the harmonic-map heat flow problem), brownian motion [IV.24], liquid filtration in porous media (the Hele-Shaw problem), index theorems
 
 ### R11. The Atiyah-Singer Index Theorem (V.2)
 
@@ -1449,7 +1473,7 @@ A proof of a general atiyah-singer index theorem [V.2] involves heat flows assoc
 - **Graph node:** `result-atiyah-singer`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 242
-> A proof of a general atiyah-singer index theorem [V.2] involves heat flows associated with an operator given by the square of a Dirac operator .
+> A proof of a general atiyah-singer index theorem [V.2] involves heat flows associated with an operator given by the square of a Dirac operator.
 
 ### R12. The Poincaré Conjecture (V.25)
 
@@ -1457,7 +1481,7 @@ A proof of a general atiyah-singer index theorem [V.2] involves heat flows assoc
 - **Graph node:** `result-poincare`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 239
-> and the topology of three-dimensional manifolds ( the poincaré conjecture [V.25]). But the bright future of the heat equation could have been predicted at its birth:
+> and the topology of three-dimensional manifolds (the poincaré conjecture [V.25]). But the bright future of the heat equation could have been predicted at its birth:
 
 ### R13. Derivatives Pricing (VII.9 §2)
 
@@ -1465,7 +1489,7 @@ A proof of a general atiyah-singer index theorem [V.2] involves heat flows assoc
 - **Graph node:** `section-application-finance-2-derivatives-pricing-1553829`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 239
-> (e.g., the Gauss-Bonnet-Chern formula ), the price of stock options (the black-scholes formula [VII.9 §2]), and the topology of three-dimensional manifolds ( the
+> (e.g., the Gauss-Bonnet-Chern formula), the price of stock options (the black-scholes formula [VII.9 §2]), and the topology of three-dimensional manifolds (the
 
 
 ## Verification boundary

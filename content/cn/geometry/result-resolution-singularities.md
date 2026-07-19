@@ -283,7 +283,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, we regard two groups [I.3 §2.1] as equivalent if they are isomorphic [I.3 §4.1], and we regard two topological spaces [III.90] as equivalent if there is a continuous map from one to the other with a continuous inverse (in which case we say that they are homeomorphic ).
+> For instance, we regard two groups [I.3 §2.1] as equivalent if they are isomorphic [I.3 §4.1], and we regard two topological spaces [III.90] as equivalent if there is a continuous map from one to the other with a continuous inverse (in which case we say that they are homeomorphic).
 
 ### D2. birational
 
@@ -305,7 +305,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The main property of a variety V that is preserved by birational equivalence is the so-called function field of V , which consists of all rational functions defined on V .
+> The main property of a variety V that is preserved by birational equivalence is the so-called function field of V, which consists of all rational functions defined on V.
 
 ### D4. Definition 4
 
@@ -316,12 +316,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (What precisely this means is not completely obvious: in some contexts, V is a subset of a larger space such as C n in which one can talk about ratios of polynomials, and then one possible definition of a rational function on V is that it is an equivalence class of such ratios, where two of them are counted as equivalent if they take the same values on V .
+> (What precisely this means is not completely obvious: in some contexts, V is a subset of a larger space such as C n in which one can talk about ratios of polynomials, and then one possible definition of a rational function on V is that it is an equivalence class of such ratios, where two of them are counted as equivalent if they take the same values on V.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.745 · `high`
 
@@ -335,9 +335,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.745 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {(x, y, z) :
-$$
+```
 
 - **原始转写:** `{(x, y, z) :`
 - **英文上下文:** of V. Consider, for example, how we might map the infinite
@@ -345,9 +347,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.746 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} = z^{2}}
-$$
+```
 
 - **原始转写:** `x2+ y2= z2}`
 - **英文上下文:** x2+ y2= z2}. An obvious map would be the function
@@ -416,7 +420,7 @@ $$
 ### F10. limit · PDF p.746 · `high`
 
 $$
-f at \infty .
+f at \infty.
 $$
 
 - **原始转写:** `f at ∞.`
@@ -435,9 +439,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.746 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(z)|
-$$
+```
 
 - **原始转写:** `|f(z)|`
 - **英文上下文:** can make |f(z)| arbitrarily large by making |z| large
@@ -450,7 +456,7 @@ $$
 
 **中文导读：** 这是“奇点消解”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Riemann-Roch Theorem x 2 + y 2 = z 2 } .
+> The Riemann-Roch Theorem x 2 + y 2 = z 2}.
 
 ### T2. 定理 · PDF p.745-746 · `high`
 

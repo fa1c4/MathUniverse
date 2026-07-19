@@ -164,7 +164,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Tableaux：complete mathematical theory card
+# Tableaux: complete mathematical theory card
 
 > 中文: **Tableaux**
 
@@ -184,13 +184,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.584 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{\lambda} n!,
-$$
+```
 
 - **Source transcription:** `λ= n!,`
 - **Context:** \sum f2 λ⊢n
@@ -221,7 +223,7 @@ $$
 
 ### T1. Formula / identity · PDF p.584-585 · `medium`
 
-In other words, ∑ f 2 λ = n ! , λ ⊢ n a result known as the Young-Frobenius identity .
+In other words, ∑ f 2 λ = n!, λ ⊢ n a result known as the Young-Frobenius identity.
 
 ### T2. Formula / identity · PDF p.584-585 · `medium`
 
@@ -229,7 +231,7 @@ A gorgeous bijective proof of this identity, which has many beautiful properties
 
 ### T3. Formula / identity · PDF p.584-585 · `medium`
 
-It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of Young tableaux of the same shape, thereby proving the identity.
+It inputs a permutation π = π 1 π 2 · · · π n, and outputs a pair of Young tableaux of the same shape, thereby proving the identity.
 
 
 ## Mathematical concept inventory
@@ -250,7 +252,7 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `concept-permutation-groups`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 584
-> explicit bases for the irreducible representations [IV.9 §2] of the symmetric group [III.68]. For any partition λ = λ 1 · · · λ k of n , a Young tableau of shape λ is
+> explicit bases for the irreducible representations [IV.9 §2] of the symmetric group [III.68]. For any partition λ = λ 1 · · · λ k of n, a Young tableau of shape λ is
 
 ### R2. Representation Theory (IV.9)
 
@@ -258,7 +260,7 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `field-representation-theory`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 584
-> representation parametrized by λ . It follows by a result in representation theory [IV.9] known as Frobenius reciprocity that the same is true for all n . In other
+> representation parametrized by λ. It follows by a result in representation theory [IV.9] known as Frobenius reciprocity that the same is true for all n. In other
 
 ### R3. Why Vector Spaces? (IV.9 §2)
 
@@ -266,7 +268,7 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `section-field-representation-theory-2-why-vector-spaces-482f10f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 584
-> explicit bases for the irreducible representations [IV.9 §2] of the symmetric group [III.68]. For any partition λ = λ 1 · · · λ k of n , a Young tableau of shape λ is
+> explicit bases for the irreducible representations [IV.9 §2] of the symmetric group [III.68]. For any partition λ = λ 1 · · · λ k of n, a Young tableau of shape λ is
 
 
 ## Verification boundary

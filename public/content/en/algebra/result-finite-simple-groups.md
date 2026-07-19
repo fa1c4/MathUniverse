@@ -17,13 +17,11 @@ summary_en: This result entry situates Classification of Finite Simple Groups in
 intuition: ''
 objects:
 - Martin W. Liebeck
-- special lin-
-- ear
+- special linear
 - projective
 - special linear
 - projective orthogonal
-- symplec-
-- tic
+- symplectic
 - projective unitary
 - classical
 - finite simple groups of Lie type
@@ -54,13 +52,11 @@ keywords:
 - 代数
 - Algebra
 - Martin W. Liebeck
-- special lin-
-- ear
+- special linear
 - projective
 - special linear
 - projective orthogonal
-- symplec-
-- tic
+- symplectic
 - projective unitary
 - classical
 - finite simple groups of Lie type
@@ -225,7 +221,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Classification of Finite Simple Groups：complete mathematical theory card
+# The Classification of Finite Simple Groups: complete mathematical theory card
 
 > 中文: **有限单群分类**
 
@@ -253,7 +249,7 @@ Liebeck A finite group G is said to be simple if its only normal subgroups are t
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.710-712; confidence `medium`
 
-Let H be a finite group, and choose a maximal normal subgroup H 1 of H (this means that H 1 is not the whole of H , and it is not contained in any larger normal subgroup that is not the whole of H ); then choose a maximal normal subgroup H 2 of H 1 ; and so on.
+Let H be a finite group, and choose a maximal normal subgroup H 1 of H (this means that H 1 is not the whole of H, and it is not contained in any larger normal subgroup that is not the whole of H); then choose a maximal normal subgroup H 2 of H 1; and so on.
 
 ### D3. Definition 3
 
@@ -267,14 +263,14 @@ Next come the alternating groups A n : here A n is defined as the group consisti
 - **Chinese term:** 特殊线性
 - **Evidence:** PDF p.710-712; confidence `medium`
 
-For each prime power q , there is up to isomorphism a unique field of order q , and the corresponding special linear group in dimension n is denoted by SL n ( F q ) .
+For each prime power q, there is up to isomorphism a unique field of order q, and the corresponding special linear group in dimension n is denoted by SL n (F q).
 
-### D5. groups of matrices A ∈ SL n ( F q ) that satisfy an equation of the form A T JA = J
+### D5. groups of matrices A ∈ SL n (F q) that satisfy an equation of the form A T JA = J
 
-- **Chinese term:** form T JA = J的矩阵 ∈ SL N ( F q ) 该 satisfy 方程的群
+- **Chinese term:** form T JA = J的矩阵 ∈ SL N (F q) 该 satisfy 方程的群
 - **Evidence:** PDF p.710-712; confidence `high`
 
-There are a number of other families of finite simple matrix groups, which, very roughly speaking, are defined as groups of matrices A ∈ SL n ( F q ) that satisfy an equation of the form A T JA = J , where J is a nonsingular symmetric or skew-symmetric n × n matrix.
+There are a number of other families of finite simple matrix groups, which, very roughly speaking, are defined as groups of matrices A ∈ SL n (F q) that satisfy an equation of the form A T JA = J, where J is a nonsingular symmetric or skew-symmetric n × n matrix.
 
 ### D6. special linear
 
@@ -286,7 +282,7 @@ The families of projective special linear, symplectic, orthogonal, and unitary g
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.711 · `high`
 
@@ -320,9 +316,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.711 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{n}\mathbb{F}_{q}) =
-$$
+```
 
 - **Source transcription:** `n(Fq) =`
 - **Context:** groups PSLn(Fq) = SLn(Fq)/Z are simple (except when
@@ -370,9 +368,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.711 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A = (a
-$$
+```
 
 - **Source transcription:** `A = (a`
 - **Context:** A = (a¯ij), and then the group
@@ -380,9 +380,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.711 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {A \in SL_{n}(\mathbb{F}_{q}) : A^{T}
-$$
+```
 
 - **Source transcription:** `{A ∈SLn(Fq) : AT`
 - **Context:** if the finite field of order q has an automorphism α →α¯ of order 2, this can be extended to matrices A = I}, factored by its subgroup of scalar matrices, gives the projective unitary family of
@@ -390,9 +392,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.711 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A = I}
-$$
+```
 
 - **Source transcription:** `A = I}`
 - **Context:** A = I}, factored by its subgroup of
@@ -455,7 +459,7 @@ The sheer length of the proof of the classification theorem (estimated at around
 - **finite simple groups of Lie type — Lie type的有限单群** · PDF p.711
 - **von Neumann’s ergodic theorem — von Neumann’s ergodic 定理** · PDF p.712
 - **simple — simple** · PDF p.710
-- **groups of matrices A ∈ SL n ( F q ) that satisfy an equation of the form A T JA = J — form T JA = J的矩阵 ∈ SL N ( F q ) 该 satisfy 方程的群** · PDF p.710
+- **groups of matrices A ∈ SL n (F q) that satisfy an equation of the form A T JA = J — form T JA = J的矩阵 ∈ SL N (F q) 该 satisfy 方程的群** · PDF p.710
 
 ## Expanded source cross-references
 
@@ -473,7 +477,7 @@ The sheer length of the proof of the classification theorem (estimated at around
 - **Graph node:** `concept-monster-group`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 711
-> After this, new sporadic groups appeared at regular intervals, culminating in the monster [III.61], an amazing group of order around 10 54 , which was predicted
+> After this, new sporadic groups appeared at regular intervals, culminating in the monster [III.61], an amazing group of order around 10 54, which was predicted
 
 ### R3. Permutation Groups (III.68)
 

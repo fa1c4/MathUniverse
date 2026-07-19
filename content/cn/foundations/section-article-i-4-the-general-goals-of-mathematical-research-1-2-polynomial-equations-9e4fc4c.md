@@ -196,13 +196,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x-3)^{2}-
-$$
+```
 
 - **原始转写:** `(x-3)2-`
 - **英文上下文:** square, rewriting x2-6x+7 as (x-3)2-2. This allows
@@ -210,9 +212,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}-6x+
-$$
+```
 
 - **原始转写:** `x2-6x+`
 - **英文上下文:** square, rewriting x2-6x+7 as (x-3)2-2. This allows
@@ -220,9 +224,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x-3)^{2} =
-$$
+```
 
 - **原始转写:** `(x-3)2=`
 - **英文上下文:** us to rewrite the equation as (x-3)2= 2, which has the
@@ -240,9 +246,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -6x + 7 =
-$$
+```
 
 - **原始转写:** `x2-6x + 7 =`
 - **英文上下文:** we have a solution of x2-6x + 7 = 0 that lies between
@@ -250,9 +258,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -7x + 12 =
-$$
+```
 
 - **原始转写:** `x2-7x + 12 =`
 - **英文上下文:** such as x2-7x + 12 = 0. More generally, a polynomial
@@ -280,9 +290,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.72 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -6x + 7 = 0:
-$$
+```
 
 - **原始转写:** `x2-6x + 7 = 0:`
 - **英文上下文:** solve the more complicated equation x2-6x + 7 = 0:
@@ -290,9 +302,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -2 =
-$$
+```
 
 - **原始转写:** `x2-2 =`
 - **英文上下文:** tion x2-2 = 0, or equivalently x2= 2. The solution to

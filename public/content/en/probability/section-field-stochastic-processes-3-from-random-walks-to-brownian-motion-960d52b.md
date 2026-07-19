@@ -164,7 +164,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# From Random Walks to Brownian Motion：complete mathematical theory card
+# From Random Walks to Brownian Motion: complete mathematical theory card
 
 > 中文: **From Random Walks to Brownian Motion**
 
@@ -185,7 +185,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.672-674; confidence `medium`
 
-(In other words, B 0 (ω) = x for every ω in the underlying probability space.) • The sample paths are continuous. • Given any s < t the distribution of B t - B s is Gaussian with mean 0 and variance t - s . • Moreover, B t - B s is independent of the process up to time s .
+(In other words, B 0 (ω) = x for every ω in the underlying probability space.) • The sample paths are continuous. • Given any s < t the distribution of B t - B s is Gaussian with mean 0 and variance t - s. • Moreover, B t - B s is independent of the process up to time s.
 
 ### D2. Definition 2
 
@@ -199,19 +199,19 @@ We have not yet said what it means for the rescaled random walks S (n) to “con
 - **Chinese term:** Paul Lévy’s arcsine law
 - **Evidence:** PDF p.672-674; confidence `high`
 
-The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x( 1 - x) . π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2 .
+The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x(1 - x). π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2.
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.672-674; confidence `medium`
 
-A typical result is that if each individual step has mean 0 (as is the case when we have + 1 or - 1 with probability 1 2 ) and finite variance, then the limiting process will always be a simple rescaling of Brownian motion.
+A typical result is that if each individual step has mean 0 (as is the case when we have + 1 or - 1 with probability 1 2) and finite variance, then the limiting process will always be a simple rescaling of Brownian motion.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.672 · `high`
 
@@ -225,9 +225,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.672 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 • B_{0} = x
-$$
+```
 
 - **Source transcription:** `• B0 = x`
 - **Context:** • B0 = x. (In other words, B0(ω) = x for every ω in
@@ -315,9 +317,11 @@ $$
 
 ### F11. inequality · PDF p.673 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P[a \le X \le b] =
-$$
+```
 
 - **Source transcription:** `P[a ⩽X ⩽b] =`
 - **Context:** dx \int x(1 -x). π
@@ -325,9 +329,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.673 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \frac{2}{d}^{1 +\cdot \cdot \cdot + x )/ 2} .
-$$
+```
 
 - **Source transcription:** `1+···+xd2)/2.`
 - **Context:** one-dimensional Gaussian random variables is (2π)d/2 e-(x2 Since the quantity x2 1+ · · · + x2
@@ -335,9 +341,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.673 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (2\pi )^{d/ 2} e^{- (x 2}
-$$
+```
 
 - **Source transcription:** `(2π)d/2 e-(x2`
 - **Context:** tion [III.71 §3] of a vector made up of d independent one-dimensional Gaussian random variables is 1+···+x2 d)/2.
@@ -350,17 +358,17 @@ $$
 $$
 
 - **Source transcription:** `1+ · · · + x2`
-- **Context:** d)/2. Since the quantity x2 dis just the square of the distance from 0 to (x1, . . . , xd), the density does
+- **Context:** d)/2. Since the quantity x2 dis just the square of the distance from 0 to (x1,..., xd), the density does
 - **Transcription note:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.673 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **Source transcription:** `(x1, . . . , xd)`
-- **Context:** the distance from 0 to (x1, . . . , xd), the density does
+- **Source transcription:** `(x1,..., xd)`
+- **Context:** the distance from 0 to (x1,..., xd), the density does
 - **Transcription note:** clean mathematical typography
 
 ### F16. mathematical-expression · PDF p.674 · `high`
@@ -388,7 +396,7 @@ $$
 
 ### T1. Theory statement · PDF p.672-674 · `high`
 
-The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x( 1 - x) . π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2 .
+The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x(1 - x). π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2.
 
 
 ## Mathematical concept inventory

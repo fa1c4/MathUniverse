@@ -39,13 +39,11 @@ objects:
 - multiplier
 - energy level
 - Fourier multiplier
-- pseudodiffer-
-- ential operators
+- pseudodifferential operators
 - estimates
 - paraproducts
 - Plancherel identity
-- char-
-- acter
+- character
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -92,13 +90,11 @@ keywords:
 - multiplier
 - energy level
 - Fourier multiplier
-- pseudodiffer-
-- ential operators
+- pseudodifferential operators
 - estimates
 - paraproducts
 - Plancherel identity
-- char-
-- acter
+- character
 - representation
 - equal
 - convolution formula
@@ -464,7 +460,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Fourier Transform：complete mathematical theory card
+# The Fourier Transform: complete mathematical theory card
 
 > 中文: **傅里叶变换**
 
@@ -485,7 +481,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** even
 - **Evidence:** PDF p.227-231; confidence `high`
 
-For instance, f is called even if f( - x) = f(x) for every x , and it is called odd if f( - x) = - f(x) for every x .
+For instance, f is called even if f(- x) = f(x) for every x, and it is called odd if f(- x) = - f(x) for every x.
 
 ### D2. harmonic of order
 
@@ -499,21 +495,21 @@ If f is such a function and j is an integer between 0 and n - 1, then we say tha
 - **Chinese term:** N - 1 ∑ f j (z) = 1 f(ω K z)ω - jk
 - **Evidence:** PDF p.227-231; confidence `medium`
 
-If we define n - 1 ∑ f j (z) = 1 f(ω k z)ω - jk , n k = 0 then it is a simple exercise to prove that n - 1 ∑ f j (z) f(z) = j = 0 j ω - jk = n if k = 0 for every z (use the fact that and 0 otherwise), and that f j (ωz) = ω j f j (z) for every z .
+If we define n - 1 ∑ f j (z) = 1 f(ω k z)ω - jk, n k = 0 then it is a simple exercise to prove that n - 1 ∑ f j (z) f(z) = j = 0 j ω - jk = n if k = 0 for every z (use the fact that and 0 otherwise), and that f j (ωz) = ω j f j (z) for every z.
 
 ### D4. Pontryagin
 
 - **Chinese term:** Pontryagin
 - **Evidence:** PDF p.227-231; confidence `medium`
 
-The group Z is known as the Pontryagin dual of T .
+The group Z is known as the Pontryagin dual of T.
 
 ### D5. Fourier transform
 
 - **Chinese term:** 傅里叶变换
 - **Evidence:** PDF p.227-231; confidence `medium`
 
-These notational differences have some minor benefits and drawbacks, but they are all equivalent to each other. where R d f(x) e - 2 π i x · ξ d x. f(ξ) ˆ = The function f(ξ) ˆ is known as the Fourier transform of f , and the second formula is known as the Fourier inversion formula .
+These notational differences have some minor benefits and drawbacks, but they are all equivalent to each other. where R d f(x) e - 2 π i x · ξ d x. f(ξ) ˆ = The function f(ξ) ˆ is known as the Fourier transform of f, and the second formula is known as the Fourier inversion formula.
 
 ### D6. Fourier transform
 
@@ -525,7 +521,7 @@ This relationship means that the Fourier transform controls certain correlations
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.227 · `medium`
 
@@ -599,9 +595,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.227 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = x^{3} + 3x^{2} + 3x +
-$$
+```
 
 - **Source transcription:** `f(x) = x3+ 3x2+ 3x +`
 - **Context:** the function f(x) = x3+ 3x2+ 3x + 1 is neither even
@@ -620,7 +618,7 @@ $$
 ### F10. equation-or-identity · PDF p.227 · `high`
 
 $$
-f_{e}(x) = 3x^{2} + 1 and f_{o}(x) = x^{3} + 3x
+f_{e}(x) = 3x^{2} + 1 \text{and} f_{o}(x) = x^{3} + 3x
 $$
 
 - **Source transcription:** `fe(x) = 3x2+ 1 and fo(x) = x3+ 3x`
@@ -670,7 +668,7 @@ $$
 ### F15. equation-or-identity · PDF p.228 · `high`
 
 $$
-f (n)z_{n =-\infty}^^{n}
+f (n)z_{n =-\infty}^{n}
 $$
 
 - **Source transcription:** `n=-∞f (n)z^n`
@@ -680,7 +678,7 @@ $$
 ### F16. equation-or-identity · PDF p.228 · `high`
 
 $$
-f(\omega _{k = 0}^{k}z)\omega ^{- jk} ,
+f(\omega _{k = 0}^{k}z)\omega ^{- jk},
 $$
 
 - **Source transcription:** `k=0f(ωkz)ω-jk,`
@@ -690,7 +688,7 @@ $$
 ### F17. equation-or-identity · PDF p.228 · `high`
 
 $$
-f(z) =^{n j = - 0 1} f^{j}(z)_{j}\omega ^{- jk} = n if k = 0
+f(z) =^{n j = - 0 1} f^{j}(z)_{j}\omega ^{- jk} = n \text{if} k = 0
 $$
 
 - **Source transcription:** `f(z) =nj=-01fj(z)jω-jk = n if k = 0`
@@ -710,11 +708,11 @@ $$
 ### F19. mathematical-expression · PDF p.228 · `high`
 
 $$
-1, \omega , . . . , \omega ^{n - 1}
+1, \omega,..., \omega ^{n - 1}
 $$
 
-- **Source transcription:** `1, ω, . . . , ωn-1`
-- **Context:** 1, ω, . . . , ωn-1, or the cyclic group of order n. The root
+- **Source transcription:** `1, ω,..., ωn-1`
+- **Context:** 1, ω,..., ωn-1, or the cyclic group of order n. The root
 - **Transcription note:** clean mathematical typography
 
 ### F20. mathematical-expression · PDF p.228 · `medium`
@@ -820,7 +818,7 @@ $$
 ### F30. transform · PDF p.228 · `high`
 
 $$
-f(z) =_{n =-\infty} f(n)z^^{n} ,
+f(z) =_{n =-\infty} f(n)z^{n},
 $$
 
 - **Source transcription:** `f(z) =n=-∞f(n)z^n,`
@@ -840,7 +838,7 @@ $$
 ### F32. mathematical-expression · PDF p.228 · `high`
 
 $$
-H_{\lambda + 2 \pi} .
+H_{\lambda + 2 \pi}.
 $$
 
 - **Source transcription:** `Hλ+2π.`
@@ -849,9 +847,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.228 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(n)^ =
-$$
+```
 
 - **Source transcription:** `f(n)^ =`
 - **Context:** f on Hλ is always equal to the value taken on Hλ+2π. f(eiθ)e-inθdθ. This explains the name “plane waves.” It turns out that 2π
@@ -860,7 +860,7 @@ $$
 ### F34. mathematical-expression · PDF p.228 · `high`
 
 $$
-f(e^{i \theta} )e^{- i n\theta} d\theta .
+f(e^{i \theta} )e^{- i n\theta} d\theta.
 $$
 
 - **Source transcription:** `f(eiθ)e-inθdθ.`
@@ -879,9 +879,11 @@ $$
 
 ### F36. equation-or-identity · PDF p.228 · `high`
 
-$$
-f(x) = f(\xi )^ e^{2 \pi i x \cdot \xi} d\xi ,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+f(x) = f(\xi )^ e^{2 \pi i x \cdot \xi} d\xi,
+```
 
 - **Source transcription:** `f(x) =f(ξ)^e2πix·ξdξ,`
 - **Context:** ∞ n=-∞f (n)z^n converges. The issue becomes Rd
@@ -909,9 +911,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.228 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{n} =
-$$
+```
 
 - **Source transcription:** `an =`
 - **Context:** f(z) places. These notational differences have some minor benefits and zn+1 dz. drawbacks, but they are all equivalent to each other.
@@ -939,19 +943,23 @@ $$
 
 ### F42. transform · PDF p.229 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(\xi )^ =
-$$
+```
 
 - **Source transcription:** `f(ξ)^ =`
-- **Context:** where Rd f(x)e-2πix·ξ dx. The function f(ξ)^ is known as the Fourier transform of f , and the second formula is known as the Fourier
+- **Context:** where Rd f(x)e-2πix·ξ dx. The function f(ξ)^ is known as the Fourier transform of f, and the second formula is known as the Fourier
 - **Transcription note:** expression appears truncated
 
 ### F43. mathematical-expression · PDF p.229 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(\xi )^ e^{2 \pi i x \cdot \xi} d\xi
-$$
+```
 
 - **Source transcription:** `f(ξ)^e2πix·ξdξ`
 - **Context:** of plane waves, and the Laplacian has a very simple effect on each plane wave. To be explicit about it, Δf(x) = Δ Rd
@@ -980,7 +988,7 @@ $$
 ### F46. mathematical-expression · PDF p.229 · `high`
 
 $$
-(_{\mathbb{R} d}-4\pi ^{2}|\xi |^{2}) ^f(\xi )e^{2 \pi i x \cdot \xi} d\xi ,
+(_{\mathbb{R} d}-4\pi ^{2}|\xi |^{2}) ^f(\xi )e^{2 \pi i x \cdot \xi} d\xi,
 $$
 
 - **Source transcription:** `Rd(-4π2|ξ|2) ^f(ξ)e2πix·ξ dξ,`
@@ -990,7 +998,7 @@ $$
 ### F47. transform · PDF p.229 · `high`
 
 $$
-\Delta f(x) = \Delta f(\xi )e^{2 \pi i x \cdot \xi} d\xi .
+\Delta f(x) = \Delta f(\xi )e^{2 \pi i x \cdot \xi} d\xi.
 $$
 
 - **Source transcription:** `Δf(x) =Δf(ξ)e2πix·ξdξ.`
@@ -1014,7 +1022,7 @@ $$
 $$
 
 - **Source transcription:** `Δf(x) =j=1∂x∂2f2`
-- **Context:** d \sum where we think of the vector x in coordinate form, x = (x1, . . . , xd), and of f as a function f(x1, . . . , xd) of d
+- **Context:** d \sum where we think of the vector x in coordinate form, x = (x1,..., xd), and of f as a function f(x1,..., xd) of d
 - **Transcription note:** clean mathematical typography
 
 ### F50. mathematical-expression · PDF p.229 · `high`
@@ -1030,28 +1038,30 @@ $$
 ### F51. mathematical-expression · PDF p.229 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **Source transcription:** `(x1, . . . , xd)`
+- **Source transcription:** `(x1,..., xd)`
 - **Context:** j=1 where we think of the vector x in coordinate form, x = real variables. To avoid technicalities let us consider only those functions that are smooth enough for the
 - **Transcription note:** clean mathematical typography
 
 ### F52. mathematical-expression · PDF p.229 · `high`
 
 $$
-f(x_{1}, . . . , x_{d}) of d
+f(x_{1},..., x_{d}) of d
 $$
 
-- **Source transcription:** `f(x1, . . . , xd) of d`
+- **Source transcription:** `f(x1,..., xd) of d`
 - **Context:** j=1 where we think of the vector x in coordinate form, x = real variables. To avoid technicalities let us consider only those functions that are smooth enough for the
 - **Transcription note:** clean mathematical typography
 
 ### F53. equation-or-identity · PDF p.229 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** wave such as f(x) = e2πix·ξ, there is a very simple
@@ -1060,7 +1070,7 @@ $$
 ### F54. equation-or-identity · PDF p.229 · `high`
 
 $$
-\Delta e^{2 \pi i x \cdot \xi} = -4\pi ^{2}|\xi |^{2}e^{2 \pi i x \cdot \xi} .
+\Delta e^{2 \pi i x \cdot \xi} = -4\pi ^{2}|\xi |^{2}e^{2 \pi i x \cdot \xi}.
 $$
 
 - **Source transcription:** `Δe2πix·ξ= -4π2|ξ|2e2πix·ξ.`
@@ -1069,29 +1079,33 @@ $$
 
 ### F55. equation-or-identity · PDF p.229 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta ^{n}f(\xi ) = (-4\pi ^{2}|\xi |^{2})^{n} ^f(\xi )
-$$
+```
 
 - **Source transcription:** `Δnf(ξ) = (-4π2|ξ|2)n ^f(ξ)`
-- **Context:** the above formula to compute higher powers of the Laplacian: \int for n = 0, 1, 2, . . . .
+- **Context:** the above formula to compute higher powers of the Laplacian: \int for n = 0, 1, 2,....
 - **Transcription note:** clean mathematical typography
 
 ### F56. equation-or-identity · PDF p.229 · `high`
 
 $$
-n = 0, 1, 2, . . . .
+n = 0, 1, 2,....
 $$
 
-- **Source transcription:** `n = 0, 1, 2, . . . .`
+- **Source transcription:** `n = 0, 1, 2,....`
 - **Context:** Δnf(ξ) = (-4π2|ξ|2)n ^f(ξ) \int Indeed, we are now in a position to develop more general functions of the Laplacian. For instance, we can
 - **Transcription note:** clean mathematical typography
 
 ### F57. equation-or-identity · PDF p.229 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -\Delta f(\xi ) = 2\pi |\xi |f(\xi ).^
-$$
+```
 
 - **Source transcription:** `-Δf(ξ) = 2π|ξ|f(ξ).^`
 - **Context:** -Δf(ξ) = 2π|ξ|f(ξ).^
@@ -1119,9 +1133,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.230 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (f (x), g(x)) \mapsto
-$$
+```
 
 - **Source transcription:** `(f (x), g(x)) ↦`
 - **Context:** of the pointwise product operation (f (x), g(x)) ↦
@@ -1129,9 +1145,11 @@ $$
 
 ### F61. equation-or-identity · PDF p.230 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{\mathbb{R} d}f (x)|^{2} dx =
-$$
+```
 
 - **Source transcription:** `Rd |f (x)|2 dx =`
 - **Context:** type is the Plancherel identity, of a plane wave is replaced by the notion of a char- Rd | ^f(ξ)|2 dξ, acter (if the group is Abelian) or a representation (if
@@ -1140,7 +1158,7 @@ $$
 ### F62. transform · PDF p.230 · `high`
 
 $$
-|_{\mathbb{R} d} ^f(\xi )|^{2} d\xi ,
+|_{\mathbb{R} d} ^f(\xi )|^{2} d\xi,
 $$
 
 - **Source transcription:** `Rd | ^f(ξ)|2 dξ,`
@@ -1149,9 +1167,11 @@ $$
 
 ### F63. mathematical-expression · PDF p.230 · `high`
 
-$$
-f(\xi )^ g(\xi )^ e^{2 \pi i x \cdot \xi} d\xi .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+f(\xi )^ g(\xi )^ e^{2 \pi i x \cdot \xi} d\xi.
+```
 
 - **Source transcription:** `f(ξ)^g(ξ)^e2πix·ξdξ.`
 - **Context:** important series expansions, notably Dirichlet series, as well as expansions of functions in terms of special Rd f (y)g(x -y) dy = polynomials [III.85] such as orthogonal polynomials
@@ -1159,9 +1179,11 @@ $$
 
 ### F64. equation-or-identity · PDF p.230 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (y)g(x_{\mathbb{R} d} -y) dy =
-$$
+```
 
 - **Source transcription:** `Rd f (y)g(x -y) dy =`
 - **Context:** as well as expansions of functions in terms of special f(ξ)^g(ξ)^e2πix·ξdξ. polynomials [III.85] such as orthogonal polynomials Rd
@@ -1182,7 +1204,7 @@ $$
 
 ### T1. Formula / identity · PDF p.227-231 · `medium`
 
-We have a group of two transformations of the real line: one is the identity map ι : x ↦ x and the other is the reflection ρ : x ↦- x .
+We have a group of two transformations of the real line: one is the identity map ι : x ↦ x and the other is the reflection ρ : x ↦- x.
 
 ### T2. Formula / identity · PDF p.227-231 · `medium`
 
@@ -1190,19 +1212,19 @@ In fact, inspired by this, we can give a general formula for a decomposition of 
 
 ### T3. Formula / identity · PDF p.227-231 · `medium`
 
-Indeed, one can write ∞ ∑ f(n)z ˆ n , f(z) = n =-∞ where the numbers f(n) ˆ , called the Fourier coefficients of f at the frequencies n , are given by the formula 2 π f( e i θ ) e - i nθ d θ. f(n) ˆ = 2 π This formula can be thought of as the limiting case n → ∞ of the previous decomposition, restricted to the unit circle.
+Indeed, one can write ∞ ∑ f(n)z ˆ n, f(z) = n =-∞ where the numbers f(n) ˆ, called the Fourier coefficients of f at the frequencies n, are given by the formula 2 π f(e i θ) e - i nθ d θ. f(n) ˆ = 2 π This formula can be thought of as the limiting case n → ∞ of the previous decomposition, restricted to the unit circle.
 
 ### T4. Formula / identity · PDF p.227-231 · `medium`
 
-If f is holomorphic on the closed unit disk { z ∈ C : | z | ⩽ 1 } , then one can write ∞ ∑ a n z n , f(z) = n = 0 where the Taylor coefficient a n is given by the formula f(z) a n = z n + 1 d z.
+If f is holomorphic on the closed unit disk {z ∈ C : | z | ⩽ 1}, then one can write ∞ ∑ a n z n, f(z) = n = 0 where the Taylor coefficient a n is given by the formula f(z) a n = z n + 1 d z.
 
 ### T5. Formula / identity · PDF p.227-231 · `medium`
 
-These notational differences have some minor benefits and drawbacks, but they are all equivalent to each other. where R d f(x) e - 2 π i x · ξ d x. f(ξ) ˆ = The function f(ξ) ˆ is known as the Fourier transform of f , and the second formula is known as the Fourier inversion formula .
+These notational differences have some minor benefits and drawbacks, but they are all equivalent to each other. where R d f(x) e - 2 π i x · ξ d x. f(ξ) ˆ = The function f(ξ) ˆ is known as the Fourier transform of f, and the second formula is known as the Fourier inversion formula.
 
 ### T6. Formula / identity · PDF p.227-231 · `medium`
 
-Given a function f : R d → C , its Laplacian Δ f is defined by the formula d ∑ ∂ 2 f Δ f(x) = , ∂x 2 j j = 1 where we think of the vector x in coordinate form, x = (x 1 , . . . , x d ) , and of f as a function f(x 1 , . . . , x d ) of d real variables.
+Given a function f : R d → C, its Laplacian Δ f is defined by the formula d ∑ ∂ 2 f Δ f(x) =, ∂x 2 j j = 1 where we think of the vector x in coordinate form, x = (x 1,..., x d), and of f as a function f(x 1,..., x d) of d real variables.
 
 ### T7. Formula / identity · PDF p.227-231 · `medium`
 
@@ -1210,7 +1232,7 @@ To avoid technicalities let us consider only those functions that are smooth eno
 
 ### T8. Formula / identity · PDF p.227-231 · `medium`
 
-To be explicit about it, f(ξ) ˆ e 2 π i x · ξ d ξ Δ f(x) = Δ R d f(ξ) ˆ Δ e 2 π i x · ξ d ξ = R d R d ( - 4 π 2 | ξ | 2 ) ˆ f(ξ) e 2 π i x · ξ d ξ, = which gives us a formula for the Laplacian of a general function.
+To be explicit about it, f(ξ) ˆ e 2 π i x · ξ d ξ Δ f(x) = Δ R d f(ξ) ˆ Δ e 2 π i x · ξ d ξ = R d R d (- 4 π 2 | ξ | 2) ˆ f(ξ) e 2 π i x · ξ d ξ, = which gives us a formula for the Laplacian of a general function.
 
 ### T9. Formula / identity · PDF p.227-231 · `medium`
 
@@ -1218,19 +1240,19 @@ This formula represents Δ f as a superposition of plane waves.
 
 ### T10. Formula / identity · PDF p.227-231 · `medium`
 
-But any such representation is unique, and the Fourier inversion formula tells us that Δ f(ξ) e 2 π i x · ξ d ξ. Δ f(x) = R d Therefore, Δ f(ξ) = ( - 4 π 2 | ξ | 2 ) f(ξ), ˆ a fact that can also be derived directly from the definition of the Fourier transform using integration by parts.
+But any such representation is unique, and the Fourier inversion formula tells us that Δ f(ξ) e 2 π i x · ξ d ξ. Δ f(x) = R d Therefore, Δ f(ξ) = (- 4 π 2 | ξ | 2) f(ξ), ˆ a fact that can also be derived directly from the definition of the Fourier transform using integration by parts.
 
 ### T11. Formula / identity · PDF p.227-231 · `medium`
 
-This identity shows that the Fourier transform diagonalizes the Laplacian: the operation of taking the Laplacian, when viewed using the Fourier transform, is nothing more than multiplication of a function F(ξ) by the multiplier - 4 π 2 | ξ | 2 .
+This identity shows that the Fourier transform diagonalizes the Laplacian: the operation of taking the Laplacian, when viewed using the Fourier transform, is nothing more than multiplication of a function F(ξ) by the multiplier - 4 π 2 | ξ | 2.
 
 ### T12. Formula / identity · PDF p.227-231 · `medium`
 
-For instance, we can iterate the above formula to compute higher powers of the Laplacian: Δ n f(ξ) = ( - 4 π 2 | ξ | 2 ) n ˆ f(ξ) ∫ for n = 0 , 1 , 2 , . . . .
+For instance, we can iterate the above formula to compute higher powers of the Laplacian: Δ n f(ξ) = (- 4 π 2 | ξ | 2) n ˆ f(ξ) ∫ for n = 0, 1, 2,....
 
 ### T13. Formula / identity · PDF p.227-231 · `medium`
 
-One particularly important and striking estimate of this type is the Plancherel identity , R d | f (x) | 2 d x = R d | ˆ f(ξ) | 2 d ξ, which shows that the L 2 -norm of a Fourier transform is actually equal to the L 2 -norm of the original function.
+One particularly important and striking estimate of this type is the Plancherel identity, R d | f (x) | 2 d x = R d | ˆ f(ξ) | 2 d ξ, which shows that the L 2 -norm of a Fourier transform is actually equal to the L 2 -norm of the original function.
 
 ### T14. Formula / identity · PDF p.227-231 · `medium`
 
@@ -1246,7 +1268,7 @@ For instance, one can pursue the above ideas to establish the central limit theo
 
 ### T17. Theory statement · PDF p.227-231 · `medium`
 
-Such decompositions can have the advantage of being less constrained by the uncertainty principle , which asserts that it is impossible for both a function and its Fourier transform to be concentrated in very small regions of R d .
+Such decompositions can have the advantage of being less constrained by the uncertainty principle, which asserts that it is impossible for both a function and its Fourier transform to be concentrated in very small regions of R d.
 
 ### T18. Theory statement · PDF p.227-231 · `medium`
 
@@ -1301,7 +1323,7 @@ The uncertainty principle, being fundamental to quantum mechanics, also connects
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 227
-> quency or energy. The symmetry will usually be associated with a group [I.3 §2.1] G , which is usually Abelian. (In the case considered above, it is the two-element
+> quency or energy. The symmetry will usually be associated with a group [I.3 §2.1] G, which is usually Abelian. (In the case considered above, it is the two-element
 
 ### R2. Eigenvalues and Eigenvectors (I.3 §4.3)
 
@@ -1317,7 +1339,7 @@ The uncertainty principle, being fundamental to quantum mechanics, also connects
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 228
-> Taylor series expansion of a holomorphic function [I.3 §5.6]. If f is holomorphic on the closed unit disk { z ∈ C : | z | ⩽ 1 } , then one can write
+> Taylor series expansion of a holomorphic function [I.3 §5.6]. If f is holomorphic on the closed unit disk {z ∈ C : | z | ⩽ 1}, then one can write
 
 ### R4. Function Spaces (III.29)
 
@@ -1389,7 +1411,7 @@ The uncertainty principle, being fundamental to quantum mechanics, also connects
 - **Graph node:** `concept-trigonometric-functions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 227
-> tant examples is a decomposition into the trigonometric functions [III.92] sin (nx) and cos (nx) . They are also often related to physical concepts such as fre-
+> tant examples is a decomposition into the trigonometric functions [III.92] sin (nx) and cos (nx). They are also often related to physical concepts such as fre-
 
 ### R13. Harmonic Analysis (IV.11)
 

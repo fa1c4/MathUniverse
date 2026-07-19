@@ -206,7 +206,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Roughly speaking, combinatorial group theory is the study of groups defined in terms of presentations , that is, by means of generators and relations.
+> Roughly speaking, combinatorial group theory is the study of groups defined in terms of presentations, that is, by means of generators and relations.
 
 ### D2. Definition 2
 
@@ -233,15 +233,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.455 · `high`
 
 $$
-Γ = ⟨a_{1}, . . . , a_{n} | r_{1}, . . . , r_{m} ⟩
+Γ = \langle a_{1},..., a_{n} | r_{1},..., r_{m} \rangle
 $$
 
-- **原始转写:** `Γ = ⟨a1, . . . , an | r1, . . . , rm⟩`
+- **原始转写:** `Γ = ⟨a1,..., an | r1,..., rm⟩`
 - **英文上下文:** sion, I will postpone them to the next section, but I strongly advise the reader who is unfamiliar with the to pause and read that section before continuing with this one.
 - **转写说明:** clean mathematical typography
 
@@ -257,9 +257,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.455 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (\gamma ) =
-$$
+```
 
 - **原始转写:** `φ(γ) =`
 - **英文上下文:** tive homomorphism φ : Γ →Γ such that φ(γ) = 1 for

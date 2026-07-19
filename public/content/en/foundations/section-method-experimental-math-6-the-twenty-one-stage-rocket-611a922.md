@@ -107,7 +107,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Twenty-One-Stage Rocket：complete mathematical theory card
+# The Twenty-One-Stage Rocket: complete mathematical theory card
 
 > 中文: **The Twenty-One-Stage Rocket**
 
@@ -128,12 +128,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.1020-1021; confidence `medium`
 
-The condition that E n (μ) is upper triangular with 1s on the diagonal means that j - 1 ∑ (M n ) i,k e k,j = - (M n ) i,j , k = 0 for 0 ⩽ i ⩽ j - 1 and 1 ⩽ j ⩽ n - 1.
+The condition that E n (μ) is upper triangular with 1s on the diagonal means that j - 1 ∑ (M n) i,k e k,j = - (M n) i,j, k = 0 for 0 ⩽ i ⩽ j - 1 and 1 ⩽ j ⩽ n - 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.1020 · `high`
 
@@ -177,19 +177,23 @@ $$
 
 ### F5. mathematical-expression · PDF p.1020 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mu _{2} + 2j +\frac{3}{2})_{j - 1}
-$$
+```
 
 - **Source transcription:** `2μ + 2j + 32)j-1`
-- **Context:** k=0 (μ + 2j + 2)j(1 Δ2j(μ) = ,
+- **Context:** k=0 (μ + 2j + 2)j(1 Δ2j(μ) =,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. mathematical-expression · PDF p.1020 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\mu + 2j + 2)_{j}(^{1}
-$$
+```
 
 - **Source transcription:** `(μ + 2j + 2)j(1`
 - **Context:** (7) k=0 2μ + 2j + 3 2)j-1
@@ -197,12 +201,14 @@ $$
 
 ### F7. equation-or-identity · PDF p.1020 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta _{2 j} (\mu ) =
-$$
+```
 
 - **Source transcription:** `Δ2j(μ) =`
-- **Context:** 2μ + 2j + 3 2)j-1 , (j)j(1
+- **Context:** 2μ + 2j + 3 2)j-1, (j)j(1
 - **Transcription note:** expression appears truncated
 
 ### F8. mathematical-expression · PDF p.1020 · `high`
@@ -212,7 +218,7 @@ $$
 $$
 
 - **Source transcription:** `(j)j(12μ + j + 32)j-1`
-- **Context:** Δ2j(μ) = , Mn(μ)En(μ) = Ln(μ) (8)
+- **Context:** Δ2j(μ) =, Mn(μ)En(μ) = Ln(μ) (8)
 - **Transcription note:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.1020 · `high`
@@ -227,9 +233,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta _{2 2 j} (2\mu )}\frac{n}{j}\frac{-}{=}_{0}^{1}
-$$
+```
 
 - **Source transcription:** `2Δ2j(2μ)}jn=-01`
 - **Context:** is lower triangular, with the numbers {1 on its diagonal. Of course, if we can do this, then from (8), since det En(μ) = 1, we will have proved the the-
@@ -237,9 +245,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E_{n}(\mu ) =
-$$
+```
 
 - **Source transcription:** `En(μ) =`
 - **Context:** (8), since det En(μ) = 1, we will have proved the the-
@@ -267,19 +277,23 @@ $$
 
 ### F14. inequality · PDF p.1021 · `low`
 
-$$
-i > j4_{j - i} ((j- and1 -)^{j}i)^{- i}!(i)(\mu +_{2 (j} i_{-} +_{i)}( 12)\mu _{j} +_{- i}(\mu 2j + + j i + + i 2 +)_{j}\frac{-}{1}_{i}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `i > j4j-i((jand1 -)ji)-i!(i)(μ +2(j i- +i)( 12)μj +-i(μ 2j + + j i + + i 2 +)j-1i`
+```text
+i > j4_{j - i} ((j- and1 -)^{j}i)^{- i}!(i)(\mu +_{2 (j} i_{-} +_{i)}( 12)\mu _{j} +_{- i}(\mu 2j + + j i + + i 2 +)_{j}\frac{-}{1}_{i}
+```
+
+- **Source transcription:** `i > j4j-i((jand1 -)ji)-i!(i)(μ +2(j i- +i)(12)μj +-i(μ 2j + + j i + + i 2 +)j-1i`
 - **Context:** which is to find general formulas for the entries of the E matrix. The final result is that the (i, j) entry of En(μ) 2)j-i otherwise.
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F15. matrix · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{2 j - i}
-$$
+```
 
 - **Source transcription:** `2)j-i`
 - **Context:** (-1)j-i(i)2(j-i)(2μ + 2j + i + 2)j-i 4j-i(j -i)!(μ + i + 1)j-i(μ + j + i +1 otherwise. After divining that the E matrix has the above form,
@@ -298,7 +312,7 @@ $$
 ### F17. equation-or-identity · PDF p.1021 · `high`
 
 $$
-(M_{k = 0 n}^{j - 1})_{i,k} e_{k,j} = -(M_{n})_{i,j} ,
+(M_{k = 0 n}^{j - 1})_{i,k} e_{k,j} = -(M_{n})_{i,j},
 $$
 
 - **Source transcription:** `kj-=10(Mn)i,kek,j = -(Mn)i,j,`
@@ -307,9 +321,11 @@ $$
 
 ### F18. inequality · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le i \le j -
-$$
+```
 
 - **Source transcription:** `⩽i ⩽j -`
 - **Context:** for 0 ⩽i ⩽j -1 and 1 ⩽j ⩽n-1. We can regard these
@@ -317,9 +333,11 @@ $$
 
 ### F19. inequality · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le j \le n-
-$$
+```
 
 - **Source transcription:** `⩽j ⩽n-`
 - **Context:** for 0 ⩽i ⩽j -1 and 1 ⩽j ⩽n-1. We can regard these
@@ -327,9 +345,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.1021 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E_{4}(\mu ):
-$$
+```
 
 - **Source transcription:** `E4(μ):`
 - **Context:** some small values of n. Here is E4(μ):
@@ -351,7 +371,7 @@ $$
 \mu + 2 (\mu +(\mu 2)(\mu +6 3 +(\mu )( 3 +2)(\mu 5 +2)\mu 11 + 11) )
 $$
 
-- **Source transcription:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)( 3 +2)(μ 5 +2)μ 11 + 11))`
+- **Source transcription:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)(3 +2)(μ 5 +2)μ 11 + 11))`
 - **Context:** 6(μ + 5) - VIII. Final Perspectives
 - **Transcription note:** clean mathematical typography
 
@@ -364,7 +384,7 @@ Of course, if we can do this, then from (8), since det E n (μ) = 1, we will hav
 
 ### T2. Conjecture · PDF p.1020-1021 · `high`
 
-More precisely, (i) we will look at the matrix E n (μ) for various small values of n , and from those data we will conjecture the formula for the general (i, j) entry of the matrix; and then (ii) we will (well actually “we” won’t, but Andrews did) prove that the conjectured entries of the matrix are correct.
+More precisely, (i) we will look at the matrix E n (μ) for various small values of n, and from those data we will conjecture the formula for the general (i, j) entry of the matrix; and then (ii) we will (well actually “we” won’t, but Andrews did) prove that the conjectured entries of the matrix are correct.
 
 ### T3. Formula / identity · PDF p.1020-1021 · `medium`
 
@@ -372,7 +392,7 @@ What he did was to set up a system of twenty-one propositions, each of them a fa
 
 ### T4. Theory statement · PDF p.1020-1021 · `medium`
 
-That is to say, he showed that if, say, the thirteenth proposition was true for a certain value of n , then so was the fourteenth, etc., and if they were all true for that value of n , then the first proposition was true for n + 1.
+That is to say, he showed that if, say, the thirteenth proposition was true for a certain value of n, then so was the fourteenth, etc., and if they were all true for that value of n, then the first proposition was true for n + 1.
 
 
 ## Mathematical concept inventory

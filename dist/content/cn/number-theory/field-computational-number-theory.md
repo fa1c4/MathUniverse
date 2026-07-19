@@ -679,7 +679,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These numbers n are called Carmichael numbers , and unfortunately (from the point of view of testing primality) there are infinitely many of them, a result due to Alford, Granville, and me.
+> These numbers n are called Carmichael numbers, and unfortunately (from the point of view of testing primality) there are infinitely many of them, a result due to Alford, Granville, and me.
 
 ### D5. 数学
 
@@ -701,7 +701,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js . ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s) . n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ , which correspond to the zeros (and single pole) of ζ .
+> Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js. ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s). n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ, which correspond to the zeros (and single pole) of ζ.
 
 ### D7. Definition 7
 
@@ -712,7 +712,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To locate zeros of the complex function ζ(s) , a realvalued function g(t) is constructed with the property that ζ( 1 2 + i t) = 0 if and only if g(t) = 0.
+> To locate zeros of the complex function ζ(s), a realvalued function g(t) is constructed with the property that ζ(1 2 + i t) = 0 if and only if g(t) = 0.
 
 ### D8. prime
 
@@ -723,12 +723,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To put some meaning into a + b = c , we define the radical of a nonzero integer n as the product of the primes that divide n , denoting this as rad (n) .
+> To put some meaning into a + b = c, we define the radical of a nonzero integer n as the product of the primes that divide n, denoting this as rad (n).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.372 · `high`
 
@@ -742,9 +742,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.372 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 15 \times 17 + 14.
-$$
+```
 
 - **原始转写:** `= 15 × 17 + 14.`
 - **英文上下文:** which case we would discover that 269 = 15 × 17 + 14.
@@ -752,9 +754,11 @@ $$
 
 ### F3. inequality · PDF p.372 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d \le \sqrt{}n
-$$
+```
 
 - **原始转写:** `d ⩽√n`
 - **英文上下文:** d ⩽√n, one can give up on the trial dividing once one
@@ -762,9 +766,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.373 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^{n} \equiv a (
-$$
+```
 
 - **原始转写:** `an≡a (`
 - **英文上下文:** an≡a (mod n). If computing a large factorial modulo
@@ -783,7 +789,7 @@ $$
 ### F6. mathematical-expression · PDF p.373 · `high`
 
 $$
-(_{1}mod 91)
+(_{1}\operatorname{mod} 91)
 $$
 
 - **原始转写:** `1(mod 91)`
@@ -802,9 +808,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.373 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 720,
-$$
+```
 
 - **原始转写:** `= 720,`
 - **英文上下文:** of Wilson might just fit the bill. Note that 6! = 720,
@@ -822,9 +830,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.373 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \equiv -1 (
-$$
+```
 
 - **原始转写:** `≡-1 (`
 - **英文上下文:** 268! ≡-1 (mod 269), as we have already seen that
@@ -873,7 +883,7 @@ $$
 ### F15. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{2 i t} \equiv -1 (mod n)
+a^{2 i t} \equiv -1 (\operatorname{mod} n)
 $$
 
 - **原始转写:** `a2it≡-1 (mod n)`
@@ -883,7 +893,7 @@ $$
 ### F16. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{t} \equiv 1 (mod n)
+a^{t} \equiv 1 (\operatorname{mod} n)
 $$
 
 - **原始转写:** `at≡1 (mod n)`
@@ -902,19 +912,23 @@ $$
 
 ### F18. equation-or-identity · PDF p.374 · `low`
 
-$$
-i = 0, 1, . . . , s -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `i = 0, 1, . . . , s -`
-- **英文上下文:** for some i = 0, 1, . . . , s -1. Call this the strong Fer-
+```text
+i = 0, 1, . . . , s -
+```
+
+- **原始转写:** `i = 0, 1,..., s -`
+- **英文上下文:** for some i = 0, 1,..., s -1. Call this the strong Fer-
 - **转写说明:** expression appears truncated
 
 ### F19. inequality · PDF p.374 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a with 1 \le a \le n -1.
-$$
+```
 
 - **原始转写:** `a with 1 ⩽a ⩽n -1.`
 - **英文上下文:** if one were to choose randomly among all pairs a, n for which an≡a (mod n), with a < n and n bounded If you want only to be able to distinguish between by a large number x, almost certainly (as x grows) you
@@ -932,9 +946,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.374 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} \equiv 1 (
-$$
+```
 
 - **原始转写:** `x2≡1 (`
 - **英文上下文:** tions to the congruence x2≡1 (mod n), namely ±1.
@@ -942,9 +958,11 @@ $$
 
 ### F22. inequality · PDF p.374 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le a \le n-
-$$
+```
 
 - **原始转写:** `⩽a ⩽n-`
 - **英文上下文:** we pick some number a with 1 ⩽a ⩽n-1 and discover
@@ -953,7 +971,7 @@ $$
 ### F23. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{n - 1} \equiv 1 (mod n)
+a^{n - 1} \equiv 1 (\operatorname{mod} n)
 $$
 
 - **原始转写:** `an-1≡1 (mod n)`
@@ -972,9 +990,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.374 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} = a^{n - 1} \equiv 1 (
-$$
+```
 
 - **原始转写:** `x2= an-1≡1 (`
 - **英文上下文:** x2= an-1≡1 (mod n); so, by the simple property
@@ -992,9 +1012,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.374 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a = 2, n =
-$$
+```
 
 - **原始转写:** `a = 2, n =`
 - **英文上下文:** Let us try this idea with a = 2, n = 561. We
@@ -1002,9 +1024,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.374 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \equiv ^{560}1 (
-$$
+```
 
 - **原始转写:** `560≡1 (`
 - **英文上下文:** know already that 2560≡1 (mod 561), so what is
@@ -1042,9 +1066,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x + 1)^{7} \equiv x^{7} + 1 (
-$$
+```
 
 - **原始转写:** `(x + 1)7≡x7+ 1 (`
 - **英文上下文:** Thus, we have (x + 1)7≡x7+ 1 (mod 7). (Two poly-
@@ -1053,7 +1079,7 @@ $$
 ### F33. mathematical-expression · PDF p.375 · `high`
 
 $$
-(x + a)^{n} \equiv x^{n} + a^{n} \equiv x^{n} + a (mod n).
+(x + a)^{n} \equiv x^{n} + a^{n} \equiv x^{n} + a (\operatorname{mod} n).
 $$
 
 - **原始转写:** `(x + a)n≡xn+ an≡xn+ a (mod n).`
@@ -1083,7 +1109,7 @@ $$
 ### F36. mathematical-expression · PDF p.375 · `medium`
 
 $$
-g(x) \equiv h(x) (mod f(x))
+g(x) \equiv h(x) (\operatorname{mod} f(x))
 $$
 
 - **原始转写:** `g(x) ≡h(x) (mod f(x))`
@@ -1112,9 +1138,11 @@ $$
 
 ### F39. inequality · PDF p.375 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a \le 2(
-$$
+```
 
 - **原始转写:** `a ⩽2(`
 - **英文上下文:** holds for every positive integer a ⩽2(log n)2, then n
@@ -1123,7 +1151,7 @@ $$
 ### F40. mathematical-expression · PDF p.375 · `high`
 
 $$
-g(x)^{n} (mod n, f (x))
+g(x)^{n} (\operatorname{mod} n, f (x))
 $$
 
 - **原始转写:** `g(x)n(mod n, f (x))`
@@ -1133,21 +1161,21 @@ $$
 ### F41. mathematical-expression · PDF p.375 · `high`
 
 $$
-(x + a)^{n} \equiv x^{n} + a (mod n, f (x))
+(x + a)^{n} \equiv x^{n} + a (\operatorname{mod} n, f (x))
 $$
 
 - **原始转写:** `(x + a)n≡xn+ a (mod n, f (x))`
-- **英文上下文:** They have an auxiliary polynomial f(x) of not-too-high degree such that, if for each a = 1, 2, . . . , B, for a not-too-high bound B, then n must be in a set that contains the primes and
+- **英文上下文:** They have an auxiliary polynomial f(x) of not-too-high degree such that, if for each a = 1, 2,..., B, for a not-too-high bound B, then n must be in a set that contains the primes and
 - **转写说明:** clean mathematical typography
 
 ### F42. equation-or-identity · PDF p.375 · `high`
 
 $$
-a = 1, 2, . . . , B
+a = 1, 2,..., B
 $$
 
-- **原始转写:** `a = 1, 2, . . . , B`
-- **英文上下文:** for each a = 1, 2, . . . , B, for a not-too-high bound B,
+- **原始转写:** `a = 1, 2,..., B`
+- **英文上下文:** for each a = 1, 2,..., B, for a not-too-high bound B,
 - **转写说明:** clean mathematical typography
 
 ### F43. mathematical-expression · PDF p.375 · `high`
@@ -1172,9 +1200,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n)^{10 . 5}
-$$
+```
 
 - **原始转写:** `n)10.5`
 - **英文上下文:** about (log n)10.5for the algorithm. Using a numeri-
@@ -1182,9 +1212,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n)^{7 . 5}
-$$
+```
 
 - **原始转写:** `n)7.5`
 - **英文上下文:** to (log n)7.5. Recently, Lenstra and I presented a not-so-
@@ -1193,7 +1225,7 @@ $$
 ### F47. mathematical-expression · PDF p.376 · `high`
 
 $$
-n^{1 / 2} ,
+n^{1 / 2},
 $$
 
 - **原始转写:** `n1/2,`
@@ -1243,7 +1275,7 @@ $$
 ### F52. equation-or-identity · PDF p.376 · `high`
 
 $$
-(a_{2} + b) and v = 1
+(a_{2} + b) \text{and} v = 1
 $$
 
 - **原始转写:** `2(a + b) and v = 1`
@@ -1293,11 +1325,11 @@ $$
 ### F57. mathematical-expression · PDF p.377 · `high`
 
 $$
-(a_{1}, a_{2}, . . . , a_{k})
+(a_{1}, a_{2},..., a_{k})
 $$
 
-- **原始转写:** `(a1, a2, . . . , ak)`
-- **英文上下文:** tor (a1, a2, . . . , ak). Since squares are detected by all
+- **原始转写:** `(a1, a2,..., ak)`
+- **英文上下文:** tor (a1, a2,..., ak). Since squares are detected by all
 - **转写说明:** clean mathematical typography
 
 ### F58. equation-or-identity · PDF p.377 · `high`
@@ -1307,14 +1339,16 @@ $$
 $$
 
 - **原始转写:** `414342222---164916491649 = = = 32 115 200,,,`
-- **英文上下文:** a square, and so be able to use Fermat’s method. Let’s try it: ... Well, no squares yet, which is not surprising, since the
+- **英文上下文:** a square, and so be able to use Fermat’s method. Let’s try it:... Well, no squares yet, which is not surprising, since the
 - **转写说明:** clean mathematical typography
 
 ### F59. equation-or-identity · PDF p.377 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2^{5}3^{0}5^{0}
-$$
+```
 
 - **原始转写:** `= 253050`
 - **英文上下文:** third numbers, which are 32 = 253050and 200 =
@@ -1373,7 +1407,7 @@ $$
 ### F65. mathematical-expression · PDF p.377 · `high`
 
 $$
-(41 \cdot 43)^{2} \equiv 80^{2} (mod 1649).
+(41 \cdot 43)^{2} \equiv 80^{2} (\operatorname{mod} 1649).
 $$
 
 - **原始转写:** `(41 · 43)2≡802(mod 1649).`
@@ -1382,9 +1416,11 @@ $$
 
 ### F66. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{2} \equiv v^{2} (
-$$
+```
 
 - **原始转写:** `u2≡v2(`
 - **英文上下文:** That is, we have a pair u, v with u2≡v2(mod 1649).
@@ -1392,9 +1428,11 @@ $$
 
 ### F67. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{2}-v^{2} =
-$$
+```
 
 - **原始转写:** `u2-v2=`
 - **英文上下文:** This is not quite the same as having u2-v2= 1649, but
@@ -1432,9 +1470,11 @@ $$
 
 ### F71. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u -v (or u + v
-$$
+```
 
 - **原始转写:** `u -v (or u + v`
 - **英文上下文:** computation of the GCD of u -v (or u + v) with
@@ -1442,9 +1482,11 @@ $$
 
 ### F72. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u = 41\cdot 43 \equiv 114 (
-$$
+```
 
 - **原始转写:** `u = 41·43 ≡114 (`
 - **英文上下文:** u = 41·43 ≡114 (mod 1649), and so we see instantly
@@ -1462,9 +1504,11 @@ $$
 
 ### F74. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u ̸\equiv \pm v (
-$$
+```
 
 - **原始转写:** `u ̸≡±v (`
 - **英文上下文:** that u ̸≡±v (mod 1649), so we are in business. The
@@ -1472,9 +1516,11 @@ $$
 
 ### F75. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -80 =
-$$
+```
 
 - **原始转写:** `-80 =`
 - **英文上下文:** GCD of 114 -80 = 34 with 1649 is 17. Dividing, we see
@@ -1482,9 +1528,11 @@ $$
 
 ### F76. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 17 \cdot
-$$
+```
 
 - **原始转写:** `= 17 ·`
 - **英文上下文:** that 1649 = 17 · 97, and we are done.
@@ -1512,9 +1560,11 @@ $$
 
 ### F79. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 j^{2} \equiv f(j) (
-$$
+```
 
 - **原始转写:** `j2≡f(j) (`
 - **英文上下文:** viewed these as congruences j2≡f(j) (mod n). Then
@@ -1533,7 +1583,7 @@ $$
 ### F81. mathematical-expression · PDF p.377 · `high`
 
 $$
-u^{2} \equiv v^{2} (mod n). Since u ̸\equiv \pm v (mod n)
+u^{2} \equiv v^{2} (\operatorname{mod} n). \text{since} u \not\equiv \pm v (\operatorname{mod} n)
 $$
 
 - **原始转写:** `u2≡v2(mod n). Since u ̸≡±v (mod n)`
@@ -1542,9 +1592,11 @@ $$
 
 ### F82. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{k} \equiv 1 (
-$$
+```
 
 - **原始转写:** `uk≡1 (`
 - **英文上下文:** orem there are many numbers u with uk≡1 (mod p)
@@ -1552,9 +1604,11 @@ $$
 
 ### F83. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{k} ̸\equiv 1 (
-$$
+```
 
 - **原始转写:** `uk̸≡1 (`
 - **英文上下文:** and uk̸≡1 (mod q). Say you have one of these, and let
@@ -1562,9 +1616,11 @@ $$
 
 ### F84. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n)^{2 / 3} ),
-$$
+```
 
 - **原始转写:** `n)2/3),`
 - **英文上下文:** conjectured time complexity of the type prime p we have the multiplicative group [I.3 §2.1] of the p -1 nonzero residues mod p. Furthermore, when for a value of c slightly below 2. For composite numbers
@@ -1572,9 +1628,11 @@ $$
 
 ### F85. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (c(\log n)^{1 / 3} (
-$$
+```
 
 - **原始转写:** `(c(log n)1/3(`
 - **英文上下文:** conjectured time complexity of the type prime p we have the multiplicative group [I.3 §2.1] of the p -1 nonzero residues mod p. Furthermore, when for a value of c slightly below 2. For composite numbers
@@ -1582,9 +1640,11 @@ $$
 
 ### F86. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + ax + b (
-$$
+```
 
 - **原始转写:** `x3+ ax + b (`
 - **英文上下文:** x3+ ax + b (mod p), for given integers a, b with
@@ -1602,9 +1662,11 @@ $$
 
 ### F88. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 + 2\sqrt{}p
-$$
+```
 
 - **原始转写:** `p + 1 + 2√p`
 - **英文上下文:** always lies between p + 1 -2√p and p + 1 + 2√p (see
@@ -1612,9 +1674,11 @@ $$
 
 ### F89. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 -2\sqrt{}p
-$$
+```
 
 - **原始转写:** `p + 1 -2√p`
 - **英文上下文:** always lies between p + 1 -2√p and p + 1 + 2√p (see
@@ -1632,9 +1696,11 @@ $$
 
 ### F91. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x) =
-$$
+```
 
 - **原始转写:** `(x) =`
 - **英文上下文:** rithmically and that li(x) =
@@ -1672,9 +1738,11 @@ $$
 
 ### F95. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (s) =
-$$
+```
 
 - **原始转写:** `ζ(s) =`
 - **英文上下文:** assumes that the Riemann zeta function ζ(s) =
@@ -1682,9 +1750,11 @@ $$
 
 ### F96. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {_{1}x}x^{- s - 1} dx, with {x}
-$$
+```
 
 - **原始转写:** `1{x}x-s-1 dx, with {x}`
 - **英文上下文:** This continuation may be seen quite concretely via the ∞ identity ζ(s) = s/(s -1) -s the fractional part of x (so that {x} = x -[x]): note
@@ -1703,7 +1773,7 @@ $$
 ### F98. mathematical-expression · PDF p.379 · `high`
 
 $$
-y^{2}z \equiv x^{3} + axz^{2} + bz^{3} (mod p).
+y^{2}z \equiv x^{3} + axz^{2} + bz^{3} (\operatorname{mod} p).
 $$
 
 - **原始转写:** `y2z ≡x3+ axz2+ bz3(mod p).`
@@ -1763,7 +1833,7 @@ $$
 ### F104. equation-or-identity · PDF p.379 · `low`
 
 $$
-\zeta (s) ̸=
+\zeta (s) \ne
 $$
 
 - **原始转写:** `ζ(s) ̸=`
@@ -1772,9 +1842,11 @@ $$
 
 ### F105. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z_{k} \equiv 0 (
-$$
+```
 
 - **原始转写:** `zk ≡0 (`
 - **英文上下文:** point at infinity mod p, then zk ≡0 (mod p), and if it
@@ -1782,9 +1854,11 @@ $$
 
 ### F106. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z_{k} ̸\equiv 0 (
-$$
+```
 
 - **原始转写:** `zk ̸≡0 (`
 - **英文上下文:** is not the point at infinity mod q, then zk ̸≡0 (mod q).
@@ -1802,9 +1876,11 @@ $$
 
 ### F108. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi (10^{22} ) =
-$$
+```
 
 - **原始转写:** `π(1022) =`
 - **英文上下文:** strength of the approximation li(x) to π(x) is uncanny. For example, take x = 1022. We have
@@ -1822,9 +1898,11 @@ $$
 
 ### F110. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n^{- s} =
-$$
+```
 
 - **原始转写:** `n-s=`
 - **英文上下文:** \sum p-js ζ(s) =
@@ -1853,7 +1931,7 @@ $$
 ### F113. equation-or-identity · PDF p.380 · `high`
 
 $$
-(^{j}1^{=} -^{0}p^{- s} )^{- 1} ,
+(^{j}1^{=} -^{0}p^{- s} )^{- 1},
 $$
 
 - **原始转写:** `(j1= -0p-s)-1,`
@@ -1882,9 +1960,11 @@ $$
 
 ### F116. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta \zeta (s)^{′}(s)= -
-$$
+```
 
 - **原始转写:** `ζζ(s)′(s)= -`
 - **英文上下文:** \sum ps-1= - p prime
@@ -1892,12 +1972,14 @@ $$
 
 ### F117. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p^{s} -1= -
-$$
+```
 
 - **原始转写:** `ps-1= -`
-- **英文上下文:** pjs . ζ(s)= - p prime
+- **英文上下文:** pjs. ζ(s)= - p prime
 - **转写说明:** expression appears truncated
 
 ### F118. equation-or-identity · PDF p.380 · `high`
@@ -1932,9 +2014,11 @@ $$
 
 ### F121. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Lambda (n) =
-$$
+```
 
 - **原始转写:** `Λ(n) =`
 - **英文上下文:** prime p and an integer j ⩾1, and Λ(n) = 0 if n is not
@@ -1942,21 +2026,23 @@ $$
 
 ### F122. equation-or-identity · PDF p.380 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -\zeta ^{′}(s)
-$$
+```
 
 - **原始转写:** `= -ζ′(s)`
-- **英文上下文:** ∞ \sum Λ(n) ζ(s) .
+- **英文上下文:** ∞ \sum Λ(n) ζ(s).
 - **转写说明:** clean mathematical typography
 
 ### F123. mathematical-expression · PDF p.380 · `medium`
 
 $$
-\Lambda (n) \zeta (s) .
+\Lambda (n) \zeta (s).
 $$
 
-- **原始转写:** `Λ(n)ζ(s) .`
+- **原始转写:** `Λ(n)ζ(s).`
 - **英文上下文:** \sum = -ζ′(s) ns n=1
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -1967,7 +2053,7 @@ n=1
 $$
 
 - **原始转写:** `n=1`
-- **英文上下文:** ζ(s) . ns \sum Λ(n)
+- **英文上下文:** ζ(s). ns \sum Λ(n)
 - **转写说明:** clean mathematical typography
 
 ### F125. mathematical-expression · PDF p.380 · `high`
@@ -1993,7 +2079,7 @@ $$
 ### F127. mathematical-expression · PDF p.380 · `high`
 
 $$
-\zeta ^{′}/\zeta
+\zeta ^{\\text{prime}}/\zeta
 $$
 
 - **原始转写:** `ζ′/ζ`
@@ -2022,9 +2108,11 @@ $$
 
 ### F130. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (x) = x -
-$$
+```
 
 - **原始转写:** `ψ(x) = x -`
 - **英文上下文:** ρ-log(2π) -1 2log(1 -x-2) ρ √
@@ -2072,9 +2160,11 @@ $$
 
 ### F135. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (1 -s) = 2(2\pi )^{- s} \cos(^{1}
-$$
+```
 
 - **原始转写:** `ζ(1 -s) = 2(2π)-scos(1`
 - **英文上下文:** ρ and 1 -ρ, which follows from Riemann’s functional logarithm, absolute value, and square root, yet it is 2πs)Γ (s)ζ(s), perequivalent to the Riemann hypothesis.
@@ -2082,9 +2172,11 @@ $$
 
 ### F136. mathematical-expression · PDF p.380 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi s)Γ (s)\zeta (s)_{2}
-$$
+```
 
 - **原始转写:** `2πs)Γ (s)ζ(s)`
 - **英文上下文:** logarithm, absolute value, and square root, yet it is equation ζ(1 -s) = 2(2π)-scos(1 equivalent to the Riemann hypothesis. haps provides some heuristic support for the Riemann
@@ -2152,9 +2244,11 @@ $$
 
 ### F143. mathematical-expression · PDF p.381 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (^{1}
-$$
+```
 
 - **原始转写:** `ζ(1`
 - **英文上下文:** To locate zeros of the complex function ζ(s), a realvalued function g(t) is constructed with the property 2+ it) = 0 if and only if g(t) = 0. By looking at sign changes for g(t) for 0 < t < T, we can get a lower
@@ -2162,9 +2256,11 @@ $$
 
 ### F144. equation-or-identity · PDF p.381 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(t) =
-$$
+```
 
 - **原始转写:** `g(t) =`
 - **英文上下文:** 2+ it) = 0 if and only if g(t) = 0. By looking at
@@ -2212,9 +2308,11 @@ $$
 
 ### F149. mathematical-expression · PDF p.382 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (j/100, (j + 1)/100]
-$$
+```
 
 - **原始转写:** `(j/100, (j + 1)/100]`
 - **英文上下文:** interval (j/100, (j + 1)/100] we can compute the pro-
@@ -2233,7 +2331,7 @@ $$
 ### F151. mathematical-expression · PDF p.382 · `high`
 
 $$
-m^{- 3 / 4} .
+m^{- 3 / 4}.
 $$
 
 - **原始转写:** `m-3/4.`
@@ -2253,7 +2351,7 @@ $$
 ### F153. mathematical-expression · PDF p.382 · `high`
 
 $$
-x^{1 / 4} ,
+x^{1 / 4},
 $$
 
 - **原始转写:** `x1/4,`
@@ -2282,9 +2380,11 @@ $$
 
 ### F156. inequality · PDF p.383 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a + b with 0_{0 <a<m/} < a < b < m_{2}a_{- 3 / 4} (m - anda)_{-} a, b_{3 / 4} \in R is propor-
-$$
+```
 
 - **原始转写:** `a + b with 00<a<m/ < a < b < m2a-3/4(m - anda)- a, b3/4 ∈R is propor-`
 - **英文上下文:** where a, b, and c all come from R. The probability that a number m may be represented tional to less than m the probability that a and m-a both lie in
@@ -2322,9 +2422,11 @@ $$
 
 ### F160. mathematical-expression · PDF p.383 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 m)_{2}^{- 3 / 4}
-$$
+```
 
 - **原始转写:** `2m)-3/4`
 - **英文上下文:** when m is even, since then a = m -a when a =1 2m: to cover this, we add the single term (1 above sum. Replacing each m -a in the sum with1
@@ -2332,9 +2434,11 @@ $$
 
 ### F161. equation-or-identity · PDF p.383 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (z/d)_{n}. (x/d)^{n} + (y/d)^{n} =
-$$
+```
 
 - **原始转写:** `(z/d)n. (x/d)n+ (y/d)n=`
 - **英文上下文:** the Fermat case of equal exponents, since a solution to xn+yn= znwith d the greatest common divisor of x, Concerning Fermat’s last theorem, one might ask how far it had actually been verified before the final
@@ -2383,7 +2487,7 @@ $$
 ### F166. equation-or-identity · PDF p.383 · `high`
 
 $$
-x^{u} + y^{v} = z^{w} ,
+x^{u} + y^{v} = z^{w},
 $$
 
 - **原始转写:** `xu+ yv= zw,`
@@ -2443,7 +2547,7 @@ $$
 ### F172. equation-or-identity · PDF p.383 · `high`
 
 $$
-(ac)^{u} + (bc)^{u} = c^{u + 1} .
+(ac)^{u} + (bc)^{u} = c^{u + 1}.
 $$
 
 - **原始转写:** `(ac)u+ (bc)u= cu+1.`
@@ -2483,7 +2587,7 @@ $$
 ### F176. inequality · PDF p.384 · `high`
 
 $$
-z^{w/u} and y \le z^{w/v}
+z^{w/u} \text{and} y \le z^{w/v}
 $$
 
 - **原始转写:** `zw/uand y ⩽zw/v`
@@ -2493,7 +2597,7 @@ $$
 ### F177. equation-or-identity · PDF p.384 · `high`
 
 $$
-9262141433_{3}\frac{8}{3}+1743++ 15 312 283\frac{7}{8} 1 549 034 2 213 459++3 76 271 96 222^{5}+ 11\frac{2}{2}\frac{4}{2}\frac{3}{3}====== 122 15 613 65 113 21 063 928 30 042 907^{7},_{7}^{2},,^{3} , \frac{2}{2},.
+9262141433_{3}\frac{8}{3}+1743++ 15 312 283\frac{7}{8} 1 549 034 2 213 459++3 76 271 96 222^{5}+ 11\frac{2}{2}\frac{4}{2}\frac{3}{3}====== 122 15 613 65 113 21 063 928 30 042 907^{7},_{7}^{2},,^{3}, \frac{2}{2},.
 $$
 
 - **原始转写:** `9262141433383+1743++ 15 312 28378 1 549 034 2 213 459++3 76 271 96 2225+ 11224233====== 122 15 613 65 113 21 063 928 30 042 9077,27,,3,22,.`
@@ -2503,7 +2607,7 @@ $$
 ### F178. inequality · PDF p.384 · `high`
 
 $$
-(x^{u}y^{v} z^{w} ) \le xyz \le (z^{w} )^{41 / 42} .
+(x^{u}y^{v} z^{w} ) \le xyz \le (z^{w} )^{41 / 42}.
 $$
 
 - **原始转写:** `(xuyvzw) ⩽xyz ⩽(zw)41/42.`
@@ -2522,9 +2626,11 @@ $$
 
 ### F180. inequality · PDF p.384 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (abc) > c_{1 - 1 /} \sqrt{}
-$$
+```
 
 - **原始转写:** `(abc) > c1-1/√`
 - **英文上下文:** lying structure. But how do we know that there is no rad(xuyvzw) ⩽xyz ⩽(zw)41/42. log c. (3)
@@ -2533,7 +2639,7 @@ $$
 ### F181. mathematical-expression · PDF p.384 · `medium`
 
 $$
-{2, 3, 7}, {2, 3, 8}, {2, 3, 9}, and {2, 4, 5}
+{2, 3, 7}, {2, 3, 8}, {2, 3, 9}, \text{and} {2, 4, 5}
 $$
 
 - **原始转写:** `{2, 3, 7}, {2, 3, 8}, {2, 3, 9}, and {2, 4, 5}`
@@ -2582,9 +2688,11 @@ $$
 
 ### F186. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a = 7^{2} \cdot 41^{2} \cdot 311^{3} =
-$$
+```
 
 - **原始转写:** `a = 72· 412· 3113=`
 - **英文上下文:** champion so far being that divide n, denoting this as rad(n). So, for example, rad(10) = 10, rad(72) = 6, and rad(65 536) = 2. b = 1116· 132· 79 = 613 474 843 408 551 921 511
@@ -2592,9 +2700,11 @@ $$
 
 ### F187. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (10) =
-$$
+```
 
 - **原始转写:** `(10) =`
 - **英文上下文:** ple, rad(10) = 10, rad(72) = 6, and rad(65 536) = 2.
@@ -2602,9 +2712,11 @@ $$
 
 ### F188. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (72) =
-$$
+```
 
 - **原始转写:** `(72) =`
 - **英文上下文:** ple, rad(10) = 10, rad(72) = 6, and rad(65 536) = 2.
@@ -2612,9 +2724,11 @@ $$
 
 ### F189. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ) = 2.
-$$
+```
 
 - **原始转写:** `) = 2.`
 - **英文上下文:** ple, rad(10) = 10, rad(72) = 6, and rad(65 536) = 2.
@@ -2622,9 +2736,11 @@ $$
 
 ### F190. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b = 11^{16} \cdot 13^{2} \cdot 79 =
-$$
+```
 
 - **原始转写:** `b = 1116· 132· 79 =`
 - **英文上下文:** b = 1116· 132· 79 = 613 474 843 408 551 921 511
@@ -2632,9 +2748,11 @@ $$
 
 ### F191. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c = 2 \cdot 3^{3} \cdot 5^{23} \cdot 953 =
-$$
+```
 
 - **原始转写:** `c = 2 · 33· 523· 953 =`
 - **英文上下文:** c = 2 · 33· 523· 953 = 613 474 845 886 230 468 750
@@ -2652,9 +2770,11 @@ $$
 
 ### F193. equation-or-identity · PDF p.384 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 28 828 335 646 110,
-$$
+```
 
 - **原始转写:** `= 28 828 335 646 110,`
 - **英文上下文:** \int log c. T(a, b, c) =log(c/r)
@@ -2667,23 +2787,25 @@ T(a, b, c) =\log(c/r)
 $$
 
 - **原始转写:** `T(a, b, c) =log(c/r)`
-- **英文上下文:** log c. = 28 828 335 646 110, \int = 2.43886 . . . .
+- **英文上下文:** log c. = 28 828 335 646 110, \int = 2.43886....
 - **转写说明:** clean mathematical typography
 
 ### F195. equation-or-identity · PDF p.384 · `high`
 
-$$
-= 2.43886 . . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= 2.43886 . . . .`
+```text
+= 2.43886 . . . .
+```
+
+- **原始转写:** `= 2.43886....`
 - **英文上下文:** T(a, b, c) =log(c/r) \int log c
 - **转写说明:** clean mathematical typography
 
 ### F196. inequality · PDF p.384 · `medium`
 
 $$
-b, c with a + b = c and rad(abc) < c^{1 - \varepsilon} .
+b, c with a + b = c \text{and} rad(abc) < c^{1 - \varepsilon}.
 $$
 
 - **原始转写:** `b, c with a + b = c and rad(abc) < c1-ε.`
@@ -2712,9 +2834,11 @@ $$
 
 ### F199. equation-or-identity · PDF p.385 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a + b + c + d =
-$$
+```
 
 - **原始转写:** `a + b + c + d =`
 - **英文上下文:** with a + b + c + d = 0. The condition that the terms be
@@ -2742,9 +2866,11 @@ $$
 
 ### F202. equation-or-identity · PDF p.385 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = 11^{k} -
-$$
+```
 
 - **原始转写:** `x = 11k-`
 - **英文上下文:** have a common factor of 2. Let x = 11k-1, which is
@@ -2753,7 +2879,7 @@ $$
 ### F203. inequality · PDF p.385 · `high`
 
 $$
-110(11^{k} -2)((11^{k} -1)^{2} + 1) < 110 \cdot 11^{3 k} .
+110(11^{k} -2)((11^{k} -1)^{2} + 1) < 110 \cdot 11^{3 k}.
 $$
 
 - **原始转写:** `110(11k-2)((11k-1)2+ 1) < 110 · 113k.`
@@ -2763,7 +2889,7 @@ $$
 ### F204. equation-or-identity · PDF p.385 · `high`
 
 $$
-F(x, y) and Ax^{p} + By^{q} = Cz^{r}.
+F(x, y) \text{and} Ax^{p} + By^{q} = Cz^{r}.
 $$
 
 - **原始转写:** `F(x, y) and Axp+ Byq= Czr.`
@@ -2827,7 +2953,7 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Wilson’s theorem asserts that if n is prime, then (n - 1 ) ! ≡- 1 ( mod n) .
+> Wilson’s theorem asserts that if n is prime, then (n - 1)! ≡- 1 (mod n).
 
 ### T7. 理论陈述 · PDF p.371-386 · `medium`
 
@@ -2845,13 +2971,13 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is hard to prove that something cannot be done, and in fact there is no theorem that says we cannot compute a ! mod b in polynomial time.
+> It is hard to prove that something cannot be done, and in fact there is no theorem that says we cannot compute a! mod b in polynomial time.
 
 ### T10. 定理 · PDF p.371-386 · `high`
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> So, Wilson’s theorem initially seems promising, but in fact it is no help at all unless we can find a fast way to compute a ! mod b .
+> So, Wilson’s theorem initially seems promising, but in fact it is no help at all unless we can find a fast way to compute a! mod b.
 
 ### T11. 定理 · PDF p.371-386 · `high`
 
@@ -2881,7 +3007,7 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The answer you should come to is that 3 91 ≡ 3 ( mod 91 ) : that is, the congruence for Fermat’s little theorem holds.
+> The answer you should come to is that 3 91 ≡ 3 (mod 91) : that is, the congruence for Fermat’s little theorem holds.
 
 ### T16. 定理 · PDF p.371-386 · `high`
 
@@ -2917,13 +3043,13 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, if n were composite, the Monier-Rabin theorem says that the chance that the strong Fermat congruence would hold for twenty random bases is at most 4 - 20 , which is less than one chance in a trillion.
+> Indeed, if n were composite, the Monier-Rabin theorem says that the chance that the strong Fermat congruence would hold for twenty random bases is at most 4 - 20, which is less than one chance in a trillion.
 
 ### T22. 定理 · PDF p.371-386 · `high`
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Up to log n log log n there are about log n primes (via the prime number theorem [V.26] discussed later in this article); so, heuristically, the probability that n is composite, but that none of these primes help us to prove it, is about 4 - log n < n - 4 / 3 .
+> Up to log n log log n there are about log n primes (via the prime number theorem [V.26] discussed later in this article); so, heuristically, the probability that n is composite, but that none of these primes help us to prove it, is about 4 - log n < n - 4 / 3.
 
 ### T23. 定理 · PDF p.371-386 · `high`
 
@@ -2935,19 +3061,19 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Given an integer a , consider the polynomial (x + a) n and expand it in the usual way through the binomial theorem.
+> Given an integer a, consider the polynomial (x + a) n and expand it in the usual way through the binomial theorem.
 
 ### T25. 定理 · PDF p.371-386 · `high`
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Two polynomials are congruent mod n if corresponding coefficients are congruent mod n .) In general, if n is prime and a is any integer, then via this binomial-theorem idea and Fermat’s little theorem we have (x + a) n ≡ x n + a n ≡ x n + a ( mod n).
+> (Two polynomials are congruent mod n if corresponding coefficients are congruent mod n.) In general, if n is prime and a is any integer, then via this binomial-theorem idea and Fermat’s little theorem we have (x + a) n ≡ x n + a n ≡ x n + a (mod n).
 
 ### T26. 理论陈述 · PDF p.371-386 · `medium`
 
 **中文导读：** 这是“计算数论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is an easy exercise to show that this congruence in the simple case a = 1 is actually equivalent to primality. n - 4 / 3 But as with the Wilson criterion we know no way of quickly verifying that all these coefficients are indeed divisible by n .
+> It is an easy exercise to show that this congruence in the simple case a = 1 is actually equivalent to primality. n - 4 / 3 But as with the Wilson criterion we know no way of quickly verifying that all these coefficients are indeed divisible by n.
 
 ### T27. 理论陈述 · PDF p.371-386 · `high`
 
@@ -2971,13 +3097,13 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> First of all, by Fermat’s little theorem there are many numbers u with u k ≡ 1 ( mod p) and u k ̸≡ 1 ( mod q) .
+> First of all, by Fermat’s little theorem there are many numbers u with u k ≡ 1 (mod p) and u k ̸≡ 1 (mod q).
 
 ### T31. 公式性陈述 · PDF p.371-386 · `medium`
 
 **中文导读：** 这是“计算数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We are exploiting the fact that u k is the group identity mod p , but not mod q .
+> We are exploiting the fact that u k is the group identity mod p, but not mod q.
 
 ### T32. 猜想 · PDF p.371-386 · `high`
 
@@ -2989,7 +3115,7 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We conjecture that the expected time for the elliptic curve method to find the least prime factor p of n is about exp 2 log p log log p arithmetic operations mod n .
+> We conjecture that the expected time for the elliptic curve method to find the least prime factor p of n is about exp 2 log p log log p arithmetic operations mod n.
 
 ### T34. 猜想 · PDF p.371-386 · `high`
 
@@ -3001,13 +3127,13 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Sixty years later, riemann [VI.49] showed how Gauss’s conjecture can be proved if one n n - s assumes that the Riemann zeta function ζ(s) = has no zeros in the complex half-plane where the real part of s is greater than 1 2 .
+> Sixty years later, riemann [VI.49] showed how Gauss’s conjecture can be proved if one n n - s assumes that the Riemann zeta function ζ(s) = has no zeros in the complex half-plane where the real part of s is greater than 1 2.
 
 ### T36. 公式性陈述 · PDF p.371-386 · `medium`
 
 **中文导读：** 这是“计算数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (For a brief description of the process of analytic continuation, see some fundamental mathematical definitions [I.3 §5.6].) This continuation may be seen quite concretely via the ∞ 1 { x } x - s - 1 d x , with { x } identity ζ(s) = s/(s - 1 ) - s the fractional part of x (so that { x } = x - [x] ): note that this integral converges quite nicely in the halfplane Re s > 0.
+> (For a brief description of the process of analytic continuation, see some fundamental mathematical definitions [I.3 §5.6].) This continuation may be seen quite concretely via the ∞ 1 {x} x - s - 1 d x, with {x} identity ζ(s) = s/(s - 1) - s the fractional part of x (so that {x} = x - [x]): note that this integral converges quite nicely in the halfplane Re s > 0.
 
 ### T37. 猜想 · PDF p.371-386 · `high`
 
@@ -3019,19 +3145,19 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The symmetry with ρ and 1 - ρ , which follows from Riemann’s functional equation ζ( 1 - s) = 2 ( 2 π) - s cos ( 1 2 πs)Γ (s)ζ(s) , perhaps provides some heuristic support for the Riemann hypothesis.) The connection to prime numbers begins with the fundamental theorem of arithmetic [V.14], which yields the identity ∞ ∞ ∑ ∑ n - s = p - js ζ(s) = n = 1 p prime j = 0 ( 1 - p - s ) - 1 , = p prime a product that converges when Re s > 1.
+> (The symmetry with ρ and 1 - ρ, which follows from Riemann’s functional equation ζ(1 - s) = 2 (2 π) - s cos (1 2 πs)Γ (s)ζ(s), perhaps provides some heuristic support for the Riemann hypothesis.) The connection to prime numbers begins with the fundamental theorem of arithmetic [V.14], which yields the identity ∞ ∞ ∑ ∑ n - s = p - js ζ(s) = n = 1 p prime j = 0 (1 - p - s) - 1, = p prime a product that converges when Re s > 1.
 
 ### T39. 公式性陈述 · PDF p.371-386 · `medium`
 
 **中文导读：** 这是“计算数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js . ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s) . n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ , which correspond to the zeros (and single pole) of ζ .
+> Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js. ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s). n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ, which correspond to the zeros (and single pole) of ζ.
 
 ### T40. 公式性陈述 · PDF p.371-386 · `medium`
 
 **中文导读：** 这是“计算数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, as Riemann showed, we have the following beautiful formula: ∑ x ρ ρ - log ( 2 π) - 1 2 log ( 1 - x - 2 ) ψ(x) = x - ρ if x itself is not a prime or prime power, and where the sum over the nontrivial zeros ρ of ζ is to be understood in the symmetric sense where we sum over those ρ with | Im ρ | < T and let T →∞ .
+> In fact, as Riemann showed, we have the following beautiful formula: ∑ x ρ ρ - log (2 π) - 1 2 log (1 - x - 2) ψ(x) = x - ρ if x itself is not a prime or prime power, and where the sum over the nontrivial zeros ρ of ζ is to be understood in the symmetric sense where we sum over those ρ with | Im ρ | < T and let T →∞.
 
 ### T41. 定理 · PDF p.371-386 · `high`
 
@@ -3043,13 +3169,13 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In addition, we can use the so-called argument principle from complex analysis to count the exact number of zeros with 0 < Im ρ < T .
+> In addition, we can use the so-called argument principle from complex analysis to count the exact number of zeros with 0 < Im ρ < T.
 
 ### T43. 定理 · PDF p.371-386 · `high`
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If p n is the n th prime, then the prime number theorem implies that p n ∼ n log n as n →∞ .
+> If p n is the n th prime, then the prime number theorem implies that p n ∼ n log n as n →∞.
 
 ### T44. 猜想 · PDF p.371-386 · `high`
 
@@ -3097,13 +3223,13 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since Fermat’s last theorem is the special case when u = v = w , we would have at most finitely many counterexamples to that as well.
+> Since Fermat’s last theorem is the special case when u = v = w, we would have at most finitely many counterexamples to that as well.
 
 ### T52. 公式性陈述 · PDF p.371-386 · `medium`
 
 **中文导读：** 这是“计算数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is the case a = 1, b = 2, u = 4 of a more general identity: if a , b are positive integers, and c = a u + b u , we have (ac) u + (bc) u = c u + 1 .
+> This is the case a = 1, b = 2, u = 4 of a more general identity: if a, b are positive integers, and c = a u + b u, we have (ac) u + (bc) u = c u + 1.
 
 ### T53. 定理 · PDF p.371-386 · `high`
 
@@ -3127,13 +3253,13 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (2007) for the treatment of the case { 2 , 3 , 7 } and links to other work. the abc conjecture [V.1] of Oesterlé and Masser is deceptively simple.
+> (2007) for the treatment of the case {2, 3, 7} and links to other work. the abc conjecture [V.1] of Oesterlé and Masser is deceptively simple.
 
 ### T57. 猜想 · PDF p.371-386 · `high`
 
 **中文导读：** 这是“计算数论”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Basically, the ABC conjecture asserts that if a + b = c , then the radical of abc cannot be too small.
+> Basically, the ABC conjecture asserts that if a + b = c, then the radical of abc cannot be too small.
 
 ### T58. 猜想 · PDF p.371-386 · `high`
 
@@ -3175,7 +3301,7 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> So, that if rad (abc) = r , then log (c/r)/ ∫ log c . let T(a, b, c) denote the test statistic log (c/r)/ There is a Web site maintained by Nitaj that contains a wealth of information about the ABC conjecture (www. math.unicaen.fr/˜nitaj/abc.html).
+> So, that if rad (abc) = r, then log (c/r)/ ∫ log c. let T(a, b, c) denote the test statistic log (c/r)/ There is a Web site maintained by Nitaj that contains a wealth of information about the ABC conjecture (www. math.unicaen.fr/˜nitaj/abc.html).
 
 ### T65. 定理 · PDF p.371-386 · `high`
 
@@ -3187,7 +3313,7 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Consider the case of an “ abcd conjecture.” Here we consider integers a , b , c , and d with a + b + c + d = 0.
+> Consider the case of an “ abcd conjecture.” Here we consider integers a, b, c, and d with a + b + c + d = 0.
 
 ### T67. 猜想 · PDF p.371-386 · `high`
 
@@ -3199,7 +3325,7 @@ $$
 
 **中文导读：** 这是“计算数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But consider the polynomial identity (x + 1 ) 5 = (x - 1 ) 5 + 10 (x 2 + 1 ) 2 - 8 (suggested to me by Granville).
+> But consider the polynomial identity (x + 1) 5 = (x - 1) 5 + 10 (x 2 + 1) 2 - 8 (suggested to me by Granville).
 
 ### T69. 公式性陈述 · PDF p.371-386 · `medium`
 

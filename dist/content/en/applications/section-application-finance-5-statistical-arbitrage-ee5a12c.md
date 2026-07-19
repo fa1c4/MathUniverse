@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - La Théorie de la Spéculation
 - Journal of Political Economy
-- Investigations on the Theory of the Brown-
-- ian Movement
+- Investigations on the Theory of the Brownian Movement
 - Journal of
 - Economic Theory
 - Stochastic Processes and Applications
@@ -51,8 +50,7 @@ keywords:
 - The Mathematics of Money
 - La Théorie de la Spéculation
 - Journal of Political Economy
-- Investigations on the Theory of the Brown-
-- ian Movement
+- Investigations on the Theory of the Brownian Movement
 - Journal of
 - Economic Theory
 - Stochastic Processes and Applications
@@ -120,7 +118,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Statistical Arbitrage：complete mathematical theory card
+# Statistical Arbitrage: complete mathematical theory card
 
 > 中文: **Statistical Arbitrage**
 

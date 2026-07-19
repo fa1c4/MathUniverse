@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# From Special to General Relativity：complete mathematical theory card
+# From Special to General Relativity: complete mathematical theory card
 
 > 中文: **From Special to General Relativity**
 

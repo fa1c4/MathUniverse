@@ -137,7 +137,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> A cardinal κ with those properties is called inaccessible .
+> A cardinal κ with those properties is called inaccessible.
 
 ### D2. 基数
 
@@ -148,7 +148,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact .
+> The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact.
 
 
 ## 完整公式与数学表达式
@@ -173,7 +173,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Large Cardinals”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This axiom, with the further requirement that κ be regular , that is, not the limit of fewer than κ smaller cardinals, was proposed in 1930 by sierpi´nski [VI.77] and tarski [VI.87], and it is the first of the largecardinal axioms .
+> This axiom, with the further requirement that κ be regular, that is, not the limit of fewer than κ smaller cardinals, was proposed in 1930 by sierpi´nski [VI.77] and tarski [VI.87], and it is the first of the largecardinal axioms.
 
 ### T4. 定理 · PDF p.650-651 · `high`
 
@@ -191,7 +191,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Large Cardinals”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact .
+> The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact.
 
 ### T7. 定理 · PDF p.650-651 · `high`
 

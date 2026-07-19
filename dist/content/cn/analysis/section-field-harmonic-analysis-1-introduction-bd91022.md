@@ -410,7 +410,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> First, a function is said to be uniformly bounded if there is some real number M such that | f (x) | ⩽ M for every x .
+> First, a function is said to be uniformly bounded if there is some real number M such that | f (x) | ⩽ M for every x.
 
 ### D2. uniformly bounded
 
@@ -421,7 +421,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It can often be useful to know that two functions f and g are “uniformly close,” which means that their difference f - g is uniformly bounded with a small bound M .
+> It can often be useful to know that two functions f and g are “uniformly close,” which means that their difference f - g is uniformly bounded with a small bound M.
 
 ### D3. 平方 integrable
 
@@ -443,7 +443,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, what is the smallest M ⩾ 0 such that | f(x) | ⩽ M for all (or almost all) x ∈ R ; this number is known as the sup norm or L ∞ -norm of f , and is denoted ∥ f ∥ L ∞ .
+> That is, what is the smallest M ⩾ 0 such that | f(x) | ⩽ M for all (or almost all) x ∈ R; this number is known as the sup norm or L ∞ -norm of f, and is denoted ∥ f ∥ L ∞.
 
 ### D5. convolution
 
@@ -454,7 +454,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The convolution, denoted f ∗ g , is defined as follows: ∞ f(y)g(x - y) d y. f ∗ g(x) = -∞ This is just a very small sample of interesting operators that one might look at.
+> The convolution, denoted f ∗ g, is defined as follows: ∞ f(y)g(x - y) d y. f ∗ g(x) = -∞ This is just a very small sample of interesting operators that one might look at.
 
 ### D6. 与
 
@@ -465,12 +465,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The second condition means that f ˜ takes the value zero everywhere outside some interval [ - M, M] .) Given any two functions f and g in L 2 , let f ˜ and ˜ g be approximations of this kind.
+> (The second condition means that f ˜ takes the value zero everywhere outside some interval [- M, M].) Given any two functions f and g in L 2, let f ˜ and ˜ g be approximations of this kind.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.472 · `high`
 
@@ -505,7 +505,7 @@ $$
 ### F4. equation-or-identity · PDF p.472 · `high`
 
 $$
-Ai(x) =_{-\infty}^{(x\xi + \xi 3 )} d\xi .
+Ai(x) =_{-\infty}^{(x\xi + \xi 3 )} d\xi.
 $$
 
 - **原始转写:** `Ai(x) =-∞(xξ+ξ3)dξ.`
@@ -545,7 +545,7 @@ $$
 ### F8. mathematical-expression · PDF p.472 · `high`
 
 $$
-x \to +\infty ,
+x \to +\infty,
 $$
 
 - **原始转写:** `x →+∞,`
@@ -555,7 +555,7 @@ $$
 ### F9. mathematical-expression · PDF p.472 · `high`
 
 $$
-x \to -\infty .
+x \to -\infty.
 $$
 
 - **原始转写:** `x →-∞.`
@@ -574,9 +574,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.472 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|^{2}dx)^{1 / 2}
-$$
+```
 
 - **原始转写:** `|f(x)|2dx)1/2`
 - **英文上下文:** Ai(x) = -∞ |f(x)|pdx)1/p. Similarly,
@@ -584,9 +586,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.472 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L^{2}-norm ∥f∥_{L 2} = (
-$$
+```
 
 - **原始转写:** `L2-norm ∥f∥L2 = (`
 - **英文上下文:** square integrable one can quantify this by introducing able harmonic analysis. There is another field called abstract harmonic analysis, which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using
@@ -604,9 +608,11 @@ $$
 
 ### F14. transform · PDF p.472 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L^{p}-norm ∥f∥_{L p} = (
-$$
+```
 
 - **原始转写:** `Lp-norm ∥f∥Lp = (`
 - **英文上下文:** one can quantify pth-power integrability for 0 < p < ∞ symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to rep-
@@ -614,9 +620,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.472 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|^{p} dx)^{1 /p}
-$$
+```
 
 - **原始转写:** `|f(x)|pdx)1/p`
 - **英文上下文:** -∞ |f(x)|2dx)1/2; more generally
@@ -634,9 +642,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.473 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|
-$$
+```
 
 - **原始转写:** `|f(x)|`
 - **英文上下文:** |f(x)| dx, its L1-norm, may well be quite small.
@@ -694,9 +704,11 @@ $$
 
 ### F23. inequality · PDF p.473 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f (x)| \le M, then |f(x)|^{2} \le M|f(x)|
-$$
+```
 
 - **原始转写:** `|f (x)| ⩽M, then |f(x)|2⩽M|f(x)|`
 - **英文上下文:** L∞, which follows easily from the trivial algebraic fact that is a special case of hölder’s inequality [V.19], which is one of the fundamental inequalities in harmonic
@@ -705,7 +717,7 @@ $$
 ### F24. inequality · PDF p.474 · `high`
 
 $$
-∥f \ast g∥_{L \infty} \le ∥f∥_{L 2} ∥g∥_{L 2} ,
+∥f \ast g∥_{L \infty} \le ∥f∥_{L 2} ∥g∥_{L 2},
 $$
 
 - **原始转写:** `∥f ∗g∥L∞⩽∥f∥L2∥g∥L2,`
@@ -734,9 +746,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.474 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = 3 +
-$$
+```
 
 - **原始转写:** `f(x) = 3 +`
 - **英文上下文:** tion is f(x) = 3 + sin(x) -2 cos(3x). A function like
@@ -799,7 +813,7 @@ $$
 
 **中文导读：** 这是“Introduction”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The answer is yes when n = 1, and no, but only just, when n = 2; this is a special case of the Sobolev embedding theorem , which is of fundamental importance in the analysis of partial differential equations [IV.12].) If so, what are the precise bounds one can obtain?
+> (The answer is yes when n = 1, and no, but only just, when n = 2; this is a special case of the Sobolev embedding theorem, which is of fundamental importance in the analysis of partial differential equations [IV.12].) If so, what are the precise bounds one can obtain?
 
 ### T2. 公式性陈述 · PDF p.471-474 · `medium`
 
@@ -811,7 +825,7 @@ $$
 
 **中文导读：** 这是“Introduction”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is another field called abstract harmonic analysis , which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to representation theory and functional analysis, and will not be discussed here. answer is to focus on its properties and see what can be deduced from them: even if the solution of a differential equation cannot be described by a useful formula, one may well be able to establish certain basic facts about it and be able to derive…
+> There is another field called abstract harmonic analysis, which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to representation theory and functional analysis, and will not be discussed here. answer is to focus on its properties and see what can be deduced from them: even if the solution of a differential equation cannot be described by a useful formula, one may well be able to establish certain basic facts about it and be able to derive…
 
 ### T4. 公式性陈述 · PDF p.471-474 · `medium`
 
@@ -829,19 +843,19 @@ $$
 
 **中文导读：** 这是“Introduction”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In this case, one can use a technique known as the principle of stationary phase to answer both these questions affirmatively, although there is the rather surprising fact that the Airy function decays almost exponentially fast as x →+∞ , but only polynomially fast as x →-∞ .
+> In this case, one can use a technique known as the principle of stationary phase to answer both these questions affirmatively, although there is the rather surprising fact that the Airy function decays almost exponentially fast as x →+∞, but only polynomially fast as x →-∞.
 
 ### T7. 公式性陈述 · PDF p.471-474 · `medium`
 
 **中文导读：** 这是“Introduction”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This operator has a well-known (partial) inverse, integration , which takes f to the function F that is defined by the formula x f(y) d y.
+> This operator has a well-known (partial) inverse, integration, which takes f to the function F that is defined by the formula x f(y) d y.
 
 ### T8. 公式性陈述 · PDF p.471-474 · `medium`
 
 **中文导读：** 这是“Introduction”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This takes f to a function f ˆ , given by the formula ∞ f(x) ˆ = e - 2 π i xy f(y) d y. -∞ It is also of interest to consider operators that take two or more inputs.
+> This takes f to a function f ˆ, given by the formula ∞ f(x) ˆ = e - 2 π i xy f(y) d y. -∞ It is also of interest to consider operators that take two or more inputs.
 
 ### T9. 理论陈述 · PDF p.471-474 · `medium`
 

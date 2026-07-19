@@ -38,8 +38,7 @@ objects:
 - class
 - complex
 - Chern classes
-- Pontrya-
-- gin classes
+- Pontryagin classes
 key_ideas: []
 questions:
 - Can two spaces be continuously deformed into one another?
@@ -83,8 +82,7 @@ keywords:
 - class
 - complex
 - Chern classes
-- Pontrya-
-- gin classes
+- Pontryagin classes
 source_synopsis_en: ''
 outline: []
 parent: field-algebraic-topology
@@ -167,7 +165,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Vector Bundles and Characteristic Classes：complete mathematical theory card
+# Vector Bundles and Characteristic Classes: complete mathematical theory card
 
 > 中文: **Vector Bundles and Characteristic Classes**
 
@@ -188,14 +186,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** fiber bundle
 - **Evidence:** PDF p.415-417; confidence `medium`
 
-We say that p is a fiber bundle , with fiber F , if every fiber of p is homeomorphic to the same space F .
+We say that p is a fiber bundle, with fiber F, if every fiber of p is homeomorphic to the same space F.
 
 ### D2. total space
 
 - **Chinese term:** total 空间
 - **Evidence:** PDF p.415-417; confidence `medium`
 
-We call B the base space and E the total space .
+We call B the base space and E the total space.
 
 ### D3. vector
 
@@ -209,35 +207,35 @@ This dimension is called the rank of the vector bundle.
 - **Chinese term:** 直线 bundle
 - **Evidence:** PDF p.415-417; confidence `medium`
 
-A line bundle means a vector bundle of rank 1; for example, we can view the Möbius strip (not including its boundary) as a line bundle over the circle S 1 .
+A line bundle means a vector bundle of rank 1; for example, we can view the Möbius strip (not including its boundary) as a line bundle over the circle S 1.
 
 ### D5. fiber bundle
 
 - **Chinese term:** fiber bundle
 - **Evidence:** PDF p.415-417; confidence `medium`
 
-For any fiber bundle, a section means a continuous map from the base space B to the total space E that maps each point x in B to some point in the fiber over x .
+For any fiber bundle, a section means a continuous map from the base space B to the total space E that maps each point x in B to some point in the fiber over x.
 
 ### D6. vector field
 
 - **Chinese term:** vector 域
 - **Evidence:** PDF p.415-417; confidence `high`
 
-A section of the tangent bundle of a manifold is called a vector field .
+A section of the tangent bundle of a manifold is called a vector field.
 
 ### D7. vector field
 
 - **Chinese term:** vector 域
 - **Evidence:** PDF p.415-417; confidence `medium`
 
-The tangent bundle of an n -manifold M is trivial if and only if we can find n vector fields that are linearly independent at every point of M .
+The tangent bundle of an n -manifold M is trivial if and only if we can find n vector fields that are linearly independent at every point of M.
 
 ### D8. Euler characteristic
 
 - **Chinese term:** Euler characteristic
 - **Evidence:** PDF p.415-417; confidence `high`
 
-Since the dimension of TM is precisely double that of M , the discussion of intersection numbers in section 1 gives a well-defined integer M 2 = M · M , the self-intersection number of M inside TM ; this is called the Euler characteristic χ(M) .
+Since the dimension of TM is precisely double that of M, the discussion of intersection numbers in section 1 gives a well-defined integer M 2 = M · M, the self-intersection number of M inside TM; this is called the Euler characteristic χ(M).
 
 ### D9. Chern classes
 
@@ -249,7 +247,7 @@ The Pontryagin classes of a real vector bundle are defined to be the Chern class
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.415 · `high`
 
@@ -283,9 +281,11 @@ $$
 
 ### F4. inequality · PDF p.416 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le x \le 1}
-$$
+```
 
 - **Source transcription:** `⩽x ⩽1}`
 - **Context:** structing it: one is to take the strip {(x, y) : 0 ⩽x ⩽1}
@@ -394,11 +394,11 @@ $$
 ### F15. mathematical-expression · PDF p.417 · `high`
 
 $$
-c_{1}(E), . . . , c_{n}(E)
+c_{1}(E),..., c_{n}(E)
 $$
 
-- **Source transcription:** `c1(E), . . . , cn(E)`
-- **Context:** the Chern classes of E are a sequence c1(E), . . . , cn(E)
+- **Source transcription:** `c1(E),..., cn(E)`
+- **Context:** the Chern classes of E are a sequence c1(E),..., cn(E)
 - **Transcription note:** clean mathematical typography
 
 ### F16. mathematical-expression · PDF p.417 · `high`
@@ -433,9 +433,11 @@ $$
 
 ### F19. inequality · PDF p.417 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le j \le n,
-$$
+```
 
 - **Source transcription:** `⩽j ⩽n,`
 - **Context:** classes have a similar interpretation. For any 1 ⩽j ⩽n,

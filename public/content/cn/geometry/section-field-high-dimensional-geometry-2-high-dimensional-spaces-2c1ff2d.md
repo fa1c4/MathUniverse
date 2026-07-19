@@ -135,7 +135,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In n dimensions we define the distance between points (u 1 , u 2 , . . . , u n ) and (x 1 , x 2 , . . . , x n ) to be (x 1 - u 1 ) 2 + (x 2 - u 2 ) 2 + · · · + (x n - u n ) 2 .
+> In n dimensions we define the distance between points (u 1, u 2,..., u n) and (x 1, x 2,..., x n) to be (x 1 - u 1) 2 + (x 2 - u 2) 2 + · · · + (x n - u n) 2.
 
 ### D2. Definition 2
 
@@ -151,25 +151,25 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.694 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n})
+(x_{1}, x_{2},..., x_{n})
 $$
 
-- **原始转写:** `(x1, x2, . . . , xn)`
-- **英文上下文:** (x1, x2, . . . , xn). As in two and three dimensions, the
+- **原始转写:** `(x1, x2,..., xn)`
+- **英文上下文:** (x1, x2,..., xn). As in two and three dimensions, the
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.694 · `high`
 
 $$
-(2, 3, . . . , 7) + (1, 5, . . . , 2) = (3, 8, . . . , 9).
+(2, 3,..., 7) + (1, 5,..., 2) = (3, 8,..., 9).
 $$
 
-- **原始转写:** `(2, 3, . . . , 7) + (1, 5, . . . , 2) = (3, 8, . . . , 9).`
+- **原始转写:** `(2, 3,..., 7) + (1, 5,..., 2) = (3, 8,..., 9).`
 - **英文上下文:** corresponding coordinates: Whatever the dimension, a special geometric role is played by the unit sphere: that is, the surface consisting of all points that are a distance of 1 unit from
 - **转写说明:** clean mathematical typography
 
@@ -226,10 +226,10 @@ $$
 ### F8. definition · PDF p.694 · `high`
 
 $$
-(u_{1}, u_{2}, . . . , u_{n}) and (x_{1}, x_{2}, . . . , x_{n})
+(u_{1}, u_{2},..., u_{n}) \text{and} (x_{1}, x_{2},..., x_{n})
 $$
 
-- **原始转写:** `(u1, u2, . . . , un) and (x1, x2, . . . , xn)`
+- **原始转写:** `(u1, u2,..., un) and (x1, x2,..., xn)`
 - **英文上下文:** In n dimensions we define the distance between points of the shell between the two spheres is ((1+ε)n-1)vn. mately the surface area multiplied by ε. So the surface area is approximately
 - **转写说明:** clean mathematical typography
 
@@ -280,7 +280,7 @@ $$
 
 **中文导读：** 这是“High-Dimensional Spaces”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> So the surface area is approximately ( 1 + ε) n - 1 v n . ε By taking the limit as ε approaches 0 we obtain the surface area exactly: ( 1 + ε) n - 1 v n . lim ε ε → 0 One can check that this limit is nv n either by expanding the power ( 1 + ε) n or by observing that the expression is the formula for a derivative.
+> So the surface area is approximately (1 + ε) n - 1 v n. ε By taking the limit as ε approaches 0 we obtain the surface area exactly: (1 + ε) n - 1 v n. lim ε ε → 0 One can check that this limit is nv n either by expanding the power (1 + ε) n or by observing that the expression is the formula for a derivative.
 
 ### T2. 理论陈述 · PDF p.694-695 · `medium`
 

@@ -304,7 +304,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The number r , which measures the maximum number of independent elements of this group that have infinite order, is called the rank of the elliptic curve.
+> The number r, which measures the maximum number of independent elements of this group that have infinite order, is called the rank of the elliptic curve.
 
 ### D2. L -函数会非 take 值 0 在 1，then this order
 
@@ -315,12 +315,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (If the L -function does not take the value 0 at 1, then this order is defined to be 0.) This can be thought of as a sophisticated local-to-global principle [III.51], in that it relates the rational solutions to the equation for the elliptic curve to the solutions mod p for each prime p .
+> (If the L -function does not take the value 0 at 1, then this order is defined to be 0.) This can be thought of as a sophisticated local-to-global principle [III.51], in that it relates the rational solutions to the equation for the elliptic curve to the solutions mod p for each prime p.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.708 · `high`
 
@@ -351,7 +351,7 @@ $$
 
 **中文导读：** 这是“Birch-Swinnerton-Dyer 猜想”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (These results are described in rational points on curves and the mordell conjecture [V.29].) Every finitely generated Abelian group is isomorphic to a group of the form Z r × C n 1 × C n 2 ×· · ·× C n k , where C n stands for the cyclic group with n elements.
+> (These results are described in rational points on curves and the mordell conjecture [V.29].) Every finitely generated Abelian group is isomorphic to a group of the form Z r × C n 1 × C n 2 ×· · ·× C n k, where C n stands for the cyclic group with n elements.
 
 ### T4. 定理 · PDF p.708-709 · `high`
 
@@ -381,7 +381,7 @@ $$
 
 **中文导读：** 这是“Birch-Swinnerton-Dyer 猜想”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (If the L -function does not take the value 0 at 1, then this order is defined to be 0.) This can be thought of as a sophisticated local-to-global principle [III.51], in that it relates the rational solutions to the equation for the elliptic curve to the solutions mod p for each prime p .
+> (If the L -function does not take the value 0 at 1, then this order is defined to be 0.) This can be thought of as a sophisticated local-to-global principle [III.51], in that it relates the rational solutions to the equation for the elliptic curve to the solutions mod p for each prime p.
 
 ### T9. 猜想 · PDF p.708-709 · `high`
 

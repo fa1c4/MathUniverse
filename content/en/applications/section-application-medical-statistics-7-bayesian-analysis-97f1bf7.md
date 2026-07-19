@@ -141,7 +141,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Bayesian Analysis：complete mathematical theory card
+# Bayesian Analysis: complete mathematical theory card
 
 > 中文: **贝叶斯分析**
 
@@ -162,7 +162,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.949-950; confidence `medium`
 
-For example, in the Bayesian framework one could express one’s uncertainty about a survival curve by saying that one had assessed that the probability that the mean survival time was greater than three years was 0 .
+For example, in the Bayesian framework one could express one’s uncertainty about a survival curve by saying that one had assessed that the probability that the mean survival time was greater than three years was 0.
 
 ### D2. Definition 2
 
@@ -188,7 +188,7 @@ Mathematics and Medical Statistics Likelihood Prior Posterior Mean survival Figu
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.949 · `medium`
 
@@ -229,7 +229,7 @@ Bayesian Analysis Bayes’s theorem is a basic result in probability theory.
 
 ### T2. Theory statement · PDF p.949-950 · `medium`
 
-It states that, for two random quantities t and θ , p(θ | t) = p(t | θ)p(θ)/p(t).
+It states that, for two random quantities t and θ, p(θ | t) = p(t | θ)p(θ)/p(t).
 
 ### T3. Theorem · PDF p.949-950 · `high`
 
@@ -241,7 +241,7 @@ The major step in using Bayes’s theorem for inference is in considering parame
 
 ### T5. Theorem · PDF p.949-950 · `high`
 
-To make such an assessment, one can combine a “prior” distribution p(θ) (a distribution representing the relative plausibility of different values of θ before you look at the data) with a likelihood p(t | θ) (how likely you were to observe the data t with that value of θ ) and then use Bayes’s theorem to provide a “posterior” distribution p(θ | t) (a distribution representing the relative plausibility of different values of θ after you look at the data).
+To make such an assessment, one can combine a “prior” distribution p(θ) (a distribution representing the relative plausibility of different values of θ before you look at the data) with a likelihood p(t | θ) (how likely you were to observe the data t with that value of θ) and then use Bayes’s theorem to provide a “posterior” distribution p(θ | t) (a distribution representing the relative plausibility of different values of θ after you look at the data).
 
 
 ## Mathematical concept inventory

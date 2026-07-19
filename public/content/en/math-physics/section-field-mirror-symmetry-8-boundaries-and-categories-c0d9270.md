@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - objects
 - morphisms
-- homologi-
-- cal mirror symmetry conjecture
+- homological mirror symmetry conjecture
 - Fukaya category
 - relationships
 - a brane
@@ -50,8 +49,7 @@ keywords:
 - Mirror Symmetry
 - objects
 - morphisms
-- homologi-
-- cal mirror symmetry conjecture
+- homological mirror symmetry conjecture
 - Fukaya category
 - relationships
 - a brane
@@ -247,7 +245,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Boundaries and Categories：complete mathematical theory card
+# Boundaries and Categories: complete mathematical theory card
 
 > 中文: **Boundaries and Categories**
 
@@ -275,21 +273,21 @@ Strings with ends are called “open strings,” while “closed strings” refe
 - **Chinese term:** brane
 - **Evidence:** PDF p.558-559; confidence `high`
 
-A boundary condition that preserves supersymmetry and allows a chosen topological twisting is called a brane .
+A boundary condition that preserves supersymmetry and allows a chosen topological twisting is called a brane.
 
 ### D3. morphisms
 
 - **Chinese term:** morphisms
 - **Evidence:** PDF p.558-559; confidence `medium`
 
-A category is a way of talking about structure: it consists of objects , and for any pair of objects there is a space of morphisms from one object to the other.
+A category is a way of talking about structure: it consists of objects, and for any pair of objects there is a space of morphisms from one object to the other.
 
 ### D4. cal mirror symmetry conjecture
 
 - **Chinese term:** cal 镜像对称猜想
 - **Evidence:** PDF p.558-559; confidence `high`
 
-The mathematical translation of this statement is called the homological mirror symmetry conjecture , due to Kontsevich.
+The mathematical translation of this statement is called the homological mirror symmetry conjecture, due to Kontsevich.
 
 ### D5. morphisms
 
@@ -310,19 +308,19 @@ The notion of a category with morphisms that have a cohomology and compose only 
 - **Chinese term:** Definition 7
 - **Evidence:** PDF p.558-559; confidence `medium`
 
-For the complex circle, the space of tangent vectors at (x, y) consists of all multiples of the vector ( - y, x) , an assignment which is clearly complex analytic.
+For the complex circle, the space of tangent vectors at (x, y) consists of all multiples of the vector (- y, x), an assignment which is clearly complex analytic.
 
 ### D8. relationships
 
 - **Chinese term:** relationships
 - **Evidence:** PDF p.558-559; confidence `medium`
 
-The equivalence of categories means that not only is there a corresponding Lagrangian A-brane of M for every complex B-brane of W , but that the relationships , or morphisms, between branes are also in correspondence.
+The equivalence of categories means that not only is there a corresponding Lagrangian A-brane of M for every complex B-brane of W, but that the relationships, or morphisms, between branes are also in correspondence.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.559 · `high`
 
@@ -379,7 +377,7 @@ $$
 
 ### T1. Conjecture · PDF p.558-559 · `high`
 
-The mathematical translation of this statement is called the homological mirror symmetry conjecture , due to Kontsevich.
+The mathematical translation of this statement is called the homological mirror symmetry conjecture, due to Kontsevich.
 
 ### T2. Conjecture · PDF p.558-559 · `high`
 
@@ -458,7 +456,7 @@ That statement is natural from the physics point of view, but by identifying the
 - **Graph node:** `concept-categories`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 559
-> boundary theory, one appeals to the mathematical notion of a category [III.8]. A category is a way of talking about structure: it consists of objects , and for
+> boundary theory, one appeals to the mathematical notion of a category [III.8]. A category is a way of talking about structure: it consists of objects, and for
 
 ### R8. Vector Bundles and Characteristic Classes (IV.6 §5)
 

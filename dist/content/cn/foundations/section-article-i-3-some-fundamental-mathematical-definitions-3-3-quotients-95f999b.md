@@ -257,7 +257,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The inverse of P is then Q .) In what sense does this mean that we have a field?
+> The inverse of P is then Q.) In what sense does this mean that we have a field?
 
 ### D3. Definition 3
 
@@ -301,7 +301,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (It is called a left coset of H .) There is a natural candidate for a binary operation ∗ on the set of all left cosets: g 1 H ∗ g 2 H = g 1 g 2 H .
+> (It is called a left coset of H.) There is a natural candidate for a binary operation ∗ on the set of all left cosets: g 1 H ∗ g 2 H = g 1 g 2 H.
 
 ### D7. 正态 subgroup
 
@@ -312,7 +312,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It turns out that this is not always the case: one needs the additional assumption that H is a normal subgroup , which means that if h is any element of H , then ghg - 1 is an element of H for every element g of G .
+> It turns out that this is not always the case: one needs the additional assumption that H is a normal subgroup, which means that if h is any element of H, then ghg - 1 is an element of H for every element g of G.
 
 ### D8. 正态 subgroup
 
@@ -323,7 +323,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Elements of the form ghg - 1 are called conjugates of h ; thus, a normal subgroup is a subgroup that is “closed under conjugation.” If H is a normal subgroup, then the set of left cosets forms a group under the binary operation just defined.
+> Elements of the form ghg - 1 are called conjugates of h; thus, a normal subgroup is a subgroup that is “closed under conjugation.” If H is a normal subgroup, then the set of left cosets forms a group under the binary operation just defined.
 
 ### D9. 所有
 
@@ -334,7 +334,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This group is written G/H and is called the quotient of G by H .
+> This group is written G/H and is called the quotient of G by H.
 
 ### D10. 正态 subgroup
 
@@ -356,12 +356,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> They are called simple groups .
+> They are called simple groups.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.47 · `high`
 
@@ -375,9 +375,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.47 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} -x -
-$$
+```
 
 - **原始转写:** `x3-x -`
 - **英文上下文:** nomial x3-x -1 as “equivalent” to the zero polyno-
@@ -415,9 +417,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.48 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{3} -
-$$
+```
 
 - **原始转写:** `(x3-`
 - **英文上下文:** replaced x3x2by (x + 1)x2the difference was (x3-
@@ -425,9 +429,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.48 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x -1)x^{2}
-$$
+```
 
 - **原始转写:** `x -1)x2`
 - **英文上下文:** x -1)x2. Therefore, what our process amounts to is
@@ -485,9 +491,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.48 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 PQ+R(x^{3}-x -1) =
-$$
+```
 
 - **原始转写:** `PQ+R(x3-x -1) =`
 - **英文上下文:** such that PQ+R(x3-x -1) = 1. The reason we obtain
@@ -556,7 +564,7 @@ $$
 ### F20. mathematical-expression · PDF p.49 · `high`
 
 $$
-P + Q and P^{′}+ Q^{′}
+P + Q \text{and} P^{\\text{prime}}+ Q^{\\text{prime}}
 $$
 
 - **原始转写:** `P + Q and P′+ Q′`
@@ -566,7 +574,7 @@ $$
 ### F21. definition · PDF p.49 · `high`
 
 $$
-(x^{′}, y^{′})
+(x^{\\text{prime}}, y^{\\text{prime}})
 $$
 
 - **原始转写:** `(x′, y′)`
@@ -576,7 +584,7 @@ $$
 ### F22. mathematical-expression · PDF p.49 · `high`
 
 $$
-x -x^{′}
+x -x^{\\text{prime}}
 $$
 
 - **原始转写:** `x -x′`
@@ -586,7 +594,7 @@ $$
 ### F23. mathematical-expression · PDF p.49 · `high`
 
 $$
-y -y^{′}
+y -y^{\\text{prime}}
 $$
 
 - **原始转写:** `y -y′`
@@ -660,7 +668,7 @@ $$
 
 **中文导读：** 这是“Quotients”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, suppose we tried to define a binary operation “ ◦ ” on Q by the natural-looking formula a b ◦ c d = a + c b + d .
+> For example, suppose we tried to define a binary operation “ ◦ ” on Q by the natural-looking formula a b ◦ c d = a + c b + d.
 
 ### T2. 公式性陈述 · PDF p.47-50 · `medium`
 
@@ -672,7 +680,7 @@ $$
 
 **中文导读：** 这是“Quotients”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Thus, although the formula defines a perfectly good binary operation on the set of expressions of the form a b , it does not make any sense as a binary operation on the set of rational numbers .
+> Thus, although the formula defines a perfectly good binary operation on the set of expressions of the form a b, it does not make any sense as a binary operation on the set of rational numbers.
 
 ### T4. 公式性陈述 · PDF p.47-50 · `medium`
 

@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - two different ways
 - lengths
-- restric-
-- tion mapping problem
+- restriction mapping problem
 - double digest problem
 key_ideas: []
 questions:
@@ -48,8 +47,7 @@ keywords:
 - Mathematical Biology
 - two different ways
 - lengths
-- restric-
-- tion mapping problem
+- restriction mapping problem
 - double digest problem
 source_synopsis_en: ''
 outline: []
@@ -146,7 +144,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Genomics：complete mathematical theory card
+# Genomics: complete mathematical theory card
 
 > 中文: **Genomics**
 
@@ -167,12 +165,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** double digest 问题
 - **Evidence:** PDF p.861-863; confidence `high`
 
-This is called the double digest problem .
+This is called the double digest problem.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.862 · `high`
 
@@ -187,7 +185,7 @@ $$
 ### F2. equation-or-identity · PDF p.862 · `high`
 
 $$
-B_{j} if A_{i} \cap B_{j} ̸= \varnothing .
+B_{j} \text{if} A_{i} \cap B_{j} \ne \varnothing.
 $$
 
 - **Source transcription:** `Bj if Ai ∩Bj ̸= ∅.`
@@ -246,9 +244,11 @@ $$
 
 ### F8. definition · PDF p.863 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d({a_{i}}, {b_{i}}) =
-$$
+```
 
 - **Source transcription:** `d({ai}, {bi}) =`
 - **Context:** i=1. Naively, one could just compare ai with bi and define δ(ai, bi). However, DNA sequences have evolved typically by inser-
@@ -285,7 +285,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-graphs`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 862
-> tion mapping problem is really a problem in graph theory [III.34]: the vertices of the graph correspond to the sets A i or B j , and there is an edge between A i
+> tion mapping problem is really a problem in graph theory [III.34]: the vertices of the graph correspond to the sets A i or B j, and there is an edge between A i
 
 ### R2. Metric Spaces (III.56)
 
@@ -293,7 +293,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-metric-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 863
-> Naively, one could just compare a i with b i and define a metric [III.56] like d( { a i } , { b i } ) = δ(a i , b i ) . How-
+> Naively, one could just compare a i with b i and define a metric [III.56] like d({a i}, {b i}) = δ(a i, b i). How-
 
 
 ## Verification boundary

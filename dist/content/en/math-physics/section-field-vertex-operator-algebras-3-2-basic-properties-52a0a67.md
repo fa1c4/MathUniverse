@@ -19,8 +19,7 @@ summary_en: Within “Vertex Operator Algebras,” this section develops the top
 intuition: ''
 objects:
 - character
-- affine Kac-
-- Moody algebras
+- affine Kac-Moody algebras
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -45,8 +44,7 @@ keywords:
 - 顶点算子代数
 - Vertex Operator Algebras
 - character
-- affine Kac-
-- Moody algebras
+- affine Kac-Moody algebras
 source_synopsis_en: ''
 outline: []
 parent: section-field-vertex-operator-algebras-3-what-voas-are-d9f7202
@@ -127,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Basic Properties：complete mathematical theory card
+# Basic Properties: complete mathematical theory card
 
 > 中文: **Basic Properties**
 
@@ -148,14 +146,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.570-571; confidence `medium`
 
-It also has a derivation T = L - 1 , with respect to the product u ∗ v = u - 1 (v) : this means a linear map that obeys the product rule satisfied by derivatives, namely T(u ∗ v) = (Tu) ∗ v + u ∗ (Tv) .
+It also has a derivation T = L - 1, with respect to the product u ∗ v = u - 1 (v) : this means a linear map that obeys the product rule satisfied by derivatives, namely T(u ∗ v) = (Tu) ∗ v + u ∗ (Tv).
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.570-571; confidence `medium`
 
-For instance, for the VOAs associated with rational CFT, they are reductive , which means that they are a direct sum of copies of the trivial Lie algebra C with simple Lie algebras.
+For instance, for the VOAs associated with rational CFT, they are reductive, which means that they are a direct sum of copies of the trivial Lie algebra C with simple Lie algebras.
 
 ### D3. Definition 3
 
@@ -174,13 +172,15 @@ They are called rational VOAs because they are the VOAs that come from rational 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.570 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =\mathbb{C}|0⟩
-$$
+```
 
 - **Source transcription:** `= C|0⟩`
 - **Context:** his proof is extremely long.) Basic Properties
@@ -199,7 +199,7 @@ $$
 ### F3. definition · PDF p.571 · `high`
 
 $$
-\chi _{M} (\tau ) = M_{h}e^{2 \pi i \tau (h - c/ 24 )} ,
+\chi _{M} (\tau ) = M_{h}e^{2 \pi i \tau (h - c/ 24 )},
 $$
 
 - **Source transcription:** `χM(τ) = Mhe2πiτ(h-c/24),`
@@ -238,9 +238,11 @@ $$
 
 ### F7. matrix · PDF p.571 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \rho (^{a b}
-$$
+```
 
 - **Source transcription:** `ρ(a b`
 - **Context:** N∈Irr(V) where Irr(V) denotes the (finite) set of irreducible Vc d) is a matrix with complex entries, whose rows and columns are labeled by M, N ∈Irr(V).
@@ -248,9 +250,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.571 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M, N \in
-$$
+```
 
 - **Source transcription:** `M, N ∈`
 - **Context:** whose rows and columns are labeled by M, N ∈Irr(V).
@@ -258,9 +262,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.571 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{c d}
-$$
+```
 
 - **Source transcription:** `c d)`
 - **Context:** whose rows and columns are labeled by M, N ∈Irr(V). Equation (9) holds for any (a b integers a, b, c, d satisfying ad -bc = 1. The lengthy proof of (9), by Zhu, is perhaps the high point of VOA
@@ -278,9 +284,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.571 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ad -bc =
-$$
+```
 
 - **Source transcription:** `ad -bc =`
 - **Context:** integers a, b, c, d satisfying ad -bc = 1. The lengthy

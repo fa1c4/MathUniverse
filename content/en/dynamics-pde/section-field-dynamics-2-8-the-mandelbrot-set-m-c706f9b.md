@@ -151,7 +151,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Mandelbrot Set M：complete mathematical theory card
+# The Mandelbrot Set M: complete mathematical theory card
 
 > 中文: **The Mandelbrot Set M**
 
@@ -193,42 +193,42 @@ More precisely, the complement of ∂M consists of an infinite collection of con
 - **Chinese term:** 非
 - **Evidence:** PDF p.528-531; confidence `high`
 
-In particular, they defined a sort of Böttcher map, denoted by Φ M , for the Mandelbrot set, which is a map from the complement of the Mandelbrot set to the complement of the closed unit disk.
+In particular, they defined a sort of Böttcher map, denoted by Φ M, for the Mandelbrot set, which is a map from the complement of the Mandelbrot set to the complement of the closed unit disk.
 
 ### D5. not
 
 - **Chinese term:** 非
 - **Evidence:** PDF p.528-531; confidence `medium`
 
-The latter is denoted by R M (θ) and it is asymptotic to the radial line of argument θ .
+The latter is denoted by R M (θ) and it is asymptotic to the radial line of argument θ.
 
 ### D6. equivalent
 
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.528-531; confidence `medium`
 
-To be precise, they are J - equivalent , which means that there is a continuous change of variables that converts the dynamics on one Julia set to the dynamics on the other.
+To be precise, they are J - equivalent, which means that there is a continuous change of variables that converts the dynamics on one Julia set to the dynamics on the other.
 
 ### D7. multiplier map
 
 - **Chinese term:** multiplier 映射
 - **Evidence:** PDF p.528-531; confidence `high`
 
-The unit disk { λ : | λ | < 1 } corresponds to the central component H 0 , and the function that takes a parameter c in H 0 to the corresponding parameter λ in the unit disk is called the multiplier map , and is denoted by ρ H 0 .
+The unit disk {λ : | λ | < 1} corresponds to the central component H 0, and the function that takes a parameter c in H 0 to the corresponding parameter λ in the unit disk is called the multiplier map, and is denoted by ρ H 0.
 
 ### D8. hyperbolic component
 
 - **Chinese term:** hyperbolic component
 - **Evidence:** PDF p.528-531; confidence `medium`
 
-We call a component H of the Mandelbrot set a hyperbolic component if, for every parameter c in H , the polynomial Q c has an attracting periodic orbit.
+We call a component H of the Mandelbrot set a hyperbolic component if, for every parameter c in H, the polynomial Q c has an attracting periodic orbit.
 
 ### D9. center
 
 - **Chinese term:** center
 - **Evidence:** PDF p.528-531; confidence `medium`
 
-The points ρ - 1 H ( 0 ) and ρ - 1 H ( 1 ) are called the center and the root of H .
+The points ρ - 1 H (0) and ρ - 1 H (1) are called the center and the root of H.
 
 ### D10. Definition 10
 
@@ -240,13 +240,15 @@ Here, “hyperbolic” means that the dynamics is expanding on the Julia set.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.528 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M = {c \in \mathbb{C} | Q^{k}
-$$
+```
 
 - **Source transcription:** `M = {c ∈C | Qk`
 - **Context:** natural and useful parametrization of the Julia set JP. The Mandelbrot Set M c(0) ↛∞as k →∞}.
@@ -254,9 +256,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.528 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{c}0) ↛\infty as k \to \infty }.
-$$
+```
 
 - **Source transcription:** `c(0) ↛∞as k →∞}.`
 - **Context:** The Mandelbrot Set M M = {c ∈C | Qk
@@ -284,9 +288,11 @@ $$
 
 ### F5. definition · PDF p.529 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G(c) = g_{c}(c) = \log |\Phi _{M} (c)|.
-$$
+```
 
 - **Source transcription:** `G(c) = gc(c) = log |ΦM(c)|.`
 - **Context:** just as we did with the Böttcher map. For instance, we can define a potential G on the complement of the An equipotential is then a level set of ΦM (that is, a set of the form {c ∈C : |ΦM(c)| = r} for some
@@ -485,11 +491,11 @@ $$
 ### F25. mathematical-expression · PDF p.530 · `high`
 
 $$
-\rho \frac{-}{H}^{1}(0) and \rho ^{- 1}
+\rho \frac{-}{H}^{1}(0) \text{and} \rho ^{- 1}
 $$
 
 - **Source transcription:** `ρH-1(0) and ρ-1`
-- **Context:** extends continuously to the boundary ∂H of H . The above discussion raises an obvious question: we H(1) are called the center have a good understanding of the hyperbolic com-
+- **Context:** extends continuously to the boundary ∂H of H. The above discussion raises an obvious question: we H(1) are called the center have a good understanding of the hyperbolic com-
 - **Transcription note:** clean mathematical typography
 
 ### F26. mathematical-expression · PDF p.530 · `high`
@@ -504,9 +510,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.531 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c = 0).
-$$
+```
 
 - **Source transcription:** `c = 0).`
 - **Context:** the geometry is fractal (except for c = 0).
@@ -521,7 +529,7 @@ The following conjecture expresses a widely held belief, but it is as yet unprov
 
 ### T2. Conjecture · PDF p.528-531 · `high`
 
-The hyperbolicity conjecture can be stated in greater generality for rational functions, where it says that every rational function can be approximated arbitrarily closely by a hyperbolic rational function .
+The hyperbolicity conjecture can be stated in greater generality for rational functions, where it says that every rational function can be approximated arbitrarily closely by a hyperbolic rational function.
 
 ### T3. Conjecture · PDF p.528-531 · `high`
 

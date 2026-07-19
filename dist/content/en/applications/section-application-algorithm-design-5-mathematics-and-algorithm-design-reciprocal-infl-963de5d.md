@@ -138,7 +138,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics and Algorithm Design: Reciprocal Influences：complete mathematical theory card
+# Mathematics and Algorithm Design: Reciprocal Influences: complete mathematical theory card
 
 > 中文: **Mathematics and Algorithm Design: Reciprocal Influences**
 

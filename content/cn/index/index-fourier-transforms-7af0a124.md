@@ -108,7 +108,7 @@ relations:
 
 ### PDF p.212 / book p.189
 
-> Functions like β are called pairings. ple, fourier transforms [III.27] and representation theory [IV.9].) By contrast with some of the previous 5 Polar Bodies examples, it is not always easy to translate a statement about a function f into an equivalent statement Let X be a subset of Rn and let ⟨· , ·⟩be the standard about its Fourier transform ˆf, but this is what gives inner product [III.37] on Rn.
+> Functions like β are called pairings. ple, fourier transforms [III.27] and representation theory [IV.9].) By contrast with some of the previous 5 Polar Bodies examples, it is not always easy to translate a statement about a function f into an equivalent statement Let X be a subset of Rn and let ⟨·, ·⟩be the standard about its Fourier transform ˆf, but this is what gives inner product [III.37] on Rn.
 
 ### PDF p.226 / book p.203
 

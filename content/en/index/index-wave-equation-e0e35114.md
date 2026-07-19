@@ -117,7 +117,7 @@ relations:
 
 ### PDF p.58 / book p.35
 
-> Then surrounding points x + h and x -h. the wave equation says that In other words, the second derivative conveys just 1 ∂2h ∂2h = . the idea we want—a comparison between the value at v2 ∂t2 ∂x2 x and the average value near x.
+> Then surrounding points x + h and x -h. the wave equation says that In other words, the second derivative conveys just 1 ∂2h ∂2h =. the idea we want—a comparison between the value at v2 ∂t2 ∂x2 x and the average value near x.
 
 ## Linked knowledge cards
 

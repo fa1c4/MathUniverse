@@ -44,8 +44,7 @@ objects:
 - decidable
 - theory of the natural numbers
 - halting problem
-- first-order Peano arith-
-- metic
+- first-order Peano arithmetic
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -97,8 +96,7 @@ keywords:
 - decidable
 - theory of the natural numbers
 - halting problem
-- first-order Peano arith-
-- metic
+- first-order Peano arithmetic
 - compactness theorem
 - Hilbert’s tenth problem
 - the theory of
@@ -129,13 +127,9 @@ keywords:
 - exponential variety
 - isomorphism
 - not
-- count-
-- able
-- zero-
-- one law
-- Model Theory and Algebraic Geom-
-- etry. An Introduction to E. Hrushovski’s Proof of the Geo-
-- metric Mordell-Lang Conjecture
+- countable
+- zeroone law
+- Model Theory and Algebraic Geometry. An Introduction to E. Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture
 - Model Theory
 - 'Model Theory: An Introduction'
 - of Fields
@@ -569,7 +563,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Logic and Model Theory：complete mathematical theory card
+# Logic and Model Theory: complete mathematical theory card
 
 > 中文: **逻辑与模型论**
 
@@ -590,35 +584,35 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 逻辑联结词
 - **Evidence:** PDF p.658-670; confidence `high`
 
-The statements, or formulas , of this language are made up of the following components: variables , which are denoted by letters of the alphabet such as x or y , or letters with subscripts such as v 1 , v 2 , . . . ; the parentheses “ ( ” and “ ) ”; the equality symbol “ = ”; the logical connectives ∧ , ∨ , ¬ , → , ↔ , which we read as “and,” “or,” “not,” “implies,” and “if and only if”; and the quantifiers ∃ and ∀ , which we read as “there exists” and “for all.” (If these symbols are unfamiliar to you, then you should read the language and grammar of mathematics [I.2] before attempting to read this article.) Here are a couple of formulas of L 0 : (i) ∀ x ∀ y ∃ z ( z ̸= x ∧ z ̸= y ); (ii) ∀ x ( x = y ∨ x = z ).
+The statements, or formulas, of this language are made up of the following components: variables, which are denoted by letters of the alphabet such as x or y, or letters with subscripts such as v 1, v 2,...; the parentheses “ (” and “) ”; the equality symbol “ = ”; the logical connectives ∧, ∨, ¬, →, ↔, which we read as “and,” “or,” “not,” “implies,” and “if and only if”; and the quantifiers ∃ and ∀, which we read as “there exists” and “for all.” (If these symbols are unfamiliar to you, then you should read the language and grammar of mathematics [I.2] before attempting to read this article.) Here are a couple of formulas of L 0 : (i) ∀ x ∀ y ∃ z (z ̸= x ∧ z ̸= y); (ii) ∀ x (x = y ∨ x = z).
 
 ### D2. quantifiers
 
 - **Chinese term:** 量词
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-There is an important difference between the two formulas: the variables x , y , and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free .
+There is an important difference between the two formulas: the variables x, y, and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free.
 
 ### D3. structure
 
 - **Chinese term:** 结构
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z .
+This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z.
 
 ### D4. Boolean combination
 
 - **Chinese term:** Boolean combination
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-In general, if φ is built out of smaller formulas φ 1 , . . . , φ n using logical connectives (and parentheses), then we call φ a Boolean combination of φ 1 , . . . , φ n .
+In general, if φ is built out of smaller formulas φ 1,..., φ n using logical connectives (and parentheses), then we call φ a Boolean combination of φ 1,..., φ n.
 
 ### D5. structure
 
 - **Chinese term:** 结构
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-We can think of this as studying the “mathematical structure” R exp = ( R , + , · , exp , <, 0 , 1 ), where the right-hand side is a septuple that consists of the set R of real numbers, the binary operations of addition and multiplication, the exponential function [III.25], the “less than” relation, and the real numbers 0 and 1.
+We can think of this as studying the “mathematical structure” R exp = (R, +, ·, exp, <, 0, 1), where the right-hand side is a septuple that consists of the set R of real numbers, the binary operations of addition and multiplication, the exponential function [III.25], the “less than” relation, and the real numbers 0 and 1.
 
 ### D6. variables
 
@@ -632,28 +626,28 @@ We can think of this as studying the “mathematical structure” R exp = ( R , 
 - **Chinese term:** 模型论
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-Logic and Model Theory In order to interpret this language in some mathematical structure M we need M to consist of a set M , a binary operation f : M 2 → M , and an element a ∈ M .
+Logic and Model Theory In order to interpret this language in some mathematical structure M we need M to consist of a set M, a binary operation f : M 2 → M, and an element a ∈ M.
 
 ### D8. logical consequence
 
 - **Chinese term:** 逻辑 consequence
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-We say that an L -sentence φ is a logical consequence of a theory T , and write T 2 φ , if φ is true in every model of T .
+We say that an L -sentence φ is a logical consequence of a theory T, and write T 2 φ, if φ is true in every model of T.
 
 ### D9. model
 
 - **Chinese term:** 模型
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-However, these two meanings are closely related in that they are both concerned with truth in models: M 2 φ means that φ is true in the model M , and T 2 φ , as we have just said, means that φ is true in every possible model of T .
+However, these two meanings are closely related in that they are both concerned with truth in models: M 2 φ means that φ is true in the model M, and T 2 φ, as we have just said, means that φ is true in every possible model of T.
 
 ### D10. sentence
 
 - **Chinese term:** sentence
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-Returning to the example of groups, if φ is a sentence in L grp , then T grp 2 φ if and only if φ is true for every group.
+Returning to the example of groups, if φ is a sentence in L grp, then T grp 2 φ if and only if φ is true for every group.
 
 ### D11. Mathematical Logic
 
@@ -667,7 +661,7 @@ One of the first tasks in mathematical logic is to say precisely what this means
 - **Chinese term:** 公式
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-A proof of φ from T is a finite sequence of L -formulas ψ 1 , . . . , ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T , or a formula that follows from the previous formulas ψ 1 , . . . , ψ i - 1 by means of simple logical rules; (ii) ψ m = φ .
+A proof of φ from T is a finite sequence of L -formulas ψ 1,..., ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T, or a formula that follows from the previous formulas ψ 1,..., ψ i - 1 by means of simple logical rules; (ii) ψ m = φ.
 
 ### D13. Definition 13
 
@@ -681,28 +675,28 @@ This result is known as Gödel’s completeness theorem.
 - **Chinese term:** Definition 14
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-Then T 2 φ if and only if T ⊢ φ .
+Then T 2 φ if and only if T ⊢ φ.
 
 ### D15. recursively enumerable
 
 - **Chinese term:** recursively enumerable
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-We say that { φ : T 2 φ } is recursively enumerable .
+We say that {φ : T 2 φ} is recursively enumerable.
 
 ### D16. decidable
 
 - **Chinese term:** decidable
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-We say that an L -theory T is decidable if there is a computer program which, when given an L -sentence φ as input, will always halt and tell us, one way or another, whether T 2 φ .
+We say that an L -theory T is decidable if there is a computer program which, when given an L -sentence φ as input, will always halt and tell us, one way or another, whether T 2 φ.
 
 ### D17. theory of the natural numbers
 
 - **Chinese term:** 自然数的理论
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure ( N , + , · , 0 , 1 ) .
+Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure (N, +, ·, 0, 1).
 
 ### D18. sentence
 
@@ -716,21 +710,21 @@ So a sentence φ is provable from T if and only if it has a one-line proof (the 
 - **Chinese term:** halting 问题
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-The theory of N then determines whether a program P halts on input x , thus solving what is known as the halting problem .
+The theory of N then determines whether a program P halts on input x, thus solving what is known as the halting problem.
 
 ### D20. all
 
 - **Chinese term:** 所有
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-Recall that the notation N 2 ψ means simply that ψ is true in N .
+Recall that the notation N 2 ψ means simply that ψ is true in N.
 
 ### D21. proof of
 
 - **Chinese term:** 证明
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-But this means that we can decide which by simply going through all possible proofs in PA until we find a proof of ψ or a proof of ¬ ψ .
+But this means that we can decide which by simply going through all possible proofs in PA until we find a proof of ψ or a proof of ¬ ψ.
 
 ### D22. sentence
 
@@ -744,56 +738,56 @@ Gödel’s original example of a true but unprovable sentence was a self-referen
 - **Chinese term:** recursively enumerable
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-For any recursively enumerable S ⊆ N there is n > 0 and p(X, Y 1 , . . . , Y n ) ∈ Z [X, Y 1 , . . . , Y n ] such that m ∈ S if and only if p(m, Y 1 , . . . , Y n ) has an integer zero.
+For any recursively enumerable S ⊆ N there is n > 0 and p(X, Y 1,..., Y n) ∈ Z [X, Y 1,..., Y n] such that m ∈ S if and only if p(m, Y 1,..., Y n) has an integer zero.
 
 ### D24. satisfiable
 
 - **Chinese term:** satisfiable
 - **Evidence:** PDF p.658-670; confidence `high`
 
-Compactness A theory T is called satisfiable if there are structures that satisfy all of the sentences in T (that is, if T has a model), and we call T consistent if we cannot derive a contradiction from T .
+Compactness A theory T is called satisfiable if there are structures that satisfy all of the sentences in T (that is, if T has a model), and we call T consistent if we cannot derive a contradiction from T.
 
 ### D25. satisfiable
 
 - **Chinese term:** satisfiable
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-The reason this is true is that if T is not satisfiable then it is inconsistent (as we have just seen), which means that a contradiction can be proved from T .
+The reason this is true is that if T is not satisfiable then it is inconsistent (as we have just seen), which means that a contradiction can be proved from T.
 
 ### D26. structure
 
 - **Chinese term:** 结构
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-We also extend our earlier notation M 2 φ from single formulas to collections of formulas, so if M is an L -structure and T is an L -theory, then M 2 T means that every sentence of T is true in M , or in other words that M is a model of T .
+We also extend our earlier notation M 2 φ from single formulas to collections of formulas, so if M is an L -structure and T is an L -theory, then M 2 T means that every sentence of T is true in M, or in other words that M is a model of T.
 
 ### D27. structure
 
 - **Chinese term:** 结构
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-There exists an L exp -structure M containing an infinite element a (which means that a > 1 , a > 1 + 1 , a > 1 + 1 + 1 , etc.), such that M 2 Th ( R exp ) .
+There exists an L exp -structure M containing an infinite element a (which means that a > 1, a > 1 + 1, a > 1 + 1 + 1, etc.), such that M 2 Th (R exp).
 
 ### D28. language
 
 - **Chinese term:** language
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-To prove this, we add one more constant symbol c to our language and consider the theory T that consists of all the statements of Th ( R exp ) (that is, all true statements about R exp ), together with the infinite sequence of statements c > 1, c > 1 + 1, c > 1 + 1 + 1, and so on.
+To prove this, we add one more constant symbol c to our language and consider the theory T that consists of all the statements of Th (R exp) (that is, all true statements about R exp), together with the infinite sequence of statements c > 1, c > 1 + 1, c > 1 + 1 + 1, and so on.
 
 ### D29. infinitesimal
 
 - **Chinese term:** infinitesimal
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-The element 1 /a will be an infinitesimal element of M (which means that it satisfies statements that effectively say that it is smaller than 1 /n for every positive integer n ).
+The element 1 /a will be an infinitesimal element of M (which means that it satisfies statements that effectively say that it is smaller than 1 /n for every positive integer n).
 
 ### D30. theory of finite
 
 - **Chinese term:** 有限的理论
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-We call T the theory of finite fields .
+We call T the theory of finite fields.
 
 ### D31. theory
 
@@ -807,28 +801,28 @@ To prove it, we look at the theory T ′ that consists of T together with the st
 - **Chinese term:** 模型论
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-Logic and Model Theory The usual rule for solving quadratics tells us that, as long as a ̸= 0, this is true in R if and only if b 2 ⩾ 4 ac .
+Logic and Model Theory The usual rule for solving quadratics tells us that, as long as a ̸= 0, this is true in R if and only if b 2 ⩾ 4 ac.
 
 ### D33. Definition 33
 
 - **Chinese term:** Definition 33
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-Therefore, R 2 φ(a, b, c) if and only if [(a ̸= 0 ∧ b 2 - 4 ac ⩾ 0 ) ∨ (a = 0 ∧ (b ̸= 0 ∨ c = 0 ))].
+Therefore, R 2 φ(a, b, c) if and only if [(a ̸= 0 ∧ b 2 - 4 ac ⩾ 0) ∨ (a = 0 ∧ (b ̸= 0 ∨ c = 0))].
 
 ### D34. Definition 34
 
 - **Chinese term:** Definition 34
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-As for the complex numbers, it is easy to see that C 2 φ(a, b, c) if and only if a ̸= 0 ∨ b ̸= 0 ∨ c = 0 .
+As for the complex numbers, it is easy to see that C 2 φ(a, b, c) if and only if a ̸= 0 ∨ b ̸= 0 ∨ c = 0.
 
 ### D35. Definition 35
 
 - **Chinese term:** Definition 35
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-However, by the determinant [III.15] test, we know that, for any field F , F 2 φ(a, b, c, d) if and only if ad - bc ̸= 0.
+However, by the determinant [III.15] test, we know that, for any field F, F 2 φ(a, b, c, d) if and only if ad - bc ̸= 0.
 
 ### D36. Boolean combination
 
@@ -849,7 +843,7 @@ However, the extremely simple nature of the quantifier-free sentences of L rng m
 - **Chinese term:** sentence
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg .
+A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg.
 
 ### D39. are
 
@@ -863,7 +857,7 @@ Well, the previous results tell us that, in several situations, statements are t
 - **Chinese term:** Boolean combination
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-Since, as we have already mentioned, quantifier-free formulas are just Boolean combinations of equalities between polynomials, the statement ψ(a 1 , . . . , a n ) involves just the elements of K , and is therefore true in K if and only if it is true in F .
+Since, as we have already mentioned, quantifier-free formulas are just Boolean combinations of equalities between polynomials, the statement ψ(a 1,..., a n) involves just the elements of K, and is therefore true in K if and only if it is true in F.
 
 ### D41. are
 
@@ -884,7 +878,7 @@ An ordered field that satisfies the intermediate-value property is called a real
 - **Chinese term:** Definition 43
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-Then K 2 φ if and only if R 2 φ .
+Then K 2 φ if and only if R 2 φ.
 
 ### D44. sentences
 
@@ -898,7 +892,7 @@ But the very simple nature of quantifier-free sentences in L or means that K 2 �
 - **Chinese term:** real closed
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-Since φ and ψ are equivalent in all real closed fields, it follows that K 2 φ if and only if R 2 φ .
+Since φ and ψ are equivalent in all real closed fields, it follows that K 2 φ if and only if R 2 φ.
 
 ### D46. real closed
 
@@ -912,14 +906,14 @@ By the completeness theorem, φ is true in every real closed field if and only i
 - **Chinese term:** definable
 - **Evidence:** PDF p.658-670; confidence `high`
 
-A subset X of M is called definable , with respect to some language L that describes M , if there is an L -formula φ with a free variable x such that X = { x ∈ M : φ(x) } .
+A subset X of M is called definable, with respect to some language L that describes M, if there is an L -formula φ with a free variable x such that X = {x ∈ M : φ(x)}.
 
 ### D48. Boolean combination
 
 - **Chinese term:** Boolean combination
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-If K is an ordered field, we say that X ⊆ K n is semialgebraic if it is a finite Boolean combination of sets of the form { x ∈ K n : p(x) = 0 } { x ∈ K n : q(x) > 0 } , and where p, q ∈ K[X 1 , . . . , X n ] .
+If K is an ordered field, we say that X ⊆ K n is semialgebraic if it is a finite Boolean combination of sets of the form {x ∈ K n : p(x) = 0} {x ∈ K n : q(x) > 0}, and where p, q ∈ K[X 1,..., X n].
 
 ### D49. definable
 
@@ -933,7 +927,7 @@ We say that R ∗ is o-minimal if every subset of R definable using L ∗ -formu
 - **Chinese term:** definable
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-To explain this, we inductively define a collection of basic sets called cells as follows. • A subset X of R is a cell if and only if it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R , then the graph of f (which is a subset of R n + 1 ) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X , then { (x, y) : x ∈ X and f(x) > y > g(x) } is a cell, as are { (x, y) : x ∈ X and f(x) > y } and { (x, y) : x ∈ X and y > f(x) } .
+To explain this, we inductively define a collection of basic sets called cells as follows. • A subset X of R is a cell if and only if it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R, then the graph of f (which is a subset of R n + 1) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X, then {(x, y) : x ∈ X and f(x) > y > g(x)} is a cell, as are {(x, y) : x ∈ X and f(x) > y} and {(x, y) : x ∈ X and y > f(x)}.
 
 ### D51. exponential variety
 
@@ -947,48 +941,48 @@ We say that R n is an exponential variety if it is the zero set of a finite syst
 - **Chinese term:** Definition 52
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-To decide whether we will have an edge between x and y (with x ̸= y ) we flip a coin, putting an edge there if and only if we get heads.
+To decide whether we will have an edge between x and y (with x ̸= y) we flip a coin, putting an edge there if and only if we get heads.
 
 ### D53. isomorphism
 
 - **Chinese term:** 同构
 - **Evidence:** PDF p.658-670; confidence `high`
 
-Recall that an isomorphism between G 1 and G 2 means a bijection f from the vertex set of G 1 to the vertex set of G 2 such that x is joined to y in G 1 if and only if f(x) is joined to f(y) in G 2 .
+Recall that an isomorphism between G 1 and G 2 means a bijection f from the vertex set of G 1 to the vertex set of G 2 such that x is joined to y in G 1 if and only if f(x) is joined to f(y) in G 2.
 
 ### D54. are
 
 - **Chinese term:** 是
 - **Evidence:** PDF p.658-670; confidence `medium`
 
-(The particular cases we use here are Φ 1 , 0 and Φ 0 , 1 .) It is tempting to continue finding images for a 2 , a 3 , and so on, in each case using the extension property to make sure that the images are joined to each other if and only if the original vertices are.
+(The particular cases we use here are Φ 1, 0 and Φ 0, 1.) It is tempting to continue finding images for a 2, a 3, and so on, in each case using the extension property to make sure that the images are joined to each other if and only if the original vertices are.
 
 ### D55. one law
 
 - **Chinese term:** 一个law
 - **Evidence:** PDF p.658-670; confidence `high`
 
-The following result is called a zeroone law .
+The following result is called a zeroone law.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.658 · `high`
 
 $$
-\phi ∨\psi , \phi ∧\psi , \phi \to \psi , and \phi ↔\psi
+\phi \lor \psi, \phi \land \psi, \phi \to \psi, \text{and} \phi \leftrightarrow \psi
 $$
 
 - **Source transcription:** `φ ∨ψ, φ ∧ψ, φ →ψ, and φ ↔ψ`
-- **Context:** all, but for example if φ and ψ are formulas, then ¬φ, Languages and Theories general, if φ is built out of smaller formulas φ1, . . . , φn Mathematical logic is the study of formal languages
+- **Context:** all, but for example if φ and ψ are formulas, then ¬φ, Languages and Theories general, if φ is built out of smaller formulas φ1,..., φn Mathematical logic is the study of formal languages
 - **Transcription note:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.658 · `medium`
 
 $$
-\forall x\phi (x) and \exists x\phi (x)
+\forall x\phi (x) \text{and} \exists x\phi (x)
 $$
 
 - **Source transcription:** `∀xφ(x) and ∃xφ(x)`
@@ -998,7 +992,7 @@ $$
 ### F3. inequality · PDF p.658 · `high`
 
 $$
-\mathbb{R}_{\exp} = (\mathbb{R}, +, \cdot , \exp, <, 0, 1),
+\mathbb{R}_{\exp} = (\mathbb{R}, +, \cdot, \exp, <, 0, 1),
 $$
 
 - **Source transcription:** `Rexp = (R, +, ·, exp, <, 0, 1),`
@@ -1008,7 +1002,7 @@ $$
 ### F4. mathematical-expression · PDF p.658 · `high`
 
 $$
-∧, ∨, \neg , \to , ↔
+\land, \lor, \neg, \to, \leftrightarrow
 $$
 
 - **Source transcription:** `∧, ∨, ¬, →, ↔`
@@ -1038,7 +1032,7 @@ $$
 ### F7. equation-or-identity · PDF p.658 · `high`
 
 $$
-(ii) \forall \forall xx \forall (xy = \exists yz ∨ (zx ̸= = x z ∧).z ̸= y);
+(ii) \forall \forall xx \forall (xy = \exists yz \lor (zx \ne = x z \land ).z \ne y);
 $$
 
 - **Source transcription:** `(ii) ∀ ∀xx ∀ (xy = ∃ yz ∨ (zx ̸= = x z ∧).z ̸= y);`
@@ -1078,38 +1072,40 @@ $$
 ### F11. inequality · PDF p.659 · `high`
 
 $$
-\forall x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨\cdot \cdot \cdot ),
+\forall x > 0 (x < 1 \lor x < 1 + 1 \lor x < 1 + 1 + 1 \lor \cdot \cdot \cdot ),
 $$
 
-- **Source transcription:** `∀x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨· · · ),`
+- **Source transcription:** `∀x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨· · ·),`
 - **Context:** particular. • Formulas are finite. We do not allow formulas like which would express the fact that R has the socalled Archimedean property. (If we did, then it
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.659 · `high`
 
 $$
-\phi (a_{1}, . . . , a_{n})
+\phi (a_{1},..., a_{n})
 $$
 
-- **Source transcription:** `φ(a1, . . . , an)`
-- **Context:** φ(a1, . . . , an) if the formula φ is true for the partic-
+- **Source transcription:** `φ(a1,..., an)`
+- **Context:** φ(a1,..., an) if the formula φ is true for the partic-
 - **Transcription note:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.659 · `high`
 
 $$
-(a_{1}, . . . , a_{n})
+(a_{1},..., a_{n})
 $$
 
-- **Source transcription:** `(a1, . . . , an)`
-- **Context:** ular sequence (a1, . . . , an). We think of the formula as
+- **Source transcription:** `(a1,..., an)`
+- **Context:** ular sequence (a1,..., an). We think of the formula as
 - **Transcription note:** clean mathematical typography
 
 ### F14. mathematical-expression · PDF p.659 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \forall S \subseteq \mathbb{R} (if S
-$$
+```
 
 - **Source transcription:** `∀S ⊆R(if S`
 - **Context:** and not subsets. This rules out a “second-order” formula such as then S has a least upper bound), which would express the completeness of R by
@@ -1118,17 +1114,17 @@ $$
 ### F15. mathematical-expression · PDF p.659 · `high`
 
 $$
-{(a_{1}, . . . , a_{n}) \in \mathbb{R}^{n} :\mathbb{R}_{\exp} 2 \phi (a_{1}, . . . , a_{n})},
+{(a_{1},..., a_{n}) \in \mathbb{R}^{n} :\mathbb{R}_{\exp} 2 \phi (a_{1},..., a_{n})},
 $$
 
-- **Source transcription:** `{(a1, . . . , an) ∈Rn: Rexp 2 φ(a1, . . . , an)},`
-- **Context:** ular sequence (a1, . . . , an). We think of the formula as defining the set that is, the set of all sequences (a1, . . . , an) for which the formula is true when you set xi to equal ai for every
+- **Source transcription:** `{(a1,..., an) ∈Rn: Rexp 2 φ(a1,..., an)},`
+- **Context:** ular sequence (a1,..., an). We think of the formula as defining the set that is, the set of all sequences (a1,..., an) for which the formula is true when you set xi to equal ai for every
 - **Transcription note:** clean mathematical typography
 
 ### F16. definition · PDF p.659 · `high`
 
 $$
-\exists z (x = z^{2} + 1 ∧y = z \cdot \exp(\exp(z)))
+\exists z (x = z^{2} + 1 \land y = z \cdot \exp(\exp(z)))
 $$
 
 - **Source transcription:** `∃z (x = z2+ 1 ∧y = z · exp(exp(z)))`
@@ -1138,7 +1134,7 @@ $$
 ### F17. definition · PDF p.659 · `high`
 
 $$
-t^{2} + 1, te^{e t} ,
+t^{2} + 1, te^{e t},
 $$
 
 - **Source transcription:** `t2+ 1, teet,`
@@ -1152,14 +1148,16 @@ $$
 $$
 
 - **Source transcription:** `: t ∈R`
-- **Context:** t2+ 1, teet, /+ . For another example, one that illustrates an impor-
+- **Context:** t2+ 1, teet, /+. For another example, one that illustrates an impor-
 - **Transcription note:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.659 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\mathbb{Z}, +, \cdot , 0, 1):
-$$
+```
 
 - **Source transcription:** `(Z, +, ·, 0, 1):`
 - **Context:** tant point, let us consider the structure (Z, +, ·, 0, 1):
@@ -1167,9 +1165,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.659 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = L(+, \cdot , 0, 1)
-$$
+```
 
 - **Source transcription:** `= L(+, ·, 0, 1)`
 - **Context:** the language of rings, Lrng = L(+, ·, 0, 1). (The nota-
@@ -1187,9 +1187,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.659 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = L(◦, e)
-$$
+```
 
 - **Source transcription:** `= L(◦, e)`
 - **Context:** Lgrp = L(◦, e). Here, ◦is a binary operation symbol
@@ -1228,17 +1230,17 @@ $$
 ### F26. mathematical-expression · PDF p.660 · `high`
 
 $$
-\psi _{1}, . . . , \psi _{i - 1}
+\psi _{1},..., \psi _{i - 1}
 $$
 
-- **Source transcription:** `ψ1, . . . , ψi-1`
-- **Context:** formulas ψ1, . . . , ψi-1 by means of simple logical
+- **Source transcription:** `ψ1,..., ψi-1`
+- **Context:** formulas ψ1,..., ψi-1 by means of simple logical
 - **Transcription note:** clean mathematical typography
 
 ### F27. equation-or-identity · PDF p.660 · `high`
 
 $$
-\psi _{m} = \phi .
+\psi _{m} = \phi.
 $$
 
 - **Source transcription:** `ψm = φ.`
@@ -1248,7 +1250,7 @@ $$
 ### F28. equation-or-identity · PDF p.660 · `high`
 
 $$
-T_{grp} 2 \forall x\forall y\forall z (xy ̸= xz ∨y = z),
+T_{grp} 2 \forall x\forall y\forall z (xy \ne xz \lor y = z),
 $$
 
 - **Source transcription:** `Tgrp 2 ∀x∀y∀z (xy ̸= xz ∨y = z),`
@@ -1287,9 +1289,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.660 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 • from \phi (x)
-$$
+```
 
 - **Source transcription:** `• from φ(x)`
 - **Context:** • from φ ∧ψ it follows that φ; by the inverse of x to deduce that y = z. We can now describe some of the basic problems in The other possible rules are similarly elementary.
@@ -1298,7 +1302,7 @@ $$
 ### F33. mathematical-expression · PDF p.660 · `high`
 
 $$
-(\mathbb{N}, +, \cdot , 0, 1)
+(\mathbb{N}, +, \cdot, 0, 1)
 $$
 
 - **Source transcription:** `(N, +, ·, 0, 1)`
@@ -1308,7 +1312,7 @@ $$
 ### F34. mathematical-expression · PDF p.661 · `high`
 
 $$
-L(+, \cdot , 0, 1)
+L(+, \cdot, 0, 1)
 $$
 
 - **Source transcription:** `L(+, ·, 0, 1)`
@@ -1338,7 +1342,7 @@ $$
 ### F37. mathematical-expression · PDF p.661 · `high`
 
 $$
-\forall A (0 \in A ∧\forall x x \in A \to x + 1 \in A) \to \forall x x \in A,
+\forall A (0 \in A \land \forall x x \in A \to x + 1 \in A) \to \forall x x \in A,
 $$
 
 - **Source transcription:** `∀A (0 ∈A ∧∀x x ∈A →x + 1 ∈A) →∀x x ∈A,`
@@ -1348,7 +1352,7 @@ $$
 ### F38. mathematical-expression · PDF p.661 · `high`
 
 $$
-[\phi (0) ∧\forall x (\phi (x) \to \phi (x + 1))] \to \forall x \phi (x).
+[\phi (0) \land \forall x (\phi (x) \to \phi (x + 1))] \to \forall x \phi (x).
 $$
 
 - **Source transcription:** `[φ(0) ∧∀x (φ(x) →φ(x + 1))] →∀x φ(x).`
@@ -1378,7 +1382,7 @@ $$
 ### F41. mathematical-expression · PDF p.661 · `high`
 
 $$
-(\mathbb{N}, +, \cdot , 0, 1).
+(\mathbb{N}, +, \cdot, 0, 1).
 $$
 
 - **Source transcription:** `(N, +, ·, 0, 1).`
@@ -1388,30 +1392,30 @@ $$
 ### F42. mathematical-expression · PDF p.662 · `high`
 
 $$
-p(X_{1}, . . . , X_{n})
+p(X_{1},..., X_{n})
 $$
 
-- **Source transcription:** `p(X1, . . . , Xn)`
-- **Context:** p(X1, . . . , Xn) with integer coefficients has an integer
+- **Source transcription:** `p(X1,..., Xn)`
+- **Context:** p(X1,..., Xn) with integer coefficients has an integer
 - **Transcription note:** clean mathematical typography
 
 ### F43. inequality · PDF p.662 · `medium`
 
 $$
-that n > m 0 \in andS p(X, Y_{1}, . . . , Y_{n}) \in \mathbb{Z}[X, Y_{1}, . . . , Y_{n}] such
+that n > m 0 \in andS p(X, Y_{1},..., Y_{n}) \in \mathbb{Z}[X, Y_{1},..., Y_{n}] such
 $$
 
-- **Source transcription:** `that n > m 0 ∈ andS p(X, Y1, . . . , Yn) ∈Z[X, Y1, . . . , Yn] such`
+- **Source transcription:** `that n > m 0 ∈ andS p(X, Y1,..., Yn) ∈Z[X, Y1,..., Yn] such`
 - **Context:** Theorem. For any recursively enumerable S ⊆N there that is, for the set of all L-sentences that are true in M. gle formulas to collections of formulas, so if M is an zero.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F44. mathematical-expression · PDF p.662 · `high`
 
 $$
-p(m, Y_{1}, . . . , Y_{n})
+p(m, Y_{1},..., Y_{n})
 $$
 
-- **Source transcription:** `p(m, Y1, . . . , Yn)`
+- **Source transcription:** `p(m, Y1,..., Yn)`
 - **Context:** Theorem. For any recursively enumerable S ⊆N there that is, for the set of all L-sentences that are true in M. gle formulas to collections of formulas, so if M is an zero.
 - **Transcription note:** clean mathematical typography
 
@@ -1447,9 +1451,11 @@ $$
 
 ### F48. inequality · PDF p.662 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c > 1 + 1 +
-$$
+```
 
 - **Source transcription:** `c > 1 + 1 +`
 - **Context:** c > 1 + 1 + 1, and so on. If Δ is any finite subset of T,
@@ -1467,9 +1473,11 @@ $$
 
 ### F50. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n = d =
-$$
+```
 
 - **Source transcription:** `n = d =`
 - **Context:** our attention to the case n = d = 2. This is just for
@@ -1482,14 +1490,16 @@ F_{i} = a_{i}X^{2} + b_{i}Y^{2} + c_{i}XY + d_{i}X + e_{i}Y + f_{i}.
 $$
 
 - **Source transcription:** `Fi = aiX2+ biY2+ ciXY + diX + eiY + fi.`
-- **Context:** notational simplicity: the proof is almost identical in larger cases. For each i between 1 and m let For each k write down a formula φk that asserts that there are no polynomials G1, . . . , Gm with degree at
+- **Context:** notational simplicity: the proof is almost identical in larger cases. For each i between 1 and m let For each k write down a formula φk that asserts that there are no polynomials G1,..., Gm with degree at
 - **Transcription note:** clean mathematical typography
 
 ### F52. equation-or-identity · PDF p.663 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = L(+, \cdot , 0, 1)
-$$
+```
 
 - **Source transcription:** `= L(+, ·, 0, 1)`
 - **Context:** For another example, let Lrng = L(+, ·, 0, 1) be the
@@ -1497,9 +1507,11 @@ $$
 
 ### F53. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + 1 + \cdot \cdot \cdot + 1 =
-$$
+```
 
 - **Source transcription:** `+ 1 + · · · + 1 =`
 - **Context:** prime) such that 1 + 1 + · · · + 1 = 0 in the field, where
@@ -1507,18 +1519,20 @@ $$
 
 ### F54. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G_{i}F_{i} =
-$$
+```
 
 - **Source transcription:** `GiFi =`
-- **Context:** no common zero, but it is impossible to find polynomials G1, . . . , Gm such that Hilbert’s Nullstellensatz. Notice that in the above argument we did not say
+- **Context:** no common zero, but it is impossible to find polynomials G1,..., Gm such that Hilbert’s Nullstellensatz. Notice that in the above argument we did not say
 - **Transcription note:** expression appears truncated
 
 ### F55. equation-or-identity · PDF p.663 · `low`
 
 $$
-+ 1 ̸=
++ 1 \ne
 $$
 
 - **Source transcription:** `+ 1 ̸=`
@@ -1528,7 +1542,7 @@ $$
 ### F56. equation-or-identity · PDF p.663 · `low`
 
 $$
-+ 1 + 1 ̸=
++ 1 + 1 \ne
 $$
 
 - **Source transcription:** `+ 1 + 1 ̸=`
@@ -1562,7 +1576,7 @@ g_{i}f_{i} = 1.
 $$
 
 - **Source transcription:** `gifi = 1.`
-- **Context:** d and no common zero, then there are polynomials g1, . . . , gm of degree at most l such that IV. Branches of Mathematics
+- **Context:** d and no common zero, then there are polynomials g1,..., gm of degree at most l such that IV. Branches of Mathematics
 - **Transcription note:** clean mathematical typography
 
 ### F60. inequality · PDF p.664 · `high`
@@ -1588,7 +1602,7 @@ $$
 ### F62. inequality · PDF p.664 · `high`
 
 $$
-[(a ̸= 0 ∧b^{2} -4ac \ge 0) ∨(a = 0 ∧(b ̸= 0 ∨c = 0))].
+[(a \ne 0 \land b^{2} -4ac \ge 0) \lor (a = 0 \land (b \ne 0 \lor c = 0))].
 $$
 
 - **Source transcription:** `[(a ̸= 0 ∧b2-4ac ⩾0) ∨(a = 0 ∧(b ̸= 0 ∨c = 0))].`
@@ -1598,7 +1612,7 @@ $$
 ### F63. equation-or-identity · PDF p.664 · `high`
 
 $$
-a ̸= 0 ∨b ̸= 0 ∨c = 0.
+a \ne 0 \lor b \ne 0 \lor c = 0.
 $$
 
 - **Source transcription:** `a ̸= 0 ∨b ̸= 0 ∨c = 0.`
@@ -1608,7 +1622,7 @@ $$
 ### F64. equation-or-identity · PDF p.664 · `high`
 
 $$
-\exists x\exists y\exists u\exists v (xa +∧ ycua = + 1 vc ∧ =xb 0 ∧ + ydub = + 0 vd = 1).
+\exists x\exists y\exists u\exists v (xa +\land ycua = + 1 vc \land =xb 0 \land + ydub = + 0 vd = 1).
 $$
 
 - **Source transcription:** `∃x∃y∃u∃v (xa +∧ ycua = + 1 vc ∧ =xb 0 ∧ + ydub = + 0 vd = 1).`
@@ -1617,9 +1631,11 @@ $$
 
 ### F65. matrix · PDF p.664 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{c d}
-$$
+```
 
 - **Source transcription:** `c d)`
 - **Context:** of the quantifier-free sentences of Lrng means that their ing that the matrix (a b truth or falsity in any given field depends only on the determinant [III.15] test, we know that, for any field
@@ -1628,7 +1644,7 @@ $$
 ### F66. equation-or-identity · PDF p.664 · `low`
 
 $$
-ad -bc ̸=
+ad -bc \ne
 $$
 
 - **Source transcription:** `ad -bc ̸=`
@@ -1648,7 +1664,7 @@ $$
 ### F68. equation-or-identity · PDF p.664 · `high`
 
 $$
-ad -bc ̸= 0.
+ad -bc \ne 0.
 $$
 
 - **Source transcription:** `ad -bc ̸= 0.`
@@ -1658,18 +1674,20 @@ $$
 ### F69. equation-or-identity · PDF p.664 · `high`
 
 $$
-p(v_{1}, . . . , v_{n}) = q(v_{1}, . . . , v_{n}), where p and q
+p(v_{1},..., v_{n}) = q(v_{1},..., v_{n}), \text{where} p \text{and} q
 $$
 
-- **Source transcription:** `p(v1, . . . , vn) = q(v1, . . . , vn), where p and q`
+- **Source transcription:** `p(v1,..., vn) = q(v1,..., vn), where p and q`
 - **Context:** both finite Boolean combinations of formulas of the a wholly obvious fact.) Thus, rather surprisingly, if we wish to prove something about Qalg, we have the option polynomials in n variables with integer coefficients. It
 - **Transcription note:** clean mathematical typography
 
 ### F70. equation-or-identity · PDF p.664 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + 1 + \cdot \cdot \cdot + 1 =
-$$
+```
 
 - **Source transcription:** `+ 1 + · · · + 1 =`
 - **Context:** regarded as an abbreviation for 1 + 1 + · · · + 1 =
@@ -1677,9 +1695,11 @@ $$
 
 ### F71. mathematical-expression · PDF p.664 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1 + 1 + \cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `1 + 1 + · · · +`
 - **Context:** 1 + 1 + · · · + 1, with k 1s on the left-hand side and
@@ -1708,7 +1728,7 @@ $$
 ### F74. equation-or-identity · PDF p.665 · `high`
 
 $$
-+ 1 ̸= 0,
++ 1 \ne 0,
 $$
 
 - **Source transcription:** `+ 1 ̸= 0,`
@@ -1718,7 +1738,7 @@ $$
 ### F75. equation-or-identity · PDF p.665 · `low`
 
 $$
-1+1+1 ̸=
+1+1+1 \ne
 $$
 
 - **Source transcription:** `1+1+1 ̸=`
@@ -1727,9 +1747,11 @@ $$
 
 ### F76. mathematical-expression · PDF p.665 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{p}^{n} to (\mathbb{F}\frac{alg}{p})^{n}
-$$
+```
 
 - **Source transcription:** `p)n to (Falgp)n`
 - **Context:** that some φd fails for Falg p. Then there must be an injective polynomial map f from (Falg surjective. Since every finite subset of Falg
@@ -1748,21 +1770,21 @@ $$
 ### F78. mathematical-expression · PDF p.665 · `high`
 
 $$
-\psi (v_{1}, . . . , v_{n})
+\psi (v_{1},..., v_{n})
 $$
 
-- **Source transcription:** `ψ(v1, . . . , vn)`
-- **Context:** Let F be a field, let K be a subfield of F, let ψ(v1, . . . , vn)
+- **Source transcription:** `ψ(v1,..., vn)`
+- **Context:** Let F be a field, let K be a subfield of F, let ψ(v1,..., vn)
 - **Transcription note:** clean mathematical typography
 
 ### F79. mathematical-expression · PDF p.665 · `high`
 
 $$
-\psi (a_{1}, . . . , a_{n})
+\psi (a_{1},..., a_{n})
 $$
 
-- **Source transcription:** `ψ(a1, . . . , an)`
-- **Context:** ψ(a1, . . . , an) involves just the elements of K, and is
+- **Source transcription:** `ψ(a1,..., an)`
+- **Context:** ψ(a1,..., an) involves just the elements of K, and is
 - **Transcription note:** clean mathematical typography
 
 ### F80. mathematical-expression · PDF p.665 · `medium`
@@ -1778,30 +1800,32 @@ $$
 ### F81. mathematical-expression · PDF p.665 · `high`
 
 $$
-K[X_{1}, . . . , X_{n}] and ¯v
+K[X_{1},..., X_{n}] \text{and} ¯v
 $$
 
-- **Source transcription:** `K[X1, . . . , Xn] and ¯v`
+- **Source transcription:** `K[X1,..., Xn] and ¯v`
 - **Context:** degree of familiarity with the basics of ring theory [III.81]. We shall also write K[X] for the polynomial ring Proposition. Suppose that K is an algebraically closed field, P is a prime ideal in K[X], and g is a polynomial
 - **Transcription note:** clean mathematical typography
 
 ### F82. mathematical-expression · PDF p.665 · `low`
 
-$$
-n-tuple (v_{1}, . . . , v_{n}).)
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `n-tuple (v1, . . . , vn).)`
+```text
+n-tuple (v_{1}, . . . , v_{n}).)
+```
+
+- **Source transcription:** `n-tuple (v1,..., vn).)`
 - **Context:** degree of familiarity with the basics of ring theory [III.81]. We shall also write K[X] for the polynomial ring Proposition. Suppose that K is an algebraically closed field, P is a prime ideal in K[X], and g is a polynomial
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F83. equation-or-identity · PDF p.665 · `high`
 
 $$
-a = (a_{1}, . . . , a_{n}) in K^{n}
+a = (a_{1},..., a_{n}) in K^{n}
 $$
 
-- **Source transcription:** `a = (a1, . . . , an) in Kn`
+- **Source transcription:** `a = (a1,..., an) in Kn`
 - **Context:** field, P is a prime ideal in K[X], and g is a polynomial in K[X] that does not belong to P. Then there is some that belongs to P, and such that g(a) ̸= 0. Proof. Let F be the algebraic closure of the fraction field
 - **Transcription note:** clean mathematical typography
 
@@ -1818,7 +1842,7 @@ $$
 ### F85. equation-or-identity · PDF p.665 · `high`
 
 $$
-g(a) ̸= 0.
+g(a) \ne 0.
 $$
 
 - **Source transcription:** `g(a) ̸= 0.`
@@ -1858,10 +1882,10 @@ $$
 ### F89. equation-or-identity · PDF p.665 · `medium`
 
 $$
-(b_{1}, . . . , b_{n}). Then f(b) = 0 for all f \in P and g(b) ̸= 0.
+(b_{1},..., b_{n}). \text{then} f(b) = 0 \text{for} all f \in P \text{and} g(b) \ne 0.
 $$
 
-- **Source transcription:** `(b1, . . . , bn). Then f(b) = 0 for all f ∈P and g(b) ̸= 0.`
+- **Source transcription:** `(b1,..., bn). Then f(b) = 0 for all f ∈P and g(b) ̸= 0.`
 - **Context:** of the integral domain K[X]/P. We can view F as an extension field of K with a natural homomorphism η : We would like to find such an element in K. Since ideals in polynomial rings are finitely generated, we can find
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -1878,41 +1902,43 @@ $$
 ### F91. equation-or-identity · PDF p.665 · `high`
 
 $$
-\exists v_{1} \cdot \cdot \cdot \exists v_{n}(f_{1}(v)¯ = \cdot \cdot \cdot = f_{m} (v)¯ = 0 ∧g(v)¯ ̸= 0)
+\exists v_{1} \cdot \cdot \cdot \exists v_{n}(f_{1}(v)¯ = \cdot \cdot \cdot = f_{m} (v)¯ = 0 \land g(v)¯ \ne 0)
 $$
 
 - **Source transcription:** `∃v1 · · · ∃vn(f1(v)¯ = · · · = fm(v)¯ = 0 ∧g(v)¯ ̸= 0)`
-- **Context:** in polynomial rings are finitely generated, we can find polynomials f1, . . . , fm that generate P. The sentence is true in F. Thus it is also true in K and we can find a ∈ Knsuch that each f ∈P vanishes at a but g(a) ̸= 0.
+- **Context:** in polynomial rings are finitely generated, we can find polynomials f1,..., fm that generate P. The sentence is true in F. Thus it is also true in K and we can find a ∈ Knsuch that each f ∈P vanishes at a but g(a) ̸= 0.
 - **Transcription note:** clean mathematical typography
 
 ### F92. equation-or-identity · PDF p.666 · `low`
 
-$$
-p(v_{1}, . . . , v_{n}) =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `p(v1, . . . , vn) =`
-- **Context:** combinations of formulas of the form p(v1, . . . , vn) =
+```text
+p(v_{1}, . . . , v_{n}) =
+```
+
+- **Source transcription:** `p(v1,..., vn) =`
+- **Context:** combinations of formulas of the form p(v1,..., vn) =
 - **Transcription note:** expression appears truncated
 
 ### F93. mathematical-expression · PDF p.666 · `high`
 
 $$
-q(v_{1}, . . . , v_{n})
+q(v_{1},..., v_{n})
 $$
 
-- **Source transcription:** `q(v1, . . . , vn)`
-- **Context:** combinations of formulas of the form p(v1, . . . , vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1, . . . , vn), where, as in the case of Lrng, p and q are
+- **Source transcription:** `q(v1,..., vn)`
+- **Context:** combinations of formulas of the form p(v1,..., vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1,..., vn), where, as in the case of Lrng, p and q are
 - **Transcription note:** clean mathematical typography
 
 ### F94. inequality · PDF p.666 · `high`
 
 $$
-p(v_{1}, . . . , v_{n}) <
+p(v_{1},..., v_{n}) <
 $$
 
-- **Source transcription:** `p(v1, . . . , vn) <`
-- **Context:** combinations of formulas of the form p(v1, . . . , vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1, . . . , vn), where, as in the case of Lrng, p and q are
+- **Source transcription:** `p(v1,..., vn) <`
+- **Context:** combinations of formulas of the form p(v1,..., vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1,..., vn), where, as in the case of Lrng, p and q are
 - **Transcription note:** clean mathematical typography
 
 ### F95. inequality · PDF p.666 · `high`
@@ -1938,7 +1964,7 @@ $$
 ### F97. inequality · PDF p.666 · `high`
 
 $$
-\forall x\forall y (x > 0 ∧y > 0) \to x \cdot y > 0;
+\forall x\forall y (x > 0 \land y > 0) \to x \cdot y > 0;
 $$
 
 - **Source transcription:** `∀x∀y (x > 0 ∧y > 0) →x · y > 0;`
@@ -1948,7 +1974,7 @@ $$
 ### F98. inequality · PDF p.666 · `high`
 
 $$
-a < b and p(a) < 0 <
+a < b \text{and} p(a) < 0 <
 $$
 
 - **Source transcription:** `a < b and p(a) < 0 <`
@@ -1958,7 +1984,7 @@ $$
 ### F99. inequality · PDF p.666 · `high`
 
 $$
-a < c < b and p(c) = 0.
+a < c < b \text{and} p(c) = 0.
 $$
 
 - **Source transcription:** `a < c < b and p(c) = 0.`
@@ -1967,9 +1993,11 @@ $$
 
 ### F100. inequality · PDF p.666 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \forall d_{0} \cdot \cdot \cdot \forall \sumd_{n}\forall d_{i}aa\forall _{i}b< 0 <
-$$
+```
 
 - **Source transcription:** `∀d0 · · · ∀ \sumdn∀diaa∀ib< 0 <`
 - **Context:** then ¬φ is true in R, so for the same reason ¬φ has a proof. Therefore, to decide whether φ is true, one can dibi→∃c dici= 0
@@ -1982,7 +2010,7 @@ d_{i}b^{i}\to \exists c d_{i}c^{i} = 0
 $$
 
 - **Source transcription:** `dibi→∃cdici= 0`
-- **Context:** \sum diai< 0 < , real closed fields until one proves either φ or ¬φ.
+- **Context:** \sum diai< 0 <, real closed fields until one proves either φ or ¬φ.
 - **Transcription note:** clean mathematical typography
 
 ### F102. mathematical-expression · PDF p.666 · `high`
@@ -2028,11 +2056,11 @@ $$
 ### F106. mathematical-expression · PDF p.667 · `high`
 
 $$
-p, q \in K[X_{1}, . . . , X_{n}]
+p, q \in K[X_{1},..., X_{n}]
 $$
 
-- **Source transcription:** `p, q ∈K[X1, . . . , Xn]`
-- **Context:** where p, q ∈K[X1, . . . , Xn]. By quantifier elimination,
+- **Source transcription:** `p, q ∈K[X1,..., Xn]`
+- **Context:** where p, q ∈K[X1,..., Xn]. By quantifier elimination,
 - **Transcription note:** clean mathematical typography
 
 ### F107. mathematical-expression · PDF p.667 · `high`
@@ -2052,7 +2080,7 @@ x \in \mathbb{R}^{n} : \forall ϵ > 0 \exists y \in A
 $$
 
 - **Source transcription:** `x ∈Rn: ∀ϵ > 0 ∃y ∈A`
-- **Context:** n \sum (xi -yi)2< ϵ .
+- **Context:** n \sum (xi -yi)2< ϵ.
 - **Transcription note:** clean mathematical typography
 
 ### F109. inequality · PDF p.667 · `high`
@@ -2117,9 +2145,11 @@ $$
 
 ### F115. mathematical-expression · PDF p.667 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{R}^{n} : (x, a) \in X}
-$$
+```
 
 - **Source transcription:** `Rn: (x, a) ∈X}`
 - **Context:** Rn: (x, a) ∈X}. Then there are only finitely many
@@ -2137,9 +2167,11 @@ $$
 
 ### F117. equation-or-identity · PDF p.667 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {(x, y, z) : x = \exp(y)^{2} -z^{3} ∧
-$$
+```
 
 - **Source transcription:** `{(x, y, z) : x = exp(y)2-z3∧`
 - **Context:** true. We say that Rnis an exponential variety if it is the zero set of a finite system of exponential terms. exp(exp(z)) = y -x} is an exponential variety. Theorem. Every Lexp-definable subset of Rnis of the
@@ -2147,9 +2179,11 @@ $$
 
 ### F118. equation-or-identity · PDF p.667 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (z)) = y -x}
-$$
+```
 
 - **Source transcription:** `(z)) = y -x}`
 - **Context:** exp(exp(z)) = y -x} is an exponential variety.
@@ -2168,7 +2202,7 @@ $$
 ### F120. mathematical-expression · PDF p.667 · `high`
 
 $$
-V \subseteq \mathbb{R}^{n + m} .
+V \subseteq \mathbb{R}^{n + m}.
 $$
 
 - **Source transcription:** `V ⊆Rn+m.`
@@ -2187,9 +2221,11 @@ $$
 
 ### F122. inequality · PDF p.667 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \in X and f(x) > y > g(x) x \in X}, then {(x, y) :
-$$
+```
 
 - **Source transcription:** `x ∈X and f(x) > y > g(x) x ∈X}, then {(x, y) :`
 - **Context:** • If X is a cell in Rnand f and g are continuous definable functions from X to R such that Cells are topologically simple definable sets that play the role of open intervals in R. It is not hard to see
@@ -2207,9 +2243,11 @@ $$
 
 ### F124. inequality · PDF p.667 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X{(x, y) and y > f(x) : x \in X and}. f(x) > y} and {(x, y) : x \in
-$$
+```
 
 - **Source transcription:** `X{(x, y) and y > f(x) : x ∈X and}. f(x) > y} and {(x, y) : x ∈`
 - **Context:** • If X is a cell in Rnand f and g are continuous definable functions from X to R such that Cells are topologically simple definable sets that play the role of open intervals in R. It is not hard to see
@@ -2228,17 +2266,17 @@ $$
 ### F126. probability · PDF p.668 · `high`
 
 $$
-\mathbb{Q}(\lambda _{1}, . . . , \lambda _{n}, e^{\lambda 1} , . . . , e^{\lambda n} )
+\mathbb{Q}(\lambda _{1},..., \lambda _{n}, e^{\lambda 1},..., e^{\lambda n} )
 $$
 
-- **Source transcription:** `Q(λ1, . . . , λn, eλ1, . . . , eλn)`
+- **Source transcription:** `Q(λ1,..., λn, eλ1,..., eλn)`
 - **Context:** bers that are linearly independent over Q. Then the field sets of vertices. The argument above shows that with probability 1 least n.
 - **Transcription note:** clean mathematical typography
 
 ### F127. equation-or-identity · PDF p.668 · `high`
 
 $$
-x ̸= y
+x \ne y
 $$
 
 - **Source transcription:** `x ̸= y`
@@ -2267,9 +2305,11 @@ $$
 
 ### F130. mathematical-expression · PDF p.668 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Phi _{0 , 1} .)
-$$
+```
 
 - **Source transcription:** `Φ0,1.)`
 - **Context:** we use here are Φ1,0 and Φ0,1.)
@@ -2277,9 +2317,11 @@ $$
 
 ### F131. equation-or-identity · PDF p.668 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = L(∼)
-$$
+```
 
 - **Source transcription:** `= L(∼)`
 - **Context:** retic way. Let Lg = L(∼), where “∼” is a binary relation
@@ -2308,7 +2350,7 @@ $$
 ### F134. equation-or-identity · PDF p.668 · `high`
 
 $$
-x_{i} ̸= y_{j} \to \exists z
+x_{i} \ne y_{j} \to \exists z
 $$
 
 - **Source transcription:** `xi ̸= yj →∃z`
@@ -2322,7 +2364,7 @@ $$
 $$
 
 - **Source transcription:** `¬(yi ∼z)`
-- **Context:** xi ̸= yj →∃z xi ∼z . ∧
+- **Context:** xi ̸= yj →∃z xi ∼z. ∧
 - **Transcription note:** clean mathematical typography
 
 ### F136. equation-or-identity · PDF p.668 · `high`
@@ -2348,11 +2390,11 @@ $$
 ### F138. probability · PDF p.669 · `medium`
 
 $$
-{1, 2, . . . , N}
+{1, 2,..., N}
 $$
 
-- **Source transcription:** `{1, 2, . . . , N}`
-- **Context:** tices {1, 2, . . . , N}. We consider the probability measure
+- **Source transcription:** `{1, 2,..., N}`
+- **Context:** tices {1, 2,..., N}. We consider the probability measure
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F139. probability · PDF p.669 · `high`
@@ -2377,9 +2419,11 @@ $$
 
 ### F141. inequality · PDF p.669 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Phi _{n,m} with n, m \le M.
-$$
+```
 
 - **Source transcription:** `Φn,m with n, m ⩽M.`
 - **Context:** if N is sufficiently large, then with very high probability a random graph on N vertices satisfies all the axioms This observation allows us to use the theory T to get a good understanding of the asymptotic properties of
@@ -2400,23 +2444,23 @@ $$
 
 ### T1. Formula / identity · PDF p.658-670 · `medium`
 
-There is an important difference between the two formulas: the variables x , y , and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free .
+There is an important difference between the two formulas: the variables x, y, and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free.
 
 ### T2. Formula / identity · PDF p.658-670 · `medium`
 
-This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z .
+This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z.
 
 ### T3. Formula / identity · PDF p.658-670 · `medium`
 
-Another important way to modify a formula is quantification: if φ(x) is a formula involving a free variable x , then ∀ xφ(x) and ∃ xφ(x) are both formulas.
+Another important way to modify a formula is quantification: if φ(x) is a formula involving a free variable x, then ∀ xφ(x) and ∃ xφ(x) are both formulas.
 
 ### T4. Formula / identity · PDF p.658-670 · `medium`
 
-Here we have two quantifiers, two bound variables x and y , and the equals sign, but the rest of the formula involves extraneous elements such as “ + ”, “ · ”, and “exp”.
+Here we have two quantifiers, two bound variables x and y, and the equals sign, but the rest of the formula involves extraneous elements such as “ + ”, “ · ”, and “exp”.
 
 ### T5. Formula / identity · PDF p.658-670 · `medium`
 
-Formula (iv) is different because x is a free variable: thus, it expresses a property of x .
+Formula (iv) is different because x is a free variable: thus, it expresses a property of x.
 
 ### T6. Formula / identity · PDF p.658-670 · `medium`
 
@@ -2424,15 +2468,15 @@ Formula (iv) is different because x is a free variable: thus, it expresses a pro
 
 ### T7. Formula / identity · PDF p.658-670 · `medium`
 
-If φ is a formula with free variables x 1 , . . . , x n , and a 1 , . . . , a n are real numbers, then we write R exp φ(a 1 , . . . , a n ) if the formula φ is true for the particular sequence (a 1 , . . . , a n ) .
+If φ is a formula with free variables x 1,..., x n, and a 1,..., a n are real numbers, then we write R exp φ(a 1,..., a n) if the formula φ is true for the particular sequence (a 1,..., a n).
 
 ### T8. Formula / identity · PDF p.658-670 · `medium`
 
-We think of the formula as defining the set { (a 1 , . . . , a n ) ∈ R n : R exp 2 φ(a 1 , . . . , a n ) } , that is, the set of all sequences (a 1 , . . . , a n ) for which the formula is true when you set x i to equal a i for every i .
+We think of the formula as defining the set {(a 1,..., a n) ∈ R n : R exp 2 φ(a 1,..., a n)}, that is, the set of all sequences (a 1,..., a n) for which the formula is true when you set x i to equal a i for every i.
 
 ### T9. Formula / identity · PDF p.658-670 · `medium`
 
-For example, the formula ∃ z (x = z 2 + 1 ∧ y = z · exp ( exp (z))) defines the parametrized curve t 2 + 1 , t e e t , /+ : t ∈ R .
+For example, the formula ∃ z (x = z 2 + 1 ∧ y = z · exp (exp (z))) defines the parametrized curve t 2 + 1, t e e t, /+ : t ∈ R.
 
 ### T10. Theorem · PDF p.658-670 · `high`
 
@@ -2448,15 +2492,15 @@ Branches of Mathematics the reformulation was not obvious—it depended on a gen
 
 ### T13. Formula / identity · PDF p.658-670 · `medium`
 
-This rules out a “second-order” formula such as ∀ S ⊆ R ( if S is bounded above , then S has a least upper bound ), which would express the completeness of R by quantifying over all subsets S of R .
+This rules out a “second-order” formula such as ∀ S ⊆ R (if S is bounded above, then S has a least upper bound), which would express the completeness of R by quantifying over all subsets S of R.
 
 ### T14. Formula / identity · PDF p.658-670 · `medium`
 
-Suppose also that φ is a formula of L .
+Suppose also that φ is a formula of L.
 
 ### T15. Axiom · PDF p.658-670 · `high`
 
-A proof of φ from T is a finite sequence of L -formulas ψ 1 , . . . , ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T , or a formula that follows from the previous formulas ψ 1 , . . . , ψ i - 1 by means of simple logical rules; (ii) ψ m = φ .
+A proof of φ from T is a finite sequence of L -formulas ψ 1,..., ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T, or a formula that follows from the previous formulas ψ 1,..., ψ i - 1 by means of simple logical rules; (ii) ψ m = φ.
 
 ### T16. Theorem · PDF p.658-670 · `high`
 
@@ -2464,15 +2508,15 @@ This result is known as Gödel’s completeness theorem.
 
 ### T17. Formula / identity · PDF p.658-670 · `medium`
 
-(In the case of T grp this algorithm is particularly simple, but some theories might have infinitely many sentences.) We could write a computer program which, given a formula φ as its input, would systematically generate all possible proofs σ from T and check to see whether σ was a proof of φ .
+(In the case of T grp this algorithm is particularly simple, but some theories might have infinitely many sentences.) We could write a computer program which, given a formula φ as its input, would systematically generate all possible proofs σ from T and check to see whether σ was a proof of φ.
 
 ### T18. Theorem · PDF p.658-670 · `high`
 
-Such a program would have to be cleverer than the one that just checks all possible proofs σ , and unfortunately such a program does not have to exist: as gödel [VI.92] proved in his famous incompleteness theorem [V.15], many important theories are undecidable.
+Such a program would have to be cleverer than the one that just checks all possible proofs σ, and unfortunately such a program does not have to exist: as gödel [VI.92] proved in his famous incompleteness theorem [V.15], many important theories are undecidable.
 
 ### T19. Theorem · PDF p.658-670 · `high`
 
-Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure ( N , + , · , 0 , 1 ) .
+Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure (N, +, ·, 0, 1).
 
 ### T20. Theorem · PDF p.658-670 · `high`
 
@@ -2484,11 +2528,11 @@ Why do we need more than one axiom of induction?
 
 ### T22. Theory statement · PDF p.658-670 · `medium`
 
-The reason is that the obvious statement that expresses the principle of mathematical induction, namely ∀ A ( 0 ∈ A ∧∀ x x ∈ A → x + 1 ∈ A) →∀ x x ∈ A, is not a first-order sentence, because the quantifier is applied to all subsets A of N .
+The reason is that the obvious statement that expresses the principle of mathematical induction, namely ∀ A (0 ∈ A ∧∀ x x ∈ A → x + 1 ∈ A) →∀ x x ∈ A, is not a first-order sentence, because the quantifier is applied to all subsets A of N.
 
 ### T23. Axiom · PDF p.658-670 · `high`
 
-(It is also not a sentence in L rng since it uses the symbol “ ∈ ”, but this is a less fundamental problem.) To get around this difficulty, one has a separate axiom of induction for each formula φ .
+(It is also not a sentence in L rng since it uses the symbol “ ∈ ”, but this is a less fundamental problem.) To get around this difficulty, one has a separate axiom of induction for each formula φ.
 
 ### T24. Theorem · PDF p.658-670 · `high`
 
@@ -2496,7 +2540,7 @@ Here is a second version of Gödel’s incompleteness theorem.
 
 ### T25. Theorem · PDF p.658-670 · `high`
 
-Therefore, if the theorem is false, then PA must prove either ψ or ¬ ψ .
+Therefore, if the theorem is false, then PA must prove either ψ or ¬ ψ.
 
 ### T26. Theorem · PDF p.658-670 · `high`
 
@@ -2504,11 +2548,11 @@ However, more recent work has shown that even this is a forlorn hope, since ther
 
 ### T27. Theorem · PDF p.658-670 · `high`
 
-But the completeness theorem then tells us that T ⊢ φ for every φ .
+But the completeness theorem then tells us that T ⊢ φ for every φ.
 
 ### T28. Theorem · PDF p.658-670 · `high`
 
-This way of reformulating the completeness theorem has the following simple consequence, called the compactness theorem , which turns out to be surprisingly important, as we shall see.
+This way of reformulating the completeness theorem has the following simple consequence, called the compactness theorem, which turns out to be surprisingly important, as we shall see.
 
 ### T29. Theorem · PDF p.658-670 · `high`
 
@@ -2516,7 +2560,7 @@ Although the compactness theorem is an easy consequence of the completeness theo
 
 ### T30. Theorem · PDF p.658-670 · `high`
 
-Since we can model every finite subset Δ of T , the compactness theorem tells us that we can model T itself.
+Since we can model every finite subset Δ of T, the compactness theorem tells us that we can model T itself.
 
 ### T31. Theorem · PDF p.658-670 · `high`
 
@@ -2528,7 +2572,7 @@ The compactness theorem can sometimes be used to show the existence of interesti
 
 ### T33. Theorem · PDF p.658-670 · `high`
 
-( the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.) Proposition.
+(the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.) Proposition.
 
 ### T34. Theory statement · PDF p.658-670 · `medium`
 
@@ -2536,7 +2580,7 @@ To see how the proposition is proved, we will restrict our attention to the case
 
 ### T35. Formula / identity · PDF p.658-670 · `medium`
 
-For each k write down a formula φ k that asserts that there are no polynomials G 1 , . . . , G m with degree at F i G i .
+For each k write down a formula φ k that asserts that there are no polynomials G 1,..., G m with degree at F i G i.
 
 ### T36. Theory statement · PDF p.658-670 · `medium`
 
@@ -2568,7 +2612,7 @@ Thus, if we want to show that a formula is decidable, it will be very useful if 
 
 ### T43. Formula / identity · PDF p.658-670 · `medium`
 
-For example, let φ(a, b, c) be the formula ∃ x ax 2 + bx + c = 0 .
+For example, let φ(a, b, c) be the formula ∃ x ax 2 + bx + c = 0.
 
 ### T44. Formula / identity · PDF p.658-670 · `medium`
 
@@ -2576,11 +2620,11 @@ In either case, φ is equivalent to a formula with no quantifiers.
 
 ### T45. Formula / identity · PDF p.658-670 · `medium`
 
-For a second example, let φ(a, b, c, d) be the formula ∃ x ∃ y ∃ u ∃ v (xa + yc = 1 ∧ xb + yd = 0 ∧ ua + vc = 0 ∧ ub + vd = 1 ).
+For a second example, let φ(a, b, c, d) be the formula ∃ x ∃ y ∃ u ∃ v (xa + yc = 1 ∧ xb + yd = 0 ∧ ua + vc = 0 ∧ ub + vd = 1).
 
 ### T46. Formula / identity · PDF p.658-670 · `medium`
 
-The formula φ(a, b, c, d) is the obvious way of asserting that the matrix ( a b c d ) is invertible.
+The formula φ(a, b, c, d) is the obvious way of asserting that the matrix (a b c d) is invertible.
 
 ### T47. Formula / identity · PDF p.658-670 · `medium`
 
@@ -2600,11 +2644,11 @@ In the remainder of this section, we shall discuss a number of other consequence
 
 ### T51. Theorem · PDF p.658-670 · `high`
 
-Tarski’s theorem tells us that there is a quantifier-free sentence ψ that is equivalent to φ in all algebraically closed fields of characteristic p .
+Tarski’s theorem tells us that there is a quantifier-free sentence ψ that is equivalent to φ in all algebraically closed fields of characteristic p.
 
 ### T52. Theorem · PDF p.658-670 · `high`
 
-A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg .
+A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg.
 
 ### T53. Theorem · PDF p.658-670 · `high`
 
@@ -2616,7 +2660,7 @@ The completeness theorem then implies that there is a proof of φ from the axiom
 
 ### T55. Theory statement · PDF p.658-670 · `medium`
 
-If p is some prime bigger than m , then this proof shows that φ holds in algebraically closed fields of characteristic p , since all the sentences we used are true in such fields.
+If p is some prime bigger than m, then this proof shows that φ holds in algebraically closed fields of characteristic p, since all the sentences we used are true in such fields.
 
 ### T56. Theory statement · PDF p.658-670 · `medium`
 
@@ -2628,11 +2672,11 @@ An interesting application of this theorem was found by Ax.
 
 ### T58. Theory statement · PDF p.658-670 · `medium`
 
-The first step is a routine exercise: one shows that for each positive integer d there is a sentence φ d in L rng that expresses the fact that every injective polynomial map from F n to F n , with the n polynomials all of degree at most d , is surjective.
+The first step is a routine exercise: one shows that for each positive integer d there is a sentence φ d in L rng that expresses the fact that every injective polynomial map from F n to F n, with the n polynomials all of degree at most d, is surjective.
 
 ### T59. Theorem · PDF p.658-670 · `high`
 
-The equivalences in the previous theorem imply that it is enough to prove that the sentences φ d are true when F is the field F alg p , the algebraic closure of the IV.
+The equivalences in the previous theorem imply that it is enough to prove that the sentences φ d are true when F is the field F alg p, the algebraic closure of the IV.
 
 ### T60. Theory statement · PDF p.658-670 · `medium`
 
@@ -2640,11 +2684,11 @@ The equivalences in the previous theorem imply that it is enough to prove that t
 
 ### T61. Formula / identity · PDF p.658-670 · `medium`
 
-Let F be a field, let K be a subfield of F , let ψ(v 1 , . . . , v n ) be a quantifier-free formula, and let a 1 , . . . , a n be elements of K .
+Let F be a field, let K be a subfield of F, let ψ(v 1,..., v n) be a quantifier-free formula, and let a 1,..., a n be elements of K.
 
 ### T62. Theory statement · PDF p.658-670 · `medium`
 
-We shall also write K[ X ] for the polynomial ring K[X 1 , . . . , X n ] and ¯ v for the n -tuple (v 1 , . . . , v n ) .) Proposition.
+We shall also write K[X] for the polynomial ring K[X 1,..., X n] and ¯ v for the n -tuple (v 1,..., v n).) Proposition.
 
 ### T63. Formula / identity · PDF p.658-670 · `medium`
 
@@ -2656,7 +2700,7 @@ An amazing result of Tarski shows that this is the only obstruction to quantifie
 
 ### T65. Axiom · PDF p.658-670 · `medium`
 
-Some of the properties of R that we can formalize in L or include: (i) the axioms for ordered fields, such as the sentence ∀ x ∀ y (x > 0 ∧ y > 0 ) → x · y > 0; (ii) the intermediate-value property for polynomials, which states that if p(x) is a polynomial and there exist a and b such that a < b and p(a) < 0 < p(b) , then there exists a real number c such that a < c < b and p(c) = 0.
+Some of the properties of R that we can formalize in L or include: (i) the axioms for ordered fields, such as the sentence ∀ x ∀ y (x > 0 ∧ y > 0) → x · y > 0; (ii) the intermediate-value property for polynomials, which states that if p(x) is a polynomial and there exist a and b such that a < b and p(a) < 0 < p(b), then there exists a real number c such that a < c < b and p(c) = 0.
 
 ### T66. Theorem · PDF p.658-670 · `high`
 
@@ -2676,11 +2720,11 @@ By the completeness theorem, φ is true in every real closed field if and only i
 
 ### T70. Corollary · PDF p.658-670 · `medium`
 
-Indeed, if φ is true in R , then by the corollary above, it is true in every real closed field, so it has a proof.
+Indeed, if φ is true in R, then by the corollary above, it is true in every real closed field, so it has a proof.
 
 ### T71. Formula / identity · PDF p.658-670 · `medium`
 
-A subset X of M is called definable , with respect to some language L that describes M , if there is an L -formula φ with a free variable x such that X = { x ∈ M : φ(x) } .
+A subset X of M is called definable, with respect to some language L that describes M, if there is an L -formula φ with a free variable x such that X = {x ∈ M : φ(x)}.
 
 ### T72. Theorem · PDF p.658-670 · `high`
 
@@ -2700,7 +2744,7 @@ Macintyre and Wilkie have shown that if Schanuel’s conjecture is true, then th
 
 ### T76. Theory statement · PDF p.658-670 · `medium`
 
-The argument above shows that with probability 1 the random graphs we constructed are models of T .
+The argument above shows that with probability 1 the random graphs we constructed are models of T.
 
 ### T77. Theorem · PDF p.658-670 · `high`
 
@@ -2708,7 +2752,7 @@ This will be an immediate consequence of the following theorem.
 
 ### T78. Theorem · PDF p.658-670 · `high`
 
-To prove this, one first applies a slight strengthening of the compactness theorem, which allows one to conclude that if the result is false then there are countable models G 1 and G 2 of T such that φ is true in G 1 and ¬ φ is true in G 2 .
+To prove this, one first applies a slight strengthening of the compactness theorem, which allows one to conclude that if the result is false then there are countable models G 1 and G 2 of T such that φ is true in G 1 and ¬ φ is true in G 2.
 
 ### T79. Theorem · PDF p.658-670 · `high`
 
@@ -2716,27 +2760,27 @@ But this shows that G 1 and G 2 are not isomorphic, and therefore directly contr
 
 ### T80. Theorem · PDF p.658-670 · `high`
 
-By the completeness theorem, one or other of the statements has a proof, so we will eventually find either a proof of φ or a proof of ¬ φ .
+By the completeness theorem, one or other of the statements has a proof, so we will eventually find either a proof of φ or a proof of ¬ φ.
 
 ### T81. Axiom · PDF p.658-670 · `high`
 
-An easy variant of the argument for infinite graphs shows that for each extension axiom Φ n,m , the probability p N (Φ n,m ) tends to 1.
+An easy variant of the argument for infinite graphs shows that for each extension axiom Φ n,m, the probability p N (Φ n,m) tends to 1.
 
 ### T82. Theory statement · PDF p.658-670 · `high`
 
-The following result is called a zeroone law .
+The following result is called a zeroone law.
 
 ### T83. Theorem · PDF p.658-670 · `high`
 
-In the first case, by the completeness theorem there must be a proof of φ from T .
+In the first case, by the completeness theorem there must be a proof of φ from T.
 
 ### T84. Theory statement · PDF p.658-670 · `medium`
 
-The same argument holds if ¬ φ is true in every model of T and shows that p N ( ¬ φ) tends to 1, which implies that p N (φ) tends to 0.
+The same argument holds if ¬ φ is true in every model of T and shows that p N (¬ φ) tends to 1, which implies that p N (φ) tends to 0.
 
 ### T85. Theorem · PDF p.658-670 · `high`
 
-Combining this simple observation with the theorem we can deduce that the property “contains at least as many edges as nonedges” cannot be expressed by a first-order formula in L g .
+Combining this simple observation with the theorem we can deduce that the property “contains at least as many edges as nonedges” cannot be expressed by a first-order formula in L g.
 
 ### T86. Conjecture · PDF p.658-670 · `high`
 
@@ -2744,7 +2788,7 @@ Hrushovski used these ideas to give a model-theoretic proof of the Mordell-Lang 
 
 ### T87. Conjecture · PDF p.658-670 · `high`
 
-Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture .
+Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture.
 
 
 ## Mathematical concept inventory
@@ -2848,7 +2892,7 @@ Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture .
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 659
-> The justification for the word “theory” is clearer in another example, the language of groups [I.3 §2.1], 4 .
+> The justification for the word “theory” is clearer in another example, the language of groups [I.3 §2.1], 4.
 
 ### R4. Fields (I.3 §2.2)
 
@@ -2864,7 +2908,7 @@ Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture .
 - **Graph node:** `concept-determinants`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 664
-> c d ) is invertible. However, by the determinant [III.15] test, we know that, for any field F , F 2 φ(a, b, c, d) if and only if ad - bc ̸= 0. Thus
+> c d) is invertible. However, by the determinant [III.15] test, we know that, for any field F, F 2 φ(a, b, c, d) if and only if ad - bc ̸= 0. Thus
 
 ### R6. Dimension (III.17)
 
@@ -2896,7 +2940,7 @@ Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture .
 - **Graph node:** `concept-rings-ideals-modules`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 665
-> degree of familiarity with the basics of ring theory [III.81]. We shall also write K[ X ] for the polynomial ring K[X 1 , . . . , X n ] and ¯ v for the n -tuple (v 1 , . . . , v n ) .)
+> degree of familiarity with the basics of ring theory [III.81]. We shall also write K[X] for the polynomial ring K[X 1,..., X n] and ¯ v for the n -tuple (v 1,..., v n).)
 
 ### R10. Geometric and Combinatorial Group Theory (IV.10)
 
@@ -2936,7 +2980,7 @@ Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture .
 - **Graph node:** `result-fundamental-algebra`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 663
-> polynomial with coefficients in the field has a root in the field. ( the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.)
+> polynomial with coefficients in the field has a root in the field. (the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.)
 
 ### R15. Gödel’s Theorem (V.15)
 

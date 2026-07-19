@@ -165,7 +165,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These basic building blocks are called irreducible algebraic sets or algebraic varieties .
+> These basic building blocks are called irreducible algebraic sets or algebraic varieties.
 
 ### D3. irreducible
 
@@ -187,12 +187,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A variety made up of pieces like these is called an orbifold .
+> A variety made up of pieces like these is called an orbifold.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.389 · `high`
 
@@ -236,9 +236,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) + ϵ =
-$$
+```
 
 - **原始转写:** `f(x) + ϵ =`
 - **英文上下文:** f(x) + ϵ = 0 has two (complex) solutions near 0, one
@@ -246,9 +248,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 xz = yz =
-$$
+```
 
 - **原始转写:** `xz = yz =`
 - **英文上下文:** Consider the system xz = yz = 0 in 3-space. It consists
@@ -256,9 +260,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}y =
-$$
+```
 
 - **原始转写:** `x2y =`
 - **英文上下文:** Similarly, it is natural to say that while x2y = 0 and
@@ -276,9 +282,11 @@ $$
 
 ### F9. definition · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 xy^{3} =
-$$
+```
 
 - **原始转写:** `xy3=`
 - **英文上下文:** xy3= 0 define the same algebraic set (consisting of the
@@ -286,9 +294,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = y^{2} =
-$$
+```
 
 - **原始转写:** `x = y2=`
 - **英文上下文:** equations. Consider the systems x = y2= 0 and
@@ -296,9 +306,11 @@ $$
 
 ### F11. definition · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} = y =
-$$
+```
 
 - **原始转写:** `x3= y =`
 - **英文上下文:** x3= y = 0 in 3-space. Both define the z-axis and it is
@@ -306,9 +318,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.390 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x -cy = y^{3} =
-$$
+```
 
 - **原始转写:** `x -cy = y3=`
 - **英文上下文:** other systems, like x -cy = y3= 0, if we want to see

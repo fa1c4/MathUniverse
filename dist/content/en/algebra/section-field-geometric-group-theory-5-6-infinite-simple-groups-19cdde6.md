@@ -18,8 +18,7 @@ summary_en: Within “Geometric and Combinatorial Group Theory,” this section 
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- recur-
-- sive set
+- recursive set
 - both
 - recursively
 - presentable
@@ -46,8 +45,7 @@ keywords:
 - IV.10 §5.6
 - 几何与组合群论
 - Geometric and Combinatorial Group Theory
-- recur-
-- sive set
+- recursive set
 - both
 - recursively
 - presentable
@@ -116,7 +114,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Infinite Simple Groups：complete mathematical theory card
+# Infinite Simple Groups: complete mathematical theory card
 
 > 中文: **Infinite Simple Groups**
 
@@ -136,13 +134,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.462 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c \ne 1:
-$$
+```
 
 - **Source transcription:** `c ≠1:`
 - **Context:** Britton’s lemma actually tells us more than that c ≠1:

@@ -177,7 +177,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.146 · `high`
 
@@ -212,7 +212,7 @@ $$
 ### F4. equation-or-identity · PDF p.146 · `high`
 
 $$
-z = b^{′′}
+z = b^{\\text{prime} \\text{prime} }
 $$
 
 - **原始转写:** `z = b′′`
@@ -222,7 +222,7 @@ $$
 ### F5. equation-or-identity · PDF p.146 · `high`
 
 $$
-z = b^{′}
+z = b^{\\text{prime}}
 $$
 
 - **原始转写:** `z = b′`
@@ -232,7 +232,7 @@ $$
 ### F6. mathematical-expression · PDF p.146 · `high`
 
 $$
-\phi _{b ′}^{′}(z) dz
+\phi _{b \\text{prime} }^{\\text{prime}}(z) dz
 $$
 
 - **原始转写:** `b′ φ′(z) dz`
@@ -242,7 +242,7 @@ $$
 ### F7. mathematical-expression · PDF p.146 · `high`
 
 $$
-\phi (b^{′′}) -\phi (b^{′})
+\phi (b^{\\text{prime} \\text{prime} }) -\phi (b^{\\text{prime}})
 $$
 
 - **原始转写:** `φ(b′′) -φ(b′)`
@@ -251,9 +251,11 @@ $$
 
 ### F8. definition · PDF p.146 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (X - Sx =_{n - 1} (x)f (x_{1} -_{n -}x_{1})_{0})f (x_{0}) + (x_{2} -x_{1})f (x_{1}) + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `(X - Sx =n-1 (x)f (x1 -n-x1)0)f (x0) + (x2 -x1)f (x1) + · · · +`
 - **英文上下文:** He then defined the definite integral as the limit of the as conversational, or heuristic: given variable approach a fixed value indefinitely, in large. Cauchy gives a detailed argument for the exis-

@@ -214,7 +214,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.330 · `high`
 
@@ -269,7 +269,7 @@ $$
 ### F6. equation-or-identity · PDF p.331 · `high`
 
 $$
-y^{′′} = -y
+y^{\\text{prime} \\text{prime} } = -y
 $$
 
 - **原始转写:** `y′′= -y`
@@ -288,9 +288,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.331 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y(0) = 0, y^{′}(0) =
-$$
+```
 
 - **原始转写:** `y(0) = 0, y′(0) =`
 - **英文上下文:** value conditions y(0) = 0, y′(0) = 1. This is a very
@@ -298,9 +300,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.331 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -^{′′}
-$$
+```
 
 - **原始转写:** `′′= -`
 - **英文上下文:** that sin′′= -sin using (1)).
@@ -318,12 +322,14 @@ $$
 
 ### F11. equation-or-identity · PDF p.331 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{z} 1 + z +z^{2}
-$$
+```
 
 - **原始转写:** `z= 1 + z +z2`
-- **英文上下文:** display the most important side of sin and cos, which is their relation with the exponential function [III.25]: 2!+ z3 3!+ · · · .
+- **英文上下文:** display the most important side of sin and cos, which is their relation with the exponential function [III.25]: 2!+ z3 3!+ · · ·.
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.331 · `high`
@@ -333,24 +339,26 @@ $$
 $$
 
 - **原始转写:** `+ z3`
-- **英文上下文:** their relation with the exponential function [III.25]: ez= 1 + z +z2 3!+ · · · . Comparing this with (2) and (3), one gets the famous
+- **英文上下文:** their relation with the exponential function [III.25]: ez= 1 + z +z2 3!+ · · ·. Comparing this with (2) and (3), one gets the famous
 - **转写说明:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.331 · `high`
 
 $$
-+ \cdot \cdot \cdot .
++ \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `+ · · · .`
+- **原始转写:** `+ · · ·.`
 - **英文上下文:** ez= 1 + z +z2 2!+ z3 Comparing this with (2) and (3), one gets the famous formula
 - **转写说明:** clean mathematical typography
 
 ### F14. equation-or-identity · PDF p.331 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{i \theta} \cos \theta + i \sin \theta .
-$$
+```
 
 - **原始转写:** `iθ= cos θ + i sin θ.`
 - **英文上下文:** Comparing this with (2) and (3), one gets the famous formula The exponential functions θ ↦einθare characters, that is, homomorphisms [I.3 §4.1] from R/2πZ to the unit
@@ -378,9 +386,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.331 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = (1, 0)
-$$
+```
 
 - **原始转写:** `= (1, 0)`
 - **英文上下文:** and A = (1, 0) is θ, this gives the formula
@@ -398,9 +408,11 @@ $$
 
 ### F19. inequality · PDF p.331 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta \le \pi /
-$$
+```
 
 - **原始转写:** `⩽θ ⩽π/`
 - **英文上下文:** for 0 ⩽θ ⩽π/2 (we do not care about what x is). This
@@ -409,18 +421,20 @@ $$
 ### F20. mathematical-expression · PDF p.331 · `high`
 
 $$
-a_{0} + a_{1} \cos x + b_{1} \sin x + a_{2} \cos 2x + b_{2} \sin 2x + \cdot \cdot \cdot .
+a_{0} + a_{1} \cos x + b_{1} \sin x + a_{2} \cos 2x + b_{2} \sin 2x + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `a0 + a1 cos x + b1 sin x + a2 cos 2x + b2 sin 2x + · · · .`
+- **原始转写:** `a0 + a1 cos x + b1 sin x + a2 cos 2x + b2 sin 2x + · · ·.`
 - **英文上下文:** such a function f(x) not into exponentials, but as a series Under favorable circumstances (if the function f is sufficiently smooth, say) one can recover the coefficients
 - **转写说明:** clean mathematical typography
 
 ### F21. definition · PDF p.331 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta \le \pi /2.
-$$
+```
 
 - **原始转写:** `⩽θ ⩽π/2.`
 - **英文上下文:** definition of sin θ for 0 ⩽θ ⩽π/2.
@@ -433,7 +447,7 @@ $$
 $$
 
 - **原始转写:** `-z7`
-- **英文上下文:** sin z = z -z3 3!+ z5 7!+ · · · . This infinite series converges for all real z. The result-
+- **英文上下文:** sin z = z -z3 3!+ z5 7!+ · · ·. This infinite series converges for all real z. The result-
 - **转写说明:** clean mathematical typography
 
 ### F23. definition · PDF p.331 · `high`
@@ -453,7 +467,7 @@ $$
 $$
 
 - **原始转写:** `+ z5`
-- **英文上下文:** one is not obvious) is sin z = z -z3 5!-z7 7!+ · · · .
+- **英文上下文:** one is not obvious) is sin z = z -z3 5!-z7 7!+ · · ·.
 - **转写说明:** clean mathematical typography
 
 ### F25. inequality · PDF p.331 · `high`
@@ -503,7 +517,7 @@ $$
 $$
 
 - **原始转写:** `-z6`
-- **英文上下文:** cos(z) = 1 -z2 2!+ z4 6!+ · · · , which may be obtained by differentiating the series for
+- **英文上下文:** cos(z) = 1 -z2 2!+ z4 6!+ · · ·, which may be obtained by differentiating the series for
 - **转写说明:** clean mathematical typography
 
 ### F30. equation-or-identity · PDF p.331 · `high`
@@ -523,16 +537,16 @@ $$
 $$
 
 - **原始转写:** `+ z4`
-- **英文上下文:** is cos(z) = 1 -z2 4!-z6 6!+ · · · ,
+- **英文上下文:** is cos(z) = 1 -z2 4!-z6 6!+ · · ·,
 - **转写说明:** clean mathematical typography
 
 ### F32. mathematical-expression · PDF p.331 · `high`
 
 $$
-+ \cdot \cdot \cdot ,
++ \cdot \cdot \cdot,
 $$
 
-- **原始转写:** `+ · · · ,`
+- **原始转写:** `+ · · ·,`
 - **英文上下文:** 2!+ z4 4!-z6 which may be obtained by differentiating the series for sin term by term (naturally, this is an operation that
 - **转写说明:** clean mathematical typography
 
@@ -543,19 +557,19 @@ $$
 
 **中文导读：** 这是“三角函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Otherwise one must be careful about sign.) The formula for the arc-length of a curve y = f(x) between y = a and y = b is b 1 + ( d x/ d y) 2 d y.
+> (Otherwise one must be careful about sign.) The formula for the arc-length of a curve y = f(x) between y = a and y = b is b 1 + (d x/ d y) 2 d y.
 
 ### T2. 公式性陈述 · PDF p.330-332 · `medium`
 
 **中文导读：** 这是“三角函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since the arcthe circle, length of the circle between the points P = (x, sin θ) y (0,1) B θ A O P (-1,0) (0,-1) Figure 1 Interpreting trigonometric functions geometrically. and A = ( 1 , 0 ) is θ , this gives the formula sin θ d y 1 - y 2 = θ for 0 ⩽ θ ⩽ π/ 2 (we do not care about what x is).
+> Since the arcthe circle, length of the circle between the points P = (x, sin θ) y (0,1) B θ A O P (-1,0) (0,-1) Figure 1 Interpreting trigonometric functions geometrically. and A = (1, 0) is θ, this gives the formula sin θ d y 1 - y 2 = θ for 0 ⩽ θ ⩽ π/ 2 (we do not care about what x is).
 
 ### T3. 公式性陈述 · PDF p.330-332 · `medium`
 
 **中文导读：** 这是“三角函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If one differentiates again, one gets the formula ( d 2 / d z 2 ) sin z = - sin z .
+> If one differentiates again, one gets the formula (d 2 / d z 2) sin z = - sin z.
 
 ### T4. 公式性陈述 · PDF p.330-332 · `medium`
 

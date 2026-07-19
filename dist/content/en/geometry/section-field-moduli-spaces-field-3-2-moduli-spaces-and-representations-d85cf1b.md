@@ -112,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Moduli Spaces and Representations：complete mathematical theory card
+# Moduli Spaces and Representations: complete mathematical theory card
 
 > 中文: **Moduli Spaces and Representations**
 
@@ -133,21 +133,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.440-441; confidence `medium`
 
-Ignoring the Fuchsian condition for a moment, this means finding 2 g real matrices (up to ± Id) A i , B i ∈ PSL 2 ( R ) satisfying the commutator relation of Γ g .
+Ignoring the Fuchsian condition for a moment, this means finding 2 g real matrices (up to ± Id) A i, B i ∈ PSL 2 (R) satisfying the commutator relation of Γ g.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.440-441; confidence `medium`
 
-Once we have described the space of all representations of Γ g into PSL 2 ( R ) , we can then single out Teichmüller space as the subset of the representation variety that consists of Fuchsian representations of Γ g into PSL 2 ( R ) .
+Once we have described the space of all representations of Γ g into PSL 2 (R), we can then single out Teichmüller space as the subset of the representation variety that consists of Fuchsian representations of Γ g into PSL 2 (R).
 
 ### D3. class group
 
 - **Chinese term:** class 群
 - **Evidence:** PDF p.440-441; confidence `high`
 
-(The mapping class group is defined as the group of all self-diffeomorphisms of a genusg surface—remember that all such surfaces are topologically the same—modulo those diffeomorphisms that act trivially on the fundamental group.) As in the case of elliptic curves, Riemann surfaces with automorphisms correspond to points in T g fixed by some subgroup of MCG g , and give rise to singular points in the quotient M g = T g / MCG g .
+(The mapping class group is defined as the group of all self-diffeomorphisms of a genusg surface—remember that all such surfaces are topologically the same—modulo those diffeomorphisms that act trivially on the fundamental group.) As in the case of elliptic curves, Riemann surfaces with automorphisms correspond to points in T g fixed by some subgroup of MCG g, and give rise to singular points in the quotient M g = T g / MCG g.
 
 ### D4. Definition 4
 
@@ -159,12 +159,12 @@ It turns out that there is no moduli space for this problem, even in the coarse 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.441 · `high`
 
 $$
-\pi _{1}(X) ≊Γ_{g}
+\pi _{1}(X) \cong Γ_{g}
 $$
 
 - **Source transcription:** `π1(X) ≊Γg`
@@ -184,7 +184,7 @@ $$
 ### F3. definition · PDF p.441 · `high`
 
 $$
-H = T_{1 , 1}
+H = T_{1, 1}
 $$
 
 - **Source transcription:** `H = T1,1`
@@ -193,9 +193,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.441 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = T_{g g}/ MCG_{g}.
-$$
+```
 
 - **Source transcription:** `g = Tg/ MCGg.`
 - **Context:** correspond to points in Tg fixed by some subgroup of MCGg, and give rise to singular points in the quotient Representation varieties, or moduli spaces of representations, are an important and concrete class of mod-

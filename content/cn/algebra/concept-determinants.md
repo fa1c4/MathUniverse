@@ -193,7 +193,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Determinants The determinant of a 2 × 2 matrix a b c d is defined to be ad - bc .
+> Determinants The determinant of a 2 × 2 matrix a b c d is defined to be ad - bc.
 
 ### D2. aei + bfg + cdh - afh - bdi - ceg
 
@@ -204,7 +204,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The determinant of a 3 × 3 matrix ⎛ ⎞ a b c ⎜⎜⎝ ⎟⎟⎠ d e f g h i is defined to be aei + bfg + cdh - afh - bdi - ceg .
+> The determinant of a 3 × 3 matrix ⎛ ⎞ a b c ⎜⎜⎝ ⎟⎟⎠ d e f g h i is defined to be aei + bfg + cdh - afh - bdi - ceg.
 
 ### D3. Definition 3
 
@@ -226,7 +226,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Two matrices that represent the same linear map in the above sense are called similar .
+> Two matrices that represent the same linear map in the above sense are called similar.
 
 ### D5. invertible
 
@@ -237,23 +237,23 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It turns out that A and B are similar if and only if there is an invertible matrix P such that P - 1 AP = B .
+> It turns out that A and B are similar if and only if there is an invertible matrix P such that P - 1 AP = B.
 
 ### D6. similar
 
 - **英文术语:** similar
 - **证据位置:** PDF p.197-198; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“similar”： this is true, then Q is called the inverse of P and is denoted P - 1 .) What we have just shown is that similar matrices have the same determinant。
+**中文结构化表述：** 当满足以下条件时，称该对象为“similar”： this is true, then Q is called the inverse of P and is denoted P - 1.) What we have just shown is that similar matrices have the same determinant。
 
 **原文严谨表述：**
 
-> If this is true, then Q is called the inverse of P and is denoted P - 1 .) What we have just shown is that similar matrices have the same determinant.
+> If this is true, then Q is called the inverse of P and is denoted P - 1.) What we have just shown is that similar matrices have the same determinant.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. matrix · PDF p.197 · `high`
 
@@ -272,7 +272,7 @@ A = -\sin \theta
 $$
 
 - **原始转写:** `A =-sin θ`
-- **英文上下文:** cos θ . sin θ
+- **英文上下文:** cos θ. sin θ
 - **转写说明:** clean mathematical typography
 
 ### F3. definition · PDF p.197 · `medium`
@@ -308,18 +308,20 @@ $$
 ### F6. definition · PDF p.197 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **原始转写:** `{1, 2, . . . , n}`
-- **英文上下文:** it to define a permutation σ of the set {1, 2, . . . , n} as
+- **原始转写:** `{1, 2,..., n}`
+- **英文上下文:** it to define a permutation σ of the set {1, 2,..., n} as
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F7. equation-or-identity · PDF p.197 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (A) =
-$$
+```
 
 - **原始转写:** `(A) =`
 - **英文上下文:** volumes. It follows that det(A) = det(B). To put this
@@ -347,9 +349,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.198 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (AB) =
-$$
+```
 
 - **原始转写:** `(AB) =`
 - **英文上下文:** det(AB) = det A det B. (The determinant of a product
@@ -362,13 +366,13 @@ $$
 
 **中文导读：** 这是“行列式”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since rotating a shape does not affect its volume, we should expect the determinant of A to be 1, and sure enough it is cos 2 θ + sin 2 θ , which is 1 by Pythagoras’s theorem.
+> Since rotating a shape does not affect its volume, we should expect the determinant of A to be 1, and sure enough it is cos 2 θ + sin 2 θ, which is 1 by Pythagoras’s theorem.
 
 ### T2. 公式性陈述 · PDF p.197-198 · `medium`
 
 **中文导读：** 这是“行列式”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (An n × n matrix P is invertible if there is a matrix Q such that PQ equals the n × n identity matrix, I n , which turns out to imply that QP equals I n as well.
+> (An n × n matrix P is invertible if there is a matrix Q such that PQ equals the n × n identity matrix, I n, which turns out to imply that QP equals I n as well.
 
 
 ## 数学概念清单

@@ -186,7 +186,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The symbol Δ , defined by Δ f = ∂ 2 f ∂x 2 + ∂ 2 f ∂y 2 + ∂ 2 f ∂z 2 , is known as the Laplacian .
+> The symbol Δ, defined by Δ f = ∂ 2 f ∂x 2 + ∂ 2 f ∂y 2 + ∂ 2 f ∂z 2, is known as the Laplacian.
 
 ### D3. Definition 3
 
@@ -197,7 +197,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since h and x are both distances, v 2 has dimensions of ( distance / time ) 2 , which means that v represents a speed, which is, in fact, the speed of propagation of the wave.
+> Since h and x are both distances, v 2 has dimensions of (distance / time) 2, which means that v represents a speed, which is, in fact, the speed of propagation of the wave.
 
 ### D4. d’Alembertian
 
@@ -208,17 +208,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Similar considerations yield the three-dimensional wave equation, which is, as one might now expect, ∂ 2 h ∂t 2 = ∂ 2 h ∂x 2 + ∂ 2 h ∂y 2 + ∂ 2 h ∂z 2 , v 2 or, more concisely, ∂ 2 h ∂t 2 = Δ h. v 2 One can be more concise still and write this equation as □ 2 h = 0, where □ 2 h is shorthand for ∂ 2 h Δ h - 1 ∂t 2 . v 2 The operation □ 2 is called the d’Alembertian , after d’alembert [VI.20], who was the first to formulate the wave equation.
+> Similar considerations yield the three-dimensional wave equation, which is, as one might now expect, ∂ 2 h ∂t 2 = ∂ 2 h ∂x 2 + ∂ 2 h ∂y 2 + ∂ 2 h ∂z 2, v 2 or, more concisely, ∂ 2 h ∂t 2 = Δ h. v 2 One can be more concise still and write this equation as □ 2 h = 0, where □ 2 h is shorthand for ∂ 2 h Δ h - 1 ∂t 2. v 2 The operation □ 2 is called the d’Alembertian, after d’alembert [VI.20], who was the first to formulate the wave equation.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.57 · `high`
 
 $$
-(x^{′}, y^{′}, z^{′})
+(x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **原始转写:** `(x′, y′, z′)`
@@ -232,7 +232,7 @@ $$
 $$
 
 - **原始转写:** `∂x2 + ∂2f`
-- **英文上下文:** symbol Δ, defined by Δf =∂2f ∂y2 + ∂2f ∂z2 ,
+- **英文上下文:** symbol Δ, defined by Δf =∂2f ∂y2 + ∂2f ∂z2,
 - **转写说明:** clean mathematical typography
 
 ### F3. definition · PDF p.57 · `high`
@@ -252,23 +252,23 @@ $$
 $$
 
 - **原始转写:** `∂y2 + ∂2f`
-- **英文上下文:** Δf =∂2f ∂x2 + ∂2f ∂z2 , is known as the Laplacian. What information does Δf
+- **英文上下文:** Δf =∂2f ∂x2 + ∂2f ∂z2, is known as the Laplacian. What information does Δf
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.57 · `high`
 
 $$
-\partial z_{2} ,
+\partial z_{2},
 $$
 
-- **原始转写:** `∂z2 ,`
+- **原始转写:** `∂z2,`
 - **英文上下文:** ∂x2 + ∂2f ∂y2 + ∂2f is known as the Laplacian. What information does Δf give us about a function f? The answer is that it cap-
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.57 · `high`
 
 $$
-(f^{′}(x)-f^{′}(x-h))/h
+(f^{\\text{prime}}(x)-f^{\\text{prime}}(x-h))/h
 $$
 
 - **原始转写:** `(f′(x)-f′(x-h))/h`
@@ -302,7 +302,7 @@ $$
 $$
 
 - **原始转写:** `∂T∂t= κ`
-- **英文上下文:** ∂x2 + ∂2T ∂y2 + ∂2T . ∂z2
+- **英文上下文:** ∂x2 + ∂2T ∂y2 + ∂2T. ∂z2
 - **转写说明:** clean mathematical typography
 
 ### F10. mathematical-expression · PDF p.57 · `high`
@@ -312,13 +312,13 @@ $$
 $$
 
 - **原始转写:** `∂z2`
-- **英文上下文:** ∂t= κ . Here, T(x, y, z, t) is a function that specifies the temperature at the point (x, y, z) at time t.
+- **英文上下文:** ∂t= κ. Here, T(x, y, z, t) is a function that specifies the temperature at the point (x, y, z) at time t.
 - **转写说明:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.57 · `high`
 
 $$
-f^{′}(x -h)
+f^{\\text{prime}}(x -h)
 $$
 
 - **原始转写:** `f′(x -h)`
@@ -328,7 +328,7 @@ $$
 ### F12. mathematical-expression · PDF p.57 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **原始转写:** `f′(x)`
@@ -338,7 +338,7 @@ $$
 ### F13. mathematical-expression · PDF p.57 · `high`
 
 $$
-(f (x+h)-f (x))/h and (f (x)-f(x-h))/h
+(f (x+h)-f (x))/h \text{and} (f (x)-f(x-h))/h
 $$
 
 - **原始转写:** `(f (x+h)-f (x))/h and (f (x)-f(x-h))/h`
@@ -352,7 +352,7 @@ $$
 $$
 
 - **原始转写:** `-f(x) -f(x -h)`
-- **英文上下文:** the earlier expression, then we obtain f(x + h) -f(x) , h
+- **英文上下文:** the earlier expression, then we obtain f(x + h) -f(x), h
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F15. mathematical-expression · PDF p.57 · `high`
@@ -362,14 +362,16 @@ f(x + h) -f(x)
 $$
 
 - **原始转写:** `f(x + h) -f(x)`
-- **英文上下文:** tively, and if we substitute these approximations into the earlier expression, then we obtain -f(x) -f(x -h) ,
+- **英文上下文:** tively, and if we substitute these approximations into the earlier expression, then we obtain -f(x) -f(x -h),
 - **转写说明:** clean mathematical typography
 
 ### F16. mathematical-expression · PDF p.57 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (f (x+h)-2f(x)+f(x-h))/h_{2}(f(x^{2}. Dividing + h)+
-$$
+```
 
 - **原始转写:** `(f (x+h)-2f(x)+f(x-h))/h2(f(x2. Dividing + h)+`
 - **英文上下文:** h
@@ -377,9 +379,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.58 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x -h)) -f (x)
-$$
+```
 
 - **原始转写:** `f (x -h)) -f (x)`
 - **英文上下文:** f (x -h)) -f (x): that is, the difference between the
@@ -402,16 +406,16 @@ $$
 $$
 
 - **原始转写:** `∂∂t2h2 = ∂2h`
-- **英文上下文:** indeed—for example, if that speed is thirty miles per motion of a vibrating string that connects two points ∂x2 . v2
+- **英文上下文:** indeed—for example, if that speed is thirty miles per motion of a vibrating string that connects two points ∂x2. v2
 - **转写说明:** clean mathematical typography
 
 ### F20. mathematical-expression · PDF p.58 · `high`
 
 $$
-\partial x_{2} .
+\partial x_{2}.
 $$
 
-- **原始转写:** `∂x2 .`
+- **原始转写:** `∂x2.`
 - **英文上下文:** ∂2h ∂t2 = ∂2h v2
 - **转写说明:** clean mathematical typography
 
@@ -437,9 +441,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.58 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x is f(x + h) \approx f(x) + hf^{′}(x) +
-$$
+```
 
 - **原始转写:** `x is f(x + h) ≈f(x) + hf′(x) +`
 - **英文上下文:** ratic ones: the best quadratic approximation for a funcage height on either side: if the string lies above the tangent line at x, then there will be an upwards force, 2h2f ′′(x), an approximation that one can check is
@@ -448,7 +454,7 @@ $$
 ### F24. mathematical-expression · PDF p.58 · `high`
 
 $$
-h_{2}^{2}f ′′(x)
+h_{2}^{2}f \\text{prime} \\text{prime} (x)
 $$
 
 - **原始转写:** `2h2f ′′(x)`
@@ -462,7 +468,7 @@ $$
 $$
 
 - **原始转写:** `∂y2 + ∂2h`
-- **英文上下文:** ∂t2 = ∂2h ∂x2 + ∂2h ∂z2 , v2
+- **英文上下文:** ∂t2 = ∂2h ∂x2 + ∂2h ∂z2, v2
 - **转写说明:** clean mathematical typography
 
 ### F26. mathematical-expression · PDF p.58 · `high`
@@ -472,7 +478,7 @@ $$
 $$
 
 - **原始转写:** `∂x2 + ∂2h`
-- **英文上下文:** ∂2h ∂t2 = ∂2h ∂y2 + ∂2h ∂z2 ,
+- **英文上下文:** ∂2h ∂t2 = ∂2h ∂y2 + ∂2h ∂z2,
 - **转写说明:** clean mathematical typography
 
 ### F27. equation-or-identity · PDF p.58 · `high`
@@ -482,14 +488,16 @@ $$
 $$
 
 - **原始转写:** `∂∂t2h2 = Δh.`
-- **英文上下文:** ∂z2 , v2 ∂2h
+- **英文上下文:** ∂z2, v2 ∂2h
 - **转写说明:** clean mathematical typography
 
 ### F28. equation-or-identity · PDF p.58 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , \Delta f =
-$$
+```
 
 - **原始转写:** `, Δf =`
 - **英文上下文:** equation, Δf = 0. Intuitively speaking, this says of a
@@ -497,9 +505,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.58 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 □^{2}h =
-$$
+```
 
 - **原始转写:** `□2h =`
 - **英文上下文:** as □2h = 0, where □2h is shorthand for
@@ -508,10 +518,10 @@ $$
 ### F30. mathematical-expression · PDF p.58 · `high`
 
 $$
-\Delta h - 1\partial \partial t^{2}h_{2} .
+\Delta h - 1\partial \partial t^{2}h_{2}.
 $$
 
-- **原始转写:** `Δh -1∂∂t2h2 .`
+- **原始转写:** `Δh -1∂∂t2h2.`
 - **英文上下文:** ∂t2 = Δh. v2 Integration
 - **转写说明:** clean mathematical typography
 
@@ -538,13 +548,13 @@ $$
 
 **中文导读：** 这是“偏微分方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (If one substitutes - h for h in the above expression, one obtains the more usual formula, but this one is more convenient here.) The derivatives f ′ (x) and f ′ (x - h) can themselves be approximated by (f (x + h) - f (x))/h and (f (x) - f(x - h))/h , respectively, and if we substitute these approximations into the earlier expression, then we obtain f(x + h) - f(x) - f(x) - f(x - h) , h h h which equals (f (x + h) - 2 f(x) + f(x - h))/h 2 .
+> (If one substitutes - h for h in the above expression, one obtains the more usual formula, but this one is more convenient here.) The derivatives f ′ (x) and f ′ (x - h) can themselves be approximated by (f (x + h) - f (x))/h and (f (x) - f(x - h))/h, respectively, and if we substitute these approximations into the earlier expression, then we obtain f(x + h) - f(x) - f(x) - f(x - h), h h h which equals (f (x + h) - 2 f(x) + f(x - h))/h 2.
 
 ### T3. 理论陈述 · PDF p.57-58 · `medium`
 
 **中文导读：** 这是“偏微分方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If f is a function of just one variable x , this says that the second derivative of f is zero, which implies that f is of the form ax + b .
+> If f is a function of just one variable x, this says that the second derivative of f is zero, which implies that f is of the form ax + b.
 
 
 ## 数学概念清单

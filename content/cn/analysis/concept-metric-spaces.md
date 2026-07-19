@@ -189,18 +189,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (P1) d(x, y) ⩾ 0 with equality if and only if x = y .
+> (P1) d(x, y) ⩾ 0 with equality if and only if x = y.
 
 ### D3. triangle inequality
 
 - **英文术语:** triangle inequality
 - **证据位置:** PDF p.270-271; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“triangle inequality”： you imagine x , y , and z as the vertices of a triangle, it says that the length of any side never exceeds the sum of the lengths of the other two sides。
+**中文结构化表述：** 当满足以下条件时，称该对象为“triangle inequality”： you imagine x, y, and z as the vertices of a triangle, it says that the length of any side never exceeds the sum of the lengths of the other two sides。
 
 **原文严谨表述：**
 
-> The third is called the triangle inequality : if you imagine x , y , and z as the vertices of a triangle, it says that the length of any side never exceeds the sum of the lengths of the other two sides.
+> The third is called the triangle inequality : if you imagine x, y, and z as the vertices of a triangle, it says that the length of any side never exceeds the sum of the lengths of the other two sides.
 
 ### D4. metric
 
@@ -222,7 +222,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This metric is called the Euclidean distance and the resulting metric space is called Euclidean space .
+> This metric is called the Euclidean distance and the resulting metric space is called Euclidean space.
 
 ### D6. Hamming distance
 
@@ -238,7 +238,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.271 · `high`
 
@@ -273,10 +273,10 @@ $$
 ### F4. definition · PDF p.271 · `high`
 
 $$
-(x_{1}, . . . , x_{n}) and (y_{1}, . . . , y_{n})
+(x_{1},..., x_{n}) \text{and} (y_{1},..., y_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn) and (y1, . . . , yn)`
+- **原始转写:** `(x1,..., xn) and (y1,..., yn)`
 - **英文上下文:** that the points are close if this distance is small. Now suppose that we have two points in n-dimenple matter to generalize the formula just given when n = 2 and define the distance between them to be
 - **转写说明:** clean mathematical typography
 
@@ -313,7 +313,7 @@ $$
 ### F8. inequality · PDF p.271 · `high`
 
 $$
-(P3) d(x, y)+d(y, z) \ge d(x, z) x and y.
+(P3) d(x, y)+d(y, z) \ge d(x, z) x \text{and} y.
 $$
 
 - **原始转写:** `(P3) d(x, y)+d(y, z) ⩾d(x, z) x and y.`
@@ -333,11 +333,11 @@ $$
 ### F10. mathematical-expression · PDF p.271 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
-- **英文上下文:** of all sequences (x1, . . . , xn) of n real numbers. It
+- **原始转写:** `(x1,..., xn)`
+- **英文上下文:** of all sequences (x1,..., xn) of n real numbers. It
 - **转写说明:** clean mathematical typography
 
 
@@ -347,13 +347,13 @@ $$
 
 **中文导读：** 这是“度量空间”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If the two objects are the points (x 1 , x 2 ) and (y 1 , y 2 ) in a plane, then the task is straightforward: the distance between them is (y 1 - x 1 ) 2 + (y 2 - x 2 ) 2 , by the Pythagorean theorem, and it makes sense to say that the points are close if this distance is small.
+> If the two objects are the points (x 1, x 2) and (y 1, y 2) in a plane, then the task is straightforward: the distance between them is (y 1 - x 1) 2 + (y 2 - x 2) 2, by the Pythagorean theorem, and it makes sense to say that the points are close if this distance is small.
 
 ### T2. 公式性陈述 · PDF p.270-271 · `medium`
 
 **中文导读：** 这是“度量空间”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is a simple matter to generalize the formula just given when n = 2 and define the distance between them to be (y 1 - x 1 ) 2 + (y 2 - x 2 ) 2 + · · · + (y n - x n ) 2 .
+> It is a simple matter to generalize the formula just given when n = 2 and define the distance between them to be (y 1 - x 1) 2 + (y 2 - x 2) 2 + · · · + (y n - x n) 2.
 
 ### T3. 公式性陈述 · PDF p.270-271 · `medium`
 

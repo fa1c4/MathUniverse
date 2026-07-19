@@ -21,8 +21,7 @@ objects:
 - twin primes
 - asymptotic twin prime conjecture
 - at most two
-- admissi-
-- ble set
+- admissible set
 key_ideas: []
 questions:
 - Do integer solutions exist?
@@ -49,8 +48,7 @@ keywords:
 - twin primes
 - asymptotic twin prime conjecture
 - at most two
-- admissi-
-- ble set
+- admissible set
 source_synopsis_en: ''
 outline: []
 parent: field-analytic-number-theory
@@ -117,7 +115,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Very Small Gaps between Primes：complete mathematical theory card
+# Very Small Gaps between Primes: complete mathematical theory card
 
 > 中文: **Very Small Gaps between Primes**
 
@@ -138,17 +136,17 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** asymptotic twin prime 猜想
 - **Evidence:** PDF p.366-367; confidence `medium`
 
-Adjusting our formula for each prime p we end up with the prediction # { q ⩽ x : q and q + 2 both prime } ( 1 - 2 /p) x ( log x) 2 . ∼ 2 ( 1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture .
+Adjusting our formula for each prime p we end up with the prediction # {q ⩽ x : q and q + 2 both prime} (1 - 2 /p) x (log x) 2. ∼ 2 (1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.366 · `high`
 
 $$
-)_{3}^{2} (and (1 -1/p)^{2}
+)_{3}^{2} (\text{and} (1 -1/p)^{2}
 $$
 
 - **Source transcription:** `3)2 (and (1 -1/p)2`
@@ -168,20 +166,20 @@ $$
 ### F3. inequality · PDF p.366 · `high`
 
 $$
-{q \le x : q and q + 2 both prime}
+{q \le x : q \text{and} q + 2 both \text{prime}}
 $$
 
 - **Source transcription:** `{q ⩽x : q and q + 2 both prime}`
-- **Context:** two, like 3 and 5, 5 and 7, . . . , the so-called twin primes, though no one has yet proved that there are infinitely many. In fact, for every even integer 2k there seem to be many pairs of primes that differ by 2k, but again no
+- **Context:** two, like 3 and 5, 5 and 7,..., the so-called twin primes, though no one has yet proved that there are infinitely many. In fact, for every even integer 2k there seem to be many pairs of primes that differ by 2k, but again no
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.366 · `high`
 
 $$
-((11 - -12/p)/p)^{2}(\log x)^{2} .
+((11 - -12/p)/p)^{2}(\log x)^{2}.
 $$
 
-- **Source transcription:** `((11 - -12/p)/p)2(log x)2 .`
+- **Source transcription:** `((11 - -12/p)/p)2(log x)2.`
 - **Context:** 3)2 (and (1 -1/p)2, respec- p an odd prime 2(1/(log t)2) dt, and then we expect that the dif-
 - **Transcription note:** clean mathematical typography
 
@@ -197,9 +195,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.366 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t)^{2})
-$$
+```
 
 - **Source transcription:** `t)2)`
 - **Context:** 2(1/(log t)2) dt, and then we expect that the dif-
@@ -207,9 +207,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.366 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1/(
-$$
+```
 
 - **Source transcription:** `2(1/(`
 - **Context:** 2(1/(log t)2) dt, and then we expect that the dif-
@@ -218,10 +220,10 @@ $$
 ### F8. mathematical-expression · PDF p.366 · `high`
 
 $$
-f_{1}(t), f_{2}(t), . . . , f_{k}(t) \in \mathbb{Z}[t]
+f_{1}(t), f_{2}(t),..., f_{k}(t) \in \mathbb{Z}[t]
 $$
 
-- **Source transcription:** `f1(t), f2(t), . . . , fk(t) ∈Z[t]`
+- **Source transcription:** `f1(t), f2(t),..., fk(t) ∈Z[t]`
 - **Context:** the number of primes in any polynomial-type patterns. integer greater than 1 can be written as the sum of at most three primes, which would imply what we now call polynomials of degree greater than or equal to 1 with
 - **Transcription note:** clean mathematical typography
 
@@ -237,19 +239,23 @@ $$
 
 ### F10. equation-or-identity · PDF p.367 · `low`
 
-$$
-\omega (p) = 2 for all odd primes f_{1}(t) = t, f_{2}(t) = t p +.) If 2 with \omega (p) \omega ( =2) p = then 1 and p
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `ω(p) = 2 for all odd primes f1(t) = t, f2(t) = t p +.) If 2 with ω(p) ω( =2) p = then 1 and p`
+```text
+\omega (p) = 2 for all odd primes f_{1}(t) = t, f_{2}(t) = t p +.) If 2 with \omega (p) \omega ( =2) p = then 1 and p
+```
+
+- **Source transcription:** `ω(p) = 2 for all odd primes f1(t) = t, f2(t) = t p +.) If 2 with ω(p) ω(=2) p = then 1 and p`
 - **Context:** always divides at least one of the polynomial values, so they can be simultaneously prime just finitely often
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F11. equation-or-identity · PDF p.367 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f_{1}(t) = t, f_{2}(t) = t +
-$$
+```
 
 - **Source transcription:** `f1(t) = t, f2(t) = t +`
 - **Context:** (an example of this is when f1(t) = t, f2(t) = t + 1, in
@@ -257,9 +263,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.367 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega (2) =
-$$
+```
 
 - **Source transcription:** `ω(2) =`
 - **Context:** which case ω(2) = 2). Otherwise we have an admissi-
@@ -268,10 +276,10 @@ $$
 ### F13. mathematical-expression · PDF p.367 · `high`
 
 $$
-f_{1}(n), f_{2}(n), . . . , f_{k}(n)
+f_{1}(n), f_{2}(n),..., f_{k}(n)
 $$
 
-- **Source transcription:** `f1(n), f2(n), . . . , fk(n)`
+- **Source transcription:** `f1(n), f2(n),..., fk(n)`
 - **Context:** ble set of polynomials for which we predict that the number of integers n less than x for which all of p prime x
 - **Transcription note:** clean mathematical typography
 
@@ -281,15 +289,17 @@ $$
 (1( -1 -\omega (p)/p)1/p)^{k}
 $$
 
-- **Source transcription:** `(1( -1 -ω(p)/p)1/p)k`
+- **Source transcription:** `(1(-1 -ω(p)/p)1/p)k`
 - **Context:** ble set of polynomials for which we predict that the number of integers n less than x for which all of p prime x
 - **Transcription note:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.367 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f_{1}(x)| \log |f_{2}(x)| \cdot \cdot \cdot \log |f_{k}(x)|
-$$
+```
 
 - **Source transcription:** `|f1(x)| log |f2(x)| · · · log |fk(x)|`
 - **Context:** (15) × once x is sufficiently large. One can use a similar heuristic to make predictions in Goldbach’s conjecture, that
@@ -317,9 +327,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.367 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 at^{2} + btu + cu^{2} \in
-$$
+```
 
 - **Source transcription:** `at2+ btu + cu2∈`
 - **Context:** progressions) and for admissible at2+ btu + cu2∈
@@ -338,10 +350,10 @@ $$
 ### F20. mathematical-expression · PDF p.367 · `high`
 
 $$
-a, a+d, a+2d, . . . , a+(k-1)d
+a, a+d, a+2d,..., a+(k-1)d
 $$
 
-- **Source transcription:** `a, a+d, a+2d, . . . , a+(k-1)d`
+- **Source transcription:** `a, a+d, a+2d,..., a+(k-1)d`
 - **Context:** which states that for every k there are infinitely many k-term arithmetic progressions of primes: that is, pairs are all prime. Green and Tao are currently hard at work attempting to show that the number of k-term arith-
 - **Transcription note:** clean mathematical typography
 
@@ -358,11 +370,11 @@ He asked Euler, in a letter in the 1760s, whether every integer greater than 1 c
 
 ### T3. Conjecture · PDF p.366-367 · `high`
 
-Adjusting our formula for each prime p we end up with the prediction # { q ⩽ x : q and q + 2 both prime } ( 1 - 2 /p) x ( log x) 2 . ∼ 2 ( 1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture .
+Adjusting our formula for each prime p we end up with the prediction # {q ⩽ x : q and q + 2 both prime} (1 - 2 /p) x (log x) 2. ∼ 2 (1 - 1 /p) 2 p an odd prime This is known as the asymptotic twin prime conjecture.
 
 ### T4. Conjecture · PDF p.366-367 · `high`
 
-One can use a similar heuristic to make predictions in Goldbach’s conjecture, that is, for the number of pairs of primes p , q for which p + q = 2 N .
+One can use a similar heuristic to make predictions in Goldbach’s conjecture, that is, for the number of pairs of primes p, q for which p + q = 2 N.
 
 ### T5. Conjecture · PDF p.366-367 · `high`
 
@@ -374,7 +386,7 @@ Modifications of the proof of the prime number theorem give such a result for ad
 
 ### T7. Theory statement · PDF p.366-367 · `medium`
 
-Another truly extraordinary breakthrough occurred recently with a result of Green and Tao, proved in 2004, which states that for every k there are infinitely many k -term arithmetic progressions of primes: that is, pairs of integers a , d such that a, a + d, a + 2 d, . . . , a + (k - 1 )d are all prime.
+Another truly extraordinary breakthrough occurred recently with a result of Green and Tao, proved in 2004, which states that for every k there are infinitely many k -term arithmetic progressions of primes: that is, pairs of integers a, d such that a, a + d, a + 2 d,..., a + (k - 1)d are all prime.
 
 
 ## Mathematical concept inventory

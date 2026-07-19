@@ -364,7 +364,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More precisely, we say that a graph with n vertices is a c -expander if for every m ⩽ 1 2 n and every set S of m vertices there are at least cm edges between S and the complement of S .
+> More precisely, we say that a graph with n vertices is a c -expander if for every m ⩽ 1 2 n and every set S of m vertices there are at least cm edges between S and the complement of S.
 
 ### D2. degree的regular
 
@@ -397,7 +397,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Graphs that can be efficiently described in this way (so that listing the neighbors of a vertex takes a time that is polynomial in the logarithm of the number of vertices) are called strongly explicit .
+> Graphs that can be efficiently described in this way (so that listing the neighbors of a vertex takes a time that is polynomial in the logarithm of the number of vertices) are called strongly explicit.
 
 ### D5. 0的inverse
 
@@ -408,7 +408,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This time the vertex set is Z p , and a vertex x is connected to x + 1, x - 1, and x - 1 (where this is the inverse of x mod p , and we define the inverse of 0 to be 0).
+> This time the vertex set is Z p, and a vertex x is connected to x + 1, x - 1, and x - 1 (where this is the inverse of x mod p, and we define the inverse of 0 to be 0).
 
 ### D6. adjacency matrix
 
@@ -441,7 +441,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Another important parameter of a d -regular graph G is the largest absolute value of any eigenvalue apart from λ 1 ; this parameter is denoted by λ(G) .
+> Another important parameter of a d -regular graph G is the largest absolute value of any eigenvalue apart from λ 1; this parameter is denoted by λ(G).
 
 ### D9. 非
 
@@ -463,7 +463,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k .
+> However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k.
 
 ### D11. Definition 11
 
@@ -479,7 +479,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.219 · `high`
 
@@ -503,9 +503,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.220 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S is d|S|(n -|S|)/n
-$$
+```
 
 - **原始转写:** `S is d|S|(n -|S|)/n`
 - **英文上下文:** dom, then the expected number of edges leaving a set a vertex takes a time that is polynomial in the loga- 2d)|S|. Stanrithm of the number of vertices) are called strongly
@@ -513,9 +515,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.220 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d)_{2}|S|
-$$
+```
 
 - **原始转写:** `2d)|S|`
 - **英文上下文:** a vertex takes a time that is polynomial in the loga- S is d|S|(n -|S|)/n, which is at least (1 rithm of the number of vertices) are called strongly dard “tail estimates” are then used to prove that, for
@@ -523,9 +527,11 @@ $$
 
 ### F5. probability · PDF p.220 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c|S|
-$$
+```
 
 - **原始转写:** `c|S|`
 - **英文上下文:** So with high probability all sets S have at least c|S|
@@ -543,9 +549,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.220 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x, y -x), (x, y) (x +y are +1 (x, y) +, (x y, y) -y, (x +1 -, y)y, y), (x, y, (x, y +x + + x)1),,
-$$
+```
 
 - **原始转写:** `(x, y -x), (x, y) (x +y are +1 (x, y) +, (x y, y) -y, (x +1 -, y)y, y), (x, y, (x, y +x + + x)1),,`
 - **英文上下文:** Zm is the set of all integers mod m. The neighbors of them to be handled.) description of any expander: it merely proves that (x, y -x + 1) (all operations are mod m). Margulis’s
@@ -603,9 +611,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.221 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A| |B|
-$$
+```
 
 - **原始转写:** `|A| |B|`
 - **英文上下文:** \int by at most λ(G) fraction of d, then between any two reasonably large sets A and B we get roughly the number of edges that
@@ -634,7 +644,7 @@ $$
 ### F16. inequality · PDF p.221 · `high`
 
 $$
-\lambda (G) \le 2 d -1 + h(n), where h(n)
+\lambda (G) \le 2 d -1 + h(n), \text{where} h(n)
 $$
 
 - **原始转写:** `λ(G) ⩽2d -1 + h(n), where h(n)`
@@ -764,7 +774,7 @@ $$
 ### F29. probability · PDF p.222 · `high`
 
 $$
-(d_{i}^{- 1} \lambda _{i})^{k}u_{i}. If \lambda (G)
+(d_{i}^{- 1} \lambda _{i})^{k}u_{i}. \text{if} \lambda (G)
 $$
 
 - **原始转写:** `i(d-1λi)kui. If λ(G)`
@@ -808,7 +818,7 @@ k^{-}1 \int^{k}
 $$
 
 - **原始转写:** `k-1 k`
-- **英文上下文:** v1, v2, . . . , vk of points in V and calculate the average cations of this kind occur throughout mathematics, it i=1f (vi). If k is large and the viare chosen indeis useful to have a less cumbersome notation for them,
+- **英文上下文:** v1, v2,..., vk of points in V and calculate the average cations of this kind occur throughout mathematics, it i=1f (vi). If k is large and the viare chosen indeis useful to have a less cumbersome notation for them,
 - **转写说明:** clean mathematical typography
 
 ### F34. equation-or-identity · PDF p.222 · `high`
@@ -890,19 +900,19 @@ $$
 
 **中文导读：** 这是“扩展图”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More precisely, it can be shown that c lies between ∫ 2 (d - λ 2 ) and 2 d(d - λ 2 ) .
+> More precisely, it can be shown that c lies between ∫ 2 (d - λ 2) and 2 d(d - λ 2).
 
 ### T4. 理论陈述 · PDF p.219-222 · `medium`
 
 **中文导读：** 这是“扩展图”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If G were random, a small calculation shows that we would expect the number E(A, B) of edges from A to B to be about d | A | | B | /n .
+> If G were random, a small calculation shows that we would expect the number E(A, B) of edges from A to B to be about d | A | | B | /n.
 
 ### T5. 理论陈述 · PDF p.219-222 · `medium`
 
 **中文导读：** 这是“扩展图”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that, for any two disjoint sets in any d -regular graph G , E(A, B) will differ from this expected amount ∫ by at most λ(G) | A | | B | .
+> It can be shown that, for any two disjoint sets in any d -regular graph G, E(A, B) will differ from this expected amount ∫ by at most λ(G) | A | | B |.
 
 ### T6. 理论陈述 · PDF p.219-222 · `medium`
 
@@ -914,7 +924,7 @@ $$
 
 **中文导读：** 这是“扩展图”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k .
+> However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k.
 
 ### T8. 猜想 · PDF p.219-222 · `high`
 

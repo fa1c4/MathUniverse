@@ -180,7 +180,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We could choose the lattice to consist of multiples of some other real number r , but since any two such lattices differ only by an overall scaling of R , we would effectively get the same space.
+> We could choose the lattice to consist of multiples of some other real number r, but since any two such lattices differ only by an overall scaling of R, we would effectively get the same space.
 
 ### D2. torus
 
@@ -202,12 +202,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter .
+> The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.553 · `high`
 
@@ -291,9 +291,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \delta ◦\delta =
-$$
+```
 
 - **原始转写:** `δ ◦δ =`
 - **英文上下文:** tion δ ◦δ = 0. We think of this equation as the state-
@@ -321,9 +323,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H(\delta ) =
-$$
+```
 
 - **原始转写:** `H(δ) =`
 - **英文上下文:** is formed as the quotient H(δ) = ker(δ)/ image(δ),
@@ -341,9 +345,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \delta u = \delta v =
-$$
+```
 
 - **原始转写:** `δu = δv =`
 - **英文上下文:** v satisfying δu = δv = 0, so long as the difference
@@ -352,7 +358,7 @@ $$
 ### F15. mathematical-expression · PDF p.554 · `high`
 
 $$
-\phi (z^{′})
+\phi (z^{\\text{prime}})
 $$
 
 - **原始转写:** `φ(z′)`

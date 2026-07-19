@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Derivatives Pricing：complete mathematical theory card
+# Derivatives Pricing: complete mathematical theory card
 
 > 中文: **Derivatives Pricing**
 

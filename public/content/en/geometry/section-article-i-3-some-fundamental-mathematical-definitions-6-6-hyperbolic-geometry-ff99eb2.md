@@ -164,7 +164,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Hyperbolic Geometry：complete mathematical theory card
+# Hyperbolic Geometry: complete mathematical theory card
 
 > 中文: **双曲几何**
 
@@ -185,7 +185,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 特殊线性群
 - **Evidence:** PDF p.64-66; confidence `high`
 
-The group of transformations that produces hyperbolic geometry is called PSL 2 ( R ) , the projective special linear group in two dimensions.
+The group of transformations that produces hyperbolic geometry is called PSL 2 (R), the projective special linear group in two dimensions.
 
 ### D2. one
 
@@ -218,26 +218,30 @@ The hyperboloid model is the model that explains why the geometry is called hype
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.64 · `low`
 
-$$
-)_{- 5 2} and (\frac{-}{5}\frac{3 1}{-}_{2})
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `-5 2) and ( -53 1 -2)`
+```text
+)_{- 5 2} and (\frac{-}{5}\frac{3 1}{-}_{2})
+```
+
+- **Source transcription:** `-5 2) and (-53 1 -2)`
 - **Context:** c d) with determinant [III.15] odd. For example, a typical hyperbolic line takes the c d), the corresponding trans-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F2. mathematical-expression · PDF p.64 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{c d}
-$$
+```
 
 - **Source transcription:** `c d)`
-- **Context:** -5 2) and ( -3 1 5 -2) are equivalent.
+- **Context:** -5 2) and (-3 1 5 -2) are equivalent.
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F3. definition · PDF p.64 · `high`
@@ -252,9 +256,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.65 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z + 1)/(z +
-$$
+```
 
 - **Source transcription:** `z + 1)/(z +`
 - **Context:** takes z to -(iz + 1)/(z + i) maps the unit disk to the
@@ -262,9 +268,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.65 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi -\alpha -
-$$
+```
 
 - **Source transcription:** `π -α -`
 - **Context:** hyperbolic triangle with angles α, β, and γ is π -α -
@@ -357,7 +365,7 @@ This shows that the two models give the same geometry and can be used to transfe
 - **Graph node:** `concept-determinants`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 64
-> the set of all matrices ( a b c d ) with determinant [III.15] ad - bc equal to 1. (These form a group because the
+> the set of all matrices (a b c d) with determinant [III.15] ad - bc equal to 1. (These form a group because the
 
 
 ## Verification boundary

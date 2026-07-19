@@ -119,19 +119,16 @@ keywords:
 - perfect
 - necessary
 - distinct representatives
-- pigeonhole prin-
-- ciple
+- pigeonhole principle
 - monochromatic
 - trees
 - Hamilton cycle
 - Hamiltonian
-- set sys-
-- tems
+- set systems
 - intersecting family
 - sumset
-- com-
+- compression
 - Cauchy-Davenport theorem
-- pression
 - incidence
 - discrete
 - combinatorial
@@ -151,15 +148,13 @@ keywords:
 - discrepancy theory
 - explicit
 - Lectures on Discrete Geometry
-- 'Additive Number Theory: Inverse The-'
-- orems and the Geometry of Sumsets
+- 'Additive Number Theory: Inverse Theorems and the Geometry of Sumsets'
 - Combinatorial Geometry
 - Additive Combinatorics
 - algorithms
 - computation
 - trial division
-- ineffi-
-- cient
+- inefficient
 - The Probabilistic Method
 - Extremal Graph Theory
 - Handbook of Combinatorics
@@ -726,7 +721,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Extremal and Probabilistic Combinatorics：complete mathematical theory card
+# Extremal and Probabilistic Combinatorics: complete mathematical theory card
 
 > 中文: **极值与概率组合**
 
@@ -747,35 +742,35 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** vertices
 - **Evidence:** PDF p.585-598; confidence `medium`
 
-It consists of a set of points, called vertices , some of which are linked by edges .
+It consists of a set of points, called vertices, some of which are linked by edges.
 
 ### D2. vertex set
 
 - **Chinese term:** vertex 集合
 - **Evidence:** PDF p.585-598; confidence `medium`
 
-More precisely, it consists of a set V , called the vertex set , and a set E , called the edge set ; the elements of E (the edges) are sets of the form { u, v } , where u and v are distinct elements of V .
+More precisely, it consists of a set V, called the vertex set, and a set E, called the edge set; the elements of E (the edges) are sets of the form {u, v}, where u and v are distinct elements of V.
 
 ### D3. adjacent
 
 - **Chinese term:** adjacent
 - **Evidence:** PDF p.585-598; confidence `medium`
 
-If { u, v } is an edge, we say that u and v are adjacent .
+If {u, v} is an edge, we say that u and v are adjacent.
 
 ### D4. vertices
 
 - **Chinese term:** vertices
 - **Evidence:** PDF p.585-598; confidence `high`
 
-If v 0 = v k (but all vertices v i for i < k are distinct), this is called a cycle of length k , and is usually denoted by C k .
+If v 0 = v k (but all vertices v i for i < k are distinct), this is called a cycle of length k, and is usually denoted by C k.
 
 ### D5. clique number
 
 - **Chinese term:** clique 数
 - **Evidence:** PDF p.585-598; confidence `high`
 
-The maximum size of a clique in G is called the clique number of G .
+The maximum size of a clique in G is called the clique number of G.
 
 ### D6. connected
 
@@ -789,14 +784,14 @@ The vertices of G correspond to the countries on the map, and two vertices are c
 - **Chinese term:** 图
 - **Evidence:** PDF p.585-598; confidence `medium`
 
-It is not hard to show that one can draw such a graph in such a way that no two edges cross each other: such graphs are called planar .
+It is not hard to show that one can draw such a graph in such a way that no two edges cross each other: such graphs are called planar.
 
 ### D8. proper
 
 - **Chinese term:** proper
 - **Evidence:** PDF p.585-598; confidence `high`
 
-For example, one can assign to each vertex a positive integer instead.) Such a coloring is called proper .
+For example, one can assign to each vertex a positive integer instead.) Such a coloring is called proper.
 
 ### D9. vertices
 
@@ -810,7 +805,7 @@ The vertices of G represent the committees, with two vertices adjacent if and on
 - **Chinese term:** chromatic 数
 - **Evidence:** PDF p.585-598; confidence `high`
 
-The question then becomes, “What is the minimal value of k for which a valid schedule exists?” The answer is called the chromatic number of the graph G , denoted χ(G) : it is the smallest number of colors in any proper coloring of G .
+The question then becomes, “What is the minimal value of k for which a valid schedule exists?” The answer is called the chromatic number of the graph G, denoted χ(G) : it is the smallest number of colors in any proper coloring of G.
 
 ### D11. vertices
 
@@ -838,7 +833,7 @@ It is not hard to prove that G is 2-colorable if and only if it does not contain
 - **Chinese term:** independent 集合
 - **Evidence:** PDF p.585-598; confidence `medium`
 
-First, as every color class in a proper coloring of a graph G forms an independent set, it cannot be bigger than the independence number of G , which is denoted by α(G) .
+First, as every color class in a proper coloring of a graph G forms an independent set, it cannot be bigger than the independence number of G, which is denoted by α(G).
 
 ### D15. proper
 
@@ -852,49 +847,49 @@ In this case a proper coloring is defined to be one where no two edges that meet
 - **Chinese term:** chromatic index
 - **Evidence:** PDF p.585-598; confidence `medium`
 
-The chromatic index of G , denoted by χ ′ (G) , is the minimum k for which G admits a proper edge-coloring with k colors.
+The chromatic index of G, denoted by χ ′ (G), is the minimum k for which G admits a proper edge-coloring with k colors.
 
 ### D17. Turán graph
 
 - **Chinese term:** TuráN 图
 - **Evidence:** PDF p.585-598; confidence `high`
 
-(For example, if n = 10 and r = 4, then we would partition into three sets of sizes 3, 3, and 4.) The graph that satisfies this condition is called the Turán graph T r - 1 (n) and the number of edges it contains is denoted by t r - 1 (n) .
+(For example, if n = 10 and r = 4, then we would partition into three sets of sizes 3, 3, and 4.) The graph that satisfies this condition is called the Turán graph T r - 1 (n) and the number of edges it contains is denoted by t r - 1 (n).
 
 ### D18. matching
 
 - **Chinese term:** matching
 - **Evidence:** PDF p.585-598; confidence `high`
 
-A matching M in G is called perfect if every vertex belongs to one of the edges in M .
+A matching M in G is called perfect if every vertex belongs to one of the edges in M.
 
 ### D19. vertex set
 
 - **Chinese term:** vertex 集合
 - **Evidence:** PDF p.585-598; confidence `medium`
 
-It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets { 1 , 2 , . . . , n } and S , joining i to x if and only if x ∈ S i .
+It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets {1, 2,..., n} and S, joining i to x if and only if x ∈ S i.
 
 ### D20. graphs
 
 - **Chinese term:** 图
 - **Evidence:** PDF p.585-598; confidence `medium`
 
-Indeed, such graphs are called trees .
+Indeed, such graphs are called trees.
 
 ### D21. Hamilton cycle
 
 - **Chinese term:** Hamilton cycle
 - **Evidence:** PDF p.585-598; confidence `high`
 
-A graph containing a Hamilton cycle is called Hamiltonian .
+A graph containing a Hamilton cycle is called Hamiltonian.
 
 ### D22. monochromatic
 
 - **Chinese term:** monochromatic
 - **Evidence:** PDF p.585-598; confidence `high`
 
-Such a subset is called monochromatic .
+Such a subset is called monochromatic.
 
 ### D23. Ramsey Theory
 
@@ -908,21 +903,21 @@ Ramsey theory consists of problems and theorems of this general kind.
 - **Chinese term:** no
 - **Evidence:** PDF p.585-598; confidence `medium`
 
-The minimum W for which this is true is denoted by W(k, r) .
+The minimum W for which this is true is denoted by W(k, r).
 
 ### D25. intersecting family
 
 - **Chinese term:** intersecting family
 - **Evidence:** PDF p.585-598; confidence `high`
 
-(To see this, compare a sum that used to involve x i with the corresponding sum that does not involve - x i , and vice versa.) But now, if A is a proper subset of B , then some x i belongs to B and not to A , so ∑ ∑ x i - x i ⩾ x i ⩾ 1 . i ∈ B i ∈ A Therefore, the total number of subset sums you can find with any two differing by less than 1 is at most n , by Sperner’s theorem. ⌊ n/ 2 ⌋ A set system is called an intersecting family if any two sets in the system intersect.
+(To see this, compare a sum that used to involve x i with the corresponding sum that does not involve - x i, and vice versa.) But now, if A is a proper subset of B, then some x i belongs to B and not to A, so ∑ ∑ x i - x i ⩾ x i ⩾ 1. i ∈ B i ∈ A Therefore, the total number of subset sums you can find with any two differing by less than 1 is at most n, by Sperner’s theorem. ⌊ n/ 2 ⌋ A set system is called an intersecting family if any two sets in the system intersect.
 
 ### D26. sumset
 
 - **Chinese term:** sumset
 - **Evidence:** PDF p.585-598; confidence `high`
 
-If A and B are two sets of integers, or more generally are two subsets of an abelian group [I.3 §2.1], then the sumset A + B is defined to be { a + b : a ∈ A, b ∈ B } .
+If A and B are two sets of integers, or more generally are two subsets of an abelian group [I.3 §2.1], then the sumset A + B is defined to be {a + b : a ∈ A, b ∈ B}.
 
 ### D27. Definition 27
 
@@ -936,7 +931,7 @@ An example of such a system is the set of all points whose coordinates consist o
 - **Chinese term:** vertices
 - **Evidence:** PDF p.585-598; confidence `high`
 
-This is defined to be the matrix A with entries a u,v for each pair of (not-necessarily-distinct) vertices u and v , where a u,v = 1 if u and v are joined by an edge, and a u,v = 0 otherwise.
+This is defined to be the matrix A with entries a u,v for each pair of (not-necessarily-distinct) vertices u and v, where a u,v = 1 if u and v are joined by an edge, and a u,v = 0 otherwise.
 
 ### D29. graphs
 
@@ -964,21 +959,21 @@ Even if “large” means “at least 7,” it is very hard to come up with an e
 - **Chinese term:** Hamilton cycle
 - **Evidence:** PDF p.585-598; confidence `medium`
 
-A striking discovery of Erd˝os and Rényi was that many properties of graphs “emerge very suddenly.” Some examples are “contains a Hamilton cycle,” “is not planar,” and “is connected.” These properties are all monotone , which means that if a graph G has the property and you add an edge to G , then the resulting graph still has the property.
+A striking discovery of Erd˝os and Rényi was that many properties of graphs “emerge very suddenly.” Some examples are “contains a Hamilton cycle,” “is not planar,” and “is connected.” These properties are all monotone, which means that if a graph G has the property and you add an edge to G, then the resulting graph still has the property.
 
 ### D33. clique number
 
 - **Chinese term:** clique 数
 - **Evidence:** PDF p.585-598; confidence `medium`
 
-Another interesting early discovery in the study of random graphs was that many of the basic parameters of graphs are highly “concentrated.” A striking example that illustrates what this means is the fact that, for any fixed value of p and for most values of n , almost all graphs G(n, p) have the same clique number.
+Another interesting early discovery in the study of random graphs was that many of the basic parameters of graphs are highly “concentrated.” A striking example that illustrates what this means is the fact that, for any fixed value of p and for most values of n, almost all graphs G(n, p) have the same clique number.
 
 ### D34. choice number
 
 - **Chinese term:** choice 数
 - **Evidence:** PDF p.585-598; confidence `high`
 
-If you can always do so, no matter what the lists are, then G is called k - choosable , and the smallest k for which G is k -choosable is called the choice number ch (G) .
+If you can always do so, no matter what the lists are, then G is called k - choosable, and the smallest k for which G is k -choosable is called the choice number ch (G).
 
 ### D35. vertices
 
@@ -992,7 +987,7 @@ Its vertices are all the points in the plane, with two vertices joined by an edg
 - **Chinese term:** 显式
 - **Evidence:** PDF p.585-598; confidence `high`
 
-A related question is whether an example can be generated by means of an efficient algorithm [IV.20 §2.3], in which case we call it explicit .
+A related question is whether an example can be generated by means of an efficient algorithm [IV.20 §2.3], in which case we call it explicit.
 
 ### D37. Definition 37
 
@@ -1004,7 +999,7 @@ It is particularly interesting when the structures in question have been proved 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.585 · `high`
 
@@ -1023,7 +1018,7 @@ $$
 $$
 
 - **Source transcription:** `⌊n/2⌋`
-- **Context:** maximum is . Notice that a simple construction proves that this maximum can be achieved. Indeed, let z1 = z2 = · · · = zn and choose all sums of precisely
+- **Context:** maximum is. Notice that a simple construction proves that this maximum can be achieved. Indeed, let z1 = z2 = · · · = zn and choose all sums of precisely
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F3. equation-or-identity · PDF p.585 · `high`
@@ -1058,9 +1053,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.586 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A| |B|
-$$
+```
 
 - **Source transcription:** `|A| |B|`
 - **Context:** of “combinatorial rectangle.” This set has size |A| |B|
@@ -1088,9 +1085,11 @@ $$
 
 ### F9. definition · PDF p.586 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d_{S}(A, B) = |S \cap (A \times B)|/|A| |B|,
-$$
+```
 
 - **Source transcription:** `dS(A, B) = |S ∩(A × B)|/|A| |B|,`
 - **Context:** define an obvious notion of the density dS(A, B) of S in ties. Although combinatorics is probably as old as the human ability to count, the field has experienced which measures what proportion of the elements of
@@ -1099,7 +1098,7 @@ $$
 ### F10. equation-or-identity · PDF p.586 · `high`
 
 $$
-d_{S}(A, B) if |A| = |B| = k
+d_{S}(A, B) \text{if} |A| = |B| = k
 $$
 
 - **Source transcription:** `dS(A, B) if |A| = |B| = k`
@@ -1119,10 +1118,10 @@ $$
 ### F12. definition · PDF p.587 · `high`
 
 $$
-u = v_{0}, v_{1}, . . . , v_{k} = v, where v_{i} and v_{i + 1}
+u = v_{0}, v_{1},..., v_{k} = v, \text{where} v_{i} \text{and} v_{i + 1}
 $$
 
-- **Source transcription:** `u = v0, v1, . . . , vk = v, where vi and vi+1`
+- **Source transcription:** `u = v0, v1,..., vk = v, where vi and vi+1`
 - **Context:** with graphs that have emerged as important. A path of length k from u to v in G is a sequence of distinct adjacent for all i < k. If v0 = vk (but all vertices vi for i < k are distinct), this is called a cycle of length k, and
 - **Transcription note:** clean mathematical typography
 
@@ -1139,18 +1138,20 @@ $$
 ### F14. mathematical-expression · PDF p.587 · `medium`
 
 $$
-{1, 2, . . . , k}
+{1, 2,..., k}
 $$
 
-- **Source transcription:** `{1, 2, . . . , k}`
-- **Context:** from V to the set {1, 2, . . . , k}. Let us call a schedule
+- **Source transcription:** `{1, 2,..., k}`
+- **Context:** from V to the set {1, 2,..., k}. Let us call a schedule
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F15. mathematical-expression · PDF p.588 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 C_{2 n + 1} on 2n +
-$$
+```
 
 - **Source transcription:** `C2n+1 on 2n +`
 - **Context:** Extremal and Probabilistic Combinatorics and, as shown by Brooks in 1941, those are the only tices, then easy parity arguments show that at least cases: if G is a graph of maximum degree Δ, then
@@ -1159,7 +1160,7 @@ $$
 ### F16. equation-or-identity · PDF p.588 · `high`
 
 $$
-\chi (K_{n}) = n. If G
+\chi (K_{n}) = n. \text{if} G
 $$
 
 - **Source transcription:** `χ(Kn) = n. If G`
@@ -1199,7 +1200,7 @@ $$
 ### F20. mathematical-expression · PDF p.588 · `high`
 
 $$
-\chi ^{′}(G)
+\chi ^{\\text{prime}}(G)
 $$
 
 - **Source transcription:** `χ′(G)`
@@ -1209,7 +1210,7 @@ $$
 ### F21. equation-or-identity · PDF p.588 · `high`
 
 $$
-\chi ^{′}(G) = 2n-1.
+\chi ^{\\text{prime}}(G) = 2n-1.
 $$
 
 - **Source transcription:** `χ′(G) = 2n-1.`
@@ -1218,9 +1219,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.588 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \chi ^{′}(K_{2 n - 1} ) = 2n -
-$$
+```
 
 - **Source transcription:** `χ′(K2n-1) = 2n -`
 - **Context:** χ′(K2n-1) = 2n -1. Since in any proper edge-coloring
@@ -1229,7 +1232,7 @@ $$
 ### F23. inequality · PDF p.588 · `high`
 
 $$
-\chi ^{′}(G) \ge \Delta (G)
+\chi ^{\\text{prime}}(G) \ge \Delta (G)
 $$
 
 - **Source transcription:** `χ′(G) ⩾Δ(G)`
@@ -1238,9 +1241,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.588 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta (G)+
-$$
+```
 
 - **Source transcription:** `Δ(G)+`
 - **Context:** Δ(G)+1. Thus, the chromatic index of G is much easier
@@ -1269,7 +1274,7 @@ $$
 ### F27. inequality · PDF p.588 · `high`
 
 $$
-\chi (G) \ge \omega (G), where \omega (G)
+\chi (G) \ge \omega (G), \text{where} \omega (G)
 $$
 
 - **Source transcription:** `χ(G) ⩾ω(G), where ω(G)`
@@ -1288,9 +1293,11 @@ $$
 
 ### F29. mathematical-expression · PDF p.588 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n -1)/2.)
-$$
+```
 
 - **Source transcription:** `(n -1)/2.)`
 - **Context:** now A and B must have nearly equal sizes (n + 1)/2 rithm, a color given to a vertex v is at most one more than the number of the neighbors of v preceding it in Let us look at a more general problem, where the role
@@ -1318,9 +1325,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.589 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (r -1)-
-$$
+```
 
 - **Source transcription:** `(r -1)-`
 - **Context:** a complete (r -1)-partite graph. A routine calculation
@@ -1363,7 +1372,7 @@ $$
 $$
 
 - **Source transcription:** `(1 -1/(r -1))`
-- **Context:** n . Turán’s contribution to this area was to give an exact solution, in 1941, for the most important case,
+- **Context:** n. Turán’s contribution to this area was to give an exact solution, in 1941, for the most important case,
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F37. mathematical-expression · PDF p.589 · `high`
@@ -1372,18 +1381,18 @@ $$
 (n, K_{r} )
 $$
 
-- **Source transcription:** `(n, Kr )`
-- **Context:** proved that ex(n, Kr ) is not just at least tr-1(n), but
+- **Source transcription:** `(n, Kr)`
+- **Context:** proved that ex(n, Kr) is not just at least tr-1(n), but
 - **Transcription note:** clean mathematical typography
 
 ### F38. definition · PDF p.589 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **Source transcription:** `{1, 2, . . . , n}`
-- **Context:** define a bipartite graph with vertex sets {1, 2, . . . , n}
+- **Source transcription:** `{1, 2,..., n}`
+- **Context:** define a bipartite graph with vertex sets {1, 2,..., n}
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F39. mathematical-expression · PDF p.589 · `high`
@@ -1418,9 +1427,11 @@ $$
 
 ### F42. inequality · PDF p.590 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G = (V, E) with |E| >^{1}
-$$
+```
 
 - **Source transcription:** `G = (V, E) with |E| >1`
 - **Context:** n2/4 edges contains a triangle C3 = K3. One can also a complete graph, and the monochromatic subset he 2k(|V| -1) obtained consisted of all the edges of some complete
@@ -1448,9 +1459,11 @@ $$
 
 ### F45. equation-or-identity · PDF p.590 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 R(4, 4) =
-$$
+```
 
 - **Source transcription:** `R(4, 4) =`
 - **Context:** (in fact, R(4, 4) = 18). Actually, Ramsey’s theorem was
@@ -1479,10 +1492,10 @@ $$
 ### F48. mathematical-expression · PDF p.591 · `medium`
 
 $$
-r-coloring of {1, . . . , S(r)}
+r-coloring of {1,..., S(r)}
 $$
 
-- **Source transcription:** `r-coloring of {1, . . . , S(r)}`
+- **Source transcription:** `r-coloring of {1,..., S(r)}`
 - **Context:** that for any positive integer r there exists an inte- ⩽ one of the colors contains a solution of the equation x + y = z. The proof can be derived rather easily from
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -1578,9 +1591,11 @@ $$
 
 ### F58. equation-or-identity · PDF p.591 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H = {x^{k} : x \in \mathbb{Z}^{\ast}
-$$
+```
 
 - **Source transcription:** `H = {xk: x ∈Z∗`
 - **Context:** group [I.3 §2.1] under multiplication. Let H be the subgroup of this group consisting of all kth powers: that is, p}. It is not hard to show that the index r of H is the highest common factor of k and p -1, and
@@ -1589,17 +1604,17 @@ $$
 ### F59. mathematical-expression · PDF p.591 · `high`
 
 $$
-x, y, z \in {1, . . . , p -1}
+x, y, z \in {1,..., p -1}
 $$
 
-- **Source transcription:** `x, y, z ∈{1, . . . , p -1}`
-- **Context:** Schur’s theorem there exist x, y, z ∈{1, . . . , p -1} that
+- **Source transcription:** `x, y, z ∈{1,..., p -1}`
+- **Context:** Schur’s theorem there exist x, y, z ∈{1,..., p -1} that
 - **Transcription note:** clean mathematical typography
 
 ### F60. equation-or-identity · PDF p.591 · `high`
 
 $$
-d \in \mathbb{Z}^{\ast} x = da^{k}, y = db^{k}, z = dc^{k}, and
+d \in \mathbb{Z}^{\ast} x = da^{k}, y = db^{k}, z = dc^{k}, \text{and}
 $$
 
 - **Source transcription:** `d ∈Z∗ x = dak, y = dbk, z = dck, and`
@@ -1618,9 +1633,11 @@ $$
 
 ### F62. mathematical-expression · PDF p.591 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n-gon is 2^{n - 2} + 1.
-$$
+```
 
 - **Source transcription:** `n-gon is 2n-2+ 1.`
 - **Context:** the general Ramsey theorem. It is conjectured that the smallest value of N that will do in order to ensure a The classic Erd˝os-Szekeres paper also contains the following Ramsey-type result: any sequence of n2+ 1
@@ -1629,7 +1646,7 @@ $$
 ### F63. mathematical-expression · PDF p.591 · `high`
 
 $$
-d^{- 1} .
+d^{- 1}.
 $$
 
 - **Source transcription:** `d-1.`
@@ -1659,21 +1676,21 @@ $$
 ### F66. mathematical-expression · PDF p.591 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **Source transcription:** `{1, 2, . . . , n}`
-- **Context:** of all subsets of the set {1, 2, . . . , n} of size at most
+- **Source transcription:** `{1, 2,..., n}`
+- **Context:** of all subsets of the set {1, 2,..., n} of size at most
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F67. mathematical-expression · PDF p.591 · `medium`
 
 $$
-{1, 2, . . . , W}
+{1, 2,..., W}
 $$
 
-- **Source transcription:** `{1, 2, . . . , W}`
-- **Context:** coloring of the set of integers {1, 2, . . . , W} using r col-
+- **Source transcription:** `{1, 2,..., W}`
+- **Context:** coloring of the set of integers {1, 2,..., W} using r col-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F68. mathematical-expression · PDF p.591 · `medium`
@@ -1709,18 +1726,20 @@ $$
 ### F71. mathematical-expression · PDF p.592 · `medium`
 
 $$
-{1, 2, . . . , 2k -1}
+{1, 2,..., 2k -1}
 $$
 
-- **Source transcription:** `{1, 2, . . . , 2k -1}`
-- **Context:** of all subsets of {1, 2, . . . , 2k -1}, which is clearly an
+- **Source transcription:** `{1, 2,..., 2k -1}`
+- **Context:** of all subsets of {1, 2,..., 2k -1}, which is clearly an
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F72. mathematical-expression · PDF p.592 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n -2k +
-$$
+```
 
 - **Source transcription:** `n -2k +`
 - **Context:** largest element is i. There are n -2k + 1 such families,
@@ -1743,7 +1762,7 @@ $$
 $$
 
 - **Source transcription:** `⌊n/2⌋`
-- **Context:** n , by Sperner’s theorem. 2.4 A set system is called an intersecting family if any two
+- **Context:** n, by Sperner’s theorem. 2.4 A set system is called an intersecting family if any two
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F75. inequality · PDF p.592 · `high`
@@ -1768,9 +1787,11 @@ $$
 
 ### F77. definition · PDF p.592 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {a + b : a \in
-$$
+```
 
 - **Source transcription:** `{a + b : a ∈`
 - **Context:** then the sumset A + B is defined to be {a + b : a ∈
@@ -1778,22 +1799,24 @@ $$
 
 ### F78. mathematical-expression · PDF p.592 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A, b \in B}
-$$
+```
 
 - **Source transcription:** `A, b ∈B}`
-- **Context:** , Therefore, the family itself has size at most (k/n)
+- **Context:**, Therefore, the family itself has size at most (k/n)
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F79. equation-or-identity · PDF p.592 · `high`
 
 $$
-A = {1, 3} and B = {5, 6, 12},
+A = {1, 3} \text{and} B = {5, 6, 12},
 $$
 
 - **Source transcription:** `A = {1, 3} and B = {5, 6, 12},`
-- **Context:** , Therefore, the family itself has size at most (k/n)
+- **Context:**, Therefore, the family itself has size at most (k/n)
 - **Transcription note:** clean mathematical typography
 
 ### F80. equation-or-identity · PDF p.592 · `high`
@@ -1818,9 +1841,11 @@ $$
 
 ### F82. mathematical-expression · PDF p.592 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A|+|B|-
-$$
+```
 
 - **Source transcription:** `|A|+|B|-`
 - **Context:** is at least the minimum of p and |A|+|B|-1. (Equality
@@ -1839,7 +1864,7 @@ $$
 ### F84. equation-or-identity · PDF p.593 · `high`
 
 $$
-a ̸= b
+a \ne b
 $$
 
 - **Source transcription:** `a ̸= b`
@@ -1888,9 +1913,11 @@ $$
 
 ### F89. mathematical-expression · PDF p.593 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⌊\sqrt{}m⌋
-$$
+```
 
 - **Source transcription:** `⌊√m⌋`
 - **Context:** prove it by letting P contain all the points of a ⌊√m⌋by
@@ -1949,7 +1976,7 @@ $$
 ### F95. mathematical-expression · PDF p.593 · `high`
 
 $$
-n^{1 + c ′ /}
+n^{1 + c \\text{prime} /}
 $$
 
 - **Source transcription:** `n1+c′/`
@@ -1959,7 +1986,7 @@ $$
 ### F96. inequality · PDF p.593 · `high`
 
 $$
-c^{′}> 0.
+c^{\\text{prime}}> 0.
 $$
 
 - **Source transcription:** `c′> 0.`
@@ -2018,9 +2045,11 @@ $$
 
 ### F102. equation-or-identity · PDF p.594 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{u,v} =
-$$
+```
 
 - **Source transcription:** `au,v =`
 - **Context:** v, where au,v = 1 if u and v are joined by an edge,
@@ -2181,11 +2210,11 @@ $$
 
 ### T1. Theorem · PDF p.585-598 · `high`
 
-In this case, X is a set of children and R is the relation “is friends with.” This mathematical fact is a special case of Ramsey’s theorem , which was proved by the economist and mathematician Frank Plumpton Ramsey in 1930.
+In this case, X is a set of children and R is the relation “is friends with.” This mathematical fact is a special case of Ramsey’s theorem, which was proved by the economist and mathematician Frank Plumpton Ramsey in 1930.
 
 ### T2. Theorem · PDF p.585-598 · `high`
 
-Ramsey’s theorem led to the development of Ramsey theory, a branch of extremal combinatorics , which will be discussed in the next section.
+Ramsey’s theorem led to the development of Ramsey theory, a branch of extremal combinatorics, which will be discussed in the next section.
 
 ### T3. Theorem · PDF p.585-598 · `high`
 
@@ -2197,7 +2226,7 @@ Notice that a simple construction ⌊ n/ 2 ⌋ proves that this maximum can be a
 
 ### T5. Theorem · PDF p.585-598 · `high`
 
-This is a consequence of König’s theorem , which is a basic result in graph theory.
+This is a consequence of König’s theorem, which is a basic result in graph theory.
 
 ### T6. Theorem · PDF p.585-598 · `high`
 
@@ -2205,7 +2234,7 @@ The four-color theorem Extremal and Probabilistic Combinatorics [V.12], proved b
 
 ### T7. Formula / identity · PDF p.585-598 · `medium`
 
-For any two finite subsets A, B ⊂ Z we can think of the Cartesian product A × B as a sort of “combinatorial rectangle.” This set has size | A | | B | (where | X | denotes the size of a set X ), and we can define an obvious notion of the density d S (A, B) of S in A × B by the formula d S (A, B) = | S ∩ (A × B) | / | A | | B | , which measures what proportion of the elements of A × B belong to S .
+For any two finite subsets A, B ⊂ Z we can think of the Cartesian product A × B as a sort of “combinatorial rectangle.” This set has size | A | | B | (where | X | denotes the size of a set X), and we can define an obvious notion of the density d S (A, B) of S in A × B by the formula d S (A, B) = | S ∩ (A × B) | / | A | | B |, which measures what proportion of the elements of A × B belong to S.
 
 ### T8. Theorem · PDF p.585-598 · `high`
 
@@ -2221,7 +2250,7 @@ The easy characterization ends here, and no simple criterion equivalent to k -co
 
 ### T11. Theory statement · PDF p.585-598 · `medium`
 
-This implies that χ(G) ⩾ ω(G) , where ω(G) is the clique number of G .
+This implies that χ(G) ⩾ ω(G), where ω(G) is the clique number of G.
 
 ### T12. Theorem · PDF p.585-598 · `high`
 
@@ -2229,7 +2258,7 @@ A fundamental theorem of Vizing from 1964 states that χ ′ (G) is always equal
 
 ### T13. Theorem · PDF p.585-598 · `high`
 
-(A similar theorem holds when n is odd, but now A and B must have nearly equal sizes (n + 1 )/ 2 and (n - 1 )/ 2.) Let us look at a more general problem, where the role of the triangle is played by an arbitrary graph.
+(A similar theorem holds when n is odd, but now A and B must have nearly equal sizes (n + 1)/ 2 and (n - 1)/ 2.) Let us look at a more general problem, where the role of the triangle is played by an arbitrary graph.
 
 ### T14. Theory statement · PDF p.585-598 · `medium`
 
@@ -2249,7 +2278,7 @@ Hall’s theorem, proved in 1935, asserts that, remarkably, this obvious necessa
 
 ### T18. Theory statement · PDF p.585-598 · `medium`
 
-More generally, if A is smaller than B , then the same condition guarantees that one can find a matching that includes every vertex in A (but leaves some vertices in B unmatched).
+More generally, if A is smaller than B, then the same condition guarantees that one can find a matching that includes every vertex in A (but leaves some vertices in B unmatched).
 
 ### T19. Theorem · PDF p.585-598 · `high`
 
@@ -2257,7 +2286,7 @@ There is a useful reformulation of Hall’s theorem in terms of set systems.
 
 ### T20. Theorem · PDF p.585-598 · `high`
 
-It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets { 1 , 2 , . . . , n } and S , joining i to x if and only if x ∈ S i .
+It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets {1, 2,..., n} and S, joining i to x if and only if x ∈ S i.
 
 ### T21. Theorem · PDF p.585-598 · `high`
 
@@ -2265,7 +2294,7 @@ Hall’s theorem can be applied to solve the problem of finding a system of repr
 
 ### T22. Theory statement · PDF p.585-598 · `medium`
 
-There is also a necessary and sufficient condition for the existence of a perfect matching in a general (not-necessarily-bipartite) graph G .
+There is also a necessary and sufficient condition for the existence of a perfect matching in a general (not-necessarily-bipartite) graph G.
 
 ### T23. Theorem · PDF p.585-598 · `high`
 
@@ -2277,11 +2306,11 @@ An easy exercise shows that any tree with n vertices has exactly n - 1 edges.
 
 ### T25. Theorem · PDF p.585-598 · `high`
 
-For example, the theorem of Mantel mentioned earlier implies that a graph G with n vertices and more than n 2 / 4 edges contains a triangle C 3 = K 3 .
+For example, the theorem of Mantel mentioned earlier implies that a graph G with n vertices and more than n 2 / 4 edges contains a triangle C 3 = K 3.
 
 ### T26. Theory statement · PDF p.585-598 · `medium`
 
-(One should, however, bear in mind that some natural statements of this kind are false for nonobvious reasons.) A very simple statement, which can be regarded as a basic prototype for what follows, is the pigeonhole principle .
+(One should, however, bear in mind that some natural statements of this kind are false for nonobvious reasons.) A very simple statement, which can be regarded as a basic prototype for what follows, is the pigeonhole principle.
 
 ### T27. Theory statement · PDF p.585-598 · `medium`
 
@@ -2289,7 +2318,7 @@ This states that if a set X of n objects is colored with s colors, then there mu
 
 ### T28. Theorem · PDF p.585-598 · `high`
 
-Although several Ramsey-type theorems had appeared before, Ramsey theory is traditionally regarded as having started with Ramsey’s theorem , proved in 1930.
+Although several Ramsey-type theorems had appeared before, Ramsey theory is traditionally regarded as having started with Ramsey’s theorem, proved in 1930.
 
 ### T29. Theorem · PDF p.585-598 · `high`
 
@@ -2305,7 +2334,7 @@ Actually, Ramsey’s theorem was more general, in that he allowed any number of 
 
 ### T32. Theorem · PDF p.585-598 · `high`
 
-In 1927 van der Waerden proved what became known as van der Waerden’s theorem: for all positive integers k and r there exists an integer W such that for every coloring of the set of integers { 1 , 2 , . . . , W } using r colors, one of the colors contains an arithmetic progression of length k .
+In 1927 van der Waerden proved what became known as van der Waerden’s theorem: for all positive integers k and r there exists an integer W such that for every coloring of the set of integers {1, 2,..., W} using r colors, one of the colors contains an arithmetic progression of length k.
 
 ### T33. Theorem · PDF p.585-598 · `high`
 
@@ -2317,11 +2346,11 @@ The proof can be derived rather easily from the general Ramsey theorem.
 
 ### T35. Theorem · PDF p.585-598 · `high`
 
-By Schur’s theorem there exist x, y, z ∈{ 1 , . . . , p - 1 } that all have the same color—that is, they all belong to the same coset of H .
+By Schur’s theorem there exist x, y, z ∈{1,..., p - 1} that all have the same color—that is, they all belong to the same coset of H.
 
 ### T36. Theorem · PDF p.585-598 · `high`
 
-(To see this, compare a sum that used to involve x i with the corresponding sum that does not involve - x i , and vice versa.) But now, if A is a proper subset of B , then some x i belongs to B and not to A , so ∑ ∑ x i - x i ⩾ x i ⩾ 1 . i ∈ B i ∈ A Therefore, the total number of subset sums you can find with any two differing by less than 1 is at most n , by Sperner’s theorem. ⌊ n/ 2 ⌋ A set system is called an intersecting family if any two sets in the system intersect.
+(To see this, compare a sum that used to involve x i with the corresponding sum that does not involve - x i, and vice versa.) But now, if A is a proper subset of B, then some x i belongs to B and not to A, so ∑ ∑ x i - x i ⩾ x i ⩾ 1. i ∈ B i ∈ A Therefore, the total number of subset sums you can find with any two differing by less than 1 is at most n, by Sperner’s theorem. ⌊ n/ 2 ⌋ A set system is called an intersecting family if any two sets in the system intersect.
 
 ### T37. Conjecture · PDF p.585-598 · `high`
 
@@ -2333,7 +2362,7 @@ His proof is topological, and uses the Borsuk-Ulam theorem.
 
 ### T39. Theorem · PDF p.585-598 · `high`
 
-For example, the Cauchy-Davenport theorem , which has numerous applications in additive number theory, is the statement that if p is a prime, and A , B are two nonempty subsets of Z p , then the size of A + B is at least the minimum of p and | A |+| B |- 1.
+For example, the Cauchy-Davenport theorem, which has numerous applications in additive number theory, is the statement that if p is a prime, and A, B are two nonempty subsets of Z p, then the size of A + B is at least the minimum of p and | A |+| B |- 1.
 
 ### T40. Theorem · PDF p.585-598 · `high`
 
@@ -2361,11 +2390,11 @@ This conjecture would imply the theorem of Green and Tao.
 
 ### T46. Formula / identity · PDF p.585-598 · `medium`
 
-(This is a rather simple consequence of the famous Euler formula connecting the numbers of vertices, edges, and regions in any drawing of a planar graph.) To bound the number of incidences between a set of points P and a set of lines L in the plane, one considers the graph whose vertices are the points P , and whose edges are all segments between consecutive points along a line in L .
+(This is a rather simple consequence of the famous Euler formula connecting the numbers of vertices, edges, and regions in any drawing of a planar graph.) To bound the number of incidences between a set of points P and a set of lines L in the plane, one considers the graph whose vertices are the points P, and whose edges are all segments between consecutive points along a line in L.
 
 ### T47. Theorem · PDF p.585-598 · `high`
 
-Extremal and Probabilistic Combinatorics A fundamental theorem of Helly asserts that if you have a finite family F of at least d + 1 convex sets in R d , and if any d + 1 of them have a point in common, then all sets in the family have a common point.
+Extremal and Probabilistic Combinatorics A fundamental theorem of Helly asserts that if you have a finite family F of at least d + 1 convex sets in R d, and if any d + 1 of them have a point in common, then all sets in the family have a common point.
 
 ### T48. Theorem · PDF p.585-598 · `high`
 
@@ -2389,7 +2418,7 @@ This innocentlooking statement turns out to imply the case k = 3 of Szemerédi�
 
 ### T53. Theory statement · PDF p.585-598 · `medium`
 
-In order to bound the cardinality of a discrete structure A , one maps its elements to distinct vectors in a vector space [I.3 §2.3], and proves that those vectors are linearly independent.
+In order to bound the cardinality of a discrete structure A, one maps its elements to distinct vectors in a vector space [I.3 §2.3], and proves that those vectors are linearly independent.
 
 ### T54. Conjecture · PDF p.585-598 · `high`
 
@@ -2405,7 +2434,7 @@ A result of Friedgut shows that the phase transition for a graph property that i
 
 ### T57. Theory statement · PDF p.585-598 · `medium`
 
-In particular, it can be shown that for every α < 1 2 and every integervalued function r(n) < n α , there exists a function p(n) such that the chromatic number of G(n, p(n)) is precisely r(n) almost surely.
+In particular, it can be shown that for every α < 1 2 and every integervalued function r(n) < n α, there exists a function p(n) such that the chromatic number of G(n, p(n)) is precisely r(n) almost surely.
 
 ### T58. Conjecture · PDF p.585-598 · `high`
 
@@ -2413,7 +2442,7 @@ This conjecture was proved by Erd˝os and Lovász.
 
 ### T59. Lemma · PDF p.585-598 · `medium`
 
-The proof is probabilistic, and applies a tool called the Lovász local lemma , which, unlike many probabilistic techniques, allows one to show that certain events hold with nonzero probability even when this probability is extremely small.
+The proof is probabilistic, and applies a tool called the Lovász local lemma, which, unlike many probabilistic techniques, allows one to show that certain events hold with nonzero probability even when this probability is extremely small.
 
 ### T60. Lemma · PDF p.585-598 · `medium`
 
@@ -2536,8 +2565,8 @@ Another interesting recent development is the increased appearance of computer-a
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 591, 592
-> integers mod p . The nonzero elements of Z p form a group [I.3 §2.1] under multiplication. Let H be the subgroup of this group consisting of all k th powers: that is,
-> sumset . If A and B are two sets of integers, or more generally are two subsets of an abelian group [I.3 §2.1], then the sumset A + B is defined to be { a + b : a ∈
+> integers mod p. The nonzero elements of Z p form a group [I.3 §2.1] under multiplication. Let H be the subgroup of this group consisting of all k th powers: that is,
+> sumset. If A and B are two sets of integers, or more generally are two subsets of an abelian group [I.3 §2.1], then the sumset A + B is defined to be {a + b : a ∈
 
 ### R2. The Four-Color Theorem (V.12)
 
@@ -2554,7 +2583,7 @@ Another interesting recent development is the increased appearance of computer-a
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 585
-> was the case. If X is any set of size 18 or more, and R is some symmetric relation [I.2 §2.3] on X , then there is always a subset S of X of size 4 with the following
+> was the case. If X is any set of size 18 or more, and R is some symmetric relation [I.2 §2.3] on X, then there is always a subset S of X of size 4 with the following
 
 ### R4. Fields (I.3 §2.2)
 
@@ -2562,7 +2591,7 @@ Another interesting recent development is the increased appearance of computer-a
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-2-fields-ac3af6f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 591
-> in the integers modulo p . To prove this result, assume that p ⩾ S(k) and consider the field [I.3 §2.2] Z p of integers mod p . The nonzero elements of Z p form a
+> in the integers modulo p. To prove this result, assume that p ⩾ S(k) and consider the field [I.3 §2.2] Z p of integers mod p. The nonzero elements of Z p form a
 
 ### R5. Vector Spaces (I.3 §2.3)
 
@@ -2570,7 +2599,7 @@ Another interesting recent development is the increased appearance of computer-a
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 594
-> A , one maps its elements to distinct vectors in a vector space [I.3 §2.3], and proves that those vectors are linearly independent. It then follows that the size of A
+> A, one maps its elements to distinct vectors in a vector space [I.3 §2.3], and proves that those vectors are linearly independent. It then follows that the size of A
 
 ### R6. Eigenvalues and Eigenvectors (I.3 §4.3)
 
@@ -2594,7 +2623,7 @@ Another interesting recent development is the increased appearance of computer-a
 - **Graph node:** `concept-graphs`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 587
-> Extremal Graph Theory A graph [III.34] is one of the very basic combinatorial structures. It consists of a set of points, called vertices ,
+> Extremal Graph Theory A graph [III.34] is one of the very basic combinatorial structures. It consists of a set of points, called vertices,
 
 ### R9. Hilbert Spaces (III.37)
 
@@ -2650,7 +2679,7 @@ Another interesting recent development is the increased appearance of computer-a
 - **Graph node:** `section-field-computational-complexity-2-3-efficient-computation-and-p-d08781f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 597
-> an example can be generated by means of an efficient algorithm [IV.20 §2.3], in which case we call it explicit . This question has become increasingly impor-
+> an example can be generated by means of an efficient algorithm [IV.20 §2.3], in which case we call it explicit. This question has become increasingly impor-
 
 ### R16. Probabilistic Models of Critical Phenomena (IV.25)
 

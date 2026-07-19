@@ -173,7 +173,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> After deleting every second integer up to x other than 2 (which we call “sieving by 2”) one is left with roughly half the integers up to x ; after sieving by 3, one is left with roughly two thirds of those that had remained; continuing like this we expect to have about 1 - 1 x (4) p p ⩽ y integers left by the time we have sieved with all the primes up to y .
+> After deleting every second integer up to x other than 2 (which we call “sieving by 2”) one is left with roughly half the integers up to x; after sieving by 3, one is left with roughly two thirds of those that had remained; continuing like this we expect to have about 1 - 1 x (4) p p ⩽ y integers left by the time we have sieved with all the primes up to y.
 
 ### D2. Definition 2
 
@@ -189,7 +189,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.356 · `high`
 
@@ -243,9 +243,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (p^{a 1}
-$$
+```
 
 - **原始转写:** `(pa1`
 - **英文上下文:** \sum · · · (pa2 (pak
@@ -253,9 +255,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (p^{a k}
-$$
+```
 
 - **原始转写:** `(pak`
 - **英文上下文:** (pa1 (pa2 1)s 2)s
@@ -263,9 +267,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (p^{a 2}
-$$
+```
 
 - **原始转写:** `(pa2`
 - **英文上下文:** · · · (pa1 (pak 1)s
@@ -273,9 +279,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{2}^{s}
-$$
+```
 
 - **原始转写:** `2)s`
 - **英文上下文:** (pak 1)s k)s a1⩾0
@@ -283,9 +291,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{1}^{s}
-$$
+```
 
 - **原始转写:** `1)s`
 - **英文上下文:** (pa2 (pak 2)s k)s
@@ -293,9 +303,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{k}^{s}
-$$
+```
 
 - **原始转写:** `k)s`
 - **英文上下文:** 1)s 2)s a1⩾0 a2⩾0
@@ -338,14 +350,16 @@ j=1
 $$
 
 - **原始转写:** `j=1`
-- **英文上下文:** . pjs > 1)
+- **英文上下文:**. pjs > 1)
 - **转写说明:** clean mathematical typography
 
 ### F16. inequality · PDF p.356 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \int^{n + 1}\frac{N}{n}\frac{-}{=}\frac{1}{1}(1/n) \ge
-$$
+```
 
 - **原始转写:** `n+1Nn=-11(1/n) ⩾`
 - **英文上下文:** > 1) 1(1/t) dt = log N n-s
@@ -373,12 +387,14 @@ $$
 
 ### F19. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \infty as N \to \infty .)
-$$
+```
 
 - **原始转写:** `∞as N →∞.)`
-- **英文上下文:** ing, and therefore finitely many primes, say k of them, which we will denote by p1, p2, . . . , pk. What are the prime factors of During the proof above, we gave a formula for
+- **英文上下文:** ing, and therefore finitely many primes, say k of them, which we will denote by p1, p2,..., pk. What are the prime factors of During the proof above, we gave a formula for
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F20. mathematical-expression · PDF p.356 · `high`
@@ -393,9 +409,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p_{1}p_{2} \cdot \cdot \cdot p_{k} +
-$$
+```
 
 - **原始转写:** `p1p2 · · · pk +`
 - **英文上下文:** p1p2 · · · pk + 1? Since this number is greater than 1 it
@@ -413,12 +431,14 @@ $$
 
 ### F23. inequality · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n_{n \ge 1}s =
-$$
+```
 
 - **原始转写:** `n⩾1ns =`
-- **英文上下文:** . (1) n a positive integer
+- **英文上下文:**. (1) n a positive integer
 - **转写说明:** expression appears truncated
 
 ### F24. inequality · PDF p.357 · `high`
@@ -433,9 +453,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.357 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y = \sqrt{}x
-$$
+```
 
 - **原始转写:** `y = √x`
 - **英文上下文:** primes up to y. Once y = √x the undeleted integers
@@ -453,9 +475,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.357 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ts =
-$$
+```
 
 - **原始转写:** `ts =`
 - **英文上下文:** dt s -1, so it diverges as s →1+. We deduce that
@@ -463,9 +487,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.357 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x when y = \sqrt{}x
-$$
+```
 
 - **原始转写:** `x when y = √x`
 - **英文上下文:** has a prime factor no bigger than its square root. So, is (4) a good approximation for the number of primes up To answer this question, we need to be more precise (2)
@@ -483,9 +509,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.357 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 0.
-$$
+```
 
 - **原始转写:** `= 0.`
 - **英文上下文:** 1 -1 p p prime
@@ -494,7 +522,7 @@ $$
 ### F31. equation-or-identity · PDF p.357 · `high`
 
 $$
-p= \infty .
+p= \infty.
 $$
 
 - **原始转写:** `p= ∞.`
@@ -513,9 +541,11 @@ $$
 
 ### F33. mathematical-expression · PDF p.357 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y \approx \sqrt{}x
-$$
+```
 
 - **原始转写:** `y ≈√x`
 - **英文上下文:** y ≈√x. Thus it is not clear whether (4) can be used
@@ -543,9 +573,11 @@ $$
 
 ### F36. inequality · PDF p.357 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1_{n \ge 1}/n(
-$$
+```
 
 - **原始转写:** `n⩾11/n(`
 - **英文上下文:** n⩾11/n(log n)2 converges, we see that the primes
@@ -553,9 +585,11 @@ $$
 
 ### F37. inequality · PDF p.357 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n)^{2} : n \ge 1}
-$$
+```
 
 - **原始转写:** `n)2: n ⩾1}`
 - **英文上下文:** bers {n(log n)2: n ⩾1}, and hence there are infinitely
@@ -563,9 +597,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.357 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x)^{2}.
-$$
+```
 
 - **原始转写:** `x)2.`
 - **英文上下文:** than or equal to x is at least x/(log x)2.
@@ -624,7 +660,7 @@ $$
 ### F44. inequality · PDF p.358 · `high`
 
 $$
-\pi (x) = #{primes \le x}
+\pi (x) = \#{\text{primes} \le x}
 $$
 
 - **原始转写:** `π(x) = #{primes ⩽x}`
@@ -633,9 +669,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.358 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sqrt{}x.
-$$
+```
 
 - **原始转写:** `√x.`
 - **英文上下文:** central one it appears that the difference is something this assumption is false. This is one of the main reasons that it is hard to estimate the number of primes In the 1930s, Harald Cramér, the great probabil-
@@ -648,24 +686,28 @@ n_{n = 2}\approx
 $$
 
 - **原始转写:** `n=2 n≈`
-- **英文上下文:** dt log t . ing about Xm itself. Cramér’s suggestion was that any Let us compare this prediction (rounded to the nearest
+- **英文上下文:** dt log t. ing about Xm itself. Cramér’s suggestion was that any Let us compare this prediction (rounded to the nearest
 - **转写说明:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.359 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \log x)
-$$
+```
 
 - **原始转写:** `x log x)`
-- **英文上下文:** dt log t+ O( 1s among the first x terms in our sequence. The model tells us that the same should be true of the sequence
+- **英文上下文:** dt log t+ O(1s among the first x terms in our sequence. The model tells us that the same should be true of the sequence
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F48. mathematical-expression · PDF p.359 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t+ O(
-$$
+```
 
 - **原始转写:** `t+ O(`
 - **英文上下文:** √ dt x log x) 1s among the first x terms in our sequence. The model
@@ -673,22 +715,26 @@ $$
 
 ### F49. mathematical-expression · PDF p.359 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \log x),
-$$
+```
 
 - **原始转写:** `x log x),`
-- **英文上下文:** dt log t+ O( #{primes up to x} = just as the table suggests.
+- **英文上下文:** dt log t+ O(#{primes up to x} = just as the table suggests.
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F50. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x} =
-$$
+```
 
 - **原始转写:** `x} =`
-- **英文上下文:** log t+ O( x log x), just as the table suggests. The Gauss-Cramér model provides a beautiful way
+- **英文上下文:** log t+ O(x log x), just as the table suggests. The Gauss-Cramér model provides a beautiful way
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 
@@ -704,19 +750,19 @@ $$
 
 **中文导读：** 这是“Bounds for the Number of Primes”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As we have mentioned, the fundamental theorem of arithmetic implies that there is a one-to-one correspondence between the set of all integers and the set of products of the primes, which, if 2 · · · p a k those are the only primes, is the set { p a 1 1 p a 2 : k a 1 , a 2 , . . . , a k ⩾ 0 } .
+> As we have mentioned, the fundamental theorem of arithmetic implies that there is a one-to-one correspondence between the set of all integers and the set of products of the primes, which, if 2 · · · p a k those are the only primes, is the set {p a 1 1 p a 2 : k a 1, a 2,..., a k ⩾ 0}.
 
 ### T3. 理论陈述 · PDF p.356-359 · `medium`
 
 **中文导读：** 这是“Bounds for the Number of Primes”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But, as Euler observed, this implies that a sum involving the elements of the first set should equal the analogous sum involving the elements of the second set: ∑ n s n ⩾ 1 n a positive integer ∑ = 2 · · · p a k (p a 1 1 p a 2 k ) s a 1 ,a 2 ,...,a k ⩾ 0 ∑ ∑ ∑ · · · = (p a 1 (p a 2 (p a k 1 ) s 2 ) s k ) s a 1 ⩾ 0 a 2 ⩾ 0 a k ⩾ 0 - 1 k 1 - . = p j s j = 1 The last equality holds because each sum in the secondlast line is the sum of a geometric progression.
+> But, as Euler observed, this implies that a sum involving the elements of the first set should equal the analogous sum involving the elements of the second set: ∑ n s n ⩾ 1 n a positive integer ∑ = 2 · · · p a k (p a 1 1 p a 2 k) s a 1,a 2,...,a k ⩾ 0 ∑ ∑ ∑ · · · = (p a 1 (p a 2 (p a k 1) s 2) s k) s a 1 ⩾ 0 a 2 ⩾ 0 a k ⩾ 0 - 1 k 1 -. = p j s j = 1 The last equality holds because each sum in the secondlast line is the sum of a geometric progression.
 
 ### T4. 公式性陈述 · PDF p.356-359 · `medium`
 
 **中文导读：** 这是“Bounds for the Number of Primes”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (To see why the left-hand side is infinite when s = 1, note that n + 1 ( 1 /n) ⩾ ( 1 /t) d t since the function 1 /t is decreasn N N - 1 ing, and therefore n = 1 ( 1 /n) ⩾ 1 ( 1 /t) d t = log N which tends to ∞ as N →∞ .) n - s During the proof above, we gave a formula for under the false assumption that there are only finitely many primes.
+> (To see why the left-hand side is infinite when s = 1, note that n + 1 (1 /n) ⩾ (1 /t) d t since the function 1 /t is decreasn N N - 1 ing, and therefore n = 1 (1 /n) ⩾ 1 (1 /t) d t = log N which tends to ∞ as N →∞.) n - s During the proof above, we gave a formula for under the false assumption that there are only finitely many primes.
 
 ### T5. 公式性陈述 · PDF p.356-359 · `medium`
 
@@ -740,13 +786,13 @@ $$
 
 **中文导读：** 这是“Bounds for the Number of Primes”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The so-called inclusion- (3) exclusion principle can be used to show that the approximation given in (4) is accurate to within 2 k , where k is the number of primes less than or equal to y .
+> The so-called inclusion- (3) exclusion principle can be used to show that the approximation given in (4) is accurate to within 2 k, where k is the number of primes less than or equal to y.
 
 ### T9. 理论陈述 · PDF p.356-359 · `medium`
 
 **中文导读：** 这是“Bounds for the Number of Primes”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Analytic Number Theory Even though the error term in the inclusion-exclusion principle is too large for us to use that method to estimate (4) when y = √ x , we can still hope that (4) is a good approximation for the number of primes up to x : perhaps a different argument would give us a much smaller error term.
+> Analytic Number Theory Even though the error term in the inclusion-exclusion principle is too large for us to use that method to estimate (4) when y = √ x, we can still hope that (4) is a good approximation for the number of primes up to x : perhaps a different argument would give us a much smaller error term.
 
 ### T10. 公式性陈述 · PDF p.356-359 · `medium`
 
@@ -770,7 +816,7 @@ $$
 
 **中文导读：** 这是“Bounds for the Number of Primes”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> With the help of the central limit theorem [III.71 §5] one can prove that, with probability 1, there are x √ d t log t + O( x log x) 1s among the first x terms in our sequence.
+> With the help of the central limit theorem [III.71 §5] one can prove that, with probability 1, there are x √ d t log t + O(x log x) 1s among the first x terms in our sequence.
 
 ### T14. 定理 · PDF p.356-359 · `high`
 

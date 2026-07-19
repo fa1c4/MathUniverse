@@ -178,7 +178,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we succeed, then we call L a lower bound for t and U an upper bound .
+> If we succeed, then we call L a lower bound for t and U an upper bound.
 
 ### D2. logarithmic integral
 
@@ -189,12 +189,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This would n suggest that π(n) should be about 0 d t/ log t , a function of n that is known as the logarithmic integral of n , or li (n) .
+> This would n suggest that π(n) should be about 0 d t/ log t, a function of n that is known as the logarithmic integral of n, or li (n).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.85 · `high`
 
@@ -218,9 +218,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.86 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi (20) =
-$$
+```
 
 - **原始转写:** `π(20) =`
 - **英文上下文:** exactly: for example, π(20) = 8 since the primes less
@@ -248,9 +250,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.86 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |C(t) -\pi t^{2}|
-$$
+```
 
 - **原始转写:** `|C(t) -πt2|`
 - **英文上下文:** teenth century, states that π(n) is approximately equal To make this question more precise, let us set ϵ(t) to to n/ log n, in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
@@ -288,9 +292,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.86 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t)^{2 . 26}
-$$
+```
 
 - **原始转写:** `t)2.26`
 - **英文上下文:** At131/208(log t)2.26for some constant A.
@@ -298,9 +304,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.86 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 At^{131 / 208} (
-$$
+```
 
 - **原始转写:** `At131/208(`
 - **英文上下文:** At131/208(log t)2.26for some constant A.
@@ -309,10 +317,10 @@ $$
 ### F12. mathematical-expression · PDF p.86 · `high`
 
 $$
-(a_{0}, b_{0}),(a_{1}, b_{1}),(a_{2}, b_{2}), . . . ,
+(a_{0}, b_{0}),(a_{1}, b_{1}),(a_{2}, b_{2}),...,
 $$
 
-- **原始转写:** `(a0, b0),(a1, b1),(a2, b2), . . . ,`
+- **原始转写:** `(a0, b0),(a1, b1),(a2, b2),...,`
 - **英文上下文:** (ii) A self-avoiding walk of length n in the plane to know not just how large the set is, but also what a typical object in the set looks like. Many questions of (an, bn) with the following properties.
 - **转写说明:** clean mathematical typography
 
@@ -329,7 +337,7 @@ $$
 ### F14. mathematical-expression · PDF p.86 · `high`
 
 $$
-(a_{i}, b_{i}) from (a_{i - 1} , b_{i - 1} )
+(a_{i}, b_{i}) from (a_{i - 1}, b_{i - 1} )
 $$
 
 - **原始转写:** `(ai, bi) from (ai-1, bi-1)`
@@ -338,9 +346,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.86 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{i - 1} \pm 1 and b a_{i} =_{i} = b a_{i - i}\frac{-}{1}._{1} and b_{i} = b_{i - 1} \pm 1 or a_{i} =
-$$
+```
 
 - **原始转写:** `ai-1 ± 1 and b ai =i = b ai-i1-.1 and bi = bi-1 ± 1 or ai =`
 - **英文上下文:** by taking a horizontal or vertical step of length 1. ing point and the endpoint of a self-avoiding walk of walks of length n that start at (0, 0), and the numerical • No two of the points (ai, bi) are equal.
@@ -375,19 +385,19 @@ $$
 
 **中文导读：** 这是“Estimates”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, there does not seem to be a useful formula for π(n) , and although it is easy to think of a brute-force algorithm for computing π(n) —look at every number up to n , test whether it is prime, and keep count as you go along—such a procedure takes a prohibitively long time if n is at all large.
+> However, there does not seem to be a useful formula for π(n), and although it is easy to think of a brute-force algorithm for computing π(n) —look at every number up to n, test whether it is prime, and keep count as you go along—such a procedure takes a prohibitively long time if n is at all large.
 
 ### T4. 定理 · PDF p.85-86 · `high`
 
 **中文导读：** 这是“Estimates”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, the famous prime number theorem [V.26], proved by hadamard [VI.65] and de la vallée poussin [VI.67] at the end of the nineteenth century, states that π(n) is approximately equal to n/ log n , in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
+> In particular, the famous prime number theorem [V.26], proved by hadamard [VI.65] and de la vallée poussin [VI.67] at the end of the nineteenth century, states that π(n) is approximately equal to n/ log n, in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
 
 ### T5. 公式性陈述 · PDF p.85-86 · `medium`
 
 **中文导读：** 这是“Estimates”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is no known formula for S(n) , and it is very unlikely that such a formula exists.
+> There is no known formula for S(n), and it is very unlikely that such a formula exists.
 
 
 ## 数学概念清单

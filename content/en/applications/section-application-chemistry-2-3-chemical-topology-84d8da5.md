@@ -21,8 +21,7 @@ objects:
 - Isomers
 - structural isomers
 - chain isomers
-- position iso-
-- mers
+- position isomers
 - stereoisomers
 - optical isomers
 - topological
@@ -66,8 +65,7 @@ keywords:
 - Isomers
 - structural isomers
 - chain isomers
-- position iso-
-- mers
+- position isomers
 - stereoisomers
 - optical isomers
 - topological
@@ -240,7 +238,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Chemical Topology：complete mathematical theory card
+# Chemical Topology: complete mathematical theory card
 
 > 中文: **Chemical Topology**
 

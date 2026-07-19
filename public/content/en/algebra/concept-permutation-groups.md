@@ -29,8 +29,7 @@ objects:
 - even
 - odd
 - permutations
-- odd permu-
-- tations
+- odd permutations
 - signature
 - every
 - alternating
@@ -73,8 +72,7 @@ keywords:
 - even
 - odd
 - permutations
-- odd permu-
-- tations
+- odd permutations
 - signature
 - every
 - alternating
@@ -208,7 +206,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Permutation Groups：complete mathematical theory card
+# Permutation Groups: complete mathematical theory card
 
 > 中文: **置换群**
 
@@ -229,7 +227,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** cycle notation
 - **Evidence:** PDF p.282-284; confidence `medium`
 
-This is the cycle notation for d ; notice that the cycles have no symbols in common—they are called disjoint cycles.
+This is the cycle notation for d; notice that the cycles have no symbols in common—they are called disjoint cycles.
 
 ### D2. cycle notation
 
@@ -248,7 +246,7 @@ The order of a permutation f ∈ S n is defined to be the smallest positive inte
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.283 · `high`
 
@@ -292,9 +290,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.283 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1) (
-$$
+```
 
 - **Source transcription:** `(1) (`
 - **Context:** tion is (1) (2 5 3) (4 6 7) (8). This has order 3, so the
@@ -302,9 +302,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.283 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) (8)
-$$
+```
 
 - **Source transcription:** `) (8)`
 - **Context:** tion is (1) (2 5 3) (4 6 7) (8). This has order 3, so the
@@ -322,9 +324,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.283 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mapsto 3 \mapsto 6 \mapsto
-$$
+```
 
 - **Source transcription:** `↦3 ↦6 ↦`
 - **Context:** more economically by writing 1 ↦3 ↦6 ↦1, 2 ↦5 ↦
@@ -332,9 +336,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.283 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) (4)
-$$
+```
 
 - **Source transcription:** `) (4)`
 - **Context:** tion even further and write d = (1 3 6) (2 5) (4), indi-
@@ -372,9 +378,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.283 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) (1),
-$$
+```
 
 - **Source transcription:** `) (1),`
 - **Context:** permutations of S3 are ι, (1 2) (3), (1 3) (2), (2 3) (1),
@@ -412,9 +420,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.283 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) (2)
-$$
+```
 
 - **Source transcription:** `) (2)`
 - **Context:** first paragraph are (1 3 2) and (1 3) (2), respectively.)
@@ -422,9 +432,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.283 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) (3)
-$$
+```
 
 - **Source transcription:** `) (3)`
 - **Context:** sends Δ to Δ. However, if we apply (1 2) (3) to Δ, we
@@ -443,18 +455,20 @@ $$
 ### F20. definition · PDF p.283 · `medium`
 
 $$
-(1 2) (3), (1 3) (2), and (2 3) (1)
+(1 2) (3), (1 3) (2), \text{and} (2 3) (1)
 $$
 
 - **Source transcription:** `(1 2) (3), (1 3) (2), and (2 3) (1)`
-- **Context:** permutations and those that send Δ to -Δ odd permutations. Check that ι, (1 2 3), and (1 3 2) are even, while The definition of even and odd permutations for general n is very similar to this example. Let x1, . . . , xn be
+- **Context:** permutations and those that send Δ to -Δ odd permutations. Check that ι, (1 2 3), and (1 3 2) are even, while The definition of even and odd permutations for general n is very similar to this example. Let x1,..., xn be
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F21. definition · PDF p.283 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 6 3) (2 4) (5 8) (7) (9) in S_{9} is (3, 2, 2, 1, 1)
-$$
+```
 
 - **Source transcription:** `(1 6 3) (2 4) (5 8) (7) (9) in S9 is (3, 2, 2, 1, 1)`
 - **Context:** disjoint cycles in the cycle notation for g, in decreasing order. For example, the cycle-shape of the permutation One can define the powers of a permutation f ∈Sn in a natural way—namely, f1= f, f2= ff, f3= f2f,
@@ -492,9 +506,11 @@ $$
 
 ### F25. mathematical-expression · PDF p.283 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) \in S_{4}
-$$
+```
 
 - **Source transcription:** `) ∈S4`
 - **Context:** and so on. For example, if e = (1 2 3 4) ∈S4, then
@@ -507,13 +523,13 @@ x_{i} -x_{j}
 $$
 
 - **Source transcription:** `xi -xj`
-- **Context:** 1, 2, . . . , n. Define Δ to be the product of all xi -xj
+- **Context:** 1, 2,..., n. Define Δ to be the product of all xi -xj
 - **Transcription note:** clean mathematical typography
 
 ### F27. definition · PDF p.283 · `high`
 
 $$
-e^{2} = (1 3) (2 4), e^{3} = (1 4 3 2), and e^{4} = \iota
+e^{2} = (1 3) (2 4), e^{3} = (1 4 3 2), \text{and} e^{4} = \iota
 $$
 
 - **Source transcription:** `e2= (1 3) (2 4), e3= (1 4 3 2), and e4= ι`
@@ -572,9 +588,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.284 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (g) = +
-$$
+```
 
 - **Source transcription:** `(g) = +`
 - **Context:** Then a permutation g ∈Sn is even if sgn(g) = +1, and
@@ -616,8 +634,8 @@ $$
 (a_{1} a_{2} \cdot \cdot \cdot a_{r} )
 $$
 
-- **Source transcription:** `(a1 a2 · · · ar )`
-- **Context:** 2-cycle is -1. Since an r-cycle (a1 a2 · · · ar ) can be
+- **Source transcription:** `(a1 a2 · · · ar)`
+- **Context:** 2-cycle is -1. Since an r-cycle (a1 a2 · · · ar) can be
 - **Transcription note:** clean mathematical typography
 
 ### F38. mathematical-expression · PDF p.284 · `high`
@@ -626,8 +644,8 @@ $$
 (a_{1} a_{r} )(a_{1} a_{r - 1} ) \cdot \cdot \cdot (a_{1} a_{2})
 $$
 
-- **Source transcription:** `(a1 ar )(a1 ar-1) · · · (a1 a2)`
-- **Context:** 2-cycle is -1. Since an r-cycle (a1 a2 · · · ar ) can be important than43 really matters about a number is its properties, and in 2-cycles, the signature of the r-cycle is (-1)r-1. Hence,
+- **Source transcription:** `(a1 ar)(a1 ar-1) · · · (a1 a2)`
+- **Context:** 2-cycle is -1. Since an r-cycle (a1 a2 · · · ar) can be important than43 really matters about a number is its properties, and in 2-cycles, the signature of the r-cycle is (-1)r-1. Hence,
 - **Transcription note:** clean mathematical typography
 
 ### F39. mathematical-expression · PDF p.284 · `high`
@@ -643,10 +661,10 @@ $$
 ### F40. equation-or-identity · PDF p.284 · `medium`
 
 $$
-g \in Ssgn^{n} has cycle-shape(g) = (-1)^{r 1 - 1} (r(-^{1}1, r)^{r}\frac{2}{2}^{-}, . . . , r^{1}\cdot \cdot \cdot ^{k} ()-, then1)^{r k - 1} .
+g \in Ssgn^{n} has cycle-shape(g) = (-1)^{r 1 - 1} (r(-^{1}1, r)^{r}\frac{2}{2}^{-},..., r^{1}\cdot \cdot \cdot ^{k} ()-, then1)^{r k - 1}.
 $$
 
-- **Source transcription:** `g ∈Ssgnn has cycle-shape(g) = (-1)r1-1 (r(-11, r)r22-, . . . , r1· · ·k ()-, then1)rk-1.`
+- **Source transcription:** `g ∈Ssgnn has cycle-shape(g) = (-1)r1-1 (r(-11, r)r22-,..., r1· · ·k ()-, then1)rk-1.`
 - **Context:** 2-cycles, the signature of the r-cycle is (-1)r-1. Hence, particular any interesting properties it might have that now have to decide what counts as an interesting property: for example, why do we not regard it as interesting
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -685,7 +703,7 @@ $$
 
 ### T1. Formula / identity · PDF p.282-284 · `medium`
 
-For any set S , the identity function ι : S → S , defined by ι(s) = s for all s ∈ S , is a permutation of S ; and if f is a permutation of S , then there is an inverse permutation f - 1 that sends everything back to where it came from and therefore satisfies ff - 1 = f - 1 f = ι .
+For any set S, the identity function ι : S → S, defined by ι(s) = s for all s ∈ S, is a permutation of S; and if f is a permutation of S, then there is an inverse permutation f - 1 that sends everything back to where it came from and therefore satisfies ff - 1 = f - 1 f = ι.
 
 ### T2. Formula / identity · PDF p.282-284 · `medium`
 
@@ -724,7 +742,7 @@ The alternating groups are very important examples of finite groups, because of 
 - **Graph node:** `section-core-axiom-2-4-binary-operations-6c87fa7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 283
-> Thus, the set of all permutations of S , together with the binary operation [I.2 §2.4] of composition, satisfies the axioms for a group [I.3 §2.1]. In particular, S n is
+> Thus, the set of all permutations of S, together with the binary operation [I.2 §2.4] of composition, satisfies the axioms for a group [I.3 §2.1]. In particular, S n is
 
 ### R2. Groups (I.3 §2.1)
 
@@ -732,7 +750,7 @@ The alternating groups are very important examples of finite groups, because of 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 283
-> the binary operation [I.2 §2.4] of composition, satisfies the axioms for a group [I.3 §2.1]. In particular, S n is a finite group of size n !, known as the symmetric group
+> the binary operation [I.2 §2.4] of composition, satisfies the axioms for a group [I.3 §2.1]. In particular, S n is a finite group of size n!, known as the symmetric group
 
 ### R3. Quotients (I.3 §3.3)
 

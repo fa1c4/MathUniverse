@@ -126,7 +126,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Reformulation: Line Bundles：complete mathematical theory card
+# Reformulation: Line Bundles: complete mathematical theory card
 
 > 中文: **Reformulation: Line Bundles**
 
@@ -146,7 +146,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.433 · `high`
 
@@ -226,7 +226,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-field-algebraic-topology-5-vector-bundles-and-characteristic-classes-fb52129`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 433
-> Moreover, this line bundle is embedded in the “trivial” vector bundle [IV.6 §5] X × R 2 , which is the constant assignment that takes each x to the plane R 2 . In the
+> Moreover, this line bundle is embedded in the “trivial” vector bundle [IV.6 §5] X × R 2, which is the constant assignment that takes each x to the plane R 2. In the
 
 
 ## Verification boundary

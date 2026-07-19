@@ -144,7 +144,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Not surprisingly, the bilinear form here is called the intersection form ; it plays a prominent role in Freedman’s classification theorems.
+> Not surprisingly, the bilinear form here is called the intersection form; it plays a prominent role in Freedman’s classification theorems.
 
 ### D3. Seiberg-Witten 不变量
 
@@ -155,7 +155,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Donaldson’s invariants were recently superseded by a suite of more here computable invariants; these were proposed by Edward Witten and are called the Seiberg-Witten invariants .
+> Donaldson’s invariants were recently superseded by a suite of more here computable invariants; these were proposed by Edward Witten and are called the Seiberg-Witten invariants.
 
 
 ## 完整公式与数学表达式

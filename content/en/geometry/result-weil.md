@@ -26,15 +26,13 @@ objects:
 - Foundations of Algebraic Geometry
 - abstract
 - Frobenius map
-- Bul-
-- letin of the American Mathematical Society
+- Bulletin of the American Mathematical Society
 - Betti number
 - Weil cohomology
 - étale cohomology
 - Mathematical
 - Intelligencer
-- Math-
-- ematical Developments Arising from Hilbert Problems
+- Mathematical Developments Arising from Hilbert Problems
 - Bulletin of the American Mathematical Society
 - Elements
 - last part of (ii
@@ -71,15 +69,13 @@ keywords:
 - Foundations of Algebraic Geometry
 - abstract
 - Frobenius map
-- Bul-
-- letin of the American Mathematical Society
+- Bulletin of the American Mathematical Society
 - Betti number
 - Weil cohomology
 - étale cohomology
 - Mathematical
 - Intelligencer
-- Math-
-- ematical Developments Arising from Hilbert Problems
+- Mathematical Developments Arising from Hilbert Problems
 - Bulletin of the American Mathematical Society
 - Elements
 - last part of (ii
@@ -531,7 +527,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Weil Conjectures：complete mathematical theory card
+# The Weil Conjectures: complete mathematical theory card
 
 > 中文: **Weil 猜想**
 
@@ -552,35 +548,37 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.752-756; confidence `medium`
 
-Here, “plane” means F 2 q , that is, the set of all pairs (x, y) with x and y in F q .
+Here, “plane” means F 2 q, that is, the set of all pairs (x, y) with x and y in F q.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.752-756; confidence `medium`
 
-It immediately follows that a point (x, y) ∈ F 2 is a fixed point of Φ q m if and only if (x, y) ∈ F 2 q m .
+It immediately follows that a point (x, y) ∈ F 2 is a fixed point of Φ q m if and only if (x, y) ∈ F 2 q m.
 
 ### D3. last part of (ii
 
 - **Chinese term:** (ii的last part
 - **Evidence:** PDF p.752-756; confidence `medium`
 
-The last part of (ii) is known as the Riemann hypothesis, while (iii) constitutes a functional equation for the substitution t ↦ 1 /q n t .
+The last part of (ii) is known as the Riemann hypothesis, while (iii) constitutes a functional equation for the substitution t ↦ 1 /q n t.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.752 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (s) =
-$$
+```
 
 - **Source transcription:** `ζ(s) =`
-- **Context:** \sum ns . n 2. Most famously (or
+- **Context:** \sum ns. n 2. Most famously (or
 - **Transcription note:** expression appears truncated
 
 ### F2. mathematical-expression · PDF p.752 · `medium`
@@ -595,9 +593,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.752 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (s) =
-$$
+```
 
 - **Source transcription:** `(s) =`
 - **Context:** metry around the line Re(s) =
@@ -615,9 +615,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.752 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 -q^{n})^{24} =
-$$
+```
 
 - **Source transcription:** `(1 -qn)24=`
 - **Context:** \sum τ(n)qn. Δ(q) = q
@@ -675,9 +677,11 @@ $$
 
 ### F11. definition · PDF p.753 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x, y) =
-$$
+```
 
 - **Source transcription:** `f(x, y) =`
 - **Context:** “plane” F2defined by the same equation f(x, y) = 0. If
@@ -706,10 +710,10 @@ $$
 ### F14. definition · PDF p.753 · `high`
 
 $$
-N_{1}(C), N_{2}(C), N_{3}(C), . . .
+N_{1}(C), N_{2}(C), N_{3}(C),...
 $$
 
-- **Source transcription:** `N1(C), N2(C), N3(C), . . .`
+- **Source transcription:** `N1(C), N2(C), N3(C),...`
 - **Context:** Fqm for m ⩾1. For each m ⩾1 let us define Nm(C) to be the number of points belonging to the curve C(Fqm). try to understand. Given our plane curve C, we can define the ring
 - **Transcription note:** clean mathematical typography
 
@@ -740,17 +744,19 @@ N_{m} (C)t^{m}
 $$
 
 - **Source transcription:** `Nm(C)tm`
-- **Context:** ∞ \sum . (1)
+- **Context:** ∞ \sum. (1)
 - **Transcription note:** clean mathematical typography
 
 ### F18. equation-or-identity · PDF p.753 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Z_{C}(t) =
-$$
+```
 
 - **Source transcription:** `ZC(t) =`
-- **Context:** . (1) m m=1
+- **Context:**. (1) m m=1
 - **Transcription note:** expression appears truncated
 
 ### F19. definition · PDF p.753 · `high`
@@ -845,9 +851,11 @@ $$
 
 ### F28. inequality · PDF p.754 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |N_{m} (C) -q^{m} + 1| \le 2g\intq^{m}
-$$
+```
 
 - **Source transcription:** `|Nm(C) -qm+ 1| ⩽2g\intqm`
 - **Context:** affine or projective space. Weil realized that it would is an elementary observation that this is equivalent to which are obtained by gluing together affine algebraic The next step in exploiting the geometric nature of
@@ -866,7 +874,7 @@ $$
 ### F30. mathematical-expression · PDF p.754 · `high`
 
 $$
-(x^{q m} , y^{q m} )
+(x^{q m}, y^{q m} )
 $$
 
 - **Source transcription:** `(xqm, yqm)`
@@ -946,7 +954,7 @@ $$
 ### F38. equation-or-identity · PDF p.754 · `high`
 
 $$
-(s + t)^{q m} = s^{q m} + t^{q m} , if s, t
+(s + t)^{q m} = s^{q m} + t^{q m}, \text{if} s, t
 $$
 
 - **Source transcription:** `(s + t)qm= sqm+ tqm, if s, t`
@@ -966,7 +974,7 @@ $$
 ### F40. equation-or-identity · PDF p.754 · `high`
 
 $$
-f (\Phi _{q m} (x, y)) = f(x^{q m} , y^{q m} ) = (f(x, y)) f(x, y) =^{q m} 0, then= 0,
+f (\Phi _{q m} (x, y)) = f(x^{q m}, y^{q m} ) = (f(x, y)) f(x, y) =^{q m} 0, \text{then}= 0,
 $$
 
 - **Source transcription:** `f (Φqm(x, y)) = f(xqm, yqm) = (f(x, y)) f(x, y) =qm 0, then= 0,`
@@ -1016,11 +1024,11 @@ $$
 ### F45. definition · PDF p.754 · `high`
 
 $$
-q^{- i/ 2} ;
+q^{- i/ 2};
 $$
 
 - **Source transcription:** `q-i/2;`
-- **Context:** P0(t)P2(t) · · · P2n(t) , where each root of each Pi(t) is a complex number of P2n-i(t) under the substitution t ↦1/qnt; defined over a subfield of C, then bi = deg Pi(t) is
+- **Context:** P0(t)P2(t) · · · P2n(t), where each root of each Pi(t) is a complex number of P2n-i(t) under the substitution t ↦1/qnt; defined over a subfield of C, then bi = deg Pi(t) is
 - **Transcription note:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.754 · `high`
@@ -1102,11 +1110,11 @@ While one might ultimately be more interested in solutions over, say, the field 
 
 ### T2. Conjecture · PDF p.752-756 · `high`
 
-The most famous of these is the Ramanujan conjecture , which concerns the coefficients of Δ (q) , one of the most fundamental examples of a modular form [III.59].
+The most famous of these is the Ramanujan conjecture, which concerns the coefficients of Δ (q), one of the most fundamental examples of a modular form [III.59].
 
 ### T3. Conjecture · PDF p.752-756 · `medium`
 
-We obtain the function τ(n) from the formula for Δ (q) as follows: ∞ ∞ ∑ ( 1 - q n ) 24 = τ(n)q n . Δ (q) = q n = 1 n = 1 ramanujan [VI.82] conjectured that | τ(p) | ⩽ 2 p 11 / 2 for any prime number p .
+We obtain the function τ(n) from the formula for Δ (q) as follows: ∞ ∞ ∑ (1 - q n) 24 = τ(n)q n. Δ (q) = q n = 1 n = 1 ramanujan [VI.82] conjectured that | τ(p) | ⩽ 2 p 11 / 2 for any prime number p.
 
 ### T4. Conjecture · PDF p.752-756 · `high`
 
@@ -1122,7 +1130,7 @@ At first glance, the Riemann hypothesis might appear to be completely special, a
 
 ### T7. Formula / identity · PDF p.752-756 · `medium`
 
-However, in our geometric context we have the following equivalent and more elementary formula, which explicitly relates Z C (t) to the number of points over finite fields: ∞ ∑ N m (C) t m .
+However, in our geometric context we have the following equivalent and more elementary formula, which explicitly relates Z C (t) to the number of points over finite fields: ∞ ∑ N m (C) t m.
 
 ### T8. Theorem · PDF p.752-756 · `high`
 
@@ -1130,15 +1138,15 @@ The nicest form of Schmidt’s theorem applies to curves that satisfy two additi
 
 ### T9. Theorem · PDF p.752-756 · `high`
 
-It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m , then t q m = t .
+It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m, then t q m = t.
 
 ### T10. Formula / identity · PDF p.752-756 · `medium`
 
-The following year, in a remarkable paper in the Bulletin of the American Mathematical Society , Weil went further, studying zeta functions Z V (t) associated with higher-dimensional varieties V over finite fields, and taking as his definition the formula (1).
+The following year, in a remarkable paper in the Bulletin of the American Mathematical Society, Weil went further, studying zeta functions Z V (t) associated with higher-dimensional varieties V over finite fields, and taking as his definition the formula (1).
 
 ### T11. Theorem · PDF p.752-756 · `high`
 
-Betti numbers are a wellknown invariant from algebraic topology [IV.6]: if we return to Schmidt’s theorem (2) in the case of curves, the degrees 1, 2 g , 1 of 1 - t , P(t) , 1 - qt are precisely the Betti numbers of a complex curve of genus g .
+Betti numbers are a wellknown invariant from algebraic topology [IV.6]: if we return to Schmidt’s theorem (2) in the case of curves, the degrees 1, 2 g, 1 of 1 - t, P(t), 1 - qt are precisely the Betti numbers of a complex curve of genus g.
 
 ### T12. Theorem · PDF p.752-756 · `high`
 
@@ -1224,7 +1232,7 @@ In the end, he was able to conclude the hard Lefschetz theorem from his work, bu
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-3-3-quotients-95f999b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 753
-> on C should be considered the same. Formally, O C is simply the quotient [I.3 §3.3] ring F q [x, y]/(f(x, y)) . Artin’s basic observation was that the definition of the
+> on C should be considered the same. Formally, O C is simply the quotient [I.3 §3.3] ring F q [x, y]/(f(x, y)). Artin’s basic observation was that the definition of the
 
 ### R6. Manifolds and Differential Geometry (I.3 §6.9)
 
@@ -1232,7 +1240,7 @@ In the end, he was able to conclude the hard Lefschetz theorem from his work, bu
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 753
-> smoothness on C , which is analogous to asking that C be a manifold [I.3 §6.9]. In order to state Schmidt’s result, recall that there is
+> smoothness on C, which is analogous to asking that C be a manifold [I.3 §6.9]. In order to state Schmidt’s result, recall that there is
 
 ### R7. Homology and Cohomology (III.19 §7)
 
@@ -1256,7 +1264,7 @@ In the end, he was able to conclude the hard Lefschetz theorem from his work, bu
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 754
-> a point (x, y) ∈ F 2 to the point (x q m , y q m ) . It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m , then t q m = t . Moreover, the converse holds:
+> a point (x, y) ∈ F 2 to the point (x q m, y q m). It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m, then t q m = t. Moreover, the converse holds:
 
 ### R10. Modular Forms (III.59)
 
@@ -1264,7 +1272,7 @@ In the end, he was able to conclude the hard Lefschetz theorem from his work, bu
 - **Graph node:** `concept-modular-forms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 752
-> which concerns the coefficients of Δ (q) , one of the most fundamental examples of a modular form [III.59]. We obtain the function τ(n) from the formula for Δ (q) as
+> which concerns the coefficients of Δ (q), one of the most fundamental examples of a modular form [III.59]. We obtain the function τ(n) from the formula for Δ (q) as
 
 ### R11. Number Fields (III.63)
 
@@ -1320,7 +1328,7 @@ In the end, he was able to conclude the hard Lefschetz theorem from his work, bu
 - **Graph node:** `field-algebraic-topology`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 755
-> the substitution t ↦ 1 /q n t . Betti numbers are a wellknown invariant from algebraic topology [IV.6]: if we return to Schmidt’s theorem (2) in the case of curves,
+> the substitution t ↦ 1 /q n t. Betti numbers are a wellknown invariant from algebraic topology [IV.6]: if we return to Schmidt’s theorem (2) in the case of curves,
 
 ### R18. Homology Groups and the Cohomology Ring (IV.6 §4)
 

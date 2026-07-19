@@ -111,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Exact Solution for d = 2：complete mathematical theory card
+# Exact Solution for d = 2: complete mathematical theory card
 
 > 中文: **Exact Solution for d = 2**
 
@@ -139,19 +139,19 @@ Mean-Field Theory for d ⩾ 4 5.5 Two modifications of the Ising model are relat
 - **Chinese term:** Curie-Weiss 模型
 - **Evidence:** PDF p.691-692; confidence `medium`
 
-In the latter, known as the Curie-Weiss model , each spin interacts equally with all the other spins, or, put another way, each spin feels the mean field of all the other spins.
+In the latter, known as the Curie-Weiss model, each spin interacts equally with all the other spins, or, put another way, each spin feels the mean field of all the other spins.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.691-692; confidence `medium`
 
-In each of these modifications, the critical exponents take on the so-called mean-field values β = 1 2 , γ = 1 , δ = 3 .
+In each of these modifications, the critical exponents take on the so-called mean-field values β = 1 2, γ = 1, δ = 3.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.691 · `high`
 

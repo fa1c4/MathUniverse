@@ -262,7 +262,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (More formally, we might say that the function f that takes 1 to x 1 is a choice function for the “family” that consists of the single set X 1 .) For two sets, and indeed for any finite collection of sets, one can prove the existence of a choice function by induction on the number of sets.
+> (More formally, we might say that the function f that takes 1 to x 1 is a choice function for the “family” that consists of the single set X 1.) For two sets, and indeed for any finite collection of sets, one can prove the existence of a choice function by induction on the number of sets.
 
 ### D4. Definition 4
 
@@ -273,7 +273,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For the other rules that we use, such as “one may take the union of two sets,” the set whose existence is being asserted is uniquely defined by its properties ( u is an element of X ∪ Y if and only if it is an element of X or of Y or of both).
+> For the other rules that we use, such as “one may take the union of two sets,” the set whose existence is being asserted is uniquely defined by its properties (u is an element of X ∪ Y if and only if it is an element of X or of Y or of both).
 
 ### D5. 所有
 
@@ -300,13 +300,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.180 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a = 2 and b = -
-$$
+```
 
 - **原始转写:** `a =2 and b = -`
 - **英文上下文:** 2), but is it possible for abto be called the power-set axiom and the axiom of comprehension, respectively). Roughly speaking, the axiom of rational? Here is an elegant proof that the answer is yes.
@@ -315,7 +317,7 @@ $$
 ### F2. equation-or-identity · PDF p.180 · `high`
 
 $$
-x =^{2} = 2 is rational, so if x
+x =^{2} = 2 is rational, so \text{if} x
 $$
 
 - **原始转写:** `x =2 = 2 is rational, so if x`
@@ -324,9 +326,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.180 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a = b =
-$$
+```
 
 - **原始转写:** `a = b =`
 - **英文上下文:** Instead, it tells us that either we can take a = b =
@@ -334,9 +338,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.180 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 and^{2} b =
-$$
+```
 
 - **原始转写:** `2 and b =`
 - **英文上下文:** √ able sets [III.11] is countable. The fact that the fam- 2. Not only does it
@@ -381,7 +387,7 @@ $$
 
 **中文导读：** 这是“选择公理”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Typical examples of such rules are the statement that for any set A we can form the set of all its subsets, and the statement that for any set A and any property p we can form the set of all elements of A that satisfy p (these are usually called the power-set axiom and the axiom of comprehension , respectively).
+> Typical examples of such rules are the statement that for any set A we can form the set of all its subsets, and the statement that for any set A and any property p we can form the set of all elements of A that satisfy p (these are usually called the power-set axiom and the axiom of comprehension, respectively).
 
 ### T4. 公理 · PDF p.180-182 · `high`
 
@@ -405,13 +411,13 @@ $$
 
 **中文导读：** 这是“选择公理”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In general, the axiom of choice states that if we are given a family of nonempty sets X i , then we may select an element x i from each one.
+> In general, the axiom of choice states that if we are given a family of nonempty sets X i, then we may select an element x i from each one.
 
 ### T8. 理论陈述 · PDF p.180-182 · `medium`
 
 **中文导读：** 这是“选择公理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More precisely, it states that if the X i are nonempty sets, where i ranges over some index set I , then there is a function f defined on I such that f(i) ∈ X i for all i .
+> More precisely, it states that if the X i are nonempty sets, where i ranges over some index set I, then there is a function f defined on I such that f(i) ∈ X i for all i.
 
 ### T9. 公理 · PDF p.180-182 · `high`
 
@@ -459,13 +465,13 @@ $$
 
 **中文导读：** 这是“选择公理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One is the well-ordering principle , which states that every set can be well-ordered [III.66].
+> One is the well-ordering principle, which states that every set can be well-ordered [III.66].
 
 ### T17. 引理 · PDF p.180-182 · `medium`
 
 **中文导读：** 这是“选择公理”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The other is Zorn’s lemma , which states that under certain circumstances “maximal” elements exist.
+> The other is Zorn’s lemma, which states that under certain circumstances “maximal” elements exist.
 
 ### T18. 引理 · PDF p.180-182 · `medium`
 

@@ -159,7 +159,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.119 · `high`
 
@@ -173,9 +173,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.119 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{60} 3
-$$
+```
 
 - **原始转写:** `60= 3`
 - **英文上下文:** 60= 3
@@ -183,9 +185,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.119 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (2a + b)b + a^{2} =
-$$
+```
 
 - **原始转写:** `(2a + b)b + a2=`
 - **英文上下文:** square” and to the algebraic equation (2a + b)b + a2=
@@ -214,7 +218,7 @@ $$
 ### F6. equation-or-identity · PDF p.120 · `high`
 
 $$
-(x+1)^{2}-(2x+1) = x^{2} and (2x+1)^{2}-(4x+1) = 4x^{2}
+(x+1)^{2}-(2x+1) = x^{2} \text{and} (2x+1)^{2}-(4x+1) = 4x^{2}
 $$
 
 - **原始转写:** `(x+1)2-(2x+1) = x2and (2x+1)2-(4x+1) = 4x2`
@@ -233,9 +237,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.120 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + 7x =
-$$
+```
 
 - **原始转写:** `x2+ 7x =`
 - **英文上下文:** to be a square as well. Arbitrarily setting 16x2+ 7x =

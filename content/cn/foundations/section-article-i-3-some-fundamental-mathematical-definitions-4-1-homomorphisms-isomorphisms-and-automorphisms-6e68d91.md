@@ -224,7 +224,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A function that preserves structure is called a homomorphism , though homomorphisms of particular mathematical structures often have their own names: for example, a homomorphism of vector spaces is called a linear map.
+> A function that preserves structure is called a homomorphism, though homomorphisms of particular mathematical structures often have their own names: for example, a homomorphism of vector spaces is called a linear map.
 
 ### D2. isomorphic
 
@@ -235,7 +235,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The proof depends on the fact that the zero in Y has no multiplicative inverse.) In general, if there is an isomorphism between two algebraic structures X and Y , then X and Y are said to be isomorphic (coming from the Greek words for “same” and “shape”).
+> (The proof depends on the fact that the zero in Y has no multiplicative inverse.) In general, if there is an isomorphism between two algebraic structures X and Y, then X and Y are said to be isomorphic (coming from the Greek words for “same” and “shape”).
 
 ### D3. isomorphic
 
@@ -257,7 +257,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> What is absolutely not essential is the nature of the objects that have the structure: for example, one group might consist of certain complex numbers, another of integers modulo a prime p , and a third of rotations of a geometrical figure, and they could all turn out to be isomorphic.
+> What is absolutely not essential is the nature of the objects that have the structure: for example, one group might consist of certain complex numbers, another of integers modulo a prime p, and a third of rotations of a geometrical figure, and they could all turn out to be isomorphic.
 
 ### D5. 伽罗瓦群
 
@@ -268,7 +268,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The automorphism groups associated with certain field extensions are called Galois groups , and are a vital component of the proof of the insolubility of the quintic [V.21], as well as large parts of algebraic number theory [IV.1].
+> The automorphism groups associated with certain field extensions are called Galois groups, and are a vital component of the proof of the insolubility of the quintic [V.21], as well as large parts of algebraic number theory [IV.1].
 
 ### D6. Definition 6
 
@@ -284,7 +284,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.50 · `high`
 
@@ -319,7 +319,7 @@ $$
 ### F4. equation-or-identity · PDF p.50 · `high`
 
 $$
-and f(a)f(b) f(a) = + f(c) f(b) whenever = f(c) whenever ab = c a + b = c
+\text{and} f(a)f(b) f(a) = + f(c) f(b) \text{\text{whenever}} = f(c) \text{\text{whenever}} ab = c a + b = c
 $$
 
 - **原始转写:** `and f(a)f(b) f(a) = + f(c) f(b) whenever = f(c) whenever ab = c a + b = c`
@@ -369,7 +369,7 @@ $$
 ### F9. equation-or-identity · PDF p.50 · `high`
 
 $$
-Since f and g a = g(u), b = g(v), and d = g(w).
+\text{since} f \text{and} g a = g(u), b = g(v), \text{and} d = g(w).
 $$
 
 - **原始转写:** `Since f and g a = g(u), b = g(v), and d = g(w).`
@@ -388,9 +388,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.50 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w f(a) = u, f(b) = v, and f(d) =
-$$
+```
 
 - **原始转写:** `w f(a) = u, f(b) = v, and f(d) =`
 - **英文上下文:** u, v, and w are elements of Y with uv = w, then we must show that example. Let X and Y be groups and let f : X →Y be the homomorphism. But then f(c) = f(d), which implies that c = d (just f preserves the structure of X, since whenever ab = c,
@@ -399,7 +401,7 @@ $$
 ### F12. equation-or-identity · PDF p.50 · `high`
 
 $$
-c = ab. Then w = uv = f(a)f(b) = f(c), since f
+c = ab. \text{then} w = uv = f(a)f(b) = f(c), \text{since} f
 $$
 
 - **原始转写:** `c = ab. Then w = uv = f(a)f(b) = f(c), since f`
@@ -448,9 +450,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2). If f :
-$$
+```
 
 - **原始转写:** `2). If f :`
 - **英文上下文:** √ To illustrate, let us take the example of Q(
@@ -478,9 +482,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(2) = f(1 + 1) =
-$$
+```
 
 - **原始转写:** `f(2) = f(1 + 1) =`
 - **英文上下文:** tiplicative identity.) It follows that f(2) = f(1 + 1) =
@@ -488,9 +494,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (1) + f(1) = 1 + 1 =
-$$
+```
 
 - **原始转写:** `f (1) + f(1) = 1 + 1 =`
 - **英文上下文:** f (1) + f(1) = 1 + 1 = 2. Continuing like this, we
@@ -508,22 +516,26 @@ $$
 
 ### F23. equation-or-identity · PDF p.51 · `low`
 
-$$
-f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =`
+```text
+f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =
+```
+
+- **原始转写:** `f (-n) f(n) = - +f(n) f(= --n) =n. Finally, f(n + f(p/q) (-n)) = = f(f (p)/f (q)0) = 0, so =`
 - **英文上下文:** f (1) + f(1) = 1 + 1 = 2. Continuing like this, we can show that f(n) = n for every positive integer n. p/q when p and q are integers with q ̸= 0. So f takes every rational number to itself. What can we say about
 - **转写说明:** expression appears truncated
 
 ### F24. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2) = f(2) = 2,
-$$
+```
 
 - **原始转写:** `2) = f(2) = 2,`
-- **英文上下文:** 2) = f( 2 · f ( √
+- **英文上下文:** 2) = f(2 · f (√
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F25. equation-or-identity · PDF p.51 · `high`
@@ -538,9 +550,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(a+b
-$$
+```
 
 - **原始转写:** `f(a+b`
 - **英文上下文:** is the “trivial” one, f(a+b
@@ -548,9 +562,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2) = a+b 2) = a -b
-$$
+```
 
 - **原始转写:** `2) = a+b2) = a -b`
 - **英文上下文:** √ is the more interesting one, f(a + b This observation demonstrates that there is no alge-
@@ -563,19 +579,19 @@ $$
 
 **中文导读：** 这是“Homomorphisms, Isomorphisms, and Automorphisms”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let X and Y be groups and let f : X → Y be the function that takes every element of X to the identity element e of Y .
+> Let X and Y be groups and let f : X → Y be the function that takes every element of X to the identity element e of Y.
 
 ### T2. 理论陈述 · PDF p.50-51 · `medium`
 
 **中文导读：** 这是“Homomorphisms, Isomorphisms, and Automorphisms”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But then f(c) = f(d) , which implies that c = d (just apply the function g to f(c) and f(d) ).
+> But then f(c) = f(d), which implies that c = d (just apply the function g to f(c) and f(d)).
 
 ### T3. 公式性陈述 · PDF p.50-51 · `medium`
 
 **中文导读：** 这是“Homomorphisms, Isomorphisms, and Automorphisms”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This follows easily from the fact that 1 is the only multiplicative identity.) It follows that f( 2 ) = f( 1 + 1 ) = f ( 1 ) + f( 1 ) = 1 + 1 = 2.
+> (This follows easily from the fact that 1 is the only multiplicative identity.) It follows that f(2) = f(1 + 1) = f (1) + f(1) = 1 + 1 = 2.
 
 ### T4. 公式性陈述 · PDF p.50-51 · `medium`
 

@@ -20,8 +20,7 @@ objects:
 - Fourier transform
 - Fourier inversion
 - formula
-- uniqueness of the Fourier trans-
-- form
+- uniqueness of the Fourier transform
 - Heisenberg uncertainty principles
 - Laplace transform
 - Gelfand transform
@@ -30,8 +29,7 @@ objects:
 - integral transforms
 - sign
 - Radon
-- x-
-- ray transform
+- xray transform
 - length
 - tomography problem
 - this the convolution of a and b
@@ -63,8 +61,7 @@ keywords:
 - Fourier transform
 - Fourier inversion
 - formula
-- uniqueness of the Fourier trans-
-- form
+- uniqueness of the Fourier transform
 - Heisenberg uncertainty principles
 - Laplace transform
 - Gelfand transform
@@ -73,8 +70,7 @@ keywords:
 - integral transforms
 - sign
 - Radon
-- x-
-- ray transform
+- xray transform
 - length
 - tomography problem
 - this the convolution of a and b
@@ -317,7 +313,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Transforms：complete mathematical theory card
+# Transforms: complete mathematical theory card
 
 > 中文: **变换**
 
@@ -338,21 +334,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.326-330; confidence `high`
 
-This sequence is called the convolution of the sequences a and b .
+This sequence is called the convolution of the sequences a and b.
 
 ### D2. this the convolution of a and b
 
 - **Chinese term:** 与B的this convolution
 - **Evidence:** PDF p.326-330; confidence `medium`
 
-(Again, we call this the convolution of a and b .) There is a well-known problem in which we are asked how many ways there are of making change for r units of currency using notes of given denominations.
+(Again, we call this the convolution of a and b.) There is a well-known problem in which we are asked how many ways there are of making change for r units of currency using notes of given denominations.
 
 ### D3. Fourier transform
 
 - **Chinese term:** 傅里叶变换
 - **Evidence:** PDF p.326-330; confidence `medium`
 
-If F is a reasonably well-behaved function F : R → C , then we define its Fourier transform F F by the formula ∞ F(t) e - i λs d s.
+If F is a reasonably well-behaved function F : R → C, then we define its Fourier transform F F by the formula ∞ F(t) e - i λs d s.
 
 ### D4. the convolution of F and G by ∞ F(t - s)G(s) d s
 
@@ -364,7 +360,7 @@ In this context we define the convolution of F and G by ∞ F(t - s)G(s) d s.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. transform · PDF p.326 · `high`
 
@@ -409,7 +405,7 @@ $$
 ### F5. inequality · PDF p.326 · `high`
 
 $$
-if 1_{6} \le u \le
+\text{if} 1_{6} \le u \le
 $$
 
 - **Source transcription:** `6if 1 ⩽u ⩽`
@@ -422,15 +418,17 @@ $$
 P^{c}(t) == ( P\frac{a}{1}_{6}(t)P(t + t^{b}(t)^{2} + \cdot \cdot \cdot + t^{6}))^{2}.
 $$
 
-- **Source transcription:** `Pc(t) == ( Pa16(t)P(t + tb(t)2 + · · · + t6))2.`
+- **Source transcription:** `Pc(t) == (Pa16(t)P(t + tb(t)2 + · · · + t6))2.`
 - **Context:** ck = a0bk + a1bk-1 + · · · + akb0, 6if 1 ⩽u ⩽6, and 0 36(t(t + 1)(t2 + t + 1))(t(t4 + t2 + 1)(t3 + 1)) =
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.326 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = P\frac{36}{A}(t(t(t)P +_{B}(t), 1)(t^{2} + t + 1))(t(t^{4} + t^{2} + 1)(t^{3} + 1))
-$$
+```
 
 - **Source transcription:** `= P36A(t(t(t)P +B(t), 1)(t2 + t + 1))(t(t4 + t2 + 1)(t3 + 1))`
 - **Context:** 6(t + t2 + · · · + t6))2. = (1 6, A2 = A3 = 6, and Au = 0 otherwise,
@@ -438,9 +436,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.326 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , and^{6} A^{u} =_{6} 0 otherwise,, and B_{v} = 0
-$$
+```
 
 - **Source transcription:** `6, and Au =6 0 otherwise,, and Bv = 0`
 - **Context:** = PA(t)PB(t), 6, A2 = A3 =
@@ -448,9 +448,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.326 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{6} A_{2} = A_{3} =
-$$
+```
 
 - **Source transcription:** `6, A2 = A3 =`
 - **Context:** = = PA(t)PB(t), 6, and Au = 0 otherwise, 6, and Bv = 0
@@ -493,7 +495,7 @@ a_{r = 0 r}x^{r}
 $$
 
 - **Source transcription:** `r=0arxr`
-- **Context:** r=0arxr . (These names are
+- **Context:** r=0arxr. (These names are
 - **Transcription note:** clean mathematical typography
 
 ### F14. definition · PDF p.327 · `high`
@@ -503,7 +505,7 @@ $$
 $$
 
 - **Source transcription:** `∞r=0artr`
-- **Context:** These general ideas are easily extended to infinite sequences. If a is the sequence a0, a1, . . . , we can define an “infinite polynomial” (Ga)(t) to be the moment, we shall proceed formally, without worry-
+- **Context:** These general ideas are easily extended to infinite sequences. If a is the sequence a0, a1,..., we can define an “infinite polynomial” (Ga)(t) to be the moment, we shall proceed formally, without worry-
 - **Transcription note:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.327 · `medium`
@@ -518,9 +520,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.327 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{0} = 0, u_{1} =
-$$
+```
 
 - **Source transcription:** `u0 = 0, u1 =`
 - **Context:** sequence un such that u0 = 0, u1 = 1, and
@@ -598,9 +602,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.327 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (Gu)(t) =6t^{2} -5t + 1=
-$$
+```
 
 - **Source transcription:** `(Gu)(t) =6t2-5t + 1=`
 - **Context:** t (1 -2t)(1 -3t) -1
@@ -628,9 +634,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.327 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -_{r = 0}^{r =} (3^{0 r} -2^{r})t^{r r =}.^{0}
-$$
+```
 
 - **Source transcription:** `= -r=r0=(30r-2r)trr=.0`
 - **Context:** (2t)r+ (3t)r Next consider the rather trivial problem of finding a sequence un such that u0 = 1 and
@@ -639,21 +647,23 @@ $$
 ### F28. equation-or-identity · PDF p.327 · `high`
 
 $$
-t^{r} =1 -t ,
+t^{r} =1 -t,
 $$
 
-- **Source transcription:** `tr=1 -t ,`
+- **Source transcription:** `tr=1 -t,`
 - **Context:** ∞ \sum (Ga)(t) = r=0
 - **Transcription note:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.327 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (Ga)(t) =_{r = 0} t_{2 r} =
-$$
+```
 
 - **Source transcription:** `(Ga)(t) =r=0t2r=`
-- **Context:** tr= 1 -t , (Gb)(t) = 1 -t2 ,
+- **Context:** tr= 1 -t, (Gb)(t) = 1 -t2,
 - **Transcription note:** expression appears truncated
 
 ### F30. equation-or-identity · PDF p.327 · `high`
@@ -669,21 +679,23 @@ $$
 ### F31. equation-or-identity · PDF p.327 · `high`
 
 $$
-1_{r = 0} -t^{2} ,
+1_{r = 0} -t^{2},
 $$
 
-- **Source transcription:** `r=01 -t2 ,`
+- **Source transcription:** `r=01 -t2,`
 - **Context:** t2r= (Gb)(t) = and so, using partial fractions, (Gc)(t) = (G(a ∗b))(t) = (Ga)(t)(Gb)(t)
 - **Transcription note:** clean mathematical typography
 
 ### F32. equation-or-identity · PDF p.327 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (Gb)(t) =
-$$
+```
 
 - **Source transcription:** `(Gb)(t) =`
-- **Context:** \sum t2r= 1 -t2 , r=0
+- **Context:** \sum t2r= 1 -t2, r=0
 - **Transcription note:** expression appears truncated
 
 ### F33. equation-or-identity · PDF p.327 · `high`
@@ -728,9 +740,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.327 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2(1 -t)^{2} +
-$$
+```
 
 - **Source transcription:** `2(1 -t)2 +`
 - **Context:** = 4(1 + t)+ 4(1 -t) ∞
@@ -749,7 +763,7 @@ $$
 ### F39. equation-or-identity · PDF p.327 · `high`
 
 $$
-(Gu)^{′}(t) + (Gu)(t) = 0.
+(Gu)^{\\text{prime}}(t) + (Gu)(t) = 0.
 $$
 
 - **Source transcription:** `(Gu)′(t) + (Gu)(t) = 0.`
@@ -838,9 +852,11 @@ $$
 
 ### F48. transform · PDF p.328 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (Gu)(t) = e^{- t} =
-$$
+```
 
 - **Source transcription:** `(Gu)(t) = e-t=`
 - **Context:** periodic function tr, r! “Fourier series transform” (once again, the name is
@@ -869,10 +885,10 @@ $$
 ### F51. transform · PDF p.328 · `high`
 
 $$
-(a^{0} + b^{0}, a^{1} +(a(0 b_{1}(a, a^{1}, 2, a_{0}^{0}a, a, a_{2}^{2} +,_{1}^{1} 3, a, a ba\frac{2}{2}\frac{2}{2}a, . . . ), . . . ), . . . ), . . . ) \ast b ←\to ←\to ←\to ←\to ←\to ((t(((GGGGGaaaaa)(t))(t),))(t)(_{′})(t),(t). +G (bG)(t),b)(t),
+(a^{0} + b^{0}, a^{1} +(a(0 b_{1}(a, a^{1}, 2, a_{0}^{0}a, a, a_{2}^{2} +,_{1}^{1} 3, a, a ba\frac{2}{2}\frac{2}{2}a,... ),... ),... ),... ) \ast b ←\to ←\to ←\to ←\to ←\to ((t(((GGGGGaaaaa)(t))(t),))(t)(_{\\text{prime}})(t),(t). +G (bG)(t),b)(t),
 $$
 
-- **Source transcription:** `(a0 + b0, a1 +(a(0 b1(a, a1, 2, a00a, a, a22 +,11 3, a, a ba2222a, . . . ), . . . ), . . . ), . . . ) ∗b ←→ ←→ ←→ ←→ ←→((t(((GGGGGaaaaa)(t))(t),))(t)(′)(t),(t). +G (bG)(t),b)(t),`
+- **Source transcription:** `(a0 + b0, a1 +(a(0 b1(a, a1, 2, a00a, a, a22 +,11 3, a, a ba2222a,...),...),...),...) ∗b ←→ ←→ ←→ ←→ ←→((t(((GGGGGaaaaa)(t))(t),))(t)(′)(t),(t). +G (bG)(t),b)(t),`
 - **Context:** We can write down some of the correspondences between sequences and their G-transforms: It is also important that we can recover the sequence a from its G-transform. One way of seeing this is to note
 - **Transcription note:** clean mathematical typography
 
@@ -903,7 +919,7 @@ a_{r} =(Ga)^{(r)} (0)
 $$
 
 - **Source transcription:** `ar =(Ga)(r)(0)`
-- **Context:** then, arguing formally, that . 2π
+- **Context:** then, arguing formally, that. 2π
 - **Transcription note:** clean mathematical typography
 
 ### F55. mathematical-expression · PDF p.328 · `high`
@@ -918,9 +934,11 @@ $$
 
 ### F56. equation-or-identity · PDF p.328 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(\theta )e^{- i k\theta} d\theta =
-$$
+```
 
 - **Source transcription:** `f(θ)e-ikθdθ =`
 - **Context:** ∞ \sum ar ei(r-k)θdθ 2π
@@ -959,7 +977,7 @@ $$
 ### F60. mathematical-expression · PDF p.328 · `high`
 
 $$
-f(\theta )e^{- i k\theta} d\theta ,
+f(\theta )e^{- i k\theta} d\theta,
 $$
 
 - **Source transcription:** `f(θ)e-ikθdθ,`
@@ -968,9 +986,11 @@ $$
 
 ### F61. equation-or-identity · PDF p.328 · `high`
 
-$$
-f(\theta ) =_{r =-\infty} f(r)^ e^{i r\theta} .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+f(\theta ) =_{r =-\infty} f(r)^ e^{i r\theta}.
+```
 
 - **Source transcription:** `f(θ) =r=-∞f(r)^eirθ.`
 - **Context:** ∞ \sum
@@ -982,25 +1002,29 @@ $$
 (a_{r} )
 $$
 
-- **Source transcription:** `(ar )`
-- **Context:** to “two-sided sequences” (ar ), where r runs through
+- **Source transcription:** `(ar)`
+- **Context:** to “two-sided sequences” (ar), where r runs through
 - **Transcription note:** clean mathematical typography
 
 ### F63. equation-or-identity · PDF p.328 · `high`
 
-$$
-\frac{\infty}{r}_{=-\infty} a_{r}t^{r} . If |t|
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `∞r=-∞artr . If |t|`
+```text
+\frac{\infty}{r}_{=-\infty} a_{r}t^{r} . If |t|
+```
+
+- **Source transcription:** `∞r=-∞artr. If |t|`
 - **Context:** all integers rather than just the nonnegative ones, and much longer to settle (see carleson’s theorem [V.5]). to the resulting sums Aspects of the question are still open today.
 - **Transcription note:** clean mathematical typography
 
 ### F64. mathematical-expression · PDF p.328 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |t^{r}|
-$$
+```
 
 - **Source transcription:** `|tr|`
 - **Context:** |tr| is large when r is large and negative, while if |t|
@@ -1019,7 +1043,7 @@ $$
 ### F66. definition · PDF p.328 · `high`
 
 $$
-t = -1 and t = 1.
+t = -1 \text{and} t = 1.
 $$
 
 - **Source transcription:** `t = -1 and t = 1.`
@@ -1038,9 +1062,11 @@ $$
 
 ### F68. mathematical-expression · PDF p.328 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r^{m} ^f(r)
-$$
+```
 
 - **Source transcription:** `rm ^f(r)`
 - **Context:** parts shows that the numbers rm ^f(r) form a bounded
@@ -1058,9 +1084,11 @@ $$
 
 ### F70. equation-or-identity · PDF p.328 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |z| =
-$$
+```
 
 - **Source transcription:** `|z| =`
 - **Context:** |z| = 1). Since any such z can be written
@@ -1098,9 +1126,11 @@ $$
 
 ### F74. equation-or-identity · PDF p.329 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(t) =
-$$
+```
 
 - **Source transcription:** `F(t) =`
 - **Context:** \sum F(s)e-irs/Ndseirt/N 2πN -πN
@@ -1113,7 +1143,7 @@ r=-\infty
 $$
 
 - **Source transcription:** `r=-∞`
-- **Context:** cr Tgr (θ) T r=-∞ for all well-behaved function gr and constants cr . Many
+- **Context:** cr Tgr (θ) T r=-∞ for all well-behaved function gr and constants cr. Many
 - **Transcription note:** clean mathematical typography
 
 ### F76. equation-or-identity · PDF p.329 · `high`
@@ -1143,7 +1173,7 @@ Te_{k}(\theta ) = \gamma _{k}e_{k}(\theta )
 $$
 
 - **Source transcription:** `Tek(θ) = γkek(θ)`
-- **Context:** for all well-behaved function gr and constants cr . Many such systems also have the key property that for some constant γk, where we have written ek(θ) for the quantity e-ikθ. In other words, the functions ek are
+- **Context:** for all well-behaved function gr and constants cr. Many such systems also have the key property that for some constant γk, where we have written ek(θ) for the quantity e-ikθ. In other words, the functions ek are
 - **Transcription note:** clean mathematical typography
 
 ### F79. mathematical-expression · PDF p.329 · `high`
@@ -1188,9 +1218,11 @@ $$
 
 ### F83. mathematical-expression · PDF p.329 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(r)Te^_{r}
-$$
+```
 
 - **Source transcription:** `f(r)Te^r`
 - **Context:** ∞ \sum Tf(θ) = (θ)
@@ -1208,9 +1240,11 @@ $$
 
 ### F85. equation-or-identity · PDF p.329 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Tf(\theta ) =
-$$
+```
 
 - **Source transcription:** `Tf(θ) =`
 - **Context:** \sum f(r)Te^r (θ) r=-∞
@@ -1218,9 +1252,11 @@ $$
 
 ### F86. equation-or-identity · PDF p.329 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \gamma _{r =-\infty r}^{r =-\infty}f(r)e^_{r} (\theta ).
-$$
+```
 
 - **Source transcription:** `r=-∞r=-∞γrf(r)e^r (θ).`
 - **Context:** Tf(θ) = (θ) In this context, it makes sense to think of f as the weighted sum of simple signals ek of frequency k.
@@ -1269,7 +1305,7 @@ $$
 ### F91. definition · PDF p.329 · `high`
 
 $$
-F(t)FF(t \ast + +F G(t)G(t)F(t)_{′} u)(t) ←\to ←\to ←\to ←\to ←\to ((i(e\lambda FFF_{-}F_{i u\lambda}F)(\lambda ),F)(\lambda )F)(\lambda )(F(\lambda ).(FF)(\lambda ), +F (G)(\lambda ),FG)(\lambda ),
+F(t)FF(t \ast + +F G(t)G(t)F(t)_{\\text{prime}} u)(t) ←\to ←\to ←\to ←\to ←\to ((i(e\lambda FFF_{-}F_{i u\lambda}F)(\lambda ),F)(\lambda )F)(\lambda )(F(\lambda ).(FF)(\lambda ), +F (G)(\lambda ),FG)(\lambda ),
 $$
 
 - **Source transcription:** `F(t)FF(t ∗ + +F G(t)G(t)F(t)′ u)(t) ←→ ←→ ←→ ←→ ←→((i(eλFFF-FiuλF)(λ),F)(λ)F)(λ)(F(λ).(FF)(λ), +F (G)(λ),FG)(λ),`
@@ -1308,9 +1344,11 @@ $$
 
 ### F95. equation-or-identity · PDF p.329 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (LF)(x + iy) =
-$$
+```
 
 - **Source transcription:** `(LF)(x + iy) =`
 - **Context:** ∞ F(s)e-(x+iy)sds -∞
@@ -1358,9 +1396,11 @@ $$
 
 ### F100. definition · PDF p.330 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta < 2\pi
-$$
+```
 
 - **Source transcription:** `⩽θ < 2π`
 - **Context:** This definition makes sense when 0 ⩽θ < 2π. One
@@ -1408,9 +1448,11 @@ $$
 
 ### F105. definition · PDF p.330 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, 2\pi )
-$$
+```
 
 - **Source transcription:** `[0, 2π)`
 - **Context:** interval [0, 2π). To define it on all of R one simply
@@ -1439,11 +1481,11 @@ $$
 ### F108. equation-or-identity · PDF p.330 · `high`
 
 $$
-y = a and y = b
+y = a \text{and} y = b
 $$
 
 - **Source transcription:** `y = a and y = b`
-- **Context:** The formula for the arc-length of a curve y = f(x) ∞ (Rf )(u, v) = f(tu + v) dt,
+- **Context:** The formula for the arc-length of a curve y = f(x) ∞ (Rf)(u, v) = f(tu + v) dt,
 - **Transcription note:** clean mathematical typography
 
 ### F109. mathematical-expression · PDF p.330 · `high`
@@ -1453,24 +1495,28 @@ f(t_{-\infty}u + v) dt,
 $$
 
 - **Source transcription:** `-∞f(tu + v) dt,`
-- **Context:** between y = a and y = b is (Rf )(u, v) = which tells us how much radiation is absorbed along the line in direction u that goes through a vector v per-
+- **Context:** between y = a and y = b is (Rf)(u, v) = which tells us how much radiation is absorbed along the line in direction u that goes through a vector v per-
 - **Transcription note:** clean mathematical typography
 
 ### F110. equation-or-identity · PDF p.330 · `low`
 
-$$
-(Rf )(u, v) =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(Rf )(u, v) =`
+```text
+(Rf )(u, v) =
+```
+
+- **Source transcription:** `(Rf)(u, v) =`
 - **Context:** ∞ between y = a and y = b is f(tu + v) dt, -∞
 - **Transcription note:** expression appears truncated
 
 ### F111. equation-or-identity · PDF p.330 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = (x,
-$$
+```
 
 - **Source transcription:** `= (x,`
 - **Context:** length of the circle between the points P = (x, sin θ)
@@ -1481,7 +1527,7 @@ $$
 
 ### T1. Formula / identity · PDF p.326-330 · `medium`
 
-If ∞ ∑ a r e i rθ , f(θ) = r =-∞ then, arguing formally, π π ∞ ∑ f(θ) e - i kθ d θ = a r e i (r - k)θ d θ 2 π 2 π - π - π r =-∞ π ∞ ∑ a r e i (r - k)θ d θ = 2 π - π r =-∞ π ∞ ∑ a r cos (r - k)θ + i sin (r - k)θ d θ = a k . = 2 π - π r =-∞ If we write π f(θ) e - i kθ d θ, f (k) ˆ = 2 π - π then we obtain the celebrated Fourier sum formula ∞ ∑ f(r) ˆ e i rθ .
+If ∞ ∑ a r e i rθ, f(θ) = r =-∞ then, arguing formally, π π ∞ ∑ f(θ) e - i kθ d θ = a r e i (r - k)θ d θ 2 π 2 π - π - π r =-∞ π ∞ ∑ a r e i (r - k)θ d θ = 2 π - π r =-∞ π ∞ ∑ a r cos (r - k)θ + i sin (r - k)θ d θ = a k. = 2 π - π r =-∞ If we write π f(θ) e - i kθ d θ, f (k) ˆ = 2 π - π then we obtain the celebrated Fourier sum formula ∞ ∑ f(r) ˆ e i rθ.
 
 ### T2. Theorem · PDF p.326-330 · `high`
 
@@ -1493,19 +1539,19 @@ For example, if a r r m + 3 forms a bounded sequence, then the rules for term-by
 
 ### T4. Formula / identity · PDF p.326-330 · `medium`
 
-We can use the Fourier sum formula to obtain the formula ∞ ∑ f(r)Te ˆ r Tf(θ) = (θ) r =-∞ ∞ ∑ γ r f(r)e ˆ r (θ). = r =-∞ In this context, it makes sense to think of f as the weighted sum of simple signals e k of frequency k .
+We can use the Fourier sum formula to obtain the formula ∞ ∑ f(r)Te ˆ r Tf(θ) = (θ) r =-∞ ∞ ∑ γ r f(r)e ˆ r (θ). = r =-∞ In this context, it makes sense to think of f as the weighted sum of simple signals e k of frequency k.
 
 ### T5. Formula / identity · PDF p.326-330 · `medium`
 
-If F is a reasonably well-behaved function F : R → C , then we define its Fourier transform F F by the formula ∞ F(t) e - i λs d s.
+If F is a reasonably well-behaved function F : R → C, then we define its Fourier transform F F by the formula ∞ F(t) e - i λs d s.
 
 ### T6. Formula / identity · PDF p.326-330 · `medium`
 
-Mathematical Concepts By rescaling the Fourier sum formula (1), we obtain the formula πN ∞ ∑ F(s) e - i rs/N d s e i rt/N F(t) = 2 πN - πN r =-∞ when | t | < πN .
+Mathematical Concepts By rescaling the Fourier sum formula (1), we obtain the formula πN ∞ ∑ F(s) e - i rs/N d s e i rt/N F(t) = 2 πN - πN r =-∞ when | t | < πN.
 
 ### T7. Formula / identity · PDF p.326-330 · `medium`
 
-If we let N →∞ , we obtain, more or less formally, ∞ ( F F)(s) e i st d s, F(t) = 2 π -∞ which translates to the marvelous formula ( FF F)(t) = 2 πF( - t).
+If we let N →∞, we obtain, more or less formally, ∞ (F F)(s) e i st d s, F(t) = 2 π -∞ which translates to the marvelous formula (FF F)(t) = 2 πF(- t).
 
 ### T8. Formula / identity · PDF p.326-330 · `medium`
 
@@ -1513,7 +1559,7 @@ Like the Fourier sum formula, this Fourier inversion formula can be proved under
 
 ### T9. Formula / identity · PDF p.326-330 · `medium`
 
-Beautiful though the Fourier inversion formula is, it should be noted that, both in practice and in theory, we often need only the observation that F F = F G implies F = G .
+Beautiful though the Fourier inversion formula is, it should be noted that, both in practice and in theory, we often need only the observation that F F = F G implies F = G.
 
 ### T10. Formula / identity · PDF p.326-330 · `medium`
 
@@ -1564,7 +1610,7 @@ Many of the deepest results in number theory, such as the prime number theorem [
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-3-eigenvalues-and-eigenvectors-49008f3`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 329
-> the quantity e - i kθ . In other words, the functions e k are eigenfunctions [I.3 §4.3] for T . We can use the Fourier sum formula to obtain the formula
+> the quantity e - i kθ. In other words, the functions e k are eigenfunctions [I.3 §4.3] for T. We can use the Fourier sum formula to obtain the formula
 
 ### R3. Partial Differential Equations (I.3 §5.4)
 

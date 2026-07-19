@@ -200,7 +200,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Enumeration：complete mathematical theory card
+# Enumeration: complete mathematical theory card
 
 > 中文: **Enumeration**
 
@@ -221,12 +221,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** answer
 - **Evidence:** PDF p.573-574; confidence `medium`
 
-To be precise, given an infinite sequence of sets { A n } ∞ n = 0 , where each set A n consists of objects satisfying some combinatorial specifications that depend on the parameter n , answer the question: How many elements does A n have?
+To be precise, given an infinite sequence of sets {A n} ∞ n = 0, where each set A n consists of objects satisfying some combinatorial specifications that depend on the parameter n, answer the question: How many elements does A n have?
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.573 · `high`
 
@@ -240,9 +240,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.573 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A_{n}|
-$$
+```
 
 - **Source transcription:** `|An|`
 - **Context:** instead of |An|. That is, an will stand for the number
@@ -251,11 +253,11 @@ $$
 ### F3. mathematical-expression · PDF p.573 · `medium`
 
 $$
-{1, . . . , n},
+{1,..., n},
 $$
 
-- **Source transcription:** `{1, . . . , n},`
-- **Context:** (i) I Ching. If An is the set of all subsets of {1, . . . , n},
+- **Source transcription:** `{1,..., n},`
+- **Context:** (i) I Ching. If An is the set of all subsets of {1,..., n},
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F4. equation-or-identity · PDF p.573 · `high`
@@ -265,16 +267,16 @@ a_{n} = 2^{n}.
 $$
 
 - **Source transcription:** `an = 2n.`
-- **Context:** of elements of An. (i) I Ching. If An is the set of all subsets of {1, . . . , n}, (ii) Rabbi Levi Ben Gerson. If An is the set of permutations [III.68] on {1, . . . , n}, then an = n!.
+- **Context:** of elements of An. (i) I Ching. If An is the set of all subsets of {1,..., n}, (ii) Rabbi Levi Ben Gerson. If An is the set of permutations [III.68] on {1,..., n}, then an = n!.
 - **Transcription note:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.573 · `high`
 
 $$
-{1, . . . , n}, then a_{n} = n
+{1,..., n}, \text{then} a_{n} = n
 $$
 
-- **Source transcription:** `{1, . . . , n}, then an = n`
+- **Source transcription:** `{1,..., n}, then an = n`
 - **Context:** then an = 2n. (ii) Rabbi Levi Ben Gerson. If An is the set of permu- (iii) Catalan. If An is the set of legal bracketings with n opening brackets and n closing brackets, then an =
 - **Transcription note:** clean mathematical typography
 
@@ -290,11 +292,13 @@ $$
 
 ### F7. mathematical-expression · PDF p.573 · `low`
 
-$$
-[ ][ ] and [ [ ] ].)
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `[ ][ ] and [ [ ] ].)`
+```text
+[ ][ ] and [ [ ] ].)
+```
+
+- **Source transcription:** `[][] and [[]].)`
 - **Context:** brackets exceeded the number of opening brackets. For instance, when n = 2 the legal bracketings are (iv) leonardo of pisa [VI.6]. Let An be the set of finite sequences that consist only of 1s and 2s and
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -315,7 +319,7 @@ a_{n} =1
 $$
 
 - **Source transcription:** `an =1`
-- **Context:** 1+ 1- √ .
+- **Context:** 1+ 1- √.
 - **Transcription note:** clean mathematical typography
 
 ### F10. recurrence · PDF p.573 · `high`
@@ -400,9 +404,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.574 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n (n \times n
-$$
+```
 
 - **Source transcription:** `n (n × n`
 - **Context:** (viii) If An is the set of Latin squares of size n (n × n
@@ -411,11 +417,11 @@ $$
 ### F19. mathematical-expression · PDF p.574 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **Source transcription:** `{1, . . . , n}`
-- **Context:** mutation of {1, . . . , n}), then not even a good approx-
+- **Source transcription:** `{1,..., n}`
+- **Context:** mutation of {1,..., n}), then not even a good approx-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F20. equation-or-identity · PDF p.574 · `high`
@@ -431,7 +437,7 @@ $$
 ### F21. equation-or-identity · PDF p.574 · `high`
 
 $$
-else n = a_{n} 0 = then 2 \cdot a a\frac{n}{n}_{-} =_{1}, 1,
+else n = a_{n} 0 = \text{then} 2 \cdot a a\frac{n}{n}_{-} =_{1}, 1,
 $$
 
 - **Source transcription:** `else n = an 0 = then 2 · a ann- =1, 1,`
@@ -441,11 +447,11 @@ $$
 ### F22. mathematical-expression · PDF p.574 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **Source transcription:** `{1, 2, . . . , n}`
-- **Context:** which can be viewed as functions from {1, 2, . . . , n} to
+- **Source transcription:** `{1, 2,..., n}`
+- **Context:** which can be viewed as functions from {1, 2,..., n} to
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F23. mathematical-expression · PDF p.574 · `high`
@@ -455,13 +461,13 @@ $$
 $$
 
 - **Source transcription:** `{0, 1}, equals 2n.`
-- **Context:** which can be viewed as functions from {1, 2, . . . , n} to else an = 2 · an-1, which takes O(n) steps. However, using the algorithm 2.2
+- **Context:** which can be viewed as functions from {1, 2,..., n} to else an = 2 · an-1, which takes O(n) steps. However, using the algorithm 2.2
 - **Transcription note:** clean mathematical typography
 
 ### F24. equation-or-identity · PDF p.574 · `high`
 
 $$
-n = 0 then a_{n} = 1,
+n = 0 \text{then} a_{n} = 1,
 $$
 
 - **Source transcription:** `n = 0 then an = 1,`
@@ -471,7 +477,7 @@ $$
 ### F25. equation-or-identity · PDF p.574 · `high`
 
 $$
-a_{n} = 2a_{n - 1} ,
+a_{n} = 2a_{n - 1},
 $$
 
 - **Source transcription:** `an = 2an-1,`
@@ -513,7 +519,7 @@ $$
 
 ### T1. Theorem · PDF p.573-574 · `high`
 
-1.1 Enumeration The fundamental theorem of enumeration, independently discovered by several anonymous cave dwellers, states that ∑ 1 . | A | = a ∈ A In words: the number of elements in A is the sum over all elements of A of the constant function 1.
+1.1 Enumeration The fundamental theorem of enumeration, independently discovered by several anonymous cave dwellers, states that ∑ 1. | A | = a ∈ A In words: the number of elements in A is the sum over all elements of A of the constant function 1.
 
 ### T2. Formula / identity · PDF p.573-574 · `medium`
 
@@ -551,7 +557,7 @@ Wilf arrived at this definition after he refereed a paper proposing a “formula
 - **Graph node:** `concept-graphs`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 574
-> n vertices, then a n = n n - 2 . (A tree is a connected graph [III.34] without cycles, and it is labeled if the vertices have distinct names.)
+> n vertices, then a n = n n - 2. (A tree is a connected graph [III.34] without cycles, and it is labeled if the vertices have distinct names.)
 
 ### R2. Permutation Groups (III.68)
 
@@ -559,7 +565,7 @@ Wilf arrived at this definition after he refereed a paper proposing a “formula
 - **Graph node:** `concept-permutation-groups`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 573
-> (ii) Rabbi Levi Ben Gerson. If A n is the set of permutations [III.68] on { 1 , . . . , n } , then a n = n !. (iii) Catalan. If A n is the set of legal bracketings with n
+> (ii) Rabbi Levi Ben Gerson. If A n is the set of permutations [III.68] on {1,..., n}, then a n = n!. (iii) Catalan. If A n is the set of legal bracketings with n
 
 ### R3. Computational Complexity (IV.20)
 

@@ -124,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Modules：complete mathematical theory card
+# Modules: complete mathematical theory card
 
 > 中文: **Modules**
 
@@ -145,25 +145,27 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.308; confidence `high`
 
-This can be turned into a module over Z , with addition given by the group operation and scalar multiplication defined in the obvious way: for instance, 3 g means g + g + g , and - 2 g means the inverse of g + g .
+This can be turned into a module over Z, with addition given by the group operation and scalar multiplication defined in the obvious way: for instance, 3 g means g + g + g, and - 2 g means the inverse of g + g.
 
 ### D2. P(α)v
 
 - **Chinese term:** P(α)v
 - **Evidence:** PDF p.308; confidence `high`
 
-This can be made into a module over the ring C [X] : if v ∈ V and P is a complex polynomial, then Pv is defined to be P(α)v .
+This can be made into a module over the ring C [X] : if v ∈ V and P is a complex polynomial, then Pv is defined to be P(α)v.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.308 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x + y)^{2} =
-$$
+```
 
 - **Source transcription:** `(x + y)2=`
 - **Context:** tions x + y = 0 and (x + y)2= 0. The two equations
@@ -171,9 +173,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.308 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x + y =
-$$
+```
 
 - **Source transcription:** `x + y =`
 - **Context:** tions x + y = 0 and (x + y)2= 0. The two equations
@@ -234,7 +238,7 @@ $$
 
 ### T1. Theorem · PDF p.308 · `high`
 
-(For instance, if P is the polynomial x 2 + 1, then Pv = α 2 v + v .) Applying general structural results about modules to this example, one obtains a proof of the jordan normal form theorem [III.43].
+(For instance, if P is the polynomial x 2 + 1, then Pv = α 2 v + v.) Applying general structural results about modules to this example, one obtains a proof of the jordan normal form theorem [III.43].
 
 
 ## Mathematical concept inventory

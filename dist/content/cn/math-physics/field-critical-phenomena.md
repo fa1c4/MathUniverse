@@ -492,7 +492,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> P k (p c ) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c ) behaves essentially like 2 / πk when k is large.
+> P k (p c) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c) behaves essentially like 2 / πk when k is large.
 
 ### D4. 临界指数
 
@@ -503,7 +503,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> They are called critical exponents , and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
+> They are called critical exponents, and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
 
 ### D5. connected
 
@@ -514,7 +514,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (If the vertices are represented by points and the edges by lines, then a path is a way of getting from x to y by traveling along the lines.) If x and y are joined by a path, then they are said to be connected .
+> (If the vertices are represented by points and the edges by lines, then a path is a way of getting from x to y by traveling along the lines.) If x and y are joined by a path, then they are said to be connected.
 
 ### D6. connected
 
@@ -525,7 +525,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics from 1, the value it takes when no edges are present and every cluster consists of a single vertex, to n , when there is just one connected cluster consisting of all the vertices.
+> Branches of Mathematics from 1, the value it takes when no edges are present and every cluster consists of a single vertex, to n, when there is just one connected cluster consisting of all the vertices.
 
 ### D7. neighbors
 
@@ -536,7 +536,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means the number of neighbors of x , that is, other vertices that are directly linked to x by a single edge.
+> This means the number of neighbors of x, that is, other vertices that are directly linked to x by a single edge.
 
 ### D8. subcritical 相
 
@@ -547,7 +547,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The small clusters present for p < p c correspond to what is called a subcritical phase , whereas in the so-called supercritical phase , where p > p c , there is a “giant cluster” whose size is of the same order of magnitude as the entire graph (see figure 4).
+> The small clusters present for p < p c correspond to what is called a subcritical phase, whereas in the so-called supercritical phase, where p > p c, there is a “giant cluster” whose size is of the same order of magnitude as the entire graph (see figure 4).
 
 ### D9. 概率论
 
@@ -569,7 +569,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A d -dimensional medium can be modeled with the help of the infinite d -dimensional lattice Z d , which consists of all points x of the form (x 1 , . . . , x d ) , where each x i is an integer.
+> A d -dimensional medium can be modeled with the help of the infinite d -dimensional lattice Z d, which consists of all points x of the form (x 1,..., x d), where each x i is an integer.
 
 ### D11. correlation length
 
@@ -580,7 +580,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The number ξ(p) is called the correlation length .
+> The number ξ(p) is called the correlation length.
 
 ### D12. 标度关系
 
@@ -591,7 +591,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In view of this, it is important to be aware of a prediction from theoretical physics that the exponents are not independent, but are related to each other by what are called scaling relations .
+> In view of this, it is important to be aware of a prediction from theoretical physics that the exponents are not independent, but are related to each other by what are called scaling relations.
 
 ### D13. connected
 
@@ -602,7 +602,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The connected cluster of a vertex x consists of the vertex x itself together with those occupied vertices that can be reached by a path that starts at x , travels along edges in the graph, and visits only occupied vertices.
+> The connected cluster of a vertex x consists of the vertex x itself together with those occupied vertices that can be reached by a path that starts at x, travels along edges in the graph, and visits only occupied vertices.
 
 ### D14. conformally invariant
 
@@ -613,7 +613,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s . conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
+> The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s. conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
 
 ### D15. ration
 
@@ -624,7 +624,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The particular number chosen at x is denoted σ x , and a collection of choices, one for each x in the lattice, is called a configuration of the Ising model.
+> The particular number chosen at x is denoted σ x, and a collection of choices, one for each x in the lattice, is called a configuration of the Ising model.
 
 ### D16. tices
 
@@ -635,7 +635,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If there is no external field, the energy of σ consists of the sum, taken over all pairs of neighboring vertices ⟨ x, y ⟩ , of the quantity - σ x σ y .
+> If there is no external field, the energy of σ consists of the sum, taken over all pairs of neighboring vertices ⟨ x, y ⟩, of the quantity - σ x σ y.
 
 ### D17. tion
 
@@ -646,7 +646,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The magnetization M(h, T) is defined to be the expected value of the spin σ x at a given vertex x .
+> The magnetization M(h, T) is defined to be the expected value of the spin σ x at a given vertex x.
 
 ### D18. magnetic susceptibil
 
@@ -657,7 +657,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For T > T c , the magnetic susceptibil- T < T c ity , denoted χ(T) , is defined to be the rate of change of T = T c M(h, T) with respect to h , at h = 0.
+> For T > T c, the magnetic susceptibil- T < T c ity, denoted χ(T), is defined to be the rate of change of T = T c M(h, T) with respect to h, at h = 0.
 
 ### D19. tion
 
@@ -679,7 +679,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In the latter, known as the Curie-Weiss model , each spin interacts equally with all the other spins, or, put another way, each spin feels the mean field of all the other spins.
+> In the latter, known as the Curie-Weiss model, each spin interacts equally with all the other spins, or, put another way, each spin feels the mean field of all the other spins.
 
 ### D21. 临界指数
 
@@ -690,7 +690,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In each of these modifications, the critical exponents take on the so-called mean-field values β = 1 2 , γ = 1 , δ = 3 .
+> In each of these modifications, the critical exponents take on the so-called mean-field values β = 1 2, γ = 1, δ = 3.
 
 ### D22. 概率论
 
@@ -701,7 +701,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A percolation configuration consists of a random subgraph of a given graph (usually a lattice as in the examples earlier), with edges included independently with probability p .
+> A percolation configuration consists of a random subgraph of a given graph (usually a lattice as in the examples earlier), with edges included independently with probability p.
 
 ### D23. ration
 
@@ -717,12 +717,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. probability · PDF p.681 · `high`
 
 $$
-p^{10} (1 -p)^{12} .
+p^{10} (1 -p)^{12}.
 $$
 
 - **原始转写:** `p10(1 -p)12.`
@@ -731,9 +731,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.681 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta (0) =
-$$
+```
 
 - **原始转写:** `θ(0) =`
 - **英文上下文:** between the two extremes θ(0) = 0 and θ(1) = 1?
@@ -741,9 +743,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.681 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta (1) =
-$$
+```
 
 - **原始转写:** `θ(1) =`
 - **英文上下文:** between the two extremes θ(0) = 0 and θ(1) = 1?
@@ -761,9 +765,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.681 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta (p) =
-$$
+```
 
 - **原始转写:** `θ(p) =`
 - **英文上下文:** ⎪⎪⎨ 2, ⎪⎪⎩ if p ⩾1
@@ -801,9 +807,11 @@ $$
 
 ### F9. limit · PDF p.681 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , P_{k}(p)
-$$
+```
 
 - **原始转写:** `, Pk(p)`
 - **英文上下文:** ticular, when p > pc, Pk(p) approaches a positive limit
@@ -821,9 +829,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.682 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{k}(p
-$$
+```
 
 - **原始转写:** `Pk(p`
 - **英文上下文:** In other words, Pk(pc) behaves essentially like 2/
@@ -872,7 +882,7 @@ $$
 ### F16. mathematical-expression · PDF p.682 · `high`
 
 $$
-P_{k}(p_{c}) ∼C_{2}k^{- 1 /\delta} ,
+P_{k}(p_{c}) ∼C_{2}k^{- 1 /\delta},
 $$
 
 - **原始转写:** `Pk(pc) ∼C2k-1/δ,`
@@ -882,7 +892,7 @@ $$
 ### F17. mathematical-expression · PDF p.682 · `high`
 
 $$
-k \to \infty ,
+k \to \infty,
 $$
 
 - **原始转写:** `k →∞,`
@@ -902,7 +912,7 @@ $$
 ### F19. mathematical-expression · PDF p.682 · `high`
 
 $$
-\chi (p) ∼C_{3}(p_{c} -p)^{- \gamma} ,
+\chi (p) ∼C_{3}(p_{c} -p)^{- \gamma},
 $$
 
 - **原始转写:** `χ(p) ∼C3(pc -p)-γ,`
@@ -921,9 +931,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.682 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \beta = 1, \delta =
-$$
+```
 
 - **原始转写:** `β = 1, δ =`
 - **英文上下文:** values are β = 1, δ = 2, and γ = 1. They are called
@@ -971,9 +983,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.683 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1/(n-1)
-$$
+```
 
 - **原始转写:** `= 1/(n-1)`
 - **英文上下文:** suggests that pc = 1/(n-1) will be a critical value, with
@@ -992,7 +1006,7 @@ $$
 ### F28. equation-or-identity · PDF p.683 · `high`
 
 $$
--1 and +1, then \varepsilon = p(n -1) -1. Since p(n -1)
+-1 \text{and} +1, \text{then} \varepsilon = p(n -1) -1. \text{since} p(n -1)
 $$
 
 - **原始转写:** `-1 and +1, then ε = p(n -1) -1. Since p(n -1)`
@@ -1062,7 +1076,7 @@ $$
 ### F35. inequality · PDF p.684 · `high`
 
 $$
-\chi (p) ∼ 1cn/|_{1}\varepsilon _{/}|_{3} if \varepsilon < 0,
+\chi (p) ∼ 1cn/|_{1}\varepsilon _{/}|_{3} \text{if} \varepsilon < 0,
 $$
 
 - **原始转写:** `χ(p) ∼1cn/|1ε/|3if ε < 0,`
@@ -1072,7 +1086,7 @@ $$
 ### F36. inequality · PDF p.684 · `high`
 
 $$
-if \varepsilon > \varepsilon = 0 0,,
+\text{if} \varepsilon > \varepsilon = 0 0,,
 $$
 
 - **原始转写:** `if ε > ε = 0 0,,`
@@ -1111,9 +1125,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.684 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , P_{k}(p)
-$$
+```
 
 - **原始转写:** `, Pk(p)`
 - **英文上下文:** ever, at the critical point p = pc, Pk(p) decays like
@@ -1121,9 +1137,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.684 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 k).
-$$
+```
 
 - **原始转写:** `k).`
 - **英文上下文:** if ε > 0, √ Other Thresholds
@@ -1131,9 +1149,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.684 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = (1/n)
-$$
+```
 
 - **原始转写:** `= (1/n)`
 - **英文上下文:** has a sharp threshold, at pconn = (1/n) log n, in the
@@ -1172,11 +1192,11 @@ $$
 ### F46. mathematical-expression · PDF p.685 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **原始转写:** `(x1, . . . , xd)`
-- **英文上下文:** (x1, . . . , xd), where each xi is an integer. This set can
+- **原始转写:** `(x1,..., xd)`
+- **英文上下文:** (x1,..., xd), where each xi is an integer. This set can
 - **转写说明:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.685 · `medium`
@@ -1231,9 +1251,11 @@ $$
 
 ### F52. equation-or-identity · PDF p.685 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta (p) =
-$$
+```
 
 - **原始转写:** `θ(p) =`
 - **英文上下文:** connected cluster somewhere in Zd, while when θ(p) =
@@ -1252,7 +1274,7 @@ $$
 ### F54. mathematical-expression · PDF p.686 · `high`
 
 $$
-k \to \infty .
+k \to \infty.
 $$
 
 - **原始转写:** `k →∞.`
@@ -1302,20 +1324,20 @@ $$
 ### F59. mathematical-expression · PDF p.686 · `high`
 
 $$
-|x -y| \to \infty ,
+|x -y| \to \infty,
 $$
 
 - **原始转写:** `|x -y| →∞,`
-- **英文上下文:** τpc(x, y) ∼C |x -y|d-2+η , γ + 2β = β(δ + 1), dν = γ + 2β.
+- **英文上下文:** τpc(x, y) ∼C |x -y|d-2+η, γ + 2β = β(δ + 1), dν = γ + 2β.
 - **转写说明:** clean mathematical typography
 
 ### F60. mathematical-expression · PDF p.686 · `high`
 
 $$
-|x -y|^{d - 2 + \eta} ,
+|x -y|^{d - 2 + \eta},
 $$
 
-- **原始转写:** `|x -y|d-2+η ,`
+- **原始转写:** `|x -y|d-2+η,`
 - **英文上下文:** c, τpc(x, y) ∼C as |x -y| →∞, γ + 2β = β(δ + 1),
 - **转写说明:** clean mathematical typography
 
@@ -1326,13 +1348,13 @@ $$
 $$
 
 - **原始转写:** `τpc(x, y) ∼C`
-- **英文上下文:** as p →pc, |x -y|d-2+η , as |x -y| →∞,
+- **英文上下文:** as p →pc, |x -y|d-2+η, as |x -y| →∞,
 - **转写说明:** clean mathematical typography
 
 ### F62. equation-or-identity · PDF p.686 · `high`
 
 $$
-d\nu = \gamma + 2\beta .
+d\nu = \gamma + 2\beta.
 $$
 
 - **原始转写:** `dν = γ + 2β.`
@@ -1342,7 +1364,7 @@ $$
 ### F63. equation-or-identity · PDF p.686 · `high`
 
 $$
-\gamma = (2 -\eta )\nu ,
+\gamma = (2 -\eta )\nu,
 $$
 
 - **原始转写:** `γ = (2 -η)ν,`
@@ -1356,7 +1378,7 @@ $$
 $$
 
 - **原始转写:** `γ + 2β = β(δ + 1),`
-- **英文上下文:** |x -y|d-2+η , as |x -y| →∞, dν = γ + 2β. Universality
+- **英文上下文:** |x -y|d-2+η, as |x -y| →∞, dν = γ + 2β. Universality
 - **转写说明:** clean mathematical typography
 
 ### F65. mathematical-expression · PDF p.686 · `high`
@@ -1382,7 +1404,7 @@ $$
 ### F67. mathematical-expression · PDF p.686 · `high`
 
 $$
-\chi (p) ∼C(p_{c} -p)^{- \gamma} ,
+\chi (p) ∼C(p_{c} -p)^{- \gamma},
 $$
 
 - **原始转写:** `χ(p) ∼C(pc -p)-γ,`
@@ -1431,9 +1453,11 @@ $$
 
 ### F72. equation-or-identity · PDF p.687 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \gamma =^{43} \delta =^{91} \nu =^{4} \eta =
-$$
+```
 
 - **原始转写:** `γ =43δ =91ν =4η =`
 - **英文上下文:** ment, that the critical exponents exist and take the remarkable values 24. β =
@@ -1491,9 +1515,11 @@ $$
 
 ### F78. mathematical-expression · PDF p.689 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {-1, 1}.)
-$$
+```
 
 - **原始转写:** `{-1, 1}.)`
 - **英文上下文:** a function from the lattice to the set {-1, 1}.)
@@ -1531,9 +1557,11 @@ $$
 
 ### F82. equation-or-identity · PDF p.690 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E(\sigma ) = -
-$$
+```
 
 - **原始转写:** `E(σ) = -`
 - **英文上下文:** σxσy -h σx, which of these two competing considerations will prex
@@ -1562,10 +1590,10 @@ $$
 ### F85. probability · PDF p.690 · `high`
 
 $$
-P(\sigma ) =Z1e^{- E(\sigma )/T} ,
+P(\sigma ) =Z1e^{- E(\sigma )/T},
 $$
 
-- **原始转写:** `P(σ) =Z1e-E(σ)/T ,`
+- **原始转写:** `P(σ) =Z1e-E(σ)/T,`
 - **英文上下文:** represents the temperature. Thus, the probability is are overwhelmingly more likely (because their energy is lower), and the magnetization satisfies where the normalization constant, or partition function,
 - **转写说明:** clean mathematical typography
 
@@ -1592,7 +1620,7 @@ $$
 ### F88. inequality · PDF p.690 · `high`
 
 $$
-if h h > = 0 0,.
+\text{if} h h > = 0 0,.
 $$
 
 - **原始转写:** `if h h > = 0 0,.`
@@ -1602,7 +1630,7 @@ $$
 ### F89. definition · PDF p.690 · `high`
 
 $$
-Z =^{- E(\sigma )/T} ,
+Z =^{- E(\sigma )/T},
 $$
 
 - **原始转写:** `Z =-E(σ)/T,`
@@ -1641,9 +1669,11 @@ $$
 
 ### F93. equation-or-identity · PDF p.690 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M_{+}(0) =
-$$
+```
 
 - **原始转写:** `M+(0) =`
 - **英文上下文:** how small the external field becomes, so M+(0) = 1. On
@@ -1652,7 +1682,7 @@ $$
 ### F94. definition · PDF p.691 · `high`
 
 $$
-\chi (T) ∼C(T -T_{c})^{- \gamma} ,
+\chi (T) ∼C(T -T_{c})^{- \gamma},
 $$
 
 - **原始转写:** `χ(T) ∼C(T -Tc)-γ,`
@@ -1672,7 +1702,7 @@ $$
 ### F96. mathematical-expression · PDF p.691 · `high`
 
 $$
-M(h, T_{c}) ∼Ch^{1 /\delta} ,
+M(h, T_{c}) ∼Ch^{1 /\delta},
 $$
 
 - **原始转写:** `M(h, Tc) ∼Ch1/δ,`
@@ -1731,9 +1761,11 @@ $$
 
 ### F102. mathematical-expression · PDF p.691 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M_{+}(T
-$$
+```
 
 - **原始转写:** `M+(T`
 - **英文上下文:** ature, which is to say that M+(Tc) = 0. It is believed that
@@ -1792,17 +1824,17 @@ $$
 ### F108. equation-or-identity · PDF p.692 · `high`
 
 $$
-P(\sigma ) =Z1e^{- E(\sigma )/T} ,
+P(\sigma ) =Z1e^{- E(\sigma )/T},
 $$
 
-- **原始转写:** `P(σ) =Z1e-E(σ)/T ,`
+- **原始转写:** `P(σ) =Z1e-E(σ)/T,`
 - **英文上下文:** to a Boltzmann factor, namely the random-cluster model. The latter provides a unified for the Ising and Potts models. where the partition function Z is once again there to
 - **转写说明:** clean mathematical typography
 
 ### F109. mathematical-expression · PDF p.692 · `high`
 
 $$
-p_{S \subset G}^{| S |} (1 -p)^{| G \ S |} q^{n(S)} .
+p_{S \subset G}^{| S |} (1 -p)^{| G \ S |} q^{n(S)}.
 $$
 
 - **原始转写:** `S⊂Gp|S|(1 -p)|G\S|qn(S).`
@@ -1811,9 +1843,11 @@ $$
 
 ### F110. mathematical-expression · PDF p.692 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G, |S|
-$$
+```
 
 - **原始转写:** `G, |S|`
 - **英文上下文:** be obtained by deleting edges from G, |S| is the number
@@ -1821,9 +1855,11 @@ $$
 
 ### F111. mathematical-expression · PDF p.692 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S, |G\S|
-$$
+```
 
 - **原始转写:** `S, |G\S|`
 - **英文上下文:** of edges in S, |G\S| is the number of edges deleted from
@@ -1842,7 +1878,7 @@ $$
 ### F113. equation-or-identity · PDF p.692 · `high`
 
 $$
-p = 1 -e^{- 1 /T} .
+p = 1 -e^{- 1 /T}.
 $$
 
 - **原始转写:** `p = 1 -e-1/T.`
@@ -1856,25 +1892,25 @@ $$
 
 **中文导读：** 这是“临界现象的概率模型”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The theory of critical phenomena is now guided to a large degree by a profound insight from physics known as universality , which, at present, is more of a philosophy than a mathematical theorem.
+> The theory of critical phenomena is now guided to a large degree by a profound insight from physics known as universality, which, at present, is more of a philosophy than a mathematical theorem.
 
 ### T2. 公式性陈述 · PDF p.680-693 · `medium`
 
 **中文导读：** 这是“临界现象的概率模型”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> P k (p c ) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c ) behaves essentially like 2 / πk when k is large.
+> P k (p c) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c) behaves essentially like 2 / πk when k is large.
 
 ### T3. 理论陈述 · PDF p.680-693 · `medium`
 
 **中文导读：** 这是“临界现象的概率模型”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A calculation shows that ⎧ ⎪⎨ if p < 1 2 , 1 - 2 p χ(p) = ⎪⎩ if p ⩾ 1 2 . ∞ In particular, the average family size becomes infinite at the same critical value p c = 1 2 above which the probability of an infinite family ceases to be zero.
+> A calculation shows that ⎧ ⎪⎨ if p < 1 2, 1 - 2 p χ(p) = ⎪⎩ if p ⩾ 1 2. ∞ In particular, the average family size becomes infinite at the same critical value p c = 1 2 above which the probability of an infinite family ceases to be zero.
 
 ### T4. 理论陈述 · PDF p.680-693 · `high`
 
 **中文导读：** 这是“临界现象的概率模型”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> They are called critical exponents , and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
+> They are called critical exponents, and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
 
 ### T5. 公式性陈述 · PDF p.680-693 · `medium`
 
@@ -1886,31 +1922,31 @@ $$
 
 **中文导读：** 这是“临界现象的概率模型”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> When ε = 0 and n is large, the formula will tell us, for any a < b , the approximate probability that N lies between an 2 / 3 and bn 2 / 3 .
+> When ε = 0 and n is large, the formula will tell us, for any a < b, the approximate probability that N lies between an 2 / 3 and bn 2 / 3.
 
 ### T7. 公式性陈述 · PDF p.680-693 · `medium`
 
 **中文导读：** 这是“临界现象的概率模型”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we fix a value of ε , set p = p c ( 1 + ε) , and let n tend to infinity, it turns out that the behavior of χ(p) is described by the formula ⎧ ⎪⎪⎪⎨ 1 / | ε | if ε < 0 , cn 1 / 3 χ(p) ∼ if ε = 0 , ⎪⎪⎪⎩ 4 ε 2 n if ε > 0 , where c is a constant.
+> If we fix a value of ε, set p = p c (1 + ε), and let n tend to infinity, it turns out that the behavior of χ(p) is described by the formula ⎧ ⎪⎪⎪⎨ 1 / | ε | if ε < 0, cn 1 / 3 χ(p) ∼ if ε = 0, ⎪⎪⎪⎩ 4 ε 2 n if ε > 0, where c is a constant.
 
 ### T8. 理论陈述 · PDF p.680-693 · `medium`
 
 **中文导读：** 这是“临界现象的概率模型”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Using the fact that θ(p) is the probability that any particular vertex lies in an infinite cluster, it can be shown that when θ(p) > 0 there must be an infinite connected cluster somewhere in Z d , while when θ(p) = 0 there will not be one.
+> Using the fact that θ(p) is the probability that any particular vertex lies in an infinite cluster, it can be shown that when θ(p) > 0 there must be an infinite connected cluster somewhere in Z d, while when θ(p) = 0 there will not be one.
 
 ### T9. 理论陈述 · PDF p.680-693 · `medium`
 
 **中文导读：** 这是“临界现象的概率模型”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A deeper argument shows that when p > p c there must be exactly one infinite cluster; infinite clusters cannot coexist on Z d .
+> A deeper argument shows that when p > p c there must be exactly one infinite cluster; infinite clusters cannot coexist on Z d.
 
 ### T10. 理论陈述 · PDF p.680-693 · `medium`
 
 **中文导读：** 这是“临界现象的概率模型”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is conceivable that χ(p) could be infinite also for some values of p less than p c , since infinite expectation is in principle compatible with θ(p) = 0.
+> It is conceivable that χ(p) could be infinite also for some values of p less than p c, since infinite expectation is in principle compatible with θ(p) = 0.
 
 ### T11. 定理 · PDF p.680-693 · `high`
 
@@ -1922,13 +1958,13 @@ $$
 
 **中文导读：** 这是“临界现象的概率模型”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> At the critical point, this exponential decay is predicted to be replaced by a power-law decay involving a number δ , which is another critical exponent: P k (p c ) ∼ Ck - 1 /δ as k →∞ .
+> At the critical point, this exponential decay is predicted to be replaced by a power-law decay involving a number δ, which is another critical exponent: P k (p c) ∼ Ck - 1 /δ as k →∞.
 
 ### T13. 理论陈述 · PDF p.680-693 · `high`
 
 **中文导读：** 这是“临界现象的概率模型”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is predicted that τ p c (x, y) decays instead via a power law, traditionally written in the form τ p c (x, y) ∼ C | x - y | d - 2 + η , as | x - y | →∞ , for yet another critical exponent η .
+> It is predicted that τ p c (x, y) decays instead via a power law, traditionally written in the form τ p c (x, y) ∼ C | x - y | d - 2 + η, as | x - y | →∞, for yet another critical exponent η.
 
 ### T14. 定理 · PDF p.680-693 · `high`
 
@@ -1940,7 +1976,7 @@ $$
 
 **中文导读：** 这是“临界现象的概率模型”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s . conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
+> The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s. conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
 
 ### T16. 公式性陈述 · PDF p.680-693 · `medium`
 
@@ -1970,13 +2006,13 @@ $$
 
 **中文导读：** 这是“临界现象的概率模型”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The symmetry between up and down implies that M( - h, T) = - M(h, T) (i.e., reversing the external field reverses the magnetization) for all h and T .
+> The symmetry between up and down implies that M(- h, T) = - M(h, T) (i.e., reversing the external field reverses the magnetization) for all h and T.
 
 ### T21. 公式性陈述 · PDF p.680-693 · `medium`
 
 **中文导读：** 这是“临界现象的概率模型”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> S ⊂ G In this formula, the sum is over all subgraphs S that can be obtained by deleting edges from G , | S | is the number of edges in S , | G \ S | is the number of edges deleted from G to obtain S , n(S) is the number of distinct connected clusters of S , and p is related to the temperature by p = 1 - e - 1 /T .
+> S ⊂ G In this formula, the sum is over all subgraphs S that can be obtained by deleting edges from G, | S | is the number of edges in S, | G \ S | is the number of edges deleted from G to obtain S, n(S) is the number of distinct connected clusters of S, and p is related to the temperature by p = 1 - e - 1 /T.
 
 ### T22. 定理 · PDF p.680-693 · `high`
 

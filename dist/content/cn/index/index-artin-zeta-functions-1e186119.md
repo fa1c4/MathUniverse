@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.753 / book p.730
 
-> The sequence N1(C), N2(C), N3(C), . . . is what we shall With such ideas in the air, it was not long before try to understand. geometry entered the picture. artin [VI.86] first intro- Given our plane curve C, we can define the ring duced zeta functions and the Riemann hypothesis for of polynomial functions OC of C.
+> The sequence N1(C), N2(C), N3(C),... is what we shall With such ideas in the air, it was not long before try to understand. geometry entered the picture. artin [VI.86] first intro- Given our plane curve C, we can define the ring duced zeta functions and the Riemann hypothesis for of polynomial functions OC of C.
 
 ## 关联知识卡
 

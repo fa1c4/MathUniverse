@@ -290,7 +290,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# A Chronology of Mathematical Events：complete mathematical theory card
+# A Chronology of Mathematical Events: complete mathematical theory card
 
 > 中文: **A Chronology of Mathematical Events**
 
@@ -337,13 +337,15 @@ A Chronology of Mathematical Events Adrian Rice Where a personal name is not att
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.1034 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =”).
-$$
+```
 
 - **Source transcription:** `=”).`
 - **Context:** symbol “=”).
@@ -438,7 +440,7 @@ Fermat studies Bachet’s edition of Diophantus’s Arithmetica and conjectures 
 
 ### T7. Formula / identity · PDF p.1033-1057 · `medium`
 
-1656 Wallis’s Arithmetica Infinitorum (areas under curves, product formula for 4 /π , systematic study of continued fractions).
+1656 Wallis’s Arithmetica Infinitorum (areas under curves, product formula for 4 /π, systematic study of continued fractions).
 
 ### T8. Formula / identity · PDF p.1033-1057 · `high`
 
@@ -466,7 +468,7 @@ D’Alembert derives one-dimensional wave equation as the law governing the moti
 
 ### T14. Formula / identity · PDF p.1033-1057 · `medium`
 
-1748 Euler’s Introductio in Analysin Infinitorum (introduction of function concept, the formula e i θ = cos θ + i sin θ , and much much more).
+1748 Euler’s Introductio in Analysin Infinitorum (introduction of function concept, the formula e i θ = cos θ + i sin θ, and much much more).
 
 ### T15. Formula / identity · PDF p.1033-1057 · `medium`
 
@@ -747,7 +749,7 @@ Fermat’s last theorem proved in papers by Wiles and Taylor/Wiles.
 - **Begriffsschrift — Begriffsschrift** · PDF p.1039
 - **Index — Index** · PDF p.1039
 - **Bride Stripped Bare by her Bachelors — Bride Stripped Bare her Bachelors** · PDF p.1039
-- **Even (The Large Glass), The — Even ( 大 Glass)，** · PDF p.1039
+- **Even (The Large Glass), The — Even (大 Glass)，** · PDF p.1039
 - **See also — See also** · PDF p.1040
 - **casus irreducibilis — casus irreducibilis** · PDF p.1040
 - **Critique of Pure Reason — Pure Reason的Critique** · PDF p.1041

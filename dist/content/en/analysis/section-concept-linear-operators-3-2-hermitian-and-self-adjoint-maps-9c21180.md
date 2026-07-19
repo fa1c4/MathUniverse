@@ -112,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Hermitian and Self-Adjoint Maps：complete mathematical theory card
+# Hermitian and Self-Adjoint Maps: complete mathematical theory card
 
 > 中文: **Hermitian and Self-Adjoint Maps**
 
@@ -133,32 +133,34 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** adjoint
 - **Evidence:** PDF p.263; confidence `high`
 
-This operator is unique, and it is called the adjoint of T .
+This operator is unique, and it is called the adjoint of T.
 
 ### D2. adjoint
 
 - **Chinese term:** adjoint
 - **Evidence:** PDF p.263; confidence `medium`
 
-A second property that T can have is that of equaling its own adjoint, which is the case if and only if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y .
+A second property that T can have is that of equaling its own adjoint, which is the case if and only if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y.
 
 ### D3. self-adjoint
 
 - **Chinese term:** self-adjoint
 - **Evidence:** PDF p.263; confidence `medium`
 
-Such operators are called Hermitian or, when the scalars are real, self-adjoint .
+Such operators are called Hermitian or, when the scalars are real, self-adjoint.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.263 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⟨Tx, y⟩=
-$$
+```
 
 - **Source transcription:** `⟨Tx, y⟩=`
 - **Context:** tor T∗from H to H with the property that ⟨Tx, y⟩=
@@ -167,7 +169,7 @@ $$
 ### F2. mathematical-expression · PDF p.263 · `high`
 
 $$
-⟨x, T^{\ast} y⟩
+\langle x, T^{\ast} y\rangle
 $$
 
 - **Source transcription:** `⟨x, T∗y⟩`
@@ -177,7 +179,7 @@ $$
 ### F3. equation-or-identity · PDF p.263 · `high`
 
 $$
-⟨Tx, y⟩= ⟨x, Ty⟩
+\langle Tx, y\rangle = \langle x, Ty\rangle
 $$
 
 - **Source transcription:** `⟨Tx, y⟩= ⟨x, Ty⟩`

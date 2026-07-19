@@ -116,7 +116,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Quantifiers：complete mathematical theory card
+# Quantifiers: complete mathematical theory card
 
 > 中文: **Quantifiers**
 
@@ -144,17 +144,17 @@ The first sentence means “There is no single thing that is better than lifelon
 - **Chinese term:** 量词
 - **Evidence:** PDF p.37-38; confidence `medium`
 
-Words like “all,” “some,” “any,” “every,” and “nothing” are called quantifiers , and in the English language they are highly prone to this kind of ambiguity.
+Words like “all,” “some,” “any,” “every,” and “nothing” are called quantifiers, and in the English language they are highly prone to this kind of ambiguity.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.37 · `high`
 
 $$
-(9) \forall n \exists m (m > n) ∧(m \in P).
+(9) \forall n \exists m (m > n) \land (m \in P).
 $$
 
 - **Source transcription:** `(9) ∀n ∃m(m > n) ∧(m ∈P).`
@@ -174,7 +174,7 @@ $$
 ### F3. equation-or-identity · PDF p.37 · `high`
 
 $$
-(10) \forall a, b ab = m \Rightarrow ((a = 1) ∨(b = 1)).
+(10) \forall a, b ab = m \Rightarrow ((a = 1) \lor (b = 1)).
 $$
 
 - **Source transcription:** `(10) ∀a, bab = m ⇒((a = 1) ∨(b = 1)).`
@@ -206,7 +206,7 @@ $$
 
 ### T1. Theory statement · PDF p.37-38 · `medium`
 
-This illustrates an important general principle: if you take a sentence that begins “for every x there exists y such that . . . ” and interchange the two parts so that it now begins “there exists y such that, for every x , . . . ,” then you obtain a much stronger statement, since y is no longer allowed to depend on x .
+This illustrates an important general principle: if you take a sentence that begins “for every x there exists y such that... ” and interchange the two parts so that it now begins “there exists y such that, for every x,...,” then you obtain a much stronger statement, since y is no longer allowed to depend on x.
 
 
 ## Mathematical concept inventory

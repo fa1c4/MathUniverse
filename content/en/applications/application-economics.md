@@ -32,8 +32,7 @@ objects:
 - feasible set
 - the
 - household maximization problem
-- non-
-- linear programming
+- nonlinear programming
 - notional prices
 - symmetric
 - concave
@@ -44,8 +43,7 @@ objects:
 - private
 - goods
 - public goods
-- mar-
-- ket equilibrium
+- market equilibrium
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -85,8 +83,7 @@ keywords:
 - feasible set
 - the
 - household maximization problem
-- non-
-- linear programming
+- nonlinear programming
 - notional prices
 - symmetric
 - concave
@@ -97,8 +94,7 @@ keywords:
 - private
 - goods
 - public goods
-- mar-
-- ket equilibrium
+- market equilibrium
 - not
 - trust
 - external enforcer
@@ -113,8 +109,7 @@ keywords:
 - Euler-Lagrange equation
 - declines
 - challenges
-- An Inquiry into Well-Being and Destitu-
-- tion
+- An Inquiry into Well-Being and Destitution
 - World Bank Conference on Development Economics 2003
 - Accelerating Development
 - Theory of Value
@@ -122,15 +117,13 @@ keywords:
 - of Everybody for the Last 13,000 Years
 - Social
 - Dynamics
-- Learning and Expecta-
-- tions in Macroeconomics
+- Learning and Expectations in Macroeconomics
 - The Escape from Hunger and Premature
 - 'Death, 1700-2100: Europe, America, and the Third World'
 - problems
 - Econometrica
 - The Wealth and Poverty of Nations
-- Eco-
-- nomic Journal
+- Economic Journal
 - Foundations of Economic Analysis
 - Journal of Political
 - Economy
@@ -378,7 +371,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics and Economic Reasoning：complete mathematical theory card
+# Mathematics and Economic Reasoning: complete mathematical theory card
 
 > 中文: **数学与经济推理**
 
@@ -406,14 +399,14 @@ Modern economics, by which I mean the style of economics taught and practiced in
 - **Chinese term:** 该
 - **Evidence:** PDF p.918-933; confidence `medium`
 
-That is, we say that the well-being of the household is W(U 1 ( Y 1 ), . . . , U N ( Y N )) , for some function W .
+That is, we say that the well-being of the household is W(U 1 (Y 1),..., U N (Y N)), for some function W.
 
 ### D3. household maximization problem
 
 - **Chinese term:** household maximization 问题
 - **Evidence:** PDF p.918-933; confidence `high`
 
-This is called the household maximization problem .
+This is called the household maximization problem.
 
 ### D4. their
 
@@ -427,7 +420,7 @@ The symmetry assumption means that if two individuals exchange their wellbeings,
 - **Chinese term:** declines
 - **Evidence:** PDF p.918-933; confidence `medium`
 
-Assume also that U is a strictly concave function of the Y i , which means that the rate of increase of well-being declines as consumption increases.
+Assume also that U is a strictly concave function of the Y i, which means that the rate of increase of well-being declines as consumption increases.
 
 ### D6. goods
 
@@ -448,35 +441,35 @@ Then equal sharing would mean that no one would have sufficient energy for any w
 - **Chinese term:** tion
 - **Evidence:** PDF p.918-933; confidence `medium`
 
-To save space, we shall denote this sequence, which consists of every household’s consumption vector except h ’s, by X - h .
+To save space, we shall denote this sequence, which consists of every household’s consumption vector except h ’s, by X - h.
 
 ### D9. social equilibrium
 
 - **Chinese term:** 社会均衡
 - **Evidence:** PDF p.918-933; confidence `medium`
 
-We call any such state of affairs a social equilibrium .
+We call any such state of affairs a social equilibrium.
 
 ### D10. social equilibrium
 
 - **Chinese term:** 社会均衡
 - **Evidence:** PDF p.918-933; confidence `high`
 
-Formally, a sequence ( X ∗ 1 , . . . , X ∗ H ) of household choices is called a social equilibrium if, for every h , the choice X ∗ h of household h maximizes the well-being W h ( X h ) over all choices of X h in its feasible set F h ( X ∗ - h ) .
+Formally, a sequence (X ∗ 1,..., X ∗ H) of household choices is called a social equilibrium if, for every h, the choice X ∗ h of household h maximizes the well-being W h (X h) over all choices of X h in its feasible set F h (X ∗ - h).
 
 ### D11. potentially feasible
 
 - **Chinese term:** potentially feasible
 - **Evidence:** PDF p.918-933; confidence `medium`
 
-Assume that each well-being function W h is continuous and quasi-concave (which means that for any potentially feasible choice X ′ h in J h , the set of X h in J h for which W h ( X h ) is greater than or equal to W h ( X ′ h ) is convex).
+Assume that each well-being function W h is continuous and quasi-concave (which means that for any potentially feasible choice X ′ h in J h, the set of X h in J h for which W h (X h) is greater than or equal to W h (X ′ h) is convex).
 
 ### D12. social equilibrium
 
 - **Chinese term:** 社会均衡
 - **Evidence:** PDF p.918-933; confidence `high`
 
-In Becky’s world, a social equilibrium is called a market equilibrium .
+In Becky’s world, a social equilibrium is called a market equilibrium.
 
 ### D13. social equilibrium
 
@@ -490,14 +483,14 @@ Moreover, except for the most artificial examples, social equilibrium is not uni
 - **Chinese term:** the
 - **Evidence:** PDF p.918-933; confidence `medium`
 
-Whether or not a particular choice of vectors G and I is actually feasible for the government will depend on T , so we define K T to be the set of feasible pairs of vectors ( G , I ) , given the choice of T .
+Whether or not a particular choice of vectors G and I is actually feasible for the government will depend on T, so we define K T to be the set of feasible pairs of vectors (G, I), given the choice of T.
 
 ### D15. social equilibrium
 
 - **Chinese term:** 社会均衡
 - **Evidence:** PDF p.918-933; confidence `medium`
 
-This means that the social equilibrium cannot be guaranteed to depend continuously on G , I , and T , as was shown by Mirrlees in 1984.
+This means that the social equilibrium cannot be guaranteed to depend continuously on G, I, and T, as was shown by Mirrlees in 1984.
 
 ### D16. that
 
@@ -532,7 +525,7 @@ By a social norm we mean a rule of behavior followed by members of a community.
 - **Chinese term:** 该
 - **Evidence:** PDF p.918-933; confidence `high`
 
-(Formally, a random variable [III.71 §4] ˜ X is said to be riskier than a random variable Y ˜ if there is a random variable Z ˜ with zero mean such that ˜ X has the same distribution as Y ˜ + Z ˜ .
+(Formally, a random variable [III.71 §4] ˜ X is said to be riskier than a random variable Y ˜ if there is a random variable Z ˜ with zero mean such that ˜ X has the same distribution as Y ˜ + Z ˜.
 
 ### D21. the
 
@@ -553,7 +546,7 @@ This means that h will prefer a sure level of consumption to a risky one with me
 - **Chinese term:** their
 - **Evidence:** PDF p.918-933; confidence `medium`
 
-We will make use of this measure when discussing intertemporal choices.) To see how households could gain by pooling their risks, let us write ˜ X h = μ + ˜ ε h , where ˜ ε h is a random variable with mean zero, variance σ 2 , and finite support.
+We will make use of this measure when discussing intertemporal choices.) To see how households could gain by pooling their risks, let us write ˜ X h = μ + ˜ ε h, where ˜ ε h is a random variable with mean zero, variance σ 2, and finite support.
 
 ### D24. their
 
@@ -567,7 +560,7 @@ To see why, notice first that the luckiest households will renege because their 
 - **Chinese term:** 该
 - **Evidence:** PDF p.918-933; confidence `medium`
 
-Therefore, h ’s own best option in all following periods will be to defect also, which means that subsequent to a single deviation by h , the outcome can be predicted to be pure self-sufficiency.
+Therefore, h ’s own best option in all following periods will be to defect also, which means that subsequent to a single deviation by h, the outcome can be predicted to be pure self-sufficiency.
 
 ### D26. their
 
@@ -588,7 +581,7 @@ This means that, in reaching their consumption and saving decisions, they take e
 - **Chinese term:** 该
 - **Evidence:** PDF p.918-933; confidence `medium`
 
-This means that if household wealth at time t is K(t) , then the income it earns from that wealth at t is rK(t) .
+This means that if household wealth at time t is K(t), then the income it earns from that wealth at t is rK(t).
 
 ### D29. that
 
@@ -602,12 +595,12 @@ This means that if household wealth at time t is K(t) , then the income it earns
 - **Chinese term:** 该
 - **Evidence:** PDF p.918-933; confidence `medium`
 
-This means that W has the form B - AX - (α - 1 ) , where A (which is a positive number) and B (which can be of either sign) are the two arbitrary constants that arise when we integrate the curvature of W to arrive at W itself.
+This means that W has the form B - AX - (α - 1), where A (which is a positive number) and B (which can be of either sign) are the two arbitrary constants that arise when we integrate the curvature of W to arrive at W itself.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.921 · `high`
 
@@ -632,10 +625,10 @@ $$
 ### F3. equation-or-identity · PDF p.921 · `high`
 
 $$
-Y_{i} = (Y_{i}(1), . . . , Y_{i}(M))
+Y_{i} = (Y_{i}(1),..., Y_{i}(M))
 $$
 
-- **Source transcription:** `Yi = (Yi(1), . . . , Yi(M))`
+- **Source transcription:** `Yi = (Yi(1),..., Yi(M))`
 - **Context:** (e.g., food eaten or clothing worn) and Yi(j) < 0 if j is supplied by i (e.g., labor). Now consider the vector the goods and services consumed or supplied by i. Yi is a point in RM—the Euclidean space of M dimensions.
 - **Transcription note:** clean mathematical typography
 
@@ -651,29 +644,33 @@ $$
 
 ### F5. mathematical-expression · PDF p.921 · `low`
 
-$$
-N-dimensional vector, (U_{1}(Y_{1}), . . . , U_{N} (Y_{N} )
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `N-dimensional vector, (U1(Y1), . . . , UN(YN)`
+```text
+N-dimensional vector, (U_{1}(Y_{1}), . . . , U_{N} (Y_{N} )
+```
+
+- **Source transcription:** `N-dimensional vector, (U1(Y1),..., UN(YN)`
 - **Context:** well-beings of the members of the household can be collected together so that they themselves form household’s well-being is dependent in some way on this vector. That is, we say that the well-being of the
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. mathematical-expression · PDF p.921 · `high`
 
 $$
-W(U_{1}(Y_{1}), . . . , U_{N} (Y_{N} ))
+W(U_{1}(Y_{1}),..., U_{N} (Y_{N} ))
 $$
 
-- **Source transcription:** `W(U1(Y1), . . . , UN(YN))`
+- **Source transcription:** `W(U1(Y1),..., UN(YN))`
 - **Context:** household’s well-being is dependent in some way on this vector. That is, we say that the well-being of the tion W. (Utilitarian philosophers have argued that W is simply the sum of the Ui.) We also make the natural
 - **Transcription note:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.921 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 U_{i}).
-$$
+```
 
 - **Source transcription:** `Ui).`
 - **Context:** (which is certainly the case if W is the sum of the Ui).
@@ -681,12 +678,14 @@ $$
 
 ### F8. mathematical-expression · PDF p.921 · `low`
 
-$$
-Y_{1}, . . . , Y_{N} ). Y
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `Y1, . . . , YN). Y`
-- **Context:** Let Y denote the sequence (Y1, . . . , YN). Y is a point in
+```text
+Y_{1}, . . . , Y_{N} ). Y
+```
+
+- **Source transcription:** `Y1,..., YN). Y`
+- **Context:** Let Y denote the sequence (Y1,..., YN). Y is a point in
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F9. mathematical-expression · PDF p.921 · `high`
@@ -701,9 +700,11 @@ $$
 
 ### F10. inequality · PDF p.922 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P (\ge 0
-$$
+```
 
 - **Source transcription:** `P (⩾0`
 - **Context:** plicity, a static, deterministic world. Let P (⩾0) be the
@@ -711,9 +712,11 @@ $$
 
 ### F11. inequality · PDF p.922 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M (\ge 0
-$$
+```
 
 - **Source transcription:** `M (⩾0`
 - **Context:** vector of market prices and let M (⩾0) be the vector
@@ -741,9 +744,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.922 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Y_{i}. (Thus, X(j) =
-$$
+```
 
 - **Source transcription:** `Yi. (Thus, X(j) =`
 - **Context:** tionships explain why Becky’s father’s skills as a lawyer Social Equilibrium Yi(j) is the
@@ -771,22 +776,26 @@ $$
 
 ### F17. mathematical-expression · PDF p.923 · `low`
 
-$$
-(X_{1}, . . . ,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(X1, . . . ,`
-- **Context:** holds. That is, it is a function of the sequence (X1, . . . ,
+```text
+(X_{1}, . . . ,
+```
+
+- **Source transcription:** `(X1,...,`
+- **Context:** holds. That is, it is a function of the sequence (X1,...,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F18. mathematical-expression · PDF p.923 · `low`
 
-$$
-X_{h - 1} ,X_{h + 1} , . . . ,X_{H} )
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `Xh-1,Xh+1, . . . ,XH)`
-- **Context:** that Fh depends on the consumptions of other households. That is, it is a function of the sequence (X1, . . . , this sequence, which consists of every household’s consumption vector except h’s, by X-h. Formally, Fh
+```text
+X_{h - 1} ,X_{h + 1} , . . . ,X_{H} )
+```
+
+- **Source transcription:** `Xh-1,Xh+1,...,XH)`
+- **Context:** that Fh depends on the consumptions of other households. That is, it is a function of the sequence (X1,..., this sequence, which consists of every household’s consumption vector except h’s, by X-h. Formally, Fh
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F19. mathematical-expression · PDF p.923 · `high`
@@ -812,18 +821,20 @@ $$
 ### F21. mathematical-expression · PDF p.923 · `medium`
 
 $$
-(X\frac{\ast}{1}, . . . , X\frac{\ast}{H})
+(X\frac{\ast}{1},..., X\frac{\ast}{H})
 $$
 
-- **Source transcription:** `(X1∗, . . . , XH∗)`
+- **Source transcription:** `(X1∗,..., XH∗)`
 - **Context:** that give rise to those very feedbacks. We call any such state of affairs a social equilibrium. Formally, a a social equilibrium if, for every h, the choice X∗ hof
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F22. mathematical-expression · PDF p.923 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F_{h}(X^{\ast}
-$$
+```
 
 - **Source transcription:** `Fh(X∗`
 - **Context:** choices of Xh in its feasible set Fh(X∗
@@ -831,9 +842,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.923 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{- h}.
-$$
+```
 
 - **Source transcription:** `-h).`
 - **Context:** household h maximizes the well-being Wh(Xh) over all choices of Xh in its feasible set Fh(X∗
@@ -841,9 +854,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.924 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 W_{h}(X^{′}
-$$
+```
 
 - **Source transcription:** `Wh(X′`
 - **Context:** equilibria here. of Xh in Jh for which Wh(Xh) is greater than or equal to h) is convex). Assume also that for every household h, the feasible set Fh (recall that this is a subset
@@ -851,9 +866,11 @@ $$
 
 ### F25. inequality · PDF p.924 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P^{\ast} (\ge 0
-$$
+```
 
 - **Source transcription:** `P∗(⩾0`
 - **Context:** tor P∗(⩾0) and a consumption vector X∗
@@ -902,11 +919,11 @@ $$
 ### F30. mathematical-expression · PDF p.925 · `high`
 
 $$
-V(W_{1}, . . . , W_{H} )
+V(W_{1},..., W_{H} )
 $$
 
-- **Source transcription:** `V(W1, . . . , WH)`
-- **Context:** well-being, we write it as V(W1, . . . , WH). It is natural to
+- **Source transcription:** `V(W1,..., WH)`
+- **Context:** well-being, we write it as V(W1,..., WH). It is natural to
 - **Transcription note:** clean mathematical typography
 
 ### F31. mathematical-expression · PDF p.925 · `high`
@@ -922,11 +939,11 @@ $$
 ### F32. mathematical-expression · PDF p.925 · `high`
 
 $$
-(T_{1}, . . . , T_{H} )
+(T_{1},..., T_{H} )
 $$
 
-- **Source transcription:** `(T1, . . . , TH)`
-- **Context:** for the sequence (T1, . . . , TH). Whether or not a partic-
+- **Source transcription:** `(T1,..., TH)`
+- **Context:** for the sequence (T1,..., TH). Whether or not a partic-
 - **Transcription note:** clean mathematical typography
 
 ### F33. mathematical-expression · PDF p.925 · `medium`
@@ -961,29 +978,35 @@ $$
 
 ### F36. equation-or-identity · PDF p.925 · `low`
 
-$$
-X^{\ast} = (X\frac{\ast}{1}, . . . , X^{\ast}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `X∗= (X1∗, . . . , X∗`
+```text
+X^{\ast} = (X\frac{\ast}{1}, . . . , X^{\ast}
+```
+
+- **Source transcription:** `X∗= (X1∗,..., X∗`
 - **Context:** Households go second, reacting to decisions made by the government. Imagine that a social equilibrium H) is reached and that the equilibrium is unique. (We assume that if there are multiple equilib-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F37. mathematical-expression · PDF p.925 · `low`
 
-$$
-), . . . , W(_{1}X\frac{\ast}{H})).
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `1), . . . , W(XH∗)).`
+```text
+), . . . , W(_{1}X\frac{\ast}{H})).
+```
+
+- **Source transcription:** `1),..., W(XH∗)).`
 - **Context:** from KT in such a way as to maximize the resulting social well-being V(W(X∗ The public policy problem we have just designed, involving as it does a double optimization, is techni-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F38. mathematical-expression · PDF p.925 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 V(W(X^{\ast}
-$$
+```
 
 - **Source transcription:** `V(W(X∗`
 - **Context:** social well-being V(W(X∗
@@ -1002,7 +1025,7 @@ $$
 ### F40. inequality · PDF p.926 · `high`
 
 $$
-W^{′}(X_{h}) >
+W^{\\text{prime}}(X_{h}) >
 $$
 
 - **Source transcription:** `W′(Xh) >`
@@ -1012,7 +1035,7 @@ $$
 ### F41. inequality · PDF p.926 · `high`
 
 $$
-W^{′′} (X_{h}) <
+W^{\\text{prime} \\text{prime} } (X_{h}) <
 $$
 
 - **Source transcription:** `W′′(Xh) <`
@@ -1021,9 +1044,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.926 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{h}))
-$$
+```
 
 - **Source transcription:** `Xh))`
 - **Context:** X is more Xh, with expected value μ, which is assumed to be
@@ -1031,9 +1056,11 @@ $$
 
 ### F43. inequality · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 W(\mu ) > E(W(
-$$
+```
 
 - **Source transcription:** `W(μ) > E(W(`
 - **Context:** strict concavity of W implies that W(μ) > E(W(˜
@@ -1041,9 +1068,11 @@ $$
 
 ### F44. definition · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{h})). So ¯\mu
-$$
+```
 
 - **Source transcription:** `Xh)). So ¯μ`
 - **Context:** with mean equal to that sure level. In short, h is risk averse. Define a number ¯μ by W(μ)¯ = E(W(˜ is the level of production that achieves the expected well-being. This will be less than μ, and so μ -μ¯ is a
@@ -1051,9 +1080,11 @@ $$
 
 ### F45. definition · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = E(W(
-$$
+```
 
 - **Source transcription:** `= E(W(`
 - **Context:** averse. Define a number ¯μ by W(μ)¯ = E(W(˜
@@ -1062,7 +1093,7 @@ $$
 ### F46. mathematical-expression · PDF p.927 · `high`
 
 $$
--XW^{′′} (X)/W^{′}(X)
+-XW^{\\text{prime} \\text{prime} } (X)/W^{\\text{prime}}(X)
 $$
 
 - **Source transcription:** `-XW′′(X)/W′(X)`
@@ -1081,9 +1112,11 @@ $$
 
 ### F48. equation-or-identity · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{h} = \mu +
-$$
+```
 
 - **Source transcription:** `Xh = μ +`
 - **Context:** Xh = μ + ˜εh, where ˜εh is a random vari-
@@ -1091,9 +1124,11 @@ $$
 
 ### F49. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{h ′} )/H
-$$
+```
 
 - **Source transcription:** `εh′)/H`
 - **Context:** ˜εh′)/H, and if there is no agreement, then it
@@ -1101,9 +1136,11 @@ $$
 
 ### F50. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mu + (
-$$
+```
 
 - **Source transcription:** `μ + (`
 - **Context:** participating in the agreement, then Y˜h(t) will be ˜εh′)/H, and if there is no agreement, then it for each t ⩾0, the expected well-being of h at time t and divided it by (1 + δ)t. Then we added these
@@ -1121,9 +1158,11 @@ $$
 
 ### F52. integral · PDF p.927 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \int\frac{\infty}{0}E(W(Y˜_{h}(t)))/(1 + \delta )^{t} t
-$$
+```
 
 - **Source transcription:** `∞0E(W(Y˜h(t)))/(1 + δ)t t`
 - **Context:** participating in the agreement, then Y˜h(t) will be ˜εh′)/H, and if there is no agreement, then it for each t ⩾0, the expected well-being of h at time t and divided it by (1 + δ)t. Then we added these
@@ -1132,18 +1171,20 @@ $$
 ### F53. inequality · PDF p.927 · `high`
 
 $$
-X_{h ′} /H)) > E(W(
+X_{h \\text{prime} } /H)) > E(W(
 $$
 
 - **Source transcription:** `Xh′/H)) > E(W(`
-- **Context:** XH, which is an improvement on self-sufficiency ˜ because E(W( Xh)). The problem is
+- **Context:** XH, which is an improvement on self-sufficiency ˜ because E(W(Xh)). The problem is
 - **Transcription note:** clean mathematical typography
 
 ### F54. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E(W(
-$$
+```
 
 - **Source transcription:** `E(W(`
 - **Context:** ˜ Xh′/H)) > E(W(˜ Xh)). The problem is that, without an enforcement mechanism, the agree-
@@ -1166,7 +1207,7 @@ $$
 $$
 
 - **Source transcription:** `δ < LW(B) -W`
-- **Context:** H B + (H -1)A . (1)
+- **Context:** H B + (H -1)A. (1)
 - **Transcription note:** clean mathematical typography
 
 ### F57. inequality · PDF p.928 · `high`
@@ -1176,7 +1217,7 @@ $$
 $$
 
 - **Source transcription:** `δ > LW(B) -W`
-- **Context:** H B + (H -1)A . (2)
+- **Context:** H B + (H -1)A. (2)
 - **Transcription note:** clean mathematical typography
 
 ### F58. mathematical-expression · PDF p.928 · `high`
@@ -1201,9 +1242,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.928 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 be E(W( X_{h ′} /H)) -E(W(˜
-$$
+```
 
 - **Source transcription:** `be E(W(Xh′/H)) -E(W(˜`
 - **Context:** ˜ when people have reasons to value the future benefits Xh)). In order to simplify
@@ -1211,12 +1254,14 @@ $$
 
 ### F61. mathematical-expression · PDF p.928 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{h ′} /H)) -E(W(X˜_{h}))
-$$
+```
 
 - **Source transcription:** `Xh′/H)) -E(W(X˜h))`
-- **Context:** Xh′/H)) -E(W(˜ be E(W( In the above analysis, we allowed for the possibility as L. Household h can then calculate that the expected
+- **Context:** Xh′/H)) -E(W(˜ be E(W(In the above analysis, we allowed for the possibility as L. Household h can then calculate that the expected
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F62. mathematical-expression · PDF p.928 · `high`
@@ -1272,7 +1317,7 @@ $$
 ### F67. inequality · PDF p.930 · `high`
 
 $$
-W^{′}(X) > 0 and W^{′′} (X) < 0. The parameter \delta
+W^{\\text{prime}}(X) > 0 \text{and} W^{\\text{prime} \\text{prime} } (X) < 0. The parameter \delta
 $$
 
 - **Source transcription:** `W′(X) > 0 and W′′(X) < 0. The parameter δ`
@@ -1282,7 +1327,7 @@ $$
 ### F68. mathematical-expression · PDF p.930 · `high`
 
 $$
--XW^{′′} (X)/W^{′}(X)
+-XW^{\\text{prime} \\text{prime} } (X)/W^{\\text{prime}}(X)
 $$
 
 - **Source transcription:** `-XW′′(X)/W′(X)`
@@ -1342,7 +1387,7 @@ $$
 ### F74. equation-or-identity · PDF p.931 · `high`
 
 $$
-X(t) = X(0)e^{(r - \delta )t/\alpha} .
+X(t) = X(0)e^{(r - \delta )t/\alpha}.
 $$
 
 - **Source transcription:** `X(t) = X(0)e(r-δ)t/α.`
@@ -1362,7 +1407,7 @@ $$
 ### F76. mathematical-expression · PDF p.931 · `high`
 
 $$
-W^{′}(X(t))K(t)e^{- \delta t} \to 0 as t \to \infty
+W^{\\text{prime}}(X(t))K(t)e^{- \delta t} \to 0 as t \to \infty
 $$
 
 - **Source transcription:** `W′(X(t))K(t)e-δt→0 as t →∞`
@@ -1482,7 +1527,7 @@ This is the set of values of Y from which the household could in principle choos
 
 ### T3. Theory statement · PDF p.918-933 · `medium`
 
-If F is a convex set and W is a concave function of Y , those conditions are both necessary and sufficient.
+If F is a convex set and W is a concave function of Y, those conditions are both necessary and sufficient.
 
 ### T4. Theory statement · PDF p.918-933 · `medium`
 
@@ -1518,19 +1563,19 @@ Although the law of contracts exists also in Desta’s country, her family canno
 
 ### T12. Theory statement · PDF p.918-933 · `medium`
 
-However, the strict concavity of W implies that W(μ) > E (W( ˜ put this in words: h ’s well-being at the average level of production is greater than the expectation of h ’s wellbeing if the production is random.
+However, the strict concavity of W implies that W(μ) > E (W(˜ put this in words: h ’s well-being at the average level of production is greater than the expectation of h ’s wellbeing if the production is random.
 
 ### T13. Theory statement · PDF p.918-933 · `high`
 
-With enough households and enough independence of their risk, the law of large numbers [III.71 §4] practically guarantees that equal sharing among those households will provide each one with the average μ .
+With enough households and enough independence of their risk, the law of large numbers [III.71 §4] practically guarantees that equal sharing among those households will provide each one with the average μ.
 
 ### T14. Theory statement · PDF p.918-933 · `medium`
 
-This implies that X ∗ ( 0 ) e (r - δ)t/α is the unique optimum.
+This implies that X ∗ (0) e (r - δ)t/α is the unique optimum.
 
 ### T15. Theory statement · PDF p.918-933 · `medium`
 
-It can be shown that the optimum maize consumption declines over time at the rate γ/α .
+It can be shown that the optimum maize consumption declines over time at the rate γ/α.
 
 ### T16. Theorem · PDF p.918-933 · `high`
 

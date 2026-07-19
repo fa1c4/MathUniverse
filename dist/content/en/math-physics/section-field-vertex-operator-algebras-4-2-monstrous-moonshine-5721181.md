@@ -23,13 +23,11 @@ objects:
 - Proceedings of the National Academy of
 - Sciences of the USA
 - Inventiones Mathematicae
-- Confor-
-- mal Field Theory
+- Conformal Field Theory
 - 'Moonshine Beyond the Monster: The Bridge'
 - Connecting Algebra, Modular Forms and Physics
 - Vertex Algebras for Beginners
-- Introduction to Vertex Oper-
-- ator Algebras and their Representations
+- Introduction to Vertex Operator Algebras and their Representations
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -57,13 +55,11 @@ keywords:
 - Proceedings of the National Academy of
 - Sciences of the USA
 - Inventiones Mathematicae
-- Confor-
-- mal Field Theory
+- Conformal Field Theory
 - 'Moonshine Beyond the Monster: The Bridge'
 - Connecting Algebra, Modular Forms and Physics
 - Vertex Algebras for Beginners
-- Introduction to Vertex Oper-
-- ator Algebras and their Representations
+- Introduction to Vertex Operator Algebras and their Representations
 source_synopsis_en: ''
 outline: []
 parent: section-field-vertex-operator-algebras-4-what-are-voas-good-for-c947780
@@ -176,7 +172,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Monstrous Moonshine：complete mathematical theory card
+# Monstrous Moonshine: complete mathematical theory card
 
 > 中文: **Monstrous Moonshine**
 
@@ -197,20 +193,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** cusps
 - **Evidence:** PDF p.571-573; confidence `medium`
 
-Vertex Operator Algebras meromorphic at the boundary points Q ∪{ i ∞} , which are called cusps ; we did not mention this condition earlier.
+Vertex Operator Algebras meromorphic at the boundary points Q ∪{i ∞}, which are called cusps; we did not mention this condition earlier.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.571 · `high`
 
 $$
-j(\tau ) = q^{- 1} + (744+)196 884+ 864 299 970q + 21 493 760q_{3} + \cdot \cdot \cdot q^{2} ,
+j(\tau ) = q^{- 1} + (744+)196 884+ 864 299 970q + 21 493 760q_{3} + \cdot \cdot \cdot q^{2},
 $$
 
-- **Source transcription:** `j(τ) = q-1+ (744+)196 884+ 864 299 970q + 21 493 760q3+ · · ·q2 ,`
+- **Source transcription:** `j(τ) = q-1+ (744+)196 884+ 864 299 970q + 21 493 760q3+ · · ·q2,`
 - **Context:** on the left is the first meaningful coefficient of the jfunction [IV.1 §8] (10) the generator of all modular functions for SL2(Z).
 - **Transcription note:** clean mathematical typography
 
@@ -236,9 +232,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.572 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (H \cup \mathbb{Q} \cup {
-$$
+```
 
 - **Source transcription:** `(H ∪Q ∪{`
 - **Context:** identifies (H ∪Q ∪{i∞})/SL2(Z) with the Riemann
@@ -266,9 +264,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.572 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g = h =
-$$
+```
 
 - **Source transcription:** `g = h =`
 - **Context:** SL2(Z). The j-function would be assigned in the case this deep connection between modular functions and the Monster is still somewhat mysterious. At the time The first major step toward proving these Moonshine
@@ -331,7 +331,7 @@ Although his definition of VOAs required a deep understanding of the physics of 
 - **Graph node:** `section-field-algebraic-numbers-8-the-elliptic-modular-function-and-the-unique-fac-c158d23`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 571
-> on the left is the first meaningful coefficient of the j - function [IV.1 §8] j(τ) = q - 1 + ( 744 + ) 196 884 q + 21 493 760 q 2
+> on the left is the first meaningful coefficient of the j - function [IV.1 §8] j(τ) = q - 1 + (744 +) 196 884 q + 21 493 760 q 2
 
 ### R3. The Classification of Finite Simple Groups (V.7)
 

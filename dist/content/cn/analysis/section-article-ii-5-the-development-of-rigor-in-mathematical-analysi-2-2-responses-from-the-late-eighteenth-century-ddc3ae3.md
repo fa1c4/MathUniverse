@@ -134,7 +134,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.145 · `low`
 
@@ -159,18 +159,20 @@ $$
 ### F3. definition · PDF p.145 · `high`
 
 $$
-f(x + i) = f(x) + pi + qi^{2} + ri^{3} + \cdot \cdot \cdot ,
+f(x + i) = f(x) + pi + qi^{2} + ri^{3} + \cdot \cdot \cdot,
 $$
 
-- **原始转写:** `f(x + i) = f(x) + pi + qi2+ ri3+ · · · ,`
+- **原始转写:** `f(x + i) = f(x) + pi + qi2+ ri3+ · · ·,`
 - **英文上下文:** with P finite for i = 0. Successive application of this result gave him the expansion where i was a small increment. The number p depends on x, so Lagrange defined a derived function f′(x) =
 - **转写说明:** clean mathematical typography
 
 ### F4. definition · PDF p.145 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f^{′}(x) =
-$$
+```
 
 - **原始转写:** `f′(x) =`
 - **英文上下文:** on x, so Lagrange defined a derived function f′(x) =
@@ -178,9 +180,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.145 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** √ x + i in powers of i. In general, only II. The Origins of Modern Mathematics integer powers will be involved. Terms of the form im/n

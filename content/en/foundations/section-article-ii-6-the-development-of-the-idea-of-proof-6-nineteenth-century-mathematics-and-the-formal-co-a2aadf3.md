@@ -30,16 +30,13 @@ objects:
 - 'false'
 - computer-generated
 - Redefining Geometrical Exactness. Descartes’
-- Transformation of the Early Modern Concept of Construc-
-- tion
+- Transformation of the Early Modern Concept of Construction
 - Labyrinth of Thought. A History of Set
 - Theory and Its Role in Modern Mathematics
 - The Search for Mathematical
-- 'Roots, 1870-1940: Logics, Set Theories and the Foun-'
-- dations of Mathematics from Cantor through Russell to
+- 'Roots, 1870-1940: Logics, Set Theories and the Foundations of Mathematics from Cantor through Russell to'
 - Gödel
-- The Shaping of Deduction in Greek Mathemat-
-- 'ics: A Study in Cognitive History'
+- 'The Shaping of Deduction in Greek Mathematics: A Study in Cognitive History'
 - The Development of Arabic Mathematics
 - Between Arithmetic and Algebra
 key_ideas: []
@@ -76,16 +73,13 @@ keywords:
 - 'false'
 - computer-generated
 - Redefining Geometrical Exactness. Descartes’
-- Transformation of the Early Modern Concept of Construc-
-- tion
+- Transformation of the Early Modern Concept of Construction
 - Labyrinth of Thought. A History of Set
 - Theory and Its Role in Modern Mathematics
 - The Search for Mathematical
-- 'Roots, 1870-1940: Logics, Set Theories and the Foun-'
-- dations of Mathematics from Cantor through Russell to
+- 'Roots, 1870-1940: Logics, Set Theories and the Foundations of Mathematics from Cantor through Russell to'
 - Gödel
-- The Shaping of Deduction in Greek Mathemat-
-- 'ics: A Study in Cognitive History'
+- 'The Shaping of Deduction in Greek Mathematics: A Study in Cognitive History'
 - The Development of Arabic Mathematics
 - Between Arithmetic and Algebra
 source_synopsis_en: ''
@@ -344,7 +338,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Nineteenth-Century Mathematics and the Formal Conception of Proof：complete mathematical theory card
+# Nineteenth-Century Mathematics and the Formal Conception of Proof: complete mathematical theory card
 
 > 中文: **Nineteenth-Century Mathematics and the Formal Conception of Proof**
 
@@ -463,7 +457,7 @@ Mathematicians persuaded of the truth of such conjectures increasingly undertake
 - **Graph node:** `section-core-axiom-3-2-quantifiers-3f5033a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 163
-> ever, came with the increased understanding of the role of the logical quantifiers [I.2 §3.2] (universal, ∀ , and existential, ∃ ) in the process of formulating a modern
+> ever, came with the increased understanding of the role of the logical quantifiers [I.2 §3.2] (universal, ∀, and existential, ∃) in the process of formulating a modern
 
 ### R2. Projective Geometry (I.3 §6.7)
 

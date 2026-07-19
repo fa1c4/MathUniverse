@@ -431,7 +431,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Suppose we define a matrix M with one row and one column for each page under consideration; the (i, j) entry equals 1 if page i links to page j , and it equals 0 otherwise.
+> Suppose we define a matrix M with one row and one column for each page under consideration; the (i, j) entry equals 1 if page i links to page j, and it equals 0 otherwise.
 
 ### D8. 复
 
@@ -447,7 +447,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.896 · `medium`
 
@@ -481,19 +481,23 @@ $$
 
 ### F4. matrix · PDF p.899 · `low`
 
-$$
-a = (M^{T}(M(M^{T}(M \cdot \cdot \cdot (M^{T}(Ma_{0})) \cdot \cdot \cdot )))) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `a = (MT(M(MT(M · · · (MT(Ma0)) · · · )))) =`
+```text
+a = (M^{T}(M(M^{T}(M \cdot \cdot \cdot (M^{T}(Ma_{0})) \cdot \cdot \cdot )))) =
+```
+
+- **原始转写:** `a = (MT(M(MT(M · · · (MT(Ma0)) · · ·)))) =`
 - **英文上下文:** the transpose of the matrix M.) Running these updates n times each from starting vectors a0 and h0, we (MTM)na0. This is the power-iteration method for computing the principal eigenvector of MTM, in which
 - **转写说明:** expression appears truncated
 
 ### F5. mathematical-expression · PDF p.899 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M)^{n}a_{0}
-$$
+```
 
 - **原始转写:** `M)na0`
 - **英文上下文:** (MTM)na0. This is the power-iteration method for
@@ -524,7 +528,7 @@ $$
 
 **中文导读：** 这是“算法设计的数学”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is a major open problem to decide whether or not these problems have efficient algorithms; the deeply held sense that they do not has become the P versus NP conjecture , which has begun to appear on lists of the most prominent problems in mathematics.
+> It is a major open problem to decide whether or not these problems have efficient algorithms; the deeply held sense that they do not has become the P versus NP conjecture, which has begun to appear on lists of the most prominent problems in mathematics.
 
 ### T5. 理论陈述 · PDF p.894-901 · `medium`
 

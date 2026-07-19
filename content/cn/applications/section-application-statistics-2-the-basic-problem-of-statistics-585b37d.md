@@ -139,7 +139,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such functions are called estimators .
+> Such functions are called estimators.
 
 ### D2. estimators
 
@@ -155,12 +155,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.941 · `medium`
 
 $$
-|\theta -\theta (x)^ | or |\theta -\theta (x)^ |/\theta
+|\theta -\theta (x)^ | \text{or} |\theta -\theta (x)^ |/\theta
 $$
 
 - **原始转写:** `|θ -θ(x)^| or |θ -θ(x)^|/θ`
@@ -169,9 +169,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.941 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R(\theta ,\theta )^
-$$
+```
 
 - **原始转写:** `R(θ,θ)^`
 - **英文上下文:** ants are also used. The risk function R(θ,θ)^ measures
@@ -179,9 +181,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.941 · `high`
 
-$$
-R(\theta ,\theta )^ = L(\theta ,\theta (x))P^_{\theta} (dx).
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+R(\theta,\theta )^ = L(\theta,\theta (x))P^_{\theta} (dx).
+```
 
 - **原始转写:** `R(θ,θ)^ =L(θ,θ(x))P^θ(dx).`
 - **英文上下文:** the expected loss if θ is the true parameter and the estimator θ^ is used. That is, Here, the right-hand side is notation for the average value of L(θ,θ(x))^ if x is chosen randomly accord-
@@ -189,9 +193,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.941 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(\theta ,\theta (x))^
-$$
+```
 
 - **原始转写:** `L(θ,θ(x))^`
 - **英文上下文:** value of L(θ,θ(x))^ if x is chosen randomly accord-
@@ -209,9 +215,11 @@ $$
 
 ### F6. inequality · PDF p.941 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta \le 1,
-$$
+```
 
 - **原始转写:** `⩽θ ⩽1,`
 - **英文上下文:** in the sequence chosen independently. Here 0 ⩽θ ⩽1,
@@ -240,7 +248,7 @@ $$
 ### F9. mathematical-expression · PDF p.941 · `high`
 
 $$
-(\theta -\theta (x))^^{2} ,
+(\theta -\theta (x))^{2},
 $$
 
 - **原始转写:** `(θ -θ(x))^2,`

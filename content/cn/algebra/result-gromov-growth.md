@@ -225,12 +225,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This condition does indeed say that G is somewhat like an Abelian group, since nilpotent groups are “close to Abelian” and a subgroup of finite index is “close to the whole group.” For example, a typical nilpotent group is the Heisenberg group , which consists of all 3 × 3 matrices with 0s below the diagonal, 1s on the diagonal, and integers above the diagonal.
+> This condition does indeed say that G is somewhat like an Abelian group, since nilpotent groups are “close to Abelian” and a subgroup of finite index is “close to the whole group.” For example, a typical nilpotent group is the Heisenberg group, which consists of all 3 × 3 matrices with 0s below the diagonal, 1s on the diagonal, and integers above the diagonal.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.725 · `high`
 
@@ -239,7 +239,7 @@ gg^{- 1}
 $$
 
 - **原始转写:** `gg-1`
-- **英文上下文:** Theorems and Problems and joining g to h if there is some i such that h is equal . i
+- **英文上下文:** Theorems and Problems and joining g to h if there is some i such that h is equal. i
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.725 · `high`
@@ -254,18 +254,20 @@ $$
 
 ### F3. mathematical-expression · PDF p.725 · `low`
 
-$$
-g_{1}, . . . , g_{r} .)
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `g1, . . . , gr .)`
-- **英文上下文:** given length in the generators g1, . . . , gr .)
+```text
+g_{1}, . . . , g_{r} .)
+```
+
+- **原始转写:** `g1,..., gr.)`
+- **英文上下文:** given length in the generators g1,..., gr.)
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F4. inequality · PDF p.725 · `high`
 
 $$
-|_{i = 1}^{i}a^{=}\frac{1}{i}|a \le ^{i}gr^{i}, where
+|_{i = 1}^{i}a^{=}\frac{1}{i}|a \le ^{i}gr^{i}, \text{where}
 $$
 
 - **原始转写:** `i=1|ia=i1|a ⩽igri, where`
@@ -299,13 +301,13 @@ $$
 
 **中文导读：** 这是“格罗莫夫多项式增长定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Gromov’s Polynomial-Growth Theorem If G is a group and g 1 , . . . , g k are generators of G (meaning that every element of G can be expressed as a product of the g i and their inverses), then we can define a Cayley graph by taking the elements of G as vertices V.
+> Gromov’s Polynomial-Growth Theorem If G is a group and g 1,..., g k are generators of G (meaning that every element of G can be expressed as a product of the g i and their inverses), then we can define a Cayley graph by taking the elements of G as vertices V.
 
 ### T2. 定理 · PDF p.725-726 · `medium`
 
 **中文导读：** 这是“格罗莫夫多项式增长定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Theorems and Problems and joining g to h if there is some i such that h is equal either to gg i or to gg - 1 . i For each r , let γ r be the number of elements that are at a distance of at most r from the identity: that is, the number of elements that can be written as a “word” of length at most r in the generators and their inverses.
+> Theorems and Problems and joining g to h if there is some i such that h is equal either to gg i or to gg - 1. i For each r, let γ r be the number of elements that are at a distance of at most r from the identity: that is, the number of elements that can be written as a “word” of length at most r in the generators and their inverses.
 
 ### T3. 定理 · PDF p.725-726 · `high`
 

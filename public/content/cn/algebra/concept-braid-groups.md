@@ -210,12 +210,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.183 · `high`
 
 $$
-(\sigma _{i})_{1 \le i \le n - 1} ,
+(\sigma _{i})_{1 \le i \le n - 1},
 $$
 
 - **原始转写:** `(σi)1⩽i⩽n-1,`
@@ -245,18 +245,20 @@ $$
 ### F4. mathematical-expression · PDF p.184 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **原始转写:** `{1, . . . , n}`
-- **英文上下文:** permutations [III.68] of {1, . . . , n}. Indeed, any braid
+- **原始转写:** `{1,..., n}`
+- **英文上下文:** permutations [III.68] of {1,..., n}. Indeed, any braid
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F5. matrix · PDF p.184 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \to S_{n}
-$$
+```
 
 - **原始转写:** `→Sn`
 - **英文上下文:** can be written as an n × n matrix whose determinant gives a surjective homomorphism Bn [III.15] is nonzero. This group and its subgroups are of maps σi to the transposition (i, i+1). This is not an iso-
@@ -294,9 +296,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.184 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ⟨\alpha v, \alpha w⟩=
-$$
+```
 
 - **原始转写:** `⟨αv, αw⟩=`
 - **英文上下文:** sional real inner-product space such that ⟨αv, αw⟩=
@@ -309,13 +313,13 @@ $$
 
 **中文导读：** 这是“辫群”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In our example, Y = X - 1 , since “pulling all the strings tight” shows that XY is isotopic to the trivial braid (figure 3), which acts as the identity.
+> In our example, Y = X - 1, since “pulling all the strings tight” shows that XY is isotopic to the trivial braid (figure 3), which acts as the identity.
 
 ### T2. 公式性陈述 · PDF p.183-184 · `medium`
 
 **中文导读：** 这是“辫群”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, σ i has infinite order, whereas the transposition (i, i + 1 ) squares to the identity.
+> In fact, σ i has infinite order, whereas the transposition (i, i + 1) squares to the identity.
 
 ### T3. 公式性陈述 · PDF p.183-184 · `medium`
 
@@ -326,7 +330,7 @@ $$
 
 ## 数学概念清单
 
-- **F. E. . Johnson — F. E. A. Johnson** · PDF p.183
+- **F. E.. Johnson — F. E. A. Johnson** · PDF p.183
 - **braid — braid** · PDF p.183
 - **braid isotopy — braid isotopy** · PDF p.183
 - **trivial — trivial** · PDF p.183

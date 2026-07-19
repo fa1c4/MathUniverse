@@ -315,22 +315,22 @@ formula_confidence:
 - **英文术语:** invertible
 - **证据位置:** PDF p.317-318; confidence `high`
 
-**中文结构化表述：** invertible 的充要条件为：there is some operator S on X for which ST = TS = I (here, ST is the composition of S and T , and I is the identity operator on X )。
+**中文结构化表述：** invertible 的充要条件为：there is some operator S on X for which ST = TS = I (here, ST is the composition of S and T, and I is the identity operator on X)。
 
 **原文严谨表述：**
 
-> Then T is said to be invertible if and only if there is some operator S on X for which ST = TS = I (here, ST is the composition of S and T , and I is the identity operator on X ).
+> Then T is said to be invertible if and only if there is some operator S on X for which ST = TS = I (here, ST is the composition of S and T, and I is the identity operator on X).
 
 ### D2. invertible
 
 - **英文术语:** invertible
 - **证据位置:** PDF p.317-318; confidence `medium`
 
-**中文结构化表述：** invertible 的充要条件为：T is both injective (i.e., T(x) = 0 only for x = 0) and surjective (i.e., T(X) = X )。
+**中文结构化表述：** invertible 的充要条件为：T is both injective (i.e., T(x) = 0 only for x = 0) and surjective (i.e., T(X) = X)。
 
 **原文严谨表述：**
 
-> It can be shown that T is invertible if and only if T is both injective (i.e., T(x) = 0 only for x = 0) and surjective (i.e., T(X) = X ).
+> It can be shown that T is invertible if and only if T is both injective (i.e., T(x) = 0 only for x = 0) and surjective (i.e., T(X) = X).
 
 ### D3. Definition 3
 
@@ -341,7 +341,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Let H be the hilbert space [III.37] ℓ 2 that consists of all sequences (ξ n ) n ⩾ 1 of complex numbers n ⩾ 1 | ξ n | 2 < ∞ .
+> Let H be the hilbert space [III.37] ℓ 2 that consists of all sequences (ξ n) n ⩾ 1 of complex numbers n ⩾ 1 | ξ n | 2 < ∞.
 
 ### D4. invertible
 
@@ -352,7 +352,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The spectrum of T , denoted by Sp T (or σ(T) ), is the set of all complex numbers λ such that T - λI is not invertible.
+> The spectrum of T, denoted by Sp T (or σ(T)), is the set of all complex numbers λ such that T - λI is not invertible.
 
 ### D5. 连续
 
@@ -363,7 +363,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A continuous linear operator T on H is called Hermitian if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y in H .
+> A continuous linear operator T on H is called Hermitian if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y in H.
 
 ### D6. 厄米
 
@@ -374,7 +374,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (i) If H is finite dimensional, then a linear operator S on H is Hermitian if and only if, with respect to some (and hence every ) orthonormal basis [III.37], S is represented by a Hermitian matrix (i.e., a matrix A with A = ¯ A T ).
+> (i) If H is finite dimensional, then a linear operator S on H is Hermitian if and only if, with respect to some (and hence every) orthonormal basis [III.37], S is represented by a Hermitian matrix (i.e., a matrix A with A = ¯ A T).
 
 ### D7. 厄米
 
@@ -390,13 +390,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.317 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(t) =
-$$
+```
 
 - **原始转写:** `f(t) =`
 - **英文上下文:** t. But then f(t) = 0 for all t ̸= λ, so that, since
@@ -405,7 +407,7 @@ $$
 ### F2. equation-or-identity · PDF p.317 · `high`
 
 $$
-t ̸= \lambda
+t \ne \lambda
 $$
 
 - **原始转写:** `t ̸= λ`
@@ -474,9 +476,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.317 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \chi (t) =
-$$
+```
 
 - **原始转写:** `χ(t) =`
 - **英文上下文:** nomial χ(t) = det(tI -T) of T. Because every noncon-
@@ -504,9 +508,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.317 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mathbb{R}^{2}).
-$$
+```
 
 - **原始转写:** `R2).`
 - **英文上下文:** consider a rotation about the origin in R2).
@@ -535,21 +541,21 @@ $$
 ### F15. definition · PDF p.317 · `high`
 
 $$
-S(\xi _{1}, \xi _{2}, \xi _{3}, . . . ) = (0, \xi _{1}, \xi _{2}, . . . ).
+S(\xi _{1}, \xi _{2}, \xi _{3},... ) = (0, \xi _{1}, \xi _{2},... ).
 $$
 
-- **原始转写:** `S(ξ1, ξ2, ξ3, . . . ) = (0, ξ1, ξ2, . . . ).`
-- **英文上下文:** n⩾1|ξn|2 < ∞. Let S be the “right-shift” such that Then S is injective but not surjective. The “reverse shift” S∗, defined by S∗(ξ1, ξ2, ξ3, . . . ) = (ξ2, ξ3, . . . ),
+- **原始转写:** `S(ξ1, ξ2, ξ3,...) = (0, ξ1, ξ2,...).`
+- **英文上下文:** n⩾1|ξn|2 < ∞. Let S be the “right-shift” such that Then S is injective but not surjective. The “reverse shift” S∗, defined by S∗(ξ1, ξ2, ξ3,...) = (ξ2, ξ3,...),
 - **转写说明:** clean mathematical typography
 
 ### F16. definition · PDF p.317 · `high`
 
 $$
-S^{\ast} (\xi _{1}, \xi _{2}, \xi _{3}, . . . ) = (\xi _{2}, \xi _{3}, . . . ),
+S^{\ast} (\xi _{1}, \xi _{2}, \xi _{3},... ) = (\xi _{2}, \xi _{3},... ),
 $$
 
-- **原始转写:** `S∗(ξ1, ξ2, ξ3, . . . ) = (ξ2, ξ3, . . . ),`
-- **英文上下文:** operator defined by S(ξ1, ξ2, ξ3, . . . ) = (0, ξ1, ξ2, . . . ). Then S is injective but not surjective. The “reverse is surjective but not injective. With this example in mind, we make the following
+- **原始转写:** `S∗(ξ1, ξ2, ξ3,...) = (ξ2, ξ3,...),`
+- **英文上下文:** operator defined by S(ξ1, ξ2, ξ3,...) = (0, ξ1, ξ2,...). Then S is injective but not surjective. The “reverse is surjective but not injective. With this example in mind, we make the following
 - **转写说明:** clean mathematical typography
 
 ### F17. mathematical-expression · PDF p.317 · `medium`
@@ -584,9 +590,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.317 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T (or \sigma (T)
-$$
+```
 
 - **原始转写:** `T (or σ(T)`
 - **英文上下文:** Sp T (or σ(T)), is the set of all complex numbers λ such
@@ -614,9 +622,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.317 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(t)|).
-$$
+```
 
 - **原始转写:** `|f(t)|).`
 - **英文上下文:** largest value of any |f(t)|).
@@ -674,9 +684,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.317 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (t -\lambda )f (t) =
-$$
+```
 
 - **原始转写:** `(t -λ)f (t) =`
 - **英文上下文:** number λ is an eigenvalue of Mu. Then there is some f ∈C[0, 1], not identically zero, such that III. Mathematical Concepts t. But then f(t) = 0 for all t ̸= λ, so that, since
@@ -694,9 +706,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.318 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 tation T = T =
-$$
+```
 
 - **原始转写:** `tation T = T =`
 - **英文上下文:** basis of eigenvectors. But, very importantly, the rep- Example 1 continued. We have already seen that not they do have an easily described spectrum. Let Mu be “projection-valued measure” on the spectrum of T.
@@ -765,7 +779,7 @@ $$
 ### F38. definition · PDF p.318 · `high`
 
 $$
-⟨Tx, y⟩= ⟨x, Ty⟩
+\langle Tx, y\rangle = \langle x, Ty\rangle
 $$
 
 - **原始转写:** `⟨Tx, y⟩= ⟨x, Ty⟩`
@@ -784,9 +798,11 @@ $$
 
 ### F40. definition · PDF p.318 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 then f(\theta ) F(z) = =
-$$
+```
 
 - **原始转写:** `then f(θ) F(z) = =`
 - **英文上下文:** change because f is periodic with period 2π.) S on H is Hermitian if and only if, with respect [III.37], S is represented by a Hermitian matrix (i.e., functions defined on T rather than periodic functions
@@ -794,9 +810,11 @@ $$
 
 ### F41. definition · PDF p.318 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A with A =
-$$
+```
 
 - **原始转写:** `A with A =`
 - **英文上下文:** [III.37], S is represented by a Hermitian matrix (i.e., functions defined on T rather than periodic functions AT). defined on R, then Fourier analysis decomposes our
@@ -814,9 +832,11 @@ $$
 
 ### F43. definition · PDF p.318 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (zw) =
-$$
+```
 
 - **原始转写:** `φ(zw) =`
 - **英文上下文:** tions defined on T that satisfy the relation φ(zw) =
@@ -835,18 +855,20 @@ $$
 ### F45. definition · PDF p.318 · `high`
 
 $$
-\lambda _{j = 1 j}P_{j}, where {\lambda _{1}, . . . , \lambda _{k}}
+\lambda _{j = 1 j}P_{j}, \text{where} {\lambda _{1},..., \lambda _{k}}
 $$
 
-- **原始转写:** `j=1λjPj, where {λ1, . . . , λk}`
+- **原始转写:** `j=1λjPj, where {λ1,..., λk}`
 - **英文上下文:** but on the two-dimensional set S2, which is the unit Equivalently, T = sphere in R3(defined as the set of points (x, y, z) such distinct eigenvalues of T and Pj is the orthogonal pro-
 - **转写说明:** clean mathematical typography
 
 ### F46. equation-or-identity · PDF p.318 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} + z^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2+ z2=`
 - **英文上下文:** that x2+ y2+ z2= 1). More generally, how about
@@ -854,9 +876,11 @@ $$
 
 ### F47. definition · PDF p.318 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \equiv {x \in H :
-$$
+```
 
 - **原始转写:** `≡{x ∈H :`
 - **英文上下文:** that x2+ y2+ z2= 1). More generally, how about jection of H onto the eigenspace Ej functions F defined on Sd-1(defined as the set of Tx = λjx}.
@@ -874,21 +898,23 @@ $$
 
 ### F49. definition · PDF p.318 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Tx = \lambda _{j}x}.
-$$
+```
 
 - **原始转写:** `Tx = λjx}.`
-- **英文上下文:** ≡{x ∈H : functions F defined on Sd-1(defined as the set of points (x1, . . . , xd) such that x2 If H is infinite dimensional and T is a Hermitian oper-
+- **英文上下文:** ≡{x ∈H : functions F defined on Sd-1(defined as the set of points (x1,..., xd) such that x2 If H is infinite dimensional and T is a Hermitian oper-
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F50. definition · PDF p.318 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **原始转写:** `(x1, . . . , xd)`
+- **原始转写:** `(x1,..., xd)`
 - **英文上下文:** functions F defined on Sd-1(defined as the set of Tx = λjx}. If H is infinite dimensional and T is a Hermitian operator on H, then it is not generally true that H has a
 - **转写说明:** clean mathematical typography
 
@@ -905,19 +931,19 @@ $$
 
 **中文导读：** 这是“谱”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Then T is said to be invertible if and only if there is some operator S on X for which ST = TS = I (here, ST is the composition of S and T , and I is the identity operator on X ).
+> Then T is said to be invertible if and only if there is some operator S on X for which ST = TS = I (here, ST is the composition of S and T, and I is the identity operator on X).
 
 ### T3. 理论陈述 · PDF p.317-318 · `medium`
 
 **中文导读：** 这是“谱”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that T is invertible if and only if T is both injective (i.e., T(x) = 0 only for x = 0) and surjective (i.e., T(X) = X ).
+> It can be shown that T is invertible if and only if T is both injective (i.e., T(x) = 0 only for x = 0) and surjective (i.e., T(X) = X).
 
 ### T4. 定理 · PDF p.317-318 · `high`
 
 **中文导读：** 这是“谱”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is proved by applying liouville’s theorem [I.3 §5.6] to the analytic operator-valued function λ ↦ (λI - T) - 1 , defined for λ not in the spectrum of T .
+> That is proved by applying liouville’s theorem [I.3 §5.6] to the analytic operator-valued function λ ↦ (λI - T) - 1, defined for λ not in the spectrum of T.
 
 ### T5. 定理 · PDF p.317-318 · `high`
 

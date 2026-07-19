@@ -136,7 +136,7 @@ relations:
 
 - **Why Vector Spaces?** (IV.9 §2) → `section-field-representation-theory-2-why-vector-spaces-482f10f` · PDF p.445
 - **Fourier Analysis** (IV.9 §3) → `section-field-representation-theory-3-fourier-analysis-9c39c87` · PDF p.448
-- **Noncompact Groups, Groups in Characteristic p , and Lie Algebras** (IV.9 §4) → `section-field-representation-theory-4-noncompact-groups-groups-in-characteristic-p-and-9d85cef` · PDF p.451
+- **Noncompact Groups, Groups in Characteristic p, and Lie Algebras** (IV.9 §4) → `section-field-representation-theory-4-noncompact-groups-groups-in-characteristic-p-and-9d85cef` · PDF p.451
 - **Interlude: The Philosophical Lessons of “The Character Table Is Square”** (IV.9 §5) → `section-field-representation-theory-5-interlude-the-philosophical-lessons-of-the-chara-c35d4e8` · PDF p.452
 - **Coda: The Langlands Program** (IV.9 §6) → `section-field-representation-theory-6-coda-the-langlands-program-3e0be88` · PDF p.454
 - **What Are Combinatorial and Geometric Group Theory?** (IV.10 §1) → `section-field-geometric-group-theory-1-what-are-combinatorial-and-geometric-group-theor-ecfbc9f` · PDF p.454

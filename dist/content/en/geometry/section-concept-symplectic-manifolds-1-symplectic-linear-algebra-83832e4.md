@@ -190,7 +190,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Symplectic Linear Algebra：complete mathematical theory card
+# Symplectic Linear Algebra: complete mathematical theory card
 
 > 中文: **Symplectic Linear Algebra**
 
@@ -211,21 +211,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 线性变换
 - **Evidence:** PDF p.320-321; confidence `high`
 
-A linear map A : R 2 n → R 2 n that preserves the product ω 0 of any two vectors (that is, ω 0 (Av, Av ′ ) = ω 0 (v, v ′ ) for all v, v ′ ∈ R 2 n ) is called a symplectic linear transformation ; equivalently, a 2 n × 2 n matrix A is symplectic if and only if A T JA = J , where A T is the transpose of A .
+A linear map A : R 2 n → R 2 n that preserves the product ω 0 of any two vectors (that is, ω 0 (Av, Av ′) = ω 0 (v, v ′) for all v, v ′ ∈ R 2 n) is called a symplectic linear transformation; equivalently, a 2 n × 2 n matrix A is symplectic if and only if A T JA = J, where A T is the transpose of A.
 
 ### D2. linear transformation
 
 - **Chinese term:** 线性变换
 - **Evidence:** PDF p.320-321; confidence `medium`
 
-The set of all symplectic linear transformations of ( R 2 n , ω 0 ) is one of the classical lie groups [III.48 §1] and is denoted by Sp ( 2 n) .
+The set of all symplectic linear transformations of (R 2 n, ω 0) is one of the classical lie groups [III.48 §1] and is denoted by Sp (2 n).
 
 ### D3. nondegenerate
 
 - **Chinese term:** nondegenerate
 - **Evidence:** PDF p.320-321; confidence `medium`
 
-Finally, it is nondegenerate , which means that for every nonzero v there is a nonzero v ′ such that ω 0 (v, v ′ ) ≠ 0.
+Finally, it is nondegenerate, which means that for every nonzero v there is a nonzero v ′ such that ω 0 (v, v ′) ≠ 0.
 
 ### D4. smooth
 
@@ -239,25 +239,27 @@ Recall that a map φ : (1) U → R 2 n is called smooth if it has continuous par
 - **Chinese term:** 线性变换
 - **Evidence:** PDF p.320-321; confidence `medium`
 
-(2) A smooth nonlinear map φ : U → R 2 n is said to be symplectic if, for every x ∈ U , the Jacobian matrix φ ′ (x) of first derivatives of φ is a symplectic linear transformation.
+(2) A smooth nonlinear map φ : U → R 2 n is said to be symplectic if, for every x ∈ U, the Jacobian matrix φ ′ (x) of first derivatives of φ is a symplectic linear transformation.
 
 ### D6. linear transformation
 
 - **Chinese term:** 线性变换
 - **Evidence:** PDF p.320-321; confidence `medium`
 
-Since symplectic linear transformations have determinant 1, we can conclude using several-variable calculus that a symplectic map is always locally volume preserving and locally invertible; roughly speaking, this means that the map φ : A → φ(A) is invertible whenever A is a sufficiently small subset of U , and φ(A) has the same volume as A .
+Since symplectic linear transformations have determinant 1, we can conclude using several-variable calculus that a symplectic map is always locally volume preserving and locally invertible; roughly speaking, this means that the map φ : A → φ(A) is invertible whenever A is a sufficiently small subset of U, and φ(A) has the same volume as A.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.320 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = (q, p) and v^{′} = (q^{′}, p^{′})
-$$
+```
 
 - **Source transcription:** `= (q, p) and v′= (q′, p′)`
 - **Context:** Gabriel P. Paternain Symplectic Linear Algebra
@@ -265,9 +267,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.320 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega _{0}(v, v^{′}) =
-$$
+```
 
 - **Source transcription:** `ω0(v, v′) =`
 - **Context:** q = pq′-qp′. p′ p
@@ -275,9 +279,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.320 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = pq^{′}-qp^{′}.
-$$
+```
 
 - **Source transcription:** `= pq′-qp′.`
 - **Context:** q′ q ω0(v, v′) = det p′
@@ -286,7 +292,7 @@ $$
 ### F4. mathematical-expression · PDF p.321 · `high`
 
 $$
-(\mathbb{R}^{2 n} , \omega _{0})
+(\mathbb{R}^{2 n}, \omega _{0})
 $$
 
 - **Source transcription:** `(R2n, ω0)`
@@ -326,7 +332,7 @@ $$
 ### F8. definition · PDF p.321 · `high`
 
 $$
-\omega _{0}(v, v^{′}) = p \cdot q^{′}-q \cdot p^{′},
+\omega _{0}(v, v^{\\text{prime}}) = p \cdot q^{\\text{prime}}-q \cdot p^{\\text{prime}},
 $$
 
 - **Source transcription:** `ω0(v, v′) = p · q′-q · p′,`
@@ -336,7 +342,7 @@ $$
 ### F9. mathematical-expression · PDF p.321 · `high`
 
 $$
-\omega _{0}(v, v^{′})
+\omega _{0}(v, v^{\\text{prime}})
 $$
 
 - **Source transcription:** `ω0(v, v′)`
@@ -356,7 +362,7 @@ $$
 ### F11. matrix · PDF p.321 · `high`
 
 $$
-\omega _{0}(v, v^{′}) = v^{′}\cdot Jv,
+\omega _{0}(v, v^{\\text{prime}}) = v^{\\text{prime}}\cdot Jv,
 $$
 
 - **Source transcription:** `ω0(v, v′) = v′· Jv,`
@@ -406,7 +412,7 @@ $$
 ### F16. mathematical-expression · PDF p.321 · `high`
 
 $$
-\phi ^{′}(x)
+\phi ^{\\text{prime}}(x)
 $$
 
 - **Source transcription:** `φ′(x)`
@@ -425,9 +431,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.321 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega _{0}(Av, Av^{′}) =
-$$
+```
 
 - **Source transcription:** `ω0(Av, Av′) =`
 - **Context:** uct ω0 of any two vectors (that is, ω0(Av, Av′) =
@@ -436,7 +444,7 @@ $$
 ### F19. definition · PDF p.321 · `high`
 
 $$
-v, v^{′} \in \mathbb{R}^{2 n}
+v, v^{\\text{prime}} \in \mathbb{R}^{2 n}
 $$
 
 - **Source transcription:** `v, v′∈R2n`
@@ -506,7 +514,7 @@ $$
 ### F26. equation-or-identity · PDF p.321 · `high`
 
 $$
-\omega _{0}(v, v^{′}) = -\omega _{0}(v^{′}, v)
+\omega _{0}(v, v^{\\text{prime}}) = -\omega _{0}(v^{\\text{prime}}, v)
 $$
 
 - **Source transcription:** `ω0(v, v′) = -ω0(v′, v)`
@@ -515,9 +523,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.321 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega _{0}(v, v) =
-$$
+```
 
 - **Source transcription:** `ω0(v, v) =`
 - **Context:** ular ω0(v, v) = 0. Finally, it is nondegenerate, which
@@ -526,7 +536,7 @@ $$
 ### F28. mathematical-expression · PDF p.321 · `high`
 
 $$
-\omega _{0}(v, v^{′}) \ne
+\omega _{0}(v, v^{\\text{prime}}) \ne
 $$
 
 - **Source transcription:** `ω0(v, v′) ≠`
@@ -538,19 +548,19 @@ $$
 
 ### T1. Formula / identity · PDF p.320-321 · `medium`
 
-Just as riemannian geometry [I.3 §6.10] is based on euclidean geometry [I.3 §6.2], symplectic geometry is based on the geometry of the so-called linear symplectic space ( R 2 n , ω 0 ) . = (q, p) and v ′ = (q ′ , p ′ ) Given two vectors v in the plane R 2 , the signed area ω 0 (v, v ′ ) of the parallelogram spanned by v and v ′ is given by the formula q ′ q = pq ′ - qp ′ . ω 0 (v, v ′ ) = det p ′ p It can also be written using matrices and inner products as ω 0 (v, v ′ ) = v ′ · Jv , where J is the 2 × 2 matrix J = . - 1 If a linear transformation A : R 2 → R 2 is area preserving and orientation preserving, then ω 0 (Av, Av ′ ) = ω 0 (v, v ′ ) for every v and v ′ .
+Just as riemannian geometry [I.3 §6.10] is based on euclidean geometry [I.3 §6.2], symplectic geometry is based on the geometry of the so-called linear symplectic space (R 2 n, ω 0). = (q, p) and v ′ = (q ′, p ′) Given two vectors v in the plane R 2, the signed area ω 0 (v, v ′) of the parallelogram spanned by v and v ′ is given by the formula q ′ q = pq ′ - qp ′. ω 0 (v, v ′) = det p ′ p It can also be written using matrices and inner products as ω 0 (v, v ′) = v ′ · Jv, where J is the 2 × 2 matrix J =. - 1 If a linear transformation A : R 2 → R 2 is area preserving and orientation preserving, then ω 0 (Av, Av ′) = ω 0 (v, v ′) for every v and v ′.
 
 ### T2. Formula / identity · PDF p.320-321 · `medium`
 
-The standard symplectic form ω 0 : R 2 n × R 2 n → R is defined by the formula ω 0 (v, v ′ ) = p · q ′ - q · p ′ , where “ · ” denotes the usual inner product in R n .
+The standard symplectic form ω 0 : R 2 n × R 2 n → R is defined by the formula ω 0 (v, v ′) = p · q ′ - q · p ′, where “ · ” denotes the usual inner product in R n.
 
 ### T3. Formula / identity · PDF p.320-321 · `medium`
 
-In terms of matrices, we can write ω 0 (v, v ′ ) = v ′ · Jv, where J is the 2 n × 2 n matrix I J = - I and I is the n × n identity matrix.
+In terms of matrices, we can write ω 0 (v, v ′) = v ′ · Jv, where J is the 2 n × 2 n matrix I J = - I and I is the n × n identity matrix.
 
 ### T4. Theorem · PDF p.320-321 · `high`
 
-(This is a special case of Darboux’s theorem .) Thus ( R 2 n , ω 0 ) is essentially the “only” linear symplectic geometry in 2 n dimensions.
+(This is a special case of Darboux’s theorem.) Thus (R 2 n, ω 0) is essentially the “only” linear symplectic geometry in 2 n dimensions.
 
 ### T5. Theorem · PDF p.320-321 · `high`
 
@@ -595,7 +605,7 @@ In fact, Gromov’s nonsqueezing theorem (see below) shows how striking this dif
 - **Graph node:** `concept-determinants`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 321
-> show that symplectic matrices A ∈ Sp ( 2 n) always have determinant [III.15] 1, and are thus volume preserving. However, the converse does not hold when n ⩾ 2.
+> show that symplectic matrices A ∈ Sp (2 n) always have determinant [III.15] 1, and are thus volume preserving. However, the converse does not hold when n ⩾ 2.
 
 ### R4. Lie Groups (III.48 §1)
 
@@ -603,7 +613,7 @@ In fact, Gromov’s nonsqueezing theorem (see below) shows how striking this dif
 - **Graph node:** `section-concept-lie-theory-1-lie-groups-cacc2b5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 321
-> transformations of ( R 2 n , ω 0 ) is one of the classical lie groups [III.48 §1] and is denoted by Sp ( 2 n) . One can show that symplectic matrices A ∈ Sp ( 2 n) always have
+> transformations of (R 2 n, ω 0) is one of the classical lie groups [III.48 §1] and is denoted by Sp (2 n). One can show that symplectic matrices A ∈ Sp (2 n) always have
 
 
 ## Verification boundary

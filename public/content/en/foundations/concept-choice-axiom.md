@@ -17,14 +17,12 @@ summary_en: Axiom of Choice is presented as a central concept associated with Fo
 intuition: ''
 objects:
 - power-set axiom
-- axiom of compre-
-- hension
+- axiom of comprehension
 - nonconstructive
 - without specifying the choice
 - we had made
 - why
-- bipar-
-- tite
+- bipartite
 - choice function
 - all
 - well-ordering principle
@@ -53,14 +51,12 @@ keywords:
 - 基础、逻辑与集合
 - Foundations, Logic & Set Theory
 - power-set axiom
-- axiom of compre-
-- hension
+- axiom of comprehension
 - nonconstructive
 - without specifying the choice
 - we had made
 - why
-- bipar-
-- tite
+- bipartite
 - choice function
 - all
 - well-ordering principle
@@ -219,7 +215,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Axiom of Choice：complete mathematical theory card
+# The Axiom of Choice: complete mathematical theory card
 
 > 中文: **选择公理**
 
@@ -254,14 +250,14 @@ Such a function f is called a choice function for the family.
 - **Chinese term:** choice 函数
 - **Evidence:** PDF p.180-182; confidence `medium`
 
-(More formally, we might say that the function f that takes 1 to x 1 is a choice function for the “family” that consists of the single set X 1 .) For two sets, and indeed for any finite collection of sets, one can prove the existence of a choice function by induction on the number of sets.
+(More formally, we might say that the function f that takes 1 to x 1 is a choice function for the “family” that consists of the single set X 1.) For two sets, and indeed for any finite collection of sets, one can prove the existence of a choice function by induction on the number of sets.
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.180-182; confidence `high`
 
-For the other rules that we use, such as “one may take the union of two sets,” the set whose existence is being asserted is uniquely defined by its properties ( u is an element of X ∪ Y if and only if it is an element of X or of Y or of both).
+For the other rules that we use, such as “one may take the union of two sets,” the set whose existence is being asserted is uniquely defined by its properties (u is an element of X ∪ Y if and only if it is an element of X or of Y or of both).
 
 ### D5. all
 
@@ -280,13 +276,15 @@ These two statements are called forms of the axiom of choice because they are eq
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.180 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a = 2 and b = -
-$$
+```
 
 - **Source transcription:** `a =2 and b = -`
 - **Context:** 2), but is it possible for abto be called the power-set axiom and the axiom of comprehension, respectively). Roughly speaking, the axiom of rational? Here is an elegant proof that the answer is yes.
@@ -295,7 +293,7 @@ $$
 ### F2. equation-or-identity · PDF p.180 · `high`
 
 $$
-x =^{2} = 2 is rational, so if x
+x =^{2} = 2 is rational, so \text{if} x
 $$
 
 - **Source transcription:** `x =2 = 2 is rational, so if x`
@@ -304,9 +302,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.180 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a = b =
-$$
+```
 
 - **Source transcription:** `a = b =`
 - **Context:** Instead, it tells us that either we can take a = b =
@@ -314,9 +314,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.180 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 and^{2} b =
-$$
+```
 
 - **Source transcription:** `2 and b =`
 - **Context:** √ able sets [III.11] is countable. The fact that the fam- 2. Not only does it
@@ -355,7 +357,7 @@ Part III The axiom of choice is one of several rules that we use for building se
 
 ### T3. Axiom · PDF p.180-182 · `high`
 
-Typical examples of such rules are the statement that for any set A we can form the set of all its subsets, and the statement that for any set A and any property p we can form the set of all elements of A that satisfy p (these are usually called the power-set axiom and the axiom of comprehension , respectively).
+Typical examples of such rules are the statement that for any set A we can form the set of all its subsets, and the statement that for any set A and any property p we can form the set of all elements of A that satisfy p (these are usually called the power-set axiom and the axiom of comprehension, respectively).
 
 ### T4. Axiom · PDF p.180-182 · `high`
 
@@ -371,11 +373,11 @@ Again, we cannot actually specify how we do this, so we are using the axiom of c
 
 ### T7. Axiom · PDF p.180-182 · `high`
 
-In general, the axiom of choice states that if we are given a family of nonempty sets X i , then we may select an element x i from each one.
+In general, the axiom of choice states that if we are given a family of nonempty sets X i, then we may select an element x i from each one.
 
 ### T8. Theory statement · PDF p.180-182 · `medium`
 
-More precisely, it states that if the X i are nonempty sets, where i ranges over some index set I , then there is a function f defined on I such that f(i) ∈ X i for all i .
+More precisely, it states that if the X i are nonempty sets, where i ranges over some index set I, then there is a function f defined on I such that f(i) ∈ X i for all i.
 
 ### T9. Axiom · PDF p.180-182 · `high`
 
@@ -407,11 +409,11 @@ It is sometimes claimed that the axiom of choice has “undesirable” or “hig
 
 ### T16. Theory statement · PDF p.180-182 · `medium`
 
-One is the well-ordering principle , which states that every set can be well-ordered [III.66].
+One is the well-ordering principle, which states that every set can be well-ordered [III.66].
 
 ### T17. Lemma · PDF p.180-182 · `medium`
 
-The other is Zorn’s lemma , which states that under certain circumstances “maximal” elements exist.
+The other is Zorn’s lemma, which states that under certain circumstances “maximal” elements exist.
 
 ### T18. Lemma · PDF p.180-182 · `medium`
 
@@ -478,7 +480,7 @@ For more about the axiom of choice, and especially about its relationship to the
 - **Graph node:** `concept-ordinals`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 181
-> well-ordering principle , which states that every set can be well-ordered [III.66]. The other is Zorn’s lemma , which states that under certain circumstances “maxi-
+> well-ordering principle, which states that every set can be well-ordered [III.66]. The other is Zorn’s lemma, which states that under certain circumstances “maxi-
 
 ### R5. Set Theory (IV.22)
 

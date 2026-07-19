@@ -26,8 +26,7 @@ objects:
 - Natural History Magazine
 - Constructing Modernity
 - The Art and Career of Naum Gabo
-- The Fourth Dimension and Non-Euclid-
-- ean Geometry in Modern Art
+- The Fourth Dimension and Non-Euclidean Geometry in Modern Art
 - About Prints
 key_ideas: []
 questions:
@@ -60,8 +59,7 @@ keywords:
 - Natural History Magazine
 - Constructing Modernity
 - The Art and Career of Naum Gabo
-- The Fourth Dimension and Non-Euclid-
-- ean Geometry in Modern Art
+- The Fourth Dimension and Non-Euclidean Geometry in Modern Art
 - About Prints
 source_synopsis_en: ''
 outline: []
@@ -126,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Hayter and Atelier 17：complete mathematical theory card
+# Hayter and Atelier 17: complete mathematical theory card
 
 > 中文: **Hayter and Atelier 17**
 

@@ -132,16 +132,16 @@ formula_confidence:
 - **英文术语:** projection
 - **证据位置:** PDF p.263-264; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“projection”： the algebra is an algebra of operators on a space X , then T is called a projection 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“projection”： the algebra is an algebra of operators on a space X, then T is called a projection 。
 
 **原文严谨表述：**
 
-> If the algebra is an algebra of operators on a space X , then T is called a projection .
+> If the algebra is an algebra of operators on a space X, then T is called a projection.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.263 · `high`
 

@@ -198,7 +198,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k .
+> However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k.
 
 ### D3. Definition 3
 
@@ -214,7 +214,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.221 · `high`
 
@@ -289,7 +289,7 @@ $$
 ### F8. probability · PDF p.222 · `high`
 
 $$
-(d_{i}^{- 1} \lambda _{i})^{k}u_{i}. If \lambda (G)
+(d_{i}^{- 1} \lambda _{i})^{k}u_{i}. \text{if} \lambda (G)
 $$
 
 - **原始转写:** `i(d-1λi)kui. If λ(G)`
@@ -333,7 +333,7 @@ k^{-}1 \int^{k}
 $$
 
 - **原始转写:** `k-1 k`
-- **英文上下文:** v1, v2, . . . , vk of points in V and calculate the average cations of this kind occur throughout mathematics, it i=1f (vi). If k is large and the viare chosen indeis useful to have a less cumbersome notation for them,
+- **英文上下文:** v1, v2,..., vk of points in V and calculate the average cations of this kind occur throughout mathematics, it i=1f (vi). If k is large and the viare chosen indeis useful to have a less cumbersome notation for them,
 - **转写说明:** clean mathematical typography
 
 ### F13. equation-or-identity · PDF p.222 · `high`
@@ -403,7 +403,7 @@ $$
 
 **中文导读：** 这是“Applications of Expanders”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k .
+> However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k.
 
 ### T2. 猜想 · PDF p.221-222 · `high`
 

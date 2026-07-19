@@ -19,8 +19,7 @@ summary_en: Linear and Nonlinear Waves and Solitons is presented as a central co
 intuition: ''
 objects:
 - Richard S. Palais
-- The Great East-
-- ern
+- The Great Eastern
 - The Great Eastern
 - soliton
 - KdV equation
@@ -36,14 +35,11 @@ objects:
 - general conservation law
 - method of characteristics
 - characteristic curve
-- shock for-
-- mation
-- steepening and breaking of the wave pro-
-- file
+- shock formation
+- steepening and breaking of the wave profile
 - Trotter
 - product formula
-- split-
-- stepping
+- splitstepping
 - -soliton solutions
 - -soliton
 - solutions
@@ -72,8 +68,7 @@ keywords:
 - 微分方程与动力系统
 - Differential Equations & Dynamics
 - Richard S. Palais
-- The Great East-
-- ern
+- The Great Eastern
 - The Great Eastern
 - soliton
 - KdV equation
@@ -89,22 +84,18 @@ keywords:
 - general conservation law
 - method of characteristics
 - characteristic curve
-- shock for-
-- mation
-- steepening and breaking of the wave pro-
-- file
+- shock formation
+- steepening and breaking of the wave profile
 - Trotter
 - product formula
-- split-
-- stepping
+- splitstepping
 - -soliton solutions
 - -soliton
 - solutions
 - each
 - Here we have a nonlinear physical process in which
 - interacting localized pulses do not scatter irreversibly
-- Outline of a Theory of the KdV Equa-
-- tion in Recent Mathematical Methods in Nonlinear Wave
+- Outline of a Theory of the KdV Equation in Recent Mathematical Methods in Nonlinear Wave
 - Propagation
 - Bulletin of the
 - American Mathematical Society
@@ -247,7 +238,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Linear and Nonlinear Waves and Solitons：complete mathematical theory card
+# Linear and Nonlinear Waves and Solitons: complete mathematical theory card
 
 > 中文: **线性与非线性波、孤子**
 
@@ -268,35 +259,35 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Great Eastern
 - **Evidence:** PDF p.257-262; confidence `medium`
 
-Palais John Scott Russell and the Great Wave of Translation To the world at large, John Scott Russell is known as the naval architect who designed The Great Eastern , a steamship larger than any built before.
+Palais John Scott Russell and the Great Wave of Translation To the world at large, John Scott Russell is known as the naval architect who designed The Great Eastern, a steamship larger than any built before.
 
 ### D2. dispersion relation
 
 - **Chinese term:** dispersion 关系
 - **Evidence:** PDF p.257-262; confidence `high`
 
-This is called the dispersion relation of (1): with the help of the Fourier transform it is not hard to show that every solution is a superposition of solutions of the form e i (kx - ωt) , and the dispersion relation tells us how the “wave number” k is related to the “angular frequency” ω in each of these elementary solutions.
+This is called the dispersion relation of (1): with the help of the Fourier transform it is not hard to show that every solution is a superposition of solutions of the form e i (kx - ωt), and the dispersion relation tells us how the “wave number” k is related to the “angular frequency” ω in each of these elementary solutions.
 
 ### D3. dispersive
 
 - **Chinese term:** dispersive
 - **Evidence:** PDF p.257-262; confidence `high`
 
-For this reason, the equation (1) is called dispersive .
+For this reason, the equation (1) is called dispersive.
 
 ### D4. inviscid Burgers
 
 - **Chinese term:** inviscid Burgers
 - **Evidence:** PDF p.257-262; confidence `medium`
 
-Therefore, if 1 2 u(x, t) 2 ] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law .
+Therefore, if 1 2 u(x, t) 2] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law.
 
 ### D5. general conservation law
 
 - **Chinese term:** 一般 conservation law
 - **Evidence:** PDF p.257-262; confidence `medium`
 
-This is known as the general conservation law .
+This is known as the general conservation law.
 
 ### D6. Nonlinear Waves and Solitons
 
@@ -317,19 +308,19 @@ The first time at which this sort of problem happens is called the “breaking t
 - **Chinese term:** product 公式
 - **Evidence:** PDF p.257-262; confidence `high`
 
-In the pure-mathematics community it is usually called the Trotter product formula , while in the applied-mathematics and numerical-analysis communities it is called splitstepping .
+In the pure-mathematics community it is usually called the Trotter product formula, while in the applied-mathematics and numerical-analysis communities it is called splitstepping.
 
 ### D9. -soliton solutions
 
 - **Chinese term:** soliton 解
 - **Evidence:** PDF p.257-262; confidence `high`
 
-One can check that KdV is satisfied for u(x, t) of this form and arbitrary A 1 , A 2 , a 1 , a 2 , d 1 , d 2 , provided that we define A 3 = ((a 2 - a 1 )/(a 1 + a 2 )) 2 A 1 A 2 , and solutions of KdV arising in this way are called the KdV 2 -soliton solutions .
+One can check that KdV is satisfied for u(x, t) of this form and arbitrary A 1, A 2, a 1, a 2, d 1, d 2, provided that we define A 3 = ((a 2 - a 1)/(a 1 + a 2)) 2 A 1 A 2, and solutions of KdV arising in this way are called the KdV 2 -soliton solutions.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.258 · `high`
 
@@ -354,7 +345,7 @@ $$
 ### F3. mathematical-expression · PDF p.258 · `high`
 
 $$
-\partial u/\partial x and u_{xxx}
+\partial u/\partial x \text{and} u_{xxx}
 $$
 
 - **Source transcription:** `∂u/∂x and uxxx`
@@ -423,9 +414,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial ^{2}u/\partial \xi \partial \eta =
-$$
+```
 
 - **Source transcription:** `∂2u/∂ξ∂η =`
 - **Context:** ∂2u/∂ξ∂η = 0, which clearly has the general solu-
@@ -444,7 +437,7 @@ $$
 ### F12. equation-or-identity · PDF p.259 · `high`
 
 $$
-u(\xi , \eta ) = F(\xi ) + G(\eta )
+u(\xi, \eta ) = F(\xi ) + G(\eta )
 $$
 
 - **Source transcription:** `u(ξ, η) = F(ξ) + G(η)`
@@ -453,9 +446,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{2}^{2})
-$$
+```
 
 - **Source transcription:** `2u2)`
 - **Context:** (2) The term uux can be rewritten as (∂/∂x)(1 of t. The derivative of this function is equation (2) tells us is equal to
@@ -513,28 +508,32 @@ $$
 
 ### F19. mathematical-expression · PDF p.259 · `low`
 
-$$
-\partial x (^{1}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `∂x ( 1`
+```text
+\partial x (^{1}
+```
+
+- **Source transcription:** `∂x (1`
 - **Context:** ∞ ∂ 2u2) dx, -
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F20. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{-\infty 2}^{2}) dx,
-$$
+```
 
 - **Source transcription:** `-∞2u2) dx,`
-- **Context:** ∂ ∂x ( 1 which equals [-1 -∞. Therefore, if 1
+- **Context:** ∂ ∂x (1 which equals [-1 -∞. Therefore, if 1
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F21. equation-or-identity · PDF p.259 · `high`
 
 $$
-u(x, t) =\frac{1}{2}[u_{0}(x -ct) + u_{0}(x + ct)]_{x x - + ct ct} v_{0}(\xi ) d\xi ,
+u(x, t) =\frac{1}{2}[u_{0}(x -ct) + u_{0}(x + ct)]_{x x - + ct ct} v_{0}(\xi ) d\xi,
 $$
 
 - **Source transcription:** `u(x, t) =12[u0(x -ct) + u0(x + ct)] xx-+ctctv0(ξ) dξ,`
@@ -543,9 +542,11 @@ $$
 
 ### F22. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [-^{1}
-$$
+```
 
 - **Source transcription:** `[-1`
 - **Context:** - -∞ -∞. Therefore, if 1 2u(x, t)2]∞
@@ -553,9 +554,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x, t)_{2}^{2}]^{\infty} 1
-$$
+```
 
 - **Source transcription:** `2u(x, t)2]∞ 1`
 - **Context:** -∞ which equals [-1 2u(x, t)2 ∞
@@ -573,9 +576,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(u) = -(^{1}
-$$
+```
 
 - **Source transcription:** `F(u) = -(1`
 - **Context:** partial derivatives with respect to x. This is known as the general conservation law. For example, taking 2u2+δ2uxx) gives rise to the KdV equation.) The inviscid Burgers equation (and other conserva-
@@ -583,9 +588,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{2}^{2}+\delta ^{2}u_{xx} )
-$$
+```
 
 - **Source transcription:** `2u2+δ2uxx)`
 - **Context:** 2u2+δ2uxx) gives rise to the KdV equation.)
@@ -594,7 +601,7 @@ $$
 ### F27. equation-or-identity · PDF p.259 · `high`
 
 $$
-u_{0}(x) = F(x) + G(x), u^{′}
+u_{0}(x) = F(x) + G(x), u^{\\text{prime}}
 $$
 
 - **Source transcription:** `u0(x) = F(x) + G(x), u′`
@@ -603,9 +610,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 cGF^{′}(x)_{′}(x) +. G^{′}(x), while v_{0}(x) = u_{t}(x, 0) = -cF^{0 ′}(x)(x) = +
-$$
+```
 
 - **Source transcription:** `cGF′(x)′(x) +. G′(x), while v0(x) = ut(x, 0) = -cF0′(x)(x) = +`
 - **Context:** easy exercise to derive d’Alembert’s solution using the following hint: since u0(x) = F(x) + G(x), u′ The next equation to think about is ut = -uxxx,
@@ -634,7 +643,7 @@ $$
 ### F31. equation-or-identity · PDF p.259 · `high`
 
 $$
-u_{t} = -u_{xxx} ,
+u_{t} = -u_{xxx},
 $$
 
 - **Source transcription:** `ut = -uxxx,`
@@ -664,7 +673,7 @@ $$
 ### F34. equation-or-identity · PDF p.259 · `high`
 
 $$
-(d/ds)u(x(s), t(s)) = u_{x}x^{′}+ u_{t}t^{′}
+(d/ds)u(x(s), t(s)) = u_{x}x^{\\text{prime}}+ u_{t}t^{\\text{prime}}
 $$
 
 - **Source transcription:** `(d/ds)u(x(s), t(s)) = uxx′+ utt′`
@@ -703,9 +712,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.259 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x, t) =
-$$
+```
 
 - **Source transcription:** `u(x, t) =`
 - **Context:** “plane-wave” solution of the form u(x, t) = ei(kx-ωt). If
@@ -714,7 +725,7 @@ $$
 ### F39. equation-or-identity · PDF p.259 · `high`
 
 $$
-t= x^{′}(s)
+t= x^{\\text{prime}}(s)
 $$
 
 - **Source transcription:** `t= x′(s)`
@@ -724,7 +735,7 @@ $$
 ### F40. equation-or-identity · PDF p.259 · `high`
 
 $$
-t_{′}(s)= -u^{t}
+t_{\\text{prime}}(s)= -u^{t}
 $$
 
 - **Source transcription:** `t′(s)= -ut`
@@ -733,9 +744,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.259 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = u(x(s), t(s)) = u_{0}(x_{0}),
-$$
+```
 
 - **Source transcription:** `= u(x(s), t(s)) = u0(x0),`
 - **Context:** t′(s)= -ut dx ux so the characteristic curve is a straight line of slope
@@ -744,7 +757,7 @@ $$
 ### F42. definition · PDF p.259 · `high`
 
 $$
--i\omega e^{i (kx - \omega t)} = ik^{3}e^{i (kx - \omega t)} ,
+-i\omega e^{i (kx - \omega t)} = ik^{3}e^{i (kx - \omega t)},
 $$
 
 - **Source transcription:** `-iωei(kx-ωt)= ik3ei(kx-ωt),`
@@ -873,9 +886,11 @@ $$
 
 ### F55. mathematical-expression · PDF p.260 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -t)^{- 1}
-$$
+```
 
 - **Source transcription:** `-t)-1`
 - **Context:** ux) blows up like the function (TB -t)-1, while at the
@@ -883,9 +898,11 @@ $$
 
 ### F56. mathematical-expression · PDF p.260 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -t)^{- 5} .
-$$
+```
 
 - **Source transcription:** `-t)-5.`
 - **Context:** same place uxxx blows up like the function (TB -t)-5.
@@ -903,9 +920,11 @@ $$
 
 ### F58. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -cf^{′} + 6ff^{′} + f^{′′′} =
-$$
+```
 
 - **Source transcription:** `-cf′+ 6ff′+ f′′′=`
 - **Context:** differential equation -cf′+ 6ff′+ f′′′= 0. If we add
@@ -924,7 +943,7 @@ $$
 ### F60. mathematical-expression · PDF p.261 · `high`
 
 $$
-a^{- 1} .
+a^{- 1}.
 $$
 
 - **Source transcription:** `a-1.`
@@ -943,9 +962,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x, t)u(x, t) = 2(\partial ^{2}/\partial x^{2}) \log K(x, t)(a(x, where - K(x, t)4a^{2}t + \delta )) = (, or1 +
-$$
+```
 
 - **Source transcription:** `u(x, t)u(x, t) = 2(∂2/∂x2) log K(x, t)(a(x, where - K(x, t)4a2t + δ)) = (, or1 +`
 - **Context:** Next, following Toda, we will “derive”1the 2-soliton solutions of KdV. Rewrite the 1-soliton solution as e2a(x-4a2t+δ)). We now try to generalize, looking for solutions of the form u(x, t) = 2(∂2/∂x2) log K(x, t),
@@ -953,9 +974,11 @@ $$
 
 ### F63. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )^{2 a(x - 4 a 2 t + \delta )}
-$$
+```
 
 - **Source transcription:** `2a(x-4a2t+δ))`
 - **Context:** e2a(x-4a2t+δ)). We now try to generalize, looking for
@@ -963,9 +986,11 @@ $$
 
 ### F64. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \eta with_{i} = a K(x, t)_{i}(x - =4a 1_{2} + A_{1}e u(x, t)^{2 \eta 1}+ A_{2} =e^{2} 2^{\eta 2}(\partial + A^{2}/\partial x_{3}e^{2}\frac{2}{(\eta})^{1} \log^{+ \eta 2} K(x, t)^{)}, where,
-$$
+```
 
 - **Source transcription:** `ηwithi = a K(x, t)i(x - =4a 12 + A1e u(x, t)2η1+ A2 =e2 2η2(∂+ A2/∂x3e2(η2)1 log+η2 K(x, t)), where,`
 - **Context:** u(x, t) = 2(∂2/∂x2) log K(x, t), where K(x, t) = (1 + e2a(x-4a2t+δ)). We now try to generalize, looking for it + di), and we shall choose the Ai and di by substituting into KdV and seeing what works. One
@@ -993,9 +1018,11 @@ $$
 
 ### F67. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x, 0) =
-$$
+```
 
 - **Source transcription:** `u(x, 0) =`
 - **Context:** and used the initial condition u(x, 0) = cos(πx). With
@@ -1014,10 +1041,10 @@ $$
 ### F69. equation-or-identity · PDF p.261 · `high`
 
 $$
-u(x, t) = 123[ +\cosh 4 \cosh(3x -(2x36 -t)8 +t) 3 \cosh + \cosh(x(4 -x -2864t)]t)_{2} .
+u(x, t) = 123[ +\cosh 4 \cosh(3x -(2x36 -t)8 +t) 3 \cosh + \cosh(x(4 -x -2864t)]t)_{2}.
 $$
 
-- **Source transcription:** `u(x, t) = 123[ +cosh 4 cosh(3x -(2x36 -t)8 +t) 3 cosh + cosh(x(4 -x -2864t)]t)2 .`
+- **Source transcription:** `u(x, t) = 123[+cosh 4 cosh(3x -(2x36 -t)8 +t) 3 cosh + cosh(x(4 -x -2864t)]t)2.`
 - **Context:** It can now be shown that for these choices of a1 and a2, In particular, u(x, 0) = 6 sech2(x), u(x, t) is asymptotically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
 - **Transcription note:** clean mathematical typography
 
@@ -1033,9 +1060,11 @@ $$
 
 ### F71. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2}-16t+^{1}
-$$
+```
 
 - **Source transcription:** `2(x-16t+1`
 - **Context:** ically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
@@ -1043,9 +1072,11 @@ $$
 
 ### F72. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2}-4t-\phi )+
-$$
+```
 
 - **Source transcription:** `2(x-4t-φ)+`
 - **Context:** ically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
@@ -1053,9 +1084,11 @@ $$
 
 ### F73. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi )_{2}
-$$
+```
 
 - **Source transcription:** `2φ)`
 - **Context:** In particular, u(x, 0) = 6 sech2(x), u(x, t) is asymptotically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1 when t is large and negative, and u(x, t) is asymptotically equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -1063,9 +1096,11 @@ $$
 
 ### F74. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2}-16t-^{1}
-$$
+```
 
 - **Source transcription:** `2(x-16t-1`
 - **Context:** cally equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -1073,9 +1108,11 @@ $$
 
 ### F75. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2}-4t+\phi )+
-$$
+```
 
 - **Source transcription:** `2(x-4t+φ)+`
 - **Context:** cally equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -1083,9 +1120,11 @@ $$
 
 ### F76. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \log_{3}(3).^{2} \phi )
-$$
+```
 
 - **Source transcription:** `3log(3).2φ)`
 - **Context:** when t is large and negative, and u(x, t) is asymptotically equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1 Note what this says. If we follow the evolution from -T to T (where T is large and positive), we first see the
@@ -1093,9 +1132,11 @@ $$
 
 ### F77. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x)^{2}),
-$$
+```
 
 - **Source transcription:** `2(x)),`
 - **Context:** merge into a single lump (with the shape 6 sech2(x)),
@@ -1110,19 +1151,19 @@ He found, for example, that the speed of a soliton depended on its height, and h
 
 ### T2. Formula / identity · PDF p.257-262 · `medium`
 
-If the initial shape of the wave is u(x, 0 ) = u 0 (x) and its initial velocity is u t (x, 0 ) = v(x, 0 ) = v 0 (x) , then an easy algebraic computation gives the following very explicit formula: u(x, t) = 1 2 [u 0 (x - ct) + u 0 (x + ct)] x + ct + 1 v 0 (ξ) d ξ, 2 c x - ct known as “d’Alembert’s solution” of the Cauchy problem for the wave equation.
+If the initial shape of the wave is u(x, 0) = u 0 (x) and its initial velocity is u t (x, 0) = v(x, 0) = v 0 (x), then an easy algebraic computation gives the following very explicit formula: u(x, t) = 1 2 [u 0 (x - ct) + u 0 (x + ct)] x + ct + 1 v 0 (ξ) d ξ, 2 c x - ct known as “d’Alembert’s solution” of the Cauchy problem for the wave equation.
 
 ### T3. Theory statement · PDF p.257-262 · `high`
 
-Therefore, if 1 2 u(x, t) 2 ] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law .
+Therefore, if 1 2 u(x, t) 2] ∞ 2 u(x, t) 2 ∞ vanishes at infinity, then -∞ u(x, t) d x is a “constant of the motion.” We say that the inviscid Burgers equation is a conservation law.
 
 ### T4. Theory statement · PDF p.257-262 · `high`
 
-This is known as the general conservation law .
+This is known as the general conservation law.
 
 ### T5. Formula / identity · PDF p.257-262 · `medium`
 
-In the pure-mathematics community it is usually called the Trotter product formula , while in the applied-mathematics and numerical-analysis communities it is called splitstepping .
+In the pure-mathematics community it is usually called the Trotter product formula, while in the applied-mathematics and numerical-analysis communities it is called splitstepping.
 
 ### T6. Formula / identity · PDF p.257-262 · `medium`
 
@@ -1184,7 +1225,7 @@ In other words, solitons “pass through” one another without losing their ide
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 258
-> to think briefly about three other evolution equations. The first is the classic wave equation [I.3 §5.4] u tt - c 2 u xx = 0 .
+> to think briefly about three other evolution equations. The first is the classic wave equation [I.3 §5.4] u tt - c 2 u xx = 0.
 
 ### R2. The Fourier Transform (III.27)
 
@@ -1192,7 +1233,7 @@ In other words, solitons “pass through” one another without losing their ide
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 259
-> stants x 0 and t 0 ). Such equations can be solved using the fourier transform [III.27]. Let us try to find a “plane-wave” solution of the form u(x, t) = e i (kx - ωt) . If
+> stants x 0 and t 0). Such equations can be solved using the fourier transform [III.27]. Let us try to find a “plane-wave” solution of the form u(x, t) = e i (kx - ωt). If
 
 
 ## Verification boundary

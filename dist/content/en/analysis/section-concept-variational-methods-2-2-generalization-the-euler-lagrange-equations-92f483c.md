@@ -113,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Generalization: The Euler-Lagrange Equations：complete mathematical theory card
+# Generalization: The Euler-Lagrange Equations: complete mathematical theory card
 
 > 中文: **Generalization: The Euler-Lagrange Equations**
 
@@ -134,18 +134,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 函数 u 0
 - **Evidence:** PDF p.334; confidence `high`
 
-This nonlinear ordinary differential equation for the function u 0 is called the Euler-Lagrange equation .
+This nonlinear ordinary differential equation for the function u 0 is called the Euler-Lagrange equation.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -(L_{v}(u\frac{′}{0}, u_{0}, x))^{′} + L_{z}(u^{′}
-$$
+```
 
 - **Source transcription:** `-(Lv(u′0, u0, x))′ + Lz(u′`
 - **Context:** that can be computed in terms of the gij. Solutions 0, u0, x). This expression 0, u0, x) = 0 (4)
@@ -153,9 +155,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , u_{0 0}, x) = 0
-$$
+```
 
 - **Source transcription:** `0, u0, x) = 0`
 - **Context:** 0, u0, x))′ + Lz(u′ -(Lv(u′ (4) 2mv2 -W(z), which
@@ -173,9 +177,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.334 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -_{0}W ′(u_{0}),
-$$
+```
 
 - **Source transcription:** `0= -W ′(u0),`
 - **Context:** 2mv2 -W(z), which mu′′ Systems L(u′, u, x) dx,
@@ -184,7 +190,7 @@ $$
 ### F5. equation-or-identity · PDF p.334 · `high`
 
 $$
-F[u] = L(u^{′}, u, x) dx,
+F[u] = L(u^{\\text{prime}}, u, x) dx,
 $$
 
 - **Source transcription:** `F[u] =L(u′, u, x) dx,`
@@ -203,9 +209,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (u^{′}
-$$
+```
 
 - **Source transcription:** `(u′`
 - **Context:** derivatives of L with respect to the kth variables of u′ where L = L(v, z, x) is a given function, sometimes called the Lagrangian. Then F[u] can be interpreted as a system of coupled ordinary differential equations for
@@ -213,9 +221,11 @@ $$
 
 ### F8. definition · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{0} = (u^{1}
-$$
+```
 
 - **Source transcription:** `u0 = (u1`
 - **Context:** a system of coupled ordinary differential equations for the “energy” (or “action”) of a given function u defined on the interval I. For a geometric example, put
@@ -253,9 +263,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t)(0) =
-$$
+```
 
 - **Source transcription:** `t)(0) =`
 - **Context:** (df /dt)(0) = 0. As in the previous calculation, we then
@@ -264,7 +276,7 @@ $$
 ### F13. mathematical-expression · PDF p.334 · `high`
 
 $$
-(-(L_{v})^{′}+ L_{z})w dx.
+(-(L_{v})^{\\text{prime}}+ L_{z})w dx.
 $$
 
 - **Source transcription:** `(-(Lv)′+ Lz)w dx.`
@@ -273,9 +285,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L_{v}w^{′}+ L_{z}w dx =
-$$
+```
 
 - **Source transcription:** `Lvw′+ Lzw dx =`
 - **Context:** explicitly compute this derivative: df (-(Lv)′+ Lz)w dx. dt (0) =
@@ -283,9 +297,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t (0) =
-$$
+```
 
 - **Source transcription:** `t (0) =`
 - **Context:** Lvw′+ Lzw dx = (-(Lv)′+ Lz)w dx. I
@@ -303,9 +319,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , u_{0 0}, x)
-$$
+```
 
 - **Source transcription:** `0, u0, x)`
 - **Context:** and ∂L/∂z, evaluated at (u′ that can be computed in terms of the gij. Solutions 0, u0, x))′ + Lz(u′ -(Lv(u′
@@ -316,7 +334,7 @@ $$
 
 ### T1. Theory statement · PDF p.334 · `high`
 
-The Euler-Lagrange equation (4) is then mu ′′ 0 = - W ′ (u 0 ), which is Newton’s second law of motion .
+The Euler-Lagrange equation (4) is then mu ′′ 0 = - W ′ (u 0), which is Newton’s second law of motion.
 
 ### T2. Theory statement · PDF p.334 · `high`
 

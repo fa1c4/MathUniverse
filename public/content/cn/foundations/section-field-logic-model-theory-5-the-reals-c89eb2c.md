@@ -169,7 +169,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then K 2 φ if and only if R 2 φ .
+> Then K 2 φ if and only if R 2 φ.
 
 ### D4. Definition 4
 
@@ -191,7 +191,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since φ and ψ are equivalent in all real closed fields, it follows that K 2 φ if and only if R 2 φ .
+> Since φ and ψ are equivalent in all real closed fields, it follows that K 2 φ if and only if R 2 φ.
 
 ### D6. real closed
 
@@ -209,11 +209,11 @@ formula_confidence:
 - **英文术语:** definable
 - **证据位置:** PDF p.666-668; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“definable”： there is an L -formula φ with a free variable x such that X = { x ∈ M : φ(x) } 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“definable”： there is an L -formula φ with a free variable x such that X = {x ∈ M : φ(x)} 。
 
 **原文严谨表述：**
 
-> A subset X of M is called definable , with respect to some language L that describes M , if there is an L -formula φ with a free variable x such that X = { x ∈ M : φ(x) } .
+> A subset X of M is called definable, with respect to some language L that describes M, if there is an L -formula φ with a free variable x such that X = {x ∈ M : φ(x)}.
 
 ### D8. semialgebraic
 
@@ -224,7 +224,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If K is an ordered field, we say that X ⊆ K n is semialgebraic if it is a finite Boolean combination of sets of the form { x ∈ K n : p(x) = 0 } { x ∈ K n : q(x) > 0 } , and where p, q ∈ K[X 1 , . . . , X n ] .
+> If K is an ordered field, we say that X ⊆ K n is semialgebraic if it is a finite Boolean combination of sets of the form {x ∈ K n : p(x) = 0} {x ∈ K n : q(x) > 0}, and where p, q ∈ K[X 1,..., X n].
 
 ### D9. definable
 
@@ -242,11 +242,11 @@ formula_confidence:
 - **英文术语:** definable
 - **证据位置:** PDF p.666-668; confidence `medium`
 
-**中文结构化表述：** definable 的充要条件为：it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R , then the graph of f (which is a subset of R n + 1 ) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X , then { (x, y) : x ∈ X and f(x) > y > g(x) } is a cell, as are { (x, y) : x ∈ X and…。
+**中文结构化表述：** definable 的充要条件为：it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R, then the graph of f (which is a subset of R n + 1) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X, then {(x, y) : x ∈ X and f(x) > y > g(x)} is a cell, as are {(x, y) : x ∈ X and…。
 
 **原文严谨表述：**
 
-> To explain this, we inductively define a collection of basic sets called cells as follows. • A subset X of R is a cell if and only if it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R , then the graph of f (which is a subset of R n + 1 ) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X , then { (x, y) : x ∈ X and f(x) > y > g(x) } is a cell, as are { (x, y) : x ∈ X and f(x) > y } and { (x, y) : x ∈ X and y > f(x) } .
+> To explain this, we inductively define a collection of basic sets called cells as follows. • A subset X of R is a cell if and only if it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R, then the graph of f (which is a subset of R n + 1) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X, then {(x, y) : x ∈ X and f(x) > y > g(x)} is a cell, as are {(x, y) : x ∈ X and f(x) > y} and {(x, y) : x ∈ X and y > f(x)}.
 
 ### D11. exponential variety
 
@@ -262,7 +262,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.666 · `high`
 
@@ -287,7 +287,7 @@ $$
 ### F3. inequality · PDF p.666 · `high`
 
 $$
-\forall x\forall y (x > 0 ∧y > 0) \to x \cdot y > 0;
+\forall x\forall y (x > 0 \land y > 0) \to x \cdot y > 0;
 $$
 
 - **原始转写:** `∀x∀y (x > 0 ∧y > 0) →x · y > 0;`
@@ -297,7 +297,7 @@ $$
 ### F4. inequality · PDF p.666 · `high`
 
 $$
-a < b and p(a) < 0 <
+a < b \text{and} p(a) < 0 <
 $$
 
 - **原始转写:** `a < b and p(a) < 0 <`
@@ -307,7 +307,7 @@ $$
 ### F5. inequality · PDF p.666 · `high`
 
 $$
-a < c < b and p(c) = 0.
+a < c < b \text{and} p(c) = 0.
 $$
 
 - **原始转写:** `a < c < b and p(c) = 0.`
@@ -316,9 +316,11 @@ $$
 
 ### F6. inequality · PDF p.666 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \forall d_{0} \cdot \cdot \cdot \forall \sumd_{n}\forall d_{i}aa\forall _{i}b< 0 <
-$$
+```
 
 - **原始转写:** `∀d0 · · · ∀ \sumdn∀diaa∀ib< 0 <`
 - **英文上下文:** then ¬φ is true in R, so for the same reason ¬φ has a proof. Therefore, to decide whether φ is true, one can dibi→∃c dici= 0
@@ -331,7 +333,7 @@ d_{i}b^{i}\to \exists c d_{i}c^{i} = 0
 $$
 
 - **原始转写:** `dibi→∃cdici= 0`
-- **英文上下文:** \sum diai< 0 < , real closed fields until one proves either φ or ¬φ.
+- **英文上下文:** \sum diai< 0 <, real closed fields until one proves either φ or ¬φ.
 - **转写说明:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.666 · `high`
@@ -377,11 +379,11 @@ $$
 ### F12. mathematical-expression · PDF p.667 · `high`
 
 $$
-p, q \in K[X_{1}, . . . , X_{n}]
+p, q \in K[X_{1},..., X_{n}]
 $$
 
-- **原始转写:** `p, q ∈K[X1, . . . , Xn]`
-- **英文上下文:** where p, q ∈K[X1, . . . , Xn]. By quantifier elimination,
+- **原始转写:** `p, q ∈K[X1,..., Xn]`
+- **英文上下文:** where p, q ∈K[X1,..., Xn]. By quantifier elimination,
 - **转写说明:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.667 · `high`
@@ -401,7 +403,7 @@ x \in \mathbb{R}^{n} : \forall ϵ > 0 \exists y \in A
 $$
 
 - **原始转写:** `x ∈Rn: ∀ϵ > 0 ∃y ∈A`
-- **英文上下文:** n \sum (xi -yi)2< ϵ .
+- **英文上下文:** n \sum (xi -yi)2< ϵ.
 - **转写说明:** clean mathematical typography
 
 ### F15. inequality · PDF p.667 · `high`
@@ -466,9 +468,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.667 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mathbb{R}^{n} : (x, a) \in X}
-$$
+```
 
 - **原始转写:** `Rn: (x, a) ∈X}`
 - **英文上下文:** Rn: (x, a) ∈X}. Then there are only finitely many
@@ -486,9 +490,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.667 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {(x, y, z) : x = \exp(y)^{2} -z^{3} ∧
-$$
+```
 
 - **原始转写:** `{(x, y, z) : x = exp(y)2-z3∧`
 - **英文上下文:** true. We say that Rnis an exponential variety if it is the zero set of a finite system of exponential terms. exp(exp(z)) = y -x} is an exponential variety. Theorem. Every Lexp-definable subset of Rnis of the
@@ -496,9 +502,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.667 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (z)) = y -x}
-$$
+```
 
 - **原始转写:** `(z)) = y -x}`
 - **英文上下文:** exp(exp(z)) = y -x} is an exponential variety.
@@ -517,7 +525,7 @@ $$
 ### F26. mathematical-expression · PDF p.667 · `high`
 
 $$
-V \subseteq \mathbb{R}^{n + m} .
+V \subseteq \mathbb{R}^{n + m}.
 $$
 
 - **原始转写:** `V ⊆Rn+m.`
@@ -536,9 +544,11 @@ $$
 
 ### F28. inequality · PDF p.667 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \in X and f(x) > y > g(x) x \in X}, then {(x, y) :
-$$
+```
 
 - **原始转写:** `x ∈X and f(x) > y > g(x) x ∈X}, then {(x, y) :`
 - **英文上下文:** • If X is a cell in Rnand f and g are continuous definable functions from X to R such that Cells are topologically simple definable sets that play the role of open intervals in R. It is not hard to see
@@ -556,9 +566,11 @@ $$
 
 ### F30. inequality · PDF p.667 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X{(x, y) and y > f(x) : x \in X and}. f(x) > y} and {(x, y) : x \in
-$$
+```
 
 - **原始转写:** `X{(x, y) and y > f(x) : x ∈X and}. f(x) > y} and {(x, y) : x ∈`
 - **英文上下文:** • If X is a cell in Rnand f and g are continuous definable functions from X to R such that Cells are topologically simple definable sets that play the role of open intervals in R. It is not hard to see
@@ -577,10 +589,10 @@ $$
 ### F32. probability · PDF p.668 · `high`
 
 $$
-\mathbb{Q}(\lambda _{1}, . . . , \lambda _{n}, e^{\lambda 1} , . . . , e^{\lambda n} )
+\mathbb{Q}(\lambda _{1},..., \lambda _{n}, e^{\lambda 1},..., e^{\lambda n} )
 $$
 
-- **原始转写:** `Q(λ1, . . . , λn, eλ1, . . . , eλn)`
+- **原始转写:** `Q(λ1,..., λn, eλ1,..., eλn)`
 - **英文上下文:** bers that are linearly independent over Q. Then the field sets of vertices. The argument above shows that with probability 1 least n.
 - **转写说明:** clean mathematical typography
 
@@ -603,7 +615,7 @@ $$
 
 **中文导读：** 这是“The Reals”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Some of the properties of R that we can formalize in L or include: (i) the axioms for ordered fields, such as the sentence ∀ x ∀ y (x > 0 ∧ y > 0 ) → x · y > 0; (ii) the intermediate-value property for polynomials, which states that if p(x) is a polynomial and there exist a and b such that a < b and p(a) < 0 < p(b) , then there exists a real number c such that a < c < b and p(c) = 0.
+> Some of the properties of R that we can formalize in L or include: (i) the axioms for ordered fields, such as the sentence ∀ x ∀ y (x > 0 ∧ y > 0) → x · y > 0; (ii) the intermediate-value property for polynomials, which states that if p(x) is a polynomial and there exist a and b such that a < b and p(a) < 0 < p(b), then there exists a real number c such that a < c < b and p(c) = 0.
 
 ### T4. 定理 · PDF p.666-668 · `high`
 
@@ -633,13 +645,13 @@ $$
 
 **中文导读：** 这是“The Reals”条目中的推论。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, if φ is true in R , then by the corollary above, it is true in every real closed field, so it has a proof.
+> Indeed, if φ is true in R, then by the corollary above, it is true in every real closed field, so it has a proof.
 
 ### T9. 公式性陈述 · PDF p.666-668 · `medium`
 
 **中文导读：** 这是“The Reals”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A subset X of M is called definable , with respect to some language L that describes M , if there is an L -formula φ with a free variable x such that X = { x ∈ M : φ(x) } .
+> A subset X of M is called definable, with respect to some language L that describes M, if there is an L -formula φ with a free variable x such that X = {x ∈ M : φ(x)}.
 
 ### T10. 定理 · PDF p.666-668 · `high`
 

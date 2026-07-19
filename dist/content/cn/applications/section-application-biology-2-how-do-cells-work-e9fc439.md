@@ -145,20 +145,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A brief example of this phenomenon, which is known as homeostasis , will illustrate the problem of “context.” Let us suppose that the chemical reaction above is one step in the pathway for making the thymines necessary for cell division.
+> A brief example of this phenomenon, which is known as homeostasis, will illustrate the problem of “context.” Let us suppose that the chemical reaction above is one step in the pathway for making the thymines necessary for cell division.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.860 · `high`
 
 $$
-b^{′}(t) = f (a, b, E) + \cdot \cdot \cdot -\cdot \cdot \cdot .
+b^{\\text{prime}}(t) = f (a, b, E) + \cdot \cdot \cdot -\cdot \cdot \cdot.
 $$
 
-- **原始转写:** `b′(t) = f (a, b, E) + · · · -· · · .`
+- **原始转写:** `b′(t) = f (a, b, E) + · · · -· · ·.`
 - **英文上下文:** Introduction How Do Cells Work? is the rate of production, which typically
 - **转写说明:** clean mathematical typography
 

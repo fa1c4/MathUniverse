@@ -161,7 +161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The statement “ x 2 = π 2 to within an accuracy of ϵ ” means that | x 2 - π 2 | < ϵ .
+> The statement “ x 2 = π 2 to within an accuracy of ϵ ” means that | x 2 - π 2 | < ϵ.
 
 ### D3. 连续在
 
@@ -172,7 +172,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that f is continuous at a if ∀ ϵ > 0 ∃ δ > 0 ( | x - a | < δ ⇒| f(x) - f (a) | < ϵ).
+> We say that f is continuous at a if ∀ ϵ > 0 ∃ δ > 0 (| x - a | < δ ⇒| f(x) - f (a) | < ϵ).
 
 ### D4. 连续在
 
@@ -183,7 +183,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The function f is said to be continuous if it is continuous at every a .
+> The function f is said to be continuous if it is continuous at every a.
 
 ### D5. Definition 5
 
@@ -210,7 +210,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.55 · `high`
 
@@ -264,9 +264,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.55 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |x -\pi |
-$$
+```
 
 - **原始转写:** `|x -π|`
 - **英文上下文:** there is a positive number δ such that if |x -π| is less
@@ -274,9 +276,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.55 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |x^{2} -\pi ^{2}|
-$$
+```
 
 - **原始转写:** `|x2-π2|`
 - **英文上下文:** than δ then |x2-π2| is less than ϵ.” Earlier, we found
@@ -285,7 +289,7 @@ $$
 ### F8. mathematical-expression · PDF p.55 · `high`
 
 $$
-10^{- 101} .
+10^{- 101}.
 $$
 
 - **原始转写:** `10-101.`
@@ -294,9 +298,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.55 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) =
-$$
+```
 
 - **原始转写:** `f (x) =`
 - **英文上下文:** What we have just shown is that the function f (x) =
@@ -315,7 +321,7 @@ $$
 ### F11. equation-or-identity · PDF p.55 · `high`
 
 $$
-x^{2} = \pi ^{2} + 2\delta \pi + \delta ^{2}. Since \delta is small, so is 2\delta \pi + \delta ^{2},
+x^{2} = \pi ^{2} + 2\delta \pi + \delta ^{2}. \text{since} \delta is small, so is 2\delta \pi + \delta ^{2},
 $$
 
 - **原始转写:** `x2= π2+ 2δπ + δ2. Since δ is small, so is 2δπ + δ2,`
@@ -364,9 +370,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.55 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |x-a|
-$$
+```
 
 - **原始转写:** `|x-a|`
 - **英文上下文:** X. In other words, we replace differences such as |x-a|
@@ -419,7 +427,7 @@ $$
 
 **中文导读：** 这是“连续性”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Then x 2 - π 2 = 2 δπ + δ 2 , and an easy calculation shows that this has modulus less than 10 - 100 if δ has modulus less than 10 - 101 .
+> Then x 2 - π 2 = 2 δπ + δ 2, and an easy calculation shows that this has modulus less than 10 - 100 if δ has modulus less than 10 - 101.
 
 ### T2. 理论陈述 · PDF p.55-56 · `medium`
 

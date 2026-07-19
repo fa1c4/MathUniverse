@@ -111,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The HOMFLY Polynomial：complete mathematical theory card
+# The HOMFLY Polynomial: complete mathematical theory card
 
 > 中文: **The HOMFLY Polynomial**
 
@@ -137,7 +137,7 @@ This means that equation (2) holds whenever three links have identical diagrams 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.249 · `high`
 
@@ -174,7 +174,7 @@ $$
 
 ### T1. Theory statement · PDF p.248-249 · `medium`
 
-This turns out to be good notation, although one could in principle use x and y in place of v - 1 and - v .
+This turns out to be good notation, although one could in principle use x and y in place of v - 1 and - v.
 
 ### T2. Theorem · PDF p.248-249 · `high`
 

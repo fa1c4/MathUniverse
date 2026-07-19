@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - close
 - define
-- arbi-
-- trarily close
+- arbitrarily close
 - distance
 - limit
 - converges to
@@ -29,8 +28,7 @@ objects:
 - to
 - as
 - to infinity
-- con-
-- vergent
+- convergent
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -56,8 +54,7 @@ keywords:
 - Some Fundamental Mathematical Definitions
 - close
 - define
-- arbi-
-- trarily close
+- arbitrarily close
 - distance
 - limit
 - converges to
@@ -65,8 +62,7 @@ keywords:
 - to
 - as
 - to infinity
-- con-
-- vergent
+- convergent
 source_synopsis_en: ''
 outline: []
 parent: section-article-i-3-some-fundamental-mathematical-definitions-5-basic-concepts-of-mathematical-analysis-c06d5d0
@@ -199,7 +195,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Limits：complete mathematical theory card
+# Limits: complete mathematical theory card
 
 > 中文: **Limits**
 
@@ -220,7 +216,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** define
 - **Evidence:** PDF p.53-55; confidence `high`
 
-Moreover, it gives us a way to define what we mean by the “exact length”: suppose that, as we take more and more points, we find that the approximate lengths, in the sense just defined, approach some number l .
+Moreover, it gives us a way to define what we mean by the “exact length”: suppose that, as we take more and more points, we find that the approximate lengths, in the sense just defined, approach some number l.
 
 ### D2. Definition 2
 
@@ -241,7 +237,7 @@ In both these examples there is a number that we reach by means of better and be
 - **Chinese term:** to
 - **Evidence:** PDF p.53-55; confidence `medium`
 
-What does it mean to say that these numbers approach a specified real number l ?
+What does it mean to say that these numbers approach a specified real number l?
 
 ### D5. close
 
@@ -262,7 +258,7 @@ What would it mean to say that eventually the sequence gets δ -close to l and s
 - **Chinese term:** close
 - **Evidence:** PDF p.53-55; confidence `medium`
 
-It means that from some point onwards, all the a n are δ -close to l .
+It means that from some point onwards, all the a n are δ -close to l.
 
 ### D8. close
 
@@ -283,12 +279,12 @@ If you have any collection of mathematical objects and can say what you mean by 
 - **Chinese term:** vergent
 - **Evidence:** PDF p.53-55; confidence `high`
 
-Any sequence that has a limit is called convergent .
+Any sequence that has a limit is called convergent.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.54 · `high`
 
@@ -302,9 +298,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.54 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |a_{n} -l|
-$$
+```
 
 - **Source transcription:** `|an -l|`
 - **Context:** |an -l|, the difference between an and l, is less than δ.
@@ -312,9 +310,11 @@ $$
 
 ### F3. inequality · PDF p.54 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \forall n \ge N a_{n} is \delta -close to l.
-$$
+```
 
 - **Source transcription:** `∀n ⩾Nan is δ-close to l.`
 - **Context:** to l.” One sometimes says that this happens as n tends demanded by mathematics, we need to know how to ∃N ∀n ⩾N
@@ -333,7 +333,7 @@ $$
 ### F5. inequality · PDF p.54 · `high`
 
 $$
-\forall n \ge N |a_{n} -l| < \delta .
+\forall n \ge N |a_{n} -l| < \delta.
 $$
 
 - **Source transcription:** `∀n ⩾N|an -l| < δ.`

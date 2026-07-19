@@ -136,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algebras of Operators：complete mathematical theory card
+# Algebras of Operators: complete mathematical theory card
 
 > 中文: **Algebras of Operators**
 
@@ -164,12 +164,12 @@ Roughly speaking, this means that it is a Banach space (the norm of an operator 
 - **Chinese term:** T 1与T 2的product
 - **Evidence:** PDF p.262-263; confidence `high`
 
-The product of T 1 and T 2 is defined to be the composition T 1 T 2 , and it is easily seen to satisfy the inequality ∥ T 1 T 2 ∥ ⩽ ∥ T 1 ∥∥ T 2 ∥ .
+The product of T 1 and T 2 is defined to be the composition T 1 T 2, and it is easily seen to satisfy the inequality ∥ T 1 T 2 ∥ ⩽ ∥ T 1 ∥∥ T 2 ∥.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.263 · `high`
 

@@ -22,8 +22,7 @@ objects:
 - split
 - monic
 - root
-- alge-
-- braic number
+- algebraic number
 - algebraic
 - integer
 key_ideas: []
@@ -53,8 +52,7 @@ keywords:
 - split
 - monic
 - root
-- alge-
-- braic number
+- algebraic number
 - algebraic
 - integer
 source_synopsis_en: ''
@@ -138,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algebraic Numbers and Algebraic Integers：complete mathematical theory card
+# Algebraic Numbers and Algebraic Integers: complete mathematical theory card
 
 > 中文: **Algebraic Numbers and Algebraic Integers**
 
@@ -159,33 +157,33 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** monic
 - **Evidence:** PDF p.348-349; confidence `medium`
 
-By a monic polynomial, we mean a polynomial of the form P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n , i.e., a polynomial of degree n such that the coefficient of X n is 1.
+By a monic polynomial, we mean a polynomial of the form P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n, i.e., a polynomial of degree n such that the coefficient of X n is 1.
 
 ### D2. root
 
 - **Chinese term:** 根
 - **Evidence:** PDF p.348-349; confidence `medium`
 
-If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 , we say that Θ is a root of the polynomial P(X) . the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
+If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0, we say that Θ is a root of the polynomial P(X). the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
 
 ### D3. braic number
 
 - **Chinese term:** braic 数
 - **Evidence:** PDF p.348-349; confidence `high`
 
-If Θ is a root of such a polynomial P(X) = X n + a 1 X n - 1 +· · ·+ a n - 1 X + a n and if in addition the coefficients a i are rational numbers, then Θ is called an algebraic number .
+If Θ is a root of such a polynomial P(X) = X n + a 1 X n - 1 +· · ·+ a n - 1 X + a n and if in addition the coefficients a i are rational numbers, then Θ is called an algebraic number.
 
 ### D4. algebraic
 
 - **Chinese term:** 代数
 - **Evidence:** PDF p.348-349; confidence `high`
 
-Branches of Mathematics but are in fact integers, then Θ is called an algebraic integer .
+Branches of Mathematics but are in fact integers, then Θ is called an algebraic integer.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.349 · `high`
 
@@ -200,7 +198,7 @@ $$
 ### F2. mathematical-expression · PDF p.349 · `high`
 
 $$
-X^{3} + 3 491 750X^{2} -5 151 296 875+ 12 771 880 859 375X .
+X^{3} + 3 491 750X^{2} -5 151 296 875+ 12 771 880 859 375X.
 $$
 
 - **Source transcription:** `X3+ 3 491 750X2-5 151 296 875+ 12 771 880 859 375X.`
@@ -219,9 +217,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.349 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(X) = X^{n} +
-$$
+```
 
 - **Source transcription:** `P(X) = Xn+`
 - **Context:** assumed to be complex numbers. If P(X) = Xn+
@@ -239,9 +239,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.349 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(Θ) =
-$$
+```
 
 - **Source transcription:** `P(Θ) =`
 - **Context:** if Θ is a complex number such that P(Θ) = 0, or,
@@ -264,7 +266,7 @@ P(X) = (X -Θ_{1})(X -Θ_{2}) \cdot \cdot \cdot (X -Θ_{n})
 $$
 
 - **Source transcription:** `P(X) = (X -Θ1)(X -Θ2) · · · (X -Θn)`
-- **Context:** mial of degree n factors into a product of n linear polynomials. That is, for some complex numbers Θ1, Θ2, . . . , Θn that are in fact precisely the roots of the polynomial P(X).
+- **Context:** mial of degree n factors into a product of n linear polynomials. That is, for some complex numbers Θ1, Θ2,..., Θn that are in fact precisely the roots of the polynomial P(X).
 - **Transcription note:** clean mathematical typography
 
 
@@ -272,7 +274,7 @@ $$
 
 ### T1. Theorem · PDF p.348-349 · `high`
 
-If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 , we say that Θ is a root of the polynomial P(X) . the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
+If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0, we say that Θ is a root of the polynomial P(X). the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
 
 ### T2. Theorem · PDF p.348-349 · `high`
 
@@ -280,7 +282,7 @@ For an example of a different sort, we have already mentioned the theorem that t
 
 ### T3. Theorem · PDF p.348-349 · `high`
 
-For a (random) particular case of that theorem, the complex number j(τ - 23 ) is a root of the monic polynomial X 3 + 3 491 750 X 2 - 5 151 296 875 X + 12 771 880 859 375 .
+For a (random) particular case of that theorem, the complex number j(τ - 23) is a root of the monic polynomial X 3 + 3 491 750 X 2 - 5 151 296 875 X + 12 771 880 859 375.
 
 
 ## Mathematical concept inventory
@@ -302,7 +304,7 @@ For a (random) particular case of that theorem, the complex number j(τ - 23 ) i
 - **Graph node:** `result-fundamental-algebra`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 349
-> we say that Θ is a root of the polynomial P(X) . the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polyno-
+> we say that Θ is a root of the polynomial P(X). the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polyno-
 
 
 ## Verification boundary

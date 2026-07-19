@@ -68,7 +68,7 @@ relations:
   count: 1
 ---
 
-# Bride Stripped Bare her Bachelors，Even ( 大 Glass)，(Duchamp)
+# Bride Stripped Bare her Bachelors，Even (大 Glass)，(Duchamp)
 
 > English: **Bride Stripped Bare by her Bachelors, Even (The Large Glass), The (Duchamp)**
 

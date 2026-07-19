@@ -92,7 +92,7 @@ relations:
 
 ### PDF p.225 / book p.202
 
-> 1 x to mathematics, is an entirely positive phenomenon 1 that lies behind several remarkable theorems in com- (iii) If |x| < 1 then log(1 + x) = x -12x2 + 3x3 -· · · . plex analysis, such as Cauchy’s residue theorem, which This defines log(t) for 0 < t < 2.
+> 1 x to mathematics, is an entirely positive phenomenon 1 that lies behind several remarkable theorems in com- (iii) If |x| < 1 then log(1 + x) = x -12x2 + 3x3 -· · ·. plex analysis, such as Cauchy’s residue theorem, which This defines log(t) for 0 < t < 2.
 
 ### PDF p.360 / book p.337
 

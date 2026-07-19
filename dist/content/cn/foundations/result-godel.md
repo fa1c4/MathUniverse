@@ -293,18 +293,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The first is Gödel numbering , which is a means of encoding each formula or sequence of formulas as a natural number in a systematic and mechanical way.
+> The first is Gödel numbering, which is a means of encoding each formula or sequence of formulas as a natural number in a systematic and mechanical way.
 
 ### D2. 公式
 
 - **英文术语:** Formulas
 - **证据位置:** PDF p.723-725; confidence `medium`
 
-**中文结构化表述：** 公式 的充要条件为：“ n is a proof of m ,” which is a shorthand way of saying that m is the Gödel number of a formula φ and n is the Gödel number of a string of formulas that constitutes a proof of φ 。
+**中文结构化表述：** 公式 的充要条件为：“ n is a proof of m,” which is a shorthand way of saying that m is the Gödel number of a formula φ and n is the Gödel number of a string of formulas that constitutes a proof of φ 。
 
 **原文严谨表述：**
 
-> It can be shown that there is a two-variable formula π(x, y) such that π(m, n) holds if and only if “ n is a proof of m ,” which is a shorthand way of saying that m is the Gödel number of a formula φ and n is the Gödel number of a string of formulas that constitutes a proof of φ .
+> It can be shown that there is a two-variable formula π(x, y) such that π(m, n) holds if and only if “ n is a proof of m,” which is a shorthand way of saying that m is the Gödel number of a formula φ and n is the Gödel number of a string of formulas that constitutes a proof of φ.
 
 ### D3. 是
 
@@ -315,12 +315,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Slightly more elaborately, there is a formula ω(x, y) such that ω(m, n) holds if and only if m is the Gödel number of a formula φ that has one free variable and n is the Gödel number of a proof of φ(m) .
+> Slightly more elaborately, there is a formula ω(x, y) such that ω(m, n) holds if and only if m is the Gödel number of a formula φ that has one free variable and n is the Gödel number of a proof of φ(m).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.723 · `high`
 
@@ -345,7 +345,7 @@ $$
 ### F3. equation-or-identity · PDF p.724 · `high`
 
 $$
-x + 0 = x and x + s(y) = s(x + y)
+x + 0 = x \text{and} x + s(y) = s(x + y)
 $$
 
 - **原始转写:** `x + 0 = x and x + s(y) = s(x + y)`
@@ -375,18 +375,20 @@ $$
 ### F6. mathematical-expression · PDF p.724 · `medium`
 
 $$
-(\forall y)(\neg (\pi (m, y))), where m
+(\forall y)(\neg (\pi (m, y))), \text{where} m
 $$
 
 - **原始转写:** `(∀y)(¬(π(m, y))), where m`
-- **英文上下文:** consistency of the axioms as a first-order formula: “If Peano’s axioms are consistent, then . . . .” However, since we accept the existence of the natural numbers, ber of the formula 0 = s(0) (or any other contradiction).
+- **英文上下文:** consistency of the axioms as a first-order formula: “If Peano’s axioms are consistent, then....” However, since we accept the existence of the natural numbers, ber of the formula 0 = s(0) (or any other contradiction).
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F7. equation-or-identity · PDF p.724 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = s(0)
-$$
+```
 
 - **原始转写:** `= s(0)`
 - **英文上下文:** ber of the formula 0 = s(0) (or any other contradiction).
@@ -405,7 +407,7 @@ $$
 ### F9. mathematical-expression · PDF p.724 · `medium`
 
 $$
-(\forall y)(\neg \omega (x, y)). If \phi
+(\forall y)(\neg \omega (x, y)). \text{if} \phi
 $$
 
 - **原始转写:** `(∀y)(¬ω(x, y)). If φ`
@@ -441,7 +443,7 @@ $$
 
 **中文导读：** 这是“哥德尔不完备定理”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The last two can be defined in terms of the others by inductive axioms: for example, the rules x + 0 = x and x + s(y) = s(x + y) define addition.) The crucial axiom is the principle of induction , which asserts that if P(n) is a formula such that P( 0 ) is true and P(n) implies P(s(n)) for all n , then P(n) is true for all n .
+> (The last two can be defined in terms of the others by inductive axioms: for example, the rules x + 0 = x and x + s(y) = s(x + y) define addition.) The crucial axiom is the principle of induction, which asserts that if P(n) is a formula such that P(0) is true and P(n) implies P(s(n)) for all n, then P(n) is true for all n.
 
 ### T4. 定理 · PDF p.723-725 · `high`
 
@@ -453,55 +455,55 @@ $$
 
 **中文导读：** 这是“哥德尔不完备定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The first is Gödel numbering , which is a means of encoding each formula or sequence of formulas as a natural number in a systematic and mechanical way.
+> The first is Gödel numbering, which is a means of encoding each formula or sequence of formulas as a natural number in a systematic and mechanical way.
 
 ### T6. 公式性陈述 · PDF p.723-725 · `medium`
 
 **中文导读：** 这是“哥德尔不完备定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that there is a two-variable formula π(x, y) such that π(m, n) holds if and only if “ n is a proof of m ,” which is a shorthand way of saying that m is the Gödel number of a formula φ and n is the Gödel number of a string of formulas that constitutes a proof of φ .
+> It can be shown that there is a two-variable formula π(x, y) such that π(m, n) holds if and only if “ n is a proof of m,” which is a shorthand way of saying that m is the Gödel number of a formula φ and n is the Gödel number of a string of formulas that constitutes a proof of φ.
 
 ### T7. 公式性陈述 · PDF p.723-725 · `medium`
 
 **中文导读：** 这是“哥德尔不完备定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Slightly more elaborately, there is a formula ω(x, y) such that ω(m, n) holds if and only if m is the Gödel number of a formula φ that has one free variable and n is the Gödel number of a proof of φ(m) .
+> Slightly more elaborately, there is a formula ω(x, y) such that ω(m, n) holds if and only if m is the Gödel number of a formula φ that has one free variable and n is the Gödel number of a proof of φ(m).
 
 ### T8. 公式性陈述 · PDF p.723-725 · `medium`
 
 **中文导读：** 这是“哥德尔不完备定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, φ(x) might be the formula ( ∃ y)y 2 = x , in which case x is the free variable.
+> For example, φ(x) might be the formula (∃ y)y 2 = x, in which case x is the free variable.
 
 ### T9. 公式性陈述 · PDF p.723-725 · `medium`
 
 **中文导读：** 这是“哥德尔不完备定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For this choice of φ , the number n would be the Gödel number of a proof that the Gödel number of φ was a perfect square.) Now let ψ(x) be the formula ( ∀ y)( ¬ ω(x, y)) .
+> For this choice of φ, the number n would be the Gödel number of a proof that the Gödel number of φ was a perfect square.) Now let ψ(x) be the formula (∀ y)(¬ ω(x, y)).
 
 ### T10. 公式性陈述 · PDF p.723-725 · `medium`
 
 **中文导读：** 这是“哥德尔不完备定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If φ is a formula (with one free variable) with Gödel number m , then ψ(m) tells us that there is no proof of φ(m) .
+> If φ is a formula (with one free variable) with Gödel number m, then ψ(m) tells us that there is no proof of φ(m).
 
 ### T11. 公式性陈述 · PDF p.723-725 · `medium`
 
 **中文导读：** 这是“哥德尔不完备定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (It tells us this indirectly: what it actually says is that there is no y that is the Gödel number of such a proof.) Let p be the Gödel number of ψ itself, and let ζ be the formula ψ(p) .
+> (It tells us this indirectly: what it actually says is that there is no y that is the Gödel number of such a proof.) Let p be the Gödel number of ψ itself, and let ζ be the formula ψ(p).
 
 ### T12. 公式性陈述 · PDF p.723-725 · `medium`
 
 **中文导读：** 这是“哥德尔不完备定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The formula ζ is carefully devised so that it asserts its own unprovability, since ψ(p) tells us that there is no proof of the formula φ(p) , where φ is the formula with Gödel number p .
+> The formula ζ is carefully devised so that it asserts its own unprovability, since ψ(p) tells us that there is no proof of the formula φ(p), where φ is the formula with Gödel number p.
 
 ### T13. 公理 · PDF p.723-725 · `medium`
 
 **中文导读：** 这是“哥德尔不完备定理”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, it is not an argument that starts from the Peano axioms and uses the rules of inference of the kind we discussed earlier.) Gödel numbering also allowed Gödel to consider the consistency of the axioms as a first-order formula: namely ( ∀ y)( ¬ (π(m, y))) , where m is the Gödel number of the formula 0 = s( 0 ) (or any other contradiction).
+> That is, it is not an argument that starts from the Peano axioms and uses the rules of inference of the kind we discussed earlier.) Gödel numbering also allowed Gödel to consider the consistency of the axioms as a first-order formula: namely (∀ y)(¬ (π(m, y))), where m is the Gödel number of the formula 0 = s(0) (or any other contradiction).
 
 ### T14. 定理 · PDF p.723-725 · `high`
 
@@ -519,7 +521,7 @@ $$
 
 **中文导读：** 这是“哥德尔不完备定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This is needed to construct the formula π(x, y) at the start of the proof.) Indeed, we can deduce from this that (as subsequently pointed out by turing [VI.94]) the true statements about the natural numbers cannot be mechanically recognized (that is, their Gödel numbers do not form a recursive set ).
+> (This is needed to construct the formula π(x, y) at the start of the proof.) Indeed, we can deduce from this that (as subsequently pointed out by turing [VI.94]) the true statements about the natural numbers cannot be mechanically recognized (that is, their Gödel numbers do not form a recursive set).
 
 ### T17. 定理 · PDF p.723-725 · `high`
 

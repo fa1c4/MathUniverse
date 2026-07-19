@@ -673,7 +673,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We begin our discussion by making more precise what we mean by “acts as a collection of symmetries.” The idea we are trying to capture is that if we are given a group G and an object X , then we can associate with each element g of G some symmetry of X , which we call φ(g) .
+> We begin our discussion by making more precise what we mean by “acts as a collection of symmetries.” The idea we are trying to capture is that if we are given a group G and an object X, then we can associate with each element g of G some symmetry of X, which we call φ(g).
 
 ### D2. action
 
@@ -684,7 +684,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then an action of G on X is defined to be a homomorphism from G to Aut (X) .
+> Then an action of G on X is defined to be a homomorphism from G to Aut (X).
 
 ### D3. acts
 
@@ -695,7 +695,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we are given such a homomorphism, then we say that G acts on X .
+> If we are given such a homomorphism, then we say that G acts on X.
 
 ### D4. faithful
 
@@ -706,7 +706,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If all the elements of G act differently, then the action is called faithful .
+> If all the elements of G act differently, then the action is called faithful.
 
 ### D5. 向量空间
 
@@ -717,7 +717,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Because of this, we say that G acts linearly on the vector space R 2 .
+> Because of this, we say that G acts linearly on the vector space R 2.
 
 ### D6. elements
 
@@ -728,7 +728,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For each x , the set of all elements of the form gx , as g ranges over G , is called the orbit of x .
+> For each x, the set of all elements of the form gx, as g ranges over G, is called the orbit of x.
 
 ### D7. transitive
 
@@ -750,7 +750,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Given a subgroup H of G , a left coset of H is a set of the form { gh : h ∈ H } , which is commonly denoted by gH .
+> Given a subgroup H of G, a left coset of H is a set of the form {gh : h ∈ H}, which is commonly denoted by gH.
 
 ### D9. stabilizer
 
@@ -761,7 +761,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This set is called the stabilizer of x .) Then one can check that the action of G on X is the same 1 as that of G on the left cosets of H x .
+> (This set is called the stabilizer of x.) Then one can check that the action of G on X is the same 1 as that of G on the left cosets of H x.
 
 ### D10. action
 
@@ -783,7 +783,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In fact, this subspace is an eigenspace [I.3 §4.3]: it consists of all vectors v such that ρ( 1 )v = ωv , which implies, since ρ is a representation, that ρ(r)v = ω r v .
+> In fact, this subspace is an eigenspace [I.3 §4.3]: it consists of all vectors v such that ρ(1)v = ωv, which implies, since ρ is a representation, that ρ(r)v = ω r v.
 
 ### D12. invariant
 
@@ -794,7 +794,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A subspace W of V is called G -invariant if gW = W for every g ∈ G .
+> A subspace W of V is called G -invariant if gW = W for every g ∈ G.
 
 ### D13. 表示
 
@@ -805,7 +805,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Such matrices are called permutation matrices .) By contrast, a general representation assigns an arbitrary invertible matrix.
+> (Such matrices are called permutation matrices.) By contrast, a general representation assigns an arbitrary invertible matrix.
 
 ### D14. 表示
 
@@ -827,7 +827,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The representation we have just discussed is called the left regular representation of G .
+> The representation we have just discussed is called the left regular representation of G.
 
 ### D16. character
 
@@ -838,7 +838,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The character χ ρ of ρ is defined to be its trace: that is, χ ρ is a function from G to C and χ ρ (g) = tr (ρ(g)) for each g in G .
+> The character χ ρ of ρ is defined to be its trace: that is, χ ρ is a function from G to C and χ ρ (g) = tr (ρ(g)) for each g in G.
 
 ### D17. 表示环
 
@@ -849,7 +849,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Let K G denote the vector space of all complex-valued functions on G with this property; it is called the representation ring of G .
+> Let K G denote the vector space of all complex-valued functions on G with this property; it is called the representation ring of G.
 
 ### D18. 表示
 
@@ -893,7 +893,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This representation of G is called the induced representation of W from H to G .
+> This representation of G is called the induced representation of W from H to G.
 
 ### D22. 群
 
@@ -915,7 +915,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This action linearizes to an action on L 2 (S 1 ) : if f is a squareintegrable function defined on S 1 and w belongs to the circle, then (w · f )(z) is defined to be f(w - 1 z) .
+> This action linearizes to an action on L 2 (S 1) : if f is a squareintegrable function defined on S 1 and w belongs to the circle, then (w · f)(z) is defined to be f(w - 1 z).
 
 ### D24. Laplacian
 
@@ -926,7 +926,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In particular, if f is an eigenfunction for the Laplacian (which means that Δ f = λf for some λ ∈ C ), then for each g ∈ SO ( 3 ) we have Δ gf = g Δ f = gλf = λgf , so gf is also an eigenfunction for Δ .
+> In particular, if f is an eigenfunction for the Laplacian (which means that Δ f = λf for some λ ∈ C), then for each g ∈ SO (3) we have Δ gf = g Δ f = gλf = λgf, so gf is also an eigenfunction for Δ.
 
 ### D25. Fourier
 
@@ -937,7 +937,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x .
+> First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x.
 
 ### D26. Plancherel
 
@@ -948,7 +948,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X .
+> A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X.
 
 ### D27. 能够
 
@@ -959,7 +959,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We can also split W s up as W + s ⊕ W - s , where W + and W - consist of the s s even and odd functions in W s , respectively.
+> We can also split W s up as W + s ⊕ W - s, where W + and W - consist of the s s even and odd functions in W s, respectively.
 
 ### D28. infinitesimal
 
@@ -981,7 +981,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, the determinant of a matrix is a polynomial in the matrix coefficients, so the group SL n , which consists of all matrices in GL n with determinant 1, is such a group.
+> For example, the determinant of a matrix is a polynomial in the matrix coefficients, so the group SL n, which consists of all matrices in GL n with determinant 1, is such a group.
 
 ### D30. real form
 
@@ -992,18 +992,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> When we say that SL n ( R ) and SU n ( R ) are both “real forms” of SL n ( C ) , what is meant more precisely is that in both cases the group can be described as a subgroup of some group of real matrices that consists of all solutions to a set of polynomial equations, and that when the same set of equations is applied instead to the group of complex matrices the result is isomorphic to SL n ( C ) .
+> When we say that SL n (R) and SU n (R) are both “real forms” of SL n (C), what is meant more precisely is that in both cases the group can be described as a subgroup of some group of real matrices that consists of all solutions to a set of polynomial equations, and that when the same set of equations is applied instead to the group of complex matrices the result is isomorphic to SL n (C).
 
 ### D31. real form
 
 - **英文术语:** real form
 - **证据位置:** PDF p.442-454; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“real form”： G( C ) has a compact real form。
+**中文结构化表述：** 当满足以下条件时，称该对象为“real form”： G(C) has a compact real form。
 
 **原文严谨表述：**
 
-> An algebraic group is called reductive if G( C ) has a compact real form.
+> An algebraic group is called reductive if G(C) has a compact real form.
 
 ### D32. Automorphic Forms，表示与
 
@@ -1019,7 +1019,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.443 · `high`
 
@@ -1084,7 +1084,7 @@ $$
 ### F7. mathematical-expression · PDF p.444 · `high`
 
 $$
-(g^{′}g)H.
+(g^{\\text{prime}}g)H.
 $$
 
 - **原始转写:** `(g′g)H.`
@@ -1114,7 +1114,7 @@ $$
 ### F10. equation-or-identity · PDF p.444 · `high`
 
 $$
-x^{′} = gx
+x^{\\text{prime}} = gx
 $$
 
 - **原始转写:** `x′= gx`
@@ -1134,7 +1134,7 @@ $$
 ### F12. mathematical-expression · PDF p.444 · `high`
 
 $$
-gH_{x}g^{- 1} .
+gH_{x}g^{- 1}.
 $$
 
 - **原始转写:** `gHxg-1.`
@@ -1143,9 +1143,11 @@ $$
 
 ### F13. definition · PDF p.444 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , DA, AD}, and {AC, CA, BD, DB}.
-$$
+```
 
 - **原始转写:** `, DA, AD}, and {AC, CA, BD, DB}.`
 - **英文上下文:** G on X, namely {AA, BB, CC, DD}, {AB, BA, BC, CB, CD, subgroups arises. Exercise. Check that in the example earlier the three An action of G on X is called transitive if there is just
@@ -1203,9 +1205,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.445 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \rho (1)v =
-$$
+```
 
 - **原始转写:** `ρ(1)v =`
 - **英文上下文:** [I.3 §4.3]: it consists of all vectors v such that ρ(1)v =
@@ -1227,27 +1231,29 @@ $$
 a_{n}(f )
 $$
 
-- **原始转写:** `an(f )`
-- **英文上下文:** an(f ) of a function f(θ) on the circle; note the formal
+- **原始转写:** `an(f)`
+- **英文上下文:** an(f) of a function f(θ) on the circle; note the formal
 - **转写说明:** clean mathematical typography
 
 ### F22. transform · PDF p.445 · `high`
 
 $$
-f(\theta )^{- 2 \pi i n\theta} d\theta .
+f(\theta )^{- 2 \pi i n\theta} d\theta.
 $$
 
 - **原始转写:** `-2πinθf(θ) dθ.`
-- **英文上下文:** an(f ) of a function f(θ) on the circle; note the formal similarity of the above formula to the Fourier expansion formula an(f ) = Now the interesting thing about the Fourier series of
+- **英文上下文:** an(f) of a function f(θ) on the circle; note the formal similarity of the above formula to the Fourier expansion formula an(f) = Now the interesting thing about the Fourier series of
 - **转写说明:** clean mathematical typography
 
 ### F23. transform · PDF p.445 · `low`
 
-$$
-a_{n}(f ) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `an(f ) =`
+```text
+a_{n}(f ) =
+```
+
+- **原始转写:** `an(f) =`
 - **英文上下文:** similarity of the above formula to the Fourier expansion e-2πinθf(θ) dθ. Now the interesting thing about the Fourier series of f is that, under favorable circumstances, it adds up to
 - **转写说明:** expression appears truncated
 
@@ -1293,9 +1299,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.445 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 /|G|
-$$
+```
 
 - **原始转写:** `/|G|`
 - **英文上下文:** exercise to show that the linear map 1/|G|
@@ -1303,9 +1311,11 @@ $$
 
 ### F29. mathematical-expression · PDF p.445 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \rho : G \to
-$$
+```
 
 - **原始转写:** `ρ : G →`
 - **英文上下文:** Moreover, if ρ : G →GL(V) is any representation of
@@ -1323,9 +1333,11 @@ $$
 
 ### F31. inequality · PDF p.445 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le ^{(( 1 / 16 ) + o( 1 ))n 2}\gamma _{n} \le 24^{(( 1 / 6 ) + o( 1 ))n 2} .
-$$
+```
 
 - **原始转写:** `((1/16)+o(1))n2⩽γn ⩽24((1/6)+o(1))n2.`
 - **英文上下文:** 3. the classification of finite simple groups [V.7] does at least allow us to estimate the number γn of subgroups of Sn up to conju- Equality is expected for the lower bound. IV.
@@ -1344,7 +1356,7 @@ $$
 ### F33. equation-or-identity · PDF p.446 · `high`
 
 $$
-G = W \oplus W^{′}
+G = W \oplus W^{\\text{prime}}
 $$
 
 - **原始转写:** `G = W ⊕W′`
@@ -1364,7 +1376,7 @@ $$
 ### F35. definition · PDF p.446 · `high`
 
 $$
-G to\mathbb{C} and \chi _{\rho}(g) = \operatorname{tr}(\rho (g))
+G to\mathbb{C} \text{and} \chi _{\rho}(g) = \operatorname{tr}(\rho (g))
 $$
 
 - **原始转写:** `G to C and χρ(g) = tr(ρ(g))`
@@ -1373,9 +1385,11 @@ $$
 
 ### F36. equation-or-identity · PDF p.446 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (AB) =
-$$
+```
 
 - **原始转写:** `(AB) =`
 - **英文上下文:** in G. Since tr(AB) = tr(BA) for any two matrices A and
@@ -1404,7 +1418,7 @@ $$
 ### F39. series-or-sum · PDF p.446 · `high`
 
 $$
-⟨\chi , \psi ⟩= |G|^{- 1} \sum
+\langle \chi, \psi \rangle = |G|^{- 1} \sum
 $$
 
 - **原始转写:** `⟨χ, ψ⟩= |G|-1 \sum`
@@ -1423,9 +1437,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.447 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \rho : D_{8} \to
-$$
+```
 
 - **原始转写:** `ρ : D8 →`
 - **英文上下文:** representation: the homomorphism ρ : D8 →GL1 that
@@ -1433,9 +1449,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.447 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |G| =
-$$
+```
 
 - **原始转写:** `|G| =`
 - **英文上下文:** have the formula |G| =
@@ -1443,9 +1461,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.447 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |G| = 8 = 2^{2} + 1 + 1 + (\dim V_{4})^{2} +
-$$
+```
 
 - **原始转写:** `|G| = 8 = 22+ 1 + 1 + (dim V4)2+`
 - **英文上下文:** 90◦rotation, 180◦rotation), so we know that there are just two more rows. (dim V5)2implies that these missing representations are one dimensional. One way of getting the missing
@@ -1463,9 +1483,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.447 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 V_{5})^{2}
-$$
+```
 
 - **原始转写:** `V5)2`
 - **英文上下文:** (dim V5)2implies that these missing representations
@@ -1513,9 +1535,11 @@ $$
 
 ### F50. equation-or-identity · PDF p.447 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L^{2}(G/H, W) = {f : G \to W | f(gh) = h^{- 1} f(g), g \in
-$$
+```
 
 - **原始转写:** `L2(G/H, W) = {f : G →W | f(gh) = h-1f(g), g ∈`
 - **英文上下文:** group of G. As well as looking at L2(G/H), we can consider, for every representation W of H, the vector space G, h ∈H}; in geometric language, for those who prefer it, this is the space of sections of the associated
@@ -1523,9 +1547,11 @@ $$
 
 ### F51. mathematical-expression · PDF p.447 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G, h \in H}
-$$
+```
 
 - **原始转写:** `G, h ∈H}`
 - **英文上下文:** G, h ∈H}; in geometric language, for those who pre-
@@ -1533,9 +1559,11 @@ $$
 
 ### F52. mathematical-expression · PDF p.447 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 3)e^{\pi}\sqrt{}^{( 2 n/ 3 )} .
-$$
+```
 
 - **原始转写:** `3)eπ√(2n/3).`
 - **英文上下文:** object, it is far smaller than the set of all subgroups of Sn: hardy [VI.73] and ramanujan [VI.82] showed that the number of partitions of n is about (1/4n IV.
@@ -1543,9 +1571,11 @@ $$
 
 ### F53. mathematical-expression · PDF p.447 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1/4n
-$$
+```
 
 - **原始转写:** `(1/4n`
 - **英文上下文:** √ (2n/3). IV. Branches of Mathematics
@@ -1588,7 +1618,7 @@ f(w^{- 1} z)
 $$
 
 - **原始转写:** `f(w-1z)`
-- **英文上下文:** circle, then (w · f )(z) is defined to be f(w-1z). That
+- **英文上下文:** circle, then (w · f)(z) is defined to be f(w-1z). That
 - **转写说明:** clean mathematical typography
 
 ### F58. definition · PDF p.448 · `medium`
@@ -1597,15 +1627,17 @@ $$
 (w \cdot f )(z)
 $$
 
-- **原始转写:** `(w · f )(z)`
-- **英文上下文:** circle, then (w · f )(z) is defined to be f(w-1z). That
+- **原始转写:** `(w · f)(z)`
+- **英文上下文:** circle, then (w · f)(z) is defined to be f(w-1z). That
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F59. mathematical-expression · PDF p.448 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z^{n}.)
-$$
+```
 
 - **原始转写:** `zn.)`
 - **英文上下文:** “trigonometric” if one writes eiθfor z and einθfor zn.)
@@ -1613,9 +1645,11 @@ $$
 
 ### F60. equation-or-identity · PDF p.448 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi _{n}(w_{- 1} z) = w_{- n} \phi _{n} \phi (z)_{n}(z) = z^{n}, then (w \cdot \phi _{n})(z) =
-$$
+```
 
 - **原始转写:** `φn(w-1z) = w-nφn φ(z)n(z) = zn, then (w · φn)(z) =`
 - **英文上下文:** “trigonometric” if one writes eiθfor z and einθfor zn.) for all groups. ter table that hint at properties of the desired nontiple of φn for each w, so the one-dimensional sub-
@@ -1718,7 +1752,7 @@ $$
 $$
 
 - **原始转写:** `∂y2 + ∂2`
-- **英文上下文:** ∂x2 + ∂2 ∂2 ∂z2 . Δ =
+- **英文上下文:** ∂x2 + ∂2 ∂2 ∂z2. Δ =
 - **转写说明:** clean mathematical typography
 
 ### F71. definition · PDF p.449 · `high`
@@ -1734,10 +1768,10 @@ $$
 ### F72. mathematical-expression · PDF p.449 · `high`
 
 $$
-\partial z_{2} .
+\partial z_{2}.
 $$
 
-- **原始转写:** `∂z2 .`
+- **原始转写:** `∂z2.`
 - **英文上下文:** ∂2 ∂y2 + ∂2 Δ = That is, g(Δf) = Δ(gf) for any g ∈G and any
 - **转写说明:** clean mathematical typography
 
@@ -1748,7 +1782,7 @@ g \in G
 $$
 
 - **原始转写:** `g ∈G`
-- **英文上下文:** ∂z2 . Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
+- **英文上下文:** ∂z2. Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
 - **转写说明:** clean mathematical typography
 
 ### F74. equation-or-identity · PDF p.449 · `high`
@@ -1758,7 +1792,7 @@ g(\Delta f) = \Delta (gf)
 $$
 
 - **原始转写:** `g(Δf) = Δ(gf)`
-- **英文上下文:** ∂z2 . Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
+- **英文上下文:** ∂z2. Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
 - **转写说明:** clean mathematical typography
 
 ### F75. equation-or-identity · PDF p.449 · `high`
@@ -1774,17 +1808,17 @@ $$
 ### F76. equation-or-identity · PDF p.449 · `high`
 
 $$
-\Delta gf = g\Delta f = g\lambda f = \lambda gf ,
+\Delta gf = g\Delta f = g\lambda f = \lambda gf,
 $$
 
-- **原始转写:** `Δgf = gΔf = gλf = λgf ,`
+- **原始转写:** `Δgf = gΔf = gλf = λgf,`
 - **英文上下文:** Δf = λf for some λ ∈C), then for each g ∈SO(3) we have so gf is also an eigenfunction for Δ. Therefore, the space Vλ of all eigenvectors for the Laplacian with
 - **转写说明:** clean mathematical typography
 
 ### F77. inequality · PDF p.449 · `high`
 
 $$
-L^{2}(S^{2}) =_{n \ge 0} V_{2 n( 2 n + 2 )} ,
+L^{2}(S^{2}) =_{n \ge 0} V_{2 n( 2 n + 2 )},
 $$
 
 - **原始转写:** `L2(S2) =n⩾0V2n(2n+2),`
@@ -1833,9 +1867,11 @@ $$
 
 ### F82. definition · PDF p.449 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \chi _{\lambda}(x) =
-$$
+```
 
 - **原始转写:** `χλ(x) =`
 - **英文上下文:** number λ we can define the function χλ by χλ(x) =
@@ -1863,9 +1899,11 @@ $$
 
 ### F85. definition · PDF p.449 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (\lambda )^ =
-$$
+```
 
 - **原始转写:** `f (λ)^ =`
 - **英文上下文:** we define the Fourier transform f^ of f by the formula f(x)e2πiλxdx. The desired decomposition of ^f (λ)e-2πiλx dλ. This, the Fourier f is then f(x) =
@@ -1883,9 +1921,11 @@ $$
 
 ### F87. transform · PDF p.449 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** f (λ)^ = ^f (λ)e-2πiλx dλ. This, the Fourier inversion formula, tells us that f is a weighted integral of the functions χλ. We can also think of it as some-
@@ -1904,7 +1944,7 @@ $$
 ### F89. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = mw_{m} ,
+\cdot w_{m} = mw_{m},
 $$
 
 - **原始转写:** `· wm = mwm,`
@@ -1914,7 +1954,7 @@ $$
 ### F90. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = (m -s)w_{m + 2} ,
+\cdot w_{m} = (m -s)w_{m + 2},
 $$
 
 - **原始转写:** `· wm = (m -s)wm+2,`
@@ -1924,7 +1964,7 @@ $$
 ### F91. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = (-m -s)w_{m - 2} .
+\cdot w_{m} = (-m -s)w_{m - 2}.
 $$
 
 - **原始转写:** `· wm = (-m -s)wm-2.`
@@ -1993,9 +2033,11 @@ $$
 
 ### F98. mathematical-expression · PDF p.450 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 W_{s}^{+} \oplus W\frac{-}{s}, where W +
-$$
+```
 
 - **原始转写:** `Ws+⊕W -s, where W +`
 - **英文上下文:** shall denote by Ws, are of this form. We can also split used an averaging process to show that reducible repand Wconsist of the
@@ -2013,9 +2055,11 @@ $$
 
 ### F100. mathematical-expression · PDF p.450 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{c - a}
-$$
+```
 
 - **原始转写:** `c -a)`
 - **英文上下文:** they contain an invariant subspace of dimension s + 1. matrices of trace 0, with (a b sum of irreducible representations. (One can do some- Every element of Ws is a function on R2. If we restrict
@@ -2043,9 +2087,11 @@ $$
 
 ### F103. equation-or-identity · PDF p.450 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** x2+ y2= 1. There is a unique extension of this from a
@@ -2093,9 +2139,11 @@ $$
 
 ### F108. mathematical-expression · PDF p.451 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{1 x}
-$$
+```
 
 - **原始转写:** `(1 x`
 - **英文上下文:** action of Z/pZ on the space F2 pthat takes x to the 2 × 2 1 0). This is reducible, since the column vector (1
@@ -2304,7 +2352,7 @@ $$
 ### F129. definition · PDF p.454 · `high`
 
 $$
-(SL_{n}, PGL (G,_{n}).^{L} G) are (GL_{n}, GL_{n}), (SO_{2 n + 1} , Sp_{2 n} ), and
+(SL_{n}, PGL (G,_{n}).^{L} G) are (GL_{n}, GL_{n}), (SO_{2 n + 1}, Sp_{2 n} ), \text{and}
 $$
 
 - **原始转写:** `(SLn, PGL (G,n).LG) are (GLn, GLn), (SO2n+1, Sp2n), and`
@@ -2350,37 +2398,37 @@ $$
 
 **中文导读：** 这是“表示论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, any finite group of order n is a subgroup of the symmetric group [III.68] S n (this is “Cayley’s theorem,” which follows by considering the action of G on itself), so in order to list the conjugacy classes of subgroups of the symmetric group S n one must understand all finite groups of size less than n .
+> For example, any finite group of order n is a subgroup of the symmetric group [III.68] S n (this is “Cayley’s theorem,” which follows by considering the action of G on itself), so in order to list the conjugacy classes of subgroups of the symmetric group S n one must understand all finite groups of size less than n.
 
 ### T4. 公式性陈述 · PDF p.442-454 · `medium`
 
 **中文导读：** 这是“表示论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Moreover, if ρ : G → GL (V) is any representation of Z /n Z , then we can write it as a direct sum of these representations by imitating the formula for finding the Fourier mode of a function.
+> Moreover, if ρ : G → GL (V) is any representation of Z /n Z, then we can write it as a direct sum of these representations by imitating the formula for finding the Fourier mode of a function.
 
 ### T5. 公式性陈述 · PDF p.442-454 · `medium`
 
 **中文导读：** 这是“表示论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics formula ∑ p ω = 1 ω - r ρ(r). n 0 ⩽ r<n Then p ω is an element of End (V) , and one can check that it is actually a projection [III.50 §3.5] onto a subspace V ω of V .
+> Branches of Mathematics formula ∑ p ω = 1 ω - r ρ(r). n 0 ⩽ r<n Then p ω is an element of End (V), and one can check that it is actually a projection [III.50 §3.5] onto a subspace V ω of V.
 
 ### T6. 公式性陈述 · PDF p.442-454 · `medium`
 
 **中文导读：** 这是“表示论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The projection p ω should be thought of as the analogue of the n th fourier coefficient [III.27] a n (f ) of a function f(θ) on the circle; note the formal similarity of the above formula to the Fourier expansion e - 2 π i nθ f(θ) d θ . formula a n (f ) = Now the interesting thing about the Fourier series of f is that, under favorable circumstances, it adds up to f itself: that is, it decomposes f into trigonometric functions [III.92].
+> The projection p ω should be thought of as the analogue of the n th fourier coefficient [III.27] a n (f) of a function f(θ) on the circle; note the formal similarity of the above formula to the Fourier expansion e - 2 π i nθ f(θ) d θ. formula a n (f) = Now the interesting thing about the Fourier series of f is that, under favorable circumstances, it adds up to f itself: that is, it decomposes f into trigonometric functions [III.92].
 
 ### T7. 理论陈述 · PDF p.442-454 · `medium`
 
 **中文导读：** 这是“表示论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The composition of any two distinct projections p ω is 0, from which it can be shown that - V = V ω . ω We can write each subspace V ω as a sum of onedimensional spaces, which are copies of C , and the restriction of ρ to any one of these is just the simple representation χ ω defined earlier.
+> The composition of any two distinct projections p ω is 0, from which it can be shown that - V = V ω. ω We can write each subspace V ω as a sum of onedimensional spaces, which are copies of C, and the restriction of ρ to any one of these is just the simple representation χ ω defined earlier.
 
 ### T8. 公式性陈述 · PDF p.442-454 · `medium`
 
 **中文导读：** 这是“表示论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This gives us an action of G on L 2 (X) , which can be defined by a simple formula: if f is a function in L 2 (X) , then gf is the function defined by (gf)(x) = f(g - 1 x) .
+> This gives us an action of G on L 2 (X), which can be defined by a simple formula: if f is a function in L 2 (X), then gf is the function defined by (gf)(x) = f(g - 1 x).
 
 ### T9. 定理 · PDF p.442-454 · `high`
 
@@ -2392,13 +2440,13 @@ $$
 
 **中文导读：** 这是“表示论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This theorem tells us how many irreducible representations there are for a finite group, and, more colorfully, that representation theory is a “non-Abelian analogue of Fourier decomposition.” Let ρ : G → End (V) be a representation of G .
+> This theorem tells us how many irreducible representations there are for a finite group, and, more colorfully, that representation theory is a “non-Abelian analogue of Fourier decomposition.” Let ρ : G → End (V) be a representation of G.
 
 ### T11. 定理 · PDF p.442-454 · `high`
 
 **中文导读：** 这是“表示论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The basic theorem of the subject is that this array is a square .
+> The basic theorem of the subject is that this array is a square.
 
 ### T12. 定理 · PDF p.442-454 · `high`
 
@@ -2410,7 +2458,7 @@ $$
 
 **中文导读：** 这是“表示论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> On the rephave the formula | G | = resentation side, there is a similar formula, which arises from the decomposition of the regular representation L 2 (G) into irreducibles: | G | = V irreducible ( dim V) 2 .
+> On the rephave the formula | G | = resentation side, there is a similar formula, which arises from the decomposition of the regular representation L 2 (G) into irreducibles: | G | = V irreducible (dim V) 2.
 
 ### T14. 公式性陈述 · PDF p.442-454 · `medium`
 
@@ -2422,7 +2470,7 @@ $$
 
 **中文导读：** 这是“表示论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> When G = Z /n Z , our description of the n irreducible representations above implies that all the entries of this matrix are roots of unity.
+> When G = Z /n Z, our description of the n irreducible representations above implies that all the entries of this matrix are roots of unity.
 
 ### T16. 定理 · PDF p.442-454 · `high`
 
@@ -2440,19 +2488,19 @@ $$
 
 **中文导读：** 这是“表示论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The equality | G | = 8 = 2 2 + 1 + 1 + ( dim V 4 ) 2 + ( dim V 5 ) 2 implies that these missing representations are one dimensional.
+> The equality | G | = 8 = 2 2 + 1 + 1 + (dim V 4) 2 + (dim V 5) 2 implies that these missing representations are one dimensional.
 
 ### T19. 公式性陈述 · PDF p.442-454 · `medium`
 
 **中文导读：** 这是“表示论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since this map squares to the identity map, it gives us an action of Z / 2 Z on S 1 , which becomes a representation of Z / 2 Z on H 1 (S 1 ) = R (which represents the identity as multiplication by 1 and the other element of Z / 2 Z as multiplication by - 1).
+> Since this map squares to the identity map, it gives us an action of Z / 2 Z on S 1, which becomes a representation of Z / 2 Z on H 1 (S 1) = R (which represents the identity as multiplication by 1 and the other element of Z / 2 Z as multiplication by - 1).
 
 ### T20. 理论陈述 · PDF p.442-454 · `medium`
 
 **中文导读：** 这是“表示论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that the action of G on L 2 (S 2 ) commutes with the Laplacian , the differential operator Δ on L 2 (S 2 ) defined by ∂x 2 + ∂ 2 ∂ 2 ∂y 2 + ∂ 2 ∂z 2 . Δ = That is, g( Δ f) = Δ (gf) for any g ∈ G and any (sufficiently smooth) function f .
+> It can be shown that the action of G on L 2 (S 2) commutes with the Laplacian, the differential operator Δ on L 2 (S 2) defined by ∂x 2 + ∂ 2 ∂ 2 ∂y 2 + ∂ 2 ∂z 2. Δ = That is, g(Δ f) = Δ (gf) for any g ∈ G and any (sufficiently smooth) function f.
 
 ### T21. 定理 · PDF p.442-454 · `high`
 
@@ -2464,37 +2512,37 @@ $$
 
 **中文导读：** 这是“表示论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Noncompact Groups, Groups in Characteristic p , and Lie Algebras The “character table is square” theorem focuses our attention on groups with nice conjugacy-class structure.
+> Noncompact Groups, Groups in Characteristic p, and Lie Algebras The “character table is square” theorem focuses our attention on groups with nice conjugacy-class structure.
 
 ### T23. 公式性陈述 · PDF p.442-454 · `medium`
 
 **中文导读：** 这是“表示论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x .
+> First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x.
 
 ### T24. 公式性陈述 · PDF p.442-454 · `medium`
 
 **中文导读：** 这是“表示论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This, the Fourier f is then f(x) = inversion formula , tells us that f is a weighted integral of the functions χ λ .
+> This, the Fourier f is then f(x) = inversion formula, tells us that f is a weighted integral of the functions χ λ.
 
 ### T25. 定理 · PDF p.442-454 · `high`
 
 **中文导读：** 这是“表示论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X .
+> A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X.
 
 ### T26. 公式性陈述 · PDF p.442-454 · `medium`
 
 **中文导读：** 这是“表示论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For those readers unfamiliar with Lie algebras, we will say only that the Lie algebra of a Lie group G keeps track of the action of elements of G that are “infinitesimally close to the identity,” and that in this case the Lie algebra sl 2 can be identified with the space of 2 × 2 matrices of trace 0, with ( a b c - a ) acting as the differential operator ( - ax - by)(∂/∂x) + ( - cx + ay)(∂/∂y) .
+> For those readers unfamiliar with Lie algebras, we will say only that the Lie algebra of a Lie group G keeps track of the action of elements of G that are “infinitesimally close to the identity,” and that in this case the Lie algebra sl 2 can be identified with the space of 2 × 2 matrices of trace 0, with (a b c - a) acting as the differential operator (- ax - by)(∂/∂x) + (- cx + ay)(∂/∂y).
 
 ### T27. 公式性陈述 · PDF p.442-454 · `medium`
 
 **中文导读：** 这是“表示论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For SL 2 ( R ) , the representations we have just constructed (which were subquotients of W ± s ) exhaust all the irreducible representations, 7 and there is a Plancherel formula for L 2 ( R 2 ) that tells us which ones appear in L 2 ( R 2 ) and with what multiplicity: ∞ W - 1 + i t e i t d t.
+> For SL 2 (R), the representations we have just constructed (which were subquotients of W ± s) exhaust all the irreducible representations, 7 and there is a Plancherel formula for L 2 (R 2) that tells us which ones appear in L 2 (R 2) and with what multiplicity: ∞ W - 1 + i t e i t d t.
 
 ### T28. 定理 · PDF p.442-454 · `high`
 
@@ -2518,13 +2566,13 @@ $$
 
 **中文导读：** 这是“表示论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Brauer proved just such a theorem, pairing the characters with p -semisimple conjugacy classes in G : that is, conjugacy classes of elements whose order is not divisible by p .
+> Brauer proved just such a theorem, pairing the characters with p -semisimple conjugacy classes in G : that is, conjugacy classes of elements whose order is not divisible by p.
 
 ### T32. 定理 · PDF p.442-454 · `high`
 
 **中文导读：** 这是“表示论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Objects in this category do not necessarily decompose as a direct sum of irreducibles (one says that the category is not semisimple ), and can occur in infinite families, but irreducible objects pair offin some precise way with certain “diagonalizable” conjugacy classes in the group—there is always some kind of analogue of “the character table is square” theorem.
+> Objects in this category do not necessarily decompose as a direct sum of irreducibles (one says that the category is not semisimple), and can occur in infinite families, but irreducible objects pair offin some precise way with certain “diagonalizable” conjugacy classes in the group—there is always some kind of analogue of “the character table is square” theorem.
 
 ### T33. 公式性陈述 · PDF p.442-454 · `medium`
 
@@ -2554,7 +2602,7 @@ $$
 
 **中文导读：** 这是“表示论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The “philosophy” suggested by the theorem that the character table is square suggests that the representation theory should also admit such a decoupling: it should be built out of the representation theory of k ∗ , which is the analogue of the circle, and out of the combinatorial structure of G( k) ¯ (such as the finite groups W ).
+> The “philosophy” suggested by the theorem that the character table is square suggests that the representation theory should also admit such a decoupling: it should be built out of the representation theory of k ∗, which is the analogue of the circle, and out of the combinatorial structure of G(k) ¯ (such as the finite groups W).
 
 ### T38. 定理 · PDF p.442-454 · `high`
 

@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# There Are Uncountably Many Nonisomorphic Finitely Generated Groups：complete mathematical theory card
+# There Are Uncountably Many Nonisomorphic Finitely Generated Groups: complete mathematical theory card
 
 > 中文: **There Are Uncountably Many Nonisomorphic Finitely Generated Groups**
 
@@ -126,12 +126,12 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.461 · `high`
 
 $$
-\mathbb{Z}_{p \in P p}, where P
+\mathbb{Z}_{p \in P p}, \text{where} P
 $$
 
 - **Source transcription:** `p∈PZp, where P`

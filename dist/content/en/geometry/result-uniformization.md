@@ -268,7 +268,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Uniformization Theorem：complete mathematical theory card
+# The Uniformization Theorem: complete mathematical theory card
 
 > 中文: **一致化定理**
 
@@ -289,7 +289,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 黎曼 mapping 定理
 - **Evidence:** PDF p.751-752; confidence `high`
 
-This result is called the Riemann mapping theorem .
+This result is called the Riemann mapping theorem.
 
 
 ## Formulae and mathematical expressions
@@ -308,7 +308,7 @@ If a Riemann surface is simply connected [III.93], then the uniformization theor
 
 ### T3. Theory statement · PDF p.751-752 · `medium`
 
-Loosely speaking, these spaces “look the same from every point.” It can be shown that an open subset of C that is not the whole of C cannot be biholomorphically equivalent to the sphere or to C .
+Loosely speaking, these spaces “look the same from every point.” It can be shown that an open subset of C that is not the whole of C cannot be biholomorphically equivalent to the sphere or to C.
 
 ### T4. Theorem · PDF p.751-752 · `high`
 
@@ -320,7 +320,7 @@ This proves that any such set, no matter how irregular its boundary might be, ca
 
 ### T6. Theorem · PDF p.751-752 · `high`
 
-This result is called the Riemann mapping theorem .
+This result is called the Riemann mapping theorem.
 
 ### T7. Theorem · PDF p.751-752 · `high`
 

@@ -130,7 +130,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The theory of critical phenomena is now guided to a large degree by a profound insight from physics known as universality , which, at present, is more of a philosophy than a mathematical theorem.
+> The theory of critical phenomena is now guided to a large degree by a profound insight from physics known as universality, which, at present, is more of a philosophy than a mathematical theorem.
 
 
 ## 数学概念清单

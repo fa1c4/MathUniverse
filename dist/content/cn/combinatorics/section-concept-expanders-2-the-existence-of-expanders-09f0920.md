@@ -205,7 +205,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Graphs that can be efficiently described in this way (so that listing the neighbors of a vertex takes a time that is polynomial in the logarithm of the number of vertices) are called strongly explicit .
+> Graphs that can be efficiently described in this way (so that listing the neighbors of a vertex takes a time that is polynomial in the logarithm of the number of vertices) are called strongly explicit.
 
 ### D2. 0的inverse
 
@@ -216,12 +216,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This time the vertex set is Z p , and a vertex x is connected to x + 1, x - 1, and x - 1 (where this is the inverse of x mod p , and we define the inverse of 0 to be 0).
+> This time the vertex set is Z p, and a vertex x is connected to x + 1, x - 1, and x - 1 (where this is the inverse of x mod p, and we define the inverse of 0 to be 0).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.220 · `high`
 
@@ -235,9 +235,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.220 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S is d|S|(n -|S|)/n
-$$
+```
 
 - **原始转写:** `S is d|S|(n -|S|)/n`
 - **英文上下文:** dom, then the expected number of edges leaving a set a vertex takes a time that is polynomial in the loga- 2d)|S|. Stanrithm of the number of vertices) are called strongly
@@ -245,9 +247,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.220 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d)_{2}|S|
-$$
+```
 
 - **原始转写:** `2d)|S|`
 - **英文上下文:** a vertex takes a time that is polynomial in the loga- S is d|S|(n -|S|)/n, which is at least (1 rithm of the number of vertices) are called strongly dard “tail estimates” are then used to prove that, for
@@ -255,9 +259,11 @@ $$
 
 ### F4. probability · PDF p.220 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c|S|
-$$
+```
 
 - **原始转写:** `c|S|`
 - **英文上下文:** So with high probability all sets S have at least c|S|
@@ -275,9 +281,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.220 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x, y -x), (x, y) (x +y are +1 (x, y) +, (x y, y) -y, (x +1 -, y)y, y), (x, y, (x, y +x + + x)1),,
-$$
+```
 
 - **原始转写:** `(x, y -x), (x, y) (x +y are +1 (x, y) +, (x y, y) -y, (x +1 -, y)y, y), (x, y, (x, y +x + + x)1),,`
 - **英文上下文:** Zm is the set of all integers mod m. The neighbors of them to be handled.) description of any expander: it merely proves that (x, y -x + 1) (all operations are mod m). Margulis’s

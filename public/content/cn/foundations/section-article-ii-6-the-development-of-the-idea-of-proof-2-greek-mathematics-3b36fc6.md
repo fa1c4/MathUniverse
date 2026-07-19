@@ -179,16 +179,16 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.154 · `high`
 
 $$
-a_{1}, a_{2}, . . . , a_{n + 1}
+a_{1}, a_{2},..., a_{n + 1}
 $$
 
-- **原始转写:** `a1, a2, . . . , an+1`
-- **英文上下文:** geometric progression a1, a2, . . . , an+1, we have
+- **原始转写:** `a1, a2,..., an+1`
+- **英文上下文:** geometric progression a1, a2,..., an+1, we have
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.154 · `high`
@@ -220,13 +220,13 @@ $$
 
 **中文导读：** 这是“Greek Mathematics”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An D A E F B C Figure 1 Proposition I.37 of Euclid’s Elements .
+> An D A E F B C Figure 1 Proposition I.37 of Euclid’s Elements.
 
 ### T4. 理论陈述 · PDF p.154-156 · `medium`
 
 **中文导读：** 这是“Greek Mathematics”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A B C G D E F L K H Figure 2 Proposition IX.35 of Euclid’s Elements . example is proposition I.1: “On a given finite straight line to construct an equilateral triangle.” The same six parts of the proof and the diagram invariably appear in propositions of this kind as well.
+> A B C G D E F L K H Figure 2 Proposition IX.35 of Euclid’s Elements. example is proposition I.1: “On a given finite straight line to construct an equilateral triangle.” The same six parts of the proof and the diagram invariably appear in propositions of this kind as well.
 
 ### T5. 理论陈述 · PDF p.154-156 · `medium`
 
@@ -238,7 +238,7 @@ $$
 
 **中文导读：** 这是“Greek Mathematics”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In more modern terms, an equivalent to this theorem would state that, given a geometric progression a 1 , a 2 , . . . , a n + 1 , we have (a n + 1 - a 1 ) : (a 1 + a 2 + · · · + a n ) = (a 2 - a 1 ) : a 1 .
+> In more modern terms, an equivalent to this theorem would state that, given a geometric progression a 1, a 2,..., a n + 1, we have (a n + 1 - a 1) : (a 1 + a 2 + · · · + a n) = (a 2 - a 1) : a 1.
 
 ### T7. 理论陈述 · PDF p.154-156 · `medium`
 
@@ -274,7 +274,7 @@ $$
 
 **中文导读：** 这是“Greek Mathematics”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Origins of Modern Mathematics A O R E K S H D B F L M G Q P C Figure 3 Proposition XII.2 of Euclid’s Elements . ple states that, given two unequal magnitudes of the same kind, A , B (be they two lengths, two areas, or two volumes), with A greater than B , and if we subtract from A a magnitude which is greater than A/ 2, and from the remainder we subtract a magnitude that is greater than its half, and if this process is iterated a sufficient number of times, then we will eventually remain with a magnitude that is smaller than B .
+> The Origins of Modern Mathematics A O R E K S H D B F L M G Q P C Figure 3 Proposition XII.2 of Euclid’s Elements. ple states that, given two unequal magnitudes of the same kind, A, B (be they two lengths, two areas, or two volumes), with A greater than B, and if we subtract from A a magnitude which is greater than A/ 2, and from the remainder we subtract a magnitude that is greater than its half, and if this process is iterated a sufficient number of times, then we will eventually remain with a magnitude that is smaller than B.
 
 ### T13. 理论陈述 · PDF p.154-156 · `medium`
 

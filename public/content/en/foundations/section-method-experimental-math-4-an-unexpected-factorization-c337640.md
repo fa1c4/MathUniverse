@@ -109,7 +109,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# An Unexpected Factorization：complete mathematical theory card
+# An Unexpected Factorization: complete mathematical theory card
 
 > 中文: **An Unexpected Factorization**
 
@@ -142,7 +142,7 @@ The key point, as it turns out, is that in Gessel’s determinant (5), the matri
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.1019 · `high`
 
@@ -216,9 +216,11 @@ $$
 
 ### F8. matrix · PDF p.1019 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |i -j|
-$$
+```
 
 - **Source transcription:** `|i -j|`
 - **Context:** minant (5), the matrix entries depend only on |i -j|
@@ -231,13 +233,13 @@ a_{- i} = a_{i},
 $$
 
 - **Source transcription:** `a-i = ai,`
-- **Context:** follows. If a0, a1, . . . is some sequence, and a-i = ai,
+- **Context:** follows. If a0, a1,... is some sequence, and a-i = ai,
 - **Transcription note:** clean mathematical typography
 
 ### F10. inequality · PDF p.1019 · `high`
 
 $$
-u_{n \ge 0}^{k}(n)x^{2 n} = \det(I_{| i - j |} (2x))_{i,j = 1 ,...,k} ,
+u_{n \ge 0}^{k}(n)x^{2 n} = \det(I_{| i - j |} (2x))_{i,j = 1,...,k},
 $$
 
 - **Source transcription:** `n⩾0uk(n)x2n= det(I|i-j|(2x))i,j=1,...,k,`
@@ -246,9 +248,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.1019 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =(a \det^{i - j})(a\frac{2}{i,j}_{i}^{m}\frac{=}{-}\frac{1}{j} + a_{i + j - 1} )^{m}
-$$
+```
 
 - **Source transcription:** `=(a deti-j)(a2i,jmi=-1j + ai+j-1)m`
 - **Context:** (5) then we have i,j=1det(ai-j -ai+j-1)m i,j=1.
@@ -267,7 +271,7 @@ $$
 ### F13. equation-or-identity · PDF p.1019 · `high`
 
 $$
-\det_{i,j = 1}(a_{i - j} -a_{i + j - 1} )\frac{m}{i,j}_{= 1} .
+\det_{i,j = 1}(a_{i - j} -a_{i + j - 1} )\frac{m}{i,j}_{= 1}.
 $$
 
 - **Source transcription:** `i,j=1det(ai-j -ai+j-1)mi,j=1.`
@@ -276,9 +280,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.1019 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 j!^{2}(jt) +^{2 j} \nu )^{+ \nu}!.
-$$
+```
 
 - **Source transcription:** `j!2(jt) +2j ν)+ν!.`
 - **Context:** (1 ∞ Iν(t) = j=0
@@ -316,9 +322,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.1019 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 U_{k}(x) =
-$$
+```
 
 - **Source transcription:** `Uk(x) =`
 - **Context:** x2n xn. and Yk(x) =
@@ -326,9 +334,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.1019 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Y_{k}(x) =
-$$
+```
 
 - **Source transcription:** `Yk(x) =`
 - **Context:** Uk(x) = and n!2 n!
@@ -351,16 +361,16 @@ U_{k}(x) = Y_{k}(x)Y_{k}(-x)
 $$
 
 - **Source transcription:** `Uk(x) = Yk(x)Yk(-x)`
-- **Context:** In terms of these two generating functions, the general factorization theorem states that (k = 2, 4, 6, . . . ). Why is it useful to have such factorizations? For one
+- **Context:** In terms of these two generating functions, the general factorization theorem states that (k = 2, 4, 6,...). Why is it useful to have such factorizations? For one
 - **Transcription note:** clean mathematical typography
 
 ### F22. equation-or-identity · PDF p.1019 · `high`
 
 $$
-(k = 2, 4, 6, . . . ).
+(k = 2, 4, 6,... ).
 $$
 
-- **Source transcription:** `(k = 2, 4, 6, . . . ).`
+- **Source transcription:** `(k = 2, 4, 6,...).`
 - **Context:** factorization theorem states that Uk(x) = Yk(x)Yk(-x) Why is it useful to have such factorizations? For one thing we can equate the coefficients of like powers of x
 - **Transcription note:** clean mathematical typography
 
@@ -377,7 +387,7 @@ $$
 ### F24. equation-or-identity · PDF p.1019 · `high`
 
 $$
-(I_{| i - j |} (2x))_{i,j = 1 , 2} = I^{2}
+(I_{| i - j |} (2x))_{i,j = 1, 2} = I^{2}
 $$
 
 - **Source transcription:** `(I|i-j|(2x))i,j=1,2 = I2`
@@ -409,11 +419,11 @@ $$
 
 ### T1. Theorem · PDF p.1018-1020 · `high`
 
-A spectacular theorem of Gessel (1990) states that ∑ u k (n) x 2 n = det (I | i - j | ( 2 x)) i,j = 1 ,...,k , n !
+A spectacular theorem of Gessel (1990) states that ∑ u k (n) x 2 n = det (I | i - j | (2 x)) i,j = 1,...,k, n!
 
 ### T2. Theorem · PDF p.1018-1020 · `high`
 
-2 n ! n ⩾ 0 n ⩾ 0 In terms of these two generating functions, the general factorization theorem states that U k (x) = Y k (x)Y k ( - x) (k = 2 , 4 , 6 , . . . ).
+2 n! n ⩾ 0 n ⩾ 0 In terms of these two generating functions, the general factorization theorem states that U k (x) = Y k (x)Y k (- x) (k = 2, 4, 6,...).
 
 ### T3. Formula / identity · PDF p.1018-1020 · `medium`
 

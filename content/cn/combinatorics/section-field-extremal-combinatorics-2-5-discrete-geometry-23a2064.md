@@ -146,7 +146,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.593 · `high`
 
@@ -180,9 +180,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.593 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ⌊\sqrt{}m⌋
-$$
+```
 
 - **原始转写:** `⌊√m⌋`
 - **英文上下文:** prove it by letting P contain all the points of a ⌊√m⌋by
@@ -201,7 +203,7 @@ $$
 ### F6. mathematical-expression · PDF p.593 · `high`
 
 $$
-n^{1 + c ′ /}
+n^{1 + c \\text{prime} /}
 $$
 
 - **原始转写:** `n1+c′/`
@@ -211,7 +213,7 @@ $$
 ### F7. inequality · PDF p.593 · `high`
 
 $$
-c^{′}> 0.
+c^{\\text{prime}}> 0.
 $$
 
 - **原始转写:** `c′> 0.`
@@ -255,13 +257,13 @@ $$
 
 **中文导读：** 这是“Discrete Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This is a rather simple consequence of the famous Euler formula connecting the numbers of vertices, edges, and regions in any drawing of a planar graph.) To bound the number of incidences between a set of points P and a set of lines L in the plane, one considers the graph whose vertices are the points P , and whose edges are all segments between consecutive points along a line in L .
+> (This is a rather simple consequence of the famous Euler formula connecting the numbers of vertices, edges, and regions in any drawing of a planar graph.) To bound the number of incidences between a set of points P and a set of lines L in the plane, one considers the graph whose vertices are the points P, and whose edges are all segments between consecutive points along a line in L.
 
 ### T2. 定理 · PDF p.593-594 · `high`
 
 **中文导读：** 这是“Discrete Geometry”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Extremal and Probabilistic Combinatorics A fundamental theorem of Helly asserts that if you have a finite family F of at least d + 1 convex sets in R d , and if any d + 1 of them have a point in common, then all sets in the family have a common point.
+> Extremal and Probabilistic Combinatorics A fundamental theorem of Helly asserts that if you have a finite family F of at least d + 1 convex sets in R d, and if any d + 1 of them have a point in common, then all sets in the family have a common point.
 
 ### T3. 定理 · PDF p.593-594 · `high`
 

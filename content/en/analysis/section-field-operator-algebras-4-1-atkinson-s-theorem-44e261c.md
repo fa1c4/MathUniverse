@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Atkinson’s Theorem：complete mathematical theory card
+# Atkinson’s Theorem: complete mathematical theory card
 
 > 中文: **Atkinson’s Theorem**
 
@@ -136,7 +136,7 @@ Atkinson’s theorem asserts that an operator T is Fredholm if and only if it is
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.543 · `high`
 
@@ -183,7 +183,7 @@ $$
 
 ### T1. Theorem · PDF p.543-544 · `high`
 
-4.1 Atkinson’s Theorem Consider the two systems of linear equations ⎧ ⎫ ⎧ ⎫ ⎨ ⎬ ⎨ ⎬ 2 x + y = 0 2 .
+4.1 Atkinson’s Theorem Consider the two systems of linear equations ⎧ ⎫ ⎧ ⎫ ⎨ ⎬ ⎨ ⎬ 2 x + y = 0 2.
 
 ### T2. Theorem · PDF p.543-544 · `high`
 
@@ -195,7 +195,7 @@ Atkinson’s theorem asserts that an operator T is Fredholm if and only if it is
 
 ### T4. Theory statement · PDF p.543-544 · `medium`
 
-This implies that any operator that is sufficiently close to a Fredholm operator is itself a Fredholm operator with the same index, and that if T is a Fredholm operator and K is a compact operator, then T + K is a Fredholm operator with the same index as T .
+This implies that any operator that is sufficiently close to a Fredholm operator is itself a Fredholm operator with the same index, and that if T is a Fredholm operator and K is a compact operator, then T + K is a Fredholm operator with the same index as T.
 
 ### T5. Theorem · PDF p.543-544 · `high`
 

@@ -21,9 +21,7 @@ objects:
 - School on Algebraic Geometry, Trieste, 1999
 - all
 - Bulletin of the American Mathematical Society
-- 'Algebraic Geometry, Oslo, 1970: Pro-'
-- ceedings of the Fifth Nordic Summer School in Mathemat-
-- ics
+- 'Algebraic Geometry, Oslo, 1970: Proceedings of the Fifth Nordic Summer School in Mathematics'
 - conjugacy classes
 - internal
 - externally
@@ -53,9 +51,7 @@ keywords:
 - School on Algebraic Geometry, Trieste, 1999
 - all
 - Bulletin of the American Mathematical Society
-- 'Algebraic Geometry, Oslo, 1970: Pro-'
-- ceedings of the Fifth Nordic Summer School in Mathemat-
-- ics
+- 'Algebraic Geometry, Oslo, 1970: Proceedings of the Fifth Nordic Summer School in Mathematics'
 - conjugacy classes
 - internal
 - externally
@@ -180,7 +176,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Further Directions：complete mathematical theory card
+# Further Directions: complete mathematical theory card
 
 > 中文: **Further Directions**
 
@@ -200,13 +196,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.442 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}\mathbb{Z})).
-$$
+```
 
 - **Source transcription:** `2(Z)).`
 - **Context:** (such as H) by arithmetic groups (such as PSL2(Z)).
@@ -240,7 +238,7 @@ This is an extremely exciting and active area of mathematics, which counts among
 - **Graph node:** `concept-modular-forms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 442
-> (such as H ) by arithmetic groups (such as PSL 2 ( Z ) ). modular forms [III.59] and automorphic forms are special functions on these moduli spaces, described
+> (such as H) by arithmetic groups (such as PSL 2 (Z)). modular forms [III.59] and automorphic forms are special functions on these moduli spaces, described
 
 ### R2. Symplectic Manifolds (III.88)
 

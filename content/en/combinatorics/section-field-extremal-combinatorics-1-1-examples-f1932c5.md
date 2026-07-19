@@ -171,7 +171,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Examples：complete mathematical theory card
+# Examples: complete mathematical theory card
 
 > 中文: **Examples**
 
@@ -191,7 +191,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.585 · `high`
 
@@ -210,7 +210,7 @@ $$
 $$
 
 - **Source transcription:** `⌊n/2⌋`
-- **Context:** maximum is . Notice that a simple construction proves that this maximum can be achieved. Indeed, let z1 = z2 = · · · = zn and choose all sums of precisely
+- **Context:** maximum is. Notice that a simple construction proves that this maximum can be achieved. Indeed, let z1 = z2 = · · · = zn and choose all sums of precisely
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F3. equation-or-identity · PDF p.585 · `high`
@@ -245,9 +245,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.586 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A| |B|
-$$
+```
 
 - **Source transcription:** `|A| |B|`
 - **Context:** of “combinatorial rectangle.” This set has size |A| |B|
@@ -275,9 +277,11 @@ $$
 
 ### F9. definition · PDF p.586 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d_{S}(A, B) = |S \cap (A \times B)|/|A| |B|,
-$$
+```
 
 - **Source transcription:** `dS(A, B) = |S ∩(A × B)|/|A| |B|,`
 - **Context:** define an obvious notion of the density dS(A, B) of S in ties. Although combinatorics is probably as old as the human ability to count, the field has experienced which measures what proportion of the elements of
@@ -286,7 +290,7 @@ $$
 ### F10. equation-or-identity · PDF p.586 · `high`
 
 $$
-d_{S}(A, B) if |A| = |B| = k
+d_{S}(A, B) \text{if} |A| = |B| = k
 $$
 
 - **Source transcription:** `dS(A, B) if |A| = |B| = k`
@@ -298,11 +302,11 @@ $$
 
 ### T1. Theorem · PDF p.585-586 · `high`
 
-In this case, X is a set of children and R is the relation “is friends with.” This mathematical fact is a special case of Ramsey’s theorem , which was proved by the economist and mathematician Frank Plumpton Ramsey in 1930.
+In this case, X is a set of children and R is the relation “is friends with.” This mathematical fact is a special case of Ramsey’s theorem, which was proved by the economist and mathematician Frank Plumpton Ramsey in 1930.
 
 ### T2. Theorem · PDF p.585-586 · `high`
 
-Ramsey’s theorem led to the development of Ramsey theory, a branch of extremal combinatorics , which will be discussed in the next section.
+Ramsey’s theorem led to the development of Ramsey theory, a branch of extremal combinatorics, which will be discussed in the next section.
 
 ### T3. Theorem · PDF p.585-586 · `high`
 
@@ -314,7 +318,7 @@ Notice that a simple construction ⌊ n/ 2 ⌋ proves that this maximum can be a
 
 ### T5. Theorem · PDF p.585-586 · `high`
 
-This is a consequence of König’s theorem , which is a basic result in graph theory.
+This is a consequence of König’s theorem, which is a basic result in graph theory.
 
 ### T6. Theory statement · PDF p.585-586 · `medium`
 
@@ -322,7 +326,7 @@ Extremal and Probabilistic Combinatorics [V.12], proved by Appel and Haken in 19
 
 ### T7. Formula / identity · PDF p.585-586 · `medium`
 
-For any two finite subsets A, B ⊂ Z we can think of the Cartesian product A × B as a sort of “combinatorial rectangle.” This set has size | A | | B | (where | X | denotes the size of a set X ), and we can define an obvious notion of the density d S (A, B) of S in A × B by the formula d S (A, B) = | S ∩ (A × B) | / | A | | B | , which measures what proportion of the elements of A × B belong to S .
+For any two finite subsets A, B ⊂ Z we can think of the Cartesian product A × B as a sort of “combinatorial rectangle.” This set has size | A | | B | (where | X | denotes the size of a set X), and we can define an obvious notion of the density d S (A, B) of S in A × B by the formula d S (A, B) = | S ∩ (A × B) | / | A | | B |, which measures what proportion of the elements of A × B belong to S.
 
 ### T8. Theorem · PDF p.585-586 · `high`
 
@@ -350,7 +354,7 @@ Hall’s theorem, a basic result in graph theory, implies that there is.
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 585
-> was the case. If X is any set of size 18 or more, and R is some symmetric relation [I.2 §2.3] on X , then there is always a subset S of X of size 4 with the following
+> was the case. If X is any set of size 18 or more, and R is some symmetric relation [I.2 §2.3] on X, then there is always a subset S of X of size 4 with the following
 
 ### R2. Fermat’s Last Theorem (V.10)
 

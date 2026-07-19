@@ -19,8 +19,7 @@ summary_en: Within ““Why Mathematics?” You Might Ask,” this section deve
 intuition: ''
 objects:
 - Proceedings of the ICM, Helsinki, 1978
-- A Mathemati-
-- cian’s Apology
+- A Mathematician’s Apology
 - Notices
 - of the American Mathematical Society
 - Principles of Philosophy
@@ -28,8 +27,7 @@ objects:
 - postmodernism
 - Reflections on my Eightieth
 - Birthday
-- Libéra-
-- tion
+- Libération
 - Syntaxis
 key_ideas: []
 questions:
@@ -55,8 +53,7 @@ keywords:
 - 为什么研究数学？
 - “Why Mathematics?” You Might Ask
 - Proceedings of the ICM, Helsinki, 1978
-- A Mathemati-
-- cian’s Apology
+- A Mathematician’s Apology
 - Notices
 - of the American Mathematical Society
 - Principles of Philosophy
@@ -64,8 +61,7 @@ keywords:
 - postmodernism
 - Reflections on my Eightieth
 - Birthday
-- Libéra-
-- tion
+- Libération
 - Syntaxis
 source_synopsis_en: ''
 outline: []
@@ -161,7 +157,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# A Metaphysical Burden：complete mathematical theory card
+# A Metaphysical Burden: complete mathematical theory card
 
 > 中文: **A Metaphysical Burden**
 

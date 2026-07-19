@@ -116,7 +116,7 @@ relations:
 
 ### PDF p.105 / book p.82
 
-> Reading, Early in the twentieth century, Kurt Hensel intro- MA: Addison-Wesley. duced the p-adic numbers [III.51], which were built , ed.
+> Reading, Early in the twentieth century, Kurt Hensel intro- MA: Addison-Wesley. duced the p-adic numbers [III.51], which were built, ed.
 
 ## Linked knowledge cards
 

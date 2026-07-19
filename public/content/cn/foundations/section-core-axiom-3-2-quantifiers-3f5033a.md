@@ -149,17 +149,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Words like “all,” “some,” “any,” “every,” and “nothing” are called quantifiers , and in the English language they are highly prone to this kind of ambiguity.
+> Words like “all,” “some,” “any,” “every,” and “nothing” are called quantifiers, and in the English language they are highly prone to this kind of ambiguity.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.37 · `high`
 
 $$
-(9) \forall n \exists m (m > n) ∧(m \in P).
+(9) \forall n \exists m (m > n) \land (m \in P).
 $$
 
 - **原始转写:** `(9) ∀n ∃m(m > n) ∧(m ∈P).`
@@ -179,7 +179,7 @@ $$
 ### F3. equation-or-identity · PDF p.37 · `high`
 
 $$
-(10) \forall a, b ab = m \Rightarrow ((a = 1) ∨(b = 1)).
+(10) \forall a, b ab = m \Rightarrow ((a = 1) \lor (b = 1)).
 $$
 
 - **原始转写:** `(10) ∀a, bab = m ⇒((a = 1) ∨(b = 1)).`
@@ -213,7 +213,7 @@ $$
 
 **中文导读：** 这是“Quantifiers”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This illustrates an important general principle: if you take a sentence that begins “for every x there exists y such that . . . ” and interchange the two parts so that it now begins “there exists y such that, for every x , . . . ,” then you obtain a much stronger statement, since y is no longer allowed to depend on x .
+> This illustrates an important general principle: if you take a sentence that begins “for every x there exists y such that... ” and interchange the two parts so that it now begins “there exists y such that, for every x,...,” then you obtain a much stronger statement, since y is no longer allowed to depend on x.
 
 
 ## 数学概念清单

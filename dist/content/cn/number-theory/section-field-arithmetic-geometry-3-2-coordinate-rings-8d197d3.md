@@ -208,7 +208,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This ring is called the coordinate ring of X , and is denoted Γ (X) .
+> This ring is called the coordinate ring of X, and is denoted Γ (X).
 
 ### D2. Definition 2
 
@@ -219,7 +219,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This ring is denoted by C [x, y]/(x 2 + y 2 - 1 ) .
+> This ring is denoted by C [x, y]/(x 2 + y 2 - 1).
 
 ### D3. irreducible
 
@@ -237,11 +237,11 @@ formula_confidence:
 - **英文术语:** integral domain
 - **证据位置:** PDF p.399-400; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“integral domain”：, whenever f , g are nonzero elements of R , their product fg is also nonzero; the ring C [x, y] is a good example。
+**中文结构化表述：** 当满足以下条件时，称该对象为“integral domain”：, whenever f, g are nonzero elements of R, their product fg is also nonzero; the ring C [x, y] is a good example。
 
 **原文严谨表述：**
 
-> Moving from geometry to algebra, we recall that a ring R is called an integral domain if, whenever f , g are nonzero elements of R , their product fg is also nonzero; the ring C [x, y] is a good example.
+> Moving from geometry to algebra, we recall that a ring R is called an integral domain if, whenever f, g are nonzero elements of R, their product fg is also nonzero; the ring C [x, y] is a good example.
 
 ### D5. integral domain
 
@@ -263,38 +263,40 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This function on V 1 is denoted by G ∗ (f) .
+> This function on V 1 is denoted by G ∗ (f).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.399 · `high`
 
 $$
-f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/ 2) = 7, f(i, 2) = 7, . . . ,
+f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/ 2) = 7, f(i, 2) = 7,...,
 $$
 
-- **原始转写:** `f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/2) = 7, f(i,2) = 7, . . . ,`
+- **原始转写:** `f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/2) = 7, f(i,2) = 7,...,`
 - **英文上下文:** Branches of Mathematics at various points on V, we notice that f keeps taking the same value; indeed, since x2+ y2= 1 for all (x, y) ∈V, we see that f =
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.399 · `high`
 
 $$
-x^{2} + y^{2} = 1 for all (x, y) \in V
+x^{2} + y^{2} = 1 \text{for} all (x, y) \in V
 $$
 
 - **原始转写:** `x2+ y2= 1 for all (x, y) ∈V`
-- **英文上下文:** 2) = 7, . . . , we notice that f keeps taking the same value; indeed, 2(x2+ y2) + 5 takes the value 7 at every point on V. So 2x2+ 2y2+ 5 and 7 are just different names for the
+- **英文上下文:** 2) = 7,..., we notice that f keeps taking the same value; indeed, 2(x2+ y2) + 5 takes the value 7 at every point on V. So 2x2+ 2y2+ 5 and 7 are just different names for the
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2(x^{2} + y^{2}) +
-$$
+```
 
 - **原始转写:** `2(x2+ y2) +`
 - **英文上下文:** 2(x2+ y2) + 5 takes the value 7 at every point on V.
@@ -302,9 +304,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + 2y^{2} +
-$$
+```
 
 - **原始转写:** `x2+ 2y2+`
 - **英文上下文:** So 2x2+ 2y2+ 5 and 7 are just different names for the
@@ -312,9 +316,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}+y^{2} -
-$$
+```
 
 - **原始转写:** `x2+y2-`
 - **英文上下文:** ence is a multiple of x2+y2-1. Thus, the ring of poly-
@@ -362,9 +368,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.399 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f = 2x^{2}+2y^{2} +
-$$
+```
 
 - **原始转写:** `f = 2x2+2y2+`
 - **英文上下文:** function f = 2x2+2y2+5. If we evaluate this function
@@ -432,9 +440,11 @@ $$
 
 ### F17. definition · PDF p.400 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 xyz =
-$$
+```
 
 - **原始转写:** `xyz =`
 - **英文上下文:** equation xyz = 1. Then the map F : C3→C2defined
@@ -452,9 +462,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.400 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(x, y, z) =
-$$
+```
 
 - **原始转写:** `F(x, y, z) =`
 - **英文上下文:** 2(x + yz), 1 2i(x -yz) We have seen that each variety X gives rise to a ring Γ (X), and furthermore that the algebraic study of these

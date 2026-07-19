@@ -140,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Computational Efficiency：complete mathematical theory card
+# Computational Efficiency: complete mathematical theory card
 
 > 中文: **Computational Efficiency**
 
@@ -187,7 +187,7 @@ The TSP is a natural candidate for such a conjecture; after decades of failed at
 
 ### T3. Conjecture · PDF p.896-897 · `high`
 
-It is a major open problem to decide whether or not these problems have efficient algorithms; the deeply held sense that they do not has become the P versus NP conjecture , which has begun to appear on lists of the most prominent problems in mathematics.
+It is a major open problem to decide whether or not these problems have efficient algorithms; the deeply held sense that they do not has become the P versus NP conjecture, which has begun to appear on lists of the most prominent problems in mathematics.
 
 
 ## Mathematical concept inventory

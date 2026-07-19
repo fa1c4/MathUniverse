@@ -123,7 +123,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Euclidean Algorithm：complete mathematical theory card
+# The Euclidean Algorithm: complete mathematical theory card
 
 > 中文: **The Euclidean Algorithm**
 
@@ -144,12 +144,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** highest
 - **Evidence:** PDF p.214-215; confidence `medium`
 
-The usual proof depends upon what is known as the Euclidean algorithm, which constructs the highest common factor ( h , say) of two numbers m and n .
+The usual proof depends upon what is known as the Euclidean algorithm, which constructs the highest common factor (h, say) of two numbers m and n.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.214 · `high`
 
@@ -220,11 +220,11 @@ the fundamental theorem of arithmetic [V.14], which states that every integer ca
 
 ### T2. Theory statement · PDF p.214-215 · `medium`
 
-In doing so, it shows that h can be written in the form am + bn for some pair of integers a , b (not necessarily positive).
+In doing so, it shows that h can be written in the form am + bn for some pair of integers a, b (not necessarily positive).
 
 ### T3. Theory statement · PDF p.214-215 · `medium`
 
-(6) The process guarantees that the last nonzero remainder, 5 in this case, is the highest common factor of m and n .
+(6) The process guarantees that the last nonzero remainder, 5 in this case, is the highest common factor of m and n.
 
 ### T4. Theory statement · PDF p.214-215 · `medium`
 
@@ -240,7 +240,7 @@ On the other hand, the last-but-one line shows that 5 can be written as a combin
 
 ### T7. Theory statement · PDF p.214-215 · `medium`
 
-Since the previous line shows that 20 can be written as a combination of 70 and 25 we can write 5 in terms of 70 and 25: 5 = 25 - 20 = 25 - ( 70 - 2 × 25 ) = 3 × 25 - 70 .
+Since the previous line shows that 20 can be written as a combination of 70 and 25 we can write 5 in terms of 70 and 25: 5 = 25 - 20 = 25 - (70 - 2 × 25) = 3 × 25 - 70.
 
 ### T8. Theory statement · PDF p.214-215 · `medium`
 

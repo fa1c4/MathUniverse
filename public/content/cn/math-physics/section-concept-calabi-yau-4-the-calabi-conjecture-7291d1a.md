@@ -123,7 +123,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.187 · `high`
 
@@ -132,16 +132,16 @@ $$
 $$
 
 - **原始转写:** `∂2u`
-- **英文上下文:** there exists a function u and a new Kähler metric ˜g, given in coordinates by g˜ab¯ = gab¯ + ∂za∂z¯b ,
+- **英文上下文:** there exists a function u and a new Kähler metric ˜g, given in coordinates by g˜ab¯ = gab¯ + ∂za∂z¯b,
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.187 · `high`
 
 $$
-g˜_{a b}^{¯} = g_{a b}^{¯} +\partial z_{a}\partial \bar z_{b} ,
+g˜_{a b}^{¯} = g_{a b}^{¯} +\partial z_{a}\partial \bar z_{b},
 $$
 
-- **原始转写:** `g˜ab¯ = gab¯ +∂za∂z¯b ,`
+- **原始转写:** `g˜ab¯ = gab¯ +∂za∂z¯b,`
 - **英文上下文:** given in coordinates by ∂2u that is compatible with the orientation. In equations, the compatibility condition states that
 - **转写说明:** clean mathematical typography
 
@@ -172,7 +172,7 @@ $$
 
 **中文导读：** 这是“The Calabi Conjecture”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In equations, the compatibility condition states that ∂ 2 u = | f | 2 , det g a b ¯ + ∂z a ∂ z ¯ b where f is the holomorphic orientation function discussed above.
+> In equations, the compatibility condition states that ∂ 2 u = | f | 2, det g a b ¯ + ∂z a ∂ z ¯ b where f is the holomorphic orientation function discussed above.
 
 ### T2. 定理 · PDF p.187 · `high`
 

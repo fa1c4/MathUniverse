@@ -152,17 +152,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Solutions of this system of ordinary differential equations are called geodesics .
+> Solutions of this system of ordinary differential equations are called geodesics.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.334 · `high`
 
 $$
-F[u] = L(u^{′}, u, x) dx,
+F[u] = L(u^{\\text{prime}}, u, x) dx,
 $$
 
 - **原始转写:** `F[u] =L(u′, u, x) dx,`
@@ -171,9 +171,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -(L_{v k} (u\frac{′}{0}, u_{0}, x))^{′} + L_{z k} (u^{′}
-$$
+```
 
 - **原始转写:** `-(Lvk(u0′, u0, x))′ + Lzk(u′`
 - **英文上下文:** (5) I 0, u0, x) = 0, (6)
@@ -181,9 +183,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{0} u_{0}, x) = 0,
-$$
+```
 
 - **原始转写:** `0, u0, x) = 0,`
 - **英文上下文:** 0, u0, x))′ + Lzk(u′ -(Lvk(u′ (6) 0, u0, x). These equations form
@@ -191,29 +195,35 @@ $$
 
 ### F4. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{0} u_{0}, x)
-$$
+```
 
 - **原始转写:** `0, u0, x)`
-- **英文上下文:** 0, u0, x) = 0, (6) 0, . . . , um 0).
+- **英文上下文:** 0, u0, x) = 0, (6) 0,..., um 0).
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F5. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g_{ij} (z)v^{i}v^{j})^{1 / 2} ,
-$$
+```
 
 - **原始转写:** `gij(z)vivj)1/2,`
-- **英文上下文:** m \sum L(v, z, x) = ( i,j=1
+- **英文上下文:** m \sum L(v, z, x) = (i,j=1
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(v, z, x) = (_{i,j = 1}
-$$
+```
 
 - **原始转写:** `L(v, z, x) = (i,j=1`
 - **英文上下文:** \sum gij(z)vivj)1/2, m
@@ -221,9 +231,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{0}^{′}(u\frac{j}{0})^{′} = 0
-$$
+```
 
 - **原始转写:** `0)′(uj0)′ = 0`
 - **英文上下文:** \sum 0)′′ + (uk Γk
@@ -231,9 +243,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{0}^{′′} +
-$$
+```
 
 - **原始转写:** `0)′′ +`
 - **英文上下文:** m \sum 0)′ = 0 0)′(uj
@@ -241,9 +255,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (u^{k}
-$$
+```
 
 - **原始转写:** `(uk`
 - **英文上下文:** 0)′ = 0 0)′(uj Γk ij(ui
@@ -251,21 +267,23 @@ $$
 
 ### F10. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (u_{ij}^{i}
-$$
+```
 
 - **原始转写:** `ij(ui`
-- **英文上下文:** (uk Γk (k = 1, . . . , m) i,j=1
+- **英文上下文:** (uk Γk (k = 1,..., m) i,j=1
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F11. equation-or-identity · PDF p.334 · `high`
 
 $$
-(k = 1, . . . , m)
+(k = 1,..., m)
 $$
 
-- **原始转写:** `(k = 1, . . . , m)`
+- **原始转写:** `(k = 1,..., m)`
 - **英文上下文:** Γk ij(ui i,j=1 ij, called Christoffel symbols,
 - **转写说明:** clean mathematical typography
 
@@ -276,7 +294,7 @@ i,j=1
 $$
 
 - **原始转写:** `i,j=1`
-- **英文上下文:** ij(ui (k = 1, . . . , m) ij, called Christoffel symbols,
+- **英文上下文:** ij(ui (k = 1,..., m) ij, called Christoffel symbols,
 - **转写说明:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.335 · `high`
@@ -301,9 +319,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.335 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -\nabla _{0}W(u_{0}).
-$$
+```
 
 - **原始转写:** `0= -∇W(u0).`
 - **英文上下文:** for which the Euler-Lagrange equation is mu′′ This is Newton’s second law of motion for a particle in Rmmoving under the influence of the potential
@@ -316,7 +336,7 @@ $$
 
 **中文导读：** 这是“Systems”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is Newton’s second law of motion for a particle in R m moving under the influence of the potential energy W .
+> This is Newton’s second law of motion for a particle in R m moving under the influence of the potential energy W.
 
 
 ## 数学概念清单

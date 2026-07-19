@@ -236,7 +236,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. matrix · PDF p.629 · `high`
 
@@ -270,9 +270,11 @@ $$
 
 ### F4. matrix · PDF p.630 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 MA = U with M = M_{k} \cdot \cdot \cdot M_{2}M_{1}
-$$
+```
 
 - **原始转写:** `MA = U with M = Mk · · · M2M1`
 - **英文上下文:** If k steps convert A to an upper-triangular matrix U, ces, Gaussian elimination is still unstable, even with ancy represents an embarrassing gap at the heart of A = LU.
@@ -281,7 +283,7 @@ $$
 ### F5. matrix · PDF p.630 · `high`
 
 $$
-L = M^{- 1} ,
+L = M^{- 1},
 $$
 
 - **原始转写:** `L = M-1,`
@@ -361,7 +363,7 @@ $$
 ### F13. equation-or-identity · PDF p.631 · `high`
 
 $$
-A = XDX^{- 1} ,
+A = XDX^{- 1},
 $$
 
 - **原始转写:** `A = XDX-1,`
@@ -381,7 +383,7 @@ $$
 ### F15. matrix · PDF p.631 · `high`
 
 $$
-A = U\Sigma V^{\ast} ,
+A = U\Sigma V^{\ast},
 $$
 
 - **原始转写:** `A = UΣV∗,`
@@ -461,7 +463,7 @@ $$
 ### F23. matrix · PDF p.632 · `high`
 
 $$
-Ax = b if A
+Ax = b \text{if} A
 $$
 
 - **原始转写:** `Ax = b if A`
@@ -481,7 +483,7 @@ $$
 ### F25. equation-or-identity · PDF p.632 · `high`
 
 $$
-Ax = \lambda x if A
+Ax = \lambda x \text{if} A
 $$
 
 - **原始转写:** `Ax = λx if A`
@@ -491,18 +493,20 @@ $$
 ### F26. equation-or-identity · PDF p.632 · `high`
 
 $$
-K_{k}(A, q) = span(q, Aq, . . . , A^{k - 1} q)
+K_{k}(A, q) = span(q, Aq,..., A^{k - 1} q)
 $$
 
-- **原始转写:** `Kk(A, q) = span(q, Aq, . . . , Ak-1q)`
+- **原始转写:** `Kk(A, q) = span(q, Aq,..., Ak-1q)`
 - **英文上下文:** The magical choice of Kk is a Krylov subspace newton [VI.14], and even to archimedes [VI.3]. The classic quadrature formulas are derived from the idea of interpolating data at n + 1 points by a polynomial
 - **转写说明:** clean mathematical typography
 
 ### F27. inequality · PDF p.632 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le j \le n
-$$
+```
 
 - **原始转写:** `⩽j ⩽n`
 - **英文上下文:** polation points become cos(jπ/n), 0 ⩽j ⩽n. This
@@ -535,7 +539,7 @@ $$
 
 **中文导读：** 这是“Numerical Linear Algebra”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This operation can be interpreted as the multiplication of A on the left by the lower-triangular matrix M 1 consisting of the identity with the additional nonzero entry m 21 = - α .
+> This operation can be interpreted as the multiplication of A on the left by the lower-triangular matrix M 1 consisting of the identity with the additional nonzero entry m 21 = - α.
 
 ### T2. 公式性陈述 · PDF p.629-632 · `medium`
 
@@ -547,13 +551,13 @@ $$
 
 **中文导读：** 这是“Numerical Linear Algebra”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Experiments suggest that the fraction of matrices (for example, among random matrices with independent normally distributed entries) for which Gaussian elimination amplifies rounding errors by a factor greater than ρn 1 / 2 is in a certain sense exponentially small as a function of ρ as ρ →∞ , where n is the dimension, but a theorem to this effect has never been proved.
+> Experiments suggest that the fraction of matrices (for example, among random matrices with independent normally distributed entries) for which Gaussian elimination amplifies rounding errors by a factor greater than ρn 1 / 2 is in a certain sense exponentially small as a function of ρ as ρ →∞, where n is the dimension, but a theorem to this effect has never been proved.
 
 ### T4. 公式性陈述 · PDF p.629-632 · `medium`
 
 **中文导读：** 这是“Numerical Linear Algebra”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One can interpret this formula as a matrix expression of the familiar idea of Gram-Schmidt orthogonalization , in which the columns q 1 , q 2 , . . . of Q are determined one after another.
+> One can interpret this formula as a matrix expression of the familiar idea of Gram-Schmidt orthogonalization, in which the columns q 1, q 2,... of Q are determined one after another.
 
 ### T5. 公式性陈述 · PDF p.629-632 · `medium`
 

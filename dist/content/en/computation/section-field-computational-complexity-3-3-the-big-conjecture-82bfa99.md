@@ -18,8 +18,7 @@ summary_en: Within “Computational Complexity,” this section situates a major
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- whether the existence of an efficient ver-
-- ification procedure for some set implies the existence of
+- whether the existence of an efficient verification procedure for some set implies the existence of
 - an efficient decision procedure for it
 - nondeterministic machine
 - fictitious
@@ -46,8 +45,7 @@ keywords:
 - IV.20 §3.3
 - 计算复杂性
 - Computational Complexity
-- whether the existence of an efficient ver-
-- ification procedure for some set implies the existence of
+- whether the existence of an efficient verification procedure for some set implies the existence of
 - an efficient decision procedure for it
 - nondeterministic machine
 - fictitious
@@ -115,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Big Conjecture：complete mathematical theory card
+# The Big Conjecture: complete mathematical theory card
 
 > 中文: **The Big Conjecture**
 
@@ -135,7 +133,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.604 · `medium`
 
@@ -152,7 +150,7 @@ $$
 
 ### T1. Conjecture · PDF p.604-605 · `high`
 
-So the big conjecture is that P does not equal NP .
+So the big conjecture is that P does not equal NP.
 
 ### T2. Conjecture · PDF p.604-605 · `high`
 

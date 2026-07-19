@@ -264,7 +264,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (5) This is called the Schrödinger equation .
+> (5) This is called the Schrödinger equation.
 
 ### D2. Definition 2
 
@@ -275,7 +275,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Now the relation [x, p] = i ℏ means that we should represent p as the operator - i ℏ ( d / d x) .
+> Now the relation [x, p] = i ℏ means that we should represent p as the operator - i ℏ (d / d x).
 
 ### D3. occupation
 
@@ -286,7 +286,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 6 The basis { Ψ n } is called the occupation has energy 1 number basis, since the interpretation is that Ψ n has n energy “quanta” above the ground state.
+> 6 The basis {Ψ n} is called the occupation has energy 1 number basis, since the interpretation is that Ψ n has n energy “quanta” above the ground state.
 
 ### D4. 模型
 
@@ -319,7 +319,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call such a term a “correlation function.” If Φ = φ 1 (x 1 ) · · · φ n (x n ) , the answer will depend on the action of the theory, the fields φ i , and the space-time points x i .
+> We call such a term a “correlation function.” If Φ = φ 1 (x 1) · · · φ n (x n), the answer will depend on the action of the theory, the fields φ i, and the space-time points x i.
 
 ### D7. 对称性
 
@@ -346,23 +346,25 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.549 · `high`
 
 $$
-{\cdot , \cdot } by i/ℏ[\cdot , \cdot ], where [A, B] = AB-BA
+{\cdot, \cdot } by i/ℏ[\cdot, \cdot ], \text{where} [A, B] = AB-BA
 $$
 
-- **原始转写:** `{· , ·} by i/ℏ[· , ·], where [A, B] = AB-BA`
+- **原始转写:** `{·, ·} by i/ℏ[·, ·], where [A, B] = AB-BA`
 - **英文上下文:** tors [III.50] acting on a hilbert space [III.37] according to the following rule: replace the Poisson bracket tator bracket and ℏis Planck’s constant. Thus, for example, we get from equation (1) the relation [x, p] = iℏ.
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.549 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [x, p] =
-$$
+```
 
 - **原始转写:** `[x, p] =`
 - **英文上下文:** ple, we get from equation (1) the relation [x, p] = iℏ.
@@ -390,9 +392,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.549 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 px/ℏ)
-$$
+```
 
 - **原始转写:** `px/ℏ)`
 - **英文上下文:** ∼exp(ipx/ℏ). Unfortunately, this is not square-
@@ -450,9 +454,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S(x)/ℏ),
-$$
+```
 
 - **原始转写:** `S(x)/ℏ),`
 - **英文上下文:** Each path x(t) is weighted by the factor exp(iS(x)/ℏ),
@@ -460,9 +466,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.550 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (iS/ℏ) = \cos(S/ℏ) + i \sin(S/ℏ)
-$$
+```
 
 - **原始转写:** `(iS/ℏ) = cos(S/ℏ) + i sin(S/ℏ)`
 - **英文上下文:** square of its absolute value. principle (see operator algebras [IV.15 §1.3]). changes appreciably when we vary x(t), then the real 2.2.2
@@ -470,9 +478,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [H, A] =
-$$
+```
 
 - **原始转写:** `[H, A] =`
 - **英文上下文:** [H, A] = 0. That is, A commutes with the Hamiltonian,
@@ -510,9 +520,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a\Psi _{0} =
-$$
+```
 
 - **原始转写:** `aΨ0 =`
 - **英文上下文:** lowest energy, this state must obey aΨ0 = 0. One then
@@ -560,9 +572,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [a, a^{†}] =
-$$
+```
 
 - **原始转写:** `[a, a†] =`
 - **英文上下文:** 5. Here is the calculation: [a, a†] = 1 and H = a†a +1
@@ -571,7 +585,7 @@ $$
 ### F23. equation-or-identity · PDF p.550 · `high`
 
 $$
-[H, a^{†}] = a^{†} and [H, a] = -a
+[H, a^{†}] = a^{†} \text{and} [H, a] = -a
 $$
 
 - **原始转写:** `[H, a†] = a†and [H, a] = -a`
@@ -600,9 +614,11 @@ $$
 
 ### F26. definition · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2 k}x\exp^{2} + \lambda x(-\frac{1}{2}^{3}x. The^{2} +
-$$
+```
 
 - **原始转写:** `x2kxexp2 + λx(-123x. The2 +`
 - **英文上下文:** defined by x and p. Path-Integral Formulation
@@ -620,9 +636,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \lambda x^{3})
-$$
+```
 
 - **原始转写:** `λx3)`
 - **英文上下文:** λx3) dx, which we denote by ⟨xk⟩. The value at λ = 0
@@ -635,7 +653,7 @@ $$
 $$
 
 - **原始转写:** `λx3+λ2x6/2+· · ·`
-- **英文上下文:** λx3+λ2x6/2+· · · , and evaluate each term by the same
+- **英文上下文:** λx3+λ2x6/2+· · ·, and evaluate each term by the same
 - **转写说明:** expression appears truncated
 
 ### F30. equation-or-identity · PDF p.551 · `high`
@@ -670,12 +688,14 @@ $$
 
 ### F33. transform · PDF p.551 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \exp(-\frac{1}{2}x^{2} + Jx) dx =
-$$
+```
 
 - **原始转写:** `exp(-12x2 + Jx) dx =`
-- **英文上下文:** we quantize the real field φ, the Fourier components 7. Consider exp(-1 2(x + J)2) exp( 1
+- **英文上下文:** we quantize the real field φ, the Fourier components 7. Consider exp(-1 2(x + J)2) exp(1
 - **转写说明:** expression appears truncated
 
 ### F34. mathematical-expression · PDF p.551 · `high`
@@ -684,7 +704,7 @@ $$
 (-\frac{1}{2}(x + J)^{2}) \exp(\frac{1}{2}J^{2}) dx
 $$
 
-- **原始转写:** `(-12(x + J)2) exp( 12J2) dx`
+- **原始转写:** `(-12(x + J)2) exp(12J2) dx`
 - **英文上下文:** 2x2 + Jx) dx = exp(-1 √ 2π exp(1
 - **转写说明:** clean mathematical typography
 

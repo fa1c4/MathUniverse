@@ -110,8 +110,7 @@ keywords:
 - perfect
 - necessary
 - distinct representatives
-- pigeonhole prin-
-- ciple
+- pigeonhole principle
 - monochromatic
 - trees
 - Ramsey’s theorem
@@ -227,7 +226,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Extremal Graph Theory：complete mathematical theory card
+# Extremal Graph Theory: complete mathematical theory card
 
 > 中文: **Extremal Graph Theory**
 
@@ -248,35 +247,35 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** vertices
 - **Evidence:** PDF p.587-590; confidence `medium`
 
-It consists of a set of points, called vertices , some of which are linked by edges .
+It consists of a set of points, called vertices, some of which are linked by edges.
 
 ### D2. vertex set
 
 - **Chinese term:** vertex 集合
 - **Evidence:** PDF p.587-590; confidence `medium`
 
-More precisely, it consists of a set V , called the vertex set , and a set E , called the edge set ; the elements of E (the edges) are sets of the form { u, v } , where u and v are distinct elements of V .
+More precisely, it consists of a set V, called the vertex set, and a set E, called the edge set; the elements of E (the edges) are sets of the form {u, v}, where u and v are distinct elements of V.
 
 ### D3. adjacent
 
 - **Chinese term:** adjacent
 - **Evidence:** PDF p.587-590; confidence `medium`
 
-If { u, v } is an edge, we say that u and v are adjacent .
+If {u, v} is an edge, we say that u and v are adjacent.
 
 ### D4. vertices
 
 - **Chinese term:** vertices
 - **Evidence:** PDF p.587-590; confidence `high`
 
-If v 0 = v k (but all vertices v i for i < k are distinct), this is called a cycle of length k , and is usually denoted by C k .
+If v 0 = v k (but all vertices v i for i < k are distinct), this is called a cycle of length k, and is usually denoted by C k.
 
 ### D5. clique number
 
 - **Chinese term:** clique 数
 - **Evidence:** PDF p.587-590; confidence `high`
 
-The maximum size of a clique in G is called the clique number of G .
+The maximum size of a clique in G is called the clique number of G.
 
 ### D6. connected
 
@@ -290,14 +289,14 @@ The vertices of G correspond to the countries on the map, and two vertices are c
 - **Chinese term:** 图
 - **Evidence:** PDF p.587-590; confidence `medium`
 
-It is not hard to show that one can draw such a graph in such a way that no two edges cross each other: such graphs are called planar .
+It is not hard to show that one can draw such a graph in such a way that no two edges cross each other: such graphs are called planar.
 
 ### D8. proper
 
 - **Chinese term:** proper
 - **Evidence:** PDF p.587-590; confidence `high`
 
-For example, one can assign to each vertex a positive integer instead.) Such a coloring is called proper .
+For example, one can assign to each vertex a positive integer instead.) Such a coloring is called proper.
 
 ### D9. vertices
 
@@ -311,7 +310,7 @@ The vertices of G represent the committees, with two vertices adjacent if and on
 - **Chinese term:** chromatic 数
 - **Evidence:** PDF p.587-590; confidence `high`
 
-The question then becomes, “What is the minimal value of k for which a valid schedule exists?” The answer is called the chromatic number of the graph G , denoted χ(G) : it is the smallest number of colors in any proper coloring of G .
+The question then becomes, “What is the minimal value of k for which a valid schedule exists?” The answer is called the chromatic number of the graph G, denoted χ(G) : it is the smallest number of colors in any proper coloring of G.
 
 ### D11. vertices
 
@@ -339,7 +338,7 @@ It is not hard to prove that G is 2-colorable if and only if it does not contain
 - **Chinese term:** independent 集合
 - **Evidence:** PDF p.587-590; confidence `medium`
 
-First, as every color class in a proper coloring of a graph G forms an independent set, it cannot be bigger than the independence number of G , which is denoted by α(G) .
+First, as every color class in a proper coloring of a graph G forms an independent set, it cannot be bigger than the independence number of G, which is denoted by α(G).
 
 ### D15. proper
 
@@ -353,47 +352,47 @@ In this case a proper coloring is defined to be one where no two edges that meet
 - **Chinese term:** chromatic index
 - **Evidence:** PDF p.587-590; confidence `medium`
 
-The chromatic index of G , denoted by χ ′ (G) , is the minimum k for which G admits a proper edge-coloring with k colors.
+The chromatic index of G, denoted by χ ′ (G), is the minimum k for which G admits a proper edge-coloring with k colors.
 
 ### D17. Turán graph
 
 - **Chinese term:** TuráN 图
 - **Evidence:** PDF p.587-590; confidence `high`
 
-(For example, if n = 10 and r = 4, then we would partition into three sets of sizes 3, 3, and 4.) The graph that satisfies this condition is called the Turán graph T r - 1 (n) and the number of edges it contains is denoted by t r - 1 (n) .
+(For example, if n = 10 and r = 4, then we would partition into three sets of sizes 3, 3, and 4.) The graph that satisfies this condition is called the Turán graph T r - 1 (n) and the number of edges it contains is denoted by t r - 1 (n).
 
 ### D18. matching
 
 - **Chinese term:** matching
 - **Evidence:** PDF p.587-590; confidence `high`
 
-A matching M in G is called perfect if every vertex belongs to one of the edges in M .
+A matching M in G is called perfect if every vertex belongs to one of the edges in M.
 
 ### D19. vertex set
 
 - **Chinese term:** vertex 集合
 - **Evidence:** PDF p.587-590; confidence `medium`
 
-It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets { 1 , 2 , . . . , n } and S , joining i to x if and only if x ∈ S i .
+It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets {1, 2,..., n} and S, joining i to x if and only if x ∈ S i.
 
 ### D20. graphs
 
 - **Chinese term:** 图
 - **Evidence:** PDF p.587-590; confidence `medium`
 
-Indeed, such graphs are called trees .
+Indeed, such graphs are called trees.
 
 ### D21. Hamilton cycle
 
 - **Chinese term:** Hamilton cycle
 - **Evidence:** PDF p.587-590; confidence `high`
 
-A graph containing a Hamilton cycle is called Hamiltonian .
+A graph containing a Hamilton cycle is called Hamiltonian.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.587 · `medium`
 
@@ -408,10 +407,10 @@ $$
 ### F2. definition · PDF p.587 · `high`
 
 $$
-u = v_{0}, v_{1}, . . . , v_{k} = v, where v_{i} and v_{i + 1}
+u = v_{0}, v_{1},..., v_{k} = v, \text{where} v_{i} \text{and} v_{i + 1}
 $$
 
-- **Source transcription:** `u = v0, v1, . . . , vk = v, where vi and vi+1`
+- **Source transcription:** `u = v0, v1,..., vk = v, where vi and vi+1`
 - **Context:** with graphs that have emerged as important. A path of length k from u to v in G is a sequence of distinct adjacent for all i < k. If v0 = vk (but all vertices vi for i < k are distinct), this is called a cycle of length k, and
 - **Transcription note:** clean mathematical typography
 
@@ -428,18 +427,20 @@ $$
 ### F4. mathematical-expression · PDF p.587 · `medium`
 
 $$
-{1, 2, . . . , k}
+{1, 2,..., k}
 $$
 
-- **Source transcription:** `{1, 2, . . . , k}`
-- **Context:** from V to the set {1, 2, . . . , k}. Let us call a schedule
+- **Source transcription:** `{1, 2,..., k}`
+- **Context:** from V to the set {1, 2,..., k}. Let us call a schedule
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F5. mathematical-expression · PDF p.588 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 C_{2 n + 1} on 2n +
-$$
+```
 
 - **Source transcription:** `C2n+1 on 2n +`
 - **Context:** Extremal and Probabilistic Combinatorics and, as shown by Brooks in 1941, those are the only tices, then easy parity arguments show that at least cases: if G is a graph of maximum degree Δ, then
@@ -448,7 +449,7 @@ $$
 ### F6. equation-or-identity · PDF p.588 · `high`
 
 $$
-\chi (K_{n}) = n. If G
+\chi (K_{n}) = n. \text{if} G
 $$
 
 - **Source transcription:** `χ(Kn) = n. If G`
@@ -488,7 +489,7 @@ $$
 ### F10. mathematical-expression · PDF p.588 · `high`
 
 $$
-\chi ^{′}(G)
+\chi ^{\\text{prime}}(G)
 $$
 
 - **Source transcription:** `χ′(G)`
@@ -498,7 +499,7 @@ $$
 ### F11. equation-or-identity · PDF p.588 · `high`
 
 $$
-\chi ^{′}(G) = 2n-1.
+\chi ^{\\text{prime}}(G) = 2n-1.
 $$
 
 - **Source transcription:** `χ′(G) = 2n-1.`
@@ -507,9 +508,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.588 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \chi ^{′}(K_{2 n - 1} ) = 2n -
-$$
+```
 
 - **Source transcription:** `χ′(K2n-1) = 2n -`
 - **Context:** χ′(K2n-1) = 2n -1. Since in any proper edge-coloring
@@ -518,7 +521,7 @@ $$
 ### F13. inequality · PDF p.588 · `high`
 
 $$
-\chi ^{′}(G) \ge \Delta (G)
+\chi ^{\\text{prime}}(G) \ge \Delta (G)
 $$
 
 - **Source transcription:** `χ′(G) ⩾Δ(G)`
@@ -527,9 +530,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.588 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta (G)+
-$$
+```
 
 - **Source transcription:** `Δ(G)+`
 - **Context:** Δ(G)+1. Thus, the chromatic index of G is much easier
@@ -558,7 +563,7 @@ $$
 ### F17. inequality · PDF p.588 · `high`
 
 $$
-\chi (G) \ge \omega (G), where \omega (G)
+\chi (G) \ge \omega (G), \text{where} \omega (G)
 $$
 
 - **Source transcription:** `χ(G) ⩾ω(G), where ω(G)`
@@ -577,9 +582,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.588 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n -1)/2.)
-$$
+```
 
 - **Source transcription:** `(n -1)/2.)`
 - **Context:** now A and B must have nearly equal sizes (n + 1)/2 rithm, a color given to a vertex v is at most one more than the number of the neighbors of v preceding it in Let us look at a more general problem, where the role
@@ -607,9 +614,11 @@ $$
 
 ### F22. mathematical-expression · PDF p.589 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (r -1)-
-$$
+```
 
 - **Source transcription:** `(r -1)-`
 - **Context:** a complete (r -1)-partite graph. A routine calculation
@@ -652,7 +661,7 @@ $$
 $$
 
 - **Source transcription:** `(1 -1/(r -1))`
-- **Context:** n . Turán’s contribution to this area was to give an exact solution, in 1941, for the most important case,
+- **Context:** n. Turán’s contribution to this area was to give an exact solution, in 1941, for the most important case,
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F27. mathematical-expression · PDF p.589 · `high`
@@ -661,18 +670,18 @@ $$
 (n, K_{r} )
 $$
 
-- **Source transcription:** `(n, Kr )`
-- **Context:** proved that ex(n, Kr ) is not just at least tr-1(n), but
+- **Source transcription:** `(n, Kr)`
+- **Context:** proved that ex(n, Kr) is not just at least tr-1(n), but
 - **Transcription note:** clean mathematical typography
 
 ### F28. definition · PDF p.589 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **Source transcription:** `{1, 2, . . . , n}`
-- **Context:** define a bipartite graph with vertex sets {1, 2, . . . , n}
+- **Source transcription:** `{1, 2,..., n}`
+- **Context:** define a bipartite graph with vertex sets {1, 2,..., n}
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F29. mathematical-expression · PDF p.589 · `high`
@@ -707,9 +716,11 @@ $$
 
 ### F32. inequality · PDF p.590 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G = (V, E) with |E| >^{1}
-$$
+```
 
 - **Source transcription:** `G = (V, E) with |E| >1`
 - **Context:** n2/4 edges contains a triangle C3 = K3. One can also a complete graph, and the monochromatic subset he 2k(|V| -1) obtained consisted of all the edges of some complete
@@ -737,9 +748,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.590 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 R(4, 4) =
-$$
+```
 
 - **Source transcription:** `R(4, 4) =`
 - **Context:** (in fact, R(4, 4) = 18). Actually, Ramsey’s theorem was
@@ -758,7 +771,7 @@ The easy characterization ends here, and no simple criterion equivalent to k -co
 
 ### T3. Theory statement · PDF p.587-590 · `medium`
 
-This implies that χ(G) ⩾ ω(G) , where ω(G) is the clique number of G .
+This implies that χ(G) ⩾ ω(G), where ω(G) is the clique number of G.
 
 ### T4. Theorem · PDF p.587-590 · `high`
 
@@ -766,7 +779,7 @@ A fundamental theorem of Vizing from 1964 states that χ ′ (G) is always equal
 
 ### T5. Theorem · PDF p.587-590 · `high`
 
-(A similar theorem holds when n is odd, but now A and B must have nearly equal sizes (n + 1 )/ 2 and (n - 1 )/ 2.) Let us look at a more general problem, where the role of the triangle is played by an arbitrary graph.
+(A similar theorem holds when n is odd, but now A and B must have nearly equal sizes (n + 1)/ 2 and (n - 1)/ 2.) Let us look at a more general problem, where the role of the triangle is played by an arbitrary graph.
 
 ### T6. Theory statement · PDF p.587-590 · `medium`
 
@@ -786,7 +799,7 @@ Hall’s theorem, proved in 1935, asserts that, remarkably, this obvious necessa
 
 ### T10. Theory statement · PDF p.587-590 · `medium`
 
-More generally, if A is smaller than B , then the same condition guarantees that one can find a matching that includes every vertex in A (but leaves some vertices in B unmatched).
+More generally, if A is smaller than B, then the same condition guarantees that one can find a matching that includes every vertex in A (but leaves some vertices in B unmatched).
 
 ### T11. Theorem · PDF p.587-590 · `high`
 
@@ -794,7 +807,7 @@ There is a useful reformulation of Hall’s theorem in terms of set systems.
 
 ### T12. Theorem · PDF p.587-590 · `high`
 
-It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets { 1 , 2 , . . . , n } and S , joining i to x if and only if x ∈ S i .
+It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets {1, 2,..., n} and S, joining i to x if and only if x ∈ S i.
 
 ### T13. Theorem · PDF p.587-590 · `high`
 
@@ -802,7 +815,7 @@ Hall’s theorem can be applied to solve the problem of finding a system of repr
 
 ### T14. Theory statement · PDF p.587-590 · `medium`
 
-There is also a necessary and sufficient condition for the existence of a perfect matching in a general (not-necessarily-bipartite) graph G .
+There is also a necessary and sufficient condition for the existence of a perfect matching in a general (not-necessarily-bipartite) graph G.
 
 ### T15. Theorem · PDF p.587-590 · `high`
 
@@ -814,7 +827,7 @@ An easy exercise shows that any tree with n vertices has exactly n - 1 edges.
 
 ### T17. Theorem · PDF p.587-590 · `high`
 
-For example, the theorem of Mantel mentioned earlier implies that a graph G with n vertices and more than n 2 / 4 edges contains a triangle C 3 = K 3 .
+For example, the theorem of Mantel mentioned earlier implies that a graph G with n vertices and more than n 2 / 4 edges contains a triangle C 3 = K 3.
 
 
 ## Mathematical concept inventory
@@ -874,7 +887,7 @@ For example, the theorem of Mantel mentioned earlier implies that a graph G with
 - **Graph node:** `concept-graphs`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 587
-> A graph [III.34] is one of the very basic combinatorial structures. It consists of a set of points, called vertices ,
+> A graph [III.34] is one of the very basic combinatorial structures. It consists of a set of points, called vertices,
 
 ### R2. Computational Complexity (IV.20)
 

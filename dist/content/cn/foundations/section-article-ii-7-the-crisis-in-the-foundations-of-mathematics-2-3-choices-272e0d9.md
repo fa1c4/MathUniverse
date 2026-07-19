@@ -195,7 +195,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Choices”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The axiom of choice (AC) is the principle that, given any infinite family of disjoint nonempty sets, there is a set, known as a choice set , that contains exactly one element from each set in the family.
+> The axiom of choice (AC) is the principle that, given any infinite family of disjoint nonempty sets, there is a set, known as a choice set, that contains exactly one element from each set in the family.
 
 ### T4. 定理 · PDF p.170-172 · `high`
 

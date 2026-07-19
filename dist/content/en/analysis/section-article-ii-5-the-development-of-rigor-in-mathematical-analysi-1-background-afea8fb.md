@@ -18,12 +18,10 @@ summary_en: Within “The Development of Rigor in Mathematical Analysis,” this
   cross-reference detected in the book.
 intuition: ''
 objects:
-- Ele-
-- ments
+- Elements
 - more geometrico
 - analysis
-- infinitesi-
-- mal
+- infinitesimal
 - inconsistency
 - nonzero
 key_ideas: []
@@ -49,12 +47,10 @@ keywords:
 - II.5 §1
 - 数学分析严谨性的发展
 - The Development of Rigor in Mathematical Analysis
-- Ele-
-- ments
+- Elements
 - more geometrico
 - analysis
-- infinitesi-
-- mal
+- infinitesimal
 - inconsistency
 - nonzero
 source_synopsis_en: ''
@@ -122,7 +118,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Background：complete mathematical theory card
+# Background: complete mathematical theory card
 
 > 中文: **Background**
 
@@ -150,7 +146,7 @@ Mathematics consists of more than techniques for calculation, methods for descri
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.140-142; confidence `medium`
 
-For example, one could define a number n to be divisible by a number m if and only if there exists an integer q such that qm = n .
+For example, one could define a number n to be divisible by a number m if and only if there exists an integer q such that qm = n.
 
 ### D3. Definition 3
 
@@ -162,7 +158,7 @@ This means that we talk about values of a variable approaching a given value, bu
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.141 · `high`
 
@@ -236,9 +232,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.142 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = 2x +
-$$
+```
 
 - **Source transcription:** `x = 2x +`
 - **Context:** (x +dx)2, and so on) shows that dy/dx = 2x +dx. We
@@ -247,21 +245,21 @@ $$
 ### F9. mathematical-expression · PDF p.142 · `high`
 
 $$
-f_{2} ′′(a)(x -a)^{2} + \cdot \cdot \cdot .
+f_{2} \\text{prime} \\text{prime} (a)(x -a)^{2} + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `2f ′′(a)(x -a)2 + · · · .`
+- **Source transcription:** `2f ′′(a)(x -a)2 + · · ·.`
 - **Context:** “ultimate” values of ratios of the form dy/dx when the quantities in both numerator and denominator f (x) = f(a) + f′(a)(x -a) +1 approach or actually reach 0. This phrasing uses, once
 - **Transcription note:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.142 · `high`
 
 $$
-f (x) = f(a) + f^{′}(a)(x -a) +^{1}
+f (x) = f(a) + f^{\\text{prime}}(a)(x -a) +^{1}
 $$
 
 - **Source transcription:** `f (x) = f(a) + f′(a)(x -a) +1`
-- **Context:** the quantities in both numerator and denominator 2f ′′(a)(x -a)2 + · · · . approach or actually reach 0. This phrasing uses, once For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **Context:** the quantities in both numerator and denominator 2f ′′(a)(x -a)2 + · · ·. approach or actually reach 0. This phrasing uses, once For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.142 · `high`
@@ -271,7 +269,7 @@ x = x -x^{3}/
 $$
 
 - **Source transcription:** `x = x -x3/`
-- **Context:** For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **Context:** For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.142 · `high`
@@ -281,7 +279,7 @@ $$
 $$
 
 - **Source transcription:** `+ x5/`
-- **Context:** For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **Context:** For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **Transcription note:** clean mathematical typography
 
 
@@ -289,15 +287,15 @@ $$
 
 ### T1. Theorem · PDF p.140-142 · `high`
 
-These conclusions are usually framed as theorems , which are statements of fact, accompanied by an argument, or proof, that the theorem is indeed true.
+These conclusions are usually framed as theorems, which are statements of fact, accompanied by an argument, or proof, that the theorem is indeed true.
 
 ### T2. Theory statement · PDF p.140-142 · `medium`
 
-Using this definition, we can give a more precise proof: if n is divisible by 6, then n = 6 q for some q , and therefore n = 2 ( 3 q) , which proves that n is divisible by 2.
+Using this definition, we can give a more precise proof: if n is divisible by 6, then n = 6 q for some q, and therefore n = 2 (3 q), which proves that n is divisible by 2.
 
 ### T3. Theory statement · PDF p.140-142 · `medium`
 
-For instance, if you want to work out the derivative of y = x 2 , the calculation corresponding to the one just given (expanding (x + d x) 2 , and so on) shows that d y/ d x = 2 x + d x .
+For instance, if you want to work out the derivative of y = x 2, the calculation corresponding to the one just given (expanding (x + d x) 2, and so on) shows that d y/ d x = 2 x + d x.
 
 
 ## Mathematical concept inventory

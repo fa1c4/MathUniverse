@@ -99,8 +99,7 @@ keywords:
 - incompatible
 - Statistical Decision Theory and Bayesian
 - Analysis
-- Theory of Point Esti-
-- mation
+- Theory of Point Estimation
 - Testing Statistical
 - Hypotheses
 - minimax
@@ -271,7 +270,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematical Statistics：complete mathematical theory card
+# Mathematical Statistics: complete mathematical theory card
 
 > 中文: **数理统计**
 
@@ -292,7 +291,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** sample 含义
 - **Evidence:** PDF p.939-944; confidence `medium`
 
-An obvious way of doing this is to use the sample mean (x 1 + x 2 + · · · + x n )/n .
+An obvious way of doing this is to use the sample mean (x 1 + x 2 + · · · + x n)/n.
 
 ### D2. estimators
 
@@ -327,21 +326,21 @@ If you use the Mathematical Statistics means, then your guess for θ n will be t
 - **Chinese term:** 概率分布
 - **Evidence:** PDF p.939-944; confidence `high`
 
-This function P(x) is called a probability distribution .
+This function P(x) is called a probability distribution.
 
 ### D7. probability distribution
 
 - **Chinese term:** 概率分布
 - **Evidence:** PDF p.939-944; confidence `high`
 
-You are given the probability distribution P(x) and a subset A ⊂X , and you must compute or approximate P(A) , which is defined to be the sum of P(x) for x in A .
+You are given the probability distribution P(x) and a subset A ⊂X, and you must compute or approximate P(A), which is defined to be the sum of P(x) for x in A.
 
 ### D8. estimators
 
 - **Chinese term:** estimators
 - **Evidence:** PDF p.939-944; confidence `medium`
 
-Such functions are called estimators .
+Such functions are called estimators.
 
 ### D9. estimators
 
@@ -355,35 +354,35 @@ To evaluate and compare estimators, one more ingredient is needed: you have to k
 - **Chinese term:** inadmissible
 - **Evidence:** PDF p.939-944; confidence `high`
 
-An estimator θ ˆ is called inadmissible if there is a better estimator θ ∗ , in the sense that R(θ, θ ∗ ) < R(θ, θ) ˆ for all θ.
+An estimator θ ˆ is called inadmissible if there is a better estimator θ ∗, in the sense that R(θ, θ ∗) < R(θ, θ) ˆ for all θ.
 
 ### D11. mean
 
 - **Chinese term:** 含义
 - **Evidence:** PDF p.939-944; confidence `medium`
 
-The usual estimator is the mean: that is, if x = (x 1 , . . . , x n ) , then one takes θ(x) ˆ to be (x 1 + · · · + x n )/n .
+The usual estimator is the mean: that is, if x = (x 1,..., x n), then one takes θ(x) ˆ to be (x 1 + · · · + x n)/n.
 
 ### D12. loss function
 
 - **Chinese term:** loss 函数
 - **Evidence:** PDF p.939-944; confidence `high`
 
-It has been known for a long time that if the loss function L(θ, θ(x)) ˆ is defined to be (θ - θ(x)) ˆ 2 , then the mean is an admissible estimator.
+It has been known for a long time that if the loss function L(θ, θ(x)) ˆ is defined to be (θ - θ(x)) ˆ 2, then the mean is an admissible estimator.
 
 ### D13. mean
 
 - **Chinese term:** 含义
 - **Evidence:** PDF p.939-944; confidence `medium`
 
-Again, the mean of the X i and the mean of the Y i make up an admissible estimator for (θ 1 , θ 2 ) .
+Again, the mean of the X i and the mean of the Y i make up an admissible estimator for (θ 1, θ 2).
 
 ### D14. James-Stein estimator
 
 - **Chinese term:** James-Stein estimator
 - **Evidence:** PDF p.939-944; confidence `high`
 
-For example, if p is the number of parameters (and p ⩾ 3), then the James-Stein estimator is defined to be 1 - p - 2 θ. ˆ θ ˆ JS = ∥ θ ˆ ∥ + Here we are using the notation X + to denote the maximum of X and 0; θ stands for the vector (θ 1 , . . . , θ p ) of all the averages and ∥ θ ˆ ∥ is notation for (θ 2 1 + · · · + θ 2 p ) 1 / 2 .
+For example, if p is the number of parameters (and p ⩾ 3), then the James-Stein estimator is defined to be 1 - p - 2 θ. ˆ θ ˆ JS = ∥ θ ˆ ∥ + Here we are using the notation X + to denote the maximum of X and 0; θ stands for the vector (θ 1,..., θ p) of all the averages and ∥ θ ˆ ∥ is notation for (θ 2 1 + · · · + θ 2 p) 1 / 2.
 
 ### D15. in
 
@@ -404,7 +403,7 @@ Two popular ones are called empirical Bayes estimates (now widely used in genomi
 - **Chinese term:** prior 概率分布
 - **Evidence:** PDF p.939-944; confidence `medium`
 
-This is known as a prior probability distribution π(θ) , which gives different weights to different values of the parameter θ .
+This is known as a prior probability distribution π(θ), which gives different weights to different values of the parameter θ.
 
 ### D18. posterior distribution
 
@@ -418,28 +417,28 @@ The mean value of θ with respect to the posterior distribution π(θ | x) gives
 - **Chinese term:** affine
 - **Evidence:** PDF p.939-944; confidence `medium`
 
-For example, linear changes of units correspond to the affine group , which consists of transformations of the form x ↦ ax + b .
+For example, linear changes of units correspond to the affine group, which consists of transformations of the form x ↦ ax + b.
 
 ### D20. invariant
 
 - **Chinese term:** 不变量
 - **Evidence:** PDF p.939-944; confidence `medium`
 
-The family P θ (x) is said to be invariant under G if for each element g of G the transformed distribution P θ (xg) is equal to a distribution P θ ¯ (x) for some other θ ¯ in Θ .
+The family P θ (x) is said to be invariant under G if for each element g of G the transformed distribution P θ (xg) is equal to a distribution P θ ¯ (x) for some other θ ¯ in Θ.
 
 ### D21. equivariant
 
 - **Chinese term:** equivariant
 - **Evidence:** PDF p.939-944; confidence `high`
 
-An estimator θ ˆ is called equivariant if θ(xg) ˆ = θ(x) ¯ˆ .
+An estimator θ ˆ is called equivariant if θ(xg) ˆ = θ(x) ¯ˆ.
 
 ### D22. minimax
 
 - **Chinese term:** minimax
 - **Evidence:** PDF p.939-944; confidence `high`
 
-An estimator θ ˆ is called minimax if it minimizes the maximum risk over all θ .
+An estimator θ ˆ is called minimax if it minimizes the maximum risk over all θ.
 
 ### D23. minimax
 
@@ -451,13 +450,15 @@ For example, the vector of means is a minimax estimator in normal location probl
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.939 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x_{1} + x_{2} +
-$$
+```
 
 - **Source transcription:** `(x1 + x2 +`
 - **Context:** way of doing this is to use the sample mean (x1 + x2 +
@@ -465,9 +466,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.939 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \cdot \cdot \cdot + x_{n})/n
-$$
+```
 
 - **Source transcription:** `· · · + xn)/n`
 - **Context:** · · · + xn)/n. However, modern statisticians use many
@@ -476,11 +479,11 @@ $$
 ### F3. mathematical-expression · PDF p.939 · `high`
 
 $$
-(\theta _{1}, . . . , \theta _{100} )
+(\theta _{1},..., \theta _{100} )
 $$
 
-- **Source transcription:** `(θ1, . . . , θ100)`
-- **Context:** mate be for the sequence (θ1, . . . , θ100)? If you use the
+- **Source transcription:** `(θ1,..., θ100)`
+- **Context:** mate be for the sequence (θ1,..., θ100)? If you use the
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.940 · `high`
@@ -506,7 +509,7 @@ $$
 ### F6. mathematical-expression · PDF p.941 · `medium`
 
 $$
-|\theta -\theta (x)^ | or |\theta -\theta (x)^ |/\theta
+|\theta -\theta (x)^ | \text{or} |\theta -\theta (x)^ |/\theta
 $$
 
 - **Source transcription:** `|θ -θ(x)^| or |θ -θ(x)^|/θ`
@@ -515,9 +518,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.941 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 R(\theta ,\theta )^
-$$
+```
 
 - **Source transcription:** `R(θ,θ)^`
 - **Context:** ants are also used. The risk function R(θ,θ)^ measures
@@ -525,9 +530,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.941 · `high`
 
-$$
-R(\theta ,\theta )^ = L(\theta ,\theta (x))P^_{\theta} (dx).
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+R(\theta,\theta )^ = L(\theta,\theta (x))P^_{\theta} (dx).
+```
 
 - **Source transcription:** `R(θ,θ)^ =L(θ,θ(x))P^θ(dx).`
 - **Context:** the expected loss if θ is the true parameter and the estimator θ^ is used. That is, Here, the right-hand side is notation for the average value of L(θ,θ(x))^ if x is chosen randomly accord-
@@ -535,9 +542,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.941 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(\theta ,\theta (x))^
-$$
+```
 
 - **Source transcription:** `L(θ,θ(x))^`
 - **Context:** value of L(θ,θ(x))^ if x is chosen randomly accord-
@@ -565,9 +574,11 @@ $$
 
 ### F12. inequality · PDF p.941 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta \le 1,
-$$
+```
 
 - **Source transcription:** `⩽θ ⩽1,`
 - **Context:** in the sequence chosen independently. Here 0 ⩽θ ⩽1,
@@ -576,7 +587,7 @@ $$
 ### F13. definition · PDF p.941 · `high`
 
 $$
-R(\theta , \theta ^{\ast}) < R(\theta ,\theta )
+R(\theta, \theta ^{\ast}) < R(\theta,\theta )
 $$
 
 - **Source transcription:** `R(θ, θ∗) < R(θ,θ)`
@@ -636,7 +647,7 @@ $$
 ### F19. inequality · PDF p.941 · `high`
 
 $$
-2\pi , -\infty < x < \infty
+2\pi, -\infty < x < \infty
 $$
 
 - **Source transcription:** `2π, -∞< x < ∞`
@@ -646,51 +657,57 @@ $$
 ### F20. probability · PDF p.941 · `high`
 
 $$
-x = (x_{1}, x_{2}, . . . , x_{n})
+x = (x_{1}, x_{2},..., x_{n})
 $$
 
-- **Source transcription:** `x = (x1, x2, . . . , xn)`
-- **Context:** observation x = (x1, x2, . . . , xn) has probability den-
+- **Source transcription:** `x = (x1, x2,..., xn)`
+- **Context:** observation x = (x1, x2,..., xn) has probability den-
 - **Transcription note:** clean mathematical typography
 
 ### F21. equation-or-identity · PDF p.941 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{\theta}(x) = \exp[-^{1}
-$$
+```
 
 - **Source transcription:** `Pθ(x) = exp[-1`
-- **Context:** √ n 1(xi-θ)2]/( 2π)n. The usual
+- **Context:** √ n 1(xi-θ)2]/(2π)n. The usual
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F22. mathematical-expression · PDF p.941 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2\pi )^{n}
-$$
+```
 
 - **Source transcription:** `2π)n`
-- **Context:** sity Pθ(x) = exp[-1 1(xi-θ)2]/( estimator is the mean: that is, if x = (x1, . . . , xn), then one takes θ(x)^ to be (x1 + · · · + xn)/n. It has
+- **Context:** sity Pθ(x) = exp[-1 1(xi-θ)2]/(estimator is the mean: that is, if x = (x1,..., xn), then one takes θ(x)^ to be (x1 + · · · + xn)/n. It has
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F23. mathematical-expression · PDF p.941 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x_{1 i}-\theta )^{2}]/(
-$$
+```
 
 - **Source transcription:** `1(xi-θ)2]/(`
-- **Context:** n sity Pθ(x) = exp[-1 2π)n. The usual estimator is the mean: that is, if x = (x1, . . . , xn),
+- **Context:** n sity Pθ(x) = exp[-1 2π)n. The usual estimator is the mean: that is, if x = (x1,..., xn),
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F24. equation-or-identity · PDF p.941 · `high`
 
 $$
-x = (x_{1}, . . . , x_{n}),
+x = (x_{1},..., x_{n}),
 $$
 
-- **Source transcription:** `x = (x1, . . . , xn),`
-- **Context:** estimator is the mean: that is, if x = (x1, . . . , xn),
+- **Source transcription:** `x = (x1,..., xn),`
+- **Context:** estimator is the mean: that is, if x = (x1,..., xn),
 - **Transcription note:** clean mathematical typography
 
 ### F25. definition · PDF p.941 · `medium`
@@ -700,7 +717,7 @@ $$
 $$
 
 - **Source transcription:** `θ(x)`
-- **Context:** 2π)n. The usual estimator is the mean: that is, if x = (x1, . . . , xn), been known for a long time that if the loss function L(θ,θ(x))^ is defined to be (θ -θ(x))^2, then the mean
+- **Context:** 2π)n. The usual estimator is the mean: that is, if x = (x1,..., xn), been known for a long time that if the loss function L(θ,θ(x))^ is defined to be (θ -θ(x))^2, then the mean
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F26. definition · PDF p.941 · `high`
@@ -710,13 +727,13 @@ $$
 $$
 
 - **Source transcription:** `(x1 + · · · + xn)/n`
-- **Context:** 2π)n. The usual estimator is the mean: that is, if x = (x1, . . . , xn), been known for a long time that if the loss function L(θ,θ(x))^ is defined to be (θ -θ(x))^2, then the mean
+- **Context:** 2π)n. The usual estimator is the mean: that is, if x = (x1,..., xn), been known for a long time that if the loss function L(θ,θ(x))^ is defined to be (θ -θ(x))^2, then the mean
 - **Transcription note:** clean mathematical typography
 
 ### F27. mathematical-expression · PDF p.941 · `high`
 
 $$
-(\theta -\theta (x))^^{2}
+(\theta -\theta (x))^{2}
 $$
 
 - **Source transcription:** `(θ -θ(x))^2`
@@ -725,9 +742,11 @@ $$
 
 ### F28. definition · PDF p.941 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(\theta ,\theta (x))^
-$$
+```
 
 - **Source transcription:** `L(θ,θ(x))^`
 - **Context:** L(θ,θ(x))^ is defined to be (θ -θ(x))^2, then the mean
@@ -736,7 +755,7 @@ $$
 ### F29. mathematical-expression · PDF p.941 · `medium`
 
 $$
-L(\theta ,\theta (x))
+L(\theta,\theta (x))
 $$
 
 - **Source transcription:** `L(θ,θ(x))`
@@ -746,7 +765,7 @@ $$
 ### F30. mathematical-expression · PDF p.941 · `high`
 
 $$
-(\theta -\theta (x))^^{2} ,
+(\theta -\theta (x))^{2},
 $$
 
 - **Source transcription:** `(θ -θ(x))^2,`
@@ -756,18 +775,20 @@ $$
 ### F31. equation-or-identity · PDF p.942 · `high`
 
 $$
-X_{1}, . . . , X_{n} and Y_{1}, . . . , Y_{m} , with X_{i} = \theta _{1} + ϵ_{i}
+X_{1},..., X_{n} \text{and} Y_{1},..., Y_{m}, with X_{i} = \theta _{1} + ϵ_{i}
 $$
 
-- **Source transcription:** `X1, . . . , Xn and Y1, . . . , Ym, with Xi = θ1 + ϵi`
+- **Source transcription:** `X1,..., Xn and Y1,..., Ym, with Xi = θ1 + ϵi`
 - **Context:** ters, θ1 and θ2, say. This time we have two sets of obseras the initial guess. In the example of table 1, there are eighteen parameters, and the initial guess θ0 was the and Yj
 - **Transcription note:** clean mathematical typography
 
 ### F32. equation-or-identity · PDF p.942 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \theta _{2} + \eta _{j}
-$$
+```
 
 - **Source transcription:** `= θ2 + ηj`
 - **Context:** = θ2 + ηj. The errors ϵi and ηj are inde-
@@ -775,9 +796,11 @@ $$
 
 ### F33. mathematical-expression · PDF p.942 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L((\theta _{1}\theta _{2}), (\theta ^_{1}(x)\theta ^_{2}(y)))
-$$
+```
 
 - **Source transcription:** `L((θ1θ2), (θ^1(x)θ^2(y)))`
 - **Context:** pendent and normally distributed, as above. The loss to the average 0.265. The number 0.212 that was used for this choice of θ0, ∥θ -θ0∥is the standard deviation squared errors from the two parts. Again, the mean of
@@ -795,9 +818,11 @@ $$
 
 ### F35. mathematical-expression · PDF p.942 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\theta _{1} -\theta ^_{1}(x))^{2} + (\theta _{2} -\theta ^_{2}(y))^{2}
-$$
+```
 
 - **Source transcription:** `(θ1 -θ^1(x))2+ (θ2 -θ^2(y))2`
 - **Context:** pendent and normally distributed, as above. The loss to the average 0.265. The number 0.212 that was used for this choice of θ0, ∥θ -θ0∥is the standard deviation squared errors from the two parts. Again, the mean of
@@ -835,9 +860,11 @@ $$
 
 ### F39. probability · PDF p.942 · `high`
 
-$$
-\theta \theta ^^\theta ^_{2 3}^{1}(y)(x)(z) = = = (x (y (z_{1 1}^{1} + \cdot \cdot \cdot + + \cdot \cdot \cdot + + \cdot \cdot \cdot + z x y_{l m}^{n})/l)/n,)/m,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+\theta \theta ^\theta ^_{2 3}^{1}(y)(x)(z) = = = (x (y (z_{1 1}^{1} + \cdot \cdot \cdot + + \cdot \cdot \cdot + + \cdot \cdot \cdot + z x y_{l m}^{n})/l)/n,)/m,
+```
 
 - **Source transcription:** `θθ^^θ^213(y)(x)(z) = = = (x (y (z111 + · · · + + · · · + + · · · + z x ylnm)/l)/n,)/m,`
 - **Context:** lems. The mathematics is “robust,” since it is applicable to nonnormal error distributions, a variety of different The result has had enormous practical application. It is routinely used in problems where many param-
@@ -846,7 +873,7 @@ $$
 ### F40. definition · PDF p.942 · `medium`
 
 $$
-1 -p -2 \theta .
+1 -p -2 \theta.
 $$
 
 - **Source transcription:** `1 -p -2θ.`
@@ -856,7 +883,7 @@ $$
 ### F41. equation-or-identity · PDF p.942 · `high`
 
 $$
-\theta ^^{JS} = ∥\theta ^∥
+\theta ^{JS} = ∥\theta ^∥
 $$
 
 - **Source transcription:** `θ^JS =∥θ^∥`
@@ -866,11 +893,11 @@ $$
 ### F42. mathematical-expression · PDF p.942 · `high`
 
 $$
-(\theta _{1}, . . . , \theta _{p})
+(\theta _{1},..., \theta _{p})
 $$
 
-- **Source transcription:** `(θ1, . . . , θp)`
-- **Context:** imum of X and 0; θ stands for the vector (θ1, . . . , θp)
+- **Source transcription:** `(θ1,..., θp)`
+- **Context:** imum of X and 0; θ stands for the vector (θ1,..., θp)
 - **Transcription note:** clean mathematical typography
 
 ### F43. mathematical-expression · PDF p.942 · `medium`
@@ -895,9 +922,11 @@ $$
 
 ### F45. inequality · PDF p.942 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{p}^{1 / 2} .
-$$
+```
 
 - **Source transcription:** `p)1/2.`
 - **Context:** curve, it seems to work well, without special assump- θ2 tions, in problems where its assumptions hold only The James-Stein estimator satisfies the inequality
@@ -905,9 +934,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.942 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 R(\theta ,\theta ^
-$$
+```
 
 - **Source transcription:** `R(θ,θ^`
 - **Context:** R(θ,θ^JS) < R(θ,θ)^ for all θ, and therefore the usual
@@ -915,9 +946,11 @@ $$
 
 ### F47. inequality · PDF p.942 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) < R(\theta ,\theta )^
-$$
+```
 
 - **Source transcription:** `) < R(θ,θ)^`
 - **Context:** R(θ,θ^JS) < R(θ,θ)^ for all θ, and therefore the usual
@@ -925,9 +958,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.942 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥\theta ^∥^{2}
-$$
+```
 
 - **Source transcription:** `∥θ^∥2`
 - **Context:** The amount of shrinkage is small if ∥θ^∥2is large and
@@ -955,9 +990,11 @@ $$
 
 ### F51. mathematical-expression · PDF p.943 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(\theta ,\theta (x))^
-$$
+```
 
 - **Source transcription:** `L(θ,θ(x))^`
 - **Context:** function L(θ,θ(x))^. It is natural to consider how the
@@ -1006,18 +1043,20 @@ $$
 ### F56. inequality · PDF p.943 · `high`
 
 $$
--\infty < \theta _{1} < \infty , 0 < \theta _{2} < \infty ,
+-\infty < \theta _{1} < \infty, 0 < \theta _{2} < \infty,
 $$
 
 - **Source transcription:** `-∞< θ1 < ∞, 0 < θ2 < ∞,`
-- **Context:** , 2πθ2 is invariant under ax+b transformations: if you change
+- **Context:**, 2πθ2 is invariant under ax+b transformations: if you change
 - **Transcription note:** clean mathematical typography
 
 ### F57. probability · PDF p.943 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta ^_{Bayes} (x) = \theta \pi (\theta |x).
-$$
+```
 
 - **Source transcription:** `θ^Bayes(x) =θ π(θ|x).`
 - **Context:** of θ with respect to the posterior distribution π(θ|x) gives a Bayes estimator: For the squared-error loss function, all Bayes estimators are admissible, and, in the converse direction, any
@@ -1045,9 +1084,11 @@ $$
 
 ### F60. equation-or-identity · PDF p.943 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta (xg)^ =\theta (x)¯^
-$$
+```
 
 - **Source transcription:** `θ(xg)^ =θ(x)¯^`
 - **Context:** if θ(xg)^ =θ(x)¯^. This is a formal way of saying that
@@ -1066,11 +1107,11 @@ The proof itself has had many ramifications: it gave rise to what is called “S
 
 ### T3. Theorem · PDF p.939-944 · `high`
 
-Once the prior distribution π(θ) has been specified, the observation x and Bayes’s theorem combine to give a posterior distribution for θ , here denoted π(θ | x) .
+Once the prior distribution π(θ) has been specified, the observation x and Bayes’s theorem combine to give a posterior distribution for θ, here denoted π(θ | x).
 
 ### T4. Formula / identity · PDF p.939-944 · `medium`
 
-For example, the family of normal distributions - (x - θ 1 ) 2 exp 2 θ 2 , -∞ < θ 1 < ∞ , 0 < θ 2 < ∞ , 2 πθ 2 is invariant under ax + b transformations: if you change x to ax + b , then after some easy manipulations you can rewrite the resulting modified formula in the form exp [ - (x - φ 1 ) 2 / 2 φ 2 2 πφ 2 2 ]/ 2 for some new parameters φ 1 and φ 2 .
+For example, the family of normal distributions - (x - θ 1) 2 exp 2 θ 2, -∞ < θ 1 < ∞, 0 < θ 2 < ∞, 2 πθ 2 is invariant under ax + b transformations: if you change x to ax + b, then after some easy manipulations you can rewrite the resulting modified formula in the form exp [- (x - φ 1) 2 / 2 φ 2 2 πφ 2 2]/ 2 for some new parameters φ 1 and φ 2.
 
 ### T5. Theorem · PDF p.939-944 · `high`
 

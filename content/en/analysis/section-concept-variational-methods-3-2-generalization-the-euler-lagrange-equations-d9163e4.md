@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - Euler-Lagrange equation
 - variational
-- non-
-- linear Poisson equation
+- nonlinear Poisson equation
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -47,8 +46,7 @@ keywords:
 - Variational Methods
 - Euler-Lagrange equation
 - variational
-- non-
-- linear Poisson equation
+- nonlinear Poisson equation
 source_synopsis_en: ''
 outline: []
 parent: section-concept-variational-methods-3-higher-dimensional-problems-43900f2
@@ -130,7 +128,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Generalization: The Euler-Lagrange Equations：complete mathematical theory card
+# Generalization: The Euler-Lagrange Equations: complete mathematical theory card
 
 > 中文: **Generalization: The Euler-Lagrange Equations**
 
@@ -156,7 +154,7 @@ A given PDE is called variational if it has this form.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.335 · `high`
 
@@ -190,9 +188,11 @@ $$
 
 ### F4. definition · PDF p.335 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(v, z, x) =
-$$
+```
 
 - **Source transcription:** `L(v, z, x) =`
 - **Context:** A given PDE is called variational if it has this form. 2|v|2 + G(z), the corresponding Euler-Lagrange equation is the nonlinear Poisson equation
@@ -201,7 +201,7 @@ $$
 ### F5. equation-or-identity · PDF p.335 · `high`
 
 $$
-where g = G^{′} and \Delta \Delta uu = = g(u),
+\text{where} g = G^{\\text{prime}} \text{and} \Delta \Delta uu = = g(u),
 $$
 
 - **Source transcription:** `where g = G′and ΔΔuu = = g(u),`
@@ -220,9 +220,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.335 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F[u] =
-$$
+```
 
 - **Source transcription:** `F[u] =`
 - **Context:** ers (or other critical points) of the functional F[u] =
@@ -258,7 +260,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 335
-> k = 1 u x k x k is the laplacian [I.3 §5.4] of u . We have shown that this important PDE is variational. This is a valuable insight, since
+> k = 1 u x k x k is the laplacian [I.3 §5.4] of u. We have shown that this important PDE is variational. This is a valuable insight, since
 
 
 ## Verification boundary

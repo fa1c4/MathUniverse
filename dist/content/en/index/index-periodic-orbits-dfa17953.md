@@ -104,7 +104,7 @@ relations:
 
 ### PDF p.518 / book p.495
 
-> A periodic orbit is called stable if all orbits through this instance, the sequence of points we saw earlier, points sufficiently close to it stay close to it at all future x0, x1, . . . , xk, . . . , where xk = Nf (xk-1), is called the times.
+> A periodic orbit is called stable if all orbits through this instance, the sequence of points we saw earlier, points sufficiently close to it stay close to it at all future x0, x1,..., xk,..., where xk = Nf (xk-1), is called the times.
 
 ## Linked knowledge cards
 

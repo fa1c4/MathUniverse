@@ -118,7 +118,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Paris at the Center：complete mathematical theory card
+# Paris at the Center: complete mathematical theory card
 
 > 中文: **Paris at the Center**
 

@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Every Countable Group Can Be Embedded in a Finitely Generated Group：complete mathematical theory card
+# Every Countable Group Can Be Embedded in a Finitely Generated Group: complete mathematical theory card
 
 > 中文: **Every Countable Group Can Be Embedded in a Finitely Generated Group**
 
@@ -126,7 +126,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.461 · `high`
 
@@ -151,11 +151,11 @@ $$
 ### F3. equation-or-identity · PDF p.461 · `high`
 
 $$
-\Sigma _{2} = {s_{2}, s_{3}, . . . }
+\Sigma _{2} = {s_{2}, s_{3},... }
 $$
 
-- **Source transcription:** `Σ2 = {s2, s3, . . . }`
-- **Context:** Similarly, if we let Σ2 = {s2, s3, . . . } (so it is Σ1 with the
+- **Source transcription:** `Σ2 = {s2, s3,...}`
+- **Context:** Similarly, if we let Σ2 = {s2, s3,...} (so it is Σ1 with the
 - **Transcription note:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.461 · `high`
@@ -213,7 +213,7 @@ $$
 
 ### T1. Formula / identity · PDF p.461 · `medium`
 
-5.2 Every Countable Group Can Be Embedded in a Finitely Generated Group Given a countable group G we can list its elements, g 0 , g 1 , g 2 , . . . , taking g 0 to be the identity.
+5.2 Every Countable Group Can Be Embedded in a Finitely Generated Group Given a countable group G we can list its elements, g 0, g 1, g 2,..., taking g 0 to be the identity.
 
 
 ## Mathematical concept inventory

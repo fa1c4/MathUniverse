@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - complexity
 - complexity function
-- worst-
-- case complexity
+- worstcase complexity
 - time complexity
 key_ideas: []
 questions:
@@ -48,8 +47,7 @@ keywords:
 - Computational Complexity
 - complexity
 - complexity function
-- worst-
-- case complexity
+- worstcase complexity
 - time complexity
 source_synopsis_en: ''
 outline: []
@@ -115,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Complexity of Algorithms：complete mathematical theory card
+# Complexity of Algorithms: complete mathematical theory card
 
 > 中文: **Complexity of Algorithms**
 
@@ -148,7 +146,7 @@ The Turing-machine formalization is particularly useful for answering questions 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.601 · `high`
 

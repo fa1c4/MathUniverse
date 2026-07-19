@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Two Girls：complete mathematical theory card
+# Two Girls: complete mathematical theory card
 
 > 中文: **Two Girls**
 

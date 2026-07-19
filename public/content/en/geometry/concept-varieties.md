@@ -22,8 +22,7 @@ objects:
 - commutant
 - affine
 - projective
-- fac-
-- tors
+- factors
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -53,8 +52,7 @@ keywords:
 - commutant
 - affine
 - projective
-- fac-
-- tors
+- factors
 source_synopsis_en: Varieties is presented as a central concept associated with Geometry. The knowledge card records its mathematical
   role, motivating questions, representative structure, and links to neighboring topics.
 outline: []
@@ -171,7 +169,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Varieties：complete mathematical theory card
+# Varieties: complete mathematical theory card
 
 > 中文: **代数簇**
 
@@ -192,18 +190,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 代数集合
 - **Evidence:** PDF p.336; confidence `high`
 
-So the solution set to a system of polynomial equations is called an algebraic set , and it is called a variety if it cannot be written as a union of smaller algebraic sets.
+So the solution set to a system of polynomial equations is called an algebraic set, and it is called a variety if it cannot be written as a union of smaller algebraic sets.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.336 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** equations x2+ y2= 1 and y = x2, respectively.
@@ -221,9 +221,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.336 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -y^{2} =
-$$
+```
 
 - **Source transcription:** `x2-y2=`
 - **Context:** tion x2-y2= 0 is the union of the two lines x = y

@@ -155,7 +155,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here the universe is no longer R n but the n - dimensional sphere S n , which is defined to be the surface of the (n + 1 ) -dimensional ball of radius 1, or, to put it more algebraically, the set of all points (x 1 , x 2 , . . . , x n + 1 ) in R n + 1 such that x 2 1 + x 2 2 + · · · + x 2 n + 1 = 1.
+> Here the universe is no longer R n but the n - dimensional sphere S n, which is defined to be the surface of the (n + 1) -dimensional ball of radius 1, or, to put it more algebraically, the set of all points (x 1, x 2,..., x n + 1) in R n + 1 such that x 2 1 + x 2 2 + · · · + x 2 n + 1 = 1.
 
 ### D2. Definition 2
 
@@ -166,7 +166,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The appropriate group of transformations is SO ( 3 ) : the group that consists of all rotations about axes that go through the origin.
+> The appropriate group of transformations is SO (3) : the group that consists of all rotations about axes that go through the origin.
 
 ### D3. distance
 
@@ -177,12 +177,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The distance between two points x and y is defined to be the length of the shortest path from x to y that lies entirely in S 2 .
+> The distance between two points x and y is defined to be the length of the shortest path from x to y that lies entirely in S 2.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.63 · `high`
 
@@ -197,18 +197,20 @@ $$
 ### F2. definition · PDF p.63 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n + 1} ) in\mathbb{R}^{n + 1}
+(x_{1}, x_{2},..., x_{n + 1} ) in\mathbb{R}^{n + 1}
 $$
 
-- **原始转写:** `(x1, x2, . . . , xn+1) in Rn+1`
+- **原始转写:** `(x1, x2,..., xn+1) in Rn+1`
 - **英文上下文:** defined to be the surface of the (n + 1)-dimensional ball of radius 1, or, to put it more algebraically, the three-dimensional ball is two dimensional, so this set is n dimensional. We shall discuss the case n = 2
 - **转写说明:** clean mathematical typography
 
 ### F3. definition · PDF p.63 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +_{1} x\frac{2}{2}+ \cdot \cdot \cdot + x\frac{2}{n}_{+ 1} =
-$$
+```
 
 - **原始转写:** `1+ x22+ · · · + xn2+1=`
 - **英文上下文:** defined to be the surface of the (n + 1)-dimensional ball of radius 1, or, to put it more algebraically, the three-dimensional ball is two dimensional, so this set is n dimensional. We shall discuss the case n = 2
@@ -216,9 +218,11 @@ $$
 
 ### F4. transform · PDF p.63 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (3):
-$$
+```
 
 - **原始转写:** `(3):`
 - **英文上下文:** The appropriate group of transformations is SO(3):
@@ -236,9 +240,11 @@ $$
 
 ### F6. matrix · PDF p.64 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{3 - 1}
-$$
+```
 
 - **原始转写:** `(3 -1`
 - **英文上下文:** regards each matrix A as equivalent to -A: for example, to be the length of the shortest path from x to y that lies entirely in S2. (If x and y are opposite each other, To get from this group to the geometry one must first
@@ -256,9 +262,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.64 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z = x +
-$$
+```
 
 - **原始转写:** `z = x +`
 - **英文上下文:** is, the set of all complex numbers z = x + iy such that
@@ -266,9 +274,11 @@ $$
 
 ### F9. inequality · PDF p.64 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y > 0. Given a matrix (^{a b}
-$$
+```
 
 - **原始转写:** `y > 0. Given a matrix (a b`
 - **英文上下文:** is, the set of all complex numbers z = x + iy such that triangle with three right angles. The smaller a triangle, the flatter it becomes, and so the closer the sum of its formation is the one that takes the point z to the point
@@ -286,9 +296,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.64 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ad -bc =
-$$
+```
 
 - **原始转写:** `ad -bc =`
 - **英文上下文:** formation.) The condition ad -bc = 1 can be used
@@ -311,13 +323,13 @@ $$
 
 **中文导读：** 这是“Spherical Geometry”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is a beautiful theorem that gives a precise expression to this: if we switch to radians, and if we have a spherical triangle with angles α , β , and γ , then its area is α + β + γ - π .
+> There is a beautiful theorem that gives a precise expression to this: if we switch to radians, and if we have a spherical triangle with angles α, β, and γ, then its area is α + β + γ - π.
 
 ### T2. 公式性陈述 · PDF p.63-64 · `medium`
 
 **中文导读：** 这是“Spherical Geometry”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (For example, this formula tells us that the triangle with three angles of 1 2 π has area 1 2 π , which indeed it does as the surface area of a ball of radius 1 is 4 π and this triangle occupies one-eighth of the surface.) 6.6 Hyperbolic Geometry
+> (For example, this formula tells us that the triangle with three angles of 1 2 π has area 1 2 π, which indeed it does as the surface area of a ball of radius 1 is 4 π and this triangle occupies one-eighth of the surface.) 6.6 Hyperbolic Geometry
 
 
 ## 数学概念清单

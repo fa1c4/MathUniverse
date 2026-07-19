@@ -265,16 +265,16 @@ formula_confidence:
 - **英文术语:** complex manifold
 - **证据位置:** PDF p.323-324; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“复流形”： each coordinate component of f(z 1 , . . . , z n ) is holomorphic in each variable z k .) On a complex manifold we can multiply tangent vectors by i。
+**中文结构化表述：** 当满足以下条件时，称该对象为“复流形”： each coordinate component of f(z 1,..., z n) is holomorphic in each variable z k.) On a complex manifold we can multiply tangent vectors by i。
 
 **原文严谨表述：**
 
-> (A smooth map f : U ⊂ C n → C n is said to be holomorphic if each coordinate component of f(z 1 , . . . , z n ) is holomorphic in each variable z k .) On a complex manifold we can multiply tangent vectors by i.
+> (A smooth map f : U ⊂ C n → C n is said to be holomorphic if each coordinate component of f(z 1,..., z n) is holomorphic in each variable z k.) On a complex manifold we can multiply tangent vectors by i.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. transform · PDF p.323 · `high`
 
@@ -309,10 +309,10 @@ $$
 ### F4. transform · PDF p.323 · `high`
 
 $$
-J : (z_{1}, . . . , z_{n}) \mapsto (iz_{1}, . . . , iz_{n}).
+J : (z_{1},..., z_{n}) \mapsto (iz_{1},..., iz_{n}).
 $$
 
-- **原始转写:** `J : (z1, . . . , zn) ↦(iz1, . . . , izn).`
+- **原始转写:** `J : (z1,..., zn) ↦(iz1,..., izn).`
 - **英文上下文:** then the linear transformation J : R2n→R2nbecomes the operation of multiplication by i: Thus the identity (1) relates the symplectic structure (as given by ω0), the complex structure (as given by J),
 - **转写说明:** clean mathematical typography
 
@@ -349,7 +349,7 @@ $$
 ### F8. mathematical-expression · PDF p.323 · `high`
 
 $$
-(\mathbb{R}^{2 n} , \omega _{0}).
+(\mathbb{R}^{2 n}, \omega _{0}).
 $$
 
 - **原始转写:** `(R2n, ω0).`
@@ -369,17 +369,17 @@ $$
 ### F10. mathematical-expression · PDF p.323 · `high`
 
 $$
-f(z_{1}, . . . , z_{n})
+f(z_{1},..., z_{n})
 $$
 
-- **原始转写:** `f(z1, . . . , zn)`
-- **英文上下文:** phic if each coordinate component of f(z1, . . . , zn) is
+- **原始转写:** `f(z1,..., zn)`
+- **英文上下文:** phic if each coordinate component of f(z1,..., zn) is
 - **转写说明:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.323 · `high`
 
 $$
-(\mathbb{R}^{2 n} , \omega _{0})
+(\mathbb{R}^{2 n}, \omega _{0})
 $$
 
 - **原始转写:** `(R2n, ω0)`
@@ -409,7 +409,7 @@ $$
 ### F14. mathematical-expression · PDF p.323 · `high`
 
 $$
-g_{p}(v, v^{′})
+g_{p}(v, v^{\\text{prime}})
 $$
 
 - **原始转写:** `gp(v, v′)`
@@ -419,7 +419,7 @@ $$
 ### F15. equation-or-identity · PDF p.323 · `high`
 
 $$
-\omega _{p}(v, v^{′}) = g_{p}(v^{′}, J_{p}v).
+\omega _{p}(v, v^{\\text{prime}}) = g_{p}(v^{\\text{prime}}, J_{p}v).
 $$
 
 - **原始转写:** `ωp(v, v′) = gp(v′, Jpv).`
@@ -429,7 +429,7 @@ $$
 ### F16. mathematical-expression · PDF p.323 · `high`
 
 $$
-\omega _{0}(v, v^{′})
+\omega _{0}(v, v^{\\text{prime}})
 $$
 
 - **原始转写:** `ω0(v, v′)`
@@ -439,7 +439,7 @@ $$
 ### F17. mathematical-expression · PDF p.323 · `high`
 
 $$
-\omega _{p}(v, v^{′})
+\omega _{p}(v, v^{\\text{prime}})
 $$
 
 - **原始转写:** `ωp(v, v′)`
@@ -469,7 +469,7 @@ $$
 
 **中文导读：** 这是“辛流形”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Thus the identity (1) relates the symplectic structure (as given by ω 0 ), the complex structure (as given by J ), and the Riemannian structure (as given by the dot product “ · ”).
+> Thus the identity (1) relates the symplectic structure (as given by ω 0), the complex structure (as given by J), and the Riemannian structure (as given by the dot product “ · ”).
 
 
 ## 数学概念清单

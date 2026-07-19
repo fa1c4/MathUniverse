@@ -21,8 +21,7 @@ objects:
 - all
 - absolutely convergent
 - its
-- inclusion-
-- exclusion principle
+- inclusionexclusion principle
 - can
 - does not
 key_ideas: []
@@ -51,8 +50,7 @@ keywords:
 - all
 - absolutely convergent
 - its
-- inclusion-
-- exclusion principle
+- inclusionexclusion principle
 - can
 - does not
 source_synopsis_en: ''
@@ -152,7 +150,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Bounds for the Number of Primes：complete mathematical theory card
+# Bounds for the Number of Primes: complete mathematical theory card
 
 > 中文: **Bounds for the Number of Primes**
 
@@ -173,7 +171,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 所有
 - **Evidence:** PDF p.356-359; confidence `medium`
 
-After deleting every second integer up to x other than 2 (which we call “sieving by 2”) one is left with roughly half the integers up to x ; after sieving by 3, one is left with roughly two thirds of those that had remained; continuing like this we expect to have about 1 - 1 x (4) p p ⩽ y integers left by the time we have sieved with all the primes up to y .
+After deleting every second integer up to x other than 2 (which we call “sieving by 2”) one is left with roughly half the integers up to x; after sieving by 3, one is left with roughly two thirds of those that had remained; continuing like this we expect to have about 1 - 1 x (4) p p ⩽ y integers left by the time we have sieved with all the primes up to y.
 
 ### D2. Definition 2
 
@@ -185,7 +183,7 @@ Cramér’s suggestion was that any statement about the distribution of 1s in th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.356 · `high`
 
@@ -239,9 +237,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (p^{a 1}
-$$
+```
 
 - **Source transcription:** `(pa1`
 - **Context:** \sum · · · (pa2 (pak
@@ -249,9 +249,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (p^{a k}
-$$
+```
 
 - **Source transcription:** `(pak`
 - **Context:** (pa1 (pa2 1)s 2)s
@@ -259,9 +261,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (p^{a 2}
-$$
+```
 
 - **Source transcription:** `(pa2`
 - **Context:** · · · (pa1 (pak 1)s
@@ -269,9 +273,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{2}^{s}
-$$
+```
 
 - **Source transcription:** `2)s`
 - **Context:** (pak 1)s k)s a1⩾0
@@ -279,9 +285,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{1}^{s}
-$$
+```
 
 - **Source transcription:** `1)s`
 - **Context:** (pa2 (pak 2)s k)s
@@ -289,9 +297,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{k}^{s}
-$$
+```
 
 - **Source transcription:** `k)s`
 - **Context:** 1)s 2)s a1⩾0 a2⩾0
@@ -334,14 +344,16 @@ j=1
 $$
 
 - **Source transcription:** `j=1`
-- **Context:** . pjs > 1)
+- **Context:**. pjs > 1)
 - **Transcription note:** clean mathematical typography
 
 ### F16. inequality · PDF p.356 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \int^{n + 1}\frac{N}{n}\frac{-}{=}\frac{1}{1}(1/n) \ge
-$$
+```
 
 - **Source transcription:** `n+1Nn=-11(1/n) ⩾`
 - **Context:** > 1) 1(1/t) dt = log N n-s
@@ -369,12 +381,14 @@ $$
 
 ### F19. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \infty as N \to \infty .)
-$$
+```
 
 - **Source transcription:** `∞as N →∞.)`
-- **Context:** ing, and therefore finitely many primes, say k of them, which we will denote by p1, p2, . . . , pk. What are the prime factors of During the proof above, we gave a formula for
+- **Context:** ing, and therefore finitely many primes, say k of them, which we will denote by p1, p2,..., pk. What are the prime factors of During the proof above, we gave a formula for
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F20. mathematical-expression · PDF p.356 · `high`
@@ -389,9 +403,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{1}p_{2} \cdot \cdot \cdot p_{k} +
-$$
+```
 
 - **Source transcription:** `p1p2 · · · pk +`
 - **Context:** p1p2 · · · pk + 1? Since this number is greater than 1 it
@@ -409,12 +425,14 @@ $$
 
 ### F23. inequality · PDF p.356 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n_{n \ge 1}s =
-$$
+```
 
 - **Source transcription:** `n⩾1ns =`
-- **Context:** . (1) n a positive integer
+- **Context:**. (1) n a positive integer
 - **Transcription note:** expression appears truncated
 
 ### F24. inequality · PDF p.357 · `high`
@@ -429,9 +447,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.357 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y = \sqrt{}x
-$$
+```
 
 - **Source transcription:** `y = √x`
 - **Context:** primes up to y. Once y = √x the undeleted integers
@@ -449,9 +469,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.357 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ts =
-$$
+```
 
 - **Source transcription:** `ts =`
 - **Context:** dt s -1, so it diverges as s →1+. We deduce that
@@ -459,9 +481,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.357 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x when y = \sqrt{}x
-$$
+```
 
 - **Source transcription:** `x when y = √x`
 - **Context:** has a prime factor no bigger than its square root. So, is (4) a good approximation for the number of primes up To answer this question, we need to be more precise (2)
@@ -479,9 +503,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.357 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 0.
-$$
+```
 
 - **Source transcription:** `= 0.`
 - **Context:** 1 -1 p p prime
@@ -490,7 +516,7 @@ $$
 ### F31. equation-or-identity · PDF p.357 · `high`
 
 $$
-p= \infty .
+p= \infty.
 $$
 
 - **Source transcription:** `p= ∞.`
@@ -509,9 +535,11 @@ $$
 
 ### F33. mathematical-expression · PDF p.357 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y \approx \sqrt{}x
-$$
+```
 
 - **Source transcription:** `y ≈√x`
 - **Context:** y ≈√x. Thus it is not clear whether (4) can be used
@@ -539,9 +567,11 @@ $$
 
 ### F36. inequality · PDF p.357 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1_{n \ge 1}/n(
-$$
+```
 
 - **Source transcription:** `n⩾11/n(`
 - **Context:** n⩾11/n(log n)2 converges, we see that the primes
@@ -549,9 +579,11 @@ $$
 
 ### F37. inequality · PDF p.357 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n)^{2} : n \ge 1}
-$$
+```
 
 - **Source transcription:** `n)2: n ⩾1}`
 - **Context:** bers {n(log n)2: n ⩾1}, and hence there are infinitely
@@ -559,9 +591,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.357 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x)^{2}.
-$$
+```
 
 - **Source transcription:** `x)2.`
 - **Context:** than or equal to x is at least x/(log x)2.
@@ -620,7 +654,7 @@ $$
 ### F44. inequality · PDF p.358 · `high`
 
 $$
-\pi (x) = #{primes \le x}
+\pi (x) = \#{\text{primes} \le x}
 $$
 
 - **Source transcription:** `π(x) = #{primes ⩽x}`
@@ -629,9 +663,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.358 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}x.
-$$
+```
 
 - **Source transcription:** `√x.`
 - **Context:** central one it appears that the difference is something this assumption is false. This is one of the main reasons that it is hard to estimate the number of primes In the 1930s, Harald Cramér, the great probabil-
@@ -644,24 +680,28 @@ n_{n = 2}\approx
 $$
 
 - **Source transcription:** `n=2 n≈`
-- **Context:** dt log t . ing about Xm itself. Cramér’s suggestion was that any Let us compare this prediction (rounded to the nearest
+- **Context:** dt log t. ing about Xm itself. Cramér’s suggestion was that any Let us compare this prediction (rounded to the nearest
 - **Transcription note:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \log x)
-$$
+```
 
 - **Source transcription:** `x log x)`
-- **Context:** dt log t+ O( 1s among the first x terms in our sequence. The model tells us that the same should be true of the sequence
+- **Context:** dt log t+ O(1s among the first x terms in our sequence. The model tells us that the same should be true of the sequence
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F48. mathematical-expression · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t+ O(
-$$
+```
 
 - **Source transcription:** `t+ O(`
 - **Context:** √ dt x log x) 1s among the first x terms in our sequence. The model
@@ -669,22 +709,26 @@ $$
 
 ### F49. mathematical-expression · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \log x),
-$$
+```
 
 - **Source transcription:** `x log x),`
-- **Context:** dt log t+ O( #{primes up to x} = just as the table suggests.
+- **Context:** dt log t+ O(#{primes up to x} = just as the table suggests.
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F50. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x} =
-$$
+```
 
 - **Source transcription:** `x} =`
-- **Context:** log t+ O( x log x), just as the table suggests. The Gauss-Cramér model provides a beautiful way
+- **Context:** log t+ O(x log x), just as the table suggests. The Gauss-Cramér model provides a beautiful way
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 
@@ -696,15 +740,15 @@ Many people dislike this proof, since it does not actually exhibit infinitely ma
 
 ### T2. Theorem · PDF p.356-359 · `high`
 
-As we have mentioned, the fundamental theorem of arithmetic implies that there is a one-to-one correspondence between the set of all integers and the set of products of the primes, which, if 2 · · · p a k those are the only primes, is the set { p a 1 1 p a 2 : k a 1 , a 2 , . . . , a k ⩾ 0 } .
+As we have mentioned, the fundamental theorem of arithmetic implies that there is a one-to-one correspondence between the set of all integers and the set of products of the primes, which, if 2 · · · p a k those are the only primes, is the set {p a 1 1 p a 2 : k a 1, a 2,..., a k ⩾ 0}.
 
 ### T3. Theory statement · PDF p.356-359 · `medium`
 
-But, as Euler observed, this implies that a sum involving the elements of the first set should equal the analogous sum involving the elements of the second set: ∑ n s n ⩾ 1 n a positive integer ∑ = 2 · · · p a k (p a 1 1 p a 2 k ) s a 1 ,a 2 ,...,a k ⩾ 0 ∑ ∑ ∑ · · · = (p a 1 (p a 2 (p a k 1 ) s 2 ) s k ) s a 1 ⩾ 0 a 2 ⩾ 0 a k ⩾ 0 - 1 k 1 - . = p j s j = 1 The last equality holds because each sum in the secondlast line is the sum of a geometric progression.
+But, as Euler observed, this implies that a sum involving the elements of the first set should equal the analogous sum involving the elements of the second set: ∑ n s n ⩾ 1 n a positive integer ∑ = 2 · · · p a k (p a 1 1 p a 2 k) s a 1,a 2,...,a k ⩾ 0 ∑ ∑ ∑ · · · = (p a 1 (p a 2 (p a k 1) s 2) s k) s a 1 ⩾ 0 a 2 ⩾ 0 a k ⩾ 0 - 1 k 1 -. = p j s j = 1 The last equality holds because each sum in the secondlast line is the sum of a geometric progression.
 
 ### T4. Formula / identity · PDF p.356-359 · `medium`
 
-(To see why the left-hand side is infinite when s = 1, note that n + 1 ( 1 /n) ⩾ ( 1 /t) d t since the function 1 /t is decreasn N N - 1 ing, and therefore n = 1 ( 1 /n) ⩾ 1 ( 1 /t) d t = log N which tends to ∞ as N →∞ .) n - s During the proof above, we gave a formula for under the false assumption that there are only finitely many primes.
+(To see why the left-hand side is infinite when s = 1, note that n + 1 (1 /n) ⩾ (1 /t) d t since the function 1 /t is decreasn N N - 1 ing, and therefore n = 1 (1 /n) ⩾ 1 (1 /t) d t = log N which tends to ∞ as N →∞.) n - s During the proof above, we gave a formula for under the false assumption that there are only finitely many primes.
 
 ### T5. Formula / identity · PDF p.356-359 · `medium`
 
@@ -720,11 +764,11 @@ To answer this question, we need to be more precise (2) about what the formula i
 
 ### T8. Theory statement · PDF p.356-359 · `medium`
 
-The so-called inclusion- (3) exclusion principle can be used to show that the approximation given in (4) is accurate to within 2 k , where k is the number of primes less than or equal to y .
+The so-called inclusion- (3) exclusion principle can be used to show that the approximation given in (4) is accurate to within 2 k, where k is the number of primes less than or equal to y.
 
 ### T9. Theory statement · PDF p.356-359 · `medium`
 
-Analytic Number Theory Even though the error term in the inclusion-exclusion principle is too large for us to use that method to estimate (4) when y = √ x , we can still hope that (4) is a good approximation for the number of primes up to x : perhaps a different argument would give us a much smaller error term.
+Analytic Number Theory Even though the error term in the inclusion-exclusion principle is too large for us to use that method to estimate (4) when y = √ x, we can still hope that (4) is a good approximation for the number of primes up to x : perhaps a different argument would give us a much smaller error term.
 
 ### T10. Formula / identity · PDF p.356-359 · `medium`
 
@@ -740,7 +784,7 @@ However, it is possible to formulate a general principle that takes account of s
 
 ### T13. Theorem · PDF p.356-359 · `high`
 
-With the help of the central limit theorem [III.71 §5] one can prove that, with probability 1, there are x √ d t log t + O( x log x) 1s among the first x terms in our sequence.
+With the help of the central limit theorem [III.71 §5] one can prove that, with probability 1, there are x √ d t log t + O(x log x) 1s among the first x terms in our sequence.
 
 ### T14. Theorem · PDF p.356-359 · `high`
 
@@ -765,7 +809,7 @@ So far, our discussion of the primes has concentrated on upper and lower bounds 
 - **Graph node:** `section-concept-probability-distributions-4-random-variables-mean-and-variance-b470cd0`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 358
-> let X 3 , X 4 , . . . be an infinite sequence of random variables [III.71 §4] taking the values 0 or 1, and let the variable X n equal 1 with probability 1 / log n (so that
+> let X 3, X 4,... be an infinite sequence of random variables [III.71 §4] taking the values 0 or 1, and let the variable X n equal 1 with probability 1 / log n (so that
 
 ### R2. The Normal Distribution and the Central Limit Theorem (III.71 §5)
 

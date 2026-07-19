@@ -129,7 +129,7 @@ relations:
 
 ### PDF p.57 / book p.34
 
-> The matrix of Δf = + + , ∂x2 ∂y2 ∂z2 T is a row vector of length n, which is often denoted is known as the Laplacian.
+> The matrix of Δf = + +, ∂x2 ∂y2 ∂z2 T is a row vector of length n, which is often denoted is known as the Laplacian.
 
 ### PDF p.262 / book p.239
 

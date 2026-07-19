@@ -187,7 +187,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These components are called prime numbers , and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
+> These components are called prime numbers, and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
 
 ### D2. ger
 
@@ -198,7 +198,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, it is known that the equation x 2 + y 2 = n has an integer solution if and only if every prime of the form 4 m + 3 occurs an even number of times in the prime factorization of n .
+> For example, it is known that the equation x 2 + y 2 = n has an integer solution if and only if every prime of the form 4 m + 3 occurs an even number of times in the prime factorization of n.
 
 ### D3. ger
 
@@ -225,13 +225,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.355 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 5^{2}\times 7^{2}\times 13.
-$$
+```
 
 - **原始转写:** `= 52×72×13.`
 - **英文上下文:** posed further: it is 49×13. That is, 15 925 = 52×72×13.
@@ -239,9 +241,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^{2} + b^{2} =
-$$
+```
 
 - **原始转写:** `a2+ b2=`
 - **英文上下文:** integers a and b such that a2+ b2= 13, then we can
@@ -249,9 +253,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +^{2}3^{2} =
-$$
+```
 
 - **原始转写:** `2+32=`
 - **英文上下文:** b = 3 works, since 22+32= 13. Multiplying these num-
@@ -259,9 +265,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +^{2} 105^{2} =
-$$
+```
 
 - **原始转写:** `2+ 1052=`
 - **英文上下文:** bers by 35, we obtain the solution 702+ 1052= 15 925
@@ -279,9 +287,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** no integer solutions to the equation x2+ y2= 13 475,
@@ -289,9 +299,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.355 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 5^{2} \times 7^{2} \times
-$$
+```
 
 - **原始转写:** `= 52× 72×`
 - **英文上下文:** since 13 475 = 52× 72× 11, and 11 appears an odd
@@ -299,9 +311,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{1} = 2, x_{2} = 3, and x_{k + 1} = x_{1}x_{2} \cdot \cdot \cdot x_{k} +
-$$
+```
 
 - **原始转写:** `x1 = 2, x2 = 3, and xk+1 = x1x2 · · · xk +`
 - **英文上下文:** ble to correct this deficiency by defining the sequence this article, one looks for good approximations. For the sort of quantity that one estimates in analytic numk ⩾2. Then each xk must contain at least one prime
@@ -329,9 +343,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {p^{a 1}
-$$
+```
 
 - **原始转写:** `{pa1`
 - **英文上下文:** those are the only primes, is the set {pa1
@@ -359,12 +375,14 @@ $$
 
 ### F14. inequality · PDF p.356 · `low`
 
-$$
-a_{1}, a_{2}, . . . , a_{k} \ge 0}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `a1, a2, . . . , ak ⩾0}`
-- **英文上下文:** a1, a2, . . . , ak ⩾0}. But, as Euler observed, this implies
+```text
+a_{1}, a_{2}, . . . , a_{k} \ge 0}
+```
+
+- **原始转写:** `a1, a2,..., ak ⩾0}`
+- **英文上下文:** a1, a2,..., ak ⩾0}. But, as Euler observed, this implies
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F15. mathematical-expression · PDF p.356 · `high`
@@ -399,9 +417,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.356 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x)/g(x)_{x \to \infty} =
-$$
+```
 
 - **原始转写:** `x→∞f(x)/g(x) =`
 - **英文上下文:** large. n a positive integer also f (x) ≈g(x) when we are being a little less precise, =
@@ -424,7 +444,7 @@ $$
 
 **中文导读：** 这是“Introduction”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These components are called prime numbers , and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
+> These components are called prime numbers, and the fundamental theorem of arithmetic [V.14] states that every positive integer can be written as a product of primes in exactly one way.
 
 ### T2. 公式性陈述 · PDF p.355-356 · `medium`
 

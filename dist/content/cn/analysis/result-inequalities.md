@@ -379,7 +379,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, ber, from which it follows that 1 the arithmetic mean of x and y is at least as big as the geometric mean .
+> That is, ber, from which it follows that 1 the arithmetic mean of x and y is at least as big as the geometric mean.
 
 ### D2. inequality
 
@@ -390,7 +390,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This conclusion is a very simple example of a mathematical inequality; its generalization to n numbers is called the AM-GM inequality .
+> This conclusion is a very simple example of a mathematical inequality; its generalization to n numbers is called the AM-GM inequality.
 
 ### D3. convex
 
@@ -412,7 +412,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is called the weighted AM-GM inequality .
+> This is called the weighted AM-GM inequality.
 
 ### D5. equality
 
@@ -423,7 +423,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One of the properties of an inner product is that ⟨ v, v ⟩ ⩾ 0 for every v ∈ V , with equality if and only if v = 0.
+> One of the properties of an inner product is that ⟨ v, v ⟩ ⩾ 0 for every v ∈ V, with equality if and only if v = 0.
 
 ### D6. inequality
 
@@ -434,7 +434,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then both sides of the inequality scale up by a factor of λμ , so we can conclude that the inequality ⟨ x, y ⟩ ⩽ ∥ x ∥∥ y ∥ holds in general, with equality if and only if x and y are proportional.
+> Then both sides of the inequality scale up by a factor of λμ, so we can conclude that the inequality ⟨ x, y ⟩ ⩽ ∥ x ∥∥ y ∥ holds in general, with equality if and only if x and y are proportional.
 
 ### D7. jugate index
 
@@ -445,7 +445,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Again it has several versions, but the one that corresponds to inequality (2) is n 1 /p n 1 /q n ∑ ∑ ∑ | a i | p | b i | q a i b i ⩽ , i = 1 i = 1 i = 1 where p belongs to the interval [ 1 , ∞ ] and q is the conjugate index of p , which is defined to be the number that satisfies the equation ( 1 /p) + ( 1 /q) = 1.
+> Again it has several versions, but the one that corresponds to inequality (2) is n 1 /p n 1 /q n ∑ ∑ ∑ | a i | p | b i | q a i b i ⩽, i = 1 i = 1 i = 1 where p belongs to the interval [1, ∞] and q is the conjugate index of p, which is defined to be the number that satisfies the equation (1 /p) + (1 /q) = 1.
 
 ### D8. Minkowski’s inequality
 
@@ -456,7 +456,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If our space is R n and we define d(a, b) to be ∥ a - b ∥ p , then Minkowski’s inequality is easily seen to be equivalent to the triangle inequality for this notion of distance.
+> If our space is R n and we define d(a, b) to be ∥ a - b ∥ p, then Minkowski’s inequality is easily seen to be equivalent to the triangle inequality for this notion of distance.
 
 ### D9. compactly
 
@@ -467,18 +467,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Suppose also that f is compactly supported , which means that there exists an M such that f (x, y) = 0 if the distance from (x, y) to ( 0 , 0 ) is greater than M .
+> Suppose also that f is compactly supported, which means that there exists an M such that f (x, y) = 0 if the distance from (x, y) to (0, 0) is greater than M.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.726 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x_{2}+y) \ge \sqrt{}xy
-$$
+```
 
 - **原始转写:** `2(x+y) ⩾√xy`
 - **英文上下文:** cludes probability, and parts of combinatorics, number Inequalities
@@ -487,7 +489,7 @@ $$
 ### F2. mathematical-expression · PDF p.727 · `high`
 
 $$
-⟨v, v⟩^{1 / 2}
+\langle v, v\rangle ^{1 / 2}
 $$
 
 - **原始转写:** `⟨v, v⟩1/2`
@@ -496,9 +498,11 @@ $$
 
 ### F3. inequality · PDF p.727 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥⟨x, xx∥= ∥⟩+ ⟨yy, y∥= 1, then 0⟩-2⟨x, y \le ⟩=∥x 2 - -y2∥⟨^{2}x, y= ⟨⟩x -y, x -y⟩=
-$$
+```
 
 - **原始转写:** `∥⟨x, xx∥= ∥⟩+ ⟨yy, y∥= 1, then 0⟩-2⟨x, y ⩽⟩=∥x 2 - -y2∥⟨2x, y= ⟨⟩x -y, x -y⟩=`
 - **英文上下文:** Theorems and Problems ⟨v, v⟩1/2. If x and y are any two vectors in V with ⟨x, y⟩⩽1 = ∥x∥∥y∥. Moreover, equality holds only if x = y. We can obtain a general pair of vectors by mul-
@@ -507,7 +511,7 @@ $$
 ### F4. inequality · PDF p.727 · `high`
 
 $$
-⟨x, y⟩\le 1 = ∥x∥∥y∥
+\langle x, y\rangle \le 1 = ∥x∥∥y∥
 $$
 
 - **原始转写:** `⟨x, y⟩⩽1 = ∥x∥∥y∥`
@@ -517,7 +521,7 @@ $$
 ### F5. inequality · PDF p.727 · `high`
 
 $$
-⟨x, y⟩\le ∥x∥∥y∥
+\langle x, y\rangle \le ∥x∥∥y∥
 $$
 
 - **原始转写:** `⟨x, y⟩⩽∥x∥∥y∥`
@@ -526,9 +530,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.727 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ⟨a, b⟩=
-$$
+```
 
 - **原始转写:** `⟨a, b⟩=`
 - **英文上下文:** we take the space Rnwith the inner product ⟨a, b⟩=
@@ -567,7 +573,7 @@ $$
 ### F10. definition · PDF p.727 · `high`
 
 $$
-f(\lambda x + \mu y) \le \lambda f(x) + \mu f(y) whenever \lambda and \mu
+f(\lambda x + \mu y) \le \lambda f(x) + \mu f(y) \text{\text{whenever}} \lambda \text{and} \mu
 $$
 
 - **原始转写:** `f(λx + μy) ⩽λf(x) + μf(y) whenever λ and μ`
@@ -586,9 +592,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.727 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \lambda + \mu =
-$$
+```
 
 - **原始转写:** `λ + μ =`
 - **英文上下文:** are nonnegative real numbers with λ + μ = 1. Geo-
@@ -626,9 +634,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.727 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \lambda _{1} +\cdot \cdot \cdot +\lambda _{n} =
-$$
+```
 
 - **原始转写:** `λ1 +· · ·+λn =`
 - **英文上下文:** whenever all the λi are nonnegative and λ1 +· · ·+λn =
@@ -661,7 +671,7 @@ $$
 $$
 
 - **原始转写:** `|bi|q`
-- **英文上下文:** \sum |ai|p aibi ⩽ ,
+- **英文上下文:** \sum |ai|p aibi ⩽,
 - **转写说明:** clean mathematical typography
 
 ### F20. inequality · PDF p.727 · `high`
@@ -706,9 +716,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.727 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1/p)+(1/q) =
-$$
+```
 
 - **原始转写:** `(1/p)+(1/q) =`
 - **英文上下文:** that satisfies the equation (1/p)+(1/q) = 1. (We inter-
@@ -726,9 +738,11 @@ $$
 
 ### F26. inequality · PDF p.727 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{i = 1}a_{i}|^{p})^{1 /p}
-$$
+```
 
 - **原始转写:** `i=1|ai|p)1/p`
 - **英文上下文:** i=1|ai|p)1/p, then this inequality can be rewritten in
@@ -737,11 +751,11 @@ $$
 ### F27. inequality · PDF p.727 · `high`
 
 $$
-⟨a, b⟩\le ∥a∥_{p}∥b∥_{q}.
+\langle a, b\rangle \le ∥a∥_{p}∥b∥_{q}.
 $$
 
 - **原始转写:** `⟨a, b⟩⩽∥a∥p∥b∥q.`
-- **英文上下文:** i=1|ai|p)1/p, then this inequality can be rewritten in ( It is a straightforward exercise to find, for each sequence a, another (nonzero) sequence b such that
+- **英文上下文:** i=1|ai|p)1/p, then this inequality can be rewritten in (It is a straightforward exercise to find, for each sequence a, another (nonzero) sequence b such that
 - **转写说明:** clean mathematical typography
 
 ### F28. inequality · PDF p.727 · `high`
@@ -766,9 +780,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.727 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥b∥_{q} =
-$$
+```
 
 - **原始转写:** `∥b∥q =`
 - **英文上下文:** that ∥b∥q = 1. Using this fact, it is easy to verify that
@@ -807,17 +823,17 @@ $$
 ### F34. mathematical-expression · PDF p.727 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **原始转写:** `⟨· , ·⟩`
-- **英文上下文:** [III.37] ⟨· , ·⟩on it. One of the properties of an inner
+- **原始转写:** `⟨·, ·⟩`
+- **英文上下文:** [III.37] ⟨·, ·⟩on it. One of the properties of an inner
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F35. inequality · PDF p.727 · `high`
 
 $$
-⟨v, v⟩ \ge
+\langle v, v\rangle \ge
 $$
 
 - **原始转写:** `⟨v, v⟩⩾`
@@ -837,7 +853,7 @@ $$
 ### F37. inequality · PDF p.728 · `high`
 
 $$
-d(x, y) + d(y, z), where d(a, b)
+d(x, y) + d(y, z), \text{where} d(a, b)
 $$
 
 - **原始转写:** `d(x, y) + d(y, z), where d(a, b)`
@@ -901,27 +917,29 @@ f (x)g(x)_{-\infty} dx
 $$
 
 - **原始转写:** `-∞f (x)g(x) dx`
-- **英文上下文:** on p only (and not on f). Again, it was an open prob- ∞ ( Cp. Some idea of why it might have been difficult can
+- **英文上下文:** on p only (and not on f). Again, it was an open prob- ∞ (Cp. Some idea of why it might have been difficult can
 - **转写说明:** clean mathematical typography
 
 ### F44. mathematical-expression · PDF p.728 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{-\infty}f (x)|^{p})^{1 /p}
-$$
+```
 
 - **原始转写:** `-∞|f (x)|p)1/p`
-- **英文上下文:** on p only (and not on f). Again, it was an open prob- ∞ ( Cp. Some idea of why it might have been difficult can
+- **英文上下文:** on p only (and not on f). Again, it was an open prob- ∞ (Cp. Some idea of why it might have been difficult can
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F45. inequality · PDF p.728 · `high`
 
 $$
-⟨f, g⟩\le ∥f∥_{p}∥g∥_{q},
+\langle f, g\rangle \le ∥f∥_{p}∥g∥_{q},
 $$
 
 - **原始转写:** `⟨f, g⟩⩽∥f∥p∥g∥q,`
-- **英文上下文:** on p only (and not on f). Again, it was an open prob- ∞ ( Cp. Some idea of why it might have been difficult can
+- **英文上下文:** on p only (and not on f). Again, it was an open prob- ∞ (Cp. Some idea of why it might have been difficult can
 - **转写说明:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.728 · `high`
@@ -936,9 +954,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.728 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** form f(x) = e-(x-μ)2/2σ 2. A sketch of a proof of the
@@ -957,18 +977,20 @@ $$
 ### F49. inequality · PDF p.728 · `high`
 
 $$
-a = (a_{1}, a_{2}, . . . , a_{n})
+a = (a_{1}, a_{2},..., a_{n})
 $$
 
-- **原始转写:** `a = (a1, a2, . . . , an)`
+- **原始转写:** `a = (a1, a2,..., an)`
 - **英文上下文:** ing two quantities associated with a sequence of real is the Brunn-Minkowski inequality, which states the fol- A + B to be the set {x + y : x ∈A, y ∈B}. Then n
 - **转写说明:** clean mathematical typography
 
 ### F50. inequality · PDF p.728 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥a∥_{2} = (_{i = 1} a^{2}
-$$
+```
 
 - **原始转写:** `∥a∥2 = (i=1a2`
 - **英文上下文:** ing two quantities associated with a sequence of real is the Brunn-Minkowski inequality, which states the fol- A + B to be the set {x + y : x ∈A, y ∈B}. Then n
@@ -976,9 +998,11 @@ $$
 
 ### F51. mathematical-expression · PDF p.728 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{i}^{1 / 2}
-$$
+```
 
 - **原始转写:** `i)1/2`
 - **英文上下文:** i)1/2. The second is the average of
@@ -991,7 +1015,7 @@ $$
 $$
 
 - **原始转写:** `{x + y : x ∈A, y ∈B}`
-- **英文上下文:** i)1/2. The second is the average of ∥a∥2 = ( n i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2, . . . , ϵn)
+- **英文上下文:** i)1/2. The second is the average of ∥a∥2 = (n i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2,..., ϵn)
 - **转写说明:** clean mathematical typography
 
 ### F53. mathematical-expression · PDF p.728 · `high`
@@ -1001,23 +1025,23 @@ A + B
 $$
 
 - **原始转写:** `A + B`
-- **英文上下文:** i)1/2. The second is the average of ∥a∥2 = ( n i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2, . . . , ϵn)
+- **英文上下文:** i)1/2. The second is the average of ∥a∥2 = (n i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2,..., ϵn)
 - **转写说明:** clean mathematical typography
 
 ### F54. equation-or-identity · PDF p.728 · `medium`
 
 $$
-ϵ_{i = 1 i}a_{i}| over all the 2^{n} sequences (ϵ_{1}, ϵ_{2}, . . . , ϵ_{n})
+ϵ_{i = 1 i}a_{i}| over all the 2^{n} sequences (ϵ_{1}, ϵ_{2},..., ϵ_{n})
 $$
 
-- **原始转写:** `i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2, . . . , ϵn)`
+- **原始转写:** `i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2,..., ϵn)`
 - **英文上下文:** A + B to be the set {x + y : x ∈A, y ∈B}. Then n | such that each ϵi is 1 or -1. (In other words, for each
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F55. inequality · PDF p.728 · `medium`
 
 $$
-(vol(A + B))^{1 /n} \ge vol(A)^{1 /n} + vol(B)^{1 /n} .
+(vol(A + B))^{1 /n} \ge vol(A)^{1 /n} + vol(B)^{1 /n}.
 $$
 
 - **原始转写:** `(vol(A + B))1/n⩾vol(A)1/n+ vol(B)1/n.`
@@ -1026,9 +1050,11 @@ $$
 
 ### F56. equation-or-identity · PDF p.728 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{1} = a_{2} =
-$$
+```
 
 - **原始转写:** `a1 = a2 =`
 - **英文上下文:** let n = 2, and let a1 = a2 = 1. Then the first quan-
@@ -1047,11 +1073,11 @@ $$
 ### F58. equation-or-identity · PDF p.729 · `medium`
 
 $$
-f (x, y) = 0 if the distance from (x, y) to (0, 0)
+f (x, y) = 0 \text{if} the distance from (x, y) to (0, 0)
 $$
 
 - **原始转写:** `f (x, y) = 0 if the distance from (x, y) to (0, 0)`
-- **英文上下文:** above the xy-plane. Suppose also that f is compactly supported, which means that there exists an M such greater than M. We would now like to bound the size of f , as measured by some Lp norm, in terms of the size of
+- **英文上下文:** above the xy-plane. Suppose also that f is compactly supported, which means that there exists an M such greater than M. We would now like to bound the size of f, as measured by some Lp norm, in terms of the size of
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F59. definition · PDF p.729 · `medium`
@@ -1061,7 +1087,7 @@ $$
 $$
 
 - **原始转写:** `1/p`
-- **英文上下文:** Lp norm. The Lp norm of a function f is defined here as R2 |f(x, y)|p dx dy .
+- **英文上下文:** Lp norm. The Lp norm of a function f is defined here as R2 |f(x, y)|p dx dy.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F60. mathematical-expression · PDF p.729 · `high`
@@ -1071,17 +1097,19 @@ $$
 $$
 
 - **原始转写:** `R2 |f(x, y)|p dx dy`
-- **英文上下文:** as 1/p . ∥f∥p =
+- **英文上下文:** as 1/p. ∥f∥p =
 - **转写说明:** clean mathematical typography
 
 ### F61. equation-or-identity · PDF p.729 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥f∥_{p} =
-$$
+```
 
 - **原始转写:** `∥f∥p =`
-- **英文上下文:** R2 |f(x, y)|p dx dy . In one dimension, it is clear that no such bound is possible. For instance, we could have a differen-
+- **英文上下文:** R2 |f(x, y)|p dx dy. In one dimension, it is clear that no such bound is possible. For instance, we could have a differen-
 - **转写说明:** expression appears truncated
 
 ### F62. mathematical-expression · PDF p.729 · `medium`
@@ -1136,9 +1164,11 @@ $$
 
 ### F67. inequality · PDF p.729 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le p < n
-$$
+```
 
 - **原始转写:** `⩽p < n`
 - **英文上下文:** now the condition is that 1 ⩽p < n, and r is equal to
@@ -1167,7 +1197,7 @@ $$
 
 **中文导读：** 这是“不等式”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Minkowski’s inequality is a particular case of the triangle inequality , which states that if x , y , and z are three points in a metric space [III.56], then d(x, z) ⩽ d(x, y) + d(y, z) , where d(a, b) denotes the distance between a and b .
+> Minkowski’s inequality is a particular case of the triangle inequality, which states that if x, y, and z are three points in a metric space [III.56], then d(x, z) ⩽ d(x, y) + d(y, z), where d(a, b) denotes the distance between a and b.
 
 ### T3. 理论陈述 · PDF p.726-729 · `medium`
 

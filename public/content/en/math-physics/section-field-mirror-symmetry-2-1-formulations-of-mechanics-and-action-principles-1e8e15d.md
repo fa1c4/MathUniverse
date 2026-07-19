@@ -206,7 +206,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Formulations of Mechanics and Action Principles：complete mathematical theory card
+# Formulations of Mechanics and Action Principles: complete mathematical theory card
 
 > 中文: **Formulations of Mechanics and Action Principles**
 
@@ -227,49 +227,49 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.547-549; confidence `medium`
 
-This means that in some appropriate coordinate, F ∼- x , so V(x) = kx 2 / 2, for some k .
+This means that in some appropriate coordinate, F ∼- x, so V(x) = kx 2 / 2, for some k.
 
 ### D2. simple harmonic oscillator
 
 - **Chinese term:** simple harmonic oscillator
 - **Evidence:** PDF p.547-549; confidence `high`
 
-This model is called the simple harmonic oscillator .
+This model is called the simple harmonic oscillator.
 
 ### D3. The Least Action Principle
 
 - **Chinese term:** Least Action 原理
 - **Evidence:** PDF p.547-549; confidence `medium`
 
-2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle .
+2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle.
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.547-549; confidence `medium`
 
-We denote position by x , which is shorthand for a three-component position vector, and we denote time derivatives by dots, so acceleration is denoted by ¨ x.
+We denote position by x, which is shorthand for a three-component position vector, and we denote time derivatives by dots, so acceleration is denoted by ¨ x.
 
 ### D5. action
 
 - **Chinese term:** action
 - **Evidence:** PDF p.547-549; confidence `medium`
 
-The quantity S(x) , which is known as the action , equals the kinetic energy minus the potential energy.
+The quantity S(x), which is known as the action, equals the kinetic energy minus the potential energy.
 
 ### D6. the hamiltonian [III
 
 - **Chinese term:** hamiltonian [III
 - **Evidence:** PDF p.547-549; confidence `high`
 
-(In the example L = 1 already considered, we find that p = m x ˙ , or ˙ x = p/m .) Now let us consider the function H = p x ˙ - L , which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x .
+(In the example L = 1 already considered, we find that p = m x ˙, or ˙ x = p/m.) Now let us consider the function H = p x ˙ - L, which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x.
 
 ### D7. Poisson bracket
 
 - **Chinese term:** Poisson bracket
 - **Evidence:** PDF p.547-549; confidence `high`
 
-More generally, one can consider the time derivative of some quantity f(x, p) constructed from p and x and prove—using the chain rule and the equations of motion—that ∂H ∂p - ∂f ∂H f ˙ = ∂f ∂x = { H, f } . ∂x ∂p The term in the middle is called the Poisson bracket of H and f , denoted { H, f } .
+More generally, one can consider the time derivative of some quantity f(x, p) constructed from p and x and prove—using the chain rule and the equations of motion—that ∂H ∂p - ∂f ∂H f ˙ = ∂f ∂x = {H, f}. ∂x ∂p The term in the middle is called the Poisson bracket of H and f, denoted {H, f}.
 
 ### D8. Definition 8
 
@@ -281,13 +281,15 @@ Electricity and magnetism is a “field theory,” which means that the degrees 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S(x) =_{2} mx˙^{2} -V(x)] dt.
-$$
+```
 
 - **Source transcription:** `S(x) =2mx˙2 -V(x)] dt.`
 - **Context:** Branches of Mathematics form the quantity Here and below, the notation x may represent more than one coordinate. If x is used as a point in space-
@@ -345,9 +347,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + \nabla V(x) =
-$$
+```
 
 - **Source transcription:** `+ ∇V(x) =`
 - **Context:** equation can be written mx¨ + ∇V(x) = 0. Stationary
@@ -405,9 +409,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = p/m.)
-$$
+```
 
 - **Source transcription:** `x = p/m.)`
 - **Context:** already considered, we find that p = mx˙, or ˙x = p/m.)
@@ -486,7 +492,7 @@ $$
 ### F21. equation-or-identity · PDF p.548 · `high`
 
 $$
-x = \partial H/\partial p and ˙p = -\partial H/\partial x
+x = \partial H/\partial p \text{and} ˙p = -\partial H/\partial x
 $$
 
 - **Source transcription:** `x = ∂H/∂p and ˙p = -∂H/∂x`
@@ -505,9 +511,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.548 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -\nabla V
-$$
+```
 
 - **Source transcription:** `= -∇V`
 - **Context:** p˙ = -∇V. Using the first equation to replace p by mx˙
@@ -556,17 +564,17 @@ $$
 ### F28. definition · PDF p.548 · `medium`
 
 $$
-H and f , denoted {H, f}.
+H \text{and} f, denoted {H, f}.
 $$
 
-- **Source transcription:** `H and f , denoted {H, f}.`
+- **Source transcription:** `H and f, denoted {H, f}.`
 - **Context:** The term in the middle is called the Poisson bracket of B are not fundamental as they are derived from the electromagnetic potential A = (φ, A) by the equations E = ∇φ -˙
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F29. equation-or-identity · PDF p.548 · `high`
 
 $$
-A = (\phi , A)
+A = (\phi, A)
 $$
 
 - **Source transcription:** `A = (φ, A)`
@@ -585,12 +593,14 @@ $$
 
 ### F31. equation-or-identity · PDF p.548 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E = \nabla \phi -
-$$
+```
 
 - **Source transcription:** `E = ∇φ -`
-- **Context:** H and f , denoted {H, f}. electromagnetic potential A = (φ, A) by the equations Lesson. The Hamiltonian controls time dependence of A, vary A by δA, and set δS = 0, then you recover
+- **Context:** H and f, denoted {H, f}. electromagnetic potential A = (φ, A) by the equations Lesson. The Hamiltonian controls time dependence of A, vary A by δA, and set δS = 0, then you recover
 - **Transcription note:** expression appears truncated
 
 ### F32. mathematical-expression · PDF p.548 · `high`
@@ -615,9 +625,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.548 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {x, p} =
-$$
+```
 
 - **Source transcription:** `{x, p} =`
 - **Context:** functions (not uniquely determined) obeying {x, p} =
@@ -635,9 +647,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.548 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (m|x|^{2}
-$$
+```
 
 - **Source transcription:** `(m|x|2`
 - **Context:** varying θ is d(m|x|2 ˙θ)/dt = 0, so in this case it is
@@ -676,28 +690,30 @@ $$
 ### F40. mathematical-expression · PDF p.549 · `high`
 
 $$
-(c_{0}, c_{1}, . . . )
+(c_{0}, c_{1},... )
 $$
 
-- **Source transcription:** `(c0, c1, . . . )`
-- **Context:** dimensional vector (c0, c1, . . . ). The spatial dependence
+- **Source transcription:** `(c0, c1,...)`
+- **Context:** dimensional vector (c0, c1,...). The spatial dependence
 - **Transcription note:** clean mathematical typography
 
 ### F41. mathematical-expression · PDF p.549 · `high`
 
 $$
-(c_{0}(t), c_{1}(t), . . . )
+(c_{0}(t), c_{1}(t),... )
 $$
 
-- **Source transcription:** `(c0(t), c1(t), . . . )`
-- **Context:** (c0(t), c1(t), . . . ), which looks a lot like an infinite set of
+- **Source transcription:** `(c0(t), c1(t),...)`
+- **Context:** (c0(t), c1(t),...), which looks a lot like an infinite set of
 - **Transcription note:** clean mathematical typography
 
 ### F42. transform · PDF p.549 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi (\theta , t) =
-$$
+```
 
 - **Source transcription:** `φ(θ, t) =`
 - **Context:** has the Fourier expansion φ(θ, t) =
@@ -716,7 +732,7 @@ $$
 ### F44. transform · PDF p.549 · `high`
 
 $$
-2\pi [(\phi )^{2} -(\phi ^{′})^{2}] d\theta dt,
+2\pi [(\phi )^{2} -(\phi ^{\\text{prime}})^{2}] d\theta dt,
 $$
 
 - **Source transcription:** `2π [(φ)2-(φ′)2] dθ dt,`
@@ -726,7 +742,7 @@ $$
 ### F45. transform · PDF p.549 · `high`
 
 $$
-\phi ^{′} = \partial \phi /\partial \theta
+\phi ^{\\text{prime}} = \partial \phi /\partial \theta
 $$
 
 - **Source transcription:** `φ′= ∂φ/∂θ`
@@ -748,11 +764,11 @@ $$
 
 ### T1. Theory statement · PDF p.547-549 · `high`
 
-Action Principles 2.1.1 Newtonian Physics Newton’s second law states that a particle moving through space accelerates 1 in proportion to the force it experiences: F = m x ¨ .
+Action Principles 2.1.1 Newtonian Physics Newton’s second law states that a particle moving through space accelerates 1 in proportion to the force it experiences: F = m x ¨.
 
 ### T2. Formula / identity · PDF p.547-549 · `medium`
 
-2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle .
+2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle.
 
 ### T3. Theory statement · PDF p.547-549 · `medium`
 
@@ -764,11 +780,11 @@ The equations ˙ x = ∂H/∂p and ˙ p = - ∂H/∂x are the equations of motio
 
 ### T5. Formula / identity · PDF p.547-549 · `medium`
 
-Notice that when we plug the coordinates x and p themselves into the bracket, we derive the identity { x, p } = - 1 .
+Notice that when we plug the coordinates x and p themselves into the bracket, we derive the identity {x, p} = - 1.
 
 ### T6. Theory statement · PDF p.547-549 · `medium`
 
-If you rewrite S in terms of A , vary A by δ A , and set δS = 0, then you recover Maxwell’s equations from the least action principle.
+If you rewrite S in terms of A, vary A by δ A, and set δS = 0, then you recover Maxwell’s equations from the least action principle.
 
 
 ## Mathematical concept inventory
@@ -792,7 +808,7 @@ If you rewrite S in terms of A , vary A by δ A , and set δS = 0, then you reco
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-10-riemannian-metrics-47fe301`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 549
-> work as a field theory. For a space-time M , the field is the riemannian metric [I.3 §6.10] on space-time. The metric is what determines the lengths of paths between
+> work as a field theory. For a space-time M, the field is the riemannian metric [I.3 §6.10] on space-time. The metric is what determines the lengths of paths between
 
 ### R2. The Fourier Transform (III.27)
 
@@ -800,7 +816,7 @@ If you rewrite S in terms of A , vary A by δ A , and set δS = 0, then you reco
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 548
-> nate, θ . At any fixed point in time we can use fourier series [III.27] to write the scalar field as φ(θ) =
+> nate, θ. At any fixed point in time we can use fourier series [III.27] to write the scalar field as φ(θ) =
 
 ### R3. Hamiltonians (III.35)
 
@@ -808,7 +824,7 @@ If you rewrite S in terms of A , vary A by δ A , and set δS = 0, then you reco
 - **Graph node:** `concept-hamiltonians`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 547
-> Now let us consider the function H = p x ˙ - L , which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x .
+> Now let us consider the function H = p x ˙ - L, which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x.
 
 ### R4. General Relativity and the Einstein Equations (IV.13)
 
@@ -816,7 +832,7 @@ If you rewrite S in terms of A , vary A by δ A , and set δS = 0, then you reco
 - **Graph node:** `field-general-relativity`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 549
-> an interpretation as simple harmonic oscillators. Even general relativity [IV.13] fits into this framework as a field theory. For a space-time M , the field is
+> an interpretation as simple harmonic oscillators. Even general relativity [IV.13] fits into this framework as a field theory. For a space-time M, the field is
 
 ### R5. Einstein, 1905 (IV.13 §1.1)
 

@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - Böttcher Maps
 - potential
-- Green’s func-
-- tion
+- Green’s function
 - equipotentials
 - Böttcher map
 - inverse
@@ -68,8 +67,7 @@ keywords:
 - Dynamics
 - Böttcher Maps
 - potential
-- Green’s func-
-- tion
+- Green’s function
 - equipotentials
 - Böttcher map
 - inverse
@@ -188,7 +186,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Böttcher Maps and Potentials：complete mathematical theory card
+# Böttcher Maps and Potentials: complete mathematical theory card
 
 > 中文: **Böttcher Maps and Potentials**
 
@@ -209,35 +207,35 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** radial 直线
 - **Evidence:** PDF p.525-528; confidence `medium`
 
-The function ψ - 2 , which we used to change variables, maps circles of radius greater than 1 onto ellipses, and takes radial lines R 0 (θ) that consists of all complex numbers of some given argument θ and modulus greater than 1 to half-branches of hyperbolas.
+The function ψ - 2, which we used to change variables, maps circles of radius greater than 1 onto ellipses, and takes radial lines R 0 (θ) that consists of all complex numbers of some given argument θ and modulus greater than 1 to half-branches of hyperbolas.
 
 ### D2. Böttcher coordinates
 
 - **Chinese term:** Böttcher coordinates
 - **Evidence:** PDF p.525-528; confidence `medium`
 
-(The map ψ - 2 described above is the inverse of the Böttcher map in the case c = - 2, rather than the map itself.) After the change of variables, the new coordinates are called Böttcher coordinates .
+(The map ψ - 2 described above is the inverse of the Böttcher map in the case c = - 2, rather than the map itself.) After the change of variables, the new coordinates are called Böttcher coordinates.
 
 ### D3. potential
 
 - **Chinese term:** potential
 - **Evidence:** PDF p.525-528; confidence `high`
 
-This function is called the potential , or Green’s function .
+This function is called the potential, or Green’s function.
 
 ### D4. equipotentials
 
 - **Chinese term:** equipotentials
 - **Evidence:** PDF p.525-528; confidence `medium`
 
-The level sets of g P are called equipotentials .
+The level sets of g P are called equipotentials.
 
 ### D5. totally disconnected
 
 - **Chinese term:** totally disconnected
 - **Evidence:** PDF p.525-528; confidence `medium`
 
-Branches of Mathematics out to be totally disconnected , which means that the connected components of K c are points.
+Branches of Mathematics out to be totally disconnected, which means that the connected components of K c are points.
 
 ### D6. totally disconnected
 
@@ -258,28 +256,28 @@ As before, let R 0 (θ) denote the half-line that consists of all complex number
 - **Chinese term:** argument的ray
 - **Evidence:** PDF p.525-528; confidence `high`
 
-This curve is denoted by R P (θ) , and is known as the external ray of argument θ of P .
+This curve is denoted by R P (θ), and is known as the external ray of argument θ of P.
 
 ### D9. external
 
 - **Chinese term:** external
 - **Evidence:** PDF p.525-528; confidence `medium`
 
-We say that an external ray lands if ψ P (r e 2 π i θ ) converges to a limit as r ↘ 1.
+We say that an external ray lands if ψ P (r e 2 π i θ) converges to a limit as r ↘ 1.
 
 ### D10. landing point
 
 - **Chinese term:** landing 点
 - **Evidence:** PDF p.525-528; confidence `high`
 
-If this happens, then the limit is called the landing point .
+If this happens, then the limit is called the landing point.
 
 ### D11. Böttcher map
 
 - **Chinese term:** Böttcher 映射
 - **Evidence:** PDF p.525-528; confidence `medium`
 
-For an arbitrary connected filled Julia set K P , we have the following result of Carathéodory: the inverse ψ P of the Böttcher map has a continuous extension from { w : | w | > 1 } to { w : | w | ⩾ 1 } if and only if K P is locally connected .
+For an arbitrary connected filled Julia set K P, we have the following result of Carathéodory: the inverse ψ P of the Böttcher map has a continuous extension from {w : | w | > 1} to {w : | w | ⩾ 1} if and only if K P is locally connected.
 
 ### D12. Definition 12
 
@@ -298,7 +296,7 @@ A connected set X is called locally connected if every point has arbitrarily sma
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.525 · `medium`
 
@@ -363,10 +361,10 @@ $$
 ### F7. equation-or-identity · PDF p.525 · `high`
 
 $$
-p_{12}, where p = 0, 1, . . . , 11.
+p_{12}, \text{where} p = 0, 1,..., 11.
 $$
 
-- **Source transcription:** `12p, where p = 0, 1, . . . , 11.`
+- **Source transcription:** `12p, where p = 0, 1,..., 11.`
 - **Context:** numbers not in K-2 = J-2 = [-2, 2]. The external rays that are drawn have arguments θ = The polynomial Q-2(z) is not topologically equivalent to Q0(w) = w2, but when z is big enough, it
 - **Transcription note:** clean mathematical typography
 
@@ -423,7 +421,7 @@ $$
 ### F13. mathematical-expression · PDF p.525 · `high`
 
 $$
-K_{- 2} .
+K_{- 2}.
 $$
 
 - **Source transcription:** `K-2.`
@@ -472,9 +470,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w^{2} -wz + 1 =
-$$
+```
 
 - **Source transcription:** `w2-wz + 1 =`
 - **Context:** w + 1/w, then w2-wz + 1 = 0. Solving this quad-
@@ -523,11 +523,11 @@ $$
 ### F23. mathematical-expression · PDF p.526 · `high`
 
 $$
-z, P(z), P^{2}(z), . . .
+z, P(z), P^{2}(z),...
 $$
 
-- **Source transcription:** `z, P(z), P2(z), . . .`
-- **Context:** that the iterates z, P(z), P2(z), . . . tend to infinity. It
+- **Source transcription:** `z, P(z), P2(z),...`
+- **Context:** that the iterates z, P(z), P2(z),... tend to infinity. It
 - **Transcription note:** clean mathematical typography
 
 ### F24. equation-or-identity · PDF p.526 · `high`
@@ -537,7 +537,7 @@ $$
 $$
 
 - **Source transcription:** `ϕP(Pk(z)) = ϕP(z)dk ϕP(P(z)) = ϕP(z)dthat`
-- **Context:** that the iterates z, P(z), P2(z), . . . tend to infinity. It interval [-2, 2]. If we always choose the square root function of z is a continuous function (in fact, holomorthe iterates tend to infinity depends not on |z| but
+- **Context:** that the iterates z, P(z), P2(z),... tend to infinity. It interval [-2, 2]. If we always choose the square root function of z is a continuous function (in fact, holomorthe iterates tend to infinity depends not on |z| but
 - **Transcription note:** clean mathematical typography
 
 ### F25. mathematical-expression · PDF p.526 · `medium`
@@ -552,9 +552,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\varphi _{P}(z)|
-$$
+```
 
 - **Source transcription:** `|ϕP(z)|`
 - **Context:** on |ϕP(z)|: the larger the value of |ϕP(z)|, the faster
@@ -572,9 +574,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\varphi _{P}|,
-$$
+```
 
 - **Source transcription:** `|ϕP|,`
 - **Context:** the convergence. For this reason, the level sets of |ϕP|,
@@ -592,9 +596,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g_{P}(z) =
-$$
+```
 
 - **Source transcription:** `gP(z) =`
 - **Context:** tion ϕP itself but at the function gP(z) = log |ϕP(z)|.
@@ -602,9 +608,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\varphi _{P}(z)|.
-$$
+```
 
 - **Source transcription:** `|ϕP(z)|.`
 - **Context:** tion ϕP itself but at the function gP(z) = log |ϕP(z)|.
@@ -623,7 +631,7 @@ $$
 ### F33. mathematical-expression · PDF p.526 · `high`
 
 $$
-\psi _{- 2} ,
+\psi _{- 2},
 $$
 
 - **Source transcription:** `ψ-2,`
@@ -682,9 +690,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d^{- k} \log |\varphi _{P}(P^{k}(z))|
-$$
+```
 
 - **Source transcription:** `d-klog |ϕP(Pk(z))|`
 - **Context:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -692,9 +702,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varphi _{P}(P_{k}(z))_{d} \varphi _{P}(P^{k + 1} (z)) =
-$$
+```
 
 - **Source transcription:** `ϕP(Pk(z))d ϕP(Pk+1(z)) =`
 - **Context:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -702,9 +714,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.526 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\varphi _{P}(P^{k + 1} (z))| = d \log |\varphi _{P}(P^{k}(z))|,
-$$
+```
 
 - **Source transcription:** `|ϕP(Pk+1(z))| = d log |ϕP(Pk(z))|,`
 - **Context:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -712,9 +726,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g_{P}(P(z)) =
-$$
+```
 
 - **Source transcription:** `gP(P(z)) =`
 - **Context:** by P onto the equipotential of potential gP(P(z)) =
@@ -732,9 +748,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varphi _{c}(Q_{c}(z)) =
-$$
+```
 
 - **Source transcription:** `ϕc(Qc(z)) =`
 - **Context:** that Qc turns into Q0, in the sense that ϕc(Qc(z)) =
@@ -752,9 +770,11 @@ $$
 
 ### F46. inequality · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 > 1, then it maps it to {z :
-$$
+```
 
 - **Source transcription:** `> 1, then it maps it to {z :`
 - **Context:** of P. Therefore, if all the critical points of P belong to Potentials
@@ -762,9 +782,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\varphi _{P}(z)| = r}
-$$
+```
 
 - **Source transcription:** `|ϕP(z)| = r}`
 - **Context:** |ϕP(z)| = r}, which is the equipotential of poten-
@@ -852,9 +874,11 @@ $$
 
 ### F56. mathematical-expression · PDF p.527 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi _{P}(r
-$$
+```
 
 - **Source transcription:** `ψP(r`
 - **Context:** We say that an external ray lands if ψP(re2πiθ) con-
@@ -882,9 +906,11 @@ $$
 
 ### F59. definition · PDF p.528 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |w| \ge 1}
-$$
+```
 
 - **Source transcription:** `|w| ⩾1}`
 - **Context:** extended to a function defined on the larger set {w : M consists of the c-values for which Jc is connected. That is, then we have ψ-2(e2πiθ) = 2 cos(2πθ), which is the
@@ -902,9 +928,11 @@ $$
 
 ### F61. mathematical-expression · PDF p.528 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi _{- 2} (
-$$
+```
 
 - **Source transcription:** `ψ-2(`
 - **Context:** then we have ψ-2(e2πiθ) = 2 cos(2πθ), which is the
@@ -912,9 +940,11 @@ $$
 
 ### F62. inequality · PDF p.528 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |w| > 1} to {w : |w| \ge 1}
-$$
+```
 
 - **Source transcription:** `|w| > 1} to {w : |w| ⩾1}`
 - **Context:** Böttcher map has a continuous extension from {w : to M or not. We have therefore made a start toward our goal, but the division of the plane into M and C \ M connected. To understand what this means, imagine a
@@ -925,11 +955,11 @@ $$
 
 ### T1. Theory statement · PDF p.525-528 · `medium`
 
-It can be shown that for one choice | w | < 1 and for the other choice | w | > 1, as long as z does not lie in the interval [ - 2 , 2 ] .
+It can be shown that for one choice | w | < 1 and for the other choice | w | > 1, as long as z does not lie in the interval [- 2, 2].
 
 ### T2. Formula / identity · PDF p.525-528 · `medium`
 
-It follows from the formula ϕ P (P(z)) = ϕ P (z) d that ϕ P (P k (z)) = ϕ P (z) d k .
+It follows from the formula ϕ P (P(z)) = ϕ P (z) d that ϕ P (P k (z)) = ϕ P (z) d k.
 
 ### T3. Theory statement · PDF p.525-528 · `medium`
 
@@ -937,7 +967,7 @@ It can be shown that all rational rays land.
 
 ### T4. Formula / identity · PDF p.525-528 · `medium`
 
-If we use the formula ψ - 2 (w) = w + 1 /w , then we have ψ - 2 ( e 2 π i θ ) = 2 cos ( 2 πθ) , which is the landing point of the external ray R - 2 (θ) .
+If we use the formula ψ - 2 (w) = w + 1 /w, then we have ψ - 2 (e 2 π i θ) = 2 cos (2 πθ), which is the landing point of the external ray R - 2 (θ).
 
 
 ## Mathematical concept inventory
@@ -984,7 +1014,7 @@ If we use the formula ψ - 2 (w) = w + 1 /w , then we have ψ - 2 ( e 2 π i θ 
 - **Graph node:** `section-field-stochastic-processes-5-1-harmonic-functions-c02ddc1`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 526
-> tion . It has the same level sets as | ϕ P (z) | , but has the advantage that it is a harmonic function [IV.24 §5.1]. Clearly, g P is defined whenever ϕ P is defined. But
+> tion. It has the same level sets as | ϕ P (z) |, but has the advantage that it is a harmonic function [IV.24 §5.1]. Clearly, g P is defined whenever ϕ P is defined. But
 
 
 ## Verification boundary

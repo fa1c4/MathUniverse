@@ -151,22 +151,22 @@ formula_confidence:
 - **英文术语:** the
 - **证据位置:** PDF p.956-957; confidence `medium`
 
-**中文结构化表述：** the 的充要条件为：it is identical with that thing: ∃ x ∀ y( Golden (y) & Mountain (y) ↔ y = x)。
+**中文结构化表述：** the 的充要条件为：it is identical with that thing: ∃ x ∀ y(Golden (y) & Mountain (y) ↔ y = x)。
 
 **原文严谨表述：**
 
-> (Here “ ∼ ” represents “it is not the case that.”) This is logically equivalent to saying there is something such that a thing is both golden and a mountain if and only if it is identical with that thing: ∃ x ∀ y( Golden (y) & Mountain (y) ↔ y = x).
+> (Here “ ∼ ” represents “it is not the case that.”) This is logically equivalent to saying there is something such that a thing is both golden and a mountain if and only if it is identical with that thing: ∃ x ∀ y(Golden (y) & Mountain (y) ↔ y = x).
 
 ### D2. the
 
 - **英文术语:** the
 - **证据位置:** PDF p.956-957; confidence `medium`
 
-**中文结构化表述：** the 的充要条件为：it is identical with that thing, and that thing is bald: ∃ x( ∀ y( King-of-France (y) ↔ y = x) & Bald (x))。
+**中文结构化表述：** the 的充要条件为：it is identical with that thing, and that thing is bald: ∃ x(∀ y(King-of-France (y) ↔ y = x) & Bald (x))。
 
 **原文严谨表述：**
 
-> To say that the king of France is bald is, similarly, to say that there is something such that a thing is king of France if and only if it is identical with that thing, and that thing is bald: ∃ x( ∀ y( King-of-France (y) ↔ y = x) & Bald (x)).
+> To say that the king of France is bald is, similarly, to say that there is something such that a thing is king of France if and only if it is identical with that thing, and that thing is bald: ∃ x(∀ y(King-of-France (y) ↔ y = x) & Bald (x)).
 
 ### D3. taining 词语或 phrase
 
@@ -182,13 +182,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.956 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \exists x(Golden(x) & Mountain(x)
-$$
+```
 
 - **原始转写:** `∃x(Golden(x) & Mountain(x)`
 - **英文上下文:** and no other such thing: the philosophy of mathematics, he created an instrument, his theory of descriptions, and a more general method, that of contextual definition, which his suc-
@@ -196,9 +198,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.956 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∼\exists y(Golden(y) & Mountain(y) & y \ne x)).
-$$
+```
 
 - **原始转写:** `∼∃y(Golden(y) & Mountain(y) & y ≠x)).`
 - **英文上下文:** exists. The examples illustrate in miniature two lessons: someone or something does not exist, one must assume ∃x∀y(Golden(y) & Mountain(y) ↔y = x). ∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -206,9 +210,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.956 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \exists x\forall y(Golden(y) & Mountain(y) ↔y = x).
-$$
+```
 
 - **原始转写:** `∃x∀y(Golden(y) & Mountain(y) ↔y = x).`
 - **英文上下文:** someone or something does not exist, one must assume & ∼∃y(Golden(y) & Mountain(y) & y ≠x)). ∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -216,9 +222,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.956 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∼\exists x\forall y(Golden(y) & Mountain(y) ↔y = x).
-$$
+```
 
 - **原始转写:** `∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).`
 - **英文上下文:** & ∼∃y(Golden(y) & Mountain(y) & y ≠x)). ∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -227,7 +235,7 @@ $$
 ### F5. equation-or-identity · PDF p.956 · `medium`
 
 $$
-\exists x(\forall y(King-of-France(y) ↔y = x) & Bald(x)).
+\exists x(\forall y(King-of-France(y) \leftrightarrow y = x) \land Bald(x)).
 $$
 
 - **原始转写:** `∃x(∀y(King-of-France(y) ↔y = x) & Bald(x)).`
@@ -256,9 +264,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.957 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x) -f(x)
-$$
+```
 
 - **原始转写:** `x) -f(x)`
 - **英文上下文:** change f(x + dx) -f(x) in the value when the argu-
@@ -276,9 +286,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.957 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =(x + dx)^{2} -x^{2}
-$$
+```
 
 - **原始转写:** `=(x + dx)2 -x2`
 - **英文上下文:** in other circumstances. Thus the derivative of the function f(x) = x2was computed as follows: df(x) =f(x + dx) -f(x)
@@ -296,9 +308,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.957 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2x + dx = 2x.
-$$
+```
 
 - **原始转写:** `= 2x + dx = 2x.`
 - **英文上下文:** dx =2x dx + (dx)2 Here dx is treated as nonzero at the next-to-last step,

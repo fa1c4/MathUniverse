@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.565 / book p.542
 
-> The quantum H|1⟩=ˆ l(ˆa† ˆa + 12)ˆa†|0⟩= l(ˆa†(ˆa† ˆa + I) + 12 ˆa†)|0⟩ version of this picture is due to Heisenberg and Dirac: the observables are now linear operators rather than = 32lˆa†|0⟩= E1|1⟩. smooth functions, and the Poisson bracket is replaced (Note that we used the fact that a|0⟩= 0 in the penulby the commutator [A,ˆ ˆB] = Aˆ ◦ˆB -ˆB ◦ˆA of operators. timate equality above.) We think of the vacuum as the This again has the anti-commuting property [ A,ˆ ˆB] = ground state, and |n⟩as being the state with…
+> The quantum H|1⟩=ˆ l(ˆa† ˆa + 12)ˆa†|0⟩= l(ˆa†(ˆa† ˆa + I) + 12 ˆa†)|0⟩ version of this picture is due to Heisenberg and Dirac: the observables are now linear operators rather than = 32lˆa†|0⟩= E1|1⟩. smooth functions, and the Poisson bracket is replaced (Note that we used the fact that a|0⟩= 0 in the penulby the commutator [A,ˆ ˆB] = Aˆ ◦ˆB -ˆB ◦ˆA of operators. timate equality above.) We think of the vacuum as the This again has the anti-commuting property [A,ˆ ˆB] = ground state, and |n⟩as being the state with…
 
 ## 关联知识卡
 

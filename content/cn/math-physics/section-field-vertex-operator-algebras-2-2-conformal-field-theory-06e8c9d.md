@@ -239,7 +239,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call ϕ holomora formal power series phic if this formal power series can be identified with ϕ , in a sense that we shall discuss more in section 3.1.
+> We call ϕ holomora formal power series phic if this formal power series can be identified with ϕ, in a sense that we shall discuss more in section 3.1.
 
 ### D5. V
 
@@ -250,7 +250,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We will focus on the space of holomorphic fields ϕ(z) , which we call V .
+> We will focus on the space of holomorphic fields ϕ(z), which we call V.
 
 ### D6. Virasoro 代数
 
@@ -261,7 +261,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The resulting infinite-dimensional Lie algebra is called the Virasoro algebra Vir .
+> The resulting infinite-dimensional Lie algebra is called the Virasoro algebra Vir.
 
 ### D7. central charge
 
@@ -283,7 +283,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In our case, the state space H carries inside it a true representation of the Virasoro algebra Vir , which is useful as it means Vir can be used to organize H .
+> In our case, the state space H carries inside it a true representation of the Virasoro algebra Vir, which is useful as it means Vir can be used to organize H.
 
 ### D9. 域 correspondence
 
@@ -316,7 +316,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By the operator product expansion , we mean expanding products ϕ 1 (z 1 )ϕ 2 (z 2 ) as sums of the form h (z 1 - z 2 ) h O h (z 1 ) .
+> By the operator product expansion, we mean expanding products ϕ 1 (z 1)ϕ 2 (z 2) as sums of the form h (z 1 - z 2) h O h (z 1).
 
 ### D12. Definition 12
 
@@ -327,7 +327,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Being an observable, L 0 is diagonalizable on H , which means that any state v ∈ h v h , where v h ∈H has H can be written as a sum energy h : that is, L 0 v h = hv h .
+> Being an observable, L 0 is diagonalizable on H, which means that any state v ∈ h v h, where v h ∈H has H can be written as a sum energy h : that is, L 0 v h = hv h.
 
 ### D13. Definition 13
 
@@ -360,12 +360,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These chiral quantities are called conformal or chiral blocks , and are found using simple Feynman-like rules applied to dissections like figure 2.
+> These chiral quantities are called conformal or chiral blocks, and are found using simple Feynman-like rules applied to dissections like figure 2.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.566 · `high`
 
@@ -399,9 +399,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.567 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T(z) =
-$$
+```
 
 - **原始转写:** `T(z) =`
 - **英文上下文:** “conserved charges” here) by Ln = nLnz-n-2, we find that they almost realize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations
@@ -420,7 +422,7 @@ $$
 ### F6. equation-or-identity · PDF p.567 · `high`
 
 $$
-[L_{m} , L_{n}] = (m -n)L_{m + n} + \delta _{n, - m}
+[L_{m}, L_{n}] = (m -n)L_{m + n} + \delta _{n, - m}
 $$
 
 - **原始转写:** `[Lm, Ln] = (m -n)Lm+n + δn,-m`
@@ -440,7 +442,7 @@ $$
 ### F8. transform · PDF p.567 · `high`
 
 $$
-[l_{m} , l_{n}] = (m -n)l_{m + n} .
+[l_{m}, l_{n}] = (m -n)l_{m + n}.
 $$
 
 - **原始转写:** `[lm, ln] = (m -n)lm+n.`
@@ -449,9 +451,11 @@ $$
 
 ### F9. inequality · PDF p.567 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta < 2\pi
-$$
+```
 
 - **原始转写:** `⩽θ < 2π`
 - **英文上下文:** time t < 0 and the angle 0 ⩽θ < 2π around the string.
@@ -470,7 +474,7 @@ $$
 ### F11. mathematical-expression · PDF p.567 · `medium`
 
 $$
-\varphi |0⟩
+\varphi |0\rangle
 $$
 
 - **原始转写:** `ϕ|0⟩`
@@ -574,17 +578,17 @@ T(z_{1})T(z_{2}) =^{1}
 $$
 
 - **原始转写:** `T(z1)T(z2) =1`
-- **英文上下文:** product in the sense that each coefficient Oh(z) lies in V . A typical example is 2c(z1 -z2)-4I + 2(z1 -z2)-2T(z1) + (z1 -z2)d
+- **英文上下文:** product in the sense that each coefficient Oh(z) lies in V. A typical example is 2c(z1 -z2)-4I + 2(z1 -z2)-2T(z1) + (z1 -z2)d
 - **转写说明:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.567 · `high`
 
 $$
-c(z_{2 1} -z_{2})^{-}+^{4}I (z +_{1} 2 -(zz_{1 2} -)dzdz _{2})T(z^{- 2}T(z_{1}) + \cdot \cdot \cdot _{1}) .
+c(z_{2 1} -z_{2})^{-}+^{4}I (z +_{1} 2 -(zz_{1 2} -)dzdz _{2})T(z^{- 2}T(z_{1}) + \cdot \cdot \cdot _{1}).
 $$
 
-- **原始转写:** `2c(z1 -z2)-+4I (z +1 2 -(zz12 -)dzdz 2)T(z-2T(z1) + · · ·1) .`
-- **英文上下文:** in V . A typical example is T(z1)T(z2) =1 Physicists call V a chiral algebra; for us it is the prototypical example of a vertex operator algebra. It is not an
+- **原始转写:** `2c(z1 -z2)-+4I (z +1 2 -(zz12 -)dzdz 2)T(z-2T(z1) + · · ·1).`
+- **英文上下文:** in V. A typical example is T(z1)T(z2) =1 Physicists call V a chiral algebra; for us it is the prototypical example of a vertex operator algebra. It is not an
 - **转写说明:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.568 · `high`
@@ -599,9 +603,11 @@ $$
 
 ### F24. definition · PDF p.568 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{c d}
-$$
+```
 
 - **原始转写:** `c d)`
 - **英文上下文:** around the string as well as the time -∞< t < 0 “symmetric” with respect to the group SL2(Z) of 2 × 2 What VOAs Are Their Definition
@@ -654,17 +660,17 @@ f ((a\tau + b)/(c\tau + d))
 $$
 
 - **原始转写:** `f ((aτ + b)/(cτ + d))`
-- **英文上下文:** is closely related (though not necessarily exactly equal) single product ϕ1(z) ∗ϕ2(z) in V but infinitely many products ϕ1(z) ∗h ϕ2(z) = Oh(z), all belonging to V . this further in section 3.2.
+- **英文上下文:** is closely related (though not necessarily exactly equal) single product ϕ1(z) ∗ϕ2(z) in V but infinitely many products ϕ1(z) ∗h ϕ2(z) = Oh(z), all belonging to V. this further in section 3.2.
 - **转写说明:** clean mathematical typography
 
 ### F30. mathematical-expression · PDF p.568 · `high`
 
 $$
-v_{h h}, where v_{h} \in H
+v_{h h}, \text{where} v_{h} \in H
 $$
 
 - **原始转写:** `hvh, where vh∈H`
-- **英文上下文:** diagonalizable on H , which means that any state v ∈ The moduli space M1,0 for the torus can be written as H can be written as a sum the quotient of the half-plane H by the action of SL2(Z).
+- **英文上下文:** diagonalizable on H, which means that any state v ∈ The moduli space M1,0 for the torus can be written as H can be written as a sum the quotient of the half-plane H by the action of SL2(Z).
 - **转写说明:** clean mathematical typography
 
 ### F31. mathematical-expression · PDF p.568 · `high`
@@ -699,9 +705,11 @@ $$
 
 ### F34. mathematical-expression · PDF p.568 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M_{g,n} ).
-$$
+```
 
 - **原始转写:** `Mg,n).`
 - **英文上下文:** the fundamental group π1 of the moduli space Mg,n).
@@ -709,9 +717,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.568 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H = {\tau \in \mathbb{C} |
-$$
+```
 
 - **原始转写:** `H = {τ ∈C |`
 - **英文上下文:** the upper half-plane H = {τ ∈C | Im τ > 0} and that is
@@ -719,9 +729,11 @@ $$
 
 ### F36. inequality · PDF p.568 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \tau > 0}
-$$
+```
 
 - **原始转写:** `τ > 0}`
 - **英文上下文:** the upper half-plane H = {τ ∈C | Im τ > 0} and that is
@@ -754,7 +766,7 @@ $$
 
 **中文导读：** 这是“Conformal Field Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> First, you calculate its modes ϕ n , one for each n ∈ Z , which are linear maps from the state space H to itself, given by the formula ϕ(z)z n - 1 d z, ϕ n = where the integral is around a small circle about the origin.
+> First, you calculate its modes ϕ n, one for each n ∈ Z, which are linear maps from the state space H to itself, given by the formula ϕ(z)z n - 1 d z, ϕ n = where the integral is around a small circle about the origin.
 
 ### T2. 定理 · PDF p.566-568 · `high`
 
@@ -766,7 +778,7 @@ $$
 
 **中文导读：** 这是“Conformal Field Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics T(z)z - n - 3 d z , so “conserved charges” here) by L n = n L n z - n - 2 , we find that they almost realthat T(z) = ize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations m(m 2 - 1 ) cI, (4) [L m , L n ] = (m - n)L m + n + δ n, - m where I is the identity.
+> Branches of Mathematics T(z)z - n - 3 d z, so “conserved charges” here) by L n = n L n z - n - 2, we find that they almost realthat T(z) = ize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations m(m 2 - 1) cI, (4) [L m, L n] = (m - n)L m + n + δ n, - m where I is the identity.
 
 ### T4. 定理 · PDF p.566-568 · `high`
 

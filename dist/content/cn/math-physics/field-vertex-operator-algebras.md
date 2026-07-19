@@ -686,7 +686,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A state of that system is a complete mathematical description of the system at a particular time: for instance, if the system consists of a single particle, then we could take its state to be its position x and momentum p = m( d / d t)x (where m is its mass).
+> A state of that system is a complete mathematical description of the system at a particular time: for instance, if the system consists of a single particle, then we could take its state to be its position x and momentum p = m(d / d t)x (where m is its mass).
 
 ### D4. Planck’s constant
 
@@ -697,7 +697,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The intuition behind the path integral formulation is that the particle simultaneously follows every one of those histories, and each of them contributes to the probability. ℏ is called Planck’s constant ; in the “classical limit” as ℏ → 0, the contribution from the path that satisfies Hamilton’s principle dominates everything else.
+> The intuition behind the path integral formulation is that the particle simultaneously follows every one of those histories, and each of them contributes to the probability. ℏ is called Planck’s constant; in the “classical limit” as ℏ → 0, the contribution from the path that satisfies Hamilton’s principle dominates everything else.
 
 ### D5. vertex 算子
 
@@ -708,7 +708,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since these spheres with legs play the role of vertices in the Feynman diagram, the factor they contribute to the integrand of the path integral is called a vertex operator , and now it describes the absorption or emission of one string by another.
+> Since these spheres with legs play the role of vertices in the Feynman diagram, the factor they contribute to the integrand of the path integral is called a vertex operator, and now it describes the absorption or emission of one string by another.
 
 ### D6. Hamiltonian 表述与代数
 
@@ -719,7 +719,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 2.1.3 The Hamiltonian Formulation and Algebra The Poisson bracket { A, B } P of two classical observables A and B is defined to be ∂A ∂p - ∂B ∂B ∂A ∂p . ∂x ∂x Note that { A, B } P = -{ B, A } P : in other words, the Poisson bracket is anti-commutative .
+> 2.1.3 The Hamiltonian Formulation and Algebra The Poisson bracket {A, B} P of two classical observables A and B is defined to be ∂A ∂p - ∂B ∂B ∂A ∂p. ∂x ∂x Note that {A, B} P = -{B, A} P : in other words, the Poisson bracket is anti-commutative.
 
 ### D7. observable
 
@@ -730,7 +730,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The Hamiltonian formulation of classical physics expresses the evolution of an observable A by means of the differential equation ˙ A = { A, H } P , where H is the hamiltonian Figure 2 Dissecting a surface. [III.35]: that is, the energy observable.
+> The Hamiltonian formulation of classical physics expresses the evolution of an observable A by means of the differential equation ˙ A = {A, H} P, where H is the hamiltonian Figure 2 Dissecting a surface. [III.35]: that is, the energy observable.
 
 ### D8. creation与annihila
 
@@ -785,7 +785,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call ϕ holomora formal power series phic if this formal power series can be identified with ϕ , in a sense that we shall discuss more in section 3.1.
+> We call ϕ holomora formal power series phic if this formal power series can be identified with ϕ, in a sense that we shall discuss more in section 3.1.
 
 ### D13. 域
 
@@ -796,7 +796,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We will focus on the space of holomorphic fields ϕ(z) , which we call V .
+> We will focus on the space of holomorphic fields ϕ(z), which we call V.
 
 ### D14. Virasoro 代数
 
@@ -807,7 +807,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The resulting infinite-dimensional Lie algebra is called the Virasoro algebra Vir .
+> The resulting infinite-dimensional Lie algebra is called the Virasoro algebra Vir.
 
 ### D15. central charge
 
@@ -829,7 +829,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In our case, the state space H carries inside it a true representation of the Virasoro algebra Vir , which is useful as it means Vir can be used to organize H .
+> In our case, the state space H carries inside it a true representation of the Virasoro algebra Vir, which is useful as it means Vir can be used to organize H.
 
 ### D17. 域 correspondence
 
@@ -862,7 +862,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By the operator product expansion , we mean expanding products ϕ 1 (z 1 )ϕ 2 (z 2 ) as sums of the form h (z 1 - z 2 ) h O h (z 1 ) .
+> By the operator product expansion, we mean expanding products ϕ 1 (z 1)ϕ 2 (z 2) as sums of the form h (z 1 - z 2) h O h (z 1).
 
 ### D20. observable
 
@@ -873,7 +873,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Being an observable, L 0 is diagonalizable on H , which means that any state v ∈ h v h , where v h ∈H has H can be written as a sum energy h : that is, L 0 v h = hv h .
+> Being an observable, L 0 is diagonalizable on H, which means that any state v ∈ h v h, where v h ∈H has H can be written as a sum energy h : that is, L 0 v h = hv h.
 
 ### D21. Definition 21
 
@@ -906,7 +906,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These chiral quantities are called conformal or chiral blocks , and are found using simple Feynman-like rules applied to dissections like figure 2.
+> These chiral quantities are called conformal or chiral blocks, and are found using simple Feynman-like rules applied to dissections like figure 2.
 
 ### D24. Definition 24
 
@@ -950,7 +950,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Recall that in our model z = 0 corresponds to t = -∞ .) Among other things, this means that v - 1 ( | 0 ⟩ ) = v , so indeed the modes applied to | 0 ⟩ generate V , as is required in any quantum field theory.
+> (Recall that in our model z = 0 corresponds to t = -∞.) Among other things, this means that v - 1 (| 0 ⟩) = v, so indeed the modes applied to | 0 ⟩ generate V, as is required in any quantum field theory.
 
 ### D28. conformal vector
 
@@ -961,7 +961,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The corresponding state is called the conformal vector ω : Y(ω, z) = T(z) .
+> The corresponding state is called the conformal vector ω : Y(ω, z) = T(z).
 
 ### D29. Virasoro 代数
 
@@ -972,7 +972,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that ω has modes ω n = L n - 1 that form a representation (4) of the Virasoro algebra Vir .
+> This means that ω has modes ω n = L n - 1 that form a representation (4) of the Virasoro algebra Vir.
 
 ### D30. Definition 30
 
@@ -983,7 +983,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that if u has energy k and v has energy l , then u n (v) has energy k + l - n - 1.
+> This means that if u has energy k and v has energy l, then u n (v) has energy k + l - n - 1.
 
 ### D31. derivation
 
@@ -994,7 +994,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It also has a derivation T = L - 1 , with respect to the product u ∗ v = u - 1 (v) : this means a linear map that obeys the product rule satisfied by derivatives, namely T(u ∗ v) = (Tu) ∗ v + u ∗ (Tv) .
+> It also has a derivation T = L - 1, with respect to the product u ∗ v = u - 1 (v) : this means a linear map that obeys the product rule satisfied by derivatives, namely T(u ∗ v) = (Tu) ∗ v + u ∗ (Tv).
 
 ### D32. reductive
 
@@ -1005,7 +1005,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, for the VOAs associated with rational CFT, they are reductive , which means that they are a direct sum of copies of the trivial Lie algebra C with simple Lie algebras.
+> For instance, for the VOAs associated with rational CFT, they are reductive, which means that they are a direct sum of copies of the trivial Lie algebra C with simple Lie algebras.
 
 ### D33. rational
 
@@ -1038,12 +1038,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Vertex Operator Algebras meromorphic at the boundary points Q ∪{ i ∞} , which are called cusps ; we did not mention this condition earlier.
+> Vertex Operator Algebras meromorphic at the boundary points Q ∪{i ∞}, which are called cusps; we did not mention this condition earlier.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.562 · `high`
 
@@ -1068,7 +1068,7 @@ $$
 ### F3. mathematical-expression · PDF p.562 · `medium`
 
 $$
-ba and a(bc)
+ba \text{and} a(bc)
 $$
 
 - **原始转写:** `ba and a(bc)`
@@ -1077,9 +1077,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.562 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a(bc) =
-$$
+```
 
 - **原始转写:** `a(bc) =`
 - **英文上下文:** gested that the identities ab = -ba and a(bc) =
@@ -1107,9 +1109,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.562 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (10^{- 35}
-$$
+```
 
 - **原始转写:** `(10-35`
 - **英文上下文:** (10-35m is extremely small: for instance, the order of
@@ -1117,9 +1121,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.562 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 m.)^{- 10}
-$$
+```
 
 - **原始转写:** `-10m.)`
 - **英文上下文:** magnitude of the size of an atom is 10-10m.)
@@ -1127,9 +1133,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.563 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p = m(
-$$
+```
 
 - **原始转写:** `p = m(`
 - **英文上下文:** to be its position x and momentum p = m(d/dt)x
@@ -1168,18 +1176,20 @@ $$
 ### F13. mathematical-expression · PDF p.564 · `medium`
 
 $$
-\partial x\partial B \partial x\partial A\partial p .
+\partial x\partial B \partial x\partial A\partial p.
 $$
 
-- **原始转写:** `∂x∂B∂x∂A∂p .`
+- **原始转写:** `∂x∂B∂x∂A∂p.`
 - **英文上下文:** ∂A ∂p-∂B A = {A, H}P, where H is the hamiltonian
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F14. equation-or-identity · PDF p.564 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -{B, A}
-$$
+```
 
 - **原始转写:** `= -{B, A}`
 - **英文上下文:** Note that {A, B}P = -{B, A}P: in other words, the Pois-
@@ -1208,7 +1218,7 @@ $$
 ### F17. mathematical-expression · PDF p.565 · `medium`
 
 $$
-a|0⟩
+a|0\rangle
 $$
 
 - **原始转写:** `a|0⟩`
@@ -1218,7 +1228,7 @@ $$
 ### F18. equation-or-identity · PDF p.565 · `high`
 
 $$
-H|0⟩=^{1}
+H|0\rangle =^{1}
 $$
 
 - **原始转写:** `H|0⟩=1`
@@ -1227,9 +1237,11 @@ $$
 
 ### F19. definition · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a|0⟩=
-$$
+```
 
 - **原始转写:** `a|0⟩=`
 - **英文上下文:** E0, which is a contradiction. H|0⟩=1 2l|0⟩, so E0 = 2l. We now define, for each positive integer n, a state
@@ -1237,22 +1249,24 @@ $$
 
 ### F20. definition · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 l_{2}|0⟩, so E_{0} =
-$$
+```
 
 - **原始转写:** `2l|0⟩, so E0 =`
-- **英文上下文:** H|0⟩=1 Since ^a|0⟩= 0, it follows that ^ 2l. We now define, for each positive integer n, a state |n⟩to be (a^†)n|0⟩∈H . Similar calculations to the one
+- **英文上下文:** H|0⟩=1 Since ^a|0⟩= 0, it follows that ^ 2l. We now define, for each positive integer n, a state |n⟩to be (a^†)n|0⟩∈H. Similar calculations to the one
 - **转写说明:** expression appears truncated
 
 ### F21. mathematical-expression · PDF p.565 · `high`
 
 $$
-(a^^{†})^{n}|0⟩\in H
+(a^{†})^{n}|0\rangle \in H
 $$
 
 - **原始转写:** `(a^†)n|0⟩∈H`
-- **英文上下文:** |n⟩to be (a^†)n|0⟩∈H . Similar calculations to the one
+- **英文上下文:** |n⟩to be (a^†)n|0⟩∈H. Similar calculations to the one
 - **转写说明:** clean mathematical typography
 
 ### F22. equation-or-identity · PDF p.565 · `high`
@@ -1267,9 +1281,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.565 · `high`
 
-$$
-)_{2}a^^{†}|0⟩= l(a^^{†}(a^^{†} ^a + I) + 1
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+)_{2}a^{†}|0\rangle = l(a^{†}(a^{†} ^a + I) + 1
+```
 
 - **原始转写:** `2)a^†|0⟩= l(a^†(a^† ^a + I) + 1`
 - **英文上下文:** For example, H|1⟩= l(a^†a^ +1 ^ 2a^†)|0⟩
@@ -1277,9 +1293,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H|1⟩= l(a^^{†}a^ +^{1}
-$$
+```
 
 - **原始转写:** `H|1⟩= l(a^†a^ +1`
 - **英文上下文:** just given show that |n⟩has energy En = (2n + 1)E0. For example, 2)a^†|0⟩= l(a^†(a^† ^a + I) + 1 ^
@@ -1287,9 +1305,11 @@ $$
 
 ### F25. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{2}^^{†})|0⟩
-$$
+```
 
 - **原始转写:** `2a^†)|0⟩`
 - **英文上下文:** 2)a^†|0⟩= l(a^†(a^† ^a + I) + 1 ^ =3 2la^†|0⟩= E1|1⟩.
@@ -1298,7 +1318,7 @@ $$
 ### F26. equation-or-identity · PDF p.565 · `high`
 
 $$
-l_{2}a^^{†}|0⟩= E_{1}|1⟩.
+l_{2}a^{†}|0\rangle = E_{1}|1\rangle.
 $$
 
 - **原始转写:** `2la^†|0⟩= E1|1⟩.`
@@ -1307,9 +1327,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A,B]^ =A^ ◦B^ -B^ ◦
-$$
+```
 
 - **原始转写:** `A,B]^ =A^ ◦B^ -B^ ◦`
 - **英文上下文:** smooth functions, and the Poisson bracket is replaced by the commutator [^ A of operators. This again has the anti-commuting property [^
@@ -1317,9 +1339,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.565 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A ◦B^ -B^ ◦^
-$$
+```
 
 - **原始转写:** `A ◦B^ -B^ ◦^`
 - **英文上下文:** A ◦B^ -B^ ◦^
@@ -1327,9 +1351,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A,B]^ =
-$$
+```
 
 - **原始转写:** `A,B]^ =`
 - **英文上下文:** A of operators. This again has the anti-commuting property [^ -[B,^^ A] and again satisfies the Jacobi identity, so the
@@ -1337,9 +1363,11 @@ $$
 
 ### F30. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -[B,^^
-$$
+```
 
 - **原始转写:** `-[B,^^`
 - **英文上下文:** -[B,^^
@@ -1347,9 +1375,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -[B,
-$$
+```
 
 - **原始转写:** `-[B,`
 - **英文上下文:** This again has the anti-commuting property [^ A,B]^ = A] and again satisfies the Jacobi identity, so the process of “quantization” gives rise to a homomor-
@@ -1357,9 +1387,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.565 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^, ^a^{†}
-$$
+```
 
 - **原始转写:** `a^, ^a†`
 - **英文上下文:** a^, ^a†and the state in terms of the basic states |n⟩. In
@@ -1367,9 +1399,11 @@ $$
 
 ### F33. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A,H]^,
-$$
+```
 
 - **原始转写:** `A,H]^,`
 - **英文上下文:** A is then the natural analogue of the classical case: it is proportional to [^ where ^ H is the Hamiltonian operator. Thus the Hamil-
@@ -1387,9 +1421,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.565 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [a,^ ^a^{†}] = I
-$$
+```
 
 - **原始转写:** `[a,^ ^a†] = I`
 - **英文上下文:** which obey the commutator relation [a,^ ^a†] = I, where
@@ -1397,9 +1433,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H is l(a^^{†}a^ +^{1}
-$$
+```
 
 - **原始转写:** `H is l(a^†a^ +1`
 - **英文上下文:** I is the identity operator. It turns out that all other observables can be built from ^a and ^a†. For example, the Hamiltonian ^ 2) for some positive con-
@@ -1438,7 +1476,7 @@ $$
 ### F40. equation-or-identity · PDF p.565 · `high`
 
 $$
-H|0⟩= E_{0}|0⟩
+H|0\rangle = E_{0}|0\rangle
 $$
 
 - **原始转写:** `H|0⟩= E0|0⟩`
@@ -1447,9 +1485,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.565 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H on ^a|0⟩:
-$$
+```
 
 - **原始转写:** `H on ^a|0⟩:`
 - **英文上下文:** H are greater than E0. It follows from this that a^|0⟩= 0. To see why, consider the effect of ^ H ^a|0⟩= l(a^†a^ +1 2)a^|0⟩= l(a^a^† -1
@@ -1457,9 +1497,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^|0⟩=
-$$
+```
 
 - **原始转写:** `a^|0⟩=`
 - **英文上下文:** a^|0⟩= 0. To see why, consider the effect of ^
@@ -1467,9 +1509,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.565 · `high`
 
-$$
-)_{2}a^|0⟩= l(a^{a}^^{†} -^{1}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+)_{2}a^|0\rangle = l(a^{a}^{†} -^{1}
+```
 
 - **原始转写:** `2)a^|0⟩= l(a^a^† -1`
 - **英文上下文:** H on ^a|0⟩: H ^a|0⟩= l(a^†a^ +1 ^ 2)a^|0⟩
@@ -1477,9 +1521,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H^{a}|0⟩= l(a^^{†}a^ +^{1}
-$$
+```
 
 - **原始转写:** `H ^a|0⟩= l(a^†a^ +1`
 - **英文上下文:** a^|0⟩= 0. To see why, consider the effect of ^ H on ^a|0⟩: 2)a^|0⟩= l(a^a^† -1 ^
@@ -1487,29 +1533,35 @@ $$
 
 ### F45. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{2}a^|0⟩
-$$
+```
 
 - **原始转写:** `2)a^|0⟩`
-- **英文上下文:** 2)a^|0⟩= l(a^a^† -1 ^ = ^al(a^†a^ -1 2)|0⟩= ^a( ^
+- **英文上下文:** 2)a^|0⟩= l(a^a^† -1 ^ = ^al(a^†a^ -1 2)|0⟩= ^a(^
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F46. equation-or-identity · PDF p.565 · `high`
 
-$$
-= ^al(a^^{†}a^ -\frac{1}{2})|0⟩= ^a( ^H -l)|0⟩= (E_{0} -l)a^|0⟩.
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= ^al(a^†a^ -12)|0⟩= ^a( ^H -l)|0⟩= (E0 -l)a^|0⟩.`
+```text
+= ^al(a^^{†}a^ -\frac{1}{2})|0⟩= ^a( ^H -l)|0⟩= (E_{0} -l)a^|0⟩.
+```
+
+- **原始转写:** `= ^al(a^†a^ -12)|0⟩= ^a(^H -l)|0⟩= (E0 -l)a^|0⟩.`
 - **英文上下文:** ^ 2)a^|0⟩ Here, we have used the fact that ^a†a^ = ^aa^†-I. (The observables ^a and ^a†are called creation and annihila-
 - **转写说明:** clean mathematical typography
 
 ### F47. equation-or-identity · PDF p.565 · `high`
 
-$$
-a^{†}a^ = ^aa^^{†} -I
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+a^{†}a^ = ^aa^{†} -I
+```
 
 - **原始转写:** `a†a^ = ^aa^†-I`
 - **英文上下文:** Here, we have used the fact that ^a†a^ = ^aa^†-I. (The
@@ -1518,7 +1570,7 @@ $$
 ### F48. transform · PDF p.566 · `high`
 
 $$
-\varphi (x, t), [\varphi (x, t), \varphi (x\partial t \partial \varphi (x_{′}^{′}, t), t)] = 0,
+\varphi (x, t), [\varphi (x, t), \varphi (x\partial t \partial \varphi (x_{\\text{prime}}^{\\text{prime}}, t), t)] = 0,
 $$
 
 - **原始转写:** `ϕ(x, t), [ϕ(x, t), ϕ(x∂t ∂ϕ(x′′, t), t)] = 0,`
@@ -1527,9 +1579,11 @@ $$
 
 ### F49. transform · PDF p.566 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = iℏ\delta (x -x^{′}).
-$$
+```
 
 - **原始转写:** `= iℏδ(x -x′).`
 - **英文上下文:** ⎪⎭ ∂t ϕ(x′, t) include all conformal transformations. We shall explain what this means in the next paragraphs, but for now it
@@ -1537,9 +1591,11 @@ $$
 
 ### F50. mathematical-expression · PDF p.566 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a, ^a^{†}
-$$
+```
 
 - **原始转写:** `a, ^a†`
 - **英文上下文:** operators ^a, ^a†that we met in section 2.1.3. A mode is
@@ -1577,9 +1633,11 @@ $$
 
 ### F54. equation-or-identity · PDF p.567 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T(z) =
-$$
+```
 
 - **原始转写:** `T(z) =`
 - **英文上下文:** “conserved charges” here) by Ln = nLnz-n-2, we find that they almost realize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations
@@ -1598,7 +1656,7 @@ $$
 ### F56. equation-or-identity · PDF p.567 · `high`
 
 $$
-[L_{m} , L_{n}] = (m -n)L_{m + n} + \delta _{n, - m}
+[L_{m}, L_{n}] = (m -n)L_{m + n} + \delta _{n, - m}
 $$
 
 - **原始转写:** `[Lm, Ln] = (m -n)Lm+n + δn,-m`
@@ -1618,7 +1676,7 @@ $$
 ### F58. transform · PDF p.567 · `high`
 
 $$
-[l_{m} , l_{n}] = (m -n)l_{m + n} .
+[l_{m}, l_{n}] = (m -n)l_{m + n}.
 $$
 
 - **原始转写:** `[lm, ln] = (m -n)lm+n.`
@@ -1627,9 +1685,11 @@ $$
 
 ### F59. inequality · PDF p.567 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta < 2\pi
-$$
+```
 
 - **原始转写:** `⩽θ < 2π`
 - **英文上下文:** time t < 0 and the angle 0 ⩽θ < 2π around the string.
@@ -1648,7 +1708,7 @@ $$
 ### F61. mathematical-expression · PDF p.567 · `medium`
 
 $$
-\varphi |0⟩
+\varphi |0\rangle
 $$
 
 - **原始转写:** `ϕ|0⟩`
@@ -1752,17 +1812,17 @@ T(z_{1})T(z_{2}) =^{1}
 $$
 
 - **原始转写:** `T(z1)T(z2) =1`
-- **英文上下文:** product in the sense that each coefficient Oh(z) lies in V . A typical example is 2c(z1 -z2)-4I + 2(z1 -z2)-2T(z1) + (z1 -z2)d
+- **英文上下文:** product in the sense that each coefficient Oh(z) lies in V. A typical example is 2c(z1 -z2)-4I + 2(z1 -z2)-2T(z1) + (z1 -z2)d
 - **转写说明:** clean mathematical typography
 
 ### F72. mathematical-expression · PDF p.567 · `high`
 
 $$
-c(z_{2 1} -z_{2})^{-}+^{4}I (z +_{1} 2 -(zz_{1 2} -)dzdz _{2})T(z^{- 2}T(z_{1}) + \cdot \cdot \cdot _{1}) .
+c(z_{2 1} -z_{2})^{-}+^{4}I (z +_{1} 2 -(zz_{1 2} -)dzdz _{2})T(z^{- 2}T(z_{1}) + \cdot \cdot \cdot _{1}).
 $$
 
-- **原始转写:** `2c(z1 -z2)-+4I (z +1 2 -(zz12 -)dzdz 2)T(z-2T(z1) + · · ·1) .`
-- **英文上下文:** in V . A typical example is T(z1)T(z2) =1 Physicists call V a chiral algebra; for us it is the prototypical example of a vertex operator algebra. It is not an
+- **原始转写:** `2c(z1 -z2)-+4I (z +1 2 -(zz12 -)dzdz 2)T(z-2T(z1) + · · ·1).`
+- **英文上下文:** in V. A typical example is T(z1)T(z2) =1 Physicists call V a chiral algebra; for us it is the prototypical example of a vertex operator algebra. It is not an
 - **转写说明:** clean mathematical typography
 
 ### F73. mathematical-expression · PDF p.568 · `high`
@@ -1777,9 +1837,11 @@ $$
 
 ### F74. definition · PDF p.568 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{c d}
-$$
+```
 
 - **原始转写:** `c d)`
 - **英文上下文:** around the string as well as the time -∞< t < 0 “symmetric” with respect to the group SL2(Z) of 2 × 2 What VOAs Are Their Definition
@@ -1832,17 +1894,17 @@ f ((a\tau + b)/(c\tau + d))
 $$
 
 - **原始转写:** `f ((aτ + b)/(cτ + d))`
-- **英文上下文:** is closely related (though not necessarily exactly equal) single product ϕ1(z) ∗ϕ2(z) in V but infinitely many products ϕ1(z) ∗h ϕ2(z) = Oh(z), all belonging to V . this further in section 3.2.
+- **英文上下文:** is closely related (though not necessarily exactly equal) single product ϕ1(z) ∗ϕ2(z) in V but infinitely many products ϕ1(z) ∗h ϕ2(z) = Oh(z), all belonging to V. this further in section 3.2.
 - **转写说明:** clean mathematical typography
 
 ### F80. mathematical-expression · PDF p.568 · `high`
 
 $$
-v_{h h}, where v_{h} \in H
+v_{h h}, \text{where} v_{h} \in H
 $$
 
 - **原始转写:** `hvh, where vh∈H`
-- **英文上下文:** diagonalizable on H , which means that any state v ∈ The moduli space M1,0 for the torus can be written as H can be written as a sum the quotient of the half-plane H by the action of SL2(Z).
+- **英文上下文:** diagonalizable on H, which means that any state v ∈ The moduli space M1,0 for the torus can be written as H can be written as a sum the quotient of the half-plane H by the action of SL2(Z).
 - **转写说明:** clean mathematical typography
 
 ### F81. mathematical-expression · PDF p.568 · `high`
@@ -1877,9 +1939,11 @@ $$
 
 ### F84. mathematical-expression · PDF p.568 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M_{g,n} ).
-$$
+```
 
 - **原始转写:** `Mg,n).`
 - **英文上下文:** the fundamental group π1 of the moduli space Mg,n).
@@ -1887,9 +1951,11 @@ $$
 
 ### F85. equation-or-identity · PDF p.568 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H = {\tau \in \mathbb{C} |
-$$
+```
 
 - **原始转写:** `H = {τ ∈C |`
 - **英文上下文:** the upper half-plane H = {τ ∈C | Im τ > 0} and that is
@@ -1897,9 +1963,11 @@ $$
 
 ### F86. inequality · PDF p.568 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \tau > 0}
-$$
+```
 
 - **原始转写:** `τ > 0}`
 - **英文上下文:** the upper half-plane H = {τ ∈C | Im τ > 0} and that is
@@ -1927,9 +1995,11 @@ $$
 
 ### F89. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\theta , t) \mapsto z =
-$$
+```
 
 - **原始转写:** `(θ, t) ↦z =`
 - **英文上下文:** tured disk was (θ, t) ↦z = et-iθ. We want to restrict
@@ -1938,7 +2008,7 @@ $$
 ### F90. equation-or-identity · PDF p.569 · `high`
 
 $$
-Y(|0⟩, z) = I
+Y(|0\rangle, z) = I
 $$
 
 - **原始转写:** `Y(|0⟩, z) = I`
@@ -1958,7 +2028,7 @@ $$
 ### F92. mathematical-expression · PDF p.569 · `medium`
 
 $$
-Y(v, 0)|0⟩
+Y(v, 0)|0\rangle
 $$
 
 - **原始转写:** `Y(v, 0)|0⟩`
@@ -1967,9 +2037,11 @@ $$
 
 ### F93. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t = -\infty .)
-$$
+```
 
 - **原始转写:** `t = -∞.)`
 - **英文上下文:** (Recall that in our model z = 0 corresponds to t = -∞.)
@@ -1978,7 +2050,7 @@ $$
 ### F94. equation-or-identity · PDF p.569 · `high`
 
 $$
-v_{- 1} (|0⟩) = v,
+v_{- 1} (|0\rangle ) = v,
 $$
 
 - **原始转写:** `v-1(|0⟩) = v,`
@@ -2047,9 +2119,11 @@ $$
 
 ### F101. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L_{0}|0⟩=
-$$
+```
 
 - **原始转写:** `L0|0⟩=`
 - **英文上下文:** L0|0⟩= 0. Since |0⟩should have the minimum energy,
@@ -2077,9 +2151,11 @@ $$
 
 ### F104. equation-or-identity · PDF p.569 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =\mathbb{C}|0⟩
-$$
+```
 
 - **原始转写:** `= C|0⟩`
 - **英文上下文:** = C|0⟩. Each space Vn turns out to be
@@ -2108,7 +2184,7 @@ $$
 ### F107. definition · PDF p.569 · `high`
 
 $$
-\omega : Y(\omega , z) = T(z)
+\omega : Y(\omega, z) = T(z)
 $$
 
 - **原始转写:** `ω: Y(ω, z) = T(z)`
@@ -2187,9 +2263,11 @@ $$
 
 ### F115. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \delta (z -w) =
-$$
+```
 
 - **原始转写:** `δ(z -w) =`
 - **英文上下文:** finite linear combination of the Dirac delta δ(z -w) =
@@ -2207,9 +2285,11 @@ $$
 
 ### F117. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w). Now, (z -w)^{k + 1} (\partial ^{k}/\partial w^{k})\delta (z -w) (\partial =^{k}/\partial w^{k})\delta (z -
-$$
+```
 
 - **原始转写:** `w). Now, (z -w)k+1(∂k/∂wk)δ(z -w) (∂ =k/∂wk)δ(z -`
 - **英文上下文:** ther is locality. With a little work, one can show that this reduces to the condition that the commutator this, look at the case k = 1: (z -w)2 ∂
@@ -2217,9 +2297,11 @@ $$
 
 ### F118. equation-or-identity · PDF p.569 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 k = 1:
-$$
+```
 
 - **原始转写:** `k = 1:`
 - **英文上下文:** this, look at the case k = 1:
@@ -2238,7 +2320,7 @@ $$
 ### F120. mathematical-expression · PDF p.569 · `high`
 
 $$
-v_{n}z^{- n - 1} .
+v_{n}z^{- n - 1}.
 $$
 
 - **原始转写:** `vnz-n-1.`
@@ -2262,7 +2344,7 @@ u, v \in V
 $$
 
 - **原始转写:** `u, v ∈V`
-- **英文上下文:** any u, v ∈V , there is a positive number N such that
+- **英文上下文:** any u, v ∈V, there is a positive number N such that
 - **转写说明:** clean mathematical typography
 
 ### F123. equation-or-identity · PDF p.569 · `high`
@@ -2272,7 +2354,7 @@ $$
 $$
 
 - **原始转写:** `(z -w)N[Y(u, z), Y(v, w)] = 0.`
-- **英文上下文:** can be recast in an equivalent form as follows: given any u, v ∈V , there is a positive number N such that (7)
+- **英文上下文:** can be recast in an equivalent form as follows: given any u, v ∈V, there is a positive number N such that (7)
 - **转写说明:** clean mathematical typography
 
 ### F124. mathematical-expression · PDF p.570 · `high`
@@ -2287,9 +2369,11 @@ $$
 
 ### F125. equation-or-identity · PDF p.570 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z_{n \in \mathbb{Z}}^{n} =
-$$
+```
 
 - **原始转写:** `n∈Zzn =`
 - **英文上下文:** power series are involved, there can be zero divisors. vector space with infinitely many products (namely For example, it is easy to check that (z -1) u ∗n v = un(v)), which obey infinitely many identi-
@@ -2317,9 +2401,11 @@ $$
 
 ### F128. equation-or-identity · PDF p.570 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =\mathbb{C}|0⟩
-$$
+```
 
 - **原始转写:** `= C|0⟩`
 - **英文上下文:** his proof is extremely long.) Basic Properties
@@ -2327,9 +2413,11 @@ $$
 
 ### F129. equation-or-identity · PDF p.570 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = |0⟩
-$$
+```
 
 - **原始转写:** `= |0⟩`
 - **英文上下文:** tive associative algebra with a unit 1 = |0⟩. It also
@@ -2367,9 +2455,11 @@ $$
 
 ### F133. definition · PDF p.570 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 k + l -n -
-$$
+```
 
 - **原始转写:** `k + l -n -`
 - **英文上下文:** has energy k + l -n -1. The definition followed here is
@@ -2398,7 +2488,7 @@ $$
 ### F136. equation-or-identity · PDF p.570 · `high`
 
 $$
-V_{1} ̸= {0}
+V_{1} \ne {0}
 $$
 
 - **原始转写:** `V1 ̸= {0}`
@@ -2418,7 +2508,7 @@ $$
 ### F138. definition · PDF p.571 · `high`
 
 $$
-\chi _{M} (\tau ) = M_{h}e^{2 \pi i \tau (h - c/ 24 )} ,
+\chi _{M} (\tau ) = M_{h}e^{2 \pi i \tau (h - c/ 24 )},
 $$
 
 - **原始转写:** `χM(τ) = Mhe2πiτ(h-c/24),`
@@ -2457,9 +2547,11 @@ $$
 
 ### F142. matrix · PDF p.571 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \rho (^{a b}
-$$
+```
 
 - **原始转写:** `ρ(a b`
 - **英文上下文:** N∈Irr(V) where Irr(V) denotes the (finite) set of irreducible Vc d) is a matrix with complex entries, whose rows and columns are labeled by M, N ∈Irr(V).
@@ -2467,9 +2559,11 @@ $$
 
 ### F143. mathematical-expression · PDF p.571 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M, N \in
-$$
+```
 
 - **原始转写:** `M, N ∈`
 - **英文上下文:** whose rows and columns are labeled by M, N ∈Irr(V).
@@ -2477,9 +2571,11 @@ $$
 
 ### F144. mathematical-expression · PDF p.571 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{c d}
-$$
+```
 
 - **原始转写:** `c d)`
 - **英文上下文:** whose rows and columns are labeled by M, N ∈Irr(V). Equation (9) holds for any (a b integers a, b, c, d satisfying ad -bc = 1. The lengthy proof of (9), by Zhu, is perhaps the high point of VOA
@@ -2497,9 +2593,11 @@ $$
 
 ### F146. equation-or-identity · PDF p.571 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ad -bc =
-$$
+```
 
 - **原始转写:** `ad -bc =`
 - **英文上下文:** integers a, b, c, d satisfying ad -bc = 1. The lengthy
@@ -2508,10 +2606,10 @@ $$
 ### F147. equation-or-identity · PDF p.571 · `high`
 
 $$
-j(\tau ) = q^{- 1} + (744+)196 884+ 864 299 970q + 21 493 760q_{3} + \cdot \cdot \cdot q^{2} ,
+j(\tau ) = q^{- 1} + (744+)196 884+ 864 299 970q + 21 493 760q_{3} + \cdot \cdot \cdot q^{2},
 $$
 
-- **原始转写:** `j(τ) = q-1+ (744+)196 884+ 864 299 970q + 21 493 760q3+ · · ·q2 ,`
+- **原始转写:** `j(τ) = q-1+ (744+)196 884+ 864 299 970q + 21 493 760q3+ · · ·q2,`
 - **英文上下文:** on the left is the first meaningful coefficient of the jfunction [IV.1 §8] (10) the generator of all modular functions for SL2(Z).
 - **转写说明:** clean mathematical typography
 
@@ -2537,9 +2635,11 @@ $$
 
 ### F150. mathematical-expression · PDF p.572 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (H \cup \mathbb{Q} \cup {
-$$
+```
 
 - **原始转写:** `(H ∪Q ∪{`
 - **英文上下文:** identifies (H ∪Q ∪{i∞})/SL2(Z) with the Riemann
@@ -2567,9 +2667,11 @@ $$
 
 ### F153. equation-or-identity · PDF p.572 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g = h =
-$$
+```
 
 - **原始转写:** `g = h =`
 - **英文上下文:** SL2(Z). The j-function would be assigned in the case this deep connection between modular functions and the Monster is still somewhat mysterious. At the time The first major step toward proving these Moonshine
@@ -2592,13 +2694,13 @@ $$
 
 **中文导读：** 这是“顶点算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The electron is a particle , i.e., in principle it can be localized to a point.
+> The electron is a particle, i.e., in principle it can be localized to a point.
 
 ### T2. 公式性陈述 · PDF p.562-573 · `medium`
 
 **中文导读：** 这是“顶点算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, our single particle has energy E , which depends on the position and momentum via a formula of the form E = ( 1 / 2 m)p 2 + V(x) .
+> For example, our single particle has energy E, which depends on the position and momentum via a formula of the form E = (1 / 2 m)p 2 + V(x).
 
 ### T3. 定理 · PDF p.562-573 · `high`
 
@@ -2610,7 +2712,7 @@ $$
 
 **中文导读：** 这是“顶点算子代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> First, they lead by noether’s theorem [IV.12 §4.1] to conserved quantities , i.e., quantities independent of time.
+> First, they lead by noether’s theorem [IV.12 §4.1] to conserved quantities, i.e., quantities independent of time.
 
 ### T5. 理论陈述 · PDF p.562-573 · `high`
 
@@ -2622,13 +2724,13 @@ $$
 
 **中文导读：** 这是“顶点算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Lagrangian formalism can be expressed classically through Hamilton’s action principle .
+> The Lagrangian formalism can be expressed classically through Hamilton’s action principle.
 
 ### T7. 理论陈述 · PDF p.562-573 · `medium`
 
 **中文导读：** 这是“顶点算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Hamilton’s principle explains how this idea generalizes to arbitrary forces: instead of minimizing length, the particle minimizes a related quantity S called the action .
+> Hamilton’s principle explains how this idea generalizes to arbitrary forces: instead of minimizing length, the particle minimizes a related quantity S called the action.
 
 ### T8. 理论陈述 · PDF p.562-573 · `medium`
 
@@ -2640,31 +2742,31 @@ $$
 
 **中文导读：** 这是“顶点算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The intuition behind the path integral formulation is that the particle simultaneously follows every one of those histories, and each of them contributes to the probability. ℏ is called Planck’s constant ; in the “classical limit” as ℏ → 0, the contribution from the path that satisfies Hamilton’s principle dominates everything else.
+> The intuition behind the path integral formulation is that the particle simultaneously follows every one of those histories, and each of them contributes to the probability. ℏ is called Planck’s constant; in the “classical limit” as ℏ → 0, the contribution from the path that satisfies Hamilton’s principle dominates everything else.
 
 ### T10. 公式性陈述 · PDF p.562-573 · `medium`
 
 **中文导读：** 这是“顶点算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It also satisfies the Jacobi identity { A, { B, C } P } P + { B, { C, A } P } P + { C, { A, B } P } P = 0 , and therefore defines a Lie algebra.
+> It also satisfies the Jacobi identity {A, {B, C} P} P + {B, {C, A} P} P + {C, {A, B} P} P = 0, and therefore defines a Lie algebra.
 
 ### T11. 公式性陈述 · PDF p.562-573 · `medium`
 
 **中文导读：** 这是“顶点算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This again has the anti-commuting property [ ˆ - [ B, ˆ ˆ A] and again satisfies the Jacobi identity, so the process of “quantization” gives rise to a homomorphism of Lie algebras.
+> This again has the anti-commuting property [ˆ - [B, ˆ ˆ A] and again satisfies the Jacobi identity, so the process of “quantization” gives rise to a homomorphism of Lie algebras.
 
 ### T12. 公式性陈述 · PDF p.562-573 · `medium`
 
 **中文导读：** 这是“顶点算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is more convenient to work with certain combinations of them called ˆ a and ˆ a † (the dagger denotes the “Hermitian adjoint,” or complex-conjugate transpose), which obey the commutator relation [ a, ˆ ˆ a † ] = I , where I is the identity operator.
+> It is more convenient to work with certain combinations of them called ˆ a and ˆ a † (the dagger denotes the “Hermitian adjoint,” or complex-conjugate transpose), which obey the commutator relation [a, ˆ ˆ a †] = I, where I is the identity operator.
 
 ### T13. 理论陈述 · PDF p.562-573 · `medium`
 
 **中文导读：** 这是“顶点算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Showing this uses the fact that they produce ± I when you interchange their order.) This calculation shows that if ˆ a | 0 ⟩ is not zero, then it is an eigenvector of ˆ H with an eigenvalue smaller than E 0 , which is a contradiction.
+> Showing this uses the fact that they produce ± I when you interchange their order.) This calculation shows that if ˆ a | 0 ⟩ is not zero, then it is an eigenvector of ˆ H with an eigenvalue smaller than E 0, which is a contradiction.
 
 ### T14. 理论陈述 · PDF p.562-573 · `medium`
 
@@ -2676,7 +2778,7 @@ $$
 
 **中文导读：** 这是“顶点算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> First, you calculate its modes ϕ n , one for each n ∈ Z , which are linear maps from the state space H to itself, given by the formula ϕ(z)z n - 1 d z, ϕ n = where the integral is around a small circle about the origin.
+> First, you calculate its modes ϕ n, one for each n ∈ Z, which are linear maps from the state space H to itself, given by the formula ϕ(z)z n - 1 d z, ϕ n = where the integral is around a small circle about the origin.
 
 ### T16. 定理 · PDF p.562-573 · `high`
 
@@ -2688,7 +2790,7 @@ $$
 
 **中文导读：** 这是“顶点算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics T(z)z - n - 3 d z , so “conserved charges” here) by L n = n L n z - n - 2 , we find that they almost realthat T(z) = ize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations m(m 2 - 1 ) cI, (4) [L m , L n ] = (m - n)L m + n + δ n, - m where I is the identity.
+> Branches of Mathematics T(z)z - n - 3 d z, so “conserved charges” here) by L n = n L n z - n - 2, we find that they almost realthat T(z) = ize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations m(m 2 - 1) cI, (4) [L m, L n] = (m - n)L m + n + δ n, - m where I is the identity.
 
 ### T18. 定理 · PDF p.562-573 · `high`
 
@@ -2700,7 +2802,7 @@ $$
 
 **中文导读：** 这是“顶点算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It corresponds to the identity vertex operator: Y( | 0 ⟩ , z) = I .
+> It corresponds to the identity vertex operator: Y(| 0 ⟩, z) = I.
 
 ### T20. 公理 · PDF p.562-573 · `high`
 

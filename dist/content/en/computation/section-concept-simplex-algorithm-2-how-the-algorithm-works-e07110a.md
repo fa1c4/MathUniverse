@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - tableau
 - pivot
-- Hirsch con-
-- jecture
+- Hirsch conjecture
 - coefficient 1 3
 key_ideas: []
 questions:
@@ -48,8 +47,7 @@ keywords:
 - The Simplex Algorithm
 - tableau
 - pivot
-- Hirsch con-
-- jecture
+- Hirsch conjecture
 - coefficient 1 3
 source_synopsis_en: ''
 outline: []
@@ -117,7 +115,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# How the Algorithm Works：complete mathematical theory card
+# How the Algorithm Works: complete mathematical theory card
 
 > 中文: **How the Algorithm Works**
 
@@ -152,12 +150,12 @@ The word “program” was not yet used to mean computer code, but was a militar
 - **Chinese term:** coefficient 1 3
 - **Evidence:** PDF p.312; confidence `high`
 
-The coefficient 1 3 is called a “shadow price,” because it is what we should be willing to pay per unit increase in b 1 .
+The coefficient 1 3 is called a “shadow price,” because it is what we should be willing to pay per unit increase in b 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.312 · `high`
 
@@ -301,9 +299,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.312 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{4} = 3, x_{5} =
-$$
+```
 
 - **Source transcription:** `x4 = 3, x5 =`
 - **Context:** and x4 = 3, x5 = 6. Increasing x2 as much as pos-
@@ -332,7 +332,7 @@ This shows that c T x can be increased by increasing x 1 from 0, but that x 1 ca
 
 ### T3. Theory statement · PDF p.312 · `medium`
 
-The algorithm now stops because, as we require x 3 , x 4 ⩾ 0, the bottom line of dictionary 3 proves that c T x ⩽ 6 for all feasible x .
+The algorithm now stops because, as we require x 3, x 4 ⩾ 0, the bottom line of dictionary 3 proves that c T x ⩽ 6 for all feasible x.
 
 
 ## Mathematical concept inventory

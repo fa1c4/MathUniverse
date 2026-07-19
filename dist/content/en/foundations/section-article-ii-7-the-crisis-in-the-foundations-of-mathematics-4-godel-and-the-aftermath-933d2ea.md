@@ -38,8 +38,7 @@ objects:
 - 'Gnomes in the Fog: The Reception of'
 - Brouwer’s Intuitionism in the 1920s
 - 'Intuitionism: An Introduction'
-- Grundlagen der Math-
-- ematik
+- Grundlagen der Math ematik
 - 'From Hilbert to Brouwer: The Debate'
 - on the Foundations of Mathematics in the 1920s
 - History
@@ -91,8 +90,7 @@ keywords:
 - 'Gnomes in the Fog: The Reception of'
 - Brouwer’s Intuitionism in the 1920s
 - 'Intuitionism: An Introduction'
-- Grundlagen der Math-
-- ematik
+- Grundlagen der Math ematik
 - 'From Hilbert to Brouwer: The Debate'
 - on the Foundations of Mathematics in the 1920s
 - History
@@ -109,14 +107,12 @@ keywords:
 - On Brouwer
 - Mystic, Geometer, and Intuitionist
 - The Life of L. E. J. Brouwer
-- The Dawning Rev-
-- olution
+- The Dawning Revolution
 - Hope and Disillusion
 - 'From Frege to Gödel: A Source'
 - Book in Mathematical Logic
 - Das Kontinuum
-- Principia Math-
-- ematica
+- Principia Mathematica
 - Notices
 - of the American Mathematical Society
 - axiom of choice
@@ -246,7 +242,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Gödel and the Aftermath：complete mathematical theory card
+# Gödel and the Aftermath: complete mathematical theory card
 
 > 中文: **Gödel and the Aftermath**
 
@@ -266,7 +262,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.177 · `high`
 

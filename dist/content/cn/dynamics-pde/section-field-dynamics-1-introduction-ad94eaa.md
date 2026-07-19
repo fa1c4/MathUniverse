@@ -141,13 +141,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.516 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r_{j} -r_{i}.)
-$$
+```
 
 - **原始转写:** `rj -ri.)`
 - **英文上下文:** in order to compensate for the magnitude of rj -ri.)
@@ -156,11 +158,11 @@ $$
 ### F2. mathematical-expression · PDF p.516 · `high`
 
 $$
-(r_{1}(t), . . . , r_{N} (t))
+(r_{1}(t),..., r_{N} (t))
 $$
 
-- **原始转写:** `(r1(t), . . . , rN(t))`
-- **英文上下文:** tiable vector functions (r1(t), . . . , rN(t)), depending on
+- **原始转写:** `(r1(t),..., rN(t))`
+- **英文上下文:** tiable vector functions (r1(t),..., rN(t)), depending on
 - **转写说明:** clean mathematical typography
 
 

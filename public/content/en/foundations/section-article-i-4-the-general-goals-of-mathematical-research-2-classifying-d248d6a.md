@@ -163,7 +163,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Classifying：complete mathematical theory card
+# Classifying: complete mathematical theory card
 
 > 中文: **Classifying**
 
@@ -184,7 +184,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.75; confidence `medium`
 
-This means that just one positive integer, n , is enough to determine the space completely.
+This means that just one positive integer, n, is enough to determine the space completely.
 
 ### D2. classification
 
@@ -196,16 +196,16 @@ In such a situation we say that we have a classification of the mathematical str
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.75 · `high`
 
 $$
-{0},\mathbb{F},\mathbb{F}^{2},\mathbb{F}^{3},\mathbb{F}^{4}, . . .
+{0},\mathbb{F},\mathbb{F}^{2},\mathbb{F}^{3},\mathbb{F}^{4},...
 $$
 
-- **Source transcription:** `{0}, F, F2, F3, F4, . . .`
-- **Context:** this case our “list” will be {0}, F, F2, F3, F4, . . . . In such
+- **Source transcription:** `{0}, F, F2, F3, F4,...`
+- **Context:** this case our “list” will be {0}, F, F2, F3, F4,.... In such
 - **Transcription note:** clean mathematical typography
 
 
@@ -213,7 +213,7 @@ $$
 
 ### T1. Theory statement · PDF p.75 · `medium`
 
-For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n .
+For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n.
 
 
 ## Mathematical concept inventory
@@ -237,7 +237,7 @@ For example, it can be shown that any vector space [I.3 §2.3] of dimension n ov
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 75
-> single one. For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n . This means that just one positive inte-
+> single one. For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n. This means that just one positive inte-
 
 ### R3. Manifolds and Differential Geometry (I.3 §6.9)
 

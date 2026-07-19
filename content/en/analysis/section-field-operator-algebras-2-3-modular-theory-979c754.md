@@ -125,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Modular Theory：complete mathematical theory card
+# Modular Theory: complete mathematical theory card
 
 > 中文: **Modular Theory**
 
@@ -153,17 +153,17 @@ A linear functional φ : M → C is called a state if it is positive in the sens
 - **Chinese term:** 模 automorphisms
 - **Evidence:** PDF p.540-541; confidence `medium`
 
-The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M .
+The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.540 · `high`
 
 $$
-⟨T_{1}, T_{2}⟩= \phi (T\frac{\ast}{1}T_{2})
+\langle T_{1}, T_{2}\rangle = \phi (T\frac{\ast}{1}T_{2})
 $$
 
 - **Source transcription:** `⟨T1, T2⟩= φ(T1∗T2)`
@@ -202,9 +202,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.540 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{g} U_{g - 1}
-$$
+```
 
 - **Source transcription:** `g= Ug-1`
 - **Context:** n→∞TVn, TV = lim
@@ -252,9 +254,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.540 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S : [g] \mapsto
-$$
+```
 
 - **Source transcription:** `S : [g] ↦`
 - **Context:** difference is unimportant, because the map S : [g] ↦
@@ -292,9 +296,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.541 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {t \in \mathbb{R} : T \mapsto U_{t}TU_{- t}
-$$
+```
 
 - **Source transcription:** `{t ∈R : T ↦UtTU-t`
 - **Context:** the modular group of a type III factor is much more complex. For example, the set is a subgroup of R and an invariant of M that can be used to distinguish between uncountably many
@@ -305,23 +311,23 @@ $$
 
 ### T1. Formula / identity · PDF p.540-541 · `medium`
 
-If φ is a state, then the formula ⟨ T 1 , T 2 ⟩= φ(T ∗ 1 T 2 ) defines an inner product on the vector space M .
+If φ is a state, then the formula ⟨ T 1, T 2 ⟩= φ(T ∗ 1 T 2) defines an inner product on the vector space M.
 
 ### T2. Formula / identity · PDF p.540-541 · `medium`
 
-Indeed, a vector V ∈ H M is a limit V = lim n →∞ V n of elements in M , and we can apply an operator T ∈ M to the vector V using the formula n →∞ TV n , TV = lim where on the right-hand side we use multiplication in the algebra M .
+Indeed, a vector V ∈ H M is a limit V = lim n →∞ V n of elements in M, and we can apply an operator T ∈ M to the vector V using the formula n →∞ TV n, TV = lim where on the right-hand side we use multiplication in the algebra M.
 
 ### T3. Formula / identity · PDF p.540-541 · `medium`
 
-Next, the adjoint operation equips the Hilbert space H M with a natural “antilinear” operator S : H M → H M by the formula 1 S(V) = V ∗ .
+Next, the adjoint operation equips the Hilbert space H M with a natural “antilinear” operator S : H M → H M by the formula 1 S(V) = V ∗.
 
 ### T4. Theorem · PDF p.540-541 · `high`
 
-The important theorem of Minoru Tomita and Masamichi Takesaki asserts that, as long as the original state φ satisfies a continuity condition, the complex powers U t = (S ∗ S) i t have the property that U t MU - t = M , for all t .
+The important theorem of Minoru Tomita and Masamichi Takesaki asserts that, as long as the original state φ satisfies a continuity condition, the complex powers U t = (S ∗ S) i t have the property that U t MU - t = M, for all t.
 
 ### T5. Formula / identity · PDF p.540-541 · `medium`
 
-The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M .
+The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M.
 
 ### T6. Formula / identity · PDF p.540-541 · `medium`
 

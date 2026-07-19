@@ -236,7 +236,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.272 · `high`
 
@@ -251,11 +251,11 @@ $$
 ### F2. mathematical-expression · PDF p.272 · `high`
 
 $$
-r \in {0, 1, . . . , 9}
+r \in {0, 1,..., 9}
 $$
 
-- **原始转写:** `r ∈{0, 1, . . . , 9}`
-- **英文上下文:** where r ∈{0, 1, . . . , 9}. Now, if we square n we get
+- **原始转写:** `r ∈{0, 1,..., 9}`
+- **英文上下文:** where r ∈{0, 1,..., 9}. Now, if we square n we get
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.272 · `high`
@@ -271,7 +271,7 @@ $$
 ### F4. mathematical-expression · PDF p.272 · `medium`
 
 $$
-aand^{′}mod a + m b \equiv anda_{′} b+ \equiv b_{′}bmod^{′}mod m m. , then ab \equiv a^{′}b^{′} mod m
+aand^{\\text{prime}}\operatorname{mod} a + m b \equiv anda_{\\text{prime}} b+ \equiv b_{\\text{prime}}bmod^{\\text{prime}}\operatorname{mod} m m., \text{then} ab \equiv a^{\\text{prime}}b^{\\text{prime}} \operatorname{mod} m
 $$
 
 - **原始转写:** `aand′mod a + m b ≡ anda′ b+ ≡ b′bmod′mod m m., then ab ≡a′b′mod m`

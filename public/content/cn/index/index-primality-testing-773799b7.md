@@ -94,7 +94,7 @@ relations:
 
 ### PDF p.618 / book p.595
 
-> Therefore, the probability that the algorithm fails 1 As we mentioned earlier, a deterministic polynomial-to detect it for any of the k numbers is at most ( 4)k, time algorithm was recently discovered for primalitywhich is very small indeed for even modestly large valtesting, though in practice the randomized algorithmues of k.
+> Therefore, the probability that the algorithm fails 1 As we mentioned earlier, a deterministic polynomial-to detect it for any of the k numbers is at most (4)k, time algorithm was recently discovered for primalitywhich is very small indeed for even modestly large valtesting, though in practice the randomized algorithmues of k.
 
 ## 关联知识卡
 

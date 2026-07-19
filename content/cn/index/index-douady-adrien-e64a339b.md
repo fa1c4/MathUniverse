@@ -81,7 +81,7 @@ relations:
 
 ### PDF p.529 / book p.506
 
-> In counterclockand quadratic polynomials in particular was carried wise direction the arguments between 0 and 12 are 0, 151 , 152 , 1 7 , 153 , 154 , 27 , 13 , 156 , 37 , and 157 ; and symmetrically in clock-out in the early 1980s by Adrien Douady and John H. wise direction they are 1 -θ with θ as above.
+> In counterclockand quadratic polynomials in particular was carried wise direction the arguments between 0 and 12 are 0, 151, 152, 1 7, 153, 154, 27, 13, 156, 37, and 157; and symmetrically in clock-out in the early 1980s by Adrien Douady and John H. wise direction they are 1 -θ with θ as above.
 
 ## 关联知识卡
 

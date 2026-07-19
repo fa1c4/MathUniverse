@@ -20,12 +20,10 @@ objects:
 - operators
 - eigenvector
 - eigenvalue
-- characteristic poly-
-- nomial
+- characteristic polynomial
 - continuous linear operators
 - supremum norm
-- multiplication oper-
-- ator
+- multiplication operator
 - invertible
 - injective
 - surjective
@@ -71,12 +69,10 @@ keywords:
 - operators
 - eigenvector
 - eigenvalue
-- characteristic poly-
-- nomial
+- characteristic polynomial
 - continuous linear operators
 - supremum norm
-- multiplication oper-
-- ator
+- multiplication operator
 - invertible
 - injective
 - surjective
@@ -299,7 +295,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Spectrum：complete mathematical theory card
+# The Spectrum: complete mathematical theory card
 
 > 中文: **谱**
 
@@ -320,42 +316,42 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** invertible
 - **Evidence:** PDF p.317-318; confidence `high`
 
-Then T is said to be invertible if and only if there is some operator S on X for which ST = TS = I (here, ST is the composition of S and T , and I is the identity operator on X ).
+Then T is said to be invertible if and only if there is some operator S on X for which ST = TS = I (here, ST is the composition of S and T, and I is the identity operator on X).
 
 ### D2. invertible
 
 - **Chinese term:** invertible
 - **Evidence:** PDF p.317-318; confidence `medium`
 
-It can be shown that T is invertible if and only if T is both injective (i.e., T(x) = 0 only for x = 0) and surjective (i.e., T(X) = X ).
+It can be shown that T is invertible if and only if T is both injective (i.e., T(x) = 0 only for x = 0) and surjective (i.e., T(X) = X).
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.317-318; confidence `medium`
 
-Let H be the hilbert space [III.37] ℓ 2 that consists of all sequences (ξ n ) n ⩾ 1 of complex numbers n ⩾ 1 | ξ n | 2 < ∞ .
+Let H be the hilbert space [III.37] ℓ 2 that consists of all sequences (ξ n) n ⩾ 1 of complex numbers n ⩾ 1 | ξ n | 2 < ∞.
 
 ### D4. invertible
 
 - **Chinese term:** invertible
 - **Evidence:** PDF p.317-318; confidence `medium`
 
-The spectrum of T , denoted by Sp T (or σ(T) ), is the set of all complex numbers λ such that T - λI is not invertible.
+The spectrum of T, denoted by Sp T (or σ(T)), is the set of all complex numbers λ such that T - λI is not invertible.
 
 ### D5. continuous
 
 - **Chinese term:** 连续
 - **Evidence:** PDF p.317-318; confidence `high`
 
-A continuous linear operator T on H is called Hermitian if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y in H .
+A continuous linear operator T on H is called Hermitian if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y in H.
 
 ### D6. Hermitian
 
 - **Chinese term:** 厄米
 - **Evidence:** PDF p.317-318; confidence `medium`
 
-(i) If H is finite dimensional, then a linear operator S on H is Hermitian if and only if, with respect to some (and hence every ) orthonormal basis [III.37], S is represented by a Hermitian matrix (i.e., a matrix A with A = ¯ A T ).
+(i) If H is finite dimensional, then a linear operator S on H is Hermitian if and only if, with respect to some (and hence every) orthonormal basis [III.37], S is represented by a Hermitian matrix (i.e., a matrix A with A = ¯ A T).
 
 ### D7. Hermitian
 
@@ -367,13 +363,15 @@ Then M u is Hermitian if and only if u is real-valued.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.317 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(t) =
-$$
+```
 
 - **Source transcription:** `f(t) =`
 - **Context:** t. But then f(t) = 0 for all t ̸= λ, so that, since
@@ -382,7 +380,7 @@ $$
 ### F2. equation-or-identity · PDF p.317 · `high`
 
 $$
-t ̸= \lambda
+t \ne \lambda
 $$
 
 - **Source transcription:** `t ̸= λ`
@@ -451,9 +449,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.317 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \chi (t) =
-$$
+```
 
 - **Source transcription:** `χ(t) =`
 - **Context:** nomial χ(t) = det(tI -T) of T. Because every noncon-
@@ -481,9 +481,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.317 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{R}^{2}).
-$$
+```
 
 - **Source transcription:** `R2).`
 - **Context:** consider a rotation about the origin in R2).
@@ -512,21 +514,21 @@ $$
 ### F15. definition · PDF p.317 · `high`
 
 $$
-S(\xi _{1}, \xi _{2}, \xi _{3}, . . . ) = (0, \xi _{1}, \xi _{2}, . . . ).
+S(\xi _{1}, \xi _{2}, \xi _{3},... ) = (0, \xi _{1}, \xi _{2},... ).
 $$
 
-- **Source transcription:** `S(ξ1, ξ2, ξ3, . . . ) = (0, ξ1, ξ2, . . . ).`
-- **Context:** n⩾1|ξn|2 < ∞. Let S be the “right-shift” such that Then S is injective but not surjective. The “reverse shift” S∗, defined by S∗(ξ1, ξ2, ξ3, . . . ) = (ξ2, ξ3, . . . ),
+- **Source transcription:** `S(ξ1, ξ2, ξ3,...) = (0, ξ1, ξ2,...).`
+- **Context:** n⩾1|ξn|2 < ∞. Let S be the “right-shift” such that Then S is injective but not surjective. The “reverse shift” S∗, defined by S∗(ξ1, ξ2, ξ3,...) = (ξ2, ξ3,...),
 - **Transcription note:** clean mathematical typography
 
 ### F16. definition · PDF p.317 · `high`
 
 $$
-S^{\ast} (\xi _{1}, \xi _{2}, \xi _{3}, . . . ) = (\xi _{2}, \xi _{3}, . . . ),
+S^{\ast} (\xi _{1}, \xi _{2}, \xi _{3},... ) = (\xi _{2}, \xi _{3},... ),
 $$
 
-- **Source transcription:** `S∗(ξ1, ξ2, ξ3, . . . ) = (ξ2, ξ3, . . . ),`
-- **Context:** operator defined by S(ξ1, ξ2, ξ3, . . . ) = (0, ξ1, ξ2, . . . ). Then S is injective but not surjective. The “reverse is surjective but not injective. With this example in mind, we make the following
+- **Source transcription:** `S∗(ξ1, ξ2, ξ3,...) = (ξ2, ξ3,...),`
+- **Context:** operator defined by S(ξ1, ξ2, ξ3,...) = (0, ξ1, ξ2,...). Then S is injective but not surjective. The “reverse is surjective but not injective. With this example in mind, we make the following
 - **Transcription note:** clean mathematical typography
 
 ### F17. mathematical-expression · PDF p.317 · `medium`
@@ -561,9 +563,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.317 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T (or \sigma (T)
-$$
+```
 
 - **Source transcription:** `T (or σ(T)`
 - **Context:** Sp T (or σ(T)), is the set of all complex numbers λ such
@@ -591,9 +595,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.317 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(t)|).
-$$
+```
 
 - **Source transcription:** `|f(t)|).`
 - **Context:** largest value of any |f(t)|).
@@ -651,9 +657,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.317 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (t -\lambda )f (t) =
-$$
+```
 
 - **Source transcription:** `(t -λ)f (t) =`
 - **Context:** number λ is an eigenvalue of Mu. Then there is some f ∈C[0, 1], not identically zero, such that III. Mathematical Concepts t. But then f(t) = 0 for all t ̸= λ, so that, since
@@ -671,9 +679,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.318 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 tation T = T =
-$$
+```
 
 - **Source transcription:** `tation T = T =`
 - **Context:** basis of eigenvectors. But, very importantly, the rep- Example 1 continued. We have already seen that not they do have an easily described spectrum. Let Mu be “projection-valued measure” on the spectrum of T.
@@ -742,7 +752,7 @@ $$
 ### F38. definition · PDF p.318 · `high`
 
 $$
-⟨Tx, y⟩= ⟨x, Ty⟩
+\langle Tx, y\rangle = \langle x, Ty\rangle
 $$
 
 - **Source transcription:** `⟨Tx, y⟩= ⟨x, Ty⟩`
@@ -761,9 +771,11 @@ $$
 
 ### F40. definition · PDF p.318 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 then f(\theta ) F(z) = =
-$$
+```
 
 - **Source transcription:** `then f(θ) F(z) = =`
 - **Context:** change because f is periodic with period 2π.) S on H is Hermitian if and only if, with respect [III.37], S is represented by a Hermitian matrix (i.e., functions defined on T rather than periodic functions
@@ -771,9 +783,11 @@ $$
 
 ### F41. definition · PDF p.318 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A with A =
-$$
+```
 
 - **Source transcription:** `A with A =`
 - **Context:** [III.37], S is represented by a Hermitian matrix (i.e., functions defined on T rather than periodic functions AT). defined on R, then Fourier analysis decomposes our
@@ -791,9 +805,11 @@ $$
 
 ### F43. definition · PDF p.318 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi (zw) =
-$$
+```
 
 - **Source transcription:** `φ(zw) =`
 - **Context:** tions defined on T that satisfy the relation φ(zw) =
@@ -812,18 +828,20 @@ $$
 ### F45. definition · PDF p.318 · `high`
 
 $$
-\lambda _{j = 1 j}P_{j}, where {\lambda _{1}, . . . , \lambda _{k}}
+\lambda _{j = 1 j}P_{j}, \text{where} {\lambda _{1},..., \lambda _{k}}
 $$
 
-- **Source transcription:** `j=1λjPj, where {λ1, . . . , λk}`
+- **Source transcription:** `j=1λjPj, where {λ1,..., λk}`
 - **Context:** but on the two-dimensional set S2, which is the unit Equivalently, T = sphere in R3(defined as the set of points (x, y, z) such distinct eigenvalues of T and Pj is the orthogonal pro-
 - **Transcription note:** clean mathematical typography
 
 ### F46. equation-or-identity · PDF p.318 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} + z^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2+ z2=`
 - **Context:** that x2+ y2+ z2= 1). More generally, how about
@@ -831,9 +849,11 @@ $$
 
 ### F47. definition · PDF p.318 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \equiv {x \in H :
-$$
+```
 
 - **Source transcription:** `≡{x ∈H :`
 - **Context:** that x2+ y2+ z2= 1). More generally, how about jection of H onto the eigenspace Ej functions F defined on Sd-1(defined as the set of Tx = λjx}.
@@ -851,21 +871,23 @@ $$
 
 ### F49. definition · PDF p.318 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Tx = \lambda _{j}x}.
-$$
+```
 
 - **Source transcription:** `Tx = λjx}.`
-- **Context:** ≡{x ∈H : functions F defined on Sd-1(defined as the set of points (x1, . . . , xd) such that x2 If H is infinite dimensional and T is a Hermitian oper-
+- **Context:** ≡{x ∈H : functions F defined on Sd-1(defined as the set of points (x1,..., xd) such that x2 If H is infinite dimensional and T is a Hermitian oper-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F50. definition · PDF p.318 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **Source transcription:** `(x1, . . . , xd)`
+- **Source transcription:** `(x1,..., xd)`
 - **Context:** functions F defined on Sd-1(defined as the set of Tx = λjx}. If H is infinite dimensional and T is a Hermitian operator on H, then it is not generally true that H has a
 - **Transcription note:** clean mathematical typography
 
@@ -878,15 +900,15 @@ Because every nonconstant complex polynomial has a root (the so-called fundament
 
 ### T2. Formula / identity · PDF p.317-318 · `medium`
 
-Then T is said to be invertible if and only if there is some operator S on X for which ST = TS = I (here, ST is the composition of S and T , and I is the identity operator on X ).
+Then T is said to be invertible if and only if there is some operator S on X for which ST = TS = I (here, ST is the composition of S and T, and I is the identity operator on X).
 
 ### T3. Theory statement · PDF p.317-318 · `medium`
 
-It can be shown that T is invertible if and only if T is both injective (i.e., T(x) = 0 only for x = 0) and surjective (i.e., T(X) = X ).
+It can be shown that T is invertible if and only if T is both injective (i.e., T(x) = 0 only for x = 0) and surjective (i.e., T(X) = X).
 
 ### T4. Theorem · PDF p.317-318 · `high`
 
-That is proved by applying liouville’s theorem [I.3 §5.6] to the analytic operator-valued function λ ↦ (λI - T) - 1 , defined for λ not in the spectrum of T .
+That is proved by applying liouville’s theorem [I.3 §5.6] to the analytic operator-valued function λ ↦ (λI - T) - 1, defined for λ not in the spectrum of T.
 
 ### T5. Theorem · PDF p.317-318 · `high`
 
@@ -932,8 +954,8 @@ We shall briefly mention a result about Hilbert space operators, known as the sp
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 317, 318
-> implication is no longer valid. Example 2. Let H be the hilbert space [III.37] ℓ 2 that consists of all sequences (ξ n ) n ⩾ 1 of complex numbers
-> to some (and hence every ) orthonormal basis [III.37], S is represented by a Hermitian matrix (i.e., a matrix A with A = ¯
+> implication is no longer valid. Example 2. Let H be the hilbert space [III.37] ℓ 2 that consists of all sequences (ξ n) n ⩾ 1 of complex numbers
+> to some (and hence every) orthonormal basis [III.37], S is represented by a Hermitian matrix (i.e., a matrix A with A = ¯
 
 ### R2. Vector Spaces (I.3 §2.3)
 
@@ -941,7 +963,7 @@ We shall briefly mention a result about Hilbert space operators, known as the sp
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 317
-> In the theory of linear maps [I.3 §4.2], or operators , on a vector space [I.3 §2.3], the notions of eigenvalue and eigenvector [I.3 §4.3] play an important
+> In the theory of linear maps [I.3 §4.2], or operators, on a vector space [I.3 §2.3], the notions of eigenvalue and eigenvector [I.3 §4.3] play an important
 
 ### R3. Linear Maps and Matrices (I.3 §4.2)
 
@@ -949,7 +971,7 @@ We shall briefly mention a result about Hilbert space operators, known as the sp
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-2-linear-maps-and-matrices-10518ab`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 317
-> G. R. Allan In the theory of linear maps [I.3 §4.2], or operators , on a vector space [I.3 §2.3], the notions of eigen-
+> G. R. Allan In the theory of linear maps [I.3 §4.2], or operators, on a vector space [I.3 §2.3], the notions of eigen-
 
 ### R4. Eigenvalues and Eigenvectors (I.3 §4.3)
 
@@ -957,7 +979,7 @@ We shall briefly mention a result about Hilbert space operators, known as the sp
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-3-eigenvalues-and-eigenvectors-49008f3`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 317
-> on a vector space [I.3 §2.3], the notions of eigenvalue and eigenvector [I.3 §4.3] play an important role. Recall that if V is a vector space (over R or C ) and
+> on a vector space [I.3 §2.3], the notions of eigenvalue and eigenvector [I.3 §4.3] play an important role. Recall that if V is a vector space (over R or C) and
 
 ### R5. Holomorphic Functions (I.3 §5.6)
 
@@ -965,7 +987,7 @@ We shall briefly mention a result about Hilbert space operators, known as the sp
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 317
-> invertible. That is proved by applying liouville’s theorem [I.3 §5.6] to the analytic operator-valued function λ ↦ (λI - T) - 1 , defined for λ not in the spectrum of T .
+> invertible. That is proved by applying liouville’s theorem [I.3 §5.6] to the analytic operator-valued function λ ↦ (λI - T) - 1, defined for λ not in the spectrum of T.
 
 ### R6. Linear Operators and Their Properties (III.50)
 
@@ -989,7 +1011,7 @@ We shall briefly mention a result about Hilbert space operators, known as the sp
 - **Graph node:** `concept-compactness`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 317
-> It is easy to show that the spectrum is always a bounded and closed (i.e., compact [III.9]) subset of C . A rather deeper fact is that it is never empty: that is,
+> It is easy to show that the spectrum is always a bounded and closed (i.e., compact [III.9]) subset of C. A rather deeper fact is that it is never empty: that is,
 
 ### R9. The Fundamental Theorem of Algebra (V.13)
 

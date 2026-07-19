@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Goals of Algorithm Design：complete mathematical theory card
+# The Goals of Algorithm Design: complete mathematical theory card
 
 > 中文: **The Goals of Algorithm Design**
 

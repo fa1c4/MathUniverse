@@ -195,7 +195,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Hamiltonians：complete mathematical theory card
+# Hamiltonians: complete mathematical theory card
 
 > 中文: **哈密顿量**
 
@@ -215,7 +215,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.239 · `medium`
 
@@ -244,33 +244,33 @@ t= -\partial H
 $$
 
 - **Source transcription:** `t= -∂H`
-- **Context:** dt= ∂H dp dq ∂p ,
+- **Context:** dt= ∂H dp dq ∂p,
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.239 · `medium`
 
 $$
-\partial p ,
+\partial p,
 $$
 
-- **Source transcription:** `∂p ,`
-- **Context:** dt= -∂H dq ∂q . In (nonrelativistic) quantum mechanics, the Hamilto-
+- **Source transcription:** `∂p,`
+- **Context:** dt= -∂H dq ∂q. In (nonrelativistic) quantum mechanics, the Hamilto-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F5. mathematical-expression · PDF p.239 · `medium`
 
 $$
-\partial q .
+\partial q.
 $$
 
-- **Source transcription:** `∂q .`
-- **Context:** dq ∂p , In (nonrelativistic) quantum mechanics, the Hamiltonian H becomes a linear operator [III.50] (which is
+- **Source transcription:** `∂q.`
+- **Context:** dq ∂p, In (nonrelativistic) quantum mechanics, the Hamiltonian H becomes a linear operator [III.50] (which is
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F6. equation-or-identity · PDF p.239 · `high`
 
 $$
-t \psi = H\psi .
+t \psi = H\psi.
 $$
 
 - **Source transcription:** `t ψ = Hψ.`

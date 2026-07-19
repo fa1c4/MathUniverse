@@ -202,7 +202,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Complex numbers are typically denoted by z .
+> Complex numbers are typically denoted by z.
 
 ### D2. Definition 2
 
@@ -213,18 +213,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> From now on, when we say “the point θ ,” we shall mean the point e 2 π i θ , and when we say “argument” we shall mean modified argument.
+> From now on, when we say “the point θ,” we shall mean the point e 2 π i θ, and when we say “argument” we shall mean modified argument.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.521 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, 2\pi )
-$$
+```
 
 - **原始转写:** `[0, 2π)`
 - **英文上下文:** lie in the interval [0, 2π). When we square this number,
@@ -263,11 +265,11 @@ $$
 ### F5. equation-or-identity · PDF p.521 · `high`
 
 $$
-P_{′}(z)= zP^{′}(z) -P(z)
+P_{\\text{prime}}(z)= zP^{\\text{prime}}(z) -P(z)
 $$
 
 - **原始转写:** `P′(z)= zP ′(z) -P(z)`
-- **英文上下文:** sponding Newton function NP is a rational function, given by the formula NP(z) = z -P(z) .
+- **英文上下文:** sponding Newton function NP is a rational function, given by the formula NP(z) = z -P(z).
 - **转写说明:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.521 · `high`
@@ -277,7 +279,7 @@ N_{P}(z) = z -P(z)
 $$
 
 - **原始转写:** `NP(z) = z -P(z)`
-- **英文上下文:** given by the formula P′(z)= zP ′(z) -P(z) . P′(z)
+- **英文上下文:** given by the formula P′(z)= zP ′(z) -P(z). P′(z)
 - **转写说明:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.521 · `medium`
@@ -293,18 +295,20 @@ $$
 ### F8. mathematical-expression · PDF p.521 · `high`
 
 $$
-P^{′}(z)
+P^{\\text{prime}}(z)
 $$
 
 - **原始转写:** `P′(z)`
-- **英文上下文:** NP(z) = z -P(z) . To apply Newton’s method, one iterates this rational function.
+- **英文上下文:** NP(z) = z -P(z). To apply Newton’s method, one iterates this rational function.
 - **转写说明:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.521 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Q_{0}(0) =
-$$
+```
 
 - **原始转写:** `Q0(0) =`
 - **英文上下文:** asymptotically stable fixed point, Q0(0) = 0. For any
@@ -312,9 +316,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.521 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |z_{k}|
-$$
+```
 
 - **原始转写:** `|zk|`
 - **英文上下文:** unit circle the distance |zk| between the iterates zk and
@@ -332,9 +338,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.521 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta _{0}^{k} = \theta _{0}(
-$$
+```
 
 - **原始转写:** `kθ0 = θ0(`
 - **英文上下文:** odic with period k, we must have 2kθ0 = θ0(mod 1):
@@ -412,9 +420,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.521 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, 1)
-$$
+```
 
 - **原始转写:** `[0, 1)`
 - **英文上下文:** back into the interval [0, 1).) The points of period 4
@@ -422,9 +432,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.521 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{15} 1
-$$
+```
 
 - **原始转写:** `15= 1`
 - **英文上下文:** 15= 1
@@ -432,9 +444,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.521 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{15} 2
-$$
+```
 
 - **原始转写:** `15= 2`
 - **英文上下文:** 15= 2
@@ -453,7 +467,7 @@ $$
 ### F24. definition · PDF p.522 · `high`
 
 $$
-\rho = (F^{k})^{′}(z_{0})
+\rho = (F^{k})^{\\text{prime}}(z_{0})
 $$
 
 - **原始转写:** `ρ = (Fk)′(z0)`
@@ -472,9 +486,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.522 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (F^{k})^{′}(z_{0}) =
-$$
+```
 
 - **原始转写:** `(Fk)′(z0) =`
 - **英文上下文:** is zero): if (Fk)′(z0) = 0, then at least one F′(zj) must
@@ -483,7 +499,7 @@ $$
 ### F27. mathematical-expression · PDF p.522 · `high`
 
 $$
-F^{′}(z_{j})
+F^{\\text{prime}}(z_{j})
 $$
 
 - **原始转写:** `F′(zj)`
@@ -493,11 +509,11 @@ $$
 ### F28. equation-or-identity · PDF p.522 · `high`
 
 $$
-\theta _{0} = 0.0100011011000001010011100101110111 . . . ,
+\theta _{0} = 0.0100011011000001010011100101110111...,
 $$
 
-- **原始转写:** `θ0 = 0.0100011011000001010011100101110111 . . . ,`
-- **英文上下文:** θ0 = 0.0100011011000001010011100101110111 . . . ,
+- **原始转写:** `θ0 = 0.0100011011000001010011100101110111...,`
+- **英文上下文:** θ0 = 0.0100011011000001010011100101110111...,
 - **转写说明:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.522 · `high`
@@ -517,7 +533,7 @@ $$
 
 **中文导读：** 这是“Holomorphic Dynamics”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Given any polynomial P , the corresponding Newton function N P is a rational function, given by the formula P ′ (z) = zP ′ (z) - P(z) N P (z) = z - P(z) P ′ (z) To apply Newton’s method, one iterates this rational function.
+> Given any polynomial P, the corresponding Newton function N P is a rational function, given by the formula P ′ (z) = zP ′ (z) - P(z) N P (z) = z - P(z) P ′ (z) To apply Newton’s method, one iterates this rational function.
 
 
 ## 数学概念清单

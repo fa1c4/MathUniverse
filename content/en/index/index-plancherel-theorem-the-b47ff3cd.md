@@ -81,7 +81,7 @@ relations:
 
 ### PDF p.235 / book p.212
 
-> For instance, one basic that every linear functional ω on the space Lp[-1, 1] result about L2[-1, 1] is the Plancherel theorem, which is of the form asserts, among other things, that there are numbers 1 ω(f ) = f(x)g(x) dx (an)∞n=-∞such that -1 N for some function g in Lq[-1, 1], where q is the dual f - aneπinx →0 as N →∞. or conjugate exponent of p, defined by the equation n=-N 2 1/p + 1/q = 1.
+> For instance, one basic that every linear functional ω on the space Lp[-1, 1] result about L2[-1, 1] is the Plancherel theorem, which is of the form asserts, among other things, that there are numbers 1 ω(f) = f(x)g(x) dx (an)∞n=-∞such that -1 N for some function g in Lq[-1, 1], where q is the dual f - aneπinx →0 as N →∞. or conjugate exponent of p, defined by the equation n=-N 2 1/p + 1/q = 1.
 
 ## Linked knowledge cards
 

@@ -21,8 +21,7 @@ objects:
 - unitary representation
 - positive
 - definite
-- GNS con-
-- struction
+- GNS construction
 - negative
 key_ideas: []
 questions:
@@ -50,8 +49,7 @@ keywords:
 - unitary representation
 - positive
 - definite
-- GNS con-
-- struction
+- GNS construction
 - negative
 source_synopsis_en: ''
 outline: []
@@ -164,7 +162,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The GNS Construction：complete mathematical theory card
+# The GNS Construction: complete mathematical theory card
 
 > 中文: **The GNS Construction**
 
@@ -185,31 +183,31 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** unitary 表示
 - **Evidence:** PDF p.537; confidence `medium`
 
-More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g , one for each g ∈ G , satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1 , g 2 ∈ G .
+More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g, one for each g ∈ G, satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1, g 2 ∈ G.
 
 ### D2. positive
 
 - **Chinese term:** positive
 - **Evidence:** PDF p.537; confidence `high`
 
-A function defined on G and having this positivity property is said to be positive definite .
+A function defined on G and having this positivity property is said to be positive definite.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.537; confidence `medium`
 
-We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1 , g 2 ⟩= σ(g - 1 1 g 2 ).
+We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1, g 2 ⟩= σ(g - 1 1 g 2).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.537 · `high`
 
 $$
-\sigma : g \mapsto ⟨U_{g}v, v⟩
+\sigma : g \mapsto \langle U_{g}v, v\rangle
 $$
 
 - **Source transcription:** `σ : g ↦⟨Ugv, v⟩`
@@ -228,9 +226,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.537 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{g 1} a_{g 2} \sigma (g\frac{-}{1}^{1}g_{2}) =
-$$
+```
 
 - **Source transcription:** `ag1 ag2σ(g1-1g2) =`
 - **Context:** \sum agUgv ⩾0,
@@ -238,9 +238,11 @@ $$
 
 ### F4. definition · PDF p.537 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \ge 0,
-$$
+```
 
 - **Source transcription:** `⩾0,`
 - **Context:** 1g2) = agUgv g1,g2∈G for any scalars ag ∈C. A function defined on G and
@@ -269,7 +271,7 @@ $$
 ### F7. definition · PDF p.537 · `high`
 
 $$
-⟨g_{1}, g_{2}⟩= \sigma (g\frac{-}{1}^{1}g_{2}).
+\langle g_{1}, g_{2}\rangle = \sigma (g\frac{-}{1}^{1}g_{2}).
 $$
 
 - **Source transcription:** `⟨g1, g2⟩= σ(g1-1g2).`
@@ -291,19 +293,19 @@ $$
 
 ### T1. Theory statement · PDF p.537 · `high`
 
-The time-evolution operators U t of quantum mechanics satisfy the law U s U t = U s + t .
+The time-evolution operators U t of quantum mechanics satisfy the law U s U t = U s + t.
 
 ### T2. Theory statement · PDF p.537 · `high`
 
-More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g , one for each g ∈ G , satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1 , g 2 ∈ G .
+More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g, one for each g ∈ G, satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1, g 2 ∈ G.
 
 ### T3. Theory statement · PDF p.537 · `high`
 
-The law U g 1 g 2 = U g 1 U g 2 implies that σ has an important positivity property, namely ∑ ∑ a g 1 a g 2 σ(g - 1 1 g 2 ) = a g U g v ⩾ 0 , g 1 ,g 2 ∈ G for any scalars a g ∈ C .
+The law U g 1 g 2 = U g 1 U g 2 implies that σ has an important positivity property, namely ∑ ∑ a g 1 a g 2 σ(g - 1 1 g 2) = a g U g v ⩾ 0, g 1,g 2 ∈ G for any scalars a g ∈ C.
 
 ### T4. Formula / identity · PDF p.537 · `medium`
 
-We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1 , g 2 ⟩= σ(g - 1 1 g 2 ).
+We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1, g 2 ⟩= σ(g - 1 1 g 2).
 
 ### T5. Axiom · PDF p.537 · `high`
 
@@ -327,7 +329,7 @@ Second, the completeness axiom [III.62] of Hilbert space theory may not be satis
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 537
-> satisfy the law U s U t = U s + t . More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g , one for each g ∈ G , sat-
+> satisfy the law U s U t = U s + t. More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g, one for each g ∈ G, sat-
 
 ### R2. Normed Spaces and Banach Spaces (III.62)
 

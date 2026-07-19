@@ -521,7 +521,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Many of us were taught the beginnings of algebraic geometry in high school, under the name “analytic geometry.” When we say that y = mx + b is the equation of a line L , or that x 2 + y 2 = r 2 describes a circle C of radius r , we establish a basic connection between geometry and algebra.
+> Many of us were taught the beginnings of algebraic geometry in high school, under the name “analytic geometry.” When we say that y = mx + b is the equation of a line L, or that x 2 + y 2 = r 2 describes a circle C of radius r, we establish a basic connection between geometry and algebra.
 
 ### D2. Definition 2
 
@@ -532,7 +532,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In general, one can use n variables, in which case they are frequently denoted by x 1 , x 2 , . . . , x n , and we write f(x 1 , . . . , x n ) , f ( x ) or simply f to denote an unspecified polynomial.
+> In general, one can use n variables, in which case they are frequently denoted by x 1, x 2,..., x n, and we write f(x 1,..., x n), f (x) or simply f to denote an unspecified polynomial.
 
 ### D3. 代数集合
 
@@ -543,7 +543,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The set of common zeros of a system of polynomial equations in any number of variables is called an algebraic set .
+> The set of common zeros of a system of polynomial equations in any number of variables is called an algebraic set.
 
 ### D4. semialgebraic
 
@@ -554,7 +554,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Shapes described by polynomial inequalities are called semialgebraic , and every polyhedron is semialgebraic.
+> Shapes described by polynomial inequalities are called semialgebraic, and every polyhedron is semialgebraic.
 
 ### D5. Definition 5
 
@@ -565,7 +565,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, 3 2 + 15 2 and 4 2 are both even, so we say that 3 2 + 15 2 ≡ 4 2 ( mod 2 ) .
+> For instance, 3 2 + 15 2 and 4 2 are both even, so we say that 3 2 + 15 2 ≡ 4 2 (mod 2).
 
 ### D6. irreducible 因子
 
@@ -587,7 +587,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Two polynomials with integer coefficients f and g have the same solutions modulo m for every m if and only if f = ± g .
+> Two polynomials with integer coefficients f and g have the same solutions modulo m for every m if and only if f = ± g.
 
 ### D8. Definition 8
 
@@ -609,7 +609,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These basic building blocks are called irreducible algebraic sets or algebraic varieties .
+> These basic building blocks are called irreducible algebraic sets or algebraic varieties.
 
 ### D10. 代数集合
 
@@ -631,7 +631,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A variety made up of pieces like these is called an orbifold .
+> A variety made up of pieces like these is called an orbifold.
 
 ### D12. 维数
 
@@ -642,7 +642,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This number d depends on X only and is called the dimension (or, to be precise, the algebraic dimension ) of X .
+> This number d depends on X only and is called the dimension (or, to be precise, the algebraic dimension) of X.
 
 ### D13. 维数
 
@@ -653,7 +653,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A variety of dimension 1 is called a curve .
+> A variety of dimension 1 is called a curve.
 
 ### D14. smooth
 
@@ -664,7 +664,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such points are called smooth .
+> Such points are called smooth.
 
 ### D15. singular
 
@@ -675,7 +675,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Points that are not smooth are called singular .
+> Points that are not smooth are called singular.
 
 ### D16. 不变量
 
@@ -686,7 +686,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such integers are called discrete invariants .
+> Such integers are called discrete invariants.
 
 ### D17. surface
 
@@ -719,7 +719,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This means that y takes two different values for each x , the positive and negative square roots of x(x - 1 )(x - 2 ) , but if one moves x about, one can let y vary in a continuous way.) The sphere minus two slits is topologically like a cylinder, hence the complex cubic is glued together from two cylinders.
+> (This means that y takes two different values for each x, the positive and negative square roots of x(x - 1)(x - 2), but if one moves x about, one can let y vary in a continuous way.) The sphere minus two slits is topologically like a cylinder, hence the complex cubic is glued together from two cylinders.
 
 ### D20. orbifold
 
@@ -730,23 +730,23 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The moduli orbifold (also called the moduli space) of smooth curves of genus g is denoted by M g .
+> The moduli orbifold (also called the moduli space) of smooth curves of genus g is denoted by M g.
 
 ### D21. zero
 
 - **英文术语:** zero
 - **证据位置:** PDF p.386-395; confidence `medium`
 
-**中文结构化表述：** zero 的充要条件为：there are polynomials g 1 , . . . , g m such that g 1 f 1 + · · · + g m f m = 1 。
+**中文结构化表述：** zero 的充要条件为：there are polynomials g 1,..., g m such that g 1 f 1 + · · · + g m f m = 1 。
 
 **原文严谨表述：**
 
-> The polynomials f 1 , . . . , f m have no common complex zero if and only if there are polynomials g 1 , . . . , g m such that g 1 f 1 + · · · + g m f m = 1 .
+> The polynomials f 1,..., f m have no common complex zero if and only if there are polynomials g 1,..., g m such that g 1 f 1 + · · · + g m f m = 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.386 · `high`
 
@@ -800,9 +800,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.386 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y -mx -b =
-$$
+```
 
 - **原始转写:** `y -mx -b =`
 - **英文上下文:** all points (x, y) such that y -mx -b = 0) and C is the
@@ -820,9 +822,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.386 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}+3y^{2}-z^{2}-
-$$
+```
 
 - **原始转写:** `x2+3y2-z2-`
 - **英文上下文:** Similarly, the zero set of 2x2+3y2-z2-7 in 3-space
@@ -840,9 +844,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.386 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} -x +
-$$
+```
 
 - **原始转写:** `x3-x +`
 - **英文上下文:** such as x3-x + 4, but we can use two or three vari-
@@ -891,10 +897,10 @@ $$
 ### F15. mathematical-expression · PDF p.386 · `high`
 
 $$
-f(x_{1}, . . . , x_{n}),
+f(x_{1},..., x_{n}),
 $$
 
-- **原始转写:** `f(x1, . . . , xn),`
+- **原始转写:** `f(x1,..., xn),`
 - **英文上下文:** (which has degree 10 in three variables). In general, one can use n variables, in which case they are frequently and work with it. This equation is also something a f (x) or simply f to denote an unspecified polynomial.
 - **转写说明:** clean mathematical typography
 
@@ -910,9 +916,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.386 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y -mx -b =
-$$
+```
 
 - **原始转写:** `y -mx -b =`
 - **英文上下文:** for the line L and the circle C: as y -mx -b = 0 and
@@ -920,9 +928,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.386 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} -r^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2-r2=`
 - **英文上下文:** x2+ y2-r2= 0. We can then describe L and C as zero
@@ -940,9 +950,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.387 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +^{2}15^{2} \equiv 4^{2} (
-$$
+```
 
 - **原始转写:** `2+152≡42(`
 - **英文上下文:** 42are both even, so we say that 32+152≡42(mod 2).
@@ -960,9 +972,11 @@ $$
 
 ### F22. inequality · PDF p.387 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le x \le a
-$$
+```
 
 - **原始转写:** `⩽x ⩽a`
 - **英文上下文:** inequalities. For instance, the inequalities 0 ⩽x ⩽a
@@ -970,9 +984,11 @@ $$
 
 ### F23. inequality · PDF p.387 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le y \le b
-$$
+```
 
 - **原始转写:** `⩽y ⩽b`
 - **英文上下文:** and 0 ⩽y ⩽b together describe a rectangle with side
@@ -1000,9 +1016,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.387 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x -_{120}^{1} x^{5} -
-$$
+```
 
 - **原始转写:** `x -1120x5 -`
 - **英文上下文:** large. For instance, the degree-7 Taylor polynomial 6x3 + 5040x7 differs from sin x by an error of at most 0.1 for -π <
@@ -1010,9 +1028,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.387 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{6}^{3} +
-$$
+```
 
 - **原始转写:** `6x3 +`
 - **英文上下文:** nomial if we concentrate on values of x that are not too large. For instance, the degree-7 Taylor polynomial 120x5 - x -1
@@ -1040,9 +1060,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.387 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R; if R =
-$$
+```
 
 - **原始转写:** `R; if R =`
 - **英文上下文:** Consider the equation x2+ y2= R. If R > 0, then the √ real solutions form a circle of radius get only the origin; and if R < 0, we get the empty set.
@@ -1051,7 +1073,7 @@ $$
 ### F31. mathematical-expression · PDF p.387 · `medium`
 
 $$
-(3, 4, 5) and (5, 12, 13).
+(3, 4, 5) \text{and} (5, 12, 13).
 $$
 
 - **原始转写:** `(3, 4, 5) and (5, 12, 13).`
@@ -1060,9 +1082,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R, 0).)
-$$
+```
 
 - **原始转写:** `R, 0).)`
 - **英文上下文:** they have the same irreducible factors. intersection points with the x-axis are (± If R is a rational number, we can ask about rational We can do even better for polynomials with integer
@@ -1070,9 +1094,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -y^{2} -1 =
-$$
+```
 
 - **原始转写:** `x2-y2-1 =`
 - **英文上下文:** coefficients. For instance, x2-y2-1 = 0 and 2(x2-
@@ -1080,9 +1106,11 @@ $$
 
 ### F34. mathematical-expression · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2} -
-$$
+```
 
 - **原始转写:** `(x2-`
 - **英文上下文:** coefficients. For instance, x2-y2-1 = 0 and 2(x2-
@@ -1090,9 +1118,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y^{2} -1) =
-$$
+```
 
 - **原始转写:** `y2-1) =`
 - **英文上下文:** y2-1) = 0 have the same solutions over the real or
@@ -1130,9 +1160,11 @@ $$
 
 ### F39. inequality · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R < 0).
-$$
+```
 
 - **原始转写:** `R < 0).`
 - **英文上下文:** (like the above real snapshot for R < 0).
@@ -1140,9 +1172,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x, y) =
-$$
+```
 
 - **原始转写:** `f(x, y) =`
 - **英文上下文:** multiplicity. What happens with a system f(x, y) =
@@ -1150,9 +1184,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(x, y) =
-$$
+```
 
 - **原始转写:** `g(x, y) =`
 - **英文上下文:** g(x, y) = 0? Geometrically we see two curves in the
@@ -1160,9 +1196,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -y^{2} -R =
-$$
+```
 
 - **原始转写:** `x2-y2-R =`
 - **英文上下文:** the hyperbola x2-y2-R = 0 can also be given by
@@ -1170,9 +1208,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 cx^{2} -cy^{2} -cR =
-$$
+```
 
 - **原始转写:** `cx2-cy2-cR =`
 - **英文上下文:** an equation cx2-cy2-cR = 0, for any c ≠0. We can
@@ -1180,9 +1220,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2}-y^{2} -R)^{2} =
-$$
+```
 
 - **原始转写:** `(x2-y2-R)2=`
 - **英文上下文:** also use the equation (x2-y2-R)2= 0, which we may
@@ -1190,9 +1232,11 @@ $$
 
 ### F45. definition · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2} -y^{2} -R)(x^{2} + y^{2} + R^{2}) =
-$$
+```
 
 - **原始转写:** `(x2-y2-R)(x2+ y2+ R2) =`
 - **英文上下文:** can also be used. What about the equation f(x, y) = to the classical declaration that “parallel lines meet at infinity” and the definition of projective planes and at real solutions, this is still just the hyperbola since
@@ -1210,9 +1254,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -1R, 0) =
-$$
+```
 
 - **原始转写:** `-1R, 0) =`
 - **英文上下文:** -1R, 0) = 0, but the complex point (
@@ -1220,12 +1266,14 @@ $$
 
 ### F48. mathematical-expression · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -1R, 0)
-$$
+```
 
 - **原始转写:** `-1R, 0)`
-- **英文上下文:** that f ( -1R, 0) = 0, but the complex point ( at the most basic level.) is not on the hyperbola x2-y2-R = 0. In general,
+- **英文上下文:** that f (-1R, 0) = 0, but the complex point (at the most basic level.) is not on the hyperbola x2-y2-R = 0. In general,
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F49. mathematical-expression · PDF p.388 · `high`
@@ -1251,7 +1299,7 @@ $$
 ### F51. mathematical-expression · PDF p.388 · `medium`
 
 $$
-c \ne 0. m and
+c \ne 0. m \text{and}
 $$
 
 - **原始转写:** `c ≠0. m and`
@@ -1275,16 +1323,16 @@ x^{2} -y^{2} = (x + y)(x -y)
 $$
 
 - **原始转写:** `x2-y2= (x + y)(x -y)`
-- **英文上下文:** to formulate a basic result, dating back to 1779. is, it cannot be written as the product of other polyno- Bézout’s theorem. Let f1(x), . . . , fn(x) be n polynomials in n variables, and for each i let di be the degree
+- **英文上下文:** to formulate a basic result, dating back to 1779. is, it cannot be written as the product of other polyno- Bézout’s theorem. Let f1(x),..., fn(x) be n polynomials in n variables, and for each i let di be the degree
 - **转写说明:** clean mathematical typography
 
 ### F54. mathematical-expression · PDF p.388 · `high`
 
 $$
-f_{1}(x), . . . , f_{n}(x) be n
+f_{1}(x),..., f_{n}(x) be n
 $$
 
-- **原始转写:** `f1(x), . . . , fn(x) be n`
+- **原始转写:** `f1(x),..., fn(x) be n`
 - **英文上下文:** is, it cannot be written as the product of other polynomials), while x2-y2= (x + y)(x -y) is reducible mials in n variables, and for each i let di be the degree with irreducible factors x + y and x -y. In the lat-
 - **转写说明:** clean mathematical typography
 
@@ -1321,7 +1369,7 @@ $$
 ### F58. mathematical-expression · PDF p.388 · `medium`
 
 $$
-m, n and c \ne 0.
+m, n \text{and} c \ne 0.
 $$
 
 - **原始转写:** `m, n and c ≠0.`
@@ -1340,9 +1388,11 @@ $$
 
 ### F60. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 xz -y^{2} = y^{3} -z^{2} = x^{3} -
-$$
+```
 
 - **原始转写:** `xz -y2= y3-z2= x3-`
 - **英文上下文:** the system of equations xz -y2= y3-z2= x3-
@@ -1420,9 +1470,11 @@ $$
 
 ### F68. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) + ϵ =
-$$
+```
 
 - **原始转写:** `f(x) + ϵ =`
 - **英文上下文:** f(x) + ϵ = 0 has two (complex) solutions near 0, one
@@ -1430,9 +1482,11 @@ $$
 
 ### F69. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 xz = yz =
-$$
+```
 
 - **原始转写:** `xz = yz =`
 - **英文上下文:** Consider the system xz = yz = 0 in 3-space. It consists
@@ -1440,9 +1494,11 @@ $$
 
 ### F70. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}y =
-$$
+```
 
 - **原始转写:** `x2y =`
 - **英文上下文:** Similarly, it is natural to say that while x2y = 0 and
@@ -1460,9 +1516,11 @@ $$
 
 ### F72. definition · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 xy^{3} =
-$$
+```
 
 - **原始转写:** `xy3=`
 - **英文上下文:** xy3= 0 define the same algebraic set (consisting of the
@@ -1470,9 +1528,11 @@ $$
 
 ### F73. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = y^{2} =
-$$
+```
 
 - **原始转写:** `x = y2=`
 - **英文上下文:** equations. Consider the systems x = y2= 0 and
@@ -1480,9 +1540,11 @@ $$
 
 ### F74. definition · PDF p.389 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} = y =
-$$
+```
 
 - **原始转写:** `x3= y =`
 - **英文上下文:** x3= y = 0 in 3-space. Both define the z-axis and it is
@@ -1490,9 +1552,11 @@ $$
 
 ### F75. equation-or-identity · PDF p.390 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x -cy = y^{3} =
-$$
+```
 
 - **原始转写:** `x -cy = y3=`
 - **英文上下文:** other systems, like x -cy = y3= 0, if we want to see
@@ -1550,9 +1614,11 @@ $$
 
 ### F81. equation-or-identity · PDF p.390 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{4} + y^{4} + z^{4} =
-$$
+```
 
 - **原始转写:** `x4+ y4+ z4=`
 - **英文上下文:** x4+ y4+ z4= 0 can be described by two indepen-
@@ -1561,18 +1627,20 @@ $$
 ### F82. mathematical-expression · PDF p.391 · `high`
 
 $$
-f(x_{1}, . . . , x_{n})
+f(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `f(x1, . . . , xn)`
-- **英文上下文:** is, functions f(x1, . . . , xn) that can be written as “poly-
+- **原始转写:** `f(x1,..., xn)`
+- **英文上下文:** is, functions f(x1,..., xn) that can be written as “poly-
 - **转写说明:** clean mathematical typography
 
 ### F83. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(0) =
-$$
+```
 
 - **原始转写:** `f(0) =`
 - **英文上下文:** we shall assume that f(0) = 0. Two functions f, g
@@ -1591,11 +1659,11 @@ $$
 ### F85. equation-or-identity · PDF p.391 · `high`
 
 $$
-f(\phi _{1}(x), . . . , \phi _{n}(x)) = g(x).
+f(\phi _{1}(x),..., \phi _{n}(x)) = g(x).
 $$
 
-- **原始转写:** `f(φ1(x), . . . , φn(x)) = g(x).`
-- **英文上下文:** are considered to be equivalent if there is a coordinate change xi ↦φi(x), where each φi is given by a power In the one-variable case, any f can be written as f = xm(am + am+1x + · · · ),
+- **原始转写:** `f(φ1(x),..., φn(x)) = g(x).`
+- **英文上下文:** are considered to be equivalent if there is a coordinate change xi ↦φi(x), where each φi is given by a power In the one-variable case, any f can be written as f = xm(am + am+1x + · · ·),
 - **转写说明:** clean mathematical typography
 
 ### F86. equation-or-identity · PDF p.391 · `high`
@@ -1604,18 +1672,20 @@ $$
 f = x^{m} (a_{m} + a_{m + 1} x + \cdot \cdot \cdot ),
 $$
 
-- **原始转写:** `f = xm(am + am+1x + · · · ),`
-- **英文上下文:** series, such that f(φ1(x), . . . , φn(x)) = g(x). In the one-variable case, any f can be written as where am ≠0. The (inverse of the) substitution x ↦xm√am + am+1x + · · ·
+- **原始转写:** `f = xm(am + am+1x + · · ·),`
+- **英文上下文:** series, such that f(φ1(x),..., φn(x)) = g(x). In the one-variable case, any f can be written as where am ≠0. The (inverse of the) substitution x ↦xm√am + am+1x + · · ·
 - **转写说明:** clean mathematical typography
 
 ### F87. mathematical-expression · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \mapsto x^{m}\sqrt{}a_{m} + a_{m + 1} x + \cdot \cdot \cdot
-$$
+```
 
 - **原始转写:** `x ↦xm√am + am+1x + · · ·`
-- **英文上下文:** f = xm(am + am+1x + · · · ), where am ≠0. The (inverse of the) substitution then shows that f is equivalent to xm. The functions xmare inequivalent for different values of m, so in this
+- **英文上下文:** f = xm(am + am+1x + · · ·), where am ≠0. The (inverse of the) substitution then shows that f is equivalent to xm. The functions xmare inequivalent for different values of m, so in this
 - **转写说明:** expression appears truncated
 
 ### F88. equation-or-identity · PDF p.391 · `high`
@@ -1650,9 +1720,11 @@ $$
 
 ### F91. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ax+by +cx^{2}+gxy +ey^{2}+\cdot \cdot \cdot =
-$$
+```
 
 - **原始转写:** `ax+by +cx2+gxy +ey2+· · · =`
 - **英文上下文:** dominate. If we have only linear terms ax + by = 0, we get a line through the origin, and an algebraic curve ax + by = 0, at least for very small values of x and y. The study of a curve near another point with coordin-
@@ -1660,9 +1732,11 @@ $$
 
 ### F92. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ax + by =
-$$
+```
 
 - **原始转写:** `ax + by =`
 - **英文上下文:** ax + by = 0, at least for very small values of x and y.
@@ -1700,9 +1774,11 @@ $$
 
 ### F96. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(f) =
-$$
+```
 
 - **原始转写:** `L(f) =`
 - **英文上下文:** the hyperplane L(f) = 0. This is the so-called implicit
@@ -1720,19 +1796,23 @@ $$
 
 ### F98. equation-or-identity · PDF p.391 · `high`
 
-$$
-= (yy + + x1 + - xx^{2}+ x^{3} + \cdot \cdot \cdot )^{2} -z^{3}.
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= (yy + + x1 + - xx2+ x3+ · · · )2-z3.`
+```text
+= (yy + + x1 + - xx^{2}+ x^{3} + \cdot \cdot \cdot )^{2} -z^{3}.
+```
+
+- **原始转写:** `= (yy + + x1 + - xx2+ x3+ · · ·)2-z3.`
 - **英文上下文:** -z3 g(x, y, z) = It has singular points not just at 0, but everywhere along the curve y + (x/(1 -x)) = z = 0. On the other
 - **转写说明:** clean mathematical typography
 
 ### F99. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(x, y, z) =
-$$
+```
 
 - **原始转写:** `g(x, y, z) =`
 - **英文上下文:** x -z3 y + 1 -x
@@ -1740,9 +1820,11 @@ $$
 
 ### F100. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y + (x/(1 -x)) = z =
-$$
+```
 
 - **原始转写:** `y + (x/(1 -x)) = z =`
 - **英文上下文:** along the curve y + (x/(1 -x)) = z = 0. On the other
@@ -1755,7 +1837,7 @@ f + ϵg
 $$
 
 - **原始转写:** `f + ϵg`
-- **英文上下文:** functions of the form f + ϵg as perturbations of f .
+- **英文上下文:** functions of the form f + ϵg as perturbations of f.
 - **转写说明:** clean mathematical typography
 
 ### F102. mathematical-expression · PDF p.392 · `high`
@@ -1930,9 +2012,11 @@ $$
 
 ### F119. equation-or-identity · PDF p.392 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{2} + v^{2} =
-$$
+```
 
 - **原始转写:** `u2+ v2=`
 - **英文上下文:** the circle u2+ v2= 1 in the (w = 0)-plane.
@@ -1950,12 +2034,14 @@ $$
 
 ### F121. equation-or-identity · PDF p.392 · `low`
 
-$$
-f(x_{1}, . . . , x_{n}) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `f(x1, . . . , xn) =`
-- **英文上下文:** a degree-d polynomial f(x1, . . . , xn) = 0. The set of
+```text
+f(x_{1}, . . . , x_{n}) =
+```
+
+- **原始转写:** `f(x1,..., xn) =`
+- **英文上下文:** a degree-d polynomial f(x1,..., xn) = 0. The set of
 - **转写说明:** expression appears truncated
 
 ### F122. equation-or-identity · PDF p.393 · `high`
@@ -1990,9 +2076,11 @@ $$
 
 ### F125. inequality · PDF p.393 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le x \le +\infty
-$$
+```
 
 - **原始转写:** `⩽x ⩽+∞`
 - **英文上下文:** 0 ⩽x ⩽1 and the half line 2 ⩽x ⩽+∞from the Rie-
@@ -2041,7 +2129,7 @@ $$
 ### F130. mathematical-expression · PDF p.393 · `medium`
 
 $$
-f(x), where f
+f(x), \text{where} f
 $$
 
 - **原始转写:** `f(x), where f`
@@ -2070,9 +2158,11 @@ $$
 
 ### F133. equation-or-identity · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = x(x --11)(xy) and + 1 (x, y)) has four symme- \mapsto (x, \pm y).
-$$
+```
 
 - **原始转写:** `= x(x --11)(xy) and + 1 (x, y)) has four symme- ↦(x, ±y).`
 - **英文上下文:** six values are different, but there may be coincidences. For instance, we get only three different values if Effective Nullstellensatz g1f1 + · · · + gmfm = 1.
@@ -2080,9 +2170,11 @@ $$
 
 ### F134. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x, y) \mapsto (-x, \pm
-$$
+```
 
 - **原始转写:** `(x, y) ↦(-x, ±`
 - **英文上下文:** tic curve y2 not form a separate family. One can move continuously from any hyperelliptic curve to a general curve of the (An unusual feature of elliptic curves is that they all
@@ -2100,9 +2192,11 @@ $$
 
 ### F136. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + 2y^{3} +
-$$
+```
 
 - **原始转写:** `x3+ 2y3+`
 - **英文上下文:** x3+ 2y3+ 1 and 3x3+ 6y3+ 3 are different polyno-
@@ -2110,9 +2204,11 @@ $$
 
 ### F137. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + 6y^{3} +
-$$
+```
 
 - **原始转写:** `x3+ 6y3+`
 - **英文上下文:** x3+ 2y3+ 1 and 3x3+ 6y3+ 3 are different polyno-
@@ -2130,9 +2226,11 @@ $$
 
 ### F139. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2x^{3} + y^{3} +
-$$
+```
 
 - **原始转写:** `2x3+ y3+`
 - **英文上下文:** 2x3+ y3+ 1, since they are obtained from each other
@@ -2141,7 +2239,7 @@ $$
 ### F140. transform · PDF p.394 · `high`
 
 $$
-y^{2} = f (x), where f = ax^{3} + bx^{2} + cx + d.
+y^{2} = f (x), \text{where} f = ax^{3} + bx^{2} + cx + d.
 $$
 
 - **原始转写:** `y2= f (x), where f = ax3+ bx2+ cx + d.`
@@ -2150,9 +2248,11 @@ $$
 
 ### F141. equation-or-identity · PDF p.394 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y = \sqrt{}ay_{1}
-$$
+```
 
 - **原始转写:** `y = √ay1`
 - **英文上下文:** coefficient of f to be 1. Indeed, substitute y = √ay1
@@ -2165,7 +2265,7 @@ x^{3} + \cdot \cdot \cdot
 $$
 
 - **原始转写:** `x3+ · · ·`
-- **英文上下文:** x3+ · · · . Second, we can make a substitution x =
+- **英文上下文:** x3+ · · ·. Second, we can make a substitution x =
 - **转写说明:** expression appears truncated
 
 ### F143. mathematical-expression · PDF p.394 · `high`
@@ -2181,7 +2281,7 @@ $$
 ### F144. equation-or-identity · PDF p.394 · `high`
 
 $$
-y^{2} = f(ux_{1} + v) = f_{1}(x_{1}), where f_{1}
+y^{2} = f(ux_{1} + v) = f_{1}(x_{1}), \text{where} f_{1}
 $$
 
 - **原始转写:** `y2= f(ux1 + v) = f1(x1), where f1`
@@ -2190,9 +2290,11 @@ $$
 
 ### F145. equation-or-identity · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y^{2} = (
-$$
+```
 
 - **原始转写:** `y2= (`
 - **英文上下文:** up the form y2= (cubic polynomial).
@@ -2200,9 +2302,11 @@ $$
 
 ### F146. equation-or-identity · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = (x -
-$$
+```
 
 - **原始转写:** `f(x) = (x -`
 - **英文上下文:** answer, look at the three roots of f, so f(x) = (x -
@@ -2210,9 +2314,11 @@ $$
 
 ### F147. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r_{1})(x-r_{2})(x-r_{3})
-$$
+```
 
 - **原始转写:** `r1)(x-r2)(x-r3)`
 - **英文上下文:** r1)(x-r2)(x-r3). (Again, complex numbers inevitably
@@ -2220,9 +2326,11 @@ $$
 
 ### F148. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \mapsto (r_{2} -r_{1})x +
-$$
+```
 
 - **原始转写:** `x ↦(r2 -r1)x +`
 - **英文上下文:** appear.) If we make the substitution x ↦(r2 -r1)x +
@@ -2261,11 +2369,11 @@ $$
 ### F152. mathematical-expression · PDF p.394 · `high`
 
 $$
-\lambda \mapsto 1 -\lambda , or x \mapsto \lambda x, sending \lambda \mapsto \lambda ^{- 1}
+\lambda \mapsto 1 -\lambda, \text{or} x \mapsto \lambda x, sending \lambda \mapsto \lambda ^{- 1}
 $$
 
 - **原始转写:** `λ ↦1 -λ, or x ↦λx, sending λ ↦λ-1`
-- **英文上下文:** any two roots. For instance, we can substitute x ↦1-x, no common complex zero if and only if there are polynomials g1, . . . , gm such that together, the six values
+- **英文上下文:** any two roots. For instance, we can substitute x ↦1-x, no common complex zero if and only if there are polynomials g1,..., gm such that together, the six values
 - **转写说明:** clean mathematical typography
 
 ### F153. equation-or-identity · PDF p.394 · `high`
@@ -2281,17 +2389,17 @@ $$
 ### F154. mathematical-expression · PDF p.394 · `medium`
 
 $$
-1 -\lambda , 1 -\lambda
+1 -\lambda, 1 -\lambda
 $$
 
 - **原始转写:** `1 -λ, 1 -λ`
-- **英文上下文:** nomials g1, . . . , gm such that together, the six values -λ λ,1
+- **英文上下文:** nomials g1,..., gm such that together, the six values -λ λ,1
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F155. mathematical-expression · PDF p.394 · `medium`
 
 $$
-\lambda , 1 -\lambda ,
+\lambda, 1 -\lambda,
 $$
 
 - **原始转写:** `λ, 1 -λ,`
@@ -2301,7 +2409,7 @@ $$
 ### F156. mathematical-expression · PDF p.394 · `medium`
 
 $$
-1 -\lambda ,
+1 -\lambda,
 $$
 
 - **原始转写:** `1 -λ,`
@@ -2419,7 +2527,7 @@ $$
 
 **中文导读：** 这是“代数几何”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Bézout’s Theorem and Intersection Theory If h(x) is a polynomial of degree n , then it has n complex roots, at least when they are counted with multiplicity.
+> Bézout’s Theorem and Intersection Theory If h(x) is a polynomial of degree n, then it has n complex roots, at least when they are counted with multiplicity.
 
 ### T6. 定理 · PDF p.386-395 · `high`
 
@@ -2437,19 +2545,19 @@ $$
 
 **中文导读：** 这是“代数几何”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is the so-called implicit function theorem .
+> This is the so-called implicit function theorem.
 
 ### T9. 理论陈述 · PDF p.386-395 · `medium`
 
 **中文导读：** 这是“代数几何”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The (inverse of the) substitution x ↦ x m √ a m + a m + 1 x + · · · then shows that f is equivalent to x m .
+> The (inverse of the) substitution x ↦ x m √ a m + a m + 1 x + · · · then shows that f is equivalent to x m.
 
 ### T10. 理论陈述 · PDF p.386-395 · `medium`
 
 **中文导读：** 这是“代数几何”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The polynomial map t ↦ (t, t 2 ) , with its inverse (x, y) ↦ x , shows that this parabola is isomorphic to a line, so again has genus 0.
+> The polynomial map t ↦ (t, t 2), with its inverse (x, y) ↦ x, shows that this parabola is isomorphic to a line, so again has genus 0.
 
 
 ## 数学概念清单

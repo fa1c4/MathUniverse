@@ -766,7 +766,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The Golden Mean If you are looking for quadratic irrationalities that have been the subject of geometric fascination through the √ 2 has a strong competitor in the numages, then √ ber 1 2 ( 1 + 5 ) , known as the golden mean .
+> The Golden Mean If you are looking for quadratic irrationalities that have been the subject of geometric fascination through the √ 2 has a strong competitor in the numages, then √ ber 1 2 (1 + 5), known as the golden mean.
 
 ### D2. golden 含义
 
@@ -777,7 +777,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 619047619047619047 . . . and is closer to the golden mean than any fraction with denominator less than 21.
+> 619047619047619047... and is closer to the golden mean than any fraction with denominator less than 21.
 
 ### D3. golden 含义
 
@@ -810,7 +810,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Nevertheless, the exclusive appearance of 1s in this continued fraction 1 can be used to show that, among all irrational real numbers, the golden mean is the number that is, in a specific technical sense, least well (6) approximated by rational numbers .
+> Nevertheless, the exclusive appearance of 1s in this continued fraction 1 can be used to show that, among all irrational real numbers, the golden mean is the number that is, in a specific technical sense, least well (6) approximated by rational numbers.
 
 ### D6. golden 含义
 
@@ -821,7 +821,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (9) This time, if you replace the ± 1 on the right-hand side of the equation by 0, you get the equation X 2 + XY - (8) Y 2 = 0, whose positive real-number solutions (X, Y) √ have the ratio Y/X = 2 ( 1 + 5 ) , that is, the golden mean.
+> (9) This time, if you replace the ± 1 on the right-hand side of the equation by 0, you get the equation X 2 + XY - (8) Y 2 = 0, whose positive real-number solutions (X, Y) √ have the ratio Y/X = 2 (1 + 5), that is, the golden mean.
 
 ### D7. golden 含义
 
@@ -832,7 +832,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log ( 1 2 ( 1 + 5 )) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · · , (10) 1.
+> The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log (1 2 (1 + 5)) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · ·, (10) 1.
 
 ### D8. gruent modulo
 
@@ -843,18 +843,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If m is an integer, two integers a , b are said to be congruent modulo m (in symbols we write a ≡ b mod m ) if the difference a - b is an integral multiple of m ; if a , b , and m are positive numbers, it is equivalent to ask that a and b have the same “remainder” (sometimes also called “residue”) when each is divided by m (see modular arithmetic [III.58]).
+> If m is an integer, two integers a, b are said to be congruent modulo m (in symbols we write a ≡ b mod m) if the difference a - b is an integral multiple of m; if a, b, and m are positive numbers, it is equivalent to ask that a and b have the same “remainder” (sometimes also called “residue”) when each is divided by m (see modular arithmetic [III.58]).
 
 ### D9. 二次 nonresidue
 
 - **英文术语:** quadratic nonresidue
 - **证据位置:** PDF p.338-355; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“二次 nonresidue”： a is congruent to the square of some integer, modulo m ; otherwise it is called a quadratic nonresidue modulo m 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“二次 nonresidue”： a is congruent to the square of some integer, modulo m; otherwise it is called a quadratic nonresidue modulo m 。
 
 **原文严谨表述：**
 
-> An integer a relatively prime to m is called a quadratic residue modulo m if a is congruent to the square of some integer, modulo m ; otherwise it is called a quadratic nonresidue modulo m .
+> An integer a relatively prime to m is called a quadratic residue modulo m if a is congruent to the square of some integer, modulo m; otherwise it is called a quadratic nonresidue modulo m.
 
 ### D10. 域
 
@@ -865,7 +865,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If such a ring R has the further property that it is closed under division by nonzero elements (i.e., if a/b is again in R whenever a and b are, and b ̸= 0), then we say that R is a field .
+> If such a ring R has the further property that it is closed under division by nonzero elements (i.e., if a/b is again in R whenever a and b are, and b ̸= 0), then we say that R is a field.
 
 ### D11. Gaussian 整数
 
@@ -876,7 +876,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, when d = - 1 the corresponding ring R - 1 , usually referred to as the ring of Gaussian integers , consists of the set of complex numbers whose real and imaginary parts are ordinary integers.
+> For example, when d = - 1 the corresponding ring R - 1, usually referred to as the ring of Gaussian integers, consists of the set of complex numbers whose real and imaginary parts are ordinary integers.
 
 ### D12. 整数
 
@@ -887,18 +887,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The most telling integer quantity attached to a number α = x + yτ d in R d is its norm N(α) , which is defined to be the product αα ′ .
+> The most telling integer quantity attached to a number α = x + yτ d in R d is its norm N(α), which is defined to be the product αα ′.
 
 ### D13. unit
 
 - **英文术语:** the unit
 - **证据位置:** PDF p.338-355; confidence `medium`
 
-**中文结构化表述：** unit 的充要条件为：N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1 )Y 2 = ± 1 (12) following the two cases。
+**中文结构化表述：** unit 的充要条件为：N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1)Y 2 = ± 1 (12) following the two cases。
 
 **原文严谨表述：**
 
-> In fact, an element α ∈ R d is a unit if and only if N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1 )Y 2 = ± 1 (12) following the two cases.
+> In fact, an element α ∈ R d is a unit if and only if N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1)Y 2 = ± 1 (12) following the two cases.
 
 ### D14. 基本 unit
 
@@ -909,7 +909,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The ones that are greater than 1 are powers of a smallest such unit, ε d , and this is called the fundamental unit .
+> The ones that are greater than 1 are powers of a smallest such unit, ε d, and this is called the fundamental unit.
 
 ### D15. 基本 unit
 
@@ -920,7 +920,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, when d = 2 the fundamental unit, ε 2 , √ 2, and when d = 5 it is the golden mean, ε 5 = is 1 + √ 2 ( 1 + 5 ) .
+> For example, when d = 2 the fundamental unit, ε 2, √ 2, and when d = 5 it is the golden mean, ε 5 = is 1 + √ 2 (1 + 5).
 
 ### D16. golden 含义
 
@@ -931,7 +931,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, taking powers of the golden mean, we get √ √ ε 5 = 1 5 = 1 ε 2 2 ( 1 + 5 ), 2 ( 3 + 5 ), √ √ 5 = 1 ε 3 ε 4 5 = 2 + 5 , 2 ( 7 + 3 5 ), √ 5 = 1 ε 5 2 ( 11 + 5 5 ), all of which are units in R 5 .
+> For example, taking powers of the golden mean, we get √ √ ε 5 = 1 5 = 1 ε 2 2 (1 + 5), 2 (3 + 5), √ √ 5 = 1 ε 3 ε 4 5 = 2 + 5, 2 (7 + 3 5), √ 5 = 1 ε 5 2 (11 + 5 5), all of which are units in R 5.
 
 ### D17. discriminant
 
@@ -953,7 +953,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d .
+> The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d.
 
 ### D19. multiple
 
@@ -964,7 +964,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The first and third properties imply together that any integer combination of α and β belongs to I .) The basic example of such an ideal is the set of all multiples of some fixed, nonzero element γ of R d , where by a multiple of γ we mean the product of γ and an element of R d .
+> (The first and third properties imply together that any integer combination of α and β belongs to I.) The basic example of such an ideal is the set of all multiples of some fixed, nonzero element γ of R d, where by a multiple of γ we mean the product of γ and an element of R d.
 
 ### D20. ideal
 
@@ -986,7 +986,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> With this new notion of multiplication of ideals we can now give the general definition of what it means for a prime number p to split or to remain prime in a ring R d , the definition we promised in section 4.
+> With this new notion of multiplication of ideals we can now give the general definition of what it means for a prime number p to split or to remain prime in a ring R d, the definition we promised in section 4.
 
 ### D22. 代数数论
 
@@ -997,7 +997,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Algebraic Numbers necessarily principal ideals, this is the whole point) in R d , and if neither of these is the unit ideal ( 1 ) = R d , then we say that p splits in R d .
+> Algebraic Numbers necessarily principal ideals, this is the whole point) in R d, and if neither of these is the unit ideal (1) = R d, then we say that p splits in R d.
 
 ### D23. remains prime
 
@@ -1008,7 +1008,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If, on the other hand, no factorization of the ideal (p) can be made without one of the factors being the ideal ( 1 ) = R d , then we say that p remains prime in R d .
+> If, on the other hand, no factorization of the ideal (p) can be made without one of the factors being the ideal (1) = R d, then we say that p remains prime in R d.
 
 ### D24. principal ideal
 
@@ -1019,7 +1019,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There is also a third important definition: if the principal ideal (p) can be expressed as the square of another ideal I , then we say that p ramifies in R d .
+> There is also a third important definition: if the principal ideal (p) can be expressed as the square of another ideal I, then we say that p ramifies in R d.
 
 ### D25. ideal classes的multiplication
 
@@ -1030,7 +1030,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (In other words, if I ′ is in the same ideal class as I and J ′ is in the same ideal class as J ′ , then I ′ · J ′ is in the same ideal class as I · J .) We can therefore say what we mean by multiplication of ideal classes : to multiply two classes, pick an ideal from each, multiply those, and take the ideal class of the resulting product.
+> (In other words, if I ′ is in the same ideal class as I and J ′ is in the same ideal class as J ′, then I ′ · J ′ is in the same ideal class as I · J.) We can therefore say what we mean by multiplication of ideal classes : to multiply two classes, pick an ideal from each, multiply those, and take the ideal class of the resulting product.
 
 ### D26. class 数
 
@@ -1041,18 +1041,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> So, the obstruction to unique factorization of R d is given by the nontriviality of the group H d ; equivalently, unique factorization holds for R d if and only if its class number is 1.
+> So, the obstruction to unique factorization of R d is given by the nontriviality of the group H d; equivalently, unique factorization holds for R d if and only if its class number is 1.
 
 ### D27. equivalent
 
 - **英文术语:** equivalent
 - **证据位置:** PDF p.338-355; confidence `medium`
 
-**中文结构化表述：** equivalent 的充要条件为：the lattice generated by z and 1 in the complex plane is the same as the lattice generated by z ′ and 1 (or, equivalently, z ′ = (az + b)/(cz + d) , where a , b , c , and d are ordinary integers such that ad - bc = 1)。
+**中文结构化表述：** equivalent 的充要条件为：the lattice generated by z and 1 in the complex plane is the same as the lattice generated by z ′ and 1 (or, equivalently, z ′ = (az + b)/(cz + d), where a, b, c, and d are ordinary integers such that ad - bc = 1)。
 
 **原文严谨表述：**
 
-> If z = x + i y and z ′ = x ′ + i y ′ are two such complex numbers, then j(z) = j(z ′ ) if and only if the lattice generated by z and 1 in the complex plane is the same as the lattice generated by z ′ and 1 (or, equivalently, z ′ = (az + b)/(cz + d) , where a , b , c , and d are ordinary integers such that ad - bc = 1).
+> If z = x + i y and z ′ = x ′ + i y ′ are two such complex numbers, then j(z) = j(z ′) if and only if the lattice generated by z and 1 in the complex plane is the same as the lattice generated by z ′ and 1 (or, equivalently, z ′ = (az + b)/(cz + d), where a, b, c, and d are ordinary integers such that ad - bc = 1).
 
 ### D28. 唯一因子分解性质
 
@@ -1096,7 +1096,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By a monic polynomial, we mean a polynomial of the form P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n , i.e., a polynomial of degree n such that the coefficient of X n is 1.
+> By a monic polynomial, we mean a polynomial of the form P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n, i.e., a polynomial of degree n such that the coefficient of X n is 1.
 
 ### D32. equivalent
 
@@ -1107,7 +1107,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 , we say that Θ is a root of the polynomial P(X) . the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
+> If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0, we say that Θ is a root of the polynomial P(X). the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
 
 ### D33. braic 数
 
@@ -1118,7 +1118,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If Θ is a root of such a polynomial P(X) = X n + a 1 X n - 1 +· · ·+ a n - 1 X + a n and if in addition the coefficients a i are rational numbers, then Θ is called an algebraic number .
+> If Θ is a root of such a polynomial P(X) = X n + a 1 X n - 1 +· · ·+ a n - 1 X + a n and if in addition the coefficients a i are rational numbers, then Θ is called an algebraic number.
 
 ### D34. 代数
 
@@ -1129,7 +1129,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics but are in fact integers, then Θ is called an algebraic integer .
+> Branches of Mathematics but are in fact integers, then Θ is called an algebraic integer.
 
 ### D35. coefficients
 
@@ -1140,7 +1140,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27 ), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
+> By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
 
 ### D36. 根
 
@@ -1162,7 +1162,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (See below: it is called a circular unit .) This satisfies the elegant formula c d = ε h d d , (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d .
+> (See below: it is called a circular unit.) This satisfies the elegant formula c d = ε h d d, (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d.
 
 ### D38. circular unit
 
@@ -1173,7 +1173,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p , it is defined to be (p - 1 )/ 2 (p - 1 )/ 2 p ) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a) , a = 1 a = 1 and this leads to further formulas.
+> To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p, it is defined to be (p - 1)/ 2 (p - 1)/ 2 p) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a), a = 1 a = 1 and this leads to further formulas.
 
 ### D39. 非
 
@@ -1195,7 +1195,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics The degree of an algebraic number Θ is defined to be the smallest degree, n , of any polynomial relation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 that Θ satisfies, where the coefficients a i are rational numbers.
+> Branches of Mathematics The degree of an algebraic number Θ is defined to be the smallest degree, n, of any polynomial relation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 that Θ satisfies, where the coefficients a i are rational numbers.
 
 ### D41. minimal 多项式
 
@@ -1206,7 +1206,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Any root of the minimal polynomial of Θ satisfies all the same polynomial relations with rational coefficients that Θ satisfies; these roots are called conjugates of Θ .
+> Any root of the minimal polynomial of Θ satisfies all the same polynomial relations with rational coefficients that Θ satisfies; these roots are called conjugates of Θ.
 
 ### D42. 代数数论
 
@@ -1217,7 +1217,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A Few Remarks about the Theory of Polynomials Central to the theory of polynomials in one variable— and, therefore, particularly to the theory of algebraic numbers—is the general relationship that roots have to coefficients : n n ∑ (X - T i ) = X n + ( - 1 ) j A j (T 1 , T 2 , . . . , T n )X n - j . i = 1 j = 1 The polynomial A j (T 1 , T 2 , . . . , T n ) is homogeneous of degree j (this means that every monomial in it has total degree j ), has integer coefficients, and is symmetric in (i.e., unchanged by any permutation of) the variables T 1 , T 2 , . . . , T n .
+> A Few Remarks about the Theory of Polynomials Central to the theory of polynomials in one variable— and, therefore, particularly to the theory of algebraic numbers—is the general relationship that roots have to coefficients : n n ∑ (X - T i) = X n + (- 1) j A j (T 1, T 2,..., T n)X n - j. i = 1 j = 1 The polynomial A j (T 1, T 2,..., T n) is homogeneous of degree j (this means that every monomial in it has total degree j), has integer coefficients, and is symmetric in (i.e., unchanged by any permutation of) the variables T 1, T 2,..., T n.
 
 ### D43. 根
 
@@ -1228,7 +1228,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The constant term is given by the product of the roots: A n (T 1 , T 2 , . . . , T n ) = T 1 · T 2 · · · · · T n , which is known as the norm form.
+> The constant term is given by the product of the roots: A n (T 1, T 2,..., T n) = T 1 · T 2 · · · · · T n, which is known as the norm form.
 
 ### D44. braic 数
 
@@ -1239,7 +1239,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The degree of this algebraic number equals the degree of K , which is defined to be the dimension of K when K is viewed as a vector space over the field Q of rational numbers.
+> The degree of this algebraic number equals the degree of K, which is defined to be the dimension of K when K is viewed as a vector space over the field Q of rational numbers.
 
 ### D45. Definition 45
 
@@ -1250,7 +1250,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This means that ι sends 1 to 1 and respects the addition and multiplication laws within K .
+> (This means that ι sends 1 to 1 and respects the addition and multiplication laws within K.
 
 ### D46. discriminant
 
@@ -1261,18 +1261,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The discriminant of K , denoted D(K) , is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i , Θ j ⟩ , for { Θ 1 , Θ 2 , . . . , Θ n } a basis of the lattice IV.
+> The discriminant of K, denoted D(K), is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i, Θ j ⟩, for {Θ 1, Θ 2,..., Θ n} a basis of the lattice IV.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2 = |1 -i|,
-$$
+```
 
 - **原始转写:** `2 = |1 -i|,`
 - **英文上下文:** 2 in various forms, e.g., √ (1)
@@ -1280,12 +1282,14 @@ $$
 
 ### F2. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2 = 1 +
-$$
+```
 
 - **原始转写:** `2 = 1 +`
-- **英文上下文:** √ . (2)
+- **英文上下文:** √. (2)
 - **转写说明:** expression appears truncated
 
 ### F3. mathematical-expression · PDF p.338 · `high`
@@ -1330,9 +1334,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{2 5}= 1 1 + +\frac{1}{2}= 1.5,
-$$
+```
 
 - **原始转写:** `25== 1 1 + + 12= 1.5,`
 - **英文上下文:** (3) ⎫ = 1.4, 2 +1
@@ -1340,9 +1346,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1.4,
-$$
+```
 
 - **原始转写:** `= 1.4,`
 - **英文上下文:** 2= 1.5, 5= 1 + 2 +1 (4)
@@ -1350,29 +1358,35 @@ $$
 
 ### F9. equation-or-identity · PDF p.338 · `high`
 
-$$
-= 1.416 . . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= 1.416 . . . .`
+```text
+= 1.416 . . . .
+```
+
+- **原始转写:** `= 1.416....`
 - **英文上下文:** ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ 12= 1 + 2 + 2+1
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{12} 1 +
-$$
+```
 
 - **原始转写:** `12= 1 +`
-- **英文上下文:** (4) ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ = 1.416 . . . . 2 +
+- **英文上下文:** (4) ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ = 1.416.... 2 +
 - **转写说明:** expression appears truncated
 
 ### F11. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X^{2} -Y^{2} =
-$$
+```
 
 - **原始转写:** `X2-Y2=`
 - **英文上下文:** and you get 2X2-Y2= 0, an equation all of whose
@@ -1380,9 +1394,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Y/X =
-$$
+```
 
 - **原始转写:** `Y/X =`
 - **英文上下文:** positive real-number solutions (X, Y) have the ratio numbers but rather as obstructions to simple answers to questions in geometry. fractions (4) (these being alternately larger and smaller
@@ -1391,10 +1407,10 @@ $$
 ### F13. limit · PDF p.338 · `high`
 
 $$
-2 = 1.414 . . .
+2 = 1.414...
 $$
 
-- **原始转写:** `2 = 1.414 . . .`
+- **原始转写:** `2 = 1.414...`
 - **英文上下文:** √ 2 in the limit. Even
 - **转写说明:** clean mathematical typography
 
@@ -1410,21 +1426,23 @@ $$
 
 ### F15. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2 + 1)= 1 -_{1}
-$$
+```
 
 - **原始转写:** `2 + 1)= 1 -1`
-- **英文上下文:** √ log( 3-1 5+ 1
+- **英文上下文:** √ log(3-1 5+ 1
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F16. mathematical-expression · PDF p.339 · `high`
 
 $$
-+ \cdot \cdot \cdot \pm _{9}\frac{1}{n}+ \cdot \cdot \cdot . (5)
++ \cdot \cdot \cdot \pm _{9}\frac{1}{n}+ \cdot \cdot \cdot. (5)
 $$
 
-- **原始转写:** `9+ · · · ± 1n+ · · · . (5)`
+- **原始转写:** `9+ · · · ± 1n+ · · ·. (5)`
 - **英文上下文:** 5+ 1 7+ 1 Here the n range over positive odd numbers, and the sign of the term ±1/n is plus if n has a remainder of
 - **转写说明:** clean mathematical typography
 
@@ -1440,9 +1458,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.339 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 +^{2}(1 +
-$$
+```
 
 - **原始转写:** `2(1 +2(1 +`
 - **英文上下文:** √ ber1 5):1 gives the proportions of a rectangle with the property that when you remove a square from it, as
@@ -1450,9 +1470,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 5) =_{5}^{1} \pi -\cos 4
-$$
+```
 
 - **原始转写:** `5) =15π -cos 4`
 - **英文上下文:** trigonometric sum description is √ 2(1 + 5π.
@@ -1460,9 +1482,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.339 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 +
-$$
+```
 
 - **原始转写:** `2(1 +`
 - **英文上下文:** 2+ cos 2 5π -cos 4 5π. Its continued-fraction expansion is
@@ -1470,12 +1494,14 @@ $$
 
 ### F21. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 + 5) = 1 +
-$$
+```
 
 - **原始转写:** `2(1 +5) = 1 +`
-- **英文上下文:** √ , 1 + 1+...
+- **英文上下文:** √, 1 + 1+...
 - **转写说明:** expression appears truncated
 
 ### F22. mathematical-expression · PDF p.339 · `high`
@@ -1500,9 +1526,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.339 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X^{2} + XY -
-$$
+```
 
 - **原始转写:** `X2+ XY -`
 - **英文上下文:** of the equation by 0, you get the equation X2+ XY -
@@ -1510,9 +1538,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.339 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{x} 1
-$$
+```
 
 - **原始转写:** `x= 1`
 - **英文上下文:** truncations of this continued fraction, y 1, 2 1, 3
@@ -1520,9 +1550,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Y/X =
-$$
+```
 
 - **原始转写:** `Y/X =`
 - **英文上下文:** have the ratio Y/X =
@@ -1531,18 +1563,20 @@ $$
 ### F27. equation-or-identity · PDF p.339 · `high`
 
 $$
-(_{2}1 + 5) = 1.618033988749894848 . . . ,
+(_{2}1 + 5) = 1.618033988749894848...,
 $$
 
-- **原始转写:** `2(1 +5) = 1.618033988749894848 . . . ,`
+- **原始转写:** `2(1 +5) = 1.618033988749894848...,`
 - **英文上下文:** is a sequence of best rational-number approximants to √ where “best” has the sense already mentioned. For example, the fraction
 - **转写说明:** clean mathematical typography
 
 ### F28. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 21= 1 +
-$$
+```
 
 - **原始转写:** `21= 1 +`
 - **英文上下文:** where “best” has the sense already mentioned. For example, the fraction 1 + 1+
@@ -1550,9 +1584,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 + 5))= 1 -_{1}
-$$
+```
 
 - **原始转写:** `2(1 +5))= 1 -1`
 - **英文上下文:** √ 2 log(1 2-1 3+ 1
@@ -1561,10 +1597,10 @@ $$
 ### F30. mathematical-expression · PDF p.339 · `high`
 
 $$
-+ \cdot \cdot \cdot \pm _{6}\frac{1}{n}+ \cdot \cdot \cdot ,
++ \cdot \cdot \cdot \pm _{6}\frac{1}{n}+ \cdot \cdot \cdot,
 $$
 
-- **原始转写:** `6+ · · · ± 1n+ · · · ,`
+- **原始转写:** `6+ · · · ± 1n+ · · ·,`
 - **英文上下文:** 3+ 1 4+ 1 (10) 1. The continued-fraction expansion of any real quadratic algebraic
 - **转写说明:** clean mathematical typography
 
@@ -1580,9 +1616,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.340 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 +
-$$
+```
 
 - **原始转写:** `2(1 +`
 - **英文上下文:** 2 and expres- √ 5)). For complex irrational-
@@ -1610,9 +1648,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.340 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \tau _{d} =
-$$
+```
 
 - **原始转写:** `τd =`
 - **英文上下文:** that integer. is, if d -1 is a multiple of 4), then τd = Quadratic Irrationalities irrationalities τd as fundamental algebraic integers of
@@ -1640,9 +1680,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.340 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aX^{2}+bX+c =
-$$
+```
 
 - **原始转写:** `aX2+bX+c =`
 - **英文上下文:** ratic polynomial equation aX2+bX+c = 0 as a rational
@@ -1661,7 +1703,7 @@ $$
 ### F40. equation-or-identity · PDF p.340 · `high`
 
 $$
-D, where D = b^{2} -4ac
+D, \text{where} D = b^{2} -4ac
 $$
 
 - **原始转写:** `D, where D = b2-4ac`
@@ -1690,9 +1732,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.340 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aX^{2}+bX+
-$$
+```
 
 - **原始转写:** `aX2+bX+`
 - **英文上下文:** known as the discriminant of the polynomial aX2+bX+
@@ -1710,9 +1754,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.341 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -2 + i -1 +
-$$
+```
 
 - **原始转写:** `-2 + i-1 +`
 - **英文上下文:** IV. Branches of Mathematics + i 1 + i
@@ -1720,9 +1766,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.341 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1 + i 2 +
-$$
+```
 
 - **原始转写:** `1 + i2 +`
 - **英文上下文:** -1 + i + i -2 -1
@@ -1740,9 +1788,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.341 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -2 - i -1 -
-$$
+```
 
 - **原始转写:** `-2 - i-1 -`
 - **英文上下文:** -2 -1 - i 1 - i
@@ -1750,9 +1800,11 @@ $$
 
 ### F49. mathematical-expression · PDF p.341 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1 - i 2 -
-$$
+```
 
 - **原始转写:** `1 - i2 -`
 - **英文上下文:** -1 - i - i Figure 2 The Gaussian integers are the vertices of this lattice of squares tiling the complex plane.
@@ -1761,11 +1813,11 @@ $$
 ### F50. mathematical-expression · PDF p.341 · `medium`
 
 $$
-{0, \pm 1, \pm 2, . . . }
+{0, \pm 1, \pm 2,... }
 $$
 
-- **原始转写:** `{0, ±1, ±2, . . . }`
-- **英文上下文:** integers, {0, ±1, ±2, . . . } is our “founding example” of a
+- **原始转写:** `{0, ±1, ±2,...}`
+- **英文上下文:** integers, {0, ±1, ±2,...} is our “founding example” of a
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F51. mathematical-expression · PDF p.341 · `high`
@@ -1810,9 +1862,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \alpha ^{′} = u -
-$$
+```
 
 - **原始转写:** `α′= u -`
 - **英文上下文:** to what we may call its algebraic conjugate α′= u -
@@ -1830,9 +1884,11 @@ $$
 
 ### F57. mathematical-expression · PDF p.342 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 -
-$$
+```
 
 - **原始转写:** `2(1 -`
 - **英文上下文:** √ and ±1 -3); multiplication by any of these units v
@@ -1840,9 +1896,11 @@ $$
 
 ### F58. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \tau _{d} =
-$$
+```
 
 - **原始转写:** `τd =`
 - **英文上下文:** quadratic irrationalities τd: if d is not congruent to 1 factorize as products of irreducible elements in Rd? We if d is congruent to 1 modulo 4, then τd =1 will see shortly that if a prime number does factorize
@@ -1850,9 +1908,11 @@ $$
 
 ### F59. equation-or-identity · PDF p.342 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -_{2}^{d}\tau (1^{d} +, whiled)
-$$
+```
 
 - **原始转写:** `d= -2τ(1d +, whiled)`
 - **英文上下文:** √ d, so obviously τ′ d= 1
@@ -1870,9 +1930,11 @@ $$
 
 ### F61. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{d} 1 d) = 1 -\tau _{d}
-$$
+```
 
 - **原始转写:** `d= 1d) = 1 -τd`
 - **英文上下文:** d) √
@@ -1880,9 +1942,11 @@ $$
 
 ### F62. mathematical-expression · PDF p.342 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 - \alpha \mapsto \alpha ^{′}
-$$
+```
 
 - **原始转写:** `2(1 - α ↦α′`
 - **英文上下文:** d) √
@@ -1904,14 +1968,14 @@ $$
 13172952 = = = = = ( ( ( ( (11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),
 $$
 
-- **原始转写:** `13172952 = = = = = ( ( ( ( (11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),`
-- **英文上下文:** out the algebraic conjugate of a polynomial expression like αβ + 2γ2, where α, β, and γ are numbers in Rd, ... τd =
+- **原始转写:** `13172952 = = = = = (((((11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),`
+- **英文上下文:** out the algebraic conjugate of a polynomial expression like αβ + 2γ2, where α, β, and γ are numbers in Rd,... τd =
 - **转写说明:** clean mathematical typography
 
 ### F65. mathematical-expression · PDF p.342 · `high`
 
 $$
-\alpha ^{′}\beta ^{′}+ 2\gamma ^{′ 2} .
+\alpha ^{\\text{prime}}\beta ^{\\text{prime}}+ 2\gamma ^{\\text{prime} 2}.
 $$
 
 - **原始转写:** `α′β′+ 2γ′2.`
@@ -1951,7 +2015,7 @@ $$
 ### F69. mathematical-expression · PDF p.342 · `high`
 
 $$
-d and x^{2}+xy-^{1}
+d \text{and} x^{2}+xy-^{1}
 $$
 
 - **原始转写:** `d and x2+xy-1`
@@ -1991,7 +2055,7 @@ $$
 ### F73. equation-or-identity · PDF p.342 · `high`
 
 $$
-N(\alpha ) = \alpha \alpha ^{′} = \pm
+N(\alpha ) = \alpha \alpha ^{\\text{prime}} = \pm
 $$
 
 - **原始转写:** `N(α) = αα′= ±`
@@ -2021,7 +2085,7 @@ $$
 ### F76. equation-or-identity · PDF p.342 · `high`
 
 $$
-\beta = 1/\alpha ,
+\beta = 1/\alpha,
 $$
 
 - **原始转写:** `β = 1/α,`
@@ -2040,9 +2104,11 @@ $$
 
 ### F78. mathematical-expression · PDF p.343 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aX^{2} + bXY +
-$$
+```
 
 - **原始转写:** `aX2+ bXY +`
 - **英文上下文:** tially different” binary quadratic forms aX2+ bXY +
@@ -2050,9 +2116,11 @@ $$
 
 ### F79. inequality · PDF p.343 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (if d < -
-$$
+```
 
 - **原始转写:** `(if d < -`
 - **英文上下文:** (if d < -3 the only ones are ±1) but when d is positive,
@@ -2060,9 +2128,11 @@ $$
 
 ### F80. definition · PDF p.343 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aX^{2} + bXY + cY^{2} is b^{2} -4ac
-$$
+```
 
 - **原始转写:** `aX2+ bXY + cY2is b2-4ac`
 - **英文上下文:** cY2there are with discriminant equal to the fundamental discriminant D of Rd. (Recall that the discriminant unless d ≡1 mod 4, in which case it equals d.) In order to define a binary quadratic form aX2+
@@ -2070,9 +2140,11 @@ $$
 
 ### F81. definition · PDF p.343 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aX^{2} +
-$$
+```
 
 - **原始转写:** `aX2+`
 - **英文上下文:** In order to define a binary quadratic form aX2+
@@ -2090,9 +2162,11 @@ $$
 
 ### F83. mathematical-expression · PDF p.343 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 +
-$$
+```
 
 - **原始转写:** `2(1 +`
 - **英文上下文:** is 1 + √ 5). Since any power of a unit is again a unit, we immediately have a machine for producing infinitely
@@ -2140,9 +2214,11 @@ $$
 
 ### F88. equation-or-identity · PDF p.343 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{5} 2 +
-$$
+```
 
 - **原始转写:** `5= 2 +`
 - **英文上下文:** ε3 ε4 5, 2(7 + 3
@@ -2191,7 +2267,7 @@ $$
 ### F93. inequality · PDF p.343 · `high`
 
 $$
-\varepsilon _{d} > d^{d \eta} .
+\varepsilon _{d} > d^{d \eta}.
 $$
 
 - **原始转写:** `εd > ddη.`
@@ -2211,7 +2287,7 @@ $$
 ### F95. equation-or-identity · PDF p.343 · `high`
 
 $$
-rX + sY, Y^{′} = uX + vY
+rX + sY, Y^{\\text{prime}} = uX + vY
 $$
 
 - **原始转写:** `rX + sY, Y′= uX + vY`
@@ -2271,7 +2347,7 @@ $$
 ### F101. equation-or-identity · PDF p.344 · `high`
 
 $$
-\tau _{- 23} \cdot \tau \frac{′}{-}_{23} = 2 \cdot 3,
+\tau _{- 23} \cdot \tau \frac{\\text{prime} }{-}_{23} = 2 \cdot 3,
 $$
 
 - **原始转写:** `τ-23 · τ-′23= 2 · 3,`
@@ -2280,9 +2356,11 @@ $$
 
 ### F102. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 D = b^{2} -4ac =
-$$
+```
 
 - **原始转写:** `D = b2-4ac =`
 - **英文上下文:** of your choice with discriminant D = b2-4ac =
@@ -2291,7 +2369,7 @@ $$
 ### F103. mathematical-expression · PDF p.344 · `high`
 
 $$
-\tau _{- 23} \cdot \tau ^{′}
+\tau _{- 23} \cdot \tau ^{\\text{prime}}
 $$
 
 - **原始转写:** `τ-23 · τ′`
@@ -2300,9 +2378,11 @@ $$
 
 ### F104. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{- 23} 2 \cdot
-$$
+```
 
 - **原始转写:** `-23= 2 ·`
 - **英文上下文:** τ-23 · τ′ -23= 2 · 3, α · τ-23 + β · 2 -23u + 2v)
@@ -2341,7 +2421,7 @@ $$
 ### F108. mathematical-expression · PDF p.344 · `high`
 
 $$
-R_{- 23} ,
+R_{- 23},
 $$
 
 - **原始转写:** `R-23,`
@@ -2370,9 +2450,11 @@ $$
 
 ### F111. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 N(2) =
-$$
+```
 
 - **原始转写:** `N(2) =`
 - **英文上下文:** and N(2) = 4, and therefore be equal to 2, which can
@@ -2420,9 +2502,11 @@ $$
 
 ### F116. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 N(u \cdot \tau _{- 23} + v \cdot 2) = (\tau _{- 23} u + 2v)(\tau ^{′}
-$$
+```
 
 - **原始转写:** `N(u · τ-23 + v · 2) = (τ-23u + 2v)(τ′`
 - **英文上下文:** coefficients u, v: keep a and c within bounds as well). A big clue, and aid, here is that for any pair of relatively prime integers x, y if you evaluate your quadratic form aX2+bXY +cY2at
@@ -2430,9 +2514,11 @@ $$
 
 ### F117. mathematical-expression · PDF p.344 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{- 23} + 2v)
-$$
+```
 
 - **原始转写:** `-23u + 2v)`
 - **英文上下文:** -23= 2 · 3 is that all the α · τ-23 + β · 2 = 6u2+ 2uv + 4v2. 6U2+ 2UV + 4V2= 2 · (3U2+ UV + 2V2).
@@ -2440,9 +2526,11 @@ $$
 
 ### F118. equation-or-identity · PDF p.344 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 6u^{2} + 2uv + 4v^{2}.
-$$
+```
 
 - **原始转写:** `= 6u2+ 2uv + 4v2.`
 - **英文上下文:** α · τ-23 + β · 2 -23u + 2v) 6U2+ 2UV + 4V2= 2 · (3U2+ UV + 2V2).
@@ -2451,7 +2539,7 @@ $$
 ### F119. equation-or-identity · PDF p.344 · `high`
 
 $$
-a^{′}= ax^{2}+bxy+cy^{2},
+a^{\\text{prime}}= ax^{2}+bxy+cy^{2},
 $$
 
 - **原始转写:** `a′= ax2+bxy+cy2,`
@@ -2471,7 +2559,7 @@ $$
 ### F121. mathematical-expression · PDF p.344 · `high`
 
 $$
-a^{′}X^{2} +b^{′}XY +c^{′}Y^{2}
+a^{\\text{prime}}X^{2} +b^{\\text{prime}}XY +c^{\\text{prime}}Y^{2}
 $$
 
 - **原始转写:** `a′X2+b′XY +c′Y2`
@@ -2511,7 +2599,7 @@ $$
 ### F125. equation-or-identity · PDF p.345 · `high`
 
 $$
-u \cdot \tau _{- 23} + v \cdot 2 = \gamma \cdot (r\tau _{- 23} + s) = r\gamma \tau _{- 23} + s\gamma .
+u \cdot \tau _{- 23} + v \cdot 2 = \gamma \cdot (r\tau _{- 23} + s) = r\gamma \tau _{- 23} + s\gamma.
 $$
 
 - **原始转写:** `u · τ-23 + v · 2 = γ · (rτ-23 + s) = rγτ-23 + sγ.`
@@ -2561,7 +2649,7 @@ $$
 ### F130. mathematical-expression · PDF p.345 · `high`
 
 $$
-\cdot (3U^{2} +UV +2V^{2}) and 2\cdot (6R^{2}+RS +S^{2})
+\cdot (3U^{2} +UV +2V^{2}) \text{and} 2\cdot (6R^{2}+RS +S^{2})
 $$
 
 - **原始转写:** `·(3U2+UV +2V2) and 2·(6R2+RS +S2)`
@@ -2631,7 +2719,7 @@ $$
 ### F137. mathematical-expression · PDF p.346 · `high`
 
 $$
-I^{′}\cdot J^{′}
+I^{\\text{prime}}\cdot J^{\\text{prime}}
 $$
 
 - **原始转写:** `I′· J′`
@@ -2650,9 +2738,11 @@ $$
 
 ### F139. equation-or-identity · PDF p.346 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w_{- 1} = 4, w_{- 3} =
-$$
+```
 
 - **原始转写:** `w-1 = 4, w-3 =`
 - **英文上下文:** of roots of unity in Rd, then w-1 = 4, w-3 = 6 and
@@ -2671,7 +2761,7 @@ $$
 ### F141. equation-or-identity · PDF p.346 · `high`
 
 $$
-N(x\alpha + y\beta ) == (x\alpha \alpha \alpha ^{′}x +^{2} y\beta )(x\alpha + (\alpha \beta ^{′}+^{′} \alpha + y\beta ^{′}\beta )xy^{′}) + \beta \beta ^{′}y^{2}.
+N(x\alpha + y\beta ) == (x\alpha \alpha \alpha ^{\\text{prime}}x +^{2} y\beta )(x\alpha + (\alpha \beta ^{\\text{prime}}+^{\\text{prime}} \alpha + y\beta ^{\\text{prime}}\beta )xy^{\\text{prime}}) + \beta \beta ^{\\text{prime}}y^{2}.
 $$
 
 - **原始转写:** `N(xα + yβ) == (xα αα′x +2 yβ)(xα+ (αβ′+′ α+ yβ′β)xy′) + ββ′y2.`
@@ -2690,9 +2780,11 @@ $$
 
 ### F143. mathematical-expression · PDF p.347 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1 -2\sqrt{}p
-$$
+```
 
 - **原始转写:** `1 -2√p`
 - **英文上下文:** r < 1 there is a computable constant C(r) such that hd >1
@@ -2710,9 +2802,11 @@ $$
 
 ### F145. mathematical-expression · PDF p.347 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p_{p | D} + 1 \cdot \log |D|
-$$
+```
 
 - **原始转写:** `p|Dp + 1· log |D|`
 - **英文上下文:** hd >1 if (D, 5077) = 1. It is a striking lacuna in our theory that, even today,
@@ -2741,18 +2835,20 @@ $$
 ### F148. equation-or-identity · PDF p.347 · `high`
 
 $$
-j(z) = e+^{-} 21 493 760 e^{2 \pi i z}+ 744 +_{4} 196 884 e_{\pi i z}+ 864 299 970 e_{6 \pi i z}^{2 \pi i z} + \cdot \cdot \cdot .
+j(z) = e+^{-} 21 493 760 e^{2 \pi i z}+ 744 +_{4} 196 884 e_{\pi i z}+ 864 299 970 e_{6 \pi i z}^{2 \pi i z} + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `j(z) = e+- 21 493 760 e2πiz+ 744 +4 196 884 eπiz+ 864 299 970 e2πiz6πiz+ · · · .`
+- **原始转写:** `j(z) = e+- 21 493 760 e2πiz+ 744 +4 196 884 eπiz+ 864 299 970 e2πiz6πiz+ · · ·.`
 - **英文上下文:** makes a wonderful tool available for us: the classical elliptic modular function of klein [VI.57], (13) This function, also colloquially referred to as the
 - **转写说明:** clean mathematical typography
 
 ### F149. equation-or-identity · PDF p.347 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z = x +
-$$
+```
 
 - **原始转写:** `z = x +`
 - **英文上下文:** “j-function,” converges for complex numbers z = x +
@@ -2761,7 +2857,7 @@ $$
 ### F150. inequality · PDF p.347 · `high`
 
 $$
-y with y > 0. If z = x + iy and z^{′}= x^{′}+ iy^{′}
+y with y > 0. \text{if} z = x + iy \text{and} z^{\\text{prime}}= x^{\\text{prime}}+ iy^{\\text{prime}}
 $$
 
 - **原始转写:** `y with y > 0. If z = x + iy and z′= x′+ iy′`
@@ -2771,7 +2867,7 @@ $$
 ### F151. equation-or-identity · PDF p.347 · `high`
 
 $$
-j(z) = j(z^{′})
+j(z) = j(z^{\\text{prime}})
 $$
 
 - **原始转写:** `j(z) = j(z′)`
@@ -2781,7 +2877,7 @@ $$
 ### F152. equation-or-identity · PDF p.347 · `high`
 
 $$
-z^{′} = (az + b)/(cz + d), where a, b, c, and d
+z^{\\text{prime}} = (az + b)/(cz + d), \text{where} a, b, c, \text{and} d
 $$
 
 - **原始转写:** `z′= (az + b)/(cz + d), where a, b, c, and d`
@@ -2790,9 +2886,11 @@ $$
 
 ### F153. equation-or-identity · PDF p.347 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ad -bc =
-$$
+```
 
 - **原始转写:** `ad -bc =`
 - **英文上下文:** are ordinary integers such that ad -bc = 1). We can
@@ -2810,9 +2908,11 @@ $$
 
 ### F155. mathematical-expression · PDF p.347 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 j(\tau _{d}):
-$$
+```
 
 - **原始转写:** `j(τd):`
 - **英文上下文:** And here are the corresponding nine values of j(τd):
@@ -2820,9 +2920,11 @@ $$
 
 ### F156. equation-or-identity · PDF p.347 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \alpha = x +
-$$
+```
 
 - **原始转写:** `α = x +`
 - **英文上下文:** algebraic number α = x + iy with y > 0 has the prop-
@@ -2850,9 +2952,11 @@ $$
 
 ### F159. equation-or-identity · PDF p.348 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -^{- 2 \pi i \tau d}e^{\pi}
-$$
+```
 
 - **原始转写:** `-2πiτd= -eπ`
 - **英文上下文:** √ factorization property of the ring R-1 of Gaussian integers. That any prime number p of the form 4k + 1 is the first term of the power series for j(τ-163) (see
@@ -2880,9 +2984,11 @@ $$
 
 ### F162. inequality · PDF p.348 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{2 \pi n\tau d}n >
-$$
+```
 
 - **原始转写:** `2πnτd(n >`
 - **英文上下文:** since all the terms e2πnτd(n > 0) that appear in the
@@ -2895,13 +3001,13 @@ $$
 $$
 
 - **原始转写:** `183353233293+ 744 + · · ·`
-- **英文上下文:** it is 2183353233293+ 744 + · · · , which works out as
+- **英文上下文:** it is 2183353233293+ 744 + · · ·, which works out as
 - **转写说明:** expression appears truncated
 
 ### F164. mathematical-expression · PDF p.348 · `high`
 
 $$
-.5 \times 10^{- 13} .
+.5 \times 10^{- 13}.
 $$
 
 - **原始转写:** `.5 × 10-13.`
@@ -2921,10 +3027,10 @@ $$
 ### F166. mathematical-expression · PDF p.348 · `high`
 
 $$
-c, m+c, 2m+c, . . .
+c, m+c, 2m+c,...
 $$
 
-- **原始转写:** `c, m+c, 2m+c, . . .`
+- **原始转写:** `c, m+c, 2m+c,...`
 - **英文上下文:** that there are infinitely many primes in the arithmetic may be expressed as a sum of two squares, p = a2+b2 with 0 < a ⩽b, then it has only one such expression. are relatively prime. A more precise version of his result
 - **转写说明:** clean mathematical typography
 
@@ -2950,9 +3056,11 @@ $$
 
 ### F169. equation-or-identity · PDF p.348 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^{2} + b^{2} = (a + ib)(a -ib), with i =
-$$
+```
 
 - **原始转写:** `a2+ b2= (a + ib)(a -ib), with i =`
 - **英文上下文:** our query: for q equal either to 4 or to an odd prime, √ -1, then we can let A(x) be the number of primes ℓ< x that are quad-
@@ -3011,7 +3119,7 @@ $$
 ### F175. mathematical-expression · PDF p.349 · `high`
 
 $$
-X^{3} + 3 491 750X^{2} -5 151 296 875+ 12 771 880 859 375X .
+X^{3} + 3 491 750X^{2} -5 151 296 875+ 12 771 880 859 375X.
 $$
 
 - **原始转写:** `X3+ 3 491 750X2-5 151 296 875+ 12 771 880 859 375X.`
@@ -3030,9 +3138,11 @@ $$
 
 ### F177. equation-or-identity · PDF p.349 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(X) = X^{n} +
-$$
+```
 
 - **原始转写:** `P(X) = Xn+`
 - **英文上下文:** assumed to be complex numbers. If P(X) = Xn+
@@ -3050,9 +3160,11 @@ $$
 
 ### F179. equation-or-identity · PDF p.349 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(Θ) =
-$$
+```
 
 - **原始转写:** `P(Θ) =`
 - **英文上下文:** if Θ is a complex number such that P(Θ) = 0, or,
@@ -3085,7 +3197,7 @@ P(X) = (X -Θ_{1})(X -Θ_{2}) \cdot \cdot \cdot (X -Θ_{n})
 $$
 
 - **原始转写:** `P(X) = (X -Θ1)(X -Θ2) · · · (X -Θn)`
-- **英文上下文:** mial of degree n factors into a product of n linear polynomials. That is, for some complex numbers Θ1, Θ2, . . . , Θn that are in fact precisely the roots of the polynomial P(X).
+- **英文上下文:** mial of degree n factors into a product of n linear polynomials. That is, for some complex numbers Θ1, Θ2,..., Θn that are in fact precisely the roots of the polynomial P(X).
 - **转写说明:** clean mathematical typography
 
 ### F183. mathematical-expression · PDF p.349 · `high`
@@ -3115,7 +3227,7 @@ $$
 $$
 
 - **原始转写:** `ζζ56 = = -112(15 + -1) + i1`
-- **英文上下文:** √ , 3) 3X +
+- **英文上下文:** √, 3) 3X +
 - **转写说明:** clean mathematical typography
 
 ### F186. mathematical-expression · PDF p.350 · `high`
@@ -3130,9 +3242,11 @@ $$
 
 ### F187. mathematical-expression · PDF p.350 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{3} +
-$$
+```
 
 - **原始转写:** `3X +`
 - **英文上下文:** 2(1 + i 3) cd = εhd d,
@@ -3145,17 +3259,19 @@ $$
 $$
 
 - **原始转写:** `n) · · · (X -ζn-1`
-- **英文上下文:** the regular n-gon is classically constructible if and only Xn-1 = (X -1)(X -ζn)(X -ζ2 ). n
+- **英文上下文:** the regular n-gon is classically constructible if and only Xn-1 = (X -1)(X -ζn)(X -ζ2). n
 - **转写说明:** clean mathematical typography
 
 ### F189. equation-or-identity · PDF p.350 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X^{n} -1 = (X -1)(X -\zeta _{n})(X -\zeta ^{2}
-$$
+```
 
 - **原始转写:** `Xn-1 = (X -1)(X -ζn)(X -ζ2`
-- **英文上下文:** Gauss showed that if n > 2 is a prime number then the regular n-gon is classically constructible if and only n) · · · (X -ζn-1 ).
+- **英文上下文:** Gauss showed that if n > 2 is a prime number then the regular n-gon is classically constructible if and only n) · · · (X -ζn-1).
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F190. equation-or-identity · PDF p.350 · `high`
@@ -3200,9 +3316,11 @@ $$
 
 ### F194. integral · PDF p.351 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pm i^{(p - 1 )/ 2} \intp = \zeta _{p} + \sigma _{p}(2)\zeta ^{2}
-$$
+```
 
 - **原始转写:** `±i(p-1)/2\intp = ζp + σp(2)ζ2`
 - **英文上下文:** simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums: p+ σp(3)ζ3 p+ · · ·
@@ -3250,12 +3368,14 @@ $$
 
 ### F199. equation-or-identity · PDF p.351 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(X) = X^{n} + a_{1}X^{n - 1} + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `P(X) = Xn+ a1Xn-1+ · · · +`
-- **英文上下文:** Θn+ a1Θn-1+ · · · + an-1Θ + an = 0 that Θ satisfies, where the coefficients ai are rational numbers. The cor- . an-1X + an is unique, since if there were two of them
+- **英文上下文:** Θn+ a1Θn-1+ · · · + an-1Θ + an = 0 that Θ satisfies, where the coefficients ai are rational numbers. The cor-. an-1X + an is unique, since if there were two of them
 - **转写说明:** expression appears truncated
 
 ### F200. mathematical-expression · PDF p.351 · `high`
@@ -3311,7 +3431,7 @@ $$
 ### F205. mathematical-expression · PDF p.351 · `high`
 
 $$
-(\pi a/p)^{\sigma p (a)} ,
+(\pi a/p)^{\sigma p (a)},
 $$
 
 - **原始转写:** `(πa/p)σp(a),`
@@ -3360,9 +3480,11 @@ $$
 
 ### F210. equation-or-identity · PDF p.351 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =\zeta \frac{5}{5} --\zeta \zeta \frac{-}{-}\frac{1}{2}
-$$
+```
 
 - **原始转写:** `=ζ55 --ζζ--12`
 - **英文上下文:** √ sin1 sin2 5π
@@ -3371,7 +3493,7 @@ $$
 ### F211. mathematical-expression · PDF p.351 · `high`
 
 $$
-P^{′}(X)
+P^{\\text{prime}}(X)
 $$
 
 - **原始转写:** `P′(X)`
@@ -3440,9 +3562,11 @@ $$
 
 ### F218. equation-or-identity · PDF p.351 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(X) = X^{3} -X -
-$$
+```
 
 - **原始转写:** `P(X) = X3-X -`
 - **英文上下文:** Θ is P(X) = X3-X -1, then, according to this view,
@@ -3451,11 +3575,11 @@ $$
 ### F219. mathematical-expression · PDF p.352 · `high`
 
 $$
-A_{j}(T_{1}, T_{2}, . . . , T_{n})
+A_{j}(T_{1}, T_{2},..., T_{n})
 $$
 
-- **原始转写:** `Aj(T1, T2, . . . , Tn)`
-- **英文上下文:** the symmetric polynomials Aj(T1, T2, . . . , Tn), and sim-
+- **原始转写:** `Aj(T1, T2,..., Tn)`
+- **英文上下文:** the symmetric polynomials Aj(T1, T2,..., Tn), and sim-
 - **转写说明:** clean mathematical typography
 
 ### F220. mathematical-expression · PDF p.352 · `high`
@@ -3471,21 +3595,23 @@ $$
 ### F221. mathematical-expression · PDF p.352 · `high`
 
 $$
-(-1)^{j}A_{j}(T_{1}, T_{2}, . . . , T_{n})X^{n - j} .
+(-1)^{j}A_{j}(T_{1}, T_{2},..., T_{n})X^{n - j}.
 $$
 
-- **原始转写:** `(-1)jAj(T1, T2, . . . , Tn)Xn-j.`
+- **原始转写:** `(-1)jAj(T1, T2,..., Tn)Xn-j.`
 - **英文上下文:** (X -Ti) = Xn+ tor space that preserves an integer lattice) satisfies a monic polynomial identity with integer coefficients. i=1
 - **转写说明:** clean mathematical typography
 
 ### F222. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (X -T_{i}) = X^{n} +
-$$
+```
 
 - **原始转写:** `(X -Ti) = Xn+`
-- **英文上下文:** \sum tor space that preserves an integer lattice) satisfies a (-1)jAj(T1, T2, . . . , Tn)Xn-j.
+- **英文上下文:** \sum tor space that preserves an integer lattice) satisfies a (-1)jAj(T1, T2,..., Tn)Xn-j.
 - **转写说明:** expression appears truncated
 
 ### F223. equation-or-identity · PDF p.352 · `high`
@@ -3495,7 +3621,7 @@ j=1
 $$
 
 - **原始转写:** `j=1`
-- **英文上下文:** monic polynomial identity with integer coefficients. i=1 To see just how useful this remark is for finding poly- The polynomial Aj(T1, T2, . . . , Tn) is homogeneous of
+- **英文上下文:** monic polynomial identity with integer coefficients. i=1 To see just how useful this remark is for finding poly- The polynomial Aj(T1, T2,..., Tn) is homogeneous of
 - **转写说明:** clean mathematical typography
 
 ### F224. equation-or-identity · PDF p.352 · `high`
@@ -3505,26 +3631,26 @@ i=1
 $$
 
 - **原始转写:** `i=1`
-- **英文上下文:** (-1)jAj(T1, T2, . . . , Tn)Xn-j. monic polynomial identity with integer coefficients. j=1 To see just how useful this remark is for finding poly-
+- **英文上下文:** (-1)jAj(T1, T2,..., Tn)Xn-j. monic polynomial identity with integer coefficients. j=1 To see just how useful this remark is for finding poly-
 - **转写说明:** clean mathematical typography
 
 ### F225. mathematical-expression · PDF p.352 · `high`
 
 $$
-A_{j}(T_{1}, T_{2}, . . . , T_{n})
+A_{j}(T_{1}, T_{2},..., T_{n})
 $$
 
-- **原始转写:** `Aj(T1, T2, . . . , Tn)`
-- **英文上下文:** The polynomial Aj(T1, T2, . . . , Tn) is homogeneous of
+- **原始转写:** `Aj(T1, T2,..., Tn)`
+- **英文上下文:** The polynomial Aj(T1, T2,..., Tn) is homogeneous of
 - **转写说明:** clean mathematical typography
 
 ### F226. equation-or-identity · PDF p.352 · `high`
 
 $$
-A_{n}(T_{1}, T_{2}, . . . , T_{n}) = T_{1} \cdot T_{2} \cdot \cdot \cdot \cdot \cdot T_{n},
+A_{n}(T_{1}, T_{2},..., T_{n}) = T_{1} \cdot T_{2} \cdot \cdot \cdot \cdot \cdot T_{n},
 $$
 
-- **原始转写:** `An(T1, T2, . . . , Tn) = T1 · T2 · · · · · Tn,`
+- **原始转写:** `An(T1, T2,..., Tn) = T1 · T2 · · · · · Tn,`
 - **英文上下文:** roots: beautiful calculation! If, however, you are familiar with linear algebra, then a less painful route is to form the four-dimensional vector space over the rational num-
 - **转写说明:** clean mathematical typography
 
@@ -3541,18 +3667,20 @@ $$
 ### F228. equation-or-identity · PDF p.352 · `high`
 
 $$
-A_{1}(T_{1}, T_{2}, . . . , T_{n}) = T_{1} + T_{2} + \cdot \cdot \cdot + T_{n},
+A_{1}(T_{1}, T_{2},..., T_{n}) = T_{1} + T_{2} + \cdot \cdot \cdot + T_{n},
 $$
 
-- **原始转写:** `A1(T1, T2, . . . , Tn) = T1 + T2 + · · · + Tn,`
+- **原始转写:** `A1(T1, T2,..., Tn) = T1 + T2 + · · · + Tn,`
 - **英文上下文:** Xn-1is given by the sum of the roots: independent when the scalars are rational). Multiplication by this vector space, and one can compute its character-
 - **转写说明:** clean mathematical typography
 
 ### F229. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(T) =
-$$
+```
 
 - **原始转写:** `P(T) =`
 - **英文上下文:** that P(T) = 0, and this translates into the statement
@@ -3560,9 +3688,11 @@ $$
 
 ### F230. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A_{2}(T_{1}, T_{2}, T_{3}) = T_{2 1}{T(T_{2} +_{1} + T T_{2}T_{2} +_{3} + T T_{3})_{3 2}T -_{1}(T_{2}
-$$
+```
 
 - **原始转写:** `A2(T1, T2, T3) = T21{T(T2 +1 + T T2T2 +3 + T T3)32T -1(T 2`
 - **英文上下文:** lead us to study, in complete generality, fields of algebraic numbers and rings of algebraic integers. A num- =1 1+ T 2
@@ -3570,9 +3700,11 @@ $$
 
 ### F231. mathematical-expression · PDF p.352 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +_{1} T\frac{2}{2}+ T\frac{2}{3})}.
-$$
+```
 
 - **原始转写:** `1+ T 22+ T 23)}.`
 - **英文上下文:** 2{(T1 + T2 + T3)2 -(T 2 =1 many algebraic numbers. A standard result tells us that It is of major importance to this theory, and more
@@ -3591,7 +3723,7 @@ $$
 ### F233. equation-or-identity · PDF p.353 · `high`
 
 $$
-\iota (x + y) = \iota (x) + \iota (y) and \iota (x \cdot y) = \iota (x) \cdot \iota (y)
+\iota (x + y) = \iota (x) + \iota (y) \text{and} \iota (x \cdot y) = \iota (x) \cdot \iota (y)
 $$
 
 - **原始转写:** `ι(x + y) = ι(x) + ι(y) and ι(x · y) = ι(x) · ι(y)`
@@ -3601,21 +3733,21 @@ $$
 ### F234. equation-or-identity · PDF p.353 · `high`
 
 $$
-a_{j}(x) = A_{j}(x_{1}, x_{2}, . . . , x_{n}),
+a_{j}(x) = A_{j}(x_{1}, x_{2},..., x_{n}),
 $$
 
-- **原始转写:** `aj(x) = Aj(x1, x2, . . . , xn),`
-- **英文上下文:** the images of x under the n different embeddings of K into C. We then let where Aj(X1, X2, . . . , Xn) is the jth symmetric polynomial of section 14 above. (Because the polynomials Aj
+- **原始转写:** `aj(x) = Aj(x1, x2,..., xn),`
+- **英文上下文:** the images of x under the n different embeddings of K into C. We then let where Aj(X1, X2,..., Xn) is the jth symmetric polynomial of section 14 above. (Because the polynomials Aj
 - **转写说明:** clean mathematical typography
 
 ### F235. mathematical-expression · PDF p.353 · `high`
 
 $$
-A_{j}(X_{1}, X_{2}, . . . , X_{n})
+A_{j}(X_{1}, X_{2},..., X_{n})
 $$
 
-- **原始转写:** `Aj(X1, X2, . . . , Xn)`
-- **英文上下文:** where Aj(X1, X2, . . . , Xn) is the jth symmetric polyno-
+- **原始转写:** `Aj(X1, X2,..., Xn)`
+- **英文上下文:** where Aj(X1, X2,..., Xn) is the jth symmetric polyno-
 - **转写说明:** clean mathematical typography
 
 ### F236. mathematical-expression · PDF p.353 · `high`
@@ -3671,7 +3803,7 @@ $$
 ### F241. definition · PDF p.353 · `high`
 
 $$
-⟨x, y⟩= trace_{K/ \mathbb{Q}} (x \cdot y),
+\langle x, y\rangle = trace_{K/ \mathbb{Q}} (x \cdot y),
 $$
 
 - **原始转写:** `⟨x, y⟩= traceK/Q(x · y),`
@@ -3681,27 +3813,27 @@ $$
 ### F242. mathematical-expression · PDF p.353 · `high`
 
 $$
-a_{j}(Θ_{1}, Θ_{2}, . . . , Θ_{n})
+a_{j}(Θ_{1}, Θ_{2},..., Θ_{n})
 $$
 
-- **原始转写:** `aj(Θ1, Θ2, . . . , Θn)`
-- **英文上下文:** ordinary integers aj(Θ1, Θ2, . . . , Θn), where the num-
+- **原始转写:** `aj(Θ1, Θ2,..., Θn)`
+- **英文上下文:** ordinary integers aj(Θ1, Θ2,..., Θn), where the num-
 - **转写说明:** clean mathematical typography
 
 ### F243. mathematical-expression · PDF p.353 · `high`
 
 $$
-{Θ_{1}, Θ_{2}, . . . , Θ_{n}}
+{Θ_{1}, Θ_{2},..., Θ_{n}}
 $$
 
-- **原始转写:** `{Θ1, Θ2, . . . , Θn}`
-- **英文上下文:** a finite set {Θ1, Θ2, . . . , Θn}, such that any other alge-
+- **原始转写:** `{Θ1, Θ2,..., Θn}`
+- **英文上下文:** a finite set {Θ1, Θ2,..., Θn}, such that any other alge-
 - **转写说明:** clean mathematical typography
 
 ### F244. mathematical-expression · PDF p.353 · `medium`
 
 $$
-(x, y) \mapsto ⟨x, y⟩
+(x, y) \mapsto \langle x, y\rangle
 $$
 
 - **原始转写:** `(x, y) ↦⟨x, y⟩`
@@ -3721,10 +3853,10 @@ $$
 ### F246. definition · PDF p.353 · `high`
 
 $$
-⟨Θ_{i}, Θ_{j}⟩, for {Θ_{1}, Θ_{2}, . . . , Θ_{n}}
+\langle Θ_{i}, Θ_{j}\rangle, \text{for} {Θ_{1}, Θ_{2},..., Θ_{n}}
 $$
 
-- **原始转写:** `⟨Θi, Θj⟩, for {Θ1, Θ2, . . . , Θn}`
+- **原始转写:** `⟨Θi, Θj⟩, for {Θ1, Θ2,..., Θn}`
 - **英文上下文:** The discriminant of K, denoted D(K), is defined to be the determinant [III.15] of the matrix whose ij-entry IV. Branches of Mathematics
 - **转写说明:** clean mathematical typography
 
@@ -3741,7 +3873,7 @@ $$
 ### F248. mathematical-expression · PDF p.354 · `high`
 
 $$
-|\omega \omega ^{′}|, where \omega ^{′}
+|\omega \omega ^{\\text{prime}}|, \text{where} \omega ^{\\text{prime}}
 $$
 
 - **原始转写:** `|ωω′|, where ω′`
@@ -3771,7 +3903,7 @@ $$
 ### F251. equation-or-identity · PDF p.354 · `high`
 
 $$
-\omega \omega ^{′}= \pm p
+\omega \omega ^{\\text{prime}}= \pm p
 $$
 
 - **原始转写:** `ωω′= ±p`
@@ -3790,9 +3922,11 @@ $$
 
 ### F253. equation-or-identity · PDF p.354 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega = -1 +
-$$
+```
 
 - **原始转写:** `ω = -1 +`
 - **英文上下文:** concrete example, the Gaussian integer ω = -1 + i and
@@ -3800,9 +3934,11 @@ $$
 
 ### F254. equation-or-identity · PDF p.354 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega = -1 -
-$$
+```
 
 - **原始转写:** `ω = -1 -`
 - **英文上下文:** Basic Texts its complex conjugate) ¯ First, I list three classics that require a minimum of absolute value 2) that control the number of solutions
@@ -3831,7 +3967,7 @@ $$
 ### F257. mathematical-expression · PDF p.354 · `high`
 
 $$
-\alpha \mapsto \alpha ^{′}
+\alpha \mapsto \alpha ^{\\text{prime}}
 $$
 
 - **原始转写:** `α ↦α′`
@@ -3857,19 +3993,19 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log ( 1 2 ( 1 + 5 )) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · · , (10) 1.
+> The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log (1 2 (1 + 5)) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · ·, (10) 1.
 
 ### T4. 公式性陈述 · PDF p.338-355 · `medium`
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A generalization of equations (5) and (10) (the “analytic formula for the L -function attached to quadratic Dirichlet characters”) gives a very surprising formula for the conditionally convergent sum of terms ± 1 /n , where n runs through positive integers relatively prime to a fixed integer and the sign of ± 1 /n corresponds to whether n is a quadratic residue, or nonresidue modulo that integer.
+> A generalization of equations (5) and (10) (the “analytic formula for the L -function attached to quadratic Dirichlet characters”) gives a very surprising formula for the conditionally convergent sum of terms ± 1 /n, where n runs through positive integers relatively prime to a fixed integer and the sign of ± 1 /n corresponds to whether n is a quadratic residue, or nonresidue modulo that integer.
 
 ### T5. 公式性陈述 · PDF p.338-355 · `medium`
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Quadratic Irrationalities The quadratic formula √ b 2 - 4 ac X = - b ± 2 a gives the solutions (usually two) to the general quadratic polynomial equation aX 2 + bX + c = 0 as a rational √ D , where D = b 2 - 4 ac is expression of the number known as the discriminant of the polynomial aX 2 + bX + c , or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2 .
+> Quadratic Irrationalities The quadratic formula √ b 2 - 4 ac X = - b ± 2 a gives the solutions (usually two) to the general quadratic polynomial equation aX 2 + bX + c = 0 as a rational √ D, where D = b 2 - 4 ac is expression of the number known as the discriminant of the polynomial aX 2 + bX + c, or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2.
 
 ### T6. 公式性陈述 · PDF p.338-355 · `medium`
 
@@ -3881,7 +4017,7 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Nicholas Chuquet, for example, in his 1484 manuscript, Le Triparty , raised the question of whether or not there is a number whose triple is four plus its square and he comes to the conclusion that there is no such number because the quadratic formula applied to this problem yields “impossible” numbers, i.e., complex quadratic irrationalities in our terminology.
+> Nicholas Chuquet, for example, in his 1484 manuscript, Le Triparty, raised the question of whether or not there is a number whose triple is four plus its square and he comes to the conclusion that there is no such number because the quadratic formula applied to this problem yields “impossible” numbers, i.e., complex quadratic irrationalities in our terminology.
 
 ### T8. 公式性陈述 · PDF p.338-355 · `medium`
 
@@ -3905,7 +4041,7 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This equals x 2 - dy 2 when √ √ 4 (d - 1 )y 2 when τ d = 1 d and x 2 + xy - 1 2 ( 1 + d) . τ d = The norm turns out to be multiplicative , meaning that N(αβ) = N(α)N(β) , as you can directly check by multiplying out the formula for the norm of each factor and comparing with the norm of the product.
+> This equals x 2 - dy 2 when √ √ 4 (d - 1)y 2 when τ d = 1 d and x 2 + xy - 1 2 (1 + d). τ d = The norm turns out to be multiplicative, meaning that N(αβ) = N(α)N(β), as you can directly check by multiplying out the formula for the norm of each factor and comparing with the norm of the product.
 
 ### T12. 理论陈述 · PDF p.338-355 · `medium`
 
@@ -3917,13 +4053,13 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, there is a deep theorem of Hua (1942) that tells √ d (for a proof of it along with a us that ε d < ( 4 e 2 d) historical discussion of such estimates, see chapters 3 and 8 in Narkiewicz (1973)).
+> For example, there is a deep theorem of Hua (1942) that tells √ d (for a proof of it along with a us that ε d < (4 e 2 d) historical discussion of such estimates, see chapters 3 and 8 in Narkiewicz (1973)).
 
 ### T14. 定理 · PDF p.338-355 · `high`
 
 **中文导读：** 这是“代数数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This follows from a famous theorem of Brauer (1947) and Siegel (1935); for a proof of the Brauer-Siegel theorem, see theorem 8.2 of chapter 8 in Narkiewicz (1973) or Lang (1970).) Binary Quadratic Forms and the Unique Factorization Property The principle of unique factorization is an all-important fact for the ring of ordinary integers Z .
+> This follows from a famous theorem of Brauer (1947) and Siegel (1935); for a proof of the Brauer-Siegel theorem, see theorem 8.2 of chapter 8 in Narkiewicz (1973) or Lang (1970).) Binary Quadratic Forms and the Unique Factorization Property The principle of unique factorization is an all-important fact for the ring of ordinary integers Z.
 
 ### T15. 理论陈述 · PDF p.338-355 · `medium`
 
@@ -3941,7 +4077,7 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d .
+> The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d.
 
 ### T18. 理论陈述 · PDF p.338-355 · `medium`
 
@@ -3965,7 +4101,7 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The set H d of ideal classes of R d , given this operation of multiplication, forms an Abelian group, in the sense that the multiplication law we have just defined is associative and commutative, and there are inverses.
+> The set H d of ideal classes of R d, given this operation of multiplication, forms an Abelian group, in the sense that the multiplication law we have just defined is associative and commutative, and there are inverses.
 
 ### T22. 公式性陈述 · PDF p.338-355 · `medium`
 
@@ -3977,7 +4113,7 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that there are only a finite number of distinct ideal classes of R d ; that is, the ideal class group H d is finite.
+> It can be shown that there are only a finite number of distinct ideal classes of R d; that is, the ideal class group H d is finite.
 
 ### T24. 公式性陈述 · PDF p.338-355 · `medium`
 
@@ -3989,13 +4125,13 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If w d denotes the number of roots of unity in R d , then w - 1 = 4, w - 3 = 6 and otherwise w d = 2, and then one has a formula of the following type: ∑ h d ± 1 ∫ n . | D | = w d n> 0 As d tends to -∞ the class number h d tends to infinity.
+> If w d denotes the number of roots of unity in R d, then w - 1 = 4, w - 3 = 6 and otherwise w d = 2, and then one has a formula of the following type: ∑ h d ± 1 ∫ n. | D | = w d n> 0 As d tends to -∞ the class number h d tends to infinity.
 
 ### T26. 猜想 · PDF p.338-355 · `high`
 
 **中文导读：** 这是“代数数论”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Our expectations are even more precise than that, thanks to Henri Cohen and Hendrik Lenstra, who make use of certain probabilistic expectations (now known as the Cohen-Lenstra heuristics ) to conjecture that the density of positive fundamental discriminants of class number 1 among all positive fundamental discriminants is 0 .
+> Our expectations are even more precise than that, thanks to Henri Cohen and Hendrik Lenstra, who make use of certain probabilistic expectations (now known as the Cohen-Lenstra heuristics) to conjecture that the density of positive fundamental discriminants of class number 1 among all positive fundamental discriminants is 0.
 
 ### T27. 定理 · PDF p.338-355 · `high`
 
@@ -4007,19 +4143,19 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This result is one of the great applications of a classical theory known as complex multiplication .) In brief, here is yet another answer to the question of when the unique factorization principle holds for R d when d is negative: if j(τ d ) is an ordinary integer, the answer is yes ; otherwise it is no .
+> (This result is one of the great applications of a classical theory known as complex multiplication.) In brief, here is yet another answer to the question of when the unique factorization principle holds for R d when d is negative: if j(τ d) is an ordinary integer, the answer is yes; otherwise it is no.
 
 ### T29. 公式性陈述 · PDF p.338-355 · `medium`
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Algebraic Numbers example, when d = - 163, then √ e - 2 π i τ d = - e π is the first term of the power series for j(τ - 163 ) (see formula (13)).
+> Algebraic Numbers example, when d = - 163, then √ e - 2 π i τ d = - e π is the first term of the power series for j(τ - 163) (see formula (13)).
 
 ### T30. 定理 · PDF p.338-355 · `high`
 
 **中文导读：** 这是“代数数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> My favorite elementary example of this type is the theorem due to fermat [VI.12] that if a prime number p may be expressed as a sum of two squares, p = a 2 + b 2 with 0 < a ⩽ b , then it has only one such expression.
+> My favorite elementary example of this type is the theorem due to fermat [VI.12] that if a prime number p may be expressed as a sum of two squares, p = a 2 + b 2 with 0 < a ⩽ b, then it has only one such expression.
 
 ### T31. 定理 · PDF p.338-355 · `high`
 
@@ -4037,7 +4173,7 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Splitting Laws and the Race between Residues and Nonresidues The simple splitting law for ordinary prime integers p in the ring of Gaussian integers, which states that p splits if p ≡ 1 mod 4 and not if p ≡- 1 mod 4, invites us to ask how often each of these cases occurs (see figure 4). dirichlet [VI.36] proved a famous theorem that says that there are infinitely many primes in the arithmetic progression c, m + c, 2 m + c, . . . if the integers m and c are relatively prime.
+> Splitting Laws and the Race between Residues and Nonresidues The simple splitting law for ordinary prime integers p in the ring of Gaussian integers, which states that p splits if p ≡ 1 mod 4 and not if p ≡- 1 mod 4, invites us to ask how often each of these cases occurs (see figure 4). dirichlet [VI.36] proved a famous theorem that says that there are infinitely many primes in the arithmetic progression c, m + c, 2 m + c,... if the integers m and c are relatively prime.
 
 ### T34. 定理 · PDF p.338-355 · `high`
 
@@ -4049,7 +4185,7 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 , we say that Θ is a root of the polynomial P(X) . the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
+> If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0, we say that Θ is a root of the polynomial P(X). the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
 
 ### T36. 定理 · PDF p.338-355 · `high`
 
@@ -4061,13 +4197,13 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For a (random) particular case of that theorem, the complex number j(τ - 23 ) is a root of the monic polynomial X 3 + 3 491 750 X 2 - 5 151 296 875 X + 12 771 880 859 375 .
+> For a (random) particular case of that theorem, the complex number j(τ - 23) is a root of the monic polynomial X 3 + 3 491 750 X 2 - 5 151 296 875 X + 12 771 880 859 375.
 
 ### T38. 公式性陈述 · PDF p.338-355 · `medium`
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, consider the focus on iterated radical expressions, as in the famous formula for the solution to the general cubic equation X 3 = bX + c given by c c 1 / 3 1 / 3 c 2 2 - b 3 c 2 2 - b 3 , (14) X = 2 + 2 - + or the corresponding general solution to the fourthdegree equation.
+> For example, consider the focus on iterated radical expressions, as in the famous formula for the solution to the general cubic equation X 3 = bX + c given by c c 1 / 3 1 / 3 c 2 2 - b 3 c 2 2 - b 3, (14) X = 2 + 2 - + or the corresponding general solution to the fourthdegree equation.
 
 ### T39. 理论陈述 · PDF p.338-355 · `medium`
 
@@ -4079,13 +4215,13 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Pythagorean theorem gives us that the third side of that triangle is of length √ x .
+> The Pythagorean theorem gives us that the third side of that triangle is of length √ x.
 
 ### T41. 理论陈述 · PDF p.338-355 · `medium`
 
 **中文导读：** 这是“代数数论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27 ), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
+> By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
 
 ### T42. 公式性陈述 · PDF p.338-355 · `medium`
 
@@ -4097,43 +4233,43 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (See below: it is called a circular unit .) This satisfies the elegant formula c d = ε h d d , (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d .
+> (See below: it is called a circular unit.) This satisfies the elegant formula c d = ε h d d, (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d.
 
 ### T44. 公式性陈述 · PDF p.338-355 · `medium`
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums : ± i (p - 1 )/ 2 ∫ p = ζ p + σ p ( 2 )ζ 2 p + σ p ( 3 )ζ 3 p + · · · + σ p (p - 2 )ζ p - 2 + σ p (p - 1 )ζ p - 1 p This formula is not too hard to prove, apart from determining which sign is correct in the initial ± , but after considerable efforts Gauss managed to work this out too.
+> The simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums : ± i (p - 1)/ 2 ∫ p = ζ p + σ p (2)ζ 2 p + σ p (3)ζ 3 p + · · · + σ p (p - 2)ζ p - 2 + σ p (p - 1)ζ p - 1 p This formula is not too hard to prove, apart from determining which sign is correct in the initial ±, but after considerable efforts Gauss managed to work this out too.
 
 ### T45. 公式性陈述 · PDF p.338-355 · `medium`
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p , it is defined to be (p - 1 )/ 2 (p - 1 )/ 2 p ) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a) , a = 1 a = 1 and this leads to further formulas.
+> To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p, it is defined to be (p - 1)/ 2 (p - 1)/ 2 p) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a), a = 1 a = 1 and this leads to further formulas.
 
 ### T46. 公式性陈述 · PDF p.338-355 · `medium`
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, when √ p = 5, we have ε p = τ 5 = 1 2 ( 1 + 5 ) , and since h 5 = 1, formula (6) for p = 5 tells us that √ sin 1 = ζ 5 - ζ - 1 5 π 1 + . = ζ 2 5 - ζ - 2 sin 2 5 π The Degree of an Algebraic Number If Θ is an algebraic integer that is also a rational number, then Θ is an “ordinary” integer.
+> For example, when √ p = 5, we have ε p = τ 5 = 1 2 (1 + 5), and since h 5 = 1, formula (6) for p = 5 tells us that √ sin 1 = ζ 5 - ζ - 1 5 π 1 +. = ζ 2 5 - ζ - 2 sin 2 5 π The Degree of an Algebraic Number If Θ is an algebraic integer that is also a rational number, then Θ is an “ordinary” integer.
 
 ### T47. 理论陈述 · PDF p.338-355 · `medium`
 
 **中文导读：** 这是“代数数论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since the terms add up to zero, it follows that p divides C n , which implies that p divides C , which contradicts the assertion that the fraction C/D is in its lowest terms.
+> Since the terms add up to zero, it follows that p divides C n, which implies that p divides C, which contradicts the assertion that the fraction C/D is in its lowest terms.
 
 ### T48. 理论陈述 · PDF p.338-355 · `medium`
 
 **中文导读：** 这是“代数数论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (If P(X) had multiple roots, then a little elementary calculus shows that it would share a nontrivial factor with its derivative, P ′ (X) .
+> (If P(X) had multiple roots, then a little elementary calculus shows that it would share a nontrivial factor with its derivative, P ′ (X).
 
 ### T49. 理论陈述 · PDF p.338-355 · `medium`
 
 **中文导读：** 这是“代数数论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the equation above shows that T 2 1 + T 2 2 + T 2 3 can be expressed as A 1 (T 1 , T 2 , T 3 ) 2 - 2 A 2 (T 1 , T 2 , T 3 ).
+> For example, the equation above shows that T 2 1 + T 2 2 + T 2 3 can be expressed as A 1 (T 1, T 2, T 3) 2 - 2 A 2 (T 1, T 2, T 3).
 
 ### T50. 公式性陈述 · PDF p.338-355 · `medium`
 
@@ -4145,25 +4281,25 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Cayley-Hamilton theorem says that P(T) = 0, and this translates into the statement √ √ that 2 + 3 is a root of P .
+> The Cayley-Hamilton theorem says that P(T) = 0, and this translates into the statement √ √ that 2 + 3 is a root of P.
 
 ### T52. 定理 · PDF p.338-355 · `high`
 
 **中文导读：** 这是“代数数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Because the polynomials A j are symmetric, we do not have to worry about the order of the images x 1 , x 2 , . . . , x n in the above expression.) It is not immediately obvious that the values of a j are rational numbers, but there is a theorem that tells us this.
+> (Because the polynomials A j are symmetric, we do not have to worry about the order of the images x 1, x 2,..., x n in the above expression.) It is not immediately obvious that the values of a j are rational numbers, but there is a theorem that tells us this.
 
 ### T53. 定理 · PDF p.338-355 · `high`
 
 **中文导读：** 这是“代数数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By a theorem of minkowski [VI.64], the absolute value of the discriminant D(K) of a number field K of degree n is always greater than π n n n . · n !
+> By a theorem of minkowski [VI.64], the absolute value of the discriminant D(K) of a number field K of degree n is always greater than π n n n. · n!
 
 ### T54. 定理 · PDF p.338-355 · `high`
 
 **中文导读：** 这是“代数数论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This integer D(K) really is quite a discriminating “tag” for our number field K , for, by a theorem of hermite [VI.47], given any integer D there are only finitely many different number fields with discriminant equal to D .
+> This integer D(K) really is quite a discriminating “tag” for our number field K, for, by a theorem of hermite [VI.47], given any integer D there are only finitely many different number fields with discriminant equal to D.
 
 ### T55. 定理 · PDF p.338-355 · `high`
 
@@ -4175,7 +4311,7 @@ $$
 
 **中文导读：** 这是“代数数论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Specifically, the number of solutions of that equation over a field of order 2 ν is given by the formula 2 ν - ( - 1 - i ) ν - ( - 1 + i ) ν (which is an ordinary integer).
+> Specifically, the number of solutions of that equation over a field of order 2 ν is given by the formula 2 ν - (- 1 - i) ν - (- 1 + i) ν (which is an ordinary integer).
 
 
 ## 数学概念清单

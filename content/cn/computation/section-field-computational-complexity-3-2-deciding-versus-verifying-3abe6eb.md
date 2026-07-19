@@ -161,7 +161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such a proof consists of a factor of N , and is easy to check that this proof is correct.
+> Such a proof consists of a factor of N, and is easy to check that this proof is correct.
 
 ### D2. Definition 2
 
@@ -172,18 +172,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (ii) x belongs to S if and only if there is some y such that (x, y) belongs to R .
+> (ii) x belongs to S if and only if there is some y such that (x, y) belongs to R.
 
 ### D3. 证明
 
 - **英文术语:** proof
 - **证据位置:** PDF p.603-604; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“证明”： such a y exists, it is called a proof (or witness ) of the fact that x belongs to S 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“证明”： such a y exists, it is called a proof (or witness) of the fact that x belongs to S 。
 
 **原文严谨表述：**
 
-> When such a y exists, it is called a proof (or witness ) of the fact that x belongs to S .
+> When such a y exists, it is called a proof (or witness) of the fact that x belongs to S.
 
 ### D4. verification procedure
 
@@ -194,18 +194,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The polynomialtime algorithm for determining whether a pair (x, y) belongs to R is called a verification procedure for determining whether x belongs to S .
+> The polynomialtime algorithm for determining whether a pair (x, y) belongs to R is called a verification procedure for determining whether x belongs to S.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.603 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M(N, K) =
-$$
+```
 
 - **原始转写:** `M(N, K) =`
 - **英文上下文:** wise. If N is prime, then M(N, K) = 0 for every K, while
@@ -213,9 +215,11 @@ $$
 
 ### F2. definition · PDF p.604 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 NP^{1}).
-$$
+```
 
 - **原始转写:** `NP1).`
 - **英文上下文:** Definition (the complexity class NP1). A decision
@@ -234,7 +238,7 @@ $$
 ### F4. mathematical-expression · PDF p.604 · `high`
 
 $$
-p(|x|) whenever (x, y) \in R.
+p(|x|) \text{\text{whenever}} (x, y) \in R.
 $$
 
 - **原始转写:** `p(|x|) whenever (x, y) ∈R.`

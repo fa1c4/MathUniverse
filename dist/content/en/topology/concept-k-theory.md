@@ -170,7 +170,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# K-Theory：complete mathematical theory card
+# K-Theory: complete mathematical theory card
 
 > 中文: **K 理论**
 
@@ -196,7 +196,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Theorem · PDF p.250 · `high`
 
-The very important Bott periodicity theorem says that K i (X) depends only on the parity of i , so there are in fact just two distinct K -groups, K 0 (X) and K 1 (X) .
+The very important Bott periodicity theorem says that K i (X) depends only on the parity of i, so there are in fact just two distinct K -groups, K 0 (X) and K 1 (X).
 
 
 ## Mathematical concept inventory
@@ -219,7 +219,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `concept-topological-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 250
-> K -theory concerns one of the most important invariants of a topological space [III.90] X , a pair of groups called the K -groups of X . To form the group K 0 (X) one
+> K -theory concerns one of the most important invariants of a topological space [III.90] X, a pair of groups called the K -groups of X. To form the group K 0 (X) one
 
 ### R3. K -Theory (IV.15 §4.4)
 
@@ -235,7 +235,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `section-field-algebraic-topology-6-k-theory-and-generalized-cohomology-theories-9179b8f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 250
-> i , so there are in fact just two distinct K -groups, K 0 (X) and K 1 (X) . See algebraic topology [IV.6 §6] for more details.
+> i, so there are in fact just two distinct K -groups, K 0 (X) and K 1 (X). See algebraic topology [IV.6 §6] for more details.
 
 
 ## Verification boundary

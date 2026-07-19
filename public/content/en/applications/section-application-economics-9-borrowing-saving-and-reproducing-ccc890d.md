@@ -132,7 +132,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Borrowing, Saving, and Reproducing：complete mathematical theory card
+# Borrowing, Saving, and Reproducing: complete mathematical theory card
 
 > 中文: **Borrowing, Saving, and Reproducing**
 
@@ -160,7 +160,7 @@ This means that, in reaching their consumption and saving decisions, they take e
 - **Chinese term:** 该
 - **Evidence:** PDF p.930-932; confidence `medium`
 
-This means that if household wealth at time t is K(t) , then the income it earns from that wealth at t is rK(t) .
+This means that if household wealth at time t is K(t), then the income it earns from that wealth at t is rK(t).
 
 ### D3. that
 
@@ -174,12 +174,12 @@ This means that if household wealth at time t is K(t) , then the income it earns
 - **Chinese term:** 该
 - **Evidence:** PDF p.930-932; confidence `medium`
 
-This means that W has the form B - AX - (α - 1 ) , where A (which is a positive number) and B (which can be of either sign) are the two arbitrary constants that arise when we integrate the curvature of W to arrive at W itself.
+This means that W has the form B - AX - (α - 1), where A (which is a positive number) and B (which can be of either sign) are the two arbitrary constants that arise when we integrate the curvature of W to arrive at W itself.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.930 · `high`
 
@@ -214,7 +214,7 @@ $$
 ### F4. inequality · PDF p.930 · `high`
 
 $$
-W^{′}(X) > 0 and W^{′′} (X) < 0. The parameter \delta
+W^{\\text{prime}}(X) > 0 \text{and} W^{\\text{prime} \\text{prime} } (X) < 0. The parameter \delta
 $$
 
 - **Source transcription:** `W′(X) > 0 and W′′(X) < 0. The parameter δ`
@@ -224,7 +224,7 @@ $$
 ### F5. mathematical-expression · PDF p.930 · `high`
 
 $$
--XW^{′′} (X)/W^{′}(X)
+-XW^{\\text{prime} \\text{prime} } (X)/W^{\\text{prime}}(X)
 $$
 
 - **Source transcription:** `-XW′′(X)/W′(X)`
@@ -284,7 +284,7 @@ $$
 ### F11. equation-or-identity · PDF p.931 · `high`
 
 $$
-X(t) = X(0)e^{(r - \delta )t/\alpha} .
+X(t) = X(0)e^{(r - \delta )t/\alpha}.
 $$
 
 - **Source transcription:** `X(t) = X(0)e(r-δ)t/α.`
@@ -304,7 +304,7 @@ $$
 ### F13. mathematical-expression · PDF p.931 · `high`
 
 $$
-W^{′}(X(t))K(t)e^{- \delta t} \to 0 as t \to \infty
+W^{\\text{prime}}(X(t))K(t)e^{- \delta t} \to 0 as t \to \infty
 $$
 
 - **Source transcription:** `W′(X(t))K(t)e-δt→0 as t →∞`
@@ -406,11 +406,11 @@ $$
 
 ### T1. Theory statement · PDF p.930-932 · `medium`
 
-This implies that X ∗ ( 0 ) e (r - δ)t/α is the unique optimum.
+This implies that X ∗ (0) e (r - δ)t/α is the unique optimum.
 
 ### T2. Theory statement · PDF p.930-932 · `medium`
 
-It can be shown that the optimum maize consumption declines over time at the rate γ/α .
+It can be shown that the optimum maize consumption declines over time at the rate γ/α.
 
 
 ## Mathematical concept inventory

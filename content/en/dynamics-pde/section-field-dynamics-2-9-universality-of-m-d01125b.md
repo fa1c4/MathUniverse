@@ -21,8 +21,7 @@ objects:
 - universal
 - quadratic-like mapping
 - straightening
-- asymp-
-- totically similar
+- asymptotically similar
 - filled Julia set K f
 key_ideas: []
 questions:
@@ -50,8 +49,7 @@ keywords:
 - universal
 - quadratic-like mapping
 - straightening
-- asymp-
-- totically similar
+- asymptotically similar
 - filled Julia set K f
 source_synopsis_en: ''
 outline: []
@@ -119,7 +117,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Universality of M：complete mathematical theory card
+# Universality of M: complete mathematical theory card
 
 > 中文: **Universality of M**
 
@@ -140,21 +138,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** universal
 - **Evidence:** PDF p.531-532; confidence `medium`
 
-For this reason, M is said to be universal .
+For this reason, M is said to be universal.
 
 ### D2. quadratic-like mapping
 
 - **Chinese term:** quadratic-like mapping
 - **Evidence:** PDF p.531-532; confidence `medium`
 
-By a quadratic-like mapping we mean a triple (f, V, W) where V and W are open simply connected domains (that is, connected open sets without holes), V ¯ ⊂ W , and f is a holomorphic map that maps V onto W with degree 2.
+By a quadratic-like mapping we mean a triple (f, V, W) where V and W are open simply connected domains (that is, connected open sets without holes), V ¯ ⊂ W, and f is a holomorphic map that maps V onto W with degree 2.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.531-532; confidence `medium`
 
-(This means that every point in W has two preimages, up to multiplicity, in V .) Such a map f has a single critical point ω in V , and behaves in many ways like a quadratic polynomial.
+(This means that every point in W has two preimages, up to multiplicity, in V.) Such a map f has a single critical point ω in V, and behaves in many ways like a quadratic polynomial.
 
 ### D4. filled Julia set K f
 
@@ -168,26 +166,26 @@ The filled Julia set K f is defined as the set of points z in V for which the it
 - **Chinese term:** quadratic-like mapping
 - **Evidence:** PDF p.531-532; confidence `medium`
 
-A dichotomy similar to the one for quadratic polynomials holds for quadratic-like mappings as well: K f is connected if and only if the critical point ω is contained in K f .
+A dichotomy similar to the one for quadratic polynomials holds for quadratic-like mappings as well: K f is connected if and only if the critical point ω is contained in K f.
 
 ### D6. quadratic-like mapping
 
 - **Chinese term:** quadratic-like mapping
 - **Evidence:** PDF p.531-532; confidence `high`
 
-For a family of quadratic-like mappings { f λ } λ ∈ Λ the Mandelbrot set M Λ is defined as the set of λ for which K f λ is connected.
+For a family of quadratic-like mappings {f λ} λ ∈ Λ the Mandelbrot set M Λ is defined as the set of λ for which K f λ is connected.
 
 ### D7. totically similar
 
 - **Chinese term:** totically similar
 - **Evidence:** PDF p.531-532; confidence `medium`
 
-It turns out that the pictures are asymptotically similar , which means that the greater the magnification, and the smaller the neighborhood, the more similar the two pictures become.
+It turns out that the pictures are asymptotically similar, which means that the greater the magnification, and the smaller the neighborhood, the more similar the two pictures become.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.531 · `high`
 
@@ -241,9 +239,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.532 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 is quadratic-like from_{c 0} V_{0}
-$$
+```
 
 - **Source transcription:** `c0is quadratic-like from V0`
 - **Context:** fourth iterate fc0 = Q4 that all points in the half-plane containing ri, i = 1, 2, are therefore attracted to ri under iteration by NP. its image W0. Moreover, there is a neighborhood V0
@@ -271,9 +271,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{\lambda}(z) = (z -1)(z -^{1}
-$$
+```
 
 - **Source transcription:** `Pλ(z) = (z -1)(z -1`
 - **Context:** cient to consider the one-parameter family of polynohoods of c = ˜c. It turns out that the pictures are asymptotically similar, which means that the greater the magcritical point for the corresponding Newton function

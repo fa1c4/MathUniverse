@@ -119,21 +119,17 @@ keywords:
 - class
 - complex
 - Chern classes
-- Pontrya-
-- gin classes
+- Pontryagin classes
 - -theory
 - direct sum
 - periodic
-- Bott peri-
-- odicity
-- complex cobor-
-- dism
+- Bott periodicity
+- complex cobordism
 - Basic Topology
 - Differential Forms
 - in Algebraic Topology
 - Morse Theory
-- Character-
-- istic Classes
+- Characteristic Classes
 - follows
 source_synopsis_en: This branch survey maps the central objects, questions, methods, and representative results of Algebraic
   Topology. It also shows how the field interacts with the wider landscape of Topology and other branches.
@@ -709,7 +705,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algebraic Topology：complete mathematical theory card
+# Algebraic Topology: complete mathematical theory card
 
 > 中文: **代数拓扑**
 
@@ -730,63 +726,63 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.406-419; confidence `high`
 
-This can be defined in various ways, as we shall see in a moment, but once we have a notion of what it means for a space to be connected we can then divide a topological space up into connected pieces, called components .
+This can be defined in various ways, as we shall see in a moment, but once we have a notion of what it means for a space to be connected we can then divide a topological space up into connected pieces, called components.
 
 ### D2. path
 
 - **Chinese term:** path
 - **Evidence:** PDF p.406-419; confidence `high`
 
-The first interpretation of connectedness uses the notion of a path , which is defined to be a continuous mapping f from the unit interval [ 0 , 1 ] to a given space X .
+The first interpretation of connectedness uses the notion of a path, which is defined to be a continuous mapping f from the unit interval [0, 1] to a given space X.
 
 ### D3. path components
 
 - **Chinese term:** path components
 - **Evidence:** PDF p.406-419; confidence `high`
 
-The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X) .
+The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X).
 
 ### D4. cohomology group
 
 - **Chinese term:** 上同调群
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-Consider all the realvalued functions on X whose derivative is everywhere equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R ) (the “zeroth cohomology group of X with real coefficients”).
+Consider all the realvalued functions on X whose derivative is everywhere equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R) (the “zeroth cohomology group of X with real coefficients”).
 
 ### D5. intersection
 
 - **Chinese term:** 交
 - **Evidence:** PDF p.406-419; confidence `high`
 
-The linking number of K with L is defined to be the intersection number of L with the surface S .
+The linking number of K with L is defined to be the intersection number of L with the surface S.
 
 ### D6. homotopic
 
 - **Chinese term:** homotopic
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-If this is the case, we say that they are homotopic .
+If this is the case, we say that they are homotopic.
 
 ### D7. fundamental group
 
 - **Chinese term:** 基本群
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-It is this group that we call the fundamental group of X .
+It is this group that we call the fundamental group of X.
 
 ### D8. winding number
 
 - **Chinese term:** winding 数
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-This integer is known as the winding number .
+This integer is known as the winding number.
 
 ### D9. number
 
 - **Chinese term:** 数
 - **Evidence:** PDF p.406-419; confidence `high`
 
-For any natural number n , this is defined to be the set of points in R n + 1 at distance 1 from the origin.
+For any natural number n, this is defined to be the set of points in R n + 1 at distance 1 from the origin.
 
 ### D10. Definition 10
 
@@ -835,14 +831,14 @@ As then, if such a homotopy exists, we say that f 0 and f 1 are homotopic.
 - **Chinese term:** homotopy equivalent
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-(Notice that if we replaced the word “homotopic” with “equal,” we would obtain the definition of a homeomorphism.) When there is a homotopy equivalence from X to Y , we say that X and Y are homotopy equivalent , and also that X and Y have the same homotopy type .
+(Notice that if we replaced the word “homotopic” with “equal,” we would obtain the definition of a homeomorphism.) When there is a homotopy equivalence from X to Y, we say that X and Y are homotopy equivalent, and also that X and Y have the same homotopy type.
 
 ### D17. homotopy equivalent
 
 - **Chinese term:** homotopy equivalent
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-Indeed, they are all homotopy equivalent to a point: such spaces are called contractible , and one thinks of them as the spaces that have no hole of any sort.
+Indeed, they are all homotopy equivalent to a point: such spaces are called contractible, and one thinks of them as the spaces that have no hole of any sort.
 
 ### D18. Definition 18
 
@@ -856,21 +852,21 @@ So the fact that the zeroth homology group of the torus is isomorphic to Z means
 - **Chinese term:** 是
 - **Evidence:** PDF p.406-419; confidence `high`
 
-Another important property of homology groups is that they are “functorial” in the sense that a continuous map f from a space X to a space Y leads in a natural way to a homomorphism f ∗ from H i (X) to H i (Y) for each i : f ∗ ([A]) is defined to be [f(A)] .
+Another important property of homology groups is that they are “functorial” in the sense that a continuous map f from a space X to a space Y leads in a natural way to a homomorphism f ∗ from H i (X) to H i (Y) for each i : f ∗ ([A]) is defined to be [f(A)].
 
 ### D20. cohomology group
 
 - **Chinese term:** 上同调群
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-Then we define the i th cohomology group H i (X) to be the homology group H n - i (X) .
+Then we define the i th cohomology group H i (X) to be the homology group H n - i (X).
 
 ### D21. class
 
 - **Chinese term:** class
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-(This means that the dimension of S is n - i .) We write [S] for the corresponding cohomology class.
+(This means that the dimension of S is n - i.) We write [S] for the corresponding cohomology class.
 
 ### D22. intersection numbers
 
@@ -884,14 +880,14 @@ For complex submanifolds of a complex manifold, intersection numbers are always 
 - **Chinese term:** fiber bundle
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-We say that p is a fiber bundle , with fiber F , if every fiber of p is homeomorphic to the same space F .
+We say that p is a fiber bundle, with fiber F, if every fiber of p is homeomorphic to the same space F.
 
 ### D24. total space
 
 - **Chinese term:** total 空间
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-We call B the base space and E the total space .
+We call B the base space and E the total space.
 
 ### D25. vector
 
@@ -905,35 +901,35 @@ This dimension is called the rank of the vector bundle.
 - **Chinese term:** 直线 bundle
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-A line bundle means a vector bundle of rank 1; for example, we can view the Möbius strip (not including its boundary) as a line bundle over the circle S 1 .
+A line bundle means a vector bundle of rank 1; for example, we can view the Möbius strip (not including its boundary) as a line bundle over the circle S 1.
 
 ### D27. fiber bundle
 
 - **Chinese term:** fiber bundle
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-For any fiber bundle, a section means a continuous map from the base space B to the total space E that maps each point x in B to some point in the fiber over x .
+For any fiber bundle, a section means a continuous map from the base space B to the total space E that maps each point x in B to some point in the fiber over x.
 
 ### D28. vector field
 
 - **Chinese term:** vector 域
 - **Evidence:** PDF p.406-419; confidence `high`
 
-A section of the tangent bundle of a manifold is called a vector field .
+A section of the tangent bundle of a manifold is called a vector field.
 
 ### D29. vector field
 
 - **Chinese term:** vector 域
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-The tangent bundle of an n -manifold M is trivial if and only if we can find n vector fields that are linearly independent at every point of M .
+The tangent bundle of an n -manifold M is trivial if and only if we can find n vector fields that are linearly independent at every point of M.
 
 ### D30. intersection numbers
 
 - **Chinese term:** 交数
 - **Evidence:** PDF p.406-419; confidence `high`
 
-Since the dimension of TM is precisely double that of M , the discussion of intersection numbers in section 1 gives a well-defined integer M 2 = M · M , the self-intersection number of M inside TM ; this is called the Euler characteristic χ(M) .
+Since the dimension of TM is precisely double that of M, the discussion of intersection numbers in section 1 gives a well-defined integer M 2 = M · M, the self-intersection number of M inside TM; this is called the Euler characteristic χ(M).
 
 ### D31. Chern classes
 
@@ -947,19 +943,19 @@ The Pontryagin classes of a real vector bundle are defined to be the Chern class
 - **Chinese term:** Abelian
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-For a topological space X , we define an Abelian group K 0 (X) , the K -theory of X , whose elements can be written as formal differences [E] - [F] , where E and F are any two complex vector bundles over X .
+For a topological space X, we define an Abelian group K 0 (X), the K -theory of X, whose elements can be written as formal differences [E] - [F], where E and F are any two complex vector bundles over X.
 
 ### D33. vector
 
 - **Chinese term:** vector
 - **Evidence:** PDF p.406-419; confidence `medium`
 
-In fact, let us merely assume that we have a finite-dimensional real vector space V with a bilinear map V × V → V , which we call the “product,” such that if x and y are vectors in V with xy = 0, then either x = 0 or y = 0.
+In fact, let us merely assume that we have a finite-dimensional real vector space V with a bilinear map V × V → V, which we call the “product,” such that if x and y are vectors in V with xy = 0, then either x = 0 or y = 0.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.406 · `medium`
 
@@ -1023,9 +1019,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.407 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a) A \cdot B =
-$$
+```
 
 - **Source transcription:** `(a) A · B =`
 - **Context:** (a) A · B = 1; (b) A · C = -1.
@@ -1043,9 +1041,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.407 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + 3x -4 =
-$$
+```
 
 - **Source transcription:** `x3+ 3x -4 =`
 - **Context:** real number x such that x3+ 3x -4 = 0. The basic
@@ -1073,9 +1073,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.407 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 N).
-$$
+```
 
 - **Source transcription:** `N).`
 - **Context:** In particular, this will happen if M is compact [III.9] (that is, we can think of it as a closed bounded subset The important point about the intersection number is that it is an invariant, in the following sense: if you
@@ -1084,7 +1086,7 @@ $$
 ### F13. mathematical-expression · PDF p.407 · `high`
 
 $$
-A^{′}\cdot B^{′}
+A^{\\text{prime}}\cdot B^{\\text{prime}}
 $$
 
 - **Source transcription:** `A′· B′`
@@ -1123,9 +1125,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.408 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{R}^{2}\{0}
-$$
+```
 
 - **Source transcription:** `R2\{0}`
 - **Context:** other hand, the fundamental group of R2\{0}, the plane
@@ -1244,10 +1248,10 @@ $$
 ### F29. mathematical-expression · PDF p.410 · `high`
 
 $$
-u^{2} + v^{2} , u^{2} + v^{2}
+u^{2} + v^{2}, u^{2} + v^{2}
 $$
 
-- **Source transcription:** `u2+ v2 ,u2+ v2`
+- **Source transcription:** `u2+ v2,u2+ v2`
 - **Context:** √ is trivial. The two-dimensional torus S1×S1has funda- (Note that u2+v2is never zero because the origin is not
 - **Transcription note:** clean mathematical typography
 
@@ -1384,7 +1388,7 @@ $$
 ### F43. mathematical-expression · PDF p.412 · `high`
 
 $$
-\pi _{2}(S^{2}) ≊
+\pi _{2}(S^{2}) \cong
 $$
 
 - **Source transcription:** `π2(S2) ≊`
@@ -1423,9 +1427,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.412 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |z_{1}|^{2} + |z_{2}|^{2} =
-$$
+```
 
 - **Source transcription:** `|z1|2+ |z2|2=`
 - **Context:** numbers (z1, z2) such that |z1|2+ |z2|2= 1. This we
@@ -1443,9 +1449,11 @@ $$
 
 ### F49. equation-or-identity · PDF p.412 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z_{1} = x_{1} +
-$$
+```
 
 - **Source transcription:** `z1 = x1 +`
 - **Context:** do by setting z1 = x1 + ix2 and z2 = x3 + ix4. We then
@@ -1453,9 +1461,11 @@ $$
 
 ### F50. equation-or-identity · PDF p.412 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z_{2} = x_{3} +
-$$
+```
 
 - **Source transcription:** `z2 = x3 +`
 - **Context:** do by setting z1 = x1 + ix2 and z2 = x3 + ix4. We then
@@ -1674,7 +1684,7 @@ $$
 ### F72. equation-or-identity · PDF p.414 · `high`
 
 $$
-Aand^{2}= B A_{2} \cdot = A B^{′} \cdot = B 0,_{′} A= 0. \cdot B = [point],
+Aand^{2}= B A_{2} \cdot = A B^{\\text{prime}} \cdot = B 0,_{\\text{prime}} A= 0. \cdot B = [point],
 $$
 
 - **Source transcription:** `Aand2= B A2 ·= A B′ ·= B 0,′ A= 0. · B = [point],`
@@ -1693,9 +1703,11 @@ $$
 
 ### F74. mathematical-expression · PDF p.414 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [B] \in H^{j}(X), then [A] \cdot [B] \in H^{i + j} (X).)
-$$
+```
 
 - **Source transcription:** `[B] ∈Hj(X), then [A] · [B] ∈Hi+j(X).)`
 - **Context:** a so-called graded ring. In particular, if [A] ∈Hi(X) X to a space Y leads in a natural way to a homomorphism f∗from Hi(X) to Hi(Y) for each i: f∗([A]) is The multiplication of cohomology classes has a rich
@@ -1803,9 +1815,11 @@ $$
 
 ### F85. equation-or-identity · PDF p.414 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [CP^{1}][CP^{1}] = [
-$$
+```
 
 - **Source transcription:** `[CP1][CP1] = [`
 - **Context:** ring is described by saying that [CP1][CP1] = [point],
@@ -1863,9 +1877,11 @@ $$
 
 ### F91. equation-or-identity · PDF p.415 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [CP^{1}][CP^{1}] =
-$$
+```
 
 - **Source transcription:** `[CP1][CP1] =`
 - **Context:** zero, unlike what happens in CP2where [CP1][CP1] =
@@ -1903,9 +1919,11 @@ $$
 
 ### F95. inequality · PDF p.416 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le x \le 1}
-$$
+```
 
 - **Source transcription:** `⩽x ⩽1}`
 - **Context:** structing it: one is to take the strip {(x, y) : 0 ⩽x ⩽1}
@@ -2054,11 +2072,11 @@ $$
 ### F110. mathematical-expression · PDF p.417 · `high`
 
 $$
-c_{1}(E), . . . , c_{n}(E)
+c_{1}(E),..., c_{n}(E)
 $$
 
-- **Source transcription:** `c1(E), . . . , cn(E)`
-- **Context:** the Chern classes of E are a sequence c1(E), . . . , cn(E)
+- **Source transcription:** `c1(E),..., cn(E)`
+- **Context:** the Chern classes of E are a sequence c1(E),..., cn(E)
 - **Transcription note:** clean mathematical typography
 
 ### F111. mathematical-expression · PDF p.417 · `high`
@@ -2093,9 +2111,11 @@ $$
 
 ### F114. inequality · PDF p.417 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le j \le n,
-$$
+```
 
 - **Source transcription:** `⩽j ⩽n,`
 - **Context:** classes have a similar interpretation. For any 1 ⩽j ⩽n,
@@ -2174,7 +2194,7 @@ $$
 ### F122. mathematical-expression · PDF p.418 · `high`
 
 $$
-\pi _{n + 3} (S^{n} ) ≊\mathbb{Z}/
+\pi _{n + 3} (S^{n} ) \cong \mathbb{Z}/
 $$
 
 - **Source transcription:** `πn+3(Sn) ≊Z/`
@@ -2294,19 +2314,19 @@ This shows that all the higher homotopy groups of R m are also trivial, which is
 
 ### T8. Formula / identity · PDF p.406-419 · `medium`
 
-Next, a homotopy equivalence from a space X to a space Y is a continuous map f : X → Y such that there is another continuous map g : Y → X with the property that the composition g ◦ f : X → X is homotopic to the identity map on X , and f ◦ g : Y → Y is homotopic to the identity map on Y .
+Next, a homotopy equivalence from a space X to a space Y is a continuous map f : X → Y such that there is another continuous map g : Y → X with the property that the composition g ◦ f : X → X is homotopic to the identity map on X, and f ◦ g : Y → Y is homotopic to the identity map on Y.
 
 ### T9. Formula / identity · PDF p.406-419 · `medium`
 
-Let g : Y → X be the map that takes (u, v) to v u √ √ u 2 + v 2 , . u 2 + v 2 (Note that u 2 + v 2 is never zero because the origin is not contained in Y .) Then g ◦ f is easily seen to equal the identity on the unit circle, so it is certainly homotopic to the identity.
+Let g : Y → X be the map that takes (u, v) to v u √ √ u 2 + v 2,. u 2 + v 2 (Note that u 2 + v 2 is never zero because the origin is not contained in Y.) Then g ◦ f is easily seen to equal the identity on the unit circle, so it is certainly homotopic to the identity.
 
 ### T10. Formula / identity · PDF p.406-419 · `medium`
 
-As for f ◦ g , it is given by the same formula as g itself.
+As for f ◦ g, it is given by the same formula as g itself.
 
 ### T11. Formula / identity · PDF p.406-419 · `medium`
 
-It is not hard to show that this map is homotopic to the identity on Y .
+It is not hard to show that this map is homotopic to the identity on Y.
 
 ### T12. Theory statement · PDF p.406-419 · `medium`
 
@@ -2314,15 +2334,15 @@ In the article on quaternions in this volume [III.76], it is shown that each uni
 
 ### T13. Theory statement · PDF p.406-419 · `medium`
 
-Algebraic Topology π 2 (S 1 × S 1 ) is the trivial group: there are no interesting maps from the 2-sphere to the 2-torus, but homology shows that there are interesting maps from other closed 2-manifolds to the 2-torus.
+Algebraic Topology π 2 (S 1 × S 1) is the trivial group: there are no interesting maps from the 2-sphere to the 2-torus, but homology shows that there are interesting maps from other closed 2-manifolds to the 2-torus.
 
 ### T14. Theory statement · PDF p.406-419 · `medium`
 
-By moving S slightly (which does not change its class in H i (X) ) we can assume that S and T intersect transversely, which implies that the intersection of S and T is a smooth submanifold of codimension i + j in X .
+By moving S slightly (which does not change its class in H i (X)) we can assume that S and T intersect transversely, which implies that the intersection of S and T is a smooth submanifold of codimension i + j in X.
 
 ### T15. Formula / identity · PDF p.406-419 · `medium`
 
-For another example, it is not hard to show that the cohomology of the complex projective plane [III.72] CP 2 has a basis given by three basic submanifolds: a point, which belongs to H 4 ( CP 2 ) because it is a submanifold of codimension 4; a complex projective line CP 1 = S 2 , which belongs to H 2 ( CP 2 ) ; and the whole manifold CP 2 , which is in H 0 ( CP 2 ) and represents the identity element 1 of the cohomology ring.
+For another example, it is not hard to show that the cohomology of the complex projective plane [III.72] CP 2 has a basis given by three basic submanifolds: a point, which belongs to H 4 (CP 2) because it is a submanifold of codimension 4; a complex projective line CP 1 = S 2, which belongs to H 2 (CP 2); and the whole manifold CP 2, which is in H 0 (CP 2) and represents the identity element 1 of the cohomology ring.
 
 ### T16. Theorem · PDF p.406-419 · `high`
 
@@ -2330,7 +2350,7 @@ First of all, it implies Bézout’s theorem on intersections of complex algebra
 
 ### T17. Theory statement · PDF p.406-419 · `medium`
 
-A more careful version of this argument shows that π 3 (S 2 ) is isomorphic to the integers, and the Hopf map f : S 3 → S 2 is a generator of this group.
+A more careful version of this argument shows that π 3 (S 2) is isomorphic to the integers, and the Hopf map f : S 3 → S 2 is a generator of this group.
 
 ### T18. Theorem · PDF p.406-419 · `high`
 
@@ -2358,15 +2378,15 @@ This has a deep algebraic consequence, in the spirit of the fundamental theorem 
 
 ### T24. Theory statement · PDF p.406-419 · `medium`
 
-Let us see why the existence of a real division algebra of dimension n implies that the (n - 1 ) -sphere has trivial tangent bundle.
+Let us see why the existence of a real division algebra of dimension n implies that the (n - 1) -sphere has trivial tangent bundle.
 
 ### T25. Formula / identity · PDF p.406-419 · `medium`
 
-For convenience, let us also assume that there is an identity element 1 in V , so 1 · x = x · 1 = x for all x ∈ V ; one can, however, do without this assumption.
+For convenience, let us also assume that there is an identity element 1 in V, so 1 · x = x · 1 = x for all x ∈ V; one can, however, do without this assumption.
 
 ### T26. Theorem · PDF p.406-419 · `high`
 
-Notably, denominators of Bernoulli numbers appear among those groups (such as π n + 3 (S n ) ≊ Z / 24 for n at least 5), and this pattern was explained using K -theory by Milnor, Kervaire, and Adams. the atiyah-singer index theorem [V.2] provides a deep analysis of linear differential equations on closed manifolds using K -theory.
+Notably, denominators of Bernoulli numbers appear among those groups (such as π n + 3 (S n) ≊ Z / 24 for n at least 5), and this pattern was explained using K -theory by Milnor, Kervaire, and Adams. the atiyah-singer index theorem [V.2] provides a deep analysis of linear differential equations on closed manifolds using K -theory.
 
 ### T27. Theorem · PDF p.406-419 · `high`
 
@@ -2451,7 +2471,7 @@ The theorem has made K -theory important for gauge theories and string theories 
 - **Graph node:** `concept-division-algebras`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 412, 418
-> points (x 1 , x 2 , x 3 , x 4 ) in S 3 as unit quaternions. In the article on quaternions in this volume [III.76], it is shown that each unit quaternion can be associated with a rota-
+> points (x 1, x 2, x 3, x 4) in S 3 as unit quaternions. In the article on quaternions in this volume [III.76], it is shown that each unit quaternion can be associated with a rota-
 > (see quaternions, octonions, and normed division algebras [III.76]). Let us see why the existence of a real division alge-
 
 ### R2. Relations (I.2 §2.3)
@@ -2460,7 +2480,7 @@ The theorem has made K -theory important for gauge theories and string theories 
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 406
-> path from one to the other. The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X) . This is a very natural way of
+> path from one to the other. The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X). This is a very natural way of
 
 ### R3. Groups (I.3 §2.1)
 
@@ -2468,7 +2488,7 @@ The theorem has made K -theory important for gauge theories and string theories 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 408
-> operation turns the set of homotopy classes of loops into a group [I.3 §2.1]. It is this group that we call the fundamental group of X . It is denoted π 1 (X) .
+> operation turns the set of homotopy classes of loops into a group [I.3 §2.1]. It is this group that we call the fundamental group of X. It is denoted π 1 (X).
 
 ### R4. Vector Spaces (I.3 §2.3)
 
@@ -2476,7 +2496,7 @@ The theorem has made K -theory important for gauge theories and string theories 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 406
-> equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R ) (the “zeroth cohomology group of X with real coefficients”). Calculus tells
+> equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R) (the “zeroth cohomology group of X with real coefficients”). Calculus tells
 
 ### R5. Riemannian Metrics (I.3 §6.10)
 
@@ -2508,7 +2528,7 @@ The theorem has made K -theory important for gauge theories and string theories 
 - **Graph node:** `section-article-i-4-the-general-goals-of-mathematical-research-2-2-equivalence-nonequivalence-and-invariants-eb8f0ae`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 406
-> called components . The number of these pieces is a simple but useful invariant [I.4 §2.2]: if two spaces have different numbers of connected components, then they
+> called components. The number of these pieces is a simple but useful invariant [I.4 §2.2]: if two spaces have different numbers of connected components, then they
 
 ### R9. Curvature (III.13)
 
@@ -2532,7 +2552,7 @@ The theorem has made K -theory important for gauge theories and string theories 
 - **Graph node:** `concept-knot-polynomials`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 408
-> topology is the idea of linking numbers , which comes from knot theory [III.44]. A knot is a path in space that begins and ends at the same point, or, more formally, a
+> topology is the idea of linking numbers, which comes from knot theory [III.44]. A knot is a path in space that begins and ends at the same point, or, more formally, a
 
 ### R12. Modular Forms (III.59)
 
@@ -2572,7 +2592,7 @@ The theorem has made K -theory important for gauge theories and string theories 
 - **Graph node:** `concept-compactness`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 407
-> of the weights ( + 1 or - 1) at all the intersection points. In particular, this will happen if M is compact [III.9] (that is, we can think of it as a closed bounded subset
+> of the weights (+ 1 or - 1) at all the intersection points. In particular, this will happen if M is compact [III.9] (that is, we can think of it as a closed bounded subset
 
 ### R17. Topological Spaces (III.90)
 

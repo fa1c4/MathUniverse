@@ -177,12 +177,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we define the momentum p as p = ml 2 q ˙ , then we may transform this second-order differential equation into a first-order system in the phase plane R 2 , namely d d t (q, p) = X(q, p), (3) R 2 is given by R 2 where the vector field X : → the formula X(q, p) = (p/ml 2 , - mgl sin q) .
+> If we define the momentum p as p = ml 2 q ˙, then we may transform this second-order differential equation into a first-order system in the phase plane R 2, namely d d t (q, p) = X(q, p), (3) R 2 is given by R 2 where the vector field X : → the formula X(q, p) = (p/ml 2, - mgl sin q).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.321 · `high`
 
@@ -296,9 +296,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.322 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ml2 +
-$$
+```
 
 - **原始转写:** `ml2 +`
 - **英文上下文:** d p other using a symplectic map. This means that we are dp (-mgl sin q) = 0.
@@ -326,9 +328,11 @@ $$
 
 ### F15. inequality · PDF p.322 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 B(R) = {x \in \mathbb{R}^{2 n} : |x| <
-$$
+```
 
 - **原始转写:** `B(R) = {x ∈R2n: |x| <`
 - **英文上下文:** the volume of V, but is this restriction all that matwith finitely many degrees of freedom can be reformulated in a similar fashion, so that the evolution R}, which has radius R and center at the origin, and
@@ -336,9 +340,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.322 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H :\mathbb{R}^{2 n} \to
-$$
+```
 
 - **原始转写:** `H : R2n→`
 - **英文上下文:** 170 years ago. Given any smooth function H : R2n→
@@ -351,27 +357,27 @@ t = \partial H
 $$
 
 - **原始转写:** `t= ∂H`
-- **英文上下文:** symplectic map dqi , i = 1, . . . , n,
+- **英文上下文:** symplectic map dqi, i = 1,..., n,
 - **转写说明:** clean mathematical typography
 
 ### F18. equation-or-identity · PDF p.322 · `high`
 
 $$
-i = 1, . . . , n,
+i = 1,..., n,
 $$
 
-- **原始转写:** `i = 1, . . . , n,`
-- **英文上下文:** dt= ∂H , (4) (q, p) ↦(aq1, aq2, q3, . . . , qn, p1/a, p2/a, p3, . . . , pn)
+- **原始转写:** `i = 1,..., n,`
+- **英文上下文:** dt= ∂H, (4) (q, p) ↦(aq1, aq2, q3,..., qn, p1/a, p2/a, p3,..., pn)
 - **转写说明:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.322 · `high`
 
 $$
-(q, p) \mapsto (aq_{1}, aq_{2}, q_{3}, . . . , q_{n}, p_{1}/a, p_{2}/a, p_{3}, . . . , p_{n})
+(q, p) \mapsto (aq_{1}, aq_{2}, q_{3},..., q_{n}, p_{1}/a, p_{2}/a, p_{3},..., p_{n})
 $$
 
-- **原始转写:** `(q, p) ↦(aq1, aq2, q3, . . . , qn, p1/a, p2/a, p3, . . . , pn)`
-- **英文上下文:** i = 1, . . . , n, (4) ∂pi will do the trick when a is sufficiently small and pos-
+- **原始转写:** `(q, p) ↦(aq1, aq2, q3,..., qn, p1/a, p2/a, p3,..., pn)`
+- **英文上下文:** i = 1,..., n, (4) ∂pi will do the trick when a is sufficiently small and pos-
 - **转写说明:** clean mathematical typography
 
 ### F20. equation-or-identity · PDF p.322 · `high`
@@ -381,23 +387,23 @@ dt = -\partial p\partial H^{i}
 $$
 
 - **原始转写:** `dt= -∂p∂Hi`
-- **英文上下文:** (4) (q, p) ↦(aq1, aq2, q3, . . . , qn, p1/a, p2/a, p3, . . . , pn) dpi ,
+- **英文上下文:** (4) (q, p) ↦(aq1, aq2, q3,..., qn, p1/a, p2/a, p3,..., pn) dpi,
 - **转写说明:** clean mathematical typography
 
 ### F21. equation-or-identity · PDF p.322 · `high`
 
 $$
-\partial q_{i} i = 1, . . . , n,
+\partial q_{i} i = 1,..., n,
 $$
 
-- **原始转写:** `∂qii = 1, . . . , n,`
-- **英文上下文:** dpi , instead we consider the infinite-volume cylinder will (under some mild growth assumptions on H, which
+- **原始转写:** `∂qii = 1,..., n,`
+- **英文上下文:** dpi, instead we consider the infinite-volume cylinder will (under some mild growth assumptions on H, which
 - **转写说明:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.322 · `high`
 
 $$
-(\mathbb{R}^{2 n} , \omega _{0})
+(\mathbb{R}^{2 n}, \omega _{0})
 $$
 
 - **原始转写:** `(R2n, ω0)`
@@ -417,10 +423,10 @@ $$
 ### F24. mathematical-expression · PDF p.322 · `high`
 
 $$
-(q, p) \mapsto (aq_{1}, q_{2}/a, q_{3}, . . . , q_{n}, ap_{1}, p_{2}/a, p_{3}, . . . , p_{n}).
+(q, p) \mapsto (aq_{1}, q_{2}/a, q_{3},..., q_{n}, ap_{1}, p_{2}/a, p_{3},..., p_{n}).
 $$
 
-- **原始转写:** `(q, p) ↦(aq1, q2/a, q3, . . . , qn, ap1, p2/a, p3, . . . , pn).`
+- **原始转写:** `(q, p) ↦(aq1, q2/a, q3,..., qn, ap1, p2/a, p3,..., pn).`
 - **英文上下文:** We could try with a similar linear map like every time t. To see the connection with the symplectic form ω0, observe that we may rewrite (4) and (5) in the following equivalent form:
 - **转写说明:** clean mathematical typography
 
@@ -436,9 +442,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.322 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega _{0}(\phi ^{′}
-$$
+```
 
 - **原始转写:** `ω0(φ′`
 - **英文上下文:** theorem of Gromov from 1985 asserts that it is not is symplectic for every t (the main trick is to compute t(x)v, φ′ t(x)v′) in t and check
@@ -446,9 +454,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.322 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x)v, \phi _{t}\frac{′}{t}(x)v^{′}) in t
-$$
+```
 
 - **原始转写:** `t(x)v, φ′t(x)v′) in t`
 - **英文上下文:** is symplectic for every t (the main trick is to compute the derivative of ω0(φ′ possible to find such a map. that it equals zero).
@@ -461,13 +471,13 @@ $$
 
 **中文导读：** 这是“Hamilton’s Equations”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we define the momentum p as p = ml 2 q ˙ , then we may transform this second-order differential equation into a first-order system in the phase plane R 2 , namely d d t (q, p) = X(q, p), (3) R 2 is given by R 2 where the vector field X : → the formula X(q, p) = (p/ml 2 , - mgl sin q) .
+> If we define the momentum p as p = ml 2 q ˙, then we may transform this second-order differential equation into a first-order system in the phase plane R 2, namely d d t (q, p) = X(q, p), (3) R 2 is given by R 2 where the vector field X : → the formula X(q, p) = (p/ml 2, - mgl sin q).
 
 ### T2. 定理 · PDF p.321-322 · `high`
 
 **中文导读：** 这是“Hamilton’s Equations”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The preservation of volume by Hamiltonian systems (a result known as Liouville’s theorem ) attracted considerable attention in the nineteenth century and it was a driving force in the development of ergodic theory [V.9], which studies recurrence properties of measure-preserving transformations.
+> The preservation of volume by Hamiltonian systems (a result known as Liouville’s theorem) attracted considerable attention in the nineteenth century and it was a driving force in the development of ergodic theory [V.9], which studies recurrence properties of measure-preserving transformations.
 
 ### T3. 定理 · PDF p.321-322 · `high`
 

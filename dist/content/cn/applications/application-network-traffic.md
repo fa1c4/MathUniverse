@@ -353,7 +353,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The source keeps a copy of each packet sent until it has been positively acknowledged; these copies form what is called a sliding window , and allow packets lost in transfer to be sent again by the source.
+> The source keeps a copy of each packet sent until it has been positively acknowledged; these copies form what is called a sliding window, and allow packets lost in transfer to be sent again by the source.
 
 ### D4. Definition 4
 
@@ -386,18 +386,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Therefore, if a packet has just been acknowledged and its round-trip has taken time T r , the sliding window consists of all packets sent out in the last T r time units.
+> Therefore, if a packet has just been acknowledged and its round-trip has taken time T r, the sliding window consists of all packets sent out in the last T r time units.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.886 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A_{jr} =
-$$
+```
 
 - **原始转写:** `Ajr =`
 - **英文上下文:** defined as follows. Set Ajr = 1 if link j lies on route
@@ -406,10 +408,10 @@ $$
 ### F2. definition · PDF p.886 · `high`
 
 $$
-A = (A_{jr} , j \in J, r \in R)
+A = (A_{jr}, j \in J, r \in R)
 $$
 
-- **原始转写:** `A = (Ajr , j ∈J, r ∈R)`
+- **原始转写:** `A = (Ajr, j ∈J, r ∈R)`
 - **英文上下文:** to perform well. r, and set Ajr = 0 otherwise. This defines a matrix Network Structure matrix. Each column of the matrix corresponds to one
 - **转写说明:** clean mathematical typography
 
@@ -425,9 +427,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H_{sr} =
-$$
+```
 
 - **原始转写:** `Hsr =`
 - **英文上下文:** destination pair s and each route r, let Hsr = 1 if s
@@ -436,38 +440,42 @@ $$
 ### F5. equation-or-identity · PDF p.887 · `high`
 
 $$
-H = (H_{sr} , s \in S, r \in R);
+H = (H_{sr}, s \in S, r \in R);
 $$
 
-- **原始转写:** `H = (Hsr , s ∈S, r ∈R);`
+- **原始转写:** `H = (Hsr, s ∈S, r ∈R);`
 - **英文上下文:** destination pair s and each route r, let Hsr = 1 if s can be served by the route r, and let Hsr = 0 otherfigure 1 gives an example. Observe that the row labeled ca has 1s for the two routes, r = ca1, ca2, that serve the
 - **转写说明:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.887 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **原始转写:** `x = (xr , r ∈R)`
-- **英文上下文:** x = (xr , r ∈R), and we can think of this sequence
+- **原始转写:** `x = (xr, r ∈R)`
+- **英文上下文:** x = (xr, r ∈R), and we can think of this sequence
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 s(ca1) =
-$$
+```
 
 - **原始转写:** `s(ca1) =`
-- **英文上下文:** each route r let us write s(r) for the source-destination pair served by r: for example, in figure 1, s(ac) = ac and From the vector x = (xr , r ∈R) we can calculate the total flow from a source to a destination: for example,
+- **英文上下文:** each route r let us write s(r) for the source-destination pair served by r: for example, in figure 1, s(ac) = ac and From the vector x = (xr, r ∈R) we can calculate the total flow from a source to a destination: for example,
 - **转写说明:** expression appears truncated
 
 ### F8. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A_{jr} =
-$$
+```
 
 - **原始转写:** `Ajr =`
 - **英文上下文:** link 5. In general, since Ajr = 1 when a route r passes
@@ -476,21 +484,23 @@ $$
 ### F9. equation-or-identity · PDF p.887 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **原始转写:** `x = (xr , r ∈R)`
-- **英文上下文:** From the vector x = (xr , r ∈R) we can calculate the
+- **原始转写:** `x = (xr, r ∈R)`
+- **英文上下文:** From the vector x = (xr, r ∈R) we can calculate the
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y_{j} =
-$$
+```
 
 - **原始转写:** `yj =`
-- **英文上下文:** use it, is \sum Ajr xr , j ∈J.
+- **英文上下文:** use it, is \sum Ajr xr, j ∈J.
 - **转写说明:** expression appears truncated
 
 ### F11. mathematical-expression · PDF p.887 · `high`
@@ -500,7 +510,7 @@ j_{r \in R} \in J.
 $$
 
 - **原始转写:** `r∈Rj ∈J.`
-- **英文上下文:** yj = Ajr xr , Again, the numbers (yj, j ∈J) can be thought of as forming a vector. The above equations can then be
+- **英文上下文:** yj = Ajr xr, Again, the numbers (yj, j ∈J) can be thought of as forming a vector. The above equations can then be
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.887 · `high`
@@ -530,7 +540,7 @@ s \in S.
 $$
 
 - **原始转写:** `s ∈S.`
-- **英文上下文:** \sum Hsr xr , fs = r∈R
+- **英文上下文:** \sum Hsr xr, fs = r∈R
 - **转写说明:** clean mathematical typography
 
 ### F15. matrix · PDF p.888 · `high`
@@ -540,7 +550,7 @@ f_{s} =_{r \in R}
 $$
 
 - **原始转写:** `fs =r∈R`
-- **英文上下文:** Hsr xr , s ∈S. Thus the vector f = (fs, s ∈S) of source-destination flows can be expressed succinctly in matrix form as
+- **英文上下文:** Hsr xr, s ∈S. Thus the vector f = (fs, s ∈S) of source-destination flows can be expressed succinctly in matrix form as
 - **转写说明:** clean mathematical typography
 
 ### F16. inequality · PDF p.888 · `high`
@@ -586,10 +596,10 @@ $$
 ### F20. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j \in J j}(y_{j})A_{jr} .
+D_{j \in J j}(y_{j})A_{jr}.
 $$
 
-- **原始转写:** `j∈JDj(yj)Ajr .`
+- **原始转写:** `j∈JDj(yj)Ajr.`
 - **英文上下文:** This much is fairly natural, but the function to be \sum rests on the fact that the rate of change of the integral Now the driver using route r could have used any
 - **转写说明:** clean mathematical typography
 
@@ -626,7 +636,7 @@ $$
 ### F24. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j}(y_{j})A_{jr ′}
+D_{j}(y_{j})A_{jr \\text{prime} }
 $$
 
 - **原始转写:** `Dj(yj)Ajr ′`
@@ -656,17 +666,17 @@ $$
 ### F27. equation-or-identity · PDF p.888 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **原始转写:** `x = (xr , r ∈R)`
-- **英文上下文:** a vector x = (xr , r ∈R) of nonnegative numbers
+- **原始转写:** `x = (xr, r ∈R)`
+- **英文上下文:** a vector x = (xr, r ∈R) of nonnegative numbers
 - **转写说明:** clean mathematical typography
 
 ### F28. definition · PDF p.888 · `medium`
 
 $$
-L(x, y; \lambda , \mu )
+L(x, y; \lambda, \mu )
 $$
 
 - **原始转写:** `L(x, y; λ, μ)`
@@ -676,7 +686,7 @@ $$
 ### F29. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j}(y_{j})A_{jr ′} ,
+D_{j}(y_{j})A_{jr \\text{prime} },
 $$
 
 - **原始转写:** `Dj(yj)Ajr ′,`
@@ -755,9 +765,11 @@ $$
 
 ### F37. matrix · PDF p.889 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial x\partial L_{r} = -\lambda _{s(r)} +
-$$
+```
 
 - **原始转写:** `∂x∂Lr= -λs(r) +`
 - **英文上下文:** Second, \sum j∈J Note that the form of the matrix H causes the derivative
@@ -785,9 +797,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \lambda _{s(r)} =
-$$
+```
 
 - **原始转写:** `λs(r) =`
 - **英文上下文:** and \sum μjAjr if xr > 0
@@ -805,9 +819,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (10\times 3)+(3+50) =
-$$
+```
 
 - **原始转写:** `(10×3)+(3+50) =`
 - **英文上下文:** same delay, namely (10×3)+(3+50) = 83 units of time.
@@ -816,7 +832,7 @@ $$
 ### F43. inequality · PDF p.889 · `high`
 
 $$
-\lambda _{s(r)} .
+\lambda _{s(r)}.
 $$
 
 - **原始转写:** `λs(r).`
@@ -845,9 +861,11 @@ $$
 
 ### F46. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (10\times 4)+(2+50) =
-$$
+```
 
 - **原始转写:** `(10×4)+(2+50) =`
 - **英文上下文:** each incur the same delay, namely (10×4)+(2+50) =
@@ -855,9 +873,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (10 \times 4) + (2 + 10) + (10 \times 4) =
-$$
+```
 
 - **原始转写:** `(10 × 4) + (2 + 10) + (10 × 4) =`
 - **英文上下文:** (10 × 4) + (2 + 10) + (10 × 4) = 92. Thus in figure 3(b)
@@ -866,7 +886,7 @@ $$
 ### F48. mathematical-expression · PDF p.890 · `medium`
 
 $$
-L(x, y; \lambda , \mu )
+L(x, y; \lambda, \mu )
 $$
 
 - **原始转写:** `L(x, y; λ, μ)`
@@ -885,9 +905,11 @@ $$
 
 ### F50. equation-or-identity · PDF p.890 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial x\partial L_{r} = -\lambda _{s(r)} +
-$$
+```
 
 - **原始转写:** `∂x∂Lr= -λs(r) +`
 - **英文上下文:** j∈J \sum ∂L
@@ -900,7 +922,7 @@ j\in J
 $$
 
 - **原始转写:** `j∈J`
-- **英文上下文:** μjAjr , ∂xr ∂L = Dj(yj) + yjD′
+- **英文上下文:** μjAjr, ∂xr ∂L = Dj(yj) + yjD′
 - **转写说明:** clean mathematical typography
 
 ### F52. mathematical-expression · PDF p.890 · `high`
@@ -916,7 +938,7 @@ $$
 ### F53. equation-or-identity · PDF p.890 · `high`
 
 $$
-\partial L = D_{j}(y_{j}) + y_{j}D^{′}
+\partial L = D_{j}(y_{j}) + y_{j}D^{\\text{prime}}
 $$
 
 - **原始转写:** `∂L= Dj(yj) + yjD′`
@@ -946,7 +968,7 @@ $$
 ### F56. equation-or-identity · PDF p.890 · `high`
 
 $$
-\mu _{j} = D_{j}(y_{j}) + y_{j}D^{′}
+\mu _{j} = D_{j}(y_{j}) + y_{j}D^{\\text{prime}}
 $$
 
 - **原始转写:** `μj = Dj(yj) + yjD′`
@@ -985,9 +1007,11 @@ $$
 
 ### F60. equation-or-identity · PDF p.890 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \lambda _{s(r)} =
-$$
+```
 
 - **原始转写:** `λs(r) =`
 - **英文上下文:** j(yj) \sum μjAjr if xr > 0
@@ -996,7 +1020,7 @@ $$
 ### F61. equation-or-identity · PDF p.890 · `high`
 
 $$
-T_{j}(y_{j}) = y_{j}D\frac{′}{j}(y_{j}).
+T_{j}(y_{j}) = y_{j}D\frac{\\text{prime} }{j}(y_{j}).
 $$
 
 - **原始转写:** `Tj(yj) = yjDj′(yj).`
@@ -1040,7 +1064,7 @@ $$
 $$
 
 - **原始转写:** `2(1 -p)`
-- **英文上下文:** capacity Cj of link j, then pj will be zero; there will be no dropped packets at link j if the link is not full. And .
+- **英文上下文:** capacity Cj of link j, then pj will be zero; there will be no dropped packets at link j if the link is not full. And.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F66. equation-or-identity · PDF p.892 · `high`
@@ -1060,37 +1084,39 @@ p_{r} =_{j \in J}
 $$
 
 - **原始转写:** `pr =j∈J`
-- **英文上下文:** \sum pjAjr . j∈J(1-pj)Ajr ,
+- **英文上下文:** \sum pjAjr. j∈J(1-pj)Ajr,
 - **转写说明:** clean mathematical typography
 
 ### F68. matrix · PDF p.892 · `high`
 
 $$
-A = (A_{jr} , j \in J, r \in R)
+A = (A_{jr}, j \in J, r \in R)
 $$
 
-- **原始转写:** `A = (Ajr , j ∈J, r ∈R)`
-- **英文上下文:** work illustrated in figure 1. As earlier, let J be the set of directed links, let R be the set of routes, and let (The exact formula would be (1-pr ) = matrix. When a request reaches a computer in this net-
+- **原始转写:** `A = (Ajr, j ∈J, r ∈R)`
+- **英文上下文:** work illustrated in figure 1. As earlier, let J be the set of directed links, let R be the set of routes, and let (The exact formula would be (1-pr) = matrix. When a request reaches a computer in this net-
 - **转写说明:** clean mathematical typography
 
 ### F69. mathematical-expression · PDF p.892 · `high`
 
 $$
-(_{j \in J}1-p_{j})^{A jr} ,
+(_{j \in J}1-p_{j})^{A jr},
 $$
 
-- **原始转写:** `j∈J(1-pj)Ajr ,`
-- **英文上下文:** pr = j∈J 2(1 -pr )
+- **原始转写:** `j∈J(1-pj)Ajr,`
+- **英文上下文:** pr = j∈J 2(1 -pr)
 - **转写说明:** clean mathematical typography
 
 ### F70. equation-or-identity · PDF p.892 · `low`
 
-$$
-(1-p_{r} ) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(1-pr ) =`
-- **英文上下文:** (The exact formula would be (1-pr ) =
+```text
+(1-p_{r} ) =
+```
+
+- **原始转写:** `(1-pr) =`
+- **英文上下文:** (The exact formula would be (1-pr) =
 - **转写说明:** expression appears truncated
 
 ### F71. mathematical-expression · PDF p.892 · `high`
@@ -1100,7 +1126,7 @@ $$
 $$
 
 - **原始转写:** `r /Tr`
-- **英文上下文:** Since xr = cwndr /Tr , our earlier calculation of cwnd
+- **英文上下文:** Since xr = cwndr /Tr, our earlier calculation of cwnd
 - **转写说明:** clean mathematical typography
 
 ### F72. equation-or-identity · PDF p.892 · `high`
@@ -1109,18 +1135,18 @@ $$
 x_{r} = 1 2(1 -p_{r} )
 $$
 
-- **原始转写:** `xr =12(1 -pr )`
-- **英文上下文:** j∈J(1-pj)Ajr , . Tr
+- **原始转写:** `xr =12(1 -pr)`
+- **英文上下文:** j∈J(1-pj)Ajr,. Tr
 - **转写说明:** clean mathematical typography
 
 ### F73. equation-or-identity · PDF p.892 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **原始转写:** `x = (xr , r ∈R)`
-- **英文上下文:** Is it possible to choose the rates x = (xr , r ∈R) and
+- **原始转写:** `x = (xr, r ∈R)`
+- **英文上下文:** Is it possible to choose the rates x = (xr, r ∈R) and
 - **转写说明:** clean mathematical typography
 
 ### F74. equation-or-identity · PDF p.892 · `high`
@@ -1136,11 +1162,11 @@ $$
 ### F75. definition · PDF p.892 · `high`
 
 $$
-/T_{r r} .
+/T_{r r}.
 $$
 
-- **原始转写:** `r /Tr .`
-- **英文上下文:** it.4Finally, define a variable xr to be cwndr /Tr .
+- **原始转写:** `r /Tr.`
+- **英文上下文:** it.4Finally, define a variable xr to be cwndr /Tr.
 - **转写说明:** clean mathematical typography
 
 ### F76. inequality · PDF p.892 · `high`
@@ -1165,9 +1191,11 @@ $$
 
 ### F78. equation-or-identity · PDF p.893 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x) =
-$$
+```
 
 - **原始转写:** `(x) =`
 - **英文上下文:** x 1 + u2 du. From this form, we see that its derivative with respect to x is 1/(1 + x2).
@@ -1185,9 +1213,11 @@ $$
 
 ### F80. mathematical-expression · PDF p.893 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x is 1/(1 + x^{2}).
-$$
+```
 
 - **原始转写:** `x is 1/(1 + x2).`
 - **英文上下文:** arctan(x) = From this form, we see that its derivative with respect Let us sketch the relationship between the optimization problem and the equilibrium rates and drop
@@ -1245,9 +1275,11 @@ $$
 
 ### F86. equation-or-identity · PDF p.893 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = (1 +_{r}^{1} )^{- 1} -
-$$
+```
 
 - **原始转写:** `= (1 +1r)-1 -`
 - **英文上下文:** ∂L 2x2 rT 2
@@ -1255,9 +1287,11 @@ $$
 
 ### F87. equation-or-identity · PDF p.893 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -\mu _{j}.
-$$
+```
 
 - **原始转写:** `= -μj.`
 - **英文上下文:** μjAjr and ∂xr ∂zj
@@ -1316,10 +1350,10 @@ $$
 ### F93. mathematical-expression · PDF p.893 · `high`
 
 $$
-(x_{r} , r \in R), (p_{j}, j \in J)
+(x_{r}, r \in R), (p_{j}, j \in J)
 $$
 
-- **原始转写:** `(xr , r ∈R), (pj, j ∈J)`
+- **原始转写:** `(xr, r ∈R), (pj, j ∈J)`
 - **英文上下文:** We look for a maximum of L over x, z ⩾0; it turns out that this maximum is, under the identification μj = pj, rates and drop probabilities that we were looking for. For example, setting to zero the partial derivative with
 - **转写说明:** clean mathematical typography
 
@@ -1330,19 +1364,19 @@ $$
 
 **中文导读：** 这是“网络流量数学”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Its importance rests on the fact that the rate of change of the integral y j D j (u) d u with respect to y j is D j (y j ) , by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
+> Its importance rests on the fact that the rate of change of the integral y j D j (u) d u with respect to y j is D j (y j), by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
 
 ### T2. 理论陈述 · PDF p.885-894 · `medium`
 
 **中文导读：** 这是“网络流量数学”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Our solution for the Lagrange multipliers shows that they have a simple interpretation: μ j is the delay on link j and λ s is the minimum delay over all routes serving the node pair s .
+> Our solution for the Lagrange multipliers shows that they have a simple interpretation: μ j is the delay on link j and λ s is the minimum delay over all routes serving the node pair s.
 
 ### T3. 公式性陈述 · PDF p.885-894 · `medium`
 
 **中文导读：** 这是“网络流量数学”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we assume that the proportions of packets dropped at links are small, then the probability that a packet is lost on route r is approximately ∑ p j A jr . p r = j ∈ J j ∈ J ( 1 - p j ) A jr , (The exact formula would be ( 1 - p r ) = but when the p j are small we can ignore their products.) Since x r = cwnd r /T r , our earlier calculation of cwnd now gives us that 2 ( 1 - p r ) x r = 1 .
+> If we assume that the proportions of packets dropped at links are small, then the probability that a packet is lost on route r is approximately ∑ p j A jr. p r = j ∈ J j ∈ J (1 - p j) A jr, (The exact formula would be (1 - p r) = but when the p j are small we can ignore their products.) Since x r = cwnd r /T r, our earlier calculation of cwnd now gives us that 2 (1 - p r) x r = 1.
 
 
 ## 数学概念清单

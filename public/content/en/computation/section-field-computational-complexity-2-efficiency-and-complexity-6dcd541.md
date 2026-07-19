@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Efficiency and Complexity：complete mathematical theory card
+# Efficiency and Complexity: complete mathematical theory card
 
 > 中文: **Efficiency and Complexity**
 

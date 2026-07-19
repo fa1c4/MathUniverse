@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.284 / book p.261
 
-> Hence, particular any interesting properties it might have that if g ∈Sn has cycle-shape (r1, r2, . . . , rk), then distinguish it from all other numbers.
+> Hence, particular any interesting properties it might have that if g ∈Sn has cycle-shape (r1, r2,..., rk), then distinguish it from all other numbers.
 
 ## 关联知识卡
 

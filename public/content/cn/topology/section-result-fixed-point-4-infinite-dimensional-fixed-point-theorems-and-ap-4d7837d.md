@@ -194,7 +194,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.719 · `high`
 
@@ -209,11 +209,11 @@ $$
 ### F2. mathematical-expression · PDF p.719 · `high`
 
 $$
-(a_{1}, a_{2}, . . . )
+(a_{1}, a_{2},... )
 $$
 
-- **原始转写:** `(a1, a2, . . . )`
-- **英文上下文:** B be the set of all sequences (a1, a2, . . . ) such that
+- **原始转写:** `(a1, a2,...)`
+- **英文上下文:** B be the set of all sequences (a1, a2,...) such that
 - **转写说明:** clean mathematical typography
 
 ### F3. inequality · PDF p.719 · `high`
@@ -239,38 +239,44 @@ $$
 ### F5. equation-or-identity · PDF p.719 · `high`
 
 $$
-a = (a_{1}, a_{2}, . . . )
+a = (a_{1}, a_{2},... )
 $$
 
-- **原始转写:** `a = (a1, a2, . . . )`
-- **英文上下文:** sequence a = (a1, a2, . . . ), we write ∥a∥for its norm
+- **原始转写:** `a = (a1, a2,...)`
+- **英文上下文:** sequence a = (a1, a2,...), we write ∥a∥for its norm
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.719 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{n}a_{n}|^{2})^{1 / 2}
-$$
+```
 
 - **原始转写:** `n|an|2)1/2`
-- **英文上下文:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2, . . . ), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
+- **英文上下文:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2,...), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F7. mathematical-expression · PDF p.719 · `high`
 
-$$
-((1 -∥a∥^{2})^{1 / 2} , a_{1}, a_{2}, . . . ) f : (a^{1}, a^{2}, . . . ) \mapsto
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `((1 -∥a∥2)1/2, a1, a2, . . . ) f : (a1, a2, . . . ) ↦`
-- **英文上下文:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2, . . . ), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
+```text
+((1 -∥a∥^{2})^{1 / 2} , a_{1}, a_{2}, . . . ) f : (a^{1}, a^{2}, . . . ) \mapsto
+```
+
+- **原始转写:** `((1 -∥a∥2)1/2, a1, a2,...) f : (a1, a2,...) ↦`
+- **英文上下文:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2,...), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.719 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥f(a)∥=
-$$
+```
 
 - **原始转写:** `∥f(a)∥=`
 - **英文上下文:** continuous and that ∥f(a)∥= 1 for every a. There-
@@ -288,9 +294,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.719 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥a∥=
-$$
+```
 
 - **原始转写:** `∥a∥=`
 - **英文上下文:** fore, if a is a fixed point, we must have ∥a∥= 1, from
@@ -309,7 +317,7 @@ $$
 ### F12. inequality · PDF p.719 · `high`
 
 $$
-\rho < 1 such that d(f (x), f (y)) \le
+\rho < 1 \text{such that} d(f (x), f (y)) \le
 $$
 
 - **原始转写:** `ρ < 1 such that d(f (x), f (y)) ⩽`
@@ -323,7 +331,7 @@ x, f(x), f(f(x)), f(f(f(x))),
 $$
 
 - **原始转写:** `x, f(x), f(f(x)), f(f(f(x))),`
-- **英文上下文:** ρd(x, y) for every x and y in X, then f must have a fixed point. To prove this, one picks any point x ∈X and so on. Denoting these by x0, x1, x2, . . . , one can prove quite easily that d(xn, xm) tends to 0 as m and
+- **英文上下文:** ρd(x, y) for every x and y in X, then f must have a fixed point. To prove this, one picks any point x ∈X and so on. Denoting these by x0, x1, x2,..., one can prove quite easily that d(xn, xm) tends to 0 as m and
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F14. mathematical-expression · PDF p.719 · `high`
@@ -369,43 +377,43 @@ $$
 
 **中文导读：** 这是“Infinite-Dimensional Fixed Point Theorems and Applications to Analysis”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An easy result of this type is the contraction mapping theorem .
+> An easy result of this type is the contraction mapping theorem.
 
 ### T3. 理论陈述 · PDF p.719 · `medium`
 
 **中文导读：** 这是“Infinite-Dimensional Fixed Point Theorems and Applications to Analysis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This states that if X is a metric space [III.56] with a property known as completeness (which is briefly discussed in normed spaces and banach spaces [III.62]) and f is a map from X to X such that there exists a constant ρ < 1 such that d(f (x), f (y)) ⩽ ρd(x, y) for every x and y in X , then f must have a fixed point.
+> This states that if X is a metric space [III.56] with a property known as completeness (which is briefly discussed in normed spaces and banach spaces [III.62]) and f is a map from X to X such that there exists a constant ρ < 1 such that d(f (x), f (y)) ⩽ ρd(x, y) for every x and y in X, then f must have a fixed point.
 
 ### T4. 理论陈述 · PDF p.719 · `medium`
 
 **中文导读：** 这是“Infinite-Dimensional Fixed Point Theorems and Applications to Analysis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Denoting these by x 0 , x 1 , x 2 , . . . , one can prove quite easily that d(x n , x m ) tends to 0 as m and n both tend to infinity, and the completeness property then guarantees that the sequence (x n ) has a limit.
+> Denoting these by x 0, x 1, x 2,..., one can prove quite easily that d(x n, x m) tends to 0 as m and n both tend to infinity, and the completeness property then guarantees that the sequence (x n) has a limit.
 
 ### T5. 定理 · PDF p.719 · `high`
 
 **中文导读：** 这是“Infinite-Dimensional Fixed Point Theorems and Applications to Analysis”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A more sophisticated example is the Schauder fixed point theorem , which states that if X is a Banach space, K is a compact [III.9] convex subset of X , and f is a continuous function from K to K , then f has a fixed point.
+> A more sophisticated example is the Schauder fixed point theorem, which states that if X is a Banach space, K is a compact [III.9] convex subset of X, and f is a continuous function from K to K, then f has a fixed point.
 
 ### T6. 定理 · PDF p.719 · `high`
 
 **中文导读：** 这是“Infinite-Dimensional Fixed Point Theorems and Applications to Analysis”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Brouwer’s fixed point theorem gives a sequence (x n ) such that f n (x n ) = x n for each n .
+> Brouwer’s fixed point theorem gives a sequence (x n) such that f n (x n) = x n for each n.
 
 ### T7. 理论陈述 · PDF p.719 · `medium`
 
 **中文导读：** 这是“Infinite-Dimensional Fixed Point Theorems and Applications to Analysis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The compactness of K implies that the sequence (x n ) has a convergent subsequence: its limit can be shown to be a fixed point of f .
+> The compactness of K implies that the sequence (x n) has a convergent subsequence: its limit can be shown to be a fixed point of f.
 
 ### T8. 理论陈述 · PDF p.719 · `medium`
 
 **中文导读：** 这是“Infinite-Dimensional Fixed Point Theorems and Applications to Analysis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (It is possible to identify the operator L - 1 explicitly.) If we now let X be the Banach space of continuous functions defined on R that tend to 0 at ±∞ , with the uniform norm, then it can be shown that the right-hand side of this last equation defines a continuous function from X to a compact convex subset of X .
+> (It is possible to identify the operator L - 1 explicitly.) If we now let X be the Banach space of continuous functions defined on R that tend to 0 at ±∞, with the uniform norm, then it can be shown that the right-hand side of this last equation defines a continuous function from X to a compact convex subset of X.
 
 ### T9. 定理 · PDF p.719 · `high`
 

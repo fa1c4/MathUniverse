@@ -19,8 +19,7 @@ summary_en: Within “The Development of Rigor in Mathematical Analysis,” this
 intuition: ''
 objects:
 - Habilitationschrift
-- Journal für die reine und angewandte Math-
-- ematik
+- Journal für die reine und angewandte Math ematik
 - Crelle’s Journal
 - Dirichlet principle
 - Dirichlet problem
@@ -49,8 +48,7 @@ keywords:
 - 数学分析严谨性的发展
 - The Development of Rigor in Mathematical Analysis
 - Habilitationschrift
-- Journal für die reine und angewandte Math-
-- ematik
+- Journal für die reine und angewandte Math ematik
 - Crelle’s Journal
 - Dirichlet principle
 - Dirichlet problem
@@ -153,7 +151,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Riemann, the Integral, and Counterexamples：complete mathematical theory card
+# Riemann, the Integral, and Counterexamples: complete mathematical theory card
 
 > 中文: **Riemann, the Integral, and Counterexamples**
 
@@ -174,7 +172,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** this B 值 f(x) D x
 - **Evidence:** PDF p.147-148; confidence `medium`
 
-If it has the property that it approaches infinitely closely a fixed limit A no matter how the δ and ϵ are chosen, as δ becomes infinitely small, then we call this b value a f(x) d x .
+If it has the property that it approaches infinitely closely a fixed limit A no matter how the δ and ϵ are chosen, as δ becomes infinitely small, then we call this b value a f(x) d x.
 
 ### D2. Dirichlet principle
 
@@ -186,13 +184,15 @@ This led to attempts to reformulate Riemann’s results and prove them by other 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.147 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = a_{0} +
-$$
+```
 
 - **Source transcription:** `f(x) = a0 +`
 - **Context:** ∞ \sum (an cos(nx) + bn sin(nx)) n=1
@@ -215,27 +215,27 @@ x_{1}-a
 $$
 
 - **Source transcription:** `x1-a`
-- **Context:** values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **Context:** values x1, x2,..., xn-1, and for brevity designate x1-a
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.147 · `high`
 
 $$
-x_{1}, x_{2}, . . . , x_{n - 1}
+x_{1}, x_{2},..., x_{n - 1}
 $$
 
-- **Source transcription:** `x1, x2, . . . , xn-1`
-- **Context:** values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **Source transcription:** `x1, x2,..., xn-1`
+- **Context:** values x1, x2,..., xn-1, and for brevity designate x1-a
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.147 · `high`
 
 $$
-\delta _{1}, x_{2} -x_{1} by \delta _{2}, . . . , b -x_{n - 1} by \delta _{n}
+\delta _{1}, x_{2} -x_{1} by \delta _{2},..., b -x_{n - 1} by \delta _{n}
 $$
 
-- **Source transcription:** `δ1, x2 -x1 by δ2, . . . , b -xn-1 by δn`
-- **Context:** We take between a and b an increasing sequence of values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **Source transcription:** `δ1, x2 -x1 by δ2,..., b -xn-1 by δn`
+- **Context:** We take between a and b an increasing sequence of values x1, x2,..., xn-1, and for brevity designate x1-a
 - **Transcription note:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.148 · `high`

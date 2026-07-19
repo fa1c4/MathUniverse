@@ -114,7 +114,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Degree of an Algebraic Number：complete mathematical theory card
+# The Degree of an Algebraic Number: complete mathematical theory card
 
 > 中文: **The Degree of an Algebraic Number**
 
@@ -142,12 +142,12 @@ As the reader may like to verify, this fact implies the result attributed to The
 - **Chinese term:** degree
 - **Evidence:** PDF p.351; confidence `high`
 
-Branches of Mathematics The degree of an algebraic number Θ is defined to be the smallest degree, n , of any polynomial relation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 that Θ satisfies, where the coefficients a i are rational numbers.
+Branches of Mathematics The degree of an algebraic number Θ is defined to be the smallest degree, n, of any polynomial relation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 that Θ satisfies, where the coefficients a i are rational numbers.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.351 · `high`
 
@@ -161,12 +161,14 @@ $$
 
 ### F2. equation-or-identity · PDF p.351 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(X) = X^{n} + a_{1}X^{n - 1} + \cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `P(X) = Xn+ a1Xn-1+ · · · +`
-- **Context:** Θn+ a1Θn-1+ · · · + an-1Θ + an = 0 that Θ satisfies, where the coefficients ai are rational numbers. The cor- . an-1X + an is unique, since if there were two of them
+- **Context:** Θn+ a1Θn-1+ · · · + an-1Θ + an = 0 that Θ satisfies, where the coefficients ai are rational numbers. The cor-. an-1X + an is unique, since if there were two of them
 - **Transcription note:** expression appears truncated
 
 ### F3. mathematical-expression · PDF p.351 · `high`
@@ -182,7 +184,7 @@ $$
 ### F4. mathematical-expression · PDF p.351 · `high`
 
 $$
-P^{′}(X)
+P^{\\text{prime}}(X)
 $$
 
 - **Source transcription:** `P′(X)`
@@ -254,11 +256,11 @@ $$
 
 ### T1. Theory statement · PDF p.351 · `medium`
 
-Since the terms add up to zero, it follows that p divides C n , which implies that p divides C , which contradicts the assertion that the fraction C/D is in its lowest terms.
+Since the terms add up to zero, it follows that p divides C n, which implies that p divides C, which contradicts the assertion that the fraction C/D is in its lowest terms.
 
 ### T2. Theory statement · PDF p.351 · `medium`
 
-(If P(X) had multiple roots, then a little elementary calculus shows that it would share a nontrivial factor with its derivative, P ′ (X) .
+(If P(X) had multiple roots, then a little elementary calculus shows that it would share a nontrivial factor with its derivative, P ′ (X).
 
 
 ## Mathematical concept inventory

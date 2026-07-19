@@ -113,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Machine Arithmetic and Rounding Errors：complete mathematical theory card
+# Machine Arithmetic and Rounding Errors: complete mathematical theory card
 
 > 中文: **Machine Arithmetic and Rounding Errors**
 
@@ -141,12 +141,12 @@ An IEEE (double precision) real number consists of a 64-bit word divided into 53
 - **Chinese term:** machine epsilon
 - **Evidence:** PDF p.628-629; confidence `medium`
 
-Here ε is a very small quantity, no greater in absolute value than a number known as machine epsilon , denoted by ε mach , that measures the accuracy of the computer.
+Here ε is a very small quantity, no greater in absolute value than a number known as machine epsilon, denoted by ε mach, that measures the accuracy of the computer.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.629 · `high`
 
@@ -161,7 +161,7 @@ $$
 ### F2. mathematical-expression · PDF p.629 · `high`
 
 $$
-\approx ^{\pm 2 10}10^{\pm 308} ,
+\approx ^{\pm 2 10}10^{\pm 308},
 $$
 
 - **Source transcription:** `±210≈10±308,`
@@ -200,9 +200,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.629 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2^{- 53} \approx 1.1 \times
-$$
+```
 
 - **Source transcription:** `= 2-53≈1.1 ×`
 - **Context:** computer. In the IEEE system, εmach = 2-53≈1.1 ×
@@ -211,7 +213,7 @@ $$
 ### F7. mathematical-expression · PDF p.629 · `high`
 
 $$
-10^{- 16} .
+10^{- 16}.
 $$
 
 - **Source transcription:** `10-16.`

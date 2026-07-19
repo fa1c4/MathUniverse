@@ -190,23 +190,23 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If κ is such a cardinal and f : X → κ is a bijection (recall that we identify κ with the set of all its predecessors), then we can define an ordering on X by taking x < y if and only if f (x) < f(y) .
+> If κ is such a cardinal and f : X → κ is a bijection (recall that we identify κ with the set of all its predecessors), then we can define an ordering on X by taking x < y if and only if f (x) < f(y).
 
 ### D2. itself的being 集合该是非 element
 
 - **英文术语:** being a set that is not an element of itself
 - **证据位置:** PDF p.642-643; confidence `medium`
 
-**中文结构化表述：** itself的being 集合该是非 element 的充要条件为：A is not an element of A , which is absurd。
+**中文结构化表述：** itself的being 集合该是非 element 的充要条件为：A is not an element of A, which is absurd。
 
 **原文严谨表述：**
 
-> Similarly, the property of being a set that is not an element of itself cannot determine a set, for otherwise we fall into Russell’s paradox, that if A is such a set, then A is an element of A if and only if A is not an element of A , which is absurd.
+> Similarly, the property of being a set that is not an element of itself cannot determine a set, for otherwise we fall into Russell’s paradox, that if A is such a set, then A is an element of A if and only if A is not an element of A, which is absurd.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.642 · `high`
 
@@ -231,7 +231,7 @@ $$
 ### F3. mathematical-expression · PDF p.642 · `medium`
 
 $$
-{\varnothing , {\varnothing , {\varnothing }}}
+{\varnothing, {\varnothing, {\varnothing }}}
 $$
 
 - **原始转写:** `{∅, {∅, {∅}}}`
@@ -241,7 +241,7 @@ $$
 ### F4. mathematical-expression · PDF p.642 · `medium`
 
 $$
-{\varnothing , {\varnothing }}
+{\varnothing, {\varnothing }}
 $$
 
 - **原始转写:** `{∅, {∅}}`
@@ -261,7 +261,7 @@ $$
 ### F6. inequality · PDF p.643 · `high`
 
 $$
-V_{\beta}, \beta < \lambda ,
+V_{\beta}, \beta < \lambda,
 $$
 
 - **原始转写:** `Vβ, β < λ,`
@@ -293,7 +293,7 @@ $$
 
 **中文导读：** 这是“The Universe of All Sets”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> AC states that for every set X of pairwise-disjoint nonempty sets there is a set that contains exactly one element from each set in X .
+> AC states that for every set X of pairwise-disjoint nonempty sets there is a set that contains exactly one element from each set in X.
 
 ### T5. 公理 · PDF p.642-643 · `medium`
 
@@ -311,7 +311,7 @@ $$
 
 **中文导读：** 这是“The Universe of All Sets”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It was later improved through contributions from skolem [VI.81], Abraham Fraenkel, and von neumann [VI.91], becoming what is now known as Zermelo-Fraenkel set theory with the axiom of choice , or ZFC.
+> It was later improved through contributions from skolem [VI.81], Abraham Fraenkel, and von neumann [VI.91], becoming what is now known as Zermelo-Fraenkel set theory with the axiom of choice, or ZFC.
 
 
 ## 数学概念清单

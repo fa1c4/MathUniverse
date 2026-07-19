@@ -153,7 +153,7 @@ relations:
 
 ### PDF p.45 / book p.22
 
-> There algebraic numbers [IV.1 §17]. are two ways in which this can fail: there may be a vector that cannot be written as a linear combination 2.4 Rings of v1, v2, . . . , vn or there may be a vector that can be so expressed, but in more than one way.
+> There algebraic numbers [IV.1 §17]. are two ways in which this can fail: there may be a vector that cannot be written as a linear combination 2.4 Rings of v1, v2,..., vn or there may be a vector that can be so expressed, but in more than one way.
 
 ## Linked knowledge cards
 

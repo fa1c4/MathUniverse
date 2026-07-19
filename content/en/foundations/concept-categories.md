@@ -23,8 +23,7 @@ objects:
 - commutes
 - disjoint union
 - universal property
-- iso-
-- morphism
+- isomorphism
 - functors
 - See
 - natural transformation
@@ -63,8 +62,7 @@ keywords:
 - commutes
 - disjoint union
 - universal property
-- iso-
-- morphism
+- isomorphism
 - functors
 - See
 - natural transformation
@@ -290,7 +288,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Categories：complete mathematical theory card
+# Categories: complete mathematical theory card
 
 > 中文: **范畴**
 
@@ -318,7 +316,7 @@ We also use structure-preserving maps to decide when to regard two structures as
 - **Chinese term:** morphism
 - **Evidence:** PDF p.188-190; confidence `medium`
 
-It consists of a collection of objects , together with morphisms between those objects.
+It consists of a collection of objects, together with morphisms between those objects.
 
 ### D3. Definition 3
 
@@ -332,7 +330,7 @@ However, it is by no means the case that all categories are like this, as the fo
 - **Chinese term:** disjoint union
 - **Evidence:** PDF p.188-190; confidence `medium`
 
-We say that a disjoint union of sets A and B is a p q set U equipped with morphisms A -→ U and B -→ U f such that, given any set X and morphisms A -→ X g h -→ X , there is a unique morphism U -→ X that and B makes the following diagram commute: X h g f U ∫ ∫ ∫ p q ∫ ∫ ∫ ∫ B A Here p and q tell us how A and B inject into the disjoint union.
+We say that a disjoint union of sets A and B is a p q set U equipped with morphisms A -→ U and B -→ U f such that, given any set X and morphisms A -→ X g h -→ X, there is a unique morphism U -→ X that and B makes the following diagram commute: X h g f U ∫ ∫ ∫ p q ∫ ∫ ∫ ∫ B A Here p and q tell us how A and B inject into the disjoint union.
 
 ### D5. morphism
 
@@ -346,19 +344,19 @@ As one might expect, this is defined to be a morphism with a two-sided inverse.
 - **Chinese term:** morphism
 - **Evidence:** PDF p.188-190; confidence `medium`
 
-The morphisms, which are the structurepreserving maps for categories, are called functors .
+The morphisms, which are the structurepreserving maps for categories, are called functors.
 
 ### D7. natural transformation
 
 - **Chinese term:** natural 变换
 - **Evidence:** PDF p.188-190; confidence `medium`
 
-This avoidance of holes is expressed in the category case by the commutativity of certain squares in the target category Y , which is known as the “naturality condition.” One example of a natural transformation encodes the fact that every vector space is canonically isomorphic to its double dual; there is a functor from the category of vector spaces to itself that takes each vector space to its double dual, and there is an invertible natural transformation from this functor to the identity functor via the canonical isomorphisms.
+This avoidance of holes is expressed in the category case by the commutativity of certain squares in the target category Y, which is known as the “naturality condition.” One example of a natural transformation encodes the fact that every vector space is canonically isomorphic to its double dual; there is a functor from the category of vector spaces to itself that takes each vector space to its double dual, and there is an invertible natural transformation from this functor to the identity functor via the canonical isomorphisms.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.188 · `high`
 
@@ -372,9 +370,11 @@ $$
 
 ### F2. inequality · PDF p.188 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \le z.”)
-$$
+```
 
 - **Source transcription:** `x ⩽z.”)`
 - **Context:** “composite” of “x ⩽y” and “y ⩽z” is “x ⩽z.”)
@@ -383,7 +383,7 @@ $$
 ### F3. mathematical-expression · PDF p.189 · `high`
 
 $$
--\to U and B-\to -\to UX
+-\to U \text{and} B-\to -\to UX
 $$
 
 - **Source transcription:** `-→U and B-→-→UX`
@@ -432,9 +432,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.189 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi _{1}(S, s):
-$$
+```
 
 - **Source transcription:** `π1(S, s):`
 - **Context:** a “marked point” s to its fundamental group π1(S, s):
@@ -442,9 +444,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.190 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F, G : X \to
-$$
+```
 
 - **Source transcription:** `F, G : X →`
 - **Context:** topological spaces. Given continuous maps F, G : X →
@@ -482,9 +486,11 @@ $$
 
 ### F13. transform · PDF p.190 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \in X).
-$$
+```
 
 - **Source transcription:** `x ∈X).`
 - **Context:** there exists a finite number M such that |f(x)| ⩽M natural transformation from this functor to the identity functor via the canonical isomorphisms. By con- All functions attain a maximum. If f : X →R is a real-
@@ -542,9 +548,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.190 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)|
-$$
+```
 
 - **Source transcription:** `|f(x)|`
 - **Context:** assertion of “local” boundedness: it asserts that |f(x)|
@@ -555,7 +563,7 @@ $$
 
 ### T1. Formula / identity · PDF p.188-190 · `medium`
 
-In addition, for each object a there is an “identity morphism,” which has the property that if you compose it with another morphism f then you get f .
+In addition, for each object a there is an “identity morphism,” which has the property that if you compose it with another morphism f then you get f.
 
 ### T2. Formula / identity · PDF p.188-190 · `medium`
 
@@ -563,11 +571,11 @@ The objects of this category are groups, the morphisms are group homomorphisms, 
 
 ### T3. Formula / identity · PDF p.188-190 · `medium`
 
-In other words, a functor F from a category X to a category Y takes the objects of X to the objects of Y and the morphisms of X to the morphisms of Y in such a way that the identity of a is taken to the identity of Fa and the composite of f and g is taken to the composite of Ff and Fg .
+In other words, a functor F from a category X to a category Y takes the objects of X to the objects of Y and the morphisms of X to the morphisms of Y in such a way that the identity of a is taken to the identity of Fa and the composite of f and g is taken to the composite of Ff and Fg.
 
 ### T4. Formula / identity · PDF p.188-190 · `medium`
 
-This avoidance of holes is expressed in the category case by the commutativity of certain squares in the target category Y , which is known as the “naturality condition.” One example of a natural transformation encodes the fact that every vector space is canonically isomorphic to its double dual; there is a functor from the category of vector spaces to itself that takes each vector space to its double dual, and there is an invertible natural transformation from this functor to the identity functor via the canonical isomorphisms.
+This avoidance of holes is expressed in the category case by the commutativity of certain squares in the target category Y, which is known as the “naturality condition.” One example of a natural transformation encodes the fact that every vector space is canonically isomorphic to its double dual; there is a functor from the category of vector spaces to itself that takes each vector space to its double dual, and there is an invertible natural transformation from this functor to the identity functor via the canonical isomorphisms.
 
 
 ## Mathematical concept inventory
@@ -662,7 +670,7 @@ This avoidance of holes is expressed in the category case by the commutativity o
 - **Graph node:** `section-field-algebraic-topology-2-homotopy-groups-5b70090`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 189
-> not continuous functions but homotopy classes [IV.6 §2] of continuous functions. Morphisms are also called maps . However, as the
+> not continuous functions but homotopy classes [IV.6 §2] of continuous functions. Morphisms are also called maps. However, as the
 
 ### R10. From Quadratic Reciprocity to Class Field Theory (V.28)
 

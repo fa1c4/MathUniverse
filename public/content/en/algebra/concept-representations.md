@@ -208,7 +208,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Representations：complete mathematical theory card
+# Representations: complete mathematical theory card
 
 > 中文: **表示**
 
@@ -234,7 +234,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Formula / identity · PDF p.302 · `medium`
 
-Of course, this association must reflect the group structure of G , so T g T h should equal T gh , and if e is the identity of G , then T e should be the identity map on V .
+Of course, this association must reflect the group structure of G, so T g T h should equal T gh, and if e is the identity of G, then T e should be the identity map on V.
 
 
 ## Mathematical concept inventory
@@ -257,7 +257,7 @@ Of course, this association must reflect the group structure of G , so T g T h s
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 302
-> Representations A linear representation of a finite group [I.3 §2.1] G is a way of associating a linear map T g , from some vec-
+> Representations A linear representation of a finite group [I.3 §2.1] G is a way of associating a linear map T g, from some vec-
 
 ### R2. Vector Spaces (I.3 §2.3)
 
@@ -265,7 +265,7 @@ Of course, this association must reflect the group structure of G , so T g T h s
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 302
-> a way of associating a linear map T g , from some vector space [I.3 §2.3] V to itself, with each element g of G . Of course, this association must reflect the group
+> a way of associating a linear map T g, from some vector space [I.3 §2.3] V to itself, with each element g of G. Of course, this association must reflect the group
 
 ### R3. Lie Groups (III.48 §1)
 
@@ -281,7 +281,7 @@ Of course, this association must reflect the group structure of G , so T g T h s
 - **Graph node:** `concept-permutation-groups`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 302
-> in a particularly efficient way. For example, the alternating group [III.68] A 5 , which has sixty elements, is isomorphic to the group of rotational symmetries of
+> in a particularly efficient way. For example, the alternating group [III.68] A 5, which has sixty elements, is isomorphic to the group of rotational symmetries of
 
 ### R5. Von Neumann Algebras (IV.15 §2)
 

@@ -143,7 +143,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27 ), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
+> By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
 
 ### D2. Definition 2
 
@@ -165,7 +165,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (See below: it is called a circular unit .) This satisfies the elegant formula c d = ε h d d , (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d .
+> (See below: it is called a circular unit.) This satisfies the elegant formula c d = ε h d d, (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d.
 
 ### D4. circular unit
 
@@ -176,12 +176,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p , it is defined to be (p - 1 )/ 2 (p - 1 )/ 2 p ) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a) , a = 1 a = 1 and this leads to further formulas.
+> To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p, it is defined to be (p - 1)/ 2 (p - 1)/ 2 p) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a), a = 1 a = 1 and this leads to further formulas.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.350 · `high`
 
@@ -200,14 +200,16 @@ $$
 $$
 
 - **原始转写:** `ζζ56 = = -112(15 + -1) + i1`
-- **英文上下文:** √ , 3) 3X +
+- **英文上下文:** √, 3) 3X +
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.350 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{3} +
-$$
+```
 
 - **原始转写:** `3X +`
 - **英文上下文:** 2(1 + i 3) cd = εhd d,
@@ -220,17 +222,19 @@ $$
 $$
 
 - **原始转写:** `n) · · · (X -ζn-1`
-- **英文上下文:** the regular n-gon is classically constructible if and only Xn-1 = (X -1)(X -ζn)(X -ζ2 ). n
+- **英文上下文:** the regular n-gon is classically constructible if and only Xn-1 = (X -1)(X -ζn)(X -ζ2). n
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.350 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X^{n} -1 = (X -1)(X -\zeta _{n})(X -\zeta ^{2}
-$$
+```
 
 - **原始转写:** `Xn-1 = (X -1)(X -ζn)(X -ζ2`
-- **英文上下文:** Gauss showed that if n > 2 is a prime number then the regular n-gon is classically constructible if and only n) · · · (X -ζn-1 ).
+- **英文上下文:** Gauss showed that if n > 2 is a prime number then the regular n-gon is classically constructible if and only n) · · · (X -ζn-1).
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. equation-or-identity · PDF p.350 · `high`
@@ -275,9 +279,11 @@ $$
 
 ### F10. integral · PDF p.351 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pm i^{(p - 1 )/ 2} \intp = \zeta _{p} + \sigma _{p}(2)\zeta ^{2}
-$$
+```
 
 - **原始转写:** `±i(p-1)/2\intp = ζp + σp(2)ζ2`
 - **英文上下文:** simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums: p+ σp(3)ζ3 p+ · · ·
@@ -356,7 +362,7 @@ $$
 ### F18. mathematical-expression · PDF p.351 · `high`
 
 $$
-(\pi a/p)^{\sigma p (a)} ,
+(\pi a/p)^{\sigma p (a)},
 $$
 
 - **原始转写:** `(πa/p)σp(a),`
@@ -405,9 +411,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.351 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =\zeta \frac{5}{5} --\zeta \zeta \frac{-}{-}\frac{1}{2}
-$$
+```
 
 - **原始转写:** `=ζ55 --ζζ--12`
 - **英文上下文:** √ sin1 sin2 5π
@@ -426,13 +434,13 @@ $$
 
 **中文导读：** 这是“Roots of Unity”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Pythagorean theorem gives us that the third side of that triangle is of length √ x .
+> The Pythagorean theorem gives us that the third side of that triangle is of length √ x.
 
 ### T3. 理论陈述 · PDF p.350-351 · `medium`
 
 **中文导读：** 这是“Roots of Unity”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27 ), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
+> By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
 
 ### T4. 公式性陈述 · PDF p.350-351 · `medium`
 
@@ -444,25 +452,25 @@ $$
 
 **中文导读：** 这是“Roots of Unity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (See below: it is called a circular unit .) This satisfies the elegant formula c d = ε h d d , (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d .
+> (See below: it is called a circular unit.) This satisfies the elegant formula c d = ε h d d, (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d.
 
 ### T6. 公式性陈述 · PDF p.350-351 · `medium`
 
 **中文导读：** 这是“Roots of Unity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums : ± i (p - 1 )/ 2 ∫ p = ζ p + σ p ( 2 )ζ 2 p + σ p ( 3 )ζ 3 p + · · · + σ p (p - 2 )ζ p - 2 + σ p (p - 1 )ζ p - 1 p This formula is not too hard to prove, apart from determining which sign is correct in the initial ± , but after considerable efforts Gauss managed to work this out too.
+> The simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums : ± i (p - 1)/ 2 ∫ p = ζ p + σ p (2)ζ 2 p + σ p (3)ζ 3 p + · · · + σ p (p - 2)ζ p - 2 + σ p (p - 1)ζ p - 1 p This formula is not too hard to prove, apart from determining which sign is correct in the initial ±, but after considerable efforts Gauss managed to work this out too.
 
 ### T7. 公式性陈述 · PDF p.350-351 · `medium`
 
 **中文导读：** 这是“Roots of Unity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p , it is defined to be (p - 1 )/ 2 (p - 1 )/ 2 p ) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a) , a = 1 a = 1 and this leads to further formulas.
+> To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p, it is defined to be (p - 1)/ 2 (p - 1)/ 2 p) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a), a = 1 a = 1 and this leads to further formulas.
 
 ### T8. 公式性陈述 · PDF p.350-351 · `medium`
 
 **中文导读：** 这是“Roots of Unity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, when √ p = 5, we have ε p = τ 5 = 1 2 ( 1 + 5 ) , and since h 5 = 1, formula (6) for p = 5 tells us that √ sin 1 = ζ 5 - ζ - 1 5 π 1 + . = ζ 2 5 - ζ - 2 sin 2 5 π
+> For example, when √ p = 5, we have ε p = τ 5 = 1 2 (1 + 5), and since h 5 = 1, formula (6) for p = 5 tells us that √ sin 1 = ζ 5 - ζ - 1 5 π 1 +. = ζ 2 5 - ζ - 2 sin 2 5 π
 
 
 ## 数学概念清单

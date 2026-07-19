@@ -23,8 +23,7 @@ objects:
 - Peano axioms
 - first-order Peano axioms
 - permutation
-- sub-
-- sets
+- subsets
 - elements
 - identity
 key_ideas: []
@@ -57,8 +56,7 @@ keywords:
 - Peano axioms
 - first-order Peano axioms
 - permutation
-- sub-
-- sets
+- subsets
 - elements
 - identity
 source_synopsis_en: Peano Axioms is presented as a central concept associated with Foundations, Logic & Set Theory. The knowledge
@@ -155,7 +153,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Peano Axioms：complete mathematical theory card
+# The Peano Axioms: complete mathematical theory card
 
 > 中文: **皮亚诺公理**
 
@@ -176,7 +174,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.281-282; confidence `medium`
 
-Now, how can we say that there are no other natural 3 , 7 4 , . . . } numbers?
+Now, how can we say that there are no other natural 3, 7 4,...} numbers?
 
 ### D2. Peano axioms
 
@@ -190,7 +188,7 @@ Rules (i), (ii), and (iii) are called the Peano axioms for the natural numbers.
 - **Chinese term:** 集合
 - **Evidence:** PDF p.281-282; confidence `medium`
 
-This means that we are allowed variables (that are interpreted as ranging over the natural numbers), as well as the symbols 0 and s , logical connectives, and the like, but nothing more: so there is no “member of” symbol, and no sets are allowed.
+This means that we are allowed variables (that are interpreted as ranging over the natural numbers), as well as the symbols 0 and s, logical connectives, and the like, but nothing more: so there is no “member of” symbol, and no sets are allowed.
 
 ### D4. axioms
 
@@ -202,16 +200,18 @@ This whole collection of axioms is known as Peano arithmetic, or PA for short.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.281 · `medium`
 
-$$
-, s(0), s(s(0)), . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, s(0), s(s(0)), . . .`
-- **Context:** all the numbers 0, s(0), s(s(0)), . . . are distinct natural
+```text
+, s(0), s(s(0)), . . .
+```
+
+- **Source transcription:** `, s(0), s(s(0)),...`
+- **Context:** all the numbers 0, s(0), s(s(0)),... are distinct natural
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.281 · `medium`
@@ -227,7 +227,7 @@ $$
 ### F3. mathematical-expression · PDF p.281 · `medium`
 
 $$
-x and y, if x \ne y, then s(x) \ne s(y).
+x \text{and} y, \text{if} x \ne y, \text{then} s(x) \ne s(y).
 $$
 
 - **Source transcription:** `x and y, if x ≠y, then s(x) ≠s(y).`
@@ -256,9 +256,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.281 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 s(s(0)) =
-$$
+```
 
 - **Source transcription:** `s(s(0)) =`
 - **Context:** deduce that s(s(0)) = 0, contradicting rule (i).
@@ -267,7 +269,7 @@ $$
 ### F7. equation-or-identity · PDF p.281 · `low`
 
 $$
-x = 0 or x = s(0) or x = s(s(0)) or \cdot \cdot \cdot
+x = 0 \text{or} x = s(0) \text{or} x = s(s(0)) \text{or} \cdot \cdot \cdot
 $$
 
 - **Source transcription:** `x = 0 or x = s(0) or x = s(s(0)) or · · ·`
@@ -347,11 +349,11 @@ $$
 ### F15. equation-or-identity · PDF p.282 · `high`
 
 $$
-I_{n} = {1, 2, . . . , n}
+I_{n} = {1, 2,..., n}
 $$
 
-- **Source transcription:** `In = {1, 2, . . . , n}`
-- **Context:** set In = {1, 2, . . . , n}, where n is a positive integer.
+- **Source transcription:** `In = {1, 2,..., n}`
+- **Context:** set In = {1, 2,..., n}, where n is a positive integer.
 - **Transcription note:** clean mathematical typography
 
 ### F16. mathematical-expression · PDF p.282 · `medium`
@@ -406,9 +408,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.282 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S_{n} is n(n -1)(n -2) \cdot \cdot \cdot 1 = n
-$$
+```
 
 - **Source transcription:** `Sn is n(n -1)(n -2) · · · 1 = n`
 - **Context:** have just 1 choice for f (n). Therefore the total number (iii) is not. Instead, we have to use an “axiom scheme,” which is an infinite set of axioms, one for each first- If f and g are permutations of a set S, their composi-
@@ -447,7 +451,7 @@ $$
 ### F25. mathematical-expression · PDF p.282 · `medium`
 
 $$
-p(x) implies p(s(x)), then p(x)
+p(x) implies p(s(x)), \text{then} p(x)
 $$
 
 - **Source transcription:** `p(x) implies p(s(x)), then p(x)`
@@ -477,7 +481,7 @@ $$
 ### F28. equation-or-identity · PDF p.282 · `high`
 
 $$
-ab ̸= ba.
+ab \ne ba.
 $$
 
 - **Source transcription:** `ab ̸= ba.`
@@ -517,11 +521,11 @@ By this criterion, rules (i) and (ii) are fine, but rule (iii) is not.
 
 ### T3. Axiom · PDF p.281-282 · `high`
 
-Instead, we have to use an “axiom scheme,” which is an infinite set of axioms, one for each firstorder statement p(x) .
+Instead, we have to use an “axiom scheme,” which is an infinite set of axioms, one for each firstorder statement p(x).
 
 ### T4. Axiom · PDF p.281-282 · `high`
 
-So our version of rule (iii) is this: for each statement p(x) , we have an axiom saying that if p( 0 ) is true, and p(x) implies p(s(x)) , then p(x) is true for all x .
+So our version of rule (iii) is this: for each statement p(x), we have an axiom saying that if p(0) is true, and p(x) implies p(s(x)), then p(x) is true for all x.
 
 
 ## Mathematical concept inventory

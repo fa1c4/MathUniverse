@@ -133,7 +133,7 @@ relations:
 
 ### PDF p.45 / book p.22
 
-> To add this to a sequence (y1, . . . , yn) one simone that lies at the heart of the usefulness of vector ply forms the sequence (x1 + y1, . . . , xn + yn) and spaces, is the solution of simultaneous equations.
+> To add this to a sequence (y1,..., yn) one simone that lies at the heart of the usefulness of vector ply forms the sequence (x1 + y1,..., xn + yn) and spaces, is the solution of simultaneous equations.
 
 ### PDF p.50 / book p.27
 

@@ -221,7 +221,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The ABC Conjecture：complete mathematical theory card
+# The ABC Conjecture: complete mathematical theory card
 
 > 中文: **ABC 猜想**
 
@@ -241,13 +241,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.704 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2^{3} \times 3^{2} \times 5 \times
-$$
+```
 
 - **Source transcription:** `= 23× 32× 5 ×`
 - **Context:** instance, 3960 = 23× 32× 5 × 11, so its radical is
@@ -255,9 +257,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.704 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2 \times 3 \times 5 \times 11 =
-$$
+```
 
 - **Source transcription:** `2 × 3 × 5 × 11 =`
 - **Context:** 2 × 3 × 5 × 11 = 330. Let us write rad(n) for the radical
@@ -276,7 +280,7 @@ $$
 ### F4. inequality · PDF p.704 · `high`
 
 $$
-c < K_{ϵ} rad(abc)^{1 + ϵ} .
+c < K_{ϵ} rad(abc)^{1 + ϵ}.
 $$
 
 - **Source transcription:** `c < Kϵ rad(abc)1+ϵ.`
@@ -306,7 +310,7 @@ $$
 ### F7. inequality · PDF p.704 · `medium`
 
 $$
-c =rad z^{r}(abc). Then = rad(xyz) \le xyz = (abc)^{1 /r} \le c^{3 /r} ,
+c =rad z^{r}(abc). \text{then} = rad(xyz) \le xyz = (abc)^{1 /r} \le c^{3 /r},
 $$
 
 - **Source transcription:** `c =rad zr(abc). Then = rad(xyz) ⩽xyz = (abc)1/r⩽c3/r,`
@@ -335,9 +339,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.704 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = x +
-$$
+```
 
 - **Source transcription:** `z = x +`
 - **Context:** variable z = x + iy, and it was already known in the
@@ -366,15 +372,15 @@ The rough idea of the conjecture is that it is impossible for one number to be t
 
 ### T3. Conjecture · PDF p.704 · `high`
 
-The ABC conjecture asserts that for every positive real number ϵ there is a constant K ϵ such that if a , b , and c are coprime integers and a + b = c , then c < K ϵ rad (abc) 1 + ϵ .
+The ABC conjecture asserts that for every positive real number ϵ there is a constant K ϵ such that if a, b, and c are coprime integers and a + b = c, then c < K ϵ rad (abc) 1 + ϵ.
 
 ### T4. Conjecture · PDF p.704 · `high`
 
-To get a feel for the meaning of this conjecture, consider the Fermat equation x r + y r = z r .
+To get a feel for the meaning of this conjecture, consider the Fermat equation x r + y r = z r.
 
 ### T5. Conjecture · PDF p.704 · `high`
 
-If we set ϵ to be 1 6 , then the ABC conjecture gives us a constant K such that c cannot be more than K(c 3 /r ) 7 / 6 = Kc 7 / 2 r .
+If we set ϵ to be 1 6, then the ABC conjecture gives us a constant K such that c cannot be more than K(c 3 /r) 7 / 6 = Kc 7 / 2 r.
 
 ### T6. Conjecture · PDF p.704 · `high`
 

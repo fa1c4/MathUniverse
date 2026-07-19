@@ -103,7 +103,7 @@ relations:
 
 ### PDF p.584 / book p.561
 
-> For example, there are two ture they each take a random umbrella, then the probstandard Young tableaux whose shape is 22, ability that nobody ends up with the right umbrella is 1 2 1 3 about 1/e. , 3 4 2 4 The PIE is a special case of Möbius inversion on genand three of shape 31,eral partially ordered sets (posets) where the poset happens to be the Boolean lattice.
+> For example, there are two ture they each take a random umbrella, then the probstandard Young tableaux whose shape is 22, ability that nobody ends up with the right umbrella is 1 2 1 3 about 1/e., 3 4 2 4 The PIE is a special case of Möbius inversion on genand three of shape 31,eral partially ordered sets (posets) where the poset happens to be the Boolean lattice.
 
 ### PDF p.1018 / book p.995
 

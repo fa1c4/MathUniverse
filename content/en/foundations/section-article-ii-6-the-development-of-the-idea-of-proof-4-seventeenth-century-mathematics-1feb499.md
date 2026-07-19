@@ -19,8 +19,7 @@ summary_en: Within “The Development of the Idea of Proof,” this section deve
 intuition: ''
 objects:
 - Elements
-- ade-
-- quare
+- adequare
 - La Géométrie
 - Arithmetica Universalis
 - Principia
@@ -48,8 +47,7 @@ keywords:
 - 证明观念的发展
 - The Development of the Idea of Proof
 - Elements
-- ade-
-- quare
+- adequare
 - La Géométrie
 - Arithmetica Universalis
 - Principia
@@ -119,7 +117,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Seventeenth-Century Mathematics：complete mathematical theory card
+# Seventeenth-Century Mathematics: complete mathematical theory card
 
 > 中文: **Seventeenth-Century Mathematics**
 
@@ -145,7 +143,7 @@ The radical innovation implied by this step, allowing the hitherto nonexistent p
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.157 · `high`
 
@@ -159,9 +157,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.157 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (y/a)^{m} = (x/b)^{n} (m, n \ne
-$$
+```
 
 - **Source transcription:** `(y/a)m= (x/b)n(m, n ≠`
 - **Context:** in the work of Fermat, as can be seen in his calculation of the area enclosed by a generalized hyperbola its asymptotes. The quadratic hyperbola (i.e., a figure represented by
@@ -199,19 +199,23 @@ $$
 
 ### F6. mathematical-expression · PDF p.158 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2k)^{2}
-$$
+```
 
 - **Source transcription:** `2k)2`
-- **Context:** in which AB represents the unit length. surface is 2πx(k2/x) = π( Although the proof was Euclid-like in appearance is independent of x and equal to the area of a circle
+- **Context:** in which AB represents the unit length. surface is 2πx(k2/x) = π(Although the proof was Euclid-like in appearance is independent of x and equal to the area of a circle
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F7. equation-or-identity · PDF p.158 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi x(k^{2}/x) = \pi (
-$$
+```
 
 - **Source transcription:** `πx(k2/x) = π(`
 - **Context:** √ in which AB represents the unit length. 2k)2, a constant value that Although the proof was Euclid-like in appearance
@@ -252,7 +256,7 @@ $$
 
 ### T1. Theory statement · PDF p.157-159 · `medium`
 
-Fermat made use of proposition IX.35 of the Elements (mentioned above), which comprises an expression for the sum of any number of quantities in a geometric progression, namely (in more modern notation): (a n + 1 - a 1 ) : (a 1 + a 2 + · · · + a n ) = (a 2 - a 1 ) : a 1 .
+Fermat made use of proposition IX.35 of the Elements (mentioned above), which comprises an expression for the sum of any number of quantities in a geometric progression, namely (in more modern notation): (a n + 1 - a 1) : (a 1 + a 2 + · · · + a n) = (a 2 - a 1) : a 1.
 
 ### T2. Theory statement · PDF p.157-159 · `medium`
 

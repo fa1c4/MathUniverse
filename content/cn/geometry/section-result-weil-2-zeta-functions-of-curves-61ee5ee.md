@@ -224,7 +224,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here, “plane” means F 2 q , that is, the set of all pairs (x, y) with x and y in F q .
+> Here, “plane” means F 2 q, that is, the set of all pairs (x, y) with x and y in F q.
 
 ### D2. Definition 2
 
@@ -235,18 +235,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It immediately follows that a point (x, y) ∈ F 2 is a fixed point of Φ q m if and only if (x, y) ∈ F 2 q m .
+> It immediately follows that a point (x, y) ∈ F 2 is a fixed point of Φ q m if and only if (x, y) ∈ F 2 q m.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.753 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x, y) =
-$$
+```
 
 - **原始转写:** `f(x, y) =`
 - **英文上下文:** “plane” F2defined by the same equation f(x, y) = 0. If
@@ -275,10 +277,10 @@ $$
 ### F4. definition · PDF p.753 · `high`
 
 $$
-N_{1}(C), N_{2}(C), N_{3}(C), . . .
+N_{1}(C), N_{2}(C), N_{3}(C),...
 $$
 
-- **原始转写:** `N1(C), N2(C), N3(C), . . .`
+- **原始转写:** `N1(C), N2(C), N3(C),...`
 - **英文上下文:** Fqm for m ⩾1. For each m ⩾1 let us define Nm(C) to be the number of points belonging to the curve C(Fqm). try to understand. Given our plane curve C, we can define the ring
 - **转写说明:** clean mathematical typography
 
@@ -309,17 +311,19 @@ N_{m} (C)t^{m}
 $$
 
 - **原始转写:** `Nm(C)tm`
-- **英文上下文:** ∞ \sum . (1)
+- **英文上下文:** ∞ \sum. (1)
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.753 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Z_{C}(t) =
-$$
+```
 
 - **原始转写:** `ZC(t) =`
-- **英文上下文:** . (1) m m=1
+- **英文上下文:**. (1) m m=1
 - **转写说明:** expression appears truncated
 
 ### F9. definition · PDF p.753 · `high`
@@ -414,9 +418,11 @@ $$
 
 ### F18. inequality · PDF p.754 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |N_{m} (C) -q^{m} + 1| \le 2g\intq^{m}
-$$
+```
 
 - **原始转写:** `|Nm(C) -qm+ 1| ⩽2g\intqm`
 - **英文上下文:** affine or projective space. Weil realized that it would is an elementary observation that this is equivalent to which are obtained by gluing together affine algebraic The next step in exploiting the geometric nature of
@@ -435,7 +441,7 @@ $$
 ### F20. mathematical-expression · PDF p.754 · `high`
 
 $$
-(x^{q m} , y^{q m} )
+(x^{q m}, y^{q m} )
 $$
 
 - **原始转写:** `(xqm, yqm)`
@@ -515,7 +521,7 @@ $$
 ### F28. equation-or-identity · PDF p.754 · `high`
 
 $$
-(s + t)^{q m} = s^{q m} + t^{q m} , if s, t
+(s + t)^{q m} = s^{q m} + t^{q m}, \text{if} s, t
 $$
 
 - **原始转写:** `(s + t)qm= sqm+ tqm, if s, t`
@@ -535,7 +541,7 @@ $$
 ### F30. equation-or-identity · PDF p.754 · `high`
 
 $$
-f (\Phi _{q m} (x, y)) = f(x^{q m} , y^{q m} ) = (f(x, y)) f(x, y) =^{q m} 0, then= 0,
+f (\Phi _{q m} (x, y)) = f(x^{q m}, y^{q m} ) = (f(x, y)) f(x, y) =^{q m} 0, \text{then}= 0,
 $$
 
 - **原始转写:** `f (Φqm(x, y)) = f(xqm, yqm) = (f(x, y)) f(x, y) =qm 0, then= 0,`
@@ -579,7 +585,7 @@ $$
 
 **中文导读：** 这是“Zeta Functions of Curves”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, in our geometric context we have the following equivalent and more elementary formula, which explicitly relates Z C (t) to the number of points over finite fields: ∞ ∑ N m (C) t m .
+> However, in our geometric context we have the following equivalent and more elementary formula, which explicitly relates Z C (t) to the number of points over finite fields: ∞ ∑ N m (C) t m.
 
 ### T2. 定理 · PDF p.753-754 · `high`
 
@@ -591,7 +597,7 @@ $$
 
 **中文导读：** 这是“Zeta Functions of Curves”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m , then t q m = t .
+> It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m, then t q m = t.
 
 
 ## 数学概念清单

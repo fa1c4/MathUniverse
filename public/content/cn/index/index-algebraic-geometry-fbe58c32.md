@@ -260,7 +260,7 @@ relations:
 
 ### PDF p.308 / book p.285
 
-> Here is an been expanded again and again—most notably to incor- √ example: in the ring Z[ -3], which consists of all comporate irrationalities and complex numbers, the for- √ plex numbers a + b -3, where a and b are integers, mer arising from problems in geometry and the latthe number 4 may be factorized as 2 × 2 and also as ter needed in order to describe solutions to arbitrary √ √ (1 + -3) × (1 - -3). algebraic equations.
+> Here is an been expanded again and again—most notably to incor- √ example: in the ring Z[-3], which consists of all comporate irrationalities and complex numbers, the for- √ plex numbers a + b -3, where a and b are integers, mer arising from problems in geometry and the latthe number 4 may be factorized as 2 × 2 and also as ter needed in order to describe solutions to arbitrary √ √ (1 + -3) × (1 - -3). algebraic equations.
 
 ## 关联知识卡
 

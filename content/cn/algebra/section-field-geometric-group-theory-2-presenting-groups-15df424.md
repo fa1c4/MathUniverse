@@ -221,7 +221,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> When we talk about “the product” of some elements of Γ , it sounds as though we are referring to another element of Γ , but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a , b , and c as generators in the set S .
+> When we talk about “the product” of some elements of Γ, it sounds as though we are referring to another element of Γ, but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a, b, and c as generators in the set S.
 
 ### D4. 自由群
 
@@ -243,12 +243,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One is to imitate the above discussion of the free group itself, except that now we say that two words are equivalent if you can get from one to the other by inserting or deleting not just inverse pairs but also one of the words a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , or (bc) 3 .
+> One is to imitate the above discussion of the free group itself, except that now we say that two words are equivalent if you can get from one to the other by inserting or deleting not just inverse pairs but also one of the words a 2, b 2, c 2, (ab) 6, (ac) 6, or (bc) 3.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.456 · `high`
 
@@ -283,7 +283,7 @@ $$
 ### F4. mathematical-expression · PDF p.456 · `high`
 
 $$
-abcc^{- 1} ac and abab^{- 1} bc
+abcc^{- 1} ac \text{and} abab^{- 1} bc
 $$
 
 - **原始转写:** `abcc-1ac and abab-1bc`
@@ -313,7 +313,7 @@ $$
 ### F7. mathematical-expression · PDF p.456 · `medium`
 
 $$
-{\alpha , \beta , \gamma }
+{\alpha, \beta, \gamma }
 $$
 
 - **原始转写:** `{α, β, γ}`
@@ -342,9 +342,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \beta ^{2} = \gamma ^{2} =
-$$
+```
 
 - **原始转写:** `β2= γ2=`
 - **英文上下文:** nal position: that is, α2= 1. Likewise, β2= γ2= 1. One
@@ -373,7 +375,7 @@ $$
 ### F13. equation-or-identity · PDF p.456 · `high`
 
 $$
-Γ_{\Delta} = ⟨\alpha , \beta , \gamma | \alpha ^{2}, \beta ^{2}, \gamma ^{2}, (\alpha \beta )^{6}, (\alpha \gamma )^{6}, (\beta \gamma )^{3}⟩.
+Γ_{\Delta} = \langle \alpha, \beta, \gamma | \alpha ^{2}, \beta ^{2}, \gamma ^{2}, (\alpha \beta )^{6}, (\alpha \gamma )^{6}, (\beta \gamma )^{3}\rangle.
 $$
 
 - **原始转写:** `ΓΔ = ⟨α, β, γ | α2, β2, γ2, (αβ)6, (αγ)6, (βγ)3⟩.`
@@ -412,9 +414,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \beta ^{2} = \gamma ^{2} = (\beta \gamma )^{3} =
-$$
+```
 
 - **原始转写:** `β2= γ2= (βγ)3=`
 - **英文上下文:** β2= γ2= (βγ)3= 1, we can show that
@@ -462,9 +466,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \alpha ^{2} = \beta ^{2} = \gamma ^{2} = (\alpha \beta )^{6} = (\alpha \gamma )^{6} = (\beta \gamma )^{3} =
-$$
+```
 
 - **原始转写:** `α2= β2= γ2= (αβ)6= (αγ)6= (βγ)3=`
 - **英文上下文:** can be written in the form sε1 1sε2 n, where each si is an element of S and each εi is 1 or -1. We then call
@@ -473,7 +479,7 @@ $$
 ### F23. mathematical-expression · PDF p.457 · `medium`
 
 $$
-⟨S | R⟩
+\langle S | R\rangle
 $$
 
 - **原始转写:** `⟨S | R⟩`
@@ -482,9 +488,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.457 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^{2} = b^{2} = c^{2} = (ab)^{6} =
-$$
+```
 
 - **原始转写:** `a2= b2= c2= (ab)6=`
 - **英文上下文:** that satisfies the relations a2= b2= c2= (ab)6=
@@ -492,9 +500,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.457 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (ac)a_{2}, b\frac{6}{2}, c= (bc)_{2}, (ab)_{6}^{3}=, (ac) 1, which we denote by_{6}, (bc)_{3}⟩. G = ⟨a, b, c |
-$$
+```
 
 - **原始转写:** `(ac)a2, b62, c= (bc)2, (ab)36=, (ac) 1, which we denote by6, (bc)3⟩. G = ⟨a, b, c |`
 - **英文上下文:** build the “freest” group with generators a, b, and c that satisfies the relations a2= b2= c2= (ab)6= There are two ways of going about this task. One is to imitate the above discussion of the free group itself,
@@ -503,7 +513,7 @@ $$
 ### F26. definition · PDF p.457 · `high`
 
 $$
-a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, or (bc)^{3}
+a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, \text{or} (bc)^{3}
 $$
 
 - **原始转写:** `a2, b2, c2, (ab)6, (ac)6, or (bc)3`
@@ -513,7 +523,7 @@ $$
 ### F27. equation-or-identity · PDF p.457 · `high`
 
 $$
-\Phi (a) = a, \Phi (b) = b, and \Phi (c) = c
+\Phi (a) = a, \Phi (b) = b, \text{and} \Phi (c) = c
 $$
 
 - **原始转写:** `Φ(a) = a, Φ(b) = b, and Φ(c) = c`
@@ -543,7 +553,7 @@ $$
 ### F30. mathematical-expression · PDF p.457 · `medium`
 
 $$
-F(S)/⟨⟨R⟩⟩
+F(S)/\langle \langle R\rangle \rangle
 $$
 
 - **原始转写:** `F(S)/⟨⟨R⟩⟩`
@@ -552,9 +562,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.457 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (ac)^{6} = (bc)^{3} =
-$$
+```
 
 - **原始转写:** `(ac)6= (bc)3=`
 - **英文上下文:** (ac)6= (bc)3= 1. This quotient itself is the group we
@@ -563,7 +575,7 @@ $$
 ### F32. equation-or-identity · PDF p.457 · `high`
 
 $$
-G = ⟨a, b, c | a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, (bc)^{3}⟩
+G = \langle a, b, c | a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, (bc)^{3}\rangle
 $$
 
 - **原始转写:** `G = ⟨a, b, c | a2, b2, c2, (ab)6, (ac)6, (bc)3⟩`
@@ -573,7 +585,7 @@ $$
 ### F33. mathematical-expression · PDF p.457 · `high`
 
 $$
-F(S)/⟨⟨R⟩⟩to Γ_{\Delta}
+F(S)/\langle \langle R\rangle \rangle to Γ_{\Delta}
 $$
 
 - **原始转写:** `F(S)/⟨⟨R⟩⟩to ΓΔ`
@@ -587,7 +599,7 @@ R \subset F(S)
 $$
 
 - **原始转写:** `R ⊂F(S)`
-- **英文上下文:** ates Γ , together with a set R ⊂F(S) of relations, such
+- **英文上下文:** ates Γ, together with a set R ⊂F(S) of relations, such
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 
@@ -597,25 +609,25 @@ $$
 
 **中文导读：** 这是“Presenting Groups”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We then call a product of this kind a relation if it is equal to the identity in Γ .
+> We then call a product of this kind a relation if it is equal to the identity in Γ.
 
 ### T2. 公式性陈述 · PDF p.456-457 · `medium`
 
 **中文导读：** 这是“Presenting Groups”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> When we talk about “the product” of some elements of Γ , it sounds as though we are referring to another element of Γ , but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a , b , and c as generators in the set S .
+> When we talk about “the product” of some elements of Γ, it sounds as though we are referring to another element of Γ, but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a, b, and c as generators in the set S.
 
 ### T3. 公式性陈述 · PDF p.456-457 · `medium`
 
 **中文导读：** 这是“Presenting Groups”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The identity is the “empty word.” This is the free group on three generators a , b , and c .
+> The identity is the “empty word.” This is the free group on three generators a, b, and c.
 
 ### T4. 公式性陈述 · PDF p.456-457 · `medium`
 
 **中文导读：** 这是“Presenting Groups”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Moreover, we require that all of a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , and (bc) 3 must map to the identity element in G .
+> Moreover, we require that all of a 2, b 2, c 2, (ab) 6, (ac) 6, and (bc) 3 must map to the identity element in G.
 
 
 ## 数学概念清单

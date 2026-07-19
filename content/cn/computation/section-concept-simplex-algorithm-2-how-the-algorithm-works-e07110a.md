@@ -162,12 +162,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The coefficient 1 3 is called a “shadow price,” because it is what we should be willing to pay per unit increase in b 1 .
+> The coefficient 1 3 is called a “shadow price,” because it is what we should be willing to pay per unit increase in b 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.312 · `high`
 
@@ -311,9 +311,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.312 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{4} = 3, x_{5} =
-$$
+```
 
 - **原始转写:** `x4 = 3, x5 =`
 - **英文上下文:** and x4 = 3, x5 = 6. Increasing x2 as much as pos-
@@ -348,7 +350,7 @@ $$
 
 **中文导读：** 这是“How the Algorithm Works”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The algorithm now stops because, as we require x 3 , x 4 ⩾ 0, the bottom line of dictionary 3 proves that c T x ⩽ 6 for all feasible x .
+> The algorithm now stops because, as we require x 3, x 4 ⩾ 0, the bottom line of dictionary 3 proves that c T x ⩽ 6 for all feasible x.
 
 
 ## 数学概念清单

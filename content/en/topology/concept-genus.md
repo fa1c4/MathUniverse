@@ -174,7 +174,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Genus：complete mathematical theory card
+# Genus: complete mathematical theory card
 
 > 中文: **亏格**
 
@@ -195,12 +195,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Euler characteristic
 - **Evidence:** PDF p.238; confidence `high`
 
-If one triangulates an orientable surface and counts the vertices, edges, and faces in the triangulation, denoting their numbers by V , E , and F , respectively, then the Euler characteristic is defined to be V - E + F .
+If one triangulates an orientable surface and counts the vertices, edges, and faces in the triangulation, denoting their numbers by V, E, and F, respectively, then the Euler characteristic is defined to be V - E + F.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.238 · `high`
 
@@ -227,11 +227,11 @@ $$
 
 ### T1. Theory statement · PDF p.238 · `medium`
 
-It can be shown that if g is the genus and χ is the Euler characteristic, then χ = 2 - 2 g .
+It can be shown that if g is the genus and χ is the Euler characteristic, then χ = 2 - 2 g.
 
 ### T2. Theory statement · PDF p.238 · `medium`
 
-A famous result of poincaré [VI.61] states that for every nonnegative integer g there is precisely one orientable surface of genus g .
+A famous result of poincaré [VI.61] states that for every nonnegative integer g there is precisely one orientable surface of genus g.
 
 ### T3. Theorem · PDF p.238 · `high`
 
@@ -251,7 +251,7 @@ A famous result of poincaré [VI.61] states that for every nonnegative integer g
 - **Graph node:** `section-article-i-4-the-general-goals-of-mathematical-research-2-2-equivalence-nonequivalence-and-invariants-eb8f0ae`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 238
-> shown that if g is the genus and χ is the Euler characteristic, then χ = 2 - 2 g . See [I.4 §2.2] for a fuller discussion.
+> shown that if g is the genus and χ is the Euler characteristic, then χ = 2 - 2 g. See [I.4 §2.2] for a fuller discussion.
 
 ### R2. Elliptic Curves (III.21)
 

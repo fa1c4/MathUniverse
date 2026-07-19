@@ -66,7 +66,7 @@ relations:
 
 ### PDF p.806 / book p.783
 
-> (Reprinted, 1973. in 1925 and is now known as the Chebotaryov density Volume 3 contains lists of Klein’s publications, lectures, and dissertations directed by him.) theorem, or, sometimes, the Frobenius-Chebotaryov .
+> (Reprinted, 1973. in 1925 and is now known as the Chebotaryov density Volume 3 contains lists of Klein’s publications, lectures, and dissertations directed by him.) theorem, or, sometimes, the Frobenius-Chebotaryov.
 
 ## Linked knowledge cards
 

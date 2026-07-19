@@ -145,7 +145,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.136 · `medium`
 
@@ -170,7 +170,7 @@ $$
 ### F3. definition · PDF p.137 · `high`
 
 $$
-(u^{′}, v^{′})
+(u^{\\text{prime}}, v^{\\text{prime}})
 $$
 
 - **原始转写:** `(u′, v′)`
@@ -179,9 +179,11 @@ $$
 
 ### F4. definition · PDF p.137 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{′}b+v^{′}r =
-$$
+```
 
 - **原始转写:** `u′b+v′r =`
 - **英文上下文:** II. The Origins of Modern Mathematics can be defined using recursion. Suppose we can find a d. Since a = qb + r, we can substitute r = a -qb into this equation and deduce that d = u′b + v′(a -qb) =
@@ -209,9 +211,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.137 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v_{′}a+(u_{′}-v_{′}q)b d = u^{′}b + v^{′}(a -qb) =
-$$
+```
 
 - **原始转写:** `v′a+(u′-v′q)b d = u′b + v′(a -qb) =`
 - **英文上下文:** pair (u′, v′) that works for b and r: that is, u′b+v′r = d. Since a = qb + r, we can substitute r = a -qb into we have ua + vb = d. Since a pair (u, v) that works for a and b can be easily calculated from a pair (u′, v′)
@@ -220,7 +224,7 @@ $$
 ### F8. equation-or-identity · PDF p.137 · `high`
 
 $$
-u = v^{′}and v = u^{′}-v^{′}q,
+u = v^{\\text{prime}}\text{and} v = u^{\\text{prime}}-v^{\\text{prime}}q,
 $$
 
 - **原始转写:** `u = v′and v = u′-v′q,`
@@ -269,9 +273,11 @@ $$
 
 ### F13. inequality · PDF p.137 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le r < b
-$$
+```
 
 - **原始转写:** `⩽r < b`
 - **英文上下文:** can write a = qb + r with 0 ⩽r < b. The algo-
@@ -279,9 +285,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.137 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a, b) =
-$$
+```
 
 - **原始转写:** `(a, b) =`
 - **英文上下文:** rithm depended on the observation that gcd(a, b) =
@@ -320,7 +328,7 @@ $$
 
 **中文导读：** 这是“Iteration versus Recursion”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An important extension of Euclid’s algorithm is Bé- zout’s lemma , which states that for any pair of positive integers (a, b) there exist (not necessarily positive) integers u and v such that ua + vb = d = gcd (a, b).
+> An important extension of Euclid’s algorithm is Bé- zout’s lemma, which states that for any pair of positive integers (a, b) there exist (not necessarily positive) integers u and v such that ua + vb = d = gcd (a, b).
 
 ### T3. 引理 · PDF p.136-137 · `medium`
 

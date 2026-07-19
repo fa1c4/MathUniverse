@@ -185,7 +185,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.915 · `high`
 
@@ -229,9 +229,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.916 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 + 2\sqrt{}p.
-$$
+```
 
 - **原始转写:** `p + 1 + 2√p.`
 - **英文上下文:** over Fp will lie between p + 1 -2√p and p + 1 + 2√p.
@@ -239,9 +241,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.916 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 -2\sqrt{}p
-$$
+```
 
 - **原始转写:** `p + 1 -2√p`
 - **英文上下文:** over Fp will lie between p + 1 -2√p and p + 1 + 2√p.
@@ -264,7 +268,7 @@ $$
 
 **中文导读：** 这是“Other Groups”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is possible to define an “addition rule” (often called a group law ) on the points of this curve, as follows.
+> It is possible to define an “addition rule” (often called a group law) on the points of this curve, as follows.
 
 ### T2. 理论陈述 · PDF p.915-916 · `high`
 

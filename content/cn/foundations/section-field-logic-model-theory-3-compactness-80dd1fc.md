@@ -189,7 +189,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Compactness A theory T is called satisfiable if there are structures that satisfy all of the sentences in T (that is, if T has a model), and we call T consistent if we cannot derive a contradiction from T .
+> Compactness A theory T is called satisfiable if there are structures that satisfy all of the sentences in T (that is, if T has a model), and we call T consistent if we cannot derive a contradiction from T.
 
 ### D2. satisfiable
 
@@ -200,7 +200,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The reason this is true is that if T is not satisfiable then it is inconsistent (as we have just seen), which means that a contradiction can be proved from T .
+> The reason this is true is that if T is not satisfiable then it is inconsistent (as we have just seen), which means that a contradiction can be proved from T.
 
 ### D3. Definition 3
 
@@ -211,7 +211,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We also extend our earlier notation M 2 φ from single formulas to collections of formulas, so if M is an L -structure and T is an L -theory, then M 2 T means that every sentence of T is true in M , or in other words that M is a model of T .
+> We also extend our earlier notation M 2 φ from single formulas to collections of formulas, so if M is an L -structure and T is an L -theory, then M 2 T means that every sentence of T is true in M, or in other words that M is a model of T.
 
 ### D4. Definition 4
 
@@ -222,7 +222,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There exists an L exp -structure M containing an infinite element a (which means that a > 1 , a > 1 + 1 , a > 1 + 1 + 1 , etc.), such that M 2 Th ( R exp ) .
+> There exists an L exp -structure M containing an infinite element a (which means that a > 1, a > 1 + 1, a > 1 + 1 + 1, etc.), such that M 2 Th (R exp).
 
 ### D5. Definition 5
 
@@ -233,7 +233,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To prove this, we add one more constant symbol c to our language and consider the theory T that consists of all the statements of Th ( R exp ) (that is, all true statements about R exp ), together with the infinite sequence of statements c > 1, c > 1 + 1, c > 1 + 1 + 1, and so on.
+> To prove this, we add one more constant symbol c to our language and consider the theory T that consists of all the statements of Th (R exp) (that is, all true statements about R exp), together with the infinite sequence of statements c > 1, c > 1 + 1, c > 1 + 1 + 1, and so on.
 
 ### D6. infinitesimal
 
@@ -244,7 +244,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The element 1 /a will be an infinitesimal element of M (which means that it satisfies statements that effectively say that it is smaller than 1 /n for every positive integer n ).
+> The element 1 /a will be an infinitesimal element of M (which means that it satisfies statements that effectively say that it is smaller than 1 /n for every positive integer n).
 
 ### D7. 有限的理论
 
@@ -255,7 +255,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call T the theory of finite fields .
+> We call T the theory of finite fields.
 
 ### D8. Definition 8
 
@@ -271,7 +271,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.662 · `high`
 
@@ -285,9 +285,11 @@ $$
 
 ### F2. inequality · PDF p.662 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c > 1 + 1 +
-$$
+```
 
 - **原始转写:** `c > 1 + 1 +`
 - **英文上下文:** c > 1 + 1 + 1, and so on. If Δ is any finite subset of T,
@@ -305,9 +307,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n = d =
-$$
+```
 
 - **原始转写:** `n = d =`
 - **英文上下文:** our attention to the case n = d = 2. This is just for
@@ -320,14 +324,16 @@ F_{i} = a_{i}X^{2} + b_{i}Y^{2} + c_{i}XY + d_{i}X + e_{i}Y + f_{i}.
 $$
 
 - **原始转写:** `Fi = aiX2+ biY2+ ciXY + diX + eiY + fi.`
-- **英文上下文:** notational simplicity: the proof is almost identical in larger cases. For each i between 1 and m let For each k write down a formula φk that asserts that there are no polynomials G1, . . . , Gm with degree at
+- **英文上下文:** notational simplicity: the proof is almost identical in larger cases. For each i between 1 and m let For each k write down a formula φk that asserts that there are no polynomials G1,..., Gm with degree at
 - **转写说明:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.663 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = L(+, \cdot , 0, 1)
-$$
+```
 
 - **原始转写:** `= L(+, ·, 0, 1)`
 - **英文上下文:** For another example, let Lrng = L(+, ·, 0, 1) be the
@@ -335,9 +341,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + 1 + \cdot \cdot \cdot + 1 =
-$$
+```
 
 - **原始转写:** `+ 1 + · · · + 1 =`
 - **英文上下文:** prime) such that 1 + 1 + · · · + 1 = 0 in the field, where
@@ -345,18 +353,20 @@ $$
 
 ### F8. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G_{i}F_{i} =
-$$
+```
 
 - **原始转写:** `GiFi =`
-- **英文上下文:** no common zero, but it is impossible to find polynomials G1, . . . , Gm such that Hilbert’s Nullstellensatz. Notice that in the above argument we did not say
+- **英文上下文:** no common zero, but it is impossible to find polynomials G1,..., Gm such that Hilbert’s Nullstellensatz. Notice that in the above argument we did not say
 - **转写说明:** expression appears truncated
 
 ### F9. equation-or-identity · PDF p.663 · `low`
 
 $$
-+ 1 ̸=
++ 1 \ne
 $$
 
 - **原始转写:** `+ 1 ̸=`
@@ -366,7 +376,7 @@ $$
 ### F10. equation-or-identity · PDF p.663 · `low`
 
 $$
-+ 1 + 1 ̸=
++ 1 + 1 \ne
 $$
 
 - **原始转写:** `+ 1 + 1 ̸=`
@@ -380,7 +390,7 @@ g_{i}f_{i} = 1.
 $$
 
 - **原始转写:** `gifi = 1.`
-- **英文上下文:** d and no common zero, then there are polynomials g1, . . . , gm of degree at most l such that IV. Branches of Mathematics
+- **英文上下文:** d and no common zero, then there are polynomials g1,..., gm of degree at most l such that IV. Branches of Mathematics
 - **转写说明:** clean mathematical typography
 
 
@@ -390,13 +400,13 @@ $$
 
 **中文导读：** 这是“Compactness”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But the completeness theorem then tells us that T ⊢ φ for every φ .
+> But the completeness theorem then tells us that T ⊢ φ for every φ.
 
 ### T2. 定理 · PDF p.662-663 · `high`
 
 **中文导读：** 这是“Compactness”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This way of reformulating the completeness theorem has the following simple consequence, called the compactness theorem , which turns out to be surprisingly important, as we shall see.
+> This way of reformulating the completeness theorem has the following simple consequence, called the compactness theorem, which turns out to be surprisingly important, as we shall see.
 
 ### T3. 定理 · PDF p.662-663 · `high`
 
@@ -408,7 +418,7 @@ $$
 
 **中文导读：** 这是“Compactness”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since we can model every finite subset Δ of T , the compactness theorem tells us that we can model T itself.
+> Since we can model every finite subset Δ of T, the compactness theorem tells us that we can model T itself.
 
 ### T5. 定理 · PDF p.662-663 · `high`
 
@@ -426,7 +436,7 @@ $$
 
 **中文导读：** 这是“Compactness”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> ( the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.) Proposition.
+> (the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.) Proposition.
 
 ### T8. 理论陈述 · PDF p.662-663 · `medium`
 
@@ -438,7 +448,7 @@ $$
 
 **中文导读：** 这是“Compactness”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For each k write down a formula φ k that asserts that there are no polynomials G 1 , . . . , G m with degree at F i G i .
+> For each k write down a formula φ k that asserts that there are no polynomials G 1,..., G m with degree at F i G i.
 
 ### T10. 理论陈述 · PDF p.662-663 · `medium`
 

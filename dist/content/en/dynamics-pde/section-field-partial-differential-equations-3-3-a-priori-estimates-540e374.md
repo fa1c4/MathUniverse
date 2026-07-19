@@ -29,13 +29,11 @@ objects:
 - Calderon-Zygmund estimates
 - Schauder estimates
 - bootstrap
-- concep-
-- tual linearization
+- conceptual linearization
 - Strichartz
 - estimates
 - bilinear estimates
-- Carle-
-- man estimates
+- Carleman estimates
 - generalized solutions
 - virial identities
 - Pohozaev identities
@@ -78,13 +76,11 @@ keywords:
 - Calderon-Zygmund estimates
 - Schauder estimates
 - bootstrap
-- concep-
-- tual linearization
+- conceptual linearization
 - Strichartz
 - estimates
 - bilinear estimates
-- Carle-
-- man estimates
+- Carleman estimates
 - generalized solutions
 - virial identities
 - Pohozaev identities
@@ -170,7 +166,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# A Priori Estimates：complete mathematical theory card
+# A Priori Estimates: complete mathematical theory card
 
 > 中文: **A Priori Estimates**
 
@@ -191,7 +187,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** qualitative
 - **Evidence:** PDF p.497-498; confidence `medium`
 
-(51) Thus we obtain the qualitative fact that, on average (in a mean-square sense), u has “two more degrees of regularity” than f .
+(51) Thus we obtain the qualitative fact that, on average (in a mean-square sense), u has “two more degrees of regularity” than f.
 
 ### D2. the
 
@@ -203,13 +199,15 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.497 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{\mathbb{R} d}\partial ^{2}u(x)|^{2} dx =
-$$
+```
 
 - **Source transcription:** `Rd |∂2u(x)|2 dx =`
 - **Context:** tity (which is a very simple example of a so-called Bochner-type identity): Rd |Δu(x)|2 dx. The left-hand side is shorthand for
@@ -258,7 +256,7 @@ $$
 ### F6. inequality · PDF p.497 · `high`
 
 $$
-|_{\mathbb{R} d}f(x)|^{2} dx < \infty .
+|_{\mathbb{R} d}f(x)|^{2} dx < \infty.
 $$
 
 - **Source transcription:** `Rd |f(x)|2 dx < ∞.`
@@ -314,15 +312,15 @@ However, if we are interested in qualitative information about a solution, then 
 
 ### T2. Theory statement · PDF p.497-498 · `medium`
 
-The best-known examples are energy estimates , the maximum principle , and monotonicity arguments .
+The best-known examples are energy estimates, the maximum principle, and monotonicity arguments.
 
 ### T3. Formula / identity · PDF p.497-498 · `medium`
 
-The simplest example of the first type is the following identity (which is a very simple example of a so-called Bochner-type identity ): R d | ∂ 2 u(x) | 2 d x = R d | Δ u(x) | 2 d x.
+The simplest example of the first type is the following identity (which is a very simple example of a so-called Bochner-type identity): R d | ∂ 2 u(x) | 2 d x = R d | Δ u(x) | 2 d x.
 
 ### T4. Formula / identity · PDF p.497-498 · `medium`
 
-The left-hand side is shorthand for (49) ∑ | ∂ i ∂ j u(x) | 2 d x R d 1 ⩽ i,j ⩽ d and the identity holds for all functions u that are twice continuously differentiable and tend to zero as , (50) | x | →∞ .
+The left-hand side is shorthand for (49) ∑ | ∂ i ∂ j u(x) | 2 d x R d 1 ⩽ i,j ⩽ d and the identity holds for all functions u that are twice continuously differentiable and tend to zero as, (50) | x | →∞.
 
 ### T5. Formula / identity · PDF p.497-498 · `medium`
 
@@ -330,11 +328,11 @@ This formula can be justified fairly simply by integrating by parts.
 
 ### T6. Formula / identity · PDF p.497-498 · `medium`
 
-As a consequence of the Bochner identity, we obtain the a priori estimate that if u is a smooth solution to the Poisson equation (6) with square-integrable data f , and if it tends to zero at infinity, then the square integral of its second derivatives is bounded: R d | ∂ 2 u(x) | 2 d x ⩽ R d | f(x) | 2 d x < ∞ .
+As a consequence of the Bochner identity, we obtain the a priori estimate that if u is a smooth solution to the Poisson equation (6) with square-integrable data f, and if it tends to zero at infinity, then the square integral of its second derivatives is bounded: R d | ∂ 2 u(x) | 2 d x ⩽ R d | f(x) | 2 d x < ∞.
 
 ### T7. Formula / identity · PDF p.497-498 · `medium`
 
-The Bochner identity can be extended to more general Riemannian manifolds than R d , although one then picks up some additional lower-order terms involving the curvature of those manifolds.
+The Bochner identity can be extended to more general Riemannian manifolds than R d, although one then picks up some additional lower-order terms involving the curvature of those manifolds.
 
 ### T8. Theory statement · PDF p.497-498 · `medium`
 

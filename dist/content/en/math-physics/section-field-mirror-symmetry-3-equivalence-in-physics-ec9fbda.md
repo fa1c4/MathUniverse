@@ -163,7 +163,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Equivalence in Physics：complete mathematical theory card
+# Equivalence in Physics: complete mathematical theory card
 
 > 中文: **Equivalence in Physics**
 
@@ -184,21 +184,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** partition 函数
 - **Evidence:** PDF p.552-553; confidence `medium`
 
-(For the moment, we deliberately neglect to notate the dependence on the points x i .) One special correlation function is ⟨ 1 ⟩ , which we call the partition function and denote by Z .
+(For the moment, we deliberately neglect to notate the dependence on the points x i.) One special correlation function is ⟨ 1 ⟩, which we call the partition function and denote by Z.
 
 ### D2. is
 
 - **Chinese term:** 是
 - **Evidence:** PDF p.552-553; confidence `high`
 
-Such a theory is called a sigma model .
+Such a theory is called a sigma model.
 
 ### D3. instantons
 
 - **Chinese term:** instantons
 - **Evidence:** PDF p.552-553; confidence `medium`
 
-The nonconstant minima of the Euclidean action are called instantons .
+The nonconstant minima of the Euclidean action are called instantons.
 
 ### D4. Definition 4
 
@@ -210,12 +210,12 @@ Such trajectories occur and are known as “quantum tunneling.” Lesson.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.552 · `high`
 
 $$
-Z = ⟨1⟩= [D\varphi ]e^{i S(\varphi )/ ℏ} ,
+Z = \langle 1\rangle = [D\varphi ]e^{i S(\varphi )/ ℏ},
 $$
 
 - **Source transcription:** `Z = ⟨1⟩=[Dϕ]eiS(ϕ)/ℏ,`
@@ -234,9 +234,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.552 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S/ℏ)
-$$
+```
 
 - **Source transcription:** `S/ℏ)`
 - **Context:** of fields. Each path is weighted by exp(iS/ℏ), where S is
@@ -245,7 +247,7 @@ $$
 ### F4. equation-or-identity · PDF p.552 · `high`
 
 $$
-⟨\Phi ⟩_{A} = ⟨\Phi ˜⟩_{B}.
+\langle \Phi \rangle _{A} = \langle \Phi ˜\rangle _{B}.
 $$
 
 - **Source transcription:** `⟨Φ⟩A = ⟨Φ˜⟩B.`
@@ -287,7 +289,7 @@ $$
 
 ### T1. Corollary · PDF p.552-553 · `medium`
 
-As the field 1 always gets mapped to 1, we derive the corollary that the partition functions must be equal: Z A = Z B .
+As the field 1 always gets mapped to 1, we derive the corollary that the partition functions must be equal: Z A = Z B.
 
 
 ## Mathematical concept inventory
@@ -322,7 +324,7 @@ As the field 1 always gets mapped to 1, we derive the corollary that the partiti
 - **Graph node:** `concept-riemann-surfaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 552
-> metry is the physical theory whose fields are maps ϕ from a two-dimensional riemann surface [III.79] Σ to some target space, M . Such a theory is called a sigma
+> metry is the physical theory whose fields are maps ϕ from a two-dimensional riemann surface [III.79] Σ to some target space, M. Such a theory is called a sigma
 
 
 ## Verification boundary

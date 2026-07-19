@@ -119,7 +119,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# What Are Rigidity Theorems?：complete mathematical theory card
+# What Are Rigidity Theorems?: complete mathematical theory card
 
 > 中文: **What Are Rigidity Theorems?**
 

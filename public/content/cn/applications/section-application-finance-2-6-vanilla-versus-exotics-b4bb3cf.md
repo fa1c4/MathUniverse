@@ -135,7 +135,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> 2.6 Vanilla versus Exotics Generally, a simple option to buy or sell an asset is known as a vanilla option , whereas a more complicated derivative is known as an exotic option .
+> 2.6 Vanilla versus Exotics Generally, a simple option to buy or sell an asset is known as a vanilla option, whereas a more complicated derivative is known as an exotic option.
 
 ### D2. vanilla option
 
@@ -157,7 +157,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Such models are known as local volatility models or Dupire models .
+> Such models are known as local volatility models or Dupire models.
 
 
 ## 完整公式与数学表达式

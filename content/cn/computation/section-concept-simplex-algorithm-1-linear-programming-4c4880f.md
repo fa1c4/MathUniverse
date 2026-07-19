@@ -173,7 +173,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The input data of a linear program (LP) consists of two vectors b ∈ R m and c ∈ R n , and an m × n matrix A = (a ij ) .
+> The input data of a linear program (LP) consists of two vectors b ∈ R m and c ∈ R n, and an m × n matrix A = (a ij).
 
 ### D3. 基本 feasible 解
 
@@ -189,7 +189,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.311 · `high`
 
@@ -213,9 +213,11 @@ $$
 
 ### F3. inequality · PDF p.311 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = {x : Ax \le b, x \ge 0}
-$$
+```
 
 - **原始转写:** `= {x : Ax ⩽b, x ⩾0}`
 - **英文上下文:** If the feasible region P = {x : Ax ⩽b, x ⩾0} is
@@ -268,7 +270,7 @@ $$
 $$
 
 - **原始转写:** `+ x5 = 5.`
-- **英文上下文:** = 4, 2x1 -x2 We now have three equations in five variables, so we can set any two of the variables x1, . . . , x5 equal to 0,
+- **英文上下文:** = 4, 2x1 -x2 We now have three equations in five variables, so we can set any two of the variables x1,..., x5 equal to 0,
 - **转写说明:** clean mathematical typography
 
 ### F9. matrix · PDF p.311 · `high`
@@ -324,11 +326,11 @@ $$
 ### F14. inequality · PDF p.311 · `high`
 
 $$
-a_{i 1} x_{1} + \cdot \cdot \cdot + a_{in} x_{n} \le b_{i}, i = 1, . . . , m
+a_{i 1} x_{1} + \cdot \cdot \cdot + a_{in} x_{n} \le b_{i}, i = 1,..., m
 $$
 
-- **原始转写:** `ai1x1 + · · · + ainxn ⩽bi, i = 1, . . . , m`
-- **英文上下文:** negative decision variables, x1, . . . , xn, to maximize the objective function c1x1 + · · · + cnxn, subject to m condiet problem, n = 77 and m = 9. In the following simple example (not a diet problem), n = 2 and m = 3. In
+- **原始转写:** `ai1x1 + · · · + ainxn ⩽bi, i = 1,..., m`
+- **英文上下文:** negative decision variables, x1,..., xn, to maximize the objective function c1x1 + · · · + cnxn, subject to m condiet problem, n = 77 and m = 9. In the following simple example (not a diet problem), n = 2 and m = 3. In
 - **转写说明:** clean mathematical typography
 
 

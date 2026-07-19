@@ -266,17 +266,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To get an idea of what this might mean, let us try to imagine a “completely arbitrary” bilinear map from U × V to a “completely arbitrary” vector space W , and let us use the notation u ⊗ v instead of φ(u, v) .
+> To get an idea of what this might mean, let us try to imagine a “completely arbitrary” bilinear map from U × V to a “completely arbitrary” vector space W, and let us use the notation u ⊗ v instead of φ(u, v).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.324 · `high`
 
 $$
-\phi (\lambda u + \mu u^{′}, v) = \lambda \phi (u, v) + \mu \phi (u^{′}, v)
+\phi (\lambda u + \mu u^{\\text{prime}}, v) = \lambda \phi (u, v) + \mu \phi (u^{\\text{prime}}, v)
 $$
 
 - **原始转写:** `φ(λu + μu′, v) = λφ(u, v) + μφ(u′, v)`
@@ -306,7 +306,7 @@ $$
 ### F4. definition · PDF p.324 · `high`
 
 $$
-\phi (u, \lambda v + \mu v^{′}) = \lambda \phi (u, v) + \mu \phi (u, v^{′}).
+\phi (u, \lambda v + \mu v^{\\text{prime}}) = \lambda \phi (u, v) + \mu \phi (u, v^{\\text{prime}}).
 $$
 
 - **原始转写:** `φ(u, λv + μv′) = λφ(u, v) + μφ(u, v′).`
@@ -386,7 +386,7 @@ $$
 ### F12. mathematical-expression · PDF p.324 · `high`
 
 $$
-f(x^{′})
+f(x^{\\text{prime}})
 $$
 
 - **原始转写:** `f(x′)`
@@ -396,7 +396,7 @@ $$
 ### F13. inequality · PDF p.324 · `high`
 
 $$
-y if |f(x^{′})-f(x)| < \varepsilon ,
+y \text{if} |f(x^{\\text{prime}})-f(x)| < \varepsilon,
 $$
 
 - **原始转写:** `y if |f(x′)-f(x)| < ε,`
@@ -406,7 +406,7 @@ $$
 ### F14. inequality · PDF p.324 · `high`
 
 $$
-|x -x^{′}| < \delta ,
+|x -x^{\\text{prime}}| < \delta,
 $$
 
 - **原始转写:** `|x -x′| < δ,`

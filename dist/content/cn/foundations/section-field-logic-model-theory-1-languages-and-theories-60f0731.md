@@ -274,7 +274,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The statements, or formulas , of this language are made up of the following components: variables , which are denoted by letters of the alphabet such as x or y , or letters with subscripts such as v 1 , v 2 , . . . ; the parentheses “ ( ” and “ ) ”; the equality symbol “ = ”; the logical connectives ∧ , ∨ , ¬ , → , ↔ , which we read as “and,” “or,” “not,” “implies,” and “if and only if”; and the quantifiers ∃ and ∀ , which we read as “there exists” and “for all.” (If these symbols are unfamiliar to you, then you should read the language and grammar of mathematics [I.2] before attempting to read this article.) Here are a couple of formulas of L 0 : (i) ∀ x ∀ y ∃ z ( z ̸= x ∧ z ̸= y ); (ii) ∀ x ( x = y ∨ x = z ).
+> The statements, or formulas, of this language are made up of the following components: variables, which are denoted by letters of the alphabet such as x or y, or letters with subscripts such as v 1, v 2,...; the parentheses “ (” and “) ”; the equality symbol “ = ”; the logical connectives ∧, ∨, ¬, →, ↔, which we read as “and,” “or,” “not,” “implies,” and “if and only if”; and the quantifiers ∃ and ∀, which we read as “there exists” and “for all.” (If these symbols are unfamiliar to you, then you should read the language and grammar of mathematics [I.2] before attempting to read this article.) Here are a couple of formulas of L 0 : (i) ∀ x ∀ y ∃ z (z ̸= x ∧ z ̸= y); (ii) ∀ x (x = y ∨ x = z).
 
 ### D2. 量词
 
@@ -285,7 +285,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There is an important difference between the two formulas: the variables x , y , and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free .
+> There is an important difference between the two formulas: the variables x, y, and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free.
 
 ### D3. 结构
 
@@ -296,7 +296,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z .
+> This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z.
 
 ### D4. Boolean combination
 
@@ -307,7 +307,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In general, if φ is built out of smaller formulas φ 1 , . . . , φ n using logical connectives (and parentheses), then we call φ a Boolean combination of φ 1 , . . . , φ n .
+> In general, if φ is built out of smaller formulas φ 1,..., φ n using logical connectives (and parentheses), then we call φ a Boolean combination of φ 1,..., φ n.
 
 ### D5. 结构
 
@@ -318,7 +318,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We can think of this as studying the “mathematical structure” R exp = ( R , + , · , exp , <, 0 , 1 ), where the right-hand side is a septuple that consists of the set R of real numbers, the binary operations of addition and multiplication, the exponential function [III.25], the “less than” relation, and the real numbers 0 and 1.
+> We can think of this as studying the “mathematical structure” R exp = (R, +, ·, exp, <, 0, 1), where the right-hand side is a septuple that consists of the set R of real numbers, the binary operations of addition and multiplication, the exponential function [III.25], the “less than” relation, and the real numbers 0 and 1.
 
 ### D6. 变量
 
@@ -340,7 +340,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Logic and Model Theory In order to interpret this language in some mathematical structure M we need M to consist of a set M , a binary operation f : M 2 → M , and an element a ∈ M .
+> Logic and Model Theory In order to interpret this language in some mathematical structure M we need M to consist of a set M, a binary operation f : M 2 → M, and an element a ∈ M.
 
 ### D8. 逻辑 consequence
 
@@ -351,7 +351,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that an L -sentence φ is a logical consequence of a theory T , and write T 2 φ , if φ is true in every model of T .
+> We say that an L -sentence φ is a logical consequence of a theory T, and write T 2 φ, if φ is true in every model of T.
 
 ### D9. 模型
 
@@ -362,7 +362,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, these two meanings are closely related in that they are both concerned with truth in models: M 2 φ means that φ is true in the model M , and T 2 φ , as we have just said, means that φ is true in every possible model of T .
+> However, these two meanings are closely related in that they are both concerned with truth in models: M 2 φ means that φ is true in the model M, and T 2 φ, as we have just said, means that φ is true in every possible model of T.
 
 ### D10. sentence
 
@@ -373,27 +373,27 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Returning to the example of groups, if φ is a sentence in L grp , then T grp 2 φ if and only if φ is true for every group.
+> Returning to the example of groups, if φ is a sentence in L grp, then T grp 2 φ if and only if φ is true for every group.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.658 · `high`
 
 $$
-\phi ∨\psi , \phi ∧\psi , \phi \to \psi , and \phi ↔\psi
+\phi \lor \psi, \phi \land \psi, \phi \to \psi, \text{and} \phi \leftrightarrow \psi
 $$
 
 - **原始转写:** `φ ∨ψ, φ ∧ψ, φ →ψ, and φ ↔ψ`
-- **英文上下文:** all, but for example if φ and ψ are formulas, then ¬φ, Languages and Theories general, if φ is built out of smaller formulas φ1, . . . , φn Mathematical logic is the study of formal languages
+- **英文上下文:** all, but for example if φ and ψ are formulas, then ¬φ, Languages and Theories general, if φ is built out of smaller formulas φ1,..., φn Mathematical logic is the study of formal languages
 - **转写说明:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.658 · `medium`
 
 $$
-\forall x\phi (x) and \exists x\phi (x)
+\forall x\phi (x) \text{and} \exists x\phi (x)
 $$
 
 - **原始转写:** `∀xφ(x) and ∃xφ(x)`
@@ -403,7 +403,7 @@ $$
 ### F3. inequality · PDF p.658 · `high`
 
 $$
-\mathbb{R}_{\exp} = (\mathbb{R}, +, \cdot , \exp, <, 0, 1),
+\mathbb{R}_{\exp} = (\mathbb{R}, +, \cdot, \exp, <, 0, 1),
 $$
 
 - **原始转写:** `Rexp = (R, +, ·, exp, <, 0, 1),`
@@ -413,7 +413,7 @@ $$
 ### F4. mathematical-expression · PDF p.658 · `high`
 
 $$
-∧, ∨, \neg , \to , ↔
+\land, \lor, \neg, \to, \leftrightarrow
 $$
 
 - **原始转写:** `∧, ∨, ¬, →, ↔`
@@ -443,7 +443,7 @@ $$
 ### F7. equation-or-identity · PDF p.658 · `high`
 
 $$
-(ii) \forall \forall xx \forall (xy = \exists yz ∨ (zx ̸= = x z ∧).z ̸= y);
+(ii) \forall \forall xx \forall (xy = \exists yz \lor (zx \ne = x z \land ).z \ne y);
 $$
 
 - **原始转写:** `(ii) ∀ ∀xx ∀ (xy = ∃ yz ∨ (zx ̸= = x z ∧).z ̸= y);`
@@ -483,38 +483,40 @@ $$
 ### F11. inequality · PDF p.659 · `high`
 
 $$
-\forall x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨\cdot \cdot \cdot ),
+\forall x > 0 (x < 1 \lor x < 1 + 1 \lor x < 1 + 1 + 1 \lor \cdot \cdot \cdot ),
 $$
 
-- **原始转写:** `∀x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨· · · ),`
+- **原始转写:** `∀x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨· · ·),`
 - **英文上下文:** particular. • Formulas are finite. We do not allow formulas like which would express the fact that R has the socalled Archimedean property. (If we did, then it
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.659 · `high`
 
 $$
-\phi (a_{1}, . . . , a_{n})
+\phi (a_{1},..., a_{n})
 $$
 
-- **原始转写:** `φ(a1, . . . , an)`
-- **英文上下文:** φ(a1, . . . , an) if the formula φ is true for the partic-
+- **原始转写:** `φ(a1,..., an)`
+- **英文上下文:** φ(a1,..., an) if the formula φ is true for the partic-
 - **转写说明:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.659 · `high`
 
 $$
-(a_{1}, . . . , a_{n})
+(a_{1},..., a_{n})
 $$
 
-- **原始转写:** `(a1, . . . , an)`
-- **英文上下文:** ular sequence (a1, . . . , an). We think of the formula as
+- **原始转写:** `(a1,..., an)`
+- **英文上下文:** ular sequence (a1,..., an). We think of the formula as
 - **转写说明:** clean mathematical typography
 
 ### F14. mathematical-expression · PDF p.659 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \forall S \subseteq \mathbb{R} (if S
-$$
+```
 
 - **原始转写:** `∀S ⊆R(if S`
 - **英文上下文:** and not subsets. This rules out a “second-order” formula such as then S has a least upper bound), which would express the completeness of R by
@@ -523,17 +525,17 @@ $$
 ### F15. mathematical-expression · PDF p.659 · `high`
 
 $$
-{(a_{1}, . . . , a_{n}) \in \mathbb{R}^{n} :\mathbb{R}_{\exp} 2 \phi (a_{1}, . . . , a_{n})},
+{(a_{1},..., a_{n}) \in \mathbb{R}^{n} :\mathbb{R}_{\exp} 2 \phi (a_{1},..., a_{n})},
 $$
 
-- **原始转写:** `{(a1, . . . , an) ∈Rn: Rexp 2 φ(a1, . . . , an)},`
-- **英文上下文:** ular sequence (a1, . . . , an). We think of the formula as defining the set that is, the set of all sequences (a1, . . . , an) for which the formula is true when you set xi to equal ai for every
+- **原始转写:** `{(a1,..., an) ∈Rn: Rexp 2 φ(a1,..., an)},`
+- **英文上下文:** ular sequence (a1,..., an). We think of the formula as defining the set that is, the set of all sequences (a1,..., an) for which the formula is true when you set xi to equal ai for every
 - **转写说明:** clean mathematical typography
 
 ### F16. definition · PDF p.659 · `high`
 
 $$
-\exists z (x = z^{2} + 1 ∧y = z \cdot \exp(\exp(z)))
+\exists z (x = z^{2} + 1 \land y = z \cdot \exp(\exp(z)))
 $$
 
 - **原始转写:** `∃z (x = z2+ 1 ∧y = z · exp(exp(z)))`
@@ -543,7 +545,7 @@ $$
 ### F17. definition · PDF p.659 · `high`
 
 $$
-t^{2} + 1, te^{e t} ,
+t^{2} + 1, te^{e t},
 $$
 
 - **原始转写:** `t2+ 1, teet,`
@@ -557,14 +559,16 @@ $$
 $$
 
 - **原始转写:** `: t ∈R`
-- **英文上下文:** t2+ 1, teet, /+ . For another example, one that illustrates an impor-
+- **英文上下文:** t2+ 1, teet, /+. For another example, one that illustrates an impor-
 - **转写说明:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.659 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\mathbb{Z}, +, \cdot , 0, 1):
-$$
+```
 
 - **原始转写:** `(Z, +, ·, 0, 1):`
 - **英文上下文:** tant point, let us consider the structure (Z, +, ·, 0, 1):
@@ -572,9 +576,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.659 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = L(+, \cdot , 0, 1)
-$$
+```
 
 - **原始转写:** `= L(+, ·, 0, 1)`
 - **英文上下文:** the language of rings, Lrng = L(+, ·, 0, 1). (The nota-
@@ -592,9 +598,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.659 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = L(◦, e)
-$$
+```
 
 - **原始转写:** `= L(◦, e)`
 - **英文上下文:** Lgrp = L(◦, e). Here, ◦is a binary operation symbol
@@ -633,7 +641,7 @@ $$
 ### F26. equation-or-identity · PDF p.660 · `high`
 
 $$
-\psi _{m} = \phi .
+\psi _{m} = \phi.
 $$
 
 - **原始转写:** `ψm = φ.`
@@ -643,7 +651,7 @@ $$
 ### F27. equation-or-identity · PDF p.660 · `high`
 
 $$
-T_{grp} 2 \forall x\forall y\forall z (xy ̸= xz ∨y = z),
+T_{grp} 2 \forall x\forall y\forall z (xy \ne xz \lor y = z),
 $$
 
 - **原始转写:** `Tgrp 2 ∀x∀y∀z (xy ̸= xz ∨y = z),`
@@ -682,9 +690,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.660 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 • from \phi (x)
-$$
+```
 
 - **原始转写:** `• from φ(x)`
 - **英文上下文:** • from φ ∧ψ it follows that φ; by the inverse of x to deduce that y = z. We can now describe some of the basic problems in The other possible rules are similarly elementary.
@@ -693,7 +703,7 @@ $$
 ### F32. mathematical-expression · PDF p.660 · `high`
 
 $$
-(\mathbb{N}, +, \cdot , 0, 1)
+(\mathbb{N}, +, \cdot, 0, 1)
 $$
 
 - **原始转写:** `(N, +, ·, 0, 1)`
@@ -707,31 +717,31 @@ $$
 
 **中文导读：** 这是“Languages and Theories”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is an important difference between the two formulas: the variables x , y , and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free .
+> There is an important difference between the two formulas: the variables x, y, and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free.
 
 ### T2. 公式性陈述 · PDF p.658-660 · `medium`
 
 **中文导读：** 这是“Languages and Theories”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z .
+> This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z.
 
 ### T3. 公式性陈述 · PDF p.658-660 · `medium`
 
 **中文导读：** 这是“Languages and Theories”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another important way to modify a formula is quantification: if φ(x) is a formula involving a free variable x , then ∀ xφ(x) and ∃ xφ(x) are both formulas.
+> Another important way to modify a formula is quantification: if φ(x) is a formula involving a free variable x, then ∀ xφ(x) and ∃ xφ(x) are both formulas.
 
 ### T4. 公式性陈述 · PDF p.658-660 · `medium`
 
 **中文导读：** 这是“Languages and Theories”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here we have two quantifiers, two bound variables x and y , and the equals sign, but the rest of the formula involves extraneous elements such as “ + ”, “ · ”, and “exp”.
+> Here we have two quantifiers, two bound variables x and y, and the equals sign, but the rest of the formula involves extraneous elements such as “ + ”, “ · ”, and “exp”.
 
 ### T5. 公式性陈述 · PDF p.658-660 · `medium`
 
 **中文导读：** 这是“Languages and Theories”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Formula (iv) is different because x is a free variable: thus, it expresses a property of x .
+> Formula (iv) is different because x is a free variable: thus, it expresses a property of x.
 
 ### T6. 公式性陈述 · PDF p.658-660 · `medium`
 
@@ -743,19 +753,19 @@ $$
 
 **中文导读：** 这是“Languages and Theories”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If φ is a formula with free variables x 1 , . . . , x n , and a 1 , . . . , a n are real numbers, then we write R exp φ(a 1 , . . . , a n ) if the formula φ is true for the particular sequence (a 1 , . . . , a n ) .
+> If φ is a formula with free variables x 1,..., x n, and a 1,..., a n are real numbers, then we write R exp φ(a 1,..., a n) if the formula φ is true for the particular sequence (a 1,..., a n).
 
 ### T8. 公式性陈述 · PDF p.658-660 · `medium`
 
 **中文导读：** 这是“Languages and Theories”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We think of the formula as defining the set { (a 1 , . . . , a n ) ∈ R n : R exp 2 φ(a 1 , . . . , a n ) } , that is, the set of all sequences (a 1 , . . . , a n ) for which the formula is true when you set x i to equal a i for every i .
+> We think of the formula as defining the set {(a 1,..., a n) ∈ R n : R exp 2 φ(a 1,..., a n)}, that is, the set of all sequences (a 1,..., a n) for which the formula is true when you set x i to equal a i for every i.
 
 ### T9. 公式性陈述 · PDF p.658-660 · `medium`
 
 **中文导读：** 这是“Languages and Theories”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the formula ∃ z (x = z 2 + 1 ∧ y = z · exp ( exp (z))) defines the parametrized curve t 2 + 1 , t e e t , /+ : t ∈ R .
+> For example, the formula ∃ z (x = z 2 + 1 ∧ y = z · exp (exp (z))) defines the parametrized curve t 2 + 1, t e e t, /+ : t ∈ R.
 
 ### T10. 定理 · PDF p.658-660 · `high`
 
@@ -779,7 +789,7 @@ $$
 
 **中文导读：** 这是“Languages and Theories”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This rules out a “second-order” formula such as ∀ S ⊆ R ( if S is bounded above , then S has a least upper bound ), which would express the completeness of R by quantifying over all subsets S of R .
+> This rules out a “second-order” formula such as ∀ S ⊆ R (if S is bounded above, then S has a least upper bound), which would express the completeness of R by quantifying over all subsets S of R.
 
 
 ## 数学概念清单

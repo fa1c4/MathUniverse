@@ -105,7 +105,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Working with Arguments That Are Not Fully Rigorous：complete mathematical theory card
+# Working with Arguments That Are Not Fully Rigorous: complete mathematical theory card
 
 > 中文: **Working with Arguments That Are Not Fully Rigorous**
 

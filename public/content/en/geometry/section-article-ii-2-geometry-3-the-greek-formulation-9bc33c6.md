@@ -29,8 +29,7 @@ objects:
 - unique
 - if
 - then
-- Ele-
-- ments
+- Elements
 - about
 key_ideas: []
 questions:
@@ -66,8 +65,7 @@ keywords:
 - unique
 - if
 - then
-- Ele-
-- ments
+- Elements
 - about
 source_synopsis_en: ''
 outline: []
@@ -132,7 +130,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Greek Formulation：complete mathematical theory card
+# The Greek Formulation: complete mathematical theory card
 
 > 中文: **The Greek Formulation**
 
@@ -200,7 +198,7 @@ Using this core, an attempt is then made to derive the parallel postulate as a t
 
 ### T10. Theorem · PDF p.106-109 · `high`
 
-The correct conclusion to be derived from Proclus’s attempt is not that the parallel postulate is a theorem, but rather that, given the core of the Elements , the parallel postulate is equivalent to the statement that lines that do not meet also do not diverge.
+The correct conclusion to be derived from Proclus’s attempt is not that the parallel postulate is a theorem, but rather that, given the core of the Elements, the parallel postulate is equivalent to the statement that lines that do not meet also do not diverge.
 
 
 ## Mathematical concept inventory

@@ -195,7 +195,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers .
+> (Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers.
 
 ### D3. 所有
 
@@ -206,7 +206,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Instead of thinking of them as independent random choices, we can consider the point (x 1 , . . . , x n ) as a randomly chosen point inside the cube that consists of all points whose coordinates lie between - 1 and 1.
+> Instead of thinking of them as independent random choices, we can consider the point (x 1,..., x n) as a randomly chosen point inside the cube that consists of all points whose coordinates lie between - 1 and 1.
 
 ### D4. 所有
 
@@ -217,7 +217,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The expresn sion ( 1 / √ n) i = 1 x i measures the distance of the random point from a certain (n - 1 ) -dimensional “plane,” which consists of all points whose coordinates add up to zero (the two-dimensional case is shown in fign ure 11).
+> The expresn sion (1 / √ n) i = 1 x i measures the distance of the random point from a certain (n - 1) -dimensional “plane,” which consists of all points whose coordinates add up to zero (the two-dimensional case is shown in fign ure 11).
 
 ### D5. 所有
 
@@ -239,12 +239,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In order to guarantee this rapid mixing , as it is called, we need an isoperimetric principle or deviation principle.
+> In order to guarantee this rapid mixing, as it is called, we need an isoperimetric principle or deviation principle.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.701 · `medium`
 
@@ -268,9 +268,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.701 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2\pi \exp(-^{1}
-$$
+```
 
 - **原始转写:** `2πexp(-1`
 - **英文上下文:** the so-called standard normal curve, whose equation is 2x2). √
@@ -278,9 +280,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.701 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{2}^{2}).
-$$
+```
 
 - **原始转写:** `2x2).`
 - **英文上下文:** is 2πexp(-1 √ y =
@@ -299,18 +303,20 @@ $$
 ### F6. mathematical-expression · PDF p.701 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
-- **英文上下文:** can consider the point (x1, . . . , xn) as a randomly cho-
+- **原始转写:** `(x1,..., xn)`
+- **英文上下文:** can consider the point (x1,..., xn) as a randomly cho-
 - **转写说明:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.701 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sqrt{}n.
-$$
+```
 
 - **原始转写:** `√n.`
 - **英文上下文:** and the ball contain essentially the same information; what is different is that the cube is bigger than the ball In the case of the ball we were able to prove a deviation estimate for any set occupying half the ball, not
@@ -318,9 +324,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.701 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1/\sqrt{}n)
-$$
+```
 
 - **原始转写:** `(1/√n)`
 - **英文上下文:** whose coordinates lie between -1 and 1. The expresn i=1ximeasures the distance of the random point from a certain (n -1)-dimensional “plane,”
@@ -363,7 +371,7 @@ $$
 
 **中文导读：** 这是“Deviation in Probability”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers .
+> (Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers.
 
 ### T2. 理论陈述 · PDF p.700-703 · `high`
 
@@ -381,7 +389,7 @@ $$
 
 **中文导读：** 这是“Deviation in Probability”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is a shifted and rescaled copy of 0.15 Probability 0.10 0.05 Number of heads Figure 10 Twenty tosses of a fair coin. the so-called standard normal curve , whose equation is 2 π exp ( - 1 2 x 2 ). √ y = The fact that the curve approximates coin-tossing probabilities is an example of the most important principle in probability theory: the central limit theorem .
+> It is a shifted and rescaled copy of 0.15 Probability 0.10 0.05 Number of heads Figure 10 Twenty tosses of a fair coin. the so-called standard normal curve, whose equation is 2 π exp (- 1 2 x 2). √ y = The fact that the curve approximates coin-tossing probabilities is an example of the most important principle in probability theory: the central limit theorem.
 
 ### T5. 理论陈述 · PDF p.700-703 · `medium`
 
@@ -405,7 +413,7 @@ $$
 
 **中文导读：** 这是“Deviation in Probability”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Arguments akin to the central limit theorem show that if we cut the cube in half with a plane, then the set of points which lie more than a distance ε from one of the halves has volume no more than e - ε 2 .
+> Arguments akin to the central limit theorem show that if we cut the cube in half with a plane, then the set of points which lie more than a distance ε from one of the halves has volume no more than e - ε 2.
 
 ### T9. 理论陈述 · PDF p.700-703 · `medium`
 
@@ -435,7 +443,7 @@ $$
 
 **中文导读：** 这是“Deviation in Probability”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In order to guarantee this rapid mixing , as it is called, we need an isoperimetric principle or deviation principle.
+> In order to guarantee this rapid mixing, as it is called, we need an isoperimetric principle or deviation principle.
 
 ### T14. 理论陈述 · PDF p.700-703 · `medium`
 

@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.567 / book p.544
 
-> For example, the most important vertex operator T(z1)T(z2) = 12c(z1 -z2)-4I + 2(z1 -z2)-2T(z1) comes directly from the conformal symmetry: the d + (z1 -z2) T(z1) + · · · . stress-energy tensor T(z) ∈ V is the “conserved dz current” that Noether’s theorem associates with the Physicists call V a chiral algebra; for us it is the protoconformal symmetry.
+> For example, the most important vertex operator T(z1)T(z2) = 12c(z1 -z2)-4I + 2(z1 -z2)-2T(z1) comes directly from the conformal symmetry: the d + (z1 -z2) T(z1) + · · ·. stress-energy tensor T(z) ∈ V is the “conserved dz current” that Noether’s theorem associates with the Physicists call V a chiral algebra; for us it is the protoconformal symmetry.
 
 ## 关联知识卡
 

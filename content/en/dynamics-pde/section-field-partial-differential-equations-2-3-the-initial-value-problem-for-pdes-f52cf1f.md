@@ -117,7 +117,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Initial Value Problem for PDEs：complete mathematical theory card
+# The Initial Value Problem for PDEs: complete mathematical theory card
 
 > 中文: **The Initial Value Problem for PDEs**
 
@@ -138,14 +138,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** characteristic
 - **Evidence:** PDF p.488-490; confidence `medium`
 
-We say that the system is noncharacteristic at a point x 0 of H if we can use the initial data to determine formally all the other higher partial derivatives of u at x 0 , in terms of the data.
+We say that the system is noncharacteristic at a point x 0 of H if we can use the initial data to determine formally all the other higher partial derivatives of u at x 0, in terms of the data.
 
 ### D2. characteristic
 
 - **Chinese term:** characteristic
 - **Evidence:** PDF p.488-490; confidence `medium`
 
-Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0 , u 1 ) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0 .
+Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0, u 1) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0.
 
 ### D3. characteristic
 
@@ -164,16 +164,18 @@ Branches of Mathematics It can be shown that H is noncharacteristic (with respec
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. matrix · PDF p.488 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = f (x, u(x)),
-$$
+```
 
 - **Source transcription:** `= f (x, u(x)),`
-- **Context:** We denote by n(s) = (n1(s), n2(s)) a unit normal to Γ . by the inverse matrix A-1. u|Γ = u0, (30)
+- **Context:** We denote by n(s) = (n1(s), n2(s)) a unit normal to Γ. by the inverse matrix A-1. u|Γ = u0, (30)
 - **Transcription note:** clean mathematical typography
 
 ### F2. matrix · PDF p.488 · `high`
@@ -209,7 +211,7 @@ $$
 ### F5. matrix · PDF p.488 · `high`
 
 $$
-A^{- 1} .
+A^{- 1}.
 $$
 
 - **Source transcription:** `A-1.`
@@ -228,9 +230,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = a^{1}(x(s), u(x(s))),
-$$
+```
 
 - **Source transcription:** `= a1(x(s), u(x(s))),`
 - **Context:** dx1 ⎪⎪⎪⎬ ds x(0) = p.
@@ -248,9 +252,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = a^{2}(x(s), u(x(s))),
-$$
+```
 
 - **Source transcription:** `= a2(x(s), u(x(s))),`
 - **Context:** ⎪⎪⎪⎭ dx2 ds One can prove the following fact:
@@ -263,7 +269,7 @@ a_{i,j = 1}^{ij} (x)\partial _{i}\psi (x)\partial _{j}\psi (x) = 0
 $$
 
 - **Source transcription:** `i,j=1aij(x)∂iψ(x)∂jψ(x) = 0`
-- **Context:** d \sum for every x in H . Example. If the coefficients a of (32) satisfy the condi-
+- **Context:** d \sum for every x in H. Example. If the coefficients a of (32) satisfy the condi-
 - **Transcription note:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.489 · `high`
@@ -309,7 +315,7 @@ $$
 ### F15. matrix · PDF p.489 · `high`
 
 $$
-hwith_{12}(\partial u) h^{11} =(\partial u) h =_{21}^{i,j}(\partial u) 1^{= 1} +^{, 2} = -h (\partial _{2}^{ij}(\partial u)\partial u)\partial _{1}^{2}u\partial , h^{i}\partial _{2}^{j 22}uu(\partial u) = 0, = 1 + (\partial _{1}u)^{2},
+hwith_{12}(\partial u) h^{11} =(\partial u) h =_{21}^{i,j}(\partial u) 1^{= 1} +^{, 2} = -h (\partial _{2}^{ij}(\partial u)\partial u)\partial _{1}^{2}u\partial, h^{i}\partial _{2}^{j 22}uu(\partial u) = 0, = 1 + (\partial _{1}u)^{2},
 $$
 
 - **Source transcription:** `hwith12(∂u) h11 =(∂u) h =21i,j(∂u) 1=1 +,2 = -h (∂ij2(∂u)∂u)∂12u∂, hi∂2j22uu(∂u) = 0, = 1 + (∂1u)2,`
@@ -323,7 +329,7 @@ a^{1}(p, u(p))n_{1}(p) + a_{2}(p, u(p))n_{2}(p) \ne 0
 $$
 
 - **Source transcription:** `a1(p, u(p))n1(p) + a2(p, u(p))n2(p) ≠0`
-- **Context:** then you travel along a characteristic curve. Conversely, if the nondegeneracy condition (31) is satisfied at some point p = x(0) ∈Γ , then we can
+- **Context:** then you travel along a characteristic curve. Conversely, if the nondegeneracy condition (31) is satisfied at some point p = x(0) ∈Γ, then we can
 - **Transcription note:** clean mathematical typography
 
 ### F17. equation-or-identity · PDF p.489 · `high`
@@ -333,14 +339,16 @@ p = x(0) \in Γ
 $$
 
 - **Source transcription:** `p = x(0) ∈Γ`
-- **Context:** is satisfied at some point p = x(0) ∈Γ , then we can
+- **Context:** is satisfied at some point p = x(0) ∈Γ, then we can
 - **Transcription note:** clean mathematical typography
 
 ### F18. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (x^{1}, x^{2}) =
-$$
+```
 
 - **Source transcription:** `ψ(x1, x2) =`
 - **Context:** curve Γ is given by the equation ψ(x1, x2) = 0, with
@@ -389,7 +397,7 @@ $$
 ### F23. mathematical-expression · PDF p.489 · `high`
 
 $$
-\mathbb{R}^{1 + d} .
+\mathbb{R}^{1 + d}.
 $$
 
 - **Source transcription:** `R1+d.`
@@ -408,9 +416,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (t, x) =
-$$
+```
 
 - **Source transcription:** `ψ(t, x) =`
 - **Context:** All hypersurfaces of the form ψ(t, x) = 0 for which
@@ -438,9 +448,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (x) =
-$$
+```
 
 - **Source transcription:** `ψ(x) =`
 - **Context:** equation ψ(x) = 0, where ψ is a function with non-
@@ -458,9 +470,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n_{i} = \partial _{i}\psi /|\partial \psi |
-$$
+```
 
 - **Source transcription:** `ni = ∂iψ/|∂ψ|`
 - **Context:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for
@@ -478,12 +492,14 @@ $$
 
 ### F32. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n_{d}(x)\partial n[u](x)u(x)_{d}u(x) = u = on_{0}(x), n H^{1}(x)\partial :^{1} u(x) + n^{2}(x)\partial ^{2}u(x) + \cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `nd(x)∂ n[u](x)u(x)du(x) = u = on0(x), n H1(x)∂ :1u(x) + n2(x)∂2u(x) + · · · +`
-- **Context:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for (32) we prescribe the values of u and its normal derivan[u](x) = u1(x), x ∈H .
+- **Context:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for (32) we prescribe the values of u and its normal derivan[u](x) = u1(x), x ∈H.
 - **Transcription note:** expression appears truncated
 
 ### F33. equation-or-identity · PDF p.489 · `high`
@@ -493,24 +509,26 @@ n[u](x) = u_{1}(x),
 $$
 
 - **Source transcription:** `n[u](x) = u1(x),`
-- **Context:** nd(x)∂du(x) on H : u(x) = u0(x), x ∈H . IV.
+- **Context:** nd(x)∂du(x) on H : u(x) = u0(x), x ∈H. IV.
 - **Transcription note:** clean mathematical typography
 
 ### F34. mathematical-expression · PDF p.489 · `high`
 
 $$
-x \in H .
+x \in H.
 $$
 
-- **Source transcription:** `x ∈H .`
+- **Source transcription:** `x ∈H.`
 - **Context:** u(x) = u0(x), n[u](x) = u1(x), IV. Branches of Mathematics
 - **Transcription note:** clean mathematical typography
 
 ### F35. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi _{+}(t, x) =
-$$
+```
 
 - **Source transcription:** `ψ+(t, x) =`
 - **Context:** tion. As particular solutions of (37) we find ψ+(t, x) =
@@ -518,9 +536,11 @@ $$
 
 ### F36. equation-or-identity · PDF p.490 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (t -t_{0}) + |x -x_{0}| and \psi _{-}(t, x) = (t -t_{0}) -|x -x_{0}|,
-$$
+```
 
 - **Source transcription:** `(t -t0) + |x -x0| and ψ-(t, x) = (t -t0) -|x -x0|,`
 - **Context:** Partial Differential Equations In particular, if there are no such characteristic hypersurfaces, then any solution of the equation must be whose level surfaces ψ± = 0 correspond to forward and
@@ -539,7 +559,7 @@ $$
 ### F38. equation-or-identity · PDF p.490 · `high`
 
 $$
-(t -t_{0})\omega = (x -x_{0}), for \omega \in \mathbb{R}^{3}
+(t -t_{0})\omega = (x -x_{0}), \text{for} \omega \in \mathbb{R}^{3}
 $$
 
 - **Source transcription:** `(t -t0)ω = (x -x0), for ω ∈R3`
@@ -548,9 +568,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.490 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\omega | =
-$$
+```
 
 - **Source transcription:** `|ω| =`
 - **Context:** with |ω| = 1, and are precisely the (t, x) components
@@ -608,12 +630,14 @@ $$
 
 ### F45. series-or-sum · PDF p.490 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a^{00} )^{- 1} \suma^{ij} (x)\partial _{i}\psi \partial _{j}\psi
-$$
+```
 
 - **Source transcription:** `(a00)-1 \sumaij(x)∂iψ∂jψ`
-- **Context:** 1/2 smooth there. Moreover, the solution is real analytic if ∂tψ = ± .
+- **Context:** 1/2 smooth there. Moreover, the solution is real analytic if ∂tψ = ±.
 - **Transcription note:** clean mathematical typography
 
 ### F46. equation-or-identity · PDF p.490 · `high`
@@ -623,7 +647,7 @@ $$
 $$
 
 - **Source transcription:** `∂tψ = ±`
-- **Context:** (a00)-1 \sum aij(x)∂iψ∂jψ . (40)
+- **Context:** (a00)-1 \sum aij(x)∂iψ∂jψ. (40)
 - **Transcription note:** clean mathematical typography
 
 ### F47. equation-or-identity · PDF p.490 · `high`
@@ -651,7 +675,7 @@ $$
 
 ### T1. Theory statement · PDF p.488-490 · `medium`
 
-Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0 , u 1 ) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0 .
+Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0, u 1) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0.
 
 ### T2. Theory statement · PDF p.488-490 · `medium`
 
@@ -659,7 +683,7 @@ A more refined version of this fact shows that the singularities propagate along
 
 ### T3. Theory statement · PDF p.488-490 · `medium`
 
-The general principle here is that singularities propagate along characteristic hypersurfaces of a PDE .
+The general principle here is that singularities propagate along characteristic hypersurfaces of a PDE.
 
 ### T4. Formula / identity · PDF p.488-490 · `medium`
 
@@ -675,7 +699,7 @@ Global versions of the principle can be formulated for linear equations based on
 
 ### T7. Theory statement · PDF p.488-490 · `medium`
 
-(ii) According to the principle, it follows that any solution of the equation Δ u = f , satisfying the boundary condition u | ∂D = u 0 with a boundary value u 0 that merely has to be continuous, is automatically smooth everywhere in the interior of D provided that f itself is smooth there.
+(ii) According to the principle, it follows that any solution of the equation Δ u = f, satisfying the boundary condition u | ∂D = u 0 with a boundary value u 0 that merely has to be continuous, is automatically smooth everywhere in the interior of D provided that f itself is smooth there.
 
 ### T8. Theory statement · PDF p.488-490 · `medium`
 

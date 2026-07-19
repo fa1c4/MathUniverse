@@ -21,12 +21,10 @@ objects:
 - Theoretical Population Biology
 - 'Screening for Cancer: Theory, Analysis'
 - and Design
-- Compu-
-- tational Cell Biology
+- Computational Cell Biology
 - Proceedings of the National Academy of
 - Sciences of the United States of America
-- 'Studies of Mind and Brain: Neural Princi-'
-- ples of Learning, Perception, Development, Cognition, and
+- 'Studies of Mind and Brain: Neural Principles of Learning, Perception, Development, Cognition, and'
 - Motor Control
 - Mathematical Physiology
 - Science
@@ -35,8 +33,7 @@ objects:
 - Algorithmic Approach
 - Molecular Modeling and Simulation
 - Phylogenetics
-- Introduction to Computational Biol-
-- 'ogy: Maps, Sequences, and Genomes'
+- 'Introduction to Computational Biology: Maps, Sequences, and Genomes'
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -63,12 +60,10 @@ keywords:
 - Theoretical Population Biology
 - 'Screening for Cancer: Theory, Analysis'
 - and Design
-- Compu-
-- tational Cell Biology
+- Computational Cell Biology
 - Proceedings of the National Academy of
 - Sciences of the United States of America
-- 'Studies of Mind and Brain: Neural Princi-'
-- ples of Learning, Perception, Development, Cognition, and
+- 'Studies of Mind and Brain: Neural Principles of Learning, Perception, Development, Cognition, and'
 - Motor Control
 - Mathematical Physiology
 - Science
@@ -77,8 +72,7 @@ keywords:
 - Algorithmic Approach
 - Molecular Modeling and Simulation
 - Phylogenetics
-- Introduction to Computational Biol-
-- 'ogy: Maps, Sequences, and Genomes'
+- 'Introduction to Computational Biology: Maps, Sequences, and Genomes'
 source_synopsis_en: ''
 outline: []
 parent: application-biology
@@ -142,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Conclusions：complete mathematical theory card
+# Conclusions: complete mathematical theory card
 
 > 中文: **Conclusions**
 

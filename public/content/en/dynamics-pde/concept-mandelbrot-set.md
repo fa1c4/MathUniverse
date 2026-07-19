@@ -138,7 +138,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Mandelbrot Set：complete mathematical theory card
+# The Mandelbrot Set: complete mathematical theory card
 
 > 中文: **曼德博集合**
 
@@ -158,7 +158,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.267 · `high`
 
@@ -172,9 +172,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.267 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z_{1} = f(z_{0}), z_{2} =
-$$
+```
 
 - **Source transcription:** `z1 = f(z0), z2 =`
 - **Context:** applying, the function f. So we let z1 = f(z0), z2 =
@@ -192,9 +194,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.267 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 - z_{1} = z^{2}
-$$
+```
 
 - **Source transcription:** `2(1 - z1 = z2`
 - **Context:** tends to infinity, whereas if we start with z0 equal to √ 0+ 2 = z0 so the sequence is bounded since all its terms are equal to z0.
@@ -215,7 +219,7 @@ $$
 
 ### T1. Formula / identity · PDF p.267 · `medium`
 
-Suppose we have a complex polynomial f defined by a formula f(z) = z 2 + C for some complex number C .
+Suppose we have a complex polynomial f defined by a formula f(z) = z 2 + C for some complex number C.
 
 
 ## Mathematical concept inventory

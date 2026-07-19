@@ -181,7 +181,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.888 · `high`
 
@@ -206,10 +206,10 @@ $$
 ### F3. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j \in J j}(y_{j})A_{jr} .
+D_{j \in J j}(y_{j})A_{jr}.
 $$
 
-- **原始转写:** `j∈JDj(yj)Ajr .`
+- **原始转写:** `j∈JDj(yj)Ajr.`
 - **英文上下文:** This much is fairly natural, but the function to be \sum rests on the fact that the rate of change of the integral Now the driver using route r could have used any
 - **转写说明:** clean mathematical typography
 
@@ -246,7 +246,7 @@ $$
 ### F7. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j}(y_{j})A_{jr ′}
+D_{j}(y_{j})A_{jr \\text{prime} }
 $$
 
 - **原始转写:** `Dj(yj)Ajr ′`
@@ -276,17 +276,17 @@ $$
 ### F10. equation-or-identity · PDF p.888 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **原始转写:** `x = (xr , r ∈R)`
-- **英文上下文:** a vector x = (xr , r ∈R) of nonnegative numbers
+- **原始转写:** `x = (xr, r ∈R)`
+- **英文上下文:** a vector x = (xr, r ∈R) of nonnegative numbers
 - **转写说明:** clean mathematical typography
 
 ### F11. definition · PDF p.888 · `medium`
 
 $$
-L(x, y; \lambda , \mu )
+L(x, y; \lambda, \mu )
 $$
 
 - **原始转写:** `L(x, y; λ, μ)`
@@ -296,7 +296,7 @@ $$
 ### F12. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j}(y_{j})A_{jr ′} ,
+D_{j}(y_{j})A_{jr \\text{prime} },
 $$
 
 - **原始转写:** `Dj(yj)Ajr ′,`
@@ -375,9 +375,11 @@ $$
 
 ### F20. matrix · PDF p.889 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial x\partial L_{r} = -\lambda _{s(r)} +
-$$
+```
 
 - **原始转写:** `∂x∂Lr= -λs(r) +`
 - **英文上下文:** Second, \sum j∈J Note that the form of the matrix H causes the derivative
@@ -395,9 +397,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \lambda _{s(r)} =
-$$
+```
 
 - **原始转写:** `λs(r) =`
 - **英文上下文:** and \sum μjAjr if xr > 0
@@ -416,7 +420,7 @@ $$
 ### F24. inequality · PDF p.889 · `high`
 
 $$
-\lambda _{s(r)} .
+\lambda _{s(r)}.
 $$
 
 - **原始转写:** `λs(r).`
@@ -450,13 +454,13 @@ $$
 
 **中文导读：** 这是“Wardrop Equilibria”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Its importance rests on the fact that the rate of change of the integral y j D j (u) d u with respect to y j is D j (y j ) , by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
+> Its importance rests on the fact that the rate of change of the integral y j D j (u) d u with respect to y j is D j (y j), by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
 
 ### T2. 理论陈述 · PDF p.888-889 · `medium`
 
 **中文导读：** 这是“Wardrop Equilibria”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Our solution for the Lagrange multipliers shows that they have a simple interpretation: μ j is the delay on link j and λ s is the minimum delay over all routes serving the node pair s .
+> Our solution for the Lagrange multipliers shows that they have a simple interpretation: μ j is the delay on link j and λ s is the minimum delay over all routes serving the node pair s.
 
 
 ## 数学概念清单

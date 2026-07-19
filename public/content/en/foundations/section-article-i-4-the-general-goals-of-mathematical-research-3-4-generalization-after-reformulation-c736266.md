@@ -19,8 +19,7 @@ summary_en: Within “The General Goals of Mathematical Research,” this sectio
 intuition: ''
 objects:
 - Dimension
-- frac-
-- tional
+- fractional
 - reformulate
 - multiply
 - algebra
@@ -53,8 +52,7 @@ keywords:
 - 数学研究的一般目标
 - The General Goals of Mathematical Research
 - Dimension
-- frac-
-- tional
+- fractional
 - reformulate
 - multiply
 - algebra
@@ -278,7 +276,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Generalization after Reformulation：complete mathematical theory card
+# Generalization after Reformulation: complete mathematical theory card
 
 > 中文: **Generalization after Reformulation**
 
@@ -327,19 +325,19 @@ The word “purely” here means that it is not necessary to refer to the manifo
 - **Chinese term:** ideal
 - **Evidence:** PDF p.79-81; confidence `high`
 
-A subset of a ring with that closure property is called an ideal .
+A subset of a ring with that closure property is called an ideal.
 
 ### D6. principal ideal
 
 - **Chinese term:** principal ideal
 - **Evidence:** PDF p.79-81; confidence `high`
 
-If the ideal is of the form (γ) for some number γ , then it is called a principal ideal .
+If the ideal is of the form (γ) for some number γ, then it is called a principal ideal.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.80 · `high`
 
@@ -373,9 +371,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.80 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r^{1 . 4} =
-$$
+```
 
 - **Source transcription:** `r1.4=`
 - **Context:** of doing it is to let r = 25/7, so that r1.4= 2, and find
@@ -393,9 +393,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.81 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 3 or as (1 +
-$$
+```
 
 - **Source transcription:** `× 3 or as (1 +`
 - **Context:** -5) × (1 - -5). Since √
@@ -403,9 +405,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.81 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5) \times (1 - -5)
-$$
+```
 
 - **Source transcription:** `-5) × (1 --5)`
 - **Context:** √ ten either as 2 × 3 or as (1 +
@@ -413,9 +417,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.81 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5, or 1 -
-$$
+```
 
 - **Source transcription:** `-5, or 1 -`
 - **Context:** √ none of the numbers 2, 3, 1 + -5 can be decomposed further, the number 6 has two genuinely
@@ -469,7 +475,7 @@ There is, however, a natural way of generalizing the concept of “number” to 
 - **Graph node:** `section-core-axiom-2-4-binary-operations-6c87fa7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 80
-> is noncommutative geometry . The word “commutative” applies to binary operations [I.2 §2.4] and therefore belongs to algebra rather than geometry, so what could
+> is noncommutative geometry. The word “commutative” applies to binary operations [I.2 §2.4] and therefore belongs to algebra rather than geometry, so what could
 
 ### R2. Vector Spaces (I.3 §2.3)
 
@@ -493,7 +499,7 @@ There is, however, a natural way of generalizing the concept of “number” to 
 - **Graph node:** `concept-dimension`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 80
-> choice of r , this tells us that the dimension of X is 1 . 4. For more details, see dimension [III.17]. Another concept that seems at first to make no sense
+> choice of r, this tells us that the dimension of X is 1. 4. For more details, see dimension [III.17]. Another concept that seems at first to make no sense
 
 ### R5. Rings (III.81 §1)
 

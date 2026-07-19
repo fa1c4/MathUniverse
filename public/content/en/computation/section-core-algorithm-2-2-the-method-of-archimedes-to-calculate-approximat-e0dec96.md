@@ -142,7 +142,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Method of Archimedes to Calculate π : Approximation and Finiteness：complete mathematical theory card
+# The Method of Archimedes to Calculate π : Approximation and Finiteness: complete mathematical theory card
 
 > 中文: **The Method of Archimedes to Calculate π : Approximation and Finiteness**
 
@@ -168,7 +168,7 @@ Approximation and Finiteness The ratio of the circumference of a circle to the d
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.132 · `high`
 
@@ -182,9 +182,11 @@ $$
 
 ### F2. inequality · PDF p.132 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le _{71}\pi \le 3 + 1
-$$
+```
 
 - **Source transcription:** `71⩽π ⩽3 + 1`
 - **Context:** ninety-six-sided polygons, obtaining the estimates 3 +10 7. This process clearly involves iteration, but is it right
@@ -249,7 +251,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-pi`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 132
-> Algorithms the eighteenth century (see [III.70]). Let us see how Archimedes, in the third century b.c.e. , obtained the
+> Algorithms the eighteenth century (see [III.70]). Let us see how Archimedes, in the third century b.c.e., obtained the
 
 ### R2. Numerical Analysis (IV.21)
 

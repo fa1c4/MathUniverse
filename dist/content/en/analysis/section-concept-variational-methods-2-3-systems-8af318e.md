@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - Christoffel symbols
 - geodesics
-- length-
-- minimizing curves are geodesics
+- lengthminimizing curves are geodesics
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -47,8 +46,7 @@ keywords:
 - Variational Methods
 - Christoffel symbols
 - geodesics
-- length-
-- minimizing curves are geodesics
+- lengthminimizing curves are geodesics
 source_synopsis_en: ''
 outline: []
 parent: section-concept-variational-methods-2-one-dimensional-problems-0391947
@@ -129,7 +127,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Systems：complete mathematical theory card
+# Systems: complete mathematical theory card
 
 > 中文: **Systems**
 
@@ -150,17 +148,17 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** geodesics
 - **Evidence:** PDF p.334-335; confidence `medium`
 
-Solutions of this system of ordinary differential equations are called geodesics .
+Solutions of this system of ordinary differential equations are called geodesics.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.334 · `high`
 
 $$
-F[u] = L(u^{′}, u, x) dx,
+F[u] = L(u^{\\text{prime}}, u, x) dx,
 $$
 
 - **Source transcription:** `F[u] =L(u′, u, x) dx,`
@@ -169,9 +167,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -(L_{v k} (u\frac{′}{0}, u_{0}, x))^{′} + L_{z k} (u^{′}
-$$
+```
 
 - **Source transcription:** `-(Lvk(u0′, u0, x))′ + Lzk(u′`
 - **Context:** (5) I 0, u0, x) = 0, (6)
@@ -179,9 +179,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{0} u_{0}, x) = 0,
-$$
+```
 
 - **Source transcription:** `0, u0, x) = 0,`
 - **Context:** 0, u0, x))′ + Lzk(u′ -(Lvk(u′ (6) 0, u0, x). These equations form
@@ -189,29 +191,35 @@ $$
 
 ### F4. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{0} u_{0}, x)
-$$
+```
 
 - **Source transcription:** `0, u0, x)`
-- **Context:** 0, u0, x) = 0, (6) 0, . . . , um 0).
+- **Context:** 0, u0, x) = 0, (6) 0,..., um 0).
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F5. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g_{ij} (z)v^{i}v^{j})^{1 / 2} ,
-$$
+```
 
 - **Source transcription:** `gij(z)vivj)1/2,`
-- **Context:** m \sum L(v, z, x) = ( i,j=1
+- **Context:** m \sum L(v, z, x) = (i,j=1
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(v, z, x) = (_{i,j = 1}
-$$
+```
 
 - **Source transcription:** `L(v, z, x) = (i,j=1`
 - **Context:** \sum gij(z)vivj)1/2, m
@@ -219,9 +227,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{0}^{′}(u\frac{j}{0})^{′} = 0
-$$
+```
 
 - **Source transcription:** `0)′(uj0)′ = 0`
 - **Context:** \sum 0)′′ + (uk Γk
@@ -229,9 +239,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{0}^{′′} +
-$$
+```
 
 - **Source transcription:** `0)′′ +`
 - **Context:** m \sum 0)′ = 0 0)′(uj
@@ -239,9 +251,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (u^{k}
-$$
+```
 
 - **Source transcription:** `(uk`
 - **Context:** 0)′ = 0 0)′(uj Γk ij(ui
@@ -249,21 +263,23 @@ $$
 
 ### F10. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (u_{ij}^{i}
-$$
+```
 
 - **Source transcription:** `ij(ui`
-- **Context:** (uk Γk (k = 1, . . . , m) i,j=1
+- **Context:** (uk Γk (k = 1,..., m) i,j=1
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F11. equation-or-identity · PDF p.334 · `high`
 
 $$
-(k = 1, . . . , m)
+(k = 1,..., m)
 $$
 
-- **Source transcription:** `(k = 1, . . . , m)`
+- **Source transcription:** `(k = 1,..., m)`
 - **Context:** Γk ij(ui i,j=1 ij, called Christoffel symbols,
 - **Transcription note:** clean mathematical typography
 
@@ -274,7 +290,7 @@ i,j=1
 $$
 
 - **Source transcription:** `i,j=1`
-- **Context:** ij(ui (k = 1, . . . , m) ij, called Christoffel symbols,
+- **Context:** ij(ui (k = 1,..., m) ij, called Christoffel symbols,
 - **Transcription note:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.335 · `high`
@@ -299,9 +315,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.335 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -\nabla _{0}W(u_{0}).
-$$
+```
 
 - **Source transcription:** `0= -∇W(u0).`
 - **Context:** for which the Euler-Lagrange equation is mu′′ This is Newton’s second law of motion for a particle in Rmmoving under the influence of the potential
@@ -312,7 +330,7 @@ $$
 
 ### T1. Theory statement · PDF p.334-335 · `high`
 
-This is Newton’s second law of motion for a particle in R m moving under the influence of the potential energy W .
+This is Newton’s second law of motion for a particle in R m moving under the influence of the potential energy W.
 
 
 ## Mathematical concept inventory
@@ -330,7 +348,7 @@ This is Newton’s second law of motion for a particle in R m moving under the i
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-10-riemannian-metrics-47fe301`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 334
-> so that F[ u ] is the length of the curve u in the riemannian metric [I.3 §6.10] determined by the g ij . When u 0 is a curve of constant unit speed, the Euler-Lagrange
+> so that F[u] is the length of the curve u in the riemannian metric [I.3 §6.10] determined by the g ij. When u 0 is a curve of constant unit speed, the Euler-Lagrange
 
 
 ## Verification boundary

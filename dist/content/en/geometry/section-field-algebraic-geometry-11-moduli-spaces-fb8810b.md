@@ -154,7 +154,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Moduli Spaces：complete mathematical theory card
+# Moduli Spaces: complete mathematical theory card
 
 > 中文: **模空间理论**
 
@@ -175,18 +175,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.394; confidence `medium`
 
-The moduli orbifold (also called the moduli space) of smooth curves of genus g is denoted by M g .
+The moduli orbifold (also called the moduli space) of smooth curves of genus g is denoted by M g.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.394 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = x(x --11)(xy) and + 1 (x, y)) has four symme- \mapsto (x, \pm y).
-$$
+```
 
 - **Source transcription:** `= x(x --11)(xy) and + 1 (x, y)) has four symme- ↦(x, ±y).`
 - **Context:** six values are different, but there may be coincidences. For instance, we get only three different values if Effective Nullstellensatz g1f1 + · · · + gmfm = 1.
@@ -194,9 +196,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + 2y^{3} +
-$$
+```
 
 - **Source transcription:** `x3+ 2y3+`
 - **Context:** x3+ 2y3+ 1 and 3x3+ 6y3+ 3 are different polyno-
@@ -204,9 +208,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + 6y^{3} +
-$$
+```
 
 - **Source transcription:** `x3+ 6y3+`
 - **Context:** x3+ 2y3+ 1 and 3x3+ 6y3+ 3 are different polyno-
@@ -224,9 +230,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2x^{3} + y^{3} +
-$$
+```
 
 - **Source transcription:** `2x3+ y3+`
 - **Context:** 2x3+ y3+ 1, since they are obtained from each other
@@ -235,7 +243,7 @@ $$
 ### F6. transform · PDF p.394 · `high`
 
 $$
-y^{2} = f (x), where f = ax^{3} + bx^{2} + cx + d.
+y^{2} = f (x), \text{where} f = ax^{3} + bx^{2} + cx + d.
 $$
 
 - **Source transcription:** `y2= f (x), where f = ax3+ bx2+ cx + d.`
@@ -244,9 +252,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.394 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y = \sqrt{}ay_{1}
-$$
+```
 
 - **Source transcription:** `y = √ay1`
 - **Context:** coefficient of f to be 1. Indeed, substitute y = √ay1
@@ -259,7 +269,7 @@ x^{3} + \cdot \cdot \cdot
 $$
 
 - **Source transcription:** `x3+ · · ·`
-- **Context:** x3+ · · · . Second, we can make a substitution x =
+- **Context:** x3+ · · ·. Second, we can make a substitution x =
 - **Transcription note:** expression appears truncated
 
 ### F9. mathematical-expression · PDF p.394 · `high`
@@ -275,7 +285,7 @@ $$
 ### F10. equation-or-identity · PDF p.394 · `high`
 
 $$
-y^{2} = f(ux_{1} + v) = f_{1}(x_{1}), where f_{1}
+y^{2} = f(ux_{1} + v) = f_{1}(x_{1}), \text{where} f_{1}
 $$
 
 - **Source transcription:** `y2= f(ux1 + v) = f1(x1), where f1`
@@ -284,9 +294,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.394 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y^{2} = (
-$$
+```
 
 - **Source transcription:** `y2= (`
 - **Context:** up the form y2= (cubic polynomial).
@@ -294,9 +306,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.394 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = (x -
-$$
+```
 
 - **Source transcription:** `f(x) = (x -`
 - **Context:** answer, look at the three roots of f, so f(x) = (x -
@@ -304,9 +318,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r_{1})(x-r_{2})(x-r_{3})
-$$
+```
 
 - **Source transcription:** `r1)(x-r2)(x-r3)`
 - **Context:** r1)(x-r2)(x-r3). (Again, complex numbers inevitably
@@ -314,9 +330,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \mapsto (r_{2} -r_{1})x +
-$$
+```
 
 - **Source transcription:** `x ↦(r2 -r1)x +`
 - **Context:** appear.) If we make the substitution x ↦(r2 -r1)x +
@@ -355,27 +373,27 @@ $$
 ### F18. mathematical-expression · PDF p.394 · `high`
 
 $$
-\lambda \mapsto 1 -\lambda , or x \mapsto \lambda x, sending \lambda \mapsto \lambda ^{- 1}
+\lambda \mapsto 1 -\lambda, \text{or} x \mapsto \lambda x, sending \lambda \mapsto \lambda ^{- 1}
 $$
 
 - **Source transcription:** `λ ↦1 -λ, or x ↦λx, sending λ ↦λ-1`
-- **Context:** any two roots. For instance, we can substitute x ↦1-x, no common complex zero if and only if there are polynomials g1, . . . , gm such that together, the six values
+- **Context:** any two roots. For instance, we can substitute x ↦1-x, no common complex zero if and only if there are polynomials g1,..., gm such that together, the six values
 - **Transcription note:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.394 · `medium`
 
 $$
-1 -\lambda , 1 -\lambda
+1 -\lambda, 1 -\lambda
 $$
 
 - **Source transcription:** `1 -λ, 1 -λ`
-- **Context:** nomials g1, . . . , gm such that together, the six values -λ λ,1
+- **Context:** nomials g1,..., gm such that together, the six values -λ λ,1
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F20. mathematical-expression · PDF p.394 · `medium`
 
 $$
-\lambda , 1 -\lambda ,
+\lambda, 1 -\lambda,
 $$
 
 - **Source transcription:** `λ, 1 -λ,`
@@ -385,7 +403,7 @@ $$
 ### F21. mathematical-expression · PDF p.394 · `medium`
 
 $$
-1 -\lambda ,
+1 -\lambda,
 $$
 
 - **Source transcription:** `1 -λ,`

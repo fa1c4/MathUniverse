@@ -18,8 +18,7 @@ intuition: ''
 objects:
 - how we reached
 - loop
-- contin-
-- uous family
+- continuous family
 - contractible
 - simply connected
 - equivalent
@@ -56,8 +55,7 @@ keywords:
 - Topology
 - how we reached
 - loop
-- contin-
-- uous family
+- continuous family
 - contractible
 - simply connected
 - equivalent
@@ -263,7 +261,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Universal Covers：complete mathematical theory card
+# Universal Covers: complete mathematical theory card
 
 > 中文: **万有覆盖**
 
@@ -284,7 +282,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** simply connected
 - **Evidence:** PDF p.332-333; confidence `medium`
 
-If all loops are contractible, then X is said to be simply connected .
+If all loops are contractible, then X is said to be simply connected.
 
 ### D2. universal cover
 
@@ -298,7 +296,7 @@ Finally, we define the universal cover ˜ X of X to be the space of all homotopy
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.332-333; confidence `high`
 
-The torus can be defined as the quotient of R 2 by the equivalence relation where we define two points as equivalent if their difference belongs to Z 2 .
+The torus can be defined as the quotient of R 2 by the equivalence relation where we define two points as equivalent if their difference belongs to Z 2.
 
 ### D4. homotopic
 
@@ -312,19 +310,19 @@ It turns out (and if you try to visualize this then you will see that the result
 - **Chinese term:** orbits
 - **Evidence:** PDF p.332-333; confidence `medium`
 
-That is, the elements of the torus are the orbits of the action (which are sets of the form { (x + m, y + n) : (m, n) ∈ Z 2 } ) with the quotient topology (which basically means that two translates of Z 2 are close when you think they are close).
+That is, the elements of the torus are the orbits of the action (which are sets of the form {(x + m, y + n) : (m, n) ∈ Z 2}) with the quotient topology (which basically means that two translates of Z 2 are close when you think they are close).
 
 ### D6. discrete
 
 - **Chinese term:** 离散
 - **Evidence:** PDF p.332-333; confidence `medium`
 
-The action of Z 2 on R 2 is free and discrete , which means that each nonzero element of Z 2 moves a small neighborhood of each point entirely offitself.
+The action of Z 2 on R 2 is free and discrete, which means that each nonzero element of Z 2 moves a small neighborhood of each point entirely offitself.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.332 · `high`
 
@@ -449,7 +447,7 @@ $$
 ### F13. definition · PDF p.332 · `high`
 
 $$
-t, and F(0, s) = f (s)
+t, \text{and} F(0, s) = f (s)
 $$
 
 - **Source transcription:** `t, and F(0, s) = f (s)`
@@ -488,9 +486,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.333 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {(x + m, y + n) : (m, n) \in \mathbb{Z}^{2}})
-$$
+```
 
 - **Source transcription:** `{(x + m, y + n) : (m, n) ∈Z2})`
 - **Context:** elements of the torus are the orbits of the action (which with the quotient topology (which basically means that two translates of Z2are close when you think they are
@@ -570,7 +570,7 @@ This shows that R 2 is the universal cover of the torus.
 - **Graph node:** `section-field-algebraic-topology-2-homotopy-groups-5b70090`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 333
-> quotient of its universal cover by a similar group action: this group is the fundamental group [IV.6 §2] of X . As its name suggests, the universal cover has a uni-
+> quotient of its universal cover by a similar group action: this group is the fundamental group [IV.6 §2] of X. As its name suggests, the universal cover has a uni-
 
 ### R7. Why Vector Spaces? (IV.9 §2)
 
@@ -578,7 +578,7 @@ This shows that R 2 is the universal cover of the torus.
 - **Graph node:** `section-field-representation-theory-2-why-vector-spaces-482f10f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 332
-> A fruitful way to think of this example is to think about the natural group action [IV.9 §2] of Z 2 on R 2 . This associates with each element (m, n) of Z 2 the
+> A fruitful way to think of this example is to think about the natural group action [IV.9 §2] of Z 2 on R 2. This associates with each element (m, n) of Z 2 the
 
 ### R8. The Insolubility of the Quintic (V.21)
 

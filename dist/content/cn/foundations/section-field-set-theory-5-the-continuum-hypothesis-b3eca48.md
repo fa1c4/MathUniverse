@@ -130,13 +130,13 @@ formula_confidence: {}
 
 **中文导读：** 这是“The Continuum Hypothesis”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Cantor’s continuum hypothesis (CH), first formulated in 1878, states that every infinite set of real numbers is either countable or has the same cardinality as R .
+> Cantor’s continuum hypothesis (CH), first formulated in 1878, states that every infinite set of real numbers is either countable or has the same cardinality as R.
 
 ### T2. 理论陈述 · PDF p.646 · `medium`
 
 **中文导读：** 这是“The Continuum Hypothesis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In ZFC, since AC implies that every set, and in particular every infinite set of real numbers, can be put into one-to-one and onto correspondence with a cardinal number, one can easily see that CH is equivalent to the assertion that the cardinality of R is ℵ 1 , or equivalently, that 2 ℵ 0 = ℵ 1 , the version of the statement that we mentioned earlier.
+> In ZFC, since AC implies that every set, and in particular every infinite set of real numbers, can be put into one-to-one and onto correspondence with a cardinal number, one can easily see that CH is equivalent to the assertion that the cardinality of R is ℵ 1, or equivalently, that 2 ℵ 0 = ℵ 1, the version of the statement that we mentioned earlier.
 
 
 ## 数学概念清单

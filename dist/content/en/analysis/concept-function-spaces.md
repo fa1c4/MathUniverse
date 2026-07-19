@@ -26,8 +26,7 @@ objects:
 - how large
 - norm
 - supremum norm
-- essential supre-
-- mum
+- essential supremum
 - Banach
 - algebra
 - unitary transformations
@@ -79,8 +78,7 @@ keywords:
 - how large
 - norm
 - supremum norm
-- essential supre-
-- mum
+- essential supremum
 - Banach
 - algebra
 - unitary transformations
@@ -317,7 +315,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Function Spaces：complete mathematical theory card
+# Function Spaces: complete mathematical theory card
 
 > 中文: **函数空间**
 
@@ -338,21 +336,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 函数空间
 - **Evidence:** PDF p.233-236; confidence `medium`
 
-Function Spaces C 0 [ - 1 , 1 ] 2.1 This space consists of all continuous functions [I.3 §5.2] from [ - 1 , 1 ] to R , and is sometimes denoted C[ - 1 , 1 ] .
+Function Spaces C 0 [- 1, 1] 2.1 This space consists of all continuous functions [I.3 §5.2] from [- 1, 1] to R, and is sometimes denoted C[- 1, 1].
 
 ### D2. supremum norm
 
 - **Chinese term:** supremum norm
 - **Evidence:** PDF p.233-236; confidence `high`
 
-(Formally, it is defined to be sup {| f(x) | : x ∈ [ - 1 , 1 ] } , but for continuous functions on [ - 1 , 1 ] the two definitions are equivalent.) The supremum norm is the norm associated with uniform convergence: a sequence f 1 , f 2 , . . . converges uniformly to f if and only if ∥ f n - f ∥ ∞ tends to 0 as n tends to ∞ .
+(Formally, it is defined to be sup {| f(x) | : x ∈ [- 1, 1]}, but for continuous functions on [- 1, 1] the two definitions are equivalent.) The supremum norm is the norm associated with uniform convergence: a sequence f 1, f 2,... converges uniformly to f if and only if ∥ f n - f ∥ ∞ tends to 0 as n tends to ∞.
 
 ### D3. norm
 
 - **Chinese term:** norm
 - **Evidence:** PDF p.233-236; confidence `high`
 
-Instead, the right norm here is the C 1 - norm ∥ f ∥ C 1 [ - 1 , 1 ] , which is defined to be ∥ f ∥ ∞ + ∥ f ′ ∥ ∞ .
+Instead, the right norm here is the C 1 - norm ∥ f ∥ C 1 [- 1, 1], which is defined to be ∥ f ∥ ∞ + ∥ f ′ ∥ ∞.
 
 ### D4. much
 
@@ -373,12 +371,12 @@ The norm ∥ f ∥ ∞ of a measurable function f is its essential supremum : ro
 - **Chinese term:** Definition 6
 - **Evidence:** PDF p.233-236; confidence `medium`
 
-The space L ∞ [ - 1 , 1 ] consists of those measurable functions f for which ∥ f ∥ ∞ is finite.
+The space L ∞ [- 1, 1] consists of those measurable functions f for which ∥ f ∥ ∞ is finite.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.233 · `high`
 
@@ -402,9 +400,11 @@ $$
 
 ### F3. definition · PDF p.233 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |x -y|
-$$
+```
 
 - **Source transcription:** `|x -y|`
 - **Context:** of magnitude to define a distance |x -y| between two
@@ -442,9 +442,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.234 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)|
-$$
+```
 
 - **Source transcription:** `|f(x)|`
 - **Context:** of x for which |f(x)| is very large, then ∥f∥∞is very
@@ -482,9 +484,11 @@ $$
 
 ### F11. definition · PDF p.234 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le p < \infty
-$$
+```
 
 - **Source transcription:** `⩽p < ∞`
 - **Context:** This is defined for 1 ⩽p < ∞and for any measurable f.
@@ -583,7 +587,7 @@ $$
 ### F21. definition · PDF p.234 · `high`
 
 $$
-∥f∥_{C 1 [ - 1 , 1 ]}
+∥f∥_{C 1 [ - 1, 1 ]}
 $$
 
 - **Source transcription:** `∥f∥C1[-1,1]`
@@ -593,7 +597,7 @@ $$
 ### F22. definition · PDF p.234 · `high`
 
 $$
-∥f ∥_{\infty} + ∥f^{′}∥_{\infty} .
+∥f ∥_{\infty} + ∥f^{\\text{prime}}∥_{\infty}.
 $$
 
 - **Source transcription:** `∥f ∥∞+ ∥f′∥∞.`
@@ -603,7 +607,7 @@ $$
 ### F23. inequality · PDF p.234 · `high`
 
 $$
-∥f∥_{W k,p [ - 1 , 1 ]} , deﬁned for 1 \le p \le \infty and k \ge
+∥f∥_{W k,p [ - 1, 1 ]}, defined \text{for} 1 \le p \le \infty \text{and} k \ge
 $$
 
 - **Source transcription:** `∥f∥W k,p[-1,1], defined for 1 ⩽p ⩽∞and k ⩾`
@@ -612,12 +616,14 @@ $$
 
 ### F24. equation-or-identity · PDF p.234 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥f∥_{W k,p [ - 1 , 1 ]} =
-$$
+```
 
 - **Source transcription:** `∥f∥W k,p[-1,1] =`
-- **Context:** djf . dxj p
+- **Context:** djf. dxj p
 - **Transcription note:** expression appears truncated
 
 ### F25. equation-or-identity · PDF p.234 · `high`
@@ -653,7 +659,7 @@ $$
 ### F28. mathematical-expression · PDF p.234 · `high`
 
 $$
-C^{0 ,\alpha} [-1, 1]
+C^{0,\alpha} [-1, 1]
 $$
 
 - **Source transcription:** `C0,α[-1, 1]`
@@ -662,9 +668,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.234 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = |x|
-$$
+```
 
 - **Source transcription:** `f(x) = |x|`
 - **Context:** the function f(x) = |x| is not differentiable at zero,
@@ -673,7 +681,7 @@ $$
 ### F30. mathematical-expression · PDF p.234 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **Source transcription:** `f′(x)`
@@ -693,7 +701,7 @@ $$
 ### F32. mathematical-expression · PDF p.234 · `high`
 
 $$
-f^{′}(0)
+f^{\\text{prime}}(0)
 $$
 
 - **Source transcription:** `f′(0)`
@@ -703,7 +711,7 @@ $$
 ### F33. mathematical-expression · PDF p.234 · `high`
 
 $$
-W^{1 , \infty} [-1, 1]
+W^{1, \infty} [-1, 1]
 $$
 
 - **Source transcription:** `W1,∞[-1, 1]`
@@ -723,7 +731,7 @@ $$
 ### F35. inequality · PDF p.235 · `high`
 
 $$
-∥f∥_{\infty} \le ∥f∥_{W 1 , 1 [ - 1 , 1 ]} ,
+∥f∥_{\infty} \le ∥f∥_{W 1, 1 [ - 1, 1 ]},
 $$
 
 - **Source transcription:** `∥f∥∞⩽∥f∥W 1,1[-1,1],`
@@ -732,9 +740,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.235 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f^{′}(x)|
-$$
+```
 
 - **Source transcription:** `|f′(x)|`
 - **Context:** which tells us that if the integrals of |f(x)| and |f′(x)|
@@ -742,9 +752,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.235 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)|
-$$
+```
 
 - **Source transcription:** `|f(x)|`
 - **Context:** which tells us that if the integrals of |f(x)| and |f′(x)|
@@ -752,9 +764,11 @@ $$
 
 ### F38. definition · PDF p.235 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥f∥_{1}).
-$$
+```
 
 - **Source transcription:** `∥f∥1).`
 - **Context:** are both finite, then f must be bounded (which is a far stronger integrability condition than the finiteness Another very useful concept is that of duality [III.19]. Given a function space X, one can define the
@@ -762,9 +776,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.235 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega : X \to \mathbb{R} (or \omega : X \to \mathbb{C}
-$$
+```
 
 - **Source transcription:** `ω : X →R (or ω : X →C`
 - **Context:** cisely all maps ω : X →R (or ω : X →C, if the function
@@ -796,7 +812,7 @@ $$
 \omega (f ) = f(x)g(x) dx
 $$
 
-- **Source transcription:** `ω(f ) =f(x)g(x) dx`
+- **Source transcription:** `ω(f) =f(x)g(x) dx`
 - **Context:** that every linear functional ω on the space Lp[-1, 1] is of the form -1 for some function g in Lq[-1, 1], where q is the dual
 - **Transcription note:** clean mathematical typography
 
@@ -823,7 +839,7 @@ $$
 ### F45. mathematical-expression · PDF p.235 · `high`
 
 $$
-N \to \infty .
+N \to \infty.
 $$
 
 - **Source transcription:** `N →∞.`
@@ -873,7 +889,7 @@ $$
 ### F50. mathematical-expression · PDF p.235 · `high`
 
 $$
-T^{\ast} : Y^{\ast} \to X^{\ast} ,
+T^{\ast} : Y^{\ast} \to X^{\ast},
 $$
 
 - **Source transcription:** `T∗: Y∗→X∗,`
@@ -962,9 +978,11 @@ $$
 
 ### F59. inequality · PDF p.236 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le p, q, r \le \infty
-$$
+```
 
 - **Source transcription:** `⩽p, q, r ⩽∞`
 - **Context:** ing statement. Let 1 ⩽p, q, r ⩽∞satisfy the equation
@@ -983,7 +1001,7 @@ $$
 ### F61. equation-or-identity · PDF p.236 · `high`
 
 $$
-1/p + 1/q = 1/r + 1, let f and g
+1/p + 1/q = 1/r + 1, let f \text{and} g
 $$
 
 - **Source transcription:** `1/p + 1/q = 1/r + 1, let f and g`
@@ -1007,7 +1025,7 @@ f \ast g(x)_{1} =_{/r}
 $$
 
 - **Source transcription:** `f ∗g(x)1 =/r`
-- **Context:** The gamma function, written Γ , is a function that -∞f(y)g(x -y) dy. Then |f ∗g(x)|rdx values, but that makes sense for any real number, and
+- **Context:** The gamma function, written Γ, is a function that -∞f(y)g(x -y) dy. Then |f ∗g(x)|rdx values, but that makes sense for any real number, and
 - **Transcription note:** clean mathematical typography
 
 ### F64. mathematical-expression · PDF p.236 · `high`
@@ -1017,7 +1035,7 @@ f(y)g(x_{-\infty} -y) dy
 $$
 
 - **Source transcription:** `-∞f(y)g(x -y) dy`
-- **Context:** ∞ The gamma function, written Γ , is a function that and g: that is, f ∗g(x) = agrees with the factorial function at positive integer
+- **Context:** ∞ The gamma function, written Γ, is a function that and g: that is, f ∗g(x) = agrees with the factorial function at positive integer
 - **Transcription note:** clean mathematical typography
 
 ### F65. mathematical-expression · PDF p.236 · `high`
@@ -1077,17 +1095,17 @@ $$
 $$
 
 - **Source transcription:** `|g(x)|qdx`
-- **Context:** 1/q |f(x)|pdx sons it is natural to define Γ so that Γ (n) = (n-1)! for .
+- **Context:** 1/q |f(x)|pdx sons it is natural to define Γ so that Γ (n) = (n-1)! for.
 - **Transcription note:** clean mathematical typography
 
 ### F71. equation-or-identity · PDF p.236 · `high`
 
 $$
-n = 2, 3, . . .
+n = 2, 3,...
 $$
 
-- **Source transcription:** `n = 2, 3, . . .`
-- **Context:** n = 2, 3, . . . . Let us start by writing
+- **Source transcription:** `n = 2, 3,...`
+- **Context:** n = 2, 3,.... Let us start by writing
 - **Transcription note:** clean mathematical typography
 
 
@@ -1099,19 +1117,19 @@ It is common, though not universal, for the norm to be defined by a simple formu
 
 ### T2. Theorem · PDF p.233-236 · `high`
 
-For instance, one basic result about L 2 [ - 1 , 1 ] is the Plancherel theorem , which asserts, among other things, that there are numbers (a n ) ∞ n =-∞ such that f - N ∑ a n e π i nx → 0 as N →∞ . n =- N This shows that any function in L 2 [ - 1 , 1 ] can be approximated to any desired accuracy in L 2 by a trigonometric polynomial : that is, an expression of the N n =- N a n e π i nx .
+For instance, one basic result about L 2 [- 1, 1] is the Plancherel theorem, which asserts, among other things, that there are numbers (a n) ∞ n =-∞ such that f - N ∑ a n e π i nx → 0 as N →∞. n =- N This shows that any function in L 2 [- 1, 1] can be approximated to any desired accuracy in L 2 by a trigonometric polynomial : that is, an expression of the N n =- N a n e π i nx.
 
 ### T3. Formula / identity · PDF p.233-236 · `medium`
 
-It is given by the formula f(n) ˆ = 1 f(x) e - π i nx d x. - 1 One can regard this result as saying that the functions e π i nx form a very good basis for L 2 [ - 1 , 1 ] .
+It is given by the formula f(n) ˆ = 1 f(x) e - π i nx d x. - 1 One can regard this result as saying that the functions e π i nx form a very good basis for L 2 [- 1, 1].
 
 ### T4. Theorem · PDF p.233-236 · `high`
 
-Mathematical Concepts true if one replaces the interval [ - 1 , 1 ] by a set of infinite measure, such as the real line R .) These inclusions cannot be reversed; however, one does have the Sobolev embedding theorem , which allows one to “trade” regularity for integrability.
+Mathematical Concepts true if one replaces the interval [- 1, 1] by a set of infinite measure, such as the real line R.) These inclusions cannot be reversed; however, one does have the Sobolev embedding theorem, which allows one to “trade” regularity for integrability.
 
 ### T5. Formula / identity · PDF p.233-236 · `medium`
 
-Similarly, one can often analyze a continuous linear operator T : X → Y from one function space to another by first considering the adjoint operator T ∗ : Y ∗ → X ∗ , defined for all linear functionals ω : Y → R by letting T ∗ ω be the functional on X defined by the formula T ∗ ω(x) = ω(Tx) .
+Similarly, one can often analyze a continuous linear operator T : X → Y from one function space to another by first considering the adjoint operator T ∗ : Y ∗ → X ∗, defined for all linear functionals ω : Y → R by letting T ∗ ω be the functional on X defined by the formula T ∗ ω(x) = ω(Tx).
 
 
 ## Mathematical concept inventory
@@ -1158,7 +1176,7 @@ Similarly, one can often analyze a continuous linear operator T : X → Y from o
 - **Graph node:** `concept-banach-spaces`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 233
-> qualitatively and quantitatively. Formally, a function space is a normed space [III.62] X , the elements of which are functions (with some fixed
+> qualitatively and quantitatively. Formally, a function space is a normed space [III.62] X, the elements of which are functions (with some fixed
 > are not just normed spaces but also banach spaces [III.62]. The norm ∥ f ∥ X of a function f in X is the function space’s way of measuring how large f is. It is com-
 
 ### R2. Continuity (I.3 §5.2)
@@ -1167,7 +1185,7 @@ Similarly, one can often analyze a continuous linear operator T : X → Y from o
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-2-continuity-64b0827`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 234
-> This space consists of all continuous functions [I.3 §5.2] from [ - 1 , 1 ] to R , and is sometimes denoted C[ - 1 , 1 ] . Continuous functions are regular enough to
+> This space consists of all continuous functions [I.3 §5.2] from [- 1, 1] to R, and is sometimes denoted C[- 1, 1]. Continuous functions are regular enough to
 
 ### R3. Distributions (III.18)
 
@@ -1183,7 +1201,7 @@ Similarly, one can often analyze a continuous linear operator T : X → Y from o
 - **Graph node:** `concept-duality`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 235
-> Another very useful concept is that of duality [III.19]. Given a function space X , one can define the dual space X ∗ , which is formally defined as the class
+> Another very useful concept is that of duality [III.19]. Given a function space X, one can define the dual space X ∗, which is formally defined as the class
 
 ### R5. Hilbert Spaces (III.37)
 
@@ -1191,7 +1209,7 @@ Similarly, one can often analyze a continuous linear operator T : X → Y from o
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 234
-> Particularly important among these norms is the L 2 -norm, since L 2 [ - 1 , 1 ] is a hilbert space [III.37]. This space is exceptionally rich in symmetries: there
+> Particularly important among these norms is the L 2 -norm, since L 2 [- 1, 1] is a hilbert space [III.37]. This space is exceptionally rich in symmetries: there
 
 ### R6. Compactness and Compactification (III.9)
 
@@ -1199,7 +1217,7 @@ Similarly, one can often analyze a continuous linear operator T : X → Y from o
 - **Graph node:** `concept-compactness`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 234
-> associated with very rough functions. Continuous functions on a compact [III.9] interval such as [ - 1 , 1 ] are bounded, so the most natural norm to place on this
+> associated with very rough functions. Continuous functions on a compact [III.9] interval such as [- 1, 1] are bounded, so the most natural norm to place on this
 
 ### R7. High-Dimensional Geometry and Its Probabilistic Analogues (IV.26)
 

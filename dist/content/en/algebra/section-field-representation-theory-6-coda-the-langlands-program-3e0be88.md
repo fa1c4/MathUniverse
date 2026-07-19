@@ -25,11 +25,9 @@ objects:
 - -functions
 - geometric group theory
 - Local Representation Theory
-- combinato-
-- rial group theory
+- combinatorial group theory
 - presentations
-- com-
-- plex
+- complex
 key_ideas: []
 questions:
 - What structure does an object carry?
@@ -60,11 +58,9 @@ keywords:
 - -functions
 - geometric group theory
 - Local Representation Theory
-- combinato-
-- rial group theory
+- combinatorial group theory
 - presentations
-- com-
-- plex
+- complex
 source_synopsis_en: ''
 outline: []
 parent: field-representation-theory
@@ -130,7 +126,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Coda: The Langlands Program：complete mathematical theory card
+# Coda: The Langlands Program: complete mathematical theory card
 
 > 中文: **Coda: The Langlands Program**
 
@@ -156,7 +152,7 @@ The appropriately modified Galois group is called the Weil- Deligne group. progr
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.453 · `high`
 
@@ -191,7 +187,7 @@ $$
 ### F4. definition · PDF p.454 · `high`
 
 $$
-(SL_{n}, PGL (G,_{n}).^{L} G) are (GL_{n}, GL_{n}), (SO_{2 n + 1} , Sp_{2 n} ), and
+(SL_{n}, PGL (G,_{n}).^{L} G) are (GL_{n}, GL_{n}), (SO_{2 n + 1}, Sp_{2 n} ), \text{and}
 $$
 
 - **Source transcription:** `(SLn, PGL (G,n).LG) are (GLn, GLn), (SO2n+1, Sp2n), and`

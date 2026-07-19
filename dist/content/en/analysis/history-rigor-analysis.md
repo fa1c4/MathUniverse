@@ -17,25 +17,21 @@ summary_en: This historical article traces the development of The Development of
 intuition: ''
 objects:
 - Tom Archibald
-- Ele-
-- ments
+- Elements
 - more geometrico
 - analysis
-- infinitesi-
-- mal
+- infinitesimal
 - inconsistency
 - nonzero
 - sum
 - value
 - Institutiones Calculi Differentialis
-- 'The Analyst: Or, a Dis-'
-- course Addressed to an Infidel Mathematician
+- 'The Analyst: Or, a Discourse Addressed to an Infidel Mathematician'
 - finite
 - discontinuous
 - counterexamples
 - A Treatise of Fluxions
-- Institutiones Calculi Differen-
-- tialis
+- Institutiones Calculi Differentialis
 - Encyclopédie
 - Lagrange
 - Théorie des Fonctions Analytiques
@@ -45,7 +41,7 @@ objects:
 - limit
 - Oeuvres
 - Habilitationschrift
-- Journal für die reine und angewandte Math-
+- Journal für die reine und angewandte Math…
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -70,25 +66,21 @@ keywords:
 - 分析
 - Analysis
 - Tom Archibald
-- Ele-
-- ments
+- Elements
 - more geometrico
 - analysis
-- infinitesi-
-- mal
+- infinitesimal
 - inconsistency
 - nonzero
 - sum
 - value
 - Institutiones Calculi Differentialis
-- 'The Analyst: Or, a Dis-'
-- course Addressed to an Infidel Mathematician
+- 'The Analyst: Or, a Discourse Addressed to an Infidel Mathematician'
 - finite
 - discontinuous
 - counterexamples
 - A Treatise of Fluxions
-- Institutiones Calculi Differen-
-- tialis
+- Institutiones Calculi Differentialis
 - Encyclopédie
 - Lagrange
 - Théorie des Fonctions Analytiques
@@ -98,33 +90,26 @@ keywords:
 - limit
 - Oeuvres
 - Habilitationschrift
-- Journal für die reine und angewandte Math-
-- ematik
+- Journal für die reine und angewandte Math ematik
 - Crelle’s Journal
 - Dirichlet principle
 - Dirichlet problem
 - not
-- arithme-
-- tization
+- arithmetization
 - Die
 - Grundlagen der Arithmetik
 - trichotomy
 - law
 - cuts
 - Cours d’Analyse
-- Cours d’Analyse de l’École Royale Poly-
-- 'technique: Première Partie—Analyse Algébrique'
-- A History of Analy-
-- sis
+- 'Cours d’Analyse de l’École Royale Poly technique: Première Partie—Analyse Algébrique'
+- A History of Analysis
 - Historia Mathematica
 - A History of Analysis
 - Königlichen
 - Gesellschaft der Wissenschaften zu Göttingen
-- Gesam-
-- melte Mathematische Werke und Wissenschaftliche Nach-
-- lass und Nachträge
-- Einleitung in die Theorie der Ana-
-- 'lytischen Functionen: Vorlesung Berlin 1878'
+- Gesammelte Mathematische Werke und Wissenschaftliche Nachlass und Nachträge
+- 'Einleitung in die Theorie der Ana lytischen Functionen: Vorlesung Berlin 1878'
 source_synopsis_en: This historical article traces the development of The Development of Rigor in Mathematical Analysis. It
   highlights the problems and conceptual changes that helped shape modern Analysis.
 outline:
@@ -375,7 +360,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Development of Rigor in Mathematical Analysis：complete mathematical theory card
+# The Development of Rigor in Mathematical Analysis: complete mathematical theory card
 
 > 中文: **The Development of Rigor in Mathematical Analysis**
 
@@ -403,7 +388,7 @@ Mathematics consists of more than techniques for calculation, methods for descri
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.140-152; confidence `medium`
 
-For example, one could define a number n to be divisible by a number m if and only if there exists an integer q such that qm = n .
+For example, one could define a number n to be divisible by a number m if and only if there exists an integer q such that qm = n.
 
 ### D3. value
 
@@ -438,7 +423,7 @@ Cauchy gives a detailed argument for the existence of this limit, using his theo
 - **Chinese term:** 有限
 - **Evidence:** PDF p.140-152; confidence `medium`
 
-If it has the property that it approaches infinitely closely a fixed limit A no matter how the δ and ϵ are chosen, as δ becomes infinitely small, then we call this b value a f(x) d x .
+If it has the property that it approaches infinitely closely a fixed limit A no matter how the δ and ϵ are chosen, as δ becomes infinitely small, then we call this b value a f(x) d x.
 
 ### D8. Dirichlet principle
 
@@ -459,7 +444,7 @@ Thus, in Weierstrass’s approach, a polynomial (called an integer rational func
 - **Chinese term:** 有限
 - **Evidence:** PDF p.140-152; confidence `medium`
 
-The limit definition given by Weierstrass has thoroughly modern features: That a variable quantity x becomes infinitely small simultaneously with another quantity y means: “After the assumption of an arbitrarily small quantity ϵ a bound δ for x may be found, such that for every value of x for which | x | < δ , the corresponding value of | y | will be less than ϵ .” Weierstrass (1988, p.
+The limit definition given by Weierstrass has thoroughly modern features: That a variable quantity x becomes infinitely small simultaneously with another quantity y means: “After the assumption of an arbitrarily small quantity ϵ a bound δ for x may be found, such that for every value of x for which | x | < δ, the corresponding value of | y | will be less than ϵ.” Weierstrass (1988, p.
 
 ### D11. value
 
@@ -471,7 +456,7 @@ Real-valued functions of one real variable are defined as sets of ordered pairs 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.141 · `high`
 
@@ -545,9 +530,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.142 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = 2x +
-$$
+```
 
 - **Source transcription:** `x = 2x +`
 - **Context:** (x +dx)2, and so on) shows that dy/dx = 2x +dx. We
@@ -556,21 +543,21 @@ $$
 ### F9. mathematical-expression · PDF p.142 · `high`
 
 $$
-f_{2} ′′(a)(x -a)^{2} + \cdot \cdot \cdot .
+f_{2} \\text{prime} \\text{prime} (a)(x -a)^{2} + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `2f ′′(a)(x -a)2 + · · · .`
+- **Source transcription:** `2f ′′(a)(x -a)2 + · · ·.`
 - **Context:** “ultimate” values of ratios of the form dy/dx when the quantities in both numerator and denominator f (x) = f(a) + f′(a)(x -a) +1 approach or actually reach 0. This phrasing uses, once
 - **Transcription note:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.142 · `high`
 
 $$
-f (x) = f(a) + f^{′}(a)(x -a) +^{1}
+f (x) = f(a) + f^{\\text{prime}}(a)(x -a) +^{1}
 $$
 
 - **Source transcription:** `f (x) = f(a) + f′(a)(x -a) +1`
-- **Context:** the quantities in both numerator and denominator 2f ′′(a)(x -a)2 + · · · . approach or actually reach 0. This phrasing uses, once For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **Context:** the quantities in both numerator and denominator 2f ′′(a)(x -a)2 + · · ·. approach or actually reach 0. This phrasing uses, once For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.142 · `high`
@@ -580,7 +567,7 @@ x = x -x^{3}/
 $$
 
 - **Source transcription:** `x = x -x3/`
-- **Context:** For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **Context:** For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.142 · `high`
@@ -590,16 +577,16 @@ $$
 $$
 
 - **Source transcription:** `+ x5/`
-- **Context:** For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **Context:** For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **Transcription note:** clean mathematical typography
 
 ### F13. definition · PDF p.143 · `high`
 
 $$
-1 -1 + 1 -1 + 1 -1 + 1 -\cdot \cdot \cdot .
+1 -1 + 1 -1 + 1 -1 + 1 -\cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `1 -1 + 1 -1 + 1 -1 + 1 -· · · .`
+- **Source transcription:** `1 -1 + 1 -1 + 1 -1 + 1 -· · ·.`
 - **Context:** about the domain of validity of formal expressions. Consider the series In today’s usual elementary definition (due to cauchy [VI.29] around 1820) we would now consider this series
 - **Transcription note:** clean mathematical typography
 
@@ -620,7 +607,7 @@ $$
 $$
 
 - **Source transcription:** `-x + x2-x3+ · · ·`
-- **Context:** example of 1 -x + x2-x3+ · · · , which comes from
+- **Context:** example of 1 -x + x2-x3+ · · ·, which comes from
 - **Transcription note:** expression appears truncated
 
 ### F16. equation-or-identity · PDF p.143 · `high`
@@ -645,19 +632,23 @@ $$
 
 ### F18. equation-or-identity · PDF p.143 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -1 + 1 -1 + \cdot \cdot \cdot =
-$$
+```
 
 - **Source transcription:** `-1 + 1 -1 + · · · =`
-- **Context:** example of 1 -x + x2-x3+ · · · , which comes from 1/(1 + x), and later defended the view that this meant 2. His view was not universally accepted. Similar controversies arose in con-
+- **Context:** example of 1 -x + x2-x3+ · · ·, which comes from 1/(1 + x), and later defended the view that this meant 2. His view was not universally accepted. Similar controversies arose in con-
 - **Transcription note:** expression appears truncated
 
 ### F19. mathematical-expression · PDF p.143 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}x 3!+ x^{2}
-$$
+```
 
 - **Source transcription:** `√x3!+ x2`
 - **Context:** His method is as follows. Using the known series expansion for sin x he considered the zeros of 5!-x3 = 1 -x
@@ -670,44 +661,48 @@ $$
 $$
 
 - **Source transcription:** `-x3`
-- **Context:** sin√x 3!+ x2 = 1 -x 7!+ · · · .
+- **Context:** sin√x 3!+ x2 = 1 -x 7!+ · · ·.
 - **Transcription note:** clean mathematical typography
 
 ### F21. equation-or-identity · PDF p.143 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 -x
-$$
+```
 
 - **Source transcription:** `= 1 -x`
-- **Context:** 3!+ x2 5!-x3 7!+ · · · . √x
+- **Context:** 3!+ x2 5!-x3 7!+ · · ·. √x
 - **Transcription note:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.143 · `high`
 
 $$
-+ \cdot \cdot \cdot .
++ \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `+ · · · .`
+- **Source transcription:** `+ · · ·.`
 - **Context:** 5!-x3 = 1 -x √x
 - **Transcription note:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.144 · `high`
 
 $$
-\pi ^{2}, (2\pi )^{2}, (3\pi )^{2}, . . .
+\pi ^{2}, (2\pi )^{2}, (3\pi )^{2},...
 $$
 
-- **Source transcription:** `π2, (2π)2, (3π)2, . . .`
-- **Context:** These lie at π2, (2π)2, (3π)2, . . . . Applying (with-
+- **Source transcription:** `π2, (2π)2, (3π)2,...`
+- **Context:** These lie at π2, (2π)2, (3π)2,.... Applying (with-
 - **Transcription note:** clean mathematical typography
 
 ### F24. mathematical-expression · PDF p.144 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}x 1 -x
-$$
+```
 
 - **Source transcription:** `√x1 -x`
 - **Context:** equations he expressed this equation as Controversial matters did arise, however, and dex
@@ -716,10 +711,10 @@ $$
 ### F25. mathematical-expression · PDF p.144 · `medium`
 
 $$
-\cdot \cdot \cdot .
+\cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `· · · .`
+- **Source transcription:** `· · ·.`
 - **Context:** 1 - √x =
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -735,9 +730,11 @@ $$
 
 ### F27. transform · PDF p.144 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi 2 +
-$$
+```
 
 - **Source transcription:** `π2 +`
 - **Context:** a vibrating string extended the idea of function, and 6, 4π2 + the work of fourier [VI.25] in the early nineteenth
@@ -745,9 +742,11 @@ $$
 
 ### F28. transform · PDF p.144 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 4\pi ^{2} +
-$$
+```
 
 - **Source transcription:** `4π2 +`
 - **Context:** 6, π2 + the work of fourier [VI.25] in the early nineteenth and multiplying both sides by π2gives the required
@@ -776,18 +775,20 @@ $$
 ### F31. definition · PDF p.145 · `high`
 
 $$
-f(x + i) = f(x) + pi + qi^{2} + ri^{3} + \cdot \cdot \cdot ,
+f(x + i) = f(x) + pi + qi^{2} + ri^{3} + \cdot \cdot \cdot,
 $$
 
-- **Source transcription:** `f(x + i) = f(x) + pi + qi2+ ri3+ · · · ,`
+- **Source transcription:** `f(x + i) = f(x) + pi + qi2+ ri3+ · · ·,`
 - **Context:** with P finite for i = 0. Successive application of this result gave him the expansion where i was a small increment. The number p depends on x, so Lagrange defined a derived function f′(x) =
 - **Transcription note:** clean mathematical typography
 
 ### F32. definition · PDF p.145 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f^{′}(x) =
-$$
+```
 
 - **Source transcription:** `f′(x) =`
 - **Context:** on x, so Lagrange defined a derived function f′(x) =
@@ -795,9 +796,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.145 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** √ x + i in powers of i. In general, only II. The Origins of Modern Mathematics integer powers will be involved. Terms of the form im/n
@@ -836,7 +839,7 @@ $$
 ### F37. equation-or-identity · PDF p.146 · `high`
 
 $$
-z = b^{′′}
+z = b^{\\text{prime} \\text{prime} }
 $$
 
 - **Source transcription:** `z = b′′`
@@ -846,7 +849,7 @@ $$
 ### F38. equation-or-identity · PDF p.146 · `high`
 
 $$
-z = b^{′}
+z = b^{\\text{prime}}
 $$
 
 - **Source transcription:** `z = b′`
@@ -856,7 +859,7 @@ $$
 ### F39. mathematical-expression · PDF p.146 · `high`
 
 $$
-\phi _{b ′}^{′}(z) dz
+\phi _{b \\text{prime} }^{\\text{prime}}(z) dz
 $$
 
 - **Source transcription:** `b′ φ′(z) dz`
@@ -866,7 +869,7 @@ $$
 ### F40. mathematical-expression · PDF p.146 · `high`
 
 $$
-\phi (b^{′′}) -\phi (b^{′})
+\phi (b^{\\text{prime} \\text{prime} }) -\phi (b^{\\text{prime}})
 $$
 
 - **Source transcription:** `φ(b′′) -φ(b′)`
@@ -875,9 +878,11 @@ $$
 
 ### F41. definition · PDF p.146 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (X - Sx =_{n - 1} (x)f (x_{1} -_{n -}x_{1})_{0})f (x_{0}) + (x_{2} -x_{1})f (x_{1}) + \cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `(X - Sx =n-1 (x)f (x1 -n-x1)0)f (x0) + (x2 -x1)f (x1) + · · · +`
 - **Context:** He then defined the definite integral as the limit of the as conversational, or heuristic: given variable approach a fixed value indefinitely, in large. Cauchy gives a detailed argument for the exis-
@@ -905,9 +910,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.147 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = a_{0} +
-$$
+```
 
 - **Source transcription:** `f(x) = a0 +`
 - **Context:** ∞ \sum (an cos(nx) + bn sin(nx)) n=1
@@ -930,27 +937,27 @@ x_{1}-a
 $$
 
 - **Source transcription:** `x1-a`
-- **Context:** values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **Context:** values x1, x2,..., xn-1, and for brevity designate x1-a
 - **Transcription note:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.147 · `high`
 
 $$
-x_{1}, x_{2}, . . . , x_{n - 1}
+x_{1}, x_{2},..., x_{n - 1}
 $$
 
-- **Source transcription:** `x1, x2, . . . , xn-1`
-- **Context:** values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **Source transcription:** `x1, x2,..., xn-1`
+- **Context:** values x1, x2,..., xn-1, and for brevity designate x1-a
 - **Transcription note:** clean mathematical typography
 
 ### F48. mathematical-expression · PDF p.147 · `high`
 
 $$
-\delta _{1}, x_{2} -x_{1} by \delta _{2}, . . . , b -x_{n - 1} by \delta _{n}
+\delta _{1}, x_{2} -x_{1} by \delta _{2},..., b -x_{n - 1} by \delta _{n}
 $$
 
-- **Source transcription:** `δ1, x2 -x1 by δ2, . . . , b -xn-1 by δn`
-- **Context:** We take between a and b an increasing sequence of values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **Source transcription:** `δ1, x2 -x1 by δ2,..., b -xn-1 by δn`
+- **Context:** We take between a and b an increasing sequence of values x1, x2,..., xn-1, and for brevity designate x1-a
 - **Transcription note:** clean mathematical typography
 
 ### F49. equation-or-identity · PDF p.148 · `high`
@@ -1015,9 +1022,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.149 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** an everywhere-continuous but nowhere-differentiable bncos(anx), which is uniformly convergent for b < 1 but fails to be differentiable at any x if ab > 1 +3
@@ -1026,7 +1035,7 @@ $$
 ### F56. inequality · PDF p.149 · `high`
 
 $$
-x if ab > 1 +^{3}
+x \text{if} ab > 1 +^{3}
 $$
 
 - **Source transcription:** `x if ab > 1 +3`
@@ -1058,19 +1067,19 @@ $$
 
 ### T1. Theorem · PDF p.140-152 · `high`
 
-These conclusions are usually framed as theorems , which are statements of fact, accompanied by an argument, or proof, that the theorem is indeed true.
+These conclusions are usually framed as theorems, which are statements of fact, accompanied by an argument, or proof, that the theorem is indeed true.
 
 ### T2. Theory statement · PDF p.140-152 · `medium`
 
-Using this definition, we can give a more precise proof: if n is divisible by 6, then n = 6 q for some q , and therefore n = 2 ( 3 q) , which proves that n is divisible by 2.
+Using this definition, we can give a more precise proof: if n is divisible by 6, then n = 6 q for some q, and therefore n = 2 (3 q), which proves that n is divisible by 2.
 
 ### T3. Theory statement · PDF p.140-152 · `medium`
 
-For instance, if you want to work out the derivative of y = x 2 , the calculation corresponding to the one just given (expanding (x + d x) 2 , and so on) shows that d y/ d x = 2 x + d x .
+For instance, if you want to work out the derivative of y = x 2, the calculation corresponding to the one just given (expanding (x + d x) 2, and so on) shows that d y/ d x = 2 x + d x.
 
 ### T4. Theorem · PDF p.140-152 · `high`
 
-Applying (without argument) the factor theorem for finite algebraic equations he expressed this equation as sin √ x 1 - x x x 1 - 1 - · · · . √ x = π 2 4 π 2 9 π 2 Now, it can be seen that the coefficient of x in the infinite sum, - 1 6 , should equal the negative of the sum of the coefficients of x in the product.
+Applying (without argument) the factor theorem for finite algebraic equations he expressed this equation as sin √ x 1 - x x x 1 - 1 - · · ·. √ x = π 2 4 π 2 9 π 2 Now, it can be seen that the coefficient of x in the infinite sum, - 1 6, should equal the negative of the sum of the coefficients of x in the product.
 
 ### T5. Formula / identity · PDF p.140-152 · `medium`
 
@@ -1110,7 +1119,7 @@ Similarly he constructed functions for which the Dirichlet principle fails, exam
 
 ### T14. Theory statement · PDF p.140-152 · `high`
 
-(This idea is also Dedekind’s.) He then showed that the rational numbers satisfy a trichotomy law .
+(This idea is also Dedekind’s.) He then showed that the rational numbers satisfy a trichotomy law.
 
 
 ## Mathematical concept inventory

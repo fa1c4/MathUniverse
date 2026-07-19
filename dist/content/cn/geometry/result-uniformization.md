@@ -288,7 +288,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> This result is called the Riemann mapping theorem .
+> This result is called the Riemann mapping theorem.
 
 
 ## 完整公式与数学表达式
@@ -313,7 +313,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“一致化定理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Loosely speaking, these spaces “look the same from every point.” It can be shown that an open subset of C that is not the whole of C cannot be biholomorphically equivalent to the sphere or to C .
+> Loosely speaking, these spaces “look the same from every point.” It can be shown that an open subset of C that is not the whole of C cannot be biholomorphically equivalent to the sphere or to C.
 
 ### T4. 定理 · PDF p.751-752 · `high`
 
@@ -331,7 +331,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“一致化定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This result is called the Riemann mapping theorem .
+> This result is called the Riemann mapping theorem.
 
 ### T7. 定理 · PDF p.751-752 · `high`
 

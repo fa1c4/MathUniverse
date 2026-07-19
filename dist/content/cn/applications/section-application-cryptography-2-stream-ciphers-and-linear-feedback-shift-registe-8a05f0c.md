@@ -160,7 +160,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4 .
+> The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4.
 
 ### D2. feedback positions
 
@@ -171,7 +171,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More generally, one specifies some positive integers a 1 , a 2 , . . . , a r , called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r , where again the addition is mod 2.
+> More generally, one specifies some positive integers a 1, a 2,..., a r, called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r, where again the addition is mod 2.
 
 ### D3. Definition 3
 
@@ -182,12 +182,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To see what this means, let us take the polynomial x 3 + x + 1 and calculate the remainder when, for the first few positive integers m , we divide x m by x 3 + x + 1 (with all coefficients in F 2 ).
+> To see what this means, let us take the polynomial x 3 + x + 1 and calculate the remainder when, for the first few positive integers m, we divide x m by x 3 + x + 1 (with all coefficients in F 2).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.911 · `high`
 
@@ -221,9 +221,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + x +
-$$
+```
 
 - **原始转写:** `x3+ x +`
 - **英文上下文:** us take the polynomial x3+ x + 1 and calculate the
@@ -231,9 +233,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mathbb{F}_{2}).
-$$
+```
 
 - **原始转写:** `F2).`
 - **英文上下文:** we divide xmby x3+ x + 1 (with all coefficients in F2).
@@ -241,9 +245,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}, x + 1, x^{2} + x, x^{2} + x + 1, x^{2} +
-$$
+```
 
 - **原始转写:** `x2, x + 1, x2+ x, x2+ x + 1, x2+`
 - **英文上下文:** x2, x + 1, x2+ x, x2+ x + 1, x2+ 1, 1. For instance,
@@ -262,7 +268,7 @@ $$
 ### F8. recurrence · PDF p.911 · `high`
 
 $$
-x_{t} = x_{t - 3} + x_{t - 4} .
+x_{t} = x_{t - 3} + x_{t - 4}.
 $$
 
 - **原始转写:** `xt = xt-3 + xt-4.`
@@ -281,9 +287,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.911 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2^{3} -
-$$
+```
 
 - **原始转写:** `= 23-`
 - **英文上下文:** was when m = 7, and 7 = 23-1. This shows that
@@ -292,7 +300,7 @@ $$
 ### F11. mathematical-expression · PDF p.911 · `high`
 
 $$
-x_{t - 3} , x_{t - 4}
+x_{t - 3}, x_{t - 4}
 $$
 
 - **原始转写:** `xt-3, xt-4`
@@ -322,10 +330,10 @@ $$
 ### F14. recurrence · PDF p.911 · `high`
 
 $$
-x_{t} = x_{t - a 1} + x_{t - a 2} + \cdot \cdot \cdot + x_{t - a r} ,
+x_{t} = x_{t - a 1} + x_{t - a 2} + \cdot \cdot \cdot + x_{t - a r},
 $$
 
-- **原始转写:** `xt = xt-a1 + xt-a2 + · · · + xt-ar ,`
+- **原始转写:** `xt = xt-a1 + xt-a2 + · · · + xt-ar,`
 - **英文上下文:** 3 and 4 in the above example—and defines a sequence by means of the recurrence formula where again the addition is mod 2. A sequence produced in this way usually looks fairly
 - **转写说明:** clean mathematical typography
 
@@ -346,13 +354,13 @@ $$
 
 **中文导读：** 这是“Stream Ciphers and Linear Feedback Shift Registers”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4 .
+> The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4.
 
 ### T2. 公式性陈述 · PDF p.910-912 · `medium`
 
 **中文导读：** 这是“Stream Ciphers and Linear Feedback Shift Registers”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More generally, one specifies some positive integers a 1 , a 2 , . . . , a r , called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r , where again the addition is mod 2.
+> More generally, one specifies some positive integers a 1, a 2,..., a r, called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r, where again the addition is mod 2.
 
 ### T3. 理论陈述 · PDF p.910-912 · `medium`
 

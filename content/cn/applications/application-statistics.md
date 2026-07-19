@@ -291,7 +291,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An obvious way of doing this is to use the sample mean (x 1 + x 2 + · · · + x n )/n .
+> An obvious way of doing this is to use the sample mean (x 1 + x 2 + · · · + x n)/n.
 
 ### D2. estimators
 
@@ -346,7 +346,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This function P(x) is called a probability distribution .
+> This function P(x) is called a probability distribution.
 
 ### D7. 概率分布
 
@@ -357,7 +357,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> You are given the probability distribution P(x) and a subset A ⊂X , and you must compute or approximate P(A) , which is defined to be the sum of P(x) for x in A .
+> You are given the probability distribution P(x) and a subset A ⊂X, and you must compute or approximate P(A), which is defined to be the sum of P(x) for x in A.
 
 ### D8. estimators
 
@@ -368,7 +368,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such functions are called estimators .
+> Such functions are called estimators.
 
 ### D9. estimators
 
@@ -386,11 +386,11 @@ formula_confidence:
 - **英文术语:** inadmissible
 - **证据位置:** PDF p.939-944; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“inadmissible”： there is a better estimator θ ∗ , in the sense that R(θ, θ ∗ ) < R(θ, θ) ˆ for all θ。
+**中文结构化表述：** 当满足以下条件时，称该对象为“inadmissible”： there is a better estimator θ ∗, in the sense that R(θ, θ ∗) < R(θ, θ) ˆ for all θ。
 
 **原文严谨表述：**
 
-> An estimator θ ˆ is called inadmissible if there is a better estimator θ ∗ , in the sense that R(θ, θ ∗ ) < R(θ, θ) ˆ for all θ.
+> An estimator θ ˆ is called inadmissible if there is a better estimator θ ∗, in the sense that R(θ, θ ∗) < R(θ, θ) ˆ for all θ.
 
 ### D11. 含义
 
@@ -401,7 +401,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The usual estimator is the mean: that is, if x = (x 1 , . . . , x n ) , then one takes θ(x) ˆ to be (x 1 + · · · + x n )/n .
+> The usual estimator is the mean: that is, if x = (x 1,..., x n), then one takes θ(x) ˆ to be (x 1 + · · · + x n)/n.
 
 ### D12. loss 函数
 
@@ -412,7 +412,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It has been known for a long time that if the loss function L(θ, θ(x)) ˆ is defined to be (θ - θ(x)) ˆ 2 , then the mean is an admissible estimator.
+> It has been known for a long time that if the loss function L(θ, θ(x)) ˆ is defined to be (θ - θ(x)) ˆ 2, then the mean is an admissible estimator.
 
 ### D13. 含义
 
@@ -423,7 +423,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Again, the mean of the X i and the mean of the Y i make up an admissible estimator for (θ 1 , θ 2 ) .
+> Again, the mean of the X i and the mean of the Y i make up an admissible estimator for (θ 1, θ 2).
 
 ### D14. James-Stein estimator
 
@@ -434,7 +434,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, if p is the number of parameters (and p ⩾ 3), then the James-Stein estimator is defined to be 1 - p - 2 θ. ˆ θ ˆ JS = ∥ θ ˆ ∥ + Here we are using the notation X + to denote the maximum of X and 0; θ stands for the vector (θ 1 , . . . , θ p ) of all the averages and ∥ θ ˆ ∥ is notation for (θ 2 1 + · · · + θ 2 p ) 1 / 2 .
+> For example, if p is the number of parameters (and p ⩾ 3), then the James-Stein estimator is defined to be 1 - p - 2 θ. ˆ θ ˆ JS = ∥ θ ˆ ∥ + Here we are using the notation X + to denote the maximum of X and 0; θ stands for the vector (θ 1,..., θ p) of all the averages and ∥ θ ˆ ∥ is notation for (θ 2 1 + · · · + θ 2 p) 1 / 2.
 
 ### D15. in
 
@@ -467,7 +467,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is known as a prior probability distribution π(θ) , which gives different weights to different values of the parameter θ .
+> This is known as a prior probability distribution π(θ), which gives different weights to different values of the parameter θ.
 
 ### D18. posterior 分布
 
@@ -489,7 +489,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, linear changes of units correspond to the affine group , which consists of transformations of the form x ↦ ax + b .
+> For example, linear changes of units correspond to the affine group, which consists of transformations of the form x ↦ ax + b.
 
 ### D20. 不变量
 
@@ -500,7 +500,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The family P θ (x) is said to be invariant under G if for each element g of G the transformed distribution P θ (xg) is equal to a distribution P θ ¯ (x) for some other θ ¯ in Θ .
+> The family P θ (x) is said to be invariant under G if for each element g of G the transformed distribution P θ (xg) is equal to a distribution P θ ¯ (x) for some other θ ¯ in Θ.
 
 ### D21. equivariant
 
@@ -511,7 +511,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An estimator θ ˆ is called equivariant if θ(xg) ˆ = θ(x) ¯ˆ .
+> An estimator θ ˆ is called equivariant if θ(xg) ˆ = θ(x) ¯ˆ.
 
 ### D22. minimax
 
@@ -522,7 +522,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An estimator θ ˆ is called minimax if it minimizes the maximum risk over all θ .
+> An estimator θ ˆ is called minimax if it minimizes the maximum risk over all θ.
 
 ### D23. minimax
 
@@ -538,13 +538,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.939 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x_{1} + x_{2} +
-$$
+```
 
 - **原始转写:** `(x1 + x2 +`
 - **英文上下文:** way of doing this is to use the sample mean (x1 + x2 +
@@ -552,9 +554,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.939 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \cdot \cdot \cdot + x_{n})/n
-$$
+```
 
 - **原始转写:** `· · · + xn)/n`
 - **英文上下文:** · · · + xn)/n. However, modern statisticians use many
@@ -563,11 +567,11 @@ $$
 ### F3. mathematical-expression · PDF p.939 · `high`
 
 $$
-(\theta _{1}, . . . , \theta _{100} )
+(\theta _{1},..., \theta _{100} )
 $$
 
-- **原始转写:** `(θ1, . . . , θ100)`
-- **英文上下文:** mate be for the sequence (θ1, . . . , θ100)? If you use the
+- **原始转写:** `(θ1,..., θ100)`
+- **英文上下文:** mate be for the sequence (θ1,..., θ100)? If you use the
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.940 · `high`
@@ -593,7 +597,7 @@ $$
 ### F6. mathematical-expression · PDF p.941 · `medium`
 
 $$
-|\theta -\theta (x)^ | or |\theta -\theta (x)^ |/\theta
+|\theta -\theta (x)^ | \text{or} |\theta -\theta (x)^ |/\theta
 $$
 
 - **原始转写:** `|θ -θ(x)^| or |θ -θ(x)^|/θ`
@@ -602,9 +606,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.941 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R(\theta ,\theta )^
-$$
+```
 
 - **原始转写:** `R(θ,θ)^`
 - **英文上下文:** ants are also used. The risk function R(θ,θ)^ measures
@@ -612,9 +618,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.941 · `high`
 
-$$
-R(\theta ,\theta )^ = L(\theta ,\theta (x))P^_{\theta} (dx).
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+R(\theta,\theta )^ = L(\theta,\theta (x))P^_{\theta} (dx).
+```
 
 - **原始转写:** `R(θ,θ)^ =L(θ,θ(x))P^θ(dx).`
 - **英文上下文:** the expected loss if θ is the true parameter and the estimator θ^ is used. That is, Here, the right-hand side is notation for the average value of L(θ,θ(x))^ if x is chosen randomly accord-
@@ -622,9 +630,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.941 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(\theta ,\theta (x))^
-$$
+```
 
 - **原始转写:** `L(θ,θ(x))^`
 - **英文上下文:** value of L(θ,θ(x))^ if x is chosen randomly accord-
@@ -652,9 +662,11 @@ $$
 
 ### F12. inequality · PDF p.941 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta \le 1,
-$$
+```
 
 - **原始转写:** `⩽θ ⩽1,`
 - **英文上下文:** in the sequence chosen independently. Here 0 ⩽θ ⩽1,
@@ -663,7 +675,7 @@ $$
 ### F13. definition · PDF p.941 · `high`
 
 $$
-R(\theta , \theta ^{\ast}) < R(\theta ,\theta )
+R(\theta, \theta ^{\ast}) < R(\theta,\theta )
 $$
 
 - **原始转写:** `R(θ, θ∗) < R(θ,θ)`
@@ -723,7 +735,7 @@ $$
 ### F19. inequality · PDF p.941 · `high`
 
 $$
-2\pi , -\infty < x < \infty
+2\pi, -\infty < x < \infty
 $$
 
 - **原始转写:** `2π, -∞< x < ∞`
@@ -733,51 +745,57 @@ $$
 ### F20. probability · PDF p.941 · `high`
 
 $$
-x = (x_{1}, x_{2}, . . . , x_{n})
+x = (x_{1}, x_{2},..., x_{n})
 $$
 
-- **原始转写:** `x = (x1, x2, . . . , xn)`
-- **英文上下文:** observation x = (x1, x2, . . . , xn) has probability den-
+- **原始转写:** `x = (x1, x2,..., xn)`
+- **英文上下文:** observation x = (x1, x2,..., xn) has probability den-
 - **转写说明:** clean mathematical typography
 
 ### F21. equation-or-identity · PDF p.941 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{\theta}(x) = \exp[-^{1}
-$$
+```
 
 - **原始转写:** `Pθ(x) = exp[-1`
-- **英文上下文:** √ n 1(xi-θ)2]/( 2π)n. The usual
+- **英文上下文:** √ n 1(xi-θ)2]/(2π)n. The usual
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F22. mathematical-expression · PDF p.941 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2\pi )^{n}
-$$
+```
 
 - **原始转写:** `2π)n`
-- **英文上下文:** sity Pθ(x) = exp[-1 1(xi-θ)2]/( estimator is the mean: that is, if x = (x1, . . . , xn), then one takes θ(x)^ to be (x1 + · · · + xn)/n. It has
+- **英文上下文:** sity Pθ(x) = exp[-1 1(xi-θ)2]/(estimator is the mean: that is, if x = (x1,..., xn), then one takes θ(x)^ to be (x1 + · · · + xn)/n. It has
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F23. mathematical-expression · PDF p.941 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x_{1 i}-\theta )^{2}]/(
-$$
+```
 
 - **原始转写:** `1(xi-θ)2]/(`
-- **英文上下文:** n sity Pθ(x) = exp[-1 2π)n. The usual estimator is the mean: that is, if x = (x1, . . . , xn),
+- **英文上下文:** n sity Pθ(x) = exp[-1 2π)n. The usual estimator is the mean: that is, if x = (x1,..., xn),
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F24. equation-or-identity · PDF p.941 · `high`
 
 $$
-x = (x_{1}, . . . , x_{n}),
+x = (x_{1},..., x_{n}),
 $$
 
-- **原始转写:** `x = (x1, . . . , xn),`
-- **英文上下文:** estimator is the mean: that is, if x = (x1, . . . , xn),
+- **原始转写:** `x = (x1,..., xn),`
+- **英文上下文:** estimator is the mean: that is, if x = (x1,..., xn),
 - **转写说明:** clean mathematical typography
 
 ### F25. definition · PDF p.941 · `medium`
@@ -787,7 +805,7 @@ $$
 $$
 
 - **原始转写:** `θ(x)`
-- **英文上下文:** 2π)n. The usual estimator is the mean: that is, if x = (x1, . . . , xn), been known for a long time that if the loss function L(θ,θ(x))^ is defined to be (θ -θ(x))^2, then the mean
+- **英文上下文:** 2π)n. The usual estimator is the mean: that is, if x = (x1,..., xn), been known for a long time that if the loss function L(θ,θ(x))^ is defined to be (θ -θ(x))^2, then the mean
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F26. definition · PDF p.941 · `high`
@@ -797,13 +815,13 @@ $$
 $$
 
 - **原始转写:** `(x1 + · · · + xn)/n`
-- **英文上下文:** 2π)n. The usual estimator is the mean: that is, if x = (x1, . . . , xn), been known for a long time that if the loss function L(θ,θ(x))^ is defined to be (θ -θ(x))^2, then the mean
+- **英文上下文:** 2π)n. The usual estimator is the mean: that is, if x = (x1,..., xn), been known for a long time that if the loss function L(θ,θ(x))^ is defined to be (θ -θ(x))^2, then the mean
 - **转写说明:** clean mathematical typography
 
 ### F27. mathematical-expression · PDF p.941 · `high`
 
 $$
-(\theta -\theta (x))^^{2}
+(\theta -\theta (x))^{2}
 $$
 
 - **原始转写:** `(θ -θ(x))^2`
@@ -812,9 +830,11 @@ $$
 
 ### F28. definition · PDF p.941 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(\theta ,\theta (x))^
-$$
+```
 
 - **原始转写:** `L(θ,θ(x))^`
 - **英文上下文:** L(θ,θ(x))^ is defined to be (θ -θ(x))^2, then the mean
@@ -823,7 +843,7 @@ $$
 ### F29. mathematical-expression · PDF p.941 · `medium`
 
 $$
-L(\theta ,\theta (x))
+L(\theta,\theta (x))
 $$
 
 - **原始转写:** `L(θ,θ(x))`
@@ -833,7 +853,7 @@ $$
 ### F30. mathematical-expression · PDF p.941 · `high`
 
 $$
-(\theta -\theta (x))^^{2} ,
+(\theta -\theta (x))^{2},
 $$
 
 - **原始转写:** `(θ -θ(x))^2,`
@@ -843,18 +863,20 @@ $$
 ### F31. equation-or-identity · PDF p.942 · `high`
 
 $$
-X_{1}, . . . , X_{n} and Y_{1}, . . . , Y_{m} , with X_{i} = \theta _{1} + ϵ_{i}
+X_{1},..., X_{n} \text{and} Y_{1},..., Y_{m}, with X_{i} = \theta _{1} + ϵ_{i}
 $$
 
-- **原始转写:** `X1, . . . , Xn and Y1, . . . , Ym, with Xi = θ1 + ϵi`
+- **原始转写:** `X1,..., Xn and Y1,..., Ym, with Xi = θ1 + ϵi`
 - **英文上下文:** ters, θ1 and θ2, say. This time we have two sets of obseras the initial guess. In the example of table 1, there are eighteen parameters, and the initial guess θ0 was the and Yj
 - **转写说明:** clean mathematical typography
 
 ### F32. equation-or-identity · PDF p.942 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \theta _{2} + \eta _{j}
-$$
+```
 
 - **原始转写:** `= θ2 + ηj`
 - **英文上下文:** = θ2 + ηj. The errors ϵi and ηj are inde-
@@ -862,9 +884,11 @@ $$
 
 ### F33. mathematical-expression · PDF p.942 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L((\theta _{1}\theta _{2}), (\theta ^_{1}(x)\theta ^_{2}(y)))
-$$
+```
 
 - **原始转写:** `L((θ1θ2), (θ^1(x)θ^2(y)))`
 - **英文上下文:** pendent and normally distributed, as above. The loss to the average 0.265. The number 0.212 that was used for this choice of θ0, ∥θ -θ0∥is the standard deviation squared errors from the two parts. Again, the mean of
@@ -882,9 +906,11 @@ $$
 
 ### F35. mathematical-expression · PDF p.942 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\theta _{1} -\theta ^_{1}(x))^{2} + (\theta _{2} -\theta ^_{2}(y))^{2}
-$$
+```
 
 - **原始转写:** `(θ1 -θ^1(x))2+ (θ2 -θ^2(y))2`
 - **英文上下文:** pendent and normally distributed, as above. The loss to the average 0.265. The number 0.212 that was used for this choice of θ0, ∥θ -θ0∥is the standard deviation squared errors from the two parts. Again, the mean of
@@ -922,9 +948,11 @@ $$
 
 ### F39. probability · PDF p.942 · `high`
 
-$$
-\theta \theta ^^\theta ^_{2 3}^{1}(y)(x)(z) = = = (x (y (z_{1 1}^{1} + \cdot \cdot \cdot + + \cdot \cdot \cdot + + \cdot \cdot \cdot + z x y_{l m}^{n})/l)/n,)/m,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+\theta \theta ^\theta ^_{2 3}^{1}(y)(x)(z) = = = (x (y (z_{1 1}^{1} + \cdot \cdot \cdot + + \cdot \cdot \cdot + + \cdot \cdot \cdot + z x y_{l m}^{n})/l)/n,)/m,
+```
 
 - **原始转写:** `θθ^^θ^213(y)(x)(z) = = = (x (y (z111 + · · · + + · · · + + · · · + z x ylnm)/l)/n,)/m,`
 - **英文上下文:** lems. The mathematics is “robust,” since it is applicable to nonnormal error distributions, a variety of different The result has had enormous practical application. It is routinely used in problems where many param-
@@ -933,7 +961,7 @@ $$
 ### F40. definition · PDF p.942 · `medium`
 
 $$
-1 -p -2 \theta .
+1 -p -2 \theta.
 $$
 
 - **原始转写:** `1 -p -2θ.`
@@ -943,7 +971,7 @@ $$
 ### F41. equation-or-identity · PDF p.942 · `high`
 
 $$
-\theta ^^{JS} = ∥\theta ^∥
+\theta ^{JS} = ∥\theta ^∥
 $$
 
 - **原始转写:** `θ^JS =∥θ^∥`
@@ -953,11 +981,11 @@ $$
 ### F42. mathematical-expression · PDF p.942 · `high`
 
 $$
-(\theta _{1}, . . . , \theta _{p})
+(\theta _{1},..., \theta _{p})
 $$
 
-- **原始转写:** `(θ1, . . . , θp)`
-- **英文上下文:** imum of X and 0; θ stands for the vector (θ1, . . . , θp)
+- **原始转写:** `(θ1,..., θp)`
+- **英文上下文:** imum of X and 0; θ stands for the vector (θ1,..., θp)
 - **转写说明:** clean mathematical typography
 
 ### F43. mathematical-expression · PDF p.942 · `medium`
@@ -982,9 +1010,11 @@ $$
 
 ### F45. inequality · PDF p.942 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{p}^{1 / 2} .
-$$
+```
 
 - **原始转写:** `p)1/2.`
 - **英文上下文:** curve, it seems to work well, without special assump- θ2 tions, in problems where its assumptions hold only The James-Stein estimator satisfies the inequality
@@ -992,9 +1022,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.942 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R(\theta ,\theta ^
-$$
+```
 
 - **原始转写:** `R(θ,θ^`
 - **英文上下文:** R(θ,θ^JS) < R(θ,θ)^ for all θ, and therefore the usual
@@ -1002,9 +1034,11 @@ $$
 
 ### F47. inequality · PDF p.942 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ) < R(\theta ,\theta )^
-$$
+```
 
 - **原始转写:** `) < R(θ,θ)^`
 - **英文上下文:** R(θ,θ^JS) < R(θ,θ)^ for all θ, and therefore the usual
@@ -1012,9 +1046,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.942 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥\theta ^∥^{2}
-$$
+```
 
 - **原始转写:** `∥θ^∥2`
 - **英文上下文:** The amount of shrinkage is small if ∥θ^∥2is large and
@@ -1042,9 +1078,11 @@ $$
 
 ### F51. mathematical-expression · PDF p.943 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L(\theta ,\theta (x))^
-$$
+```
 
 - **原始转写:** `L(θ,θ(x))^`
 - **英文上下文:** function L(θ,θ(x))^. It is natural to consider how the
@@ -1093,18 +1131,20 @@ $$
 ### F56. inequality · PDF p.943 · `high`
 
 $$
--\infty < \theta _{1} < \infty , 0 < \theta _{2} < \infty ,
+-\infty < \theta _{1} < \infty, 0 < \theta _{2} < \infty,
 $$
 
 - **原始转写:** `-∞< θ1 < ∞, 0 < θ2 < ∞,`
-- **英文上下文:** , 2πθ2 is invariant under ax+b transformations: if you change
+- **英文上下文:**, 2πθ2 is invariant under ax+b transformations: if you change
 - **转写说明:** clean mathematical typography
 
 ### F57. probability · PDF p.943 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta ^_{Bayes} (x) = \theta \pi (\theta |x).
-$$
+```
 
 - **原始转写:** `θ^Bayes(x) =θ π(θ|x).`
 - **英文上下文:** of θ with respect to the posterior distribution π(θ|x) gives a Bayes estimator: For the squared-error loss function, all Bayes estimators are admissible, and, in the converse direction, any
@@ -1132,9 +1172,11 @@ $$
 
 ### F60. equation-or-identity · PDF p.943 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta (xg)^ =\theta (x)¯^
-$$
+```
 
 - **原始转写:** `θ(xg)^ =θ(x)¯^`
 - **英文上下文:** if θ(xg)^ =θ(x)¯^. This is a formal way of saying that
@@ -1159,13 +1201,13 @@ $$
 
 **中文导读：** 这是“数理统计”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Once the prior distribution π(θ) has been specified, the observation x and Bayes’s theorem combine to give a posterior distribution for θ , here denoted π(θ | x) .
+> Once the prior distribution π(θ) has been specified, the observation x and Bayes’s theorem combine to give a posterior distribution for θ, here denoted π(θ | x).
 
 ### T4. 公式性陈述 · PDF p.939-944 · `medium`
 
 **中文导读：** 这是“数理统计”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the family of normal distributions - (x - θ 1 ) 2 exp 2 θ 2 , -∞ < θ 1 < ∞ , 0 < θ 2 < ∞ , 2 πθ 2 is invariant under ax + b transformations: if you change x to ax + b , then after some easy manipulations you can rewrite the resulting modified formula in the form exp [ - (x - φ 1 ) 2 / 2 φ 2 2 πφ 2 2 ]/ 2 for some new parameters φ 1 and φ 2 .
+> For example, the family of normal distributions - (x - θ 1) 2 exp 2 θ 2, -∞ < θ 1 < ∞, 0 < θ 2 < ∞, 2 πθ 2 is invariant under ax + b transformations: if you change x to ax + b, then after some easy manipulations you can rewrite the resulting modified formula in the form exp [- (x - φ 1) 2 / 2 φ 2 2 πφ 2 2]/ 2 for some new parameters φ 1 and φ 2.
 
 ### T5. 定理 · PDF p.939-944 · `high`
 

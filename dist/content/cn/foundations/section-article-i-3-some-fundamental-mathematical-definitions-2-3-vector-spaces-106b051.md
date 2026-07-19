@@ -170,7 +170,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The latter are known as scalars .
+> The latter are known as scalars.
 
 ### D2. independent
 
@@ -181,7 +181,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If every vector is a linear combination then we say that the vectors v 1 , v 2 , . . . , v n span V , and if no vector is a linear combination in more than one way then we say that they are independent .
+> If every vector is a linear combination then we say that the vectors v 1, v 2,..., v n span V, and if no vector is a linear combination in more than one way then we say that they are independent.
 
 ### D3. basis
 
@@ -192,7 +192,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The number of elements in a basis is called the dimension of V .
+> The number of elements in a basis is called the dimension of V.
 
 ### D4. 无限 dimensional
 
@@ -203,12 +203,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A vector space that does not have a finite basis is called infinite dimensional .
+> A vector space that does not have a finite basis is called infinite dimensional.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.44 · `high`
 
@@ -242,9 +242,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a + b)v = av + bv and a(v + w) =
-$$
+```
 
 - **原始转写:** `(a + b)v = av + bv and a(v + w) =`
 - **英文上下文:** and y stand for the unit vectors in directions X and Y, a(bv) and (ab)v are always equal. We also need two respectively, so their Cartesian coordinates are (1, 0)
@@ -273,48 +275,50 @@ $$
 ### F7. mathematical-expression · PDF p.45 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
-- **英文上下文:** space of all sequences (x1, . . . , xn) of n real num-
+- **原始转写:** `(x1,..., xn)`
+- **英文上下文:** space of all sequences (x1,..., xn) of n real num-
 - **转写说明:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.45 · `high`
 
 $$
-(y_{1}, . . . , y_{n})
+(y_{1},..., y_{n})
 $$
 
-- **原始转写:** `(y1, . . . , yn)`
-- **英文上下文:** bers. To add this to a sequence (y1, . . . , yn) one sim-
+- **原始转写:** `(y1,..., yn)`
+- **英文上下文:** bers. To add this to a sequence (y1,..., yn) one sim-
 - **转写说明:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.45 · `high`
 
 $$
-(x_{1} + y_{1}, . . . , x_{n} + y_{n})
+(x_{1} + y_{1},..., x_{n} + y_{n})
 $$
 
-- **原始转写:** `(x1 + y1, . . . , xn + yn)`
-- **英文上下文:** space of all sequences (x1, . . . , xn) of n real numbers. To add this to a sequence (y1, . . . , yn) one simto multiply it by a scalar c one forms the sequence (cx1, . . . , cxn). This vector space is denoted Rn. Thus,
+- **原始转写:** `(x1 + y1,..., xn + yn)`
+- **英文上下文:** space of all sequences (x1,..., xn) of n real numbers. To add this to a sequence (y1,..., yn) one simto multiply it by a scalar c one forms the sequence (cx1,..., cxn). This vector space is denoted Rn. Thus,
 - **转写说明:** clean mathematical typography
 
 ### F10. mathematical-expression · PDF p.45 · `high`
 
 $$
-(cx_{1}, . . . , cx_{n})
+(cx_{1},..., cx_{n})
 $$
 
-- **原始转写:** `(cx1, . . . , cxn)`
-- **英文上下文:** (cx1, . . . , cxn). This vector space is denoted Rn. Thus,
+- **原始转写:** `(cx1,..., cxn)`
+- **英文上下文:** (cx1,..., cxn). This vector space is denoted Rn. Thus,
 - **转写说明:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.45 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x+2y =
-$$
+```
 
 - **原始转写:** `x+2y =`
 - **英文上下文:** pose one is presented with the two equations 3x+2y =
@@ -322,9 +326,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.45 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x -y =
-$$
+```
 
 - **原始转写:** `x -y =`
 - **英文上下文:** 6 and x -y = 7. The usual way to solve such a pair of
@@ -367,7 +373,7 @@ a_{1}v_{1} + a_{2}v_{2} + \cdot \cdot \cdot + a_{n}v_{n}
 $$
 
 - **原始转写:** `a1v1 + a2v2 + · · · + anvn`
-- **英文上下文:** tors v1, v2, . . . , vn with the following property: every vector in V can be written in exactly one way as a are two ways in which this can fail: there may be a vector that cannot be written as a linear combination
+- **英文上下文:** tors v1, v2,..., vn with the following property: every vector in V can be written in exactly one way as a are two ways in which this can fail: there may be a vector that cannot be written as a linear combination
 - **转写说明:** clean mathematical typography
 
 ### F17. definition · PDF p.45 · `high`
@@ -377,7 +383,7 @@ a_{1} = a_{2} = \cdot \cdot \cdot = a_{n} = 0.
 $$
 
 - **原始转写:** `a1 = a2 = · · · = an = 0.`
-- **英文上下文:** they are independent. An equivalent definition is that v1, v2, . . . , vn are independent if the only way of writ- The number of elements in a basis is called the dimension of V. It is not immediately obvious that there could
+- **英文上下文:** they are independent. An equivalent definition is that v1, v2,..., vn are independent if the only way of writ- The number of elements in a basis is called the dimension of V. It is not immediately obvious that there could
 - **转写说明:** clean mathematical typography
 
 ### F18. mathematical-expression · PDF p.45 · `medium`
@@ -427,13 +433,13 @@ $$
 
 **中文导读：** 这是“Vector Spaces”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Addition of vectors must be commutative and associative, with an identity (the zero vector ) and an inverse for each v (written - v ).
+> Addition of vectors must be commutative and associative, with an identity (the zero vector) and an inverse for each v (written - v).
 
 ### T2. 理论陈述 · PDF p.44-45 · `high`
 
 **中文导读：** 这是“Vector Spaces”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Scalar multiplication must obey a sort of associative law, namely that a(b v ) and (ab) v are always equal.
+> Scalar multiplication must obey a sort of associative law, namely that a(b v) and (ab) v are always equal.
 
 
 ## 数学概念清单

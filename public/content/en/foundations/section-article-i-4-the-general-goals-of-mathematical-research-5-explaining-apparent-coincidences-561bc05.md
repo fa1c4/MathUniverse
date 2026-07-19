@@ -193,7 +193,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Explaining Apparent Coincidences：complete mathematical theory card
+# Explaining Apparent Coincidences: complete mathematical theory card
 
 > 中文: **Explaining Apparent Coincidences**
 
@@ -214,12 +214,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 怪兽群
 - **Evidence:** PDF p.83-84; confidence `high`
 
-The largest of all the sporadic finite simple groups is called the Monster group .
+The largest of all the sporadic finite simple groups is called the Monster group.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.83 · `low`
 
@@ -248,34 +248,38 @@ j(z) = e^{- 2 \pi i z} + 744 + 196 884e^{2 \pi i z}
 $$
 
 - **Source transcription:** `j(z) = e-2πiz+ 744 + 196 884e2πiz`
-- **Context:** tance in algebraic number theory. It is given as the sum of a series that starts + 21 493 760e4πiz+ 864 299 970e6πiz+ · · · . Rather intriguingly, the coefficient of e2πizin this series
+- **Context:** tance in algebraic number theory. It is given as the sum of a series that starts + 21 493 760e4πiz+ 864 299 970e6πiz+ · · ·. Rather intriguingly, the coefficient of e2πizin this series
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.83 · `high`
 
 $$
-+ \cdot \cdot \cdot ^{z} .
++ \cdot \cdot \cdot ^{z}.
 $$
 
-- **Source transcription:** `z+ · · · .`
-- **Context:** + 21 493 760e4πiz+ 864 299 970e6πiz+ · · · .
+- **Source transcription:** `z+ · · ·.`
+- **Context:** + 21 493 760e4πiz+ 864 299 970e6πiz+ · · ·.
 - **Transcription note:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.83 · `high`
 
-$$
-= 262 537 412 640 768 743.99999999999925 . . . ,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= 262 537 412 640 768 743.99999999999925 . . . ,`
+```text
+= 262 537 412 640 768 743.99999999999925 . . . ,
+```
+
+- **Source transcription:** `= 262 537 412 640 768 743.99999999999925...,`
 - **Context:** √ eπ
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.84 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , 1, 2, 1, 2, 1, 0, -
-$$
+```
 
 - **Source transcription:** `, 1, 2, 1, 2, 1, 0, -`
 - **Context:** at 0: for example, the walk 0, 1, 2, 1, 2, 1, 0, -1 would be
@@ -286,7 +290,7 @@ $$
 
 ### T1. Conjecture · PDF p.83-84 · `high`
 
-After studying the coefficients in the series for j(z) , McKay and John Thompson were led to a conjecture that related them all (and not just 196 884) to the Monster group.
+After studying the coefficients in the series for j(z), McKay and John Thompson were led to a conjecture that related them all (and not just 196 884) to the Monster group.
 
 ### T2. Conjecture · PDF p.83-84 · `high`
 
@@ -315,7 +319,7 @@ This example demonstrates in an extreme way another general principle of mathema
 - **Graph node:** `section-field-algebraic-numbers-8-the-elliptic-modular-function-and-the-unique-fac-c158d23`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 83, 84
-> ics. If you look at the article about algebraic numbers [IV.1 §8] you will see a definition of a function j(z) , called the elliptic modular function , of central impor-
+> ics. If you look at the article about algebraic numbers [IV.1 §8] you will see a definition of a function j(z), called the elliptic modular function, of central impor-
 > a coincidence at all: for an explanation see algebraic numbers [IV.1 §8].
 
 ### R2. Mirror Symmetry (IV.16)

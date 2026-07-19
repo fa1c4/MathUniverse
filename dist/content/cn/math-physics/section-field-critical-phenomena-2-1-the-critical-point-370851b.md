@@ -137,12 +137,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> P k (p c ) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c ) behaves essentially like 2 / πk when k is large.
+> P k (p c) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c) behaves essentially like 2 / πk when k is large.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.681 · `high`
 
@@ -156,9 +156,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.681 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta (p) =
-$$
+```
 
 - **原始转写:** `θ(p) =`
 - **英文上下文:** ⎪⎪⎨ 2, ⎪⎪⎩ if p ⩾1
@@ -196,9 +198,11 @@ $$
 
 ### F6. limit · PDF p.681 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , P_{k}(p)
-$$
+```
 
 - **原始转写:** `, Pk(p)`
 - **英文上下文:** ticular, when p > pc, Pk(p) approaches a positive limit
@@ -216,9 +220,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.682 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{k}(p
-$$
+```
 
 - **原始转写:** `Pk(p`
 - **英文上下文:** In other words, Pk(pc) behaves essentially like 2/
@@ -256,9 +262,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.682 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \beta = 1, \delta =
-$$
+```
 
 - **原始转写:** `β = 1, δ =`
 - **英文上下文:** values are β = 1, δ = 2, and γ = 1. They are called
@@ -281,13 +289,13 @@ $$
 
 **中文导读：** 这是“The Critical Point”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> P k (p c ) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c ) behaves essentially like 2 / πk when k is large.
+> P k (p c) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c) behaves essentially like 2 / πk when k is large.
 
 ### T2. 理论陈述 · PDF p.681-682 · `medium`
 
 **中文导读：** 这是“The Critical Point”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A calculation shows that ⎧ ⎪⎨ if p < 1 2 , 1 - 2 p χ(p) = ⎪⎩ if p ⩾ 1 2 . ∞ In particular, the average family size becomes infinite at the same critical value p c = 1 2 above which the probability of an infinite family ceases to be zero.
+> A calculation shows that ⎧ ⎪⎨ if p < 1 2, 1 - 2 p χ(p) = ⎪⎩ if p ⩾ 1 2. ∞ In particular, the average family size becomes infinite at the same critical value p c = 1 2 above which the probability of an infinite family ceases to be zero.
 
 
 ## 数学概念清单

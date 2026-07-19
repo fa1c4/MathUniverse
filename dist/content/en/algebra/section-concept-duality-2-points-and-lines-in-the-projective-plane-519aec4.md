@@ -121,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Points and Lines in the Projective Plane：complete mathematical theory card
+# Points and Lines in the Projective Plane: complete mathematical theory card
 
 > 中文: **Points and Lines in the Projective Plane**
 

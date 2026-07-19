@@ -165,7 +165,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Solving Equations：complete mathematical theory card
+# Solving Equations: complete mathematical theory card
 
 > 中文: **Solving Equations**
 
@@ -198,7 +198,7 @@ The first two concerns are known as the existence and the uniqueness of solution
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.71 · `high`
 
@@ -231,7 +231,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `core-axiom`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 71
-> are closely related to questions about the invertibility of the function f , which were discussed in [I.2]. Because x and y can be very much more general objects than
+> are closely related to questions about the invertibility of the function f, which were discussed in [I.2]. Because x and y can be very much more general objects than
 
 ### R2. Functions (I.2 §2.2)
 
@@ -239,7 +239,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-core-axiom-2-2-functions-2e3888a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 71
-> To use more abstract language, suppose that f is a function [I.2 §2.2] and that we are faced with a statement of the form f(x) = y . The direct question is to
+> To use more abstract language, suppose that f is a function [I.2 §2.2] and that we are faced with a statement of the form f(x) = y. The direct question is to
 
 
 ## Verification boundary

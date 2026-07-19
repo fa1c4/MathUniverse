@@ -21,9 +21,8 @@ objects:
 - 'no'
 - prove
 - have geometry
-- what this geom-
+- what this geometry is like
 - connectedness
-- etry is like
 - components
 - History of Algebraic Geometry
 - Rational Points on Elliptic
@@ -54,9 +53,8 @@ keywords:
 - 'no'
 - prove
 - have geometry
-- what this geom-
+- what this geometry is like
 - connectedness
-- etry is like
 - components
 - History of Algebraic Geometry
 - Rational Points on Elliptic
@@ -128,7 +126,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Rational Points on Curves：complete mathematical theory card
+# Rational Points on Curves: complete mathematical theory card
 
 > 中文: **Rational Points on Curves**
 
@@ -148,7 +146,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.405 · `high`
 
@@ -172,9 +170,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.405 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}(x^{2} -9)^{2} -
-$$
+```
 
 - **Source transcription:** `x2(x2-9)2-`
 - **Context:** y2= 378 371 081x2(x2-9)2-229 833 600(x2-1)2,
@@ -202,9 +202,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.405 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** On the other hand, the curve x2+ y2= 7 also has
@@ -251,7 +253,7 @@ This conjecture was proved by Faltings in 1983; in fact, he proved a more genera
 
 ### T5. Theorem · PDF p.405-406 · `high`
 
-For example, if f(x) is a degree 6 polynomial with no repeated roots, the curve y 2 = f(x) turns out to have genus 2; so by Faltings’s theorem there are only finitely many pairs of rational numbers (x, y) satisfying y 2 = f(x) .
+For example, if f(x) is a degree 6 polynomial with no repeated roots, the curve y 2 = f(x) turns out to have genus 2; so by Faltings’s theorem there are only finitely many pairs of rational numbers (x, y) satisfying y 2 = f(x).
 
 ### T6. Conjecture · PDF p.405-406 · `high`
 

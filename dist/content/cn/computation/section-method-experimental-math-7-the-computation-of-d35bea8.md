@@ -132,16 +132,18 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.1021 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi = 8i + 1-
-$$
+```
 
 - **原始转写:** `π =8i + 1-`
-- **英文上下文:** \sum . (9) 8i + 4- 8i + 5-
+- **英文上下文:** \sum. (9) 8i + 4- 8i + 5-
 - **转写说明:** expression appears truncated
 
 ### F2. mathematical-expression · PDF p.1021 · `high`
@@ -156,9 +158,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.1021 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 8i + 4-
-$$
+```
 
 - **原始转写:** `8i + 4-`
 - **英文上下文:** π = 8i + 1- 8i + 5- 16i
@@ -190,7 +194,7 @@ $$
 \mu + 2 (\mu +(\mu 2)(\mu +6 3 +(\mu )( 3 +2)(\mu 5 +2)\mu 11 + 11) )
 $$
 
-- **原始转写:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)( 3 +2)(μ 5 +2)μ 11 + 11))`
+- **原始转写:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)(3 +2)(μ 5 +2)μ 11 + 11))`
 - **英文上下文:** - Figure 3 The upper triangular matrix E5(μ). a computer can never investigate infinitely many cases,
 - **转写说明:** clean mathematical typography
 
@@ -227,21 +231,23 @@ $$
 ### F10. equation-or-identity · PDF p.1022 · `high`
 
 $$
-(_{i = 0}8i + k)16i (k = 1, . . . , 7)
+(_{i = 0}8i + k)16i (k = 1,..., 7)
 $$
 
-- **原始转写:** `i=0(8i + k)16i(k = 1, . . . , 7)`
+- **原始转写:** `i=0(8i + k)16i(k = 1,..., 7)`
 - **英文上下文:** far-reaching role for computers. Perhaps one day we αk = conclusion, press the “Enter” key, and get a printout that sums to 0. As in equation (3), we now compute the
 - **转写说明:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.1022 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \alpha _{k} =
-$$
+```
 
 - **原始转写:** `αk =`
-- **英文上下文:** \sum far-reaching role for computers. Perhaps one day we (k = 1, . . . , 7) (8i + k)16i
+- **英文上下文:** \sum far-reaching role for computers. Perhaps one day we (k = 1,..., 7) (8i + k)16i
 - **转写说明:** expression appears truncated
 
 ### F12. equation-or-identity · PDF p.1022 · `high`
@@ -257,10 +263,10 @@ $$
 ### F13. equation-or-identity · PDF p.1022 · `high`
 
 $$
-(m, m_{1}, m_{2}, . . . , m_{7}) = (1, -4, 0, 0, 2, 1, 1, 0),
+(m, m_{1}, m_{2},..., m_{7}) = (1, -4, 0, 0, 2, 1, 1, 0),
 $$
 
-- **原始转写:** `(m, m1, m2, . . . , m7) = (1, -4, 0, 0, 2, 1, 1, 0),`
+- **原始转写:** `(m, m1, m2,..., m7) = (1, -4, 0, 0, 2, 1, 1, 0),`
 - **英文上下文:** package. The output vector, Further Reading Andrews, G. E. 1998. Pfaff’s method. I. The Mills-Robbinsyields the identity (9). You should do this calculation
 - **转写说明:** clean mathematical typography
 
@@ -277,13 +283,13 @@ $$
 
 **中文导读：** 这是“The Computation of π”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This formula permits the computation of just a single hexadecimal digit of π , if desired, using minimal space and time.
+> This formula permits the computation of just a single hexadecimal digit of π, if desired, using minimal space and time.
 
 ### T3. 公式性陈述 · PDF p.1021-1022 · `medium`
 
 **中文导读：** 这是“The Computation of π”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The output vector, (m, m 1 , m 2 , . . . , m 7 ) = ( 1 , - 4 , 0 , 0 , 2 , 1 , 1 , 0 ), yields the identity (9).
+> The output vector, (m, m 1, m 2,..., m 7) = (1, - 4, 0, 0, 2, 1, 1, 0), yields the identity (9).
 
 ### T4. 公式性陈述 · PDF p.1021-1022 · `medium`
 

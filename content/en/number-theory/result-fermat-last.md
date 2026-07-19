@@ -332,7 +332,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Fermat’s Last Theorem：complete mathematical theory card
+# Fermat’s Last Theorem: complete mathematical theory card
 
 > 中文: **费马大定理**
 
@@ -360,12 +360,12 @@ The Shimura-Taniyama-Weil conjecture asserts that “all elliptic curves are mod
 - **Chinese term:** 模
 - **Evidence:** PDF p.714-716; confidence `medium`
 
-This modular form is the unique complex function (up to scaling) that satisfies a certain periodicity property with respect to the group Γ 0 ( 11 ) , which consists of all matrices ( a b c d ) such that a , b , c , and d are integers, c is a multiple of 11, and the determinant [III.15] ad - bc is 1.
+This modular form is the unique complex function (up to scaling) that satisfies a certain periodicity property with respect to the group Γ 0 (11), which consists of all matrices (a b c d) such that a, b, c, and d are integers, c is a multiple of 11, and the determinant [III.15] ad - bc is 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.715 · `high`
 
@@ -390,7 +390,7 @@ $$
 ### F3. mathematical-expression · PDF p.715 · `high`
 
 $$
-z^{n} -y^{n} .
+z^{n} -y^{n}.
 $$
 
 - **Source transcription:** `zn-yn.`
@@ -399,12 +399,14 @@ $$
 
 ### F4. mathematical-expression · PDF p.715 · `high`
 
-$$
-, \zeta , \zeta ^{2}, . . . , \zeta ^{n - 1}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, ζ, ζ2, . . . , ζn-1`
-- **Context:** Indeed, if we write 1, ζ, ζ2, . . . , ζn-1for the nth roots
+```text
+, \zeta , \zeta ^{2}, . . . , \zeta ^{n - 1}
+```
+
+- **Source transcription:** `, ζ, ζ2,..., ζn-1`
+- **Context:** Indeed, if we write 1, ζ, ζ2,..., ζn-1for the nth roots
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.715 · `high`
@@ -414,7 +416,7 @@ $$
 $$
 
 - **Source transcription:** `(z -y)(z -ζy)(z -ζ2y) · · · (z -ζn-1y).`
-- **Context:** Indeed, if we write 1, ζ, ζ2, . . . , ζn-1for the nth roots of 1, then we can factorize it as Therefore, if xn+ yn= znthen we have two rather different-looking factorizations of xninside the ring
+- **Context:** Indeed, if we write 1, ζ, ζ2,..., ζn-1for the nth roots of 1, then we can factorize it as Therefore, if xn+ yn= znthen we have two rather different-looking factorizations of xninside the ring
 - **Transcription note:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.715 · `high`
@@ -460,11 +462,11 @@ $$
 ### F10. transform · PDF p.715 · `high`
 
 $$
-f(q) = a_{1}(f )q + a_{2}(f )q^{2} + a_{3}(f )q^{3} + \cdot \cdot \cdot .
+f(q) = a_{1}(f )q + a_{2}(f )q^{2} + a_{3}(f )q^{3} + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `f(q) = a1(f )q + a2(f )q2+ a3(f )q3+ · · · .`
-- **Context:** associated with each modular form f is a fourier series [III.27] that takes the form Let us call an elliptic curve E modular if there is a modular form f such that ap(E) = ap(f ) for all but finitely
+- **Source transcription:** `f(q) = a1(f)q + a2(f)q2+ a3(f)q3+ · · ·.`
+- **Context:** associated with each modular form f is a fourier series [III.27] that takes the form Let us call an elliptic curve E modular if there is a modular form f such that ap(E) = ap(f) for all but finitely
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.715 · `high`
@@ -473,8 +475,8 @@ $$
 a_{p}(E) = a_{p}(f )
 $$
 
-- **Source transcription:** `ap(E) = ap(f )`
-- **Context:** ular form f such that ap(E) = ap(f ) for all but finitely
+- **Source transcription:** `ap(E) = ap(f)`
+- **Context:** ular form f such that ap(E) = ap(f) for all but finitely
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.716 · `medium`
@@ -489,9 +491,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.716 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y^{2} + y = x^{3} -x^{2} -10x -
-$$
+```
 
 - **Source transcription:** `y2+ y = x3-x2-10x -`
 - **Context:** tic curve y2+ y = x3-x2-10x -20, then there is
@@ -539,9 +543,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.716 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{c d}
-$$
+```
 
 - **Source transcription:** `c d)`
 - **Context:** [0, 1] to R such that g(0) ⩽0 and g(1) ⩾0, then there which consists of all matrices (a b must be some x such that g(x) = 0.) and d are integers, c is a multiple of 11, and the deter-
@@ -549,9 +555,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.716 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g(x) = 0.)
-$$
+```
 
 - **Source transcription:** `g(x) = 0.)`
 - **Context:** must be some x such that g(x) = 0.)
@@ -572,7 +580,7 @@ $$
 
 ### T1. Theorem · PDF p.714-716 · `high`
 
-Fermat’s Last Theorem Many people, even if they are not mathematicians, are aware of the existence of Pythagorean triples : that is, triples of positive integers (x, y, z) such that x 2 + y 2 = z 2 .
+Fermat’s Last Theorem Many people, even if they are not mathematicians, are aware of the existence of Pythagorean triples : that is, triples of positive integers (x, y, z) such that x 2 + y 2 = z 2.
 
 ### T2. Theorem · PDF p.714-716 · `high`
 
@@ -588,7 +596,7 @@ The first serious connection between Fermat’s last theorem and more general ma
 
 ### T5. Theorem · PDF p.714-716 · `high`
 
-An important observation that had been made by Euler is that it can be fruitful to study Fermat’s last theorem in larger rings [III.81 §1], since these, if appropriately chosen, allow one to factorize the polynomial z n - y n .
+An important observation that had been made by Euler is that it can be fruitful to study Fermat’s last theorem in larger rings [III.81 §1], since these, if appropriately chosen, allow one to factorize the polynomial z n - y n.
 
 ### T6. Theorem · PDF p.714-716 · `high`
 
@@ -600,7 +608,7 @@ This connected Fermat’s last theorem with ideas that have belonged to the main
 
 ### T8. Theorem · PDF p.714-716 · `high`
 
-Theorems and Problems It turned out that more complicated ideas could be used for individual irregular primes, and eventually an algorithm was developed that could check for any given n whether Fermat’s last theorem was true for that n .
+Theorems and Problems It turned out that more complicated ideas could be used for individual irregular primes, and eventually an algorithm was developed that could check for any given n whether Fermat’s last theorem was true for that n.
 
 ### T9. Theorem · PDF p.714-716 · `high`
 
@@ -608,7 +616,7 @@ By the late twentieth century, the theorem had been verified for all exponents u
 
 ### T10. Conjecture · PDF p.714-716 · `high`
 
-Wiles did not study Fermat’s last theorem directly, but instead solved an important special case of the Shimura-Taniyama-Weil conjecture , which connects elliptic curves [III.21] and modular forms [III.59].
+Wiles did not study Fermat’s last theorem directly, but instead solved an important special case of the Shimura-Taniyama-Weil conjecture, which connects elliptic curves [III.21] and modular forms [III.59].
 
 ### T11. Conjecture · PDF p.714-716 · `high`
 
@@ -647,7 +655,7 @@ The full conjecture was proved a few years later, by Christophe Breuil, Brian Co
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 715
-> the values of a n (E) for composite n . Modular forms are holomorphic functions [I.3 §5.6] with certain periodicity properties defined on the upper half-plane;
+> the values of a n (E) for composite n. Modular forms are holomorphic functions [I.3 §5.6] with certain periodicity properties defined on the upper half-plane;
 
 ### R2. Determinants (III.15)
 
@@ -663,7 +671,7 @@ The full conjecture was proved a few years later, by Christophe Breuil, Brian Co
 - **Graph node:** `concept-elliptic-curves`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 715
-> case of the Shimura-Taniyama-Weil conjecture , which connects elliptic curves [III.21] and modular forms [III.59]. The first hint that elliptic curves might be rel-
+> case of the Shimura-Taniyama-Weil conjecture, which connects elliptic curves [III.21] and modular forms [III.59]. The first hint that elliptic curves might be rel-
 
 ### R4. The Fourier Transform (III.27)
 
@@ -671,7 +679,7 @@ The full conjecture was proved a few years later, by Christophe Breuil, Brian Co
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 715
-> associated with each modular form f is a fourier series [III.27] that takes the form f(q) = a 1 (f )q + a 2 (f )q 2 + a 3 (f )q 3 + · · · .
+> associated with each modular form f is a fourier series [III.27] that takes the form f(q) = a 1 (f)q + a 2 (f)q 2 + a 3 (f)q 3 + · · ·.
 
 ### R5. Modular Forms (III.59)
 
@@ -687,7 +695,7 @@ The full conjecture was proved a few years later, by Christophe Breuil, Brian Co
 - **Graph node:** `section-concept-rings-ideals-modules-1-rings-f9476d9`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 715
-> that it can be fruitful to study Fermat’s last theorem in larger rings [III.81 §1], since these, if appropriately chosen, allow one to factorize the polynomial z n - y n .
+> that it can be fruitful to study Fermat’s last theorem in larger rings [III.81 §1], since these, if appropriately chosen, allow one to factorize the polynomial z n - y n.
 
 ### R7. Ideals (III.81 §2)
 
@@ -719,7 +727,7 @@ The full conjecture was proved a few years later, by Christophe Breuil, Brian Co
 - **Graph node:** `section-field-algebraic-numbers-7-class-numbers-and-the-unique-factorization-prope-7135c62`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 715
-> prove Fermat’s last theorem for every prime number p that was not a factor of the class number [IV.1 §7] of the corresponding ring. He called such primes regular .
+> prove Fermat’s last theorem for every prime number p that was not a factor of the class number [IV.1 §7] of the corresponding ring. He called such primes regular.
 
 ### R11. Arithmetic Geometry (IV.5)
 

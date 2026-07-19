@@ -217,7 +217,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The equations modeled by the Laplace equation are called elliptic , while those modeled by the wave equation are called hyperbolic .
+> The equations modeled by the Laplace equation are called elliptic, while those modeled by the wave equation are called hyperbolic.
 
 ### D2. dispersive
 
@@ -228,7 +228,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The general classes of equations that they resemble are called parabolic and dispersive , respectively.
+> The general classes of equations that they resemble are called parabolic and dispersive, respectively.
 
 ### D3. 椭圆
 
@@ -283,7 +283,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that for any smooth initial data u 0 , u 1 we can find a unique solution of the equation, which depends continuously on u 0 , u 1 .
+> This means that for any smooth initial data u 0, u 1 we can find a unique solution of the equation, which depends continuously on u 0, u 1.
 
 ### D8. hyperbolic
 
@@ -294,7 +294,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One of the most useful classes of hyperbolic equations, which includes most of the important known examples, consists of equations of the form d ∑ A 0 (t, x, u)∂ t u + A i (t, x, u)∂ i u = F(t, x, u), i = 1 u | H = u 0 , (42) where all the coefficients A 0 , A 1 , . . . , A d are symmetric N × N matrices and H is given by ψ(t, x) = 0.
+> One of the most useful classes of hyperbolic equations, which includes most of the important known examples, consists of equations of the form d ∑ A 0 (t, x, u)∂ t u + A i (t, x, u)∂ i u = F(t, x, u), i = 1 u | H = u 0, (42) where all the coefficients A 0, A 1,..., A d are symmetric N × N matrices and H is given by ψ(t, x) = 0.
 
 ### D9. symmetric hyperbolic
 
@@ -305,7 +305,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A system (42) that satisfies these conditions is called symmetric hyperbolic .
+> A system (42) that satisfies these conditions is called symmetric hyperbolic.
 
 ### D10. symmetric hyperbolic
 
@@ -327,12 +327,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By “point” we mean that p is a spacetime point (t, x) ∈ R 1 + d .
+> By “point” we mean that p is a spacetime point (t, x) ∈ R 1 + d.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.492 · `high`
 
@@ -356,9 +356,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.492 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (t, x) =
-$$
+```
 
 - **原始转写:** `ψ(t, x) =`
 - **英文上下文:** spacelike hypersurface ψ(t, x) = 0 (see (41)). However,
@@ -401,17 +403,19 @@ n[u]|_{\partial D} = f
 $$
 
 - **原始转写:** `n[u]|∂D = f`
-- **英文上下文:** n[u]|∂D = f , where n is the exterior unit normal to the
+- **英文上下文:** n[u]|∂D = f, where n is the exterior unit normal to the
 - **转写说明:** clean mathematical typography
 
 ### F8. definition · PDF p.492 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A^{0}(t, x, u)\partial _{t}u +
-$$
+```
 
 - **原始转写:** `A0(t, x, u)∂tu +`
-- **英文上下文:** n[u]|∂D = f , where n is the exterior unit normal to the boundary. This problem is well-posed for all continuous functions f defined on ∂D with zero mean average. A typical problem of general theory is to classify
+- **英文上下文:** n[u]|∂D = f, where n is the exterior unit normal to the boundary. This problem is well-posed for all continuous functions f defined on ∂D with zero mean average. A typical problem of general theory is to classify
 - **转写说明:** expression appears truncated
 
 ### F9. equation-or-identity · PDF p.492 · `high`
@@ -436,9 +440,11 @@ $$
 
 ### F11. matrix · PDF p.492 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A^{0}(t, x, u)\partial _{t}\psi (t, x) +
-$$
+```
 
 - **原始转写:** `A0(t, x, u)∂tψ(t, x) +`
 - **英文上下文:** system is well-posed provided that the matrix ing general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are
@@ -457,7 +463,7 @@ $$
 ### F13. mathematical-expression · PDF p.492 · `high`
 
 $$
-\forall \xi \in \mathbb{R}^{N} .
+\forall \xi \in \mathbb{R}^{N}.
 $$
 
 - **原始转写:** `∀ξ ∈RN.`
@@ -467,7 +473,7 @@ $$
 ### F14. inequality · PDF p.492 · `high`
 
 $$
-(A^{0}\xi , \xi ) \ge c|\xi |^{2}
+(A^{0}\xi, \xi ) \ge c|\xi |^{2}
 $$
 
 - **原始转写:** `(A0ξ, ξ) ⩾c|ξ|2`
@@ -476,9 +482,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.493 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial ^{\alpha}F_{\alpha \beta} =
-$$
+```
 
 - **原始转写:** `∂αFαβ =`
 - **英文上下文:** tions [IV.13 §1.1] ∂αFαβ = 0 or the Yang-Mills equa-
@@ -486,9 +494,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.493 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 D^{\alpha}F_{\alpha \beta} =
-$$
+```
 
 - **原始转写:** `DαFαβ =`
 - **英文上下文:** tions DαFαβ = 0. Finally, the Einstein equations (14) are
@@ -506,9 +516,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.493 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A^{0}(t, x, u_{(n - 1 )} )\partial _{t}u_{(n)} +
-$$
+```
 
 - **原始转写:** `A0(t, x, u(n-1))∂tu(n) +`
 - **英文上下文:** d \sum Ai(t, x, u(n-1))∂iu(n) i=1
@@ -516,9 +528,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.493 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = F(t, x, u_{i = 1}A_{i}(t, x, u_{(n - 1 )}),_{(n - 1 )} )\partial _{i}u_{(n)}
-$$
+```
 
 - **原始转写:** `= F(t, x, ui=1Ai(t, x, u(n-1)),(n-1))∂iu(n)`
 - **英文上下文:** \sum A0(t, x, u(n-1))∂tu(n) + u(n)|H = u0. Notice that at each stage of the iteration we have to
@@ -657,7 +671,7 @@ $$
 ### F33. mathematical-expression · PDF p.493 · `high`
 
 $$
-(t, x) \in \mathbb{R}^{1 + d} .
+(t, x) \in \mathbb{R}^{1 + d}.
 $$
 
 - **原始转写:** `(t, x) ∈R1+d.`
@@ -707,7 +721,7 @@ $$
 
 **中文导读：** 这是“Standard Classification”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As a consequence of our propagation-of-singularities principle, we deduce, heuristically at least, the following general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are smooth (or real analytic) in the interior of D , whatever the degree of smoothness of the boundary conditions.
+> As a consequence of our propagation-of-singularities principle, we deduce, heuristically at least, the following general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are smooth (or real analytic) in the interior of D, whatever the degree of smoothness of the boundary conditions.
 
 ### T3. 定理 · PDF p.491-494 · `high`
 
@@ -749,13 +763,13 @@ $$
 
 **中文导读：** 这是“Standard Classification”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The formula allows us to conclude that if the initial data at t = 0 is zero outside a ball B a (x 0 ) of radius a > 0 centered at x 0 ∈ R 3 , then at time t > 0 the solution u is zero outside the ball B a + ct (x 0 ) .
+> The formula allows us to conclude that if the initial data at t = 0 is zero outside a ball B a (x 0) of radius a > 0 centered at x 0 ∈ R 3, then at time t > 0 the solution u is zero outside the ball B a + ct (x 0).
 
 ### T10. 理论陈述 · PDF p.491-494 · `medium`
 
 **中文导读：** 这是“Standard Classification”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, one can show that if the coefficients a ij and f are smooth (or real analytic), then the solution u must be smooth (or real analytic in x ) for t > t 0 even if the initial data u 0 is not smooth, which is consistent with our propagation-of-singularities principle.
+> For example, one can show that if the coefficients a ij and f are smooth (or real analytic), then the solution u must be smooth (or real analytic in x) for t > t 0 even if the initial data u 0 is not smooth, which is consistent with our propagation-of-singularities principle.
 
 
 ## 数学概念清单

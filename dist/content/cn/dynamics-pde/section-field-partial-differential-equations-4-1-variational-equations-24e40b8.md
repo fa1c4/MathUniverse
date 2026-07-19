@@ -179,7 +179,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In other words, if T : R 1 + 3 → R 1 + 3 is a function that does not change the metric and we define a new function by ψ(t, x) = φ(T(t, x)) , then L [φ] = L [ψ] and S [φ] = S [ψ] .
+> In other words, if T : R 1 + 3 → R 1 + 3 is a function that does not change the metric and we define a new function by ψ(t, x) = φ(T(t, x)), then L [φ] = L [ψ] and S [φ] = S [ψ].
 
 ### D2. compact variation
 
@@ -190,18 +190,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To deal with this problem, we define a compact variation of φ to be a smooth oneparameter family of functions φ (s) : R 1 + 3 → R , defined for each s in some interval ( - ϵ, ϵ) , such that φ ( 0 ) (x) = R 3 and φ (s) (x) = φ(x) for φ(x) for every x ∈ every (s, x) outside some bounded subset of R 1 + 3 .
+> To deal with this problem, we define a compact variation of φ to be a smooth oneparameter family of functions φ (s) : R 1 + 3 → R, defined for each s in some interval (- ϵ, ϵ), such that φ (0) (x) = R 3 and φ (s) (x) = φ(x) for φ(x) for every x ∈ every (s, x) outside some bounded subset of R 1 + 3.
 
 ### D3. compact variation
 
 - **英文术语:** compact variation
 - **证据位置:** PDF p.501-502; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“compact variation”：, for any compact variation φ (s) of φ , we have d d s S [φ (s) ] = 0 . s = 0 The variational principle。
+**中文结构化表述：** 当满足以下条件时，称该对象为“compact variation”：, for any compact variation φ (s) of φ, we have d d s S [φ (s)] = 0. s = 0 The variational principle。
 
 **原文严谨表述：**
 
-> A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ , we have d d s S [φ (s) ] = 0 . s = 0 The variational principle.
+> A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ, we have d d s S [φ (s)] = 0. s = 0 The variational principle.
 
 ### D4. total 能量
 
@@ -212,7 +212,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E( 0 ), (57) where the quantity E(t) , which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t .
+> (The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E(0), (57) where the quantity E(t), which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t.
 
 ### D5. coercive
 
@@ -223,12 +223,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Indeed, if the energy of the initial data at t = 0 is finite (that is, if E( 0 ) < ∞ ), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E( 0 ). Σ t i = 1 We say that the energy identity (57) is coercive , which means that it leads to an absolute bound on all solutions with finite initial energy.
+> Indeed, if the energy of the initial data at t = 0 is finite (that is, if E(0) < ∞), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E(0). Σ t i = 1 We say that the energy identity (57) is coercive, which means that it leads to an absolute bound on all solutions with finite initial energy.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.501 · `high`
 
@@ -242,9 +242,11 @@ $$
 
 ### F2. transform · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S[\phi ] =
-$$
+```
 
 - **原始转写:** `S[φ] =`
 - **英文上下文:** integral: R3+1 L[φ]. Notice that both L[φ] and S[φ] are invariant under translations and Lorentz transformations. In other
@@ -262,9 +264,11 @@ $$
 
 ### F4. definition · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S\psi (t, x)[\psi ]. = \phi (T(t, x)), then L[\phi ] = L[\psi ] and S[\phi ] =
-$$
+```
 
 - **原始转写:** `Sψ(t, x)[ψ]. = φ(T(t, x)), then L[φ] = L[ψ] and S[φ] =`
 - **英文上下文:** words, if T : R1+3→R1+3is a function that does not change the metric and we define a new function by We shall consider a function φ that minimizes the action integral. From this we wish to deduce that the
@@ -282,9 +286,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi ^{( 0 )} (x) =
-$$
+```
 
 - **原始转写:** `φ(0)(x) =`
 - **英文上下文:** for each s in some interval (-ϵ, ϵ), such that φ(0)(x) =
@@ -303,7 +309,7 @@ $$
 ### F8. definition · PDF p.501 · `high`
 
 $$
-\mathbb{R}^{3} and \phi ^{(s)} (x) = \phi (x)
+\mathbb{R}^{3} \text{and} \phi ^{(s)} (x) = \phi (x)
 $$
 
 - **原始转写:** `R3and φ(s)(x) = φ(x)`
@@ -352,9 +358,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.501 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{s = 0} 0.
-$$
+```
 
 - **原始转写:** `s=0= 0.`
 - **英文上下文:** d dsS[φ(s)] The variational principle. The variational principle, or principle of least action, states that an acceptable
@@ -363,7 +371,7 @@ $$
 ### F14. definition · PDF p.501 · `high`
 
 $$
-L[\phi ] =_{\mu ,\nu = 0} m^{\mu \nu} \partial _{\mu}\phi \partial _{\nu}\phi -V(\phi ),
+L[\phi ] =_{\mu,\nu = 0} m^{\mu \nu} \partial _{\mu}\phi \partial _{\nu}\phi -V(\phi ),
 $$
 
 - **原始转写:** `L[φ] =μ,ν=0mμν∂μφ∂νφ -V(φ),`
@@ -373,7 +381,7 @@ $$
 ### F15. equation-or-identity · PDF p.501 · `high`
 
 $$
-□\phi -V^{′}(\phi ) = 0,
+□\phi -V^{\\text{prime}}(\phi ) = 0,
 $$
 
 - **原始转写:** `□φ -V′(φ) = 0,`
@@ -382,9 +390,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 V(\phi ) =
-$$
+```
 
 - **原始转写:** `V(φ) =`
 - **英文上下文:** some real function of φ such as, for example, V(φ) =
@@ -393,7 +403,7 @@ $$
 ### F17. matrix · PDF p.501 · `high`
 
 $$
-x^{\mu}, \mu = 0, 1, 2, 3, and m^{\mu \nu} = m_{\mu \nu} ,
+x^{\mu}, \mu = 0, 1, 2, 3, \text{and} m^{\mu \nu} = m_{\mu \nu},
 $$
 
 - **原始转写:** `xμ, μ = 0, 1, 2, 3, and mμν= mμν,`
@@ -422,9 +432,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.501 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [_{\mathbb{R} 3 + 1}-m^{\mu \nu} \partial _{\mu}
-$$
+```
 
 - **原始转写:** `R3+1[-mμν∂μ`
 - **英文上下文:** d φ∂νφ -V′(φ)˙ dsS(s)
@@ -433,7 +445,7 @@ $$
 ### F21. mathematical-expression · PDF p.501 · `high`
 
 $$
-\phi \partial _{\nu}\phi -V^{′}(\phi )
+\phi \partial _{\nu}\phi -V^{\\text{prime}}(\phi )
 $$
 
 - **原始转写:** `φ∂νφ -V′(φ)`
@@ -453,7 +465,7 @@ $$
 ### F23. equation-or-identity · PDF p.501 · `high`
 
 $$
-\phi [_{\mathbb{R} 3 + 1}^{s = 0}□\phi -V^{′}(\phi )].
+\phi [_{\mathbb{R} 3 + 1}^{s = 0}□\phi -V^{\\text{prime}}(\phi )].
 $$
 
 - **原始转写:** `s=0R3+1φ[□φ -V′(φ)].`
@@ -473,7 +485,7 @@ $$
 ### F25. mathematical-expression · PDF p.501 · `high`
 
 $$
-c \to \infty .
+c \to \infty.
 $$
 
 - **原始转写:** `c →∞.`
@@ -553,7 +565,7 @@ $$
 ### F33. equation-or-identity · PDF p.502 · `high`
 
 $$
-□\phi -V^{′}(\phi ) = 0, and take V(\phi )
+□\phi -V^{\\text{prime}}(\phi ) = 0, \text{and} take V(\phi )
 $$
 
 - **原始转写:** `□φ -V′(φ) = 0, and take V(φ)`
@@ -597,7 +609,7 @@ $$
 
 **中文导读：** 这是“Variational Equations”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ , we have d d s S [φ (s) ] = 0 . s = 0 The variational principle.
+> A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ, we have d d s S [φ (s)] = 0. s = 0 The variational principle.
 
 ### T2. 理论陈述 · PDF p.501-502 · `medium`
 
@@ -609,7 +621,7 @@ $$
 
 **中文导读：** 这是“Variational Equations”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The variational principle enables us to associate with the given Lagrangian a system of PDEs, obtained from the fact that φ is stationary, called the Euler-Lagrange (55) equations .
+> The variational principle enables us to associate with the given Lagrangian a system of PDEs, obtained from the fact that φ is stationary, called the Euler-Lagrange (55) equations.
 
 ### T4. 理论陈述 · PDF p.501-502 · `medium`
 
@@ -651,13 +663,13 @@ $$
 
 **中文导读：** 这是“Variational Equations”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E( 0 ), (57) where the quantity E(t) , which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t .
+> (The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E(0), (57) where the quantity E(t), which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t.
 
 ### T11. 公式性陈述 · PDF p.501-502 · `medium`
 
 **中文导读：** 这是“Variational Equations”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, if the energy of the initial data at t = 0 is finite (that is, if E( 0 ) < ∞ ), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E( 0 ). Σ t i = 1 We say that the energy identity (57) is coercive , which means that it leads to an absolute bound on all solutions with finite initial energy.
+> Indeed, if the energy of the initial data at t = 0 is finite (that is, if E(0) < ∞), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E(0). Σ t i = 1 We say that the energy identity (57) is coercive, which means that it leads to an absolute bound on all solutions with finite initial energy.
 
 
 ## 数学概念清单

@@ -18,8 +18,7 @@ summary_en: Within “General Relativity and the Einstein Equations,” this sec
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- Christoffel sym-
-- bols
+- Christoffel symbols
 - connection
 - geodesic
 - does not
@@ -46,8 +45,7 @@ keywords:
 - IV.13 §3.3
 - 广义相对论与爱因斯坦方程
 - General Relativity and the Einstein Equations
-- Christoffel sym-
-- bols
+- Christoffel symbols
 - connection
 - geodesic
 - does not
@@ -130,7 +128,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Lorentzian Geometry：complete mathematical theory card
+# Lorentzian Geometry: complete mathematical theory card
 
 > 中文: **Lorentzian Geometry**
 
@@ -150,7 +148,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.510 · `high`
 
@@ -164,9 +162,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.511 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{\mu \nu}\frac{1}{2}g^{\lambda \rho} (\partial _{\mu}g_{\rho \nu} + \partial _{\nu}g_{\mu \rho} -\partial _{\rho}g_{\mu \nu} ).
-$$
+```
 
 - **Source transcription:** `μν= 12gλρ(∂μgρν + ∂νgμρ -∂ρgμν).`
 - **Context:** bols Γλ μνby Here, the numbers gμνare the components of the “inverse metric” of g: that is, they are the unique solu-
@@ -199,7 +199,7 @@ $$
 $$
 
 - **Source transcription:** `∇λTμν = ∂λTμν -Γσ`
-- **Context:** (16) and on covariant 2-tensors by λμTσν -Γ σ λνTμσ .
+- **Context:** (16) and on covariant 2-tensors by λμTσν -Γ σ λνTμσ.
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.511 · `high`
@@ -209,7 +209,7 @@ T_{\lambda \mu \sigma \nu} -Γ \sigma
 $$
 
 - **Source transcription:** `λμTσν -Γ σ`
-- **Context:** and on covariant 2-tensors by ∇λTμν = ∂λTμν -Γσ λνTμσ . (17)
+- **Context:** and on covariant 2-tensors by ∇λTμν = ∂λTμν -Γσ λνTμσ. (17)
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.511 · `high`
@@ -237,7 +237,7 @@ $$
 
 ### T1. Formula / identity · PDF p.510-511 · `medium`
 
-Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors v q at a point q as timelike , null , or spacelike and to define proper times of world lines γ(s) = (x 0 (s), x 1 (s), x 2 (s), x 3 (s)) by the formula (7), but with ⟨ γ ˙ , ˙ γ ⟩ replaced by g μν ˙ x μ x ˙ ν .
+Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors v q at a point q as timelike, null, or spacelike and to define proper times of world lines γ(s) = (x 0 (s), x 1 (s), x 2 (s), x 3 (s)) by the formula (7), but with ⟨ γ ˙, ˙ γ ⟩ replaced by g μν ˙ x μ x ˙ ν.
 
 ### T2. Formula / identity · PDF p.510-511 · `medium`
 
@@ -245,7 +245,7 @@ In view of Minkowski’s formulation of the special relativity principle as the 
 
 ### T3. Theory statement · PDF p.510-511 · `medium`
 
-It is the principle that the equations of physics refer to the space-time coordinates only via geometric quantities naturally associated with g .
+It is the principle that the equations of physics refer to the space-time coordinates only via geometric quantities naturally associated with g.
 
 ### T4. Theory statement · PDF p.510-511 · `medium`
 
@@ -253,7 +253,7 @@ These considerations give a concrete realization to the equivalence principle in
 
 ### T5. Formula / identity · PDF p.510-511 · `medium`
 
-Finally, it is important to remark that for a general metric g , the identity (18) does not imply global conservation laws (11) for “total energy” and “total momentum.” Such laws hold only if g has symmetries.
+Finally, it is important to remark that for a general metric g, the identity (18) does not imply global conservation laws (11) for “total energy” and “total momentum.” Such laws hold only if g has symmetries.
 
 
 ## Mathematical concept inventory

@@ -285,7 +285,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A complete inner product space is called a Hilbert space .
+> A complete inner product space is called a Hilbert space.
 
 ### D4. define
 
@@ -296,7 +296,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The inner product of two functions f and g in L 2 [ 0 , 2 π] is defined to be 2 π f(x)g(x) d x .
+> The inner product of two functions f and g in L 2 [0, 2 π] is defined to be 2 π f(x)g(x) d x.
 
 ### D5. trigonometric 函数
 
@@ -307,12 +307,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means a set of vectors e i with the following three properties: • ∥ e i ∥= 1 for every i ; • ⟨ e i , e j ⟩= 0 whenever i ̸= j ; and • every vector v in the space can be expressed as a i λ i e i . convergent sum of the form The trigonometric functions do not quite form an orthonormal basis of L 2 [ 0 , 2 π] but suitable multiples of them do.
+> This means a set of vectors e i with the following three properties: • ∥ e i ∥= 1 for every i; • ⟨ e i, e j ⟩= 0 whenever i ̸= j; and • every vector v in the space can be expressed as a i λ i e i. convergent sum of the form The trigonometric functions do not quite form an orthonormal basis of L 2 [0, 2 π] but suitable multiples of them do.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.243 · `high`
 
@@ -327,11 +327,11 @@ $$
 ### F2. mathematical-expression · PDF p.243 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . )
+(a_{1}, a_{2}, a_{3},... )
 $$
 
-- **原始转写:** `(a1, a2, a3, . . . )`
-- **英文上下文:** is the set of all sequences (a1, a2, a3, . . . ) such
+- **原始转写:** `(a1, a2, a3,...)`
+- **英文上下文:** is the set of all sequences (a1, a2, a3,...) such
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.243 · `low`
@@ -341,13 +341,13 @@ $$
 $$
 
 - **原始转写:** `|a1|2+ |a2|2+ |a3|2+ · · ·`
-- **英文上下文:** tion of Rnwith the standard scalar product. It is the set of all sequences (a1, a2, a3, . . . ) such converges. The inner product of (a1, a2, a3, . . . ) and (b1, b2, b3, . . . ) is a1b1 + a2b2 + a3b3 + · · ·
+- **英文上下文:** tion of Rnwith the standard scalar product. It is the set of all sequences (a1, a2, a3,...) such converges. The inner product of (a1, a2, a3,...) and (b1, b2, b3,...) is a1b1 + a2b2 + a3b3 + · · ·
 - **转写说明:** expression appears truncated
 
 ### F4. equation-or-identity · PDF p.243 · `high`
 
 $$
-⟨\lambda u + \mu v, w⟩= \lambda ⟨u, w⟩+ \mu ⟨v, w⟩
+\langle \lambda u + \mu v, w\rangle = \lambda \langle u, w\rangle + \mu \langle v, w\rangle
 $$
 
 - **原始转写:** `⟨λu + μv, w⟩= λ⟨u, w⟩+ μ⟨v, w⟩`
@@ -356,18 +356,20 @@ $$
 
 ### F5. inequality · PDF p.243 · `low`
 
-$$
-(b_{1}, b_{2}, b_{3}, . . . ) is a_{1}b_{1} + a_{2}b_{2} + a_{3}b_{3} + \cdot \cdot \cdot
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(b1, b2, b3, . . . ) is a1b1 + a2b2 + a3b3 + · · ·`
-- **英文上下文:** that the infinite sum |a1|2+ |a2|2+ |a3|2+ · · · converges. The inner product of (a1, a2, a3, . . . ) (which can be shown to converge by the cauchyschwarz inequality [V.19]).
+```text
+(b_{1}, b_{2}, b_{3}, . . . ) is a_{1}b_{1} + a_{2}b_{2} + a_{3}b_{3} + \cdot \cdot \cdot
+```
+
+- **原始转写:** `(b1, b2, b3,...) is a1b1 + a2b2 + a3b3 + · · ·`
+- **英文上下文:** that the infinite sum |a1|2+ |a2|2+ |a3|2+ · · · converges. The inner product of (a1, a2, a3,...) (which can be shown to converge by the cauchyschwarz inequality [V.19]).
 - **转写说明:** expression appears truncated
 
 ### F6. equation-or-identity · PDF p.243 · `high`
 
 $$
-⟨u, \lambda v + \mu w⟩= \lambda ⟨u, v⟩+ \mu ⟨u, w⟩.
+\langle u, \lambda v + \mu w\rangle = \lambda \langle u, v\rangle + \mu \langle u, w\rangle.
 $$
 
 - **原始转写:** `⟨u, λv + μw⟩= λ⟨u, v⟩+ μ⟨u, w⟩.`
@@ -407,7 +409,7 @@ $$
 ### F10. equation-or-identity · PDF p.243 · `high`
 
 $$
-and ⟨u, \lambda v \lambda and + \mu \mu w, ⟨\lambda u⟩=+\mu v, w\lambda ¯⟨u, v⟩=⟩+ \lambda ¯\mu ⟨u, w⟨u, w⟩+⟩\mu ⟨v, w⟩,
+\text{and} \langle u, \lambda v \lambda \text{and} + \mu \mu w, \langle \lambda u\rangle =+\mu v, w\lambda ¯\langle u, v\rangle =\rangle + \lambda ¯\mu \langle u, w\langle u, w\rangle +\rangle \mu \langle v, w\rangle,
 $$
 
 - **原始转写:** `and ⟨u, λv λ and + μ μw, ⟨λu⟩=+μv, wλ¯⟨u, v⟩=⟩+ λ ¯μ⟨u, w⟨u, w⟩+⟩μ⟨v, w⟩,`
@@ -417,7 +419,7 @@ $$
 ### F11. definition · PDF p.243 · `medium`
 
 $$
-⟨v, w⟩/∥v∥∥w∥
+\langle v, w\rangle /∥v∥∥w∥
 $$
 
 - **原始转写:** `⟨v, w⟩/∥v∥∥w∥`
@@ -436,9 +438,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.243 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 • ∥• ⟨ee\frac{i}{i}, e∥=_{j}⟩= 1 for every 0 whenever i; i ̸= j
-$$
+```
 
 - **原始转写:** `• ∥• ⟨eeii, e∥=j⟩= 1 for every 0 whenever i; i ̸= j`
 - **英文上下文:** an orthonormal basis. This means a set of vectors ei with the following three properties: • every vector v in the space can be expressed as a iλiei.
@@ -447,7 +451,7 @@ $$
 ### F14. equation-or-identity · PDF p.243 · `high`
 
 $$
-⟨v, w⟩= 0.
+\langle v, w\rangle = 0.
 $$
 
 - **原始转写:** `⟨v, w⟩= 0.`

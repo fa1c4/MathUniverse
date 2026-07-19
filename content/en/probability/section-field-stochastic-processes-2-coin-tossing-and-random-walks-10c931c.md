@@ -155,7 +155,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Coin Tossing and Random Walks：complete mathematical theory card
+# Coin Tossing and Random Walks: complete mathematical theory card
 
 > 中文: **Coin Tossing and Random Walks**
 
@@ -183,12 +183,12 @@ To see what “correspondingly” means here, we appeal to the central limit the
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.671-672; confidence `medium`
 
-That is, the limiting behavior of the distribution of ( 1 / √ n)S n is Gaussian with mean 0 and standard deviation 1.
+That is, the limiting behavior of the distribution of (1 / √ n)S n is Gaussian with mean 0 and standard deviation 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. probability · PDF p.671 · `low`
 
@@ -203,7 +203,7 @@ $$
 ### F2. probability · PDF p.671 · `high`
 
 $$
-k, then S_{n} = k -(n -k) = 2k -n
+k, \text{then} S_{n} = k -(n -k) = 2k -n
 $$
 
 - **Source transcription:** `k, then Sn = k -(n -k) = 2k -n`
@@ -213,7 +213,7 @@ $$
 ### F3. inequality · PDF p.671 · `high`
 
 $$
-m > 0 then S_{m + n} -S_{m} = \varepsilon _{m + 1} +\cdot \cdot \cdot +\varepsilon _{m + n} ,
+m > 0 \text{then} S_{m + n} -S_{m} = \varepsilon _{m + 1} +\cdot \cdot \cdot +\varepsilon _{m + n},
 $$
 
 - **Source transcription:** `m > 0 then Sm+n -Sm = εm+1 +· · ·+εm+n,`
@@ -232,9 +232,11 @@ $$
 
 ### F5. probability · PDF p.671 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1/\sqrt{}n)S_{n}
-$$
+```
 
 - **Source transcription:** `(1/√n)Sn`
 - **Context:** distribution of (1/√n)Sn: the reason it is appropriate
@@ -252,9 +254,11 @@ $$
 
 ### F7. inequality · PDF p.671 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a < (1/\sqrt{}n)S_{n} < b
-$$
+```
 
 - **Source transcription:** `a < (1/√n)Sn < b`
 - **Context:** The precise information that the central limit theorem gives us is that for any real numbers a and b with √ 2π
@@ -282,9 +286,11 @@ $$
 
 ### F10. probability · PDF p.671 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S_{m + n} -
-$$
+```
 
 - **Source transcription:** `Sm+n -`
 - **Context:** standard deviation 1. Since the distribution of Sm+n -
@@ -302,9 +308,11 @@ $$
 
 ### F12. probability · PDF p.671 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1/\sqrt{}n)(S_{m + n} -S_{m} )
-$$
+```
 
 - **Source transcription:** `(1/√n)(Sm+n -Sm)`
 - **Context:** Sm is the same as that of Sn (as we saw earlier), this also tells us the limiting behavior of the distribution of
@@ -329,7 +337,7 @@ To see what “correspondingly” means here, we appeal to the central limit the
 
 ### T2. Theorem · PDF p.671-672 · `high`
 
-The precise information that the central limit theorem gives us is that for any real numbers a and b with a < b , the probability that a < ( 1 / √ n)S n < b tends to b e - x 2 / 2 d x √ 2 π a as n tends to ∞ .
+The precise information that the central limit theorem gives us is that for any real numbers a and b with a < b, the probability that a < (1 / √ n)S n < b tends to b e - x 2 / 2 d x √ 2 π a as n tends to ∞.
 
 
 ## Mathematical concept inventory
@@ -352,7 +360,7 @@ The precise information that the central limit theorem gives us is that for any 
 - **Graph node:** `section-concept-probability-distributions-4-random-variables-mean-and-variance-b470cd0`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 671
-> to divide by √ n is that √ n is the standard deviation [III.71 §4] of S n . This one can think of as its “typical size”: thus, when we divide by it, the “renormalized”
+> to divide by √ n is that √ n is the standard deviation [III.71 §4] of S n. This one can think of as its “typical size”: thus, when we divide by it, the “renormalized”
 
 ### R3. The Normal Distribution and the Central Limit Theorem (III.71 §5)
 

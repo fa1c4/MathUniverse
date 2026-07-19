@@ -126,7 +126,7 @@ relations:
 
 ### PDF p.568 / book p.545
 
-> Being an observable, L0 is recalling from section 2.1.2 that Feynman’s path intediagonalizable on H , which means that any state v ∈ gral in string theory is an integral over moduli spaces.
+> Being an observable, L0 is recalling from section 2.1.2 that Feynman’s path intediagonalizable on H, which means that any state v ∈ gral in string theory is an integral over moduli spaces.
 
 ## Linked knowledge cards
 

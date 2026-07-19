@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - -theory
 - all
-- Baum-
-- Connes conjecture
+- Baum-Connes conjecture
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -47,8 +46,7 @@ keywords:
 - Operator Algebras
 - -theory
 - all
-- Baum-
-- Connes conjecture
+- Baum-Connes conjecture
 source_synopsis_en: ''
 outline: []
 parent: section-field-operator-algebras-4-fredholm-operators-185d738
@@ -136,7 +134,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# K -Theory：complete mathematical theory card
+# K -Theory: complete mathematical theory card
 
 > 中文: **K -Theory**
 
@@ -169,7 +167,7 @@ This follows from the fact that two Fredholm operators are connected by a path o
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.545 · `high`
 
@@ -194,7 +192,7 @@ Remember that, according to the Gelfand-Naimark theorem, the study of (suitable)
 
 ### T3. Conjecture · PDF p.544-545 · `high`
 
-Branches of Mathematics principal organizing problem in this area is the Baum- Connes conjecture , which proposes a description of the K -theory of group C ∗ -algebras in terms of invariants familiar in algebraic topology.
+Branches of Mathematics principal organizing problem in this area is the Baum- Connes conjecture, which proposes a description of the K -theory of group C ∗ -algebras in terms of invariants familiar in algebraic topology.
 
 ### T4. Conjecture · PDF p.544-545 · `high`
 
@@ -216,7 +214,7 @@ Most of the progress on the conjecture to date is the result of work of Gennadi 
 - **Graph node:** `field-algebraic-topology`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 545
-> algebraic topology [IV.6], notably K -theory . Remember that, according to the Gelfand-Naimark theorem,
+> algebraic topology [IV.6], notably K -theory. Remember that, according to the Gelfand-Naimark theorem,
 
 
 ## Verification boundary

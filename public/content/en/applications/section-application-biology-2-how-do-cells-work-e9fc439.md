@@ -122,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# How Do Cells Work?：complete mathematical theory card
+# How Do Cells Work?: complete mathematical theory card
 
 > 中文: **How Do Cells Work?**
 
@@ -143,20 +143,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** homeostasis
 - **Evidence:** PDF p.860-861; confidence `medium`
 
-A brief example of this phenomenon, which is known as homeostasis , will illustrate the problem of “context.” Let us suppose that the chemical reaction above is one step in the pathway for making the thymines necessary for cell division.
+A brief example of this phenomenon, which is known as homeostasis, will illustrate the problem of “context.” Let us suppose that the chemical reaction above is one step in the pathway for making the thymines necessary for cell division.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.860 · `high`
 
 $$
-b^{′}(t) = f (a, b, E) + \cdot \cdot \cdot -\cdot \cdot \cdot .
+b^{\\text{prime}}(t) = f (a, b, E) + \cdot \cdot \cdot -\cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `b′(t) = f (a, b, E) + · · · -· · · .`
+- **Source transcription:** `b′(t) = f (a, b, E) + · · · -· · ·.`
 - **Context:** Introduction How Do Cells Work? is the rate of production, which typically
 - **Transcription note:** clean mathematical typography
 

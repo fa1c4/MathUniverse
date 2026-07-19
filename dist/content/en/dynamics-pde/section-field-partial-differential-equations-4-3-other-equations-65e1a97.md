@@ -19,8 +19,7 @@ summary_en: Within “Partial Differential Equations,” this section develops t
 intuition: ''
 objects:
 - Symmetry Reductions
-- sym-
-- metry reduction
+- symmetry reduction
 - self-similar
 - traveling waves
 - The Newtonian Approximation and Other Limits
@@ -61,8 +60,7 @@ keywords:
 - 偏微分方程
 - Partial Differential Equations
 - Symmetry Reductions
-- sym-
-- metry reduction
+- symmetry reduction
 - self-similar
 - traveling waves
 - The Newtonian Approximation and Other Limits
@@ -161,7 +159,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Other Equations：complete mathematical theory card
+# Other Equations: complete mathematical theory card
 
 > 中文: **Other Equations**
 
@@ -182,7 +180,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** traveling waves
 - **Evidence:** PDF p.503-504; confidence `medium`
 
-For instance, one can assume that they are stationary (that is, that they do not depend on the time variable), spherically symmetric, self-similar (which means that u(t, x) depends only on x/t a ), or traveling waves (which means that u(t, x) depends only on x - vt for some fixed velocity vector v ).
+For instance, one can assume that they are stationary (that is, that they do not depend on the time variable), spherically symmetric, self-similar (which means that u(t, x) depends only on x/t a), or traveling waves (which means that u(t, x) depends only on x - vt for some fixed velocity vector v).
 
 ### D2. Definition 2
 
@@ -194,13 +192,15 @@ Geometric flows such as mean curvature, inverse mean curvature, harmonic maps, G
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.503 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r = |x|
-$$
+```
 
 - **Source transcription:** `r = |x|`
 - **Context:** as functions of t and r = |x|, effectively reducing the
@@ -218,9 +218,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.504 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{t} + uu_{x} =
-$$
+```
 
 - **Source transcription:** `ut + uux =`
 - **Context:** by the simple-minded Burgers equation ut + uux =
@@ -228,9 +230,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.504 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{t} + uu_{x} + u_{xxx} =
-$$
+```
 
 - **Source transcription:** `ut + uux + uxxx =`
 - **Context:** equation ut + uux + uxxx = 0. The nonlinear Schrö-
@@ -239,7 +243,7 @@ $$
 ### F5. mathematical-expression · PDF p.504 · `high`
 
 $$
-N \to \infty .
+N \to \infty.
 $$
 
 - **Source transcription:** `N →∞.`
@@ -255,11 +259,11 @@ The remarkable simplicity of the relativistic equations is a powerful example of
 
 ### T2. Theory statement · PDF p.503-504 · `medium`
 
-In principle, 20 the equations of continuum mechanics, such as the Navier-Stokes equations, could be derived by letting the number of particles N →∞ .
+In principle, 20 the equations of continuum mechanics, such as the Navier-Stokes equations, could be derived by letting the number of particles N →∞.
 
 ### T3. Conjecture · PDF p.503-504 · `high`
 
-They can be used to construct nontrivial stationary solutions to the corresponding stationary systems, in the limit as t →∞ , or to produce foliations with remarkable properties, such as one that was used recently in the proof of a famous conjecture of Penrose.
+They can be used to construct nontrivial stationary solutions to the corresponding stationary systems, in the limit as t →∞, or to produce foliations with remarkable properties, such as one that was used recently in the proof of a famous conjecture of Penrose.
 
 ### T4. Conjecture · PDF p.503-504 · `high`
 

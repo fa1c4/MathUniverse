@@ -213,7 +213,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The same argument shows that any matrix A such that A k = 0 for some k (such matrices are called nilpotent ) must fail to be diagonalizable, unless A is itself the zero matrix.
+> The same argument shows that any matrix A such that A k = 0 for some k (such matrices are called nilpotent) must fail to be diagonalizable, unless A is itself the zero matrix.
 
 ### D3. generalized eigenvector
 
@@ -224,7 +224,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Mathematical Concepts which consists of all generalized eigenvectors with eigenvalue λ .
+> Mathematical Concepts which consists of all generalized eigenvectors with eigenvalue λ.
 
 ### D4. 若尔当标准形
 
@@ -235,7 +235,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The way of breaking up the space is called Jordan normal form , which we shall now describe in more detail.
+> The way of breaking up the space is called Jordan normal form, which we shall now describe in more detail.
 
 ### D5. block
 
@@ -246,7 +246,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Of course, we have to consider eigenvalues other than zero: accordingly, we define a block to be any matrix of the form ⎛ ⎞ λ · · · ⎜⎜⎜⎜⎜⎜⎜⎝ ⎟⎟⎟⎟⎟⎟⎟⎠ λ · · · λ · · · . ... ... ... ... ... ... λ · · · Note that this matrix A , with λI subtracted, is precisely the matrix above, so that (A - λI) n is indeed zero.
+> Of course, we have to consider eigenvalues other than zero: accordingly, we define a block to be any matrix of the form ⎛ ⎞ λ · · · ⎜⎜⎜⎜⎜⎜⎜⎝ ⎟⎟⎟⎟⎟⎟⎟⎠ λ · · · λ · · ·................... λ · · · Note that this matrix A, with λI subtracted, is precisely the matrix above, so that (A - λI) n is indeed zero.
 
 ### D6. block
 
@@ -262,7 +262,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. matrix · PDF p.247 · `high`
 
@@ -296,9 +296,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.247 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (A -\lambda I)x =
-$$
+```
 
 - **原始转写:** `(A -λI)x =`
 - **英文上下文:** vector x such that (A -λI)x = 0, or equivalently that
@@ -331,7 +333,7 @@ $$
 $$
 
 - **原始转写:** `· · ·· · ·· · ·`
-- **英文上下文:** ⎛ ⎞ . ...
+- **英文上下文:** ⎛ ⎞....
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F8. mathematical-expression · PDF p.247 · `medium`
@@ -371,7 +373,7 @@ $$
 $$
 
 - **原始转写:** `· · ·`
-- **英文上下文:** ... Although this matrix is not diagonalizable, its behavior is at least very easy to understand.
+- **英文上下文:**... Although this matrix is not diagonalizable, its behavior is at least very easy to understand.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F12. matrix · PDF p.247 · `high`
@@ -386,9 +388,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.247 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T^{2}(1, 0) =
-$$
+```
 
 - **原始转写:** `T2(1, 0) =`
 - **英文上下文:** “nearly” an eigenvector, since we do have T2(1, 0) =
@@ -401,14 +405,16 @@ $$
 $$
 
 - **原始转写:** `· · ·· · ·`
-- **英文上下文:** ⎛ B1 . ...
+- **英文上下文:** ⎛ B1....
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F15. equation-or-identity · PDF p.248 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(A) =
-$$
+```
 
 - **原始转写:** `P(A) =`
 - **英文上下文:** degree polynomial P(t) such that P(A) = 0) is easy
@@ -471,19 +477,19 @@ $$
 
 **中文导读：** 这是“若尔当标准形”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we have a matrix A , then its characteristic polynomial , namely det (A - tI) , certainly has a root, by the fundamental theorem of algebra [V.13].
+> If we have a matrix A, then its characteristic polynomial, namely det (A - tI), certainly has a root, by the fundamental theorem of algebra [V.13].
 
 ### T2. 理论陈述 · PDF p.246-248 · `medium`
 
 **中文导读：** 这是“若尔当标准形”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The same argument shows that any matrix A such that A k = 0 for some k (such matrices are called nilpotent ) must fail to be diagonalizable, unless A is itself the zero matrix.
+> The same argument shows that any matrix A such that A k = 0 for some k (such matrices are called nilpotent) must fail to be diagonalizable, unless A is itself the zero matrix.
 
 ### T3. 定理 · PDF p.246-248 · `high`
 
 **中文导读：** 这是“若尔当标准形”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Jordan normal form theorem tells us that every matrix can be decomposed into such blocks: that is, a matrix is in Jordan normal form if it is of the form ⎞ ⎛ B 1 · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ B 2 · · · . ... ... ... ...
+> The Jordan normal form theorem tells us that every matrix can be decomposed into such blocks: that is, a matrix is in Jordan normal form if it is of the form ⎞ ⎛ B 1 · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ B 2 · · ·.............
 
 ### T4. 定理 · PDF p.246-248 · `high`
 

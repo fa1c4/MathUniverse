@@ -19,11 +19,8 @@ summary_en: 'Within “Mathematics: An Experimental Science,” this section dev
 intuition: ''
 objects:
 - Mathematics of Computation
-- Mathematics by Experi-
-- 'ment: Plausible Reasoning in the 21st Century'
-- Exper-
-- 'imentation in Mathematics: Computational Paths to Dis-'
-- covery
+- 'Mathematics by Experiment: Plausible Reasoning in the 21st Century'
+- 'Experimentation in Mathematics: Computational Paths to Discovery'
 - American Mathematical Monthly
 - Bulletin of the American
 - Mathematical Society
@@ -62,11 +59,8 @@ keywords:
 - 实验数学
 - 'Mathematics: An Experimental Science'
 - Mathematics of Computation
-- Mathematics by Experi-
-- 'ment: Plausible Reasoning in the 21st Century'
-- Exper-
-- 'imentation in Mathematics: Computational Paths to Dis-'
-- covery
+- 'Mathematics by Experiment: Plausible Reasoning in the 21st Century'
+- 'Experimentation in Mathematics: Computational Paths to Discovery'
 - American Mathematical Monthly
 - Bulletin of the American
 - Mathematical Society
@@ -146,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Conclusions：complete mathematical theory card
+# Conclusions: complete mathematical theory card
 
 > 中文: **Conclusions**
 
@@ -166,7 +160,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.1022 · `high`
 
@@ -174,7 +168,7 @@ $$
 (\mu +(\mu 2 +)(\mu (\mu 3)(\mu + +30630( 3 4 +2(\mu (\mu )(\mu )(\mu 4 + +2 +)(\mu + 6 13 6 +2) 4\mu ) 15))( +2 15)\mu +) 15)
 $$
 
-- **Source transcription:** `(μ +(μ 2 +)(μ(μ 3)(μ + +30630( 3 4 +2(μ(μ)(μ)(μ 4 + +2 +)(μ + 6 13 6 +2) 4μ) 15))( +2 15)μ +) 15)`
+- **Source transcription:** `(μ +(μ 2 +)(μ(μ 3)(μ + +30630(3 4 +2(μ(μ)(μ)(μ 4 + +2 +)(μ + 6 13 6 +2) 4μ) 15))(+2 15)μ +) 15)`
 - **Context:** ⎞ ⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎠
 - **Transcription note:** clean mathematical typography
 

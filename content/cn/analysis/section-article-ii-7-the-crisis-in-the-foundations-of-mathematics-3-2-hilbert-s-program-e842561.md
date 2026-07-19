@@ -189,7 +189,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> Axiomatics, logic, and formalization made it possible to study mathematical theories from a purely mathematical standpoint (hence the name metamathematics ), and Hilbert hoped to establish the consistency of the theories by employing very weak means.
+> Axiomatics, logic, and formalization made it possible to study mathematical theories from a purely mathematical standpoint (hence the name metamathematics), and Hilbert hoped to establish the consistency of the theories by employing very weak means.
 
 ### D4. 逻辑
 

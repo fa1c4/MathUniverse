@@ -166,7 +166,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Compactness：complete mathematical theory card
+# Compactness: complete mathematical theory card
 
 > 中文: **Compactness**
 
@@ -187,49 +187,49 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** satisfiable
 - **Evidence:** PDF p.662-663; confidence `high`
 
-Compactness A theory T is called satisfiable if there are structures that satisfy all of the sentences in T (that is, if T has a model), and we call T consistent if we cannot derive a contradiction from T .
+Compactness A theory T is called satisfiable if there are structures that satisfy all of the sentences in T (that is, if T has a model), and we call T consistent if we cannot derive a contradiction from T.
 
 ### D2. satisfiable
 
 - **Chinese term:** satisfiable
 - **Evidence:** PDF p.662-663; confidence `medium`
 
-The reason this is true is that if T is not satisfiable then it is inconsistent (as we have just seen), which means that a contradiction can be proved from T .
+The reason this is true is that if T is not satisfiable then it is inconsistent (as we have just seen), which means that a contradiction can be proved from T.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.662-663; confidence `medium`
 
-We also extend our earlier notation M 2 φ from single formulas to collections of formulas, so if M is an L -structure and T is an L -theory, then M 2 T means that every sentence of T is true in M , or in other words that M is a model of T .
+We also extend our earlier notation M 2 φ from single formulas to collections of formulas, so if M is an L -structure and T is an L -theory, then M 2 T means that every sentence of T is true in M, or in other words that M is a model of T.
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.662-663; confidence `medium`
 
-There exists an L exp -structure M containing an infinite element a (which means that a > 1 , a > 1 + 1 , a > 1 + 1 + 1 , etc.), such that M 2 Th ( R exp ) .
+There exists an L exp -structure M containing an infinite element a (which means that a > 1, a > 1 + 1, a > 1 + 1 + 1, etc.), such that M 2 Th (R exp).
 
 ### D5. Definition 5
 
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.662-663; confidence `medium`
 
-To prove this, we add one more constant symbol c to our language and consider the theory T that consists of all the statements of Th ( R exp ) (that is, all true statements about R exp ), together with the infinite sequence of statements c > 1, c > 1 + 1, c > 1 + 1 + 1, and so on.
+To prove this, we add one more constant symbol c to our language and consider the theory T that consists of all the statements of Th (R exp) (that is, all true statements about R exp), together with the infinite sequence of statements c > 1, c > 1 + 1, c > 1 + 1 + 1, and so on.
 
 ### D6. infinitesimal
 
 - **Chinese term:** infinitesimal
 - **Evidence:** PDF p.662-663; confidence `medium`
 
-The element 1 /a will be an infinitesimal element of M (which means that it satisfies statements that effectively say that it is smaller than 1 /n for every positive integer n ).
+The element 1 /a will be an infinitesimal element of M (which means that it satisfies statements that effectively say that it is smaller than 1 /n for every positive integer n).
 
 ### D7. theory of finite
 
 - **Chinese term:** 有限的理论
 - **Evidence:** PDF p.662-663; confidence `medium`
 
-We call T the theory of finite fields .
+We call T the theory of finite fields.
 
 ### D8. Definition 8
 
@@ -241,7 +241,7 @@ To prove it, we look at the theory T ′ that consists of T together with the st
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.662 · `high`
 
@@ -255,9 +255,11 @@ $$
 
 ### F2. inequality · PDF p.662 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c > 1 + 1 +
-$$
+```
 
 - **Source transcription:** `c > 1 + 1 +`
 - **Context:** c > 1 + 1 + 1, and so on. If Δ is any finite subset of T,
@@ -275,9 +277,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n = d =
-$$
+```
 
 - **Source transcription:** `n = d =`
 - **Context:** our attention to the case n = d = 2. This is just for
@@ -290,14 +294,16 @@ F_{i} = a_{i}X^{2} + b_{i}Y^{2} + c_{i}XY + d_{i}X + e_{i}Y + f_{i}.
 $$
 
 - **Source transcription:** `Fi = aiX2+ biY2+ ciXY + diX + eiY + fi.`
-- **Context:** notational simplicity: the proof is almost identical in larger cases. For each i between 1 and m let For each k write down a formula φk that asserts that there are no polynomials G1, . . . , Gm with degree at
+- **Context:** notational simplicity: the proof is almost identical in larger cases. For each i between 1 and m let For each k write down a formula φk that asserts that there are no polynomials G1,..., Gm with degree at
 - **Transcription note:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.663 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = L(+, \cdot , 0, 1)
-$$
+```
 
 - **Source transcription:** `= L(+, ·, 0, 1)`
 - **Context:** For another example, let Lrng = L(+, ·, 0, 1) be the
@@ -305,9 +311,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + 1 + \cdot \cdot \cdot + 1 =
-$$
+```
 
 - **Source transcription:** `+ 1 + · · · + 1 =`
 - **Context:** prime) such that 1 + 1 + · · · + 1 = 0 in the field, where
@@ -315,18 +323,20 @@ $$
 
 ### F8. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G_{i}F_{i} =
-$$
+```
 
 - **Source transcription:** `GiFi =`
-- **Context:** no common zero, but it is impossible to find polynomials G1, . . . , Gm such that Hilbert’s Nullstellensatz. Notice that in the above argument we did not say
+- **Context:** no common zero, but it is impossible to find polynomials G1,..., Gm such that Hilbert’s Nullstellensatz. Notice that in the above argument we did not say
 - **Transcription note:** expression appears truncated
 
 ### F9. equation-or-identity · PDF p.663 · `low`
 
 $$
-+ 1 ̸=
++ 1 \ne
 $$
 
 - **Source transcription:** `+ 1 ̸=`
@@ -336,7 +346,7 @@ $$
 ### F10. equation-or-identity · PDF p.663 · `low`
 
 $$
-+ 1 + 1 ̸=
++ 1 + 1 \ne
 $$
 
 - **Source transcription:** `+ 1 + 1 ̸=`
@@ -350,7 +360,7 @@ g_{i}f_{i} = 1.
 $$
 
 - **Source transcription:** `gifi = 1.`
-- **Context:** d and no common zero, then there are polynomials g1, . . . , gm of degree at most l such that IV. Branches of Mathematics
+- **Context:** d and no common zero, then there are polynomials g1,..., gm of degree at most l such that IV. Branches of Mathematics
 - **Transcription note:** clean mathematical typography
 
 
@@ -358,11 +368,11 @@ $$
 
 ### T1. Theorem · PDF p.662-663 · `high`
 
-But the completeness theorem then tells us that T ⊢ φ for every φ .
+But the completeness theorem then tells us that T ⊢ φ for every φ.
 
 ### T2. Theorem · PDF p.662-663 · `high`
 
-This way of reformulating the completeness theorem has the following simple consequence, called the compactness theorem , which turns out to be surprisingly important, as we shall see.
+This way of reformulating the completeness theorem has the following simple consequence, called the compactness theorem, which turns out to be surprisingly important, as we shall see.
 
 ### T3. Theorem · PDF p.662-663 · `high`
 
@@ -370,7 +380,7 @@ Although the compactness theorem is an easy consequence of the completeness theo
 
 ### T4. Theorem · PDF p.662-663 · `high`
 
-Since we can model every finite subset Δ of T , the compactness theorem tells us that we can model T itself.
+Since we can model every finite subset Δ of T, the compactness theorem tells us that we can model T itself.
 
 ### T5. Theorem · PDF p.662-663 · `high`
 
@@ -382,7 +392,7 @@ The compactness theorem can sometimes be used to show the existence of interesti
 
 ### T7. Theorem · PDF p.662-663 · `high`
 
-( the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.) Proposition.
+(the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.) Proposition.
 
 ### T8. Theory statement · PDF p.662-663 · `medium`
 
@@ -390,7 +400,7 @@ To see how the proposition is proved, we will restrict our attention to the case
 
 ### T9. Formula / identity · PDF p.662-663 · `medium`
 
-For each k write down a formula φ k that asserts that there are no polynomials G 1 , . . . , G m with degree at F i G i .
+For each k write down a formula φ k that asserts that there are no polynomials G 1,..., G m with degree at F i G i.
 
 ### T10. Theory statement · PDF p.662-663 · `medium`
 
@@ -432,7 +442,7 @@ This is because the proof does not actually find a bound: it merely shows that s
 - **Graph node:** `result-fundamental-algebra`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 663
-> polynomial with coefficients in the field has a root in the field. ( the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.)
+> polynomial with coefficients in the field has a root in the field. (the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.)
 
 ### R3. Hilbert’s Nullstellensatz (V.17)
 

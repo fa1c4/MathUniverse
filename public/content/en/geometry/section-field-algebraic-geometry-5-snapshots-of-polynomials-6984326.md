@@ -111,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Snapshots of Polynomials：complete mathematical theory card
+# Snapshots of Polynomials: complete mathematical theory card
 
 > 中文: **Snapshots of Polynomials**
 
@@ -139,12 +139,12 @@ Two complex polynomials f and g have the same complex solutions if and only if t
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.387-388; confidence `medium`
 
-Two polynomials with integer coefficients f and g have the same solutions modulo m for every m if and only if f = ± g .
+Two polynomials with integer coefficients f and g have the same solutions modulo m for every m if and only if f = ± g.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.387 · `high`
 
@@ -158,9 +158,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.387 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 R; if R =
-$$
+```
 
 - **Source transcription:** `R; if R =`
 - **Context:** Consider the equation x2+ y2= R. If R > 0, then the √ real solutions form a circle of radius get only the origin; and if R < 0, we get the empty set.
@@ -168,9 +170,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 R, 0).)
-$$
+```
 
 - **Source transcription:** `R, 0).)`
 - **Context:** they have the same irreducible factors. intersection points with the x-axis are (± If R is a rational number, we can ask about rational We can do even better for polynomials with integer
@@ -178,9 +182,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -y^{2} -1 =
-$$
+```
 
 - **Source transcription:** `x2-y2-1 =`
 - **Context:** coefficients. For instance, x2-y2-1 = 0 and 2(x2-
@@ -188,9 +194,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2} -
-$$
+```
 
 - **Source transcription:** `(x2-`
 - **Context:** coefficients. For instance, x2-y2-1 = 0 and 2(x2-
@@ -198,9 +206,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y^{2} -1) =
-$$
+```
 
 - **Source transcription:** `y2-1) =`
 - **Context:** y2-1) = 0 have the same solutions over the real or
@@ -238,9 +248,11 @@ $$
 
 ### F10. inequality · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 R < 0).
-$$
+```
 
 - **Source transcription:** `R < 0).`
 - **Context:** (like the above real snapshot for R < 0).
@@ -248,9 +260,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x, y) =
-$$
+```
 
 - **Source transcription:** `f(x, y) =`
 - **Context:** multiplicity. What happens with a system f(x, y) =
@@ -258,9 +272,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g(x, y) =
-$$
+```
 
 - **Source transcription:** `g(x, y) =`
 - **Context:** g(x, y) = 0? Geometrically we see two curves in the
@@ -268,9 +284,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -y^{2} -R =
-$$
+```
 
 - **Source transcription:** `x2-y2-R =`
 - **Context:** the hyperbola x2-y2-R = 0 can also be given by
@@ -278,9 +296,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 cx^{2} -cy^{2} -cR =
-$$
+```
 
 - **Source transcription:** `cx2-cy2-cR =`
 - **Context:** an equation cx2-cy2-cR = 0, for any c ≠0. We can
@@ -288,9 +308,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2}-y^{2} -R)^{2} =
-$$
+```
 
 - **Source transcription:** `(x2-y2-R)2=`
 - **Context:** also use the equation (x2-y2-R)2= 0, which we may
@@ -298,9 +320,11 @@ $$
 
 ### F16. definition · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2} -y^{2} -R)(x^{2} + y^{2} + R^{2}) =
-$$
+```
 
 - **Source transcription:** `(x2-y2-R)(x2+ y2+ R2) =`
 - **Context:** can also be used. What about the equation f(x, y) = to the classical declaration that “parallel lines meet at infinity” and the definition of projective planes and at real solutions, this is still just the hyperbola since
@@ -318,9 +342,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -1R, 0) =
-$$
+```
 
 - **Source transcription:** `-1R, 0) =`
 - **Context:** -1R, 0) = 0, but the complex point (
@@ -328,12 +354,14 @@ $$
 
 ### F19. mathematical-expression · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -1R, 0)
-$$
+```
 
 - **Source transcription:** `-1R, 0)`
-- **Context:** that f ( -1R, 0) = 0, but the complex point ( at the most basic level.) is not on the hyperbola x2-y2-R = 0. In general,
+- **Context:** that f (-1R, 0) = 0, but the complex point (at the most basic level.) is not on the hyperbola x2-y2-R = 0. In general,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F20. mathematical-expression · PDF p.388 · `high`
@@ -359,7 +387,7 @@ $$
 ### F22. mathematical-expression · PDF p.388 · `medium`
 
 $$
-c \ne 0. m and
+c \ne 0. m \text{and}
 $$
 
 - **Source transcription:** `c ≠0. m and`
@@ -383,16 +411,16 @@ x^{2} -y^{2} = (x + y)(x -y)
 $$
 
 - **Source transcription:** `x2-y2= (x + y)(x -y)`
-- **Context:** to formulate a basic result, dating back to 1779. is, it cannot be written as the product of other polyno- Bézout’s theorem. Let f1(x), . . . , fn(x) be n polynomials in n variables, and for each i let di be the degree
+- **Context:** to formulate a basic result, dating back to 1779. is, it cannot be written as the product of other polyno- Bézout’s theorem. Let f1(x),..., fn(x) be n polynomials in n variables, and for each i let di be the degree
 - **Transcription note:** clean mathematical typography
 
 ### F25. mathematical-expression · PDF p.388 · `high`
 
 $$
-f_{1}(x), . . . , f_{n}(x) be n
+f_{1}(x),..., f_{n}(x) be n
 $$
 
-- **Source transcription:** `f1(x), . . . , fn(x) be n`
+- **Source transcription:** `f1(x),..., fn(x) be n`
 - **Context:** is, it cannot be written as the product of other polynomials), while x2-y2= (x + y)(x -y) is reducible mials in n variables, and for each i let di be the degree with irreducible factors x + y and x -y. In the lat-
 - **Transcription note:** clean mathematical typography
 
@@ -429,7 +457,7 @@ $$
 ### F29. mathematical-expression · PDF p.388 · `medium`
 
 $$
-m, n and c \ne 0.
+m, n \text{and} c \ne 0.
 $$
 
 - **Source transcription:** `m, n and c ≠0.`
@@ -438,9 +466,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.388 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 xz -y^{2} = y^{3} -z^{2} = x^{3} -
-$$
+```
 
 - **Source transcription:** `xz -y2= y3-z2= x3-`
 - **Context:** the system of equations xz -y2= y3-z2= x3-

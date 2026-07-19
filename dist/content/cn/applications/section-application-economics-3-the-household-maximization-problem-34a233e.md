@@ -173,7 +173,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, we say that the well-being of the household is W(U 1 ( Y 1 ), . . . , U N ( Y N )) , for some function W .
+> That is, we say that the well-being of the household is W(U 1 (Y 1),..., U N (Y N)), for some function W.
 
 ### D2. household maximization 问题
 
@@ -184,7 +184,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is called the household maximization problem .
+> This is called the household maximization problem.
 
 ### D3. sum
 
@@ -206,7 +206,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Assume also that U is a strictly concave function of the Y i , which means that the rate of increase of well-being declines as consumption increases.
+> Assume also that U is a strictly concave function of the Y i, which means that the rate of increase of well-being declines as consumption increases.
 
 ### D5. sum
 
@@ -233,7 +233,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.921 · `high`
 
@@ -258,10 +258,10 @@ $$
 ### F3. equation-or-identity · PDF p.921 · `high`
 
 $$
-Y_{i} = (Y_{i}(1), . . . , Y_{i}(M))
+Y_{i} = (Y_{i}(1),..., Y_{i}(M))
 $$
 
-- **原始转写:** `Yi = (Yi(1), . . . , Yi(M))`
+- **原始转写:** `Yi = (Yi(1),..., Yi(M))`
 - **英文上下文:** (e.g., food eaten or clothing worn) and Yi(j) < 0 if j is supplied by i (e.g., labor). Now consider the vector the goods and services consumed or supplied by i. Yi is a point in RM—the Euclidean space of M dimensions.
 - **转写说明:** clean mathematical typography
 
@@ -277,29 +277,33 @@ $$
 
 ### F5. mathematical-expression · PDF p.921 · `low`
 
-$$
-N-dimensional vector, (U_{1}(Y_{1}), . . . , U_{N} (Y_{N} )
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `N-dimensional vector, (U1(Y1), . . . , UN(YN)`
+```text
+N-dimensional vector, (U_{1}(Y_{1}), . . . , U_{N} (Y_{N} )
+```
+
+- **原始转写:** `N-dimensional vector, (U1(Y1),..., UN(YN)`
 - **英文上下文:** well-beings of the members of the household can be collected together so that they themselves form household’s well-being is dependent in some way on this vector. That is, we say that the well-being of the
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. mathematical-expression · PDF p.921 · `high`
 
 $$
-W(U_{1}(Y_{1}), . . . , U_{N} (Y_{N} ))
+W(U_{1}(Y_{1}),..., U_{N} (Y_{N} ))
 $$
 
-- **原始转写:** `W(U1(Y1), . . . , UN(YN))`
+- **原始转写:** `W(U1(Y1),..., UN(YN))`
 - **英文上下文:** household’s well-being is dependent in some way on this vector. That is, we say that the well-being of the tion W. (Utilitarian philosophers have argued that W is simply the sum of the Ui.) We also make the natural
 - **转写说明:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.921 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 U_{i}).
-$$
+```
 
 - **原始转写:** `Ui).`
 - **英文上下文:** (which is certainly the case if W is the sum of the Ui).
@@ -307,12 +311,14 @@ $$
 
 ### F8. mathematical-expression · PDF p.921 · `low`
 
-$$
-Y_{1}, . . . , Y_{N} ). Y
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `Y1, . . . , YN). Y`
-- **英文上下文:** Let Y denote the sequence (Y1, . . . , YN). Y is a point in
+```text
+Y_{1}, . . . , Y_{N} ). Y
+```
+
+- **原始转写:** `Y1,..., YN). Y`
+- **英文上下文:** Let Y denote the sequence (Y1,..., YN). Y is a point in
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F9. mathematical-expression · PDF p.921 · `high`
@@ -327,9 +333,11 @@ $$
 
 ### F10. inequality · PDF p.922 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P (\ge 0
-$$
+```
 
 - **原始转写:** `P (⩾0`
 - **英文上下文:** plicity, a static, deterministic world. Let P (⩾0) be the
@@ -337,9 +345,11 @@ $$
 
 ### F11. inequality · PDF p.922 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M (\ge 0
-$$
+```
 
 - **原始转写:** `M (⩾0`
 - **英文上下文:** vector of market prices and let M (⩾0) be the vector
@@ -378,7 +388,7 @@ $$
 
 **中文导读：** 这是“The Household Maximization Problem”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If F is a convex set and W is a concave function of Y , those conditions are both necessary and sufficient.
+> If F is a convex set and W is a concave function of Y, those conditions are both necessary and sufficient.
 
 ### T3. 理论陈述 · PDF p.920-922 · `medium`
 

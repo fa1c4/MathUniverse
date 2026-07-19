@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction and History：complete mathematical theory card
+# Introduction and History: complete mathematical theory card
 
 > 中文: **Introduction and History**
 
@@ -138,14 +138,14 @@ Suppose that a message to be enciphered consists of a piece of English text.
 - **Chinese term:** key
 - **Evidence:** PDF p.910; confidence `high`
 
-The information needed to do this is called the key .
+The information needed to do this is called the key.
 
 ### D3. key management
 
 - **Chinese term:** key management
 - **Evidence:** PDF p.910; confidence `high`
 
-Making sure that keys are known only by the right people is called key management .
+Making sure that keys are known only by the right people is called key management.
 
 
 ## Formulae and mathematical expressions

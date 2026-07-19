@@ -114,7 +114,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Stability：complete mathematical theory card
+# Stability: complete mathematical theory card
 
 > 中文: **Stability**
 
@@ -149,7 +149,7 @@ It is called asymptotically stable if all sufficiently close orbits approach it 
 - **Chinese term:** it fixed 点
 - **Evidence:** PDF p.518; confidence `medium`
 
-Since G( 0 ) = 0, this orbit has period 1, and we call it a fixed point .
+Since G(0) = 0, this orbit has period 1, and we call it a fixed point.
 
 
 ## Formulae and mathematical expressions

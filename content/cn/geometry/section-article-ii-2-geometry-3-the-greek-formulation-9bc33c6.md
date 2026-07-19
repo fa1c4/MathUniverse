@@ -222,7 +222,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“The Greek Formulation”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The correct conclusion to be derived from Proclus’s attempt is not that the parallel postulate is a theorem, but rather that, given the core of the Elements , the parallel postulate is equivalent to the statement that lines that do not meet also do not diverge.
+> The correct conclusion to be derived from Proclus’s attempt is not that the parallel postulate is a theorem, but rather that, given the core of the Elements, the parallel postulate is equivalent to the statement that lines that do not meet also do not diverge.
 
 
 ## 数学概念清单

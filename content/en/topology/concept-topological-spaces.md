@@ -29,8 +29,7 @@ objects:
 - basis
 - open balls
 - convolution
-- con-
-- nected
+- connected
 - compact
 key_ideas: []
 questions:
@@ -68,8 +67,7 @@ keywords:
 - basis
 - open balls
 - convolution
-- con-
-- nected
+- connected
 - compact
 source_synopsis_en: Topological Spaces is presented as a central concept associated with Topology. The knowledge card records
   its mathematical role, motivating questions, representative structure, and links to neighboring topics.
@@ -221,7 +219,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Topological Spaces：complete mathematical theory card
+# Topological Spaces: complete mathematical theory card
 
 > 中文: **拓扑空间**
 
@@ -249,7 +247,7 @@ Let us recall a standard definition of what it means for a function f : R → R 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.324-326; confidence `medium`
 
-We say that f is continuous at x if an appropriate δ can be found, regardless of how small ε was chosen to be ( δ is allowed, of course, to depend on ε ).
+We say that f is continuous at x if an appropriate δ can be found, regardless of how small ε was chosen to be (δ is allowed, of course, to depend on ε).
 
 ### D3. Definition 3
 
@@ -263,14 +261,14 @@ And f is said to be continuous if it is continuous at every point x on the real 
 - **Chinese term:** open
 - **Evidence:** PDF p.324-326; confidence `medium`
 
-A set U ⊂ R is said to be open if for any point x in U there is an interval (a, b) that contains x (that is, a < x < b ) and is contained in U .
+A set U ⊂ R is said to be open if for any point x in U there is an interval (a, b) that contains x (that is, a < x < b) and is contained in U.
 
 ### D5. topology
 
 - **Chinese term:** 拓扑
 - **Evidence:** PDF p.324-326; confidence `high`
 
-The collection U is called a topology on X .
+The collection U is called a topology on X.
 
 ### D6. topological
 
@@ -284,35 +282,35 @@ A subset of a topological space is called closed if and only if its complement i
 - **Chinese term:** closed
 - **Evidence:** PDF p.324-326; confidence `medium`
 
-Note that “closed” does not mean “not open”: for example, in the space R , the half-open interval [ 0 , 1 ) is neither open nor closed, and the empty set is both open and closed.
+Note that “closed” does not mean “not open”: for example, in the space R, the half-open interval [0, 1) is neither open nor closed, and the empty set is both open and closed.
 
 ### D8. topological
 
 - **Chinese term:** topological
 - **Evidence:** PDF p.324-326; confidence `high`
 
-For instance, a topological space X is called Hausdorff if, for any two distinct points x 1 and x 2 in X , there are disjoint open sets U 1 and U 2 that III.
+For instance, a topological space X is called Hausdorff if, for any two distinct points x 1 and x 2 in X, there are disjoint open sets U 1 and U 2 that III.
 
 ### D9. topological
 
 - **Chinese term:** topological
 - **Evidence:** PDF p.324-326; confidence `medium`
 
-This means that we can define continuity for functions between topological spaces: if X and Y are two topological spaces and if f : X → Y is a function between them, then we simply define f to be continuous if f - 1 (U) is open for every open set U ⊂ Y .
+This means that we can define continuity for functions between topological spaces: if X and Y are two topological spaces and if f : X → Y is a function between them, then we simply define f to be continuous if f - 1 (U) is open for every open set U ⊂ Y.
 
 ### D10. homeomorphism
 
 - **Chinese term:** homeomorphism
 - **Evidence:** PDF p.324-326; confidence `medium`
 
-A continuous map that has a continuous inverse is known as a homeomorphism .
+A continuous map that has a continuous inverse is known as a homeomorphism.
 
 ### D11. topology
 
 - **Chinese term:** 拓扑
 - **Evidence:** PDF p.324-326; confidence `medium`
 
-For example, is the space S = (( Q × R ) ∪ ( R × Q )) \ ( Q × Q ), which consists of all points with exactly one rational coordinate, connected or not (with the subspace topology)?
+For example, is the space S = ((Q × R) ∪ (R × Q)) \ (Q × Q), which consists of all points with exactly one rational coordinate, connected or not (with the subspace topology)?
 
 ### D12. open set
 
@@ -326,7 +324,7 @@ We say that a space X is connected if there is no decomposition X = U 1 ∪ U 2 
 - **Chinese term:** open 集合
 - **Evidence:** PDF p.324-326; confidence `medium`
 
-We say that X is compact if, given any collection C of open sets U that cover X (i.e., whose union is X ), we may find a finite subcollection { U 1 , . . . , U k } ⊆C that still covers X .
+We say that X is compact if, given any collection C of open sets U that cover X (i.e., whose union is X), we may find a finite subcollection {U 1,..., U k} ⊆C that still covers X.
 
 ### D14. topology
 
@@ -338,12 +336,12 @@ Specializing this definition to R 2 with the usual topology, it can indeed be pr
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.325 · `high`
 
 $$
-x, x^{′}\in X
+x, x^{\\text{prime}}\in X
 $$
 
 - **Source transcription:** `x, x′∈X`
@@ -412,12 +410,14 @@ $$
 
 ### F8. mathematical-expression · PDF p.325 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 U_{i \in I i}).
-$$
+```
 
 - **Source transcription:** `i∈IUi).`
-- **Context:** (Ui)i∈I is a collection of open sets, then so is " • U is closed under taking finite intersections (so if U1, . . . , Uk are open sets, then so is U1 ∩· · · ∩Uk).
+- **Context:** (Ui)i∈I is a collection of open sets, then so is " • U is closed under taking finite intersections (so if U1,..., Uk are open sets, then so is U1 ∩· · · ∩Uk).
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F9. inequality · PDF p.325 · `high`
@@ -432,9 +432,11 @@ $$
 
 ### F10. definition · PDF p.325 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 U_{1} \cap \cdot \cdot \cdot \cap U_{k}).
-$$
+```
 
 - **Source transcription:** `U1 ∩· · · ∩Uk).`
 - **Context:** i∈IUi). • U is closed under taking finite intersections (so if The collection U is called a topology on X. It is easy to verify that the usual open subsets of R satisfy the
@@ -452,9 +454,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.325 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, 1)
-$$
+```
 
 - **Source transcription:** `[0, 1)`
 - **Context:** half-open interval [0, 1) is neither open nor closed, and
@@ -473,11 +477,11 @@ $$
 ### F14. mathematical-expression · PDF p.326 · `high`
 
 $$
-{U_{1}, . . . , U_{k}} \subseteq C
+{U_{1},..., U_{k}} \subseteq C
 $$
 
-- **Source transcription:** `{U1, . . . , Uk} ⊆C`
-- **Context:** {U1, . . . , Uk} ⊆C that still covers X. Specializing this
+- **Source transcription:** `{U1,..., Uk} ⊆C`
+- **Context:** {U1,..., Uk} ⊆C that still covers X. Specializing this
 - **Transcription note:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.326 · `high`
@@ -492,9 +496,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.326 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {(z_{1}, z_{2}) : f_{1}(z_{1}, z_{2}) = f_{2}(z_{1}, z_{2})
-$$
+```
 
 - **Source transcription:** `{(z1, z2) : f1(z1, z2) = f2(z1, z2)`
 - **Context:** sets of the form information. = · · · = fk(z1, z2) = 0}, III.91
@@ -502,12 +508,14 @@ $$
 
 ### F17. equation-or-identity · PDF p.326 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \cdot \cdot \cdot = f_{k}(z_{1}, z_{2}) = 0},
-$$
+```
 
 - **Source transcription:** `= · · · = fk(z1, z2) = 0},`
-- **Context:** information. {(z1, z2) : f1(z1, z2) = f2(z1, z2) III.91 where f1, . . . , fk are polynomials. To show that this
+- **Context:** information. {(z1, z2) : f1(z1, z2) = f2(z1, z2) III.91 where f1,..., fk are polynomials. To show that this
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F18. equation-or-identity · PDF p.326 · `high`
@@ -562,9 +570,11 @@ $$
 
 ### F23. transform · PDF p.326 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Aand^{1} = B A_{1} =^{4} = B_{3} = B_{4} = B_{5} = B_{6} = B_{8} =
-$$
+```
 
 - **Source transcription:** `Aand1 = B A1 =4 = B3 = B4 = B5 = B6 = B8 =`
 - **Context:** notion of a closed and bounded set (in R2, say) to a where A and B are two different sequences, given by given any collection C of open sets U that cover X (i.e., Transforms

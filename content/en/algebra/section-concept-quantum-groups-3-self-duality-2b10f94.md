@@ -150,7 +150,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Self-duality：complete mathematical theory card
+# Self-duality: complete mathematical theory card
 
 > 中文: **Self-duality**
 
@@ -178,12 +178,12 @@ The Fourier transform F : H → H ∗ is defined as ∑ f a e a h F (h) = a and 
 - **Chinese term:** monoidal
 - **Evidence:** PDF p.297-298; confidence `high`
 
-A category of objects with a coherent notion of “tensor product” is called a monoidal (or tensor ) category , and we have seen that this is the case for representations of quantum groups.
+A category of objects with a coherent notion of “tensor product” is called a monoidal (or tensor) category, and we have seen that this is the case for representations of quantum groups.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.297 · `high`
 
@@ -207,9 +207,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.297 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (kG)^{\ast} =
-$$
+```
 
 - **Source transcription:** `(kG)∗=`
 - **Context:** above are dually paired, while if G is finite then (kG)∗=
@@ -247,9 +249,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.297 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(h) =
-$$
+```
 
 - **Source transcription:** `F(h) =`
 - **Context:** fa eah a and has many remarkable properties. A special case is
@@ -267,9 +271,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.297 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 kG ≊k(^
-$$
+```
 
 - **Source transcription:** `kG ≊k(^`
 - **Context:** be Abelian, then kG ≊k(^
@@ -277,9 +283,11 @@ $$
 
 ### F10. transform · PDF p.297 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 kG ≊k(
-$$
+```
 
 - **Source transcription:** `kG ≊k(`
 - **Context:** a Fourier transform F : k(G) →kG for any finite group G, which does not have to be Abelian. If G happens to G), where ^ G is the group of
@@ -287,9 +295,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.298 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -^{2}1.
-$$
+```
 
 - **Source transcription:** `2= -1.`
 - **Context:** the last equality following from the fact that i2= -1.
@@ -318,7 +328,7 @@ $$
 ### F14. definition · PDF p.298 · `high`
 
 $$
-(a, b) and (c, d) is (ac -bd, ad + bc)
+(a, b) \text{and} (c, d) is (ac -bd, ad + bc)
 $$
 
 - **Source transcription:** `(a, b) and (c, d) is (ac -bd, ad + bc)`
@@ -328,7 +338,7 @@ $$
 ### F15. definition · PDF p.298 · `high`
 
 $$
-(a, b) and (c, d) as a + ib and c + id.
+(a, b) \text{and} (c, d) as a + ib \text{and} c + id.
 $$
 
 - **Source transcription:** `(a, b) and (c, d) as a + ib and c + id.`
@@ -340,7 +350,7 @@ $$
 
 ### T1. Formula / identity · PDF p.297-298 · `medium`
 
-One can write out the requirement (i) of a unital algebra H in terms of linear maps m : H ⊗ H → k and η : k → H (here η specifies the identity element of H as the image of 1 ∈ k ) that have to obey some straightforward commutative diagrams.
+One can write out the requirement (i) of a unital algebra H in terms of linear maps m : H ⊗ H → k and η : k → H (here η specifies the identity element of H as the image of 1 ∈ k) that have to obey some straightforward commutative diagrams.
 
 
 ## Mathematical concept inventory

@@ -37,15 +37,13 @@ objects:
 - any
 - algebraic structure
 - rigid motion
-- sym-
-- metry
+- symmetry
 - composed
 - not
 - Abelian
 - under
 - unless those parts interact
-- distribu-
-- tive law
+- distributive law
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -90,15 +88,13 @@ keywords:
 - any
 - algebraic structure
 - rigid motion
-- sym-
-- metry
+- symmetry
 - composed
 - not
 - Abelian
 - under
 - unless those parts interact
-- distribu-
-- tive law
+- distributive law
 - abstractly
 - linear combination
 - basis vectors
@@ -110,8 +106,7 @@ keywords:
 - basis
 - span
 - independent
-- dimen-
-- sion
+- dimension
 - infinite dimensional
 - over
 - ring
@@ -131,8 +126,7 @@ keywords:
 - left coset
 - normal subgroup
 - conjugates
-- sim-
-- ple groups
+- simple groups
 - torus
 - number
 - collapsed
@@ -141,15 +135,12 @@ keywords:
 - functions
 - isomorphism
 - isomorphic
-- ho-
-- automorphism
+- hoautomorphism
 - momorphism
 - Galois groups
-- ker-
-- nel
+- kernel
 - quotient map
-- lin-
-- ear maps
+- linear maps
 - matrix
 - relative to
 - two
@@ -161,8 +152,7 @@ keywords:
 - analysis
 - close
 - define
-- arbi-
-- trarily close
+- arbitrarily close
 - distance
 - limit
 - converges to
@@ -170,11 +160,9 @@ keywords:
 - to
 - as
 - to infinity
-- con-
-- vergent
+- convergent
 - approximate
-- continu-
-- ous
+- continuous
 - however
 - continuous at
 - continuous
@@ -191,8 +179,7 @@ keywords:
 - right now
 - Laplacian
 - equal
-- quad-
-- ratic
+- quadratic
 - conductivity
 - Laplace
 - equation
@@ -202,11 +189,9 @@ keywords:
 - integration
 - integral
 - the fundamental theorem of calculus
-- Cauchy-
-- Riemann equations
+- Cauchy-Riemann equations
 - Heaviside step function
-- com-
-- plex analysis
+- complex analysis
 - holomorphic
 - ear approximation
 - path
@@ -214,12 +199,10 @@ keywords:
 - topology
 - Taylor
 - expansion
-- analytic continua-
-- tion
+- analytic continuation
 - rigid
 - preserve distance
-- transforma-
-- tions
+- transformations
 - special orthogonal group
 - orthogonal group
 - orthogonal map
@@ -1167,7 +1150,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Some Fundamental Mathematical Definitions：complete mathematical theory card
+# Some Fundamental Mathematical Definitions: complete mathematical theory card
 
 > 中文: **Some Fundamental Mathematical Definitions**
 
@@ -1195,28 +1178,28 @@ Some Fundamental Mathematical Definitions However, it is not as easy as one migh
 - **Chinese term:** additive identity
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity , which means that adding zero to any number leaves that number unchanged.
+However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity, which means that adding zero to any number leaves that number unchanged.
 
 ### D3. field
 
 - **Chinese term:** 域
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-This fact, together with some basic properties of the arithmetical operations, means that Q is a field .
+This fact, together with some basic properties of the arithmetical operations, means that Q is a field.
 
 ### D4. number
 
 - **Chinese term:** 数
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-For example, the squares of the numbers 1, 1.4, 1.41, 1.414, 1.4142, 1.41421, . . . , get as close as you like to 2, if you go far enough along the sequence, which is what we mean by saying that the square root of 2 is the infinite decimal 1 .
+For example, the squares of the numbers 1, 1.4, 1.41, 1.414, 1.4142, 1.41421,..., get as close as you like to 2, if you go far enough along the sequence, which is what we mean by saying that the square root of 2 is the infinite decimal 1.
 
 ### D5. argument
 
 - **Chinese term:** argument
 - **Evidence:** PDF p.39-70; confidence `high`
 
-If z = r e i θ with r > 0, then r is called the modulus of z , denoted by | z | , and θ is the argument of z .
+If z = r e i θ with r > 0, then r is called the modulus of z, denoted by | z |, and θ is the argument of z.
 
 ### D6. number
 
@@ -1237,63 +1220,63 @@ A number system consists of some objects (numbers) together with operations (suc
 - **Chinese term:** Abelian
 - **Evidence:** PDF p.39-70; confidence `high`
 
-However, if it is commutative then the group is called Abelian , after the Norwegian mathematician niels henrik abel [VI.33].
+However, if it is commutative then the group is called Abelian, after the Norwegian mathematician niels henrik abel [VI.33].
 
 ### D9. define
 
 - **Chinese term:** define
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-It is the existence of these inverses that allows us to define subtraction and division: x - y means x + ( - y) and x/y means x · ( 1 /y) .
+It is the existence of these inverses that allows us to define subtraction and division: x - y means x + (- y) and x/y means x · (1 /y).
 
 ### D10. field
 
 - **Chinese term:** 域
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-This produces an extended field F ′ , which consists of everything that one can produce from this root and from elements of F using addition and multiplication.
+This produces an extended field F ′, which consists of everything that one can produce from this root and from elements of F using addition and multiplication.
 
 ### D11. field
 
 - **Chinese term:** 域
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-If we do so, then we obtain a new field, which, like C , consists of all combinations of the form a + b i, but now a and b belong to F 3 .
+If we do so, then we obtain a new field, which, like C, consists of all combinations of the form a + b i, but now a and b belong to F 3.
 
 ### D12. rational numbers
 
 - **Chinese term:** 有理数
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-Another example is the √ field Q ( 2 ) , which consists of all numbers of the form √ 2, where now a and b are rational numbers.
+Another example is the √ field Q (2), which consists of all numbers of the form √ 2, where now a and b are rational numbers.
 
 ### D13. scalars
 
 - **Chinese term:** scalars
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-The latter are known as scalars .
+The latter are known as scalars.
 
 ### D14. linear combination
 
 - **Chinese term:** 线性 combination
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-If every vector is a linear combination then we say that the vectors v 1 , v 2 , . . . , v n span V , and if no vector is a linear combination in more than one way then we say that they are independent .
+If every vector is a linear combination then we say that the vectors v 1, v 2,..., v n span V, and if no vector is a linear combination in more than one way then we say that they are independent.
 
 ### D15. number
 
 - **Chinese term:** 数
 - **Evidence:** PDF p.39-70; confidence `high`
 
-The number of elements in a basis is called the dimension of V .
+The number of elements in a basis is called the dimension of V.
 
 ### D16. infinite dimensional
 
 - **Chinese term:** 无限 dimensional
 - **Evidence:** PDF p.39-70; confidence `high`
 
-A vector space that does not have a finite basis is called infinite dimensional .
+A vector space that does not have a finite basis is called infinite dimensional.
 
 ### D17. integers
 
@@ -1307,7 +1290,7 @@ If it is, then the ring itself is said to be commutative—a typical example of 
 - **Chinese term:** 整数
 - **Evidence:** PDF p.39-70; confidence `high`
 
-For instance, the group Z 2 , which consists of all pairs of integers (x, y) , with addition defined by the obvious rule (x, y) + (x ′ , y ′ ) = (x + x ′ , y + y ′ ) , is a “product” of two copies of the group Z .
+For instance, the group Z 2, which consists of all pairs of integers (x, y), with addition defined by the obvious rule (x, y) + (x ′, y ′) = (x + x ′, y + y ′), is a “product” of two copies of the group Z.
 
 ### D19. equivalent
 
@@ -1321,7 +1304,7 @@ Therefore, what our process amounts to is this: two polynomials are equivalent i
 - **Chinese term:** 域
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-The inverse of P is then Q .) In what sense does this mean that we have a field?
+The inverse of P is then Q.) In what sense does this mean that we have a field?
 
 ### D21. equal
 
@@ -1349,28 +1332,28 @@ If we do this, then we must be careful whenever we define functions and binary o
 - **Chinese term:** left coset
 - **Evidence:** PDF p.39-70; confidence `high`
 
-(It is called a left coset of H .) There is a natural candidate for a binary operation ∗ on the set of all left cosets: g 1 H ∗ g 2 H = g 1 g 2 H .
+(It is called a left coset of H.) There is a natural candidate for a binary operation ∗ on the set of all left cosets: g 1 H ∗ g 2 H = g 1 g 2 H.
 
 ### D25. normal subgroup
 
 - **Chinese term:** 正态 subgroup
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-It turns out that this is not always the case: one needs the additional assumption that H is a normal subgroup , which means that if h is any element of H , then ghg - 1 is an element of H for every element g of G .
+It turns out that this is not always the case: one needs the additional assumption that H is a normal subgroup, which means that if h is any element of H, then ghg - 1 is an element of H for every element g of G.
 
 ### D26. normal subgroup
 
 - **Chinese term:** 正态 subgroup
 - **Evidence:** PDF p.39-70; confidence `high`
 
-Elements of the form ghg - 1 are called conjugates of h ; thus, a normal subgroup is a subgroup that is “closed under conjugation.” If H is a normal subgroup, then the set of left cosets forms a group under the binary operation just defined.
+Elements of the form ghg - 1 are called conjugates of h; thus, a normal subgroup is a subgroup that is “closed under conjugation.” If H is a normal subgroup, then the set of left cosets forms a group under the binary operation just defined.
 
 ### D27. all
 
 - **Chinese term:** 所有
 - **Evidence:** PDF p.39-70; confidence `high`
 
-This group is written G/H and is called the quotient of G by H .
+This group is written G/H and is called the quotient of G by H.
 
 ### D28. normal subgroup
 
@@ -1384,21 +1367,21 @@ Therefore, groups G that do not have normal subgroups (other than G itself and t
 - **Chinese term:** ple 群
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-They are called simple groups .
+They are called simple groups.
 
 ### D30. vector space
 
 - **Chinese term:** 向量空间
 - **Evidence:** PDF p.39-70; confidence `high`
 
-A function that preserves structure is called a homomorphism , though homomorphisms of particular mathematical structures often have their own names: for example, a homomorphism of vector spaces is called a linear map.
+A function that preserves structure is called a homomorphism, though homomorphisms of particular mathematical structures often have their own names: for example, a homomorphism of vector spaces is called a linear map.
 
 ### D31. algebraic structure
 
 - **Chinese term:** 代数结构
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-(The proof depends on the fact that the zero in Y has no multiplicative inverse.) In general, if there is an isomorphism between two algebraic structures X and Y , then X and Y are said to be isomorphic (coming from the Greek words for “same” and “shape”).
+(The proof depends on the fact that the zero in Y has no multiplicative inverse.) In general, if there is an isomorphism between two algebraic structures X and Y, then X and Y are said to be isomorphic (coming from the Greek words for “same” and “shape”).
 
 ### D32. algebraic structure
 
@@ -1412,14 +1395,14 @@ Loosely, the word “isomorphic” means “the same in all essential respects,�
 - **Chinese term:** isomorphic
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-What is absolutely not essential is the nature of the objects that have the structure: for example, one group might consist of certain complex numbers, another of integers modulo a prime p , and a third of rotations of a geometrical figure, and they could all turn out to be isomorphic.
+What is absolutely not essential is the nature of the objects that have the structure: for example, one group might consist of certain complex numbers, another of integers modulo a prime p, and a third of rotations of a geometrical figure, and they could all turn out to be isomorphic.
 
 ### D34. Galois groups
 
 - **Chinese term:** 伽罗瓦群
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-The automorphism groups associated with certain field extensions are called Galois groups , and are a vital component of the proof of the insolubility of the quintic [V.21], as well as large parts of algebraic number theory [IV.1].
+The automorphism groups associated with certain field extensions are called Galois groups, and are a vital component of the proof of the insolubility of the quintic [V.21], as well as large parts of algebraic number theory [IV.1].
 
 ### D35. additive identity
 
@@ -1433,42 +1416,42 @@ This is defined to be the set of all elements x of X such that φ(x) is the iden
 - **Chinese term:** ear 映射
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-For this reason they are called linear maps , as was mentioned in the previous subsection.
+For this reason they are called linear maps, as was mentioned in the previous subsection.
 
 ### D37. definition
 
 - **Chinese term:** 定义
 - **Evidence:** PDF p.39-70; confidence `high`
 
-Some Fundamental Mathematical Definitions These numbers can be written in an array, as follows: ⎞ ⎛ a 11 a 12 a 1 n · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ a 21 a 22 a 2 n · · · . ... ... ... ... a m 2 a mn a m 1 · · · An array like this is called a matrix .
+Some Fundamental Mathematical Definitions These numbers can be written in an array, as follows: ⎞ ⎛ a 11 a 12 a 1 n · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ a 21 a 22 a 2 n · · ·............. a m 2 a mn a m 1 · · · An array like this is called a matrix.
 
 ### D38. product
 
 - **Chinese term:** product
 - **Evidence:** PDF p.39-70; confidence `high`
 
-This matrix P is called the product of A and B and is written AB .
+This matrix P is called the product of A and B and is written AB.
 
 ### D39. scalars
 
 - **Chinese term:** scalars
 - **Evidence:** PDF p.39-70; confidence `high`
 
-If V is n dimensional and the scalars come from the field F , then this group is called GL n ( F ) .
+If V is n dimensional and the scalars come from the field F, then this group is called GL n (F).
 
 ### D40. number
 
 - **Chinese term:** 数
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-At the bottom we have real numbers, denoted by x and y .
+At the bottom we have real numbers, denoted by x and y.
 
 ### D41. eigenvalue
 
 - **Chinese term:** eigenvalue
 - **Evidence:** PDF p.39-70; confidence `high`
 
-The scalar in question is called the eigenvalue corresponding to v .
+The scalar in question is called the eigenvalue corresponding to v.
 
 ### D42. analysis
 
@@ -1482,7 +1465,7 @@ The scalar in question is called the eigenvalue corresponding to v .
 - **Chinese term:** approximate
 - **Evidence:** PDF p.39-70; confidence `high`
 
-Moreover, it gives us a way to define what we mean by the “exact length”: suppose that, as we take more and more points, we find that the approximate lengths, in the sense just defined, approach some number l .
+Moreover, it gives us a way to define what we mean by the “exact length”: suppose that, as we take more and more points, we find that the approximate lengths, in the sense just defined, approach some number l.
 
 ### D44. at
 
@@ -1503,7 +1486,7 @@ In both these examples there is a number that we reach by means of better and be
 - **Chinese term:** 数
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-What does it mean to say that these numbers approach a specified real number l ?
+What does it mean to say that these numbers approach a specified real number l?
 
 ### D47. number
 
@@ -1524,7 +1507,7 @@ What would it mean to say that eventually the sequence gets δ -close to l and s
 - **Chinese term:** close
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-It means that from some point onwards, all the a n are δ -close to l .
+It means that from some point onwards, all the a n are δ -close to l.
 
 ### D50. close
 
@@ -1545,7 +1528,7 @@ If you have any collection of mathematical objects and can say what you mean by 
 - **Chinese term:** vergent
 - **Evidence:** PDF p.39-70; confidence `high`
 
-Any sequence that has a limit is called convergent .
+Any sequence that has a limit is called convergent.
 
 ### D53. number
 
@@ -1559,21 +1542,21 @@ Roughly speaking, this means that if two numbers are close, then so are their sq
 - **Chinese term:** to
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-The statement “ x 2 = π 2 to within an accuracy of ϵ ” means that | x 2 - π 2 | < ϵ .
+The statement “ x 2 = π 2 to within an accuracy of ϵ ” means that | x 2 - π 2 | < ϵ.
 
 ### D55. continuous at
 
 - **Chinese term:** 连续在
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-We say that f is continuous at a if ∀ ϵ > 0 ∃ δ > 0 ( | x - a | < δ ⇒| f(x) - f (a) | < ϵ).
+We say that f is continuous at a if ∀ ϵ > 0 ∃ δ > 0 (| x - a | < δ ⇒| f(x) - f (a) | < ϵ).
 
 ### D56. continuous at
 
 - **Chinese term:** 连续在
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-The function f is said to be continuous if it is continuous at every a .
+The function f is said to be continuous if it is continuous at every a.
 
 ### D57. general
 
@@ -1594,14 +1577,14 @@ It can be shown that a function f is continuous if and only if, whenever I.3.
 - **Chinese term:** 一般
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-It means that you can make ϵ(h)/h as small as you like if you make h small enough.) The reason these ideas can be generalized is that the notion of a linear map is much more general than simply a function from R to R of the form g(x) = mx + c .
+It means that you can make ϵ(h)/h as small as you like if you make h small enough.) The reason these ideas can be generalized is that the notion of a linear map is much more general than simply a function from R to R of the form g(x) = mx + c.
 
 ### D60. differentiable
 
 - **Chinese term:** differentiable
 - **Evidence:** PDF p.39-70; confidence `high`
 
-Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u ( x + h ) = u ( x ) + T( h ) + ϵ ( h ) holds, with ϵ ( h ) small relative to h .
+Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u (x + h) = u (x) + T(h) + ϵ (h) holds, with ϵ (h) small relative to h.
 
 ### D61. equation
 
@@ -1615,28 +1598,28 @@ It is one thing to read an equation like this and understand the symbols that ma
 - **Chinese term:** Laplacian
 - **Evidence:** PDF p.39-70; confidence `high`
 
-The symbol Δ , defined by Δ f = ∂ 2 f ∂x 2 + ∂ 2 f ∂y 2 + ∂ 2 f ∂z 2 , is known as the Laplacian .
+The symbol Δ, defined by Δ f = ∂ 2 f ∂x 2 + ∂ 2 f ∂y 2 + ∂ 2 f ∂z 2, is known as the Laplacian.
 
 ### D63. distance
 
 - **Chinese term:** distance
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-Since h and x are both distances, v 2 has dimensions of ( distance / time ) 2 , which means that v represents a speed, which is, in fact, the speed of propagation of the wave.
+Since h and x are both distances, v 2 has dimensions of (distance / time) 2, which means that v represents a speed, which is, in fact, the speed of propagation of the wave.
 
 ### D64. d’Alembertian
 
 - **Chinese term:** d’Alembertian
 - **Evidence:** PDF p.39-70; confidence `high`
 
-Similar considerations yield the three-dimensional wave equation, which is, as one might now expect, ∂ 2 h ∂t 2 = ∂ 2 h ∂x 2 + ∂ 2 h ∂y 2 + ∂ 2 h ∂z 2 , v 2 or, more concisely, ∂ 2 h ∂t 2 = Δ h. v 2 One can be more concise still and write this equation as □ 2 h = 0, where □ 2 h is shorthand for ∂ 2 h Δ h - 1 ∂t 2 . v 2 The operation □ 2 is called the d’Alembertian , after d’alembert [VI.20], who was the first to formulate the wave equation.
+Similar considerations yield the three-dimensional wave equation, which is, as one might now expect, ∂ 2 h ∂t 2 = ∂ 2 h ∂x 2 + ∂ 2 h ∂y 2 + ∂ 2 h ∂z 2, v 2 or, more concisely, ∂ 2 h ∂t 2 = Δ h. v 2 One can be more concise still and write this equation as □ 2 h = 0, where □ 2 h is shorthand for ∂ 2 h Δ h - 1 ∂t 2. v 2 The operation □ 2 is called the d’Alembertian, after d’alembert [VI.20], who was the first to formulate the wave equation.
 
 ### D65. integration
 
 - **Chinese term:** 积分
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-Here, integration simply means the opposite of differentiation: to find the integral of a function f is to find a function g such that g ′ (t) = f(t) .
+Here, integration simply means the opposite of differentiation: to find the integral of a function f is to find a function g such that g ′ (t) = f(t).
 
 ### D66. functions
 
@@ -1650,49 +1633,49 @@ It is known that there is no nice function (which means, roughly speaking, a fun
 - **Chinese term:** 积分
 - **Evidence:** PDF p.39-70; confidence `high`
 
-However, this does not remove the difficulty, since Φ(t) is defined as the integral of e - t 2 / 2 .) In order to define integration in situations like this where antidifferentiation runs into difficulties, we must fall back on messy approximations of the kind discussed earlier.
+However, this does not remove the difficulty, since Φ(t) is defined as the integral of e - t 2 / 2.) In order to define integration in situations like this where antidifferentiation runs into difficulties, we must fall back on messy approximations of the kind discussed earlier.
 
 ### D68. integration
 
 - **Chinese term:** 积分
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-This process is what is known as (Riemann) integration .
+This process is what is known as (Riemann) integration.
 
 ### D69. continuous
 
 - **Chinese term:** 连续
 - **Evidence:** PDF p.39-70; confidence `high`
 
-More precisely, if f is continuous and x a f(t) d t for some a , then F can F(x) is defined to be be differentiated and F ′ (x) = f(x) .
+More precisely, if f is continuous and x a f(t) d t for some a, then F can F(x) is defined to be be differentiated and F ′ (x) = f(x).
 
 ### D70. holomorphic
 
 - **Chinese term:** holomorphic
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-Functions of this kind are called holomorphic .
+Functions of this kind are called holomorphic.
 
 ### D71. definition
 
 - **Chinese term:** 定义
 - **Evidence:** PDF p.39-70; confidence `high`
 
-At first, there seems to be nothing special about such functions, since the definition of a derivative in this context is no different from the definition for functions of a real variable: if f is a function then the derivative f ′ (z) at a complex number z is defined to be the limit as h tends to zero of (f(z + h) - f(z))/h .
+At first, there seems to be nothing special about such functions, since the definition of a derivative in this context is no different from the definition for functions of a real variable: if f is a function then the derivative f ′ (z) at a complex number z is defined to be the limit as h tends to zero of (f(z + h) - f(z))/h.
 
 ### D72. linear approximation
 
 - **Chinese term:** 线性近似
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-Recall from that section that differentiation means linear approximation .
+Recall from that section that differentiation means linear approximation.
 
 ### D73. approximate
 
 - **Chinese term:** approximate
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-In the case of a complex function, this means that we would like to approximate it by functions of the form g(w) = λw + μ , where λ and μ are complex numbers.
+In the case of a complex function, this means that we would like to approximate it by functions of the form g(w) = λw + μ, where λ and μ are complex numbers.
 
 ### D74. tions
 
@@ -1706,14 +1689,14 @@ This means that many transformations of the plane that we would ordinarily consi
 - **Chinese term:** simply connected domain
 - **Evidence:** PDF p.39-70; confidence `high`
 
-It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain , which means an open set [III.90] with no holes in it.
+It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain, which means an open set [III.90] with no holes in it.
 
 ### D76. expansion
 
 - **Chinese term:** expansion
 - **Evidence:** PDF p.39-70; confidence `high`
 
-This is called the Taylor expansion of f .
+This is called the Taylor expansion of f.
 
 ### D77. equivalent
 
@@ -1727,7 +1710,7 @@ In particular, two shapes are regarded as equivalent if one can be turned into t
 - **Chinese term:** invertible
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-These maps all leave the origin fixed, but if we want we can incorporate translations and consider a larger group that consists of all transformations of the form x ↦ T x + b , where b is a fixed vector and T is an invertible linear map.
+These maps all leave the origin fixed, but if we want we can incorporate translations and consider a larger group that consists of all transformations of the form x ↦ T x + b, where b is a fixed vector and T is an invertible linear map.
 
 ### D79. affine
 
@@ -1748,7 +1731,7 @@ The resulting geometry is called affine geometry.
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-So in that case we say that the two shapes are equivalent .
+So in that case we say that the two shapes are equivalent.
 
 ### D82. equivalent
 
@@ -1769,28 +1752,28 @@ For example, it may seem obvious that a sphere (this means the surface of a ball
 - **Chinese term:** dimensional sphere
 - **Evidence:** PDF p.39-70; confidence `high`
 
-Here the universe is no longer R n but the n - dimensional sphere S n , which is defined to be the surface of the (n + 1 ) -dimensional ball of radius 1, or, to put it more algebraically, the set of all points (x 1 , x 2 , . . . , x n + 1 ) in R n + 1 such that x 2 1 + x 2 2 + · · · + x 2 n + 1 = 1.
+Here the universe is no longer R n but the n - dimensional sphere S n, which is defined to be the surface of the (n + 1) -dimensional ball of radius 1, or, to put it more algebraically, the set of all points (x 1, x 2,..., x n + 1) in R n + 1 such that x 2 1 + x 2 2 + · · · + x 2 n + 1 = 1.
 
 ### D85. rotation
 
 - **Chinese term:** rotation
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-The appropriate group of transformations is SO ( 3 ) : the group that consists of all rotations about axes that go through the origin.
+The appropriate group of transformations is SO (3) : the group that consists of all rotations about axes that go through the origin.
 
 ### D86. distance
 
 - **Chinese term:** distance
 - **Evidence:** PDF p.39-70; confidence `high`
 
-The distance between two points x and y is defined to be the length of the shortest path from x to y that lies entirely in S 2 .
+The distance between two points x and y is defined to be the length of the shortest path from x to y that lies entirely in S 2.
 
 ### D87. projective special linear group
 
 - **Chinese term:** 射影特殊线性群
 - **Evidence:** PDF p.39-70; confidence `high`
 
-The group of transformations that produces hyperbolic geometry is called PSL 2 ( R ) , the projective special linear group in two dimensions.
+The group of transformations that produces hyperbolic geometry is called PSL 2 (R), the projective special linear group in two dimensions.
 
 ### D88. metry
 
@@ -1825,21 +1808,21 @@ The hyperboloid model is the model that explains why the geometry is called hype
 - **Chinese term:** 投影
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-The first is that the set of points is the ordinary plane, together with a “line at infinity.” The group of transformations consists of functions known as projections .
+The first is that the set of points is the ordinary plane, together with a “line at infinity.” The group of transformations consists of functions known as projections.
 
 ### D93. projective special linear group
 
 - **Chinese term:** 射影特殊线性群
 - **Evidence:** PDF p.39-70; confidence `high`
 
-This group is called the projective special linear group PSL 3 ( R ) , and it is the three-dimensional equivalent of PSL 2 ( R ) , which we have already met.
+This group is called the projective special linear group PSL 3 (R), and it is the three-dimensional equivalent of PSL 2 (R), which we have already met.
 
 ### D94. transpose
 
 - **Chinese term:** transpose
 - **Evidence:** PDF p.39-70; confidence `high`
 
-(The transpose of a matrix A is the matrix B defined by B ij = A ji .) A point (t, x, y, z) is said to be spacelike if - t 2 + x 2 + y 2 + z 2 > 0, and timelike if - t 2 + x 2 + y 2 + z 2 < 0.
+(The transpose of a matrix A is the matrix B defined by B ij = A ji.) A point (t, x, y, z) is said to be spacelike if - t 2 + x 2 + y 2 + z 2 > 0, and timelike if - t 2 + x 2 + y 2 + z 2 < 0.
 
 ### D95. manifolds
 
@@ -1853,14 +1836,14 @@ This group is called the projective special linear group PSL 3 ( R ) , and it is
 - **Chinese term:** intrinsic
 - **Evidence:** PDF p.39-70; confidence `high`
 
-The object we have just defined, the 3 -sphere S 3 , can also be described in what is known as an intrinsic way: that is, without reference to some surrounding space.
+The object we have just defined, the 3 -sphere S 3, can also be described in what is known as an intrinsic way: that is, without reference to some surrounding space.
 
 ### D97. general
 
 - **Chinese term:** 一般
 - **Evidence:** PDF p.39-70; confidence `high`
 
-A different and more general approach is to use what is called an atlas .
+A different and more general approach is to use what is called an atlas.
 
 ### D98. overlaps
 
@@ -1895,7 +1878,7 @@ A possible atlas of the 3-sphere, generalizing the simple atlas of the 2-sphere 
 - **Chinese term:** 微分流形
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-Manifolds with this property are called differentiable manifolds : manifolds for which the transition functions are continuous but not necessarily differentiable are called topological manifolds .
+Manifolds with this property are called differentiable manifolds : manifolds for which the transition functions are continuous but not necessarily differentiable are called topological manifolds.
 
 ### D103. intrinsic
 
@@ -1916,14 +1899,14 @@ A little less roughly, a metric means a sensible notion of distance (the precise
 - **Chinese term:** 黎曼 metric
 - **Evidence:** PDF p.39-70; confidence `high`
 
-We have just defined a Riemannian metric, which is usually denoted by d x 2 + d y 2 .
+We have just defined a Riemannian metric, which is usually denoted by d x 2 + d y 2.
 
 ### D106. distance
 
 - **Chinese term:** distance
 - **Evidence:** PDF p.39-70; confidence `medium`
 
-This is how we define the square of the distance between (x, y) and (x + d x, y + d y) .
+This is how we define the square of the distance between (x, y) and (x + d x, y + d y).
 
 ### D107. Riemannian metric
 
@@ -1942,7 +1925,7 @@ A Riemannian metric on a manifold is a way of choosing compatible Riemannian met
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.40 · `medium`
 
@@ -1966,9 +1949,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.41 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (p/q)^{2} =
-$$
+```
 
 - **Source transcription:** `(p/q)2=`
 - **Context:** such that (p/q)2= 2. The Pythagorean theorem about
@@ -1976,9 +1961,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.41 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} = -
-$$
+```
 
 - **Source transcription:** `x2= -`
 - **Context:** tion x2= -1, which has no real solution since the
@@ -2007,7 +1994,7 @@ $$
 ### F7. equation-or-identity · PDF p.41 · `high`
 
 $$
-a^{2} + b^{2} and \theta = \tan^{- 1} (b/a)
+a^{2} + b^{2} \text{and} \theta = \tan^{- 1} (b/a)
 $$
 
 - **Source transcription:** `a2+ b2and θ = tan-1(b/a)`
@@ -2016,9 +2003,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.41 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a, b). If r =
-$$
+```
 
 - **Source transcription:** `(a, b). If r =`
 - **Context:** √ a2+ b2and θ = tan-1(b/a), then
@@ -2036,9 +2025,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.42 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^{2} + b^{2} =
-$$
+```
 
 - **Source transcription:** `a2+ b2=`
 - **Context:** by θ. In particular, if a2+ b2= 1, then multiplying by
@@ -2056,9 +2047,11 @@ $$
 
 ### F12. inequality · PDF p.42 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta < 2\pi
-$$
+```
 
 - **Source transcription:** `⩽θ < 2π`
 - **Context:** usually understood that 0 ⩽θ < 2π, or sometimes that
@@ -2066,9 +2059,11 @@ $$
 
 ### F13. definition · PDF p.42 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = x +
-$$
+```
 
 - **Source transcription:** `z = x +`
 - **Context:** -π ⩽θ < π.) One final useful definition: if z = x + iy
@@ -2116,9 +2111,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.42 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 from_{2} f(A) and f(C).)
-$$
+```
 
 - **Source transcription:** `2from f(A) and f(C).)`
 - **Context:** as zero is useful for the algebra of integer addition.) opposite side.
@@ -2216,9 +2213,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}) + y =
-$$
+```
 
 - **Source transcription:** `x2) + y =`
 - **Context:** equation (d2y/dx2) + y = 0, and happen to know (or
@@ -2236,9 +2235,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} +1 =
-$$
+```
 
 - **Source transcription:** `x2+1 =`
 - **Context:** in which again the equation x2+1 = 0 has no solution.
@@ -2246,9 +2247,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a + b\mathbb{Q}(
-$$
+```
 
 - **Source transcription:** `a + b Q(`
 - **Context:** √ an arbitrary polynomial of degree 3 has the form the four basic polynomials 1, x, x2, and x3. slightly more complicated example is Q(γ), where γ is
@@ -2266,9 +2269,11 @@ $$
 
 ### F33. mathematical-expression · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} -x -
-$$
+```
 
 - **Source transcription:** `x3-x -`
 - **Context:** a root of the polynomial x3-x -1. A typical element
@@ -2286,9 +2291,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \gamma ^{3} -\gamma -1 =
-$$
+```
 
 - **Source transcription:** `γ3-γ -1 =`
 - **Context:** γ3-γ -1 = 0), just as i2can be replaced by -1 in the
@@ -2336,9 +2343,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a + b)v = av + bv and a(v + w) =
-$$
+```
 
 - **Source transcription:** `(a + b)v = av + bv and a(v + w) =`
 - **Context:** and y stand for the unit vectors in directions X and Y, a(bv) and (ab)v are always equal. We also need two respectively, so their Cartesian coordinates are (1, 0)
@@ -2367,48 +2376,50 @@ $$
 ### F43. mathematical-expression · PDF p.45 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn)`
-- **Context:** space of all sequences (x1, . . . , xn) of n real num-
+- **Source transcription:** `(x1,..., xn)`
+- **Context:** space of all sequences (x1,..., xn) of n real num-
 - **Transcription note:** clean mathematical typography
 
 ### F44. mathematical-expression · PDF p.45 · `high`
 
 $$
-(y_{1}, . . . , y_{n})
+(y_{1},..., y_{n})
 $$
 
-- **Source transcription:** `(y1, . . . , yn)`
-- **Context:** bers. To add this to a sequence (y1, . . . , yn) one sim-
+- **Source transcription:** `(y1,..., yn)`
+- **Context:** bers. To add this to a sequence (y1,..., yn) one sim-
 - **Transcription note:** clean mathematical typography
 
 ### F45. mathematical-expression · PDF p.45 · `high`
 
 $$
-(x_{1} + y_{1}, . . . , x_{n} + y_{n})
+(x_{1} + y_{1},..., x_{n} + y_{n})
 $$
 
-- **Source transcription:** `(x1 + y1, . . . , xn + yn)`
-- **Context:** space of all sequences (x1, . . . , xn) of n real numbers. To add this to a sequence (y1, . . . , yn) one simto multiply it by a scalar c one forms the sequence (cx1, . . . , cxn). This vector space is denoted Rn. Thus,
+- **Source transcription:** `(x1 + y1,..., xn + yn)`
+- **Context:** space of all sequences (x1,..., xn) of n real numbers. To add this to a sequence (y1,..., yn) one simto multiply it by a scalar c one forms the sequence (cx1,..., cxn). This vector space is denoted Rn. Thus,
 - **Transcription note:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.45 · `high`
 
 $$
-(cx_{1}, . . . , cx_{n})
+(cx_{1},..., cx_{n})
 $$
 
-- **Source transcription:** `(cx1, . . . , cxn)`
-- **Context:** (cx1, . . . , cxn). This vector space is denoted Rn. Thus,
+- **Source transcription:** `(cx1,..., cxn)`
+- **Context:** (cx1,..., cxn). This vector space is denoted Rn. Thus,
 - **Transcription note:** clean mathematical typography
 
 ### F47. equation-or-identity · PDF p.45 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x+2y =
-$$
+```
 
 - **Source transcription:** `x+2y =`
 - **Context:** pose one is presented with the two equations 3x+2y =
@@ -2416,9 +2427,11 @@ $$
 
 ### F48. equation-or-identity · PDF p.45 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x -y =
-$$
+```
 
 - **Source transcription:** `x -y =`
 - **Context:** 6 and x -y = 7. The usual way to solve such a pair of
@@ -2461,7 +2474,7 @@ a_{1}v_{1} + a_{2}v_{2} + \cdot \cdot \cdot + a_{n}v_{n}
 $$
 
 - **Source transcription:** `a1v1 + a2v2 + · · · + anvn`
-- **Context:** tors v1, v2, . . . , vn with the following property: every vector in V can be written in exactly one way as a are two ways in which this can fail: there may be a vector that cannot be written as a linear combination
+- **Context:** tors v1, v2,..., vn with the following property: every vector in V can be written in exactly one way as a are two ways in which this can fail: there may be a vector that cannot be written as a linear combination
 - **Transcription note:** clean mathematical typography
 
 ### F53. definition · PDF p.45 · `high`
@@ -2471,7 +2484,7 @@ a_{1} = a_{2} = \cdot \cdot \cdot = a_{n} = 0.
 $$
 
 - **Source transcription:** `a1 = a2 = · · · = an = 0.`
-- **Context:** they are independent. An equivalent definition is that v1, v2, . . . , vn are independent if the only way of writ- The number of elements in a basis is called the dimension of V. It is not immediately obvious that there could
+- **Context:** they are independent. An equivalent definition is that v1, v2,..., vn are independent if the only way of writ- The number of elements in a basis is called the dimension of V. It is not immediately obvious that there could
 - **Transcription note:** clean mathematical typography
 
 ### F54. mathematical-expression · PDF p.45 · `medium`
@@ -2516,9 +2529,11 @@ $$
 
 ### F58. equation-or-identity · PDF p.46 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x, y) + (x^{′}, y^{′}) =
-$$
+```
 
 - **Source transcription:** `(x, y) + (x′, y′) =`
 - **Context:** which consists of all pairs of integers (x, y), with addiing substructures abound in analysis and geometry as well. For example, the plane R2is not a particularly (x + x′, y + y′), is a “product” of two copies of the
@@ -2527,7 +2542,7 @@ $$
 ### F59. mathematical-expression · PDF p.46 · `high`
 
 $$
-(x + x^{′}, y + y^{′})
+(x + x^{\\text{prime}}, y + y^{\\text{prime}})
 $$
 
 - **Source transcription:** `(x + x′, y + y′)`
@@ -2617,7 +2632,7 @@ $$
 ### F68. equation-or-identity · PDF p.47 · `high`
 
 $$
-(T^{i}, R^{j})(T^{i ′} , R^{j ′} ) = (T^{i + ( - 1 ) j i ′} , R^{j + j ′} ).
+(T^{i}, R^{j})(T^{i \\text{prime} }, R^{j \\text{prime} } ) = (T^{i + ( - 1 ) j i \\text{prime} }, R^{j + j \\text{prime} } ).
 $$
 
 - **Source transcription:** `(Ti, Rj)(Ti′, Rj′) = (Ti+(-1)ji′, Rj+j′).`
@@ -2647,7 +2662,7 @@ $$
 ### F71. mathematical-expression · PDF p.47 · `high`
 
 $$
-\mathbb{F} \times \mathbb{F}^{′}
+\mathbb{F} \times \mathbb{F}^{\\text{prime}}
 $$
 
 - **Source transcription:** `F × F′`
@@ -2737,7 +2752,7 @@ $$
 ### F80. definition · PDF p.47 · `high`
 
 $$
-\mathbb{F} =\mathbb{F}^{′} =\mathbb{R}
+\mathbb{F} =\mathbb{F}^{\\text{prime}} =\mathbb{R}
 $$
 
 - **Source transcription:** `F = F′= R`
@@ -2756,9 +2771,11 @@ $$
 
 ### F82. mathematical-expression · PDF p.47 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} -x -
-$$
+```
 
 - **Source transcription:** `x3-x -`
 - **Context:** nomial x3-x -1 as “equivalent” to the zero polyno-
@@ -2796,9 +2813,11 @@ $$
 
 ### F86. mathematical-expression · PDF p.48 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{3} -
-$$
+```
 
 - **Source transcription:** `(x3-`
 - **Context:** replaced x3x2by (x + 1)x2the difference was (x3-
@@ -2806,9 +2825,11 @@ $$
 
 ### F87. mathematical-expression · PDF p.48 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x -1)x^{2}
-$$
+```
 
 - **Source transcription:** `x -1)x2`
 - **Context:** x -1)x2. Therefore, what our process amounts to is
@@ -2866,9 +2887,11 @@ $$
 
 ### F93. equation-or-identity · PDF p.48 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 PQ+R(x^{3}-x -1) =
-$$
+```
 
 - **Source transcription:** `PQ+R(x3-x -1) =`
 - **Context:** such that PQ+R(x3-x -1) = 1. The reason we obtain
@@ -2937,7 +2960,7 @@ $$
 ### F100. mathematical-expression · PDF p.49 · `high`
 
 $$
-P + Q and P^{′}+ Q^{′}
+P + Q \text{and} P^{\\text{prime}}+ Q^{\\text{prime}}
 $$
 
 - **Source transcription:** `P + Q and P′+ Q′`
@@ -2947,7 +2970,7 @@ $$
 ### F101. definition · PDF p.49 · `high`
 
 $$
-(x^{′}, y^{′})
+(x^{\\text{prime}}, y^{\\text{prime}})
 $$
 
 - **Source transcription:** `(x′, y′)`
@@ -2957,7 +2980,7 @@ $$
 ### F102. mathematical-expression · PDF p.49 · `high`
 
 $$
-x -x^{′}
+x -x^{\\text{prime}}
 $$
 
 - **Source transcription:** `x -x′`
@@ -2967,7 +2990,7 @@ $$
 ### F103. mathematical-expression · PDF p.49 · `high`
 
 $$
-y -y^{′}
+y -y^{\\text{prime}}
 $$
 
 - **Source transcription:** `y -y′`
@@ -3037,7 +3060,7 @@ $$
 ### F110. equation-or-identity · PDF p.50 · `high`
 
 $$
-f (a)f (b) = f(c) whenever ab = c,
+f (a)f (b) = f(c) \text{\text{whenever}} ab = c,
 $$
 
 - **Source transcription:** `f (a)f (b) = f(c) whenever ab = c,`
@@ -3097,7 +3120,7 @@ $$
 ### F116. equation-or-identity · PDF p.50 · `high`
 
 $$
-and f(a)f(b) f(a) = + f(c) f(b) whenever = f(c) whenever ab = c a + b = c
+\text{and} f(a)f(b) f(a) = + f(c) f(b) \text{\text{whenever}} = f(c) \text{\text{whenever}} ab = c a + b = c
 $$
 
 - **Source transcription:** `and f(a)f(b) f(a) = + f(c) f(b) whenever = f(c) whenever ab = c a + b = c`
@@ -3147,7 +3170,7 @@ $$
 ### F121. equation-or-identity · PDF p.50 · `high`
 
 $$
-Since f and g a = g(u), b = g(v), and d = g(w).
+\text{since} f \text{and} g a = g(u), b = g(v), \text{and} d = g(w).
 $$
 
 - **Source transcription:** `Since f and g a = g(u), b = g(v), and d = g(w).`
@@ -3166,9 +3189,11 @@ $$
 
 ### F123. equation-or-identity · PDF p.50 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w f(a) = u, f(b) = v, and f(d) =
-$$
+```
 
 - **Source transcription:** `w f(a) = u, f(b) = v, and f(d) =`
 - **Context:** u, v, and w are elements of Y with uv = w, then we must show that example. Let X and Y be groups and let f : X →Y be the homomorphism. But then f(c) = f(d), which implies that c = d (just f preserves the structure of X, since whenever ab = c,
@@ -3177,7 +3202,7 @@ $$
 ### F124. equation-or-identity · PDF p.50 · `high`
 
 $$
-c = ab. Then w = uv = f(a)f(b) = f(c), since f
+c = ab. \text{then} w = uv = f(a)f(b) = f(c), \text{since} f
 $$
 
 - **Source transcription:** `c = ab. Then w = uv = f(a)f(b) = f(c), since f`
@@ -3226,9 +3251,11 @@ $$
 
 ### F129. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2). If f :
-$$
+```
 
 - **Source transcription:** `2). If f :`
 - **Context:** √ To illustrate, let us take the example of Q(
@@ -3256,9 +3283,11 @@ $$
 
 ### F132. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(2) = f(1 + 1) =
-$$
+```
 
 - **Source transcription:** `f(2) = f(1 + 1) =`
 - **Context:** tiplicative identity.) It follows that f(2) = f(1 + 1) =
@@ -3266,9 +3295,11 @@ $$
 
 ### F133. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (1) + f(1) = 1 + 1 =
-$$
+```
 
 - **Source transcription:** `f (1) + f(1) = 1 + 1 =`
 - **Context:** f (1) + f(1) = 1 + 1 = 2. Continuing like this, we
@@ -3286,11 +3317,13 @@ $$
 
 ### F135. equation-or-identity · PDF p.51 · `low`
 
-$$
-f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =`
+```text
+f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =
+```
+
+- **Source transcription:** `f (-n) f(n) = - +f(n) f(= --n) =n. Finally, f(n + f(p/q) (-n)) = = f(f (p)/f (q)0) = 0, so =`
 - **Context:** f (1) + f(1) = 1 + 1 = 2. Continuing like this, we can show that f(n) = n for every positive integer n. p/q when p and q are integers with q ̸= 0. So f takes every rational number to itself. What can we say about
 - **Transcription note:** expression appears truncated
 
@@ -3326,12 +3359,14 @@ $$
 
 ### F139. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2) = f(2) = 2,
-$$
+```
 
 - **Source transcription:** `2) = f(2) = 2,`
-- **Context:** 2) = f( 2 · f ( √
+- **Context:** 2) = f(2 · f (√
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F140. equation-or-identity · PDF p.51 · `high`
@@ -3356,9 +3391,11 @@ $$
 
 ### F142. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(a+b
-$$
+```
 
 - **Source transcription:** `f(a+b`
 - **Context:** is the “trivial” one, f(a+b
@@ -3366,9 +3403,11 @@ $$
 
 ### F143. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2) = a+b 2) = a -b
-$$
+```
 
 - **Source transcription:** `2) = a+b2) = a -b`
 - **Context:** √ is the more interesting one, f(a + b This observation demonstrates that there is no alge-
@@ -3381,7 +3420,7 @@ f : V \to W
 $$
 
 - **Source transcription:** `f : V →W`
-- **Context:** W has a basis w1, . . . , wm, and that f : V →W is the lin-
+- **Context:** W has a basis w1,..., wm, and that f : V →W is the lin-
 - **Transcription note:** clean mathematical typography
 
 ### F145. mathematical-expression · PDF p.51 · `high`
@@ -3396,22 +3435,24 @@ $$
 
 ### F146. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{n}f(v_{n}) a_{1}f(v_{1})+\cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `anf(vn) a1f(v1)+· · ·+`
-- **Context:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1, . . . , wm:
+- **Context:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1,..., wm:
 - **Transcription note:** expression appears truncated
 
 ### F147. mathematical-expression · PDF p.51 · `high`
 
 $$
-f(v_{1}), . . . , f(v_{n})
+f(v_{1}),..., f(v_{n})
 $$
 
-- **Source transcription:** `f(v1), . . . , f(vn)`
-- **Context:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1, . . . , wm:
+- **Source transcription:** `f(v1),..., f(vn)`
+- **Context:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1,..., wm:
 - **Transcription note:** clean mathematical typography
 
 ### F148. mathematical-expression · PDF p.51 · `high`
@@ -3427,11 +3468,11 @@ $$
 ### F149. equation-or-identity · PDF p.51 · `high`
 
 $$
-f(v_{j}) = a_{1 j} w_{1} + \cdot \cdot \cdot + a_{mj} w_{m} .
+f(v_{j}) = a_{1 j} w_{1} + \cdot \cdot \cdot + a_{mj} w_{m}.
 $$
 
 - **Source transcription:** `f(vj) = a1jw1 + · · · + amjwm.`
-- **Context:** a linear combination of the basis vectors w1, . . . , wm: that is, it can be written in the form Thus, to specify an individual f(vj) needs m numbers, the scalars a1j, . . . , amj. Since there are n different vec-
+- **Context:** a linear combination of the basis vectors w1,..., wm: that is, it can be written in the form Thus, to specify an individual f(vj) needs m numbers, the scalars a1j,..., amj. Since there are n different vec-
 - **Transcription note:** clean mathematical typography
 
 ### F150. mathematical-expression · PDF p.52 · `medium`
@@ -3441,7 +3482,7 @@ $$
 $$
 
 - **Source transcription:** `· · ·· · ·`
-- **Context:** a12 a1n representation theory [IV.9 §§5,6]). .
+- **Context:** a12 a1n representation theory [IV.9 §§5,6])..
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F151. definition · PDF p.52 · `medium`
@@ -3461,7 +3502,7 @@ h(x) = f(x) + g(x)
 $$
 
 - **Source transcription:** `h(x) = f(x) + g(x)`
-- **Context:** are functions, then their sum is the function h defined the linear map from U to W obtained by doing first g, then f . If the matrices of f and g, relative to certain number then af is the function k defined by the for-
+- **Context:** are functions, then their sum is the function h defined the linear map from U to W obtained by doing first g, then f. If the matrices of f and g, relative to certain number then af is the function k defined by the for-
 - **Transcription note:** clean mathematical typography
 
 ### F153. equation-or-identity · PDF p.52 · `high`
@@ -3476,9 +3517,11 @@ $$
 
 ### F154. mathematical-expression · PDF p.52 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 3x +
-$$
+```
 
 - **Source transcription:** `x2+ 3x +`
 - **Context:** the polynomial x2+ 3x + 2 as a linear combination of
@@ -3497,7 +3540,7 @@ $$
 ### F156. mathematical-expression · PDF p.52 · `high`
 
 $$
-af^{′} + bg^{′}
+af^{\\text{prime}} + bg^{\\text{prime}}
 $$
 
 - **Source transcription:** `af′+ bg′`
@@ -3507,7 +3550,7 @@ $$
 ### F157. mathematical-expression · PDF p.52 · `high`
 
 $$
-(af + bg)^{′}
+(af + bg)^{\\text{prime}}
 $$
 
 - **Source transcription:** `(af + bg)′`
@@ -3521,14 +3564,16 @@ $$
 $$
 
 - **Source transcription:** `(af + bg) = a Df + b Dg.`
-- **Context:** write Df for the derivative of f: then we are saying that of linear combinations of the basis vectors w1, . . . , wm of W. A second example uses integration. Let V be another
+- **Context:** write Df for the derivative of f: then we are saying that of linear combinations of the basis vectors w1,..., wm of W. A second example uses integration. Let V be another
 - **Transcription note:** clean mathematical typography
 
 ### F159. matrix · PDF p.52 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{i 1} b_{1 j} +
-$$
+```
 
 - **Source transcription:** `ai1b1j +`
 - **Context:** row i and column j of the matrix P of fg is ai1b1j +
@@ -3550,7 +3595,7 @@ $$
 (Tf )(x) = u(x, y)f (y) dy.
 $$
 
-- **Source transcription:** `(Tf )(x) =u(x, y)f (y) dy.`
+- **Source transcription:** `(Tf)(x) =u(x, y)f (y) dy.`
 - **Context:** “general” and “linear”; some of the most important and kernels (which should not be confused with kernels of
 - **Transcription note:** clean mathematical typography
 
@@ -3566,9 +3611,11 @@ $$
 
 ### F163. equation-or-identity · PDF p.52 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 fg(v) =
-$$
+```
 
 - **Source transcription:** `fg(v) =`
 - **Context:** exists a linear map g : V →V such that fg(v) =
@@ -3627,7 +3674,7 @@ $$
 ### F169. equation-or-identity · PDF p.53 · `high`
 
 $$
-f(x) = e^{x}, then f^{′}(x) = f(x)
+f(x) = e^{x}, \text{then} f^{\\text{prime}}(x) = f(x)
 $$
 
 - **Source transcription:** `f(x) = ex, then f′(x) = f(x)`
@@ -3637,7 +3684,7 @@ $$
 ### F170. equation-or-identity · PDF p.53 · `high`
 
 $$
-f^{′}(x) = f(x)
+f^{\\text{prime}}(x) = f(x)
 $$
 
 - **Source transcription:** `f′(x) = f(x)`
@@ -3646,9 +3693,11 @@ $$
 
 ### F171. equation-or-identity · PDF p.53 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g(x) =
-$$
+```
 
 - **Source transcription:** `g(x) =`
 - **Context:** tor with eigenvalue 1. More generally, if g(x) = eλx,
@@ -3657,7 +3706,7 @@ $$
 ### F172. equation-or-identity · PDF p.53 · `high`
 
 $$
-g^{′}(x) = \lambda e^{\lambda x} = \lambda g(x), so g
+g^{\\text{prime}}(x) = \lambda e^{\lambda x} = \lambda g(x), so g
 $$
 
 - **Source transcription:** `g′(x) = λeλx= λg(x), so g`
@@ -3716,9 +3765,11 @@ $$
 
 ### F178. mathematical-expression · PDF p.54 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |a_{n} -l|
-$$
+```
 
 - **Source transcription:** `|an -l|`
 - **Context:** |an -l|, the difference between an and l, is less than δ.
@@ -3726,9 +3777,11 @@ $$
 
 ### F179. inequality · PDF p.54 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \forall n \ge N a_{n} is \delta -close to l.
-$$
+```
 
 - **Source transcription:** `∀n ⩾Nan is δ-close to l.`
 - **Context:** to l.” One sometimes says that this happens as n tends demanded by mathematics, we need to know how to ∃N ∀n ⩾N
@@ -3747,7 +3800,7 @@ $$
 ### F181. inequality · PDF p.54 · `high`
 
 $$
-\forall n \ge N |a_{n} -l| < \delta .
+\forall n \ge N |a_{n} -l| < \delta.
 $$
 
 - **Source transcription:** `∀n ⩾N|an -l| < δ.`
@@ -3816,9 +3869,11 @@ $$
 
 ### F188. mathematical-expression · PDF p.55 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |x -\pi |
-$$
+```
 
 - **Source transcription:** `|x -π|`
 - **Context:** there is a positive number δ such that if |x -π| is less
@@ -3826,9 +3881,11 @@ $$
 
 ### F189. mathematical-expression · PDF p.55 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |x^{2} -\pi ^{2}|
-$$
+```
 
 - **Source transcription:** `|x2-π2|`
 - **Context:** than δ then |x2-π2| is less than ϵ.” Earlier, we found
@@ -3837,7 +3894,7 @@ $$
 ### F190. mathematical-expression · PDF p.55 · `high`
 
 $$
-10^{- 101} .
+10^{- 101}.
 $$
 
 - **Source transcription:** `10-101.`
@@ -3846,9 +3903,11 @@ $$
 
 ### F191. equation-or-identity · PDF p.55 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) =
-$$
+```
 
 - **Source transcription:** `f (x) =`
 - **Context:** What we have just shown is that the function f (x) =
@@ -3867,7 +3926,7 @@ $$
 ### F193. equation-or-identity · PDF p.55 · `high`
 
 $$
-x^{2} = \pi ^{2} + 2\delta \pi + \delta ^{2}. Since \delta is small, so is 2\delta \pi + \delta ^{2},
+x^{2} = \pi ^{2} + 2\delta \pi + \delta ^{2}. \text{since} \delta is small, so is 2\delta \pi + \delta ^{2},
 $$
 
 - **Source transcription:** `x2= π2+ 2δπ + δ2. Since δ is small, so is 2δπ + δ2,`
@@ -3916,9 +3975,11 @@ $$
 
 ### F198. mathematical-expression · PDF p.55 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |x-a|
-$$
+```
 
 - **Source transcription:** `|x-a|`
 - **Context:** X. In other words, we replace differences such as |x-a|
@@ -3967,7 +4028,7 @@ $$
 ### F203. equation-or-identity · PDF p.56 · `high`
 
 $$
-f^{′}(a) = m
+f^{\\text{prime}}(a) = m
 $$
 
 - **Source transcription:** `f′(a) = m`
@@ -4057,7 +4118,7 @@ $$
 ### F212. equation-or-identity · PDF p.56 · `high`
 
 $$
-m = f^{′}(a)
+m = f^{\\text{prime}}(a)
 $$
 
 - **Source transcription:** `m = f′(a)`
@@ -4076,9 +4137,11 @@ $$
 
 ### F214. mathematical-expression · PDF p.56 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ϵ(h)/h \to
-$$
+```
 
 - **Source transcription:** `ϵ(h)/h →`
 - **Context:** is small compared with h. That is, ϵ(h)/h →0 as h →
@@ -4086,9 +4149,11 @@ $$
 
 ### F215. equation-or-identity · PDF p.56 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⎟⎟⎠=
-$$
+```
 
 - **Source transcription:** `⎟⎟⎠=`
 - **Context:** ⎜⎜⎝ ⎟⎟⎠.
@@ -4096,9 +4161,11 @@ $$
 
 ### F216. equation-or-identity · PDF p.56 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h = l =
-$$
+```
 
 - **Source transcription:** `h = l =`
 - **Context:** setting h = l = 0, from which it follows that the rate
@@ -4127,7 +4194,7 @@ $$
 ### F219. mathematical-expression · PDF p.57 · `medium`
 
 $$
-(h, k, l), and p for x for (p, q, r) (x, y, z), u(x) for (u, v, w), h for
+(h, k, l), \text{and} p \text{for} x \text{for} (p, q, r) (x, y, z), u(x) \text{for} (u, v, w), h \text{for}
 $$
 
 - **Source transcription:** `(h, k, l), and p for x for (p, q, r) (x, y, z), u(x) for (u, v, w), h for`
@@ -4167,7 +4234,7 @@ $$
 ### F223. mathematical-expression · PDF p.57 · `high`
 
 $$
-(x^{′}, y^{′}, z^{′})
+(x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **Source transcription:** `(x′, y′, z′)`
@@ -4251,7 +4318,7 @@ $$
 $$
 
 - **Source transcription:** `∂x2 + ∂2f`
-- **Context:** symbol Δ, defined by Δf =∂2f ∂y2 + ∂2f ∂z2 ,
+- **Context:** symbol Δ, defined by Δf =∂2f ∂y2 + ∂2f ∂z2,
 - **Transcription note:** clean mathematical typography
 
 ### F232. definition · PDF p.57 · `high`
@@ -4271,23 +4338,23 @@ $$
 $$
 
 - **Source transcription:** `∂y2 + ∂2f`
-- **Context:** Δf =∂2f ∂x2 + ∂2f ∂z2 , is known as the Laplacian. What information does Δf
+- **Context:** Δf =∂2f ∂x2 + ∂2f ∂z2, is known as the Laplacian. What information does Δf
 - **Transcription note:** clean mathematical typography
 
 ### F234. mathematical-expression · PDF p.57 · `high`
 
 $$
-\partial z_{2} ,
+\partial z_{2},
 $$
 
-- **Source transcription:** `∂z2 ,`
+- **Source transcription:** `∂z2,`
 - **Context:** ∂x2 + ∂2f ∂y2 + ∂2f is known as the Laplacian. What information does Δf give us about a function f? The answer is that it cap-
 - **Transcription note:** clean mathematical typography
 
 ### F235. mathematical-expression · PDF p.57 · `high`
 
 $$
-(f^{′}(x)-f^{′}(x-h))/h
+(f^{\\text{prime}}(x)-f^{\\text{prime}}(x-h))/h
 $$
 
 - **Source transcription:** `(f′(x)-f′(x-h))/h`
@@ -4321,7 +4388,7 @@ $$
 $$
 
 - **Source transcription:** `∂T∂t= κ`
-- **Context:** ∂x2 + ∂2T ∂y2 + ∂2T . ∂z2
+- **Context:** ∂x2 + ∂2T ∂y2 + ∂2T. ∂z2
 - **Transcription note:** clean mathematical typography
 
 ### F239. mathematical-expression · PDF p.57 · `high`
@@ -4331,13 +4398,13 @@ $$
 $$
 
 - **Source transcription:** `∂z2`
-- **Context:** ∂t= κ . Here, T(x, y, z, t) is a function that specifies the temperature at the point (x, y, z) at time t.
+- **Context:** ∂t= κ. Here, T(x, y, z, t) is a function that specifies the temperature at the point (x, y, z) at time t.
 - **Transcription note:** clean mathematical typography
 
 ### F240. mathematical-expression · PDF p.57 · `high`
 
 $$
-f^{′}(x -h)
+f^{\\text{prime}}(x -h)
 $$
 
 - **Source transcription:** `f′(x -h)`
@@ -4347,7 +4414,7 @@ $$
 ### F241. mathematical-expression · PDF p.57 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **Source transcription:** `f′(x)`
@@ -4357,7 +4424,7 @@ $$
 ### F242. mathematical-expression · PDF p.57 · `high`
 
 $$
-(f (x+h)-f (x))/h and (f (x)-f(x-h))/h
+(f (x+h)-f (x))/h \text{and} (f (x)-f(x-h))/h
 $$
 
 - **Source transcription:** `(f (x+h)-f (x))/h and (f (x)-f(x-h))/h`
@@ -4371,7 +4438,7 @@ $$
 $$
 
 - **Source transcription:** `-f(x) -f(x -h)`
-- **Context:** the earlier expression, then we obtain f(x + h) -f(x) , h
+- **Context:** the earlier expression, then we obtain f(x + h) -f(x), h
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F244. mathematical-expression · PDF p.57 · `high`
@@ -4381,14 +4448,16 @@ f(x + h) -f(x)
 $$
 
 - **Source transcription:** `f(x + h) -f(x)`
-- **Context:** tively, and if we substitute these approximations into the earlier expression, then we obtain -f(x) -f(x -h) ,
+- **Context:** tively, and if we substitute these approximations into the earlier expression, then we obtain -f(x) -f(x -h),
 - **Transcription note:** clean mathematical typography
 
 ### F245. mathematical-expression · PDF p.57 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (f (x+h)-2f(x)+f(x-h))/h_{2}(f(x^{2}. Dividing + h)+
-$$
+```
 
 - **Source transcription:** `(f (x+h)-2f(x)+f(x-h))/h2(f(x2. Dividing + h)+`
 - **Context:** h
@@ -4396,9 +4465,11 @@ $$
 
 ### F246. mathematical-expression · PDF p.58 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x -h)) -f (x)
-$$
+```
 
 - **Source transcription:** `f (x -h)) -f (x)`
 - **Context:** f (x -h)) -f (x): that is, the difference between the
@@ -4421,16 +4492,16 @@ $$
 $$
 
 - **Source transcription:** `∂∂t2h2 = ∂2h`
-- **Context:** indeed—for example, if that speed is thirty miles per motion of a vibrating string that connects two points ∂x2 . v2
+- **Context:** indeed—for example, if that speed is thirty miles per motion of a vibrating string that connects two points ∂x2. v2
 - **Transcription note:** clean mathematical typography
 
 ### F249. mathematical-expression · PDF p.58 · `high`
 
 $$
-\partial x_{2} .
+\partial x_{2}.
 $$
 
-- **Source transcription:** `∂x2 .`
+- **Source transcription:** `∂x2.`
 - **Context:** ∂2h ∂t2 = ∂2h v2
 - **Transcription note:** clean mathematical typography
 
@@ -4456,9 +4527,11 @@ $$
 
 ### F252. mathematical-expression · PDF p.58 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x is f(x + h) \approx f(x) + hf^{′}(x) +
-$$
+```
 
 - **Source transcription:** `x is f(x + h) ≈f(x) + hf′(x) +`
 - **Context:** ratic ones: the best quadratic approximation for a funcage height on either side: if the string lies above the tangent line at x, then there will be an upwards force, 2h2f ′′(x), an approximation that one can check is
@@ -4467,7 +4540,7 @@ $$
 ### F253. mathematical-expression · PDF p.58 · `high`
 
 $$
-h_{2}^{2}f ′′(x)
+h_{2}^{2}f \\text{prime} \\text{prime} (x)
 $$
 
 - **Source transcription:** `2h2f ′′(x)`
@@ -4481,7 +4554,7 @@ $$
 $$
 
 - **Source transcription:** `∂y2 + ∂2h`
-- **Context:** ∂t2 = ∂2h ∂x2 + ∂2h ∂z2 , v2
+- **Context:** ∂t2 = ∂2h ∂x2 + ∂2h ∂z2, v2
 - **Transcription note:** clean mathematical typography
 
 ### F255. mathematical-expression · PDF p.58 · `high`
@@ -4491,7 +4564,7 @@ $$
 $$
 
 - **Source transcription:** `∂x2 + ∂2h`
-- **Context:** ∂2h ∂t2 = ∂2h ∂y2 + ∂2h ∂z2 ,
+- **Context:** ∂2h ∂t2 = ∂2h ∂y2 + ∂2h ∂z2,
 - **Transcription note:** clean mathematical typography
 
 ### F256. equation-or-identity · PDF p.58 · `high`
@@ -4501,14 +4574,16 @@ $$
 $$
 
 - **Source transcription:** `∂∂t2h2 = Δh.`
-- **Context:** ∂z2 , v2 ∂2h
+- **Context:** ∂z2, v2 ∂2h
 - **Transcription note:** clean mathematical typography
 
 ### F257. equation-or-identity · PDF p.58 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , \Delta f =
-$$
+```
 
 - **Source transcription:** `, Δf =`
 - **Context:** equation, Δf = 0. Intuitively speaking, this says of a
@@ -4516,9 +4591,11 @@ $$
 
 ### F258. equation-or-identity · PDF p.58 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 □^{2}h =
-$$
+```
 
 - **Source transcription:** `□2h =`
 - **Context:** as □2h = 0, where □2h is shorthand for
@@ -4527,10 +4604,10 @@ $$
 ### F259. mathematical-expression · PDF p.58 · `high`
 
 $$
-\Delta h - 1\partial \partial t^{2}h_{2} .
+\Delta h - 1\partial \partial t^{2}h_{2}.
 $$
 
-- **Source transcription:** `Δh -1∂∂t2h2 .`
+- **Source transcription:** `Δh -1∂∂t2h2.`
 - **Context:** ∂t2 = Δh. v2 Integration
 - **Transcription note:** clean mathematical typography
 
@@ -4567,7 +4644,7 @@ $$
 ### F263. equation-or-identity · PDF p.59 · `high`
 
 $$
-g^{′}(t) = f(t)
+g^{\\text{prime}}(t) = f(t)
 $$
 
 - **Source transcription:** `g′(t) = f(t)`
@@ -4576,9 +4653,11 @@ $$
 
 ### F264. mathematical-expression · PDF p.59 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,^{- t 2 / 2}
-$$
+```
 
 - **Source transcription:** `-t2/2,`
 - **Context:** heard of a function Φ(t) that differentiates to e-t2/2,
@@ -4586,9 +4665,11 @@ $$
 
 ### F265. mathematical-expression · PDF p.59 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2)/
-$$
+```
 
 - **Source transcription:** `2)/`
 - **Context:** √ 2 differentiates to from which it follows that Φ(t
@@ -4596,9 +4677,11 @@ $$
 
 ### F266. definition · PDF p.59 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 .)^{- t 2 / 2}
-$$
+```
 
 - **Source transcription:** `-t2/2.)`
 - **Context:** Φ(t) is defined as the integral of e-t2/2.)
@@ -4626,9 +4709,11 @@ $$
 
 ### F269. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 and \mu = f(z) -zf^{′}(z).) \lambda = f^{′}(z)
-$$
+```
 
 - **Source transcription:** `and μ = f(z) -zf′(z).) λ = f′(z)`
 - **Context:** complex numbers. (The approximation near z will be deduce from the context that an ordinary “x” denotes We have been at pains to distinguish integration from Let us regard this situation geometrically. If λ ̸= 0
@@ -4637,7 +4722,7 @@ $$
 ### F270. equation-or-identity · PDF p.60 · `high`
 
 $$
-g(w) = f(z) + f^{′}(z)(w -z)
+g(w) = f(z) + f^{\\text{prime}}(z)(w -z)
 $$
 
 - **Source transcription:** `g(w) = f(z) + f′(z)(w -z)`
@@ -4647,7 +4732,7 @@ $$
 ### F271. equation-or-identity · PDF p.60 · `high`
 
 $$
-\lambda ̸= 0
+\lambda \ne 0
 $$
 
 - **Source transcription:** `λ ̸= 0`
@@ -4667,7 +4752,7 @@ $$
 ### F273. equation-or-identity · PDF p.60 · `high`
 
 $$
-F^{′}(x) = f(x)
+F^{\\text{prime}}(x) = f(x)
 $$
 
 - **Source transcription:** `F′(x) = f(x)`
@@ -4697,7 +4782,7 @@ $$
 ### F276. mathematical-expression · PDF p.60 · `high`
 
 $$
-u(x + iy) + iv(x + iy), where x and y
+u(x + iy) + iv(x + iy), \text{where} x \text{and} y
 $$
 
 - **Source transcription:** `u(x + iy) + iv(x + iy), where x and y`
@@ -4726,9 +4811,11 @@ $$
 
 ### F279. matrix · PDF p.60 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{a b}
-$$
+```
 
 - **Source transcription:** `(a b`
 - **Context:** is therefore not continuous. The integral J(x) of this The matrix of an expansion and rotation always has the function is 0 when x < 0 and x when x ⩾0, and for almost all values of x we have J′(x) = H(x). However,
@@ -4736,9 +4823,11 @@ $$
 
 ### F280. mathematical-expression · PDF p.60 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{- b a}
-$$
+```
 
 - **Source transcription:** `-b a)`
 - **Context:** -b a), from which we deduce that
@@ -4747,7 +4836,7 @@ $$
 ### F281. equation-or-identity · PDF p.60 · `high`
 
 $$
-J^{′}(x) = H(x)
+J^{\\text{prime}}(x) = H(x)
 $$
 
 - **Source transcription:** `J′(x) = H(x)`
@@ -4777,18 +4866,20 @@ $$
 ### F284. mathematical-expression · PDF p.60 · `medium`
 
 $$
-\partial x .
+\partial x.
 $$
 
-- **Source transcription:** `∂x .`
+- **Source transcription:** `∂x.`
 - **Context:** ∂u and ∂y ∂2u
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F285. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 J^{′}(0) =
-$$
+```
 
 - **Source transcription:** `J′(0) =`
 - **Context:** differentiable there and one cannot say that J′(0) =
@@ -4821,14 +4912,16 @@ $$
 $$
 
 - **Source transcription:** `∂∂x2u2 + ∂2u`
-- **Context:** ∂x . ∂y ∂2v
+- **Context:** ∂x. ∂y ∂2v
 - **Transcription note:** clean mathematical typography
 
 ### F289. mathematical-expression · PDF p.60 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial x\partial y-
-$$
+```
 
 - **Source transcription:** `∂x∂y-`
 - **Context:** ∂2v ∂y∂x= 0. ∂y2 =
@@ -4836,9 +4929,11 @@ $$
 
 ### F290. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial y2 =
-$$
+```
 
 - **Source transcription:** `∂y2 =`
 - **Context:** ∂y∂x= 0. ∂x∂y-
@@ -4847,7 +4942,7 @@ $$
 ### F291. definition · PDF p.60 · `high`
 
 $$
-f^{′}(z)
+f^{\\text{prime}}(z)
 $$
 
 - **Source transcription:** `f′(z)`
@@ -4867,7 +4962,7 @@ $$
 ### F293. inequality · PDF p.61 · `high`
 
 $$
-f where f(x) = 0 when x < 0 and f (x) = x^{2}
+f \text{where} f(x) = 0 when x < 0 \text{and} f (x) = x^{2}
 $$
 
 - **Source transcription:** `f where f(x) = 0 when x < 0 and f (x) = x2`
@@ -4877,20 +4972,22 @@ $$
 ### F294. equation-or-identity · PDF p.61 · `high`
 
 $$
-z_{0}, z_{1}, . . . , z_{n} with z_{0} = u and z_{n} = w
+z_{0}, z_{1},..., z_{n} with z_{0} = u \text{and} z_{n} = w
 $$
 
-- **Source transcription:** `z0, z1, . . . , zn with z0 = u and zn = w`
+- **Source transcription:** `z0, z1,..., zn with z0 = u and zn = w`
 - **Context:** method is as follows. Let w be another complex number and let us try to work out F(w). We take a sequence all small. We can then approximate F(zi+1) -F(zi) by (zi+1 -zi)f(zi). It follows that F(w) -F(u), which
 - **Transcription note:** clean mathematical typography
 
 ### F295. mathematical-expression · PDF p.61 · `high`
 
-$$
-|z_{1} -z_{0}|, |z_{2} -z_{1}|, . . . , |z_{n} -z_{n - 1} |
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `|z1 -z0|, |z2 -z1|, . . . , |zn -zn-1|`
+```text
+|z_{1} -z_{0}|, |z_{2} -z_{1}|, . . . , |z_{n} -z_{n - 1} |
+```
+
+- **Source transcription:** `|z1 -z0|, |z2 -z1|,..., |zn -zn-1|`
 - **Context:** method is as follows. Let w be another complex number and let us try to work out F(w). We take a sequence all small. We can then approximate F(zi+1) -F(zi) by (zi+1 -zi)f(zi). It follows that F(w) -F(u), which
 - **Transcription note:** clean mathematical typography
 
@@ -4911,7 +5008,7 @@ F(w) -F(u)
 $$
 
 - **Source transcription:** `F(w) -F(u)`
-- **Context:** with the differences |z1 -z0|, |z2 -z1|, . . . , |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
+- **Context:** with the differences |z1 -z0|, |z2 -z1|,..., |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F298. mathematical-expression · PDF p.61 · `high`
@@ -4921,7 +5018,7 @@ $$
 $$
 
 - **Source transcription:** `(zi+1 -zi)f(zi)`
-- **Context:** with the differences |z1 -z0|, |z2 -z1|, . . . , |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
+- **Context:** with the differences |z1 -z0|, |z2 -z1|,..., |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
 - **Transcription note:** clean mathematical typography
 
 ### F299. mathematical-expression · PDF p.61 · `high`
@@ -5037,18 +5134,20 @@ $$
 ### F310. definition · PDF p.63 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n + 1} ) in\mathbb{R}^{n + 1}
+(x_{1}, x_{2},..., x_{n + 1} ) in\mathbb{R}^{n + 1}
 $$
 
-- **Source transcription:** `(x1, x2, . . . , xn+1) in Rn+1`
+- **Source transcription:** `(x1, x2,..., xn+1) in Rn+1`
 - **Context:** defined to be the surface of the (n + 1)-dimensional ball of radius 1, or, to put it more algebraically, the three-dimensional ball is two dimensional, so this set is n dimensional. We shall discuss the case n = 2
 - **Transcription note:** clean mathematical typography
 
 ### F311. definition · PDF p.63 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +_{1} x\frac{2}{2}+ \cdot \cdot \cdot + x\frac{2}{n}_{+ 1} =
-$$
+```
 
 - **Source transcription:** `1+ x22+ · · · + xn2+1=`
 - **Context:** defined to be the surface of the (n + 1)-dimensional ball of radius 1, or, to put it more algebraically, the three-dimensional ball is two dimensional, so this set is n dimensional. We shall discuss the case n = 2
@@ -5056,9 +5155,11 @@ $$
 
 ### F312. transform · PDF p.63 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (3):
-$$
+```
 
 - **Source transcription:** `(3):`
 - **Context:** The appropriate group of transformations is SO(3):
@@ -5076,19 +5177,23 @@ $$
 
 ### F314. mathematical-expression · PDF p.64 · `low`
 
-$$
-)_{- 5 2} and (\frac{-}{5}\frac{3 1}{-}_{2})
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `-5 2) and ( -53 1 -2)`
+```text
+)_{- 5 2} and (\frac{-}{5}\frac{3 1}{-}_{2})
+```
+
+- **Source transcription:** `-5 2) and (-53 1 -2)`
 - **Context:** c d) with determinant [III.15] odd. For example, a typical hyperbolic line takes the c d), the corresponding trans-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F315. matrix · PDF p.64 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{3 - 1}
-$$
+```
 
 - **Source transcription:** `(3 -1`
 - **Context:** regards each matrix A as equivalent to -A: for example, to be the length of the shortest path from x to y that lies entirely in S2. (If x and y are opposite each other, To get from this group to the geometry one must first
@@ -5106,9 +5211,11 @@ $$
 
 ### F317. equation-or-identity · PDF p.64 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = x +
-$$
+```
 
 - **Source transcription:** `z = x +`
 - **Context:** is, the set of all complex numbers z = x + iy such that
@@ -5116,9 +5223,11 @@ $$
 
 ### F318. inequality · PDF p.64 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y > 0. Given a matrix (^{a b}
-$$
+```
 
 - **Source transcription:** `y > 0. Given a matrix (a b`
 - **Context:** is, the set of all complex numbers z = x + iy such that triangle with three right angles. The smaller a triangle, the flatter it becomes, and so the closer the sum of its formation is the one that takes the point z to the point
@@ -5126,12 +5235,14 @@ $$
 
 ### F319. mathematical-expression · PDF p.64 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{c d}
-$$
+```
 
 - **Source transcription:** `c d)`
-- **Context:** -5 2) and ( -3 1 5 -2) are equivalent.
+- **Context:** -5 2) and (-3 1 5 -2) are equivalent.
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F320. mathematical-expression · PDF p.64 · `high`
@@ -5146,9 +5257,11 @@ $$
 
 ### F321. equation-or-identity · PDF p.64 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ad -bc =
-$$
+```
 
 - **Source transcription:** `ad -bc =`
 - **Context:** formation.) The condition ad -bc = 1 can be used
@@ -5176,9 +5289,11 @@ $$
 
 ### F324. mathematical-expression · PDF p.65 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z + 1)/(z +
-$$
+```
 
 - **Source transcription:** `z + 1)/(z +`
 - **Context:** takes z to -(iz + 1)/(z + i) maps the unit disk to the
@@ -5186,9 +5301,11 @@ $$
 
 ### F325. mathematical-expression · PDF p.65 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi -\alpha -
-$$
+```
 
 - **Source transcription:** `π -α -`
 - **Context:** hyperbolic triangle with angles α, β, and γ is π -α -
@@ -5277,7 +5394,7 @@ $$
 ### F334. mathematical-expression · PDF p.66 · `high`
 
 $$
-(t, x, y, z) and (t^{′}, x^{′}, y^{′}, z^{′})
+(t, x, y, z) \text{and} (t^{\\text{prime}}, x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **Source transcription:** `(t, x, y, z) and (t′, x′, y′, z′)`
@@ -5287,7 +5404,7 @@ $$
 ### F335. mathematical-expression · PDF p.66 · `high`
 
 $$
--(t -t^{′})^{2} + (x -x^{′})^{2} + (y -y^{′})^{2} + (z -z^{′})^{2},
+-(t -t^{\\text{prime}})^{2} + (x -x^{\\text{prime}})^{2} + (y -y^{\\text{prime}})^{2} + (z -z^{\\text{prime}})^{2},
 $$
 
 - **Source transcription:** `-(t -t′)2+ (x -x′)2+ (y -y′)2+ (z -z′)2,`
@@ -5297,7 +5414,7 @@ $$
 ### F336. mathematical-expression · PDF p.66 · `high`
 
 $$
-(t -t^{′})^{2}
+(t -t^{\\text{prime}})^{2}
 $$
 
 - **Source transcription:** `(t -t′)2`
@@ -5336,9 +5453,11 @@ $$
 
 ### F340. equation-or-identity · PDF p.66 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 B_{ij} = A_{ji} .)
-$$
+```
 
 - **Source transcription:** `Bij = Aji.)`
 - **Context:** A second view of the projective plane is that it is the set of all lines in R3that go through the origin. Since a A point (t, x, y, z) is said to be spacelike if -t2+ line is determined by the two points where it intersects
@@ -5346,9 +5465,11 @@ $$
 
 ### F341. mathematical-expression · PDF p.66 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -t^{2} +
-$$
+```
 
 - **Source transcription:** `-t2+`
 - **Context:** A point (t, x, y, z) is said to be spacelike if -t2+
@@ -5356,9 +5477,11 @@ $$
 
 ### F342. inequality · PDF p.66 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} + z^{2} > 0, and timelike if -t^{2} + x^{2} + y^{2} +
-$$
+```
 
 - **Source transcription:** `x2+ y2+ z2> 0, and timelike if -t2+ x2+ y2+`
 - **Context:** A point (t, x, y, z) is said to be spacelike if -t2+ line is determined by the two points where it intersects the unit sphere, one can regard this set as a sphere, but z2< 0. If -t2+ x2+ y2+ z2= 0, then the point
@@ -5366,9 +5489,11 @@ $$
 
 ### F343. equation-or-identity · PDF p.66 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -t^{2} + x^{2} + y^{2} + z^{2} =
-$$
+```
 
 - **Source transcription:** `-t2+ x2+ y2+ z2=`
 - **Context:** z2< 0. If -t2+ x2+ y2+ z2= 0, then the point
@@ -5396,9 +5521,11 @@ $$
 
 ### F346. equation-or-identity · PDF p.68 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}+y^{2}+z^{2} =
-$$
+```
 
 - **Source transcription:** `x2+y2+z2=`
 - **Context:** the simple formula x2+y2+z2= 1 and the torus by the
@@ -5416,9 +5543,11 @@ $$
 
 ### F348. equation-or-identity · PDF p.68 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (r -2)^{2}+z^{2} =
-$$
+```
 
 - **Source transcription:** `(r -2)2+z2=`
 - **Context:** (r -2)2+z2= 1, where r is shorthand for
@@ -5437,7 +5566,7 @@ $$
 ### F350. mathematical-expression · PDF p.69 · `medium`
 
 $$
-(1, 0, 0) and (0, 1, 0)
+(1, 0, 0) \text{and} (0, 1, 0)
 $$
 
 - **Source transcription:** `(1, 0, 0) and (0, 1, 0)`
@@ -5477,7 +5606,7 @@ $$
 ### F354. mathematical-expression · PDF p.69 · `high`
 
 $$
-x(t)+x^{′}(t)\delta t and y(t +\delta t)
+x(t)+x^{\\text{prime}}(t)\delta t \text{and} y(t +\delta t)
 $$
 
 - **Source transcription:** `x(t)+x′(t)δt and y(t +δt)`
@@ -5487,7 +5616,7 @@ $$
 ### F355. mathematical-expression · PDF p.69 · `high`
 
 $$
-y(t)+y^{′}(t)\delta t
+y(t)+y^{\\text{prime}}(t)\delta t
 $$
 
 - **Source transcription:** `y(t)+y′(t)δt`
@@ -5496,9 +5625,11 @@ $$
 
 ### F356. mathematical-expression · PDF p.69 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x(t), y(t))x and_{′}(t)_{2} (x(t+ y_{′} +(t) \delta t), y(t_{2} + \delta t)) is approxi-
-$$
+```
 
 - **Source transcription:** `(x(t), y(t))x and′(t)2 (x(t+ y′ +(t) δt), y(t2 + δt)) is approxi-`
 - **Context:** approximately x(t)+x′(t)δt and y(t +δt) is approximately y(t)+y′(t)δt. Therefore, the distance between mately δt rem. Therefore, letting δt go to zero and integrating
@@ -5507,7 +5638,7 @@ $$
 ### F357. mathematical-expression · PDF p.69 · `high`
 
 $$
-x^{′}(t)^{2} + y^{′}(t)^{2}dt
+x^{\\text{prime}}(t)^{2} + y^{\\text{prime}}(t)^{2}dt
 $$
 
 - **Source transcription:** `x′(t)2+ y′(t)2dt`
@@ -5517,20 +5648,20 @@ $$
 ### F358. mathematical-expression · PDF p.70 · `high`
 
 $$
-x^{′}(t) and y^{′}(t) as dx/dt and dy/dt
+x^{\\text{prime}}(t) \text{and} y^{\\text{prime}}(t) as dx/dt \text{and} dy/dt
 $$
 
 - **Source transcription:** `x′(t) and y′(t) as dx/dt and dy/dt`
-- **Context:** to specify the squared distance between the points for the length of the path. Notice that if we write (x1, . . . , xn) and (x1 + dx1, . . . , xn + dxn). The num- \int
+- **Context:** to specify the squared distance between the points for the length of the path. Notice that if we write (x1,..., xn) and (x1 + dx1,..., xn + dxn). The num- \int
 - **Transcription note:** clean mathematical typography
 
 ### F359. mathematical-expression · PDF p.70 · `high`
 
 $$
-(x_{1}, . . . , x_{n}) and (x_{1} + dx_{1}, . . . , x_{n} + dx_{n})
+(x_{1},..., x_{n}) \text{and} (x_{1} + dx_{1},..., x_{n} + dx_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn) and (x1 + dx1, . . . , xn + dxn)`
+- **Source transcription:** `(x1,..., xn) and (x1 + dx1,..., xn + dxn)`
 - **Context:** for the length of the path. Notice that if we write x′(t) and y′(t) as dx/dt and dy/dt, then we can \int
 - **Transcription note:** clean mathematical typography
 
@@ -5541,7 +5672,7 @@ x^{2} + dy^{2}
 $$
 
 - **Source transcription:** `x2+ dy2`
-- **Context:** \int x′(t)2+ y′(t)2dt as bers Fij(x1, . . . , xn) form an n×n matrix that depends rewrite
+- **Context:** \int x′(t)2+ y′(t)2dt as bers Fij(x1,..., xn) form an n×n matrix that depends rewrite
 - **Transcription note:** clean mathematical typography
 
 ### F361. mathematical-expression · PDF p.70 · `medium`
@@ -5557,40 +5688,40 @@ $$
 ### F362. mathematical-expression · PDF p.70 · `high`
 
 $$
-F_{ij} (x_{1}, . . . , x_{n})
+F_{ij} (x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `Fij(x1, . . . , xn)`
+- **Source transcription:** `Fij(x1,..., xn)`
 - **Context:** x′(t)2+ y′(t)2dt as dx2+ dy2, which is rewrite \int
 - **Transcription note:** clean mathematical typography
 
 ### F363. matrix · PDF p.70 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn)`
-- **Context:** on the point (x1, . . . , xn). This matrix is required to be
+- **Source transcription:** `(x1,..., xn)`
+- **Context:** on the point (x1,..., xn). This matrix is required to be
 - **Transcription note:** clean mathematical typography
 
 ### F364. mathematical-expression · PDF p.70 · `high`
 
 $$
-F_{ji} (x_{1}, . . . , x_{n})
+F_{ji} (x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `Fji(x1, . . . , xn)`
-- **Context:** should always equal Fji(x1, . . . , xn), and the expression
+- **Source transcription:** `Fji(x1,..., xn)`
+- **Context:** should always equal Fji(x1,..., xn), and the expression
 - **Transcription note:** clean mathematical typography
 
 ### F365. definition · PDF p.70 · `high`
 
 $$
-(x_{1}, . . . , x_{n}).
+(x_{1},..., x_{n}).
 $$
 
-- **Source transcription:** `(x1, . . . , xn).`
+- **Source transcription:** `(x1,..., xn).`
 - **Context:** positive. It should also depend smoothly on the point between the point (x, y) and the infinitesimally close point (x + dx, y + dy). Finally, now that we know how to define many differ-
 - **Transcription note:** clean mathematical typography
 
@@ -5601,7 +5732,7 @@ $$
 $$
 
 - **Source transcription:** `(x + dx, y + dy).`
-- **Context:** between the point (x, y) and the infinitesimally close (x1, . . . , xn). Finally, now that we know how to define many differ- If we want to, we can now prove that the shortest path
+- **Context:** between the point (x, y) and the infinitesimally close (x1,..., xn). Finally, now that we know how to define many differ- If we want to, we can now prove that the shortest path
 - **Transcription note:** clean mathematical typography
 
 ### F367. mathematical-expression · PDF p.70 · `high`
@@ -5636,9 +5767,11 @@ $$
 
 ### F370. mathematical-expression · PDF p.70 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y^{2})/(1-x^{2}-y^{2})
-$$
+```
 
 - **Source transcription:** `y2)/(1-x2-y2)`
 - **Context:** given by the expression (dx2+dy2)/(1-x2-y2). This
@@ -5647,7 +5780,7 @@ $$
 ### F371. mathematical-expression · PDF p.70 · `high`
 
 $$
-1x -^{′}(t)x(t)^{2}+_{2} y-^{′}y(t)(t)_{2}^{2} dt.
+1x -^{\\text{prime}}(t)x(t)^{2}+_{2} y-^{\\text{prime}}y(t)(t)_{2}^{2} dt.
 $$
 
 - **Source transcription:** `1x -′(t)x(t)2+2 y-′y(t)(t)22 dt.`
@@ -5667,7 +5800,7 @@ $$
 ### F373. mathematical-expression · PDF p.70 · `high`
 
 $$
-E(x, y) and G(x, y) to be 1/(1 -x^{2} -y^{2}) and F(x, y)
+E(x, y) \text{and} G(x, y) to be 1/(1 -x^{2} -y^{2}) \text{and} F(x, y)
 $$
 
 - **Source transcription:** `E(x, y) and G(x, y) to be 1/(1 -x2-y2) and F(x, y)`
@@ -5687,10 +5820,10 @@ $$
 ### F375. equation-or-identity · PDF p.70 · `high`
 
 $$
-F_{i,j = 1 ij} (x_{1}, . . . , x_{n}) dx_{i} dx_{j}.
+F_{i,j = 1 ij} (x_{1},..., x_{n}) dx_{i} dx_{j}.
 $$
 
-- **Source transcription:** `i,j=1Fij(x1, . . . , xn) dxi dxj.`
+- **Source transcription:** `i,j=1Fij(x1,..., xn) dxi dxj.`
 - **Context:** \sum The previous article introduced many concepts that The General Goals of Mathematical Research
 - **Transcription note:** clean mathematical typography
 
@@ -5699,7 +5832,7 @@ $$
 
 ### T1. Formula / identity · PDF p.39-70 · `medium`
 
-However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity , which means that adding zero to any number leaves that number unchanged.
+However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity, which means that adding zero to any number leaves that number unchanged.
 
 ### T2. Theorem · PDF p.39-70 · `high`
 
@@ -5711,7 +5844,7 @@ This is the famous fundamental theorem of algebra [V.13].
 
 ### T4. Formula / identity · PDF p.39-70 · `medium`
 
-The operation has the following useful properties: it is associative , the trivial symmetry is an identity element , and every symmetry has an inverse [I.2 §2.4].
+The operation has the following useful properties: it is associative, the trivial symmetry is an identity element, and every symmetry has an inverse [I.2 §2.4].
 
 ### T5. Formula / identity · PDF p.39-70 · `medium`
 
@@ -5719,15 +5852,15 @@ Both addition and multiplication are commutative and associative, and both have 
 
 ### T6. Theory statement · PDF p.39-70 · `high`
 
-But one final property, known as the distributive law , does this, and thereby gives fields their special character.
+But one final property, known as the distributive law, does this, and thereby gives fields their special character.
 
 ### T7. Formula / identity · PDF p.39-70 · `medium`
 
-Addition of vectors must be commutative and associative, with an identity (the zero vector ) and an inverse for each v (written - v ).
+Addition of vectors must be commutative and associative, with an identity (the zero vector) and an inverse for each v (written - v).
 
 ### T8. Theory statement · PDF p.39-70 · `high`
 
-Scalar multiplication must obey a sort of associative law, namely that a(b v ) and (ab) v are always equal.
+Scalar multiplication must obey a sort of associative law, namely that a(b v) and (ab) v are always equal.
 
 ### T9. Theory statement · PDF p.39-70 · `medium`
 
@@ -5735,15 +5868,15 @@ But a moment’s further thought shows that it certainly can: for example, the s
 
 ### T10. Theorem · PDF p.39-70 · `high`
 
-As for fields, the fundamental theorem of algebra [V.13] tells us that every polynomial equation has a solution in C .
+As for fields, the fundamental theorem of algebra [V.13] tells us that every polynomial equation has a solution in C.
 
 ### T11. Formula / identity · PDF p.39-70 · `medium`
 
-(Geometrically, this says that you can produce any symmetry by either rotating through a multiple of 90 ◦ or reflecting and then rotating.) This suggests that we might be able to regard D 4 as a product of the group { I, T, T 2 , T 3 } , consisting of four rotations, with the group { I, R } , consisting of the identity I and the reflection R .
+(Geometrically, this says that you can produce any symmetry by either rotating through a multiple of 90 ◦ or reflecting and then rotating.) This suggests that we might be able to regard D 4 as a product of the group {I, T, T 2, T 3}, consisting of four rotations, with the group {I, R}, consisting of the identity I and the reflection R.
 
 ### T12. Formula / identity · PDF p.39-70 · `medium`
 
-For example, suppose we tried to define a binary operation “ ◦ ” on Q by the natural-looking formula a b ◦ c d = a + c b + d .
+For example, suppose we tried to define a binary operation “ ◦ ” on Q by the natural-looking formula a b ◦ c d = a + c b + d.
 
 ### T13. Formula / identity · PDF p.39-70 · `medium`
 
@@ -5751,7 +5884,7 @@ Now let us replace 1 2 by the equivalent fraction 3 6 and apply the formula agai
 
 ### T14. Formula / identity · PDF p.39-70 · `medium`
 
-Thus, although the formula defines a perfectly good binary operation on the set of expressions of the form a b , it does not make any sense as a binary operation on the set of rational numbers .
+Thus, although the formula defines a perfectly good binary operation on the set of expressions of the form a b, it does not make any sense as a binary operation on the set of rational numbers.
 
 ### T15. Formula / identity · PDF p.39-70 · `medium`
 
@@ -5759,15 +5892,15 @@ Therefore, groups G that do not have normal subgroups (other than G itself and t
 
 ### T16. Formula / identity · PDF p.39-70 · `medium`
 
-Let X and Y be groups and let f : X → Y be the function that takes every element of X to the identity element e of Y .
+Let X and Y be groups and let f : X → Y be the function that takes every element of X to the identity element e of Y.
 
 ### T17. Theory statement · PDF p.39-70 · `medium`
 
-But then f(c) = f(d) , which implies that c = d (just apply the function g to f(c) and f(d) ).
+But then f(c) = f(d), which implies that c = d (just apply the function g to f(c) and f(d)).
 
 ### T18. Formula / identity · PDF p.39-70 · `medium`
 
-(This follows easily from the fact that 1 is the only multiplicative identity.) It follows that f( 2 ) = f( 1 + 1 ) = f ( 1 ) + f( 1 ) = 1 + 1 = 2.
+(This follows easily from the fact that 1 is the only multiplicative identity.) It follows that f(2) = f(1 + 1) = f (1) + f(1) = 1 + 1 = 2.
 
 ### T19. Formula / identity · PDF p.39-70 · `medium`
 
@@ -5775,15 +5908,15 @@ This is defined to be the set of all elements x of X such that φ(x) is the iden
 
 ### T20. Formula / identity · PDF p.39-70 · `medium`
 
-These can be made into vector spaces in a simple way: if f and g are functions, then their sum is the function h defined by the formula h(x) = f(x) + g(x) , and if a is a real number then af is the function k defined by the formula k(x) = af (x) .
+These can be made into vector spaces in a simple way: if f and g are functions, then their sum is the function h defined by the formula h(x) = f(x) + g(x), and if a is a real number then af is the function k defined by the formula k(x) = af (x).
 
 ### T21. Formula / identity · PDF p.39-70 · `medium`
 
-(The functions involved have to have certain properties for the definition to work, but let us ignore the technicalities.) Then we can define a linear map T on the space V by the formula (Tf )(x) = u(x, y)f (y) d y.
+(The functions involved have to have certain properties for the definition to work, but let us ignore the technicalities.) Then we can define a linear map T on the space V by the formula (Tf)(x) = u(x, y)f (y) d y.
 
 ### T22. Theory statement · PDF p.39-70 · `medium`
 
-Then x 2 - π 2 = 2 δπ + δ 2 , and an easy calculation shows that this has modulus less than 10 - 100 if δ has modulus less than 10 - 101 .
+Then x 2 - π 2 = 2 δπ + δ 2, and an easy calculation shows that this has modulus less than 10 - 100 if δ has modulus less than 10 - 101.
 
 ### T23. Theory statement · PDF p.39-70 · `medium`
 
@@ -5795,11 +5928,11 @@ We can even write down a formula for the linear function g that approximates f :
 
 ### T25. Formula / identity · PDF p.39-70 · `medium`
 
-Alternatively, we can write u ( x + h ) = u ( x ) + T( h ) + ϵ ( h ), a formula that is closely analogous to our earlier formula g(x + h) = g(x) + mh + ϵ(h) .
+Alternatively, we can write u (x + h) = u (x) + T(h) + ϵ (h), a formula that is closely analogous to our earlier formula g(x + h) = g(x) + mh + ϵ(h).
 
 ### T26. Formula / identity · PDF p.39-70 · `medium`
 
-Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u ( x + h ) = u ( x ) + T( h ) + ϵ ( h ) holds, with ϵ ( h ) small relative to h .
+Then u is defined to be differentiable at a point x ∈ R n if there is a linear map T : R n → R m such that, once again, the formula u (x + h) = u (x) + T(h) + ϵ (h) holds, with ϵ (h) small relative to h.
 
 ### T27. Formula / identity · PDF p.39-70 · `medium`
 
@@ -5807,19 +5940,19 @@ This is not immediately obvious from the formula, but the following (not wholly 
 
 ### T28. Formula / identity · PDF p.39-70 · `medium`
 
-(If one substitutes - h for h in the above expression, one obtains the more usual formula, but this one is more convenient here.) The derivatives f ′ (x) and f ′ (x - h) can themselves be approximated by (f (x + h) - f (x))/h and (f (x) - f(x - h))/h , respectively, and if we substitute these approximations into the earlier expression, then we obtain f(x + h) - f(x) - f(x) - f(x - h) , h h h which equals (f (x + h) - 2 f(x) + f(x - h))/h 2 .
+(If one substitutes - h for h in the above expression, one obtains the more usual formula, but this one is more convenient here.) The derivatives f ′ (x) and f ′ (x - h) can themselves be approximated by (f (x + h) - f (x))/h and (f (x) - f(x - h))/h, respectively, and if we substitute these approximations into the earlier expression, then we obtain f(x + h) - f(x) - f(x) - f(x - h), h h h which equals (f (x + h) - 2 f(x) + f(x - h))/h 2.
 
 ### T29. Theory statement · PDF p.39-70 · `medium`
 
-If f is a function of just one variable x , this says that the second derivative of f is zero, which implies that f is of the form ax + b .
+If f is a function of just one variable x, this says that the second derivative of f is zero, which implies that f is of the form ax + b.
 
 ### T30. Formula / identity · PDF p.39-70 · `medium`
 
-In a typical question, one is given an explicit formula for the speed at time t —something like at + u , for example—and in order to work out how far the car has gone one “integrates” this function to obtain 2 at 2 + ut for the distance traveled at time the formula 1 t .
+In a typical question, one is given an explicit formula for the speed at time t —something like at + u, for example—and in order to work out how far the car has gone one “integrates” this function to obtain 2 at 2 + ut for the distance traveled at time the formula 1 t.
 
 ### T31. Theorem · PDF p.39-70 · `high`
 
-We have been at pains to distinguish integration from antidifferentiation, but a famous theorem, known as the fundamental theorem of calculus , asserts that the two procedures do, in fact, give the same answer, at least when the function in question has certain continuity properties that all “sensible” functions have.
+We have been at pains to distinguish integration from antidifferentiation, but a famous theorem, known as the fundamental theorem of calculus, asserts that the two procedures do, in fact, give the same answer, at least when the function in question has certain continuity properties that all “sensible” functions have.
 
 ### T32. Theory statement · PDF p.39-70 · `medium`
 
@@ -5835,7 +5968,7 @@ Cauchy’s theorem says that the same conclusion is true if f is holomorphic.
 
 ### T35. Theorem · PDF p.39-70 · `high`
 
-It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain , which means an open set [III.90] with no holes in it.
+It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain, which means an open set [III.90] with no holes in it.
 
 ### T36. Theorem · PDF p.39-70 · `high`
 
@@ -5843,11 +5976,11 @@ A very surprising fact, which can be deduced from Cauchy’s theorem, is that if
 
 ### T37. Formula / identity · PDF p.39-70 · `medium`
 
-That is, if f is defined and differentiable everywhere on an open disk of radius R about w , then it will be given by a formula of the form ∞ ∑ a n (z - w) n , f(z) = n = 0 valid everywhere in that disk.
+That is, if f is defined and differentiable everywhere on an open disk of radius R about w, then it will be given by a formula of the form ∞ ∑ a n (z - w) n, f(z) = n = 0 valid everywhere in that disk.
 
 ### T38. Theorem · PDF p.39-70 · `high`
 
-Finally, we mention a theorem of liouville [VI.39], which states that if f is a holomorphic function defined on the whole complex plane, and if f is bounded (that is, if there is some constant C such that | f (z) | ⩽ C for every complex number z ), then f must be constant.
+Finally, we mention a theorem of liouville [VI.39], which states that if f is a holomorphic function defined on the whole complex plane, and if f is bounded (that is, if there is some constant C such that | f (z) | ⩽ C for every complex number z), then f must be constant.
 
 ### T39. Theorem · PDF p.39-70 · `high`
 
@@ -5863,11 +5996,11 @@ For example, the theorem that the three angles of a triangle add up to 180 ◦ b
 
 ### T42. Theorem · PDF p.39-70 · `high`
 
-There is a beautiful theorem that gives a precise expression to this: if we switch to radians, and if we have a spherical triangle with angles α , β , and γ , then its area is α + β + γ - π .
+There is a beautiful theorem that gives a precise expression to this: if we switch to radians, and if we have a spherical triangle with angles α, β, and γ, then its area is α + β + γ - π.
 
 ### T43. Formula / identity · PDF p.39-70 · `medium`
 
-(For example, this formula tells us that the triangle with three angles of 1 2 π has area 1 2 π , which indeed it does as the surface area of a ball of radius 1 is 4 π and this triangle occupies one-eighth of the surface.) 6.6 Hyperbolic Geometry So far, the idea of defining geometries with reference to sets of transformations may look like nothing more than a useful way to view the subject, a unified approach to what would otherwise be rather differentlooking aspects.
+(For example, this formula tells us that the triangle with three angles of 1 2 π has area 1 2 π, which indeed it does as the surface area of a ball of radius 1 is 4 π and this triangle occupies one-eighth of the surface.) 6.6 Hyperbolic Geometry So far, the idea of defining geometries with reference to sets of transformations may look like nothing more than a useful way to view the subject, a unified approach to what would otherwise be rather differentlooking aspects.
 
 ### T44. Theory statement · PDF p.39-70 · `medium`
 
@@ -5875,7 +6008,7 @@ This shows that the two models give the same geometry and can be used to transfe
 
 ### T45. Formula / identity · PDF p.39-70 · `medium`
 
-A Lorentz transformation is a linear map from R 4 to R 4 that preserves these “generalized distances.” Letting g be the linear map that sends (t, x, y, z) to ( - t, x, y, z) and letting G be the corresponding matrix (which has - 1 , 1 , 1 , 1 down the diagonal and 0 everywhere else), we can define a Lorentz transformation abstractly as one whose matrix Λ satisfies Λ T GΛ = G , where I is the 4 × 4 identity matrix and Λ T is the transpose of Λ .
+A Lorentz transformation is a linear map from R 4 to R 4 that preserves these “generalized distances.” Letting g be the linear map that sends (t, x, y, z) to (- t, x, y, z) and letting G be the corresponding matrix (which has - 1, 1, 1, 1 down the diagonal and 0 everywhere else), we can define a Lorentz transformation abstractly as one whose matrix Λ satisfies Λ T GΛ = G, where I is the 4 × 4 identity matrix and Λ T is the transpose of Λ.
 
 ### T46. Theorem · PDF p.39-70 · `high`
 
@@ -5887,7 +6020,7 @@ Note, however, that it is not always easy to find a simple formula for defining 
 
 ### T48. Formula / identity · PDF p.39-70 · `medium`
 
-For example, while the 2-sphere is described by the simple formula x 2 + y 2 + z 2 = 1 and the torus by the slightly more complicated and more artificial formula ∫ (r - 2 ) 2 + z 2 = 1, where r is shorthand for x 2 + y 2 , it is not easy to come up with a formula that describes a two-holed torus.
+For example, while the 2-sphere is described by the simple formula x 2 + y 2 + z 2 = 1 and the torus by the slightly more complicated and more artificial formula ∫ (r - 2) 2 + z 2 = 1, where r is shorthand for x 2 + y 2, it is not easy to come up with a formula that describes a two-holed torus.
 
 ### T49. Theorem · PDF p.39-70 · `high`
 
@@ -6132,7 +6265,7 @@ Therefore, letting δt go to zero and integrating all the infinitesimal distance
 - **Evidence PDF pages:** 45, 46, 51
 > sion of them will be deferred to rings, ideals, and modules [III.81]. However, roughly speaking, a ring is an algebraic structure that has most, but not necessar-
 > subgroups, vector spaces have subspaces, rings have subrings (and also ideals [III.81]), and so on. If the property defining the substructure Y is a sufficiently
-> tient group G/H with kernel H . Similarly, the kernel of any ring homomorphism is an ideal [III.81], and every ideal I in a ring R is the kernel of a “quotient map”
+> tient group G/H with kernel H. Similarly, the kernel of any ring homomorphism is an ideal [III.81], and every ideal I in a ring R is the kernel of a “quotient map”
 
 ### R2. Functions (I.2 §2.2)
 
@@ -6160,8 +6293,8 @@ Therefore, letting δt go to zero and integrating all the infinitesimal distance
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 48, 63
-> relations and equivalence classes (discussed in the language and grammar of mathematics [I.2 §2.3]): one says that the elements of Q [x]/(x 3 - x - 1 ) are not
-> precise using the notion of equivalence relations [I.2 §2.3]. Indeed, let G be a group of transformations of R n . We might think of an n -dimensional “shape” as
+> relations and equivalence classes (discussed in the language and grammar of mathematics [I.2 §2.3]): one says that the elements of Q [x]/(x 3 - x - 1) are not
+> precise using the notion of equivalence relations [I.2 §2.3]. Indeed, let G be a group of transformations of R n. We might think of an n -dimensional “shape” as
 
 ### R5. Determinants (III.15)
 
@@ -6169,8 +6302,8 @@ Therefore, letting δt go to zero and integrating all the infinitesimal distance
 - **Graph node:** `concept-determinants`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 62, 64
-> always the same as d(x, y) . It is a rotation if its determinant [III.15] is 1. The only other possibility for the determinant of a distance-preserving map is - 1. Maps
-> the set of all matrices ( a b c d ) with determinant [III.15] ad - bc equal to 1. (These form a group because the
+> always the same as d(x, y). It is a rotation if its determinant [III.15] is 1. The only other possibility for the determinant of a distance-preserving map is - 1. Maps
+> the set of all matrices (a b c d) with determinant [III.15] ad - bc equal to 1. (These form a group because the
 
 ### R6. Algebraic Topology (IV.6)
 
@@ -6205,7 +6338,7 @@ Therefore, letting δt go to zero and integrating all the infinitesimal distance
 - **Graph node:** `section-core-axiom-2-4-binary-operations-6c87fa7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 43
-> tity element , and every symmetry has an inverse [I.2 §2.4]. (For example, the inverse of a reflection is itself, since doing the same reflection twice leaves the
+> tity element, and every symmetry has an inverse [I.2 §2.4]. (For example, the inverse of a reflection is itself, since doing the same reflection twice leaves the
 
 ### R10. Quantifiers (I.2 §3.2)
 
@@ -6253,7 +6386,7 @@ Therefore, letting δt go to zero and integrating all the infinitesimal distance
 - **Graph node:** `concept-euclidean-algorithm`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 48
-> inverse for a polynomial P one applies the generalized euclid algorithm [III.22] to find polynomials Q and R such that PQ + R(x 3 - x - 1 ) = 1. The reason we obtain
+> inverse for a polynomial P one applies the generalized euclid algorithm [III.22] to find polynomials Q and R such that PQ + R(x 3 - x - 1) = 1. The reason we obtain
 
 ### R16. The Exponential and Logarithmic Functions (III.25)
 
@@ -6317,7 +6450,7 @@ Therefore, letting δt go to zero and integrating all the infinitesimal distance
 - **Graph node:** `concept-ricci-flow`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 70
-> tant concept of curvature , which is discussed in ricci flow [III.78]. Another important definition is that of a geodesic , which is the analogue for Riemannian geom-
+> tant concept of curvature, which is discussed in ricci flow [III.78]. Another important definition is that of a geodesic, which is the analogue for Riemannian geom-
 
 ### R24. Topological Spaces (III.90)
 
@@ -6325,7 +6458,7 @@ Therefore, letting δt go to zero and integrating all the infinitesimal distance
 - **Graph node:** `concept-topological-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 61
-> simply connected domain , which means an open set [III.90] with no holes in it. If there are holes, then two path integrals may differ if the paths go around
+> simply connected domain, which means an open set [III.90] with no holes in it. If there are holes, then two path integrals may differ if the paths go around
 
 ### R25. Variational Methods (III.94)
 
@@ -6357,7 +6490,7 @@ Therefore, letting δt go to zero and integrating all the infinitesimal distance
 - **Graph node:** `field-partial-differential-equations`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 57
-> articles later in the volume (see, in particular, partial differential equations [IV.12]). The first is the heat equation , which, as its name sug-
+> articles later in the volume (see, in particular, partial differential equations [IV.12]). The first is the heat equation, which, as its name sug-
 
 ### R29. General Relativity and the Einstein Equations (IV.13)
 
@@ -6453,7 +6586,7 @@ Therefore, letting δt go to zero and integrating all the infinitesimal distance
 - **Graph node:** `result-finite-simple-groups`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 49
-> ple groups . (See the classification of finite simple groups [V.7].) Why is the word “quotient” used? Well, a quotient is
+> ple groups. (See the classification of finite simple groups [V.7].) Why is the word “quotient” used? Well, a quotient is
 
 ### R41. The Mathematics of Algorithm Design (VII.5)
 

@@ -145,7 +145,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Thinking Rationally：complete mathematical theory card
+# Thinking Rationally: complete mathematical theory card
 
 > 中文: **Thinking Rationally**
 
@@ -165,7 +165,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.1017 · `medium`
 
@@ -230,10 +230,10 @@ $$
 ### F7. mathematical-expression · PDF p.1017 · `high`
 
 $$
-a + 2b + 4c + 8d + 16e + 32f + \cdot \cdot \cdot ,
+a + 2b + 4c + 8d + 16e + 32f + \cdot \cdot \cdot,
 $$
 
-- **Source transcription:** `a + 2b + 4c + 8d + 16e + 32f + · · · ,`
+- **Source transcription:** `a + 2b + 4c + 8d + 16e + 32f + · · ·,`
 - **Context:** Stan Wagon for the Problem of the Week archive). How many ways can 90 316 be written as where the coefficients can be any of 0, 1, or 2? In standard combinatorial terminology, the question
 - **Transcription note:** clean mathematical typography
 
@@ -249,9 +249,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.1017 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b(5) =
-$$
+```
 
 - **Source transcription:** `b(5) =`
 - **Context:** subject to the same restrictions. Thus b(5) = 2 and the
@@ -259,9 +261,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.1017 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2 + 2 + 1.
-$$
+```
 
 - **Source transcription:** `= 2 + 2 + 1.`
 - **Context:** two relevant partitions are 5 = 4 + 1 and 5 = 2 + 2 + 1.
@@ -270,10 +274,10 @@ $$
 ### F11. recurrence · PDF p.1017 · `high`
 
 $$
-b(n =2n 0 +, 1 1, 2) = . . . b(n) , with and b( b(0) =2n 1. + 2) = b(n) + b(n + 1), for
+b(n =2n 0 +, 1 1, 2) =... b(n), with \text{and} b( b(0) =2n 1. + 2) = b(n) + b(n + 1), \text{for}
 $$
 
-- **Source transcription:** `b(n =2n 0 +, 1 1, 2) = . . . b(n) , with and b( b(0) =2n 1. + 2) = b(n) + b(n + 1), for`
+- **Source transcription:** `b(n =2n 0 +, 1 1, 2) =... b(n), with and b(b(0) =2n 1. + 2) = b(n) + b(n + 1), for`
 - **Context:** two relevant partitions are 5 = 4 + 1 and 5 = 2 + 2 + 1. Then it is easy to see that b(n) satisfies the recurrences It is now easy to calculate particular values of b(n). This can be done directly from the recurrence, which is
 - **Transcription note:** clean mathematical typography
 
@@ -299,9 +303,11 @@ $$
 
 ### F14. recurrence · PDF p.1017 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 m = 2k +
-$$
+```
 
 - **Source transcription:** `m = 2k +`
 - **Context:** both of them. If m = 2k + 1 is odd, then the recurrence
@@ -359,9 +365,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.1018 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 3+2+
-$$
+```
 
 - **Source transcription:** `= 3+2+`
 - **Context:** ger n = 6 and the partition 6 = 3+2+1 as an example.
@@ -382,7 +390,7 @@ $$
 
 ### T1. Theory statement · PDF p.1017-1018 · `medium`
 
-Mathematics: An Experimental Science Table 1 The first ninety-five values of b(n) . implies that p divides b(k) and b(k + 1 ) , contradicting the minimality, whereas if m = 2 k is even, the recurrence again gives that result, finishing the proof.
+Mathematics: An Experimental Science Table 1 The first ninety-five values of b(n). implies that p divides b(k) and b(k + 1), contradicting the minimality, whereas if m = 2 k is even, the recurrence again gives that result, finishing the proof.
 
 
 ## Mathematical concept inventory

@@ -319,7 +319,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It consists of a collection of objects , together with morphisms between those objects.
+> It consists of a collection of objects, together with morphisms between those objects.
 
 ### D3. Definition 3
 
@@ -341,7 +341,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that a disjoint union of sets A and B is a p q set U equipped with morphisms A -→ U and B -→ U f such that, given any set X and morphisms A -→ X g h -→ X , there is a unique morphism U -→ X that and B makes the following diagram commute: X h g f U ∫ ∫ ∫ p q ∫ ∫ ∫ ∫ B A Here p and q tell us how A and B inject into the disjoint union.
+> We say that a disjoint union of sets A and B is a p q set U equipped with morphisms A -→ U and B -→ U f such that, given any set X and morphisms A -→ X g h -→ X, there is a unique morphism U -→ X that and B makes the following diagram commute: X h g f U ∫ ∫ ∫ p q ∫ ∫ ∫ ∫ B A Here p and q tell us how A and B inject into the disjoint union.
 
 ### D5. morphism
 
@@ -363,7 +363,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The morphisms, which are the structurepreserving maps for categories, are called functors .
+> The morphisms, which are the structurepreserving maps for categories, are called functors.
 
 ### D7. natural 变换
 
@@ -374,12 +374,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This avoidance of holes is expressed in the category case by the commutativity of certain squares in the target category Y , which is known as the “naturality condition.” One example of a natural transformation encodes the fact that every vector space is canonically isomorphic to its double dual; there is a functor from the category of vector spaces to itself that takes each vector space to its double dual, and there is an invertible natural transformation from this functor to the identity functor via the canonical isomorphisms.
+> This avoidance of holes is expressed in the category case by the commutativity of certain squares in the target category Y, which is known as the “naturality condition.” One example of a natural transformation encodes the fact that every vector space is canonically isomorphic to its double dual; there is a functor from the category of vector spaces to itself that takes each vector space to its double dual, and there is an invertible natural transformation from this functor to the identity functor via the canonical isomorphisms.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.188 · `high`
 
@@ -393,9 +393,11 @@ $$
 
 ### F2. inequality · PDF p.188 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \le z.”)
-$$
+```
 
 - **原始转写:** `x ⩽z.”)`
 - **英文上下文:** “composite” of “x ⩽y” and “y ⩽z” is “x ⩽z.”)
@@ -404,7 +406,7 @@ $$
 ### F3. mathematical-expression · PDF p.189 · `high`
 
 $$
--\to U and B-\to -\to UX
+-\to U \text{and} B-\to -\to UX
 $$
 
 - **原始转写:** `-→U and B-→-→UX`
@@ -453,9 +455,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.189 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi _{1}(S, s):
-$$
+```
 
 - **原始转写:** `π1(S, s):`
 - **英文上下文:** a “marked point” s to its fundamental group π1(S, s):
@@ -463,9 +467,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.190 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F, G : X \to
-$$
+```
 
 - **原始转写:** `F, G : X →`
 - **英文上下文:** topological spaces. Given continuous maps F, G : X →
@@ -503,9 +509,11 @@ $$
 
 ### F13. transform · PDF p.190 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \in X).
-$$
+```
 
 - **原始转写:** `x ∈X).`
 - **英文上下文:** there exists a finite number M such that |f(x)| ⩽M natural transformation from this functor to the identity functor via the canonical isomorphisms. By con- All functions attain a maximum. If f : X →R is a real-
@@ -563,9 +571,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.190 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|
-$$
+```
 
 - **原始转写:** `|f(x)|`
 - **英文上下文:** assertion of “local” boundedness: it asserts that |f(x)|
@@ -578,7 +588,7 @@ $$
 
 **中文导读：** 这是“范畴”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In addition, for each object a there is an “identity morphism,” which has the property that if you compose it with another morphism f then you get f .
+> In addition, for each object a there is an “identity morphism,” which has the property that if you compose it with another morphism f then you get f.
 
 ### T2. 公式性陈述 · PDF p.188-190 · `medium`
 
@@ -590,13 +600,13 @@ $$
 
 **中文导读：** 这是“范畴”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In other words, a functor F from a category X to a category Y takes the objects of X to the objects of Y and the morphisms of X to the morphisms of Y in such a way that the identity of a is taken to the identity of Fa and the composite of f and g is taken to the composite of Ff and Fg .
+> In other words, a functor F from a category X to a category Y takes the objects of X to the objects of Y and the morphisms of X to the morphisms of Y in such a way that the identity of a is taken to the identity of Fa and the composite of f and g is taken to the composite of Ff and Fg.
 
 ### T4. 公式性陈述 · PDF p.188-190 · `medium`
 
 **中文导读：** 这是“范畴”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This avoidance of holes is expressed in the category case by the commutativity of certain squares in the target category Y , which is known as the “naturality condition.” One example of a natural transformation encodes the fact that every vector space is canonically isomorphic to its double dual; there is a functor from the category of vector spaces to itself that takes each vector space to its double dual, and there is an invertible natural transformation from this functor to the identity functor via the canonical isomorphisms.
+> This avoidance of holes is expressed in the category case by the commutativity of certain squares in the target category Y, which is known as the “naturality condition.” One example of a natural transformation encodes the fact that every vector space is canonically isomorphic to its double dual; there is a functor from the category of vector spaces to itself that takes each vector space to its double dual, and there is an invertible natural transformation from this functor to the identity functor via the canonical isomorphisms.
 
 
 ## 数学概念清单

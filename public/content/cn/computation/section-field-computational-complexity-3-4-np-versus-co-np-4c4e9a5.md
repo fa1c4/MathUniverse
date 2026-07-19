@@ -153,21 +153,21 @@ formula_confidence:
 - **英文术语:** Definition 1
 - **证据位置:** PDF p.605; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：there is an integer a < p such that a p - 1 ≡ 1 (mod p ) and a r ̸≡ 1 whenever r is a factor of p - 1。
+**中文结构化表述：** 的充要条件为：there is an integer a < p such that a p - 1 ≡ 1 (mod p) and a r ̸≡ 1 whenever r is a factor of p - 1。
 
 **原文严谨表述：**
 
-> To prove this, one uses the following fact from elementary number theory: p is prime if and only if there is an integer a < p such that a p - 1 ≡ 1 (mod p ) and a r ̸≡ 1 whenever r is a factor of p - 1.
+> To prove this, one uses the following fact from elementary number theory: p is prime if and only if there is an integer a < p such that a p - 1 ≡ 1 (mod p) and a r ̸≡ 1 whenever r is a factor of p - 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.605 · `high`
 
 $$
-a^{r} ̸\equiv
+a^{r} \not\equiv
 $$
 
 - **原始转写:** `ar̸≡`
@@ -191,7 +191,7 @@ $$
 
 **中文导读：** 这是“NP versus co NP”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> So another big conjecture is that NP is not equal to co NP .
+> So another big conjecture is that NP is not equal to co NP.
 
 ### T2. 猜想 · PDF p.605 · `high`
 

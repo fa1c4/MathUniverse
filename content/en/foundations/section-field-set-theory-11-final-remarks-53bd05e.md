@@ -129,7 +129,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Final Remarks：complete mathematical theory card
+# Final Remarks: complete mathematical theory card
 
 > 中文: **Final Remarks**
 
@@ -159,7 +159,7 @@ The fact that it has been possible to unify all of classical mathematics into on
 
 ### T2. Axiom · PDF p.657-658 · `high`
 
-The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal .
+The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal.
 
 
 ## Mathematical concept inventory

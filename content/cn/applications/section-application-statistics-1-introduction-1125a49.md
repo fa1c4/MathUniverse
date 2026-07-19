@@ -171,7 +171,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An obvious way of doing this is to use the sample mean (x 1 + x 2 + · · · + x n )/n .
+> An obvious way of doing this is to use the sample mean (x 1 + x 2 + · · · + x n)/n.
 
 ### D2. trimmed
 
@@ -226,7 +226,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This function P(x) is called a probability distribution .
+> This function P(x) is called a probability distribution.
 
 ### D7. 概率分布
 
@@ -237,18 +237,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> You are given the probability distribution P(x) and a subset A ⊂X , and you must compute or approximate P(A) , which is defined to be the sum of P(x) for x in A .
+> You are given the probability distribution P(x) and a subset A ⊂X, and you must compute or approximate P(A), which is defined to be the sum of P(x) for x in A.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.939 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x_{1} + x_{2} +
-$$
+```
 
 - **原始转写:** `(x1 + x2 +`
 - **英文上下文:** way of doing this is to use the sample mean (x1 + x2 +
@@ -256,9 +258,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.939 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \cdot \cdot \cdot + x_{n})/n
-$$
+```
 
 - **原始转写:** `· · · + xn)/n`
 - **英文上下文:** · · · + xn)/n. However, modern statisticians use many
@@ -267,11 +271,11 @@ $$
 ### F3. mathematical-expression · PDF p.939 · `high`
 
 $$
-(\theta _{1}, . . . , \theta _{100} )
+(\theta _{1},..., \theta _{100} )
 $$
 
-- **原始转写:** `(θ1, . . . , θ100)`
-- **英文上下文:** mate be for the sequence (θ1, . . . , θ100)? If you use the
+- **原始转写:** `(θ1,..., θ100)`
+- **英文上下文:** mate be for the sequence (θ1,..., θ100)? If you use the
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.940 · `high`

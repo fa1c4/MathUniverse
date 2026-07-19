@@ -169,12 +169,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is called the double digest problem .
+> This is called the double digest problem.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.862 · `high`
 
@@ -189,7 +189,7 @@ $$
 ### F2. equation-or-identity · PDF p.862 · `high`
 
 $$
-B_{j} if A_{i} \cap B_{j} ̸= \varnothing .
+B_{j} \text{if} A_{i} \cap B_{j} \ne \varnothing.
 $$
 
 - **原始转写:** `Bj if Ai ∩Bj ̸= ∅.`
@@ -248,9 +248,11 @@ $$
 
 ### F8. definition · PDF p.863 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d({a_{i}}, {b_{i}}) =
-$$
+```
 
 - **原始转写:** `d({ai}, {bi}) =`
 - **英文上下文:** i=1. Naively, one could just compare ai with bi and define δ(ai, bi). However, DNA sequences have evolved typically by inser-

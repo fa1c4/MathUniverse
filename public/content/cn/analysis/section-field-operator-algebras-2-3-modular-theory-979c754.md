@@ -159,17 +159,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M .
+> The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.540 · `high`
 
 $$
-⟨T_{1}, T_{2}⟩= \phi (T\frac{\ast}{1}T_{2})
+\langle T_{1}, T_{2}\rangle = \phi (T\frac{\ast}{1}T_{2})
 $$
 
 - **原始转写:** `⟨T1, T2⟩= φ(T1∗T2)`
@@ -208,9 +208,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.540 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{g} U_{g - 1}
-$$
+```
 
 - **原始转写:** `g= Ug-1`
 - **英文上下文:** n→∞TVn, TV = lim
@@ -258,9 +260,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.540 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S : [g] \mapsto
-$$
+```
 
 - **原始转写:** `S : [g] ↦`
 - **英文上下文:** difference is unimportant, because the map S : [g] ↦
@@ -298,9 +302,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.541 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {t \in \mathbb{R} : T \mapsto U_{t}TU_{- t}
-$$
+```
 
 - **原始转写:** `{t ∈R : T ↦UtTU-t`
 - **英文上下文:** the modular group of a type III factor is much more complex. For example, the set is a subgroup of R and an invariant of M that can be used to distinguish between uncountably many
@@ -313,31 +319,31 @@ $$
 
 **中文导读：** 这是“Modular Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If φ is a state, then the formula ⟨ T 1 , T 2 ⟩= φ(T ∗ 1 T 2 ) defines an inner product on the vector space M .
+> If φ is a state, then the formula ⟨ T 1, T 2 ⟩= φ(T ∗ 1 T 2) defines an inner product on the vector space M.
 
 ### T2. 公式性陈述 · PDF p.540-541 · `medium`
 
 **中文导读：** 这是“Modular Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, a vector V ∈ H M is a limit V = lim n →∞ V n of elements in M , and we can apply an operator T ∈ M to the vector V using the formula n →∞ TV n , TV = lim where on the right-hand side we use multiplication in the algebra M .
+> Indeed, a vector V ∈ H M is a limit V = lim n →∞ V n of elements in M, and we can apply an operator T ∈ M to the vector V using the formula n →∞ TV n, TV = lim where on the right-hand side we use multiplication in the algebra M.
 
 ### T3. 公式性陈述 · PDF p.540-541 · `medium`
 
 **中文导读：** 这是“Modular Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Next, the adjoint operation equips the Hilbert space H M with a natural “antilinear” operator S : H M → H M by the formula 1 S(V) = V ∗ .
+> Next, the adjoint operation equips the Hilbert space H M with a natural “antilinear” operator S : H M → H M by the formula 1 S(V) = V ∗.
 
 ### T4. 定理 · PDF p.540-541 · `high`
 
 **中文导读：** 这是“Modular Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The important theorem of Minoru Tomita and Masamichi Takesaki asserts that, as long as the original state φ satisfies a continuity condition, the complex powers U t = (S ∗ S) i t have the property that U t MU - t = M , for all t .
+> The important theorem of Minoru Tomita and Masamichi Takesaki asserts that, as long as the original state φ satisfies a continuity condition, the complex powers U t = (S ∗ S) i t have the property that U t MU - t = M, for all t.
 
 ### T5. 公式性陈述 · PDF p.540-541 · `medium`
 
 **中文导读：** 这是“Modular Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M .
+> The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M.
 
 ### T6. 公式性陈述 · PDF p.540-541 · `medium`
 

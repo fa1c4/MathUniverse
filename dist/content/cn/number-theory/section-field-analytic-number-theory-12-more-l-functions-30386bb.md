@@ -211,7 +211,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (17) L(E, s) = p s + p 2 s p Here a p is an integer which, for primes p not dividing 4 a 3 + 27 b 2 , is defined to be p minus the number of solutions (x, y) ( mod p) to the equation y 2 ≡ x 3 + ax + b ( mod p) .
+> (17) L(E, s) = p s + p 2 s p Here a p is an integer which, for primes p not dividing 4 a 3 + 27 b 2, is defined to be p minus the number of solutions (x, y) (mod p) to the equation y 2 ≡ x 3 + ax + b (mod p).
 
 ### D2. 韦伊数
 
@@ -222,7 +222,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> As discussed in algebraic numbers [IV.1] one can write a p = α p + ¯ α p , where | α p | = √ p , and α p is called the Weil number.
+> As discussed in algebraic numbers [IV.1] one can write a p = α p + ¯ α p, where | α p | = √ p, and α p is called the Weil number.
 
 ### D3. Definition 3
 
@@ -238,7 +238,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.370 · `high`
 
@@ -252,9 +252,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.370 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ps +
-$$
+```
 
 - **原始转写:** `ps +`
 - **英文上下文:** (17) L(E, s) = p2s p
@@ -262,9 +264,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.371 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (s) =
-$$
+```
 
 - **原始转写:** `(s) =`
 - **英文上下文:** on the line Re(s) = 1. This is believed to be true. More-
@@ -272,9 +276,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.371 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 h_{- q} ).
-$$
+```
 
 - **原始转写:** `h-q).`
 - **英文上下文:** functions (which is what was used by Goldfeld, Gross, and Zagier, as mentioned in section 4, to get their lower L-functions arise in many areas of arithmetic geometry, and their coefficients typically describe the num-
@@ -302,12 +308,14 @@ $$
 
 ### F7. definition · PDF p.371 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{p}1 + b_{p}/p^{s} + b_{p 2} /p^{2 s} +
-$$
+```
 
 - **原始转写:** `p(1 + bp/ps + bp2/p2s +`
-- **英文上下文:** A(s) = • are well-defined when Re(s) > 1, • have an Euler product · · · ) in this (or an even smaller) region,
+- **英文上下文:** A(s) = • are well-defined when Re(s) > 1, • have an Euler product · · ·) in this (or an even smaller) region,
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F8. inequality · PDF p.371 · `high`
@@ -347,7 +355,7 @@ $$
 
 **中文导读：** 这是“More L -Functions”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that each | a p | is less than 2 √ p , so the Euler product above converges absolutely when Re (s) > 3 2 .
+> It can be shown that each | a p | is less than 2 √ p, so the Euler product above converges absolutely when Re (s) > 3 2.
 
 ### T2. 定理 · PDF p.370-371 · `high`
 
@@ -359,7 +367,7 @@ $$
 
 **中文导读：** 这是“More L -Functions”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These L -functions often have zeros at s = 1 (which is linked to the birch-swinnerton-dyer conjecture [V.4]) and these zeros repel zeros of Dirichlet L - functions (which is what was used by Goldfeld, Gross, and Zagier, as mentioned in section 4, to get their lower bound on h - q ).
+> These L -functions often have zeros at s = 1 (which is linked to the birch-swinnerton-dyer conjecture [V.4]) and these zeros repel zeros of Dirichlet L - functions (which is what was used by Goldfeld, Gross, and Zagier, as mentioned in section 4, to get their lower bound on h - q).
 
 
 ## 数学概念清单

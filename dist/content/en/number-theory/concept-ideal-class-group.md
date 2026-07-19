@@ -206,7 +206,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Ideal Class Group：complete mathematical theory card
+# The Ideal Class Group: complete mathematical theory card
 
 > 中文: **理想类群**
 
@@ -227,18 +227,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** ideal classes
 - **Evidence:** PDF p.244-245; confidence `medium`
 
-If there are nonprincipal ideals, then one can define a natural equivalence relation [I.2 §2.3] on them in such a way that the equivalence classes, which are called ideal classes , form a group [I.3 §2.1].
+If there are nonprincipal ideals, then one can define a natural equivalence relation [I.2 §2.3] on them in such a way that the equivalence classes, which are called ideal classes, form a group [I.3 §2.1].
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.244 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5 with a and b integers,-5)(1 -
-$$
+```
 
 - **Source transcription:** `-5 with a and b integers,-5)(1 -`
 - **Context:** The Ideal Class Group √
@@ -253,7 +255,7 @@ the fundamental theorem of arithmetic [V.14] asserts that every positive integer
 
 ### T2. Theorem · PDF p.244-245 · `high`
 
-Analogous theorems are true in other contexts as well: for example, there is a unique factorization theorem for polynomials, and another one for Gaussian integers , that is, numbers of the form a + i b where a and b are integers.
+Analogous theorems are true in other contexts as well: for example, there is a unique factorization theorem for polynomials, and another one for Gaussian integers, that is, numbers of the form a + i b where a and b are integers.
 
 ### T3. Formula / identity · PDF p.244-245 · `medium`
 
@@ -280,7 +282,7 @@ All principal ideals belong to the class that forms the identity of this group, 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 244
-> in such a way that the equivalence classes, which are called ideal classes , form a group [I.3 §2.1]. This group
+> in such a way that the equivalence classes, which are called ideal classes, form a group [I.3 §2.1]. This group
 
 ### R3. Number Fields (III.63)
 

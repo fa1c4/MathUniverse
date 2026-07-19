@@ -18,12 +18,9 @@ summary_en: Within “Mathematics and Art,” this section develops the topic's 
   source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- 'Duchamp in Context: Science and Tech-'
-- nology in the Large Glass and Related Works
-- Traité Élémentaire de Géométrie à Qua-
-- tre Dimensions et Introduction à la Géométrie à
-- Dimen-
-- sions
+- 'Duchamp in Context: Science and Technology in the Large Glass and Related Works'
+- Traité Élémentaire de Géométrie à Quatre Dimensions et Introduction à la Géométrie à
+- Dimensions
 - 'Shadows of Reality: The Fourth Dimension'
 - in Relativity, Cubism, and Modern Thought
 - 'The Coxeter Legacy: Reflections and'
@@ -52,12 +49,9 @@ keywords:
 - VII.14 §8
 - 数学与艺术
 - Mathematics and Art
-- 'Duchamp in Context: Science and Tech-'
-- nology in the Large Glass and Related Works
-- Traité Élémentaire de Géométrie à Qua-
-- tre Dimensions et Introduction à la Géométrie à
-- Dimen-
-- sions
+- 'Duchamp in Context: Science and Technology in the Large Glass and Related Works'
+- Traité Élémentaire de Géométrie à Quatre Dimensions et Introduction à la Géométrie à
+- Dimensions
 - 'Shadows of Reality: The Fourth Dimension'
 - in Relativity, Cubism, and Modern Thought
 - 'The Coxeter Legacy: Reflections and'
@@ -126,7 +120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Conclusion：complete mathematical theory card
+# Conclusion: complete mathematical theory card
 
 > 中文: **Conclusion**
 

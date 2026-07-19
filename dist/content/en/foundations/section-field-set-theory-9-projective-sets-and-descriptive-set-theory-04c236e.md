@@ -18,8 +18,7 @@ summary_en: Within “Set Theory,” this section develops the topic's definitio
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- projec-
-- tive determinacy
+- projective determinacy
 - Woodin cardinals
 key_ideas: []
 questions:
@@ -44,8 +43,7 @@ keywords:
 - IV.22 §9
 - 集合论
 - Set Theory
-- projec-
-- tive determinacy
+- projective determinacy
 - Woodin cardinals
 source_synopsis_en: ''
 outline: []
@@ -126,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Projective Sets and Descriptive Set Theory：complete mathematical theory card
+# Projective Sets and Descriptive Set Theory: complete mathematical theory card
 
 > 中文: **Projective Sets and Descriptive Set Theory**
 
@@ -147,7 +145,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.654-655; confidence `medium`
 
-For example, in the space C[ 0 , 1 ] of continuous real-valued functions on [ 0 , 1 ] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2 .
+For example, in the space C[0, 1] of continuous real-valued functions on [0, 1] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2.
 
 ### D2. tive determinacy
 
@@ -172,7 +170,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Theorem · PDF p.654-655 · `high`
 
-For example, in the space C[ 0 , 1 ] of continuous real-valued functions on [ 0 , 1 ] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2 .
+For example, in the space C[0, 1] of continuous real-valued functions on [0, 1] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2.
 
 ### T2. Axiom · PDF p.654-655 · `high`
 
@@ -184,7 +182,7 @@ This axiom is known as projective determinacy (PD).
 
 ### T4. Theory statement · PDF p.654-655 · `medium`
 
-In particular, since every uncountable perfect set has the same cardinality as R , it implies that there is no projective counterexample to CH.
+In particular, since every uncountable perfect set has the same cardinality as R, it implies that there is no projective counterexample to CH.
 
 
 ## Mathematical concept inventory
@@ -201,7 +199,7 @@ In particular, since every uncountable perfect set has the same cardinality as R
 - **Graph node:** `concept-banach-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 654
-> metrizable space). These include basic examples such as R n , C , separable banach spaces [III.62], etc., where projective sets arise in a very natural way. For example,
+> metrizable space). These include basic examples such as R n, C, separable banach spaces [III.62], etc., where projective sets arise in a very natural way. For example,
 
 
 ## Verification boundary

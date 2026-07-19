@@ -16,8 +16,7 @@ summary_en: Linear Operators and Their Properties is presented as a central conc
   card records its mathematical role, motivating questions, representative structure, and links to neighboring topics.
 intuition: ''
 objects:
-- fam-
-- ilies
+- families
 - multipliers
 - Banach algebra
 - preserve
@@ -27,8 +26,7 @@ objects:
 - Hermitian
 - self-adjoint
 - transpose
-- conjugate trans-
-- pose
+- conjugate transpose
 - orthogonal
 - symmetric
 - inverse
@@ -60,8 +58,7 @@ keywords:
 - III.50
 - 分析
 - Analysis
-- fam-
-- ilies
+- families
 - multipliers
 - Banach algebra
 - preserve
@@ -71,8 +68,7 @@ keywords:
 - Hermitian
 - self-adjoint
 - transpose
-- conjugate trans-
-- pose
+- conjugate transpose
 - orthogonal
 - symmetric
 - inverse
@@ -383,7 +379,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Linear Operators and Their Properties：complete mathematical theory card
+# Linear Operators and Their Properties: complete mathematical theory card
 
 > 中文: **线性算子及其性质**
 
@@ -404,7 +400,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** multipliers
 - **Evidence:** PDF p.262-264; confidence `medium`
 
-Such maps are called multipliers .
+Such maps are called multipliers.
 
 ### D2. Definition 2
 
@@ -418,42 +414,42 @@ Roughly speaking, this means that it is a Banach space (the norm of an operator 
 - **Chinese term:** T 1与T 2的product
 - **Evidence:** PDF p.262-264; confidence `high`
 
-The product of T 1 and T 2 is defined to be the composition T 1 T 2 , and it is easily seen to satisfy the inequality ∥ T 1 T 2 ∥ ⩽ ∥ T 1 ∥∥ T 2 ∥ .
+The product of T 1 and T 2 is defined to be the composition T 1 T 2, and it is easily seen to satisfy the inequality ∥ T 1 T 2 ∥ ⩽ ∥ T 1 ∥∥ T 2 ∥.
 
 ### D4. orthogonal
 
 - **Chinese term:** orthogonal
 - **Evidence:** PDF p.262-264; confidence `high`
 
-If H is a real Hilbert space (as opposed to a complex one), then the word “orthogonal” is used instead of “unitary” and the corresponding Lie group is called O(n) .
+If H is a real Hilbert space (as opposed to a complex one), then the word “orthogonal” is used instead of “unitary” and the corresponding Lie group is called O(n).
 
 ### D5. adjoint
 
 - **Chinese term:** adjoint
 - **Evidence:** PDF p.262-264; confidence `high`
 
-This operator is unique, and it is called the adjoint of T .
+This operator is unique, and it is called the adjoint of T.
 
 ### D6. adjoint
 
 - **Chinese term:** adjoint
 - **Evidence:** PDF p.262-264; confidence `medium`
 
-A second property that T can have is that of equaling its own adjoint, which is the case if and only if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y .
+A second property that T can have is that of equaling its own adjoint, which is the case if and only if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y.
 
 ### D7. self-adjoint
 
 - **Chinese term:** self-adjoint
 - **Evidence:** PDF p.262-264; confidence `medium`
 
-Such operators are called Hermitian or, when the scalars are real, self-adjoint .
+Such operators are called Hermitian or, when the scalars are real, self-adjoint.
 
 ### D8. self-adjoint
 
 - **Chinese term:** self-adjoint
 - **Evidence:** PDF p.262-264; confidence `medium`
 
-An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗ , and self-adjoint if A = A T (in which case we say that A is symmetric ).
+An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗, and self-adjoint if A = A T (in which case we say that A is symmetric).
 
 ### D9. Definition 9
 
@@ -467,19 +463,19 @@ The operator T has one of these four properties if and only if its matrix A has 
 - **Chinese term:** 正态
 - **Evidence:** PDF p.262-264; confidence `high`
 
-An operator with this property is called normal .
+An operator with this property is called normal.
 
 ### D11. projection
 
 - **Chinese term:** projection
 - **Evidence:** PDF p.262-264; confidence `high`
 
-If the algebra is an algebra of operators on a space X , then T is called a projection .
+If the algebra is an algebra of operators on a space X, then T is called a projection.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.262 · `high`
 
@@ -493,9 +489,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.262 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (Av)_{i} =
-$$
+```
 
 - **Source transcription:** `(Av)i =`
 - **Context:** \sum Aijvj, j ∞
@@ -538,7 +536,7 @@ f(x)e^{- i \alpha x} dx.
 $$
 
 - **Source transcription:** `f(x)e-iαxdx.`
-- **Context:** j ∞ (Ff )(α) = -∞
+- **Context:** j ∞ (Ff)(α) = -∞
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.262 · `high`
@@ -547,15 +545,17 @@ $$
 (Ff )(\alpha ) =_{-\infty}
 $$
 
-- **Source transcription:** `(Ff )(α) =-∞`
+- **Source transcription:** `(Ff)(α) =-∞`
 - **Context:** ∞ f(x)e-iαxdx. Algebras of Operators
 - **Transcription note:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.262 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 K(\alpha , x) =
-$$
+```
 
 - **Source transcription:** `K(α, x) =`
 - **Context:** The kernel in this case is the function K(α, x) = e-iαx.
@@ -574,21 +574,21 @@ $$
 ### F10. mathematical-expression · PDF p.262 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . )
+(a_{1}, a_{2}, a_{3},... )
 $$
 
-- **Source transcription:** `(a1, a2, a3, . . . )`
-- **Context:** to X, which takes the sequence (a1, a2, a3, . . . ) to the
+- **Source transcription:** `(a1, a2, a3,...)`
+- **Context:** to X, which takes the sequence (a1, a2, a3,...) to the
 - **Transcription note:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.262 · `high`
 
 $$
-(0, a_{1}, a_{2}, a_{3}, . . . )
+(0, a_{1}, a_{2}, a_{3},... )
 $$
 
-- **Source transcription:** `(0, a1, a2, a3, . . . )`
-- **Context:** sequence (0, a1, a2, a3, . . . ). (In other words, it puts a
+- **Source transcription:** `(0, a1, a2, a3,...)`
+- **Context:** sequence (0, a1, a2, a3,...). (In other words, it puts a
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.262 · `medium`
@@ -633,9 +633,11 @@ $$
 
 ### F16. definition · PDF p.263 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{ij} = A_{ji}
-$$
+```
 
 - **Source transcription:** `)ij = Aji`
 - **Context:** ATdefined by (AT)ij = Aji, and the conjugate trans-
@@ -644,7 +646,7 @@ $$
 ### F17. definition · PDF p.263 · `high`
 
 $$
-(A^{\ast})_{ij} = A_{ji} . An n \times n
+(A^{\ast})_{ij} = A_{ji}. An n \times n
 $$
 
 - **Source transcription:** `(A∗)ij = Aji. An n × n`
@@ -683,9 +685,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.263 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⟨Tx, y⟩=
-$$
+```
 
 - **Source transcription:** `⟨Tx, y⟩=`
 - **Context:** tor T∗from H to H with the property that ⟨Tx, y⟩=
@@ -694,7 +698,7 @@ $$
 ### F22. mathematical-expression · PDF p.263 · `high`
 
 $$
-⟨x, T^{\ast} y⟩
+\langle x, T^{\ast} y\rangle
 $$
 
 - **Source transcription:** `⟨x, T∗y⟩`
@@ -714,7 +718,7 @@ $$
 ### F24. equation-or-identity · PDF p.263 · `high`
 
 $$
-⟨Tx, y⟩= ⟨x, Ty⟩
+\langle Tx, y\rangle = \langle x, Ty\rangle
 $$
 
 - **Source transcription:** `⟨Tx, y⟩= ⟨x, Ty⟩`
@@ -760,7 +764,7 @@ The following formula uses K to define a linear map T : Tf (x) = K(x, y)f(y) d y
 
 ### T2. Formula / identity · PDF p.262-264 · `medium`
 
-(1) Note the formal similarity between this and the formula ∑ A ij v j , (Av) i = j which defines the product of a matrix with a column vector.
+(1) Note the formal similarity between this and the formula ∑ A ij v j, (Av) i = j which defines the product of a matrix with a column vector.
 
 ### T3. Formula / identity · PDF p.262-264 · `medium`
 
@@ -768,11 +772,11 @@ It is defined by the formula ∞ f(x) e - i αx d x.
 
 ### T4. Theory statement · PDF p.262-264 · `medium`
 
-In particular, this implies that ∥ Tx ∥= ∥ x ∥ for every x , and therefore that T is an isometry (that is, a map that preserves distances).
+In particular, this implies that ∥ Tx ∥= ∥ x ∥ for every x, and therefore that T is an isometry (that is, a map that preserves distances).
 
 ### T5. Formula / identity · PDF p.262-264 · `medium`
 
-An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗ , and self-adjoint if A = A T (in which case we say that A is symmetric ).
+An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗, and self-adjoint if A = A T (in which case we say that A is symmetric).
 
 ### T6. Theorem · PDF p.262-264 · `high`
 
@@ -784,7 +788,7 @@ Normal operators are important because of the famous spectral theorem.
 
 ### T8. Theorem · PDF p.262-264 · `high`
 
-If T is a normal operator on a finitedimensional space H , then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T .
+If T is a normal operator on a finitedimensional space H, then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T.
 
 ### T9. Theorem · PDF p.262-264 · `high`
 
@@ -792,7 +796,7 @@ This is an extremely useful theorem in linear algebra.
 
 ### T10. Theorem · PDF p.262-264 · `high`
 
-In general, if T is a normal operator on a Hilbert space H , then the spectral theorem tells us that there is something like a “basis” for H , with respect to which T is a multiplier.
+In general, if T is a normal operator on a Hilbert space H, then the spectral theorem tells us that there is something like a “basis” for H, with respect to which T is a multiplier.
 
 
 ## Mathematical concept inventory
@@ -828,7 +832,7 @@ In general, if T is a normal operator on a Hilbert space H , then the spectral t
 - **Occurrences:** 2
 - **Evidence PDF pages:** 263
 > bra is particularly important when X is a hilbert space [III.37] H : subalgebras of B(H) have a very rich structure, which is discussed in operator algebras [IV.15].
-> dimensional space H , then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T . In other words, there is a basis of H consisting
+> dimensional space H, then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T. In other words, there is a basis of H consisting
 
 ### R2. Vector Spaces (I.3 §2.3)
 
@@ -836,7 +840,7 @@ In general, if T is a normal operator on a Hilbert space H , then the spectral t
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 262
-> A linear map [I.3 §4.2] between two vector spaces [I.3 §2.3] V and W is a function T : V → W that satisfies the condition T(λ 1 v 1 + λ 2 v 2 ) = λ 1 Tv 1 + λ 2 Tv 2 . Two
+> A linear map [I.3 §4.2] between two vector spaces [I.3 §2.3] V and W is a function T : V → W that satisfies the condition T(λ 1 v 1 + λ 2 v 2) = λ 1 Tv 1 + λ 2 Tv 2. Two
 
 ### R3. Linear Maps and Matrices (I.3 §4.2)
 
@@ -868,7 +872,7 @@ In general, if T is a normal operator on a Hilbert space H , then the spectral t
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 262
-> A good example of a linear operator defined by a kernel is the fourier transform [III.27] F , which takes a function in L 2 ( R ) to another such function. It is defined
+> A good example of a linear operator defined by a kernel is the fourier transform [III.27] F, which takes a function in L 2 (R) to another such function. It is defined
 
 ### R7. Function Spaces (III.29)
 
@@ -876,7 +880,7 @@ In general, if T is a normal operator on a Hilbert space H , then the spectral t
 - **Graph node:** `concept-function-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 262
-> be a continuous function from X to X . (ii) If X is a space of functions [III.29] defined on the closed interval [ 0 , 1 ] and w is some fixed function, then
+> be a continuous function from X to X. (ii) If X is a space of functions [III.29] defined on the closed interval [0, 1] and w is some fixed function, then
 
 ### R8. Lie Groups (III.48 §1)
 
@@ -884,7 +888,7 @@ In general, if T is a normal operator on a Hilbert space H , then the spectral t
 - **Graph node:** `section-concept-lie-theory-1-lie-groups-cacc2b5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 263
-> tary maps form a group. If H is n dimensional, then this group is an important lie group [III.48 §1] called U(n) . If H is a real Hilbert space (as opposed to a com-
+> tary maps form a group. If H is n dimensional, then this group is an important lie group [III.48 §1] called U(n). If H is a real Hilbert space (as opposed to a com-
 
 ### R9. Measures (III.55)
 
@@ -892,7 +896,7 @@ In general, if T is a normal operator on a Hilbert space H , then the spectral t
 - **Graph node:** `concept-measures`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 263
-> tions that are square-integrable with respect to some measure [III.55], and the map φTφ - 1 is a multiplier on H ′ .
+> tions that are square-integrable with respect to some measure [III.55], and the map φTφ - 1 is a multiplier on H ′.
 
 ### R10. Normed Spaces and Banach Spaces (III.62)
 

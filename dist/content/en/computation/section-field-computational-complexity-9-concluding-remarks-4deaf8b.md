@@ -21,25 +21,18 @@ objects:
 - Modern Cryptography, Probabilistic Proofs and
 - Foundation of Cryptography
 - Basic
-- 'Computational Complexity: A Conceptual Per-'
-- Handbook of Theoret-
-- ical Computer Science
-- Algorithms and Com-
-- plexity
+- 'Computational Complexity: A Conceptual Per Handbook of Theoretical Computer Science'
+- Algorithms and Complexity
 - An Introduction
 - to Computational Learning Theory
-- Classical and Quan-
-- tum Computation
-- Communication Com-
-- Handbook on
+- Classical and Quantum Computation
+- Communication Com Handbook on
 - Randomized Computing
 - Bulletin of the European Association
 - for Theoretical Computer Science
 - Introduction to the Theory of Computation
-- Hand-
-- book of Theoretical Computer Science
-- Algo-
-- rithms and Complexity
+- Handbook of Theoretical Computer Science
+- Algorithms and Complexity
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -66,25 +59,18 @@ keywords:
 - Modern Cryptography, Probabilistic Proofs and
 - Foundation of Cryptography
 - Basic
-- 'Computational Complexity: A Conceptual Per-'
-- Handbook of Theoret-
-- ical Computer Science
-- Algorithms and Com-
-- plexity
+- 'Computational Complexity: A Conceptual Per Handbook of Theoretical Computer Science'
+- Algorithms and Complexity
 - An Introduction
 - to Computational Learning Theory
-- Classical and Quan-
-- tum Computation
-- Communication Com-
-- Handbook on
+- Classical and Quantum Computation
+- Communication Com Handbook on
 - Randomized Computing
 - Bulletin of the European Association
 - for Theoretical Computer Science
 - Introduction to the Theory of Computation
-- Hand-
-- book of Theoretical Computer Science
-- Algo-
-- rithms and Complexity
+- Handbook of Theoretical Computer Science
+- Algorithms and Complexity
 source_synopsis_en: ''
 outline: []
 parent: field-computational-complexity
@@ -148,7 +134,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Concluding Remarks：complete mathematical theory card
+# Concluding Remarks: complete mathematical theory card
 
 > 中文: **Concluding Remarks**
 

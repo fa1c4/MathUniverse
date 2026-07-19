@@ -22,8 +22,7 @@ objects:
 - Fermat prime
 - unit measure
 - circular unit
-- quad-
-- ratic residue modulo
+- quadratic residue modulo
 - quadratic Gauss sums
 key_ideas: []
 questions:
@@ -52,8 +51,7 @@ keywords:
 - Fermat prime
 - unit measure
 - circular unit
-- quad-
-- ratic residue modulo
+- quadratic residue modulo
 - quadratic Gauss sums
 source_synopsis_en: ''
 outline: []
@@ -121,7 +119,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Roots of Unity：complete mathematical theory card
+# Roots of Unity: complete mathematical theory card
 
 > 中文: **Roots of Unity**
 
@@ -142,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.350-351; confidence `medium`
 
-By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27 ), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
+By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
 
 ### D2. Definition 2
 
@@ -156,19 +154,19 @@ So, for example, the 11-gon and 13-gon are not constructible by classical means,
 - **Chinese term:** circular unit
 - **Evidence:** PDF p.350-351; confidence `high`
 
-(See below: it is called a circular unit .) This satisfies the elegant formula c d = ε h d d , (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d .
+(See below: it is called a circular unit.) This satisfies the elegant formula c d = ε h d d, (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d.
 
 ### D4. circular unit
 
 - **Chinese term:** circular unit
 - **Evidence:** PDF p.350-351; confidence `high`
 
-To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p , it is defined to be (p - 1 )/ 2 (p - 1 )/ 2 p ) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a) , a = 1 a = 1 and this leads to further formulas.
+To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p, it is defined to be (p - 1)/ 2 (p - 1)/ 2 p) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a), a = 1 a = 1 and this leads to further formulas.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.350 · `high`
 
@@ -187,14 +185,16 @@ $$
 $$
 
 - **Source transcription:** `ζζ56 = = -112(15 + -1) + i1`
-- **Context:** √ , 3) 3X +
+- **Context:** √, 3) 3X +
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.350 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{3} +
-$$
+```
 
 - **Source transcription:** `3X +`
 - **Context:** 2(1 + i 3) cd = εhd d,
@@ -207,17 +207,19 @@ $$
 $$
 
 - **Source transcription:** `n) · · · (X -ζn-1`
-- **Context:** the regular n-gon is classically constructible if and only Xn-1 = (X -1)(X -ζn)(X -ζ2 ). n
+- **Context:** the regular n-gon is classically constructible if and only Xn-1 = (X -1)(X -ζn)(X -ζ2). n
 - **Transcription note:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.350 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X^{n} -1 = (X -1)(X -\zeta _{n})(X -\zeta ^{2}
-$$
+```
 
 - **Source transcription:** `Xn-1 = (X -1)(X -ζn)(X -ζ2`
-- **Context:** Gauss showed that if n > 2 is a prime number then the regular n-gon is classically constructible if and only n) · · · (X -ζn-1 ).
+- **Context:** Gauss showed that if n > 2 is a prime number then the regular n-gon is classically constructible if and only n) · · · (X -ζn-1).
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. equation-or-identity · PDF p.350 · `high`
@@ -262,9 +264,11 @@ $$
 
 ### F10. integral · PDF p.351 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pm i^{(p - 1 )/ 2} \intp = \zeta _{p} + \sigma _{p}(2)\zeta ^{2}
-$$
+```
 
 - **Source transcription:** `±i(p-1)/2\intp = ζp + σp(2)ζ2`
 - **Context:** simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums: p+ σp(3)ζ3 p+ · · ·
@@ -343,7 +347,7 @@ $$
 ### F18. mathematical-expression · PDF p.351 · `high`
 
 $$
-(\pi a/p)^{\sigma p (a)} ,
+(\pi a/p)^{\sigma p (a)},
 $$
 
 - **Source transcription:** `(πa/p)σp(a),`
@@ -392,9 +396,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.351 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =\zeta \frac{5}{5} --\zeta \zeta \frac{-}{-}\frac{1}{2}
-$$
+```
 
 - **Source transcription:** `=ζ55 --ζζ--12`
 - **Context:** √ sin1 sin2 5π
@@ -409,11 +415,11 @@ It can be shown that compass and straightedge constructions allow us, in effect,
 
 ### T2. Theorem · PDF p.350-351 · `high`
 
-The Pythagorean theorem gives us that the third side of that triangle is of length √ x .
+The Pythagorean theorem gives us that the third side of that triangle is of length √ x.
 
 ### T3. Theory statement · PDF p.350-351 · `medium`
 
-By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27 ), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
+By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
 
 ### T4. Formula / identity · PDF p.350-351 · `medium`
 
@@ -421,19 +427,19 @@ More mysteriously, the elusive fundamental units ε d (for d positive), for whic
 
 ### T5. Formula / identity · PDF p.350-351 · `medium`
 
-(See below: it is called a circular unit .) This satisfies the elegant formula c d = ε h d d , (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d .
+(See below: it is called a circular unit.) This satisfies the elegant formula c d = ε h d d, (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d.
 
 ### T6. Formula / identity · PDF p.350-351 · `medium`
 
-The simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums : ± i (p - 1 )/ 2 ∫ p = ζ p + σ p ( 2 )ζ 2 p + σ p ( 3 )ζ 3 p + · · · + σ p (p - 2 )ζ p - 2 + σ p (p - 1 )ζ p - 1 p This formula is not too hard to prove, apart from determining which sign is correct in the initial ± , but after considerable efforts Gauss managed to work this out too.
+The simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums : ± i (p - 1)/ 2 ∫ p = ζ p + σ p (2)ζ 2 p + σ p (3)ζ 3 p + · · · + σ p (p - 2)ζ p - 2 + σ p (p - 1)ζ p - 1 p This formula is not too hard to prove, apart from determining which sign is correct in the initial ±, but after considerable efforts Gauss managed to work this out too.
 
 ### T7. Formula / identity · PDF p.350-351 · `medium`
 
-To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p , it is defined to be (p - 1 )/ 2 (p - 1 )/ 2 p ) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a) , a = 1 a = 1 and this leads to further formulas.
+To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p, it is defined to be (p - 1)/ 2 (p - 1)/ 2 p) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a), a = 1 a = 1 and this leads to further formulas.
 
 ### T8. Formula / identity · PDF p.350-351 · `medium`
 
-For example, when √ p = 5, we have ε p = τ 5 = 1 2 ( 1 + 5 ) , and since h 5 = 1, formula (6) for p = 5 tells us that √ sin 1 = ζ 5 - ζ - 1 5 π 1 + . = ζ 2 5 - ζ - 2 sin 2 5 π
+For example, when √ p = 5, we have ε p = τ 5 = 1 2 (1 + 5), and since h 5 = 1, formula (6) for p = 5 tells us that √ sin 1 = ζ 5 - ζ - 1 5 π 1 +. = ζ 2 5 - ζ - 2 sin 2 5 π
 
 
 ## Mathematical concept inventory

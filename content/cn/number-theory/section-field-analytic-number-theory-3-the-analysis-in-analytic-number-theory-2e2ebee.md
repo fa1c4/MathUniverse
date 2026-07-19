@@ -237,13 +237,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (s) =
-$$
+```
 
 - **原始转写:** `ζ(s) =`
 - **英文上下文:** for which ζ(s) = 0. Riemann’s deep work gave birth to
@@ -251,9 +253,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -\zeta \zeta (s)^{′}(s)=
-$$
+```
 
 - **原始转写:** `-ζζ(s)′(s)=`
 - **英文上下文:** \sum ps-1= p prime
@@ -261,12 +265,14 @@ $$
 
 ### F3. equation-or-identity · PDF p.359 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p^{s} -1=
-$$
+```
 
 - **原始转写:** `ps-1=`
-- **英文上下文:** pms . ζ(s)= p prime
+- **英文上下文:** pms. ζ(s)= p prime
 - **转写说明:** expression appears truncated
 
 ### F4. inequality · PDF p.359 · `high`
@@ -352,7 +358,7 @@ $$
 ### F12. equation-or-identity · PDF p.359 · `high`
 
 $$
-y = x/p^{m} ,
+y = x/p^{m},
 $$
 
 - **原始转写:** `y = x/pm,`
@@ -366,7 +372,7 @@ $$
 $$
 
 - **原始转写:** `ζ(s) =n⩾1`
-- **英文上下文:** \sum ns . It can be shown quite easily that this sum converges whenever the real part of s is greater than 1, as we
+- **英文上下文:** \sum ns. It can be shown quite easily that this sum converges whenever the real part of s is greater than 1, as we
 - **转写说明:** clean mathematical typography
 
 ### F14. inequality · PDF p.359 · `high`
@@ -392,7 +398,7 @@ $$
 ### F16. inequality · PDF p.359 · `high`
 
 $$
-p primep_{m} \le , mx\ge 1
+p primep_{m} \le, mx\ge 1
 $$
 
 - **原始转写:** `p primepm⩽, mx⩾1`
@@ -402,7 +408,7 @@ $$
 ### F17. inequality · PDF p.359 · `high`
 
 $$
-\zeta ^{p prime , m \ge 1 ′}(s)
+\zeta ^{p \text{prime}, m \ge 1 \\text{prime} }(s)
 $$
 
 - **原始转写:** `p prime, m⩾1ζ′(s)`
@@ -411,9 +417,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.359 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = - 1
-$$
+```
 
 - **原始转写:** `= -1`
 - **英文上下文:** xs ζ′(s) sds. (6)
@@ -461,9 +469,11 @@ $$
 
 ### F23. definition · PDF p.359 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z = 1.)
-$$
+```
 
 - **原始转写:** `z = 1.)`
 - **英文上下文:** phic function that is defined everywhere except z = 1.)
@@ -472,11 +482,11 @@ $$
 ### F24. mathematical-expression · PDF p.360 · `medium`
 
 $$
--2, -4, . . .
+-2, -4,...
 $$
 
-- **原始转写:** `-2, -4, . . .`
-- **英文上下文:** Re(s) < 0 lie at the negative even integers -2, -4, . . .
+- **原始转写:** `-2, -4,...`
+- **英文上下文:** Re(s) < 0 lie at the negative even integers -2, -4,...
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F25. inequality · PDF p.360 · `high`
@@ -486,7 +496,7 @@ $$
 $$
 
 - **原始转写:** `(s) <`
-- **英文上下文:** Re(s) < 0 lie at the negative even integers -2, -4, . . .
+- **英文上下文:** Re(s) < 0 lie at the negative even integers -2, -4,...
 - **转写说明:** clean mathematical typography
 
 ### F26. inequality · PDF p.360 · `high`
@@ -512,7 +522,7 @@ $$
 ### F28. probability · PDF p.360 · `high`
 
 $$
-(\zeta ^{′}(s)/\zeta (s))(x^{s}/s)
+(\zeta ^{\\text{prime}}(s)/\zeta (s))(x^{s}/s)
 $$
 
 - **原始转写:** `(ζ′(s)/ζ(s))(xs/s)`
@@ -522,7 +532,7 @@ $$
 ### F29. mathematical-expression · PDF p.360 · `high`
 
 $$
-f^{′}(s)/f(s)
+f^{\\text{prime}}(s)/f(s)
 $$
 
 - **原始转写:** `f′(s)/f(s)`
@@ -532,31 +542,33 @@ $$
 ### F30. mathematical-expression · PDF p.360 · `high`
 
 $$
-\rho -\zeta ^{′}(0)
+\rho -\zeta ^{\\text{prime}}(0)
 $$
 
 - **原始转写:** `ρ-ζ′(0)`
-- **英文上下文:** \sum xρ ζ(0) . (7)
+- **英文上下文:** \sum xρ ζ(0). (7)
 - **转写说明:** clean mathematical typography
 
 ### F31. mathematical-expression · PDF p.360 · `medium`
 
 $$
-\zeta (0) .
+\zeta (0).
 $$
 
-- **原始转写:** `ζ(0) .`
+- **原始转写:** `ζ(0).`
 - **英文上下文:** xρ ρ-ζ′(0) (7) log p = x -
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F32. inequality · PDF p.360 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p_{p prime , m \ge 1} = x -
-$$
+```
 
 - **原始转写:** `p prime, m⩾1 p = x -`
-- **英文上下文:** ζ(0) . (7) ρ:ζ(ρ)=0 weil [VI.93] got hold of Riemann’s unpublished notes
+- **英文上下文:** ζ(0). (7) ρ:ζ(ρ)=0 weil [VI.93] got hold of Riemann’s unpublished notes
 - **转写说明:** expression appears truncated
 
 ### F33. equation-or-identity · PDF p.360 · `high`
@@ -581,9 +593,11 @@ $$
 
 ### F35. inequality · PDF p.360 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le
-$$
+```
 
 - **原始转写:** `⩽`
 - **英文上下文:** 2. 2, crowding closer and closer together as xρ
@@ -591,9 +605,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.360 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |Imx^{1}(\rho )^{/ 2}|.
-$$
+```
 
 - **原始转写:** `|Imx1(ρ)/2|.`
 - **英文上下文:** xρ ρ \sum
@@ -611,19 +627,23 @@ $$
 
 ### F38. mathematical-expression · PDF p.360 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \log^{2}x).
-$$
+```
 
 - **原始转写:** `x log2x).`
-- **英文上下文:** \sum √ log p = x + O( (9)
+- **英文上下文:** \sum √ log p = x + O((9)
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F39. inequality · PDF p.360 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p_{p \le x} = x + O(
-$$
+```
 
 - **原始转写:** `p⩽x p = x + O(`
 - **英文上下文:** √ x log2x).
@@ -631,9 +651,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.360 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \xi (s) =
-$$
+```
 
 - **原始转写:** `ξ(s) =`
 - **英文上下文:** He determined that this can be done by taking ξ(s) =
@@ -641,29 +663,35 @@ $$
 
 ### F41. mathematical-expression · PDF p.360 · `low`
 
-$$
-s(s_{2} -1)\pi ^{- s/ 2} Γ ( 1
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `2s(s -1)π-s/2Γ ( 1`
+```text
+s(s_{2} -1)\pi ^{- s/ 2} Γ ( 1
+```
+
+- **原始转写:** `2s(s -1)π-s/2Γ (1`
 - **英文上下文:** (8) He determined that this can be done by taking ξ(s) = 2s)ζ(s). Here Γ (s) is the famous gamma function [III.31], which equals the factorial
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F42. mathematical-expression · PDF p.360 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 s)\zeta (s)_{2}. Here Γ (s)
-$$
+```
 
 - **原始转写:** `2s)ζ(s). Here Γ (s)`
-- **英文上下文:** He determined that this can be done by taking ξ(s) = 2s(s -1)π-s/2Γ ( 1 gamma function [III.31], which equals the factorial This, in turn, can be “translated” into (5). In fact these
+- **英文上下文:** He determined that this can be done by taking ξ(s) = 2s(s -1)π-s/2Γ (1 gamma function [III.31], which equals the factorial This, in turn, can be “translated” into (5). In fact these
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F43. equation-or-identity · PDF p.360 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Γ (n) = (n -1)!),
-$$
+```
 
 - **原始转写:** `Γ (n) = (n -1)!),`
 - **英文上下文:** function at positive integers (that is, Γ (n) = (n -1)!),
@@ -696,44 +724,48 @@ N(\log N)^{2}.
 $$
 
 - **原始转写:** `N(log N)2.`
-- **英文上下文:** that, for every N ⩾100, √ |log(lcm[1, 2, . . . , N]) -N| ⩽ To focus on the overcount in Gauss’s guesstimate for
+- **英文上下文:** that, for every N ⩾100, √ |log(lcm[1, 2,..., N]) -N| ⩽ To focus on the overcount in Gauss’s guesstimate for
 - **转写说明:** clean mathematical typography
 
 ### F47. inequality · PDF p.361 · `high`
 
 $$
-|\log(lcm[1, 2, . . . , N]) -N| \le
+|\log(lcm[1, 2,..., N]) -N| \le
 $$
 
-- **原始转写:** `|log(lcm[1, 2, . . . , N]) -N| ⩽`
+- **原始转写:** `|log(lcm[1, 2,..., N]) -N| ⩽`
 - **英文上下文:** √ N(log N)2. To focus on the overcount in Gauss’s guesstimate for the number of primes up to x, we use the following
 - **转写说明:** clean mathematical typography
 
 ### F48. inequality · PDF p.361 · `high`
 
 $$
-{primes \le x} ∼
+{\text{primes} \le x} ∼
 $$
 
 - **原始转写:** `{primes ⩽x} ∼`
-- **英文上下文:** x dt log t , the so-called prime number theorem, we can take the
+- **英文上下文:** x dt log t, the so-called prime number theorem, we can take the
 - **转写说明:** clean mathematical typography
 
 ### F49. inequality · PDF p.361 · `high`
 
-$$
-(_{2}1/ \log t)\sqrt{} dx/t - \log#{ xprimes \le x}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `2(1/ log t)√ dx/t - log#{ xprimes ⩽x}`
+```text
+(_{2}1/ \log t)\sqrt{} dx/t - \log#{ xprimes \le x}
+```
+
+- **原始转写:** `2(1/ log t)√ dx/t - log#{xprimes ⩽x}`
 - **英文上下文:** only if, the Riemann hypothesis is true: x \sum sin(γ log x)
 - **转写说明:** clean mathematical typography
 
 ### F50. equation-or-identity · PDF p.361 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (s) =
-$$
+```
 
 - **原始转写:** `(s) =`
 - **英文上下文:** the line Re(s) = 1 do not contribute much to the for-
@@ -746,7 +778,7 @@ $$
 $$
 
 - **原始转写:** `(γ log x)`
-- **英文上下文:** √x/ log x \sum . (10)
+- **英文上下文:** √x/ log x \sum. (10)
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F52. mathematical-expression · PDF p.361 · `high`
@@ -756,7 +788,7 @@ $$
 $$
 
 - **原始转写:** `≈1 + 2`
-- **英文上下文:** . (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
+- **英文上下文:**. (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
 - **转写说明:** clean mathematical typography
 
 ### F53. inequality · PDF p.361 · `high`
@@ -766,7 +798,7 @@ $$
 $$
 
 - **原始转写:** `2+i γ>γ0`
-- **英文上下文:** . (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
+- **英文上下文:**. (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
 - **转写说明:** clean mathematical typography
 
 ### F54. mathematical-expression · PDF p.361 · `medium`
@@ -776,7 +808,7 @@ $$
 $$
 
 - **原始转写:** `ζ(s)`
-- **英文上下文:** . (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
+- **英文上下文:**. (10) The right-hand side here is the overcount in Gauss’s prediction for the number of primes up to x, divided
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F55. mathematical-expression · PDF p.361 · `high`
@@ -792,7 +824,7 @@ $$
 ### F56. mathematical-expression · PDF p.361 · `high`
 
 $$
-x \approx 1.398 \times 10^{316} .
+x \approx 1.398 \times 10^{316}.
 $$
 
 - **原始转写:** `x ≈1.398 × 10316.`
@@ -806,19 +838,19 @@ $$
 
 **中文导读：** 这是“The “Analysis” in Analytic Number Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These analytic techniques were born in an 1859 memoir of riemann [VI.49], in which he looked at the function that appears in the formula (1) of Euler, but with one crucial difference: now he considered complex values of s .
+> These analytic techniques were born in an 1859 memoir of riemann [VI.49], in which he looked at the function that appears in the formula (1) of Euler, but with one crucial difference: now he considered complex values of s.
 
 ### T2. 公式性陈述 · PDF p.359-361 · `medium`
 
 **中文导读：** 这是“The “Analysis” in Analytic Number Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, when it does converge, it equals 1 /( 1 - z) , and this formula defines a holomorphic function that is defined everywhere except z = 1.) Riemann proved the remarkable fact that confirming IV.
+> However, when it does converge, it equals 1 /(1 - z), and this formula defines a holomorphic function that is defined everywhere except z = 1.) Riemann proved the remarkable fact that confirming IV.
 
 ### T3. 猜想 · PDF p.359-361 · `high`
 
 **中文导读：** 这是“The “Analysis” in Analytic Number Theory”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics Gauss’s conjecture for the number of primes up to x is equivalent to gaining a good understanding of the zeros of the function ζ(s) , that is, of the values of s for which ζ(s) = 0.
+> Branches of Mathematics Gauss’s conjecture for the number of primes up to x is equivalent to gaining a good understanding of the zeros of the function ζ(s), that is, of the values of s for which ζ(s) = 0.
 
 ### T4. 公式性陈述 · PDF p.359-361 · `medium`
 
@@ -830,7 +862,7 @@ $$
 
 **中文导读：** 这是“The “Analysis” in Analytic Number Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is (5) not hard to prove that this formula is valid when s is complex, as long as its real part is greater than 1, so we have - 1 1 - 1 ζ(s) = . p s p prime If we take the logarithm of both sides and then differentiate, we obtain the equation ∑ ∑ ∑ - ζ ′ (s) log p log p p ms . ζ(s) = p s - 1 = p prime p prime m ⩾ 1 We need some way to distinguish between primes p ⩽ x and primes p > x ; that is, we want to count those primes p for which x/p ⩾ 1, but not those with x/p < 1.
+> It is (5) not hard to prove that this formula is valid when s is complex, as long as its real part is greater than 1, so we have - 1 1 - 1 ζ(s) =. p s p prime If we take the logarithm of both sides and then differentiate, we obtain the equation ∑ ∑ ∑ - ζ ′ (s) log p log p p ms. ζ(s) = p s - 1 = p prime p prime m ⩾ 1 We need some way to distinguish between primes p ⩽ x and primes p > x; that is, we want to count those primes p for which x/p ⩾ 1, but not those with x/p < 1.
 
 ### T6. 公式性陈述 · PDF p.359-361 · `medium`
 
@@ -842,19 +874,19 @@ $$
 
 **中文导读：** 这是“The “Analysis” in Analytic Number Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We apply Perron’s formula with y = x/p m , so that we count the term corresponding to p m when p m < x , but not when p m > x .
+> We apply Perron’s formula with y = x/p m, so that we count the term corresponding to p m when p m < x, but not when p m > x.
 
 ### T8. 定理 · PDF p.359-361 · `high`
 
 **中文导读：** 这是“The “Analysis” in Analytic Number Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If you know some complex analysis, then you will know that Cauchy’s residue theorem allows one to evaluate the integral in (6) in terms of the “residues” of the integrand (ζ ′ (s)/ζ(s))(x s /s) , that is, the poles of this function.
+> If you know some complex analysis, then you will know that Cauchy’s residue theorem allows one to evaluate the integral in (6) in terms of the “residues” of the integrand (ζ ′ (s)/ζ(s))(x s /s), that is, the poles of this function.
 
 ### T9. 公式性陈述 · PDF p.359-361 · `medium`
 
 **中文导读：** 这是“The “Analysis” in Analytic Number Theory”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Using these facts we can obtain the explicit formula ∑ ∑ x ρ ρ - ζ ′ ( 0 ) ζ( 0 ) .
+> Using these facts we can obtain the explicit formula ∑ ∑ x ρ ρ - ζ ′ (0) ζ(0).
 
 ### T10. 公式性陈述 · PDF p.359-361 · `medium`
 
@@ -872,7 +904,7 @@ $$
 
 **中文导读：** 这是“The “Analysis” in Analytic Number Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To prove unconditionally that x d t # { primes ⩽ x } ∼ log t , the so-called prime number theorem , we can take the same approach as above but, since we are not asking for such a strong approximation to the number of primes up to x , we need to show only that the zeros near to the line Re (s) = 1 do not contribute much to the for- .
+> To prove unconditionally that x d t # {primes ⩽ x} ∼ log t, the so-called prime number theorem, we can take the same approach as above but, since we are not asking for such a strong approximation to the number of primes up to x, we need to show only that the zeros near to the line Re (s) = 1 do not contribute much to the for-.
 
 ### T13. 定理 · PDF p.359-361 · `high`
 

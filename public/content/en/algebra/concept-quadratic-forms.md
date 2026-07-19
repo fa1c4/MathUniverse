@@ -206,7 +206,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Quadratic Forms：complete mathematical theory card
+# Quadratic Forms: complete mathematical theory card
 
 > 中文: **二次型**
 
@@ -227,14 +227,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.290-292; confidence `medium`
 
-An odd prime p can be written as the sum of two squares if and only if it leaves remainder 1 on division by 4 .
+An odd prime p can be written as the sum of two squares if and only if it leaves remainder 1 on division by 4.
 
 ### D2. inner product
 
 - **Chinese term:** inner product
 - **Evidence:** PDF p.290-292; confidence `medium`
 
-The inner product satisfies the relations (i) ⟨ x , x ⟩ ⩾ 0 for all x ∈ R d , with equality if and only if x = 0.
+The inner product satisfies the relations (i) ⟨ x, x ⟩ ⩾ 0 for all x ∈ R d, with equality if and only if x = 0.
 
 ### D3. inner product
 
@@ -255,26 +255,26 @@ The quantity s - t is called the signature of the form.
 - **Chinese term:** Euclidean distance
 - **Evidence:** PDF p.290-292; confidence `medium`
 
-When s = d (as is the case for the form defining the Euclidean distance) the form is said to be positive definite .
+When s = d (as is the case for the form defining the Euclidean distance) the form is said to be positive definite.
 
 ### D6. Definition 6
 
 - **Chinese term:** Definition 6
 - **Evidence:** PDF p.290-292; confidence `medium`
 
-Quadratic forms in three variables are more difficult to treat. gauss [VI.26] proved that n = x 2 1 + x 2 2 + x 2 if and only if n does not have the form 4 t ( 8 k + 7 ) for integers t and k .
+Quadratic forms in three variables are more difficult to treat. gauss [VI.26] proved that n = x 2 1 + x 2 2 + x 2 if and only if n does not have the form 4 t (8 k + 7) for integers t and k.
 
 ### D7. Ramanujan’s ternary form
 
 - **Chinese term:** Ramanujan’s ternary form
 - **Evidence:** PDF p.290-292; confidence `medium`
 
-It is still not known exactly which integers can be written as x 2 1 + x 2 2 + 10 x 2 3 (this is known as Ramanujan’s ternary form ).
+It is still not known exactly which integers can be written as x 2 1 + x 2 2 + 10 x 2 3 (this is known as Ramanujan’s ternary form).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.290 · `high`
 
@@ -288,9 +288,11 @@ $$
 
 ### F2. inequality · PDF p.291 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |x -z| \le |x -y| + |y -z|.
-$$
+```
 
 - **Source transcription:** `|x -z| ⩽|x -y| + |y -z|.`
 - **Context:** then the distances between them satisfy the triangle inequality Theorem 2. An odd prime p can be written as the sum of two squares if and only if it leaves remainder 1 on
@@ -328,9 +330,11 @@ $$
 
 ### F6. inequality · PDF p.291 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le s \le t \le d
-$$
+```
 
 - **Source transcription:** `⩽s ⩽t ⩽d`
 - **Context:** for some s and t satisfying 0 ⩽s ⩽t ⩽d. Here
@@ -359,7 +363,7 @@ $$
 ### F9. equation-or-identity · PDF p.291 · `high`
 
 $$
-⟨x, y⟩= x_{1}y_{1} + \cdot \cdot \cdot + x_{d}y_{d}
+\langle x, y\rangle = x_{1}y_{1} + \cdot \cdot \cdot + x_{d}y_{d}
 $$
 
 - **Source transcription:** `⟨x, y⟩= x1y1 + · · · + xdyd`
@@ -389,7 +393,7 @@ $$
 ### F12. inequality · PDF p.291 · `high`
 
 $$
-(i) ⟨x, x⟩\ge
+(i) \langle x, x\rangle \ge
 $$
 
 - **Source transcription:** `(i) ⟨x, x⟩⩾`
@@ -399,7 +403,7 @@ $$
 ### F13. definition · PDF p.291 · `high`
 
 $$
-(ii) ⟨x x, y = + 0. z⟩= ⟨x, y⟩+ ⟨x, z⟩
+(ii) \langle x x, y = + 0. z\rangle = \langle x, y\rangle + \langle x, z\rangle
 $$
 
 - **Source transcription:** `(ii) ⟨x x, y = + 0. z⟩= ⟨x, y⟩+ ⟨x, z⟩`
@@ -409,7 +413,7 @@ $$
 ### F14. definition · PDF p.291 · `high`
 
 $$
-(iii) ⟨\lambda x, y⟩= ⟨x, \lambda y⟩= \lambda ⟨x, y⟩ x, y, z \in \mathbb{R}^{d}.
+(iii) \langle \lambda x, y\rangle = \langle x, \lambda y\rangle = \lambda \langle x, y\rangle x, y, z \in \mathbb{R}^{d}.
 $$
 
 - **Source transcription:** `(iii) ⟨λx, y⟩= ⟨x, λy⟩= λ⟨x, y⟩ x, y, z ∈Rd.`
@@ -429,7 +433,7 @@ $$
 ### F16. definition · PDF p.291 · `high`
 
 $$
-(iv) ⟨xx, y, y \in ⟩= ⟨\mathbb{R}^{d}.y, x⟩ \lambda \in \mathbb{R} and
+(iv) \langle xx, y, y \in \rangle = \langle \mathbb{R}^{d}.y, x\rangle \lambda \in \mathbb{R} \text{and}
 $$
 
 - **Source transcription:** `(iv) ⟨xx, y, y ∈⟩= ⟨Rd.y, x⟩ λ ∈R and`
@@ -488,9 +492,11 @@ $$
 
 ### F22. inequality · PDF p.291 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |⟨x, y⟩| \le |x| |y|.
-$$
+```
 
 - **Source transcription:** `|⟨x, y⟩| ⩽|x| |y|.`
 - **Context:** tant inequality in mathematics, the cauchy-schwarz inequality [V.19] Not all quadratic forms on Rdcome from inner products, but they do all come from symmetric bilinear
@@ -549,11 +555,11 @@ $$
 ### F28. mathematical-expression · PDF p.291 · `high`
 
 $$
-a_{1}, . . . , a_{4} \in \mathbb{N}
+a_{1},..., a_{4} \in \mathbb{N}
 $$
 
-- **Source transcription:** `a1, . . . , a4 ∈N`
-- **Context:** 4with a1, . . . , a4 ∈N represents all the positive
+- **Source transcription:** `a1,..., a4 ∈N`
+- **Context:** 4with a1,..., a4 ∈N represents all the positive
 - **Transcription note:** clean mathematical typography
 
 ### F29. mathematical-expression · PDF p.292 · `high`
@@ -608,9 +614,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.292 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sigma _{i} = \sigma _{j} =
-$$
+```
 
 - **Source transcription:** `σi = σj =`
 - **Context:** bit σk of the current state σ to 1 if σi = σj = 1 and
@@ -649,11 +657,11 @@ These are functions of two variables that satisfy all the axioms of an inner pro
 
 ### T3. Formula / identity · PDF p.290-292 · `medium`
 
-Given a quadratic form q(x) = g(x, x) , one may recover g using the polarization identity g(x, y) = 1 2 (q(x + y) - q(x) - q(y)).
+Given a quadratic form q(x) = g(x, x), one may recover g using the polarization identity g(x, y) = 1 2 (q(x + y) - q(x) - q(y)).
 
 ### T4. Formula / identity · PDF p.290-292 · `medium`
 
-This correspondence between quadratic forms and symmetric bilinear forms works just as well when R is replaced by any field k , except that there are some serious technical issues when k has characteristic two 2 in the above (due to the presence of the fraction formula).
+This correspondence between quadratic forms and symmetric bilinear forms works just as well when R is replaced by any field k, except that there are some serious technical issues when k has characteristic two 2 in the above (due to the presence of the fraction formula).
 
 ### T5. Theorem · PDF p.290-292 · `high`
 
@@ -661,11 +669,11 @@ The first is theorem 2, mentioned at the start of the article.
 
 ### T6. Formula / identity · PDF p.290-292 · `medium`
 
-In fact, the number of such representations of n , r 4 (n) , is given by the formula ∑ r 4 (n) = d. d | n 4 ∤ d This formula can be explained using the theory of modular forms [III.59], one of the most important topics in number theory.
+In fact, the number of such representations of n, r 4 (n), is given by the formula ∑ r 4 (n) = d. d | n 4 ∤ d This formula can be explained using the theory of modular forms [III.59], one of the most important topics in number theory.
 
 ### T7. Theorem · PDF p.290-292 · `high`
 
-A remarkable theorem of Conway and Schneeberger states that if a quadratic form a 1 x 2 1 + a 2 x 2 2 + a 3 x 2 3 + a 4 x 2 4 with a 1 , . . . , a 4 ∈ N represents all the positive integers less than or equal to 15, then it represents all positive integers. ramanujan [VI.82] listed fifty-five such forms; actually, one of his forms did not represent 15, but the remaining fifty-four forms constitute III.74.
+A remarkable theorem of Conway and Schneeberger states that if a quadratic form a 1 x 2 1 + a 2 x 2 2 + a 3 x 2 3 + a 4 x 2 4 with a 1,..., a 4 ∈ N represents all the positive integers less than or equal to 15, then it represents all positive integers. ramanujan [VI.82] listed fifty-five such forms; actually, one of his forms did not represent 15, but the remaining fifty-four forms constitute III.74.
 
 ### T8. Conjecture · PDF p.290-292 · `high`
 
@@ -714,7 +722,7 @@ In particular, let us mention a beautiful result of Margulis, which confirmed a 
 - **Graph node:** `result-inequalities`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 291
-> tant inequality in mathematics, the cauchy-schwarz inequality [V.19] |⟨ x , y ⟩| ⩽ | x | | y | .
+> tant inequality in mathematics, the cauchy-schwarz inequality [V.19] |⟨ x, y ⟩| ⩽ | x | | y |.
 
 ### R4. From Quadratic Reciprocity to Class Field Theory (V.28)
 

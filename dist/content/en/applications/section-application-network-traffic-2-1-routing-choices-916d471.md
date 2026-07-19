@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Routing Choices：complete mathematical theory card
+# Routing Choices: complete mathematical theory card
 
 > 中文: **Routing Choices**
 
@@ -130,13 +130,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H_{sr} =
-$$
+```
 
 - **Source transcription:** `Hsr =`
 - **Context:** destination pair s and each route r, let Hsr = 1 if s
@@ -145,31 +147,33 @@ $$
 ### F2. equation-or-identity · PDF p.887 · `high`
 
 $$
-H = (H_{sr} , s \in S, r \in R);
+H = (H_{sr}, s \in S, r \in R);
 $$
 
-- **Source transcription:** `H = (Hsr , s ∈S, r ∈R);`
+- **Source transcription:** `H = (Hsr, s ∈S, r ∈R);`
 - **Context:** destination pair s and each route r, let Hsr = 1 if s can be served by the route r, and let Hsr = 0 otherfigure 1 gives an example. Observe that the row labeled ca has 1s for the two routes, r = ca1, ca2, that serve the
 - **Transcription note:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 s(ca1) =
-$$
+```
 
 - **Source transcription:** `s(ca1) =`
-- **Context:** each route r let us write s(r) for the source-destination pair served by r: for example, in figure 1, s(ac) = ac and From the vector x = (xr , r ∈R) we can calculate the total flow from a source to a destination: for example,
+- **Context:** each route r let us write s(r) for the source-destination pair served by r: for example, in figure 1, s(ac) = ac and From the vector x = (xr, r ∈R) we can calculate the total flow from a source to a destination: for example,
 - **Transcription note:** expression appears truncated
 
 ### F4. equation-or-identity · PDF p.887 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **Source transcription:** `x = (xr , r ∈R)`
-- **Context:** From the vector x = (xr , r ∈R) we can calculate the
+- **Source transcription:** `x = (xr, r ∈R)`
+- **Context:** From the vector x = (xr, r ∈R) we can calculate the
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.888 · `high`
@@ -179,7 +183,7 @@ s \in S.
 $$
 
 - **Source transcription:** `s ∈S.`
-- **Context:** \sum Hsr xr , fs = r∈R
+- **Context:** \sum Hsr xr, fs = r∈R
 - **Transcription note:** clean mathematical typography
 
 ### F6. matrix · PDF p.888 · `high`
@@ -189,7 +193,7 @@ f_{s} =_{r \in R}
 $$
 
 - **Source transcription:** `fs =r∈R`
-- **Context:** Hsr xr , s ∈S. Thus the vector f = (fs, s ∈S) of source-destination flows can be expressed succinctly in matrix form as
+- **Context:** Hsr xr, s ∈S. Thus the vector f = (fs, s ∈S) of source-destination flows can be expressed succinctly in matrix form as
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.888 · `high`

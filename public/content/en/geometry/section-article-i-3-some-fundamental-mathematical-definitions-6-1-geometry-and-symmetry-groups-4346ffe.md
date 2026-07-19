@@ -18,8 +18,7 @@ summary_en: Within “Some Fundamental Mathematical Definitions,” this section
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- transforma-
-- tions
+- transformations
 - special orthogonal group
 - orthogonal group
 - orthogonal map
@@ -50,8 +49,7 @@ keywords:
 - I.3 §6.1
 - 若干基础数学定义
 - Some Fundamental Mathematical Definitions
-- transforma-
-- tions
+- transformations
 - special orthogonal group
 - orthogonal group
 - orthogonal map
@@ -122,7 +120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Geometry and Symmetry Groups：complete mathematical theory card
+# Geometry and Symmetry Groups: complete mathematical theory card
 
 > 中文: **Geometry and Symmetry Groups**
 
@@ -148,7 +146,7 @@ In particular, two shapes are regarded as equivalent if one can be turned into t
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.62 · `high`
 

@@ -21,8 +21,7 @@ objects:
 - Hausdorff-Young inequality
 - dual exponent
 - real interpolation
-- oscilla-
-- tion
+- oscillation
 - principle of stationary phase
 - orthogonal
 - Vitali covering lemma
@@ -34,8 +33,7 @@ objects:
 - maximal function
 - partial
 - derivatives
-- inte-
-- gral equations
+- integral equations
 - ordinary differential equations
 - Lebesgue differentiation theorem
 - Harmonic Analysis
@@ -65,8 +63,7 @@ keywords:
 - Hausdorff-Young inequality
 - dual exponent
 - real interpolation
-- oscilla-
-- tion
+- oscillation
 - principle of stationary phase
 - orthogonal
 - Vitali covering lemma
@@ -78,8 +75,7 @@ keywords:
 - maximal function
 - partial
 - derivatives
-- inte-
-- gral equations
+- integral equations
 - ordinary differential equations
 - Lebesgue differentiation theorem
 source_synopsis_en: ''
@@ -164,7 +160,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry：complete mathematical theory card
+# Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry: complete mathematical theory card
 
 > 中文: **Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry**
 
@@ -190,7 +186,7 @@ For instance, there is a more general and robust concept of “almost orthogonal
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.476 · `high`
 
@@ -244,9 +240,11 @@ $$
 
 ### F6. transform · PDF p.477 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (n)^ =
-$$
+```
 
 - **Source transcription:** `f (n)^ =`
 - **Context:** Fourier coefficient π f(x)e-inx 2π
@@ -375,7 +373,7 @@ $$
 ### F19. inequality · PDF p.477 · `high`
 
 $$
-L^{2} and ∥f_{1}∥_{L 2} \le \lambda ^{2 - p} ∥f_{1}∥_{L p} .
+L^{2} \text{and} ∥f_{1}∥_{L 2} \le \lambda ^{2 - p} ∥f_{1}∥_{L p}.
 $$
 
 - **Source transcription:** `L2and ∥f1∥L2 ⩽λ2-p∥f1∥Lp.`
@@ -395,7 +393,7 @@ $$
 ### F21. equation-or-identity · PDF p.477 · `low`
 
 $$
-f_{2}(x) ̸=
+f_{2}(x) \ne
 $$
 
 - **Source transcription:** `f2(x) ̸=`
@@ -439,7 +437,7 @@ $$
 $$
 
 - **Source transcription:** `|cn|2`
-- **Context:** \sum cneinx . =
+- **Context:** \sum cneinx. =
 - **Transcription note:** clean mathematical typography
 
 ### F26. inequality · PDF p.477 · `high`
@@ -455,7 +453,7 @@ $$
 ### F27. inequality · PDF p.477 · `high`
 
 $$
-∥f_{2}∥_{L p} /\lambda ^{p - 1} .
+∥f_{2}∥_{L p} /\lambda ^{p - 1}.
 $$
 
 - **Source transcription:** `∥f2∥Lp/λp-1.`
@@ -474,9 +472,11 @@ $$
 
 ### F29. inequality · PDF p.477 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{n =- N}c_{n}|
-$$
+```
 
 - **Source transcription:** `n=-N|cn|`
 - **Context:** N lation) is smaller than the upper bound of that would be obtained if we simply applied the triangle inequality to the functions cneinx. This identity can
@@ -504,9 +504,11 @@ $$
 
 ### F32. equation-or-identity · PDF p.477 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⟨f, g⟩=
-$$
+```
 
 - **Source transcription:** `⟨f, g⟩=`
 - **Context:** 2π f(x)g(x) dx. This concept of orthogonality has been generalized in
@@ -515,7 +517,7 @@ $$
 ### F33. inequality · PDF p.477 · `high`
 
 $$
-∥f^∥_{L p} ′\le C_{p}∥f∥_{L p} .
+∥f^∥_{L p} \\text{prime} \le C_{p}∥f∥_{L p}.
 $$
 
 - **Source transcription:** `∥f^∥Lp′⩽Cp∥f∥Lp.`
@@ -525,7 +527,7 @@ $$
 ### F34. mathematical-expression · PDF p.477 · `high`
 
 $$
-p^{1 / 2 p} /(p^{′})^{1 / 2 p ′}
+p^{1 / 2 p} /(p^{\\text{prime}})^{1 / 2 p \\text{prime} }
 $$
 
 - **Source transcription:** `p1/2p/(p′)1/2p′`
@@ -534,12 +536,14 @@ $$
 
 ### F35. inequality · PDF p.478 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \ge _{j = 1}5^{- n} vol
-$$
+```
 
 - **Source transcription:** `j=1⩾5-nvol`
-- **Context:** . ume 29. Providence, RI: American Mathematical Society. j=1 (The constant 5-ncan be improved, but this will not
+- **Context:**. ume 29. Providence, RI: American Mathematical Society. j=1 (The constant 5-ncan be improved, but this will not
 - **Transcription note:** clean mathematical typography
 
 ### F36. equation-or-identity · PDF p.478 · `high`
@@ -574,9 +578,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.478 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** tions (such as x2+ y2= 1, for example) are to num-
@@ -595,7 +601,7 @@ $$
 ### F41. inequality · PDF p.478 · `high`
 
 $$
-5^{n}∥f ∥_{L 1} /\lambda .^{2}
+5^{n}∥f ∥_{L 1} /\lambda.^{2}
 $$
 
 - **Source transcription:** `5n∥f ∥L1/λ.2`
@@ -627,15 +633,15 @@ $$
 
 ### T1. Formula / identity · PDF p.476-478 · `medium`
 
-To give a simple example of the method of decomposition, let us consider the Fourier transform f(ξ) ˆ of a function f : R → C , defined (for suitably nice functions f ) by the formula f(x) e - 2 π i xξ d x. f(ξ) ˆ = R What we can say about the size of f ˆ , as measured by suitable norms, if we are given information about the size of f , as measured by other norms?
+To give a simple example of the method of decomposition, let us consider the Fourier transform f(ξ) ˆ of a function f : R → C, defined (for suitably nice functions f) by the formula f(x) e - 2 π i xξ d x. f(ξ) ˆ = R What we can say about the size of f ˆ, as measured by suitable norms, if we are given information about the size of f, as measured by other norms?
 
 ### T2. Theorem · PDF p.476-478 · `high`
 
-Secondly, the Plancherel theorem, a very basic fact of Fourier analysis, tells us that ∥ f ˆ ∥ L 2 is equal to ∥ f ∥ L 2 if f ∈ L 2 .
+Secondly, the Plancherel theorem, a very basic fact of Fourier analysis, tells us that ∥ f ˆ ∥ L 2 is equal to ∥ f ∥ L 2 if f ∈ L 2.
 
 ### T3. Theory statement · PDF p.476-478 · `medium`
 
-Generalizations of this phenomenon include the so-called principle of stationary phase , which among other things allows one to obtain precise control on the Airy function Ai (x) discussed earlier.
+Generalizations of this phenomenon include the so-called principle of stationary phase, which among other things allows one to obtain precise control on the Airy function Ai (x) discussed earlier.
 
 ### T4. Theory statement · PDF p.476-478 · `medium`
 
@@ -647,7 +653,7 @@ A somewhat different manifestation of oscillation lies in the principle that if 
 
 ### T6. Theorem · PDF p.476-478 · `high`
 
-For instance, the Plancherel theorem in Fourier analysis implies, among other things, N n =- N c n e i nx has an that a trigonometric polynomial L 2 -norm of 2 π 2 1 / 2 1 / 2 N N ∑ ∑ c n e i nx | c n | 2 . = 2 π n =- N n =- N This bound (which can also be proved by direct calcu- N lation) is smaller than the upper bound of n =- N | c n | that would be obtained if we simply applied the triangle inequality to the functions c n e i nx .
+For instance, the Plancherel theorem in Fourier analysis implies, among other things, N n =- N c n e i nx has an that a trigonometric polynomial L 2 -norm of 2 π 2 1 / 2 1 / 2 N N ∑ ∑ c n e i nx | c n | 2. = 2 π n =- N n =- N This bound (which can also be proved by direct calcu- N lation) is smaller than the upper bound of n =- N | c n | that would be obtained if we simply applied the triangle inequality to the functions c n e i nx.
 
 ### T7. Theorem · PDF p.476-478 · `high`
 
@@ -655,15 +661,15 @@ This identity can be viewed as a special case of the Pythagorean theorem, togeth
 
 ### T8. Lemma · PDF p.476-478 · `medium`
 
-For instance, one useful such statement is the Vitali covering lemma , which asserts that, given any collection B 1 , . . . , B k of balls in Euclidean space R n , there will be a subcollection B i 1 , . . . , B i m of balls that are disjoint, but that nevertheless contain a significant fraction of the volume covered by the original balls.
+For instance, one useful such statement is the Vitali covering lemma, which asserts that, given any collection B 1,..., B k of balls in Euclidean space R n, there will be a subcollection B i 1,..., B i m of balls that are disjoint, but that nevertheless contain a significant fraction of the volume covered by the original balls.
 
 ### T9. Lemma · PDF p.476-478 · `medium`
 
-One consequence of the Vitali covering lemma is the Hardy-Littlewood maximal inequality , which we will briefly describe.
+One consequence of the Vitali covering lemma is the Hardy-Littlewood maximal inequality, which we will briefly describe.
 
 ### T10. Theory statement · PDF p.476-478 · `medium`
 
-The Hardy-Littlewood maximal inequality asserts that the volume of X λ is at most 5 n ∥ f ∥ L 1 /λ .
+The Hardy-Littlewood maximal inequality asserts that the volume of X λ is at most 5 n ∥ f ∥ L 1 /λ.
 
 ### T11. Lemma · PDF p.476-478 · `medium`
 
@@ -671,7 +677,7 @@ To this collection of balls one can then apply the Vitali covering lemma, and th
 
 ### T12. Theorem · PDF p.476-478 · `high`
 
-The Hardy-Littlewood maximal inequality is a quantitative result, but it has as a qualitative consequence the Lebesgue differentiation theorem , which asserts the following.
+The Hardy-Littlewood maximal inequality is a quantitative result, but it has as a qualitative consequence the Lebesgue differentiation theorem, which asserts the following.
 
 
 ## Mathematical concept inventory

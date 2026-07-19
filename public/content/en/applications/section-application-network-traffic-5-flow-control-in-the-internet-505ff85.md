@@ -125,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Flow Control in the Internet：complete mathematical theory card
+# Flow Control in the Internet: complete mathematical theory card
 
 > 中文: **Flow Control in the Internet**
 
@@ -146,7 +146,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** sliding window
 - **Evidence:** PDF p.891-893; confidence `high`
 
-The source keeps a copy of each packet sent until it has been positively acknowledged; these copies form what is called a sliding window , and allow packets lost in transfer to be sent again by the source.
+The source keeps a copy of each packet sent until it has been positively acknowledged; these copies form what is called a sliding window, and allow packets lost in transfer to be sent again by the source.
 
 ### D2. Definition 2
 
@@ -167,12 +167,12 @@ Now at any given time the sliding window consists of those packets that have bee
 - **Chinese term:** sliding window
 - **Evidence:** PDF p.891-893; confidence `medium`
 
-Therefore, if a packet has just been acknowledged and its round-trip has taken time T r , the sliding window consists of all packets sent out in the last T r time units.
+Therefore, if a packet has just been acknowledged and its round-trip has taken time T r, the sliding window consists of all packets sent out in the last T r time units.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.892 · `high`
 
@@ -201,7 +201,7 @@ $$
 $$
 
 - **Source transcription:** `2(1 -p)`
-- **Context:** capacity Cj of link j, then pj will be zero; there will be no dropped packets at link j if the link is not full. And .
+- **Context:** capacity Cj of link j, then pj will be zero; there will be no dropped packets at link j if the link is not full. And.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F4. equation-or-identity · PDF p.892 · `high`
@@ -221,37 +221,39 @@ p_{r} =_{j \in J}
 $$
 
 - **Source transcription:** `pr =j∈J`
-- **Context:** \sum pjAjr . j∈J(1-pj)Ajr ,
+- **Context:** \sum pjAjr. j∈J(1-pj)Ajr,
 - **Transcription note:** clean mathematical typography
 
 ### F6. matrix · PDF p.892 · `high`
 
 $$
-A = (A_{jr} , j \in J, r \in R)
+A = (A_{jr}, j \in J, r \in R)
 $$
 
-- **Source transcription:** `A = (Ajr , j ∈J, r ∈R)`
-- **Context:** work illustrated in figure 1. As earlier, let J be the set of directed links, let R be the set of routes, and let (The exact formula would be (1-pr ) = matrix. When a request reaches a computer in this net-
+- **Source transcription:** `A = (Ajr, j ∈J, r ∈R)`
+- **Context:** work illustrated in figure 1. As earlier, let J be the set of directed links, let R be the set of routes, and let (The exact formula would be (1-pr) = matrix. When a request reaches a computer in this net-
 - **Transcription note:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.892 · `high`
 
 $$
-(_{j \in J}1-p_{j})^{A jr} ,
+(_{j \in J}1-p_{j})^{A jr},
 $$
 
-- **Source transcription:** `j∈J(1-pj)Ajr ,`
-- **Context:** pr = j∈J 2(1 -pr )
+- **Source transcription:** `j∈J(1-pj)Ajr,`
+- **Context:** pr = j∈J 2(1 -pr)
 - **Transcription note:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.892 · `low`
 
-$$
-(1-p_{r} ) =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(1-pr ) =`
-- **Context:** (The exact formula would be (1-pr ) =
+```text
+(1-p_{r} ) =
+```
+
+- **Source transcription:** `(1-pr) =`
+- **Context:** (The exact formula would be (1-pr) =
 - **Transcription note:** expression appears truncated
 
 ### F9. mathematical-expression · PDF p.892 · `high`
@@ -261,7 +263,7 @@ $$
 $$
 
 - **Source transcription:** `r /Tr`
-- **Context:** Since xr = cwndr /Tr , our earlier calculation of cwnd
+- **Context:** Since xr = cwndr /Tr, our earlier calculation of cwnd
 - **Transcription note:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.892 · `high`
@@ -270,18 +272,18 @@ $$
 x_{r} = 1 2(1 -p_{r} )
 $$
 
-- **Source transcription:** `xr =12(1 -pr )`
-- **Context:** j∈J(1-pj)Ajr , . Tr
+- **Source transcription:** `xr =12(1 -pr)`
+- **Context:** j∈J(1-pj)Ajr,. Tr
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.892 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **Source transcription:** `x = (xr , r ∈R)`
-- **Context:** Is it possible to choose the rates x = (xr , r ∈R) and
+- **Source transcription:** `x = (xr, r ∈R)`
+- **Context:** Is it possible to choose the rates x = (xr, r ∈R) and
 - **Transcription note:** clean mathematical typography
 
 ### F12. equation-or-identity · PDF p.892 · `high`
@@ -297,11 +299,11 @@ $$
 ### F13. definition · PDF p.892 · `high`
 
 $$
-/T_{r r} .
+/T_{r r}.
 $$
 
-- **Source transcription:** `r /Tr .`
-- **Context:** it.4Finally, define a variable xr to be cwndr /Tr .
+- **Source transcription:** `r /Tr.`
+- **Context:** it.4Finally, define a variable xr to be cwndr /Tr.
 - **Transcription note:** clean mathematical typography
 
 ### F14. inequality · PDF p.892 · `high`
@@ -326,9 +328,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.893 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x) =
-$$
+```
 
 - **Source transcription:** `(x) =`
 - **Context:** x 1 + u2 du. From this form, we see that its derivative with respect to x is 1/(1 + x2).
@@ -346,9 +350,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.893 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x is 1/(1 + x^{2}).
-$$
+```
 
 - **Source transcription:** `x is 1/(1 + x2).`
 - **Context:** arctan(x) = From this form, we see that its derivative with respect Let us sketch the relationship between the optimization problem and the equilibrium rates and drop
@@ -406,9 +412,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.893 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = (1 +_{r}^{1} )^{- 1} -
-$$
+```
 
 - **Source transcription:** `= (1 +1r)-1 -`
 - **Context:** ∂L 2x2 rT 2
@@ -416,9 +424,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.893 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -\mu _{j}.
-$$
+```
 
 - **Source transcription:** `= -μj.`
 - **Context:** μjAjr and ∂xr ∂zj
@@ -477,10 +487,10 @@ $$
 ### F31. mathematical-expression · PDF p.893 · `high`
 
 $$
-(x_{r} , r \in R), (p_{j}, j \in J)
+(x_{r}, r \in R), (p_{j}, j \in J)
 $$
 
-- **Source transcription:** `(xr , r ∈R), (pj, j ∈J)`
+- **Source transcription:** `(xr, r ∈R), (pj, j ∈J)`
 - **Context:** We look for a maximum of L over x, z ⩾0; it turns out that this maximum is, under the identification μj = pj, rates and drop probabilities that we were looking for. For example, setting to zero the partial derivative with
 - **Transcription note:** clean mathematical typography
 
@@ -489,7 +499,7 @@ $$
 
 ### T1. Formula / identity · PDF p.891-893 · `medium`
 
-If we assume that the proportions of packets dropped at links are small, then the probability that a packet is lost on route r is approximately ∑ p j A jr . p r = j ∈ J j ∈ J ( 1 - p j ) A jr , (The exact formula would be ( 1 - p r ) = but when the p j are small we can ignore their products.) Since x r = cwnd r /T r , our earlier calculation of cwnd now gives us that 2 ( 1 - p r ) x r = 1 .
+If we assume that the proportions of packets dropped at links are small, then the probability that a packet is lost on route r is approximately ∑ p j A jr. p r = j ∈ J j ∈ J (1 - p j) A jr, (The exact formula would be (1 - p r) = but when the p j are small we can ignore their products.) Since x r = cwnd r /T r, our earlier calculation of cwnd now gives us that 2 (1 - p r) x r = 1.
 
 
 ## Mathematical concept inventory

@@ -135,7 +135,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Exponentiation：complete mathematical theory card
+# Exponentiation: complete mathematical theory card
 
 > 中文: **Exponentiation**
 
@@ -156,21 +156,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** a的powers
 - **Evidence:** PDF p.222-223; confidence `high`
 
-This product is called “ a to the m ,” and numbers of the form a m are called the powers of a .
+This product is called “ a to the m,” and numbers of the form a m are called the powers of a.
 
 ### D2. exponentiation
 
 - **Chinese term:** 幂运算
 - **Evidence:** PDF p.222-223; confidence `medium`
 
-The process of raising a number to a power is known as exponentiation .
+The process of raising a number to a power is known as exponentiation.
 
 ### D3. number m
 
 - **Chinese term:** 数 M
 - **Evidence:** PDF p.222-223; confidence `high`
 
-(The number m is called the exponent .) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
+(The number m is called the exponent.) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
 
 ### D4. 2 3 / 2 to √ be 8
 
@@ -184,12 +184,12 @@ It turns out to be convenient to take 2 3 / 2 to be positive, so we define 2 3 /
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.222-223; confidence `medium`
 
-It follows that as we choose fractions p/q and r/s that are closer and closer together, so the resulting numbers 2 p/q and 2 r/s converge to some √ 2 . limit, and this limit we call 2
+It follows that as we choose fractions p/q and r/s that are closer and closer together, so the resulting numbers 2 p/q and 2 r/s converge to some √ 2. limit, and this limit we call 2
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.222 · `high`
 
@@ -207,7 +207,7 @@ $$
 2^{7} === 2 ( 22_{3} \times \times \times 2 2 2 \times \times _{4} 2. 2 \times ) \times 2 \times (2 2 \times \times 2 2 \times \times 2 2 \times 2)
 $$
 
-- **Source transcription:** `27=== 2 ( 223 × ×× 2 2 2 × ×4 2. 2 ×) × 2 × (2 2 × × 2 2 × × 2 2 × 2)`
+- **Source transcription:** `27=== 2 (223 × ×× 2 2 2 × ×4 2. 2 ×) × 2 × (2 2 × × 2 2 × × 2 2 × 2)`
 - **Context:** Exponentiation am+n= am· an
 - **Transcription note:** clean mathematical typography
 
@@ -273,9 +273,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.223 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{0} 1.
-$$
+```
 
 - **Source transcription:** `0= 1.`
 - **Context:** Dividing both sides by 2 gives the answer 20= 1.
@@ -283,9 +285,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(t + u) =
-$$
+```
 
 - **Source transcription:** `f(t + u) =`
 - **Context:** we are given is the fundamental property f(t + u) =
@@ -293,9 +297,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(1) =
-$$
+```
 
 - **Source transcription:** `f(1) =`
 - **Context:** f (t)f (u) together with one value, f(1) = 2, to get us
@@ -336,15 +342,15 @@ $$
 
 ### T1. Formula / identity · PDF p.222-223 · `medium`
 
-(The number m is called the exponent .) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
+(The number m is called the exponent.) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
 
 ### T2. Theory statement · PDF p.222-223 · `medium`
 
-A similar argument shows that 2 0 should be defined to be 1: if we wish to keep the fundamental property, then 2 = 2 1 = 2 1 + 0 = 2 1 · 2 0 = 2 · 2 0 .
+A similar argument shows that 2 0 should be defined to be 1: if we wish to keep the fundamental property, then 2 = 2 1 = 2 1 + 0 = 2 1 · 2 0 = 2 · 2 0.
 
 ### T3. Theory statement · PDF p.222-223 · `medium`
 
-Let us see how the first property can in principle be √ 2 .
+Let us see how the first property can in principle be √ 2.
 
 ### T4. Theory statement · PDF p.222-223 · `medium`
 
@@ -369,7 +375,7 @@ It can be shown that if two rational numbers p/q and r/s are very close to each 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-2-continuity-64b0827`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 223
-> f(s) is less than f(t) . Alternatively, one can assume that f is continuous [I.3 §5.2]. Let us see how the first property can in principle be
+> f(s) is less than f(t). Alternatively, one can assume that f is continuous [I.3 §5.2]. Let us see how the first property can in principle be
 
 
 ## Verification boundary

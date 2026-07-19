@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.959 / book p.936
 
-> Such exercises, while seemingly of little practical or ference is a small interval known as the Pythagorean aesthetic value, at least demonstrated the great musicomma, which corresponds to a ratio of ( 32)12/27, cal diversity that was in principle available with only a which is about 1.013643. limited set of resources.
+> Such exercises, while seemingly of little practical or ference is a small interval known as the Pythagorean aesthetic value, at least demonstrated the great musicomma, which corresponds to a ratio of (32)12/27, cal diversity that was in principle available with only a which is about 1.013643. limited set of resources.
 
 ## Linked knowledge cards
 

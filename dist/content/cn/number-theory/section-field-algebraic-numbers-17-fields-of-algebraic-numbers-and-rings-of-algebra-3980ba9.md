@@ -160,7 +160,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The degree of this algebraic number equals the degree of K , which is defined to be the dimension of K when K is viewed as a vector space over the field Q of rational numbers.
+> The degree of this algebraic number equals the degree of K, which is defined to be the dimension of K when K is viewed as a vector space over the field Q of rational numbers.
 
 ### D2. Definition 2
 
@@ -171,7 +171,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This means that ι sends 1 to 1 and respects the addition and multiplication laws within K .
+> (This means that ι sends 1 to 1 and respects the addition and multiplication laws within K.
 
 ### D3. discriminant
 
@@ -182,12 +182,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The discriminant of K , denoted D(K) , is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i , Θ j ⟩ , for { Θ 1 , Θ 2 , . . . , Θ n } a basis of the lattice IV.
+> The discriminant of K, denoted D(K), is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i, Θ j ⟩, for {Θ 1, Θ 2,..., Θ n} a basis of the lattice IV.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.353 · `high`
 
@@ -202,7 +202,7 @@ $$
 ### F2. equation-or-identity · PDF p.353 · `high`
 
 $$
-\iota (x + y) = \iota (x) + \iota (y) and \iota (x \cdot y) = \iota (x) \cdot \iota (y)
+\iota (x + y) = \iota (x) + \iota (y) \text{and} \iota (x \cdot y) = \iota (x) \cdot \iota (y)
 $$
 
 - **原始转写:** `ι(x + y) = ι(x) + ι(y) and ι(x · y) = ι(x) · ι(y)`
@@ -212,21 +212,21 @@ $$
 ### F3. equation-or-identity · PDF p.353 · `high`
 
 $$
-a_{j}(x) = A_{j}(x_{1}, x_{2}, . . . , x_{n}),
+a_{j}(x) = A_{j}(x_{1}, x_{2},..., x_{n}),
 $$
 
-- **原始转写:** `aj(x) = Aj(x1, x2, . . . , xn),`
-- **英文上下文:** the images of x under the n different embeddings of K into C. We then let where Aj(X1, X2, . . . , Xn) is the jth symmetric polynomial of section 14 above. (Because the polynomials Aj
+- **原始转写:** `aj(x) = Aj(x1, x2,..., xn),`
+- **英文上下文:** the images of x under the n different embeddings of K into C. We then let where Aj(X1, X2,..., Xn) is the jth symmetric polynomial of section 14 above. (Because the polynomials Aj
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.353 · `high`
 
 $$
-A_{j}(X_{1}, X_{2}, . . . , X_{n})
+A_{j}(X_{1}, X_{2},..., X_{n})
 $$
 
-- **原始转写:** `Aj(X1, X2, . . . , Xn)`
-- **英文上下文:** where Aj(X1, X2, . . . , Xn) is the jth symmetric polyno-
+- **原始转写:** `Aj(X1, X2,..., Xn)`
+- **英文上下文:** where Aj(X1, X2,..., Xn) is the jth symmetric polyno-
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.353 · `high`
@@ -282,7 +282,7 @@ $$
 ### F10. definition · PDF p.353 · `high`
 
 $$
-⟨x, y⟩= trace_{K/ \mathbb{Q}} (x \cdot y),
+\langle x, y\rangle = trace_{K/ \mathbb{Q}} (x \cdot y),
 $$
 
 - **原始转写:** `⟨x, y⟩= traceK/Q(x · y),`
@@ -292,17 +292,17 @@ $$
 ### F11. mathematical-expression · PDF p.353 · `high`
 
 $$
-{Θ_{1}, Θ_{2}, . . . , Θ_{n}}
+{Θ_{1}, Θ_{2},..., Θ_{n}}
 $$
 
-- **原始转写:** `{Θ1, Θ2, . . . , Θn}`
-- **英文上下文:** a finite set {Θ1, Θ2, . . . , Θn}, such that any other alge-
+- **原始转写:** `{Θ1, Θ2,..., Θn}`
+- **英文上下文:** a finite set {Θ1, Θ2,..., Θn}, such that any other alge-
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.353 · `medium`
 
 $$
-(x, y) \mapsto ⟨x, y⟩
+(x, y) \mapsto \langle x, y\rangle
 $$
 
 - **原始转写:** `(x, y) ↦⟨x, y⟩`
@@ -322,10 +322,10 @@ $$
 ### F14. definition · PDF p.353 · `high`
 
 $$
-⟨Θ_{i}, Θ_{j}⟩, for {Θ_{1}, Θ_{2}, . . . , Θ_{n}}
+\langle Θ_{i}, Θ_{j}\rangle, \text{for} {Θ_{1}, Θ_{2},..., Θ_{n}}
 $$
 
-- **原始转写:** `⟨Θi, Θj⟩, for {Θ1, Θ2, . . . , Θn}`
+- **原始转写:** `⟨Θi, Θj⟩, for {Θ1, Θ2,..., Θn}`
 - **英文上下文:** The discriminant of K, denoted D(K), is defined to be the determinant [III.15] of the matrix whose ij-entry IV. Branches of Mathematics
 - **转写说明:** clean mathematical typography
 
@@ -342,25 +342,25 @@ $$
 
 **中文导读：** 这是“Fields of Algebraic Numbers and Rings of Algebraic Integers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Cayley-Hamilton theorem says that P(T) = 0, and this translates into the statement √ √ that 2 + 3 is a root of P .
+> The Cayley-Hamilton theorem says that P(T) = 0, and this translates into the statement √ √ that 2 + 3 is a root of P.
 
 ### T3. 定理 · PDF p.352-353 · `high`
 
 **中文导读：** 这是“Fields of Algebraic Numbers and Rings of Algebraic Integers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Because the polynomials A j are symmetric, we do not have to worry about the order of the images x 1 , x 2 , . . . , x n in the above expression.) It is not immediately obvious that the values of a j are rational numbers, but there is a theorem that tells us this.
+> (Because the polynomials A j are symmetric, we do not have to worry about the order of the images x 1, x 2,..., x n in the above expression.) It is not immediately obvious that the values of a j are rational numbers, but there is a theorem that tells us this.
 
 ### T4. 定理 · PDF p.352-353 · `high`
 
 **中文导读：** 这是“Fields of Algebraic Numbers and Rings of Algebraic Integers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By a theorem of minkowski [VI.64], the absolute value of the discriminant D(K) of a number field K of degree n is always greater than π n n n . · n !
+> By a theorem of minkowski [VI.64], the absolute value of the discriminant D(K) of a number field K of degree n is always greater than π n n n. · n!
 
 ### T5. 定理 · PDF p.352-353 · `high`
 
 **中文导读：** 这是“Fields of Algebraic Numbers and Rings of Algebraic Integers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This integer D(K) really is quite a discriminating “tag” for our number field K , for, by a theorem of hermite [VI.47], given any integer D there are only finitely many different number fields with discriminant equal to D .
+> This integer D(K) really is quite a discriminating “tag” for our number field K, for, by a theorem of hermite [VI.47], given any integer D there are only finitely many different number fields with discriminant equal to D.
 
 
 ## 数学概念清单

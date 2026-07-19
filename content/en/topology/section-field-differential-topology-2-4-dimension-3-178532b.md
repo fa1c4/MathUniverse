@@ -18,11 +18,9 @@ summary_en: Within “Differential Topology,” this section develops the topic'
   cross-reference detected in the book.
 intuition: ''
 objects:
-- hyper-
-- bolic geometry
+- hyperbolic geometry
 - geometric structure
-- Euclid-
-- ean
+- Euclidean
 - spherical
 - hyperbolic
 - Euclidean geometry
@@ -63,11 +61,9 @@ keywords:
 - IV.7 §2.4
 - 微分拓扑
 - Differential Topology
-- hyper-
-- bolic geometry
+- hyperbolic geometry
 - geometric structure
-- Euclid-
-- ean
+- Euclidean
 - spherical
 - hyperbolic
 - Euclidean geometry
@@ -195,7 +191,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Dimension 3：complete mathematical theory card
+# Dimension 3: complete mathematical theory card
 
 > 中文: **Dimension 3**
 
@@ -230,7 +226,7 @@ For this reason it is called the Euclidean geometry for the ball.
 - **Chinese term:** spherical
 - **Evidence:** PDF p.424-426; confidence `high`
 
-The second defines what is called spherical geometry because the distance between any two points is the angle between certain corresponding points in the sphere of radius 1 in (n + 1 ) -dimensional Euclidean space.
+The second defines what is called spherical geometry because the distance between any two points is the angle between certain corresponding points in the sphere of radius 1 in (n + 1) -dimensional Euclidean space.
 
 ### D4. bolic geometry
 
@@ -244,14 +240,14 @@ The third distance function defines what is called the hyperbolic geometry on th
 - **Chinese term:** ean
 - **Evidence:** PDF p.424-426; confidence `medium`
 
-To be more precise, suppose that I am defining a coordinate system in a small neighborhood N of x by means of a function φ : N → R d .
+To be more precise, suppose that I am defining a coordinate system in a small neighborhood N of x by means of a function φ : N → R d.
 
 ### D6. geometric structure
 
 - **Chinese term:** 几何结构
 - **Evidence:** PDF p.424-426; confidence `medium`
 
-In particular, a geometric structure is said to be Euclidean , spherical , or hyperbolic when the structure on the ball is Euclidean, spherical, or hyperbolic, respectively.
+In particular, a geometric structure is said to be Euclidean, spherical, or hyperbolic when the structure on the ball is Euclidean, spherical, or hyperbolic, respectively.
 
 ### D7. geometric structure
 
@@ -270,7 +266,7 @@ Branches of Mathematics group of self-maps is called the isometry group for the 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.424 · `high`
 
@@ -284,9 +280,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.424 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n + 1)-
-$$
+```
 
 - **Source transcription:** `(n + 1)-`
 - **Context:** ean space. The correspondence comes from an (n + 1)-
@@ -364,9 +362,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.425 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x, y) = (
-$$
+```
 
 - **Source transcription:** `(x, y) = (`
 - **Context:** this equivalence class the point (x, y) = (cos t, sin t)
@@ -397,7 +397,7 @@ $$
 
 ### T1. Conjecture · PDF p.424-426 · `high`
 
-In particular, he made what was known as the geometrization conjecture , which says, roughly speaking, that every three-dimensional manifold is made up of “nice” pieces: Every smooth three-dimensional manifold can be cut in a canonical fashion along a predetermined set of twodimensional spheres and one-holed tori so that each of the resulting parts has precisely one of a list of eight possible geometric structures.
+In particular, he made what was known as the geometrization conjecture, which says, roughly speaking, that every three-dimensional manifold is made up of “nice” pieces: Every smooth three-dimensional manifold can be cut in a canonical fashion along a predetermined set of twodimensional spheres and one-holed tori so that each of the resulting parts has precisely one of a list of eight possible geometric structures.
 
 ### T2. Conjecture · PDF p.424-426 · `high`
 
@@ -421,7 +421,7 @@ Given any link, all but finitely many of the three-dimensional manifolds you can
 
 ### T7. Conjecture · PDF p.424-426 · `high`
 
-By the way, Perelman’s proof of the geometrization theorem gives as a special case a proof of the Poincaré conjecture , proposed by Poincaré in 1904.
+By the way, Perelman’s proof of the geometrization theorem gives as a special case a proof of the Poincaré conjecture, proposed by Poincaré in 1904.
 
 
 ## Mathematical concept inventory

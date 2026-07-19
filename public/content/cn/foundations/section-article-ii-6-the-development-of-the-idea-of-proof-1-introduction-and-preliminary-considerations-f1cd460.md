@@ -216,7 +216,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Introduction and Preliminary Considerations”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since the emphasis on the use of logic and reason in constructing an argument was well-entrenched in other spheres of public life in ancient Greece—such as politics, rhetoric, and law—much earlier than the fifth century b.c.e. , it is possible that it is in those domains that the origins of mathematical proof are to be found.
+> Since the emphasis on the use of logic and reason in constructing an argument was well-entrenched in other spheres of public life in ancient Greece—such as politics, rhetoric, and law—much earlier than the fifth century b.c.e., it is possible that it is in those domains that the origins of mathematical proof are to be found.
 
 ### T3. 公理 · PDF p.152-154 · `medium`
 

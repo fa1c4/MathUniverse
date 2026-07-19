@@ -212,7 +212,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we do this, then the function φ is called a coordinate chart of the neighborhood, and any chosen basis for the linear functions on the Euclidean space is called a coordinate system .
+> If we do this, then the function φ is called a coordinate chart of the neighborhood, and any chosen basis for the linear functions on the Euclidean space is called a coordinate system.
 
 ### D4. 转变函数
 
@@ -223,29 +223,29 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This composition of maps is called a transition function , and it tells you how the coordinates from one of the charts on the intersecting region relate to those of the other.
+> This composition of maps is called a transition function, and it tells you how the coordinates from one of the charts on the intersecting region relate to those of the other.
 
 ### D5. 转变函数
 
 - **英文术语:** transition function
 - **证据位置:** PDF p.419-421; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“转变函数”： a manifold has a collection of charts for which all the transition functions are infinitely differentiable, then it is said to have a smooth structure , and it is called a smooth manifold 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“转变函数”： a manifold has a collection of charts for which all the transition functions are infinitely differentiable, then it is said to have a smooth structure, and it is called a smooth manifold 。
 
 **原文严谨表述：**
 
-> If a manifold has a collection of charts for which all the transition functions are infinitely differentiable, then it is said to have a smooth structure , and it is called a smooth manifold .
+> If a manifold has a collection of charts for which all the transition functions are infinitely differentiable, then it is said to have a smooth structure, and it is called a smooth manifold.
 
 ### D6. coordinate chart
 
 - **英文术语:** coordinate chart
 - **证据位置:** PDF p.419-421; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“coordinate chart”：, given any of its coordinate charts φ : N → R d , the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d ) is differentiable [I.3 §5.3]。
+**中文结构化表述：** 当满足以下条件时，称该对象为“coordinate chart”：, given any of its coordinate charts φ : N → R d, the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d) is differentiable [I.3 §5.3]。
 
 **原文严谨表述：**
 
-> A function f , defined on a manifold, is said to be differentiable if, given any of its coordinate charts φ : N → R d , the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d ) is differentiable [I.3 §5.3].
+> A function f, defined on a manifold, is said to be differentiable if, given any of its coordinate charts φ : N → R d, the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d) is differentiable [I.3 §5.3].
 
 ### D7. 转变函数
 
@@ -256,7 +256,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Here the cube root of a negative number x is defined to be minus the cube root of - x .) What is the transition function between these two charts?
+> (Here the cube root of a negative number x is defined to be minus the cube root of - x.) What is the transition function between these two charts?
 
 ### D8. Definition 8
 
@@ -267,12 +267,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To see what this means, let us call the sets of charts K and L .
+> To see what this means, let us call the sets of charts K and L.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.419 · `high`
 
@@ -297,7 +297,7 @@ $$
 ### F3. mathematical-expression · PDF p.419 · `high`
 
 $$
-\phi (M \cap N) and \psi (M \cap N) of\mathbb{R}^{d}
+\phi (M \cap N) \text{and} \psi (M \cap N) of\mathbb{R}^{d}
 $$
 
 - **原始转写:** `φ(M ∩N) and ψ(M ∩N) of Rd`
@@ -317,7 +317,7 @@ $$
 ### F5. mathematical-expression · PDF p.419 · `medium`
 
 $$
-\phi (M \cap N) and \psi (M \cap N).
+\phi (M \cap N) \text{and} \psi (M \cap N).
 $$
 
 - **原始转写:** `φ(M ∩N) and ψ(M ∩N).`
@@ -347,7 +347,7 @@ $$
 ### F8. equation-or-identity · PDF p.420 · `high`
 
 $$
-\psi (x) = x^{1 / 3} , so f(x) = h(x^{1 / 3} ) = x^{1 / 3} .
+\psi (x) = x^{1 / 3}, so f(x) = h(x^{1 / 3} ) = x^{1 / 3}.
 $$
 
 - **原始转写:** `ψ(x) = x1/3, so f(x) = h(x1/3) = x1/3.`
@@ -367,7 +367,7 @@ $$
 ### F10. equation-or-identity · PDF p.420 · `high`
 
 $$
-g(t) = t^{1 / 3} .
+g(t) = t^{1 / 3}.
 $$
 
 - **原始转写:** `g(t) = t1/3.`
@@ -376,9 +376,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.420 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi : N \to
-$$
+```
 
 - **原始转写:** `φ : N →`
 - **英文上下文:** ferentiable if, given any of its coordinate charts φ : N →
@@ -396,9 +398,11 @@ $$
 
 ### F13. definition · PDF p.420 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (x) = x.)
-$$
+```
 
 - **原始转写:** `φ(x) = x.)`
 - **英文上下文:** tion φ to be defined by the simple formula φ(x) = x.)
@@ -461,7 +465,7 @@ $$
 
 **中文导读：** 这是“Smooth Manifolds”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Formally speaking, one is taking the function φ to be defined by the simple formula φ(x) = x .) The second represents x by the point x 1 / 3 .
+> (Formally speaking, one is taking the function φ to be defined by the simple formula φ(x) = x.) The second represents x by the point x 1 / 3.
 
 
 ## 数学概念清单

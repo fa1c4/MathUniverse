@@ -237,7 +237,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Extremal Problems：complete mathematical theory card
+# Extremal Problems: complete mathematical theory card
 
 > 中文: **Extremal Problems**
 
@@ -258,14 +258,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 极值问题
 - **Evidence:** PDF p.87-89; confidence `medium`
 
-These are called extremal problems .
+These are called extremal problems.
 
 ### D2. the calculus of variations
 
 - **Chinese term:** variations的calculus
 - **Evidence:** PDF p.87-89; confidence `medium`
 
-This problem can be solved by means of a technique known as the calculus of variations .
+This problem can be solved by means of a technique known as the calculus of variations.
 
 ### D3. linear
 
@@ -279,26 +279,26 @@ Rather, it means the (linear) way that the average height of the entire curve ch
 - **Chinese term:** catenary
 - **Evidence:** PDF p.87-89; confidence `high`
 
-(It is called a catenary , after the Latin word for chain.) Thus, this is another minimization problem that has been answered exactly.
+(It is called a catenary, after the Latin word for chain.) Thus, this is another minimization problem that has been answered exactly.
 
 ### D5. Euler-Lagrange
 
 - **Chinese term:** Euler-Lagrange
 - **Evidence:** PDF p.87-89; confidence `medium`
 
-If a minimum or maximum exists (which is by no means automatic when one is working with an infinite-dimensional set, so this can be an interesting and important question), the object that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations .
+If a minimum or maximum exists (which is by no means automatic when one is working with an infinite-dimensional set, so this can be an interesting and important question), the object that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations.
 
 ### D6. linear
 
 - **Chinese term:** 线性
 - **Evidence:** PDF p.87-89; confidence `medium`
 
-Bounds of this form are called linear , and for a problem like this are clearly the best one can hope for, since it takes 2 n steps even to read the digits of the two numbers.
+Bounds of this form are called linear, and for a problem like this are clearly the best one can hope for, since it takes 2 n steps even to read the digits of the two numbers.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.87 · `medium`
 
@@ -352,9 +352,11 @@ $$
 
 ### F6. definition · PDF p.88 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n/e^{c}\sqrt{}
-$$
+```
 
 - **Source transcription:** `n/ec√`
 - **Context:** date are very far apart. In 1947, Behrend found a set ing for the stationary points of a function defined on R, since C is an infinite-dimensional set and is therefore much more complicated than R. However, the approach
@@ -413,7 +415,7 @@ That is because a general principle from physics tells us that the chain will se
 
 ### T3. Theorem · PDF p.87-89 · `high`
 
-As was mentioned earlier in this section, the prime number theorem states that the density of primes near n is about 1 / log n , so an average gap between two primes near n will be about log n .
+As was mentioned earlier in this section, the prime number theorem states that the density of primes near n is about 1 / log n, so an average gap between two primes near n will be about log n.
 
 ### T4. Conjecture · PDF p.87-89 · `high`
 
@@ -444,7 +446,7 @@ As was mentioned earlier in this section, the prime number theorem states that t
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 88
-> that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations . For more about this style of minimization
+> that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations. For more about this style of minimization
 
 ### R2. The Fast Fourier Transform (III.26)
 
@@ -452,7 +454,7 @@ As was mentioned earlier in this section, the prime number theorem states that t
 - **Graph node:** `concept-fft`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 88
-> fastest known method uses the fast fourier transform [III.26] to reduce the number of steps from n 2 to Cn log n log log n . Since the logarithm of a number
+> fastest known method uses the fast fourier transform [III.26] to reduce the number of steps from n 2 to Cn log n log log n. Since the logarithm of a number
 
 ### R3. Optimization and Lagrange Multipliers (III.64)
 
@@ -468,7 +470,7 @@ As was mentioned earlier in this section, the prime number theorem states that t
 - **Graph node:** `concept-variational-methods`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 88
-> equations . For more about this style of minimization or maximization, see variational methods [III.94] (and also optimization and lagrange multipliers
+> equations. For more about this style of minimization or maximization, see variational methods [III.94] (and also optimization and lagrange multipliers
 
 ### R5. Gaps between Primes That Are Smaller Than the Average (IV.2 §6)
 

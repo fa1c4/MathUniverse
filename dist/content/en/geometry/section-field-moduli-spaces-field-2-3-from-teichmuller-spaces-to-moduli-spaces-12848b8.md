@@ -164,7 +164,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# From Teichmüller Spaces to Moduli Spaces：complete mathematical theory card
+# From Teichmüller Spaces to Moduli Spaces: complete mathematical theory card
 
 > 中文: **From Teichmüller Spaces to Moduli Spaces**
 
@@ -185,47 +185,47 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** oriented
 - **Evidence:** PDF p.437-439; confidence `medium`
 
-If the two bases are oriented , then this matrix will have determinant 1, which means that it is an element a b A = ∈ SL 2 ( Z ) c d IV.8.
+If the two bases are oriented, then this matrix will have determinant 1, which means that it is an element a b A = ∈ SL 2 (Z) c d IV.8.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.437-439; confidence `medium`
 
-That is, the group SL 2 ( Z ) is acting on the upper halfplane by linear fractional (or Möbius) transformations with integer coefficients, and two points in the upper half-plane correspond to the same elliptic curve if one can be turned into the other by means of such a transformation.
+That is, the group SL 2 (Z) is acting on the upper halfplane by linear fractional (or Möbius) transformations with integer coefficients, and two points in the upper half-plane correspond to the same elliptic curve if one can be turned into the other by means of such a transformation.
 
 ### D3. coarse moduli space
 
 - **Chinese term:** coarse 模空间空间
 - **Evidence:** PDF p.437-439; confidence `medium`
 
-This already qualifies M 1 , 1 as the coarse moduli space for elliptic curves, which means it is as good a moduli space as we can hope for.
+This already qualifies M 1, 1 as the coarse moduli space for elliptic curves, which means it is as good a moduli space as we can hope for.
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.437-439; confidence `medium`
 
-This means that the quotient H / PSL 2 ( Z ) naturally comes with conical singularities at the points corresponding to these two orbits: one looks like a cone with angle π , and the other like a cone with angle 2 3 π .
+This means that the quotient H / PSL 2 (Z) naturally comes with conical singularities at the points corresponding to these two orbits: one looks like a cone with angle π, and the other like a cone with angle 2 3 π.
 
 ### D5. Definition 5
 
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.437-439; confidence `medium`
 
-This means that we are looking at the family of elliptic curves over the circle where each member of the family is a copy of the elliptic curve E( i ) , but these copies twist by 90 ◦ as we go around the circle.
+This means that we are looking at the family of elliptic curves over the circle where each member of the family is a copy of the elliptic curve E(i), but these copies twist by 90 ◦ as we go around the circle.
 
 ### D6. Definition 6
 
 - **Chinese term:** Definition 6
 - **Evidence:** PDF p.437-439; confidence `medium`
 
-It is easy to see that there is no way to capture this family of elliptic curves by means of a map from S 1 to the space M 1 , 1 .
+It is easy to see that there is no way to capture this family of elliptic curves by means of a map from S 1 to the space M 1, 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.437 · `high`
 
@@ -259,9 +259,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.438 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\omega ^{′}
-$$
+```
 
 - **Source transcription:** `(ω′`
 - **Context:** Z. Similarly, given any two oriented bases (ω1, ω2) by some complex number λ of modulus 1. It is easy to 1, ω′ 2) of a lattice L, which can be thought of
@@ -279,9 +281,11 @@ $$
 
 ### F6. matrix · PDF p.438 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{1} a\omega _{1} + b\omega _{2}
-$$
+```
 
 - **Source transcription:** `1= aω1 + bω2`
 - **Context:** tion that sends L to itself is multiplication by λ = -1. matrix A ∈SL2(Z) such that ω′ Note that this is the same -1 that we quotiented out ω′
@@ -299,9 +303,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.438 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{2} c\omega _{1} + d\omega _{2}
-$$
+```
 
 - **Source transcription:** `2= cω1 + dω2`
 - **Context:** 2= cω1 + dω2. If we now consider the normal-
@@ -310,7 +316,7 @@ $$
 ### F9. transform · PDF p.438 · `high`
 
 $$
-\omega _{′} = \omega \frac{′}{1}/\omega (1_{′}, \omega ) and (1, \omega ^{′}), where \omega = \omega _{1}/\omega _{2} and
+\omega _{\\text{prime}} = \omega \frac{\\text{prime} }{1}/\omega (1_{\\text{prime}}, \omega ) \text{and} (1, \omega ^{\\text{prime}}), \text{where} \omega = \omega _{1}/\omega _{2} \text{and}
 $$
 
 - **Source transcription:** `ω′= ω′1/ω (1′, ω) and (1, ω′), where ω = ω1/ω2 and`
@@ -330,7 +336,7 @@ $$
 ### F11. equation-or-identity · PDF p.438 · `high`
 
 $$
-\omega ^{′}=a\omega c\omega + + d b.
+\omega ^{\\text{prime}}=a\omega c\omega + + d b.
 $$
 
 - **Source transcription:** `ω′=aωcω + + d b.`
@@ -359,9 +365,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.438 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}\mathbb{Z})/{\pm
-$$
+```
 
 - **Source transcription:** `2(Z)/{±`
 - **Context:** fact get an action of PSL2(Z) = SL2(Z)/{± Id} on H.
@@ -369,9 +377,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.438 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}\mathbb{Z}) =
-$$
+```
 
 - **Source transcription:** `2(Z) =`
 - **Context:** fact get an action of PSL2(Z) = SL2(Z)/{± Id} on H.
@@ -389,9 +399,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.438 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{1 , 1} H/
-$$
+```
 
 - **Source transcription:** `1,1 = H/`
 - **Context:** even complex-analytic, space M1,1 = H/ PSL2(Z) whose
@@ -429,9 +441,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.439 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S^{1} \to {
-$$
+```
 
 - **Source transcription:** `S1→{`
 - **Context:** H). But the constant map S1→{i} ∈M1,1 classifies
@@ -462,7 +476,7 @@ $$
 
 ### T1. Formula / identity · PDF p.437-439 · `medium`
 
-It is given by the formula ω ′ = aω + b cω + d .
+It is given by the formula ω ′ = aω + b cω + d.
 
 ### T2. Formula / identity · PDF p.437-439 · `medium`
 
@@ -500,7 +514,7 @@ However, the two special points i and e 2 π i / 6 are preserved by integer Möb
 - **Graph node:** `section-field-algebraic-numbers-8-the-elliptic-modular-function-and-the-unique-fac-c158d23`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 438
-> fies it with the complex plane C itself. To see this one uses the classical modular function [IV.1 §8] j(z) , a complex-analytic function on H which is invariant
+> fies it with the complex plane C itself. To see this one uses the classical modular function [IV.1 §8] j(z), a complex-analytic function on H which is invariant
 
 
 ## Verification boundary

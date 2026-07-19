@@ -93,7 +93,7 @@ relations:
 
 ### PDF p.316 / book p.293
 
-> Simple There is a famous theorem of liouville [VI.39] that calculations show that shows that erf(x) cannot be expressed as a composi- 1 1 1 tion of elementary functions (such as quotients of polyf (x) = 4(f( 2x) + f( 2(x + π))).
+> Simple There is a famous theorem of liouville [VI.39] that calculations show that shows that erf(x) cannot be expressed as a composi- 1 1 1 tion of elementary functions (such as quotients of polyf (x) = 4(f(2x) + f(2(x + π))).
 
 ### PDF p.749 / book p.726
 

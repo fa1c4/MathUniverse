@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# What Is an Algorithm?：complete mathematical theory card
+# What Is an Algorithm?: complete mathematical theory card
 
 > 中文: **What Is an Algorithm?**
 

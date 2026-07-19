@@ -183,7 +183,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, one can assume that they are stationary (that is, that they do not depend on the time variable), spherically symmetric, self-similar (which means that u(t, x) depends only on x/t a ), or traveling waves (which means that u(t, x) depends only on x - vt for some fixed velocity vector v ).
+> For instance, one can assume that they are stationary (that is, that they do not depend on the time variable), spherically symmetric, self-similar (which means that u(t, x) depends only on x/t a), or traveling waves (which means that u(t, x) depends only on x - vt for some fixed velocity vector v).
 
 ### D2. Definition 2
 
@@ -199,13 +199,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.503 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r = |x|
-$$
+```
 
 - **原始转写:** `r = |x|`
 - **英文上下文:** as functions of t and r = |x|, effectively reducing the
@@ -223,9 +225,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.504 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{t} + uu_{x} =
-$$
+```
 
 - **原始转写:** `ut + uux =`
 - **英文上下文:** by the simple-minded Burgers equation ut + uux =
@@ -233,9 +237,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.504 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{t} + uu_{x} + u_{xxx} =
-$$
+```
 
 - **原始转写:** `ut + uux + uxxx =`
 - **英文上下文:** equation ut + uux + uxxx = 0. The nonlinear Schrö-
@@ -244,7 +250,7 @@ $$
 ### F5. mathematical-expression · PDF p.504 · `high`
 
 $$
-N \to \infty .
+N \to \infty.
 $$
 
 - **原始转写:** `N →∞.`
@@ -264,13 +270,13 @@ $$
 
 **中文导读：** 这是“Other Equations”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In principle, 20 the equations of continuum mechanics, such as the Navier-Stokes equations, could be derived by letting the number of particles N →∞ .
+> In principle, 20 the equations of continuum mechanics, such as the Navier-Stokes equations, could be derived by letting the number of particles N →∞.
 
 ### T3. 猜想 · PDF p.503-504 · `high`
 
 **中文导读：** 这是“Other Equations”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> They can be used to construct nontrivial stationary solutions to the corresponding stationary systems, in the limit as t →∞ , or to produce foliations with remarkable properties, such as one that was used recently in the proof of a famous conjecture of Penrose.
+> They can be used to construct nontrivial stationary solutions to the corresponding stationary systems, in the limit as t →∞, or to produce foliations with remarkable properties, such as one that was used recently in the proof of a famous conjecture of Penrose.
 
 ### T4. 猜想 · PDF p.503-504 · `high`
 

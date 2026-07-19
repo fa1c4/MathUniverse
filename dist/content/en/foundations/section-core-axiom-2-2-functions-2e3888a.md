@@ -228,7 +228,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Functions：complete mathematical theory card
+# Functions: complete mathematical theory card
 
 > 中文: **Functions**
 
@@ -249,47 +249,47 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 函数
 - **Evidence:** PDF p.33-34; confidence `medium`
 
-See also hilbert spaces [III.37], function spaces [III.29], and vector spaces [I.3 §2.3].) If f is a function, then the notation f(x) = y means that f turns the object x into the object y .
+See also hilbert spaces [III.37], function spaces [III.29], and vector spaces [I.3 §2.3].) If f is a function, then the notation f(x) = y means that f turns the object x into the object y.
 
 ### D2. image
 
 - **Chinese term:** 像
 - **Evidence:** PDF p.33-34; confidence `high`
 
-The set { f(x) : x ∈ A } of values actually taken by f is called the image of f .
+The set {f(x) : x ∈ A} of values actually taken by f is called the image of f.
 
 ### D3. function
 
 - **Chinese term:** 函数
 - **Evidence:** PDF p.33-34; confidence `medium`
 
-The expression f : A → B means that f is a function with domain A and range B .
+The expression f : A → B means that f is a function with domain A and range B.
 
 ### D4. injection
 
 - **Chinese term:** injection
 - **Evidence:** PDF p.33-34; confidence `high`
 
-If this condition holds, then f is called an injection .
+If this condition holds, then f is called an injection.
 
 ### D5. surjection
 
 - **Chinese term:** surjection
 - **Evidence:** PDF p.33-34; confidence `high`
 
-If this condition holds, then f is called a surjection .
+If this condition holds, then f is called a surjection.
 
 ### D6. surjection
 
 - **Chinese term:** surjection
 - **Evidence:** PDF p.33-34; confidence `high`
 
-If f is both an injection and a surjection, then f is called a bijection .
+If f is both an injection and a surjection, then f is called a bijection.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.33 · `high`
 
@@ -314,7 +314,7 @@ $$
 ### F3. mathematical-expression · PDF p.34 · `high`
 
 $$
-f(x^{′})
+f(x^{\\text{prime}})
 $$
 
 - **Source transcription:** `f(x′)`
@@ -323,9 +323,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.34 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (113) = 100, f (3879) =
-$$
+```
 
 - **Source transcription:** `f (113) = 100, f (3879) =`
 - **Context:** f (113) = 100, f (3879) = 3900, and f(1050) = 1100.
@@ -383,9 +385,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.34 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (n) =
-$$
+```
 
 - **Source transcription:** `f (n) =`
 - **Context:** than 1, and f (n) = 13 for all other positive integers n.

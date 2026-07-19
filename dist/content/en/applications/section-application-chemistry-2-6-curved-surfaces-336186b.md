@@ -140,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Curved Surfaces：complete mathematical theory card
+# Curved Surfaces: complete mathematical theory card
 
 > 中文: **Curved Surfaces**
 
@@ -168,17 +168,17 @@ As a result, the film has the smallest area consistent with the shape of the fra
 - **Chinese term:** Enneper-Weierstrass
 - **Evidence:** PDF p.855-856; confidence `high`
 
-(An umbilic point is one where the two principal curvatures are the same.) The inverse of this composite map is called the Enneper-Weierstrass representation .
+(An umbilic point is one where the two principal curvatures are the same.) The inverse of this composite map is called the Enneper-Weierstrass representation.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.856 · `high`
 
 $$
-(1 -\tau ^{2})R(\tau ) d\tau ,
+(1 -\tau ^{2})R(\tau ) d\tau,
 $$
 
 - **Source transcription:** `(1 -τ2)R(τ) dτ,`
@@ -187,9 +187,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = x_{0} +
-$$
+```
 
 - **Source transcription:** `x = x0 +`
 - **Context:** ω (1 -τ2)R(τ) dτ, ω0
@@ -198,7 +200,7 @@ $$
 ### F3. mathematical-expression · PDF p.856 · `high`
 
 $$
-(1 + \tau ^{2})R(\tau ) d\tau ,
+(1 + \tau ^{2})R(\tau ) d\tau,
 $$
 
 - **Source transcription:** `(1 + τ2)R(τ) dτ,`
@@ -207,9 +209,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y = y_{0} +
-$$
+```
 
 - **Source transcription:** `y = y0 +`
 - **Context:** ω i(1 + τ2)R(τ) dτ, ω0
@@ -218,7 +222,7 @@ $$
 ### F5. mathematical-expression · PDF p.856 · `medium`
 
 $$
-2\tau R(\tau ) d\tau .
+2\tau R(\tau ) d\tau.
 $$
 
 - **Source transcription:** `2τR(τ) dτ.`
@@ -227,9 +231,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = z_{0} +
-$$
+```
 
 - **Source transcription:** `z = z0 +`
 - **Context:** ω0 ω 2τR(τ) dτ.
@@ -242,7 +248,7 @@ R(\tau ) = \tau ^{8} + 2\mu \tau ^{6} + \lambda \tau ^{4} + 2\mu \tau ^{2} + 1
 $$
 
 - **Source transcription:** `R(τ) =τ8+ 2μτ6+ λτ4+ 2μτ2+ 1`
-- **Context:** , Enumeration of Crystalline Structures
+- **Context:**, Enumeration of Crystalline Structures
 - **Transcription note:** clean mathematical typography
 
 
@@ -250,7 +256,7 @@ $$
 
 ### T1. Theorem · PDF p.855-856 · `high`
 
-Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are independent of the path of integration from ω 0 to ω .
+Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are independent of the path of integration from ω 0 to ω.
 
 
 ## Mathematical concept inventory
@@ -272,8 +278,8 @@ Integration is carried out within the domain where the integrands are holomorphi
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 856
-> tion of a complex variable τ , and it is holomorphic [I.3 §5.6] in a simply connected region of C , except at isolated points.
-> ω . Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are inde-
+> tion of a complex variable τ, and it is holomorphic [I.3 §5.6] in a simply connected region of C, except at isolated points.
+> ω. Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are inde-
 
 
 ## Verification boundary

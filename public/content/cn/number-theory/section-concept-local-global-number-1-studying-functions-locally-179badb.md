@@ -125,7 +125,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.264 · `high`
 
@@ -140,10 +140,10 @@ $$
 ### F2. mathematical-expression · PDF p.264 · `high`
 
 $$
-x_{32}^{5} + \cdot \cdot \cdot .
+x_{32}^{5} + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `32x5 + · · · .`
+- **原始转写:** `32x5 + · · ·.`
 - **英文上下文:** 8x3 - 16x4 + 2+ x + 1 3(x -2)-1 +
 - **转写说明:** clean mathematical typography
 
@@ -159,22 +159,26 @@ $$
 
 ### F4. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{8}^{3} -
-$$
+```
 
 - **原始转写:** `8x3 -`
-- **英文上下文:** x3-2x2+ 2x -4. 2x2 -3 16x4 + 32x5 + · · · .
+- **英文上下文:** x3-2x2+ 2x -4. 2x2 -3 16x4 + 32x5 + · · ·.
 - **转写说明:** expression appears truncated
 
 ### F5. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{16}^{4} +
-$$
+```
 
 - **原始转写:** `16x4 +`
-- **英文上下文:** 2x2 -3 8x3 - 32x5 + · · · . 2+ x + 1
+- **英文上下文:** 2x2 -3 8x3 - 32x5 + · · ·. 2+ x + 1
 - **转写说明:** expression appears truncated
 
 ### F6. mathematical-expression · PDF p.264 · `high`
@@ -184,17 +188,19 @@ $$
 $$
 
 - **原始转写:** `2+ x + 1`
-- **英文上下文:** 16x4 + 32x5 + · · · . 3(x -2)-1 + 54(x -2)
+- **英文上下文:** 16x4 + 32x5 + · · ·. 3(x -2)-1 + 54(x -2)
 - **转写说明:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x_{3} -2)^{- 1} +
-$$
+```
 
 - **原始转写:** `3(x -2)-1 +`
-- **英文上下文:** 32x5 + · · · . 2+ x + 1 54(x -2) 18+
+- **英文上下文:** 32x5 + · · ·. 2+ x + 1 54(x -2) 18+
 - **转写说明:** expression appears truncated
 
 ### F8. mathematical-expression · PDF p.264 · `high`
@@ -209,9 +215,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x_{324} -2)^{2} +
-$$
+```
 
 - **原始转写:** `324(x -2)2 +`
 - **英文上下文:** 54(x -2) 18+ 972(x -2)3 -
@@ -224,16 +232,16 @@ $$
 $$
 
 - **原始转写:** `5832(x -2)4 +972(x -2)3`
-- **英文上下文:** 18+ 324(x -2)2 + 17496(x -2)5 + · · · . -
+- **英文上下文:** 18+ 324(x -2)2 + 17496(x -2)5 + · · ·. -
 - **转写说明:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.264 · `high`
 
 $$
-(x_{17496} -2)^{5} + \cdot \cdot \cdot .
+(x_{17496} -2)^{5} + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `17496(x -2)5 + · · · .`
+- **原始转写:** `17496(x -2)5 + · · ·.`
 - **英文上下文:** - 5832(x -2)4 + 3.
 - **转写说明:** clean mathematical typography
 
@@ -259,9 +267,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(0) =
-$$
+```
 
 - **原始转写:** `f(0) =`
 - **英文上下文:** see at once that if we plug in x = 0, we get f(0) =
@@ -299,9 +309,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(2) =
-$$
+```
 
 - **原始转写:** `f(2) =`
 - **英文上下文:** we could see at once that f(2) = 0. (Of course, one
@@ -344,7 +356,7 @@ $$
 
 **中文导读：** 这是“Studying Functions Locally”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> On the other hand, a formula like f (x) = (x - 2 )(x - 3 ) 2 (x 2 + 1 ) (which is also correct) is clearly more “global.” It tells √ - 1, with the us where all the roots are: at 2, 3, and ± 3 being a double root.
+> On the other hand, a formula like f (x) = (x - 2)(x - 3) 2 (x 2 + 1) (which is also correct) is clearly more “global.” It tells √ - 1, with the us where all the roots are: at 2, 3, and ± 3 being a double root.
 
 
 ## 数学概念清单

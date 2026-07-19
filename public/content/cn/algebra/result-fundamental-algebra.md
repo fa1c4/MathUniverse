@@ -226,7 +226,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> But this means that the path traced out by P(r e i θ ) does not go around zero at all.
+> But this means that the path traced out by P(r e i θ) does not go around zero at all.
 
 ### D4. Definition 4
 
@@ -237,18 +237,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This gives us the root we are looking for, since the path consists of points of the form P(r e i θ ) and one of these points is 0.
+> This gives us the root we are looking for, since the path consists of points of the form P(r e i θ) and one of these points is 0.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.721 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} = -
-$$
+```
 
 - **原始转写:** `x2= -`
 - **英文上下文:** that it is a solution of the equation x2= -1, or equiv-
@@ -266,9 +268,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.722 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + 1 =
-$$
+```
 
 - **原始转写:** `x2+ 1 =`
 - **英文上下文:** x2+ 1 = 0, we can solve all polynomial equations (even
@@ -296,9 +300,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.722 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(x) = 3x^{7}-
-$$
+```
 
 - **原始转写:** `P(x) = 3x7-`
 - **英文上下文:** roots of real polynomials. For example, if P(x) = 3x7-
@@ -306,9 +312,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.722 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 10x^{6} + x^{3} +
-$$
+```
 
 - **原始转写:** `10x6+ x3+`
 - **英文上下文:** 10x6+ x3+ 1, then we know that P(x) is large and
@@ -316,9 +324,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.722 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(x) =
-$$
+```
 
 - **原始转写:** `P(x) =`
 - **英文上下文:** x with P(x) = 0. Notice that this argument does not
@@ -336,9 +346,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.722 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{4}+x^{2}-6x+
-$$
+```
 
 - **原始转写:** `x4+x2-6x+`
 - **英文上下文:** x4+x2-6x+9. This can be rewritten x4+(x-3)2, and
@@ -346,9 +358,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.722 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2 \times 2 \times 3,
-$$
+```
 
 - **原始转写:** `= 2 × 2 × 3,`
 - **英文上下文:** torization. To give a few examples: 12 = 2 × 2 × 3,
@@ -376,9 +390,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.722 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 47 \times
-$$
+```
 
 - **原始转写:** `= 47 ×`
 - **英文上下文:** 343 = 7 × 7 × 7, 4559 = 47 × 97, and 7187 is itself a
@@ -386,9 +402,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.722 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )^{\theta 4} = r^{4}
-$$
+```
 
 - **原始转写:** `θ)4= r4`
 - **英文上下文:** Now (reiθ)4= r4e4iθ, so the x4part of P(reiθ) traces
@@ -396,9 +414,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.722 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -^{\theta}3)^{2}
-$$
+```
 
 - **原始转写:** `θ-3)2`
 - **英文上下文:** r is large enough, then the rest (that is, (reiθ-3)2) is so

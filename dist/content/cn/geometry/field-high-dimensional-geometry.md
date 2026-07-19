@@ -417,7 +417,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One, known as mean curvature , is the appropriate one for area-minimization problems.
+> One, known as mean curvature, is the appropriate one for area-minimization problems.
 
 ### D4. 含义曲率
 
@@ -450,7 +450,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In n dimensions we define the distance between points (u 1 , u 2 , . . . , u n ) and (x 1 , x 2 , . . . , x n ) to be (x 1 - u 1 ) 2 + (x 2 - u 2 ) 2 + · · · + (x n - u n ) 2 .
+> In n dimensions we define the distance between points (u 1, u 2,..., u n) and (x 1, x 2,..., x n) to be (x 1 - u 1) 2 + (x 2 - u 2) 2 + · · · + (x n - u n) 2.
 
 ### D7. 所有
 
@@ -472,7 +472,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If C and D are sets, then the sum C + D consists of all points which can be obtained by adding a point of C to a point of D .
+> If C and D are sets, then the sum C + D consists of all points which can be obtained by adding a point of C to a point of D.
 
 ### D9. 若干
 
@@ -494,7 +494,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> What this means is that only a small fraction of the ball lies in the residual set D .
+> What this means is that only a small fraction of the ball lies in the residual set D.
 
 ### D11. Definition 11
 
@@ -516,7 +516,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It could mean many things but if we want to specify one particular meaning, then our job is to decide what the chance is that the random number will fall into each possible range a ⩽ x ⩽ b : what is the chance that it lies between 0 .
+> It could mean many things but if we want to specify one particular meaning, then our job is to decide what the chance is that the random number will fall into each possible range a ⩽ x ⩽ b : what is the chance that it lies between 0.
 
 ### D13. uniform
 
@@ -527,7 +527,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This way of choosing a random number is called uniform .
+> This way of choosing a random number is called uniform.
 
 ### D14. volume
 
@@ -604,7 +604,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers .
+> (Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers.
 
 ### D21. pendent
 
@@ -615,7 +615,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Instead of thinking of them as independent random choices, we can consider the point (x 1 , . . . , x n ) as a randomly chosen point inside the cube that consists of all points whose coordinates lie between - 1 and 1.
+> Instead of thinking of them as independent random choices, we can consider the point (x 1,..., x n) as a randomly chosen point inside the cube that consists of all points whose coordinates lie between - 1 and 1.
 
 ### D22. 所有
 
@@ -626,7 +626,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The expresn sion ( 1 / √ n) i = 1 x i measures the distance of the random point from a certain (n - 1 ) -dimensional “plane,” which consists of all points whose coordinates add up to zero (the two-dimensional case is shown in fign ure 11).
+> The expresn sion (1 / √ n) i = 1 x i measures the distance of the random point from a certain (n - 1) -dimensional “plane,” which consists of all points whose coordinates add up to zero (the two-dimensional case is shown in fign ure 11).
 
 ### D23. 更多
 
@@ -648,30 +648,30 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In order to guarantee this rapid mixing , as it is called, we need an isoperimetric principle or deviation principle.
+> In order to guarantee this rapid mixing, as it is called, we need an isoperimetric principle or deviation principle.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.694 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n})
+(x_{1}, x_{2},..., x_{n})
 $$
 
-- **原始转写:** `(x1, x2, . . . , xn)`
-- **英文上下文:** (x1, x2, . . . , xn). As in two and three dimensions, the
+- **原始转写:** `(x1, x2,..., xn)`
+- **英文上下文:** (x1, x2,..., xn). As in two and three dimensions, the
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.694 · `high`
 
 $$
-(2, 3, . . . , 7) + (1, 5, . . . , 2) = (3, 8, . . . , 9).
+(2, 3,..., 7) + (1, 5,..., 2) = (3, 8,..., 9).
 $$
 
-- **原始转写:** `(2, 3, . . . , 7) + (1, 5, . . . , 2) = (3, 8, . . . , 9).`
+- **原始转写:** `(2, 3,..., 7) + (1, 5,..., 2) = (3, 8,..., 9).`
 - **英文上下文:** corresponding coordinates: Whatever the dimension, a special geometric role is played by the unit sphere: that is, the surface consisting of all points that are a distance of 1 unit from
 - **转写说明:** clean mathematical typography
 
@@ -728,10 +728,10 @@ $$
 ### F8. definition · PDF p.694 · `high`
 
 $$
-(u_{1}, u_{2}, . . . , u_{n}) and (x_{1}, x_{2}, . . . , x_{n})
+(u_{1}, u_{2},..., u_{n}) \text{and} (x_{1}, x_{2},..., x_{n})
 $$
 
-- **原始转写:** `(u1, u2, . . . , un) and (x1, x2, . . . , xn)`
+- **原始转写:** `(u1, u2,..., un) and (x1, x2,..., xn)`
 - **英文上下文:** In n dimensions we define the distance between points of the shell between the two spheres is ((1+ε)n-1)vn. mately the surface area multiplied by ε. So the surface area is approximately
 - **转写说明:** clean mathematical typography
 
@@ -797,9 +797,11 @@ $$
 
 ### F15. inequality · PDF p.695 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \ge ^{n}1 +
-$$
+```
 
 - **原始转写:** `n⩾1 +`
 - **英文上下文:** of two cubes, it is certainly true that 2n⩾1 + 1. But the
@@ -808,7 +810,7 @@ $$
 ### F16. inequality · PDF p.695 · `high`
 
 $$
-(C + D)^{1 /n} \ge vol(C)^{1 /n} + vol(D)^{1 /n} .
+(C + D)^{1 /n} \ge vol(C)^{1 /n} + vol(D)^{1 /n}.
 $$
 
 - **原始转写:** `(C + D)1/n⩾vol(C)1/n+ vol(D)1/n.`
@@ -838,7 +840,7 @@ $$
 ### F19. inequality · PDF p.695 · `high`
 
 $$
-(C + \varepsilon B)^{1 /n} \ge vol(C)^{1 /n} + vol(\varepsilon B)^{1 /n} .
+(C + \varepsilon B)^{1 /n} \ge vol(C)^{1 /n} + vol(\varepsilon B)^{1 /n}.
 $$
 
 - **原始转写:** `(C + εB)1/n⩾vol(C)1/n+ vol(εB)1/n.`
@@ -937,9 +939,11 @@ $$
 
 ### F29. inequality · PDF p.696 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (C_{2} + D))^{1 /n} \ge ^{1}
-$$
+```
 
 - **原始转写:** `2(C + D))1/n ⩾1`
 - **英文上下文:** the ball; for example, C might be the set pictured in 2vol(C)1/n + 1 vol(1 2vol(D)1/n.
@@ -947,9 +951,11 @@ $$
 
 ### F30. inequality · PDF p.696 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{2} +^{2}\frac{1}{2}voly \ge (D)\sqrt{}^{1}xy^{/n}. for
-$$
+```
 
 - **原始转写:** `2x +2 12voly ⩾(D)√1xy/n. for`
 - **英文上下文:** 2(C + D))1/n ⩾1 vol(1 Now extend the set C by including all points of the positive numbers, the right-hand side of this inequality
@@ -957,9 +963,11 @@ $$
 
 ### F31. inequality · PDF p.696 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (C_{2} + D))^{1 /n} \ge
-$$
+```
 
 - **原始转写:** `2(C + D))1/n ⩾`
 - **英文上下文:** when deducing the isoperimetric inequality (the dashed vol(C)1/nvol(D)1/n vol(1
@@ -977,9 +985,11 @@ $$
 
 ### F33. inequality · PDF p.696 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (C_{2} + D)) \ge
-$$
+```
 
 - **原始转写:** `2(C + D)) ⩾`
 - **英文上下文:** trated). Then if c is a point in C and d is a point in D, vol(1 vol(C) vol(D). (2)
@@ -1007,9 +1017,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.696 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 -^{1}
-$$
+```
 
 - **原始转写:** `(1 -1`
 - **英文上下文:** 2(C + D) lies inside the ball of 8ε2)n times the
@@ -1017,9 +1029,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.696 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{8}^{2})^{n}
-$$
+```
 
 - **原始转写:** `8ε2)n`
 - **英文上下文:** 8ε2. So the set 1 2(C + D) lies inside the ball of 8ε2, whose volume is (1 -1
@@ -1037,9 +1051,11 @@ $$
 
 ### F39. inequality · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 vol(C)(C) vol vol(D)(D). Therefore, \le (1 -^{1}
-$$
+```
 
 - **原始转写:** `vol(C)(C) vol vol(D)(D). Therefore, ⩽(1 -1`
 - **英文上下文:** \int is at least 8ε2)nvn or, equivalently,
@@ -1047,9 +1063,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{8}^{2})^{n}v_{n}
-$$
+```
 
 - **原始转写:** `8ε2)nvn`
 - **英文上下文:** vol(C) vol(D) ⩽(1 -1 or, equivalently,
@@ -1057,9 +1075,11 @@ $$
 
 ### F41. inequality · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (C) vol(D) \le (1 -^{1}
-$$
+```
 
 - **原始转写:** `(C) vol(D) ⩽(1 -1`
 - **英文上下文:** 8ε2)nvn or, equivalently, 8ε2)2nv2 n.
@@ -1067,9 +1087,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{8}^{2})^{2 n} v^{2}
-$$
+```
 
 - **原始转写:** `8ε2)2nv2`
 - **英文上下文:** or, equivalently, vol(C) vol(D) ⩽(1 -1 n. Since the volume of C is1
@@ -1077,9 +1099,11 @@ $$
 
 ### F43. inequality · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (D) \le 2(1 -^{1}
-$$
+```
 
 - **原始转写:** `(D) ⩽2(1 -1`
 - **英文上下文:** Since the volume of C is1 2vn, we deduce that 8ε2)2nvn. 8ε2)2n by
@@ -1087,9 +1111,11 @@ $$
 
 ### F44. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{8}^{2})^{2 n} v_{n}.
-$$
+```
 
 - **原始转写:** `8ε2)2nvn.`
 - **英文上下文:** 2vn, we deduce that vol(D) ⩽2(1 -1 8ε2)2n by It is convenient to replace the factor (1 -1
@@ -1097,9 +1123,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{8}^{2})^{2 n}
-$$
+```
 
 - **原始转写:** `8ε2)2n`
 - **英文上下文:** vol(D) ⩽2(1 -1 8ε2)2nvn. It is convenient to replace the factor (1 -1 a (pretty accurate) approximation e-nε2/4, which is
@@ -1158,37 +1186,37 @@ $$
 ### F51. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, 1, . . . , 1)
+(1, 1,..., 1)
 $$
 
-- **原始转写:** `(1, 1, . . . , 1)`
-- **英文上下文:** gin. The corners of the cube are points like (1, 1, . . . , 1)
+- **原始转写:** `(1, 1,..., 1)`
+- **英文上下文:** gin. The corners of the cube are points like (1, 1,..., 1)
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F52. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, -1, -1, . . . , 1)
+(1, -1, -1,..., 1)
 $$
 
-- **原始转写:** `(1, -1, -1, . . . , 1)`
-- **英文上下文:** or (1, -1, -1, . . . , 1), whose coordinates are all equal to
+- **原始转写:** `(1, -1, -1,..., 1)`
+- **英文上下文:** or (1, -1, -1,..., 1), whose coordinates are all equal to
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F53. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, 0, 0, . . . , 0)
+(1, 0, 0,..., 0)
 $$
 
-- **原始转写:** `(1, 0, 0, . . . , 0)`
-- **英文上下文:** (1, 0, 0, . . . , 0) which has just one coordinate equal to
+- **原始转写:** `(1, 0, 0,..., 0)`
+- **英文上下文:** (1, 0, 0,..., 0) which has just one coordinate equal to
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F54. inequality · PDF p.699 · `high`
 
 $$
-(K \cap B)^{1 /n} \le vol(K)^{1 /n} .
+(K \cap B)^{1 /n} \le vol(K)^{1 /n}.
 $$
 
 - **原始转写:** `(K ∩B)1/n⩽vol(K)1/n.`
@@ -1198,7 +1226,7 @@ $$
 ### F55. inequality · PDF p.699 · `high`
 
 $$
-(K \cap E)^{1 /n} \ge \alpha vol(K)^{1 /n} ,
+(K \cap E)^{1 /n} \ge \alpha vol(K)^{1 /n},
 $$
 
 - **原始转写:** `(K ∩E)1/n⩾α vol(K)1/n,`
@@ -1257,9 +1285,11 @@ $$
 
 ### F61. mathematical-expression · PDF p.701 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2\pi \exp(-^{1}
-$$
+```
 
 - **原始转写:** `2πexp(-1`
 - **英文上下文:** the so-called standard normal curve, whose equation is 2x2). √
@@ -1267,9 +1297,11 @@ $$
 
 ### F62. mathematical-expression · PDF p.701 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{2}^{2}).
-$$
+```
 
 - **原始转写:** `2x2).`
 - **英文上下文:** is 2πexp(-1 √ y =
@@ -1288,18 +1320,20 @@ $$
 ### F64. mathematical-expression · PDF p.701 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
-- **英文上下文:** can consider the point (x1, . . . , xn) as a randomly cho-
+- **原始转写:** `(x1,..., xn)`
+- **英文上下文:** can consider the point (x1,..., xn) as a randomly cho-
 - **转写说明:** clean mathematical typography
 
 ### F65. mathematical-expression · PDF p.701 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sqrt{}n.
-$$
+```
 
 - **原始转写:** `√n.`
 - **英文上下文:** and the ball contain essentially the same information; what is different is that the cube is bigger than the ball In the case of the ball we were able to prove a deviation estimate for any set occupying half the ball, not
@@ -1307,9 +1341,11 @@ $$
 
 ### F66. mathematical-expression · PDF p.701 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1/\sqrt{}n)
-$$
+```
 
 - **原始转写:** `(1/√n)`
 - **英文上下文:** whose coordinates lie between -1 and 1. The expresn i=1ximeasures the distance of the random point from a certain (n -1)-dimensional “plane,”
@@ -1364,7 +1400,7 @@ $$
 
 **中文导读：** 这是“高维几何及其概率类比”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> So the surface area is approximately ( 1 + ε) n - 1 v n . ε By taking the limit as ε approaches 0 we obtain the surface area exactly: ( 1 + ε) n - 1 v n . lim ε ε → 0 One can check that this limit is nv n either by expanding the power ( 1 + ε) n or by observing that the expression is the formula for a derivative.
+> So the surface area is approximately (1 + ε) n - 1 v n. ε By taking the limit as ε approaches 0 we obtain the surface area exactly: (1 + ε) n - 1 v n. lim ε ε → 0 One can check that this limit is nv n either by expanding the power (1 + ε) n or by observing that the expression is the formula for a derivative.
 
 ### T4. 理论陈述 · PDF p.693-704 · `medium`
 
@@ -1388,7 +1424,7 @@ $$
 
 **中文导读：** 这是“高维几何及其概率类比”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It states that (as long as the two sets C and D are not empty) vol (C + D) 1 /n ⩾ vol (C) 1 /n + vol (D) 1 /n .
+> It states that (as long as the two sets C and D are not empty) vol (C + D) 1 /n ⩾ vol (C) 1 /n + vol (D) 1 /n.
 
 ### T8. 理论陈述 · PDF p.693-704 · `medium`
 
@@ -1424,7 +1460,7 @@ $$
 
 **中文导读：** 这是“高维几何及其概率类比”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In order to make use of this we apply inequality (2), which states that the volume of 1 ∫ is at least vol (C) vol (D) .
+> In order to make use of this we apply inequality (2), which states that the volume of 1 ∫ is at least vol (C) vol (D).
 
 ### T14. 理论陈述 · PDF p.693-704 · `medium`
 
@@ -1472,7 +1508,7 @@ $$
 
 **中文导读：** 这是“高维几何及其概率类比”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Dvoretzky’s theorem can be recast as a statement about the behavior of the entire body K , rather than just its sections, by using the Minkowski sums defined in the previous section.
+> Dvoretzky’s theorem can be recast as a statement about the behavior of the entire body K, rather than just its sections, by using the Minkowski sums defined in the previous section.
 
 ### T22. 理论陈述 · PDF p.693-704 · `medium`
 
@@ -1484,13 +1520,13 @@ $$
 
 **中文导读：** 这是“高维几何及其概率类比”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The reverse Brunn-Minkowski inequality states that for every convex body K , there is an ellipsoid E of the same volume for which vol (K ∩E ) 1 /n ⩾ α vol (K) 1 /n , where α is a fixed positive number.
+> The reverse Brunn-Minkowski inequality states that for every convex body K, there is an ellipsoid E of the same volume for which vol (K ∩E) 1 /n ⩾ α vol (K) 1 /n, where α is a fixed positive number.
 
 ### T24. 理论陈述 · PDF p.693-704 · `medium`
 
 **中文导读：** 这是“高维几何及其概率类比”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is a widespread (but not quite universal) belief that an apparently much stronger principle is true: that if we are allowed to enlarge the ellipsoid by a factor of (say) 10, then we can ensure that it includes half the volume of K .
+> There is a widespread (but not quite universal) belief that an apparently much stronger principle is true: that if we are allowed to enlarge the ellipsoid by a factor of (say) 10, then we can ensure that it includes half the volume of K.
 
 ### T25. 理论陈述 · PDF p.693-704 · `medium`
 
@@ -1502,7 +1538,7 @@ $$
 
 **中文导读：** 这是“高维几何及其概率类比”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers .
+> (Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers.
 
 ### T27. 理论陈述 · PDF p.693-704 · `high`
 
@@ -1520,7 +1556,7 @@ $$
 
 **中文导读：** 这是“高维几何及其概率类比”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is a shifted and rescaled copy of 0.15 Probability 0.10 0.05 Number of heads Figure 10 Twenty tosses of a fair coin. the so-called standard normal curve , whose equation is 2 π exp ( - 1 2 x 2 ). √ y = The fact that the curve approximates coin-tossing probabilities is an example of the most important principle in probability theory: the central limit theorem .
+> It is a shifted and rescaled copy of 0.15 Probability 0.10 0.05 Number of heads Figure 10 Twenty tosses of a fair coin. the so-called standard normal curve, whose equation is 2 π exp (- 1 2 x 2). √ y = The fact that the curve approximates coin-tossing probabilities is an example of the most important principle in probability theory: the central limit theorem.
 
 ### T30. 理论陈述 · PDF p.693-704 · `medium`
 
@@ -1544,7 +1580,7 @@ $$
 
 **中文导读：** 这是“高维几何及其概率类比”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Arguments akin to the central limit theorem show that if we cut the cube in half with a plane, then the set of points which lie more than a distance ε from one of the halves has volume no more than e - ε 2 .
+> Arguments akin to the central limit theorem show that if we cut the cube in half with a plane, then the set of points which lie more than a distance ε from one of the halves has volume no more than e - ε 2.
 
 ### T34. 理论陈述 · PDF p.693-704 · `medium`
 
@@ -1574,7 +1610,7 @@ $$
 
 **中文导读：** 这是“高维几何及其概率类比”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In order to guarantee this rapid mixing , as it is called, we need an isoperimetric principle or deviation principle.
+> In order to guarantee this rapid mixing, as it is called, we need an isoperimetric principle or deviation principle.
 
 ### T39. 理论陈述 · PDF p.693-704 · `medium`
 

@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Probabilistic Combinatorics：complete mathematical theory card
+# Probabilistic Combinatorics: complete mathematical theory card
 
 > 中文: **Probabilistic Combinatorics**
 

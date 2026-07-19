@@ -93,7 +93,7 @@ relations:
 
 ### PDF p.677 / book p.654
 
-> More precisely, Itô’s formula tells uswith initial value f means to find a continuous function that, for j = 1, 2,u(t, x), defined for every t ⩾0 and x ∈Rd, that solves t ∂fj t ∂fjthe partial differential equation fj(Bt) = fj(x) + (Bs) dB1s + (Bs) dB2s , 0 ∂x1 0 ∂x2 ∂u 1 = 2Δu (2) since the Itô term vanishes.
+> More precisely, Itô’s formula tells uswith initial value f means to find a continuous function that, for j = 1, 2,u(t, x), defined for every t ⩾0 and x ∈Rd, that solves t ∂fj t ∂fjthe partial differential equation fj(Bt) = fj(x) + (Bs) dB1s + (Bs) dB2s, 0 ∂x1 0 ∂x2 ∂u 1 = 2Δu (2) since the Itô term vanishes.
 
 ## 关联知识卡
 

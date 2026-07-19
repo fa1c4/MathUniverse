@@ -180,7 +180,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To give an idea of what this means, let us consider addition and multiplication as functions from N × N to N .
+> To give an idea of what this means, let us consider addition and multiplication as functions from N × N to N.
 
 ### D3. Definition 3
 
@@ -191,7 +191,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We can define the function “prod” in terms of the function “sum” by means of the following two rules: prod ( 1 , y) equals y and prod (x + 1 , y) equals sum ( prod (x, y), y) .
+> We can define the function “prod” in terms of the function “sum” by means of the following two rules: prod (1, y) equals y and prod (x + 1, y) equals sum (prod (x, y), y).
 
 ### D4. substitution
 
@@ -202,7 +202,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, (x + y) 2 = prod ( sum (x, y), sum (x, y)) , so we can obtain the function (x, y) ↦ (x + y) 2 from the functions “sum” and “prod” by means of substitution.
+> For example, (x + y) 2 = prod (sum (x, y), sum (x, y)), so we can obtain the function (x, y) ↦ (x + y) 2 from the functions “sum” and “prod” by means of substitution.
 
 ### D5. tive 递归
 
@@ -213,7 +213,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The second method of construction is called primitive recursion .
+> The second method of construction is called primitive recursion.
 
 ### D6. Definition 6
 
@@ -229,25 +229,25 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.134 · `high`
 
 $$
-(x_{1}, . . . , x_{n}) in\mathbb{N}^{n}
+(x_{1},..., x_{n}) in\mathbb{N}^{n}
 $$
 
-- **原始转写:** `(x1, . . . , xn) in Nn`
-- **英文上下文:** Another rough definition of a recursive function is as follows: a recursive function is one that has an induc- φ(1, x2, . . . , xn) = ψ(x2, . . . , xn)
+- **原始转写:** `(x1,..., xn) in Nn`
+- **英文上下文:** Another rough definition of a recursive function is as follows: a recursive function is one that has an induc- φ(1, x2,..., xn) = ψ(x2,..., xn)
 - **转写说明:** clean mathematical typography
 
 ### F2. definition · PDF p.134 · `high`
 
 $$
-(x_{1}, . . . , x_{n}) \mapsto \phi (\psi _{1}(x_{1}, . . . , x_{n}), . . . , \psi _{m} (x_{1}, . . . , x_{n})).
+(x_{1},..., x_{n}) \mapsto \phi (\psi _{1}(x_{1},..., x_{n}),..., \psi _{m} (x_{1},..., x_{n})).
 $$
 
-- **原始转写:** `(x1, . . . , xn) ↦φ(ψ1(x1, . . . , xn), . . . , ψm(x1, . . . , xn)).`
+- **原始转写:** `(x1,..., xn) ↦φ(ψ1(x1,..., xn),..., ψm(x1,..., xn)).`
 - **英文上下文:** one defines an n-ary function by peano [VI.62] tried to formalize mathematical reason- 1931 and 1936, gödel [VI.92], church [VI.89], and so we can obtain the function (x, y) ↦(x + y)2
 - **转写说明:** clean mathematical typography
 
@@ -294,11 +294,11 @@ $$
 ### F7. equation-or-identity · PDF p.134 · `high`
 
 $$
-\phi (1, x_{2}, . . . , x_{n}) = \psi (x_{2}, . . . , x_{n})
+\phi (1, x_{2},..., x_{n}) = \psi (x_{2},..., x_{n})
 $$
 
-- **原始转写:** `φ(1, x2, . . . , xn) = ψ(x2, . . . , xn)`
-- **英文上下文:** follows: a recursive function is one that has an inducktakes a sequence (x1, . . . , xn) in Nn and
+- **原始转写:** `φ(1, x2,..., xn) = ψ(x2,..., xn)`
+- **英文上下文:** follows: a recursive function is one that has an inducktakes a sequence (x1,..., xn) in Nn and
 - **转写说明:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.135 · `high`
@@ -314,17 +314,17 @@ $$
 ### F9. equation-or-identity · PDF p.135 · `high`
 
 $$
-\phi (k + 1, x^{2}=, . . . , x \mu (k, \phi (k, x^{n})_{2} , . . . , x_{n}), x_{2}, . . . , x_{n}).
+\phi (k + 1, x^{2}=,..., x \mu (k, \phi (k, x^{n})_{2},..., x_{n}), x_{2},..., x_{n}).
 $$
 
-- **原始转写:** `φ(k + 1, x2=, . . . , x μ(k, φ(k, xn)2, . . . , xn), x2, . . . , xn).`
+- **原始转写:** `φ(k + 1, x2=,..., x μ(k, φ(k, xn)2,..., xn), x2,..., xn).`
 - **英文上下文:** and In other words, ψ tells you the “initial values” of φ (the values when the first coordinate is 1) and μ tells
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.135 · `high`
 
 $$
-A(4, y + 1) = 2^{A( 4 ,y)} ,
+A(4, y + 1) = 2^{A( 4,y)},
 $$
 
 - **原始转写:** `A(4, y + 1) = 2A(4,y),`
@@ -353,9 +353,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.135 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 16, A(4, 4) = 2^{16}
-$$
+```
 
 - **原始转写:** `= 16, A(4, 4) = 216`
 - **英文上下文:** of height y. We have A(4, 1) = 2, A(4, 2) = 22= 4, A(4, 3) = 24 = 65 536, and A(4, 5) = 265 536, which is too large a number for its
@@ -374,10 +376,10 @@ $$
 ### F15. mathematical-expression · PDF p.135 · `high`
 
 $$
-\phi (k + 1, x_{2}, . . . , x_{n})
+\phi (k + 1, x_{2},..., x_{n})
 $$
 
-- **原始转写:** `φ(k + 1, x2, . . . , xn)`
+- **原始转写:** `φ(k + 1, x2,..., xn)`
 - **英文上下文:** In other words, ψ tells you the “initial values” of φ (the values when the first coordinate is 1) and μ tells uct example was simpler because we did not have a dependence on k.)
 - **转写说明:** clean mathematical typography
 
@@ -394,10 +396,10 @@ $$
 ### F17. mathematical-expression · PDF p.135 · `high`
 
 $$
-\phi (k, x_{2}, . . . , x_{n}), x_{2}, . . . , x_{n} and k
+\phi (k, x_{2},..., x_{n}), x_{2},..., x_{n} \text{and} k
 $$
 
-- **原始转写:** `φ(k, x2, . . . , xn), x2, . . . , xn and k`
+- **原始转写:** `φ(k, x2,..., xn), x2,..., xn and k`
 - **英文上下文:** In other words, ψ tells you the “initial values” of φ (the values when the first coordinate is 1) and μ tells uct example was simpler because we did not have a dependence on k.)
 - **转写说明:** clean mathematical typography
 
@@ -424,40 +426,42 @@ $$
 ### F20. mathematical-expression · PDF p.135 · `high`
 
 $$
-g(x_{1}, . . . , x_{n})
+g(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `g(x1, . . . , xn)`
-- **英文上下文:** by taking g(x1, . . . , xn) to be the smallest y such that
+- **原始转写:** `g(x1,..., xn)`
+- **英文上下文:** by taking g(x1,..., xn) to be the smallest y such that
 - **转写说明:** clean mathematical typography
 
 ### F21. equation-or-identity · PDF p.135 · `low`
 
-$$
-f(x_{1}, . . . , x_{n}, y) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `f(x1, . . . , xn, y) =`
-- **英文上下文:** f(x1, . . . , xn, y) = 0. (If there is no such y, one regards
+```text
+f(x_{1}, . . . , x_{n}, y) =
+```
+
+- **原始转写:** `f(x1,..., xn, y) =`
+- **英文上下文:** f(x1,..., xn, y) = 0. (If there is no such y, one regards
 - **转写说明:** expression appears truncated
 
 ### F22. definition · PDF p.135 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
-- **英文上下文:** g as undefined for (x1, . . . , xn). We shall ignore this
+- **原始转写:** `(x1,..., xn)`
+- **英文上下文:** g as undefined for (x1,..., xn). We shall ignore this
 - **转写说明:** clean mathematical typography
 
 ### F23. recurrence · PDF p.135 · `medium`
 
 $$
-(iii)(ii) A( A(x, A(xand1 y >, y)+ 11), y = = 1. 2 for every y+1 +) = 2 for every A(x, A(x x; y+;1, y)) whenever x > 1
+(iii)(ii) A( A(x, A(xand1 y >, y)+ 11), y = = 1. 2 \text{\text{for} \text{every}} y+1 +) = 2 \text{\text{for} \text{every}} A(x, A(x x; y+;1, y)) \text{\text{whenever}} x > 1
 $$
 
-- **原始转写:** `(iii)(ii) A( A(x, A(xand1 y >, y)+ 11), y = = 1. 2 for every y+1 +) = 2 for every A(x, A(x x; y+;1, y)) whenever x > 1`
+- **原始转写:** `(iii)(ii) A(A(x, A(xand1 y >, y)+ 11), y = = 1. 2 for every y+1 +) = 2 for every A(x, A(x x; y+;1, y)) whenever x > 1`
 - **英文上下文:** lar. It is the function A(x, y) that is determined by the following recurrence rules: For example, A(2, y + 1) = A(1, A(2, y)) = A(2, y) + 2. From this and the fact that A(2, 1) = 2 it follows that
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -473,9 +477,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.135 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A(2, 1) =
-$$
+```
 
 - **原始转写:** `A(2, 1) =`
 - **英文上下文:** From this and the fact that A(2, 1) = 2 it follows that
@@ -508,13 +514,13 @@ $$
 
 **中文导读：** 这是“Recursive Functions: Church’s Thesis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since you also know the “base case” prod ( 1 , y) , a simple inductive argument shows that these simple rules completely determine the function “prod.” We have just seen how one function can be “recursively defined” in terms of another.
+> Since you also know the “base case” prod (1, y), a simple inductive argument shows that these simple rules completely determine the function “prod.” We have just seen how one function can be “recursively defined” in terms of another.
 
 ### T2. 理论陈述 · PDF p.134-136 · `medium`
 
 **中文导读：** 这是“Recursive Functions: Church’s Thesis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that for every primitive recursive function φ there is some x such that the function A(x, y) grows faster than φ(y) .
+> It can be shown that for every primitive recursive function φ there is some x such that the function A(x, y) grows faster than φ(y).
 
 ### T3. 理论陈述 · PDF p.134-136 · `medium`
 

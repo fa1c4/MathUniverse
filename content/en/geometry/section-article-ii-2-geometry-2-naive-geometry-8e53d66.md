@@ -108,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Naive Geometry：complete mathematical theory card
+# Naive Geometry: complete mathematical theory card
 
 > 中文: **Naive Geometry**
 

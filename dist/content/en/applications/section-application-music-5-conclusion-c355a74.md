@@ -23,14 +23,12 @@ objects:
 - The Structure of Atonal Music
 - 'Gödel, Escher, Bach: An Eternal'
 - Golden Braid
-- Generalized Musical Intervals and Transfor-
-- mations
+- Generalized Musical Intervals and Transformations
 - 'Composition with Pitch-Classes: A Theory'
 - of Compositional Design
 - 'Musical Transformation and Musical Intuition: Essays in'
 - Honor of David Lewin
-- The Cam-
-- bridge History of Western Music Theory
+- The Cambridge History of Western Music Theory
 - The Cambridge
 - History of Western Music Theory
 - 'Emblems of Mind: The Inner Life of'
@@ -65,14 +63,12 @@ keywords:
 - The Structure of Atonal Music
 - 'Gödel, Escher, Bach: An Eternal'
 - Golden Braid
-- Generalized Musical Intervals and Transfor-
-- mations
+- Generalized Musical Intervals and Transformations
 - 'Composition with Pitch-Classes: A Theory'
 - of Compositional Design
 - 'Musical Transformation and Musical Intuition: Essays in'
 - Honor of David Lewin
-- The Cam-
-- bridge History of Western Music Theory
+- The Cambridge History of Western Music Theory
 - The Cambridge
 - History of Western Music Theory
 - 'Emblems of Mind: The Inner Life of'
@@ -142,7 +138,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Conclusion：complete mathematical theory card
+# Conclusion: complete mathematical theory card
 
 > 中文: **Conclusion**
 

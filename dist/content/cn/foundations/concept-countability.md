@@ -200,11 +200,11 @@ formula_confidence:
 - **英文术语:** is
 - **证据位置:** PDF p.193-195; confidence `medium`
 
-**中文结构化表述：** 是 的充要条件为：1 does not belong to A 1 (this guarantees that B is not equal to A 1 ), and we include 2 in B if and only if 2 does not belong to A 2 , and so on。
+**中文结构化表述：** 是 的充要条件为：1 does not belong to A 1 (this guarantees that B is not equal to A 1), and we include 2 in B if and only if 2 does not belong to A 2, and so on。
 
 **原文严谨表述：**
 
-> So we include the point 1 in B if and only if 1 does not belong to A 1 (this guarantees that B is not equal to A 1 ), and we include 2 in B if and only if 2 does not belong to A 2 , and so on.
+> So we include the point 1 in B if and only if 1 does not belong to A 1 (this guarantees that B is not equal to A 1), and we include 2 in B if and only if 2 does not belong to A 2, and so on.
 
 ### D5. 是
 
@@ -220,7 +220,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.193 · `high`
 
@@ -234,28 +234,30 @@ $$
 
 ### F2. mathematical-expression · PDF p.193 · `medium`
 
-$$
-, 1, -1, 2, -2, 3, -3, . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, 1, -1, 2, -2, 3, -3, . . .`
-- **英文上下文:** the order 0, 1, -1, 2, -2, 3, -3, . . . and then match the
+```text
+, 1, -1, 2, -2, 3, -3, . . .
+```
+
+- **原始转写:** `, 1, -1, 2, -2, 3, -3,...`
+- **英文上下文:** the order 0, 1, -1, 2, -2, 3, -3,... and then match the
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F3. mathematical-expression · PDF p.194 · `medium`
 
 $$
--3, -2, -1, 0, 1, 2, 3, 4, . . .
+-3, -2, -1, 0, 1, 2, 3, 4,...
 $$
 
-- **原始转写:** `-3, -2, -1, 0, 1, 2, 3, 4, . . .`
-- **英文上下文:** for Z we might have tried -3, -2, -1, 0, 1, 2, 3, 4, . . . . So
+- **原始转写:** `-3, -2, -1, 0, 1, 2, 3, 4,...`
+- **英文上下文:** for Z we might have tried -3, -2, -1, 0, 1, 2, 3, 4,.... So
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F4. mathematical-expression · PDF p.194 · `high`
 
 $$
-{n \in \mathbb{N} : n ̸\in A_{n}}
+{n \in \mathbb{N} : n \notin A_{n}}
 $$
 
 - **原始转写:** `{n ∈N : n ̸∈An}`
@@ -264,9 +266,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.194 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , 1, -1, 2, -2,^{1}
-$$
+```
 
 - **原始转写:** `, 1, -1, 2, -2,1`
 - **英文上下文:** This leads to an ordering such as 0, 1, -1, 2, -2,1
@@ -274,9 +278,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.194 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{2} -^{1}
-$$
+```
 
 - **原始转写:** `2, -1`
 - **英文上下文:** that no set X can be put into one-to-one correspon- This leads to an ordering such as 0, 1, -1, 2, -2,1 2, dence with the set of all its subsets. So the set of all
@@ -285,10 +291,10 @@ $$
 ### F7. mathematical-expression · PDF p.194 · `high`
 
 $$
-3, -3,\frac{1}{3}, -_{3}^{1} , -_{2}^{2} , -\frac{3}{2}, 4, -4, . . . .
+3, -3,\frac{1}{3}, -_{3}^{1}, -_{2}^{2}, -\frac{3}{2}, 4, -4,....
 $$
 
-- **原始转写:** `3, -3,13, -13, -22, -32, 4, -4, . . . .`
+- **原始转写:** `3, -3,13, -13, -22, -32, 4, -4,....`
 - **英文上下文:** 2, dence with the set of all its subsets. So the set of all subsets of the real numbers is “strictly larger” than the We could use the same idea to list sets that look even
 - **转写说明:** clean mathematical typography
 
@@ -305,19 +311,19 @@ $$
 
 **中文导读：** 这是“可数集与不可数集”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Note that this already guarantees that s cannot equal r 1 .
+> Note that this already guarantees that s cannot equal r 1.
 
 ### T3. 理论陈述 · PDF p.193-195 · `medium`
 
 **中文导读：** 这是“可数集与不可数集”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (To avoid coincidences with recurring 9s and the like, it is best to choose this first digit of s not to be 0 or 9 either.) Then, for the second digit of s , we choose a digit that is not the second digit of r 2 ; this guarantees that s cannot be equal to r 2 .
+> (To avoid coincidences with recurring 9s and the like, it is best to choose this first digit of s not to be 0 or 9 either.) Then, for the second digit of s, we choose a digit that is not the second digit of r 2; this guarantees that s cannot be equal to r 2.
 
 ### T4. 理论陈述 · PDF p.193-195 · `medium`
 
 **中文导读：** 这是“可数集与不可数集”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> So we include the point 1 in B if and only if 1 does not belong to A 1 (this guarantees that B is not equal to A 1 ), and we include 2 in B if and only if 2 does not belong to A 2 , and so on.
+> So we include the point 1 in B if and only if 1 does not belong to A 1 (this guarantees that B is not equal to A 1), and we include 2 in B if and only if 2 does not belong to A 2, and so on.
 
 ### T5. 理论陈述 · PDF p.193-195 · `medium`
 

@@ -187,7 +187,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (3) Notice that the expectation of log S is log S 0 + μt , so it changes at a rate μ , which is called the drift .
+> (3) Notice that the expectation of log S is log S 0 + μt, so it changes at a rate μ, which is called the drift.
 
 ### D3. volatility
 
@@ -198,7 +198,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The term σ is known as the volatility .
+> The term σ is known as the volatility.
 
 ### D4. Definition 4
 
@@ -220,17 +220,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that the value of an option behaves in a similar way to time-reversed heat: it diffuses and spreads out the farther back one gets from the option’s expiry and the more uncertainty there is about the value of the share at time T .
+> This means that the value of an option behaves in a similar way to time-reversed heat: it diffuses and spreads out the farther back one gets from the option’s expiry and the more uncertainty there is about the value of the share at time T.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.934 · `high`
 
 $$
-(S, t, r, \sigma , T) = S\Phi (d_{1}) -Ke^{- r(T - t)} \Phi (d_{2}),
+(S, t, r, \sigma, T) = S\Phi (d_{1}) -Ke^{- r(T - t)} \Phi (d_{2}),
 $$
 
 - **原始转写:** `(S, t, r, σ, T) = SΦ(d1) -Ke-r(T-t)Φ(d2),`
@@ -270,7 +270,7 @@ $$
 ### F5. mathematical-expression · PDF p.934 · `high`
 
 $$
--\infty , \Phi (x)
+-\infty, \Phi (x)
 $$
 
 - **原始转写:** `-∞, Φ(x)`
@@ -279,9 +279,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.934 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \infty , \Phi (x)
-$$
+```
 
 - **原始转写:** `∞, Φ(x)`
 - **英文上下文:** to ∞, Φ(x) tends to 1, and as x tends to -∞, Φ(x) tends
@@ -289,9 +291,11 @@ $$
 
 ### F7. inequality · PDF p.934 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \infty if S_{T} > K
-$$
+```
 
 - **原始转写:** `∞if ST > K`
 - **英文上下文:** to 0. If we let t tend to T, we find that d1 and d2 tend tively rather than additively. (For example, we measure inflation in terms of percentage increases.) They also if ST < K. It follows that the price C(S, t) converges to
@@ -299,9 +303,11 @@ $$
 
 ### F8. inequality · PDF p.934 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (S_{T} /K) > 0) and to -\infty
-$$
+```
 
 - **原始转写:** `(ST /K) > 0) and to -∞`
 - **英文上下文:** to 0. If we let t tend to T, we find that d1 and d2 tend tively rather than additively. (For example, we measure inflation in terms of percentage increases.) They also if ST < K. It follows that the price C(S, t) converges to
@@ -434,7 +440,7 @@ $$
 
 **中文导读：** 这是“Black and Scholes”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A second fact, which may seem rather paradoxical, is that μ , the drift, does not appear anywhere in the Black- Scholes formula.
+> A second fact, which may seem rather paradoxical, is that μ, the drift, does not appear anywhere in the Black- Scholes formula.
 
 
 ## 数学概念清单

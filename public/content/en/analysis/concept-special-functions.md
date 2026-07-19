@@ -23,8 +23,7 @@ objects:
 - Mathematical Functions
 - Legendre polynomials
 - Rodriguez’s formula
-- Sturm-Liouville equa-
-- tion
+- Sturm-Liouville equation
 - Legendre’s equation
 - doubly periodic
 - elliptic functions
@@ -63,8 +62,7 @@ keywords:
 - Mathematical Functions
 - Legendre polynomials
 - Rodriguez’s formula
-- Sturm-Liouville equa-
-- tion
+- Sturm-Liouville equation
 - Legendre’s equation
 - doubly periodic
 - elliptic functions
@@ -243,7 +241,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Special Functions：complete mathematical theory card
+# Special Functions: complete mathematical theory card
 
 > 中文: **特殊函数**
 
@@ -271,14 +269,14 @@ We call P l the l th Legendre polynomial.
 - **Chinese term:** Legendre’s 方程
 - **Evidence:** PDF p.313-317; confidence `medium`
 
-The reader is invited to verify that, if we define Q n inductively by setting Q 0 (x) = 1 and Q 1 (x) = x , and using the “three-term recurrence relation” (n + 1 )Q n + 1 (x) - ( 2 n + 1 )xQ n (x) + nQ n - 1 (x) = 0 , then Q n ( 1 ) = 1 and Q n is a polynomial that satisfies Legendre’s equation (5) (with l = n ), from which it follows that Q n is the Legendre polynomial of degree n .
+The reader is invited to verify that, if we define Q n inductively by setting Q 0 (x) = 1 and Q 1 (x) = x, and using the “three-term recurrence relation” (n + 1)Q n + 1 (x) - (2 n + 1)xQ n (x) + nQ n - 1 (x) = 0, then Q n (1) = 1 and Q n is a polynomial that satisfies Legendre’s equation (5) (with l = n), from which it follows that Q n is the Legendre polynomial of degree n.
 
 ### D3. tion
 
 - **Chinese term:** tion
 - **Evidence:** PDF p.313-317; confidence `medium`
 
-Then, if we write Q(x) = (x - α 1 )(x - α 2 ) · · · (x - α m ), we know that P(x)Q(x) does not change sign on [ - 1 , 1 ] and so P n (x)Q(x) d x ≠ 0 . - 1 By equation (8) this means that the degree m of Q is at least n and so (since a polynomial of degree n can have at most n zeros) P n must have exactly n distinct zeros and they must all lie in the interval [ - 1 , 1 ] . gauss [VI.26] made use of these facts to obtain a powerful method of numerical integration.
+Then, if we write Q(x) = (x - α 1)(x - α 2) · · · (x - α m), we know that P(x)Q(x) does not change sign on [- 1, 1] and so P n (x)Q(x) d x ≠ 0. - 1 By equation (8) this means that the degree m of Q is at least n and so (since a polynomial of degree n can have at most n zeros) P n must have exactly n distinct zeros and they must all lie in the interval [- 1, 1]. gauss [VI.26] made use of these facts to obtain a powerful method of numerical integration.
 
 ### D4. elliptic functions
 
@@ -292,17 +290,17 @@ Functions like F are called elliptic functions and have a theory that parallels 
 - **Chinese term:** Gaussian
 - **Evidence:** PDF p.313-317; confidence `high`
 
-The function E(x) = ( 2 π) - 1 / 2 e - x 2 / 2 is called the Gaussian or normal function and appears in probability and the study of diffusion processes (see [III.71 §5] and [IV.24]).
+The function E(x) = (2 π) - 1 / 2 e - x 2 / 2 is called the Gaussian or normal function and appears in probability and the study of diffusion processes (see [III.71 §5] and [IV.24]).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.313 · `high`
 
 $$
-f^{′}(x) = 1/x
+f^{\\text{prime}}(x) = 1/x
 $$
 
 - **Source transcription:** `f′(x) = 1/x`
@@ -322,7 +320,7 @@ $$
 ### F3. equation-or-identity · PDF p.313 · `high`
 
 $$
-f(x) = P(x)/Q(x), where P and Q
+f(x) = P(x)/Q(x), \text{where} P \text{and} Q
 $$
 
 - **Source transcription:** `f(x) = P(x)/Q(x), where P and Q`
@@ -332,7 +330,7 @@ $$
 ### F4. equation-or-identity · PDF p.313 · `high`
 
 $$
-x(Q(x)P^{′}(x) -P(x)Q^{′}(x)) = Q(x)^{2}.
+x(Q(x)P^{\\text{prime}}(x) -P(x)Q^{\\text{prime}}(x)) = Q(x)^{2}.
 $$
 
 - **Source transcription:** `x(Q(x)P′(x) -P(x)Q′(x)) = Q(x)2.`
@@ -341,9 +339,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Q(0) =
-$$
+```
 
 - **Source transcription:** `Q(0) =`
 - **Context:** By comparing coefficients we can show that Q(0) =
@@ -351,9 +351,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(0) =
-$$
+```
 
 - **Source transcription:** `P(0) =`
 - **Context:** P(0) = 0, which shows that, contrary to our assump-
@@ -361,9 +363,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(x) =
-$$
+```
 
 - **Source transcription:** `F(x) =`
 - **Context:** x tdt. Further study shows that the function F has many useful properties. For example, using the substitution
@@ -381,9 +385,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.313 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 tdt +
-$$
+```
 
 - **Source transcription:** `tdt +`
 - **Context:** ab a tdt F(ab) =
@@ -391,9 +397,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(ab) =
-$$
+```
 
 - **Source transcription:** `F(ab) =`
 - **Context:** tdt + tdt a
@@ -401,9 +409,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = F(a)t +dt F(b), +
-$$
+```
 
 - **Source transcription:** `= F(a)t +dt F(b), +`
 - **Context:** a b and, using the formula for differentiating an inverse function, we find that F-1is the solution of the differ-
@@ -412,7 +422,7 @@ $$
 ### F12. equation-or-identity · PDF p.313 · `high`
 
 $$
-g^{′}(x) = g(x).
+g^{\\text{prime}}(x) = g(x).
 $$
 
 - **Source transcription:** `g′(x) = g(x).`
@@ -451,9 +461,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Γ (1) =
-$$
+```
 
 - **Source transcription:** `Γ (1) =`
 - **Context:** integers n ⩾1 (since Γ (1) = 1). As one might expect
@@ -471,9 +483,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{l}(1) =
-$$
+```
 
 - **Source transcription:** `Pl(1) =`
 - **Context:** such that Pl(1) = 1. We call Pl the lth Legendre polyno-
@@ -491,12 +505,14 @@ $$
 
 ### F20. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (r, \theta ) =
-$$
+```
 
 - **Source transcription:** `ψ(r, θ) =`
-- **Context:** \sum Pn(cos θ) An .
+- **Context:** \sum Pn(cos θ) An.
 - **Transcription note:** expression appears truncated
 
 ### F21. equation-or-identity · PDF p.314 · `high`
@@ -506,14 +522,16 @@ r_{n = 0}^{n + 1}
 $$
 
 - **Source transcription:** `n=0rn+1`
-- **Context:** An . (x2-1)v′ n(x) = 2nxv(x).
+- **Context:** An. (x2-1)v′ n(x) = 2nxv(x).
 - **Transcription note:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.314 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi (r, \theta ) \to
-$$
+```
 
 - **Source transcription:** `φ(r, θ) →`
 - **Context:** we also demand that φ(r, θ) →0 as r →∞. Notice that
@@ -551,9 +569,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Q_{n}(1) =
-$$
+```
 
 - **Source transcription:** `Qn(1) =`
 - **Context:** then Qn(1) = 1 and Qn is a polynomial that satis-
@@ -581,9 +601,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.314 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 0.
-$$
+```
 
 - **Source transcription:** `= 0.`
 - **Context:** sin θ ∂ψ r2 ∂ψ (2) fies Legendre’s equation (5) (with l = n), from which it
@@ -612,7 +634,7 @@ $$
 ### F32. equation-or-identity · PDF p.314 · `high`
 
 $$
-(x^{2} -1)v\frac{′}{n}(x) = 2nxv(x).
+(x^{2} -1)v\frac{\\text{prime} }{n}(x) = 2nxv(x).
 $$
 
 - **Source transcription:** `(x2-1)vn′(x) = 2nxv(x).`
@@ -621,9 +643,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r (r 2R^{′}(r)) = -
-$$
+```
 
 - **Source transcription:** `r (r 2R′(r)) = -`
 - **Context:** d Differentiating both sides of this equation n + 1 times dθ (sin θΘ′(θ)). (3) R(r)
@@ -632,7 +656,7 @@ $$
 ### F34. mathematical-expression · PDF p.314 · `high`
 
 $$
-\theta (\sin \theta Θ^{′}(\theta )). (3)
+\theta (\sin \theta Θ^{\\text{prime}}(\theta )). (3)
 $$
 
 - **Source transcription:** `θ (sin θΘ′(θ)). (3)`
@@ -661,9 +685,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v_{n}(x) =
-$$
+```
 
 - **Source transcription:** `vn(x) =`
 - **Context:** dre’s equation (5) with l = n. Differentiating vn(x) =
@@ -682,7 +708,7 @@ $$
 ### F39. equation-or-identity · PDF p.314 · `high`
 
 $$
-r (r 2R^{′}(r)) = k
+r (r 2R^{\\text{prime}}(r)) = k
 $$
 
 - **Source transcription:** `r (r 2R′(r)) = k`
@@ -712,7 +738,7 @@ $$
 ### F42. equation-or-identity · PDF p.314 · `high`
 
 $$
-R(r) = r^{l} whenever l(l + 1) = k
+R(r) = r^{l} \text{\text{whenever}} l(l + 1) = k
 $$
 
 - **Source transcription:** `R(r) = rlwhenever l(l + 1) = k`
@@ -741,9 +767,11 @@ $$
 
 ### F45. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{n}(x) =
-$$
+```
 
 - **Source transcription:** `Pn(x) =`
 - **Context:** dx (x2 -1)n. 2nn!v(n) (x) = n
@@ -751,9 +779,11 @@ $$
 
 ### F46. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x) =
-$$
+```
 
 - **Source transcription:** `(x) =`
 - **Context:** 2nn!v(n) Pn(x) = n 2nn!
@@ -762,7 +792,7 @@ $$
 ### F47. equation-or-identity · PDF p.314 · `high`
 
 $$
-\sin \theta Θ(\theta ) \theta (\sin \theta Θ^{′}(\theta )) = -l(l + 1).
+\sin \theta Θ(\theta ) \theta (\sin \theta Θ^{\\text{prime}}(\theta )) = -l(l + 1).
 $$
 
 - **Source transcription:** `sin θΘ(θ)θ (sin θΘ′(θ)) = -l(l + 1).`
@@ -782,7 +812,7 @@ $$
 ### F49. equation-or-identity · PDF p.314 · `high`
 
 $$
-\theta , y(x) = Θ(\theta )
+\theta, y(x) = Θ(\theta )
 $$
 
 - **Source transcription:** `θ, y(x) = Θ(θ)`
@@ -791,9 +821,11 @@ $$
 
 ### F50. mathematical-expression · PDF p.314 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x ((1 -x^{2})P ′
-$$
+```
 
 - **Source transcription:** `x ((1 -x2)P ′`
 - **Context:** 2nn! d n(x)) + n(n + 1)Pn(x) = 0. (6)
@@ -802,7 +834,7 @@ $$
 ### F51. equation-or-identity · PDF p.314 · `high`
 
 $$
-(1 -x^{2})y^{′′} (x) -2xy^{′}(x) + l(l + 1)y(x) = 0.
+(1 -x^{2})y^{\\text{prime} \\text{prime} } (x) -2xy^{\\text{prime}}(x) + l(l + 1)y(x) = 0.
 $$
 
 - **Source transcription:** `(1 -x2)y′′(x) -2xy′(x) + l(l + 1)y(x) = 0.`
@@ -811,9 +843,11 @@ $$
 
 ### F52. equation-or-identity · PDF p.314 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x))_{n} + n(n + 1)P_{n}(x) = 0.
-$$
+```
 
 - **Source transcription:** `n(x)) + n(n + 1)Pn(x) = 0.`
 - **Context:** d dx ((1 -x2)P ′ (6)
@@ -891,9 +925,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.315 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x))_{n}P_{m} (x) dx
-$$
+```
 
 - **Source transcription:** `n(x))Pm(x) dx`
 - **Context:** d dx ((1 -x2)P ′ = -1
@@ -901,9 +937,11 @@ $$
 
 ### F61. equation-or-identity · PDF p.315 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = [(1 -x^{2})P\frac{′}{n}(x)P_{m} (x)]^{1}
-$$
+```
 
 - **Source transcription:** `= [(1 -x2)Pn′(x)Pm(x)]1`
 - **Context:** = -1 (1 -x2)P′
@@ -912,7 +950,7 @@ $$
 ### F62. mathematical-expression · PDF p.315 · `high`
 
 $$
-(1 -x^{2})P\frac{′}{n}(x)P\frac{′}{m}(x) dx
+(1 -x^{2})P\frac{\\text{prime} }{n}(x)P\frac{\\text{prime} }{m}(x) dx
 $$
 
 - **Source transcription:** `(1 -x2)Pn′(x)P ′m(x) dx`
@@ -932,7 +970,7 @@ $$
 ### F64. mathematical-expression · PDF p.315 · `high`
 
 $$
-(1 -x^{2})P\frac{′}{n}(x)P\frac{′}{m}(x) dx.
+(1 -x^{2})P\frac{\\text{prime} }{n}(x)P\frac{\\text{prime} }{m}(x) dx.
 $$
 
 - **Source transcription:** `(1 -x2)Pn′(x)Pm ′(x) dx.`
@@ -941,9 +979,11 @@ $$
 
 ### F65. equation-or-identity · PDF p.315 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{j} =
-$$
+```
 
 - **Source transcription:** `aj =`
 - **Context:** R(x) = R(x1)e1(x) + R(x2)e2(x) + · · · + R(xn+1)en+1(x). -1ej(x) dx, then R(x) dx = a1R(x1)+a2R(x2)+· · ·+an+1R(xn+1).
@@ -991,9 +1031,11 @@ $$
 
 ### F70. equation-or-identity · PDF p.315 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = m(m + 1)
-$$
+```
 
 - **Source transcription:** `= m(m + 1)`
 - **Context:** n(n + 1) -1 Pn(x)Pm(x) dx,
@@ -1081,9 +1123,11 @@ $$
 
 ### F79. equation-or-identity · PDF p.315 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{n}(x)Q(x) dx =
-$$
+```
 
 - **Source transcription:** `Pn(x)Q(x) dx =`
 - **Context:** n-1 \sum ar Pn(x)Pr (x) dx = 0.
@@ -1101,9 +1145,11 @@ $$
 
 ### F81. definition · PDF p.315 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Q), P_{n + 1} (x_{j}) =
-$$
+```
 
 - **Source transcription:** `Q), Pn+1(xj) =`
 - **Context:** particular, to Q), Pn+1(xj) = 0 by the definition of xj,
@@ -1131,9 +1177,11 @@ $$
 
 ### F84. definition · PDF p.315 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(x) dx =
-$$
+```
 
 - **Source transcription:** `P(x) dx =`
 - **Context:** particular, to Q), Pn+1(xj) = 0 by the definition of xj, and the approximation (9) is an equality for R. Thus, Pn+1(x)Q(x) dx + R(x) dx
@@ -1141,9 +1189,11 @@ $$
 
 ### F85. mathematical-expression · PDF p.315 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{n + 1} (x)Q(x) dx +
-$$
+```
 
 - **Source transcription:** `Pn+1(x)Q(x) dx +`
 - **Context:** and the approximation (9) is an equality for R. Thus, P(x) dx = R(x) dx -1
@@ -1156,7 +1206,7 @@ $$
 $$
 
 - **Source transcription:** `[-1, 1]`
-- **Context:** the interval [-1, 1] are α1, . . . , αm. Then, if we write
+- **Context:** the interval [-1, 1] are α1,..., αm. Then, if we write
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F87. equation-or-identity · PDF p.315 · `high`
@@ -1166,14 +1216,16 @@ Q(x) = (x -\alpha _{1})(x -\alpha _{2}) \cdot \cdot \cdot (x -\alpha _{m} ),
 $$
 
 - **Source transcription:** `Q(x) = (x -α1)(x -α2) · · · (x -αm),`
-- **Context:** Suppose that the points where Pn(x) changes sign in the interval [-1, 1] are α1, . . . , αm. Then, if we write we know that P(x)Q(x) does not change sign on [-1, 1] and so
+- **Context:** Suppose that the points where Pn(x) changes sign in the interval [-1, 1] are α1,..., αm. Then, if we write we know that P(x)Q(x) does not change sign on [-1, 1] and so
 - **Transcription note:** clean mathematical typography
 
 ### F88. equation-or-identity · PDF p.315 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 0^{n}\frac{j}{n}_{j}\frac{=}{+}_{=}^{+} +\frac{1}{1}_{1}^{1}aa_{j j}^{n j = + 1}(PP(x^{1}a_{n +}^{j}R(x_{j 1}).(x_{j}^{j}))Q(x_{j}) + R(x_{j}))
-$$
+```
 
 - **Source transcription:** `= 0nnjj==++ +1111aanj=+jj1(PP(x1anj+R(xj1).(xjj))Q(xj) + R(xj))`
 - **Context:** -1 We have shown that the “quadrature formula” (9) is actually exact for all polynomials of degree at most
@@ -1202,11 +1254,11 @@ $$
 ### F91. mathematical-expression · PDF p.315 · `high`
 
 $$
-x_{1}, x_{2}, . . . , x_{n + 1}
+x_{1}, x_{2},..., x_{n + 1}
 $$
 
-- **Source transcription:** `x1, x2, . . . , xn+1`
-- **Context:** x1, x2, . . . , xn+1 are distinct points on [-1, 1]. If we set
+- **Source transcription:** `x1, x2,..., xn+1`
+- **Context:** x1, x2,..., xn+1 are distinct points on [-1, 1]. If we set
 - **Transcription note:** clean mathematical typography
 
 ### F92. equation-or-identity · PDF p.315 · `high`
@@ -1216,27 +1268,29 @@ e_{j}(x) =_{i \ne j} xx_{j} - -xx_{i}^{i}
 $$
 
 - **Source transcription:** `ej(x) =i≠jxxj - -xxii`
-- **Context:** x1, x2, . . . , xn+1 are distinct points on [-1, 1]. If we set III. Mathematical Concepts then ej(x) is a polynomial of degree n that takes the
+- **Context:** x1, x2,..., xn+1 are distinct points on [-1, 1]. If we set III. Mathematical Concepts then ej(x) is a polynomial of degree n that takes the
 - **Transcription note:** clean mathematical typography
 
 ### F93. equation-or-identity · PDF p.316 · `high`
 
 $$
-(z_{n =-\infty m =-\infty} -n -mi)^{3} .
+(z_{n =-\infty m =-\infty} -n -mi)^{3}.
 $$
 
-- **Source transcription:** `n=-∞m=-∞(z -n -mi)3 .`
+- **Source transcription:** `n=-∞m=-∞(z -n -mi)3.`
 - **Context:** \sum F(z) = F(z + 1) = F(z), F(z + i) = F(z)
 - **Transcription note:** clean mathematical typography
 
 ### F94. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(z) =
-$$
+```
 
 - **Source transcription:** `F(z) =`
-- **Context:** \sum (z -n -mi)3 . n=-∞
+- **Context:** \sum (z -n -mi)3. n=-∞
 - **Transcription note:** expression appears truncated
 
 ### F95. equation-or-identity · PDF p.316 · `high`
@@ -1251,9 +1305,11 @@ $$
 
 ### F96. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{2} + \pi ) =
-$$
+```
 
 - **Source transcription:** `2(x + π) =`
 - **Context:** cosec2(x + π) = cosec2(x) and is periodic with period
@@ -1262,7 +1318,7 @@ $$
 ### F97. mathematical-expression · PDF p.316 · `high`
 
 $$
-\cos^{r n - r} \theta \sin^{r} \theta ,
+\cos^{r n - r} \theta \sin^{r} \theta,
 $$
 
 - **Source transcription:** `rcosn-rθ sinrθ,`
@@ -1291,9 +1347,11 @@ $$
 
 ### F100. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n\theta + i \sin n\theta =
-$$
+```
 
 - **Source transcription:** `nθ + i sin nθ =`
 - **Context:** n ircosn-rθ sinrθ, r r=0
@@ -1312,7 +1370,7 @@ $$
 ### F102. mathematical-expression · PDF p.316 · `high`
 
 $$
-(^{⌊ n/ 2 ⌋}-1)^{r} \cos^{n - 2 r} \theta \sin^{2 r} \theta .
+(^{⌊ n/ 2 ⌋}-1)^{r} \cos^{n - 2 r} \theta \sin^{2 r} \theta.
 $$
 
 - **Source transcription:** `⌊n/2⌋(-1)rcosn-2rθ sin2rθ.`
@@ -1351,9 +1409,11 @@ $$
 
 ### F106. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta ^{2} = 1 -
-$$
+```
 
 - **Source transcription:** `2θ = 1 -`
 - **Context:** Since sin2θ = 1 -cos2θ, we have
@@ -1431,9 +1491,11 @@ $$
 
 ### F114. definition · PDF p.316 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h(x + \pi ) = h(x) and h(^{1}
-$$
+```
 
 - **Source transcription:** `h(x + π) = h(x) and h(1`
 - **Context:** is well-defined for each real x that is not a multiple of noticeable only after a time of the order x1/2.” Living 2π -x) = h(1
@@ -1441,9 +1503,11 @@ $$
 
 ### F115. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi _{2} -x) =
-$$
+```
 
 - **Source transcription:** `2π -x) =`
 - **Context:** noticeable only after a time of the order x1/2.” Living π. Note also that h(x + π) = h(x) and h(1 h(1 cells depend on diffusion processes and the result just
@@ -1545,7 +1609,7 @@ $$
 f (x) =\frac{1}{4}(f(\frac{1}{2}x) + f(\frac{1}{2}(x + \pi ))).
 $$
 
-- **Source transcription:** `f (x) =14(f( 12x) + f( 12(x + π))).`
+- **Source transcription:** `f (x) =14(f(12x) + f(12(x + π))).`
 - **Context:** calculations show that tion of elementary functions (such as quotients of poly- (10) nomials, trigonometric functions, and exponential
 - **Transcription note:** clean mathematical typography
 
@@ -1561,9 +1625,11 @@ $$
 
 ### F127. equation-or-identity · PDF p.316 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) = 0. Thuscosec_{2}x =
-$$
+```
 
 - **Source transcription:** `f (x) = 0. Thuscosec2x =`
 - **Context:** for all 0 < x < π, and repeated applications show that We have been able to look at only a few properties small sample shows how much interesting mathemat- (x -nπ)2
@@ -1584,7 +1650,7 @@ $$
 
 ### T1. Theory statement · PDF p.313-317 · `medium`
 
-By comparing coefficients we can show that Q( 0 ) = P( 0 ) = 0, which shows that, contrary to our assumptions, both P(x) and Q(x) are divisible by x .
+By comparing coefficients we can show that Q(0) = P(0) = 0, which shows that, contrary to our assumptions, both P(x) and Q(x) are divisible by x.
 
 ### T2. Theorem · PDF p.313-317 · `high`
 
@@ -1596,31 +1662,31 @@ F(x) = Further study shows that the function F has many useful properties.
 
 ### T4. Formula / identity · PDF p.313-317 · `medium`
 
-For example, using the substitution u = t/a , we find that ab a t d t + t d t F(ab) = a a b t d t + u d u = = F(a) + F(b), and, using the formula for differentiating an inverse function, we find that F - 1 is the solution of the differential equation g ′ (x) = g(x).
+For example, using the substitution u = t/a, we find that ab a t d t + t d t F(ab) = a a b t d t + u d u = = F(a) + F(b), and, using the formula for differentiating an inverse function, we find that F - 1 is the solution of the differential equation g ′ (x) = g(x).
 
 ### T5. Theory statement · PDF p.313-317 · `medium`
 
-At a more advanced level, integration by parts shows that the gamma function [III.31] (introduced by euler [VI.19]) ∞ t x - 1 e - t d t, Γ (x) = defined for all x > 0, has the property that Γ (x) = (x - 1 )Γ (x - 1 ) for all x > 1, and therefore Γ (n) = (n - 1 ) ! for all integers n ⩾ 1 (since Γ ( 1 ) = 1).
+At a more advanced level, integration by parts shows that the gamma function [III.31] (introduced by euler [VI.19]) ∞ t x - 1 e - t d t, Γ (x) = defined for all x > 0, has the property that Γ (x) = (x - 1)Γ (x - 1) for all x > 1, and therefore Γ (n) = (n - 1)! for all integers n ⩾ 1 (since Γ (1) = 1).
 
 ### T6. Formula / identity · PDF p.313-317 · `medium`
 
-Putting all this information together, n we obtain Rodriguez’s formula d d x (x 2 - 1 ) n .
+Putting all this information together, n we obtain Rodriguez’s formula d d x (x 2 - 1) n.
 
 ### T7. Formula / identity · PDF p.313-317 · `medium`
 
-Thus, P(x) d x = P n + 1 (x)Q(x) d x + R(x) d x - 1 - 1 - 1 n + 1 ∑ a j R(x j ) = 0 + j = 1 n + 1 ∑ a j (P n + 1 (x j )Q(x j ) + R(x j )) = j = 1 n + 1 ∑ a j P(x j ). = j = 1 We have shown that the “quadrature formula” (9) is actually exact for all polynomials of degree at most 2 n + 1, provided we choose the x j to be the numbers suggested by Gauss.
+Thus, P(x) d x = P n + 1 (x)Q(x) d x + R(x) d x - 1 - 1 - 1 n + 1 ∑ a j R(x j) = 0 + j = 1 n + 1 ∑ a j (P n + 1 (x j)Q(x j) + R(x j)) = j = 1 n + 1 ∑ a j P(x j). = j = 1 We have shown that the “quadrature formula” (9) is actually exact for all polynomials of degree at most 2 n + 1, provided we choose the x j to be the numbers suggested by Gauss.
 
 ### T8. Formula / identity · PDF p.313-317 · `medium`
 
-Consider de Moivre’s formula cos nθ + i sin nθ = ( cos θ + i sin θ) n .
+Consider de Moivre’s formula cos nθ + i sin nθ = (cos θ + i sin θ) n.
 
 ### T9. Theory statement · PDF p.313-317 · `medium`
 
-(10) A single application of (10) shows that | f(x) | < 2 K for all 0 < x < π , and repeated applications show that f (x) = 0.
+(10) A single application of (10) shows that | f(x) | < 2 K for all 0 < x < π, and repeated applications show that f (x) = 0.
 
 ### T10. Theorem · PDF p.313-317 · `high`
 
-Statisticians constantly use the related error function x exp ( - t 2 ) d t. erf (x) = π 1 / 2 There is a famous theorem of liouville [VI.39] that shows that erf (x) cannot be expressed as a composition of elementary functions (such as quotients of polynomials, trigonometric functions, and exponential functions [III.25]).
+Statisticians constantly use the related error function x exp (- t 2) d t. erf (x) = π 1 / 2 There is a famous theorem of liouville [VI.39] that shows that erf (x) cannot be expressed as a composition of elementary functions (such as quotients of polynomials, trigonometric functions, and exponential functions [III.25]).
 
 
 ## Mathematical concept inventory
@@ -1691,7 +1757,7 @@ Statisticians constantly use the related error function x exp ( - t 2 ) d t. erf
 - **Graph node:** `concept-trigonometric-functions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 316
-> that parallels that of the trigonometric functions [III.92]. The function E(x) = ( 2 π) - 1 / 2 e - x 2 / 2 is called the
+> that parallels that of the trigonometric functions [III.92]. The function E(x) = (2 π) - 1 / 2 e - x 2 / 2 is called the
 
 ### R7. Stochastic Processes (IV.24)
 

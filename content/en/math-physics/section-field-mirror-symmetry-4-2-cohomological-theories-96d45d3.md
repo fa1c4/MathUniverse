@@ -122,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Cohomological Theories：complete mathematical theory card
+# Cohomological Theories: complete mathematical theory card
 
 > 中文: **Cohomological Theories**
 
@@ -143,14 +143,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.554-555; confidence `medium`
 
-The cohomology group H(δ) is formed as the quotient H(δ) = ker (δ)/ image (δ) , which means that we identify any two vectors u and v satisfying δu = δv = 0, so long as the difference u - v can be written as δw for some w .
+The cohomology group H(δ) is formed as the quotient H(δ) = ker (δ)/ image (δ), which means that we identify any two vectors u and v satisfying δu = δv = 0, so long as the difference u - v can be written as δw for some w.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.554-555; confidence `medium`
 
-This means that the value of a field operator φ(z) at one point is identified with its value φ(z ′ ) at another.
+This means that the value of a field operator φ(z) at one point is identified with its value φ(z ′) at another.
 
 ### D3. Definition 3
 

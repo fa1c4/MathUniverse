@@ -118,7 +118,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Efficient Encoding and Decoding：complete mathematical theory card
+# Efficient Encoding and Decoding: complete mathematical theory card
 
 > 中文: **Efficient Encoding and Decoding**
 

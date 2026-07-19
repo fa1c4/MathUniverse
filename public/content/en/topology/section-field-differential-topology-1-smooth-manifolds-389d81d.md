@@ -23,15 +23,13 @@ objects:
 - two
 - transition function
 - topological manifold
-- differen-
-- smooth structure
+- differensmooth structure
 - tiable
 - smooth manifold
 - differentiable
 - give the
 - same smooth structure
-- dif-
-- ferentiable
+- differentiable
 - same
 key_ideas: []
 questions:
@@ -61,15 +59,13 @@ keywords:
 - two
 - transition function
 - topological manifold
-- differen-
-- smooth structure
+- differensmooth structure
 - tiable
 - smooth manifold
 - differentiable
 - give the
 - same smooth structure
-- dif-
-- ferentiable
+- differentiable
 - same
 source_synopsis_en: ''
 outline: []
@@ -167,7 +163,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Smooth Manifolds：complete mathematical theory card
+# Smooth Manifolds: complete mathematical theory card
 
 > 中文: **Smooth Manifolds**
 
@@ -202,47 +198,47 @@ It means that there is a “nice” one-to-one map φ from the neighborhood into
 - **Chinese term:** coordinate 系统
 - **Evidence:** PDF p.419-421; confidence `high`
 
-If we do this, then the function φ is called a coordinate chart of the neighborhood, and any chosen basis for the linear functions on the Euclidean space is called a coordinate system .
+If we do this, then the function φ is called a coordinate chart of the neighborhood, and any chosen basis for the linear functions on the Euclidean space is called a coordinate system.
 
 ### D4. transition function
 
 - **Chinese term:** 转变函数
 - **Evidence:** PDF p.419-421; confidence `high`
 
-This composition of maps is called a transition function , and it tells you how the coordinates from one of the charts on the intersecting region relate to those of the other.
+This composition of maps is called a transition function, and it tells you how the coordinates from one of the charts on the intersecting region relate to those of the other.
 
 ### D5. transition function
 
 - **Chinese term:** 转变函数
 - **Evidence:** PDF p.419-421; confidence `high`
 
-If a manifold has a collection of charts for which all the transition functions are infinitely differentiable, then it is said to have a smooth structure , and it is called a smooth manifold .
+If a manifold has a collection of charts for which all the transition functions are infinitely differentiable, then it is said to have a smooth structure, and it is called a smooth manifold.
 
 ### D6. coordinate chart
 
 - **Chinese term:** coordinate chart
 - **Evidence:** PDF p.419-421; confidence `high`
 
-A function f , defined on a manifold, is said to be differentiable if, given any of its coordinate charts φ : N → R d , the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d ) is differentiable [I.3 §5.3].
+A function f, defined on a manifold, is said to be differentiable if, given any of its coordinate charts φ : N → R d, the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d) is differentiable [I.3 §5.3].
 
 ### D7. transition function
 
 - **Chinese term:** 转变函数
 - **Evidence:** PDF p.419-421; confidence `high`
 
-(Here the cube root of a negative number x is defined to be minus the cube root of - x .) What is the transition function between these two charts?
+(Here the cube root of a negative number x is defined to be minus the cube root of - x.) What is the transition function between these two charts?
 
 ### D8. Definition 8
 
 - **Chinese term:** Definition 8
 - **Evidence:** PDF p.419-421; confidence `medium`
 
-To see what this means, let us call the sets of charts K and L .
+To see what this means, let us call the sets of charts K and L.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.419 · `high`
 
@@ -267,7 +263,7 @@ $$
 ### F3. mathematical-expression · PDF p.419 · `high`
 
 $$
-\phi (M \cap N) and \psi (M \cap N) of\mathbb{R}^{d}
+\phi (M \cap N) \text{and} \psi (M \cap N) of\mathbb{R}^{d}
 $$
 
 - **Source transcription:** `φ(M ∩N) and ψ(M ∩N) of Rd`
@@ -287,7 +283,7 @@ $$
 ### F5. mathematical-expression · PDF p.419 · `medium`
 
 $$
-\phi (M \cap N) and \psi (M \cap N).
+\phi (M \cap N) \text{and} \psi (M \cap N).
 $$
 
 - **Source transcription:** `φ(M ∩N) and ψ(M ∩N).`
@@ -317,7 +313,7 @@ $$
 ### F8. equation-or-identity · PDF p.420 · `high`
 
 $$
-\psi (x) = x^{1 / 3} , so f(x) = h(x^{1 / 3} ) = x^{1 / 3} .
+\psi (x) = x^{1 / 3}, so f(x) = h(x^{1 / 3} ) = x^{1 / 3}.
 $$
 
 - **Source transcription:** `ψ(x) = x1/3, so f(x) = h(x1/3) = x1/3.`
@@ -337,7 +333,7 @@ $$
 ### F10. equation-or-identity · PDF p.420 · `high`
 
 $$
-g(t) = t^{1 / 3} .
+g(t) = t^{1 / 3}.
 $$
 
 - **Source transcription:** `g(t) = t1/3.`
@@ -346,9 +342,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.420 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi : N \to
-$$
+```
 
 - **Source transcription:** `φ : N →`
 - **Context:** ferentiable if, given any of its coordinate charts φ : N →
@@ -366,9 +364,11 @@ $$
 
 ### F13. definition · PDF p.420 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi (x) = x.)
-$$
+```
 
 - **Source transcription:** `φ(x) = x.)`
 - **Context:** tion φ to be defined by the simple formula φ(x) = x.)
@@ -429,7 +429,7 @@ $$
 
 ### T1. Formula / identity · PDF p.419-421 · `medium`
 
-(Formally speaking, one is taking the function φ to be defined by the simple formula φ(x) = x .) The second represents x by the point x 1 / 3 .
+(Formally speaking, one is taking the function φ to be defined by the simple formula φ(x) = x.) The second represents x by the point x 1 / 3.
 
 
 ## Mathematical concept inventory
@@ -458,7 +458,7 @@ $$
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-3-differentiation-fb9ce5a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 420
-> R d , the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d ) is differentiable [I.3 §5.3]. Calculus is impossible on a manifold if it does not admit charts
+> R d, the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d) is differentiable [I.3 §5.3]. Calculus is impossible on a manifold if it does not admit charts
 
 ### R2. Topological Spaces (III.90)
 
@@ -466,7 +466,7 @@ $$
 - **Graph node:** `concept-topological-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 419
-> region relate to those of the other. The transition function is a homeomorphism [III.90] between the regions φ(M ∩ N) and ψ(M ∩ N) .
+> region relate to those of the other. The transition function is a homeomorphism [III.90] between the regions φ(M ∩ N) and ψ(M ∩ N).
 
 
 ## Verification boundary

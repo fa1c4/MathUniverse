@@ -18,8 +18,7 @@ summary_en: Within “Set Theory,” this section develops the topic's definitio
   and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- function-
-- class
+- functionclass
 - pairing axiom
 - axiom of separation
 - definable property
@@ -29,8 +28,7 @@ objects:
 - first-order logic for sets
 - variables
 - quantifiers
-- logical connec-
-- tives
+- logical connectives
 - for sets
 - formula
 - atomic formulas
@@ -62,8 +60,7 @@ keywords:
 - IV.22 §3.1
 - 集合论
 - Set Theory
-- function-
-- class
+- functionclass
 - pairing axiom
 - axiom of separation
 - definable property
@@ -73,8 +70,7 @@ keywords:
 - first-order logic for sets
 - variables
 - quantifiers
-- logical connec-
-- tives
+- logical connectives
 - for sets
 - formula
 - atomic formulas
@@ -179,7 +175,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Axioms of ZFC：complete mathematical theory card
+# The Axioms of ZFC: complete mathematical theory card
 
 > 中文: **The Axioms of ZFC**
 
@@ -200,7 +196,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** ZFC的模型
 - **Evidence:** PDF p.643-644; confidence `medium`
 
-These are called models of ZFC .
+These are called models of ZFC.
 
 ### D2. models of ZFC
 
@@ -214,35 +210,35 @@ Since, for reasons to be explained below, models of ZFC are x whose not easy to 
 - **Chinese term:** pair ⟨ M
 - **Evidence:** PDF p.643-644; confidence `high`
 
-A model of a fragment A of ZFC is defined to be a pair ⟨ M, E ⟩ , where M is a nonempty set and E is a binary relation on M , IV.22.
+A model of a fragment A of ZFC is defined to be a pair ⟨ M, E ⟩, where M is a nonempty set and E is a binary relation on M, IV.22.
 
 ### D4. if and only if
 
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.643-644; confidence `medium`
 
-For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx .
+For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx.
 
 ### D5. if and only if
 
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.643-644; confidence `medium`
 
-For example, take the pair ⟨ N , E ⟩ , where mEn if and only if the m th digit (counting from right to left) in the binary expansion of n is 1.
+For example, take the pair ⟨ N, E ⟩, where mEn if and only if the m th digit (counting from right to left) in the binary expansion of n is 1.
 
 ### D6. is an ordinal and
 
 - **Chinese term:** 是 ordinal与
 - **Evidence:** PDF p.643-644; confidence `high`
 
-To see this, consider the function defined by F(x) = y if and only if x is an ordinal and y = V x .
+To see this, consider the function defined by F(x) = y if and only if x is an ordinal and y = V x.
 
 ### D7. Definition 7
 
 - **Chinese term:** Definition 7
 - **Evidence:** PDF p.643-644; confidence `medium`
 
-The range of F restricted to λ then consists of all V β with β < λ .
+The range of F restricted to λ then consists of all V β with β < λ.
 
 ### D8. rank
 
@@ -254,7 +250,7 @@ This α is called the rank of X and it marks the stage of the cumulative hierarc
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.643 · `medium`
 
@@ -268,9 +264,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.643 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y = {\phi (u) :
-$$
+```
 
 - **Source transcription:** `y = {φ(u) :`
 - **Context:** class1restricted to x, then there is a set y = {φ(u) :
@@ -278,9 +276,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.643 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u \in x}.
-$$
+```
 
 - **Source transcription:** `u ∈x}.`
 - **Context:** (iv) Replacement. If x is a set and φ is a functionclass1restricted to x, then there is a set y = {φ(u) : " (v) Union. For every set x, there is a set
@@ -289,7 +289,7 @@ $$
 ### F4. mathematical-expression · PDF p.644 · `high`
 
 $$
-⟨V_{\omega} , \in ⟩
+\langle V_{\omega}, \in \rangle
 $$
 
 - **Source transcription:** `⟨Vω, ∈⟩`
@@ -299,7 +299,7 @@ $$
 ### F5. mathematical-expression · PDF p.644 · `high`
 
 $$
-⟨V_{\omega + \omega} , \in ⟩
+\langle V_{\omega + \omega}, \in \rangle
 $$
 
 - **Source transcription:** `⟨Vω+ω, ∈⟩`
@@ -328,9 +328,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.644 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 V_{\omega + n} .)
-$$
+```
 
 - **Source transcription:** `Vω+n.)`
 - **Context:** any set Vω+n and Vω+ω is the union of the sets Vω+n.)
@@ -349,7 +351,7 @@ $$
 ### F10. mathematical-expression · PDF p.644 · `medium`
 
 $$
-\neg \varphi , (\varphi ∧\psi ), (\varphi ∨\psi ),
+\neg \varphi, (\varphi \land \psi ), (\varphi \lor \psi ),
 $$
 
 - **Source transcription:** `¬ϕ, (ϕ ∧ψ), (ϕ ∨ψ),`
@@ -359,7 +361,7 @@ $$
 ### F11. mathematical-expression · PDF p.644 · `high`
 
 $$
-(\varphi \to \psi ), (\varphi ↔\psi ), \forall x\varphi , and \exists x\varphi
+(\varphi \to \psi ), (\varphi \leftrightarrow \psi ), \forall x\varphi, \text{and} \exists x\varphi
 $$
 
 - **Source transcription:** `(ϕ →ψ), (ϕ ↔ψ), ∀xϕ, and ∃xϕ`
@@ -439,7 +441,7 @@ $$
 ### F19. equation-or-identity · PDF p.644 · `high`
 
 $$
-\forall z(z \in y ↔z = x)
+\forall z(z \in y \leftrightarrow z = x)
 $$
 
 - **Source transcription:** `∀z(z ∈y ↔z = x)`
@@ -451,23 +453,23 @@ $$
 
 ### T1. Axiom · PDF p.643-644 · `high`
 
-Usually a further axiom appears on this list, called the pairing axiom .
+Usually a further axiom appears on this list, called the pairing axiom.
 
 ### T2. Theory statement · PDF p.643-644 · `medium`
 
-It asserts that for any two sets A and B the set { A, B } exists.
+It asserts that for any two sets A and B the set {A, B} exists.
 
 ### T3. Axiom · PDF p.643-644 · `high`
 
-Applying the union axiom to the set { A, B } one then gets the union A ∪ B of A and B .
+Applying the union axiom to the set {A, B} one then gets the union A ∪ B of A and B.
 
 ### T4. Axiom · PDF p.643-644 · `high`
 
-Another important axiom that appeared in Zermelo’s original list, one that is both natural and very useful, is the axiom of separation .
+Another important axiom that appeared in Zermelo’s original list, one that is both natural and very useful, is the axiom of separation.
 
 ### T5. Theory statement · PDF p.643-644 · `medium`
 
-It states that for every set A and every definable property P , the set of elements of A that have the property P is also a set.
+It states that for every set A and every definable property P, the set of elements of A that have the property P is also a set.
 
 ### T6. Axiom · PDF p.643-644 · `high`
 
@@ -475,7 +477,7 @@ But this axiom is a consequence of the axiom of replacement, so there is no need
 
 ### T7. Axiom · PDF p.643-644 · `high`
 
-Using the axiom of separation one can easily prove the existence of the empty set ∅ , as well as the intersection A ∩ B and difference A - B of any two sets A and B .
+Using the axiom of separation one can easily prove the existence of the empty set ∅, as well as the intersection A ∩ B and difference A - B of any two sets A and B.
 
 ### T8. Axiom · PDF p.643-644 · `high`
 
@@ -491,11 +493,11 @@ Since, for reasons to be explained below, models of ZFC are x whose not easy to 
 
 ### T11. Axiom · PDF p.643-644 · `high`
 
-For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx .
+For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx.
 
 ### T12. Axiom · PDF p.643-644 · `high`
 
-(If we replaced E by ∈ and “element of M ” by “set” in the last sentence, then we would recover the usual union axiom.) The set ⟨ V ω , ∈⟩ is a model of all the axioms of ZFC except infinity, and ⟨ V ω + ω , ∈⟩ is a model of ZFC except replacement.
+(If we replaced E by ∈ and “element of M ” by “set” in the last sentence, then we would recover the usual union axiom.) The set ⟨ V ω, ∈⟩ is a model of all the axioms of ZFC except infinity, and ⟨ V ω + ω, ∈⟩ is a model of ZFC except replacement.
 
 ### T13. Axiom · PDF p.643-644 · `high`
 
@@ -507,7 +509,7 @@ Axiom (i), the axiom of extensionality, states that a set is something entirely 
 
 ### T15. Axiom · PDF p.643-644 · `high`
 
-The powerset axiom is what we use to get from V α to V α + 1 .
+The powerset axiom is what we use to get from V α to V α + 1.
 
 ### T16. Axiom · PDF p.643-644 · `high`
 
@@ -519,7 +521,7 @@ Indeed, in the context of the other ZFC axioms, this axiom is equivalent to the 
 
 ### T18. Axiom · PDF p.643-644 · `high`
 
-The axiom of replacement is used to continue the construction of V at limit stages λ .
+The axiom of replacement is used to continue the construction of V at limit stages λ.
 
 ### T19. Axiom · PDF p.643-644 · `high`
 
@@ -527,11 +529,11 @@ By the axiom of replacement these sets form a set.
 
 ### T20. Axiom · PDF p.643-644 · `high`
 
-Now, by an application of the union axiom to this set one obtains V λ .
+Now, by an application of the union axiom to this set one obtains V λ.
 
 ### T21. Axiom · PDF p.643-644 · `high`
 
-Finally, the axiom of regularity states that all sets are obtained in this way: that is, the universe of all sets is precisely V .
+Finally, the axiom of regularity states that all sets are obtained in this way: that is, the universe of all sets is precisely V.
 
 ### T22. Axiom · PDF p.643-644 · `high`
 

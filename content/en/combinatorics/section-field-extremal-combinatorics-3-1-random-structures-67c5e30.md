@@ -134,7 +134,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Random Structures：complete mathematical theory card
+# Random Structures: complete mathematical theory card
 
 > 中文: **Random Structures**
 
@@ -155,19 +155,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** monotone
 - **Evidence:** PDF p.595-596; confidence `medium`
 
-A striking discovery of Erd˝os and Rényi was that many properties of graphs “emerge very suddenly.” Some examples are “contains a Hamilton cycle,” “is not planar,” and “is connected.” These properties are all monotone , which means that if a graph G has the property and you add an edge to G , then the resulting graph still has the property.
+A striking discovery of Erd˝os and Rényi was that many properties of graphs “emerge very suddenly.” Some examples are “contains a Hamilton cycle,” “is not planar,” and “is connected.” These properties are all monotone, which means that if a graph G has the property and you add an edge to G, then the resulting graph still has the property.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.595-596; confidence `medium`
 
-Another interesting early discovery in the study of random graphs was that many of the basic parameters of graphs are highly “concentrated.” A striking example that illustrates what this means is the fact that, for any fixed value of p and for most values of n , almost all graphs G(n, p) have the same clique number.
+Another interesting early discovery in the study of random graphs was that many of the basic parameters of graphs are highly “concentrated.” A striking example that illustrates what this means is the fact that, for any fixed value of p and for most values of n, almost all graphs G(n, p) have the same clique number.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.596 · `high`
 
@@ -238,7 +238,7 @@ A result of Friedgut shows that the phase transition for a graph property that i
 
 ### T2. Theory statement · PDF p.595-596 · `medium`
 
-In particular, it can be shown that for every α < 1 2 and every integervalued function r(n) < n α , there exists a function p(n) such that the chromatic number of G(n, p(n)) is precisely r(n) almost surely.
+In particular, it can be shown that for every α < 1 2 and every integervalued function r(n) < n α, there exists a function p(n) such that the chromatic number of G(n, p(n)) is precisely r(n) almost surely.
 
 
 ## Mathematical concept inventory

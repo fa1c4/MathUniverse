@@ -178,18 +178,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Logic and Model Theory The usual rule for solving quadratics tells us that, as long as a ̸= 0, this is true in R if and only if b 2 ⩾ 4 ac .
+> Logic and Model Theory The usual rule for solving quadratics tells us that, as long as a ̸= 0, this is true in R if and only if b 2 ⩾ 4 ac.
 
 ### D2. Definition 2
 
 - **英文术语:** Definition 2
 - **证据位置:** PDF p.663-666; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：[(a ̸= 0 ∧ b 2 - 4 ac ⩾ 0 ) ∨ (a = 0 ∧ (b ̸= 0 ∨ c = 0 ))]。
+**中文结构化表述：** 的充要条件为：[(a ̸= 0 ∧ b 2 - 4 ac ⩾ 0) ∨ (a = 0 ∧ (b ̸= 0 ∨ c = 0))]。
 
 **原文严谨表述：**
 
-> Therefore, R 2 φ(a, b, c) if and only if [(a ̸= 0 ∧ b 2 - 4 ac ⩾ 0 ) ∨ (a = 0 ∧ (b ̸= 0 ∨ c = 0 ))].
+> Therefore, R 2 φ(a, b, c) if and only if [(a ̸= 0 ∧ b 2 - 4 ac ⩾ 0) ∨ (a = 0 ∧ (b ̸= 0 ∨ c = 0))].
 
 ### D3. Definition 3
 
@@ -200,7 +200,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> As for the complex numbers, it is easy to see that C 2 φ(a, b, c) if and only if a ̸= 0 ∨ b ̸= 0 ∨ c = 0 .
+> As for the complex numbers, it is easy to see that C 2 φ(a, b, c) if and only if a ̸= 0 ∨ b ̸= 0 ∨ c = 0.
 
 ### D4. Definition 4
 
@@ -211,7 +211,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, by the determinant [III.15] test, we know that, for any field F , F 2 φ(a, b, c, d) if and only if ad - bc ̸= 0.
+> However, by the determinant [III.15] test, we know that, for any field F, F 2 φ(a, b, c, d) if and only if ad - bc ̸= 0.
 
 ### D5. sentence
 
@@ -244,7 +244,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg .
+> A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg.
 
 ### D8. 是
 
@@ -266,12 +266,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since, as we have already mentioned, quantifier-free formulas are just Boolean combinations of equalities between polynomials, the statement ψ(a 1 , . . . , a n ) involves just the elements of K , and is therefore true in K if and only if it is true in F .
+> Since, as we have already mentioned, quantifier-free formulas are just Boolean combinations of equalities between polynomials, the statement ψ(a 1,..., a n) involves just the elements of K, and is therefore true in K if and only if it is true in F.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.663 · `medium`
 
@@ -316,7 +316,7 @@ $$
 ### F5. inequality · PDF p.664 · `high`
 
 $$
-[(a ̸= 0 ∧b^{2} -4ac \ge 0) ∨(a = 0 ∧(b ̸= 0 ∨c = 0))].
+[(a \ne 0 \land b^{2} -4ac \ge 0) \lor (a = 0 \land (b \ne 0 \lor c = 0))].
 $$
 
 - **原始转写:** `[(a ̸= 0 ∧b2-4ac ⩾0) ∨(a = 0 ∧(b ̸= 0 ∨c = 0))].`
@@ -326,7 +326,7 @@ $$
 ### F6. equation-or-identity · PDF p.664 · `high`
 
 $$
-a ̸= 0 ∨b ̸= 0 ∨c = 0.
+a \ne 0 \lor b \ne 0 \lor c = 0.
 $$
 
 - **原始转写:** `a ̸= 0 ∨b ̸= 0 ∨c = 0.`
@@ -336,7 +336,7 @@ $$
 ### F7. equation-or-identity · PDF p.664 · `high`
 
 $$
-\exists x\exists y\exists u\exists v (xa +∧ ycua = + 1 vc ∧ =xb 0 ∧ + ydub = + 0 vd = 1).
+\exists x\exists y\exists u\exists v (xa +\land ycua = + 1 vc \land =xb 0 \land + ydub = + 0 vd = 1).
 $$
 
 - **原始转写:** `∃x∃y∃u∃v (xa +∧ ycua = + 1 vc ∧ =xb 0 ∧ + ydub = + 0 vd = 1).`
@@ -345,9 +345,11 @@ $$
 
 ### F8. matrix · PDF p.664 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{c d}
-$$
+```
 
 - **原始转写:** `c d)`
 - **英文上下文:** of the quantifier-free sentences of Lrng means that their ing that the matrix (a b truth or falsity in any given field depends only on the determinant [III.15] test, we know that, for any field
@@ -356,7 +358,7 @@ $$
 ### F9. equation-or-identity · PDF p.664 · `low`
 
 $$
-ad -bc ̸=
+ad -bc \ne
 $$
 
 - **原始转写:** `ad -bc ̸=`
@@ -376,7 +378,7 @@ $$
 ### F11. equation-or-identity · PDF p.664 · `high`
 
 $$
-ad -bc ̸= 0.
+ad -bc \ne 0.
 $$
 
 - **原始转写:** `ad -bc ̸= 0.`
@@ -386,18 +388,20 @@ $$
 ### F12. equation-or-identity · PDF p.664 · `high`
 
 $$
-p(v_{1}, . . . , v_{n}) = q(v_{1}, . . . , v_{n}), where p and q
+p(v_{1},..., v_{n}) = q(v_{1},..., v_{n}), \text{where} p \text{and} q
 $$
 
-- **原始转写:** `p(v1, . . . , vn) = q(v1, . . . , vn), where p and q`
+- **原始转写:** `p(v1,..., vn) = q(v1,..., vn), where p and q`
 - **英文上下文:** both finite Boolean combinations of formulas of the a wholly obvious fact.) Thus, rather surprisingly, if we wish to prove something about Qalg, we have the option polynomials in n variables with integer coefficients. It
 - **转写说明:** clean mathematical typography
 
 ### F13. equation-or-identity · PDF p.664 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + 1 + \cdot \cdot \cdot + 1 =
-$$
+```
 
 - **原始转写:** `+ 1 + · · · + 1 =`
 - **英文上下文:** regarded as an abbreviation for 1 + 1 + · · · + 1 =
@@ -405,9 +409,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.664 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1 + 1 + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `1 + 1 + · · · +`
 - **英文上下文:** 1 + 1 + · · · + 1, with k 1s on the left-hand side and
@@ -436,7 +442,7 @@ $$
 ### F17. equation-or-identity · PDF p.665 · `high`
 
 $$
-+ 1 ̸= 0,
++ 1 \ne 0,
 $$
 
 - **原始转写:** `+ 1 ̸= 0,`
@@ -446,7 +452,7 @@ $$
 ### F18. equation-or-identity · PDF p.665 · `low`
 
 $$
-1+1+1 ̸=
+1+1+1 \ne
 $$
 
 - **原始转写:** `1+1+1 ̸=`
@@ -455,9 +461,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.665 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{p}^{n} to (\mathbb{F}\frac{alg}{p})^{n}
-$$
+```
 
 - **原始转写:** `p)n to (Falgp)n`
 - **英文上下文:** that some φd fails for Falg p. Then there must be an injective polynomial map f from (Falg surjective. Since every finite subset of Falg
@@ -476,21 +484,21 @@ $$
 ### F21. mathematical-expression · PDF p.665 · `high`
 
 $$
-\psi (v_{1}, . . . , v_{n})
+\psi (v_{1},..., v_{n})
 $$
 
-- **原始转写:** `ψ(v1, . . . , vn)`
-- **英文上下文:** Let F be a field, let K be a subfield of F, let ψ(v1, . . . , vn)
+- **原始转写:** `ψ(v1,..., vn)`
+- **英文上下文:** Let F be a field, let K be a subfield of F, let ψ(v1,..., vn)
 - **转写说明:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.665 · `high`
 
 $$
-\psi (a_{1}, . . . , a_{n})
+\psi (a_{1},..., a_{n})
 $$
 
-- **原始转写:** `ψ(a1, . . . , an)`
-- **英文上下文:** ψ(a1, . . . , an) involves just the elements of K, and is
+- **原始转写:** `ψ(a1,..., an)`
+- **英文上下文:** ψ(a1,..., an) involves just the elements of K, and is
 - **转写说明:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.665 · `medium`
@@ -506,30 +514,32 @@ $$
 ### F24. mathematical-expression · PDF p.665 · `high`
 
 $$
-K[X_{1}, . . . , X_{n}] and ¯v
+K[X_{1},..., X_{n}] \text{and} ¯v
 $$
 
-- **原始转写:** `K[X1, . . . , Xn] and ¯v`
+- **原始转写:** `K[X1,..., Xn] and ¯v`
 - **英文上下文:** degree of familiarity with the basics of ring theory [III.81]. We shall also write K[X] for the polynomial ring Proposition. Suppose that K is an algebraically closed field, P is a prime ideal in K[X], and g is a polynomial
 - **转写说明:** clean mathematical typography
 
 ### F25. mathematical-expression · PDF p.665 · `low`
 
-$$
-n-tuple (v_{1}, . . . , v_{n}).)
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `n-tuple (v1, . . . , vn).)`
+```text
+n-tuple (v_{1}, . . . , v_{n}).)
+```
+
+- **原始转写:** `n-tuple (v1,..., vn).)`
 - **英文上下文:** degree of familiarity with the basics of ring theory [III.81]. We shall also write K[X] for the polynomial ring Proposition. Suppose that K is an algebraically closed field, P is a prime ideal in K[X], and g is a polynomial
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F26. equation-or-identity · PDF p.665 · `high`
 
 $$
-a = (a_{1}, . . . , a_{n}) in K^{n}
+a = (a_{1},..., a_{n}) in K^{n}
 $$
 
-- **原始转写:** `a = (a1, . . . , an) in Kn`
+- **原始转写:** `a = (a1,..., an) in Kn`
 - **英文上下文:** field, P is a prime ideal in K[X], and g is a polynomial in K[X] that does not belong to P. Then there is some that belongs to P, and such that g(a) ̸= 0. Proof. Let F be the algebraic closure of the fraction field
 - **转写说明:** clean mathematical typography
 
@@ -546,7 +556,7 @@ $$
 ### F28. equation-or-identity · PDF p.665 · `high`
 
 $$
-g(a) ̸= 0.
+g(a) \ne 0.
 $$
 
 - **原始转写:** `g(a) ̸= 0.`
@@ -586,10 +596,10 @@ $$
 ### F32. equation-or-identity · PDF p.665 · `medium`
 
 $$
-(b_{1}, . . . , b_{n}). Then f(b) = 0 for all f \in P and g(b) ̸= 0.
+(b_{1},..., b_{n}). \text{then} f(b) = 0 \text{for} all f \in P \text{and} g(b) \ne 0.
 $$
 
-- **原始转写:** `(b1, . . . , bn). Then f(b) = 0 for all f ∈P and g(b) ̸= 0.`
+- **原始转写:** `(b1,..., bn). Then f(b) = 0 for all f ∈P and g(b) ̸= 0.`
 - **英文上下文:** of the integral domain K[X]/P. We can view F as an extension field of K with a natural homomorphism η : We would like to find such an element in K. Since ideals in polynomial rings are finitely generated, we can find
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -606,41 +616,43 @@ $$
 ### F34. equation-or-identity · PDF p.665 · `high`
 
 $$
-\exists v_{1} \cdot \cdot \cdot \exists v_{n}(f_{1}(v)¯ = \cdot \cdot \cdot = f_{m} (v)¯ = 0 ∧g(v)¯ ̸= 0)
+\exists v_{1} \cdot \cdot \cdot \exists v_{n}(f_{1}(v)¯ = \cdot \cdot \cdot = f_{m} (v)¯ = 0 \land g(v)¯ \ne 0)
 $$
 
 - **原始转写:** `∃v1 · · · ∃vn(f1(v)¯ = · · · = fm(v)¯ = 0 ∧g(v)¯ ̸= 0)`
-- **英文上下文:** in polynomial rings are finitely generated, we can find polynomials f1, . . . , fm that generate P. The sentence is true in F. Thus it is also true in K and we can find a ∈ Knsuch that each f ∈P vanishes at a but g(a) ̸= 0.
+- **英文上下文:** in polynomial rings are finitely generated, we can find polynomials f1,..., fm that generate P. The sentence is true in F. Thus it is also true in K and we can find a ∈ Knsuch that each f ∈P vanishes at a but g(a) ̸= 0.
 - **转写说明:** clean mathematical typography
 
 ### F35. equation-or-identity · PDF p.666 · `low`
 
-$$
-p(v_{1}, . . . , v_{n}) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `p(v1, . . . , vn) =`
-- **英文上下文:** combinations of formulas of the form p(v1, . . . , vn) =
+```text
+p(v_{1}, . . . , v_{n}) =
+```
+
+- **原始转写:** `p(v1,..., vn) =`
+- **英文上下文:** combinations of formulas of the form p(v1,..., vn) =
 - **转写说明:** expression appears truncated
 
 ### F36. mathematical-expression · PDF p.666 · `high`
 
 $$
-q(v_{1}, . . . , v_{n})
+q(v_{1},..., v_{n})
 $$
 
-- **原始转写:** `q(v1, . . . , vn)`
-- **英文上下文:** combinations of formulas of the form p(v1, . . . , vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1, . . . , vn), where, as in the case of Lrng, p and q are
+- **原始转写:** `q(v1,..., vn)`
+- **英文上下文:** combinations of formulas of the form p(v1,..., vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1,..., vn), where, as in the case of Lrng, p and q are
 - **转写说明:** clean mathematical typography
 
 ### F37. inequality · PDF p.666 · `high`
 
 $$
-p(v_{1}, . . . , v_{n}) <
+p(v_{1},..., v_{n}) <
 $$
 
-- **原始转写:** `p(v1, . . . , vn) <`
-- **英文上下文:** combinations of formulas of the form p(v1, . . . , vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1, . . . , vn), where, as in the case of Lrng, p and q are
+- **原始转写:** `p(v1,..., vn) <`
+- **英文上下文:** combinations of formulas of the form p(v1,..., vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1,..., vn), where, as in the case of Lrng, p and q are
 - **转写说明:** clean mathematical typography
 
 
@@ -674,7 +686,7 @@ $$
 
 **中文导读：** 这是“The Complex Field”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, let φ(a, b, c) be the formula ∃ x ax 2 + bx + c = 0 .
+> For example, let φ(a, b, c) be the formula ∃ x ax 2 + bx + c = 0.
 
 ### T6. 公式性陈述 · PDF p.663-666 · `medium`
 
@@ -686,13 +698,13 @@ $$
 
 **中文导读：** 这是“The Complex Field”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For a second example, let φ(a, b, c, d) be the formula ∃ x ∃ y ∃ u ∃ v (xa + yc = 1 ∧ xb + yd = 0 ∧ ua + vc = 0 ∧ ub + vd = 1 ).
+> For a second example, let φ(a, b, c, d) be the formula ∃ x ∃ y ∃ u ∃ v (xa + yc = 1 ∧ xb + yd = 0 ∧ ua + vc = 0 ∧ ub + vd = 1).
 
 ### T8. 公式性陈述 · PDF p.663-666 · `medium`
 
 **中文导读：** 这是“The Complex Field”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The formula φ(a, b, c, d) is the obvious way of asserting that the matrix ( a b c d ) is invertible.
+> The formula φ(a, b, c, d) is the obvious way of asserting that the matrix (a b c d) is invertible.
 
 ### T9. 公式性陈述 · PDF p.663-666 · `medium`
 
@@ -722,13 +734,13 @@ $$
 
 **中文导读：** 这是“The Complex Field”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Tarski’s theorem tells us that there is a quantifier-free sentence ψ that is equivalent to φ in all algebraically closed fields of characteristic p .
+> Tarski’s theorem tells us that there is a quantifier-free sentence ψ that is equivalent to φ in all algebraically closed fields of characteristic p.
 
 ### T14. 定理 · PDF p.663-666 · `high`
 
 **中文导读：** 这是“The Complex Field”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg .
+> A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg.
 
 ### T15. 定理 · PDF p.663-666 · `high`
 
@@ -746,7 +758,7 @@ $$
 
 **中文导读：** 这是“The Complex Field”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If p is some prime bigger than m , then this proof shows that φ holds in algebraically closed fields of characteristic p , since all the sentences we used are true in such fields.
+> If p is some prime bigger than m, then this proof shows that φ holds in algebraically closed fields of characteristic p, since all the sentences we used are true in such fields.
 
 ### T18. 理论陈述 · PDF p.663-666 · `medium`
 
@@ -764,13 +776,13 @@ $$
 
 **中文导读：** 这是“The Complex Field”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The first step is a routine exercise: one shows that for each positive integer d there is a sentence φ d in L rng that expresses the fact that every injective polynomial map from F n to F n , with the n polynomials all of degree at most d , is surjective.
+> The first step is a routine exercise: one shows that for each positive integer d there is a sentence φ d in L rng that expresses the fact that every injective polynomial map from F n to F n, with the n polynomials all of degree at most d, is surjective.
 
 ### T21. 定理 · PDF p.663-666 · `high`
 
 **中文导读：** 这是“The Complex Field”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The equivalences in the previous theorem imply that it is enough to prove that the sentences φ d are true when F is the field F alg p , the algebraic closure of the IV.
+> The equivalences in the previous theorem imply that it is enough to prove that the sentences φ d are true when F is the field F alg p, the algebraic closure of the IV.
 
 ### T22. 理论陈述 · PDF p.663-666 · `medium`
 
@@ -782,13 +794,13 @@ $$
 
 **中文导读：** 这是“The Complex Field”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let F be a field, let K be a subfield of F , let ψ(v 1 , . . . , v n ) be a quantifier-free formula, and let a 1 , . . . , a n be elements of K .
+> Let F be a field, let K be a subfield of F, let ψ(v 1,..., v n) be a quantifier-free formula, and let a 1,..., a n be elements of K.
 
 ### T24. 理论陈述 · PDF p.663-666 · `medium`
 
 **中文导读：** 这是“The Complex Field”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We shall also write K[ X ] for the polynomial ring K[X 1 , . . . , X n ] and ¯ v for the n -tuple (v 1 , . . . , v n ) .) Proposition.
+> We shall also write K[X] for the polynomial ring K[X 1,..., X n] and ¯ v for the n -tuple (v 1,..., v n).) Proposition.
 
 
 ## 数学概念清单

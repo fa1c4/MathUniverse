@@ -21,13 +21,9 @@ objects:
 - isomorphism
 - not
 - every
-- count-
-- able
-- zero-
-- one law
-- Model Theory and Algebraic Geom-
-- etry. An Introduction to E. Hrushovski’s Proof of the Geo-
-- metric Mordell-Lang Conjecture
+- countable
+- zeroone law
+- Model Theory and Algebraic Geometry. An Introduction to E. Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture
 - Model Theory
 - 'Model Theory: An Introduction'
 - of Fields
@@ -60,13 +56,9 @@ keywords:
 - isomorphism
 - not
 - every
-- count-
-- able
-- zero-
-- one law
-- Model Theory and Algebraic Geom-
-- etry. An Introduction to E. Hrushovski’s Proof of the Geo-
-- metric Mordell-Lang Conjecture
+- countable
+- zeroone law
+- Model Theory and Algebraic Geometry. An Introduction to E. Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture
 - Model Theory
 - 'Model Theory: An Introduction'
 - of Fields
@@ -154,7 +146,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Random Graph：complete mathematical theory card
+# The Random Graph: complete mathematical theory card
 
 > 中文: **The Random Graph**
 
@@ -175,38 +167,38 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.668-670; confidence `medium`
 
-To decide whether we will have an edge between x and y (with x ̸= y ) we flip a coin, putting an edge there if and only if we get heads.
+To decide whether we will have an edge between x and y (with x ̸= y) we flip a coin, putting an edge there if and only if we get heads.
 
 ### D2. isomorphism
 
 - **Chinese term:** 同构
 - **Evidence:** PDF p.668-670; confidence `high`
 
-Recall that an isomorphism between G 1 and G 2 means a bijection f from the vertex set of G 1 to the vertex set of G 2 such that x is joined to y in G 1 if and only if f(x) is joined to f(y) in G 2 .
+Recall that an isomorphism between G 1 and G 2 means a bijection f from the vertex set of G 1 to the vertex set of G 2 such that x is joined to y in G 1 if and only if f(x) is joined to f(y) in G 2.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.668-670; confidence `medium`
 
-(The particular cases we use here are Φ 1 , 0 and Φ 0 , 1 .) It is tempting to continue finding images for a 2 , a 3 , and so on, in each case using the extension property to make sure that the images are joined to each other if and only if the original vertices are.
+(The particular cases we use here are Φ 1, 0 and Φ 0, 1.) It is tempting to continue finding images for a 2, a 3, and so on, in each case using the extension property to make sure that the images are joined to each other if and only if the original vertices are.
 
 ### D4. one law
 
 - **Chinese term:** 一个law
 - **Evidence:** PDF p.668-670; confidence `high`
 
-The following result is called a zeroone law .
+The following result is called a zeroone law.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.668 · `high`
 
 $$
-x ̸= y
+x \ne y
 $$
 
 - **Source transcription:** `x ̸= y`
@@ -235,9 +227,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.668 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Phi _{0 , 1} .)
-$$
+```
 
 - **Source transcription:** `Φ0,1.)`
 - **Context:** we use here are Φ1,0 and Φ0,1.)
@@ -245,9 +239,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.668 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = L(∼)
-$$
+```
 
 - **Source transcription:** `= L(∼)`
 - **Context:** retic way. Let Lg = L(∼), where “∼” is a binary relation
@@ -276,7 +272,7 @@ $$
 ### F8. equation-or-identity · PDF p.668 · `high`
 
 $$
-x_{i} ̸= y_{j} \to \exists z
+x_{i} \ne y_{j} \to \exists z
 $$
 
 - **Source transcription:** `xi ̸= yj →∃z`
@@ -290,7 +286,7 @@ $$
 $$
 
 - **Source transcription:** `¬(yi ∼z)`
-- **Context:** xi ̸= yj →∃z xi ∼z . ∧
+- **Context:** xi ̸= yj →∃z xi ∼z. ∧
 - **Transcription note:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.668 · `high`
@@ -316,11 +312,11 @@ $$
 ### F12. probability · PDF p.669 · `medium`
 
 $$
-{1, 2, . . . , N}
+{1, 2,..., N}
 $$
 
-- **Source transcription:** `{1, 2, . . . , N}`
-- **Context:** tices {1, 2, . . . , N}. We consider the probability measure
+- **Source transcription:** `{1, 2,..., N}`
+- **Context:** tices {1, 2,..., N}. We consider the probability measure
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F13. probability · PDF p.669 · `high`
@@ -345,9 +341,11 @@ $$
 
 ### F15. inequality · PDF p.669 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Phi _{n,m} with n, m \le M.
-$$
+```
 
 - **Source transcription:** `Φn,m with n, m ⩽M.`
 - **Context:** if N is sufficiently large, then with very high probability a random graph on N vertices satisfies all the axioms This observation allows us to use the theory T to get a good understanding of the asymptotic properties of
@@ -368,7 +366,7 @@ $$
 
 ### T1. Theory statement · PDF p.668-670 · `medium`
 
-The argument above shows that with probability 1 the random graphs we constructed are models of T .
+The argument above shows that with probability 1 the random graphs we constructed are models of T.
 
 ### T2. Theorem · PDF p.668-670 · `high`
 
@@ -376,7 +374,7 @@ This will be an immediate consequence of the following theorem.
 
 ### T3. Theorem · PDF p.668-670 · `high`
 
-To prove this, one first applies a slight strengthening of the compactness theorem, which allows one to conclude that if the result is false then there are countable models G 1 and G 2 of T such that φ is true in G 1 and ¬ φ is true in G 2 .
+To prove this, one first applies a slight strengthening of the compactness theorem, which allows one to conclude that if the result is false then there are countable models G 1 and G 2 of T such that φ is true in G 1 and ¬ φ is true in G 2.
 
 ### T4. Theorem · PDF p.668-670 · `high`
 
@@ -384,27 +382,27 @@ But this shows that G 1 and G 2 are not isomorphic, and therefore directly contr
 
 ### T5. Theorem · PDF p.668-670 · `high`
 
-By the completeness theorem, one or other of the statements has a proof, so we will eventually find either a proof of φ or a proof of ¬ φ .
+By the completeness theorem, one or other of the statements has a proof, so we will eventually find either a proof of φ or a proof of ¬ φ.
 
 ### T6. Axiom · PDF p.668-670 · `high`
 
-An easy variant of the argument for infinite graphs shows that for each extension axiom Φ n,m , the probability p N (Φ n,m ) tends to 1.
+An easy variant of the argument for infinite graphs shows that for each extension axiom Φ n,m, the probability p N (Φ n,m) tends to 1.
 
 ### T7. Theory statement · PDF p.668-670 · `high`
 
-The following result is called a zeroone law .
+The following result is called a zeroone law.
 
 ### T8. Theorem · PDF p.668-670 · `high`
 
-In the first case, by the completeness theorem there must be a proof of φ from T .
+In the first case, by the completeness theorem there must be a proof of φ from T.
 
 ### T9. Theory statement · PDF p.668-670 · `medium`
 
-The same argument holds if ¬ φ is true in every model of T and shows that p N ( ¬ φ) tends to 1, which implies that p N (φ) tends to 0.
+The same argument holds if ¬ φ is true in every model of T and shows that p N (¬ φ) tends to 1, which implies that p N (φ) tends to 0.
 
 ### T10. Theorem · PDF p.668-670 · `high`
 
-Combining this simple observation with the theorem we can deduce that the property “contains at least as many edges as nonedges” cannot be expressed by a first-order formula in L g .
+Combining this simple observation with the theorem we can deduce that the property “contains at least as many edges as nonedges” cannot be expressed by a first-order formula in L g.
 
 ### T11. Conjecture · PDF p.668-670 · `high`
 
@@ -412,7 +410,7 @@ Hrushovski used these ideas to give a model-theoretic proof of the Mordell-Lang 
 
 ### T12. Conjecture · PDF p.668-670 · `high`
 
-Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture .
+Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture.
 
 
 ## Mathematical concept inventory

@@ -115,7 +115,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Least Area：complete mathematical theory card
+# Least Area: complete mathematical theory card
 
 > 中文: **Least Area**
 
@@ -136,19 +136,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 含义曲率
 - **Evidence:** PDF p.335; confidence `medium`
 
-The left-hand side turns out to be a formula for (twice) the mean curvature of the graph of u 0 .
+The left-hand side turns out to be a formula for (twice) the mean curvature of the graph of u 0.
 
 ### D2. zero mean curvature everywhere
 
 - **Chinese term:** zero 含义曲率 everywhere
 - **Evidence:** PDF p.335; confidence `medium`
 
-Consequently, we have shown that a minimal surface has zero mean curvature everywhere .
+Consequently, we have shown that a minimal surface has zero mean curvature everywhere.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.335 · `high`
 
@@ -185,7 +185,7 @@ $$
 
 ### T1. Formula / identity · PDF p.335 · `medium`
 
-The left-hand side turns out to be a formula for (twice) the mean curvature of the graph of u 0 .
+The left-hand side turns out to be a formula for (twice) the mean curvature of the graph of u 0.
 
 
 ## Mathematical concept inventory

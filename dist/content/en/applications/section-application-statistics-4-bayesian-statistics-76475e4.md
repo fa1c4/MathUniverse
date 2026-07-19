@@ -120,7 +120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Bayesian Statistics：complete mathematical theory card
+# Bayesian Statistics: complete mathematical theory card
 
 > 中文: **Bayesian Statistics**
 
@@ -141,7 +141,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** prior 概率分布
 - **Evidence:** PDF p.943; confidence `medium`
 
-This is known as a prior probability distribution π(θ) , which gives different weights to different values of the parameter θ .
+This is known as a prior probability distribution π(θ), which gives different weights to different values of the parameter θ.
 
 ### D2. posterior distribution
 
@@ -153,7 +153,7 @@ The mean value of θ with respect to the posterior distribution π(θ | x) gives
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.943 · `medium`
 
@@ -167,9 +167,11 @@ $$
 
 ### F2. probability · PDF p.943 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta ^_{Bayes} (x) = \theta \pi (\theta |x).
-$$
+```
 
 - **Source transcription:** `θ^Bayes(x) =θ π(θ|x).`
 - **Context:** of θ with respect to the posterior distribution π(θ|x) gives a Bayes estimator: For the squared-error loss function, all Bayes estimators are admissible, and, in the converse direction, any
@@ -180,7 +182,7 @@ $$
 
 ### T1. Theorem · PDF p.943 · `high`
 
-Once the prior distribution π(θ) has been specified, the observation x and Bayes’s theorem combine to give a posterior distribution for θ , here denoted π(θ | x) .
+Once the prior distribution π(θ) has been specified, the observation x and Bayes’s theorem combine to give a posterior distribution for θ, here denoted π(θ | x).
 
 
 ## Mathematical concept inventory

@@ -22,8 +22,7 @@ objects:
 - supercompact cardinal
 - uncountable
 - countable
-- singular cardinal hypoth-
-- esis
+- singular cardinal hypothesis
 - If
 - for all
 - finite
@@ -56,8 +55,7 @@ keywords:
 - supercompact cardinal
 - uncountable
 - countable
-- singular cardinal hypoth-
-- esis
+- singular cardinal hypothesis
 - If
 - for all
 - finite
@@ -128,7 +126,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Cardinal Arithmetic：complete mathematical theory card
+# Cardinal Arithmetic: complete mathematical theory card
 
 > 中文: **Cardinal Arithmetic**
 
@@ -149,25 +147,27 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.652-653; confidence `medium`
 
-The GCH, which, as we saw, holds in the constructible universe L , states precisely that 2 κ has the least possible value, namely, the least cardinal greater than κ , usually denoted by κ + .
+The GCH, which, as we saw, holds in the constructible universe L, states precisely that 2 κ has the least possible value, namely, the least cardinal greater than κ, usually denoted by κ +.
 
 ### D2. singular
 
 - **Chinese term:** singular
 - **Evidence:** PDF p.652-653; confidence `medium`
 
-Nonregular cardinals are called singular .
+Nonregular cardinals are called singular.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{\kappa} F(\kappa )
-$$
+```
 
 - **Source transcription:** `κ= F(κ)`
 - **Context:** ing extension of L in which 2κ= F(κ), for all regu-
@@ -185,9 +185,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \aleph _{7}^{\aleph 0}
-$$
+```
 
 - **Source transcription:** `ℵ0= ℵ7`
 - **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -195,9 +197,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \aleph _{20}^{\aleph 2}
-$$
+```
 
 - **Source transcription:** `ℵ2= ℵ20`
 - **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -205,9 +209,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \aleph _{101}^{\aleph 3} ,
-$$
+```
 
 - **Source transcription:** `ℵ3= ℵ101,`
 - **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -215,9 +221,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \aleph _{20}^{\aleph 1}
-$$
+```
 
 - **Source transcription:** `ℵ1= ℵ20`
 - **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -265,9 +273,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{\kappa} \kappa ^{+}
-$$
+```
 
 - **Source transcription:** `κ= κ+`
 - **Context:** 2α= α+for all α < κ, then 2κ= κ+. That is, if the

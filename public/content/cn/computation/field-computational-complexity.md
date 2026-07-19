@@ -891,7 +891,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If N is composite, then it has a factor between √ 2 and N , so it is prime if and only if the answer to all these questions is no.
+> If N is composite, then it has a factor between √ 2 and N, so it is prime if and only if the answer to all these questions is no.
 
 ### D2. simple steps
 
@@ -902,7 +902,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There is also a third, more subtle, condition, which goes to the heart of what is meant by the word “algorithm.” It is that it should consist of simple steps .
+> There is also a third, more subtle, condition, which goes to the heart of what is meant by the word “algorithm.” It is that it should consist of simple steps.
 
 ### D3. nontrivial
 
@@ -946,7 +946,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To be precise, we consider the set of all finite sequences of 0s and 1s, and we call this set I .
+> To be precise, we consider the set of all finite sequences of 0s and 1s, and we call this set I.
 
 ### D7. computes
 
@@ -957,7 +957,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If M is the Turing machine and f M is the corresponding function, then we say that M computes f M .
+> If M is the Turing machine and f M is the corresponding function, then we say that M computes f M.
 
 ### D8. computable
 
@@ -968,7 +968,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that f is computable if this is possible: that is, if there exists a Turing machine M such that the corresponding function f M is equal to f .
+> We say that f is computable if this is possible: that is, if there exists a Turing machine M such that the corresponding function f M is equal to f.
 
 ### D9. 问题 instance的tion
 
@@ -979,7 +979,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I , we say that y is a valid solution of problem instance x if xRy .
+> We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I, we say that y is a valid solution of problem instance x if xRy.
 
 ### D10. nontrivial
 
@@ -990,7 +990,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This notation means that x is related to y in the way specified by R ; another common notation for the same thing is (x, y) ∈ R .) For example, we might let x and y be binary expansions of positive integers N and K , respectively, and say that xRy if and only if N is a composite number and K is a nontrivial factor of N .
+> (This notation means that x is related to y in the way specified by R; another common notation for the same thing is (x, y) ∈ R.) For example, we might let x and y be binary expansions of positive integers N and K, respectively, and say that xRy if and only if N is a composite number and K is a nontrivial factor of N.
 
 ### D11. solves 搜索问题
 
@@ -1001,7 +1001,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Informally, this search problem would be, “Find a nontrivial factor of N .” If M is an algorithm that computes a certain function f M : I → I , then we say that M solves the search problem R if f M (x) is a valid solution of x for every problem instance x that has a solution.
+> Informally, this search problem would be, “Find a nontrivial factor of N.” If M is an algorithm that computes a certain function f M : I → I, then we say that M solves the search problem R if f M (x) is a valid solution of x for every problem instance x that has a solution.
 
 ### D12. 问题
 
@@ -1045,7 +1045,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> When do we say that a machine M solves the decision problem S ?
+> When do we say that a machine M solves the decision problem S?
 
 ### D16. solves 问题
 
@@ -1056,7 +1056,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, we say that M solves the problem S if the associated function f M is a function from I to the set { 0 , 1 } such that f M (x) = 1 whenever x ∈ S and f M (x) = 0 otherwise.
+> That is, we say that M solves the problem S if the associated function f M is a function from I to the set {0, 1} such that f M (x) = 1 whenever x ∈ S and f M (x) = 0 otherwise.
 
 ### D17. 复杂性
 
@@ -1111,7 +1111,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If T : N → N is some integer function, we say that the task has complexity at most T if there is an algorithm M that solves the task such that T M ⩽ T (i.e., T M (n) ⩽ T(n) for every n ).
+> If T : N → N is some integer function, we say that the task has complexity at most T if there is an algorithm M that solves the task such that T M ⩽ T (i.e., T M (n) ⩽ T(n) for every n).
 
 ### D22. 多项式 time中的terminates
 
@@ -1122,7 +1122,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If M is an algorithm, then we regard it as efficient if and only if it terminates in polynomial time .
+> If M is an algorithm, then we regard it as efficient if and only if it terminates in polynomial time.
 
 ### D23. case 复杂性
 
@@ -1133,7 +1133,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that there are constants c and k such that the worst-case complexity T M always satisfies the inequality T M (n) ⩽ cn k .
+> This means that there are constants c and k such that the worst-case complexity T M always satisfies the inequality T M (n) ⩽ cn k.
 
 ### D24. 多项式 time
 
@@ -1144,7 +1144,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A decision problem S ⊆ I is solvable in polynomial time if there is a Turing machine M , terminating in polynomial time, such that M(x) = 1 if and only if x ∈ S .
+> A decision problem S ⊆ I is solvable in polynomial time if there is a Turing machine M, terminating in polynomial time, such that M(x) = 1 if and only if x ∈ S.
 
 ### D25. exponential
 
@@ -1166,7 +1166,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such a proof consists of a factor of N , and is easy to check that this proof is correct.
+> Such a proof consists of a factor of N, and is easy to check that this proof is correct.
 
 ### D27. such 该
 
@@ -1177,18 +1177,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (ii) x belongs to S if and only if there is some y such that (x, y) belongs to R .
+> (ii) x belongs to S if and only if there is some y such that (x, y) belongs to R.
 
 ### D28. 证明
 
 - **英文术语:** proof
 - **证据位置:** PDF p.598-627; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“证明”： such a y exists, it is called a proof (or witness ) of the fact that x belongs to S 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“证明”： such a y exists, it is called a proof (or witness) of the fact that x belongs to S 。
 
 **原文严谨表述：**
 
-> When such a y exists, it is called a proof (or witness ) of the fact that x belongs to S .
+> When such a y exists, it is called a proof (or witness) of the fact that x belongs to S.
 
 ### D29. verification procedure
 
@@ -1199,18 +1199,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The polynomialtime algorithm for determining whether a pair (x, y) belongs to R is called a verification procedure for determining whether x belongs to S .
+> The polynomialtime algorithm for determining whether a pair (x, y) belongs to R is called a verification procedure for determining whether x belongs to S.
 
 ### D30. such 该
 
 - **英文术语:** such that
 - **证据位置:** PDF p.598-627; confidence `medium`
 
-**中文结构化表述：** such 该 的充要条件为：there is an integer a < p such that a p - 1 ≡ 1 (mod p ) and a r ̸≡ 1 whenever r is a factor of p - 1。
+**中文结构化表述：** such 该 的充要条件为：there is an integer a < p such that a p - 1 ≡ 1 (mod p) and a r ̸≡ 1 whenever r is a factor of p - 1。
 
 **原文严谨表述：**
 
-> To prove this, one uses the following fact from elementary number theory: p is prime if and only if there is an integer a < p such that a p - 1 ≡ 1 (mod p ) and a r ̸≡ 1 whenever r is a factor of p - 1.
+> To prove this, one uses the following fact from elementary number theory: p is prime if and only if there is an integer a < p such that a p - 1 ≡ 1 (mod p) and a r ̸≡ 1 whenever r is a factor of p - 1.
 
 ### D31. spective
 
@@ -1243,7 +1243,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call our choice of truth values for p , q , and r a satisfying assignment for the formula, and we say that the formula is satisfiable .
+> We call our choice of truth values for p, q, and r a satisfying assignment for the formula, and we say that the formula is satisfiable.
 
 ### D34. propositions
 
@@ -1254,7 +1254,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In their turn, these subformulas were disjunctions of propositions or their negations, which are called literals .
+> In their turn, these subformulas were disjunctions of propositions or their negations, which are called literals.
 
 ### D35. clauses 该 contain 在多数三 literals的conjunction
 
@@ -1265,7 +1265,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The conjunction of some formulas φ 1 , . . . , φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k .) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
+> (The conjunction of some formulas φ 1,..., φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k.) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
 
 ### D36. conjunction
 
@@ -1287,7 +1287,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that S is polynomial-time reducible to T if there exists a polynomial-time computable function h : I → I such that x ∈ S if and only if h(x) ∈ T .
+> We say that S is polynomial-time reducible to T if there exists a polynomial-time computable function h : I → I such that x ∈ S if and only if h(x) ∈ T.
 
 ### D38. directed cycle
 
@@ -1298,7 +1298,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If a directed graph G has no directed cycle, then it is called acyclic .
+> If a directed graph G has no directed cycle, then it is called acyclic.
 
 ### D39. spective
 
@@ -1309,7 +1309,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These are called inputs and outputs , respectively.
+> These are called inputs and outputs, respectively.
 
 ### D40. cessor
 
@@ -1320,7 +1320,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If u and v are vertices of a DAG and there is an edge from u to v , then we say that u is a predecessor of v .
+> If u and v are vertices of a DAG and there is an edge from u to v, then we say that u is a predecessor of v.
 
 ### D41. 与gate
 
@@ -1353,7 +1353,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Finally, v is a NOT gate if it has exactly one predecessor u , and v takes the value 1 if and only if u takes the value 0.
+> Finally, v is a NOT gate if it has exactly one predecessor u, and v takes the value 1 if and only if u takes the value 0.
 
 ### D44. complete basis
 
@@ -1364,7 +1364,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Thus, we say that AND, OR, and NOT gates, or more briefly “ ∧ ”, “ ∨ ”, and “ ¬ ”, form a complete basis .
+> Thus, we say that AND, OR, and NOT gates, or more briefly “ ∧ ”, “ ∨ ”, and “ ¬ ”, form a complete basis.
 
 ### D45. 问题
 
@@ -1386,7 +1386,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This can be coded as a function f from I to { 0 , 1 } , with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
+> This can be coded as a function f from I to {0, 1}, with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
 
 ### D47. circuits
 
@@ -1408,7 +1408,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such families are called nonuniform .
+> Such families are called nonuniform.
 
 ### D49. polynomial-time
 
@@ -1430,7 +1430,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, we cannot prove such hardness for any explicit function f , where “explicit” means that we place some algorithmic restriction on f , such as belonging to NP or EXP .
+> That is, we cannot prove such hardness for any explicit function f, where “explicit” means that we place some algorithmic restriction on f, such as belonging to NP or EXP.
 
 ### D51. such 该
 
@@ -1452,7 +1452,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Boolean functions with this property are called monotone .
+> Boolean functions with this property are called monotone.
 
 ### D53. tone circuit
 
@@ -1463,7 +1463,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A circuit that uses just “ ∧ ” and “ ∨ ” is called a monotone circuit .
+> A circuit that uses just “ ∧ ” and “ ∨ ” is called a monotone circuit.
 
 ### D54. 数
 
@@ -1474,7 +1474,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, let PAR (x) (for “parity”) equal 1 if and only if the binary string has an odd number of 1s, and let MAJ (x) (for “majority”) equal 1 if and only if there are more 1s than 0s in x .
+> For example, let PAR (x) (for “parity”) equal 1 if and only if the binary string has an odd number of 1s, and let MAJ (x) (for “majority”) equal 1 if and only if there are more 1s than 0s in x.
 
 ### D55. 计算
 
@@ -1507,7 +1507,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′ .
+> It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′.
 
 ### D58. 函数
 
@@ -1529,7 +1529,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One restricted type of reduction that makes sense in this algebraic context is called projection .
+> One restricted type of reduction that makes sense in this algebraic context is called projection.
 
 ### D60. the
 
@@ -1551,18 +1551,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A ( propositional ) proof system is a polynomial-time Turing machine M with the property that T is a tautology if and only if there exists a (“ proof ”) π such that M(π, T) = 1.
+> A (propositional) proof system is a polynomial-time Turing machine M with the property that T is a tautology if and only if there exists a (“ proof ”) π such that M(π, T) = 1.
 
 ### D62. able
 
 - **英文术语:** able
 - **证据位置:** PDF p.598-627; confidence `medium`
 
-**中文结构化表述：** able 的充要条件为：π is a list of all binary strings of length n , and for each such string σ we have T(σ) = 1。
+**中文结构化表述：** able 的充要条件为：π is a list of all binary strings of length n, and for each such string σ we have T(σ) = 1。
 
 **原文严谨表述：**
 
-> A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n , and for each such string σ we have T(σ) = 1.
+> A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n, and for each such string σ we have T(σ) = 1.
 
 ### D63. 复杂性
 
@@ -1584,7 +1584,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It follows quite easily from the NP-completeness of SAT , the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
+> It follows quite easily from the NP-completeness of SAT, the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
 
 ### D65. 证明系统
 
@@ -1595,7 +1595,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There exists a proof system M such that L M is polynomial if and only if NP = co NP .
+> There exists a proof system M such that L M is polynomial if and only if NP = co NP.
 
 ### D66. 证明
 
@@ -1639,7 +1639,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The most widely studied system is called resolution .
+> The most widely studied system is called resolution.
 
 ### D70. 证明系统
 
@@ -1694,7 +1694,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Algorithms that convert imperfect randomness into a stream of almost completely independent and unbiased bits are called randomness extractors , and near optimal ones have been constructed.
+> Algorithms that convert imperfect randomness into a stream of almost completely independent and unbiased bits are called randomness extractors, and near optimal ones have been constructed.
 
 ### D75. the
 
@@ -1705,7 +1705,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A simple solution consists of tossing the coin twice, outputting 1 if the result is Heads followed by Tails and 0 if the result is Tails followed by Heads , and otherwise continuing to the next attempt.
+> A simple solution consists of tossing the coin twice, outputting 1 if the result is Heads followed by Tails and 0 if the result is Tails followed by Heads, and otherwise continuing to the next attempt.
 
 ### D76. 数
 
@@ -1716,7 +1716,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here a good solution consists of tossing all coins and outputting the parity of the number of Heads .
+> Here a good solution consists of tossing all coins and outputting the parity of the number of Heads.
 
 ### D77. 随机
 
@@ -1738,7 +1738,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In that case, we say that P n is pseudorandom .
+> In that case, we say that P n is pseudorandom.
 
 ### D79. pseudorandom generator
 
@@ -1749,18 +1749,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If this distribution is pseudorandom, then φ is called a pseudorandom generator .
+> If this distribution is pseudorandom, then φ is called a pseudorandom generator.
 
 ### D80. stretch measure
 
 - **英文术语:** stretch measure
 - **证据位置:** PDF p.598-627; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“stretch measure”： the generator stretches m -bit long seeds into strings of length n = ℓ(m) , then we call the function ℓ the stretch measure of the generator。
+**中文结构化表述：** 当满足以下条件时，称该对象为“stretch measure”： the generator stretches m -bit long seeds into strings of length n = ℓ(m), then we call the function ℓ the stretch measure of the generator。
 
 **原文严谨表述：**
 
-> The random string x is called the seed , and if the generator stretches m -bit long seeds into strings of length n = ℓ(m) , then we call the function ℓ the stretch measure of the generator.
+> The random string x is called the seed, and if the generator stretches m -bit long seeds into strings of length n = ℓ(m), then we call the function ℓ the stretch measure of the generator.
 
 ### D81. pseudorandom generator
 
@@ -1809,7 +1809,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.600 · `high`
 
@@ -1914,7 +1914,7 @@ $$
 ### F11. equation-or-identity · PDF p.601 · `high`
 
 $$
-f_{M} (x) = 1 whenever x \in S and f_{M} (x) = 0
+f_{M} (x) = 1 \text{\text{whenever}} x \in S \text{and} f_{M} (x) = 0
 $$
 
 - **原始转写:** `fM(x) = 1 whenever x ∈S and fM(x) = 0`
@@ -1963,9 +1963,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.602 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n).
-$$
+```
 
 - **原始转写:** `n).`
 - **英文上下文:** an algorithm M that solves the task such that TM ⩽T efficient algorithms. Understanding it is the major goal of computational complexity theory. Here is a formal If you want to show that a computational task is not
@@ -2003,9 +2005,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.602 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M(x) =
-$$
+```
 
 - **原始转写:** `M(x) =`
 - **英文上下文:** nating in polynomial time, such that M(x) = 1 if and
@@ -2043,9 +2047,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.603 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M(N, K) =
-$$
+```
 
 - **原始转写:** `M(N, K) =`
 - **英文上下文:** wise. If N is prime, then M(N, K) = 0 for every K, while
@@ -2053,9 +2059,11 @@ $$
 
 ### F25. definition · PDF p.604 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 NP^{1}).
-$$
+```
 
 - **原始转写:** `NP1).`
 - **英文上下文:** Definition (the complexity class NP1). A decision
@@ -2074,7 +2082,7 @@ $$
 ### F27. mathematical-expression · PDF p.604 · `high`
 
 $$
-p(|x|) whenever (x, y) \in R.
+p(|x|) \text{\text{whenever}} (x, y) \in R.
 $$
 
 - **原始转写:** `p(|x|) whenever (x, y) ∈R.`
@@ -2104,18 +2112,20 @@ $$
 ### F30. mathematical-expression · PDF p.605 · `medium`
 
 $$
-(p ∨q ∨r)¯ ∧( ¯p ∨q) ∧(p ∨q¯ ∨r) ∧( ¯p ∨r).
+(p \lor q \lor r)¯ \land ( ¯p \lor q) \land (p \lor q¯ \lor r) \land ( ¯p \lor r).
 $$
 
-- **原始转写:** `(p ∨q ∨r)¯ ∧( ¯p ∨q) ∧(p ∨q¯ ∨r) ∧( ¯p ∨r).`
+- **原始转写:** `(p ∨q ∨r)¯ ∧(¯p ∨q) ∧(p ∨q¯ ∨r) ∧(¯p ∨r).`
 - **英文上下文:** First, here is a famous problem in NP, called SAT. Consider the logical formula Here, p, q, and r are propositions, each of which can be true or false. The symbols “∨” and “∧” stand for OR
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F31. mathematical-expression · PDF p.605 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 their disjunction is \phi _{1} ∨\cdot \cdot \cdot ∨\phi _{k}.) \phi ^{1} ∧\cdot \cdot \cdot ∧\phi ^{k} and
-$$
+```
 
 - **原始转写:** `their disjunction is φ1 ∨· · · ∨φk.) φ1 ∧· · · ∧φk and`
 - **英文上下文:** mulas were disjunctions of propositions or their negations, which are called literals. (The conjunction of some 3SAT: given a propositional formula that consists of a conjunction of clauses that contain at most three literals
@@ -2124,7 +2134,7 @@ $$
 ### F32. mathematical-expression · PDF p.605 · `high`
 
 $$
-a^{r} ̸\equiv
+a^{r} \not\equiv
 $$
 
 - **原始转写:** `ar̸≡`
@@ -2204,10 +2214,10 @@ $$
 ### F40. equation-or-identity · PDF p.608 · `high`
 
 $$
-{0, 1}-string x = (x_{1}, . . . , x_{n})
+{0, 1}-string x = (x_{1},..., x_{n})
 $$
 
-- **原始转写:** `{0, 1}-string x = (x1, . . . , xn)`
+- **原始转写:** `{0, 1}-string x = (x1,..., xn)`
 - **英文上下文:** it a function f from In to Im as follows. Given a different from the time taken by the Turing machine. This provides us with a potential method of proving take the value xi. Then use the gates of the circuit to
 - **转写说明:** clean mathematical typography
 
@@ -2224,11 +2234,11 @@ $$
 ### F42. equation-or-identity · PDF p.608 · `high`
 
 $$
-y_{1}, . . . , y_{m} , then f(x_{1}, . . . , x_{n}) = (y_{1}, . . . , y_{m} ).
+y_{1},..., y_{m}, \text{then} f(x_{1},..., x_{n}) = (y_{1},..., y_{m} ).
 $$
 
-- **原始转写:** `y1, . . . , ym, then f(x1, . . . , xn) = (y1, . . . , ym).`
-- **英文上下文:** find the values at the outputs v1, . . . , vm. If these are can prove that S(fn) grows very rapidly with n, then we have proved that the Turing complexity of f is very It is not hard to prove that any function from In to
+- **原始转写:** `y1,..., ym, then f(x1,..., xn) = (y1,..., ym).`
+- **英文上下文:** find the values at the outputs v1,..., vm. If these are can prove that S(fn) grows very rapidly with n, then we have proved that the Turing complexity of f is very It is not hard to prove that any function from In to
 - **转写说明:** clean mathematical typography
 
 ### F43. mathematical-expression · PDF p.608 · `medium`
@@ -2253,9 +2263,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.608 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \to {_{n}0, 1}
-$$
+```
 
 - **原始转写:** `n →{0, 1}`
 - **英文上下文:** then we obtain a function fn : In →{0, 1}, and we can
@@ -2284,11 +2296,11 @@ $$
 ### F48. definition · PDF p.608 · `high`
 
 $$
-(f_{1}, f_{2}, . . . )
+(f_{1}, f_{2},... )
 $$
 
-- **原始转写:** `(f1, f2, . . . )`
-- **英文上下文:** (f1, f2, . . . ), let us define S(f) to be the function that
+- **原始转写:** `(f1, f2,...)`
+- **英文上下文:** (f1, f2,...), let us define S(f) to be the function that
 - **转写说明:** clean mathematical typography
 
 ### F49. definition · PDF p.608 · `high`
@@ -2298,7 +2310,7 @@ n to S(f_{n}).
 $$
 
 - **原始转写:** `n to S(fn).`
-- **英文上下文:** (f1, f2, . . . ), let us define S(f) to be the function that is false then “the polynomial-time hierarchy collapses.” Roughly speaking, this means that a whole system of This is an important definition because of the fol-
+- **英文上下文:** (f1, f2,...), let us define S(f) to be the function that is false then “the polynomial-time hierarchy collapses.” Roughly speaking, this means that a whole system of This is an important definition because of the fol-
 - **转写说明:** clean mathematical typography
 
 ### F50. inequality · PDF p.609 · `high`
@@ -2344,7 +2356,7 @@ $$
 ### F54. mathematical-expression · PDF p.611 · `high`
 
 $$
-(\neg x_{1} ∧x_{2}) ∨(x_{1} ∧\neg x_{2}).
+(\neg x_{1} \land x_{2}) \lor (x_{1} \land \neg x_{2}).
 $$
 
 - **原始转写:** `(¬x1 ∧x2) ∨(x1 ∧¬x2).`
@@ -2354,21 +2366,21 @@ $$
 ### F55. mathematical-expression · PDF p.611 · `high`
 
 $$
-(x_{1}, . . . , x_{2 n} )
+(x_{1},..., x_{2 n} )
 $$
 
-- **原始转写:** `(x1, . . . , x2n)`
-- **英文上下文:** is, by using the fact that PAR(x1, . . . , x2n) is equal to
+- **原始转写:** `(x1,..., x2n)`
+- **英文上下文:** is, by using the fact that PAR(x1,..., x2n) is equal to
 - **转写说明:** clean mathematical typography
 
 ### F56. mathematical-expression · PDF p.611 · `high`
 
 $$
-(PAR(x_{1}, . . . , x_{n}), PAR(x_{n + 1} , . . . , x_{2 n} ))
+(PAR(x_{1},..., x_{n}), PAR(x_{n + 1},..., x_{2 n} ))
 $$
 
-- **原始转写:** `(PAR(x1, . . . , xn), PAR(xn+1, . . . , x2n))`
-- **英文上下文:** By recursively using the above formula for PAR, that is, by using the fact that PAR(x1, . . . , x2n) is equal to formula for the parity of n variables that has size n2. Given the fact that PAR has a simple circuit of linear
+- **原始转写:** `(PAR(x1,..., xn), PAR(xn+1,..., x2n))`
+- **英文上下文:** By recursively using the above formula for PAR, that is, by using the fact that PAR(x1,..., x2n) is equal to formula for the parity of n variables that has size n2. Given the fact that PAR has a simple circuit of linear
 - **转写说明:** clean mathematical typography
 
 ### F57. mathematical-expression · PDF p.611 · `high`
@@ -2393,9 +2405,11 @@ $$
 
 ### F59. mathematical-expression · PDF p.611 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b^{2} -4ac)/2a
-$$
+```
 
 - **原始转写:** `b2-4ac)/2a`
 - **英文上下文:** b2-4ac)/2a. This is an arithmetic formula. In
@@ -2403,9 +2417,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.611 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-b +
-$$
+```
 
 - **原始转写:** `(-b +`
 - **英文上下文:** √ b2-4ac)/2a. This is an arithmetic formula. In Boolean formulas the logical operations “¬”, “∧”, “∨” IV.
@@ -2423,9 +2439,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.612 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (y) =
-$$
+```
 
 - **原始转写:** `f (y) =`
 - **英文上下文:** f (x) = 0 and f (y) = 1. If f is not monotone, then one
@@ -2433,9 +2451,11 @@ $$
 
 ### F63. equation-or-identity · PDF p.612 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) =
-$$
+```
 
 - **原始转写:** `f (x) =`
 - **英文上下文:** f (x) = 0 and f (y) = 1. If f is not monotone, then one
@@ -2493,9 +2513,11 @@ $$
 
 ### F69. equation-or-identity · PDF p.613 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p_{d}(x) =
-$$
+```
 
 - **原始转写:** `pd(x) =`
 - **英文上下文:** Two concrete examples are illuminating. Let pd(x) =
@@ -2504,7 +2526,7 @@ $$
 ### F70. equation-or-identity · PDF p.613 · `high`
 
 $$
-x^{d}, and q_{d}(x) = (x + 1)(x + 2) \cdot \cdot \cdot (x + d)
+x^{d}, \text{and} q_{d}(x) = (x + 1)(x + 2) \cdot \cdot \cdot (x + d)
 $$
 
 - **原始转写:** `xd, and qd(x) = (x + 1)(x + 2) · · · (x + d)`
@@ -2584,7 +2606,7 @@ $$
 ### F78. equation-or-identity · PDF p.614 · `high`
 
 $$
-M = 3^{m} ,
+M = 3^{m},
 $$
 
 - **原始转写:** `M = 3m,`
@@ -2644,7 +2666,7 @@ $$
 ### F84. inequality · PDF p.614 · `high`
 
 $$
-S_{F}(MM) \le cn^{1 . 19} .
+S_{F}(MM) \le cn^{1. 19}.
 $$
 
 - **原始转写:** `SF(MM) ⩽cn1.19.`
@@ -2653,9 +2675,11 @@ $$
 
 ### F85. equation-or-identity · PDF p.615 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{ij} =
-$$
+```
 
 - **原始转写:** `xij =`
 - **英文上下文:** pret xij = 1 to mean that the ith pigeon is placed
@@ -2664,7 +2688,7 @@ $$
 ### F86. mathematical-expression · PDF p.615 · `high`
 
 $$
-i \ne i^{′}
+i \ne i^{\\text{prime}}
 $$
 
 - **原始转写:** `i ≠i′`
@@ -2674,7 +2698,7 @@ $$
 ### F87. equation-or-identity · PDF p.615 · `high`
 
 $$
-x_{ij} = x_{i ′ j} = 1.^{5}
+x_{ij} = x_{i \\text{prime} j} = 1.^{5}
 $$
 
 - **原始转写:** `xij = xi′j = 1.5`
@@ -2694,7 +2718,7 @@ $$
 ### F89. equation-or-identity · PDF p.615 · `high`
 
 $$
-M(\pi , T) = 1.^{7}
+M(\pi, T) = 1.^{7}
 $$
 
 - **原始转写:** `M(π, T) = 1.7`
@@ -2703,9 +2727,11 @@ $$
 
 ### F90. equation-or-identity · PDF p.615 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\pi , T) =
-$$
+```
 
 - **原始转写:** `(π, T) =`
 - **英文上下文:** MTT(π, T) = 1 if and only if π is a list of all binary
@@ -2733,9 +2759,11 @@ $$
 
 ### F93. equation-or-identity · PDF p.616 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M(\pi , T) =
-$$
+```
 
 - **原始转写:** `M(π, T) =`
 - **英文上下文:** that M(π, T) = 1. We then measure the efficiency of the
@@ -2764,7 +2792,7 @@ $$
 ### F96. mathematical-expression · PDF p.616 · `medium`
 
 $$
-(A ∨C), (B ∨\neg C)
+(A \lor C), (B \lor \neg C)
 $$
 
 - **原始转写:** `(A ∨C), (B ∨¬C)`
@@ -2773,12 +2801,14 @@ $$
 
 ### F97. mathematical-expression · PDF p.617 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L_{Frege} (PHP^{n + 1}
-$$
+```
 
 - **原始转写:** `LFrege(PHPn+1`
-- **英文上下文:** ciple can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that ) is polynomial in n. The major open n
+- **英文上下文:** ciple can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that) is polynomial in n. The major open n
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F98. mathematical-expression · PDF p.617 · `high`
@@ -2788,13 +2818,13 @@ g_{i i}f_{i}\equiv
 $$
 
 - **原始转写:** `igifi≡`
-- **英文上下文:** variables) that have no common root, then there exist polynomials g1, . . . , gn such that cient are such proofs? Can we always have proofs (i.e., gis) of length polynomial in the description of the fis?
+- **英文上下文:** variables) that have no common root, then there exist polynomials g1,..., gn such that cient are such proofs? Can we always have proofs (i.e., gis) of length polynomial in the description of the fis?
 - **转写说明:** clean mathematical typography
 
 ### F99. definition · PDF p.617 · `medium`
 
 $$
-(A ∨x), (B ∨\neg x)
+(A \lor x), (B \lor \neg x)
 $$
 
 - **原始转写:** `(A ∨x), (B ∨¬x)`
@@ -2803,9 +2833,11 @@ $$
 
 ### F100. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ) = 2^{\Omega (n)}
-$$
+```
 
 - **原始转写:** `) = 2Ω(n)`
 - **英文上下文:** pigeonhole principle is hard in the resolution system. Theorem. Lresolution(PHPn+1 n The proof of this result is related in an interest-
@@ -2813,9 +2845,11 @@ $$
 
 ### F101. inequality · PDF p.617 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{n} \ge
-$$
+```
 
 - **原始转写:** `n) ⩾`
 - **英文上下文:** we have the following theorem. Theorem. For every n and every m > n, LPC(PHPm 2n/2, over every field. 5.3.3
@@ -2843,9 +2877,11 @@ $$
 
 ### F104. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {f_{1} = xy +
-$$
+```
 
 - **原始转写:** `{f1 = xy +`
 - **英文上下文:** How would you prove that the system {f1 = xy +
@@ -2853,9 +2889,11 @@ $$
 
 ### F105. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1, f_{2} = 2yz -1, f_{3} = xz + 1, f_{4} = x + y + z -1}
-$$
+```
 
 - **原始转写:** `1, f2 = 2yz -1, f3 = xz + 1, f4 = x + y + z -1}`
 - **英文上下文:** polynomials without a common root.10 How would you prove that the system {f1 = xy + has no common root (over any field)? A quick way is to observe that zf1 -xf2 + yf3 -f4 ≡1. Clearly, a com-
@@ -2923,9 +2961,11 @@ $$
 
 ### F112. mathematical-expression · PDF p.618 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{4}^{k},
-$$
+```
 
 - **原始转写:** `4)k,`
 - **英文上下文:** As we mentioned earlier, a deterministic polynomialto detect it for any of the k numbers is at most (1 time algorithm was recently discovered for primality which is very small indeed for even modestly large val-
@@ -2943,9 +2983,11 @@ $$
 
 ### F114. probability · PDF p.618 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M(x) =
-$$
+```
 
 - **原始转写:** `M(x) =`
 - **英文上下文:** “The probability that M(x) = 1 is p.” The actual value
@@ -2983,9 +3025,11 @@ $$
 
 ### F118. equation-or-identity · PDF p.619 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M(x, y) =
-$$
+```
 
 - **原始转写:** `M(x, y) =`
 - **英文上下文:** nomial in x with M(x, y) = 1. In other words, we can
@@ -3014,7 +3058,7 @@ $$
 ### F121. mathematical-expression · PDF p.620 · `high`
 
 $$
-x ̸\in S
+x \notin S
 $$
 
 - **原始转写:** `x ̸∈S`
@@ -3023,9 +3067,11 @@ $$
 
 ### F122. mathematical-expression · PDF p.621 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P \ne NP).
-$$
+```
 
 - **原始转写:** `P ≠NP).`
 - **英文上下文:** plexity theory: it allows us to prove that several natural approximation problems are hard (assuming that For example, suppose we are given n linear equations over the two-element field F2. If we choose random val-
@@ -3073,9 +3119,11 @@ $$
 
 ### F127. probability · PDF p.623 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** one of the probability that f(x) = 1 when x is chosen
@@ -3104,7 +3152,7 @@ $$
 ### F130. equation-or-identity · PDF p.623 · `high`
 
 $$
-f (x^{′}) = y.
+f (x^{\\text{prime}}) = y.
 $$
 
 - **原始转写:** `f (x′) = y.`
@@ -3143,9 +3191,11 @@ $$
 
 ### F134. mathematical-expression · PDF p.623 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \to {_{n}0, 1}
-$$
+```
 
 - **原始转写:** `n →{0, 1}`
 - **英文上下文:** function f : In →{0, 1} and consider two experiments:
@@ -3183,9 +3233,11 @@ $$
 
 ### F138. inequality · PDF p.624 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ) > 2^{ϵn} ,
-$$
+```
 
 - **原始转写:** `) > 2ϵn,`
 - **英文上下文:** Theorem. If, for some constant ϵ > 0, S(SAT) > 2ϵn,
@@ -3193,9 +3245,11 @@ $$
 
 ### F139. inequality · PDF p.624 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ϵ > 0, S(
-$$
+```
 
 - **原始转写:** `ϵ > 0, S(`
 - **英文上下文:** Theorem. If, for some constant ϵ > 0, S(SAT) > 2ϵn,
@@ -3203,9 +3257,11 @@ $$
 
 ### F140. equation-or-identity · PDF p.624 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ℓ(m) =
-$$
+```
 
 - **原始转写:** `ℓ(m) =`
 - **英文上下文:** 15. In other words, if you can achieve a stretch measure ℓ(m) =
@@ -3250,13 +3306,13 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 3.3 The Big Conjecture The P versus NP problem asks whether or not P equals NP .
+> 3.3 The Big Conjecture The P versus NP problem asks whether or not P equals NP.
 
 ### T4. 猜想 · PDF p.598-627 · `high`
 
 **中文导读：** 这是“计算复杂性”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> So the big conjecture is that P does not equal NP .
+> So the big conjecture is that P does not equal NP.
 
 ### T5. 猜想 · PDF p.598-627 · `high`
 
@@ -3280,7 +3336,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> So another big conjecture is that NP is not equal to co NP .
+> So another big conjecture is that NP is not equal to co NP.
 
 ### T9. 猜想 · PDF p.598-627 · `high`
 
@@ -3292,7 +3348,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Consider the logical formula (p ∨ q ∨ r) ¯ ∧ ( ¯ p ∨ q) ∧ (p ∨ q ¯ ∨ r) ∧ ( ¯ p ∨ r). ¯ Here, p , q , and r are propositions , each of which can be true or false.
+> Consider the logical formula (p ∨ q ∨ r) ¯ ∧ (¯ p ∨ q) ∧ (p ∨ q ¯ ∨ r) ∧ (¯ p ∨ r). ¯ Here, p, q, and r are propositions, each of which can be true or false.
 
 ### T11. 理论陈述 · PDF p.598-627 · `medium`
 
@@ -3310,7 +3366,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We call our choice of truth values for p , q , and r a satisfying assignment for the formula, and we say that the formula is satisfiable .
+> We call our choice of truth values for p, q, and r a satisfying assignment for the formula, and we say that the formula is satisfiable.
 
 ### T14. 公式性陈述 · PDF p.598-627 · `medium`
 
@@ -3322,49 +3378,49 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the example above, the formula was a conjunction of subformulas, called clauses .
+> In the example above, the formula was a conjunction of subformulas, called clauses.
 
 ### T16. 公式性陈述 · PDF p.598-627 · `medium`
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The conjunction of some formulas φ 1 , . . . , φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k .) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
+> (The conjunction of some formulas φ 1,..., φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k.) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
 
 ### T17. 公式性陈述 · PDF p.598-627 · `medium`
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Notice that SAT and 3SAT are in NP , since it is an easy matter to check whether a given truth assignment to the variables is a satisfying assignment for the formula.
+> Notice that SAT and 3SAT are in NP, since it is an easy matter to check whether a given truth assignment to the variables is a satisfying assignment for the formula.
 
 ### T18. 公式性陈述 · PDF p.598-627 · `medium`
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We shall need 3 n propositions, which we shall call R 1 , . . . , R n , B 1 , . . . , B n , and G 1 , . . . , G n , and we would like to define a logical formula in such a way that a satisfying assignment of the formula will correspond to a 3-coloring of the graph.
+> We shall need 3 n propositions, which we shall call R 1,..., R n, B 1,..., B n, and G 1,..., G n, and we would like to define a logical formula in such a way that a satisfying assignment of the formula will correspond to a 3-coloring of the graph.
 
 ### T19. 定理 · PDF p.598-627 · `high`
 
 **中文导读：** 这是“计算复杂性”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors. this is that if membership of S cannot be decided in polynomial time, then neither can membership of T .
+> Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors. this is that if membership of S cannot be decided in polynomial time, then neither can membership of T.
 
 ### T20. 定理 · PDF p.598-627 · `high`
 
 **中文导读：** 这是“计算复杂性”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Famous examples include the existence of “zero-knowledge proofs,” established first for 3-coloring (see section 6.3.2), and the so-called PCP theorem , established first for 3SAT (see section 6.3.3).
+> Famous examples include the existence of “zero-knowledge proofs,” established first for 3-coloring (see section 6.3.2), and the so-called PCP theorem, established first for 3SAT (see section 6.3.3).
 
 ### T21. 公式性陈述 · PDF p.598-627 · `medium`
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This can be coded as a function f from I to { 0 , 1 } , with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
+> This can be coded as a function f from I to {0, 1}, with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
 
 ### T22. 理论陈述 · PDF p.598-627 · `medium`
 
 **中文导读：** 这是“计算复杂性”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If f is a problem in NP , then this proves that P ≠ NP .
+> If f is a problem in NP, then this proves that P ≠ NP.
 
 ### T23. 猜想 · PDF p.598-627 · `high`
 
@@ -3388,7 +3444,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> CLIQUE is a well-known NP-complete problem, so the above theorem provides us with an explicit monotone function, conjectured not to be in P , that cannot be computed by small monotone circuits.
+> CLIQUE is a well-known NP-complete problem, so the above theorem provides us with an explicit monotone function, conjectured not to be in P, that cannot be computed by small monotone circuits.
 
 ### T27. 公式性陈述 · PDF p.598-627 · `medium`
 
@@ -3400,7 +3456,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, given a quadratic polynomial at 2 + bt + c with b 2 > 4 ac , the larger of its two roots is represented in terms of its (input) coefficients a , b , and c by the formula √ b 2 - 4 ac)/ 2 a .
+> For example, given a quadratic polynomial at 2 + bt + c with b 2 > 4 ac, the larger of its two roots is represented in terms of its (input) coefficients a, b, and c by the formula √ b 2 - 4 ac)/ 2 a.
 
 ### T29. 公式性陈述 · PDF p.598-627 · `medium`
 
@@ -3412,19 +3468,19 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, if x = (x 1 , x 2 ) is a Boolean string of length 2, then PAR (x) is given by the formula ( ¬ x 1 ∧ x 2 ) ∨ (x 1 ∧¬ x 2 ) .
+> For example, if x = (x 1, x 2) is a Boolean string of length 2, then PAR (x) is given by the formula (¬ x 1 ∧ x 2) ∨ (x 1 ∧¬ x 2).
 
 ### T31. 公式性陈述 · PDF p.598-627 · `medium`
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Any formula can be represented by a circuit, but this circuit has the additional property that its underlying DAG is a tree .
+> Any formula can be represented by a circuit, but this circuit has the additional property that its underlying DAG is a tree.
 
 ### T32. 公式性陈述 · PDF p.598-627 · `medium`
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By recursively using the above formula for PAR , that is, by using the fact that PAR (x 1 , . . . , x 2 n ) is equal to PAR ( PAR (x 1 , . . . , x n ), PAR (x n + 1 , . . . , x 2 n )) , we obtain a formula for the parity of n variables that has size n 2 .
+> By recursively using the above formula for PAR, that is, by using the fact that PAR (x 1,..., x 2 n) is equal to PAR (PAR (x 1,..., x n), PAR (x n + 1,..., x 2 n)), we obtain a formula for the parity of n variables that has size n 2.
 
 ### T33. 公式性陈述 · PDF p.598-627 · `medium`
 
@@ -3436,7 +3492,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′ .
+> It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′.
 
 ### T35. 公式性陈述 · PDF p.598-627 · `medium`
 
@@ -3460,13 +3516,13 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A simple dimension argument shows that for most degreed polynomials p , S (p) is proportional to d .
+> A simple dimension argument shows that for most degreed polynomials p, S (p) is proportional to d.
 
 ### T39. 猜想 · PDF p.598-627 · `high`
 
 **中文导读：** 这是“计算复杂性”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> On the other hand, it is a major open problem to determine S (q d ) , and the conjecture is that S (q d ) grows more quickly than any power of log d .
+> On the other hand, it is a major open problem to determine S (q d), and the conjecture is that S (q d) grows more quickly than any power of log d.
 
 ### T40. 定理 · PDF p.598-627 · `high`
 
@@ -3478,13 +3534,13 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We have already mentioned the determinant, but we shall also look at the permanent , which is defined by the determinant formula, except that now all the signs are positive.
+> We have already mentioned the determinant, but we shall also look at the permanent, which is defined by the determinant formula, except that now all the signs are positive.
 
 ### T42. 猜想 · PDF p.598-627 · `high`
 
 **中文导读：** 这是“计算复杂性”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Thus, it is natural to conjecture that PER is not polynomial-time reducible to DET .
+> Thus, it is natural to conjecture that PER is not polynomial-time reducible to DET.
 
 ### T43. 定理 · PDF p.598-627 · `high`
 
@@ -3496,7 +3552,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The theorem in question is the well-known pigeonhole principle , which states that if you have more pigeons than holes then at least two pigeons will have to share a hole.
+> The theorem in question is the well-known pigeonhole principle, which states that if you have more pigeons than holes then at least two pigeons will have to share a hole.
 
 ### T45. 定理 · PDF p.598-627 · `high`
 
@@ -3526,7 +3582,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As there are mn variables, the proof length is 2 mn , which is exponential in the size of the formula describing the assertion PHP m n . • A more sophisticated (“mechanical”) proof uses counting.
+> As there are mn variables, the proof length is 2 mn, which is exponential in the size of the formula describing the assertion PHP m n. • A more sophisticated (“mechanical”) proof uses counting.
 
 ### T50. 理论陈述 · PDF p.598-627 · `medium`
 
@@ -3556,13 +3612,13 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n , and for each such string σ we have T(σ) = 1.
+> A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n, and for each such string σ we have T(σ) = 1.
 
 ### T55. 定理 · PDF p.598-627 · `high`
 
 **中文导读：** 这是“计算复杂性”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here, efficiency of the verification procedure refers to its running time measured in terms of the total length of the alleged theorem and proof .
+> Here, efficiency of the verification procedure refers to its running time measured in terms of the total length of the alleged theorem and proof.
 
 ### T56. 定理 · PDF p.598-627 · `high`
 
@@ -3592,7 +3648,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It follows quite easily from the NP-completeness of SAT , the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
+> It follows quite easily from the NP-completeness of SAT, the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
 
 ### T61. 公式性陈述 · PDF p.598-627 · `medium`
 
@@ -3604,13 +3660,13 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The counting-based proof of the pigeonhole principle can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that L Frege ( PHP n + 1 ) is polynomial in n .
+> The counting-based proof of the pigeonhole principle can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that L Frege (PHP n + 1) is polynomial in n.
 
 ### T63. 定理 · PDF p.598-627 · `high`
 
 **中文导读：** 这是“计算复杂性”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Its importance stems from its use by most propositional (as well as first-order) automated theorem provers .
+> Its importance stems from its use by most propositional (as well as first-order) automated theorem provers.
 
 ### T64. 理论陈述 · PDF p.598-627 · `medium`
 
@@ -3622,7 +3678,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> First, one puts such a formula into conjunctive normal form , or CNF: that is, one expresses it as the conjunction of a collection of clauses.
+> First, one puts such a formula into conjunctive normal form, or CNF: that is, one expresses it as the conjunction of a collection of clauses.
 
 ### T66. 定理 · PDF p.598-627 · `high`
 
@@ -3634,7 +3690,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It states that if f 1 , f 2 , . . . , f n are polynomials (with any number of variables) that have no common root, then there exist polynomials g 1 , . . . , g n such that i g i f i ≡ 1.
+> It states that if f 1, f 2,..., f n are polynomials (with any number of variables) that have no common root, then there exist polynomials g 1,..., g n such that i g i f i ≡ 1.
 
 ### T68. 定理 · PDF p.598-627 · `high`
 
@@ -3646,7 +3702,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A central example is Identity Testing : given an arithmetic circuit over Q , decide if it computes the identically zero polynomial. determine whether a solution exists at all.
+> A central example is Identity Testing : given an arithmetic circuit over Q, decide if it computes the identically zero polynomial. determine whether a solution exists at all.
 
 ### T70. 公式性陈述 · PDF p.598-627 · `medium`
 
@@ -3658,7 +3714,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This tells us whether the formula is satisfiable and solves an instance of SAT .
+> This tells us whether the formula is satisfiable and solves an instance of SAT.
 
 ### T72. 定理 · PDF p.598-627 · `medium`
 
@@ -3694,7 +3750,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 13 On top of its direct conceptual appeal, the PCP theorem (and its variants) has a major application to complexity theory: it allows us to prove that several natural approximation problems are hard (assuming that P ≠ NP ).
+> 13 On top of its direct conceptual appeal, the PCP theorem (and its variants) has a major application to complexity theory: it allows us to prove that several natural approximation problems are hard (assuming that P ≠ NP).
 
 ### T78. 定理 · PDF p.598-627 · `high`
 
@@ -3706,13 +3762,13 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Hence, if S is an NP-complete decision problem, the PCP theorem implies that this optimization problem is NP-hard (that is, at least as hard as any problem in NP ).
+> Hence, if S is an NP-complete decision problem, the PCP theorem implies that this optimization problem is NP-hard (that is, at least as hard as any problem in NP).
 
 ### T80. 理论陈述 · PDF p.598-627 · `medium`
 
 **中文导读：** 这是“计算复杂性”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that the outcome will be 1 with a probability that is exponentially (in n ) close to 1 2 .
+> It can be shown that the outcome will be 1 with a probability that is exponentially (in n) close to 1 2.
 
 ### T81. 理论陈述 · PDF p.598-627 · `medium`
 
@@ -3730,7 +3786,7 @@ $$
 
 **中文导读：** 这是“计算复杂性”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 15 This theorem converts computational difficulty, or hardness , into pseudorandomness, and vice versa.
+> 15 This theorem converts computational difficulty, or hardness, into pseudorandomness, and vice versa.
 
 ### T84. 定理 · PDF p.598-627 · `high`
 
@@ -3842,7 +3898,7 @@ $$
 - **reducible — reducible** · PDF p.606
 - **given 有限 — given a finite** · PDF p.606
 - **会存在 exist — does there exist a** · PDF p.606
-- **? 该是 — ? That is** · PDF p.606
+- **? 该是 —? That is** · PDF p.606
 - **edges 该 visits each vertex的能够一 find cycle — can one find a cycle of edges that visits each vertex of** · PDF p.606
 - **图 exactly once? — the graph exactly once?** · PDF p.606
 - **given — given** · PDF p.607

@@ -197,18 +197,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Now choose a bijection g from N to N 2 and let c(n) = 1 if and only if g(n) ∈ A .
+> Now choose a bijection g from N to N 2 and let c(n) = 1 if and only if g(n) ∈ A.
 
 ### D2. avoidable
 
 - **英文术语:** avoidable
 - **证据位置:** PDF p.647-650; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“avoidable”： it avoids all avoidable properties that can be defined in M , that is, properties that can be defined by means of formulas that may mention sets in M 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“avoidable”： it avoids all avoidable properties that can be defined in M, that is, properties that can be defined by means of formulas that may mention sets in M 。
 
 **原文严谨表述：**
 
-> A real number c is called generic , or Cohen , over M if it avoids all avoidable properties that can be defined in M , that is, properties that can be defined by means of formulas that may mention sets in M .
+> A real number c is called generic, or Cohen, over M if it avoids all avoidable properties that can be defined in M, that is, properties that can be defined by means of formulas that may mention sets in M.
 
 ### D3. Cohen-generic extension
 
@@ -219,7 +219,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The model M[c] is called a Cohen-generic extension of M .
+> The model M[c] is called a Cohen-generic extension of M.
 
 ### D4. Cohen
 
@@ -235,7 +235,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.648 · `high`
 
@@ -260,7 +260,7 @@ $$
 ### F3. definition · PDF p.648 · `high`
 
 $$
-c(n) = 1 if and only if g(n) \in A.
+c(n) = 1 \text{\text{if} \text{and} only \text{if}} g(n) \in A.
 $$
 
 - **原始转写:** `c(n) = 1 if and only if g(n) ∈A.`
@@ -330,7 +330,7 @@ $$
 ### F10. inequality · PDF p.649 · `high`
 
 $$
-⟨c_{\alpha} : \alpha < \aleph ^{M}
+\langle c_{\alpha} : \alpha < \aleph ^{M}
 $$
 
 - **原始转写:** `⟨cα : α < ℵM`
@@ -340,7 +340,7 @@ $$
 ### F11. inequality · PDF p.649 · `high`
 
 $$
-M[⟨c_{\alpha} : \alpha < \aleph \frac{M}{2}⟩].
+M[\langle c_{\alpha} : \alpha < \aleph \frac{M}{2}\rangle ].
 $$
 
 - **原始转写:** `M[⟨cα : α < ℵM2⟩].`
@@ -360,7 +360,7 @@ $$
 ### F13. mathematical-expression · PDF p.649 · `high`
 
 $$
-⟨c_{n} : n \in \mathbb{N}⟩
+\langle c_{n} : n \in \mathbb{N}\rangle
 $$
 
 - **原始转写:** `⟨cn : n ∈N⟩`
@@ -370,7 +370,7 @@ $$
 ### F14. mathematical-expression · PDF p.649 · `high`
 
 $$
-M[⟨c_{n} : n \in \mathbb{N}⟩]
+M[\langle c_{n} : n \in \mathbb{N}\rangle ]
 $$
 
 - **原始转写:** `M[⟨cn : n ∈N⟩]`
@@ -414,13 +414,13 @@ $$
 
 **中文导读：** 这是“Forcing”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, by the Löwenheim-Skolem theorem, every model M of ZFC has a countable submodel N that satisfies exactly the same sentences of the language of set theory as M .
+> However, by the Löwenheim-Skolem theorem, every model M of ZFC has a countable submodel N that satisfies exactly the same sentences of the language of set theory as M.
 
 ### T2. 公理 · PDF p.647-650 · `high`
 
 **中文导读：** 这是“Forcing”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The reason for this is that if, as before, M = L α , and we want to ensure that M[c] = L α (c) is still a model of ZFC, then we do not want c to have any special property that would interfere in the construction of M[c] and cause some ZFC axiom not to hold any more.
+> The reason for this is that if, as before, M = L α, and we want to ensure that M[c] = L α (c) is still a model of ZFC, then we do not want c to have any special property that would interfere in the construction of M[c] and cause some ZFC axiom not to hold any more.
 
 ### T3. 公式性陈述 · PDF p.647-650 · `medium`
 
@@ -432,7 +432,7 @@ $$
 
 **中文导读：** 这是“Forcing”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But since the whole sequence of c n s is generic over L , no formula can distinguish one of the c n s from another unless they appear as parameters in the formula.
+> But since the whole sequence of c n s is generic over L, no formula can distinguish one of the c n s from another unless they appear as parameters in the formula.
 
 ### T5. 猜想 · PDF p.647-650 · `high`
 
@@ -444,7 +444,7 @@ $$
 
 **中文导读：** 这是“Forcing”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another important development has been the use of class forcing by Anthony Dodd and Ronald Jensen for coding the universe into a single real number, which shows that, amazingly, one can always use forcing to turn any model M into a model of the form L(r) for some real number r .
+> Another important development has been the use of class forcing by Anthony Dodd and Ronald Jensen for coding the universe into a single real number, which shows that, amazingly, one can always use forcing to turn any model M into a model of the form L(r) for some real number r.
 
 
 ## 数学概念清单

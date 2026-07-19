@@ -27,8 +27,7 @@ objects:
 - feasible set
 - the
 - household maximization problem
-- non-
-- linear programming
+- nonlinear programming
 - notional prices
 - symmetric
 - concave
@@ -64,8 +63,7 @@ keywords:
 - feasible set
 - the
 - household maximization problem
-- non-
-- linear programming
+- nonlinear programming
 - notional prices
 - symmetric
 - concave
@@ -151,7 +149,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Household Maximization Problem：complete mathematical theory card
+# The Household Maximization Problem: complete mathematical theory card
 
 > 中文: **The Household Maximization Problem**
 
@@ -172,14 +170,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** the
 - **Evidence:** PDF p.920-922; confidence `medium`
 
-That is, we say that the well-being of the household is W(U 1 ( Y 1 ), . . . , U N ( Y N )) , for some function W .
+That is, we say that the well-being of the household is W(U 1 (Y 1),..., U N (Y N)), for some function W.
 
 ### D2. household maximization problem
 
 - **Chinese term:** household maximization 问题
 - **Evidence:** PDF p.920-922; confidence `high`
 
-This is called the household maximization problem .
+This is called the household maximization problem.
 
 ### D3. sum
 
@@ -193,7 +191,7 @@ The symmetry assumption means that if two individuals exchange their wellbeings,
 - **Chinese term:** concave
 - **Evidence:** PDF p.920-922; confidence `medium`
 
-Assume also that U is a strictly concave function of the Y i , which means that the rate of increase of well-being declines as consumption increases.
+Assume also that U is a strictly concave function of the Y i, which means that the rate of increase of well-being declines as consumption increases.
 
 ### D5. sum
 
@@ -212,7 +210,7 @@ Then equal sharing would mean that no one would have sufficient energy for any w
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.921 · `high`
 
@@ -237,10 +235,10 @@ $$
 ### F3. equation-or-identity · PDF p.921 · `high`
 
 $$
-Y_{i} = (Y_{i}(1), . . . , Y_{i}(M))
+Y_{i} = (Y_{i}(1),..., Y_{i}(M))
 $$
 
-- **Source transcription:** `Yi = (Yi(1), . . . , Yi(M))`
+- **Source transcription:** `Yi = (Yi(1),..., Yi(M))`
 - **Context:** (e.g., food eaten or clothing worn) and Yi(j) < 0 if j is supplied by i (e.g., labor). Now consider the vector the goods and services consumed or supplied by i. Yi is a point in RM—the Euclidean space of M dimensions.
 - **Transcription note:** clean mathematical typography
 
@@ -256,29 +254,33 @@ $$
 
 ### F5. mathematical-expression · PDF p.921 · `low`
 
-$$
-N-dimensional vector, (U_{1}(Y_{1}), . . . , U_{N} (Y_{N} )
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `N-dimensional vector, (U1(Y1), . . . , UN(YN)`
+```text
+N-dimensional vector, (U_{1}(Y_{1}), . . . , U_{N} (Y_{N} )
+```
+
+- **Source transcription:** `N-dimensional vector, (U1(Y1),..., UN(YN)`
 - **Context:** well-beings of the members of the household can be collected together so that they themselves form household’s well-being is dependent in some way on this vector. That is, we say that the well-being of the
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. mathematical-expression · PDF p.921 · `high`
 
 $$
-W(U_{1}(Y_{1}), . . . , U_{N} (Y_{N} ))
+W(U_{1}(Y_{1}),..., U_{N} (Y_{N} ))
 $$
 
-- **Source transcription:** `W(U1(Y1), . . . , UN(YN))`
+- **Source transcription:** `W(U1(Y1),..., UN(YN))`
 - **Context:** household’s well-being is dependent in some way on this vector. That is, we say that the well-being of the tion W. (Utilitarian philosophers have argued that W is simply the sum of the Ui.) We also make the natural
 - **Transcription note:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.921 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 U_{i}).
-$$
+```
 
 - **Source transcription:** `Ui).`
 - **Context:** (which is certainly the case if W is the sum of the Ui).
@@ -286,12 +288,14 @@ $$
 
 ### F8. mathematical-expression · PDF p.921 · `low`
 
-$$
-Y_{1}, . . . , Y_{N} ). Y
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `Y1, . . . , YN). Y`
-- **Context:** Let Y denote the sequence (Y1, . . . , YN). Y is a point in
+```text
+Y_{1}, . . . , Y_{N} ). Y
+```
+
+- **Source transcription:** `Y1,..., YN). Y`
+- **Context:** Let Y denote the sequence (Y1,..., YN). Y is a point in
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F9. mathematical-expression · PDF p.921 · `high`
@@ -306,9 +310,11 @@ $$
 
 ### F10. inequality · PDF p.922 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P (\ge 0
-$$
+```
 
 - **Source transcription:** `P (⩾0`
 - **Context:** plicity, a static, deterministic world. Let P (⩾0) be the
@@ -316,9 +322,11 @@ $$
 
 ### F11. inequality · PDF p.922 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M (\ge 0
-$$
+```
 
 - **Source transcription:** `M (⩾0`
 - **Context:** vector of market prices and let M (⩾0) be the vector
@@ -353,7 +361,7 @@ This is the set of values of Y from which the household could in principle choos
 
 ### T2. Theory statement · PDF p.920-922 · `medium`
 
-If F is a convex set and W is a concave function of Y , those conditions are both necessary and sufficient.
+If F is a convex set and W is a concave function of Y, those conditions are both necessary and sufficient.
 
 ### T3. Theory statement · PDF p.920-922 · `medium`
 

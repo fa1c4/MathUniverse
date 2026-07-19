@@ -194,12 +194,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If one triangulates an orientable surface and counts the vertices, edges, and faces in the triangulation, denoting their numbers by V , E , and F , respectively, then the Euler characteristic is defined to be V - E + F .
+> If one triangulates an orientable surface and counts the vertices, edges, and faces in the triangulation, denoting their numbers by V, E, and F, respectively, then the Euler characteristic is defined to be V - E + F.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.238 · `high`
 
@@ -228,13 +228,13 @@ $$
 
 **中文导读：** 这是“亏格”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that if g is the genus and χ is the Euler characteristic, then χ = 2 - 2 g .
+> It can be shown that if g is the genus and χ is the Euler characteristic, then χ = 2 - 2 g.
 
 ### T2. 理论陈述 · PDF p.238 · `medium`
 
 **中文导读：** 这是“亏格”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A famous result of poincaré [VI.61] states that for every nonnegative integer g there is precisely one orientable surface of genus g .
+> A famous result of poincaré [VI.61] states that for every nonnegative integer g there is precisely one orientable surface of genus g.
 
 ### T3. 定理 · PDF p.238 · `high`
 

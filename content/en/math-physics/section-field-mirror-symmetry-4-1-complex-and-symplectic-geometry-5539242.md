@@ -159,7 +159,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Complex and Symplectic Geometry：complete mathematical theory card
+# Complex and Symplectic Geometry: complete mathematical theory card
 
 > 中文: **Complex and Symplectic Geometry**
 
@@ -180,7 +180,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 二
 - **Evidence:** PDF p.553-554; confidence `medium`
 
-We could choose the lattice to consist of multiples of some other real number r , but since any two such lattices differ only by an overall scaling of R , we would effectively get the same space.
+We could choose the lattice to consist of multiples of some other real number r, but since any two such lattices differ only by an overall scaling of R, we would effectively get the same space.
 
 ### D2. torus
 
@@ -194,12 +194,12 @@ This space is called a torus and has the same topology as any two-dimensional su
 - **Chinese term:** 辛 parameter
 - **Evidence:** PDF p.553-554; confidence `high`
 
-The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter .
+The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.553 · `high`
 
@@ -283,9 +283,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \delta ◦\delta =
-$$
+```
 
 - **Source transcription:** `δ ◦δ =`
 - **Context:** tion δ ◦δ = 0. We think of this equation as the state-
@@ -313,9 +315,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H(\delta ) =
-$$
+```
 
 - **Source transcription:** `H(δ) =`
 - **Context:** is formed as the quotient H(δ) = ker(δ)/ image(δ),
@@ -333,9 +337,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \delta u = \delta v =
-$$
+```
 
 - **Source transcription:** `δu = δv =`
 - **Context:** v satisfying δu = δv = 0, so long as the difference
@@ -344,7 +350,7 @@ $$
 ### F15. mathematical-expression · PDF p.554 · `high`
 
 $$
-\phi (z^{′})
+\phi (z^{\\text{prime}})
 $$
 
 - **Source transcription:** `φ(z′)`
@@ -377,7 +383,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-symplectic-manifolds`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 554
-> sional spaces. The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter .
+> sional spaces. The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter.
 
 ### R2. Moduli of Elliptic Curves (IV.8 §2.1)
 

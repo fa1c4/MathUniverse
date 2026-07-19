@@ -16,8 +16,7 @@ summary_en: Duality is presented as a central concept associated with Algebra. T
   role, motivating questions, representative structure, and links to neighboring topics.
 intuition: ''
 objects:
-- com-
-- plement
+- complement
 - De Morgan’s
 - laws
 - dual
@@ -33,8 +32,7 @@ objects:
 - dual group
 - intersection number
 - Poincaré duality
-- Pon-
-- cohomology
+- Poncohomology
 - tryagin duality
 - boundary map
 - coboundary map
@@ -63,8 +61,7 @@ keywords:
 - III.19
 - 代数
 - Algebra
-- com-
-- plement
+- complement
 - De Morgan’s
 - laws
 - dual
@@ -80,8 +77,7 @@ keywords:
 - dual group
 - intersection number
 - Poincaré duality
-- Pon-
-- cohomology
+- Poncohomology
 - tryagin duality
 - boundary map
 - coboundary map
@@ -426,7 +422,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Duality：complete mathematical theory card
+# Duality: complete mathematical theory card
 
 > 中文: **对偶性**
 
@@ -482,66 +478,66 @@ For example, three points are collinear (that is, they all lie in a line) if and
 - **Chinese term:** 线性 functionals
 - **Evidence:** PDF p.210-213; confidence `high`
 
-The dual space V ∗ is defined to be the set of all linear functionals on V : that is, linear maps from V to R .
+The dual space V ∗ is defined to be the set of all linear functionals on V : that is, linear maps from V to R.
 
 ### D7. not
 
 - **Chinese term:** 非
 - **Evidence:** PDF p.210-213; confidence `medium`
 
-This map, which is denoted by T ∗ w ∗ , is easily checked to be linear.
+This map, which is denoted by T ∗ w ∗, is easily checked to be linear.
 
 ### D8. Definition 8
 
 - **Chinese term:** Definition 8
 - **Evidence:** PDF p.210-213; confidence `medium`
 
-If V and W are finite dimensional, then (T ∗ ) ∗ = T , so in this case we find that T is an injection if and only if T ∗ is a surjection, and vice versa.
+If V and W are finite dimensional, then (T ∗) ∗ = T, so in this case we find that T is an injection if and only if T ∗ is a surjection, and vice versa.
 
 ### D9. linear functionals
 
 - **Chinese term:** 线性 functionals
 - **Evidence:** PDF p.210-213; confidence `high`
 
-For instance, if X is a real banach space [III.62], then X ∗ is defined to be the space of all continuous linear functionals from X to R , rather than the space of all linear functionals.
+For instance, if X is a real banach space [III.62], then X ∗ is defined to be the space of all continuous linear functionals from X to R, rather than the space of all linear functionals.
 
 ### D10. continuous
 
 - **Chinese term:** 连续
 - **Evidence:** PDF p.210-213; confidence `high`
 
-This space is also a Banach space: the norm of a continuous linear functional f is defined to be sup {| f(x) | : x ∈ X, ∥ x ∥ ⩽ 1 } .
+This space is also a Banach space: the norm of a continuous linear functional f is defined to be sup {| f(x) | : x ∈ X, ∥ x ∥ ⩽ 1}.
 
 ### D11. functions
 
 - **Chinese term:** 函数
 - **Evidence:** PDF p.210-213; confidence `medium`
 
-Functions like β are called pairings .
+Functions like β are called pairings.
 
 ### D12. tryagin duality
 
 - **Chinese term:** tryagin 对偶性
 - **Evidence:** PDF p.210-213; confidence `high`
 
-This form of duality between groups is called Pontryagin duality .
+This form of duality between groups is called Pontryagin duality.
 
 ### D13. character
 
 - **Chinese term:** character
 - **Evidence:** PDF p.210-213; confidence `high`
 
-Note that there is an easily defined pairing between G and ˆ G : given an element g ∈ G and a character ψ ∈ ˆ G , we define ⟨ g, ψ ⟩ to be ψ(g) .
+Note that there is an easily defined pairing between G and ˆ G : given an element g ∈ G and a character ψ ∈ ˆ G, we define ⟨ g, ψ ⟩ to be ψ(g).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.211 · `high`
 
 $$
-v ̸= v^{′},
+v \ne v^{\\text{prime}},
 $$
 
 - **Source transcription:** `v ̸= v′,`
@@ -551,7 +547,7 @@ $$
 ### F2. equation-or-identity · PDF p.211 · `high`
 
 $$
-v^{\ast} (v) ̸= v^{\ast} (v^{′})
+v^{\ast} (v) \ne v^{\ast} (v^{\\text{prime}})
 $$
 
 - **Source transcription:** `v∗(v) ̸= v∗(v′)`
@@ -581,7 +577,7 @@ $$
 ### F5. equation-or-identity · PDF p.211 · `low`
 
 $$
-T_{\ast} w_{\ast} (v_{′}) T^{\ast} w^{\ast} (v) ̸=
+T_{\ast} w_{\ast} (v_{\\text{prime}}) T^{\ast} w^{\ast} (v) \ne
 $$
 
 - **Source transcription:** `T∗w∗(v′) T∗w∗(v) ̸=`
@@ -591,7 +587,7 @@ $$
 ### F6. equation-or-identity · PDF p.211 · `high`
 
 $$
-w^{\ast} (Tv) ̸= w^{\ast} (Tv^{′})
+w^{\ast} (Tv) \ne w^{\ast} (Tv^{\\text{prime}})
 $$
 
 - **Source transcription:** `w∗(Tv) ̸= w∗(Tv′)`
@@ -601,7 +597,7 @@ $$
 ### F7. equation-or-identity · PDF p.211 · `high`
 
 $$
-Tv ̸= Tv^{′}
+Tv \ne Tv^{\\text{prime}}
 $$
 
 - **Source transcription:** `Tv ̸= Tv′`
@@ -620,9 +616,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.211 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T^{\ast} w^{\ast} =
-$$
+```
 
 - **Source transcription:** `T∗w∗=`
 - **Context:** for every v ∈V, and hence such that T∗w∗= 0, which
@@ -660,9 +658,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.211 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = A \cup B
-$$
+```
 
 - **Source transcription:** `= A ∪B`
 - **Context:** that (Ac∩Bc)c= A ∪B. Taking complements of both
@@ -681,7 +681,7 @@ $$
 ### F15. definition · PDF p.211 · `high`
 
 $$
-{|f(x)| : x \in X, ∥x∥\le 1}. If X
+{|f(x)| : x \in X, ∥x∥\le 1}. \text{if} X
 $$
 
 - **Source transcription:** `{|f(x)| : x ∈X, ∥x∥⩽1}. If X`
@@ -721,11 +721,11 @@ $$
 ### F19. mathematical-expression · PDF p.211 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **Source transcription:** `⟨· , ·⟩`
-- **Context:** the map ⟨· , ·⟩, which takes the pair (x, y) to the real
+- **Source transcription:** `⟨·, ·⟩`
+- **Context:** the map ⟨·, ·⟩, which takes the pair (x, y) to the real
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F20. mathematical-expression · PDF p.211 · `high`
@@ -761,7 +761,7 @@ $$
 ### F23. mathematical-expression · PDF p.211 · `high`
 
 $$
-V^{\ast} .
+V^{\ast}.
 $$
 
 - **Source transcription:** `V∗.`
@@ -771,11 +771,11 @@ $$
 ### F24. mathematical-expression · PDF p.212 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **Source transcription:** `⟨· , ·⟩`
-- **Context:** Let X be a subset of Rnand let ⟨· , ·⟩be the standard
+- **Source transcription:** `⟨·, ·⟩`
+- **Context:** Let X be a subset of Rnand let ⟨·, ·⟩be the standard
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F25. mathematical-expression · PDF p.212 · `high`
@@ -791,7 +791,7 @@ $$
 ### F26. inequality · PDF p.212 · `high`
 
 $$
-⟨x, y⟩\le
+\langle x, y\rangle \le
 $$
 
 - **Source transcription:** `⟨x, y⟩⩽`
@@ -910,9 +910,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.212 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g\in G \psi \in ^
-$$
+```
 
 - **Source transcription:** `g∈Gψ∈^`
 - **Context:** |G|-1 homology group Hi(X) to the homology group Hi(Y), and also to a homomorphism from the cohomology pairing between a complex hilbert space [III.37] of
@@ -960,9 +962,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.212 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(n)^ =
-$$
+```
 
 - **Source transcription:** `f(n)^ =`
 - **Context:** instance, the article on differential forms [III.16] disf(eiθ)e-inθdθ. 2π cusses a pairing, and hence a duality, between k-forms
@@ -971,7 +975,7 @@ $$
 ### F44. mathematical-expression · PDF p.212 · `high`
 
 $$
-f(e^{i \theta} )e^{- i n\theta} d\theta .
+f(e^{i \theta} )e^{- i n\theta} d\theta.
 $$
 
 - **Source transcription:** `f(eiθ)e-inθdθ.`
@@ -987,7 +991,7 @@ In general, once you have proved a theorem in projective geometry, you get anoth
 
 ### T2. Theory statement · PDF p.210-213 · `high`
 
-Notice that if we apply the first law to A c and B c , then we find that (A c ∩ B c ) c = A ∪ B .
+Notice that if we apply the first law to A c and B c, then we find that (A c ∩ B c) c = A ∪ B.
 
 ### T3. Theory statement · PDF p.210-213 · `high`
 
@@ -999,19 +1003,19 @@ Because of de Morgan’s laws, any identity involving unions and intersections r
 
 ### T5. Formula / identity · PDF p.210-213 · `medium`
 
-For example, one useful identity is A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) .
+For example, one useful identity is A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).
 
 ### T6. Formula / identity · PDF p.210-213 · `medium`
 
-Applying this to the complements of the sets and using de Morgan’s laws, it is straightforward to deduce the equally useful identity A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) .
+Applying this to the complements of the sets and using de Morgan’s laws, it is straightforward to deduce the equally useful identity A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C).
 
 ### T7. Theory statement · PDF p.210-213 · `medium`
 
-This implies that Tv ̸= Tv ′ , which proves that T is an injection.
+This implies that Tv ̸= Tv ′, which proves that T is an injection.
 
 ### T8. Formula / identity · PDF p.210-213 · `medium`
 
-Given a function in the Hilbert space L 2 ( T ) , its Fourier transform is the function f ˆ ∈ ℓ 2 ( Z ) that is defined by the formula 2 π f( e i θ ) e - i nθ d θ. f(n) ˆ = 2 π The Fourier transform, which can be defined similarly for functions on other Abelian groups, is immensely useful in many areas of mathematics.
+Given a function in the Hilbert space L 2 (T), its Fourier transform is the function f ˆ ∈ ℓ 2 (Z) that is defined by the formula 2 π f(e i θ) e - i nθ d θ. f(n) ˆ = 2 π The Fourier transform, which can be defined similarly for functions on other Abelian groups, is immensely useful in many areas of mathematics.
 
 
 ## Mathematical concept inventory
@@ -1049,7 +1053,7 @@ Given a function in the Hilbert space L 2 ( T ) , its Fourier transform is the f
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 212
-> Let X be a subset of R n and let ⟨· , ·⟩ be the standard inner product [III.37] on R n . Then the polar of X , denoted X ◦ , is the set of all points y ∈ R n such that
+> Let X be a subset of R n and let ⟨·, ·⟩ be the standard inner product [III.37] on R n. Then the polar of X, denoted X ◦, is the set of all points y ∈ R n such that
 > g ∈ G pairing between a complex hilbert space [III.37] of functions on G and a Hilbert space of functions on ˆ
 
 ### R2. Representation Theory (IV.9)
@@ -1067,7 +1071,7 @@ Given a function in the Hilbert space L 2 ( T ) , its Fourier transform is the f
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 211
-> Dual Vector Spaces Let V be a vector space [I.3 §2.3], over R , say. The dual space V ∗ is defined to be the set of all linear functionals
+> Dual Vector Spaces Let V be a vector space [I.3 §2.3], over R, say. The dual space V ∗ is defined to be the set of all linear functionals
 
 ### R4. Linear Maps and Matrices (I.3 §4.2)
 
@@ -1075,7 +1079,7 @@ Given a function in the Hilbert space L 2 ( T ) , its Fourier transform is the f
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-2-linear-maps-and-matrices-10518ab`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 211
-> space as well. Suppose that T is a linear map [I.3 §4.2] from a vector space V to a vector space W . If we are given an ele-
+> space as well. Suppose that T is a linear map [I.3 §4.2] from a vector space V to a vector space W. If we are given an ele-
 
 ### R5. Projective Geometry (I.3 §6.7)
 
@@ -1155,7 +1159,7 @@ Given a function in the Hilbert space L 2 ( T ) , its Fourier transform is the f
 - **Graph node:** `section-field-algebraic-topology-4-homology-groups-and-the-cohomology-ring-66693a7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 212
-> M and M ′ . This number turns out to depend only on the homology classes [IV.6 §4] of M and M ′ . Thus, it defines a map from H i (X) × H n - i (X) to Z , where we
+> M and M ′. This number turns out to depend only on the homology classes [IV.6 §4] of M and M ′. Thus, it defines a map from H i (X) × H n - i (X) to Z, where we
 
 
 ## Verification boundary

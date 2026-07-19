@@ -249,7 +249,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It consists of a set of points, called vertices , some of which are linked by edges .
+> It consists of a set of points, called vertices, some of which are linked by edges.
 
 ### D2. vertex 集合
 
@@ -260,7 +260,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More precisely, it consists of a set V , called the vertex set , and a set E , called the edge set ; the elements of E (the edges) are sets of the form { u, v } , where u and v are distinct elements of V .
+> More precisely, it consists of a set V, called the vertex set, and a set E, called the edge set; the elements of E (the edges) are sets of the form {u, v}, where u and v are distinct elements of V.
 
 ### D3. adjacent
 
@@ -271,18 +271,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If { u, v } is an edge, we say that u and v are adjacent .
+> If {u, v} is an edge, we say that u and v are adjacent.
 
 ### D4. vertices
 
 - **英文术语:** vertices
 - **证据位置:** PDF p.587-590; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“vertices”： v 0 = v k (but all vertices v i for i < k are distinct), this is called a cycle of length k , and is usually denoted by C k 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“vertices”： v 0 = v k (but all vertices v i for i < k are distinct), this is called a cycle of length k, and is usually denoted by C k 。
 
 **原文严谨表述：**
 
-> If v 0 = v k (but all vertices v i for i < k are distinct), this is called a cycle of length k , and is usually denoted by C k .
+> If v 0 = v k (but all vertices v i for i < k are distinct), this is called a cycle of length k, and is usually denoted by C k.
 
 ### D5. clique 数
 
@@ -293,7 +293,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The maximum size of a clique in G is called the clique number of G .
+> The maximum size of a clique in G is called the clique number of G.
 
 ### D6. connected
 
@@ -315,7 +315,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is not hard to show that one can draw such a graph in such a way that no two edges cross each other: such graphs are called planar .
+> It is not hard to show that one can draw such a graph in such a way that no two edges cross each other: such graphs are called planar.
 
 ### D8. proper
 
@@ -326,7 +326,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, one can assign to each vertex a positive integer instead.) Such a coloring is called proper .
+> For example, one can assign to each vertex a positive integer instead.) Such a coloring is called proper.
 
 ### D9. vertices
 
@@ -348,7 +348,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The question then becomes, “What is the minimal value of k for which a valid schedule exists?” The answer is called the chromatic number of the graph G , denoted χ(G) : it is the smallest number of colors in any proper coloring of G .
+> The question then becomes, “What is the minimal value of k for which a valid schedule exists?” The answer is called the chromatic number of the graph G, denoted χ(G) : it is the smallest number of colors in any proper coloring of G.
 
 ### D11. vertices
 
@@ -392,7 +392,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> First, as every color class in a proper coloring of a graph G forms an independent set, it cannot be bigger than the independence number of G , which is denoted by α(G) .
+> First, as every color class in a proper coloring of a graph G forms an independent set, it cannot be bigger than the independence number of G, which is denoted by α(G).
 
 ### D15. proper
 
@@ -414,7 +414,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The chromatic index of G , denoted by χ ′ (G) , is the minimum k for which G admits a proper edge-coloring with k colors.
+> The chromatic index of G, denoted by χ ′ (G), is the minimum k for which G admits a proper edge-coloring with k colors.
 
 ### D17. TuráN 图
 
@@ -425,7 +425,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (For example, if n = 10 and r = 4, then we would partition into three sets of sizes 3, 3, and 4.) The graph that satisfies this condition is called the Turán graph T r - 1 (n) and the number of edges it contains is denoted by t r - 1 (n) .
+> (For example, if n = 10 and r = 4, then we would partition into three sets of sizes 3, 3, and 4.) The graph that satisfies this condition is called the Turán graph T r - 1 (n) and the number of edges it contains is denoted by t r - 1 (n).
 
 ### D18. matching
 
@@ -436,7 +436,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A matching M in G is called perfect if every vertex belongs to one of the edges in M .
+> A matching M in G is called perfect if every vertex belongs to one of the edges in M.
 
 ### D19. vertex 集合
 
@@ -447,7 +447,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets { 1 , 2 , . . . , n } and S , joining i to x if and only if x ∈ S i .
+> It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets {1, 2,..., n} and S, joining i to x if and only if x ∈ S i.
 
 ### D20. 图
 
@@ -458,7 +458,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Indeed, such graphs are called trees .
+> Indeed, such graphs are called trees.
 
 ### D21. Hamilton cycle
 
@@ -469,12 +469,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A graph containing a Hamilton cycle is called Hamiltonian .
+> A graph containing a Hamilton cycle is called Hamiltonian.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.587 · `medium`
 
@@ -489,10 +489,10 @@ $$
 ### F2. definition · PDF p.587 · `high`
 
 $$
-u = v_{0}, v_{1}, . . . , v_{k} = v, where v_{i} and v_{i + 1}
+u = v_{0}, v_{1},..., v_{k} = v, \text{where} v_{i} \text{and} v_{i + 1}
 $$
 
-- **原始转写:** `u = v0, v1, . . . , vk = v, where vi and vi+1`
+- **原始转写:** `u = v0, v1,..., vk = v, where vi and vi+1`
 - **英文上下文:** with graphs that have emerged as important. A path of length k from u to v in G is a sequence of distinct adjacent for all i < k. If v0 = vk (but all vertices vi for i < k are distinct), this is called a cycle of length k, and
 - **转写说明:** clean mathematical typography
 
@@ -509,18 +509,20 @@ $$
 ### F4. mathematical-expression · PDF p.587 · `medium`
 
 $$
-{1, 2, . . . , k}
+{1, 2,..., k}
 $$
 
-- **原始转写:** `{1, 2, . . . , k}`
-- **英文上下文:** from V to the set {1, 2, . . . , k}. Let us call a schedule
+- **原始转写:** `{1, 2,..., k}`
+- **英文上下文:** from V to the set {1, 2,..., k}. Let us call a schedule
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F5. mathematical-expression · PDF p.588 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 C_{2 n + 1} on 2n +
-$$
+```
 
 - **原始转写:** `C2n+1 on 2n +`
 - **英文上下文:** Extremal and Probabilistic Combinatorics and, as shown by Brooks in 1941, those are the only tices, then easy parity arguments show that at least cases: if G is a graph of maximum degree Δ, then
@@ -529,7 +531,7 @@ $$
 ### F6. equation-or-identity · PDF p.588 · `high`
 
 $$
-\chi (K_{n}) = n. If G
+\chi (K_{n}) = n. \text{if} G
 $$
 
 - **原始转写:** `χ(Kn) = n. If G`
@@ -569,7 +571,7 @@ $$
 ### F10. mathematical-expression · PDF p.588 · `high`
 
 $$
-\chi ^{′}(G)
+\chi ^{\\text{prime}}(G)
 $$
 
 - **原始转写:** `χ′(G)`
@@ -579,7 +581,7 @@ $$
 ### F11. equation-or-identity · PDF p.588 · `high`
 
 $$
-\chi ^{′}(G) = 2n-1.
+\chi ^{\\text{prime}}(G) = 2n-1.
 $$
 
 - **原始转写:** `χ′(G) = 2n-1.`
@@ -588,9 +590,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.588 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \chi ^{′}(K_{2 n - 1} ) = 2n -
-$$
+```
 
 - **原始转写:** `χ′(K2n-1) = 2n -`
 - **英文上下文:** χ′(K2n-1) = 2n -1. Since in any proper edge-coloring
@@ -599,7 +603,7 @@ $$
 ### F13. inequality · PDF p.588 · `high`
 
 $$
-\chi ^{′}(G) \ge \Delta (G)
+\chi ^{\\text{prime}}(G) \ge \Delta (G)
 $$
 
 - **原始转写:** `χ′(G) ⩾Δ(G)`
@@ -608,9 +612,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.588 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Delta (G)+
-$$
+```
 
 - **原始转写:** `Δ(G)+`
 - **英文上下文:** Δ(G)+1. Thus, the chromatic index of G is much easier
@@ -639,7 +645,7 @@ $$
 ### F17. inequality · PDF p.588 · `high`
 
 $$
-\chi (G) \ge \omega (G), where \omega (G)
+\chi (G) \ge \omega (G), \text{where} \omega (G)
 $$
 
 - **原始转写:** `χ(G) ⩾ω(G), where ω(G)`
@@ -658,9 +664,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.588 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n -1)/2.)
-$$
+```
 
 - **原始转写:** `(n -1)/2.)`
 - **英文上下文:** now A and B must have nearly equal sizes (n + 1)/2 rithm, a color given to a vertex v is at most one more than the number of the neighbors of v preceding it in Let us look at a more general problem, where the role
@@ -688,9 +696,11 @@ $$
 
 ### F22. mathematical-expression · PDF p.589 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (r -1)-
-$$
+```
 
 - **原始转写:** `(r -1)-`
 - **英文上下文:** a complete (r -1)-partite graph. A routine calculation
@@ -733,7 +743,7 @@ $$
 $$
 
 - **原始转写:** `(1 -1/(r -1))`
-- **英文上下文:** n . Turán’s contribution to this area was to give an exact solution, in 1941, for the most important case,
+- **英文上下文:** n. Turán’s contribution to this area was to give an exact solution, in 1941, for the most important case,
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F27. mathematical-expression · PDF p.589 · `high`
@@ -742,18 +752,18 @@ $$
 (n, K_{r} )
 $$
 
-- **原始转写:** `(n, Kr )`
-- **英文上下文:** proved that ex(n, Kr ) is not just at least tr-1(n), but
+- **原始转写:** `(n, Kr)`
+- **英文上下文:** proved that ex(n, Kr) is not just at least tr-1(n), but
 - **转写说明:** clean mathematical typography
 
 ### F28. definition · PDF p.589 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **原始转写:** `{1, 2, . . . , n}`
-- **英文上下文:** define a bipartite graph with vertex sets {1, 2, . . . , n}
+- **原始转写:** `{1, 2,..., n}`
+- **英文上下文:** define a bipartite graph with vertex sets {1, 2,..., n}
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F29. mathematical-expression · PDF p.589 · `high`
@@ -788,9 +798,11 @@ $$
 
 ### F32. inequality · PDF p.590 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G = (V, E) with |E| >^{1}
-$$
+```
 
 - **原始转写:** `G = (V, E) with |E| >1`
 - **英文上下文:** n2/4 edges contains a triangle C3 = K3. One can also a complete graph, and the monochromatic subset he 2k(|V| -1) obtained consisted of all the edges of some complete
@@ -818,9 +830,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.590 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R(4, 4) =
-$$
+```
 
 - **原始转写:** `R(4, 4) =`
 - **英文上下文:** (in fact, R(4, 4) = 18). Actually, Ramsey’s theorem was
@@ -845,7 +859,7 @@ $$
 
 **中文导读：** 这是“Extremal Graph Theory”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This implies that χ(G) ⩾ ω(G) , where ω(G) is the clique number of G .
+> This implies that χ(G) ⩾ ω(G), where ω(G) is the clique number of G.
 
 ### T4. 定理 · PDF p.587-590 · `high`
 
@@ -857,7 +871,7 @@ $$
 
 **中文导读：** 这是“Extremal Graph Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (A similar theorem holds when n is odd, but now A and B must have nearly equal sizes (n + 1 )/ 2 and (n - 1 )/ 2.) Let us look at a more general problem, where the role of the triangle is played by an arbitrary graph.
+> (A similar theorem holds when n is odd, but now A and B must have nearly equal sizes (n + 1)/ 2 and (n - 1)/ 2.) Let us look at a more general problem, where the role of the triangle is played by an arbitrary graph.
 
 ### T6. 理论陈述 · PDF p.587-590 · `medium`
 
@@ -887,7 +901,7 @@ $$
 
 **中文导读：** 这是“Extremal Graph Theory”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More generally, if A is smaller than B , then the same condition guarantees that one can find a matching that includes every vertex in A (but leaves some vertices in B unmatched).
+> More generally, if A is smaller than B, then the same condition guarantees that one can find a matching that includes every vertex in A (but leaves some vertices in B unmatched).
 
 ### T11. 定理 · PDF p.587-590 · `high`
 
@@ -899,7 +913,7 @@ $$
 
 **中文导读：** 这是“Extremal Graph Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets { 1 , 2 , . . . , n } and S , joining i to x if and only if x ∈ S i .
+> It is not hard to show that this assertion is equivalent to Hall’s theorem: let S be the union of the S i and define a bipartite graph with vertex sets {1, 2,..., n} and S, joining i to x if and only if x ∈ S i.
 
 ### T13. 定理 · PDF p.587-590 · `high`
 
@@ -911,7 +925,7 @@ $$
 
 **中文导读：** 这是“Extremal Graph Theory”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is also a necessary and sufficient condition for the existence of a perfect matching in a general (not-necessarily-bipartite) graph G .
+> There is also a necessary and sufficient condition for the existence of a perfect matching in a general (not-necessarily-bipartite) graph G.
 
 ### T15. 定理 · PDF p.587-590 · `high`
 
@@ -929,7 +943,7 @@ $$
 
 **中文导读：** 这是“Extremal Graph Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the theorem of Mantel mentioned earlier implies that a graph G with n vertices and more than n 2 / 4 edges contains a triangle C 3 = K 3 .
+> For example, the theorem of Mantel mentioned earlier implies that a graph G with n vertices and more than n 2 / 4 edges contains a triangle C 3 = K 3.
 
 
 ## 数学概念清单

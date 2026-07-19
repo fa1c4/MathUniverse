@@ -166,12 +166,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Given a sequence a 1 , a 2 , a 3 , . . . , we define the Dirichlet series L(s) = a 1 1 s + a 2 2 s + a 3 3 s + · · · ∑ a n /n s . = n ⩾ 1 Here, s could be a positive integer, or a real number, for example.
+> Given a sequence a 1, a 2, a 3,..., we define the Dirichlet series L(s) = a 1 1 s + a 2 2 s + a 3 3 s + · · · ∑ a n /n s. = n ⩾ 1 Here, s could be a positive integer, or a real number, for example.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.251 · `high`
 
@@ -195,12 +195,14 @@ $$
 
 ### F3. equation-or-identity · PDF p.251 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (12) =
-$$
+```
 
 - **原始转写:** `ζ(12) =`
-- **英文上下文:** 691π12 638 512 875. Thus, even a sequence as simple as 1, 1, 1, . . . leads us to some natural questions that cry out to be answered.
+- **英文上下文:** 691π12 638 512 875. Thus, even a sequence as simple as 1, 1, 1,... leads us to some natural questions that cry out to be answered.
 - **转写说明:** expression appears truncated
 
 ### F4. mathematical-expression · PDF p.251 · `medium`
@@ -216,10 +218,10 @@ $$
 ### F5. mathematical-expression · PDF p.251 · `high`
 
 $$
-2, 6.023 \times 10^{23} , . . . .
+2, 6.023 \times 10^{23},....
 $$
 
-- **原始转写:** `2, 6.023 × 1023, . . . .`
+- **原始转写:** `2, 6.023 × 1023,....`
 - **英文上下文:** Suppose we are given a sequence of numbers such as √ π, How can we package up this sequence into one object
 - **转写说明:** clean mathematical typography
 
@@ -230,7 +232,7 @@ $$
 $$
 
 - **原始转写:** `1s + a2`
-- **英文上下文:** sequence a1, a2, a3, . . . , we define the Dirichlet series L(s) =a1 2s + a3 3s + · · ·
+- **英文上下文:** sequence a1, a2, a3,..., we define the Dirichlet series L(s) =a1 2s + a3 3s + · · ·
 - **转写说明:** clean mathematical typography
 
 ### F7. definition · PDF p.251 · `high`
@@ -240,7 +242,7 @@ L(s) =a^{1}
 $$
 
 - **原始转写:** `L(s) =a1`
-- **英文上下文:** very fruitful in number theory and elsewhere. Given a sequence a1, a2, a3, . . . , we define the Dirichlet series 1s + a2 2s + a3
+- **英文上下文:** very fruitful in number theory and elsewhere. Given a sequence a1, a2, a3,..., we define the Dirichlet series 1s + a2 2s + a3
 - **转写说明:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.251 · `high`
@@ -260,14 +262,16 @@ a_{n \ge 1 n}/n^{s}.3^{s} + \cdot \cdot \cdot
 $$
 
 - **原始转写:** `n⩾1an/ns.3s + · · ·`
-- **英文上下文:** 1s + a2 2s + a3 Here, s could be a positive integer, or a real number, for example. As long as our sequence a1, a2, . . . does not
+- **英文上下文:** 1s + a2 2s + a3 Here, s could be a positive integer, or a real number, for example. As long as our sequence a1, a2,... does not
 - **转写说明:** expression appears truncated
 
 ### F10. equation-or-identity · PDF p.251 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (s) =
-$$
+```
 
 - **原始转写:** `ζ(s) =`
 - **英文上下文:** the famous riemann zeta function [IV.2 §3] ζ(s) =

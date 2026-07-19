@@ -151,7 +151,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Probability：complete mathematical theory card
+# Probability: complete mathematical theory card
 
 > 中文: **Probability**
 
@@ -172,12 +172,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 相转变
 - **Evidence:** PDF p.30; confidence `high`
 
-A dramatic difference in behavior like this is called a phase transition .
+A dramatic difference in behavior like this is called a phase transition.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.30 · `high`
 
@@ -229,7 +229,7 @@ A careful count shows that if N is a large integer, then there are many more exp
 - **Graph node:** `field-critical-phenomena`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 30
-> like this is called a phase transition . (See probabilistic models of critical phenomena [IV.25] for further discussion.)
+> like this is called a phase transition. (See probabilistic models of critical phenomena [IV.25] for further discussion.)
 
 
 ## Verification boundary

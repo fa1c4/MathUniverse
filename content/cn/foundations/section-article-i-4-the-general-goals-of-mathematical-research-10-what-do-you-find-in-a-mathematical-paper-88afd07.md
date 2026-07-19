@@ -286,7 +286,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A mathematical statement is established by means of a proof .
+> A mathematical statement is established by means of a proof.
 
 ### D4. formalized
 
@@ -308,7 +308,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> From a logician’s point of view a proof is a sequence of mathematical statements, each written in a formal language, with the following properties: the first few statements are the initial assumptions, or premises ; each remaining statement in the sequence follows from earlier ones by means of logical rules that are so simple that the deductions are clearly valid (for instance rules such as “if P ∧ Q is true then P is true,” where “ ∧ ” is the logical symbol for “and”); and the final statement in the sequence is the statement that is to be proved.
+> From a logician’s point of view a proof is a sequence of mathematical statements, each written in a formal language, with the following properties: the first few statements are the initial assumptions, or premises; each remaining statement in the sequence follows from earlier ones by means of logical rules that are so simple that the deductions are clearly valid (for instance rules such as “if P ∧ Q is true then P is true,” where “ ∧ ” is the logical symbol for “and”); and the final statement in the sequence is the statement that is to be proved.
 
 ### D6. palindromic
 
@@ -330,7 +330,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Suppose that, given an integer n , we define r(n) to be the reverse of n —that is, the number obtained if you write n in binary and then reverse its digits.
+> Suppose that, given an integer n, we define r(n) to be the reverse of n —that is, the number obtained if you write n in binary and then reverse its digits.
 
 ### D8. palindromic
 
@@ -346,7 +346,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.96 · `medium`
 
@@ -370,9 +370,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.97 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = 2x^{3}-3x^{2}-6x+
-$$
+```
 
 - **原始转写:** `f(x) = 2x3-3x2-6x+`
 - **英文上下文:** f(x) = 2x3-3x2-6x+1 takes its smallest value. If you
@@ -419,13 +421,13 @@ $$
 
 **中文导读：** 这是“What Do You Find in a Mathematical Paper?”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z .
+> The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z.
 
 ### T6. 理论陈述 · PDF p.96-100 · `high`
 
 **中文导读：** 这是“What Do You Find in a Mathematical Paper?”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One often describes this law informally by saying that “brackets do not matter.” However, while it shows that we can write x ∗ y ∗ z without fear of ambiguity, it does not show quite so obviously that we can write a ∗ b ∗ c ∗ d ∗ e , for example.
+> One often describes this law informally by saying that “brackets do not matter.” However, while it shows that we can write x ∗ y ∗ z without fear of ambiguity, it does not show quite so obviously that we can write a ∗ b ∗ c ∗ d ∗ e, for example.
 
 ### T7. 理论陈述 · PDF p.96-100 · `high`
 

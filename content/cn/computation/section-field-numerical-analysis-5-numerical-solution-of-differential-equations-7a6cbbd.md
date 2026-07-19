@@ -267,7 +267,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.632 · `high`
 
@@ -322,7 +322,7 @@ $$
 ### F6. equation-or-identity · PDF p.633 · `high`
 
 $$
-v^{n + 1} = v^{n} + \Delta tf^{n} .
+v^{n + 1} = v^{n} + \Delta tf^{n}.
 $$
 
 - **原始转写:** `vn+1= vn+ Δtfn.`
@@ -431,9 +431,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.633 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b = \Delta tf (t_{n} +^{1}
-$$
+```
 
 - **原始转写:** `b = Δtf (tn +1`
 - **英文上下文:** a = Δtf (tn, vn), 2Δt, vn + 1 2a),
@@ -441,9 +443,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.633 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Delta _{2}t, v^{n} +\frac{2}{1}a),
-$$
+```
 
 - **原始转写:** `2Δt, vn + 12a),`
 - **英文上下文:** 2Δt, vn + 1 b = Δtf (tn +1 c = Δtf (tn +1 2b),
@@ -451,9 +455,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.633 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c = \Delta tf (t_{n} +^{1}
-$$
+```
 
 - **原始转写:** `c = Δtf (tn +1`
 - **英文上下文:** 2a), 2Δt, vn + 1 2b), d = Δtf (tn + Δt, vn+ c),
@@ -461,9 +467,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.633 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b),_{2}
-$$
+```
 
 - **原始转写:** `2b),`
 - **英文上下文:** 2Δt, vn + 1 c = Δtf (tn +1 d = Δtf (tn + Δt, vn+ c), vn+1= vn+1
@@ -531,9 +539,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.634 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{j - 1}+ 1
-$$
+```
 
 - **原始转写:** `j-1)+ 1`
 - **英文上下文:** tion is obtained by solving a variational form of the j+ 1 vn+1 = vn
@@ -541,9 +551,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.634 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v^{n + 1} = v_{2}^{n} \lambda (v\frac{n}{j}_{+ 1} -v_{2}^{n} \lambda ^{2}(v\frac{n}{j}_{+ 1} -2v\frac{n}{j}+v\frac{n}{j}_{- 1} ),
-$$
+```
 
 - **原始转写:** `vn+1= vn2λ(vjn+1-vn2λ2(vjn+1-2vjn+vjn-1),`
 - **英文上下文:** j+ 1 j-1)+ 1 j PDE within the corresponding finite-dimensional sub-
@@ -561,9 +573,11 @@ $$
 
 ### F30. mathematical-expression · PDF p.634 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Delta x, \Delta t \to
-$$
+```
 
 - **原始转写:** `Δx, Δt →`
 - **英文上下文:** rect solution as Δx, Δt →0 (ignoring rounding errors).
@@ -576,7 +590,7 @@ $$
 
 **中文导读：** 这是“Numerical Solution of Differential Equations”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The superscript here is just a superscript, not a power.) The simplest such approximate formula, going back to euler [VI.19], is v n + 1 = v n + Δ tf(t n , v n ), or, using the abbreviation f n = f(t n , v n ) , v n + 1 = v n + Δ tf n .
+> (The superscript here is just a superscript, not a power.) The simplest such approximate formula, going back to euler [VI.19], is v n + 1 = v n + Δ tf(t n, v n), or, using the abbreviation f n = f(t n, v n), v n + 1 = v n + Δ tf n.
 
 ### T2. 公式性陈述 · PDF p.632-635 · `medium`
 
@@ -588,25 +602,25 @@ $$
 
 **中文导读：** 这是“Numerical Solution of Differential Equations”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the fourth-order Adams-Bashforth formula is v n + 1 = v n + 1 24 Δ t( 55 f n - 59 f n - 1 + 37 f n - 2 - 9 f n - 3 ).
+> For example, the fourth-order Adams-Bashforth formula is v n + 1 = v n + 1 24 Δ t(55 f n - 59 f n - 1 + 37 f n - 2 - 9 f n - 3).
 
 ### T4. 公式性陈述 · PDF p.632-635 · `medium`
 
 **中文导读：** 这是“Numerical Solution of Differential Equations”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The formula above is of fourth order in the sense that it will normally converge at the rate O(( Δ t) 4 ) .
+> The formula above is of fourth order in the sense that it will normally converge at the rate O((Δ t) 4).
 
 ### T5. 公式性陈述 · PDF p.632-635 · `medium`
 
 **中文导读：** 这是“Numerical Solution of Differential Equations”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, for any s , it is a trivial matter to derive the coefficients of the s -step Adams-Bashforth formula, which has order of accuracy p = s .
+> For example, for any s, it is a trivial matter to derive the coefficients of the s -step Adams-Bashforth formula, which has order of accuracy p = s.
 
 ### T6. 定理 · PDF p.632-635 · `high`
 
 **中文导读：** 这是“Numerical Solution of Differential Equations”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This landmark paper introduced what might be called the fundamental theorem of numerical analysis : consistency + stability = convergence .
+> This landmark paper introduced what might be called the fundamental theorem of numerical analysis : consistency + stability = convergence.
 
 ### T7. 公式性陈述 · PDF p.632-635 · `medium`
 
@@ -618,7 +632,7 @@ $$
 
 **中文导读：** 这是“Numerical Solution of Differential Equations”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A theory soon appeared that gave rigor to this observation: the Lax equivalence theorem , published by Lax and Richtmyer in 1956, the same year as Dahlquist’s paper.
+> A theory soon appeared that gave rigor to this observation: the Lax equivalence theorem, published by Lax and Richtmyer in 1956, the same year as Dahlquist’s paper.
 
 ### T9. 理论陈述 · PDF p.632-635 · `medium`
 
@@ -630,7 +644,7 @@ $$
 
 **中文导读：** 这是“Numerical Solution of Differential Equations”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here are some examples that illustrate the successful reliance of today’s science and engineering on the numerical solution of PDEs: chemistry (the schrödinger equation [III.83]); structural mechanics (the equations of elasticity); weather prediction (the geostrophic equations); turbine design (the navierstokes equations [III.23]); acoustics (the Helmholtz equation); telecommunications ( maxwell’s equations [IV.13 §1.1]); cosmology (the Einstein equations); oil discovery (the migration equations); groundwater remediation (Darcy’s law); integrated circuit design (the drift diffusion equations); tsunami modeling (the shallowwater equations); optical fibers (the nonlinear wave equations [III.49]); image…
+> Here are some examples that illustrate the successful reliance of today’s science and engineering on the numerical solution of PDEs: chemistry (the schrödinger equation [III.83]); structural mechanics (the equations of elasticity); weather prediction (the geostrophic equations); turbine design (the navierstokes equations [III.23]); acoustics (the Helmholtz equation); telecommunications (maxwell’s equations [IV.13 §1.1]); cosmology (the Einstein equations); oil discovery (the migration equations); groundwater remediation (Darcy’s law); integrated circuit design (the drift diffusion equations); tsunami modeling (the shallowwater equations); optical fibers (the nonlinear wave equations [III.49]); image…
 
 
 ## 数学概念清单

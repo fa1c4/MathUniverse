@@ -154,7 +154,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Black and Scholes：complete mathematical theory card
+# Black and Scholes: complete mathematical theory card
 
 > 中文: **Black and Scholes**
 
@@ -182,14 +182,14 @@ It is natural to model them by means of a Brownian motion with an extra “drift
 - **Chinese term:** drift
 - **Evidence:** PDF p.933-935; confidence `high`
 
-(3) Notice that the expectation of log S is log S 0 + μt , so it changes at a rate μ , which is called the drift .
+(3) Notice that the expectation of log S is log S 0 + μt, so it changes at a rate μ, which is called the drift.
 
 ### D3. volatility
 
 - **Chinese term:** volatility
 - **Evidence:** PDF p.933-935; confidence `medium`
 
-The term σ is known as the volatility .
+The term σ is known as the volatility.
 
 ### D4. Definition 4
 
@@ -203,17 +203,17 @@ This means that the expected behavior of the share’s future mean price does no
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.933-935; confidence `medium`
 
-This means that the value of an option behaves in a similar way to time-reversed heat: it diffuses and spreads out the farther back one gets from the option’s expiry and the more uncertainty there is about the value of the share at time T .
+This means that the value of an option behaves in a similar way to time-reversed heat: it diffuses and spreads out the farther back one gets from the option’s expiry and the more uncertainty there is about the value of the share at time T.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.934 · `high`
 
 $$
-(S, t, r, \sigma , T) = S\Phi (d_{1}) -Ke^{- r(T - t)} \Phi (d_{2}),
+(S, t, r, \sigma, T) = S\Phi (d_{1}) -Ke^{- r(T - t)} \Phi (d_{2}),
 $$
 
 - **Source transcription:** `(S, t, r, σ, T) = SΦ(d1) -Ke-r(T-t)Φ(d2),`
@@ -253,7 +253,7 @@ $$
 ### F5. mathematical-expression · PDF p.934 · `high`
 
 $$
--\infty , \Phi (x)
+-\infty, \Phi (x)
 $$
 
 - **Source transcription:** `-∞, Φ(x)`
@@ -262,9 +262,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.934 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \infty , \Phi (x)
-$$
+```
 
 - **Source transcription:** `∞, Φ(x)`
 - **Context:** to ∞, Φ(x) tends to 1, and as x tends to -∞, Φ(x) tends
@@ -272,9 +274,11 @@ $$
 
 ### F7. inequality · PDF p.934 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \infty if S_{T} > K
-$$
+```
 
 - **Source transcription:** `∞if ST > K`
 - **Context:** to 0. If we let t tend to T, we find that d1 and d2 tend tively rather than additively. (For example, we measure inflation in terms of percentage increases.) They also if ST < K. It follows that the price C(S, t) converges to
@@ -282,9 +286,11 @@ $$
 
 ### F8. inequality · PDF p.934 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (S_{T} /K) > 0) and to -\infty
-$$
+```
 
 - **Source transcription:** `(ST /K) > 0) and to -∞`
 - **Context:** to 0. If we let t tend to T, we find that d1 and d2 tend tively rather than additively. (For example, we measure inflation in terms of percentage increases.) They also if ST < K. It follows that the price C(S, t) converges to
@@ -405,7 +411,7 @@ There are a number of interesting aspects to this result that go far beyond the 
 
 ### T6. Formula / identity · PDF p.933-935 · `medium`
 
-A second fact, which may seem rather paradoxical, is that μ , the drift, does not appear anywhere in the Black- Scholes formula.
+A second fact, which may seem rather paradoxical, is that μ, the drift, does not appear anywhere in the Black- Scholes formula.
 
 
 ## Mathematical concept inventory
@@ -428,7 +434,7 @@ A second fact, which may seem rather paradoxical, is that μ , the drift, does n
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 935
-> ables, setting τ = T - t and X = log S , then the BS equation becomes the heat equation [I.3 §5.4] with an extra first-order term which can easily be removed. This
+> ables, setting τ = T - t and X = log S, then the BS equation becomes the heat equation [I.3 §5.4] with an extra first-order term which can easily be removed. This
 
 ### R2. Stochastic Processes (IV.24)
 

@@ -116,7 +116,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Nonparametric or “Model-Free” Approach：complete mathematical theory card
+# The Nonparametric or “Model-Free” Approach: complete mathematical theory card
 
 > 中文: **The Nonparametric or “Model-Free” Approach**
 
@@ -137,12 +137,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** risk 集合
 - **Evidence:** PDF p.945-947; confidence `high`
 
-(The tick marks on the curves show the censored survival times.) The set of patients alive just before time t is called the risk set and the hazard at t is estimated to be 1 /m .
+(The tick marks on the curves show the censored survival times.) The set of patients alive just before time t is called the risk set and the hazard at t is estimated to be 1 /m.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.946 · `medium`
 
@@ -156,9 +156,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.946 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E = 11.9).
-$$
+```
 
 - **Source transcription:** `E = 11.9).`
 - **Context:** ber one would have expected if H0 were true (E = 11.9).

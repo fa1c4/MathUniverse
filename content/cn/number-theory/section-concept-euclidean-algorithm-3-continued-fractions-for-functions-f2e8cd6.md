@@ -138,7 +138,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.216 · `high`
 
@@ -147,27 +147,29 @@ $$
 $$
 
 - **原始转写:** `2+ · · · + xn`
-- **英文上下文:** Continued Fractions for Functions ex= 1 + x +x2 n!+ · · · . x
+- **英文上下文:** Continued Fractions for Functions ex= 1 + x +x2 n!+ · · ·. x
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.216 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{x} 1 + x +x^{2}
-$$
+```
 
 - **原始转写:** `x= 1 + x +x2`
-- **英文上下文:** stood. They present a major challenge to mathematics. Continued Fractions for Functions 2+ · · · + xn n!+ · · · .
+- **英文上下文:** stood. They present a major challenge to mathematics. Continued Fractions for Functions 2+ · · · + xn n!+ · · ·.
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.216 · `high`
 
 $$
-n!+ \cdot \cdot \cdot .
+n!+ \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `n!+ · · · .`
-- **英文上下文:** ex= 1 + x +x2 2+ · · · + xn x ,
+- **原始转写:** `n!+ · · ·.`
+- **英文上下文:** ex= 1 + x +x2 2+ · · · + xn x,
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.216 · `high`
@@ -183,21 +185,23 @@ $$
 ### F5. mathematical-expression · PDF p.216 · `high`
 
 $$
-3 -x^{2} .
+3 -x^{2}.
 $$
 
-- **原始转写:** `3 -x2 .`
+- **原始转写:** `3 -x2.`
 - **英文上下文:** 3x x tan x ≈ 1 -x2/3=
 - **转写说明:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.216 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \approx 1 -x^{2}/3=
-$$
+```
 
 - **原始转写:** `x ≈1 -x2/3=`
-- **英文上下文:** x 3 -x2 . The Euler and Navier-Stokes Equations
+- **英文上下文:** x 3 -x2. The Euler and Navier-Stokes Equations
 - **转写说明:** expression appears truncated
 
 

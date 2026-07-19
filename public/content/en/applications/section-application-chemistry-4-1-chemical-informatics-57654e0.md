@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Chemical Informatics：complete mathematical theory card
+# Chemical Informatics: complete mathematical theory card
 
 > 中文: **Chemical Informatics**
 

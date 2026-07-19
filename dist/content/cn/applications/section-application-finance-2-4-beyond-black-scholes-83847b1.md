@@ -142,7 +142,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> An example of such a model is known as the variance gamma model .
+> An example of such a model is known as the variance gamma model.
 
 
 ## 完整公式与数学表达式

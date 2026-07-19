@@ -58,7 +58,7 @@ relations:
 
 # conjugacy (in group theory)
 
-> 中文: **conjugacy ( 群论)**
+> 中文: **conjugacy (群论)**
 
 ## Index location
 

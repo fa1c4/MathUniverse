@@ -151,12 +151,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Thus, the region 0 < r < 2 m is the black hole region of M , and H + is known as the event horizon .
+> Thus, the region 0 < r < 2 m is the black hole region of M, and H + is known as the event horizon.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.514 · `medium`
 
@@ -250,9 +250,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.514 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 m \to 0 as r \to 0.)
-$$
+```
 
 - **原始转写:** `m →0 as r →0.)`
 - **英文上下文:** is again of the form (22), but with m = m(r) such that not be continued indefinitely. They thus “observe” the breakdown of the geometry of the space-time metric. From the theoretical point of view, a natural problem

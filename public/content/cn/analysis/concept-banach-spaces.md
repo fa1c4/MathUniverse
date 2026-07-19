@@ -293,7 +293,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The expression ∥·∥ is called a norm , and ∥ v ∥ is the norm of v .
+> The expression ∥·∥ is called a norm, and ∥ v ∥ is the norm of v.
 
 ### D2. 空间
 
@@ -304,7 +304,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In general, any function ∥·∥ on a vector space V that has properties (i)-(iii) is called a norm on V .
+> In general, any function ∥·∥ on a vector space V that has properties (i)-(iii) is called a norm on V.
 
 ### D3. normed 空间
 
@@ -315,7 +315,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A vector space with a norm on it is called a normed space .
+> A vector space with a norm on it is called a normed space.
 
 ### D4. 空间
 
@@ -326,7 +326,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To make the notion of good approximation precise, we introduce a norm on this space: ∥ f ∥ is defined to be the largest value of | f(x) | for any x in the interval (that is, for any x between a and b ).
+> To make the notion of good approximation precise, we introduce a norm on this space: ∥ f ∥ is defined to be the largest value of | f(x) | for any x in the interval (that is, for any x between a and b).
 
 ### D5. Definition 5
 
@@ -348,7 +348,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is not obvious that every continuous function on [a, b] can be uniformly approximated by a polynomial: the statement that it can is called the Weierstrass approximation theorem .
+> It is not obvious that every continuous function on [a, b] can be uniformly approximated by a polynomial: the statement that it can is called the Weierstrass approximation theorem.
 
 ### D7. normed 空间
 
@@ -370,18 +370,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A complete normed space is known as a Banach space , after the Polish mathematician stefan banach [VI.84], who developed much of the general theory of such spaces.
+> A complete normed space is known as a Banach space, after the Polish mathematician stefan banach [VI.84], who developed much of the general theory of such spaces.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.276 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥v∥=
-$$
+```
 
 - **原始转写:** `∥v∥=`
 - **英文上下文:** (i) For any vector v, ∥v∥⩾0. Moreover, ∥v∥= 0 only
@@ -410,7 +412,7 @@ $$
 ### F4. equation-or-identity · PDF p.276 · `high`
 
 $$
-\lambda , ∥\lambda v∥= |\lambda |∥v∥.
+\lambda, ∥\lambda v∥= |\lambda |∥v∥.
 $$
 
 - **原始转写:** `λ, ∥λv∥= |λ|∥v∥.`
@@ -433,14 +435,14 @@ $$
 ∥u + v∥== d( d(00, u), u + + v) d( \le 0, v)d(0 = ∥, u)u +∥+ ∥ d(u, uv∥. + v)
 $$
 
-- **原始转写:** `∥u + v∥== d( d(00, u), u + + v) d( ⩽0, v)d(0 = ∥, u)u +∥+ ∥ d(u, uv∥. + v)`
+- **原始转写:** `∥u + v∥== d(d(00, u), u + + v) d(⩽0, v)d(0 = ∥, u)u +∥+ ∥ d(u, uv∥. + v)`
 - **英文上下文:** what we have just shown is that d(u, v) = ∥v -u∥. The if v = 0.
 - **转写说明:** clean mathematical typography
 
 ### F7. definition · PDF p.276 · `high`
 
 $$
-g(x), then P(x) + Q(x)
+g(x), \text{then} P(x) + Q(x)
 $$
 
 - **原始转写:** `g(x), then P(x) + Q(x)`
@@ -489,9 +491,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.276 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|
-$$
+```
 
 - **原始转写:** `|f(x)|`
 - **英文上下文:** value of |f(x)| for any x in the interval (that is, for
@@ -519,9 +523,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.276 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)-g(x)|
-$$
+```
 
 - **原始转写:** `|f(x)-g(x)|`
 - **英文上下文:** small if and only if |f(x)-g(x)| is small for every x in
@@ -590,7 +596,7 @@ $$
 
 **中文导读：** 这是“赋范空间与巴拿赫空间”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is not obvious that every continuous function on [a, b] can be uniformly approximated by a polynomial: the statement that it can is called the Weierstrass approximation theorem .
+> It is not obvious that every continuous function on [a, b] can be uniformly approximated by a polynomial: the statement that it can is called the Weierstrass approximation theorem.
 
 ### T3. 公式性陈述 · PDF p.275-277 · `medium`
 

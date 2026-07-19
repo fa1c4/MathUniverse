@@ -158,7 +158,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Formally, a random variable [III.71 §4] ˜ X is said to be riskier than a random variable Y ˜ if there is a random variable Z ˜ with zero mean such that ˜ X has the same distribution as Y ˜ + Z ˜ .
+> (Formally, a random variable [III.71 §4] ˜ X is said to be riskier than a random variable Y ˜ if there is a random variable Z ˜ with zero mean such that ˜ X has the same distribution as Y ˜ + Z ˜.
 
 ### D2. Definition 2
 
@@ -191,7 +191,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We will make use of this measure when discussing intertemporal choices.) To see how households could gain by pooling their risks, let us write ˜ X h = μ + ˜ ε h , where ˜ ε h is a random variable with mean zero, variance σ 2 , and finite support.
+> We will make use of this measure when discussing intertemporal choices.) To see how households could gain by pooling their risks, let us write ˜ X h = μ + ˜ ε h, where ˜ ε h is a random variable with mean zero, variance σ 2, and finite support.
 
 ### D5. Definition 5
 
@@ -213,7 +213,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Therefore, h ’s own best option in all following periods will be to defect also, which means that subsequent to a single deviation by h , the outcome can be predicted to be pure self-sufficiency.
+> Therefore, h ’s own best option in all following periods will be to defect also, which means that subsequent to a single deviation by h, the outcome can be predicted to be pure self-sufficiency.
 
 ### D7. Definition 7
 
@@ -229,13 +229,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.926 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{h}))
-$$
+```
 
 - **原始转写:** `Xh))`
 - **英文上下文:** X is more Xh, with expected value μ, which is assumed to be
@@ -243,9 +245,11 @@ $$
 
 ### F2. inequality · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 W(\mu ) > E(W(
-$$
+```
 
 - **原始转写:** `W(μ) > E(W(`
 - **英文上下文:** strict concavity of W implies that W(μ) > E(W(˜
@@ -253,9 +257,11 @@ $$
 
 ### F3. definition · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{h})). So ¯\mu
-$$
+```
 
 - **原始转写:** `Xh)). So ¯μ`
 - **英文上下文:** with mean equal to that sure level. In short, h is risk averse. Define a number ¯μ by W(μ)¯ = E(W(˜ is the level of production that achieves the expected well-being. This will be less than μ, and so μ -μ¯ is a
@@ -263,9 +269,11 @@ $$
 
 ### F4. definition · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = E(W(
-$$
+```
 
 - **原始转写:** `= E(W(`
 - **英文上下文:** averse. Define a number ¯μ by W(μ)¯ = E(W(˜
@@ -274,7 +282,7 @@ $$
 ### F5. mathematical-expression · PDF p.927 · `high`
 
 $$
--XW^{′′} (X)/W^{′}(X)
+-XW^{\\text{prime} \\text{prime} } (X)/W^{\\text{prime}}(X)
 $$
 
 - **原始转写:** `-XW′′(X)/W′(X)`
@@ -293,9 +301,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{h} = \mu +
-$$
+```
 
 - **原始转写:** `Xh = μ +`
 - **英文上下文:** Xh = μ + ˜εh, where ˜εh is a random vari-
@@ -303,9 +313,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{h ′} )/H
-$$
+```
 
 - **原始转写:** `εh′)/H`
 - **英文上下文:** ˜εh′)/H, and if there is no agreement, then it
@@ -313,9 +325,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mu + (
-$$
+```
 
 - **原始转写:** `μ + (`
 - **英文上下文:** participating in the agreement, then Y˜h(t) will be ˜εh′)/H, and if there is no agreement, then it for each t ⩾0, the expected well-being of h at time t and divided it by (1 + δ)t. Then we added these
@@ -333,9 +347,11 @@ $$
 
 ### F11. integral · PDF p.927 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \int\frac{\infty}{0}E(W(Y˜_{h}(t)))/(1 + \delta )^{t} t
-$$
+```
 
 - **原始转写:** `∞0E(W(Y˜h(t)))/(1 + δ)t t`
 - **英文上下文:** participating in the agreement, then Y˜h(t) will be ˜εh′)/H, and if there is no agreement, then it for each t ⩾0, the expected well-being of h at time t and divided it by (1 + δ)t. Then we added these
@@ -344,18 +360,20 @@ $$
 ### F12. inequality · PDF p.927 · `high`
 
 $$
-X_{h ′} /H)) > E(W(
+X_{h \\text{prime} } /H)) > E(W(
 $$
 
 - **原始转写:** `Xh′/H)) > E(W(`
-- **英文上下文:** XH, which is an improvement on self-sufficiency ˜ because E(W( Xh)). The problem is
+- **英文上下文:** XH, which is an improvement on self-sufficiency ˜ because E(W(Xh)). The problem is
 - **转写说明:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.927 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E(W(
-$$
+```
 
 - **原始转写:** `E(W(`
 - **英文上下文:** ˜ Xh′/H)) > E(W(˜ Xh)). The problem is that, without an enforcement mechanism, the agree-
@@ -378,7 +396,7 @@ $$
 $$
 
 - **原始转写:** `δ < LW(B) -W`
-- **英文上下文:** H B + (H -1)A . (1)
+- **英文上下文:** H B + (H -1)A. (1)
 - **转写说明:** clean mathematical typography
 
 ### F16. inequality · PDF p.928 · `high`
@@ -388,7 +406,7 @@ $$
 $$
 
 - **原始转写:** `δ > LW(B) -W`
-- **英文上下文:** H B + (H -1)A . (2)
+- **英文上下文:** H B + (H -1)A. (2)
 - **转写说明:** clean mathematical typography
 
 ### F17. mathematical-expression · PDF p.928 · `high`
@@ -413,9 +431,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.928 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 be E(W( X_{h ′} /H)) -E(W(˜
-$$
+```
 
 - **原始转写:** `be E(W(Xh′/H)) -E(W(˜`
 - **英文上下文:** ˜ when people have reasons to value the future benefits Xh)). In order to simplify
@@ -423,12 +443,14 @@ $$
 
 ### F20. mathematical-expression · PDF p.928 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{h ′} /H)) -E(W(X˜_{h}))
-$$
+```
 
 - **原始转写:** `Xh′/H)) -E(W(X˜h))`
-- **英文上下文:** Xh′/H)) -E(W(˜ be E(W( In the above analysis, we allowed for the possibility as L. Household h can then calculate that the expected
+- **英文上下文:** Xh′/H)) -E(W(˜ be E(W(In the above analysis, we allowed for the possibility as L. Household h can then calculate that the expected
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F21. mathematical-expression · PDF p.928 · `high`
@@ -458,13 +480,13 @@ $$
 
 **中文导读：** 这是“Insurance”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, the strict concavity of W implies that W(μ) > E (W( ˜ put this in words: h ’s well-being at the average level of production is greater than the expectation of h ’s wellbeing if the production is random.
+> However, the strict concavity of W implies that W(μ) > E (W(˜ put this in words: h ’s well-being at the average level of production is greater than the expectation of h ’s wellbeing if the production is random.
 
 ### T2. 理论陈述 · PDF p.926-929 · `high`
 
 **中文导读：** 这是“Insurance”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> With enough households and enough independence of their risk, the law of large numbers [III.71 §4] practically guarantees that equal sharing among those households will provide each one with the average μ .
+> With enough households and enough independence of their risk, the law of large numbers [III.71 §4] practically guarantees that equal sharing among those households will provide each one with the average μ.
 
 
 ## 数学概念清单

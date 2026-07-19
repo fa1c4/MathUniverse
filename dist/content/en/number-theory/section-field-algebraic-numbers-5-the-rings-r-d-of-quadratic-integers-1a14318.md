@@ -18,8 +18,7 @@ summary_en: Within “Algebraic Numbers,” this section develops the topic's de
   hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- funda-
-- mental quadratic form
+- fundamental quadratic form
 - fundamental discriminant
 - fundamental unit
 - the product αα ′
@@ -46,8 +45,7 @@ keywords:
 - IV.1 §5
 - 代数数论
 - Algebraic Numbers
-- funda-
-- mental quadratic form
+- fundamental quadratic form
 - fundamental discriminant
 - fundamental unit
 - the product αα ′
@@ -131,7 +129,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Rings R d of Quadratic Integers：complete mathematical theory card
+# The Rings R d of Quadratic Integers: complete mathematical theory card
 
 > 中文: **The Rings R d of Quadratic Integers**
 
@@ -152,46 +150,48 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** product αα ′
 - **Evidence:** PDF p.342-343; confidence `high`
 
-The most telling integer quantity attached to a number α = x + yτ d in R d is its norm N(α) , which is defined to be the product αα ′ .
+The most telling integer quantity attached to a number α = x + yτ d in R d is its norm N(α), which is defined to be the product αα ′.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.342-343; confidence `medium`
 
-In fact, an element α ∈ R d is a unit if and only if N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1 )Y 2 = ± 1 (12) following the two cases.
+In fact, an element α ∈ R d is a unit if and only if N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1)Y 2 = ± 1 (12) following the two cases.
 
 ### D3. fundamental unit
 
 - **Chinese term:** 基本 unit
 - **Evidence:** PDF p.342-343; confidence `high`
 
-The ones that are greater than 1 are powers of a smallest such unit, ε d , and this is called the fundamental unit .
+The ones that are greater than 1 are powers of a smallest such unit, ε d, and this is called the fundamental unit.
 
 ### D4. fundamental unit
 
 - **Chinese term:** 基本 unit
 - **Evidence:** PDF p.342-343; confidence `medium`
 
-For example, when d = 2 the fundamental unit, ε 2 , √ 2, and when d = 5 it is the golden mean, ε 5 = is 1 + √ 2 ( 1 + 5 ) .
+For example, when d = 2 the fundamental unit, ε 2, √ 2, and when d = 5 it is the golden mean, ε 5 = is 1 + √ 2 (1 + 5).
 
 ### D5. Definition 5
 
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.342-343; confidence `medium`
 
-For example, taking powers of the golden mean, we get √ √ ε 5 = 1 5 = 1 ε 2 2 ( 1 + 5 ), 2 ( 3 + 5 ), √ √ 5 = 1 ε 3 ε 4 5 = 2 + 5 , 2 ( 7 + 3 5 ), √ 5 = 1 ε 5 2 ( 11 + 5 5 ), all of which are units in R 5 .
+For example, taking powers of the golden mean, we get √ √ ε 5 = 1 5 = 1 ε 2 2 (1 + 5), 2 (3 + 5), √ √ 5 = 1 ε 3 ε 4 5 = 2 + 5, 2 (7 + 3 5), √ 5 = 1 ε 5 2 (11 + 5 5), all of which are units in R 5.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.342 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -_{2}^{d}\tau (1^{d} +, whiled)
-$$
+```
 
 - **Source transcription:** `d= -2τ(1d +, whiled)`
 - **Context:** √ d, so obviously τ′ d= 1
@@ -199,9 +199,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{d} 1 d) = 1 -\tau _{d}
-$$
+```
 
 - **Source transcription:** `d= 1d) = 1 -τd`
 - **Context:** d) √
@@ -209,9 +211,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.342 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 - \alpha \mapsto \alpha ^{′}
-$$
+```
 
 - **Source transcription:** `2(1 - α ↦α′`
 - **Context:** d) √
@@ -230,7 +234,7 @@ $$
 ### F5. mathematical-expression · PDF p.342 · `high`
 
 $$
-d and x^{2}+xy-^{1}
+d \text{and} x^{2}+xy-^{1}
 $$
 
 - **Source transcription:** `d and x2+xy-1`
@@ -269,9 +273,11 @@ $$
 
 ### F9. inequality · PDF p.343 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (if d < -
-$$
+```
 
 - **Source transcription:** `(if d < -`
 - **Context:** (if d < -3 the only ones are ±1) but when d is positive,
@@ -279,9 +285,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.343 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 +
-$$
+```
 
 - **Source transcription:** `2(1 +`
 - **Context:** is 1 + √ 5). Since any power of a unit is again a unit, we immediately have a machine for producing infinitely
@@ -299,9 +307,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.343 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{5} 2 +
-$$
+```
 
 - **Source transcription:** `5= 2 +`
 - **Context:** ε3 ε4 5, 2(7 + 3
@@ -340,7 +350,7 @@ $$
 ### F16. inequality · PDF p.343 · `high`
 
 $$
-\varepsilon _{d} > d^{d \eta} .
+\varepsilon _{d} > d^{d \eta}.
 $$
 
 - **Source transcription:** `εd > ddη.`
@@ -352,7 +362,7 @@ $$
 
 ### T1. Formula / identity · PDF p.342-343 · `medium`
 
-This equals x 2 - dy 2 when √ √ 4 (d - 1 )y 2 when τ d = 1 d and x 2 + xy - 1 2 ( 1 + d) . τ d = The norm turns out to be multiplicative , meaning that N(αβ) = N(α)N(β) , as you can directly check by multiplying out the formula for the norm of each factor and comparing with the norm of the product.
+This equals x 2 - dy 2 when √ √ 4 (d - 1)y 2 when τ d = 1 d and x 2 + xy - 1 2 (1 + d). τ d = The norm turns out to be multiplicative, meaning that N(αβ) = N(α)N(β), as you can directly check by multiplying out the formula for the norm of each factor and comparing with the norm of the product.
 
 ### T2. Theory statement · PDF p.342-343 · `medium`
 
@@ -360,7 +370,7 @@ This shows that (x, y) is a solution to whichever of equation (11) or (12) is ap
 
 ### T3. Theorem · PDF p.342-343 · `high`
 
-For example, there is a deep theorem of Hua (1942) that tells √ d (for a proof of it along with a us that ε d < ( 4 e 2 d) historical discussion of such estimates, see chapters 3 and 8 in Narkiewicz (1973)).
+For example, there is a deep theorem of Hua (1942) that tells √ d (for a proof of it along with a us that ε d < (4 e 2 d) historical discussion of such estimates, see chapters 3 and 8 in Narkiewicz (1973)).
 
 ### T4. Theorem · PDF p.342-343 · `high`
 
@@ -383,7 +393,7 @@ This follows from a famous theorem of Brauer (1947) and Siegel (1935); for a pro
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-1-homomorphisms-isomorphisms-and-automorphisms-6e68d91`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 342
-> √ phism [I.3 §4.1], defined on the ring R d . It sends d to
+> √ phism [I.3 §4.1], defined on the ring R d. It sends d to
 
 
 ## Verification boundary

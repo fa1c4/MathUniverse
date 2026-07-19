@@ -209,7 +209,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics in Society：complete mathematical theory card
+# Mathematics in Society: complete mathematical theory card
 
 > 中文: **Mathematics in Society**
 
@@ -284,7 +284,7 @@ By taking a large number of such bets and relying on results like the strong law
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 1006
-> x . Therefore, majority preference is not a transitive relation [I.2 §2.3]. One consequence of this is that if voters are first asked to vote between two of x , y , and
+> x. Therefore, majority preference is not a transitive relation [I.2 §2.3]. One consequence of this is that if voters are first asked to vote between two of x, y, and
 
 ### R2. Random Variables, Mean, and Variance (III.71 §4)
 

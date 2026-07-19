@@ -180,7 +180,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The EGF of a sequence { a(n) } ∞ n = 0 is defined to be ∞ ∑ a(n) x n . n ! n = 0 Labeled objects can be often viewed as sets of smaller irreducible objects.
+> The EGF of a sequence {a(n)} ∞ n = 0 is defined to be ∞ ∑ a(n) x n. n! n = 0 Labeled objects can be often viewed as sets of smaller irreducible objects.
 
 ### D2. Québecoise
 
@@ -191,7 +191,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It was fully “categorized” by means of Joyal’s theory of species, which grew to be a beautiful theory of enumeration in the hands of the école Québecoise (the Labelle and Bergeron frères , Leroux, and others).
+> It was fully “categorized” by means of Joyal’s theory of species, which grew to be a beautiful theory of enumeration in the hands of the école Québecoise (the Labelle and Bergeron frères, Leroux, and others).
 
 ### D3. Definition 3
 
@@ -202,7 +202,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics same as (a 2 , a 3 , . . . , a n , a 1 ) , which is the same as (a 3 , . . . , a n , a 1 , a 2 ) , etc., which means that we can pick the first entry arbitrarily, after which we have (n - 1 ) ! choices for placing the remaining entries.
+> Branches of Mathematics same as (a 2, a 3,..., a n, a 1), which is the same as (a 3,..., a n, a 1, a 2), etc., which means that we can pick the first entry arbitrarily, after which we have (n - 1)! choices for placing the remaining entries.
 
 ### D4. zigzag
 
@@ -213,12 +213,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A permutation of a 1 · · · a n is called up-down (or sometimes zigzag ) if a 1 < a 2 > a 3 < a 4 > a 5 < · · · .
+> A permutation of a 1 · · · a n is called up-down (or sometimes zigzag) if a 1 < a 2 > a 3 < a 4 > a 5 < · · ·.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.580 · `high`
 
@@ -232,9 +232,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c(n) =
-$$
+```
 
 - **原始转写:** `c(n) =`
 - **英文上下文:** \sum n a(k)b(n -k), k
@@ -282,9 +284,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n! x^{n} =
-$$
+```
 
 - **原始转写:** `n!xn =`
 - **英文上下文:** a(k) xk b(n -k) (n -k)!xn-k k!
@@ -317,7 +321,7 @@ b(n(n - -k)k)!x^{n - k}
 $$
 
 - **原始转写:** `b(n(n - -k)k)!xn-k`
-- **英文上下文:** \sum a(k) . =
+- **英文上下文:** \sum a(k). =
 - **转写说明:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.580 · `high`
@@ -342,9 +346,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.580 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (A)]^{k}/k
-$$
+```
 
 - **原始转写:** `(A)]k/k`
 - **英文上下文:** objects is [EGF(A)]k/k!, since there are exactly k! ways
@@ -393,21 +399,21 @@ $$
 ### F18. mathematical-expression · PDF p.581 · `high`
 
 $$
-(a_{2}, a_{3}, . . . , a_{n}, a_{1})
+(a_{2}, a_{3},..., a_{n}, a_{1})
 $$
 
-- **原始转写:** `(a2, a3, . . . , an, a1)`
-- **英文上下文:** IV. Branches of Mathematics (a3, . . . , an, a1, a2), etc., which means that we can pick the first entry arbitrarily, after which we have (n -1)!
+- **原始转写:** `(a2, a3,..., an, a1)`
+- **英文上下文:** IV. Branches of Mathematics (a3,..., an, a1, a2), etc., which means that we can pick the first entry arbitrarily, after which we have (n -1)!
 - **转写说明:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.581 · `high`
 
 $$
-(a_{3}, . . . , a_{n}, a_{1}, a_{2})
+(a_{3},..., a_{n}, a_{1}, a_{2})
 $$
 
-- **原始转写:** `(a3, . . . , an, a1, a2)`
-- **英文上下文:** (a3, . . . , an, a1, a2), etc., which means that we can pick
+- **原始转写:** `(a3,..., an, a1, a2)`
+- **英文上下文:** (a3,..., an, a1, a2), etc., which means that we can pick
 - **转写说明:** clean mathematical typography
 
 ### F20. mathematical-expression · PDF p.581 · `medium`
@@ -422,9 +428,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n_{n = 1} -1)!x_{n} =
-$$
+```
 
 - **原始转写:** `n=1(n -1)!xn=`
 - **英文上下文:** \sum n=1 = -log(1 -x) = log(1 -x)-1.
@@ -432,9 +440,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.581 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -^{n =}\log^{1}(1 -x) = \log(1 -x)^{- 1} .
-$$
+```
 
 - **原始转写:** `= -n=log1(1 -x) = log(1 -x)-1.`
 - **英文上下文:** n! n=1 Using the fundamental theorem, we get that the EGF of permutations is
@@ -452,9 +462,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\log(1 -x)^{- 1} ) = (1 -x)^{- 1} =
-$$
+```
 
 - **原始转写:** `(log(1 -x)-1) = (1 -x)-1=`
 - **英文上下文:** \sum n! xn= n!xn,
@@ -473,11 +485,11 @@ $$
 ### F26. mathematical-expression · PDF p.581 · `high`
 
 $$
-A, {A_{1}, . . . , A_{r} }
+A, {A_{1},..., A_{r} }
 $$
 
-- **原始转写:** `A, {A1, . . . , Ar }`
-- **英文上下文:** disjoint nonempty subsets of A, {A1, . . . , Ar }, such that
+- **原始转写:** `A, {A1,..., Ar}`
+- **英文上下文:** disjoint nonempty subsets of A, {A1,..., Ar}, such that
 - **转写说明:** clean mathematical typography
 
 ### F27. mathematical-expression · PDF p.581 · `medium`
@@ -513,11 +525,11 @@ $$
 ### F30. mathematical-expression · PDF p.581 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **原始转写:** `{1, . . . , n}`
-- **英文上下文:** {1, . . . , n} with exactly k cycles, which we shall denote
+- **原始转写:** `{1,..., n}`
+- **英文上下文:** {1,..., n} with exactly k cycles, which we shall denote
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F31. equation-or-identity · PDF p.581 · `high`
@@ -532,9 +544,11 @@ $$
 
 ### F32. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 C_{n}(\alpha ) =
-$$
+```
 
 - **原始转写:** `Cn(α) =`
 - **英文上下文:** the generating function is Cn(α) =
@@ -583,7 +597,7 @@ $$
 ### F37. equation-or-identity · PDF p.581 · `high`
 
 $$
-b(n)_{n = 0}x^{n} = e^{e x - 1} ,
+b(n)_{n = 0}x^{n} = e^{e x - 1},
 $$
 
 - **原始转写:** `n=0b(n)xn= eex-1,`
@@ -602,9 +616,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\alpha \cdot \log(1 -x)^{- 1} ) = (1 -x)^{- \alpha} =
-$$
+```
 
 - **原始转写:** `(α · log(1 -x)-1) = (1 -x)-α=`
 - **英文上下文:** (α)n (1) n!xn, n=0
@@ -642,9 +658,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.581 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-1)^{[}
-$$
+```
 
 - **原始转写:** `(-1)[`
 - **英文上下文:** tively, with weight (-1)[length/2]. Hence the left-hand
@@ -657,47 +675,47 @@ a_{1} < \cdot \cdot \cdot < a_{k},
 $$
 
 - **原始转写:** `a1 < · · · < ak,`
-- **英文上下文:** side is the weighted EGF for ordered pairs of increasing sequences b1 < · · · < br ,
+- **英文上下文:** side is the weighted EGF for ordered pairs of increasing sequences b1 < · · · < br,
 - **转写说明:** clean mathematical typography
 
 ### F45. inequality · PDF p.581 · `high`
 
 $$
-b_{1} < \cdot \cdot \cdot < b_{r} ,
+b_{1} < \cdot \cdot \cdot < b_{r},
 $$
 
-- **原始转写:** `b1 < · · · < br ,`
+- **原始转写:** `b1 < · · · < br,`
 - **英文上下文:** sequences a1 < · · · < ak,
 - **转写说明:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.581 · `high`
 
 $$
-(n -1)!, since (a_{1}, a_{2}, . . . , a_{n})
+(n -1)!, \text{since} (a_{1}, a_{2},..., a_{n})
 $$
 
-- **原始转写:** `(n -1)!, since (a1, a2, . . . , an)`
+- **原始转写:** `(n -1)!, since (a1, a2,..., an)`
 - **英文上下文:** disjoint union of cycles, so the atomic objects are now cycles. How many n-cycles are there? The answer IV. Branches of Mathematics
 - **转写说明:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.582 · `high`
 
 $$
-{a_{1}, . . . , a_{k}} and {b_{1}, . . . , b_{r} }
+{a_{1},..., a_{k}} \text{and} {b_{1},..., b_{r} }
 $$
 
-- **原始转写:** `{a1, . . . , ak} and {b1, . . . , br }`
-- **英文上下文:** such that k and r have the same parity, the sets mers was Pólya’s initial motivation (see mathematics and chemistry [VII.1 §2.3]). of the two sets is {1, 2, . . . , k + r}. There is a killer
+- **原始转写:** `{a1,..., ak} and {b1,..., br}`
+- **英文上下文:** such that k and r have the same parity, the sets mers was Pólya’s initial motivation (see mathematics and chemistry [VII.1 §2.3]). of the two sets is {1, 2,..., k + r}. There is a killer
 - **转写说明:** clean mathematical typography
 
 ### F48. mathematical-expression · PDF p.582 · `high`
 
 $$
-{1, 2, . . . , k + r}
+{1, 2,..., k + r}
 $$
 
-- **原始转写:** `{1, 2, . . . , k + r}`
-- **英文上下文:** of the two sets is {1, 2, . . . , k + r}. There is a killer
+- **原始转写:** `{1, 2,..., k + r}`
+- **英文上下文:** of the two sets is {1, 2,..., k + r}. There is a killer
 - **转写说明:** clean mathematical typography
 
 ### F49. inequality · PDF p.582 · `high`
@@ -713,20 +731,20 @@ $$
 ### F50. inequality · PDF p.582 · `high`
 
 $$
-b_{1} < \cdot \cdot \cdot < b_{r - 1} .
+b_{1} < \cdot \cdot \cdot < b_{r - 1}.
 $$
 
 - **原始转写:** `b1 < · · · < br-1.`
-- **英文上下文:** count these equivalence classes. But what is the equiva1 < · · · < ak < br , alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural
+- **英文上下文:** count these equivalence classes. But what is the equiva1 < · · · < ak < br, alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural
 - **转写说明:** clean mathematical typography
 
 ### F51. inequality · PDF p.582 · `high`
 
 $$
-a_{1} < \cdot \cdot \cdot < a_{k} < b_{r} ,
+a_{1} < \cdot \cdot \cdot < a_{k} < b_{r},
 $$
 
-- **原始转写:** `a1 < · · · < ak < br ,`
+- **原始转写:** `a1 < · · · < ak < br,`
 - **英文上下文:** If ak < br then map the pair to count these equivalence classes. But what is the equivb1 < · · · < br-1. alence? The answer is that there is always a symme-
 - **转写说明:** clean mathematical typography
 
@@ -743,7 +761,7 @@ $$
 ### F53. inequality · PDF p.582 · `high`
 
 $$
-a_{1} < \cdot \cdot \cdot < a_{k - 1} ,
+a_{1} < \cdot \cdot \cdot < a_{k - 1},
 $$
 
 - **原始转写:** `a1 < · · · < ak-1,`
@@ -762,9 +780,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.582 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-1)^{2} \cdot (-1)^{4} =
-$$
+```
 
 - **原始转写:** `(-1)2· (-1)4=`
 - **英文上下文:** whose sign is (-1)2· (-1)4= 1, goes to the pair
@@ -772,9 +792,11 @@ $$
 
 ### F56. equation-or-identity · PDF p.582 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-1)^{2} \cdot (-1)^{3} = -
-$$
+```
 
 - **原始转写:** `(-1)2· (-1)3= -`
 - **英文上下文:** whose sign is (-1)2· (-1)3= -1 (and vice versa).
@@ -807,7 +829,7 @@ a_{3} < a_{4} > a_{5} < \cdot \cdot \cdot
 $$
 
 - **原始转写:** `a3 < a4 > a5 < · · ·`
-- **英文上下文:** a3 < a4 > a5 < · · · . Let an be the number of up-down
+- **英文上下文:** a3 < a4 > a5 < · · ·. Let an be the number of up-down
 - **转写说明:** expression appears truncated
 
 ### F60. equation-or-identity · PDF p.582 · `high`
@@ -847,7 +869,7 @@ $$
 
 **中文导读：** 这是“Exponential Generating Functions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Summing from k = 0 to k = ∞ we get the “fundamental theorem of exponential generating functions.” If B is a labeled combinatorial family that can be viewed as sets of “connected components” that belong to a combinatorial family A , then EGF (B) = exp [ EGF (A)].
+> Summing from k = 0 to k = ∞ we get the “fundamental theorem of exponential generating functions.” If B is a labeled combinatorial family that can be viewed as sets of “connected components” that belong to a combinatorial family A, then EGF (B) = exp [EGF (A)].
 
 ### T2. 定理 · PDF p.580-582 · `high`
 
@@ -859,19 +881,19 @@ $$
 
 **中文导读：** 这是“Exponential Generating Functions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A(x) = 0 + n = 1 It follows immediately from the fundamental theorem that ∞ ∑ b(n) x n = e e x - 1 , n ! n = 0 an identity of Bell.
+> A(x) = 0 + n = 1 It follows immediately from the fundamental theorem that ∞ ∑ b(n) x n = e e x - 1, n! n = 0 an identity of Bell.
 
 ### T4. 公式性陈述 · PDF p.580-582 · `medium`
 
 **中文导读：** 这是“Exponential Generating Functions”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> How about an EGF-style proof of Levi Ben Gerson’s celebrated formula for the number of permutations on n objects, n !
+> How about an EGF-style proof of Levi Ben Gerson’s celebrated formula for the number of permutations on n objects, n!
 
 ### T5. 定理 · PDF p.580-582 · `high`
 
 **中文导读：** 这是“Exponential Generating Functions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Using the fundamental theorem, we get that the EGF of permutations is ∞ ∞ ∑ ∑ n ! exp ( log ( 1 - x) - 1 ) = ( 1 - x) - 1 = x n = n ! x n , n = 0 n = 0 and voilà we have a beautiful new proof that the number of permutations on n objects is n !.
+> Using the fundamental theorem, we get that the EGF of permutations is ∞ ∞ ∑ ∑ n! exp (log (1 - x) - 1) = (1 - x) - 1 = x n = n! x n, n = 0 n = 0 and voilà we have a beautiful new proof that the number of permutations on n objects is n!.
 
 ### T6. 定理 · PDF p.580-582 · `high`
 
@@ -883,7 +905,7 @@ $$
 
 **中文导读：** 这是“Exponential Generating Functions”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> About ten years ago (Ehrenpreis and Zeilberger 1994) I used this technique to give a combinatorial proof of the Pythagorean theorem in the form sin 2 z + cos 2 z = 1 .
+> About ten years ago (Ehrenpreis and Zeilberger 1994) I used this technique to give a combinatorial proof of the Pythagorean theorem in the form sin 2 z + cos 2 z = 1.
 
 
 ## 数学概念清单

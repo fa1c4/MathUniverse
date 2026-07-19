@@ -235,7 +235,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Problems and Results in Additive Number Theory：complete mathematical theory card
+# Problems and Results in Additive Number Theory: complete mathematical theory card
 
 > 中文: **加法数论中的问题与结果**
 
@@ -256,14 +256,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 若干
 - **Evidence:** PDF p.738-741; confidence `high`
 
-These three questions are all famous unsolved problems in number theory: the first is called the Goldbach conjecture , the second is the twin prime conjecture (discussed in some detail in analytic number theory [IV.2]), and the third is a special case of Waring’s problem , which we shall discuss later.
+These three questions are all famous unsolved problems in number theory: the first is called the Goldbach conjecture, the second is the twin prime conjecture (discussed in some detail in analytic number theory [IV.2]), and the third is a special case of Waring’s problem, which we shall discuss later.
 
 ### D2. estimate
 
 - **Chinese term:** estimate
 - **Evidence:** PDF p.738-741; confidence `medium`
 
-What vation to help us estimate the sum we need to do is express the sum over P as a combination of sums over arithmetic progressions, and this is a very natural thing to do, since P consists of all those integers up to n that do not lie in certain arithmetic progressions (such as 14 , 21 , 28 , 35 , 42 , . . . ).
+What vation to help us estimate the sum we need to do is express the sum over P as a combination of sums over arithmetic progressions, and this is a very natural thing to do, since P consists of all those integers up to n that do not lie in certain arithmetic progressions (such as 14, 21, 28, 35, 42,...).
 
 ### D3. is
 
@@ -275,7 +275,7 @@ Suppose, for instance, that A consists of all numbers of up to seven digits such
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.739 · `high`
 
@@ -299,9 +299,11 @@ $$
 
 ### F3. definition · PDF p.739 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{p \le n}
-$$
+```
 
 - **Source transcription:** `p⩽n,`
 - **Context:** 0e(nx) dx = 1 if n = 0, and 0 if n is any other integer. Let us also adopt the convention that if we write then we are summing over all odd primes less than or equal to n. Now define a function F(x) by the formula
@@ -389,9 +391,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.739 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{1} + p_{2} + p_{3} =
-$$
+```
 
 - **Source transcription:** `p1 + p2 + p3 =`
 - **Context:** ond one then tells us that it is 1 if p1 + p2 + p3 =
@@ -419,9 +423,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.739 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{1} + p_{2} +
-$$
+```
 
 - **Source transcription:** `p1 + p2 +`
 - **Context:** of triples p1, p2, p3 of odd primes such that p1 + p2 +
@@ -449,19 +455,23 @@ $$
 
 ### F18. mathematical-expression · PDF p.739 · `low`
 
-$$
-{s, s + d, s + 2d, . . . ,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `{s, s + d, s + 2d, . . . ,`
+```text
+{s, s + d, s + 2d, . . . ,
+```
+
+- **Source transcription:** `{s, s + d, s + 2d,...,`
 - **Context:** of the form a∈Ae(ax)? Yes there are: arithmetic pros + (m -1)d}: that is, the arithmetic progression of length m and common difference d that starts at s.
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F19. mathematical-expression · PDF p.739 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 s + (m -1)d}
-$$
+```
 
 - **Source transcription:** `s + (m -1)d}`
 - **Context:** s + (m -1)d}: that is, the arithmetic progression of
@@ -479,11 +489,13 @@ $$
 
 ### F21. equation-or-identity · PDF p.740 · `high`
 
-$$
-e(sx)^{a \in}==^{A} e(sx) e(sx)( +e(ax) e((s + is +1 e(dx)e(sx) + d)x) e(dx) + \cdot \cdot \cdot + + e(dx) + \cdot \cdot \cdot + e((s_{2}+ \cdot \cdot \cdot + + e((m (m - - e(dx)11)d)x)) dx)e(sx)_{m - 1}).
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `e(sx)a∈==A e(sx) e(sx)( +e(ax) e((s + is +1 e(dx)e(sx) + d)x) e(dx) + · · · + + e(dx) + · · · + e((s2+ · · · + + e((m (m - - e(dx)11)d)x)) dx)e(sx)m-1).`
+```text
+e(sx)^{a \in}==^{A} e(sx) e(sx)( +e(ax) e((s + is +1 e(dx)e(sx) + d)x) e(dx) + \cdot \cdot \cdot + + e(dx) + \cdot \cdot \cdot + e((s_{2}+ \cdot \cdot \cdot + + e((m (m - - e(dx)11)d)x)) dx)e(sx)_{m - 1}).
+```
+
+- **Source transcription:** `e(sx)a∈==A e(sx) e(sx)(+e(ax) e((s + is +1 e(dx)e(sx) + d)x) e(dx) + · · · + + e(dx) + · · · + e((s2+ · · · + + e((m (m - - e(dx)11)d)x)) dx)e(sx)m-1).`
 - **Context:** Problems and Results in Additive Number Theory this sum is roughly (|P|/2)(e(p/3) + e(2p/3)), where such as G(x) = estimate these by reducing them to sums of geomet-
 - **Transcription note:** clean mathematical typography
 
@@ -499,9 +511,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.740 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G(x) =
-$$
+```
 
 - **Source transcription:** `G(x) =`
 - **Context:** finds oneself wanting to know about exponential sums = e(sx)(1 + e(dx) + e(dx)2+ · · · + e(dx)m-1). estimate these by reducing them to sums of geomet- This last expression is the sum of a geometric progres-
@@ -519,9 +533,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.740 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 e((t_{t = 0 u = 0}^{2} -u^{2})x). Now t^{2} -u^{2} = (t + u)(t -
-$$
+```
 
 - **Source transcription:** `t=0u=0e((t2 -u2)x). Now t2 -u2 = (t + u)(t -`
 - **Context:** t=0e(tkx). Again, one can sometimes m (v,w)∈Ve(vwx),
@@ -599,9 +615,11 @@ $$
 
 ### F33. mathematical-expression · PDF p.740 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |1 -e(dx)|
-$$
+```
 
 - **Source transcription:** `|1 -e(dx)|`
 - **Context:** |1 -e(dx)| is at least as big as some constant c. We
@@ -679,9 +697,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.740 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 100n -
-$$
+```
 
 - **Source transcription:** `100n -`
 - **Context:** 100n -1. So if A is two percent of an arithmetic pro-
@@ -699,9 +719,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.741 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 100 =
-$$
+```
 
 - **Source transcription:** `× 100 =`
 - **Context:** or 99 000 90. There are 100 × 100 = 10 000 of these. If
@@ -740,7 +762,7 @@ $$
 ### F47. definition · PDF p.741 · `high`
 
 $$
-d_{1} = 1, d_{2} = 100 000, and m_{1} = m_{2} = 100.
+d_{1} = 1, d_{2} = 100 000, \text{and} m_{1} = m_{2} = 100.
 $$
 
 - **Source transcription:** `d1 = 1, d2 = 100 000, and m1 = m2 = 100.`
@@ -752,11 +774,11 @@ $$
 
 ### T1. Conjecture · PDF p.738-741 · `high`
 
-These three questions are all famous unsolved problems in number theory: the first is called the Goldbach conjecture , the second is the twin prime conjecture (discussed in some detail in analytic number theory [IV.2]), and the third is a special case of Waring’s problem , which we shall discuss later.
+These three questions are all famous unsolved problems in number theory: the first is called the Goldbach conjecture, the second is the twin prime conjecture (discussed in some detail in analytic number theory [IV.2]), and the third is a special case of Waring’s problem, which we shall discuss later.
 
 ### T2. Conjecture · PDF p.738-741 · `high`
 
-Then Goldbach’s conjecture is the statement that P + P is the set { 6 , 8 , 10 , 12 , . . . } , and the special case of Waring’s problem asks whether every sufficiently large integer belongs to C + C + C + C .
+Then Goldbach’s conjecture is the statement that P + P is the set {6, 8, 10, 12,...}, and the special case of Waring’s problem asks whether every sufficiently large integer belongs to C + C + C + C.
 
 ### T3. Conjecture · PDF p.738-741 · `high`
 
@@ -772,19 +794,19 @@ Let us illustrate it by looking at the beginning of the proof of the Vinogradov 
 
 ### T6. Formula / identity · PDF p.738-741 · `medium`
 
-Now define a function F(x) by the formula p ⩽ N e(px) .
+Now define a function F(x) by the formula p ⩽ N e(px).
 
 ### T7. Formula / identity · PDF p.738-741 · `medium`
 
-Using the standard formula and the basic properties of e(x) , we deduce that ∑ e(ax) = e(sx) - e((s + dm)x) .
+Using the standard formula and the basic properties of e(x), we deduce that ∑ e(ax) = e(sx) - e((s + dm)x).
 
 ### T8. Theory statement · PDF p.738-741 · `medium`
 
-If c is not too small, then this shows that there is a huge amount of a ∈ A e(ax) : we added together cancellation in the sum m numbers of modulus 1 and obtained a number of modulus no bigger than 2 /c .
+If c is not too small, then this shows that there is a huge amount of a ∈ A e(ax) : we added together cancellation in the sum m numbers of modulus 1 and obtained a number of modulus no bigger than 2 /c.
 
 ### T9. Theorem · PDF p.738-741 · `high`
 
-We end by describing one of the highlights of this kind of additive number theory, called Freiman’s theorem .
+We end by describing one of the highlights of this kind of additive number theory, called Freiman’s theorem.
 
 ### T10. Theorem · PDF p.738-741 · `high`
 
@@ -824,7 +846,7 @@ Freiman’s theorem has had many applications, and is likely to have many more.
 - **Graph node:** `field-analytic-number-theory`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 738, 740
-> the second is the twin prime conjecture (discussed in some detail in analytic number theory [IV.2]), and the third is a special case of Waring’s problem , which
+> the second is the twin prime conjecture (discussed in some detail in analytic number theory [IV.2]), and the third is a special case of Waring’s problem, which
 > the surface of the subject: other related results and techniques are discussed in [IV.2] (see in particular sections 7, 9, and 11).
 
 ### R2. The Exponential and Logarithmic Functions (III.25)
@@ -849,7 +871,7 @@ Freiman’s theorem has had many applications, and is likely to have many more.
 - **Graph node:** `section-field-analytic-number-theory-4-primes-in-arithmetic-progressions-7c0f611`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 740
-> it is known that roughly half of all primes are 1 (mod 3) and half are 2 (mod 3) (see [IV.2 §4]), which tells us that this sum is roughly ( | P | / 2 )(e(p/ 3 ) + e( 2 p/ 3 )) , where
+> it is known that roughly half of all primes are 1 (mod 3) and half are 2 (mod 3) (see [IV.2 §4]), which tells us that this sum is roughly (| P | / 2)(e(p/ 3) + e(2 p/ 3)), where
 
 
 ## Verification boundary

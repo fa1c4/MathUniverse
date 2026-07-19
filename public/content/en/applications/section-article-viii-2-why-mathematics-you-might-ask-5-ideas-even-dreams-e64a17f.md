@@ -28,8 +28,7 @@ objects:
 - Republic
 - Idee
 - Begriff
-- Récoltes et Sem-
-- ailles
+- Récoltes et Sem ailles
 - prelude
 - Bulletin of the American Mathematical Society
 - private
@@ -41,13 +40,11 @@ objects:
 - Mathematics and the Image of Reason
 - real
 - Imagining Numbers
-- 'Mathematics: Frontiers and Perspec-'
-- tives
+- 'Mathematics: Frontiers and Perspectives'
 - Système de la Mode
 - Knowledge and Social Imagery
-- Mathematics Un-
-- limited—2001 and Beyond
-- Towards a Philosophy of Real Mathemat-
+- Mathematics Unlimited—2001 and Beyond
+- Towards a Philosophy of Real Mathemat…
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -81,8 +78,7 @@ keywords:
 - Republic
 - Idee
 - Begriff
-- Récoltes et Sem-
-- ailles
+- Récoltes et Sem ailles
 - prelude
 - Bulletin of the American Mathematical Society
 - private
@@ -94,14 +90,11 @@ keywords:
 - Mathematics and the Image of Reason
 - real
 - Imagining Numbers
-- 'Mathematics: Frontiers and Perspec-'
-- tives
+- 'Mathematics: Frontiers and Perspectives'
 - Système de la Mode
 - Knowledge and Social Imagery
-- Mathematics Un-
-- limited—2001 and Beyond
-- Towards a Philosophy of Real Mathemat-
-- ics
+- Mathematics Unlimited—2001 and Beyond
+- Towards a Philosophy of Real Mathematics
 - Analyse Mathématique I
 - 'Mathematics: A Very Short Introduction'
 - Representing and Intervening
@@ -211,7 +204,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# “Ideas, Even Dreams”：complete mathematical theory card
+# “Ideas, Even Dreams”: complete mathematical theory card
 
 > 中文: **“Ideas, Even Dreams”**
 

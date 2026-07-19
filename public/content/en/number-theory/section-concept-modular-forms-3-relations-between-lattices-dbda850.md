@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Relations between Lattices：complete mathematical theory card
+# Relations between Lattices: complete mathematical theory card
 
 > 中文: **Relations between Lattices**
 
@@ -126,7 +126,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.274 · `medium`
 
@@ -171,17 +171,17 @@ $$
 ### F5. mathematical-expression · PDF p.274 · `high`
 
 $$
-\tau \in H .
+\tau \in H.
 $$
 
-- **Source transcription:** `τ ∈H .`
+- **Source transcription:** `τ ∈H.`
 - **Context:** lar form is in fact determined by its values on Λτ for It may seem like an odd thing to do, but one can apply this scaling trick to Λτ itself. The lattice Λτ is generated However, an arbitrary function on H does not give
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.274 · `medium`
 
 $$
-(\tau , 1)
+(\tau, 1)
 $$
 
 - **Source transcription:** `(τ, 1)`
@@ -241,10 +241,10 @@ $$
 ### F12. equation-or-identity · PDF p.274 · `high`
 
 $$
-c\tau + d\Lambda _{\tau} = \Lambda _{\sigma} .
+c\tau + d\Lambda _{\tau} = \Lambda _{\sigma}.
 $$
 
-- **Source transcription:** `cτ + dΛτ = Λσ .`
+- **Source transcription:** `cτ + dΛτ = Λσ.`
 - **Context:** F(τ) = f(Λτ), then F must satisfy the equation then we see that (1) w
 - **Transcription note:** clean mathematical typography
 

@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Decomposition：complete mathematical theory card
+# Decomposition: complete mathematical theory card
 
 > 中文: **Decomposition**
 
@@ -126,12 +126,12 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.574 · `high`
 
 $$
-(if A \cap B = \varnothing ).
+(\text{if} A \cap B = \varnothing ).
 $$
 
 - **Source transcription:** `(if A ∩B = ∅).`
@@ -140,9 +140,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.574 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A \cap B = \varnothing ).
-$$
+```
 
 - **Source transcription:** `A ∩B = ∅).`
 - **Context:** Decomposition |A ∪B| = |A| + |B| |A × B| = |A| · |B|. |AB| = |A||B|.
@@ -150,9 +152,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.574 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A \cup B| = |A| + |B|
-$$
+```
 
 - **Source transcription:** `|A ∪B| = |A| + |B|`
 - **Context:** Methods Decomposition (if A ∩B = ∅). |A × B| = |A| · |B|.
@@ -160,9 +164,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.574 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A \times B| = |A| \cdot |B|.
-$$
+```
 
 - **Source transcription:** `|A × B| = |A| · |B|.`
 - **Context:** |A ∪B| = |A| + |B| (if A ∩B = ∅). |AB| = |A||B|. Refinement
@@ -171,11 +177,11 @@ $$
 ### F5. equation-or-identity · PDF p.574 · `high`
 
 $$
-|A^{B}| = |A|^{| B |} .
+|A^{B}| = |A|^{| B |}.
 $$
 
 - **Source transcription:** `|AB| = |A||B|.`
-- **Context:** (if A ∩B = ∅). |A × B| = |A| · |B|. Refinement .
+- **Context:** (if A ∩B = ∅). |A × B| = |A| · |B|. Refinement.
 - **Transcription note:** clean mathematical typography
 
 

@@ -35,8 +35,7 @@ objects:
 - transitive
 - not
 - subgroup
-- decom-
-- posing into objects that cannot be further decomposed
+- decomposing into objects that cannot be further decomposed
 - just horrible
 - left coset
 - added
@@ -88,8 +87,7 @@ keywords:
 - transitive
 - not
 - subgroup
-- decom-
-- posing into objects that cannot be further decomposed
+- decomposing into objects that cannot be further decomposed
 - just horrible
 - left coset
 - added
@@ -107,12 +105,10 @@ keywords:
 - arbitrary
 - table
 - square
-- orthonor-
-- mal
+- orthonormal
 - set
 - linearize
-- sub-
-- groups
+- subgroups
 - how many
 - what
 - induced representation
@@ -158,11 +154,9 @@ keywords:
 - -functions
 - geometric group theory
 - Local Representation Theory
-- combinato-
-- rial group theory
+- combinatorial group theory
 - presentations
-- com-
-- plex
+- complex
 source_synopsis_en: This branch survey maps the central objects, questions, methods, and representative results of Representation
   Theory. It also shows how the field interacts with the wider landscape of Algebra and other branches.
 outline:
@@ -619,7 +613,7 @@ This branch survey maps the central objects, questions, methods, and representat
 - **1 Introduction** (PDF p.442)
 - **2 Why Vector Spaces?** (PDF p.442)
 - **3 Fourier Analysis** (PDF p.448)
-- **4 Noncompact Groups, Groups in Characteristic p , and Lie Algebras** (PDF p.449)
+- **4 Noncompact Groups, Groups in Characteristic p, and Lie Algebras** (PDF p.449)
 - **5 Interlude: The Philosophical Lessons of “The Character Table Is Square”** (PDF p.452)
 - **6 Coda: The Langlands Program** (PDF p.453)
 
@@ -657,7 +651,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Representation Theory：complete mathematical theory card
+# Representation Theory: complete mathematical theory card
 
 > 中文: **表示论**
 
@@ -678,42 +672,42 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 群
 - **Evidence:** PDF p.442-454; confidence `high`
 
-We begin our discussion by making more precise what we mean by “acts as a collection of symmetries.” The idea we are trying to capture is that if we are given a group G and an object X , then we can associate with each element g of G some symmetry of X , which we call φ(g) .
+We begin our discussion by making more precise what we mean by “acts as a collection of symmetries.” The idea we are trying to capture is that if we are given a group G and an object X, then we can associate with each element g of G some symmetry of X, which we call φ(g).
 
 ### D2. action
 
 - **Chinese term:** action
 - **Evidence:** PDF p.442-454; confidence `high`
 
-Then an action of G on X is defined to be a homomorphism from G to Aut (X) .
+Then an action of G on X is defined to be a homomorphism from G to Aut (X).
 
 ### D3. acts
 
 - **Chinese term:** acts
 - **Evidence:** PDF p.442-454; confidence `medium`
 
-If we are given such a homomorphism, then we say that G acts on X .
+If we are given such a homomorphism, then we say that G acts on X.
 
 ### D4. faithful
 
 - **Chinese term:** faithful
 - **Evidence:** PDF p.442-454; confidence `high`
 
-If all the elements of G act differently, then the action is called faithful .
+If all the elements of G act differently, then the action is called faithful.
 
 ### D5. vector space
 
 - **Chinese term:** 向量空间
 - **Evidence:** PDF p.442-454; confidence `medium`
 
-Because of this, we say that G acts linearly on the vector space R 2 .
+Because of this, we say that G acts linearly on the vector space R 2.
 
 ### D6. elements
 
 - **Chinese term:** elements
 - **Evidence:** PDF p.442-454; confidence `high`
 
-For each x , the set of all elements of the form gx , as g ranges over G , is called the orbit of x .
+For each x, the set of all elements of the form gx, as g ranges over G, is called the orbit of x.
 
 ### D7. transitive
 
@@ -727,14 +721,14 @@ An action of G on X is called transitive if there is just one orbit.
 - **Chinese term:** left coset
 - **Evidence:** PDF p.442-454; confidence `medium`
 
-Given a subgroup H of G , a left coset of H is a set of the form { gh : h ∈ H } , which is commonly denoted by gH .
+Given a subgroup H of G, a left coset of H is a set of the form {gh : h ∈ H}, which is commonly denoted by gH.
 
 ### D9. stabilizer
 
 - **Chinese term:** stabilizer
 - **Evidence:** PDF p.442-454; confidence `high`
 
-(This set is called the stabilizer of x .) Then one can check that the action of G on X is the same 1 as that of G on the left cosets of H x .
+(This set is called the stabilizer of x.) Then one can check that the action of G on X is the same 1 as that of G on the left cosets of H x.
 
 ### D10. action
 
@@ -748,21 +742,21 @@ By “the same” we mean “isomorphic as sets with G -action.” The casual re
 - **Chinese term:** 表示
 - **Evidence:** PDF p.442-454; confidence `medium`
 
-In fact, this subspace is an eigenspace [I.3 §4.3]: it consists of all vectors v such that ρ( 1 )v = ωv , which implies, since ρ is a representation, that ρ(r)v = ω r v .
+In fact, this subspace is an eigenspace [I.3 §4.3]: it consists of all vectors v such that ρ(1)v = ωv, which implies, since ρ is a representation, that ρ(r)v = ω r v.
 
 ### D12. -invariant
 
 - **Chinese term:** invariant
 - **Evidence:** PDF p.442-454; confidence `high`
 
-A subspace W of V is called G -invariant if gW = W for every g ∈ G .
+A subspace W of V is called G -invariant if gW = W for every g ∈ G.
 
 ### D13. representation
 
 - **Chinese term:** 表示
 - **Evidence:** PDF p.442-454; confidence `medium`
 
-(Such matrices are called permutation matrices .) By contrast, a general representation assigns an arbitrary invertible matrix.
+(Such matrices are called permutation matrices.) By contrast, a general representation assigns an arbitrary invertible matrix.
 
 ### D14. representation
 
@@ -776,21 +770,21 @@ We have just seen that, by means of the “Fourier expansion” above, this brea
 - **Chinese term:** left regular 表示
 - **Evidence:** PDF p.442-454; confidence `high`
 
-The representation we have just discussed is called the left regular representation of G .
+The representation we have just discussed is called the left regular representation of G.
 
 ### D16. character
 
 - **Chinese term:** character
 - **Evidence:** PDF p.442-454; confidence `high`
 
-The character χ ρ of ρ is defined to be its trace: that is, χ ρ is a function from G to C and χ ρ (g) = tr (ρ(g)) for each g in G .
+The character χ ρ of ρ is defined to be its trace: that is, χ ρ is a function from G to C and χ ρ (g) = tr (ρ(g)) for each g in G.
 
 ### D17. representation ring
 
 - **Chinese term:** 表示环
 - **Evidence:** PDF p.442-454; confidence `high`
 
-Let K G denote the vector space of all complex-valued functions on G with this property; it is called the representation ring of G .
+Let K G denote the vector space of all complex-valued functions on G with this property; it is called the representation ring of G.
 
 ### D18. representation
 
@@ -818,7 +812,7 @@ For example, in the symmetric group S n two permutations belong to the same conj
 - **Chinese term:** induced 表示
 - **Evidence:** PDF p.442-454; confidence `high`
 
-This representation of G is called the induced representation of W from H to G .
+This representation of G is called the induced representation of W from H to G.
 
 ### D22. groups
 
@@ -832,35 +826,35 @@ The homology groups discussed in the article just referred to consist of formal 
 - **Chinese term:** linearize
 - **Evidence:** PDF p.442-454; confidence `high`
 
-This action linearizes to an action on L 2 (S 1 ) : if f is a squareintegrable function defined on S 1 and w belongs to the circle, then (w · f )(z) is defined to be f(w - 1 z) .
+This action linearizes to an action on L 2 (S 1) : if f is a squareintegrable function defined on S 1 and w belongs to the circle, then (w · f)(z) is defined to be f(w - 1 z).
 
 ### D24. Laplacian
 
 - **Chinese term:** Laplacian
 - **Evidence:** PDF p.442-454; confidence `medium`
 
-In particular, if f is an eigenfunction for the Laplacian (which means that Δ f = λf for some λ ∈ C ), then for each g ∈ SO ( 3 ) we have Δ gf = g Δ f = gλf = λgf , so gf is also an eigenfunction for Δ .
+In particular, if f is an eigenfunction for the Laplacian (which means that Δ f = λf for some λ ∈ C), then for each g ∈ SO (3) we have Δ gf = g Δ f = gλf = λgf, so gf is also an eigenfunction for Δ.
 
 ### D25. Fourier
 
 - **Chinese term:** Fourier
 - **Evidence:** PDF p.442-454; confidence `medium`
 
-First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x .
+First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x.
 
 ### D26. Plancherel
 
 - **Chinese term:** Plancherel
 - **Evidence:** PDF p.442-454; confidence `high`
 
-A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X .
+A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X.
 
 ### D27. can
 
 - **Chinese term:** 能够
 - **Evidence:** PDF p.442-454; confidence `medium`
 
-We can also split W s up as W + s ⊕ W - s , where W + and W - consist of the s s even and odd functions in W s , respectively.
+We can also split W s up as W + s ⊕ W - s, where W + and W - consist of the s s even and odd functions in W s, respectively.
 
 ### D28. infinitesimal
 
@@ -874,21 +868,21 @@ To make this precise requires some care about what we mean by “isomorphic.” 
 - **Chinese term:** 矩阵
 - **Evidence:** PDF p.442-454; confidence `medium`
 
-For example, the determinant of a matrix is a polynomial in the matrix coefficients, so the group SL n , which consists of all matrices in GL n with determinant 1, is such a group.
+For example, the determinant of a matrix is a polynomial in the matrix coefficients, so the group SL n, which consists of all matrices in GL n with determinant 1, is such a group.
 
 ### D30. real form
 
 - **Chinese term:** real form
 - **Evidence:** PDF p.442-454; confidence `high`
 
-When we say that SL n ( R ) and SU n ( R ) are both “real forms” of SL n ( C ) , what is meant more precisely is that in both cases the group can be described as a subgroup of some group of real matrices that consists of all solutions to a set of polynomial equations, and that when the same set of equations is applied instead to the group of complex matrices the result is isomorphic to SL n ( C ) .
+When we say that SL n (R) and SU n (R) are both “real forms” of SL n (C), what is meant more precisely is that in both cases the group can be described as a subgroup of some group of real matrices that consists of all solutions to a set of polynomial equations, and that when the same set of equations is applied instead to the group of complex matrices the result is isomorphic to SL n (C).
 
 ### D31. real form
 
 - **Chinese term:** real form
 - **Evidence:** PDF p.442-454; confidence `high`
 
-An algebraic group is called reductive if G( C ) has a compact real form.
+An algebraic group is called reductive if G(C) has a compact real form.
 
 ### D32. Automorphic Forms, Representations, and
 
@@ -900,7 +894,7 @@ The appropriately modified Galois group is called the Weil- Deligne group. progr
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.443 · `high`
 
@@ -965,7 +959,7 @@ $$
 ### F7. mathematical-expression · PDF p.444 · `high`
 
 $$
-(g^{′}g)H.
+(g^{\\text{prime}}g)H.
 $$
 
 - **Source transcription:** `(g′g)H.`
@@ -995,7 +989,7 @@ $$
 ### F10. equation-or-identity · PDF p.444 · `high`
 
 $$
-x^{′} = gx
+x^{\\text{prime}} = gx
 $$
 
 - **Source transcription:** `x′= gx`
@@ -1015,7 +1009,7 @@ $$
 ### F12. mathematical-expression · PDF p.444 · `high`
 
 $$
-gH_{x}g^{- 1} .
+gH_{x}g^{- 1}.
 $$
 
 - **Source transcription:** `gHxg-1.`
@@ -1024,9 +1018,11 @@ $$
 
 ### F13. definition · PDF p.444 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , DA, AD}, and {AC, CA, BD, DB}.
-$$
+```
 
 - **Source transcription:** `, DA, AD}, and {AC, CA, BD, DB}.`
 - **Context:** G on X, namely {AA, BB, CC, DD}, {AB, BA, BC, CB, CD, subgroups arises. Exercise. Check that in the example earlier the three An action of G on X is called transitive if there is just
@@ -1084,9 +1080,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.445 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \rho (1)v =
-$$
+```
 
 - **Source transcription:** `ρ(1)v =`
 - **Context:** [I.3 §4.3]: it consists of all vectors v such that ρ(1)v =
@@ -1108,27 +1106,29 @@ $$
 a_{n}(f )
 $$
 
-- **Source transcription:** `an(f )`
-- **Context:** an(f ) of a function f(θ) on the circle; note the formal
+- **Source transcription:** `an(f)`
+- **Context:** an(f) of a function f(θ) on the circle; note the formal
 - **Transcription note:** clean mathematical typography
 
 ### F22. transform · PDF p.445 · `high`
 
 $$
-f(\theta )^{- 2 \pi i n\theta} d\theta .
+f(\theta )^{- 2 \pi i n\theta} d\theta.
 $$
 
 - **Source transcription:** `-2πinθf(θ) dθ.`
-- **Context:** an(f ) of a function f(θ) on the circle; note the formal similarity of the above formula to the Fourier expansion formula an(f ) = Now the interesting thing about the Fourier series of
+- **Context:** an(f) of a function f(θ) on the circle; note the formal similarity of the above formula to the Fourier expansion formula an(f) = Now the interesting thing about the Fourier series of
 - **Transcription note:** clean mathematical typography
 
 ### F23. transform · PDF p.445 · `low`
 
-$$
-a_{n}(f ) =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `an(f ) =`
+```text
+a_{n}(f ) =
+```
+
+- **Source transcription:** `an(f) =`
 - **Context:** similarity of the above formula to the Fourier expansion e-2πinθf(θ) dθ. Now the interesting thing about the Fourier series of f is that, under favorable circumstances, it adds up to
 - **Transcription note:** expression appears truncated
 
@@ -1174,9 +1174,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.445 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 /|G|
-$$
+```
 
 - **Source transcription:** `/|G|`
 - **Context:** exercise to show that the linear map 1/|G|
@@ -1184,9 +1186,11 @@ $$
 
 ### F29. mathematical-expression · PDF p.445 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \rho : G \to
-$$
+```
 
 - **Source transcription:** `ρ : G →`
 - **Context:** Moreover, if ρ : G →GL(V) is any representation of
@@ -1204,9 +1208,11 @@ $$
 
 ### F31. inequality · PDF p.445 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le ^{(( 1 / 16 ) + o( 1 ))n 2}\gamma _{n} \le 24^{(( 1 / 6 ) + o( 1 ))n 2} .
-$$
+```
 
 - **Source transcription:** `((1/16)+o(1))n2⩽γn ⩽24((1/6)+o(1))n2.`
 - **Context:** 3. the classification of finite simple groups [V.7] does at least allow us to estimate the number γn of subgroups of Sn up to conju- Equality is expected for the lower bound. IV.
@@ -1225,7 +1231,7 @@ $$
 ### F33. equation-or-identity · PDF p.446 · `high`
 
 $$
-G = W \oplus W^{′}
+G = W \oplus W^{\\text{prime}}
 $$
 
 - **Source transcription:** `G = W ⊕W′`
@@ -1245,7 +1251,7 @@ $$
 ### F35. definition · PDF p.446 · `high`
 
 $$
-G to\mathbb{C} and \chi _{\rho}(g) = \operatorname{tr}(\rho (g))
+G to\mathbb{C} \text{and} \chi _{\rho}(g) = \operatorname{tr}(\rho (g))
 $$
 
 - **Source transcription:** `G to C and χρ(g) = tr(ρ(g))`
@@ -1254,9 +1260,11 @@ $$
 
 ### F36. equation-or-identity · PDF p.446 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (AB) =
-$$
+```
 
 - **Source transcription:** `(AB) =`
 - **Context:** in G. Since tr(AB) = tr(BA) for any two matrices A and
@@ -1285,7 +1293,7 @@ $$
 ### F39. series-or-sum · PDF p.446 · `high`
 
 $$
-⟨\chi , \psi ⟩= |G|^{- 1} \sum
+\langle \chi, \psi \rangle = |G|^{- 1} \sum
 $$
 
 - **Source transcription:** `⟨χ, ψ⟩= |G|-1 \sum`
@@ -1304,9 +1312,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.447 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \rho : D_{8} \to
-$$
+```
 
 - **Source transcription:** `ρ : D8 →`
 - **Context:** representation: the homomorphism ρ : D8 →GL1 that
@@ -1314,9 +1324,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.447 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |G| =
-$$
+```
 
 - **Source transcription:** `|G| =`
 - **Context:** have the formula |G| =
@@ -1324,9 +1336,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.447 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |G| = 8 = 2^{2} + 1 + 1 + (\dim V_{4})^{2} +
-$$
+```
 
 - **Source transcription:** `|G| = 8 = 22+ 1 + 1 + (dim V4)2+`
 - **Context:** 90◦rotation, 180◦rotation), so we know that there are just two more rows. (dim V5)2implies that these missing representations are one dimensional. One way of getting the missing
@@ -1344,9 +1358,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.447 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 V_{5})^{2}
-$$
+```
 
 - **Source transcription:** `V5)2`
 - **Context:** (dim V5)2implies that these missing representations
@@ -1394,9 +1410,11 @@ $$
 
 ### F50. equation-or-identity · PDF p.447 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L^{2}(G/H, W) = {f : G \to W | f(gh) = h^{- 1} f(g), g \in
-$$
+```
 
 - **Source transcription:** `L2(G/H, W) = {f : G →W | f(gh) = h-1f(g), g ∈`
 - **Context:** group of G. As well as looking at L2(G/H), we can consider, for every representation W of H, the vector space G, h ∈H}; in geometric language, for those who prefer it, this is the space of sections of the associated
@@ -1404,9 +1422,11 @@ $$
 
 ### F51. mathematical-expression · PDF p.447 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G, h \in H}
-$$
+```
 
 - **Source transcription:** `G, h ∈H}`
 - **Context:** G, h ∈H}; in geometric language, for those who pre-
@@ -1414,9 +1434,11 @@ $$
 
 ### F52. mathematical-expression · PDF p.447 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 3)e^{\pi}\sqrt{}^{( 2 n/ 3 )} .
-$$
+```
 
 - **Source transcription:** `3)eπ√(2n/3).`
 - **Context:** object, it is far smaller than the set of all subgroups of Sn: hardy [VI.73] and ramanujan [VI.82] showed that the number of partitions of n is about (1/4n IV.
@@ -1424,9 +1446,11 @@ $$
 
 ### F53. mathematical-expression · PDF p.447 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1/4n
-$$
+```
 
 - **Source transcription:** `(1/4n`
 - **Context:** √ (2n/3). IV. Branches of Mathematics
@@ -1469,7 +1493,7 @@ f(w^{- 1} z)
 $$
 
 - **Source transcription:** `f(w-1z)`
-- **Context:** circle, then (w · f )(z) is defined to be f(w-1z). That
+- **Context:** circle, then (w · f)(z) is defined to be f(w-1z). That
 - **Transcription note:** clean mathematical typography
 
 ### F58. definition · PDF p.448 · `medium`
@@ -1478,15 +1502,17 @@ $$
 (w \cdot f )(z)
 $$
 
-- **Source transcription:** `(w · f )(z)`
-- **Context:** circle, then (w · f )(z) is defined to be f(w-1z). That
+- **Source transcription:** `(w · f)(z)`
+- **Context:** circle, then (w · f)(z) is defined to be f(w-1z). That
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F59. mathematical-expression · PDF p.448 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z^{n}.)
-$$
+```
 
 - **Source transcription:** `zn.)`
 - **Context:** “trigonometric” if one writes eiθfor z and einθfor zn.)
@@ -1494,9 +1520,11 @@ $$
 
 ### F60. equation-or-identity · PDF p.448 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi _{n}(w_{- 1} z) = w_{- n} \phi _{n} \phi (z)_{n}(z) = z^{n}, then (w \cdot \phi _{n})(z) =
-$$
+```
 
 - **Source transcription:** `φn(w-1z) = w-nφn φ(z)n(z) = zn, then (w · φn)(z) =`
 - **Context:** “trigonometric” if one writes eiθfor z and einθfor zn.) for all groups. ter table that hint at properties of the desired nontiple of φn for each w, so the one-dimensional sub-
@@ -1599,7 +1627,7 @@ $$
 $$
 
 - **Source transcription:** `∂y2 + ∂2`
-- **Context:** ∂x2 + ∂2 ∂2 ∂z2 . Δ =
+- **Context:** ∂x2 + ∂2 ∂2 ∂z2. Δ =
 - **Transcription note:** clean mathematical typography
 
 ### F71. definition · PDF p.449 · `high`
@@ -1615,10 +1643,10 @@ $$
 ### F72. mathematical-expression · PDF p.449 · `high`
 
 $$
-\partial z_{2} .
+\partial z_{2}.
 $$
 
-- **Source transcription:** `∂z2 .`
+- **Source transcription:** `∂z2.`
 - **Context:** ∂2 ∂y2 + ∂2 Δ = That is, g(Δf) = Δ(gf) for any g ∈G and any
 - **Transcription note:** clean mathematical typography
 
@@ -1629,7 +1657,7 @@ g \in G
 $$
 
 - **Source transcription:** `g ∈G`
-- **Context:** ∂z2 . Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
+- **Context:** ∂z2. Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
 - **Transcription note:** clean mathematical typography
 
 ### F74. equation-or-identity · PDF p.449 · `high`
@@ -1639,7 +1667,7 @@ g(\Delta f) = \Delta (gf)
 $$
 
 - **Source transcription:** `g(Δf) = Δ(gf)`
-- **Context:** ∂z2 . Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
+- **Context:** ∂z2. Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
 - **Transcription note:** clean mathematical typography
 
 ### F75. equation-or-identity · PDF p.449 · `high`
@@ -1655,17 +1683,17 @@ $$
 ### F76. equation-or-identity · PDF p.449 · `high`
 
 $$
-\Delta gf = g\Delta f = g\lambda f = \lambda gf ,
+\Delta gf = g\Delta f = g\lambda f = \lambda gf,
 $$
 
-- **Source transcription:** `Δgf = gΔf = gλf = λgf ,`
+- **Source transcription:** `Δgf = gΔf = gλf = λgf,`
 - **Context:** Δf = λf for some λ ∈C), then for each g ∈SO(3) we have so gf is also an eigenfunction for Δ. Therefore, the space Vλ of all eigenvectors for the Laplacian with
 - **Transcription note:** clean mathematical typography
 
 ### F77. inequality · PDF p.449 · `high`
 
 $$
-L^{2}(S^{2}) =_{n \ge 0} V_{2 n( 2 n + 2 )} ,
+L^{2}(S^{2}) =_{n \ge 0} V_{2 n( 2 n + 2 )},
 $$
 
 - **Source transcription:** `L2(S2) =n⩾0V2n(2n+2),`
@@ -1714,9 +1742,11 @@ $$
 
 ### F82. definition · PDF p.449 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \chi _{\lambda}(x) =
-$$
+```
 
 - **Source transcription:** `χλ(x) =`
 - **Context:** number λ we can define the function χλ by χλ(x) =
@@ -1744,9 +1774,11 @@ $$
 
 ### F85. definition · PDF p.449 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (\lambda )^ =
-$$
+```
 
 - **Source transcription:** `f (λ)^ =`
 - **Context:** we define the Fourier transform f^ of f by the formula f(x)e2πiλxdx. The desired decomposition of ^f (λ)e-2πiλx dλ. This, the Fourier f is then f(x) =
@@ -1764,9 +1796,11 @@ $$
 
 ### F87. transform · PDF p.449 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** f (λ)^ = ^f (λ)e-2πiλx dλ. This, the Fourier inversion formula, tells us that f is a weighted integral of the functions χλ. We can also think of it as some-
@@ -1785,7 +1819,7 @@ $$
 ### F89. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = mw_{m} ,
+\cdot w_{m} = mw_{m},
 $$
 
 - **Source transcription:** `· wm = mwm,`
@@ -1795,7 +1829,7 @@ $$
 ### F90. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = (m -s)w_{m + 2} ,
+\cdot w_{m} = (m -s)w_{m + 2},
 $$
 
 - **Source transcription:** `· wm = (m -s)wm+2,`
@@ -1805,7 +1839,7 @@ $$
 ### F91. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = (-m -s)w_{m - 2} .
+\cdot w_{m} = (-m -s)w_{m - 2}.
 $$
 
 - **Source transcription:** `· wm = (-m -s)wm-2.`
@@ -1874,9 +1908,11 @@ $$
 
 ### F98. mathematical-expression · PDF p.450 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 W_{s}^{+} \oplus W\frac{-}{s}, where W +
-$$
+```
 
 - **Source transcription:** `Ws+⊕W -s, where W +`
 - **Context:** shall denote by Ws, are of this form. We can also split used an averaging process to show that reducible repand Wconsist of the
@@ -1894,9 +1930,11 @@ $$
 
 ### F100. mathematical-expression · PDF p.450 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{c - a}
-$$
+```
 
 - **Source transcription:** `c -a)`
 - **Context:** they contain an invariant subspace of dimension s + 1. matrices of trace 0, with (a b sum of irreducible representations. (One can do some- Every element of Ws is a function on R2. If we restrict
@@ -1924,9 +1962,11 @@ $$
 
 ### F103. equation-or-identity · PDF p.450 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** x2+ y2= 1. There is a unique extension of this from a
@@ -1974,9 +2014,11 @@ $$
 
 ### F108. mathematical-expression · PDF p.451 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{1 x}
-$$
+```
 
 - **Source transcription:** `(1 x`
 - **Context:** action of Z/pZ on the space F2 pthat takes x to the 2 × 2 1 0). This is reducible, since the column vector (1
@@ -2185,7 +2227,7 @@ $$
 ### F129. definition · PDF p.454 · `high`
 
 $$
-(SL_{n}, PGL (G,_{n}).^{L} G) are (GL_{n}, GL_{n}), (SO_{2 n + 1} , Sp_{2 n} ), and
+(SL_{n}, PGL (G,_{n}).^{L} G) are (GL_{n}, GL_{n}), (SO_{2 n + 1}, Sp_{2 n} ), \text{and}
 $$
 
 - **Source transcription:** `(SLn, PGL (G,n).LG) are (GLn, GLn), (SO2n+1, Sp2n), and`
@@ -2225,27 +2267,27 @@ We see here an instance of a general principle: if a set comes equipped with som
 
 ### T3. Theorem · PDF p.442-454 · `high`
 
-For example, any finite group of order n is a subgroup of the symmetric group [III.68] S n (this is “Cayley’s theorem,” which follows by considering the action of G on itself), so in order to list the conjugacy classes of subgroups of the symmetric group S n one must understand all finite groups of size less than n .
+For example, any finite group of order n is a subgroup of the symmetric group [III.68] S n (this is “Cayley’s theorem,” which follows by considering the action of G on itself), so in order to list the conjugacy classes of subgroups of the symmetric group S n one must understand all finite groups of size less than n.
 
 ### T4. Formula / identity · PDF p.442-454 · `medium`
 
-Moreover, if ρ : G → GL (V) is any representation of Z /n Z , then we can write it as a direct sum of these representations by imitating the formula for finding the Fourier mode of a function.
+Moreover, if ρ : G → GL (V) is any representation of Z /n Z, then we can write it as a direct sum of these representations by imitating the formula for finding the Fourier mode of a function.
 
 ### T5. Formula / identity · PDF p.442-454 · `medium`
 
-Branches of Mathematics formula ∑ p ω = 1 ω - r ρ(r). n 0 ⩽ r<n Then p ω is an element of End (V) , and one can check that it is actually a projection [III.50 §3.5] onto a subspace V ω of V .
+Branches of Mathematics formula ∑ p ω = 1 ω - r ρ(r). n 0 ⩽ r<n Then p ω is an element of End (V), and one can check that it is actually a projection [III.50 §3.5] onto a subspace V ω of V.
 
 ### T6. Formula / identity · PDF p.442-454 · `medium`
 
-The projection p ω should be thought of as the analogue of the n th fourier coefficient [III.27] a n (f ) of a function f(θ) on the circle; note the formal similarity of the above formula to the Fourier expansion e - 2 π i nθ f(θ) d θ . formula a n (f ) = Now the interesting thing about the Fourier series of f is that, under favorable circumstances, it adds up to f itself: that is, it decomposes f into trigonometric functions [III.92].
+The projection p ω should be thought of as the analogue of the n th fourier coefficient [III.27] a n (f) of a function f(θ) on the circle; note the formal similarity of the above formula to the Fourier expansion e - 2 π i nθ f(θ) d θ. formula a n (f) = Now the interesting thing about the Fourier series of f is that, under favorable circumstances, it adds up to f itself: that is, it decomposes f into trigonometric functions [III.92].
 
 ### T7. Theory statement · PDF p.442-454 · `medium`
 
-The composition of any two distinct projections p ω is 0, from which it can be shown that - V = V ω . ω We can write each subspace V ω as a sum of onedimensional spaces, which are copies of C , and the restriction of ρ to any one of these is just the simple representation χ ω defined earlier.
+The composition of any two distinct projections p ω is 0, from which it can be shown that - V = V ω. ω We can write each subspace V ω as a sum of onedimensional spaces, which are copies of C, and the restriction of ρ to any one of these is just the simple representation χ ω defined earlier.
 
 ### T8. Formula / identity · PDF p.442-454 · `medium`
 
-This gives us an action of G on L 2 (X) , which can be defined by a simple formula: if f is a function in L 2 (X) , then gf is the function defined by (gf)(x) = f(g - 1 x) .
+This gives us an action of G on L 2 (X), which can be defined by a simple formula: if f is a function in L 2 (X), then gf is the function defined by (gf)(x) = f(g - 1 x).
 
 ### T9. Theorem · PDF p.442-454 · `high`
 
@@ -2253,11 +2295,11 @@ The time has now come to state the fundamental theorem about complex representat
 
 ### T10. Theorem · PDF p.442-454 · `high`
 
-This theorem tells us how many irreducible representations there are for a finite group, and, more colorfully, that representation theory is a “non-Abelian analogue of Fourier decomposition.” Let ρ : G → End (V) be a representation of G .
+This theorem tells us how many irreducible representations there are for a finite group, and, more colorfully, that representation theory is a “non-Abelian analogue of Fourier decomposition.” Let ρ : G → End (V) be a representation of G.
 
 ### T11. Theorem · PDF p.442-454 · `high`
 
-The basic theorem of the subject is that this array is a square .
+The basic theorem of the subject is that this array is a square.
 
 ### T12. Theorem · PDF p.442-454 · `high`
 
@@ -2265,7 +2307,7 @@ Theorem (the character table is square).
 
 ### T13. Formula / identity · PDF p.442-454 · `medium`
 
-On the rephave the formula | G | = resentation side, there is a similar formula, which arises from the decomposition of the regular representation L 2 (G) into irreducibles: | G | = V irreducible ( dim V) 2 .
+On the rephave the formula | G | = resentation side, there is a similar formula, which arises from the decomposition of the regular representation L 2 (G) into irreducibles: | G | = V irreducible (dim V) 2.
 
 ### T14. Formula / identity · PDF p.442-454 · `medium`
 
@@ -2273,7 +2315,7 @@ It is inconceivable that there might be a similarly simple formula for sums over
 
 ### T15. Theory statement · PDF p.442-454 · `medium`
 
-When G = Z /n Z , our description of the n irreducible representations above implies that all the entries of this matrix are roots of unity.
+When G = Z /n Z, our description of the n irreducible representations above implies that all the entries of this matrix are roots of unity.
 
 ### T16. Theorem · PDF p.442-454 · `high`
 
@@ -2285,15 +2327,15 @@ The first is the “trivial” one-dimensional representation: the homomorphism 
 
 ### T18. Theory statement · PDF p.442-454 · `medium`
 
-The equality | G | = 8 = 2 2 + 1 + 1 + ( dim V 4 ) 2 + ( dim V 5 ) 2 implies that these missing representations are one dimensional.
+The equality | G | = 8 = 2 2 + 1 + 1 + (dim V 4) 2 + (dim V 5) 2 implies that these missing representations are one dimensional.
 
 ### T19. Formula / identity · PDF p.442-454 · `medium`
 
-Since this map squares to the identity map, it gives us an action of Z / 2 Z on S 1 , which becomes a representation of Z / 2 Z on H 1 (S 1 ) = R (which represents the identity as multiplication by 1 and the other element of Z / 2 Z as multiplication by - 1).
+Since this map squares to the identity map, it gives us an action of Z / 2 Z on S 1, which becomes a representation of Z / 2 Z on H 1 (S 1) = R (which represents the identity as multiplication by 1 and the other element of Z / 2 Z as multiplication by - 1).
 
 ### T20. Theory statement · PDF p.442-454 · `medium`
 
-It can be shown that the action of G on L 2 (S 2 ) commutes with the Laplacian , the differential operator Δ on L 2 (S 2 ) defined by ∂x 2 + ∂ 2 ∂ 2 ∂y 2 + ∂ 2 ∂z 2 . Δ = That is, g( Δ f) = Δ (gf) for any g ∈ G and any (sufficiently smooth) function f .
+It can be shown that the action of G on L 2 (S 2) commutes with the Laplacian, the differential operator Δ on L 2 (S 2) defined by ∂x 2 + ∂ 2 ∂ 2 ∂y 2 + ∂ 2 ∂z 2. Δ = That is, g(Δ f) = Δ (gf) for any g ∈ G and any (sufficiently smooth) function f.
 
 ### T21. Theorem · PDF p.442-454 · `high`
 
@@ -2301,27 +2343,27 @@ It can be shown that the action of G on L 2 (S 2 ) commutes with the Laplacian ,
 
 ### T22. Theorem · PDF p.442-454 · `high`
 
-Noncompact Groups, Groups in Characteristic p , and Lie Algebras The “character table is square” theorem focuses our attention on groups with nice conjugacy-class structure.
+Noncompact Groups, Groups in Characteristic p, and Lie Algebras The “character table is square” theorem focuses our attention on groups with nice conjugacy-class structure.
 
 ### T23. Formula / identity · PDF p.442-454 · `medium`
 
-First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x .
+First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x.
 
 ### T24. Formula / identity · PDF p.442-454 · `medium`
 
-This, the Fourier f is then f(x) = inversion formula , tells us that f is a weighted integral of the functions χ λ .
+This, the Fourier f is then f(x) = inversion formula, tells us that f is a weighted integral of the functions χ λ.
 
 ### T25. Theorem · PDF p.442-454 · `high`
 
-A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X .
+A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X.
 
 ### T26. Formula / identity · PDF p.442-454 · `medium`
 
-For those readers unfamiliar with Lie algebras, we will say only that the Lie algebra of a Lie group G keeps track of the action of elements of G that are “infinitesimally close to the identity,” and that in this case the Lie algebra sl 2 can be identified with the space of 2 × 2 matrices of trace 0, with ( a b c - a ) acting as the differential operator ( - ax - by)(∂/∂x) + ( - cx + ay)(∂/∂y) .
+For those readers unfamiliar with Lie algebras, we will say only that the Lie algebra of a Lie group G keeps track of the action of elements of G that are “infinitesimally close to the identity,” and that in this case the Lie algebra sl 2 can be identified with the space of 2 × 2 matrices of trace 0, with (a b c - a) acting as the differential operator (- ax - by)(∂/∂x) + (- cx + ay)(∂/∂y).
 
 ### T27. Formula / identity · PDF p.442-454 · `medium`
 
-For SL 2 ( R ) , the representations we have just constructed (which were subquotients of W ± s ) exhaust all the irreducible representations, 7 and there is a Plancherel formula for L 2 ( R 2 ) that tells us which ones appear in L 2 ( R 2 ) and with what multiplicity: ∞ W - 1 + i t e i t d t.
+For SL 2 (R), the representations we have just constructed (which were subquotients of W ± s) exhaust all the irreducible representations, 7 and there is a Plancherel formula for L 2 (R 2) that tells us which ones appear in L 2 (R 2) and with what multiplicity: ∞ W - 1 + i t e i t d t.
 
 ### T28. Theorem · PDF p.442-454 · `high`
 
@@ -2337,11 +2379,11 @@ However, as before, there are only finitely many irreducible representations, so
 
 ### T31. Theorem · PDF p.442-454 · `high`
 
-Brauer proved just such a theorem, pairing the characters with p -semisimple conjugacy classes in G : that is, conjugacy classes of elements whose order is not divisible by p .
+Brauer proved just such a theorem, pairing the characters with p -semisimple conjugacy classes in G : that is, conjugacy classes of elements whose order is not divisible by p.
 
 ### T32. Theorem · PDF p.442-454 · `high`
 
-Objects in this category do not necessarily decompose as a direct sum of irreducibles (one says that the category is not semisimple ), and can occur in infinite families, but irreducible objects pair offin some precise way with certain “diagonalizable” conjugacy classes in the group—there is always some kind of analogue of “the character table is square” theorem.
+Objects in this category do not necessarily decompose as a direct sum of irreducibles (one says that the category is not semisimple), and can occur in infinite families, but irreducible objects pair offin some precise way with certain “diagonalizable” conjugacy classes in the group—there is always some kind of analogue of “the character table is square” theorem.
 
 ### T33. Formula / identity · PDF p.442-454 · `medium`
 
@@ -2361,7 +2403,7 @@ A much, much easier theorem tells us that the connected compact groups are also 
 
 ### T37. Theorem · PDF p.442-454 · `high`
 
-The “philosophy” suggested by the theorem that the character table is square suggests that the representation theory should also admit such a decoupling: it should be built out of the representation theory of k ∗ , which is the analogue of the circle, and out of the combinatorial structure of G( k) ¯ (such as the finite groups W ).
+The “philosophy” suggested by the theorem that the character table is square suggests that the representation theory should also admit such a decoupling: it should be built out of the representation theory of k ∗, which is the analogue of the circle, and out of the combinatorial structure of G(k) ¯ (such as the finite groups W).
 
 ### T38. Theorem · PDF p.442-454 · `high`
 
@@ -2473,7 +2515,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `concept-permutation-groups`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 443, 445
-> same symmetry as φ(gh) . If X is a set, then a symmetry of X is a particular kind of permutation [III.68] of its elements. Let us denote by Aut (X) the group of all per-
+> same symmetry as φ(gh). If X is a set, then a symmetry of X is a particular kind of permutation [III.68] of its elements. Let us denote by Aut (X) the group of all per-
 > For example, any finite group of order n is a subgroup of the symmetric group [III.68] S n (this is “Cayley’s theorem,” which follows by considering the action of
 
 ### R2. Groups (I.3 §2.1)
@@ -2506,7 +2548,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-3-eigenvalues-and-eigenvectors-49008f3`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 445
-> space V ω of V . In fact, this subspace is an eigenspace [I.3 §4.3]: it consists of all vectors v such that ρ( 1 )v = ωv , which implies, since ρ is a representation, that
+> space V ω of V. In fact, this subspace is an eigenspace [I.3 §4.3]: it consists of all vectors v such that ρ(1)v = ωv, which implies, since ρ is a representation, that
 
 ### R6. Determinants (III.15)
 
@@ -2522,7 +2564,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `concept-distributions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 451
-> acters are not functions on G , but only distributions [III.18]. The character of a representation determines the semisimplification of a representation ρ : that is, it
+> acters are not functions on G, but only distributions [III.18]. The character of a representation determines the semisimplification of a representation ρ : that is, it
 
 ### R8. The Fourier Transform (III.27)
 
@@ -2530,7 +2572,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 445
-> ρ(r)v = ω r v . The projection p ω should be thought of as the analogue of the n th fourier coefficient [III.27] a n (f ) of a function f(θ) on the circle; note the formal
+> ρ(r)v = ω r v. The projection p ω should be thought of as the analogue of the n th fourier coefficient [III.27] a n (f) of a function f(θ) on the circle; note the formal
 
 ### R9. Hilbert Spaces (III.37)
 
@@ -2538,7 +2580,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 446
-> in the following sense. If X has n elements, then we can look at the hilbert space [III.37] L 2 (X) of all complexvalued functions defined on X . This has a natural basis
+> in the following sense. If X has n elements, then we can look at the hilbert space [III.37] L 2 (X) of all complexvalued functions defined on X. This has a natural basis
 
 ### R10. Jordan Normal Form (III.43)
 
@@ -2546,7 +2588,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `concept-jordan-normal-form`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 453
-> cated. Any element g ∈ G( k) ¯ admits a jordan decomposition [III.43]: it can be written as g = su = us , where s is conjugate to an element of T( k) ¯ and u is
+> cated. Any element g ∈ G(k) ¯ admits a jordan decomposition [III.43]: it can be written as g = su = us, where s is conjugate to an element of T(k) ¯ and u is
 
 ### R11. Lie Groups (III.48 §1)
 
@@ -2562,7 +2604,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `section-concept-lie-theory-2-lie-algebras-520e309`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 450
-> The easiest way of analyzing the structure of W s is to compute the action of the lie algebra [III.48 §2] sl 2 . For those readers unfamiliar with Lie algebras, we will
+> The easiest way of analyzing the structure of W s is to compute the action of the lie algebra [III.48 §2] sl 2. For those readers unfamiliar with Lie algebras, we will
 
 ### R13. Classification (III.48 §3)
 
@@ -2570,7 +2612,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `section-concept-lie-theory-3-classification-818eab2`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 453
-> product of circles and non-Abelian simple compact groups. The latter are parametrized by dynkin diagrams [III.48 §3]. They are SU n , Sp 2 n , SO n , and five others, denoted E 6 , E 7 , E 8 , F 4 , and G 2 . That is it!
+> product of circles and non-Abelian simple compact groups. The latter are parametrized by dynkin diagrams [III.48 §3]. They are SU n, Sp 2 n, SO n, and five others, denoted E 6, E 7, E 8, F 4, and G 2. That is it!
 
 ### R14. Projections (III.50 §3.5)
 
@@ -2578,7 +2620,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `section-concept-linear-operators-3-5-projections-b8fd176`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 445
-> Then p ω is an element of End (V) , and one can check that it is actually a projection [III.50 §3.5] onto a subspace V ω of V . In fact, this subspace is an eigenspace
+> Then p ω is an element of End (V), and one can check that it is actually a projection [III.50 §3.5] onto a subspace V ω of V. In fact, this subspace is an eigenspace
 
 ### R15. Probability Spaces (III.71 §2)
 
@@ -2586,7 +2628,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `section-concept-probability-distributions-2-probability-spaces-de71a72`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 448
-> compact group such as SO (n + 1 ) has a natural probability measure [III.71 §2] on it (called Haar measure ) in terms of which we can define averages. Roughly
+> compact group such as SO (n + 1) has a natural probability measure [III.71 §2] on it (called Haar measure) in terms of which we can define averages. Roughly
 
 ### R16. Special Functions (III.85)
 
@@ -2602,7 +2644,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `concept-spherical-harmonics`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 449
-> is discrete . (These eigenspaces are discussed further in spherical harmonics [III.87].) The nice feature that each irreducible representation
+> is discrete. (These eigenspaces are discussed further in spherical harmonics [III.87].) The nice feature that each irreducible representation
 
 ### R18. Trigonometric Functions (III.92)
 
@@ -2618,7 +2660,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `section-field-algebraic-topology-4-homology-groups-and-the-cohomology-ring-66693a7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 448
-> consider how it acts on homology classes and hence on the homology groups [IV.6 §4] of X . 6 The simplest case of this is the map z → z ¯ of the circle S 1 . Since
+> consider how it acts on homology classes and hence on the homology groups [IV.6 §4] of X. 6 The simplest case of this is the map z → z ¯ of the circle S 1. Since
 
 ### R20. The Resolution of Singularities (V.30)
 
@@ -2626,7 +2668,7 @@ It is part of his modular analogue of the “character table is square” theore
 - **Graph node:** `result-resolution-singularities`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 452
-> consider G(k) for any other field k , such as the function field of an algebraic variety [V.30]. The lesson of section 4 is that we may hope for all of these
+> consider G(k) for any other field k, such as the function field of an algebraic variety [V.30]. The lesson of section 4 is that we may hope for all of these
 
 ### R21. The Classification of Finite Simple Groups (V.7)
 

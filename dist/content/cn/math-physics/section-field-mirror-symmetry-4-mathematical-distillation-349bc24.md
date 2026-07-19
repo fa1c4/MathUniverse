@@ -129,7 +129,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> The distillation procedure is called topological twisting , and the resulting “topological field theory” has correlation functions that are independent of the positions of points.
+> The distillation procedure is called topological twisting, and the resulting “topological field theory” has correlation functions that are independent of the positions of points.
 
 
 ## 完整公式与数学表达式

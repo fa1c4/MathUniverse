@@ -239,7 +239,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In view of the Lorentzian signature of the metric, the above system constitutes what is known as a second-order nonlinear (but quasilinear) hyperbolic system .
+> In view of the Lorentzian signature of the metric, the above system constitutes what is known as a second-order nonlinear (but quasilinear) hyperbolic system.
 
 ### D2. Definition 2
 
@@ -250,7 +250,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Well-posedness means that one could associate a unique solution (in the vacuum case, a Lorentzian 4-manifold ( M , g) satisfying (21)) with a suitable notion of initial data.
+> Well-posedness means that one could associate a unique solution (in the vacuum case, a Lorentzian 4-manifold (M, g) satisfying (21)) with a suitable notion of initial data.
 
 ### D3. Definition 3
 
@@ -266,7 +266,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.513 · `high`
 
@@ -300,9 +300,11 @@ $$
 
 ### F4. definition · PDF p.513 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sqrt{}-g \partial _{\mu}(\int-gg^{\mu \nu} \partial _{\nu}).
-$$
+```
 
 - **原始转写:** `√-g ∂μ(\int-ggμν∂ν).`
 - **英文上下文:** where the d’Alembertian operator is defined by the formula □g = Such coordinates always exist locally and they are tradi-
@@ -310,9 +312,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.513 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 □_{g} =
-$$
+```
 
 - **原始转写:** `□g =`
 - **英文上下文:** formula √-g ∂μ(\int-ggμν∂ν). Such coordinates always exist locally and they are traditionally called harmonic coordinates, although the term
@@ -340,9 +344,11 @@ $$
 
 ### F8. definition · PDF p.513 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E_{i} = -\partial _{i}A_{0} -c^{- 1} \partial _{t}A_{i}, and B_{i} =
-$$
+```
 
 - **原始转写:** `Ei = -∂iA0 -c-1∂tAi, and Bi =`
 - **英文上下文:** an electric field E and a magnetic field B defined on Minkowski space. A 4-potential is a vector field A such j,k=1ϵijk∂jAk. (Here ϵ123 = 1, and ϵijk is totally antisymmetric, i.e., it
@@ -360,9 +366,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.513 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ϵ_{123} =
-$$
+```
 
 - **原始转写:** `ϵ123 =`
 - **英文上下文:** (Here ϵ123 = 1, and ϵijk is totally antisymmetric, i.e., it
@@ -371,7 +379,7 @@ $$
 ### F11. definition · PDF p.513 · `high`
 
 $$
-A = A + (-c^{- 1} \partial _{t}\psi , \partial _{1}\psi , \partial _{2}\psi , \partial _{3}\psi ),
+A = A + (-c^{- 1} \partial _{t}\psi, \partial _{1}\psi, \partial _{2}\psi, \partial _{3}\psi ),
 $$
 
 - **原始转写:** `A = A + (-c-1∂tψ, ∂1ψ, ∂2ψ, ∂3ψ),`
@@ -401,13 +409,13 @@ $$
 
 **中文导读：** 这是“Waves, Gauges, and Hyperbolicity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Specifically, one requires the coordinate functions x α to satisfy the wave equation □ g x α = 0, where the d’Alembertian operator is defined by the formula √- g ∂ μ ( ∫ - gg μν ∂ ν ). □ g = Such coordinates always exist locally and they are traditionally called harmonic coordinates , although the term wave coordinates would perhaps be more appropriate.
+> Specifically, one requires the coordinate functions x α to satisfy the wave equation □ g x α = 0, where the d’Alembertian operator is defined by the formula √- g ∂ μ (∫ - gg μν ∂ ν). □ g = Such coordinates always exist locally and they are traditionally called harmonic coordinates, although the term wave coordinates would perhaps be more appropriate.
 
 ### T3. 公式性陈述 · PDF p.512-513 · `medium`
 
 **中文导读：** 这是“Waves, Gauges, and Hyperbolicity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Here ϵ 123 = 1, and ϵ ijk is totally antisymmetric, i.e., it transforms to its negative under permutation of any two indices.) If one wishes to view A as the fundamental physical object, then one notices that if A is replaced by the field ˜ A , defined by the formula ˜ A = A + ( - c - 1 ∂ t ψ, ∂ 1 ψ, ∂ 2 ψ, ∂ 3 ψ), where ψ is an arbitrary function, then ˜ A is also a 4- potential for E and B .
+> (Here ϵ 123 = 1, and ϵ ijk is totally antisymmetric, i.e., it transforms to its negative under permutation of any two indices.) If one wishes to view A as the fundamental physical object, then one notices that if A is replaced by the field ˜ A, defined by the formula ˜ A = A + (- c - 1 ∂ t ψ, ∂ 1 ψ, ∂ 2 ψ, ∂ 3 ψ), where ψ is an arbitrary function, then ˜ A is also a 4- potential for E and B.
 
 
 ## 数学概念清单

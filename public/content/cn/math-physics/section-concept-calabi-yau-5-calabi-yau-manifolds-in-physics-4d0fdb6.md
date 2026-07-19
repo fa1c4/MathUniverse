@@ -245,7 +245,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> This enterprise is known as quantum gravity , and Calabi-Yau manifolds figure prominently in the leading theory of quantum gravity, string theory [IV.17 §2].
+> This enterprise is known as quantum gravity, and Calabi-Yau manifolds figure prominently in the leading theory of quantum gravity, string theory [IV.17 §2].
 
 ### D2. tum gravity
 

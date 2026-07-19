@@ -134,12 +134,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The requirement that these eigenfunctions are invariant under the translation x → x + 2 πR means that the eigenvalues of momentum are “quantized,” and have the form p = n/R .
+> The requirement that these eigenfunctions are invariant under the translation x → x + 2 πR means that the eigenvalues of momentum are “quantized,” and have the form p = n/R.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.555 · `high`
 
@@ -193,9 +193,11 @@ $$
 
 ### F6. transform · PDF p.555 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varphi (\theta ) = mR\theta + x +
-$$
+```
 
 - **原始转写:** `ϕ(θ) = mRθ + x +`
 - **英文上下文:** winding piece, mRθ, plus an honest Fourier series (no n≠0cnexp(inθ). Here we have singled out the constant mode x = c0 of the Fourier series. We have expanded just the θ depend-
@@ -204,7 +206,7 @@ $$
 ### F7. mathematical-expression · PDF p.555 · `medium`
 
 $$
-(m, n) ↔(n, m)
+(m, n) \leftrightarrow (n, m)
 $$
 
 - **原始转写:** `(m, n) ↔(n, m)`
@@ -224,7 +226,7 @@ $$
 ### F9. mathematical-expression · PDF p.555 · `medium`
 
 $$
-R ↔ 1/R
+R \leftrightarrow 1/R
 $$
 
 - **原始转写:** `R ↔1/R`
@@ -243,9 +245,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.555 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H = (mR)^{2} + ˙x^{2} +
-$$
+```
 
 - **原始转写:** `H = (mR)2+ ˙x2+`
 - **英文上下文:** puted as in section 2.1.3: \sum |c˙n|2+ n2|cn|2. n
@@ -273,9 +277,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.555 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{n} [Re(c˙_{n}) -in Re(c_{n})]/
-$$
+```
 
 - **原始转写:** `n= [Re(c˙n) -in Re(cn)]/`
 - **英文上下文:** √ 9. Each a† 2n is a raising operator, and similarly for the imaginary parts of the cn.

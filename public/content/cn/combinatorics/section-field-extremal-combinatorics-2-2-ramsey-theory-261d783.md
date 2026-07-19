@@ -162,7 +162,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such a subset is called monochromatic .
+> Such a subset is called monochromatic.
 
 ### D2. Definition 2
 
@@ -184,12 +184,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The minimum W for which this is true is denoted by W(k, r) .
+> The minimum W for which this is true is denoted by W(k, r).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.590 · `medium`
 
@@ -214,10 +214,10 @@ $$
 ### F3. mathematical-expression · PDF p.591 · `medium`
 
 $$
-r-coloring of {1, . . . , S(r)}
+r-coloring of {1,..., S(r)}
 $$
 
-- **原始转写:** `r-coloring of {1, . . . , S(r)}`
+- **原始转写:** `r-coloring of {1,..., S(r)}`
 - **英文上下文:** that for any positive integer r there exists an inte- ⩽ one of the colors contains a solution of the equation x + y = z. The proof can be derived rather easily from
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -313,9 +313,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.591 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H = {x^{k} : x \in \mathbb{Z}^{\ast}
-$$
+```
 
 - **原始转写:** `H = {xk: x ∈Z∗`
 - **英文上下文:** group [I.3 §2.1] under multiplication. Let H be the subgroup of this group consisting of all kth powers: that is, p}. It is not hard to show that the index r of H is the highest common factor of k and p -1, and
@@ -324,17 +326,17 @@ $$
 ### F14. mathematical-expression · PDF p.591 · `high`
 
 $$
-x, y, z \in {1, . . . , p -1}
+x, y, z \in {1,..., p -1}
 $$
 
-- **原始转写:** `x, y, z ∈{1, . . . , p -1}`
-- **英文上下文:** Schur’s theorem there exist x, y, z ∈{1, . . . , p -1} that
+- **原始转写:** `x, y, z ∈{1,..., p -1}`
+- **英文上下文:** Schur’s theorem there exist x, y, z ∈{1,..., p -1} that
 - **转写说明:** clean mathematical typography
 
 ### F15. equation-or-identity · PDF p.591 · `high`
 
 $$
-d \in \mathbb{Z}^{\ast} x = da^{k}, y = db^{k}, z = dc^{k}, and
+d \in \mathbb{Z}^{\ast} x = da^{k}, y = db^{k}, z = dc^{k}, \text{and}
 $$
 
 - **原始转写:** `d ∈Z∗ x = dak, y = dbk, z = dck, and`
@@ -353,9 +355,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.591 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n-gon is 2^{n - 2} + 1.
-$$
+```
 
 - **原始转写:** `n-gon is 2n-2+ 1.`
 - **英文上下文:** the general Ramsey theorem. It is conjectured that the smallest value of N that will do in order to ensure a The classic Erd˝os-Szekeres paper also contains the following Ramsey-type result: any sequence of n2+ 1
@@ -364,7 +368,7 @@ $$
 ### F18. mathematical-expression · PDF p.591 · `high`
 
 $$
-d^{- 1} .
+d^{- 1}.
 $$
 
 - **原始转写:** `d-1.`
@@ -394,11 +398,11 @@ $$
 ### F21. mathematical-expression · PDF p.591 · `medium`
 
 $$
-{1, 2, . . . , W}
+{1, 2,..., W}
 $$
 
-- **原始转写:** `{1, 2, . . . , W}`
-- **英文上下文:** coloring of the set of integers {1, 2, . . . , W} using r col-
+- **原始转写:** `{1, 2,..., W}`
+- **英文上下文:** coloring of the set of integers {1, 2,..., W} using r col-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 
@@ -408,7 +412,7 @@ $$
 
 **中文导读：** 这是“Ramsey Theory”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (One should, however, bear in mind that some natural statements of this kind are false for nonobvious reasons.) A very simple statement, which can be regarded as a basic prototype for what follows, is the pigeonhole principle .
+> (One should, however, bear in mind that some natural statements of this kind are false for nonobvious reasons.) A very simple statement, which can be regarded as a basic prototype for what follows, is the pigeonhole principle.
 
 ### T2. 理论陈述 · PDF p.590-591 · `medium`
 
@@ -420,7 +424,7 @@ $$
 
 **中文导读：** 这是“Ramsey Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Although several Ramsey-type theorems had appeared before, Ramsey theory is traditionally regarded as having started with Ramsey’s theorem , proved in 1930.
+> Although several Ramsey-type theorems had appeared before, Ramsey theory is traditionally regarded as having started with Ramsey’s theorem, proved in 1930.
 
 ### T4. 定理 · PDF p.590-591 · `high`
 
@@ -444,7 +448,7 @@ $$
 
 **中文导读：** 这是“Ramsey Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In 1927 van der Waerden proved what became known as van der Waerden’s theorem: for all positive integers k and r there exists an integer W such that for every coloring of the set of integers { 1 , 2 , . . . , W } using r colors, one of the colors contains an arithmetic progression of length k .
+> In 1927 van der Waerden proved what became known as van der Waerden’s theorem: for all positive integers k and r there exists an integer W such that for every coloring of the set of integers {1, 2,..., W} using r colors, one of the colors contains an arithmetic progression of length k.
 
 ### T8. 定理 · PDF p.590-591 · `high`
 
@@ -462,7 +466,7 @@ $$
 
 **中文导读：** 这是“Ramsey Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By Schur’s theorem there exist x, y, z ∈{ 1 , . . . , p - 1 } that all have the same color—that is, they all belong to the same coset of H .
+> By Schur’s theorem there exist x, y, z ∈{1,..., p - 1} that all have the same color—that is, they all belong to the same coset of H.
 
 
 ## 数学概念清单

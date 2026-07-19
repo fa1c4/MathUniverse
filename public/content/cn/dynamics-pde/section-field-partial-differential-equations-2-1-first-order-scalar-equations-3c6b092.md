@@ -184,7 +184,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> As a special example of (19) consider the scalar equation in two space dimensions, ∂ t u + u∂ x u = 0 , u( 0 , x) = u 0 (x), (21) which is called the Burgers equation .
+> As a special example of (19) consider the scalar equation in two space dimensions, ∂ t u + u∂ x u = 0, u(0, x) = u 0 (x), (21) which is called the Burgers equation.
 
 ### D3. Hamiltonian 系统
 
@@ -211,7 +211,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.485 · `high`
 
@@ -290,7 +290,7 @@ s u = \partial _{1}u
 $$
 
 - **原始转写:** `s u = ∂1u`
-- **英文上下文:** dx1 + ∂2udx2 d ds ,
+- **英文上下文:** dx1 + ∂2udx2 d ds,
 - **转写说明:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.485 · `high`
@@ -305,9 +305,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.485 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x(s) =
-$$
+```
 
 - **原始转写:** `x(s) =`
 - **英文上下文:** stant along any parametrized curve of the form x(s) =
@@ -416,7 +418,7 @@ $$
 ### F21. definition · PDF p.486 · `high`
 
 $$
-a^{1}(x, u(x)) = 1 and a^{2}(x, u(x)) = u(x)
+a^{1}(x, u(x)) = 1 \text{and} a^{2}(x, u(x)) = u(x)
 $$
 
 - **原始转写:** `a1(x, u(x)) = 1 and a2(x, u(x)) = u(x)`
@@ -505,9 +507,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.486 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial _{t}u = |
-$$
+```
 
 - **原始转写:** `∂tu = |`
 - **英文上下文:** instance, the eikonal equation ∂tu = |Du| is a special
@@ -515,9 +519,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.486 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (d/ds)u(s, x(s)) =
-$$
+```
 
 - **原始转写:** `(d/ds)u(s, x(s)) =`
 - **英文上下文:** For any given solution u of (21) and any characteristic with (24) the ODE system principle, knowing the solutions to (22) should allow us to determine the solutions to (21). However, this argu-
@@ -632,7 +638,7 @@ $$
 
 **中文导读：** 这是“First-Order Scalar Equations”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Nevertheless, ODEs are simpler to deal with, and the fundamental theorem of ODEs, which we will discuss later in this section, allows us to solve (18) at least locally and for a small interval in s .
+> Nevertheless, ODEs are simpler to deal with, and the fundamental theorem of ODEs, which we will discuss later in this section, allows us to solve (18) at least locally and for a small interval in s.
 
 ### T4. 理论陈述 · PDF p.485-487 · `medium`
 

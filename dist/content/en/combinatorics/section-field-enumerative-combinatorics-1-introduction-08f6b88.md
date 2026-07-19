@@ -23,8 +23,7 @@ objects:
 - subject
 - name
 - abstraction of the concrete
-- con-
-- cretization of the abstract
+- concretization of the abstract
 - categorization
 - conceptualization
 - structuralization
@@ -60,8 +59,7 @@ keywords:
 - subject
 - name
 - abstraction of the concrete
-- con-
-- cretization of the abstract
+- concretization of the abstract
 - categorization
 - conceptualization
 - structuralization
@@ -132,7 +130,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction：complete mathematical theory card
+# Introduction: complete mathematical theory card
 
 > 中文: **Introduction**
 
@@ -160,7 +158,7 @@ The former trend dominated the first half of the twentieth century, starting wit
 - **Chinese term:** conceptualization
 - **Evidence:** PDF p.573; confidence `medium`
 
-The abstraction trend consists of the categorization , conceptualization , structuralization , and fancification (in short, “bourbakization” [VI.96]) of mathematics.
+The abstraction trend consists of the categorization, conceptualization, structuralization, and fancification (in short, “bourbakization” [VI.96]) of mathematics.
 
 
 ## Formulae and mathematical expressions

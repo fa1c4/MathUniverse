@@ -133,7 +133,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Cauchy-Kovalevskaya Theorem：complete mathematical theory card
+# The Cauchy-Kovalevskaya Theorem: complete mathematical theory card
 
 > 中文: **The Cauchy-Kovalevskaya Theorem**
 
@@ -154,14 +154,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 有限 speed
 - **Evidence:** PDF p.490-491; confidence `medium`
 
-A fundamental feature of this equation is finite speed of propagation , which means, roughly speaking, that if at some time t a solution u is zero outside some bounded set, then the same must be true at all later times.
+A fundamental feature of this equation is finite speed of propagation, which means, roughly speaking, that if at some time t a solution u is zero outside some bounded set, then the same must be true at all later times.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.490-491; confidence `medium`
 
-This means a hypersurface ψ(t, x) = 0 such that at every point p = (t 0 , x 0 ) that belongs to it the normal vector at p lies inside the light cone (either in the future direction or in the past direction).
+This means a hypersurface ψ(t, x) = 0 such that at every point p = (t 0, x 0) that belongs to it the normal vector at p lies inside the light cone (either in the future direction or in the past direction).
 
 ### D3. well-posed
 
@@ -180,12 +180,12 @@ A problem that is not well-posed is called ill-posed.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.491 · `medium`
 
 $$
-\psi (t, x) = 0 such that at every point p = (t_{0}, x_{0})
+\psi (t, x) = 0 \text{such that} at \text{every} point p = (t_{0}, x_{0})
 $$
 
 - **Source transcription:** `ψ(t, x) = 0 such that at every point p = (t0, x0)`
@@ -199,7 +199,7 @@ $$
 $$
 
 - **Source transcription:** `|∂iψ(p)|2`
-- **Context:** d \sum |∂tψ(p)| > .
+- **Context:** d \sum |∂tψ(p)| >.
 - **Transcription note:** clean mathematical typography
 
 ### F3. inequality · PDF p.491 · `high`
@@ -224,9 +224,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.491 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x) =
-$$
+```
 
 - **Source transcription:** `u(x) =`
 - **Context:** of finding solutions works: look for a formal expansion αCα(x -x0)α by determining the constants Cα recursively from simple algebraic formulas arising from the equation and initial conditions on
@@ -255,11 +257,11 @@ $$
 ### F8. mathematical-expression · PDF p.491 · `high`
 
 $$
-x_{0} \in H .
+x_{0} \in H.
 $$
 
-- **Source transcription:** `x0 ∈H .`
-- **Context:** H . More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small It turns out, however, that the analyticity conditions required by the CK theorem are much too restrictive,
+- **Source transcription:** `x0 ∈H.`
+- **Context:** H. More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small It turns out, however, that the analyticity conditions required by the CK theorem are much too restrictive,
 - **Transcription note:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.491 · `high`
@@ -305,15 +307,15 @@ Theorem (Cauchy-Kovalevskaya (CK)).
 
 ### T3. Theorem · PDF p.490-491 · `high`
 
-In the special case of linear equations, an important companion theorem, due to Holmgren, asserts that the analytic solution given by the CK theorem is unique in the class of all smooth solutions and smooth noncharacteristic hypersurfaces H .
+In the special case of linear equations, an important companion theorem, due to Holmgren, asserts that the analytic solution given by the CK theorem is unique in the class of all smooth solutions and smooth noncharacteristic hypersurfaces H.
 
 ### T4. Theorem · PDF p.490-491 · `high`
 
-The CK theorem shows that, given the noncharacteristic condition and the analyticity assumptions, the following straightforward way of finding solutions works: look for a formal expansion α C α (x - x 0 ) α by determining the of the kind u(x) = constants C α recursively from simple algebraic formulas arising from the equation and initial conditions on H .
+The CK theorem shows that, given the noncharacteristic condition and the analyticity assumptions, the following straightforward way of finding solutions works: look for a formal expansion α C α (x - x 0) α by determining the of the kind u(x) = constants C α recursively from simple algebraic formulas arising from the equation and initial conditions on H.
 
 ### T5. Theorem · PDF p.490-491 · `high`
 
-More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small neighborhood of x 0 ∈H .
+More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small neighborhood of x 0 ∈H.
 
 ### T6. Theorem · PDF p.490-491 · `high`
 
@@ -321,7 +323,7 @@ It turns out, however, that the analyticity conditions required by the CK theore
 
 ### T7. Theory statement · PDF p.490-491 · `medium`
 
-But this, according to our heuristic principle (which can easily be made rigorous in this case), must be real analytic everywhere in the interior of B , contradicting our assumptions about the initial data.
+But this, according to our heuristic principle (which can easily be made rigorous in this case), must be real analytic everywhere in the interior of B, contradicting our assumptions about the initial data.
 
 
 ## Mathematical concept inventory

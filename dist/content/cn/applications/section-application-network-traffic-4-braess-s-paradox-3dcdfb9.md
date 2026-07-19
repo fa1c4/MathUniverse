@@ -127,7 +127,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.889 · `high`
 
@@ -141,9 +141,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (10\times 3)+(3+50) =
-$$
+```
 
 - **原始转写:** `(10×3)+(3+50) =`
 - **英文上下文:** same delay, namely (10×3)+(3+50) = 83 units of time.
@@ -151,9 +153,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (10\times 4)+(2+50) =
-$$
+```
 
 - **原始转写:** `(10×4)+(2+50) =`
 - **英文上下文:** each incur the same delay, namely (10×4)+(2+50) =
@@ -161,9 +165,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (10 \times 4) + (2 + 10) + (10 \times 4) =
-$$
+```
 
 - **原始转写:** `(10 × 4) + (2 + 10) + (10 × 4) =`
 - **英文上下文:** (10 × 4) + (2 + 10) + (10 × 4) = 92. Thus in figure 3(b)
@@ -172,7 +178,7 @@ $$
 ### F5. mathematical-expression · PDF p.890 · `medium`
 
 $$
-L(x, y; \lambda , \mu )
+L(x, y; \lambda, \mu )
 $$
 
 - **原始转写:** `L(x, y; λ, μ)`
@@ -191,9 +197,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.890 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial x\partial L_{r} = -\lambda _{s(r)} +
-$$
+```
 
 - **原始转写:** `∂x∂Lr= -λs(r) +`
 - **英文上下文:** j∈J \sum ∂L
@@ -206,7 +214,7 @@ j\in J
 $$
 
 - **原始转写:** `j∈J`
-- **英文上下文:** μjAjr , ∂xr ∂L = Dj(yj) + yjD′
+- **英文上下文:** μjAjr, ∂xr ∂L = Dj(yj) + yjD′
 - **转写说明:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.890 · `high`
@@ -222,7 +230,7 @@ $$
 ### F10. equation-or-identity · PDF p.890 · `high`
 
 $$
-\partial L = D_{j}(y_{j}) + y_{j}D^{′}
+\partial L = D_{j}(y_{j}) + y_{j}D^{\\text{prime}}
 $$
 
 - **原始转写:** `∂L= Dj(yj) + yjD′`
@@ -252,7 +260,7 @@ $$
 ### F13. equation-or-identity · PDF p.890 · `high`
 
 $$
-\mu _{j} = D_{j}(y_{j}) + y_{j}D^{′}
+\mu _{j} = D_{j}(y_{j}) + y_{j}D^{\\text{prime}}
 $$
 
 - **原始转写:** `μj = Dj(yj) + yjD′`
@@ -291,9 +299,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.890 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \lambda _{s(r)} =
-$$
+```
 
 - **原始转写:** `λs(r) =`
 - **英文上下文:** j(yj) \sum μjAjr if xr > 0
@@ -302,7 +312,7 @@ $$
 ### F18. equation-or-identity · PDF p.890 · `high`
 
 $$
-T_{j}(y_{j}) = y_{j}D\frac{′}{j}(y_{j}).
+T_{j}(y_{j}) = y_{j}D\frac{\\text{prime} }{j}(y_{j}).
 $$
 
 - **原始转写:** `Tj(yj) = yjDj′(yj).`

@@ -185,7 +185,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Beginnings of Operator Theory：complete mathematical theory card
+# The Beginnings of Operator Theory: complete mathematical theory card
 
 > 中文: **The Beginnings of Operator Theory**
 
@@ -206,19 +206,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 是
 - **Evidence:** PDF p.533-534; confidence `medium`
 
-On the other hand, for a general function f , solutions exist if and only if the single linear con- 0 f (y) d y = 0 is satisfied.
+On the other hand, for a general function f, solutions exist if and only if the single linear con- 0 f (y) d y = 0 is satisfied.
 
 ### D2. operators
 
 - **Chinese term:** 算子
 - **Evidence:** PDF p.533-534; confidence `medium`
 
-( Unitary means that U is invertible and preserves the lengths of vectors: ∥ Uv ∥= ∥ v ∥ for all vectors v .) Hilbert obtained an analogous theory for all symmetric integral operators.
+(Unitary means that U is invertible and preserves the lengths of vectors: ∥ Uv ∥= ∥ v ∥ for all vectors v.) Hilbert obtained an analogous theory for all symmetric integral operators.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.533 · `high`
 
@@ -227,7 +227,7 @@ kk\frac{11}{21}uu\frac{1}{1} + + k k\frac{12}{22}uu\frac{2}{2} + \cdot \cdot \cd
 $$
 
 - **Source transcription:** `kk1121uu11 + + k k1222uu22 + · · · + + · · · + k k12nnuunn = = f f12,,`
-- **Context:** ness of solutions more precise, consider a general system of linear equations of the form ... kn1u1 + kn2u2 + · · · + knnun = fn
+- **Context:** ness of solutions more precise, consider a general system of linear equations of the form... kn1u1 + kn2u2 + · · · + knnun = fn
 - **Transcription note:** clean mathematical typography
 
 ### F2. matrix · PDF p.533 · `high`
@@ -237,7 +237,7 @@ k_{n 1} u_{1} + k_{n 2} u_{2} + \cdot \cdot \cdot + k_{nn} u_{n} = f_{n}
 $$
 
 - **Source transcription:** `kn1u1 + kn2u2 + · · · + knnun = fn`
-- **Context:** k21u1 + k22u2 + · · · + k2nun = f2, ... consisting of n equations in n unknowns. The scalars kji form a matrix of coefficients and the problem is to
+- **Context:** k21u1 + k22u2 + · · · + k2nun = f2,... consisting of n equations in n unknowns. The scalars kji form a matrix of coefficients and the problem is to
 - **Transcription note:** clean mathematical typography
 
 ### F3. matrix · PDF p.533 · `high`
@@ -342,9 +342,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.533 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f \equiv 0),
-$$
+```
 
 - **Source transcription:** `f ≡0),`
 - **Context:** is a constant. Thus in the homogeneous case (f ≡0),
@@ -382,9 +384,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k(x, y) =
-$$
+```
 
 - **Source transcription:** `k(x, y) =`
 - **Context:** The analogue of the symmetry condition k(x, y) =
@@ -413,7 +417,7 @@ $$
 ### F20. equation-or-identity · PDF p.534 · `high`
 
 $$
-⟨Tu, v⟩= ⟨u, Tv⟩
+\langle Tu, v\rangle = \langle u, Tv\rangle
 $$
 
 - **Source transcription:** `⟨Tu, v⟩= ⟨u, Tv⟩`
@@ -423,10 +427,10 @@ $$
 ### F21. mathematical-expression · PDF p.534 · `high`
 
 $$
-u_{1}(y), u_{2}(y), . . .
+u_{1}(y), u_{2}(y),...
 $$
 
-- **Source transcription:** `u1(y), u2(y), . . .`
+- **Source transcription:** `u1(y), u2(y),...`
 - **Context:** ric integral operators. He showed that there exist funcproduct). A simple example of a self-adjoint operator is the multiplication operator by a real-valued function such that
 - **Transcription note:** clean mathematical typography
 
@@ -462,9 +466,11 @@ $$
 
 ### F25. matrix · PDF p.534 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k_{jj} .)
-$$
+```
 
 - **Source transcription:** `kjj.)`
 - **Context:** the matrix entry kjj.)
@@ -503,21 +509,21 @@ $$
 ### F29. equation-or-identity · PDF p.534 · `high`
 
 $$
-(2k\pi y), k = 0, 1, 2, . . .
+(2k\pi y), k = 0, 1, 2,...
 $$
 
-- **Source transcription:** `(2kπy), k = 0, 1, 2, . . .`
-- **Context:** the eigenfunctions are cos(2kπy), k = 0, 1, 2, . . . , and
+- **Source transcription:** `(2kπy), k = 0, 1, 2,...`
+- **Context:** the eigenfunctions are cos(2kπy), k = 0, 1, 2,..., and
 - **Transcription note:** clean mathematical typography
 
 ### F30. equation-or-identity · PDF p.534 · `high`
 
 $$
-(2k\pi y), k = 1, 2, . . .
+(2k\pi y), k = 1, 2,...
 $$
 
-- **Source transcription:** `(2kπy), k = 1, 2, . . .`
-- **Context:** sin(2kπy), k = 1, 2, . . . . In this case, the theory of
+- **Source transcription:** `(2kπy), k = 1, 2,...`
+- **Context:** sin(2kπy), k = 1, 2,.... In this case, the theory of
 - **Transcription note:** clean mathematical typography
 
 ### F31. mathematical-expression · PDF p.534 · `high`
@@ -552,9 +558,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(y) =
-$$
+```
 
 - **Source transcription:** `u(y) =`
 - **Context:** every y, which implies that u(y) = 0 for every y not
@@ -569,7 +577,7 @@ The general theorem illustrated by our particular numerical example above is tha
 
 ### T2. Theory statement · PDF p.533-534 · `medium`
 
-Now if K is such a matrix, then a standard result from linear algebra asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K , or equivalently that there is a unitary matrix U such that U - 1 TU is diagonal.
+Now if K is such a matrix, then a standard result from linear algebra asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K, or equivalently that there is a unitary matrix U such that U - 1 TU is diagonal.
 
 ### T3. Theorem · PDF p.533-534 · `high`
 
@@ -602,7 +610,7 @@ Hilbert’s result is now called the spectral theorem for symmetric integral ope
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-1-homomorphisms-isomorphisms-and-automorphisms-6e68d91`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 533
-> when a solution does exist. To use a more technical vocabulary, the dimension of the kernel [I.3 §4.1] of the matrix K = { k ji } is equal to the dimension of its
+> when a solution does exist. To use a more technical vocabulary, the dimension of the kernel [I.3 §4.1] of the matrix K = {k ji} is equal to the dimension of its
 
 ### R2. Eigenvalues and Eigenvectors (I.3 §4.3)
 
@@ -610,7 +618,7 @@ Hilbert’s result is now called the spectral theorem for symmetric integral ope
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-3-eigenvalues-and-eigenvectors-49008f3`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 534
-> asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K , or equivalently that there is a unitary matrix U such that U - 1 TU is diago-
+> asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K, or equivalently that there is a unitary matrix U such that U - 1 TU is diago-
 
 ### R3. The Fourier Transform (III.27)
 
@@ -618,7 +626,7 @@ Hilbert’s result is now called the spectral theorem for symmetric integral ope
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 534
-> sin ( 2 kπy) , k = 1 , 2 , . . . . In this case, the theory of fourier series [III.27] tells us that a general function f (y) on [ 0 , 1 ] can be expanded as the sum of a series
+> sin (2 kπy), k = 1, 2,.... In this case, the theory of fourier series [III.27] tells us that a general function f (y) on [0, 1] can be expanded as the sum of a series
 
 
 ## Verification boundary

@@ -18,19 +18,14 @@ summary_en: Within “Numerical Analysis,” this section develops the topic's d
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- Gaussian elimi-
-- nation
-- lower-triangular upper-
-- triangularization
+- Gaussian elimination
+- lower-triangular upper triangularization
 - QR factorization
-- Gram-Schmidt orthog-
-- onalization
-- piv-
-- triangular
+- Gram-Schmidt orthogonalization
+- pivtriangular
 - oting
 - orthogonalization
-- orthogonal tri-
-- angularization
+- orthogonal tri angularization
 - eigenvalue decomposition
 - QR algorithm
 - cubically
@@ -40,14 +35,12 @@ objects:
 - Krylov subspace iterations
 - quadrature
 - Krylov subspace
-- Newton-
-- Cotes formulas
+- Newton-Cotes formulas
 - Runge
 - phenomenon
 - Gauss quadrature
 - Clenshaw-Curtis quadrature
-- precon-
-- ditioning
+- preconditioning
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -71,19 +64,14 @@ keywords:
 - IV.21 §4
 - 数值分析
 - Numerical Analysis
-- Gaussian elimi-
-- nation
-- lower-triangular upper-
-- triangularization
+- Gaussian elimination
+- lower-triangular upper triangularization
 - QR factorization
-- Gram-Schmidt orthog-
-- onalization
-- piv-
-- triangular
+- Gram-Schmidt orthogonalization
+- pivtriangular
 - oting
 - orthogonalization
-- orthogonal tri-
-- angularization
+- orthogonal tri angularization
 - eigenvalue decomposition
 - QR algorithm
 - cubically
@@ -93,16 +81,13 @@ keywords:
 - Krylov subspace iterations
 - quadrature
 - Krylov subspace
-- Newton-
-- Cotes formulas
+- Newton-Cotes formulas
 - Runge
 - phenomenon
 - Gauss quadrature
 - Clenshaw-Curtis quadrature
-- precon-
-- ditioning
-- Adams formu-
-- las
+- preconditioning
+- Adams formulas
 - multistep methods
 source_synopsis_en: ''
 outline: []
@@ -220,7 +205,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Numerical Linear Algebra：complete mathematical theory card
+# Numerical Linear Algebra: complete mathematical theory card
 
 > 中文: **Numerical Linear Algebra**
 
@@ -240,7 +225,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. matrix · PDF p.629 · `high`
 
@@ -274,9 +259,11 @@ $$
 
 ### F4. matrix · PDF p.630 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 MA = U with M = M_{k} \cdot \cdot \cdot M_{2}M_{1}
-$$
+```
 
 - **Source transcription:** `MA = U with M = Mk · · · M2M1`
 - **Context:** If k steps convert A to an upper-triangular matrix U, ces, Gaussian elimination is still unstable, even with ancy represents an embarrassing gap at the heart of A = LU.
@@ -285,7 +272,7 @@ $$
 ### F5. matrix · PDF p.630 · `high`
 
 $$
-L = M^{- 1} ,
+L = M^{- 1},
 $$
 
 - **Source transcription:** `L = M-1,`
@@ -365,7 +352,7 @@ $$
 ### F13. equation-or-identity · PDF p.631 · `high`
 
 $$
-A = XDX^{- 1} ,
+A = XDX^{- 1},
 $$
 
 - **Source transcription:** `A = XDX-1,`
@@ -385,7 +372,7 @@ $$
 ### F15. matrix · PDF p.631 · `high`
 
 $$
-A = U\Sigma V^{\ast} ,
+A = U\Sigma V^{\ast},
 $$
 
 - **Source transcription:** `A = UΣV∗,`
@@ -465,7 +452,7 @@ $$
 ### F23. matrix · PDF p.632 · `high`
 
 $$
-Ax = b if A
+Ax = b \text{if} A
 $$
 
 - **Source transcription:** `Ax = b if A`
@@ -485,7 +472,7 @@ $$
 ### F25. equation-or-identity · PDF p.632 · `high`
 
 $$
-Ax = \lambda x if A
+Ax = \lambda x \text{if} A
 $$
 
 - **Source transcription:** `Ax = λx if A`
@@ -495,18 +482,20 @@ $$
 ### F26. equation-or-identity · PDF p.632 · `high`
 
 $$
-K_{k}(A, q) = span(q, Aq, . . . , A^{k - 1} q)
+K_{k}(A, q) = span(q, Aq,..., A^{k - 1} q)
 $$
 
-- **Source transcription:** `Kk(A, q) = span(q, Aq, . . . , Ak-1q)`
+- **Source transcription:** `Kk(A, q) = span(q, Aq,..., Ak-1q)`
 - **Context:** The magical choice of Kk is a Krylov subspace newton [VI.14], and even to archimedes [VI.3]. The classic quadrature formulas are derived from the idea of interpolating data at n + 1 points by a polynomial
 - **Transcription note:** clean mathematical typography
 
 ### F27. inequality · PDF p.632 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le j \le n
-$$
+```
 
 - **Source transcription:** `⩽j ⩽n`
 - **Context:** polation points become cos(jπ/n), 0 ⩽j ⩽n. This
@@ -537,7 +526,7 @@ $$
 
 ### T1. Formula / identity · PDF p.629-632 · `medium`
 
-This operation can be interpreted as the multiplication of A on the left by the lower-triangular matrix M 1 consisting of the identity with the additional nonzero entry m 21 = - α .
+This operation can be interpreted as the multiplication of A on the left by the lower-triangular matrix M 1 consisting of the identity with the additional nonzero entry m 21 = - α.
 
 ### T2. Formula / identity · PDF p.629-632 · `medium`
 
@@ -545,11 +534,11 @@ The matrix factorization corresponding to Gaussian elimination with pivoting is 
 
 ### T3. Theorem · PDF p.629-632 · `high`
 
-Experiments suggest that the fraction of matrices (for example, among random matrices with independent normally distributed entries) for which Gaussian elimination amplifies rounding errors by a factor greater than ρn 1 / 2 is in a certain sense exponentially small as a function of ρ as ρ →∞ , where n is the dimension, but a theorem to this effect has never been proved.
+Experiments suggest that the fraction of matrices (for example, among random matrices with independent normally distributed entries) for which Gaussian elimination amplifies rounding errors by a factor greater than ρn 1 / 2 is in a certain sense exponentially small as a function of ρ as ρ →∞, where n is the dimension, but a theorem to this effect has never been proved.
 
 ### T4. Formula / identity · PDF p.629-632 · `medium`
 
-One can interpret this formula as a matrix expression of the familiar idea of Gram-Schmidt orthogonalization , in which the columns q 1 , q 2 , . . . of Q are determined one after another.
+One can interpret this formula as a matrix expression of the familiar idea of Gram-Schmidt orthogonalization, in which the columns q 1, q 2,... of Q are determined one after another.
 
 ### T5. Formula / identity · PDF p.629-632 · `medium`
 
@@ -605,8 +594,8 @@ The QR algorithm is therefore necessarily an iterative one, involving a sequence
 - **Occurrences:** 3
 - **Evidence PDF pages:** 630, 631
 > numerical linear algebra expanded in another direction: the use of algorithms based on orthogonal [III.50 §3] or unitary [III.50 §3] matrices, that is, real matrices
-> the use of algorithms based on orthogonal [III.50 §3] or unitary [III.50 §3] matrices, that is, real matrices with Q - 1 = Q T or complex ones with Q - 1 = Q ∗ , where
-> the eigenvalue decomposition . In the special case in which A is hermitian [III.50 §3], a complete set of orthonormal eigenvectors always exists, giving
+> the use of algorithms based on orthogonal [III.50 §3] or unitary [III.50 §3] matrices, that is, real matrices with Q - 1 = Q T or complex ones with Q - 1 = Q ∗, where
+> the eigenvalue decomposition. In the special case in which A is hermitian [III.50 §3], a complete set of orthonormal eigenvectors always exists, giving
 
 ### R2. Hilbert Spaces (III.37)
 
@@ -622,7 +611,7 @@ The QR algorithm is therefore necessarily an iterative one, involving a sequence
 - **Graph node:** `concept-banach-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 631
-> that does not square A . Computing the SVD is the standard route to determining the norm [III.62] ∥ A ∥= σ 1 (here ∥·∥ is the hilbert space [III.37] or “2” norm), the
+> that does not square A. Computing the SVD is the standard route to determining the norm [III.62] ∥ A ∥= σ 1 (here ∥·∥ is the hilbert space [III.37] or “2” norm), the
 
 
 ## Verification boundary

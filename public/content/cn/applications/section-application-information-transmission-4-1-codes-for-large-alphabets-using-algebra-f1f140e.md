@@ -145,17 +145,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then the polynomial B(x) = (x - α i 1 ) · · · (x - α i s ) has degree at most 1 2 (n - k) and is zero if and only if x is equal to α i j for some j .
+> Then the polynomial B(x) = (x - α i 1) · · · (x - α i s) has degree at most 1 2 (n - k) and is zero if and only if x is equal to α i j for some j.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.907 · `high`
 
 $$
-(n_{2} + k -2), and B(x),
+(n_{2} + k -2), \text{and} B(x),
 $$
 
 - **原始转写:** `2(n + k -2), and B(x),`
@@ -165,7 +165,7 @@ $$
 ### F2. equation-or-identity · PDF p.907 · `medium`
 
 $$
-every i. Then R(x) k = - A(x)1, such that-M(x)B(x) A(\alpha _{i}) = z_{i}B(\alpha _{i}) for
+\text{every} i. \text{then} R(x) k = - A(x)1, \text{such that}-M(x)B(x) A(\alpha _{i}) = z_{i}B(\alpha _{i}) \text{for}
 $$
 
 - **原始转写:** `every i. Then R(x) k = - A(x)1, such that-M(x)B(x) A(αi) = ziB(αi) for`
@@ -185,7 +185,7 @@ $$
 ### F4. equation-or-identity · PDF p.907 · `high`
 
 $$
-(n^{2}+k-2), and_{2}(n - R(\alpha k) =\frac{i}{2})(n =\frac{1}{2} - 0 whenever(nk) + errors, k)
+(n^{2}+k-2), and_{2}(n - R(\alpha k) =\frac{i}{2})(n =\frac{1}{2} - 0 \text{\text{whenever}}(nk) + errors, k)
 $$
 
 - **原始转写:** `2(n+k-2), and2(n - R(αk) =2i)(n = 12 - 0 whenever(nk) + errors, k)`
@@ -205,21 +205,21 @@ $$
 ### F6. equation-or-identity · PDF p.907 · `high`
 
 $$
-E(m_{1}) = (M_{1}(\alpha _{1}), M_{1}(\alpha _{2}), . . . , M_{1}(\alpha _{n}))
+E(m_{1}) = (M_{1}(\alpha _{1}), M_{1}(\alpha _{2}),..., M_{1}(\alpha _{n}))
 $$
 
-- **原始转写:** `E(m1) = (M1(α1), M1(α2), . . . , M1(αn))`
-- **英文上下文:** values of α for which M1(α) = M2(α). It follows that the Hamming distance between the sequences and E(m2) = (M2(α1), M2(α2), . . . , M2(αn))
+- **原始转写:** `E(m1) = (M1(α1), M1(α2),..., M1(αn))`
+- **英文上下文:** values of α for which M1(α) = M2(α). It follows that the Hamming distance between the sequences and E(m2) = (M2(α1), M2(α2),..., M2(αn))
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.907 · `high`
 
 $$
-E(m_{2}) = (M_{2}(\alpha _{1}), M_{2}(\alpha _{2}), . . . , M_{2}(\alpha _{n}))
+E(m_{2}) = (M_{2}(\alpha _{1}), M_{2}(\alpha _{2}),..., M_{2}(\alpha _{n}))
 $$
 
-- **原始转写:** `E(m2) = (M2(α1), M2(α2), . . . , M2(αn))`
-- **英文上下文:** E(m1) = (M1(α1), M1(α2), . . . , M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
+- **原始转写:** `E(m2) = (M2(α1), M2(α2),..., M2(αn))`
+- **英文上下文:** E(m1) = (M1(α1), M1(α2),..., M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.907 · `high`
@@ -239,7 +239,7 @@ n -k + 1.
 $$
 
 - **原始转写:** `n -k + 1.`
-- **英文上下文:** E(m1) = (M1(α1), M1(α2), . . . , M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
+- **英文上下文:** E(m1) = (M1(α1), M1(α2),..., M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.907 · `high`
@@ -295,7 +295,7 @@ $$
 ### F15. mathematical-expression · PDF p.907 · `high`
 
 $$
-(n_{2} -k) + 1 coeﬃcients and A
+(n_{2} -k) + 1 coefficients \text{and} A
 $$
 
 - **原始转写:** `2(n -k) + 1 coefficients and A`
@@ -314,9 +314,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.907 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n_{2} -k)).
-$$
+```
 
 - **原始转写:** `2(n -k)).`
 - **英文上下文:** cients will give the original message m (if the number of errors is at most1 If there were no errors, then our task would be much easier: one can determine the coefficients of a polyno-
@@ -325,21 +327,21 @@ $$
 ### F18. mathematical-expression · PDF p.907 · `high`
 
 $$
-M(\alpha _{1}), . . . , M(\alpha _{n})
+M(\alpha _{1}),..., M(\alpha _{n})
 $$
 
-- **原始转写:** `M(α1), . . . , M(αn)`
-- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **原始转写:** `M(α1),..., M(αn)`
+- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **转写说明:** clean mathematical typography
 
 ### F19. inequality · PDF p.907 · `high`
 
 $$
-s \le \frac{1}{2}(n -k) i^{1}, . . . , i^{s}, where
+s \le \frac{1}{2}(n -k) i^{1},..., i^{s}, \text{where}
 $$
 
-- **原始转写:** `s ⩽12(n -k) i1, . . . , is, where`
-- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **原始转写:** `s ⩽12(n -k) i1,..., is, where`
+- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **转写说明:** clean mathematical typography
 
 ### F20. equation-or-identity · PDF p.907 · `low`
@@ -349,7 +351,7 @@ B(x) = (x-\alpha _{i 1} ) \cdot \cdot \cdot
 $$
 
 - **原始转写:** `B(x) = (x-αi1) · · ·`
-- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **转写说明:** expression appears truncated
 
 ### F21. mathematical-expression · PDF p.907 · `high`
@@ -358,8 +360,8 @@ $$
 (x -\alpha _{i s} )
 $$
 
-- **原始转写:** `(x -αis )`
-- **英文上下文:** (x -αis ) has degree at most1
+- **原始转写:** `(x -αis)`
+- **英文上下文:** (x -αis) has degree at most1
 - **转写说明:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.907 · `high`

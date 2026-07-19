@@ -120,7 +120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Lengths Are Not Numbers：complete mathematical theory card
+# Lengths Are Not Numbers: complete mathematical theory card
 
 > 中文: **Lengths Are Not Numbers**
 
@@ -148,7 +148,7 @@ In other words, it must be possible to choose a unit length so that each of our 
 - **Chinese term:** alogos
 - **Evidence:** PDF p.101-102; confidence `medium`
 
-From the beginning, “irrational” ( alogos in Greek) could mean both “without a ratio” and “unreasonable.” Inevitably, this austere theoretical system was somewhat disconnected from the everyday needs of people who needed to measure things such as lengths and angles.
+From the beginning, “irrational” (alogos in Greek) could mean both “without a ratio” and “unreasonable.” Inevitably, this austere theoretical system was somewhat disconnected from the everyday needs of people who needed to measure things such as lengths and angles.
 
 
 ## Formulae and mathematical expressions

@@ -20,8 +20,7 @@ objects:
 - Codex A
 - Ambassadors
 - Judith Beheading Holofernes
-- Géométrie Descrip-
-- tive
+- Géométrie Descriptive
 - De Divina Proportione
 - Unterweysung der
 - Messung
@@ -36,8 +35,7 @@ objects:
 - La Science et l’Hypothèse
 - Dernières Pensées
 - cubism
-- Gestes et Opin-
-- ions du Docteur Faustroll
+- Gestes et Opinions du Docteur Faustroll
 - Cambridge Mathematical Journal
 - Die Lineale Ausdehnungslehre
 - American Journal
@@ -73,8 +71,7 @@ keywords:
 - Codex A
 - Ambassadors
 - Judith Beheading Holofernes
-- Géométrie Descrip-
-- tive
+- Géométrie Descriptive
 - De Divina Proportione
 - Unterweysung der
 - Messung
@@ -89,8 +86,7 @@ keywords:
 - La Science et l’Hypothèse
 - Dernières Pensées
 - cubism
-- Gestes et Opin-
-- ions du Docteur Faustroll
+- Gestes et Opinions du Docteur Faustroll
 - Cambridge Mathematical Journal
 - Die Lineale Ausdehnungslehre
 - American Journal
@@ -123,25 +119,18 @@ keywords:
 - Head No. 2
 - constructivism
 - Realistic Manifesto
-- 'Circle: Inter-'
-- national Survey of Constructive Art
+- 'Circle: International Survey of Constructive Art'
 - Circle
-- Realistic Man-
-- ifesto
+- Realistic Manifesto
 - Allure de la Fonction Elliptique
-- Intersection of Two Hyperbolic Parabo-
-- loids
+- Intersection of Two Hyperbolic Paraboloids
 - Stringed Figure No. 1
 - Eindeloze Kronkel
-- Rel-
-- ativity
-- British Journal of Psychol-
-- ogy
+- Relativity
+- British Journal of Psychology
 - Waterfall
-- Ascending and Descend-
-- Symmetry Aspects of M. C. Escher’s Peri-
-- ing
-- odic Drawings
+- Ascending and Descending
+- Symmetry Aspects of M. C. Escher’s Periodic Drawings
 - Circle Limit
 - III
 - Invisible Handshake II
@@ -156,15 +145,11 @@ keywords:
 - Natural History Magazine
 - Constructing Modernity
 - The Art and Career of Naum Gabo
-- The Fourth Dimension and Non-Euclid-
-- ean Geometry in Modern Art
+- The Fourth Dimension and Non-Euclidean Geometry in Modern Art
 - About Prints
-- 'Duchamp in Context: Science and Tech-'
-- nology in the Large Glass and Related Works
-- Traité Élémentaire de Géométrie à Qua-
-- tre Dimensions et Introduction à la Géométrie à
-- Dimen-
-- sions
+- 'Duchamp in Context: Science and Technology in the Large Glass and Related Works'
+- Traité Élémentaire de Géométrie à Quatre Dimensions et Introduction à la Géométrie à
+- Dimensions
 - 'Shadows of Reality: The Fourth Dimension'
 - in Relativity, Cubism, and Modern Thought
 - 'The Coxeter Legacy: Reflections and'
@@ -442,7 +427,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics and Art：complete mathematical theory card
+# Mathematics and Art: complete mathematical theory card
 
 > 中文: **数学与艺术**
 
@@ -474,7 +459,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Theory statement · PDF p.967-978 · `high`
 
-1412-92), who, having made a transcription of Jacopo of Cremona’s Latin translation of Archimedes’ Codex A , wrote out his own mathematical theories of perspective; Hans Holbein’s (1497-1543) Ambassadors (1533), which illustrates how an artist can use a distorted variation on mathematical perspective to fool the eye (anamorphosis); Artemesia Gentileschi’s (1593-1652) deliberate correction of a smattering of blood in her first version of Judith Beheading Holofernes (1612-13) to a parabolic arc of blood in the second version (1620) to match a sketch that her friend, scientist, court mathematician, and amateur painter Galileo Galilei (1564-1642) had made as a study for his as yet unpublished law of projectile…
+1412-92), who, having made a transcription of Jacopo of Cremona’s Latin translation of Archimedes’ Codex A, wrote out his own mathematical theories of perspective; Hans Holbein’s (1497-1543) Ambassadors (1533), which illustrates how an artist can use a distorted variation on mathematical perspective to fool the eye (anamorphosis); Artemesia Gentileschi’s (1593-1652) deliberate correction of a smattering of blood in her first version of Judith Beheading Holofernes (1612-13) to a parabolic arc of blood in the second version (1620) to match a sketch that her friend, scientist, court mathematician, and amateur painter Galileo Galilei (1564-1642) had made as a study for his as yet unpublished law of projectile…
 
 ### T2. Theorem · PDF p.967-978 · `high`
 
@@ -490,7 +475,7 @@ But during the nineteenth century the long-standing debate about whether to acce
 
 ### T5. Formula / identity · PDF p.967-978 · `medium`
 
-In 1880 Washington Irving Stringham (1847-1909), in another influential article, “Regular figures in n -dimensional space,” published in the American Journal of Mathematics , extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in which polyhedra are joined by their faces so as to enclose a hyperspace.
+In 1880 Washington Irving Stringham (1847-1909), in another influential article, “Regular figures in n -dimensional space,” published in the American Journal of Mathematics, extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in which polyhedra are joined by their faces so as to enclose a hyperspace.
 
 ### T6. Theory statement · PDF p.967-978 · `medium`
 
@@ -541,7 +526,7 @@ In 1880 Washington Irving Stringham (1847-1909), in another influential article,
 - **Dada Manifesto — Dada Manifesto** · PDF p.970
 - **Seated Woman with a Book — Seated Woman Book** · PDF p.970
 - **The Bride Stripped Bare — Bride Stripped Bare** · PDF p.970
-- **by her Bachelors, Even (The Large Glass — her Bachelors，Even ( 大 Glass** · PDF p.970
+- **by her Bachelors, Even (The Large Glass — her Bachelors，Even (大 Glass** · PDF p.970
 - **À l’Infinitif — À l’Infinitif** · PDF p.971
 - **Science and Method — Science与方法** · PDF p.971
 - **tout — tout** · PDF p.971
@@ -625,7 +610,7 @@ In 1880 Washington Irving Stringham (1847-1909), in another influential article,
 - **Graph node:** `section-article-i-4-the-general-goals-of-mathematical-research-2-2-equivalence-nonequivalence-and-invariants-eb8f0ae`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 969
-> mensional space,” published in the American Journal of Mathematics , extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in
+> mensional space,” published in the American Journal of Mathematics, extended euler’s formula [I.4 §2.2] for polyhedra to new objects called “polyhedroids” in
 
 ### R4. The Shift of Focus around 1800 (II.2 §6)
 

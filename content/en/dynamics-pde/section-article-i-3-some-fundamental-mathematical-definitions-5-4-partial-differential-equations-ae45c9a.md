@@ -22,8 +22,7 @@ objects:
 - right now
 - Laplacian
 - equal
-- quad-
-- ratic
+- quadratic
 - conductivity
 - Laplace
 - equation
@@ -56,8 +55,7 @@ keywords:
 - right now
 - Laplacian
 - equal
-- quad-
-- ratic
+- quadratic
 - conductivity
 - Laplace
 - equation
@@ -154,7 +152,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Partial Differential Equations：complete mathematical theory card
+# Partial Differential Equations: complete mathematical theory card
 
 > 中文: **偏微分方程**
 
@@ -182,31 +180,31 @@ It is one thing to read an equation like this and understand the symbols that ma
 - **Chinese term:** Laplacian
 - **Evidence:** PDF p.57-58; confidence `high`
 
-The symbol Δ , defined by Δ f = ∂ 2 f ∂x 2 + ∂ 2 f ∂y 2 + ∂ 2 f ∂z 2 , is known as the Laplacian .
+The symbol Δ, defined by Δ f = ∂ 2 f ∂x 2 + ∂ 2 f ∂y 2 + ∂ 2 f ∂z 2, is known as the Laplacian.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.57-58; confidence `medium`
 
-Since h and x are both distances, v 2 has dimensions of ( distance / time ) 2 , which means that v represents a speed, which is, in fact, the speed of propagation of the wave.
+Since h and x are both distances, v 2 has dimensions of (distance / time) 2, which means that v represents a speed, which is, in fact, the speed of propagation of the wave.
 
 ### D4. d’Alembertian
 
 - **Chinese term:** d’Alembertian
 - **Evidence:** PDF p.57-58; confidence `high`
 
-Similar considerations yield the three-dimensional wave equation, which is, as one might now expect, ∂ 2 h ∂t 2 = ∂ 2 h ∂x 2 + ∂ 2 h ∂y 2 + ∂ 2 h ∂z 2 , v 2 or, more concisely, ∂ 2 h ∂t 2 = Δ h. v 2 One can be more concise still and write this equation as □ 2 h = 0, where □ 2 h is shorthand for ∂ 2 h Δ h - 1 ∂t 2 . v 2 The operation □ 2 is called the d’Alembertian , after d’alembert [VI.20], who was the first to formulate the wave equation.
+Similar considerations yield the three-dimensional wave equation, which is, as one might now expect, ∂ 2 h ∂t 2 = ∂ 2 h ∂x 2 + ∂ 2 h ∂y 2 + ∂ 2 h ∂z 2, v 2 or, more concisely, ∂ 2 h ∂t 2 = Δ h. v 2 One can be more concise still and write this equation as □ 2 h = 0, where □ 2 h is shorthand for ∂ 2 h Δ h - 1 ∂t 2. v 2 The operation □ 2 is called the d’Alembertian, after d’alembert [VI.20], who was the first to formulate the wave equation.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.57 · `high`
 
 $$
-(x^{′}, y^{′}, z^{′})
+(x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **Source transcription:** `(x′, y′, z′)`
@@ -220,7 +218,7 @@ $$
 $$
 
 - **Source transcription:** `∂x2 + ∂2f`
-- **Context:** symbol Δ, defined by Δf =∂2f ∂y2 + ∂2f ∂z2 ,
+- **Context:** symbol Δ, defined by Δf =∂2f ∂y2 + ∂2f ∂z2,
 - **Transcription note:** clean mathematical typography
 
 ### F3. definition · PDF p.57 · `high`
@@ -240,23 +238,23 @@ $$
 $$
 
 - **Source transcription:** `∂y2 + ∂2f`
-- **Context:** Δf =∂2f ∂x2 + ∂2f ∂z2 , is known as the Laplacian. What information does Δf
+- **Context:** Δf =∂2f ∂x2 + ∂2f ∂z2, is known as the Laplacian. What information does Δf
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.57 · `high`
 
 $$
-\partial z_{2} ,
+\partial z_{2},
 $$
 
-- **Source transcription:** `∂z2 ,`
+- **Source transcription:** `∂z2,`
 - **Context:** ∂x2 + ∂2f ∂y2 + ∂2f is known as the Laplacian. What information does Δf give us about a function f? The answer is that it cap-
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.57 · `high`
 
 $$
-(f^{′}(x)-f^{′}(x-h))/h
+(f^{\\text{prime}}(x)-f^{\\text{prime}}(x-h))/h
 $$
 
 - **Source transcription:** `(f′(x)-f′(x-h))/h`
@@ -290,7 +288,7 @@ $$
 $$
 
 - **Source transcription:** `∂T∂t= κ`
-- **Context:** ∂x2 + ∂2T ∂y2 + ∂2T . ∂z2
+- **Context:** ∂x2 + ∂2T ∂y2 + ∂2T. ∂z2
 - **Transcription note:** clean mathematical typography
 
 ### F10. mathematical-expression · PDF p.57 · `high`
@@ -300,13 +298,13 @@ $$
 $$
 
 - **Source transcription:** `∂z2`
-- **Context:** ∂t= κ . Here, T(x, y, z, t) is a function that specifies the temperature at the point (x, y, z) at time t.
+- **Context:** ∂t= κ. Here, T(x, y, z, t) is a function that specifies the temperature at the point (x, y, z) at time t.
 - **Transcription note:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.57 · `high`
 
 $$
-f^{′}(x -h)
+f^{\\text{prime}}(x -h)
 $$
 
 - **Source transcription:** `f′(x -h)`
@@ -316,7 +314,7 @@ $$
 ### F12. mathematical-expression · PDF p.57 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **Source transcription:** `f′(x)`
@@ -326,7 +324,7 @@ $$
 ### F13. mathematical-expression · PDF p.57 · `high`
 
 $$
-(f (x+h)-f (x))/h and (f (x)-f(x-h))/h
+(f (x+h)-f (x))/h \text{and} (f (x)-f(x-h))/h
 $$
 
 - **Source transcription:** `(f (x+h)-f (x))/h and (f (x)-f(x-h))/h`
@@ -340,7 +338,7 @@ $$
 $$
 
 - **Source transcription:** `-f(x) -f(x -h)`
-- **Context:** the earlier expression, then we obtain f(x + h) -f(x) , h
+- **Context:** the earlier expression, then we obtain f(x + h) -f(x), h
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F15. mathematical-expression · PDF p.57 · `high`
@@ -350,14 +348,16 @@ f(x + h) -f(x)
 $$
 
 - **Source transcription:** `f(x + h) -f(x)`
-- **Context:** tively, and if we substitute these approximations into the earlier expression, then we obtain -f(x) -f(x -h) ,
+- **Context:** tively, and if we substitute these approximations into the earlier expression, then we obtain -f(x) -f(x -h),
 - **Transcription note:** clean mathematical typography
 
 ### F16. mathematical-expression · PDF p.57 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (f (x+h)-2f(x)+f(x-h))/h_{2}(f(x^{2}. Dividing + h)+
-$$
+```
 
 - **Source transcription:** `(f (x+h)-2f(x)+f(x-h))/h2(f(x2. Dividing + h)+`
 - **Context:** h
@@ -365,9 +365,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.58 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x -h)) -f (x)
-$$
+```
 
 - **Source transcription:** `f (x -h)) -f (x)`
 - **Context:** f (x -h)) -f (x): that is, the difference between the
@@ -390,16 +392,16 @@ $$
 $$
 
 - **Source transcription:** `∂∂t2h2 = ∂2h`
-- **Context:** indeed—for example, if that speed is thirty miles per motion of a vibrating string that connects two points ∂x2 . v2
+- **Context:** indeed—for example, if that speed is thirty miles per motion of a vibrating string that connects two points ∂x2. v2
 - **Transcription note:** clean mathematical typography
 
 ### F20. mathematical-expression · PDF p.58 · `high`
 
 $$
-\partial x_{2} .
+\partial x_{2}.
 $$
 
-- **Source transcription:** `∂x2 .`
+- **Source transcription:** `∂x2.`
 - **Context:** ∂2h ∂t2 = ∂2h v2
 - **Transcription note:** clean mathematical typography
 
@@ -425,9 +427,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.58 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x is f(x + h) \approx f(x) + hf^{′}(x) +
-$$
+```
 
 - **Source transcription:** `x is f(x + h) ≈f(x) + hf′(x) +`
 - **Context:** ratic ones: the best quadratic approximation for a funcage height on either side: if the string lies above the tangent line at x, then there will be an upwards force, 2h2f ′′(x), an approximation that one can check is
@@ -436,7 +440,7 @@ $$
 ### F24. mathematical-expression · PDF p.58 · `high`
 
 $$
-h_{2}^{2}f ′′(x)
+h_{2}^{2}f \\text{prime} \\text{prime} (x)
 $$
 
 - **Source transcription:** `2h2f ′′(x)`
@@ -450,7 +454,7 @@ $$
 $$
 
 - **Source transcription:** `∂y2 + ∂2h`
-- **Context:** ∂t2 = ∂2h ∂x2 + ∂2h ∂z2 , v2
+- **Context:** ∂t2 = ∂2h ∂x2 + ∂2h ∂z2, v2
 - **Transcription note:** clean mathematical typography
 
 ### F26. mathematical-expression · PDF p.58 · `high`
@@ -460,7 +464,7 @@ $$
 $$
 
 - **Source transcription:** `∂x2 + ∂2h`
-- **Context:** ∂2h ∂t2 = ∂2h ∂y2 + ∂2h ∂z2 ,
+- **Context:** ∂2h ∂t2 = ∂2h ∂y2 + ∂2h ∂z2,
 - **Transcription note:** clean mathematical typography
 
 ### F27. equation-or-identity · PDF p.58 · `high`
@@ -470,14 +474,16 @@ $$
 $$
 
 - **Source transcription:** `∂∂t2h2 = Δh.`
-- **Context:** ∂z2 , v2 ∂2h
+- **Context:** ∂z2, v2 ∂2h
 - **Transcription note:** clean mathematical typography
 
 ### F28. equation-or-identity · PDF p.58 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , \Delta f =
-$$
+```
 
 - **Source transcription:** `, Δf =`
 - **Context:** equation, Δf = 0. Intuitively speaking, this says of a
@@ -485,9 +491,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.58 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 □^{2}h =
-$$
+```
 
 - **Source transcription:** `□2h =`
 - **Context:** as □2h = 0, where □2h is shorthand for
@@ -496,10 +504,10 @@ $$
 ### F30. mathematical-expression · PDF p.58 · `high`
 
 $$
-\Delta h - 1\partial \partial t^{2}h_{2} .
+\Delta h - 1\partial \partial t^{2}h_{2}.
 $$
 
-- **Source transcription:** `Δh -1∂∂t2h2 .`
+- **Source transcription:** `Δh -1∂∂t2h2.`
 - **Context:** ∂t2 = Δh. v2 Integration
 - **Transcription note:** clean mathematical typography
 
@@ -522,11 +530,11 @@ This is not immediately obvious from the formula, but the following (not wholly 
 
 ### T2. Formula / identity · PDF p.57-58 · `medium`
 
-(If one substitutes - h for h in the above expression, one obtains the more usual formula, but this one is more convenient here.) The derivatives f ′ (x) and f ′ (x - h) can themselves be approximated by (f (x + h) - f (x))/h and (f (x) - f(x - h))/h , respectively, and if we substitute these approximations into the earlier expression, then we obtain f(x + h) - f(x) - f(x) - f(x - h) , h h h which equals (f (x + h) - 2 f(x) + f(x - h))/h 2 .
+(If one substitutes - h for h in the above expression, one obtains the more usual formula, but this one is more convenient here.) The derivatives f ′ (x) and f ′ (x - h) can themselves be approximated by (f (x + h) - f (x))/h and (f (x) - f(x - h))/h, respectively, and if we substitute these approximations into the earlier expression, then we obtain f(x + h) - f(x) - f(x) - f(x - h), h h h which equals (f (x + h) - 2 f(x) + f(x - h))/h 2.
 
 ### T3. Theory statement · PDF p.57-58 · `medium`
 
-If f is a function of just one variable x , this says that the second derivative of f is zero, which implies that f is of the form ax + b .
+If f is a function of just one variable x, this says that the second derivative of f is zero, which implies that f is of the form ax + b.
 
 
 ## Mathematical concept inventory
@@ -551,7 +559,7 @@ If f is a function of just one variable x , this says that the second derivative
 - **Graph node:** `field-partial-differential-equations`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 57
-> articles later in the volume (see, in particular, partial differential equations [IV.12]). The first is the heat equation , which, as its name sug-
+> articles later in the volume (see, in particular, partial differential equations [IV.12]). The first is the heat equation, which, as its name sug-
 
 
 ## Verification boundary

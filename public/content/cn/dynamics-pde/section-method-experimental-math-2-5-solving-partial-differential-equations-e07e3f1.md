@@ -138,12 +138,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.1017 · `high`
 
 $$
-(1 -=\alpha x y(\beta - +\alpha ^{′} \beta y)_{′}y)\partial u(x, y)\partial u(x, y)\partial x
+(1 -=\alpha x y(\beta - +\alpha ^{\\text{prime}} \beta y)_{\\text{prime}}y)\partial u(x, y)\partial u(x, y)\partial x
 $$
 
 - **原始转写:** `(1 -=αx y(β - +α′ βy)′y)∂u(x, y)∂u(x, y)∂x`
@@ -153,7 +153,7 @@ $$
 ### F2. mathematical-expression · PDF p.1017 · `high`
 
 $$
-\partial y + (\gamma + (\beta ^{′}+ \gamma ^{′})y)u(x, y)
+\partial y + (\gamma + (\beta ^{\\text{prime}}+ \gamma ^{\\text{prime}})y)u(x, y)
 $$
 
 - **原始转写:** `∂y+ (γ + (β′+ γ′)y)u(x, y)`
@@ -183,7 +183,7 @@ $$
 ### F5. equation-or-identity · PDF p.1017 · `high`
 
 $$
-u(x, y)=(1 + (\beta ^{′}/\beta )y(1 -(1 -\alpha x)^{- \beta /\alpha} ))^{1 + \gamma ′ /\beta ′}
+u(x, y)=(1 + (\beta ^{\\text{prime}}/\beta )y(1 -(1 -\alpha x)^{- \beta /\alpha} ))^{1 + \gamma \\text{prime} /\beta \\text{prime} }
 $$
 
 - **原始转写:** `u(x, y)=(1 + (β′/β)y(1 -(1 -αx)-β/α))1+γ′/β′`

@@ -193,7 +193,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“K 理论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The very important Bott periodicity theorem says that K i (X) depends only on the parity of i , so there are in fact just two distinct K -groups, K 0 (X) and K 1 (X) .
+> The very important Bott periodicity theorem says that K i (X) depends only on the parity of i, so there are in fact just two distinct K -groups, K 0 (X) and K 1 (X).
 
 
 ## 数学概念清单

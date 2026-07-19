@@ -152,7 +152,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.507 · `medium`
 
@@ -167,10 +167,10 @@ $$
 ### F2. equation-or-identity · PDF p.507 · `high`
 
 $$
-x˜t˜ = = t1 - -vx/cv^{2}/c_{2}^{2} ,
+x˜t˜ = = t1 - -vx/cv^{2}/c_{2}^{2},
 $$
 
-- **原始转写:** `x˜t˜ = =t1 - -vx/cv2/c22 ,`
+- **原始转写:** `x˜t˜ = =t1 - -vx/cv2/c22,`
 - **英文上下文:** \int y˜ = y, z˜ = z,
 - **转写说明:** clean mathematical typography
 
@@ -181,7 +181,7 @@ y˜ = y,
 $$
 
 - **原始转写:** `y˜ = y,`
-- **英文上下文:** ⎪⎪⎪⎬ \int x˜ = 1 -v2/c2 ,
+- **英文上下文:** ⎪⎪⎪⎬ \int x˜ = 1 -v2/c2,
 - **转写说明:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.507 · `high`
@@ -191,16 +191,16 @@ z˜ = z,
 $$
 
 - **原始转写:** `z˜ = z,`
-- **英文上下文:** t˜ =t -vx/c2 \int 1 -v2/c2 , where c is a certain constant and |v| < c. Thus, Ein-
+- **英文上下文:** t˜ =t -vx/c2 \int 1 -v2/c2, where c is a certain constant and |v| < c. Thus, Ein-
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.507 · `high`
 
 $$
-1 -v^{2}/c^{2} ,
+1 -v^{2}/c^{2},
 $$
 
-- **原始转写:** `1 -v2/c2 ,`
+- **原始转写:** `1 -v2/c2,`
 - **英文上下文:** \int z˜ = z, where c is a certain constant and |v| < c. Thus, Einstein’s stipulation was that if one changes coordinates
 - **转写说明:** clean mathematical typography
 
@@ -257,7 +257,7 @@ $$
 ### F11. transform · PDF p.507 · `high`
 
 $$
-(t, x, y, z) and (t, x^{′}, y^{′}, z^{′})
+(t, x, y, z) \text{and} (t, x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **原始转写:** `(t, x, y, z) and (t, x′, y′, z′)`
@@ -271,19 +271,19 @@ $$
 
 **中文导读：** 这是“Einstein, 1905”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, it was Einstein’s profound insight to elevate this invariance to the status of fundamental physical principle, despite its incompatibility with what we now usually call Galilean relativity , which corresponds to taking c →∞ in (3).
+> However, it was Einstein’s profound insight to elevate this invariance to the status of fundamental physical principle, despite its incompatibility with what we now usually call Galilean relativity, which corresponds to taking c →∞ in (3).
 
 ### T2. 理论陈述 · PDF p.506-507 · `medium`
 
 **中文导读：** 这是“Einstein, 1905”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It follows from a celebrated result in partial differential equations known as the strong Huygens principle , applied to (4), that electromagnetic disturbances in vacuum propagate with speed c , which we thus identify as the speed of light.
+> It follows from a celebrated result in partial differential equations known as the strong Huygens principle, applied to (4), that electromagnetic disturbances in vacuum propagate with speed c, which we thus identify as the speed of light.
 
 ### T3. 理论陈述 · PDF p.506-507 · `medium`
 
 **中文导读：** 这是“Einstein, 1905”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A further postulate of the principle of relativity is that physical theories should not allow massive particles to move at speeds (as measured in any frame) greater than or equal to c .
+> A further postulate of the principle of relativity is that physical theories should not allow massive particles to move at speeds (as measured in any frame) greater than or equal to c.
 
 
 ## 数学概念清单

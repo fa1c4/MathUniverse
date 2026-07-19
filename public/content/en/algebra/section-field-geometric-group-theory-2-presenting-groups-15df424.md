@@ -177,7 +177,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Presenting Groups：complete mathematical theory card
+# Presenting Groups: complete mathematical theory card
 
 > 中文: **Presenting Groups**
 
@@ -212,7 +212,7 @@ We define a set of generators for a group Γ to be a subset S ⊂ Γ such that e
 - **Chinese term:** symbols的string
 - **Evidence:** PDF p.456-457; confidence `medium`
 
-When we talk about “the product” of some elements of Γ , it sounds as though we are referring to another element of Γ , but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a , b , and c as generators in the set S .
+When we talk about “the product” of some elements of Γ, it sounds as though we are referring to another element of Γ, but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a, b, and c as generators in the set S.
 
 ### D4. free group
 
@@ -226,12 +226,12 @@ More formally, we define two such words to be equivalent and say that the elemen
 - **Chinese term:** 自由群
 - **Evidence:** PDF p.456-457; confidence `medium`
 
-One is to imitate the above discussion of the free group itself, except that now we say that two words are equivalent if you can get from one to the other by inserting or deleting not just inverse pairs but also one of the words a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , or (bc) 3 .
+One is to imitate the above discussion of the free group itself, except that now we say that two words are equivalent if you can get from one to the other by inserting or deleting not just inverse pairs but also one of the words a 2, b 2, c 2, (ab) 6, (ac) 6, or (bc) 3.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.456 · `high`
 
@@ -266,7 +266,7 @@ $$
 ### F4. mathematical-expression · PDF p.456 · `high`
 
 $$
-abcc^{- 1} ac and abab^{- 1} bc
+abcc^{- 1} ac \text{and} abab^{- 1} bc
 $$
 
 - **Source transcription:** `abcc-1ac and abab-1bc`
@@ -296,7 +296,7 @@ $$
 ### F7. mathematical-expression · PDF p.456 · `medium`
 
 $$
-{\alpha , \beta , \gamma }
+{\alpha, \beta, \gamma }
 $$
 
 - **Source transcription:** `{α, β, γ}`
@@ -325,9 +325,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \beta ^{2} = \gamma ^{2} =
-$$
+```
 
 - **Source transcription:** `β2= γ2=`
 - **Context:** nal position: that is, α2= 1. Likewise, β2= γ2= 1. One
@@ -356,7 +358,7 @@ $$
 ### F13. equation-or-identity · PDF p.456 · `high`
 
 $$
-Γ_{\Delta} = ⟨\alpha , \beta , \gamma | \alpha ^{2}, \beta ^{2}, \gamma ^{2}, (\alpha \beta )^{6}, (\alpha \gamma )^{6}, (\beta \gamma )^{3}⟩.
+Γ_{\Delta} = \langle \alpha, \beta, \gamma | \alpha ^{2}, \beta ^{2}, \gamma ^{2}, (\alpha \beta )^{6}, (\alpha \gamma )^{6}, (\beta \gamma )^{3}\rangle.
 $$
 
 - **Source transcription:** `ΓΔ = ⟨α, β, γ | α2, β2, γ2, (αβ)6, (αγ)6, (βγ)3⟩.`
@@ -395,9 +397,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \beta ^{2} = \gamma ^{2} = (\beta \gamma )^{3} =
-$$
+```
 
 - **Source transcription:** `β2= γ2= (βγ)3=`
 - **Context:** β2= γ2= (βγ)3= 1, we can show that
@@ -445,9 +449,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha ^{2} = \beta ^{2} = \gamma ^{2} = (\alpha \beta )^{6} = (\alpha \gamma )^{6} = (\beta \gamma )^{3} =
-$$
+```
 
 - **Source transcription:** `α2= β2= γ2= (αβ)6= (αγ)6= (βγ)3=`
 - **Context:** can be written in the form sε1 1sε2 n, where each si is an element of S and each εi is 1 or -1. We then call
@@ -456,7 +462,7 @@ $$
 ### F23. mathematical-expression · PDF p.457 · `medium`
 
 $$
-⟨S | R⟩
+\langle S | R\rangle
 $$
 
 - **Source transcription:** `⟨S | R⟩`
@@ -465,9 +471,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.457 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^{2} = b^{2} = c^{2} = (ab)^{6} =
-$$
+```
 
 - **Source transcription:** `a2= b2= c2= (ab)6=`
 - **Context:** that satisfies the relations a2= b2= c2= (ab)6=
@@ -475,9 +483,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.457 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (ac)a_{2}, b\frac{6}{2}, c= (bc)_{2}, (ab)_{6}^{3}=, (ac) 1, which we denote by_{6}, (bc)_{3}⟩. G = ⟨a, b, c |
-$$
+```
 
 - **Source transcription:** `(ac)a2, b62, c= (bc)2, (ab)36=, (ac) 1, which we denote by6, (bc)3⟩. G = ⟨a, b, c |`
 - **Context:** build the “freest” group with generators a, b, and c that satisfies the relations a2= b2= c2= (ab)6= There are two ways of going about this task. One is to imitate the above discussion of the free group itself,
@@ -486,7 +496,7 @@ $$
 ### F26. definition · PDF p.457 · `high`
 
 $$
-a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, or (bc)^{3}
+a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, \text{or} (bc)^{3}
 $$
 
 - **Source transcription:** `a2, b2, c2, (ab)6, (ac)6, or (bc)3`
@@ -496,7 +506,7 @@ $$
 ### F27. equation-or-identity · PDF p.457 · `high`
 
 $$
-\Phi (a) = a, \Phi (b) = b, and \Phi (c) = c
+\Phi (a) = a, \Phi (b) = b, \text{and} \Phi (c) = c
 $$
 
 - **Source transcription:** `Φ(a) = a, Φ(b) = b, and Φ(c) = c`
@@ -526,7 +536,7 @@ $$
 ### F30. mathematical-expression · PDF p.457 · `medium`
 
 $$
-F(S)/⟨⟨R⟩⟩
+F(S)/\langle \langle R\rangle \rangle
 $$
 
 - **Source transcription:** `F(S)/⟨⟨R⟩⟩`
@@ -535,9 +545,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.457 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (ac)^{6} = (bc)^{3} =
-$$
+```
 
 - **Source transcription:** `(ac)6= (bc)3=`
 - **Context:** (ac)6= (bc)3= 1. This quotient itself is the group we
@@ -546,7 +558,7 @@ $$
 ### F32. equation-or-identity · PDF p.457 · `high`
 
 $$
-G = ⟨a, b, c | a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, (bc)^{3}⟩
+G = \langle a, b, c | a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, (bc)^{3}\rangle
 $$
 
 - **Source transcription:** `G = ⟨a, b, c | a2, b2, c2, (ab)6, (ac)6, (bc)3⟩`
@@ -556,7 +568,7 @@ $$
 ### F33. mathematical-expression · PDF p.457 · `high`
 
 $$
-F(S)/⟨⟨R⟩⟩to Γ_{\Delta}
+F(S)/\langle \langle R\rangle \rangle to Γ_{\Delta}
 $$
 
 - **Source transcription:** `F(S)/⟨⟨R⟩⟩to ΓΔ`
@@ -570,7 +582,7 @@ R \subset F(S)
 $$
 
 - **Source transcription:** `R ⊂F(S)`
-- **Context:** ates Γ , together with a set R ⊂F(S) of relations, such
+- **Context:** ates Γ, together with a set R ⊂F(S) of relations, such
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 
@@ -578,19 +590,19 @@ $$
 
 ### T1. Formula / identity · PDF p.456-457 · `medium`
 
-We then call a product of this kind a relation if it is equal to the identity in Γ .
+We then call a product of this kind a relation if it is equal to the identity in Γ.
 
 ### T2. Formula / identity · PDF p.456-457 · `medium`
 
-When we talk about “the product” of some elements of Γ , it sounds as though we are referring to another element of Γ , but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a , b , and c as generators in the set S .
+When we talk about “the product” of some elements of Γ, it sounds as though we are referring to another element of Γ, but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a, b, and c as generators in the set S.
 
 ### T3. Formula / identity · PDF p.456-457 · `medium`
 
-The identity is the “empty word.” This is the free group on three generators a , b , and c .
+The identity is the “empty word.” This is the free group on three generators a, b, and c.
 
 ### T4. Formula / identity · PDF p.456-457 · `medium`
 
-Moreover, we require that all of a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , and (bc) 3 must map to the identity element in G .
+Moreover, we require that all of a 2, b 2, c 2, (ab) 6, (ac) 6, and (bc) 3 must map to the identity element in G.
 
 
 ## Mathematical concept inventory
@@ -615,8 +627,8 @@ Moreover, we require that all of a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , and (bc) 3 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-3-3-quotients-95f999b`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 457
-> follows that the kernel [I.3 §4.1] of Φ is a normal subgroup [I.3 §3.3] of F(S) that contains the set R = { a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , (bc) 3 } . Let us write ⟨⟨ R ⟩⟩ for
-> groups of F(S) that contain R ). Then there is a surjective homomorphism from the quotient [I.3 §3.3] F(S)/ ⟨⟨ R ⟩⟩ to any group that is generated by a , b , and
+> follows that the kernel [I.3 §4.1] of Φ is a normal subgroup [I.3 §3.3] of F(S) that contains the set R = {a 2, b 2, c 2, (ab) 6, (ac) 6, (bc) 3}. Let us write ⟨⟨ R ⟩⟩ for
+> groups of F(S) that contain R). Then there is a surjective homomorphism from the quotient [I.3 §3.3] F(S)/ ⟨⟨ R ⟩⟩ to any group that is generated by a, b, and
 
 ### R2. Relations (I.2 §2.3)
 
@@ -632,7 +644,7 @@ Moreover, we require that all of a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , and (bc) 3 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-1-homomorphisms-isomorphisms-and-automorphisms-6e68d91`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 457
-> and (bc) 3 must map to the identity element in G . It follows that the kernel [I.3 §4.1] of Φ is a normal subgroup [I.3 §3.3] of F(S) that contains the set R =
+> and (bc) 3 must map to the identity element in G. It follows that the kernel [I.3 §4.1] of Φ is a normal subgroup [I.3 §3.3] of F(S) that contains the set R =
 
 
 ## Verification boundary

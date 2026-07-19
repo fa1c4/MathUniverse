@@ -154,7 +154,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Factors：complete mathematical theory card
+# Factors: complete mathematical theory card
 
 > 中文: **Factors**
 
@@ -175,14 +175,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** factor
 - **Evidence:** PDF p.539-540; confidence `high`
 
-The commutant of an isotypical unitary representation is called a factor .
+The commutant of an isotypical unitary representation is called a factor.
 
 ### D2. factor
 
 - **Chinese term:** factor
 - **Evidence:** PDF p.539-540; confidence `medium`
 
-Concretely, a factor is a von Neumann algebra M whose center , the set of all operators in M that commute with every member of M , consists of nothing more than scalar multiples of the identity operator.
+Concretely, a factor is a von Neumann algebra M whose center, the set of all operators in M that commute with every member of M, consists of nothing more than scalar multiples of the identity operator.
 
 ### D3. factor
 
@@ -208,25 +208,25 @@ Many important topological concepts, such as Betti numbers, are defined as the (
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.539 · `medium`
 
 $$
-{0, 1, . . . , n}.
+{0, 1,..., n}.
 $$
 
-- **Source transcription:** `{0, 1, . . . , n}.`
+- **Source transcription:** `{0, 1,..., n}.`
 - **Context:** structure of the (isomorphism classes of) subrepresentations is the same as the order structure of the integers Murray and von Neumann showed that the only order structures that can arise from factors are the following
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.539 · `high`
 
 $$
-{[00,, 1 1], 2 or, . . . , n [0, \infty }] or; {0, 1, 2, . . . , \infty };
+{[00,, 1 1], 2 \text{or},..., n [0, \infty }] \text{or}; {0, 1, 2,..., \infty };
 $$
 
-- **Source transcription:** `{[00,, 1 1], 2 or, . . . , n [0, ∞}] or; {0, 1, 2, . . . , ∞};`
+- **Source transcription:** `{[00,, 1 1], 2 or,..., n [0, ∞}] or; {0, 1, 2,..., ∞};`
 - **Context:** very simple ones: Type I, The type of a factor is determined from the order structure of its projections according to this table.
 - **Transcription note:** clean mathematical typography
 
@@ -253,7 +253,7 @@ $$
 ### F5. mathematical-expression · PDF p.539 · `high`
 
 $$
-[g^{′}]
+[g^{\\text{prime}}]
 $$
 
 - **Source transcription:** `[g′]`
@@ -273,7 +273,7 @@ $$
 ### F7. mathematical-expression · PDF p.539 · `high`
 
 $$
-[gg^{′}]
+[gg^{\\text{prime}}]
 $$
 
 - **Source transcription:** `[gg′]`
@@ -312,9 +312,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.540 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi (T^{\ast} T) =
-$$
+```
 
 - **Source transcription:** `φ(T∗T) =`
 - **Context:** which φ(T∗T) = 0 implies T = 0. If φ is a state, then
@@ -345,7 +347,7 @@ $$
 
 ### T1. Formula / identity · PDF p.539-540 · `medium`
 
-Concretely, a factor is a von Neumann algebra M whose center , the set of all operators in M that commute with every member of M , consists of nothing more than scalar multiples of the identity operator.
+Concretely, a factor is a von Neumann algebra M whose center, the set of all operators in M that commute with every member of M, consists of nothing more than scalar multiples of the identity operator.
 
 ### T2. Theorem · PDF p.539-540 · `high`
 
@@ -353,7 +355,7 @@ Any subrepresentation of an isotypical representation of type II can be divided 
 
 ### T3. Theory statement · PDF p.539-540 · `high`
 
-Then there is a natural representation of G on H derived from the group multiplication law, called the regular representation : given an element g of G , the corresponding unitary map U g is the linear operator that takes each basis vector [g ′ ] in ℓ 2 (G) to the basis vector [gg ′ ] .
+Then there is a natural representation of G on H derived from the group multiplication law, called the regular representation : given an element g of G, the corresponding unitary map U g is the linear operator that takes each basis vector [g ′] in ℓ 2 (G) to the basis vector [gg ′].
 
 ### T4. Theory statement · PDF p.539-540 · `medium`
 
@@ -361,7 +363,7 @@ It can be shown that this factor is of type II.
 
 ### T5. Formula / identity · PDF p.539-540 · `medium`
 
-There is a simple explicit formula for the real-valued dimension of a subrepresentation corresponding to an orthogonal projection P ∈ M .
+There is a simple explicit formula for the real-valued dimension of a subrepresentation corresponding to an orthogonal projection P ∈ M.
 
 
 ## Mathematical concept inventory

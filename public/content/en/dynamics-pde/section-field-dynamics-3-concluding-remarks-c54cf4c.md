@@ -20,15 +20,12 @@ intuition: ''
 objects:
 - complex structure
 - straightening
-- holomor-
-- phic motion
+- holomorphic motion
 - surgery
-- Chaos and Frac-
-- tals. The Mathematics Behind the Computer Graphics
+- Chaos and Fractals. The Mathematics Behind the Computer Graphics
 - Complex Dynamical Systems. The Mathematics
 - Behind the Mandelbrot and Julia Sets
-- The Mandelbrot Set, Theme and Varia-
-- tions
+- The Mandelbrot Set, Theme and Variations
 - Dynamics in One Complex Variable
 key_ideas: []
 questions:
@@ -55,15 +52,12 @@ keywords:
 - Dynamics
 - complex structure
 - straightening
-- holomor-
-- phic motion
+- holomorphic motion
 - surgery
-- Chaos and Frac-
-- tals. The Mathematics Behind the Computer Graphics
+- Chaos and Fractals. The Mathematics Behind the Computer Graphics
 - Complex Dynamical Systems. The Mathematics
 - Behind the Mandelbrot and Julia Sets
-- The Mandelbrot Set, Theme and Varia-
-- tions
+- The Mandelbrot Set, Theme and Variations
 - Dynamics in One Complex Variable
 source_synopsis_en: ''
 outline: []
@@ -128,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Concluding Remarks：complete mathematical theory card
+# Concluding Remarks: complete mathematical theory card
 
 > 中文: **Concluding Remarks**
 

@@ -30,8 +30,7 @@ objects:
 - Yang-Mills equations
 - standard model
 - gravitational waves
-- global hyper-
-- bolicity
+- global hyper bolicity
 - Einstein constraint equations
 - dynamics
 key_ideas: []
@@ -69,8 +68,7 @@ keywords:
 - Yang-Mills equations
 - standard model
 - gravitational waves
-- global hyper-
-- bolicity
+- global hyper bolicity
 - Einstein constraint equations
 - dynamics
 source_synopsis_en: ''
@@ -220,7 +218,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Waves, Gauges, and Hyperbolicity：complete mathematical theory card
+# Waves, Gauges, and Hyperbolicity: complete mathematical theory card
 
 > 中文: **Waves, Gauges, and Hyperbolicity**
 
@@ -241,14 +239,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** second-order 非线性 (but quasilinear) hyperbolic
 - **Evidence:** PDF p.512-513; confidence `medium`
 
-In view of the Lorentzian signature of the metric, the above system constitutes what is known as a second-order nonlinear (but quasilinear) hyperbolic system .
+In view of the Lorentzian signature of the metric, the above system constitutes what is known as a second-order nonlinear (but quasilinear) hyperbolic system.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.512-513; confidence `medium`
 
-Well-posedness means that one could associate a unique solution (in the vacuum case, a Lorentzian 4-manifold ( M , g) satisfying (21)) with a suitable notion of initial data.
+Well-posedness means that one could associate a unique solution (in the vacuum case, a Lorentzian 4-manifold (M, g) satisfying (21)) with a suitable notion of initial data.
 
 ### D3. Definition 3
 
@@ -260,7 +258,7 @@ Of course, “initial data” does not mean “data at time t = 0,” since the 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.513 · `high`
 
@@ -294,9 +292,11 @@ $$
 
 ### F4. definition · PDF p.513 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}-g \partial _{\mu}(\int-gg^{\mu \nu} \partial _{\nu}).
-$$
+```
 
 - **Source transcription:** `√-g ∂μ(\int-ggμν∂ν).`
 - **Context:** where the d’Alembertian operator is defined by the formula □g = Such coordinates always exist locally and they are tradi-
@@ -304,9 +304,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.513 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 □_{g} =
-$$
+```
 
 - **Source transcription:** `□g =`
 - **Context:** formula √-g ∂μ(\int-ggμν∂ν). Such coordinates always exist locally and they are traditionally called harmonic coordinates, although the term
@@ -334,9 +336,11 @@ $$
 
 ### F8. definition · PDF p.513 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E_{i} = -\partial _{i}A_{0} -c^{- 1} \partial _{t}A_{i}, and B_{i} =
-$$
+```
 
 - **Source transcription:** `Ei = -∂iA0 -c-1∂tAi, and Bi =`
 - **Context:** an electric field E and a magnetic field B defined on Minkowski space. A 4-potential is a vector field A such j,k=1ϵijk∂jAk. (Here ϵ123 = 1, and ϵijk is totally antisymmetric, i.e., it
@@ -354,9 +358,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.513 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ϵ_{123} =
-$$
+```
 
 - **Source transcription:** `ϵ123 =`
 - **Context:** (Here ϵ123 = 1, and ϵijk is totally antisymmetric, i.e., it
@@ -365,7 +371,7 @@ $$
 ### F11. definition · PDF p.513 · `high`
 
 $$
-A = A + (-c^{- 1} \partial _{t}\psi , \partial _{1}\psi , \partial _{2}\psi , \partial _{3}\psi ),
+A = A + (-c^{- 1} \partial _{t}\psi, \partial _{1}\psi, \partial _{2}\psi, \partial _{3}\psi ),
 $$
 
 - **Source transcription:** `A = A + (-c-1∂tψ, ∂1ψ, ∂2ψ, ∂3ψ),`
@@ -391,11 +397,11 @@ We can do this for new coordinate systems whose coordinate transformations diffe
 
 ### T2. Formula / identity · PDF p.512-513 · `medium`
 
-Specifically, one requires the coordinate functions x α to satisfy the wave equation □ g x α = 0, where the d’Alembertian operator is defined by the formula √- g ∂ μ ( ∫ - gg μν ∂ ν ). □ g = Such coordinates always exist locally and they are traditionally called harmonic coordinates , although the term wave coordinates would perhaps be more appropriate.
+Specifically, one requires the coordinate functions x α to satisfy the wave equation □ g x α = 0, where the d’Alembertian operator is defined by the formula √- g ∂ μ (∫ - gg μν ∂ ν). □ g = Such coordinates always exist locally and they are traditionally called harmonic coordinates, although the term wave coordinates would perhaps be more appropriate.
 
 ### T3. Formula / identity · PDF p.512-513 · `medium`
 
-(Here ϵ 123 = 1, and ϵ ijk is totally antisymmetric, i.e., it transforms to its negative under permutation of any two indices.) If one wishes to view A as the fundamental physical object, then one notices that if A is replaced by the field ˜ A , defined by the formula ˜ A = A + ( - c - 1 ∂ t ψ, ∂ 1 ψ, ∂ 2 ψ, ∂ 3 ψ), where ψ is an arbitrary function, then ˜ A is also a 4- potential for E and B .
+(Here ϵ 123 = 1, and ϵ ijk is totally antisymmetric, i.e., it transforms to its negative under permutation of any two indices.) If one wishes to view A as the fundamental physical object, then one notices that if A is replaced by the field ˜ A, defined by the formula ˜ A = A + (- c - 1 ∂ t ψ, ∂ 1 ψ, ∂ 2 ψ, ∂ 3 ψ), where ψ is an arbitrary function, then ˜ A is also a 4- potential for E and B.
 
 
 ## Mathematical concept inventory
@@ -434,7 +440,7 @@ Specifically, one requires the coordinate functions x α to satisfy the wave equ
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 513
-> ern language, a solution to the Einstein vacuum equations (say) is an equivalence class [I.2 §2.3] of spacetimes ( M , g) , where two space-times are equivalent if
+> ern language, a solution to the Einstein vacuum equations (say) is an equivalence class [I.2 §2.3] of spacetimes (M, g), where two space-times are equivalent if
 
 ### R3. Basic Definitions and Examples (IV.12 §1)
 

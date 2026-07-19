@@ -241,7 +241,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such functions are called such that square-integrable , and the collection of all of them is denoted L 2 [ 0 , 1 ] .
+> Such functions are called such that square-integrable, and the collection of all of them is denoted L 2 [0, 1].
 
 ### D2. Definition 2
 
@@ -257,7 +257,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.534 · `high`
 
@@ -271,9 +271,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |u(y)|^{2}dy =
-$$
+```
 
 - **原始转写:** `|u(y)|2dy =`
 - **英文上下文:** From Integral Equations to Functional Analysis |u(y)|2dy < ∞. Such functions are called
@@ -322,19 +324,19 @@ $$
 
 **中文导读：** 这是“From Integral Equations to Functional Analysis”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A simple example of a self-adjoint operator is the multiplication operator by a real-valued function m(y) ; this is the operator M defined by the formula (Mu)(y) = m(y)u(y) .
+> A simple example of a self-adjoint operator is the multiplication operator by a real-valued function m(y); this is the operator M defined by the formula (Mu)(y) = m(y)u(y).
 
 ### T3. 定理 · PDF p.534-535 · `high`
 
 **中文导读：** 这是“From Integral Equations to Functional Analysis”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The finite-dimensional counterpart to a multiplication operator is a diagonal matrix K , which multiplies the j th component of the vector by the matrix entry k jj .) Hilbert’s spectral theorem for symmetric integral operators tells us that every such operator can be given a particularly nice form: with respect to a suitable “basis” of L 2 [ 0 , 1 ] , namely a basis of eigenfunctions, it will have an infinite diagonal matrix.
+> (The finite-dimensional counterpart to a multiplication operator is a diagonal matrix K, which multiplies the j th component of the vector by the matrix entry k jj.) Hilbert’s spectral theorem for symmetric integral operators tells us that every such operator can be given a particularly nice form: with respect to a suitable “basis” of L 2 [0, 1], namely a basis of eigenfunctions, it will have an infinite diagonal matrix.
 
 ### T4. 理论陈述 · PDF p.534-535 · `medium`
 
 **中文导读：** 这是“From Integral Equations to Functional Analysis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y , which implies that u(y) = 0 for every y not | u(y) | 2 d y = 0.
+> This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y, which implies that u(y) = 0 for every y not | u(y) | 2 d y = 0.
 
 ### T5. 公式性陈述 · PDF p.534-535 · `medium`
 

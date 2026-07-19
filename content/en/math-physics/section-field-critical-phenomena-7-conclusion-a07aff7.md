@@ -25,8 +25,7 @@ objects:
 - Discrete Structures
 - Random
 - Graphs
-- Classical Equilibrium Statistical Me-
-- chanics
+- Classical Equilibrium Statistical Mechanics
 - Lectures on Probability Theory and
 - Statistics. École d’Eté de Probabilités de Saint-Flour XXXII—
 key_ideas: []
@@ -59,8 +58,7 @@ keywords:
 - Discrete Structures
 - Random
 - Graphs
-- Classical Equilibrium Statistical Me-
-- chanics
+- Classical Equilibrium Statistical Mechanics
 - Lectures on Probability Theory and
 - Statistics. École d’Eté de Probabilités de Saint-Flour XXXII—
 source_synopsis_en: ''
@@ -126,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Conclusion：complete mathematical theory card
+# Conclusion: complete mathematical theory card
 
 > 中文: **Conclusion**
 

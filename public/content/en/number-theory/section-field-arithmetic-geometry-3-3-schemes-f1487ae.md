@@ -26,8 +26,7 @@ objects:
 - at
 - prime
 - all
-- scheme associ-
-- ated with
+- scheme associated with
 - any
 - are
 - not
@@ -62,8 +61,7 @@ keywords:
 - at
 - prime
 - all
-- scheme associ-
-- ated with
+- scheme associated with
 - any
 - are
 - not
@@ -142,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Schemes：complete mathematical theory card
+# Schemes: complete mathematical theory card
 
 > 中文: **概形**
 
@@ -163,21 +161,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 函数
 - **Evidence:** PDF p.400-402; confidence `medium`
 
-Clearly we cannot mean by this the elements of the ring; for in the case R = Γ (X) , the elements of R are functions on X , not points on X .
+Clearly we cannot mean by this the elements of the ring; for in the case R = Γ (X), the elements of R are functions on X, not points on X.
 
 ### D2. ated with
 
 - **Chinese term:** ated
 - **Evidence:** PDF p.400-402; confidence `medium`
 
-Branches of Mathematics Spec R , and it is Spec R that we call the scheme associated with R .
+Branches of Mathematics Spec R, and it is Spec R that we call the scheme associated with R.
 
 ### D3. prime
 
 - **Chinese term:** prime
 - **Evidence:** PDF p.400-402; confidence `high`
 
-(More precisely, Spec R is defined to be a “locally ringed topological space” whose points are the prime ideals of R , but we will not need the full power of this definition for our discussion here.) We are now in a position to elucidate our claim, made in the first section, that a scheme incorporates into one package Diophantine problems over many different rings.
+(More precisely, Spec R is defined to be a “locally ringed topological space” whose points are the prime ideals of R, but we will not need the full power of this definition for our discussion here.) We are now in a position to elucidate our claim, made in the first section, that a scheme incorporates into one package Diophantine problems over many different rings.
 
 ### D4. at
 
@@ -210,7 +208,7 @@ Thus, we say in general that a scheme Spec R is irreducible if and only if R is 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.401 · `high`
 
@@ -244,9 +242,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.401 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x)^{2}+f(y)^{2}-1 =
-$$
+```
 
 - **Source transcription:** `f(x)2+f(y)2-1 =`
 - **Context:** in R, it must be the case that f(x)2+f(y)2-1 = 0 in Z.
@@ -284,9 +284,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.401 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** over S to x2+ y2= 1, and vice versa. In summary,
@@ -317,11 +319,11 @@ $$
 
 ### T1. Theory statement · PDF p.400-402 · `medium`
 
-What is more, the same argument shows that, for any ring S , a homomorphism f : R → S yields a solution over S to x 2 + y 2 = 1, and vice versa.
+What is more, the same argument shows that, for any ring S, a homomorphism f : R → S yields a solution over S to x 2 + y 2 = 1, and vice versa.
 
 ### T2. Formula / identity · PDF p.400-402 · `medium`
 
-At the point ( 0 ) , the evaluation homomorphism is the identity map Z → Z ; so the value of n at ( 0 ) is just n .
+At the point (0), the evaluation homomorphism is the identity map Z → Z; so the value of n at (0) is just n.
 
 
 ## Mathematical concept inventory

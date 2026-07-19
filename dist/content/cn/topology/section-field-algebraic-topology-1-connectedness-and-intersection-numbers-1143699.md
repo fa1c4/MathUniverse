@@ -243,18 +243,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This can be defined in various ways, as we shall see in a moment, but once we have a notion of what it means for a space to be connected we can then divide a topological space up into connected pieces, called components .
+> This can be defined in various ways, as we shall see in a moment, but once we have a notion of what it means for a space to be connected we can then divide a topological space up into connected pieces, called components.
 
-### D2. 连续 mapping f从unit interval [ 0
+### D2. 连续 mapping f从unit interval [0
 
-- **英文术语:** a continuous mapping f from the unit interval [ 0
+- **英文术语:** a continuous mapping f from the unit interval [0
 - **证据位置:** PDF p.406-408; confidence `high`
 
-**中文结构化表述：** “连续 mapping f从unit interval [ 0”按英文陈述中的等式、集合或公理条件定义。
+**中文结构化表述：** “连续 mapping f从unit interval [0”按英文陈述中的等式、集合或公理条件定义。
 
 **原文严谨表述：**
 
-> The first interpretation of connectedness uses the notion of a path , which is defined to be a continuous mapping f from the unit interval [ 0 , 1 ] to a given space X .
+> The first interpretation of connectedness uses the notion of a path, which is defined to be a continuous mapping f from the unit interval [0, 1] to a given space X.
 
 ### D3. classes
 
@@ -265,7 +265,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X) .
+> The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X).
 
 ### D4. H 0 (X
 
@@ -276,7 +276,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Consider all the realvalued functions on X whose derivative is everywhere equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R ) (the “zeroth cohomology group of X with real coefficients”).
+> Consider all the realvalued functions on X whose derivative is everywhere equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R) (the “zeroth cohomology group of X with real coefficients”).
 
 ### D5. K L的linking 数
 
@@ -287,12 +287,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The linking number of K with L is defined to be the intersection number of L with the surface S .
+> The linking number of K with L is defined to be the intersection number of L with the surface S.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.407 · `high`
 
@@ -306,9 +306,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.407 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a) A \cdot B =
-$$
+```
 
 - **原始转写:** `(a) A · B =`
 - **英文上下文:** (a) A · B = 1; (b) A · C = -1.
@@ -326,9 +328,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.407 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + 3x -4 =
-$$
+```
 
 - **原始转写:** `x3+ 3x -4 =`
 - **英文上下文:** real number x such that x3+ 3x -4 = 0. The basic
@@ -356,9 +360,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.407 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 N).
-$$
+```
 
 - **原始转写:** `N).`
 - **英文上下文:** In particular, this will happen if M is compact [III.9] (that is, we can think of it as a closed bounded subset The important point about the intersection number is that it is an invariant, in the following sense: if you
@@ -367,7 +373,7 @@ $$
 ### F8. mathematical-expression · PDF p.407 · `high`
 
 $$
-A^{′}\cdot B^{′}
+A^{\\text{prime}}\cdot B^{\\text{prime}}
 $$
 
 - **原始转写:** `A′· B′`
@@ -427,7 +433,7 @@ $$
 - **classes — classes** · PDF p.408
 - **knot — knot** · PDF p.408
 - **base 点 — base point** · PDF p.408
-- **连续 mapping f从unit interval [ 0 — a continuous mapping f from the unit interval [ 0** · PDF p.406
+- **连续 mapping f从unit interval [0 — a continuous mapping f from the unit interval [0** · PDF p.406
 - **H 0 (X — H 0 (X** · PDF p.406
 - **K L的linking 数 — linking number of K with L** · PDF p.406
 

@@ -96,7 +96,7 @@ relations:
 
 ### PDF p.658 / book p.635
 
-> The statements, or formulas, of this language and 1. are made up of the following components: variables, The various components of this structure are of which are denoted by letters of the alphabet such as course related to each other in many ways, but we canx or y, or letters with subscripts such as v1, v2, . . . ; not express these relationships unless we are prepared the parentheses “(” and “)”; the equality symbol “=”; to extend the basic language L0.
+> The statements, or formulas, of this language and 1. are made up of the following components: variables, The various components of this structure are of which are denoted by letters of the alphabet such as course related to each other in many ways, but we canx or y, or letters with subscripts such as v1, v2,...; not express these relationships unless we are prepared the parentheses “(” and “)”; the equality symbol “=”; to extend the basic language L0.
 
 ## Linked knowledge cards
 

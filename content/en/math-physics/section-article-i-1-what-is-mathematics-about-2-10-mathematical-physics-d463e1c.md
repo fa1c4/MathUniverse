@@ -162,7 +162,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematical Physics：complete mathematical theory card
+# Mathematical Physics: complete mathematical theory card
 
 > 中文: **数学物理**
 

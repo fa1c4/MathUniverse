@@ -36,16 +36,14 @@ objects:
 - fixed point
 - full orbit
 - periodic
-- pre-
-- Poincaré map
+- pre-Poincaré map
 - chaotic dynamics
 - restricted three-body problem
 - sensitive dependence on initial conditions
 - strange attractors
 - attractor
 - fractal
-- Lorenz at-
-- tractor
+- Lorenz at tractor
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -89,18 +87,15 @@ keywords:
 - fixed point
 - full orbit
 - periodic
-- pre-
-- Poincaré map
+- pre-Poincaré map
 - chaotic dynamics
 - restricted three-body problem
 - sensitive dependence on initial conditions
 - strange attractors
 - attractor
 - fractal
-- Lorenz at-
-- tractor
-- interval arith-
-- metic
+- Lorenz at tractor
+- interval arithmetic
 - topologically
 - equivalent
 - parameter space
@@ -108,14 +103,12 @@ keywords:
 - conjugate
 - dynamical system
 - robust
-- struc-
-- turally stable
+- structurally stable
 - normal families
 - its modified argument
 - dense
 - rationally
-- irra-
-- tionally indifferent
+- irrationally indifferent
 - multiplier
 - attracting
 - super-attracting
@@ -135,8 +128,7 @@ keywords:
 - self-similar
 - Böttcher Maps
 - potential
-- Green’s func-
-- tion
+- Green’s function
 - equipotentials
 - Böttcher map
 - inverse
@@ -172,20 +164,15 @@ keywords:
 - universal
 - quadratic-like mapping
 - straightening
-- asymp-
-- totically similar
-- quasi-
-- conformal mappings
+- asymptotically similar
+- quasiconformal mappings
 - complex structure
-- holomor-
-- phic motion
+- holomorphic motion
 - surgery
-- Chaos and Frac-
-- tals. The Mathematics Behind the Computer Graphics
+- Chaos and Fractals. The Mathematics Behind the Computer Graphics
 - Complex Dynamical Systems. The Mathematics
 - Behind the Mandelbrot and Julia Sets
-- The Mandelbrot Set, Theme and Varia-
-- tions
+- The Mandelbrot Set, Theme and Variations
 - Dynamics in One Complex Variable
 source_synopsis_en: This branch survey maps the central objects, questions, methods, and representative results of Dynamics.
   It also shows how the field interacts with the wider landscape of Differential Equations & Dynamics and other branches.
@@ -552,7 +539,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Dynamics：complete mathematical theory card
+# Dynamics: complete mathematical theory card
 
 > 中文: **动力系统**
 
@@ -573,7 +560,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 动力系统
 - **Evidence:** PDF p.516-533; confidence `high`
 
-A solution is called an orbit or trajectory , and is parametrized by a number t , which one usually thinks of as time, that takes real values and varies continuously: hence the name “continuous” dynamical system.
+A solution is called an orbit or trajectory, and is parametrized by a number t, which one usually thinks of as time, that takes real values and varies continuously: hence the name “continuous” dynamical system.
 
 ### D2. dynamical system
 
@@ -587,21 +574,21 @@ A solution is called an orbit or trajectory , and is parametrized by a number t 
 - **Chinese term:** orbit
 - **Evidence:** PDF p.516-533; confidence `high`
 
-In this instance, the sequence of points we saw earlier, x 0 , x 1 , . . . , x k , . . . , where x k = N f (x k - 1 ) , is called the orbit of x 0 .
+In this instance, the sequence of points we saw earlier, x 0, x 1,..., x k,..., where x k = N f (x k - 1), is called the orbit of x 0.
 
 ### D4. iteration
 
 - **Chinese term:** 迭代
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-We say that it is obtained by iteration of the function N f , i.e., by repeated application of the function.
+We say that it is obtained by iteration of the function N f, i.e., by repeated application of the function.
 
 ### D5. periodic
 
 - **Chinese term:** periodic
 - **Evidence:** PDF p.516-533; confidence `high`
 
-The orbit is called preperiodic if it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k , but none of the x j for 0 ⩽ j < ℓ are periodic.
+The orbit is called preperiodic if it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k, but none of the x j for 0 ⩽ j < ℓ are periodic.
 
 ### D6. periodic orbit
 
@@ -622,14 +609,14 @@ It is called asymptotically stable if all sufficiently close orbits approach it 
 - **Chinese term:** fixed 点
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-Since G( 0 ) = 0, this orbit has period 1, and we call it a fixed point .
+Since G(0) = 0, this orbit has period 1, and we call it a fixed point.
 
 ### D9. attractor
 
 - **Chinese term:** attractor
 - **Evidence:** PDF p.516-533; confidence `high`
 
-A set A is called an attractor if all orbits that start in A stay in A and if all orbits through nearby points get closer and closer to A .
+A set A is called an attractor if all orbits that start in A stay in A and if all orbits through nearby points get closer and closer to A.
 
 ### D10. Structural Stability
 
@@ -650,7 +637,7 @@ Roughly speaking, this means that there is a continuous change of variables that
 - **Chinese term:** Definition 12
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-Well, if we apply F , then we change x to 4 x( 1 - x) , which means that y = - 4 x + 2 changes F(x) to - 4 F(x) + 2 = - 16 x( 1 - x) + 2.
+Well, if we apply F, then we change x to 4 x(1 - x), which means that y = - 4 x + 2 changes F(x) to - 4 F(x) + 2 = - 16 x(1 - x) + 2.
 
 ### D13. dynamical system
 
@@ -678,42 +665,42 @@ The boundaries that separate these regions form what is called the bifurcation s
 - **Chinese term:** 非
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-Complex numbers are typically denoted by z .
+Complex numbers are typically denoted by z.
 
 ### D17. Definition 17
 
 - **Chinese term:** Definition 17
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-From now on, when we say “the point θ ,” we shall mean the point e 2 π i θ , and when we say “argument” we shall mean modified argument.
+From now on, when we say “the point θ,” we shall mean the point e 2 π i θ, and when we say “argument” we shall mean modified argument.
 
 ### D18. fixed point
 
 - **Chinese term:** fixed 点
 - **Evidence:** PDF p.516-533; confidence `high`
 
-The answer depends crucially on a number ρ , called the multiplier of the fixed point, which is defined to be F ′ (z 0 ) .
+The answer depends crucially on a number ρ, called the multiplier of the fixed point, which is defined to be F ′ (z 0).
 
 ### D19. fixed point
 
 - **Chinese term:** fixed 点
 - **Evidence:** PDF p.516-533; confidence `high`
 
-If | ρ | < 1, then nearby points will get closer to z 0 , in which case z 0 is called an attracting fixed point.
+If | ρ | < 1, then nearby points will get closer to z 0, in which case z 0 is called an attracting fixed point.
 
 ### D20. super-attracting
 
 - **Chinese term:** super-attracting
 - **Evidence:** PDF p.516-533; confidence `high`
 
-If ρ = 0, then this happens very quickly and z 0 is called super-attracting .
+If ρ = 0, then this happens very quickly and z 0 is called super-attracting.
 
 ### D21. repelling
 
 - **Chinese term:** repelling
 - **Evidence:** PDF p.516-533; confidence `high`
 
-If | ρ | > 1, then nearby points get farther away and z 0 is called repelling .
+If | ρ | > 1, then nearby points get farther away and z 0 is called repelling.
 
 ### D22. tionally indifferent
 
@@ -727,91 +714,91 @@ We call the fixed point rationally or irrationally indifferent if θ is rational
 - **Chinese term:** multiplier
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-For this reason we define its multiplier by ρ = (F k ) ′ (z 0 ) .
+For this reason we define its multiplier by ρ = (F k) ′ (z 0).
 
 ### D24. tions
 
 - **Chinese term:** tions
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-3 = 1 } The connection between C ˆ and rational functions is expressed by the following fact: a function F : C ˆ → C ˆ is holomorphic everywhere (with suitable definitions at ∞ ) if and only if it is a rational function.
+3 = 1} The connection between C ˆ and rational functions is expressed by the following fact: a function F : C ˆ → C ˆ is holomorphic everywhere (with suitable definitions at ∞) if and only if it is a rational function.
 
 ### D25. tion
 
 - **Chinese term:** tion
 - **Evidence:** PDF p.516-533; confidence `high`
 
-The degree of a rational function P/Q (where P and Q have no common roots) is defined to be the maximal degree of the polynomials P and Q .
+The degree of a rational function P/Q (where P and Q have no common roots) is defined to be the maximal degree of the polynomials P and Q.
 
 ### D26. attracting basin
 
 - **Chinese term:** attracting basin
 - **Evidence:** PDF p.516-533; confidence `high`
 
-The attracting basin of ∞ , denoted by A P ( ∞ ) , consists of all initial points z such that P k (z) →∞ as k →∞ .
+The attracting basin of ∞, denoted by A P (∞), consists of all initial points z such that P k (z) →∞ as k →∞.
 
 ### D27. filled Julia set
 
 - **Chinese term:** filled Julia 集合
 - **Evidence:** PDF p.516-533; confidence `high`
 
-(Here, P k (z) stands for the result of applying P to z k times.) The complement of A P ( ∞ ) is called the filled Julia set , and is denoted by K P .
+(Here, P k (z) stands for the result of applying P to z k times.) The complement of A P (∞) is called the filled Julia set, and is denoted by K P.
 
 ### D28. Julia set
 
 - **Chinese term:** Julia 集合
 - **Evidence:** PDF p.516-533; confidence `high`
 
-The common boundary is called the Julia set of P and is denoted by J P .
+The common boundary is called the Julia set of P and is denoted by J P.
 
 ### D29. Julia set
 
 - **Chinese term:** Julia 集合
 - **Evidence:** PDF p.516-533; confidence `high`
 
-The complement of the Julia set is called the Fatou set and any connected component of it is called a Fatou component .
+The complement of the Julia set is called the Fatou set and any connected component of it is called a Fatou component.
 
 ### D30. attracting basin
 
 - **Chinese term:** attracting basin
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-Compare also with figure 2, where the attracting basins of Q 3 c 0 and A c 0 ( ∞ ) are examples of such completely invariant sets. • The Julia set is either connected or consists of uncountably many connected components.
+Compare also with figure 2, where the attracting basins of Q 3 c 0 and A c 0 (∞) are examples of such completely invariant sets. • The Julia set is either connected or consists of uncountably many connected components.
 
 ### D31. radial lines
 
 - **Chinese term:** radial 直线
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-The function ψ - 2 , which we used to change variables, maps circles of radius greater than 1 onto ellipses, and takes radial lines R 0 (θ) that consists of all complex numbers of some given argument θ and modulus greater than 1 to half-branches of hyperbolas.
+The function ψ - 2, which we used to change variables, maps circles of radius greater than 1 onto ellipses, and takes radial lines R 0 (θ) that consists of all complex numbers of some given argument θ and modulus greater than 1 to half-branches of hyperbolas.
 
 ### D32. Böttcher coordinates
 
 - **Chinese term:** Böttcher coordinates
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-(The map ψ - 2 described above is the inverse of the Böttcher map in the case c = - 2, rather than the map itself.) After the change of variables, the new coordinates are called Böttcher coordinates .
+(The map ψ - 2 described above is the inverse of the Böttcher map in the case c = - 2, rather than the map itself.) After the change of variables, the new coordinates are called Böttcher coordinates.
 
 ### D33. potential
 
 - **Chinese term:** potential
 - **Evidence:** PDF p.516-533; confidence `high`
 
-This function is called the potential , or Green’s function .
+This function is called the potential, or Green’s function.
 
 ### D34. equipotentials
 
 - **Chinese term:** equipotentials
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-The level sets of g P are called equipotentials .
+The level sets of g P are called equipotentials.
 
 ### D35. totally disconnected
 
 - **Chinese term:** totally disconnected
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-Branches of Mathematics out to be totally disconnected , which means that the connected components of K c are points.
+Branches of Mathematics out to be totally disconnected, which means that the connected components of K c are points.
 
 ### D36. totally disconnected
 
@@ -832,28 +819,28 @@ As before, let R 0 (θ) denote the half-line that consists of all complex number
 - **Chinese term:** argument的external ray
 - **Evidence:** PDF p.516-533; confidence `high`
 
-This curve is denoted by R P (θ) , and is known as the external ray of argument θ of P .
+This curve is denoted by R P (θ), and is known as the external ray of argument θ of P.
 
 ### D39. external
 
 - **Chinese term:** external
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-We say that an external ray lands if ψ P (r e 2 π i θ ) converges to a limit as r ↘ 1.
+We say that an external ray lands if ψ P (r e 2 π i θ) converges to a limit as r ↘ 1.
 
 ### D40. landing point
 
 - **Chinese term:** landing 点
 - **Evidence:** PDF p.516-533; confidence `high`
 
-If this happens, then the limit is called the landing point .
+If this happens, then the limit is called the landing point.
 
 ### D41. filled Julia set
 
 - **Chinese term:** filled Julia 集合
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-For an arbitrary connected filled Julia set K P , we have the following result of Carathéodory: the inverse ψ P of the Böttcher map has a continuous extension from { w : | w | > 1 } to { w : | w | ⩾ 1 } if and only if K P is locally connected .
+For an arbitrary connected filled Julia set K P, we have the following result of Carathéodory: the inverse ψ P of the Böttcher map has a continuous extension from {w : | w | > 1} to {w : | w | ⩾ 1} if and only if K P is locally connected.
 
 ### D42. Definition 42
 
@@ -895,42 +882,42 @@ More precisely, the complement of ∂M consists of an infinite collection of con
 - **Chinese term:** 曼德博集合
 - **Evidence:** PDF p.516-533; confidence `high`
 
-In particular, they defined a sort of Böttcher map, denoted by Φ M , for the Mandelbrot set, which is a map from the complement of the Mandelbrot set to the complement of the closed unit disk.
+In particular, they defined a sort of Böttcher map, denoted by Φ M, for the Mandelbrot set, which is a map from the complement of the Mandelbrot set to the complement of the closed unit disk.
 
 ### D48. not
 
 - **Chinese term:** 非
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-The latter is denoted by R M (θ) and it is asymptotic to the radial line of argument θ .
+The latter is denoted by R M (θ) and it is asymptotic to the radial line of argument θ.
 
 ### D49. equivalent
 
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-To be precise, they are J - equivalent , which means that there is a continuous change of variables that converts the dynamics on one Julia set to the dynamics on the other.
+To be precise, they are J - equivalent, which means that there is a continuous change of variables that converts the dynamics on one Julia set to the dynamics on the other.
 
 ### D50. multiplier map
 
 - **Chinese term:** multiplier 映射
 - **Evidence:** PDF p.516-533; confidence `high`
 
-The unit disk { λ : | λ | < 1 } corresponds to the central component H 0 , and the function that takes a parameter c in H 0 to the corresponding parameter λ in the unit disk is called the multiplier map , and is denoted by ρ H 0 .
+The unit disk {λ : | λ | < 1} corresponds to the central component H 0, and the function that takes a parameter c in H 0 to the corresponding parameter λ in the unit disk is called the multiplier map, and is denoted by ρ H 0.
 
 ### D51. hyperbolic component
 
 - **Chinese term:** hyperbolic component
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-We call a component H of the Mandelbrot set a hyperbolic component if, for every parameter c in H , the polynomial Q c has an attracting periodic orbit.
+We call a component H of the Mandelbrot set a hyperbolic component if, for every parameter c in H, the polynomial Q c has an attracting periodic orbit.
 
 ### D52. center
 
 - **Chinese term:** center
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-The points ρ - 1 H ( 0 ) and ρ - 1 H ( 1 ) are called the center and the root of H .
+The points ρ - 1 H (0) and ρ - 1 H (1) are called the center and the root of H.
 
 ### D53. Julia set
 
@@ -944,21 +931,21 @@ Here, “hyperbolic” means that the dynamics is expanding on the Julia set.
 - **Chinese term:** universal
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-For this reason, M is said to be universal .
+For this reason, M is said to be universal.
 
 ### D55. quadratic-like mapping
 
 - **Chinese term:** quadratic-like mapping
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-By a quadratic-like mapping we mean a triple (f, V, W) where V and W are open simply connected domains (that is, connected open sets without holes), V ¯ ⊂ W , and f is a holomorphic map that maps V onto W with degree 2.
+By a quadratic-like mapping we mean a triple (f, V, W) where V and W are open simply connected domains (that is, connected open sets without holes), V ¯ ⊂ W, and f is a holomorphic map that maps V onto W with degree 2.
 
 ### D56. Definition 56
 
 - **Chinese term:** Definition 56
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-(This means that every point in W has two preimages, up to multiplicity, in V .) Such a map f has a single critical point ω in V , and behaves in many ways like a quadratic polynomial.
+(This means that every point in W has two preimages, up to multiplicity, in V.) Such a map f has a single critical point ω in V, and behaves in many ways like a quadratic polynomial.
 
 ### D57. filled Julia set
 
@@ -972,31 +959,31 @@ The filled Julia set K f is defined as the set of points z in V for which the it
 - **Chinese term:** quadratic-like mapping
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-A dichotomy similar to the one for quadratic polynomials holds for quadratic-like mappings as well: K f is connected if and only if the critical point ω is contained in K f .
+A dichotomy similar to the one for quadratic polynomials holds for quadratic-like mappings as well: K f is connected if and only if the critical point ω is contained in K f.
 
 ### D59. quadratic-like mapping
 
 - **Chinese term:** quadratic-like mapping
 - **Evidence:** PDF p.516-533; confidence `high`
 
-For a family of quadratic-like mappings { f λ } λ ∈ Λ the Mandelbrot set M Λ is defined as the set of λ for which K f λ is connected.
+For a family of quadratic-like mappings {f λ} λ ∈ Λ the Mandelbrot set M Λ is defined as the set of λ for which K f λ is connected.
 
 ### D60. totically similar
 
 - **Chinese term:** totically similar
 - **Evidence:** PDF p.516-533; confidence `medium`
 
-It turns out that the pictures are asymptotically similar , which means that the greater the magnification, and the smaller the neighborhood, the more similar the two pictures become.
+It turns out that the pictures are asymptotically similar, which means that the greater the magnification, and the smaller the neighborhood, the more similar the two pictures become.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.516 · `high`
 
 $$
-j ̸= i
+j \ne i
 $$
 
 - **Source transcription:** `j ̸= i`
@@ -1005,9 +992,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.516 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r_{i} to r_{j} is (r_{j}-r_{i})/∥r_{j}-r_{i}∥,
-$$
+```
 
 - **Source transcription:** `ri to rj is (rj-ri)/∥rj-ri∥,`
 - **Context:** body by adding up all these forces for j ̸= i. Since a unit Bodil Branner we obtain a force of Introduction
@@ -1016,18 +1005,20 @@ $$
 ### F3. mathematical-expression · PDF p.516 · `high`
 
 $$
-∥_{j \ne i}rr_{j}^{j} - -rr_{i}^{i}∥^{3} .
+∥_{j \ne i}rr_{j}^{j} - -rr_{i}^{i}∥^{3}.
 $$
 
-- **Source transcription:** `j≠i∥rrjj - -rrii∥3 .`
+- **Source transcription:** `j≠i∥rrjj - -rrii∥3.`
 - **Context:** Two Basic Examples \sum rj(t) -ri(t)
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.516 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r_{j} -r_{i}.)
-$$
+```
 
 - **Source transcription:** `rj -ri.)`
 - **Context:** in order to compensate for the magnitude of rj -ri.)
@@ -1036,11 +1027,11 @@ $$
 ### F5. mathematical-expression · PDF p.516 · `high`
 
 $$
-(r_{1}(t), . . . , r_{N} (t))
+(r_{1}(t),..., r_{N} (t))
 $$
 
-- **Source transcription:** `(r1(t), . . . , rN(t))`
-- **Context:** tiable vector functions (r1(t), . . . , rN(t)), depending on
+- **Source transcription:** `(r1(t),..., rN(t))`
+- **Context:** tiable vector functions (r1(t),..., rN(t)), depending on
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.516 · `high`
@@ -1060,23 +1051,23 @@ $$
 $$
 
 - **Source transcription:** `i(t) = g`
-- **Context:** rj(t) -ri(t) mir′′ mimj ∥rj(t) -ri(t)∥3 ,
+- **Context:** rj(t) -ri(t) mir′′ mimj ∥rj(t) -ri(t)∥3,
 - **Transcription note:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.516 · `high`
 
 $$
-∥_{j \ne i}r_{j}(t) -r_{i}(t)∥^{3} ,
+∥_{j \ne i}r_{j}(t) -r_{i}(t)∥^{3},
 $$
 
-- **Source transcription:** `j≠i∥rj(t) -ri(t)∥3 ,`
+- **Source transcription:** `j≠i∥rj(t) -ri(t)∥3,`
 - **Context:** i(t) = g mimj
 - **Transcription note:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.517 · `high`
 
 $$
-x^{′′} (t) = -x(t)
+x^{\\text{prime} \\text{prime} } (t) = -x(t)
 $$
 
 - **Source transcription:** `x′′(t) = -x(t)`
@@ -1106,7 +1097,7 @@ $$
 ### F12. equation-or-identity · PDF p.517 · `high`
 
 $$
-r_{i} = (x_{i 1} , x_{i 2} , x_{i 3} )
+r_{i} = (x_{i 1}, x_{i 2}, x_{i 3} )
 $$
 
 - **Source transcription:** `ri = (xi1, xi2, xi3)`
@@ -1115,9 +1106,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.517 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{i} (y_{i 1} , y_{i 2} , y_{i 3} )
-$$
+```
 
 - **Source transcription:** `i= (yi1, yi2, yi3)`
 - **Context:** i= (yi1, yi2, yi3). Thus, the N-body problem is a good
@@ -1126,18 +1119,20 @@ $$
 ### F14. equation-or-identity · PDF p.517 · `high`
 
 $$
-(t)_{i} = f_{i}(x_{1}(t), . . . , x_{n}(t)),
+(t)_{i} = f_{i}(x_{1}(t),..., x_{n}(t)),
 $$
 
-- **Source transcription:** `i(t) = fi(x1(t), . . . , xn(t)),`
+- **Source transcription:** `i(t) = fi(x1(t),..., xn(t)),`
 - **Context:** the form x′ or alternatively we can write all the equations at once in the form x′(t) = f(x(t)), where x(t) is the vec-
 - **Transcription note:** clean mathematical typography
 
 ### F15. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** that is, a solution to the equation f(x) = 0. Newton’s
@@ -1145,18 +1140,20 @@ $$
 
 ### F16. equation-or-identity · PDF p.517 · `medium`
 
-$$
-tor (x_{1}(t), . . . , x x^{′}(t)_{n}(t)) = f and(x f(t)) = (f, where_{1}, . . . , f x_{n}(t)) is the vec-
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `tor (x1(t), . . . , x x′(t)n(t)) = f and(x f(t)) = (f, where1, . . . , f xn(t)) is the vec-`
-- **Context:** i(t) = fi(x1(t), . . . , xn(t)), or alternatively we can write all the equations at once from Rnto Rn. Note that f is assumed not to depend on t. If it does, then the system can be brought into
+```text
+tor (x_{1}(t), . . . , x x^{′}(t)_{n}(t)) = f and(x f(t)) = (f, where_{1}, . . . , f x_{n}(t)) is the vec-
+```
+
+- **Source transcription:** `tor (x1(t),..., x x′(t)n(t)) = f and(x f(t)) = (f, where1,..., f xn(t)) is the vec-`
+- **Context:** i(t) = fi(x1(t),..., xn(t)), or alternatively we can write all the equations at once from Rnto Rn. Note that f is assumed not to depend on t. If it does, then the system can be brought into
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F17. definition · PDF p.517 · `high`
 
 $$
-N_{f} (x) = x -ff(x)_{′}(x).
+N_{f} (x) = x -ff(x)_{\\text{prime}}(x).
 $$
 
 - **Source transcription:** `Nf (x) = x -ff(x)′(x).`
@@ -1205,9 +1202,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (t)_{n + 1} =
-$$
+```
 
 - **Source transcription:** `n+1(t) =`
 - **Context:** standard form by adding the variable xn+1 = t and the differential equation x′ dimension of the system from n to n + 1. The simplest systems are linear ones, where f is
@@ -1215,9 +1214,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (If f^{′}(x) =
-$$
+```
 
 - **Source transcription:** `(If f′(x) =`
 - **Context:** (If f′(x) = 0, then this tangent line is horizontal and
@@ -1245,9 +1246,11 @@ $$
 
 ### F26. matrix · PDF p.517 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (t)_{1} =
-$$
+```
 
 - **Source transcription:** `1(t) =`
 - **Context:** a linear map: that is, f(x) is given by Ax for some constant n × n matrix A. The system above, x′ x2(t) and x′ 2(t) = -x1(t), is an example of a linear
@@ -1256,7 +1259,7 @@ $$
 ### F27. matrix · PDF p.517 · `high`
 
 $$
-x_{2}(t) and x\frac{′}{2}(t) = -x_{1}(t)
+x_{2}(t) \text{and} x\frac{\\text{prime} }{2}(t) = -x_{1}(t)
 $$
 
 - **Source transcription:** `x2(t) and x2′(t) = -x1(t)`
@@ -1265,12 +1268,14 @@ $$
 
 ### F28. equation-or-identity · PDF p.517 · `low`
 
-$$
-x_{0}, x_{1}, x_{2}, . . . , where x_{1} = N_{f} (x_{0}), x_{2} =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `x0, x1, x2, . . . , where x1 = Nf (x0), x2 =`
-- **Context:** we start with some value x0 and form the sequence obtained by repeated application of Nf , that is, the Nf (x1), and so on, we can expect that this sequence will converge to a zero of f. And this is true: if the
+```text
+x_{0}, x_{1}, x_{2}, . . . , where x_{1} = N_{f} (x_{0}), x_{2} =
+```
+
+- **Source transcription:** `x0, x1, x2,..., where x1 = Nf (x0), x2 =`
+- **Context:** we start with some value x0 and form the sequence obtained by repeated application of Nf, that is, the Nf (x1), and so on, we can expect that this sequence will converge to a zero of f. And this is true: if the
 - **Transcription note:** expression appears truncated
 
 ### F29. mathematical-expression · PDF p.517 · `high`
@@ -1286,10 +1291,10 @@ $$
 ### F30. definition · PDF p.518 · `high`
 
 $$
-x_{0}, x_{1}, . . . , x_{k}, . . . , where x_{k} = N_{f} (x_{k - 1} )
+x_{0}, x_{1},..., x_{k},..., \text{where} x_{k} = N_{f} (x_{k - 1} )
 $$
 
-- **Source transcription:** `x0, x1, . . . , xk, . . . , where xk = Nf (xk-1)`
+- **Source transcription:** `x0, x1,..., xk,..., where xk = Nf (xk-1)`
 - **Context:** this instance, the sequence of points we saw earlier, points sufficiently close to it stay close to it at all future times. It is called asymptotically stable if all sufficiently orbit of x0. We say that it is obtained by iteration of
 - **Transcription note:** clean mathematical typography
 
@@ -1325,9 +1330,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.518 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G(0) =
-$$
+```
 
 - **Source transcription:** `G(0) =`
 - **Context:** one periodic orbit, namely 0. Since G(0) = 0, this orbit
@@ -1346,10 +1353,10 @@ $$
 ### F36. equation-or-identity · PDF p.518 · `high`
 
 $$
-x_{k} = F(x_{k - 1} ) . . . , x_{- 2} , x_{- 1} , x_{0}, x_{1}, x_{2}, . . . , where
+x_{k} = F(x_{k - 1} )..., x_{- 2}, x_{- 1}, x_{0}, x_{1}, x_{2},..., \text{where}
 $$
 
-- **Source transcription:** `xk = F(xk-1) . . . , x-2, x-1, x0, x1, x2, . . . , where`
+- **Source transcription:** `xk = F(xk-1)..., x-2, x-1, x0, x1, x2,..., where`
 - **Context:** and backwards and obtain the full orbit of x0 as the from a continuous dynamical system, in dimension n, ping in dimension n -1. The idea is as follows. Supinteger values.
 - **Transcription note:** clean mathematical typography
 
@@ -1375,12 +1382,14 @@ $$
 
 ### F39. definition · PDF p.518 · `low`
 
-$$
-j = 1, . . . , k -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `j = 1, . . . , k -`
-- **Context:** xj ≠x0 for j = 1, . . . , k -1. The orbit is called pre-
+```text
+j = 1, . . . , k -
+```
+
+- **Source transcription:** `j = 1,..., k -`
+- **Context:** xj ≠x0 for j = 1,..., k -1. The orbit is called pre-
 - **Transcription note:** expression appears truncated
 
 ### F40. definition · PDF p.518 · `high`
@@ -1390,14 +1399,16 @@ x_{j} \ne x_{0}
 $$
 
 - **Source transcription:** `xj ≠x0`
-- **Context:** xj ≠x0 for j = 1, . . . , k -1. The orbit is called pre-
+- **Context:** xj ≠x0 for j = 1,..., k -1. The orbit is called pre-
 - **Transcription note:** clean mathematical typography
 
 ### F41. inequality · PDF p.518 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le j < ℓ
-$$
+```
 
 - **Source transcription:** `⩽j < ℓ`
 - **Context:** of period k, but none of the xj for 0 ⩽j < ℓare peri-
@@ -1405,9 +1416,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.519 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, 1)
-$$
+```
 
 - **Source transcription:** `[0, 1)`
 - **Context:** val [0, 1), and let F be the function that doubles a num-
@@ -1426,7 +1439,7 @@ $$
 ### F44. inequality · PDF p.519 · `high`
 
 $$
-0 \le x <\frac{1}{2}and F(x) = 2x -1 when 1
+0 \le x <\frac{1}{2}\text{and} F(x) = 2x -1 when 1
 $$
 
 - **Source transcription:** `0 ⩽x <12and F(x) = 2x -1 when 1`
@@ -1435,9 +1448,11 @@ $$
 
 ### F45. inequality · PDF p.519 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le _{2}x < 1. Let x_{0}
-$$
+```
 
 - **Source transcription:** `2⩽x < 1. Let x0`
 - **Context:** 0 ⩽x <1 2and F(x) = 2x -1 when 1 be a number in X and let its iterates be x1 = F(x0), x2 = F(x1), and so on. Then xk is the fractional part of
@@ -1476,41 +1491,45 @@ $$
 ### F49. equation-or-identity · PDF p.519 · `high`
 
 $$
-x_{1} = 0.10100010100111 . . .
+x_{1} = 0.10100010100111...
 $$
 
-- **Source transcription:** `x1 = 0.10100010100111 . . .`
-- **Context:** gives us x1 = 0.10100010100111 . . . . Repeating the
+- **Source transcription:** `x1 = 0.10100010100111...`
+- **Context:** gives us x1 = 0.10100010100111.... Repeating the
 - **Transcription note:** clean mathematical typography
 
 ### F50. equation-or-identity · PDF p.519 · `low`
 
-$$
-x_{2} = 0.0100010100111 . . . , x_{3} =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `x2 = 0.0100010100111 . . . , x3 =`
-- **Context:** process we find that x2 = 0.0100010100111 . . . , x3 =
+```text
+x_{2} = 0.0100010100111 . . . , x_{3} =
+```
+
+- **Source transcription:** `x2 = 0.0100010100111..., x3 =`
+- **Context:** process we find that x2 = 0.0100010100111..., x3 =
 - **Transcription note:** expression appears truncated
 
 ### F51. equation-or-identity · PDF p.519 · `high`
 
 $$
-x_{10} = 0.00111 . . . and x^{′}
+x_{10} = 0.00111... \text{and} x^{\\text{prime}}
 $$
 
-- **Source transcription:** `x10 = 0.00111 . . . and x′`
-- **Context:** 0, then their respective eleventh digits have shifted leftwards and become the first digits 10= 0.10110 . . . . These two numbers differ by almost1
+- **Source transcription:** `x10 = 0.00111... and x′`
+- **Context:** 0, then their respective eleventh digits have shifted leftwards and become the first digits 10= 0.10110.... These two numbers differ by almost1
 - **Transcription note:** clean mathematical typography
 
 ### F52. equation-or-identity · PDF p.519 · `high`
 
-$$
-=_{10} 0.10110 . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `10= 0.10110 . . .`
-- **Context:** its have shifted leftwards and become the first digits of x10 = 0.00111 . . . and x′ numbers differ by almost1 2, so they are not at all close.
+```text
+=_{10} 0.10110 . . .
+```
+
+- **Source transcription:** `10= 0.10110...`
+- **Context:** its have shifted leftwards and become the first digits of x10 = 0.00111... and x′ numbers differ by almost1 2, so they are not at all close.
 - **Transcription note:** clean mathematical typography
 
 ### F53. mathematical-expression · PDF p.520 · `high`
@@ -1535,9 +1554,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(x) =
-$$
+```
 
 - **Source transcription:** `F(x) =`
 - **Context:** tem given by the real quadratic polynomial F(x) =
@@ -1555,9 +1576,11 @@ $$
 
 ### F57. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y = -4x +
-$$
+```
 
 - **Source transcription:** `y = -4x +`
 - **Context:** y = -4x + 2. How could we describe the system in
@@ -1569,15 +1592,17 @@ $$
 to -4F(x)- +16 2x( = -1 -16x)x( +1 2 - ===x) y ( y 16 +- = -_{2}x4 2. But-x^{2} +2-4.x 216+)_{2}x2 changes +-2 2 F(x)
 $$
 
-- **Source transcription:** `to -4F(x)- +16 2x( = -1 -16x)x( +1 2 - ===x) y ( y 16 +- = -2x4 2. But-x2 +2-4.x 216+)2x2 changes +-2 2 F(x)`
+- **Source transcription:** `to -4F(x)- +16 2x(= -1 -16x)x(+1 2 - ===x) y (y 16 +- = -2x4 2. But-x2 +2-4.x 216+)2x2 changes +-2 2 F(x)`
 - **Context:** terms of y? Well, if we apply F, then we change x to of each system in the family, but also the structure of a arbitrarily close to a0 for which the corresponding system has a different qualitative behavior.
 - **Transcription note:** clean mathematical typography
 
 ### F59. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Q(y) = y^{2} -
-$$
+```
 
 - **Source transcription:** `Q(y) = y2-`
 - **Context:** to y, namely Q(y) = y2-2. Since the change of vari-
@@ -1585,9 +1610,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.520 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -4x +
-$$
+```
 
 - **Source transcription:** `-4x +`
 - **Context:** ables from x to -4x + 2 is continuous and invertible,
@@ -1605,9 +1632,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y_{k} = -4x_{k}+
-$$
+```
 
 - **Source transcription:** `yk = -4xk+`
 - **Context:** under Q. That is, for every k we have yk = -4xk+2. The
@@ -1625,9 +1654,11 @@ $$
 
 ### F64. mathematical-expression · PDF p.521 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, 2\pi )
-$$
+```
 
 - **Source transcription:** `[0, 2π)`
 - **Context:** lie in the interval [0, 2π). When we square this number,
@@ -1666,11 +1697,11 @@ $$
 ### F68. equation-or-identity · PDF p.521 · `high`
 
 $$
-P_{′}(z)= zP^{′}(z) -P(z)
+P_{\\text{prime}}(z)= zP^{\\text{prime}}(z) -P(z)
 $$
 
 - **Source transcription:** `P′(z)= zP ′(z) -P(z)`
-- **Context:** sponding Newton function NP is a rational function, given by the formula NP(z) = z -P(z) .
+- **Context:** sponding Newton function NP is a rational function, given by the formula NP(z) = z -P(z).
 - **Transcription note:** clean mathematical typography
 
 ### F69. equation-or-identity · PDF p.521 · `high`
@@ -1680,7 +1711,7 @@ N_{P}(z) = z -P(z)
 $$
 
 - **Source transcription:** `NP(z) = z -P(z)`
-- **Context:** given by the formula P′(z)= zP ′(z) -P(z) . P′(z)
+- **Context:** given by the formula P′(z)= zP ′(z) -P(z). P′(z)
 - **Transcription note:** clean mathematical typography
 
 ### F70. mathematical-expression · PDF p.521 · `medium`
@@ -1696,18 +1727,20 @@ $$
 ### F71. mathematical-expression · PDF p.521 · `high`
 
 $$
-P^{′}(z)
+P^{\\text{prime}}(z)
 $$
 
 - **Source transcription:** `P′(z)`
-- **Context:** NP(z) = z -P(z) . To apply Newton’s method, one iterates this rational function.
+- **Context:** NP(z) = z -P(z). To apply Newton’s method, one iterates this rational function.
 - **Transcription note:** clean mathematical typography
 
 ### F72. equation-or-identity · PDF p.521 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Q_{0}(0) =
-$$
+```
 
 - **Source transcription:** `Q0(0) =`
 - **Context:** asymptotically stable fixed point, Q0(0) = 0. For any
@@ -1715,9 +1748,11 @@ $$
 
 ### F73. mathematical-expression · PDF p.521 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |z_{k}|
-$$
+```
 
 - **Source transcription:** `|zk|`
 - **Context:** unit circle the distance |zk| between the iterates zk and
@@ -1735,9 +1770,11 @@ $$
 
 ### F75. equation-or-identity · PDF p.521 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta _{0}^{k} = \theta _{0}(
-$$
+```
 
 - **Source transcription:** `kθ0 = θ0(`
 - **Context:** odic with period k, we must have 2kθ0 = θ0(mod 1):
@@ -1815,9 +1852,11 @@ $$
 
 ### F83. mathematical-expression · PDF p.521 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, 1)
-$$
+```
 
 - **Source transcription:** `[0, 1)`
 - **Context:** back into the interval [0, 1).) The points of period 4
@@ -1825,9 +1864,11 @@ $$
 
 ### F84. equation-or-identity · PDF p.521 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{15} 1
-$$
+```
 
 - **Source transcription:** `15= 1`
 - **Context:** 15= 1
@@ -1835,9 +1876,11 @@ $$
 
 ### F85. equation-or-identity · PDF p.521 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{15} 2
-$$
+```
 
 - **Source transcription:** `15= 2`
 - **Context:** 15= 2
@@ -1856,7 +1899,7 @@ $$
 ### F87. definition · PDF p.522 · `high`
 
 $$
-\rho = (F^{k})^{′}(z_{0})
+\rho = (F^{k})^{\\text{prime}}(z_{0})
 $$
 
 - **Source transcription:** `ρ = (Fk)′(z0)`
@@ -1876,7 +1919,7 @@ $$
 ### F89. equation-or-identity · PDF p.522 · `high`
 
 $$
-(F^{k})^{′}(z_{0}) =^{k - 1}
+(F^{k})^{\\text{prime}}(z_{0}) =^{k - 1}
 $$
 
 - **Source transcription:** `(Fk)′(z0) =k-1`
@@ -1886,7 +1929,7 @@ $$
 ### F90. equation-or-identity · PDF p.522 · `high`
 
 $$
-F_{j = 0}^{′}(z_{j})
+F_{j = 0}^{\\text{prime}}(z_{j})
 $$
 
 - **Source transcription:** `j=0F′(zj)`
@@ -1895,9 +1938,11 @@ $$
 
 ### F91. equation-or-identity · PDF p.522 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (F^{k})^{′}(z_{0}) =
-$$
+```
 
 - **Source transcription:** `(Fk)′(z0) =`
 - **Context:** is zero): if (Fk)′(z0) = 0, then at least one F′(zj) must
@@ -1906,7 +1951,7 @@ $$
 ### F92. mathematical-expression · PDF p.522 · `high`
 
 $$
-F^{′}(z_{j})
+F^{\\text{prime}}(z_{j})
 $$
 
 - **Source transcription:** `F′(zj)`
@@ -1916,11 +1961,11 @@ $$
 ### F93. equation-or-identity · PDF p.522 · `high`
 
 $$
-\theta _{0} = 0.0100011011000001010011100101110111 . . . ,
+\theta _{0} = 0.0100011011000001010011100101110111...,
 $$
 
-- **Source transcription:** `θ0 = 0.0100011011000001010011100101110111 . . . ,`
-- **Context:** θ0 = 0.0100011011000001010011100101110111 . . . ,
+- **Source transcription:** `θ0 = 0.0100011011000001010011100101110111...,`
+- **Context:** θ0 = 0.0100011011000001010011100101110111...,
 - **Transcription note:** clean mathematical typography
 
 ### F94. equation-or-identity · PDF p.522 · `high`
@@ -1946,7 +1991,7 @@ $$
 ### F96. definition · PDF p.522 · `high`
 
 $$
-F^{′}(z_{0})
+F^{\\text{prime}}(z_{0})
 $$
 
 - **Source transcription:** `F′(z0)`
@@ -1966,7 +2011,7 @@ $$
 ### F98. equation-or-identity · PDF p.522 · `high`
 
 $$
-F(z_{0}) + F^{′}(z_{0})(z -z_{0}) = z_{0} + \rho (z -z_{0})
+F(z_{0}) + F^{\\text{prime}}(z_{0})(z -z_{0}) = z_{0} + \rho (z -z_{0})
 $$
 
 - **Source transcription:** `F(z0) + F′(z0)(z -z0) = z0 + ρ(z -z0)`
@@ -2025,9 +2070,11 @@ $$
 
 ### F104. equation-or-identity · PDF p.522 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\rho | =
-$$
+```
 
 - **Source transcription:** `|ρ| =`
 - **Context:** repelling. Finally, if |ρ| = 1, then one says that z0 is
@@ -2055,9 +2102,11 @@ $$
 
 ### F107. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 0 \mapsto c \mapsto c^{2} + c \mapsto (c^{2} + c)^{2} + c =
-$$
+```
 
 - **Source transcription:** `0 ↦c ↦c2+ c ↦(c2+ c)2+ c =`
 - **Context:** that has positive imaginary part. This corresponds to one of the three possible c values for which the critical orbit The critical orbit is marked with three white dots inside the filled Julia set: 0 in the black, c0 in the light gray, and c2
@@ -2106,7 +2155,7 @@ $$
 ### F112. definition · PDF p.523 · `high`
 
 $$
-P(z) = z^{2} + 1, then 1/P(1/z) = z^{2}/(z^{2} + 1). If P
+P(z) = z^{2} + 1, \text{then} 1/P(1/z) = z^{2}/(z^{2} + 1). \text{if} P
 $$
 
 - **Source transcription:** `P(z) = z2+ 1, then 1/P(1/z) = z2/(z2+ 1). If P`
@@ -2115,9 +2164,11 @@ $$
 
 ### F113. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +_{1} x\frac{2}{2}+ x\frac{2}{3}= 1}
-$$
+```
 
 - **Source transcription:** `1+ x22+ x32= 1}`
 - **Context:** complex plane with the Riemann sphere. This is simply the unit sphere {(x1, x2, x3) : x2 in three-dimensional space. Given a number z in the complex plane, the straight line joining z to the north
@@ -2125,9 +2176,11 @@ $$
 
 ### F114. mathematical-expression · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {(x_{1}, x_{2}, x_{3}) : x^{2}
-$$
+```
 
 - **Source transcription:** `{(x1, x2, x3) : x2`
 - **Context:** ply the unit sphere {(x1, x2, x3) : x2
@@ -2135,9 +2188,11 @@ $$
 
 ### F115. mathematical-expression · PDF p.523 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F : \mathbb{C}^ \to \mathbb{C}^
-$$
+```
 
 - **Source transcription:** `F : C^ →C^`
 - **Context:** expressed by the following fact: a function F : C^ →C^
@@ -2155,9 +2210,11 @@ $$
 
 ### F117. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(\infty ) = \infty =
-$$
+```
 
 - **Source transcription:** `F(∞) = ∞=`
 - **Context:** polynomials are the ones for which F(∞) = ∞=
@@ -2205,9 +2262,11 @@ $$
 
 ### F122. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 /f(1/0) = 1/f (\infty ) =
-$$
+```
 
 - **Source transcription:** `/f(1/0) = 1/f (∞) =`
 - **Context:** has a fixed point at 0 (since 1/f(1/0) = 1/f (∞) =
@@ -2215,9 +2274,11 @@ $$
 
 ### F123. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1/\infty = 0). When f(z) = z^{2}, g(z)
-$$
+```
 
 - **Source transcription:** `1/∞= 0). When f(z) = z2, g(z)`
 - **Context:** look instead at the function g(z) = 1/f (1/z), which has a fixed point at 0 (since 1/f(1/0) = 1/f (∞) = also a super-attracting fixed point of Q0. IV.
@@ -2265,9 +2326,11 @@ $$
 
 ### F128. mathematical-expression · PDF p.524 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P^{k}(z) \to \infty as k \to \infty . (Here, P^{k}(z)
-$$
+```
 
 - **Source transcription:** `Pk(z) →∞as k →∞. (Here, Pk(z)`
 - **Context:** denoted by AP(∞), consists of all initial points z such repeated applications of Q1/4) to the rationally indifferent fixed point1 result of applying P to z k times.) The complement of
@@ -2276,7 +2339,7 @@ $$
 ### F129. mathematical-expression · PDF p.524 · `high`
 
 $$
-J_{1 / 4} .
+J_{1 / 4}.
 $$
 
 - **Source transcription:** `J1/4.`
@@ -2286,10 +2349,10 @@ $$
 ### F130. definition · PDF p.524 · `high`
 
 $$
-z, P(z), P^{2}(z), P^{3}(z), . . .
+z, P(z), P^{2}(z), P^{3}(z),...
 $$
 
-- **Source transcription:** `z, P(z), P2(z), P3(z), . . .`
+- **Source transcription:** `z, P(z), P2(z), P3(z),...`
 - **Context:** AP(∞) is called the filled Julia set, and is denoted by KP. It can be defined as the set of all points z such that the hard to show that sequences of this kind either tend to ∞or are bounded.)
 - **Transcription note:** clean mathematical typography
 
@@ -2315,9 +2378,11 @@ $$
 
 ### F133. mathematical-expression · PDF p.524 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 5-1)/2
-$$
+```
 
 - **Source transcription:** `5-1)/2`
 - **Context:** 5-1)/2. The corresponding c-value is equal to
@@ -2325,9 +2390,11 @@ $$
 
 ### F134. equation-or-identity · PDF p.524 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \rho _{2} =\rho - e_{1}^{2 \pi i (}
-$$
+```
 
 - **Source transcription:** `ρ2 =ρ - e12πi(`
 - **Context:** around an irrationally indifferent fixed point of multiplier those of P. filled Julia set is the closed unit disk, {z : |z| ⩽1}; the ing the fixed point, the action of Qc can, after a suitable
@@ -2376,7 +2443,7 @@ $$
 ### F139. equation-or-identity · PDF p.524 · `high`
 
 $$
-K_{Q c} = K_{c}, A_{Q c} (\infty ) = A_{c}(\infty ), and J_{Q c} = J_{c}
+K_{Q c} = K_{c}, A_{Q c} (\infty ) = A_{c}(\infty ), \text{and} J_{Q c} = J_{c}
 $$
 
 - **Source transcription:** `KQc = Kc, AQc (∞) = Ac(∞), and JQc = Jc`
@@ -2425,9 +2492,11 @@ $$
 
 ### F144. equation-or-identity · PDF p.525 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(\Omega ) = \Omega = F^{- 1} (\Omega )),
-$$
+```
 
 - **Source transcription:** `F(Ω) = Ω = F-1(Ω)),`
 - **Context:** pletely invariant (that is, F(Ω) = Ω = F-1(Ω)),
@@ -2506,10 +2575,10 @@ $$
 ### F152. equation-or-identity · PDF p.525 · `high`
 
 $$
-p_{12}, where p = 0, 1, . . . , 11.
+p_{12}, \text{where} p = 0, 1,..., 11.
 $$
 
-- **Source transcription:** `12p, where p = 0, 1, . . . , 11.`
+- **Source transcription:** `12p, where p = 0, 1,..., 11.`
 - **Context:** numbers not in K-2 = J-2 = [-2, 2]. The external rays that are drawn have arguments θ = The polynomial Q-2(z) is not topologically equivalent to Q0(w) = w2, but when z is big enough, it
 - **Transcription note:** clean mathematical typography
 
@@ -2566,7 +2635,7 @@ $$
 ### F158. mathematical-expression · PDF p.525 · `high`
 
 $$
-K_{- 2} .
+K_{- 2}.
 $$
 
 - **Source transcription:** `K-2.`
@@ -2615,9 +2684,11 @@ $$
 
 ### F163. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w^{2} -wz + 1 =
-$$
+```
 
 - **Source transcription:** `w2-wz + 1 =`
 - **Context:** w + 1/w, then w2-wz + 1 = 0. Solving this quad-
@@ -2666,11 +2737,11 @@ $$
 ### F168. mathematical-expression · PDF p.526 · `high`
 
 $$
-z, P(z), P^{2}(z), . . .
+z, P(z), P^{2}(z),...
 $$
 
-- **Source transcription:** `z, P(z), P2(z), . . .`
-- **Context:** that the iterates z, P(z), P2(z), . . . tend to infinity. It
+- **Source transcription:** `z, P(z), P2(z),...`
+- **Context:** that the iterates z, P(z), P2(z),... tend to infinity. It
 - **Transcription note:** clean mathematical typography
 
 ### F169. equation-or-identity · PDF p.526 · `high`
@@ -2680,7 +2751,7 @@ $$
 $$
 
 - **Source transcription:** `ϕP(Pk(z)) = ϕP(z)dk ϕP(P(z)) = ϕP(z)dthat`
-- **Context:** that the iterates z, P(z), P2(z), . . . tend to infinity. It interval [-2, 2]. If we always choose the square root function of z is a continuous function (in fact, holomorthe iterates tend to infinity depends not on |z| but
+- **Context:** that the iterates z, P(z), P2(z),... tend to infinity. It interval [-2, 2]. If we always choose the square root function of z is a continuous function (in fact, holomorthe iterates tend to infinity depends not on |z| but
 - **Transcription note:** clean mathematical typography
 
 ### F170. mathematical-expression · PDF p.526 · `medium`
@@ -2695,9 +2766,11 @@ $$
 
 ### F171. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\varphi _{P}(z)|
-$$
+```
 
 - **Source transcription:** `|ϕP(z)|`
 - **Context:** on |ϕP(z)|: the larger the value of |ϕP(z)|, the faster
@@ -2715,9 +2788,11 @@ $$
 
 ### F173. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\varphi _{P}|,
-$$
+```
 
 - **Source transcription:** `|ϕP|,`
 - **Context:** the convergence. For this reason, the level sets of |ϕP|,
@@ -2735,9 +2810,11 @@ $$
 
 ### F175. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g_{P}(z) =
-$$
+```
 
 - **Source transcription:** `gP(z) =`
 - **Context:** tion ϕP itself but at the function gP(z) = log |ϕP(z)|.
@@ -2745,9 +2822,11 @@ $$
 
 ### F176. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\varphi _{P}(z)|.
-$$
+```
 
 - **Source transcription:** `|ϕP(z)|.`
 - **Context:** tion ϕP itself but at the function gP(z) = log |ϕP(z)|.
@@ -2766,7 +2845,7 @@ $$
 ### F178. mathematical-expression · PDF p.526 · `high`
 
 $$
-\psi _{- 2} ,
+\psi _{- 2},
 $$
 
 - **Source transcription:** `ψ-2,`
@@ -2825,9 +2904,11 @@ $$
 
 ### F184. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d^{- k} \log |\varphi _{P}(P^{k}(z))|
-$$
+```
 
 - **Source transcription:** `d-klog |ϕP(Pk(z))|`
 - **Context:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -2835,9 +2916,11 @@ $$
 
 ### F185. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varphi _{P}(P_{k}(z))_{d} \varphi _{P}(P^{k + 1} (z)) =
-$$
+```
 
 - **Source transcription:** `ϕP(Pk(z))d ϕP(Pk+1(z)) =`
 - **Context:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -2845,9 +2928,11 @@ $$
 
 ### F186. equation-or-identity · PDF p.526 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\varphi _{P}(P^{k + 1} (z))| = d \log |\varphi _{P}(P^{k}(z))|,
-$$
+```
 
 - **Source transcription:** `|ϕP(Pk+1(z))| = d log |ϕP(Pk(z))|,`
 - **Context:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -2855,9 +2940,11 @@ $$
 
 ### F187. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g_{P}(P(z)) =
-$$
+```
 
 - **Source transcription:** `gP(P(z)) =`
 - **Context:** by P onto the equipotential of potential gP(P(z)) =
@@ -2875,9 +2962,11 @@ $$
 
 ### F189. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varphi _{c}(Q_{c}(z)) =
-$$
+```
 
 - **Source transcription:** `ϕc(Qc(z)) =`
 - **Context:** that Qc turns into Q0, in the sense that ϕc(Qc(z)) =
@@ -2895,9 +2984,11 @@ $$
 
 ### F191. inequality · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 > 1, then it maps it to {z :
-$$
+```
 
 - **Source transcription:** `> 1, then it maps it to {z :`
 - **Context:** of P. Therefore, if all the critical points of P belong to Potentials
@@ -2905,9 +2996,11 @@ $$
 
 ### F192. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\varphi _{P}(z)| = r}
-$$
+```
 
 - **Source transcription:** `|ϕP(z)| = r}`
 - **Context:** |ϕP(z)| = r}, which is the equipotential of poten-
@@ -2995,9 +3088,11 @@ $$
 
 ### F201. mathematical-expression · PDF p.527 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi _{P}(r
-$$
+```
 
 - **Source transcription:** `ψP(r`
 - **Context:** We say that an external ray lands if ψP(re2πiθ) con-
@@ -3025,9 +3120,11 @@ $$
 
 ### F204. definition · PDF p.528 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |w| \ge 1}
-$$
+```
 
 - **Source transcription:** `|w| ⩾1}`
 - **Context:** extended to a function defined on the larger set {w : M consists of the c-values for which Jc is connected. That is, then we have ψ-2(e2πiθ) = 2 cos(2πθ), which is the
@@ -3045,9 +3142,11 @@ $$
 
 ### F206. mathematical-expression · PDF p.528 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi _{- 2} (
-$$
+```
 
 - **Source transcription:** `ψ-2(`
 - **Context:** then we have ψ-2(e2πiθ) = 2 cos(2πθ), which is the
@@ -3055,9 +3154,11 @@ $$
 
 ### F207. equation-or-identity · PDF p.528 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M = {c \in \mathbb{C} | Q^{k}
-$$
+```
 
 - **Source transcription:** `M = {c ∈C | Qk`
 - **Context:** natural and useful parametrization of the Julia set JP. The Mandelbrot Set M c(0) ↛∞as k →∞}.
@@ -3065,9 +3166,11 @@ $$
 
 ### F208. mathematical-expression · PDF p.528 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{c}0) ↛\infty as k \to \infty }.
-$$
+```
 
 - **Source transcription:** `c(0) ↛∞as k →∞}.`
 - **Context:** The Mandelbrot Set M M = {c ∈C | Qk
@@ -3075,9 +3178,11 @@ $$
 
 ### F209. inequality · PDF p.528 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |w| > 1} to {w : |w| \ge 1}
-$$
+```
 
 - **Source transcription:** `|w| > 1} to {w : |w| ⩾1}`
 - **Context:** Böttcher map has a continuous extension from {w : to M or not. We have therefore made a start toward our goal, but the division of the plane into M and C \ M connected. To understand what this means, imagine a
@@ -3105,9 +3210,11 @@ $$
 
 ### F212. definition · PDF p.529 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G(c) = g_{c}(c) = \log |\Phi _{M} (c)|.
-$$
+```
 
 - **Source transcription:** `G(c) = gc(c) = log |ΦM(c)|.`
 - **Context:** just as we did with the Böttcher map. For instance, we can define a potential G on the complement of the An equipotential is then a level set of ΦM (that is, a set of the form {c ∈C : |ΦM(c)| = r} for some
@@ -3306,11 +3413,11 @@ $$
 ### F232. mathematical-expression · PDF p.530 · `high`
 
 $$
-\rho \frac{-}{H}^{1}(0) and \rho ^{- 1}
+\rho \frac{-}{H}^{1}(0) \text{and} \rho ^{- 1}
 $$
 
 - **Source transcription:** `ρH-1(0) and ρ-1`
-- **Context:** extends continuously to the boundary ∂H of H . The above discussion raises an obvious question: we H(1) are called the center have a good understanding of the hyperbolic com-
+- **Context:** extends continuously to the boundary ∂H of H. The above discussion raises an obvious question: we H(1) are called the center have a good understanding of the hyperbolic com-
 - **Transcription note:** clean mathematical typography
 
 ### F233. mathematical-expression · PDF p.530 · `high`
@@ -3325,9 +3432,11 @@ $$
 
 ### F234. equation-or-identity · PDF p.531 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c = 0).
-$$
+```
 
 - **Source transcription:** `c = 0).`
 - **Context:** the geometry is fractal (except for c = 0).
@@ -3385,9 +3494,11 @@ $$
 
 ### F240. mathematical-expression · PDF p.532 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 is quadratic-like from_{c 0} V_{0}
-$$
+```
 
 - **Source transcription:** `c0is quadratic-like from V0`
 - **Context:** fourth iterate fc0 = Q4 that all points in the half-plane containing ri, i = 1, 2, are therefore attracted to ri under iteration by NP. its image W0. Moreover, there is a neighborhood V0
@@ -3415,9 +3526,11 @@ $$
 
 ### F243. mathematical-expression · PDF p.532 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -_{2}\lambda )(z -\frac{1}{2}+ \lambda )
-$$
+```
 
 - **Source transcription:** `2-λ)(z -12+ λ)`
 - **Context:** onto ∞, provides a change of variables that turns duced into holomorphic dynamics in the early 1980s by 2+λ, 1 2-λ. We can then color the
@@ -3425,9 +3538,11 @@ $$
 
 ### F244. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{\lambda}(z) = (z -1)(z -^{1}
-$$
+```
 
 - **Source transcription:** `Pλ(z) = (z -1)(z -1`
 - **Context:** cient to consider the one-parameter family of polynohoods of c = ˜c. It turns out that the pictures are asymptotically similar, which means that the greater the magcritical point for the corresponding Newton function
@@ -3436,7 +3551,7 @@ $$
 ### F245. mathematical-expression · PDF p.532 · `high`
 
 $$
-+_{2}\lambda , 1
++_{2}\lambda, 1
 $$
 
 - **Source transcription:** `2+λ, 1`
@@ -3455,9 +3570,11 @@ $$
 
 ### F247. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(z) = (z-r_{1})(z-
-$$
+```
 
 - **Source transcription:** `P(z) = (z-r1)(z-`
 - **Context:** polynomials with two distinct roots P(z) = (z-r1)(z-
@@ -3465,9 +3582,11 @@ $$
 
 ### F248. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mu (z) = (z -r_{1})/(z -
-$$
+```
 
 - **Source transcription:** `μ(z) = (z -r1)/(z -`
 - **Context:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2
@@ -3475,9 +3594,11 @@ $$
 
 ### F249. mathematical-expression · PDF p.532 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r_{2})
-$$
+```
 
 - **Source transcription:** `r2)`
 - **Context:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2
@@ -3488,11 +3609,11 @@ $$
 
 ### T1. Theory statement · PDF p.516-533 · `high`
 
-Each body is represented by a single point, namely its center of mass, and the motion is determined by Newton’s universal law of gravitation —also called the inverse square law .
+Each body is represented by a single point, namely its center of mass, and the motion is determined by Newton’s universal law of gravitation —also called the inverse square law.
 
 ### T2. Theory statement · PDF p.516-533 · `high`
 
-Since a unit vector in the direction from r i to r j is ( r j - r i )/ ∥ r j - r i ∥ , we obtain a force of ∑ r j - r i g m i m j ∥ r j - r i ∥ 3 . j ≠ i (There is a cube on the bottom rather than a square in order to compensate for the magnitude of r j - r i .) A solution to the N -body problem is a set of differentiable vector functions ( r 1 (t), . . . , r N (t)) , depending on time t , that satisfy the N differential equations ∑ r j (t) - r i (t) m i r ′′ i (t) = g m i m j ∥ r j (t) - r i (t) ∥ 3 , j ≠ i which result from Newton’s second law, which states that force = mass × acceleration.
+Since a unit vector in the direction from r i to r j is (r j - r i)/ ∥ r j - r i ∥, we obtain a force of ∑ r j - r i g m i m j ∥ r j - r i ∥ 3. j ≠ i (There is a cube on the bottom rather than a square in order to compensate for the magnitude of r j - r i.) A solution to the N -body problem is a set of differentiable vector functions (r 1 (t),..., r N (t)), depending on time t, that satisfy the N differential equations ∑ r j (t) - r i (t) m i r ′′ i (t) = g m i m j ∥ r j (t) - r i (t) ∥ 3, j ≠ i which result from Newton’s second law, which states that force = mass × acceleration.
 
 ### T3. Theory statement · PDF p.516-533 · `medium`
 
@@ -3500,11 +3621,11 @@ This guarantees that the orbit of any x 0 in X is defined for all future times.
 
 ### T4. Formula / identity · PDF p.516-533 · `medium`
 
-Given any polynomial P , the corresponding Newton function N P is a rational function, given by the formula P ′ (z) = zP ′ (z) - P(z) N P (z) = z - P(z) P ′ (z) To apply Newton’s method, one iterates this rational function.
+Given any polynomial P, the corresponding Newton function N P is a rational function, given by the formula P ′ (z) = zP ′ (z) - P(z) N P (z) = z - P(z) P ′ (z) To apply Newton’s method, one iterates this rational function.
 
 ### T5. Formula / identity · PDF p.516-533 · `medium`
 
-This formula also implies that a super-attracting periodic orbit must contain a critical point (that is, a point where the derivative of F is zero): if (F k ) ′ (z 0 ) = 0, then at least one F ′ (z j ) must be 0.
+This formula also implies that a super-attracting periodic orbit must contain a critical point (that is, a point where the derivative of F is zero): if (F k) ′ (z 0) = 0, then at least one F ′ (z j) must be 0.
 
 ### T6. Theory statement · PDF p.516-533 · `medium`
 
@@ -3512,15 +3633,15 @@ Dynamics 2.5 Julia Sets of Polynomials It can be shown that the only invertible 
 
 ### T7. Formula / identity · PDF p.516-533 · `medium`
 
-Note that all Julia sets J c are symmetric around 0, owing to the symmetry in the formula: Q c ( - z) = Q c (z) , which implies that if a point z belongs to J c , then so does - z .
+Note that all Julia sets J c are symmetric around 0, owing to the symmetry in the formula: Q c (- z) = Q c (z), which implies that if a point z belongs to J c, then so does - z.
 
 ### T8. Theory statement · PDF p.516-533 · `medium`
 
-It can be shown that for one choice | w | < 1 and for the other choice | w | > 1, as long as z does not lie in the interval [ - 2 , 2 ] .
+It can be shown that for one choice | w | < 1 and for the other choice | w | > 1, as long as z does not lie in the interval [- 2, 2].
 
 ### T9. Formula / identity · PDF p.516-533 · `medium`
 
-It follows from the formula ϕ P (P(z)) = ϕ P (z) d that ϕ P (P k (z)) = ϕ P (z) d k .
+It follows from the formula ϕ P (P(z)) = ϕ P (z) d that ϕ P (P k (z)) = ϕ P (z) d k.
 
 ### T10. Theory statement · PDF p.516-533 · `medium`
 
@@ -3528,7 +3649,7 @@ It can be shown that all rational rays land.
 
 ### T11. Formula / identity · PDF p.516-533 · `medium`
 
-If we use the formula ψ - 2 (w) = w + 1 /w , then we have ψ - 2 ( e 2 π i θ ) = 2 cos ( 2 πθ) , which is the landing point of the external ray R - 2 (θ) .
+If we use the formula ψ - 2 (w) = w + 1 /w, then we have ψ - 2 (e 2 π i θ) = 2 cos (2 πθ), which is the landing point of the external ray R - 2 (θ).
 
 ### T12. Conjecture · PDF p.516-533 · `high`
 
@@ -3536,7 +3657,7 @@ The following conjecture expresses a widely held belief, but it is as yet unprov
 
 ### T13. Conjecture · PDF p.516-533 · `high`
 
-The hyperbolicity conjecture can be stated in greater generality for rational functions, where it says that every rational function can be approximated arbitrarily closely by a hyperbolic rational function .
+The hyperbolicity conjecture can be stated in greater generality for rational functions, where it says that every rational function can be approximated arbitrarily closely by a hyperbolic rational function.
 
 ### T14. Conjecture · PDF p.516-533 · `high`
 
@@ -3685,7 +3806,7 @@ To begin with, it is known that it implies the hyperbolicity conjecture.
 - **Occurrences:** 2
 - **Evidence PDF pages:** 516, 520
 > tems are obtained by taking a holomorphic function [I.3 §5.6] f defined on the complex numbers and applying it repeatedly. An important example is when f is a
-> ical systems where the map to be iterated is a holomorphic function [I.3 §5.6] of the complex numbers [I.3 §1.5]. Complex numbers are typically denoted by z .
+> ical systems where the map to be iterated is a holomorphic function [I.3 §5.6] of the complex numbers [I.3 §1.5]. Complex numbers are typically denoted by z.
 
 ### R2. Dimension (III.17)
 
@@ -3702,7 +3823,7 @@ To begin with, it is known that it implies the hyperbolicity conjecture.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-1-5-the-complex-numbers-7e0e4cc`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 520
-> morphic function [I.3 §5.6] of the complex numbers [I.3 §1.5]. Complex numbers are typically denoted by z . In this article, we shall consider iterations of complex
+> morphic function [I.3 §5.6] of the complex numbers [I.3 §1.5]. Complex numbers are typically denoted by z. In this article, we shall consider iterations of complex
 
 ### R4. The Newton-Raphson Method: Recurrence Formulas (II.4 §2.3)
 
@@ -3742,7 +3863,7 @@ To begin with, it is known that it implies the hyperbolicity conjecture.
 - **Graph node:** `section-field-stochastic-processes-5-1-harmonic-functions-c02ddc1`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 526
-> tion . It has the same level sets as | ϕ P (z) | , but has the advantage that it is a harmonic function [IV.24 §5.1]. Clearly, g P is defined whenever ϕ P is defined. But
+> tion. It has the same level sets as | ϕ P (z) |, but has the advantage that it is a harmonic function [IV.24 §5.1]. Clearly, g P is defined whenever ϕ P is defined. But
 
 ### R9. The Three-Body Problem (V.33)
 

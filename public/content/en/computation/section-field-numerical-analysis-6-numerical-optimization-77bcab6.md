@@ -26,14 +26,11 @@ objects:
 - KKT conditions
 - line searches
 - trust regions
-- quasi-Newton meth-
-- ods
-- BFGS for-
-- mula
+- quasi-Newton methods
+- BFGS formula
 - objective function
 - feasible region
-- automatic differen-
-- tiation
+- automatic differentiation
 - vertex
 key_ideas: []
 questions:
@@ -66,14 +63,11 @@ keywords:
 - KKT conditions
 - line searches
 - trust regions
-- quasi-Newton meth-
-- ods
-- BFGS for-
-- mula
+- quasi-Newton methods
+- BFGS formula
 - objective function
 - feasible region
-- automatic differen-
-- tiation
+- automatic differentiation
 - vertex
 source_synopsis_en: ''
 outline: []
@@ -171,7 +165,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Numerical Optimization：complete mathematical theory card
+# Numerical Optimization: complete mathematical theory card
 
 > 中文: **Numerical Optimization**
 
@@ -192,7 +186,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 牛顿法
 - **Evidence:** PDF p.635-637; confidence `medium`
 
-Newton’s method then takes the matrix form x (k + 1 ) = x (k) - (J(x (k) )) - 1 F(x (k) ), which in practice means that to get x (k + 1 ) from x (k) , we solve a linear system of equations: J(x (k) )(x (k + 1 ) - x (k) ) = - F(x (k) ).
+Newton’s method then takes the matrix form x (k + 1) = x (k) - (J(x (k))) - 1 F(x (k)), which in practice means that to get x (k + 1) from x (k), we solve a linear system of equations: J(x (k))(x (k + 1) - x (k)) = - F(x (k)).
 
 ### D2. vertex
 
@@ -204,7 +198,7 @@ Newton’s method then takes the matrix form x (k + 1 ) = x (k) - (J(x (k) )) - 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.635 · `high`
 
@@ -219,7 +213,7 @@ $$
 ### F2. definition · PDF p.635 · `high`
 
 $$
-F^{′}(x^{(k)} )
+F^{\\text{prime}}(x^{(k)} )
 $$
 
 - **Source transcription:** `F′(x(k))`
@@ -228,9 +222,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.635 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{(k + 1 )} :
-$$
+```
 
 - **Source transcription:** `x(k+1):`
 - **Context:** derive a better estimate x(k+1):
@@ -239,7 +235,7 @@ $$
 ### F4. definition · PDF p.635 · `high`
 
 $$
-x^{(k + 1 )} = x^{(k)} -F(x^{(k)} )/F^{′}(x^{(k)} ).
+x^{(k + 1 )} = x^{(k)} -F(x^{(k)} )/F^{\\text{prime}}(x^{(k)} ).
 $$
 
 - **Source transcription:** `x(k+1)= x(k)-F(x(k))/F′(x(k)).`
@@ -299,7 +295,7 @@ $$
 ### F10. mathematical-expression · PDF p.635 · `high`
 
 $$
-x^{(k)} ,
+x^{(k)},
 $$
 
 - **Source transcription:** `x(k),`
@@ -378,9 +374,11 @@ $$
 
 ### F18. matrix · PDF p.635 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H_{ij} (x^{(k)} ) =
-$$
+```
 
 - **Source transcription:** `Hij(x(k)) =`
 - **Context:** Jacobian matrix known as the Hessian of f, with entries ∂2f (x(k)), 1 ⩽i, j ⩽n,
@@ -408,9 +406,11 @@ $$
 
 ### F21. inequality · PDF p.636 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c_{j}(x) =
-$$
+```
 
 - **Source transcription:** `cj(x) =`
 - **Context:** ity constraints cj(x) = 0 and inequality constraints
@@ -451,7 +451,7 @@ $$
 
 ### T1. Formula / identity · PDF p.635-637 · `medium`
 
-An illustration of the urgency of this subject at the time is the fact that in 1970 the optimal rank-two symmetric positivedefinite quasi-Newton updating formula was published independently by no fewer than four different authors, namely Broyden, Fletcher, Goldfarb, and Shanno; their discovery has been known ever since as the BFGS formula .
+An illustration of the urgency of this subject at the time is the fact that in 1970 the optimal rank-two symmetric positivedefinite quasi-Newton updating formula was published independently by no fewer than four different authors, namely Broyden, Fletcher, Goldfarb, and Shanno; their discovery has been known ever since as the BFGS formula.
 
 
 ## Mathematical concept inventory

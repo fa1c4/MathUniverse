@@ -18,8 +18,7 @@ intuition: ''
 objects:
 - Ben Green
 - factorial
-- Mellin trans-
-- form
+- Mellin transform
 - Stirling’s formula
 key_ideas: []
 questions:
@@ -46,8 +45,7 @@ keywords:
 - Analysis
 - Ben Green
 - factorial
-- Mellin trans-
-- form
+- Mellin transform
 - Stirling’s formula
 source_synopsis_en: Gamma Function is presented as a central concept associated with Analysis. The knowledge card records
   its mathematical role, motivating questions, representative structure, and links to neighboring topics.
@@ -190,7 +188,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Gamma Function：complete mathematical theory card
+# The Gamma Function: complete mathematical theory card
 
 > 中文: **伽马函数**
 
@@ -210,7 +208,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.236 · `high`
 
@@ -219,7 +217,7 @@ $$
 $$
 
 - **Source transcription:** `Γ (s) =xs-1e-xdx,`
-- **Context:** texts, is n .) From this definition, it might appear to be ∞ (1)
+- **Context:** texts, is n.) From this definition, it might appear to be ∞ (1)
 - **Transcription note:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.236 · `high`
@@ -244,9 +242,11 @@ $$
 
 ### F4. inequality · PDF p.236 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (s) \le -
-$$
+```
 
 - **Source transcription:** `(s) ⩽-`
 - **Context:** our attention to values of s with -2 < Re(s) ⩽-1, and
@@ -274,22 +274,26 @@ $$
 
 ### F7. definition · PDF p.236 · `medium`
 
-$$
-, -1, -2, . . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, -1, -2, . . . .`
-- **Context:** not hard to see that Γ , as we have defined it, has simple it is perhaps also intended to convey some alarm at the rapidity with which n! grows. An obsolete nota- There are in fact many functions that share the use-
+```text
+, -1, -2, . . . .
+```
+
+- **Source transcription:** `, -1, -2,....`
+- **Context:** not hard to see that Γ, as we have defined it, has simple it is perhaps also intended to convey some alarm at the rapidity with which n! grows. An obsolete nota- There are in fact many functions that share the use-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F8. equation-or-identity · PDF p.236 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (2\pi s) =
-$$
+```
 
 - **Source transcription:** `(2πs) =`
-- **Context:** ful properties of Γ . (For instance, because cos(2πs) =
+- **Context:** ful properties of Γ. (For instance, because cos(2πs) =
 - **Transcription note:** expression appears truncated
 
 ### F9. mathematical-expression · PDF p.236 · `high`
@@ -304,9 +308,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.236 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (2\pi n) =
-$$
+```
 
 - **Source transcription:** `(2πn) =`
 - **Context:** cos(2π(s + 1)) for any s, and cos(2πn) = 1 for every
@@ -335,18 +341,20 @@ $$
 ### F13. definition · PDF p.237 · `high`
 
 $$
-F(s) = (s-1)F(s-1) and F(n) = (n-1)
+F(s) = (s-1)F(s-1) \text{and} F(n) = (n-1)
 $$
 
 - **Source transcription:** `F(s) = (s-1)F(s-1) and F(n) = (n-1)`
-- **Context:** integer n, the function F(s) = Γ (s) cos(2πs) also has Nevertheless, for a variety of reasons, the function Γ , as we have defined it, is the most natural meromorphic
+- **Context:** integer n, the function F(s) = Γ (s) cos(2πs) also has Nevertheless, for a variety of reasons, the function Γ, as we have defined it, is the most natural meromorphic
 - **Transcription note:** clean mathematical typography
 
 ### F14. equation-or-identity · PDF p.237 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(n) = (n-1)!.)
-$$
+```
 
 - **Source transcription:** `F(n) = (n-1)!.)`
 - **Context:** the property F(s) = (s-1)F(s-1) and F(n) = (n-1)!.)
@@ -355,7 +363,7 @@ $$
 ### F15. equation-or-identity · PDF p.237 · `high`
 
 $$
-\zeta (s) = (1 -p^{- s} )^{- 1} ,
+\zeta (s) = (1 -p^{- s} )^{- 1},
 $$
 
 - **Source transcription:** `ζ(s) =(1 -p-s)-1,`
@@ -395,28 +403,30 @@ $$
 ### F19. equation-or-identity · PDF p.237 · `high`
 
 $$
-f (x + 1) = xf(x), f(1) = 1, and \log f
+f (x + 1) = xf(x), f(1) = 1, \text{and} \log f
 $$
 
 - **Source transcription:** `f (x + 1) = xf(x), f(1) = 1, and log f`
-- **Context:** interpolation of the factorial function to all positive real values. In fact, if f : (0, ∞) →(0, ∞) is such that There are many interesting formulas involving Γ , such as Γ (s)Γ (1 -s) = π/ sin(πs). There is also the
+- **Context:** interpolation of the factorial function to all positive real values. In fact, if f : (0, ∞) →(0, ∞) is such that There are many interesting formulas involving Γ, such as Γ (s)Γ (1 -s) = π/ sin(πs). There is also the
 - **Transcription note:** clean mathematical typography
 
 ### F20. equation-or-identity · PDF p.237 · `high`
 
 $$
-f = Γ .
+f = Γ.
 $$
 
-- **Source transcription:** `f = Γ .`
-- **Context:** interpolation of the factorial function to all positive real values. In fact, if f : (0, ∞) →(0, ∞) is such that There are many interesting formulas involving Γ , such as Γ (s)Γ (1 -s) = π/ sin(πs). There is also the
+- **Source transcription:** `f = Γ.`
+- **Context:** interpolation of the factorial function to all positive real values. In fact, if f : (0, ∞) →(0, ∞) is such that There are many interesting formulas involving Γ, such as Γ (s)Γ (1 -s) = π/ sin(πs). There is also the
 - **Transcription note:** clean mathematical typography
 
 ### F21. mathematical-expression · PDF p.237 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n -1)
-$$
+```
 
 - **Source transcription:** `n -1)`
 - **Context:** which tells us that log(n!) is about n(log n -1). Stir-
@@ -429,14 +439,16 @@ $$
 $$
 
 - **Source transcription:** `Γ (s)Γ (1 -s) = π/ sin(πs)`
-- **Context:** f = Γ . There are many interesting formulas involving Γ , lent to the fact that the area under the “normal distri- √
+- **Context:** f = Γ. There are many interesting formulas involving Γ, lent to the fact that the area under the “normal distri- √
 - **Transcription note:** clean mathematical typography
 
 ### F23. equation-or-identity · PDF p.237 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{2} = \sqrt{}\pi
-$$
+```
 
 - **Source transcription:** `2) = √π`
 - **Context:** 2) = √π, which is essentially equiva-
@@ -444,19 +456,23 @@ $$
 
 ### F24. mathematical-expression · PDF p.237 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Γ (^{1}
-$$
+```
 
 - **Source transcription:** `Γ (1`
-- **Context:** f = Γ . There are many interesting formulas involving Γ , lent to the fact that the area under the “normal distri- √
+- **Context:** f = Γ. There are many interesting formulas involving Γ, lent to the fact that the area under the “normal distri- √
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F25. mathematical-expression · PDF p.237 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2\pi )e^{- x 2 / 2}
-$$
+```
 
 - **Source transcription:** `2π)e-x2/2`
 - **Context:** lent to the fact that the area under the “normal distri- √ bution curve” h(x) = (1/ seen by making the substitution x = u2/2 in (1)). A
@@ -464,9 +480,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.237 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h(x) = (1/
-$$
+```
 
 - **Source transcription:** `h(x) = (1/`
 - **Context:** √ 2π)e-x2/2is 1 (this can be seen by making the substitution x = u2/2 in (1)). A very important result concerning Γ is the Weierstrass
@@ -494,9 +512,11 @@ $$
 
 ### F29. mathematical-expression · PDF p.237 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{2} \log z -z + 1
-$$
+```
 
 - **Source transcription:** `2) log z -z + 1`
 - **Context:** Stirling’s formula states that log Γ (z) = (z -1 2log 2π + E, where the error E is at most C(δ)/|z|. Here, C(δ)
@@ -504,9 +524,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.237 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Γ (z) = (z -^{1}
-$$
+```
 
 - **Source transcription:** `Γ (z) = (z -1`
 - **Context:** from the negative real axis, where the poles are.) Then Stirling’s formula states that 2) log z -z + 1 2log 2π + E,
@@ -554,9 +576,11 @@ $$
 
 ### F35. mathematical-expression · PDF p.237 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 C(\delta )/|z|
-$$
+```
 
 - **Source transcription:** `C(δ)/|z|`
 - **Context:** where the error E is at most C(δ)/|z|. Here, C(δ)
@@ -579,7 +603,7 @@ n-\log n
 $$
 
 - **Source transcription:** `n-log n`
-- **Context:** 2+ · · · + 1 1 +1 . γ = lim
+- **Context:** 2+ · · · + 1 1 +1. γ = lim
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F38. limit · PDF p.237 · `high`
@@ -589,7 +613,7 @@ $$
 $$
 
 - **Source transcription:** `γ = limn→∞`
-- **Context:** n-log n . This formula makes it clear that Γ never vanishes, and that it has simple poles at 0 and the negative integers.
+- **Context:** n-log n. This formula makes it clear that Γ never vanishes, and that it has simple poles at 0 and the negative integers.
 - **Transcription note:** clean mathematical typography
 
 ### F39. inequality · PDF p.237 · `high`
@@ -605,7 +629,7 @@ $$
 ### F40. inequality · PDF p.237 · `high`
 
 $$
-|Γ (\sigma + it)| \le C(\alpha , \beta )|t|^{\beta - 1} e^{- \pi | t | / 2}
+|Γ (\sigma + it)| \le C(\alpha, \beta )|t|^{\beta - 1} e^{- \pi | t | / 2}
 $$
 
 - **Source transcription:** `|Γ (σ + it)| ⩽C(α, β)|t|β-1e-π|t|/2`
@@ -624,9 +648,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.237 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** form of the unarguably natural function f(x) = e-x.
@@ -677,7 +703,7 @@ $$
 
 ### T1. Formula / identity · PDF p.236-237 · `medium`
 
-But the second one is simply the formula for Γ (s - 1 ) , so we have shown that Γ (s) = (s - 1 )Γ (s - 1 ) , which is just what we need if we want to think of Γ (s) as something like (s - 1 ) !.
+But the second one is simply the formula for Γ (s - 1), so we have shown that Γ (s) = (s - 1)Γ (s - 1), which is just what we need if we want to think of Γ (s) as something like (s - 1)!.
 
 ### T2. Formula / identity · PDF p.236-237 · `medium`
 
@@ -685,7 +711,7 @@ When the real part of s is negative, the integral does not converge at all, and 
 
 ### T3. Formula / identity · PDF p.236-237 · `medium`
 
-A very important result concerning Γ is the Weierstrass product expansion, which states that ∞ 1 + z Γ (z) = z e γz e - z/n n n = 1 for all complex z , where γ is Euler’s constant: 2 + · · · + 1 1 + 1 n - log n . γ = lim n →∞ This formula makes it clear that Γ never vanishes, and that it has simple poles at 0 and the negative integers.
+A very important result concerning Γ is the Weierstrass product expansion, which states that ∞ 1 + z Γ (z) = z e γz e - z/n n n = 1 for all complex z, where γ is Euler’s constant: 2 + · · · + 1 1 + 1 n - log n. γ = lim n →∞ This formula makes it clear that Γ never vanishes, and that it has simple poles at 0 and the negative integers.
 
 ### T4. Formula / identity · PDF p.236-237 · `medium`
 
@@ -697,7 +723,7 @@ Stirling’s formula is a sharper version of this crude estimate.
 
 ### T6. Formula / identity · PDF p.236-237 · `medium`
 
-(This second condition keeps z away from the negative real axis, where the poles are.) Then Stirling’s formula states that log Γ (z) = (z - 1 2 ) log z - z + 1 2 log 2 π + E, where the error E is at most C(δ)/ | z | .
+(This second condition keeps z away from the negative real axis, where the poles are.) Then Stirling’s formula states that log Γ (z) = (z - 1 2) log z - z + 1 2 log 2 π + E, where the error E is at most C(δ)/ | z |.
 
 
 ## Mathematical concept inventory
@@ -716,7 +742,7 @@ Stirling’s formula is a sharper version of this crude estimate.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 236
-> real part of s ) is positive. Moreover, it defines a holomorphic function [I.3 §5.6] in that region. When the real part of s is negative, the integral does not converge
+> real part of s) is positive. Moreover, it defines a holomorphic function [I.3 §5.6] in that region. When the real part of s is negative, the integral does not converge
 
 ### R2. The Fourier Transform (III.27)
 
@@ -724,7 +750,7 @@ Stirling’s formula is a sharper version of this crude estimate.
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 237
-> The Mellin transform is a type of fourier transform [III.27], but it is defined for functions on the group ( R + , × ) rather than ( R , + ) (which is the habitat of the
+> The Mellin transform is a type of fourier transform [III.27], but it is defined for functions on the group (R +, ×) rather than (R, +) (which is the habitat of the
 
 ### R3. Analytic Number Theory (IV.2)
 
@@ -740,7 +766,7 @@ Stirling’s formula is a sharper version of this crude estimate.
 - **Graph node:** `section-field-analytic-number-theory-3-the-analysis-in-analytic-number-theory-2e2ebee`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 237
-> text is in the functional equation for the riemann zeta function [IV.2 §3], namely, Ξ(s) = Ξ( 1 - s),
+> text is in the functional equation for the riemann zeta function [IV.2 §3], namely, Ξ(s) = Ξ(1 - s),
 
 ### R5. The Riemann-Roch Theorem (V.31)
 
@@ -748,7 +774,7 @@ Stirling’s formula is a sharper version of this crude estimate.
 - **Graph node:** `result-riemann-roch`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 236
-> permissible, however, if all we require of Γ is that it should be meromorphic [V.31], because meromorphic functions are allowed to take the “value” ∞ . Indeed, it is
+> permissible, however, if all we require of Γ is that it should be meromorphic [V.31], because meromorphic functions are allowed to take the “value” ∞. Indeed, it is
 
 
 ## Verification boundary

@@ -136,7 +136,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.461 · `high`
 
@@ -151,21 +151,21 @@ $$
 ### F2. mathematical-expression · PDF p.461 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . ) to (a_{2}, a_{3}, a_{4}, . . . )
+(a_{1}, a_{2}, a_{3},... ) to (a_{2}, a_{3}, a_{4},... )
 $$
 
-- **原始转写:** `(a1, a2, a3, . . . ) to (a2, a3, a4, . . . )`
-- **英文上下文:** the group consisting of all infinite sequences of integers (under pointwise addition), since the function that homomorphism that contains (1, 0, 0, . . . ) in its kernel. But is there a finitely presented example? The answer
+- **原始转写:** `(a1, a2, a3,...) to (a2, a3, a4,...)`
+- **英文上下文:** the group consisting of all infinite sequences of integers (under pointwise addition), since the function that homomorphism that contains (1, 0, 0,...) in its kernel. But is there a finitely presented example? The answer
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.461 · `medium`
 
 $$
-(1, 0, 0, . . . )
+(1, 0, 0,... )
 $$
 
-- **原始转写:** `(1, 0, 0, . . . )`
-- **英文上下文:** homomorphism that contains (1, 0, 0, . . . ) in its kernel.
+- **原始转写:** `(1, 0, 0,...)`
+- **英文上下文:** homomorphism that contains (1, 0, 0,...) in its kernel.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F4. mathematical-expression · PDF p.461 · `high`
@@ -191,7 +191,7 @@ $$
 ### F6. equation-or-identity · PDF p.462 · `high`
 
 $$
-homomorphism \psi : B \to BB = ⟨a, t | ta^{- p} t^{- 1} a^{p + 1} ⟩. The
+homomorphism \psi : B \to BB = \langle a, t | ta^{- p} t^{- 1} a^{p + 1} \rangle. The
 $$
 
 - **原始转写:** `homomorphism ψ : B → BB = ⟨a, t | ta-pt-1ap+1⟩. The`
@@ -255,7 +255,7 @@ $$
 
 **中文导读：** 这是“An Answer to Hopf’s Question”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The homomorphism ψ : B → B defined by t ↦ t , a ↦ a p is clearly a surjection but its kernel contains, for example, the element c = ata - 1 t - 1 a - 2 tat - 1 a , which does not contain a pinch and is therefore not equal to the identity, by Britton’s lemma.
+> The homomorphism ψ : B → B defined by t ↦ t, a ↦ a p is clearly a surjection but its kernel contains, for example, the element c = ata - 1 t - 1 a - 2 tat - 1 a, which does not contain a pinch and is therefore not equal to the identity, by Britton’s lemma.
 
 ### T2. 引理 · PDF p.461-462 · `medium`
 

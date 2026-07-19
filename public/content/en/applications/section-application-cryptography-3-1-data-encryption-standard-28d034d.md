@@ -19,8 +19,7 @@ summary_en: Within “Mathematics and Cryptography,” this section develops the
 intuition: ''
 objects:
 - Data Encryption Standard
-- Advanced Encryption Stan-
-- dard
+- Advanced Encryption Standard
 - Feistel cipher
 - Rijndael
 - number of what
@@ -48,8 +47,7 @@ keywords:
 - VII.7 §3.1
 - 数学与密码学
 - Mathematics and Cryptography
-- Advanced Encryption Stan-
-- dard
+- Advanced Encryption Standard
 - Feistel cipher
 - Rijndael
 - number of what
@@ -120,7 +118,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Data Encryption Standard：complete mathematical theory card
+# Data Encryption Standard: complete mathematical theory card
 
 > 中文: **Data Encryption Standard**
 
@@ -157,17 +155,17 @@ Given a round that performs the transformation [L, R] → [R ⊕ F(L), L], one c
 
 A number of what are called “modes of use” of DES have been developed.
 
-### D4. ECB (for electronic codebook ) mode
+### D4. ECB (for electronic codebook) mode
 
-- **Chinese term:** ECB ( electronic codebook ) mode
+- **Chinese term:** ECB (electronic codebook) mode
 - **Evidence:** PDF p.912; confidence `high`
 
-Simply using the algorithm to encrypt each 64-bit block of data in turn is called ECB (for electronic codebook ) mode.
+Simply using the algorithm to encrypt each 64-bit block of data in turn is called ECB (for electronic codebook) mode.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.912 · `high`
 
@@ -181,9 +179,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.912 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [R \oplus F(L), L]. (Here R \oplus F(L)
-$$
+```
 
 - **Source transcription:** `[R ⊕F(L), L]. (Here R ⊕F(L)`
 - **Context:** bit sequences to 32-bit sequences. You then replace the ment of F256, the field of order 256. Encryption consists of ten or more rounds (the exact number depending denotes the result of taking the mod-2 sum of R and
@@ -222,7 +222,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Feistel cipher — Feistel 密码** · PDF p.912
 - **Rijndael — Rijndael** · PDF p.912
 - **number of what — 什么的数量** · PDF p.912
-- **ECB (for electronic codebook ) mode — ECB ( electronic codebook ) mode** · PDF p.912
+- **ECB (for electronic codebook) mode — ECB (electronic codebook) mode** · PDF p.912
 
 ## Expanded source cross-references
 

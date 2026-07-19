@@ -164,7 +164,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A Few Remarks about the Theory of Polynomials Central to the theory of polynomials in one variable— and, therefore, particularly to the theory of algebraic numbers—is the general relationship that roots have to coefficients : n n ∑ (X - T i ) = X n + ( - 1 ) j A j (T 1 , T 2 , . . . , T n )X n - j . i = 1 j = 1 The polynomial A j (T 1 , T 2 , . . . , T n ) is homogeneous of degree j (this means that every monomial in it has total degree j ), has integer coefficients, and is symmetric in (i.e., unchanged by any permutation of) the variables T 1 , T 2 , . . . , T n .
+> A Few Remarks about the Theory of Polynomials Central to the theory of polynomials in one variable— and, therefore, particularly to the theory of algebraic numbers—is the general relationship that roots have to coefficients : n n ∑ (X - T i) = X n + (- 1) j A j (T 1, T 2,..., T n)X n - j. i = 1 j = 1 The polynomial A j (T 1, T 2,..., T n) is homogeneous of degree j (this means that every monomial in it has total degree j), has integer coefficients, and is symmetric in (i.e., unchanged by any permutation of) the variables T 1, T 2,..., T n.
 
 ### D2. 根
 
@@ -175,12 +175,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The constant term is given by the product of the roots: A n (T 1 , T 2 , . . . , T n ) = T 1 · T 2 · · · · · T n , which is known as the norm form.
+> The constant term is given by the product of the roots: A n (T 1, T 2,..., T n) = T 1 · T 2 · · · · · T n, which is known as the norm form.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.352 · `high`
 
@@ -195,21 +195,23 @@ $$
 ### F2. mathematical-expression · PDF p.352 · `high`
 
 $$
-(-1)^{j}A_{j}(T_{1}, T_{2}, . . . , T_{n})X^{n - j} .
+(-1)^{j}A_{j}(T_{1}, T_{2},..., T_{n})X^{n - j}.
 $$
 
-- **原始转写:** `(-1)jAj(T1, T2, . . . , Tn)Xn-j.`
+- **原始转写:** `(-1)jAj(T1, T2,..., Tn)Xn-j.`
 - **英文上下文:** (X -Ti) = Xn+ tor space that preserves an integer lattice) satisfies a monic polynomial identity with integer coefficients. i=1
 - **转写说明:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (X -T_{i}) = X^{n} +
-$$
+```
 
 - **原始转写:** `(X -Ti) = Xn+`
-- **英文上下文:** \sum tor space that preserves an integer lattice) satisfies a (-1)jAj(T1, T2, . . . , Tn)Xn-j.
+- **英文上下文:** \sum tor space that preserves an integer lattice) satisfies a (-1)jAj(T1, T2,..., Tn)Xn-j.
 - **转写说明:** expression appears truncated
 
 ### F4. equation-or-identity · PDF p.352 · `high`
@@ -219,7 +221,7 @@ j=1
 $$
 
 - **原始转写:** `j=1`
-- **英文上下文:** monic polynomial identity with integer coefficients. i=1 To see just how useful this remark is for finding poly- The polynomial Aj(T1, T2, . . . , Tn) is homogeneous of
+- **英文上下文:** monic polynomial identity with integer coefficients. i=1 To see just how useful this remark is for finding poly- The polynomial Aj(T1, T2,..., Tn) is homogeneous of
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.352 · `high`
@@ -229,26 +231,26 @@ i=1
 $$
 
 - **原始转写:** `i=1`
-- **英文上下文:** (-1)jAj(T1, T2, . . . , Tn)Xn-j. monic polynomial identity with integer coefficients. j=1 To see just how useful this remark is for finding poly-
+- **英文上下文:** (-1)jAj(T1, T2,..., Tn)Xn-j. monic polynomial identity with integer coefficients. j=1 To see just how useful this remark is for finding poly-
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.352 · `high`
 
 $$
-A_{j}(T_{1}, T_{2}, . . . , T_{n})
+A_{j}(T_{1}, T_{2},..., T_{n})
 $$
 
-- **原始转写:** `Aj(T1, T2, . . . , Tn)`
-- **英文上下文:** The polynomial Aj(T1, T2, . . . , Tn) is homogeneous of
+- **原始转写:** `Aj(T1, T2,..., Tn)`
+- **英文上下文:** The polynomial Aj(T1, T2,..., Tn) is homogeneous of
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.352 · `high`
 
 $$
-A_{n}(T_{1}, T_{2}, . . . , T_{n}) = T_{1} \cdot T_{2} \cdot \cdot \cdot \cdot \cdot T_{n},
+A_{n}(T_{1}, T_{2},..., T_{n}) = T_{1} \cdot T_{2} \cdot \cdot \cdot \cdot \cdot T_{n},
 $$
 
-- **原始转写:** `An(T1, T2, . . . , Tn) = T1 · T2 · · · · · Tn,`
+- **原始转写:** `An(T1, T2,..., Tn) = T1 · T2 · · · · · Tn,`
 - **英文上下文:** roots: beautiful calculation! If, however, you are familiar with linear algebra, then a less painful route is to form the four-dimensional vector space over the rational num-
 - **转写说明:** clean mathematical typography
 
@@ -265,18 +267,20 @@ $$
 ### F9. equation-or-identity · PDF p.352 · `high`
 
 $$
-A_{1}(T_{1}, T_{2}, . . . , T_{n}) = T_{1} + T_{2} + \cdot \cdot \cdot + T_{n},
+A_{1}(T_{1}, T_{2},..., T_{n}) = T_{1} + T_{2} + \cdot \cdot \cdot + T_{n},
 $$
 
-- **原始转写:** `A1(T1, T2, . . . , Tn) = T1 + T2 + · · · + Tn,`
+- **原始转写:** `A1(T1, T2,..., Tn) = T1 + T2 + · · · + Tn,`
 - **英文上下文:** Xn-1is given by the sum of the roots: independent when the scalars are rational). Multiplication by this vector space, and one can compute its character-
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(T) =
-$$
+```
 
 - **原始转写:** `P(T) =`
 - **英文上下文:** that P(T) = 0, and this translates into the statement
@@ -284,9 +288,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A_{2}(T_{1}, T_{2}, T_{3}) = T_{2 1}{T(T_{2} +_{1} + T T_{2}T_{2} +_{3} + T T_{3})_{3 2}T -_{1}(T_{2}
-$$
+```
 
 - **原始转写:** `A2(T1, T2, T3) = T21{T(T2 +1 + T T2T2 +3 + T T3)32T -1(T 2`
 - **英文上下文:** lead us to study, in complete generality, fields of algebraic numbers and rings of algebraic integers. A num- =1 1+ T 2
@@ -294,9 +300,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.352 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +_{1} T\frac{2}{2}+ T\frac{2}{3})}.
-$$
+```
 
 - **原始转写:** `1+ T 22+ T 23)}.`
 - **英文上下文:** 2{(T1 + T2 + T3)2 -(T 2 =1 many algebraic numbers. A standard result tells us that It is of major importance to this theory, and more
@@ -309,7 +317,7 @@ $$
 
 **中文导读：** 这是“A Few Remarks about the Theory of Polynomials”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the equation above shows that T 2 1 + T 2 2 + T 2 3 can be expressed as A 1 (T 1 , T 2 , T 3 ) 2 - 2 A 2 (T 1 , T 2 , T 3 ).
+> For example, the equation above shows that T 2 1 + T 2 2 + T 2 3 can be expressed as A 1 (T 1, T 2, T 3) 2 - 2 A 2 (T 1, T 2, T 3).
 
 
 ## 数学概念清单

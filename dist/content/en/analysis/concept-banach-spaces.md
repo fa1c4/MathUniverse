@@ -22,8 +22,7 @@ objects:
 - normed space
 - close
 - relate
-- trans-
-- lation invariance
+- translation invariance
 - scale correctly
 - uniformly
 - approximates
@@ -62,8 +61,7 @@ keywords:
 - normed space
 - close
 - relate
-- trans-
-- lation invariance
+- translation invariance
 - scale correctly
 - uniformly
 - approximates
@@ -279,7 +277,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Normed Spaces and Banach Spaces：complete mathematical theory card
+# Normed Spaces and Banach Spaces: complete mathematical theory card
 
 > 中文: **赋范空间与巴拿赫空间**
 
@@ -300,28 +298,28 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** norm
 - **Evidence:** PDF p.275-277; confidence `high`
 
-The expression ∥·∥ is called a norm , and ∥ v ∥ is the norm of v .
+The expression ∥·∥ is called a norm, and ∥ v ∥ is the norm of v.
 
 ### D2. space
 
 - **Chinese term:** 空间
 - **Evidence:** PDF p.275-277; confidence `high`
 
-In general, any function ∥·∥ on a vector space V that has properties (i)-(iii) is called a norm on V .
+In general, any function ∥·∥ on a vector space V that has properties (i)-(iii) is called a norm on V.
 
 ### D3. normed space
 
 - **Chinese term:** normed 空间
 - **Evidence:** PDF p.275-277; confidence `high`
 
-A vector space with a norm on it is called a normed space .
+A vector space with a norm on it is called a normed space.
 
 ### D4. space
 
 - **Chinese term:** 空间
 - **Evidence:** PDF p.275-277; confidence `high`
 
-To make the notion of good approximation precise, we introduce a norm on this space: ∥ f ∥ is defined to be the largest value of | f(x) | for any x in the interval (that is, for any x between a and b ).
+To make the notion of good approximation precise, we introduce a norm on this space: ∥ f ∥ is defined to be the largest value of | f(x) | for any x in the interval (that is, for any x between a and b).
 
 ### D5. Definition 5
 
@@ -335,7 +333,7 @@ With this definition, the distance ∥ f - g ∥ between two functions f and g w
 - **Chinese term:** 魏尔斯特拉斯近似定理
 - **Evidence:** PDF p.275-277; confidence `high`
 
-It is not obvious that every continuous function on [a, b] can be uniformly approximated by a polynomial: the statement that it can is called the Weierstrass approximation theorem .
+It is not obvious that every continuous function on [a, b] can be uniformly approximated by a polynomial: the statement that it can is called the Weierstrass approximation theorem.
 
 ### D7. normed space
 
@@ -349,18 +347,20 @@ Again, if we want to make sense of this, we must know what it is for two functio
 - **Chinese term:** normed 空间
 - **Evidence:** PDF p.275-277; confidence `medium`
 
-A complete normed space is known as a Banach space , after the Polish mathematician stefan banach [VI.84], who developed much of the general theory of such spaces.
+A complete normed space is known as a Banach space, after the Polish mathematician stefan banach [VI.84], who developed much of the general theory of such spaces.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.276 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥v∥=
-$$
+```
 
 - **Source transcription:** `∥v∥=`
 - **Context:** (i) For any vector v, ∥v∥⩾0. Moreover, ∥v∥= 0 only
@@ -389,7 +389,7 @@ $$
 ### F4. equation-or-identity · PDF p.276 · `high`
 
 $$
-\lambda , ∥\lambda v∥= |\lambda |∥v∥.
+\lambda, ∥\lambda v∥= |\lambda |∥v∥.
 $$
 
 - **Source transcription:** `λ, ∥λv∥= |λ|∥v∥.`
@@ -412,14 +412,14 @@ $$
 ∥u + v∥== d( d(00, u), u + + v) d( \le 0, v)d(0 = ∥, u)u +∥+ ∥ d(u, uv∥. + v)
 $$
 
-- **Source transcription:** `∥u + v∥== d( d(00, u), u + + v) d( ⩽0, v)d(0 = ∥, u)u +∥+ ∥ d(u, uv∥. + v)`
+- **Source transcription:** `∥u + v∥== d(d(00, u), u + + v) d(⩽0, v)d(0 = ∥, u)u +∥+ ∥ d(u, uv∥. + v)`
 - **Context:** what we have just shown is that d(u, v) = ∥v -u∥. The if v = 0.
 - **Transcription note:** clean mathematical typography
 
 ### F7. definition · PDF p.276 · `high`
 
 $$
-g(x), then P(x) + Q(x)
+g(x), \text{then} P(x) + Q(x)
 $$
 
 - **Source transcription:** `g(x), then P(x) + Q(x)`
@@ -468,9 +468,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.276 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)|
-$$
+```
 
 - **Source transcription:** `|f(x)|`
 - **Context:** value of |f(x)| for any x in the interval (that is, for
@@ -498,9 +500,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.276 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)-g(x)|
-$$
+```
 
 - **Source transcription:** `|f(x)-g(x)|`
 - **Context:** small if and only if |f(x)-g(x)| is small for every x in
@@ -565,7 +569,7 @@ Now a general principle, when putting two structures together (in this case, the
 
 ### T2. Theorem · PDF p.275-277 · `high`
 
-It is not obvious that every continuous function on [a, b] can be uniformly approximated by a polynomial: the statement that it can is called the Weierstrass approximation theorem .
+It is not obvious that every continuous function on [a, b] can be uniformly approximated by a polynomial: the statement that it can is called the Weierstrass approximation theorem.
 
 ### T3. Formula / identity · PDF p.275-277 · `medium`
 
@@ -640,7 +644,7 @@ For most partial differential equations [I.3 §5.4] it is not possible to write 
 - **Graph node:** `concept-metric-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 276
-> The idea of closeness is formally captured by the notion of a metric space [III.56], so the obvious approach is to define a metric d on the vector space V .
+> The idea of closeness is formally captured by the notion of a metric space [III.56], so the obvious approach is to define a metric d on the vector space V.
 
 ### R7. Harmonic Analysis (IV.11)
 

@@ -178,7 +178,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction and Preliminary Considerations：complete mathematical theory card
+# Introduction and Preliminary Considerations: complete mathematical theory card
 
 > 中文: **Introduction and Preliminary Considerations**
 
@@ -214,7 +214,7 @@ However, this litmus test certainly provides a useful criterion—one that we do
 
 ### T2. Theory statement · PDF p.152-154 · `high`
 
-Since the emphasis on the use of logic and reason in constructing an argument was well-entrenched in other spheres of public life in ancient Greece—such as politics, rhetoric, and law—much earlier than the fifth century b.c.e. , it is possible that it is in those domains that the origins of mathematical proof are to be found.
+Since the emphasis on the use of logic and reason in constructing an argument was well-entrenched in other spheres of public life in ancient Greece—such as politics, rhetoric, and law—much earlier than the fifth century b.c.e., it is possible that it is in those domains that the origins of mathematical proof are to be found.
 
 ### T3. Axiom · PDF p.152-154 · `medium`
 

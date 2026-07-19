@@ -124,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Negation：complete mathematical theory card
+# Negation: complete mathematical theory card
 
 > 中文: **Negation**
 
@@ -145,12 +145,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 非
 - **Evidence:** PDF p.38; confidence `high`
 
-The basic idea of negation in mathematics is very simple: there is a symbol, “ ¬ ,” which means “not,” and if P is any mathematical statement, then ¬ P stands for the statement that is true if and only if P is not true.
+The basic idea of negation in mathematics is very simple: there is a symbol, “ ¬,” which means “not,” and if P is any mathematical statement, then ¬ P stands for the statement that is true if and only if P is not true.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.38 · `medium`
 
@@ -184,9 +184,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.38 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \neg (n
-$$
+```
 
 - **Source transcription:** `¬(n`
 - **Context:** is completely unaffected if one uses different letters for (12) ∀n ∈A a and b, as in the reformulation but rather
@@ -195,7 +197,7 @@ $$
 ### F5. mathematical-expression · PDF p.38 · `high`
 
 $$
-(10^{′}) \forall c, d
+(10^{\\text{prime}}) \forall c, d
 $$
 
 - **Source transcription:** `(10′) ∀c, d`
@@ -204,9 +206,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.38 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (13) \neg (\forall n \in A
-$$
+```
 
 - **Source transcription:** `(13) ¬(∀n ∈A`
 - **Context:** (10′) ∀c, d One cannot, however, change m to n without estabn is odd), lishing first that n denotes the same integer as m. A

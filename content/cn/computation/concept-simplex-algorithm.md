@@ -232,7 +232,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The input data of a linear program (LP) consists of two vectors b ∈ R m and c ∈ R n , and an m × n matrix A = (a ij ) .
+> The input data of a linear program (LP) consists of two vectors b ∈ R m and c ∈ R n, and an m × n matrix A = (a ij).
 
 ### D3. 基本 feasible 解
 
@@ -276,12 +276,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The coefficient 1 3 is called a “shadow price,” because it is what we should be willing to pay per unit increase in b 1 .
+> The coefficient 1 3 is called a “shadow price,” because it is what we should be willing to pay per unit increase in b 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.311 · `high`
 
@@ -305,9 +305,11 @@ $$
 
 ### F3. inequality · PDF p.311 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = {x : Ax \le b, x \ge 0}
-$$
+```
 
 - **原始转写:** `= {x : Ax ⩽b, x ⩾0}`
 - **英文上下文:** If the feasible region P = {x : Ax ⩽b, x ⩾0} is
@@ -360,7 +362,7 @@ $$
 $$
 
 - **原始转写:** `+ x5 = 5.`
-- **英文上下文:** = 4, 2x1 -x2 We now have three equations in five variables, so we can set any two of the variables x1, . . . , x5 equal to 0,
+- **英文上下文:** = 4, 2x1 -x2 We now have three equations in five variables, so we can set any two of the variables x1,..., x5 equal to 0,
 - **转写说明:** clean mathematical typography
 
 ### F9. matrix · PDF p.311 · `high`
@@ -416,11 +418,11 @@ $$
 ### F14. inequality · PDF p.311 · `high`
 
 $$
-a_{i 1} x_{1} + \cdot \cdot \cdot + a_{in} x_{n} \le b_{i}, i = 1, . . . , m
+a_{i 1} x_{1} + \cdot \cdot \cdot + a_{in} x_{n} \le b_{i}, i = 1,..., m
 $$
 
-- **原始转写:** `ai1x1 + · · · + ainxn ⩽bi, i = 1, . . . , m`
-- **英文上下文:** negative decision variables, x1, . . . , xn, to maximize the objective function c1x1 + · · · + cnxn, subject to m condiet problem, n = 77 and m = 9. In the following simple example (not a diet problem), n = 2 and m = 3. In
+- **原始转写:** `ai1x1 + · · · + ainxn ⩽bi, i = 1,..., m`
+- **英文上下文:** negative decision variables, x1,..., xn, to maximize the objective function c1x1 + · · · + cnxn, subject to m condiet problem, n = 77 and m = 9. In the following simple example (not a diet problem), n = 2 and m = 3. In
 - **转写说明:** clean mathematical typography
 
 ### F15. equation-or-identity · PDF p.312 · `high`
@@ -565,9 +567,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.312 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{4} = 3, x_{5} =
-$$
+```
 
 - **原始转写:** `x4 = 3, x5 =`
 - **英文上下文:** and x4 = 3, x5 = 6. Increasing x2 as much as pos-
@@ -585,9 +589,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (m = 2n
-$$
+```
 
 - **原始转写:** `(m = 2n`
 - **英文上下文:** (m = 2n faces and diameter n), in which if the algo-
@@ -612,19 +618,19 @@ $$
 
 **中文导读：** 这是“单纯形算法”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The algorithm now stops because, as we require x 3 , x 4 ⩾ 0, the bottom line of dictionary 3 proves that c T x ⩽ 6 for all feasible x .
+> The algorithm now stops because, as we require x 3, x 4 ⩾ 0, the bottom line of dictionary 3 proves that c T x ⩽ 6 for all feasible x.
 
 ### T4. 猜想 · PDF p.311-313 · `high`
 
 **中文导读：** 这是“单纯形算法”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The question of how many steps the simplex algorithm really needs is related to the famous Hirsch conjecture : that for any bounded n -dimensional polytope with m faces, the diameter (defined as the maximum number of edges on the shortest edge-traversing path between any two vertices) is at most m - n .
+> The question of how many steps the simplex algorithm really needs is related to the famous Hirsch conjecture : that for any bounded n -dimensional polytope with m faces, the diameter (defined as the maximum number of edges on the shortest edge-traversing path between any two vertices) is at most m - n.
 
 ### T5. 理论陈述 · PDF p.311-313 · `medium`
 
 **中文导读：** 这是“单纯形算法”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Moreover, Khachian (1979) proved (by analysis of the so-called ellipsoid algorithm ) that linear programs can in principle be solved by an algorithm whose running time grows only polynomially in n .
+> Moreover, Khachian (1979) proved (by analysis of the so-called ellipsoid algorithm) that linear programs can in principle be solved by an algorithm whose running time grows only polynomially in n.
 
 
 ## 数学概念清单

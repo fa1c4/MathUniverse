@@ -105,27 +105,23 @@ keywords:
 - simple
 - triangulation
 - any
-- Euler charac-
-- teristic
+- Euler characteristic
 - Although a surface can be triangulated in many
 - ways, the quantity
 - will be the same for
 - all triangulations
 - If two surfaces are continuous deformations of each
 - other, then they have the same Euler characteristic
-- invari-
-- ant
+- invariant
 - fine
 - genus
 - identification
 - Lagrange’s theorem
 - extending
 - its
-- char-
-- acteristic properties
+- characteristic properties
 - Dimension
-- frac-
-- tional
+- fractional
 - reformulate
 - multiply
 - algebra
@@ -143,8 +139,7 @@ keywords:
 - some
 - elliptic modular function
 - counting argument
-- one-
-- dimensional random walk
+- onedimensional random walk
 - and end
 - three
 - quadric surface
@@ -189,8 +184,7 @@ keywords:
 - typical
 - convex
 - statistical
-- mathe-
-- matical statements
+- mathematical statements
 - subgoals
 - lemmas
 - theorem
@@ -1702,7 +1696,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The General Goals of Mathematical Research：complete mathematical theory card
+# The General Goals of Mathematical Research: complete mathematical theory card
 
 > 中文: **The General Goals of Mathematical Research**
 
@@ -1765,7 +1759,7 @@ The solution, x = 3 ± 2, is given by an explicit expression, but inside that ex
 - **Chinese term:** 方程
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f , are the exception rather than the rule, even when the equations are natural and important.
+A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f, are the exception rather than the rule, even when the equations are natural and important.
 
 ### D8. Dimension
 
@@ -1779,28 +1773,28 @@ This means that the differential equation can be regarded as something like a ma
 - **Chinese term:** 方程
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-The heat equation has the same property: if we define ψ(T) to be ∂ 2 T ∂x 2 + ∂ 2 T ∂y 2 + ∂ 2 T ∂T ∂t - κ , ∂z 2 then ψ is another linear map.
+The heat equation has the same property: if we define ψ(T) to be ∂ 2 T ∂x 2 + ∂ 2 T ∂y 2 + ∂ 2 T ∂T ∂t - κ, ∂z 2 then ψ is another linear map.
 
 ### D10. equations
 
 - **Chinese term:** 方程
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-Such differential equations are called linear , and the link with linear algebra makes them markedly easier to solve.
+Such differential equations are called linear, and the link with linear algebra makes them markedly easier to solve.
 
 ### D11. asymptotic behavior
 
 - **Chinese term:** asymptotic 行为
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-These more qualitative questions concern what is known as asymptotic behavior , and there are techniques for answering some of them even when a solution is not given by a tidy formula.
+These more qualitative questions concern what is known as asymptotic behavior, and there are techniques for answering some of them even when a solution is not given by a tidy formula.
 
 ### D12. is
 
 - **Chinese term:** 是
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-This means that just one positive integer, n , is enough to determine the space completely.
+This means that just one positive integer, n, is enough to determine the space completely.
 
 ### D13. classification
 
@@ -1821,14 +1815,14 @@ This constraint means that the only possibilities for the faces at a vertex are 
 - **Chinese term:** 分类
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-Finite groups, for example, are all “products” of certain basic groups that are called simple . the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
+Finite groups, for example, are all “products” of certain basic groups that are called simple. the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
 
 ### D16. compact orientable surfaces
 
 - **Chinese term:** compact orientable 曲面
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-The sphere and the torus are examples of compact orientable surfaces , which means, roughly speaking, two-dimensional shapes that occupy a finite portion of space and have no boundary.
+The sphere and the torus are examples of compact orientable surfaces, which means, roughly speaking, two-dimensional shapes that occupy a finite portion of space and have no boundary.
 
 ### D17. triangulation
 
@@ -1849,7 +1843,7 @@ The result is called the Euler characteristic of that surface.
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-This means a function φ , the domain of which is the set of all objects of the kind one is studying, with the property that if X and Y are equivalent objects, then φ(X) = φ(Y) .
+This means a function φ, the domain of which is the set of all objects of the kind one is studying, with the property that if X and Y are equivalent objects, then φ(X) = φ(Y).
 
 ### D20. equivalent
 
@@ -1863,7 +1857,7 @@ It is as fine as possible, but unless we have some independent means of specifyi
 - **Chinese term:** compact orientable 曲面
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-To be precise, k is the Euler characteristic of a compact orientable surface if and only if it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2 , 0 , - 2 , - 4 , . . . ), and two compact orientable surfaces with the same Euler characteristic are equivalent.
+To be precise, k is the Euler characteristic of a compact orientable surface if and only if it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2, 0, - 2, - 4,...), and two compact orientable surfaces with the same Euler characteristic are equivalent.
 
 ### D22. genus
 
@@ -1877,7 +1871,7 @@ It is called the genus of the surface, and can be interpreted geometrically as t
 - **Chinese term:** 是
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-(This means multiplication followed by taking the remainder on division by p .
+(This means multiplication followed by taking the remainder on division by p.
 
 ### D24. fine
 
@@ -1919,14 +1913,14 @@ The word “purely” here means that it is not necessary to refer to the manifo
 - **Chinese term:** ideal
 - **Evidence:** PDF p.70-100; confidence `high`
 
-A subset of a ring with that closure property is called an ideal .
+A subset of a ring with that closure property is called an ideal.
 
 ### D30. principal ideal
 
 - **Chinese term:** principal ideal
 - **Evidence:** PDF p.70-100; confidence `high`
 
-If the ideal is of the form (γ) for some number γ , then it is called a principal ideal .
+If the ideal is of the form (γ) for some number γ, then it is called a principal ideal.
 
 ### D31. lattice
 
@@ -1940,14 +1934,14 @@ If the ideal is of the form (γ) for some number γ , then it is called a princi
 - **Chinese term:** 所有
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-(iv) There is a 24 × 24 matrix M with determinant [III.15] equal to 1 such that Λ consists of all integer combinations of the columns of M .
+(iv) There is a 24 × 24 matrix M with determinant [III.15] equal to 1 such that Λ consists of all integer combinations of the columns of M.
 
 ### D33. Monster group
 
 - **Chinese term:** 怪兽群
 - **Evidence:** PDF p.70-100; confidence `high`
 
-Explaining Apparent Coincidences The largest of all the sporadic finite simple groups is called the Monster group .
+Explaining Apparent Coincidences The largest of all the sporadic finite simple groups is called the Monster group.
 
 ### D34. if
 
@@ -1961,42 +1955,42 @@ Now a walk will end at 0 if and only if the number of Rs is equal to the number 
 - **Chinese term:** 与end
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-This means that between the initial R and the final L they give a walk of length 2 (k - 1 ) that starts and ends at 1 and is never less than 1.
+This means that between the initial R and the final L they give a walk of length 2 (k - 1) that starts and ends at 1 and is never less than 1.
 
 ### D36. quadric surface
 
 - **Chinese term:** quadric surface
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-(iii) The number of lines in space that meet a given four lines L 1 , L 2 , L 3 , and L 4 when those four are in “general position.” (This means that they do not have special properties such as two of them being parallel or intersecting each other.) It turns out that for any three such lines, there is a subset of R 3 known as a quadric surface that contains them, and this quadric surface is unique.
+(iii) The number of lines in space that meet a given four lines L 1, L 2, L 3, and L 4 when those four are in “general position.” (This means that they do not have special properties such as two of them being parallel or intersecting each other.) It turns out that for any three such lines, there is a subset of R 3 known as a quadric surface that contains them, and this quadric surface is unique.
 
 ### D37. Schubert calculus
 
 - **Chinese term:** Schubert calculus
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-This question can be generalized very considerably, and answered by means of a technique known as Schubert calculus .
+This question can be generalized very considerably, and answered by means of a technique known as Schubert calculus.
 
 ### D38. partition function
 
 - **Chinese term:** partition 函数
 - **Evidence:** PDF p.70-100; confidence `high`
 
-The function p(n) is called the partition function .
+The function p(n) is called the partition function.
 
 ### D39. lower bound
 
 - **Chinese term:** lower 约束
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-If we succeed, then we call L a lower bound for t and U an upper bound .
+If we succeed, then we call L a lower bound for t and U an upper bound.
 
 ### D40. logarithmic integral
 
 - **Chinese term:** logarithmic integral
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-This would n suggest that π(n) should be about 0 d t/ log t , a function of n that is known as the logarithmic integral of n , or li (n) .
+This would n suggest that π(n) should be about 0 d t/ log t, a function of n that is known as the logarithmic integral of n, or li (n).
 
 ### D41. estimates
 
@@ -2010,14 +2004,14 @@ However, that is by no means the only context in which estimates can be interest
 - **Chinese term:** 极值问题
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-These are called extremal problems .
+These are called extremal problems.
 
 ### D43. the calculus of variations
 
 - **Chinese term:** variations的calculus
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-This problem can be solved by means of a technique known as the calculus of variations .
+This problem can be solved by means of a technique known as the calculus of variations.
 
 ### D44. linear
 
@@ -2031,42 +2025,42 @@ Rather, it means the (linear) way that the average height of the entire curve ch
 - **Chinese term:** catenary
 - **Evidence:** PDF p.70-100; confidence `high`
 
-(It is called a catenary , after the Latin word for chain.) Thus, this is another minimization problem that has been answered exactly.
+(It is called a catenary, after the Latin word for chain.) Thus, this is another minimization problem that has been answered exactly.
 
 ### D46. Euler-Lagrange
 
 - **Chinese term:** Euler-Lagrange
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-If a minimum or maximum exists (which is by no means automatic when one is working with an infinite-dimensional set, so this can be an interesting and important question), the object that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations .
+If a minimum or maximum exists (which is by no means automatic when one is working with an infinite-dimensional set, so this can be an interesting and important question), the object that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations.
 
 ### D47. linear
 
 - **Chinese term:** 线性
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-Bounds of this form are called linear , and for a problem like this are clearly the best one can hope for, since it takes 2 n steps even to read the digits of the two numbers.
+Bounds of this form are called linear, and for a problem like this are clearly the best one can hope for, since it takes 2 n steps even to read the digits of the two numbers.
 
 ### D48. finitely generated
 
 - **Chinese term:** 有限生成地生成
 - **Evidence:** PDF p.70-100; confidence `high`
 
-A group G is called finitely generated if there is some finite set { x 1 , x 2 , . . . , x k } of elements of G such that all the rest can be written as products of elements in that set.
+A group G is called finitely generated if there is some finite set {x 1, x 2,..., x k} of elements of G such that all the rest can be written as products of elements in that set.
 
 ### D49. all
 
 - **Chinese term:** 所有
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-For example, the group SL 2 ( Z ) consists of all 2 × 2 matrices ( a b c d ) such that a , b , c , and d are integers and ad - bc = 1.
+For example, the group SL 2 (Z) consists of all 2 × 2 matrices (a b c d) such that a, b, c, and d are integers and ad - bc = 1.
 
 ### D50. order of
 
 - **Chinese term:** order
 - **Evidence:** PDF p.70-100; confidence `high`
 
-The smallest such power is called the order of x .
+The smallest such power is called the order of x.
 
 ### D51. another
 
@@ -2080,7 +2074,7 @@ Another area of a similar nature is known as mirror symmetry [IV.16].
 - **Chinese term:** convex
 - **Evidence:** PDF p.70-100; confidence `high`
 
-A shape K is called convex if, given any two points x and y in K , the line segment joining x to y lies entirely inside K .
+A shape K is called convex if, given any two points x and y in K, the line segment joining x to y lies entirely inside K.
 
 ### D53. Dimension
 
@@ -2108,7 +2102,7 @@ One cannot always draw sharp distinctions between these kinds of statements, but
 - **Chinese term:** 证明
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-A mathematical statement is established by means of a proof .
+A mathematical statement is established by means of a proof.
 
 ### D57. formalized
 
@@ -2122,7 +2116,7 @@ It took until the late nineteenth and early twentieth centuries for this phenome
 - **Chinese term:** matical statements
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-From a logician’s point of view a proof is a sequence of mathematical statements, each written in a formal language, with the following properties: the first few statements are the initial assumptions, or premises ; each remaining statement in the sequence follows from earlier ones by means of logical rules that are so simple that the deductions are clearly valid (for instance rules such as “if P ∧ Q is true then P is true,” where “ ∧ ” is the logical symbol for “and”); and the final statement in the sequence is the statement that is to be proved.
+From a logician’s point of view a proof is a sequence of mathematical statements, each written in a formal language, with the following properties: the first few statements are the initial assumptions, or premises; each remaining statement in the sequence follows from earlier ones by means of logical rules that are so simple that the deductions are clearly valid (for instance rules such as “if P ∧ Q is true then P is true,” where “ ∧ ” is the logical symbol for “and”); and the final statement in the sequence is the statement that is to be proved.
 
 ### D59. palindromic
 
@@ -2136,7 +2130,7 @@ A number is called palindromic if its representation in base 10 is a palindrome:
 - **Chinese term:** reverse
 - **Evidence:** PDF p.70-100; confidence `medium`
 
-Suppose that, given an integer n , we define r(n) to be the reverse of n —that is, the number obtained if you write n in binary and then reverse its digits.
+Suppose that, given an integer n, we define r(n) to be the reverse of n —that is, the number obtained if you write n in binary and then reverse its digits.
 
 ### D61. palindromic
 
@@ -2148,7 +2142,7 @@ Does this mean that nobody would be interested in a proof that there were infini
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.71 · `high`
 
@@ -2162,9 +2156,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x+3 =
-$$
+```
 
 - **Source transcription:** `x+3 =`
 - **Context:** cally be ones like 2x+3 = 17. To solve simple equations
@@ -2182,9 +2178,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 7 + 3 =
-$$
+```
 
 - **Source transcription:** `× 7 + 3 =`
 - **Context:** that 2 × 7 + 3 = 17. This will obviously be true here,
@@ -2192,9 +2190,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x + 2y =
-$$
+```
 
 - **Source transcription:** `x + 2y =`
 - **Context:** unknowns, the equation 3x + 2y = 14. This equation
@@ -2212,9 +2212,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x + 3y =
-$$
+```
 
 - **Source transcription:** `x + 3y =`
 - **Context:** second equation as well, 5x + 3y = 22, say, and try to
@@ -2253,11 +2255,11 @@ $$
 ### F11. equation-or-identity · PDF p.72 · `high`
 
 $$
-x = 1.4142135 . . .
+x = 1.4142135...
 $$
 
-- **Source transcription:** `x = 1.4142135 . . .`
-- **Context:** satisfactory to say that x = 1.4142135 . . . , since this is
+- **Source transcription:** `x = 1.4142135...`
+- **Context:** satisfactory to say that x = 1.4142135..., since this is
 - **Transcription note:** clean mathematical typography
 
 ### F12. equation-or-identity · PDF p.72 · `high`
@@ -2272,9 +2274,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(c) =
-$$
+```
 
 - **Source transcription:** `f(c) =`
 - **Context:** be a c such that f(c) = 0. This result can be applied
@@ -2282,9 +2286,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = x^{2} -
-$$
+```
 
 - **Source transcription:** `f(x) = x2-`
 - **Context:** to the function f(x) = x2-2, since f(1) = -1 and
@@ -2292,9 +2298,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(1) = -
-$$
+```
 
 - **Source transcription:** `f(1) = -`
 - **Context:** to the function f(x) = x2-2, since f(1) = -1 and
@@ -2302,9 +2310,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(2) =
-$$
+```
 
 - **Source transcription:** `f(2) =`
 - **Context:** f(2) = 2. Therefore, there is some x between 1 and 2
@@ -2312,9 +2322,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}-2 =
-$$
+```
 
 - **Source transcription:** `x2-2 =`
 - **Context:** such that x2-2 = 0, that is, x2= 2. For many purposes,
@@ -2322,9 +2334,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -6x + 7 =
-$$
+```
 
 - **Source transcription:** `x2-6x + 7 =`
 - **Context:** ple, the equation x2-6x + 7 = 0. We could note that
@@ -2332,9 +2346,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -6x +
-$$
+```
 
 - **Source transcription:** `x2-6x +`
 - **Context:** x2-6x + 7 is -1 when x = 4 and 2 when x = 5 and
@@ -2342,9 +2358,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x-3)^{2}-
-$$
+```
 
 - **Source transcription:** `(x-3)2-`
 - **Context:** square, rewriting x2-6x+7 as (x-3)2-2. This allows
@@ -2352,9 +2370,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}-6x+
-$$
+```
 
 - **Source transcription:** `x2-6x+`
 - **Context:** square, rewriting x2-6x+7 as (x-3)2-2. This allows
@@ -2362,9 +2382,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x-3)^{2} =
-$$
+```
 
 - **Source transcription:** `(x-3)2=`
 - **Context:** us to rewrite the equation as (x-3)2= 2, which has the
@@ -2382,9 +2404,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -6x + 7 =
-$$
+```
 
 - **Source transcription:** `x2-6x + 7 =`
 - **Context:** we have a solution of x2-6x + 7 = 0 that lies between
@@ -2392,9 +2416,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -7x + 12 =
-$$
+```
 
 - **Source transcription:** `x2-7x + 12 =`
 - **Context:** such as x2-7x + 12 = 0. More generally, a polynomial
@@ -2422,9 +2448,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.72 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -6x + 7 = 0:
-$$
+```
 
 - **Source transcription:** `x2-6x + 7 = 0:`
 - **Context:** solve the more complicated equation x2-6x + 7 = 0:
@@ -2432,9 +2460,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -2 =
-$$
+```
 
 - **Source transcription:** `x2-2 =`
 - **Context:** tion x2-2 = 0, or equivalently x2= 2. The solution to
@@ -2442,9 +2472,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.73 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 3 =
-$$
+```
 
 - **Source transcription:** `x2+ 3 =`
 - **Context:** equation x2+ 3 = 0 has no solution if x is required
@@ -2452,9 +2484,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.73 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** to be real, but in the complex numbers it has the two √ solutions x = ±i infinitely many solutions if we are looking for x and y
@@ -2547,7 +2581,7 @@ $$
 $$
 
 - **Source transcription:** `∂T∂t-κ`
-- **Context:** ∂x2 + ∂2T ∂y2 + ∂2T , ∂z2
+- **Context:** ∂x2 + ∂2T ∂y2 + ∂2T, ∂z2
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F41. mathematical-expression · PDF p.74 · `high`
@@ -2557,7 +2591,7 @@ $$
 $$
 
 - **Source transcription:** `∂z2`
-- **Context:** ∂t-κ , √ 2π) is the nor-
+- **Context:** ∂t-κ, √ 2π) is the nor-
 - **Transcription note:** clean mathematical typography
 
 ### F42. equation-or-identity · PDF p.74 · `high`
@@ -2577,14 +2611,16 @@ $$
 $$
 
 - **Source transcription:** `∂T∂t= κ`
-- **Context:** ∂y2 + ∂2T ever, in another sense the equation is easy to solve— . all you have to do is integrate the function e-x2. The
+- **Context:** ∂y2 + ∂2T ever, in another sense the equation is easy to solve—. all you have to do is integrate the function e-x2. The
 - **Transcription note:** clean mathematical typography
 
 ### F44. probability · PDF p.74 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A \sin kt +
-$$
+```
 
 - **Source transcription:** `A sin kt +`
 - **Context:** mal distribution [III.71 §5] function. The normal diswhich has the general solution x(t) = tribution is of fundamental importance in probability,
@@ -2592,28 +2628,30 @@ $$
 
 ### F45. mathematical-expression · PDF p.74 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t^{2}) + k^{2}f
-$$
+```
 
 - **Source transcription:** `t2) + k2f`
-- **Context:** (d2f /dt2) + k2f . Then φ is a linear map, in the sense
+- **Context:** (d2f /dt2) + k2f. Then φ is a linear map, in the sense
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F46. equation-or-identity · PDF p.74 · `high`
 
 $$
-\phi (f + g) = \phi (f) + \phi (g) and \phi (af) = a\phi (f)
+\phi (f + g) = \phi (f) + \phi (g) \text{and} \phi (af) = a\phi (f)
 $$
 
 - **Source transcription:** `φ(f + g) = φ(f) + φ(g) and φ(af) = aφ(f)`
-- **Context:** (d2f /dt2) + k2f . Then φ is a linear map, in the sense Sometimes there are ways of proving that solutions exist even if they cannot be easily specified. Then ∂2T
+- **Context:** (d2f /dt2) + k2f. Then φ is a linear map, in the sense Sometimes there are ways of proving that solutions exist even if they cannot be easily specified. Then ∂2T
 - **Transcription note:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.75 · `high`
 
 $$
-(v^{′}, e^{′}, f^{′})
+(v^{\\text{prime}}, e^{\\text{prime}}, f^{\\text{prime}})
 $$
 
 - **Source transcription:** `(v′, e′, f′)`
@@ -2622,9 +2660,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.75 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v to v^{′}, e to e^{′}, and f to f^{′}.)
-$$
+```
 
 - **Source transcription:** `v to v′, e to e′, and f to f′.)`
 - **Context:** polyhedron is regular if for any two flags (v, e, f) and (v′, e′, f′) there is a symmetry of the polyhedron that It is easy to see what the regular polygons are in two dimensions: for every k greater than 2 there is exactly
@@ -2633,20 +2673,20 @@ $$
 ### F49. mathematical-expression · PDF p.75 · `high`
 
 $$
-{0},\mathbb{F},\mathbb{F}^{2},\mathbb{F}^{3},\mathbb{F}^{4}, . . .
+{0},\mathbb{F},\mathbb{F}^{2},\mathbb{F}^{3},\mathbb{F}^{4},...
 $$
 
-- **Source transcription:** `{0}, F, F2, F3, F4, . . .`
-- **Context:** this case our “list” will be {0}, F, F2, F3, F4, . . . . In such
+- **Source transcription:** `{0}, F, F2, F3, F4,...`
+- **Context:** this case our “list” will be {0}, F, F2, F3, F4,.... In such
 - **Transcription note:** clean mathematical typography
 
 ### F50. inequality · PDF p.75 · `medium`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n}) with 0 \le x_{i} \le 1 for every i
+(x_{1}, x_{2},..., x_{n}) with 0 \le x_{i} \le 1 \text{\text{for} \text{every}} i
 $$
 
-- **Source transcription:** `(x1, x2, . . . , xn) with 0 ⩽xi ⩽1 for every i`
+- **Source transcription:** `(x1, x2,..., xn) with 0 ⩽xi ⩽1 for every i`
 - **Context:** of a regular simplex, which is an equilateral triangle or regular tetrahedron when n = 2 or 3. The set of
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -2683,10 +2723,10 @@ $$
 ### F54. mathematical-expression · PDF p.76 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n})
+(x_{1}, x_{2},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, x2, . . . , xn)`
+- **Source transcription:** `(x1, x2,..., xn)`
 - **Context:** 2.2 the analogue of this in n dimensions is the set of all There are many situations in mathematics where two It is not obvious how the dodecahedron and icosa-
 - **Transcription note:** clean mathematical typography
 
@@ -2713,7 +2753,7 @@ $$
 ### F57. mathematical-expression · PDF p.76 · `medium`
 
 $$
-(0, 0, \pm 2, 0), and (0, 0, 0, \pm 2).
+(0, 0, \pm 2, 0), \text{and} (0, 0, 0, \pm 2).
 $$
 
 - **Source transcription:** `(0, 0, ±2, 0), and (0, 0, 0, ±2).`
@@ -2742,9 +2782,11 @@ $$
 
 ### F60. equation-or-identity · PDF p.77 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 V -E +F =
-$$
+```
 
 - **Source transcription:** `V -E +F =`
 - **Context:** Euler’s theorem tells us that V -E +F = 2 regardless
@@ -2763,11 +2805,11 @@ $$
 ### F62. mathematical-expression · PDF p.77 · `medium`
 
 $$
-2, 0, -2, -4, . . .
+2, 0, -2, -4,...
 $$
 
-- **Source transcription:** `2, 0, -2, -4, . . .`
-- **Context:** 2, 0, -2, -4, . . . ), and two compact orientable surfaces
+- **Source transcription:** `2, 0, -2, -4,...`
+- **Context:** 2, 0, -2, -4,...), and two compact orientable surfaces
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F63. equation-or-identity · PDF p.77 · `high`
@@ -2832,19 +2874,23 @@ $$
 
 ### F69. mathematical-expression · PDF p.78 · `medium`
 
-$$
-, 2, . . . , p -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, 2, . . . , p -`
-- **Context:** that the numbers 1, 2, . . . , p -1 form a group [I.3 §2.1]
+```text
+, 2, . . . , p -
+```
+
+- **Source transcription:** `, 2,..., p -`
+- **Context:** that the numbers 1, 2,..., p -1 form a group [I.3 §2.1]
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F70. inequality · PDF p.78 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le a \le p-
-$$
+```
 
 - **Source transcription:** `⩽a ⩽p-`
 - **Context:** next step is to note that if 1 ⩽a ⩽p-1 then the powers
@@ -2857,7 +2903,7 @@ $$
 $$
 
 - **Source transcription:** `×999×998×`
-- **Context:** from the sequence a1, a2, . . . , a1000 is 1000×999×998×
+- **Context:** from the sequence a1, a2,..., a1000 is 1000×999×998×
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F72. mathematical-expression · PDF p.78 · `medium`
@@ -2902,9 +2948,11 @@ $$
 
 ### F76. mathematical-expression · PDF p.79 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + 1)/
-$$
+```
 
 - **Source transcription:** `+ 1)/`
 - **Context:** which implies that (i + 1)/
@@ -2912,9 +2960,11 @@ $$
 
 ### F77. equation-or-identity · PDF p.79 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -^{2}1
-$$
+```
 
 - **Source transcription:** `2= -1`
 - **Context:** From these two simple assumptions—that i2= -1
@@ -2952,9 +3002,11 @@ $$
 
 ### F81. equation-or-identity · PDF p.80 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r^{1 . 4} =
-$$
+```
 
 - **Source transcription:** `r1.4=`
 - **Context:** of doing it is to let r = 25/7, so that r1.4= 2, and find
@@ -2972,9 +3024,11 @@ $$
 
 ### F83. mathematical-expression · PDF p.81 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 3 or as (1 +
-$$
+```
 
 - **Source transcription:** `× 3 or as (1 +`
 - **Context:** -5) × (1 - -5). Since √
@@ -2982,9 +3036,11 @@ $$
 
 ### F84. mathematical-expression · PDF p.81 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5) \times (1 - -5)
-$$
+```
 
 - **Source transcription:** `-5) × (1 --5)`
 - **Context:** √ ten either as 2 × 3 or as (1 +
@@ -2992,9 +3048,11 @@ $$
 
 ### F85. mathematical-expression · PDF p.81 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5, or 1 -
-$$
+```
 
 - **Source transcription:** `-5, or 1 -`
 - **Context:** √ none of the numbers 2, 3, 1 + -5 can be decomposed further, the number 6 has two genuinely
@@ -3067,34 +3125,38 @@ j(z) = e^{- 2 \pi i z} + 744 + 196 884e^{2 \pi i z}
 $$
 
 - **Source transcription:** `j(z) = e-2πiz+ 744 + 196 884e2πiz`
-- **Context:** tance in algebraic number theory. It is given as the sum of a series that starts + 21 493 760e4πiz+ 864 299 970e6πiz+ · · · . Rather intriguingly, the coefficient of e2πizin this series
+- **Context:** tance in algebraic number theory. It is given as the sum of a series that starts + 21 493 760e4πiz+ 864 299 970e6πiz+ · · ·. Rather intriguingly, the coefficient of e2πizin this series
 - **Transcription note:** clean mathematical typography
 
 ### F93. mathematical-expression · PDF p.83 · `high`
 
 $$
-+ \cdot \cdot \cdot ^{z} .
++ \cdot \cdot \cdot ^{z}.
 $$
 
-- **Source transcription:** `z+ · · · .`
-- **Context:** + 21 493 760e4πiz+ 864 299 970e6πiz+ · · · .
+- **Source transcription:** `z+ · · ·.`
+- **Context:** + 21 493 760e4πiz+ 864 299 970e6πiz+ · · ·.
 - **Transcription note:** clean mathematical typography
 
 ### F94. equation-or-identity · PDF p.83 · `high`
 
-$$
-= 262 537 412 640 768 743.99999999999925 . . . ,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= 262 537 412 640 768 743.99999999999925 . . . ,`
+```text
+= 262 537 412 640 768 743.99999999999925 . . . ,
+```
+
+- **Source transcription:** `= 262 537 412 640 768 743.99999999999925...,`
 - **Context:** √ eπ
 - **Transcription note:** clean mathematical typography
 
 ### F95. mathematical-expression · PDF p.84 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , 1, 2, 1, 2, 1, 0, -
-$$
+```
 
 - **Source transcription:** `, 1, 2, 1, 2, 1, 0, -`
 - **Context:** at 0: for example, the walk 0, 1, 2, 1, 2, 1, 0, -1 would be
@@ -3182,12 +3244,14 @@ $$
 
 ### F104. equation-or-identity · PDF p.84 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 W(1) = W(0)W(0) =
-$$
+```
 
 - **Source transcription:** `W(1) = W(0)W(0) =`
-- **Context:** This allows us to calculate the first few values of of integers a0, a1, a2, . . . , an, such that for each i the difference ai -ai-1 is either 1 or -1. For example, ier to see directly: the only possibility is RL. Then
+- **Context:** This allows us to calculate the first few values of of integers a0, a1, a2,..., an, such that for each i the difference ai -ai-1 is either 1 or -1. For example, ier to see directly: the only possibility is RL. Then
 - **Transcription note:** expression appears truncated
 
 ### F105. mathematical-expression · PDF p.84 · `high`
@@ -3202,9 +3266,11 @@ $$
 
 ### F106. mathematical-expression · PDF p.84 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 0, 1, 2, 1, 2, 1, 0, -
-$$
+```
 
 - **Source transcription:** `0, 1, 2, 1, 2, 1, 0, -`
 - **Context:** 0, 1, 2, 1, 2, 1, 0, -1 is a seven-step random walk. The
@@ -3213,7 +3279,7 @@ $$
 ### F107. equation-or-identity · PDF p.84 · `high`
 
 $$
-W(2) = W(1)W(0) + W(0)W(1) = 2, and W(3)
+W(2) = W(1)W(0) + W(0)W(1) = 2, \text{and} W(3)
 $$
 
 - **Source transcription:** `W(2) = W(1)W(0) + W(0)W(1) = 2, and W(3)`
@@ -3222,9 +3288,11 @@ $$
 
 ### F108. equation-or-identity · PDF p.84 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 W(0)W(2) + W(1)W(1) + W(2)W(0) =
-$$
+```
 
 - **Source transcription:** `W(0)W(2) + W(1)W(1) + W(2)W(0) =`
 - **Context:** counts the number of such walks of length 6, equals 2n, since there are two choices for each step (either you add 1 or you subtract 1). our earlier calculation.
@@ -3233,7 +3301,7 @@ $$
 ### F109. mathematical-expression · PDF p.85 · `high`
 
 $$
-M(s^{′})
+M(s^{\\text{prime}})
 $$
 
 - **Source transcription:** `M(s′)`
@@ -3272,9 +3340,11 @@ $$
 
 ### F113. equation-or-identity · PDF p.85 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1+1+1+1+1+1 = 2+1+1+
-$$
+```
 
 - **Source transcription:** `= 1+1+1+1+1+1 = 2+1+1+`
 - **Context:** number is 11, since 6 = 1+1+1+1+1+1 = 2+1+1+
@@ -3282,9 +3352,11 @@ $$
 
 ### F114. definition · PDF p.85 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 31 ++1 3 = = 2 4+ +2 1+ +1 1+ =1 = 4 + 2 2+ =2+ 52 + = 1 3 =+ 6. The function1+1+1 = 3+2 p(n)+1 =
-$$
+```
 
 - **Source transcription:** `31 ++1 3 = = 2 4+ +2 1+ +1 1+ =1 = 4 + 2 2+ =2+ 52 + = 1 3 =+ 6. The function1+1+1 = 3+2 p(n)+1 =`
 - **Context:** integer n as a sum of positive integers. When n = 6 this number is 11, since 6 = 1+1+1+1+1+1 = 2+1+1+ is called the partition function. A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an
@@ -3302,9 +3374,11 @@ $$
 
 ### F116. mathematical-expression · PDF p.85 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +^{2}(-3)^{2}+
-$$
+```
 
 - **Source transcription:** `2+(-3)2+`
 - **Context:** example, 12+32+42+22, 32+42+12+22, 12+(-3)2+
@@ -3342,9 +3416,11 @@ $$
 
 ### F120. equation-or-identity · PDF p.85 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 s(12) = 8(1 + 2 + 3 + 6) =
-$$
+```
 
 - **Source transcription:** `s(12) = 8(1 + 2 + 3 + 6) =`
 - **Context:** s(12) = 8(1 + 2 + 3 + 6) = 96. The different ways are
@@ -3392,9 +3468,11 @@ $$
 
 ### F125. equation-or-identity · PDF p.86 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi (20) =
-$$
+```
 
 - **Source transcription:** `π(20) =`
 - **Context:** exactly: for example, π(20) = 8 since the primes less
@@ -3422,9 +3500,11 @@ $$
 
 ### F128. mathematical-expression · PDF p.86 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |C(t) -\pi t^{2}|
-$$
+```
 
 - **Source transcription:** `|C(t) -πt2|`
 - **Context:** teenth century, states that π(n) is approximately equal To make this question more precise, let us set ϵ(t) to to n/ log n, in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
@@ -3462,9 +3542,11 @@ $$
 
 ### F132. mathematical-expression · PDF p.86 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t)^{2 . 26}
-$$
+```
 
 - **Source transcription:** `t)2.26`
 - **Context:** At131/208(log t)2.26for some constant A.
@@ -3472,9 +3554,11 @@ $$
 
 ### F133. mathematical-expression · PDF p.86 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 At^{131 / 208} (
-$$
+```
 
 - **Source transcription:** `At131/208(`
 - **Context:** At131/208(log t)2.26for some constant A.
@@ -3483,10 +3567,10 @@ $$
 ### F134. mathematical-expression · PDF p.86 · `high`
 
 $$
-(a_{0}, b_{0}),(a_{1}, b_{1}),(a_{2}, b_{2}), . . . ,
+(a_{0}, b_{0}),(a_{1}, b_{1}),(a_{2}, b_{2}),...,
 $$
 
-- **Source transcription:** `(a0, b0),(a1, b1),(a2, b2), . . . ,`
+- **Source transcription:** `(a0, b0),(a1, b1),(a2, b2),...,`
 - **Context:** (ii) A self-avoiding walk of length n in the plane to know not just how large the set is, but also what a typical object in the set looks like. Many questions of (an, bn) with the following properties.
 - **Transcription note:** clean mathematical typography
 
@@ -3503,7 +3587,7 @@ $$
 ### F136. mathematical-expression · PDF p.86 · `high`
 
 $$
-(a_{i}, b_{i}) from (a_{i - 1} , b_{i - 1} )
+(a_{i}, b_{i}) from (a_{i - 1}, b_{i - 1} )
 $$
 
 - **Source transcription:** `(ai, bi) from (ai-1, bi-1)`
@@ -3512,9 +3596,11 @@ $$
 
 ### F137. equation-or-identity · PDF p.86 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{i - 1} \pm 1 and b a_{i} =_{i} = b a_{i - i}\frac{-}{1}._{1} and b_{i} = b_{i - 1} \pm 1 or a_{i} =
-$$
+```
 
 - **Source transcription:** `ai-1 ± 1 and b ai =i = b ai-i1-.1 and bi = bi-1 ± 1 or ai =`
 - **Context:** by taking a horizontal or vertical step of length 1. ing point and the endpoint of a self-avoiding walk of walks of length n that start at (0, 0), and the numerical • No two of the points (ai, bi) are equal.
@@ -3592,9 +3678,11 @@ $$
 
 ### F145. definition · PDF p.88 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n/e^{c}\sqrt{}
-$$
+```
 
 - **Source transcription:** `n/ec√`
 - **Context:** date are very far apart. In 1947, Behrend found a set ing for the stationary points of a function defined on R, since C is an infinite-dimensional set and is therefore much more complicated than R. However, the approach
@@ -3666,15 +3754,17 @@ $$
 )(\frac{1}{0 1}^{n}) = ( 1^{m + n}
 $$
 
-- **Source transcription:** `)( 10 1 n) = ( 1 m+n`
-- **Context:** turns out to be fairly easy to prove that two elements -1 1) using matrix multiplication. (See [I.3 §3.2] for a ).)
+- **Source transcription:** `)(10 1 n) = (1 m+n`
+- **Context:** turns out to be fairly easy to prove that two elements -1 1) using matrix multiplication. (See [I.3 §3.2] for a).)
 - **Transcription note:** clean mathematical typography
 
 ### F153. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p(x) =
-$$
+```
 
 - **Source transcription:** `p(x) =`
 - **Context:** second, we find that p(x) = 0 when x = (3±
@@ -3682,9 +3772,11 @@ $$
 
 ### F154. mathematical-expression · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 5)/
-$$
+```
 
 - **Source transcription:** `5)/`
 - **Context:** √ result is to show that (1 m second, we find that p(x) = 0 when x = (3± alternative method, which uses a bit of general theory,
@@ -3692,9 +3784,11 @@ $$
 
 ### F155. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = (3\pm
-$$
+```
 
 - **Source transcription:** `x = (3±`
 - **Context:** second, we find that p(x) = 0 when x = (3±
@@ -3712,9 +3806,11 @@ $$
 
 ### F157. equation-or-identity · PDF p.90 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{3} 64 \equiv 1
-$$
+```
 
 - **Source transcription:** `3= 64 ≡1`
 - **Context:** 4 is 3, because 41= 4, 42= 16 ≡2 and 43= 64 ≡1
@@ -3722,9 +3818,11 @@ $$
 
 ### F158. equation-or-identity · PDF p.90 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{2} 16 \equiv
-$$
+```
 
 - **Source transcription:** `2= 16 ≡`
 - **Context:** 4 is 3, because 41= 4, 42= 16 ≡2 and 43= 64 ≡1
@@ -3743,7 +3841,7 @@ $$
 ### F160. mathematical-expression · PDF p.90 · `high`
 
 $$
-a^{- 1} ,
+a^{- 1},
 $$
 
 - **Source transcription:** `a-1,`
@@ -3772,9 +3870,11 @@ $$
 
 ### F163. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 abb^{- 1} a^{- 1} = aa^{- 1} =
-$$
+```
 
 - **Source transcription:** `abb-1a-1= aa-1=`
 - **Context:** two elements g and h of G), or that a function taking elements a and b of any group we have the identity complex numbers to complex numbers is holomorphic [I.3 §5.6], then as a consequence of these general
@@ -3803,11 +3903,11 @@ $$
 ### F166. mathematical-expression · PDF p.90 · `high`
 
 $$
-{x_{1}, x_{2}, . . . , x_{k}}
+{x_{1}, x_{2},..., x_{k}}
 $$
 
-- **Source transcription:** `{x1, x2, . . . , xk}`
-- **Context:** finite set {x1, x2, . . . , xk} of elements of G such that
+- **Source transcription:** `{x1, x2,..., xk}`
+- **Context:** finite set {x1, x2,..., xk} of elements of G such that
 - **Transcription note:** clean mathematical typography
 
 ### F167. mathematical-expression · PDF p.90 · `high`
@@ -3822,9 +3922,11 @@ $$
 
 ### F168. mathematical-expression · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2\times 2 matrices (^{a b}
-$$
+```
 
 - **Source transcription:** `2×2 matrices (a b`
 - **Context:** that set. For example, the group SL2(Z) consists of all since for each xi we have the choice of whether or c d) such that a, b, c, and d are integers not to include it in the product (after it has been put
@@ -3832,9 +3934,11 @@ $$
 
 ### F169. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ad -bc =
-$$
+```
 
 - **Source transcription:** `ad -bc =`
 - **Context:** and ad -bc = 1. This group is finitely generated: it is
@@ -3846,7 +3950,7 @@ $$
 ), (\frac{1}{0 1}^{- 1}), (
 $$
 
-- **Source transcription:** `), ( 10 1 -1), (`
+- **Source transcription:** `), (10 1 -1), (`
 - **Context:** a nice exercise to show that every such matrix can be built from the four matrices (1 1 G has order 2” imply the third property “G is finite.” It 1 1), and
 - **Transcription note:** clean mathematical typography
 
@@ -3892,9 +3996,11 @@ $$
 
 ### F175. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{5}-x -13 =
-$$
+```
 
 - **Source transcription:** `x5-x -13 =`
 - **Context:** There is no doubt that the equation x5-x -13 = 0 has
@@ -3902,9 +4008,11 @@ $$
 
 ### F176. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = x^{5} -x -
-$$
+```
 
 - **Source transcription:** `f(x) = x5-x -`
 - **Context:** a solution. After all, if we set f(x) = x5-x -13, then
@@ -3912,9 +4020,11 @@ $$
 
 ### F177. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(2) =
-$$
+```
 
 - **Source transcription:** `f(2) =`
 - **Context:** f (1) = -13 and f(2) = 17, so somewhere between 1
@@ -3922,9 +4032,11 @@ $$
 
 ### F178. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (1) = -
-$$
+```
 
 - **Source transcription:** `f (1) = -`
 - **Context:** f (1) = -13 and f(2) = 17, so somewhere between 1
@@ -3942,9 +4054,11 @@ $$
 
 ### F180. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -x -13 =
-$$
+```
 
 - **Source transcription:** `x2-x -13 =`
 - **Context:** tion had been x2-x -13 = 0, then we could have
@@ -3952,9 +4066,11 @@ $$
 
 ### F181. mathematical-expression · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 53)/
-$$
+```
 
 - **Source transcription:** `53)/`
 - **Context:** √ 53)/2 and (1 - (they are (1 + dental and demonstrated that it is easy to construct
@@ -3962,9 +4078,11 @@ $$
 
 ### F182. mathematical-expression · PDF p.94 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 +
-$$
+```
 
 - **Source transcription:** `(1 +`
 - **Context:** 53)/2 and (1 - 53)/2). However, there dental and demonstrated that it is easy to construct is no similar formula for quintic equations. (See the
@@ -3972,9 +4090,11 @@ $$
 
 ### F183. mathematical-expression · PDF p.94 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 53)/2 and (1 -
-$$
+```
 
 - **Source transcription:** `53)/2 and (1 -`
 - **Context:** √ 53)/2). However, there (they are (1 +
@@ -4003,7 +4123,7 @@ $$
 ### F186. mathematical-expression · PDF p.95 · `high`
 
 $$
-K_{i + 1} .
+K_{i + 1}.
 $$
 
 - **Source transcription:** `Ki+1.`
@@ -4023,18 +4143,20 @@ $$
 ### F188. mathematical-expression · PDF p.95 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn)`
-- **Context:** for each point (x1, . . . , xn), whether or not that point
+- **Source transcription:** `(x1,..., xn)`
+- **Context:** for each point (x1,..., xn), whether or not that point
 - **Transcription note:** clean mathematical typography
 
 ### F189. mathematical-expression · PDF p.96 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \ast (y \ast
-$$
+```
 
 - **Source transcription:** `x ∗(y ∗`
 - **Context:** a binary operation [I.2 §2.4] “∗” states that x ∗(y ∗
@@ -4042,9 +4164,11 @@ $$
 
 ### F190. equation-or-identity · PDF p.96 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z) = (x\ast y)\ast z
-$$
+```
 
 - **Source transcription:** `z) = (x∗y)∗z`
 - **Context:** z) = (x∗y)∗z. One often describes this law informally
@@ -4082,9 +4206,11 @@ $$
 
 ### F194. equation-or-identity · PDF p.97 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = 2x^{3}-3x^{2}-6x+
-$$
+```
 
 - **Source transcription:** `f(x) = 2x3-3x2-6x+`
 - **Context:** f(x) = 2x3-3x2-6x+1 takes its smallest value. If you
@@ -4137,7 +4263,7 @@ Because the formula for the solution of a general cubic equation is rather compl
 
 ### T9. Theorem · PDF p.70-100 · `high`
 
-The General Goals of Mathematical Research example, equations of the form y 2 = f(x) , where f (x) is a cubic polynomial in x , may look rather special, but in fact the elliptic curves [III.21] that they define are central to modern number theory, including the proof of Fermat’s last theorem.
+The General Goals of Mathematical Research example, equations of the form y 2 = f(x), where f (x) is a cubic polynomial in x, may look rather special, but in fact the elliptic curves [III.21] that they define are central to modern number theory, including the proof of Fermat’s last theorem.
 
 ### T10. Theorem · PDF p.70-100 · `high`
 
@@ -4145,11 +4271,11 @@ Of course, Fermat’s last theorem is itself a Diophantine equation, but its stu
 
 ### T11. Formula / identity · PDF p.70-100 · `medium`
 
-A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f , are the exception rather than the rule, even when the equations are natural and important.
+A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f, are the exception rather than the rule, even when the equations are natural and important.
 
 ### T12. Theory statement · PDF p.70-100 · `medium`
 
-In a certain sense, this cannot be solved: it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2 .
+In a certain sense, this cannot be solved: it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2.
 
 ### T13. Formula / identity · PDF p.70-100 · `medium`
 
@@ -4157,11 +4283,11 @@ In most situations, there is no hope of writing down a formula for a solution, e
 
 ### T14. Formula / identity · PDF p.70-100 · `medium`
 
-These more qualitative questions concern what is known as asymptotic behavior , and there are techniques for answering some of them even when a solution is not given by a tidy formula.
+These more qualitative questions concern what is known as asymptotic behavior, and there are techniques for answering some of them even when a solution is not given by a tidy formula.
 
 ### T15. Theory statement · PDF p.70-100 · `medium`
 
-For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n .
+For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n.
 
 ### T16. Theorem · PDF p.70-100 · `high`
 
@@ -4189,7 +4315,7 @@ Euler’s theorem tells us that V - E + F = 2 regardless of what triangulation o
 
 ### T22. Formula / identity · PDF p.70-100 · `medium`
 
-Moreover, the formula is still valid if the surface we triangulate is not a sphere but another shape that is topologically equivalent to the sphere, since triangulations can be continuously deformed without V , E , or F changing.
+Moreover, the formula is still valid if the surface we triangulate is not a sphere but another shape that is topologically equivalent to the sphere, since triangulations can be continuously deformed without V, E, or F changing.
 
 ### T23. Theorem · PDF p.70-100 · `high`
 
@@ -4201,11 +4327,11 @@ Generalizing When an important mathematical definition is formulated, or theorem
 
 ### T25. Theorem · PDF p.70-100 · `high`
 
-3.2 Proving a More Abstract Result A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p , then a p - 1 leaves a remainder of 1 when you divide by p .
+3.2 Proving a More Abstract Result A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p, then a p - 1 leaves a remainder of 1 when you divide by p.
 
 ### T26. Theorem · PDF p.70-100 · `high`
 
-One then applies Lagrange’s theorem , which states that the size of a group is always divisible by the size of any of its subgroups.
+One then applies Lagrange’s theorem, which states that the size of a group is always divisible by the size of any of its subgroups.
 
 ### T27. Theorem · PDF p.70-100 · `high`
 
@@ -4225,7 +4351,7 @@ Most obviously, it provides us with a more general theorem, one that has many ot
 
 ### T31. Theory statement · PDF p.70-100 · `medium`
 
-But if we assume in addition that i obeys the normal rules of arithmetic, then we can do more interesting calculations, such as ( i + 1 ) 2 = i 2 + 2i + 1 = - 1 + 2i + 1 = 2i , √ which implies that ( i + 1 )/ 2 is a square root of i.
+But if we assume in addition that i obeys the normal rules of arithmetic, then we can do more interesting calculations, such as (i + 1) 2 = i 2 + 2i + 1 = - 1 + 2i + 1 = 2i, √ which implies that (i + 1)/ 2 is a square root of i.
 
 ### T32. Theorem · PDF p.70-100 · `high`
 
@@ -4249,7 +4375,7 @@ In twenty-four dimensions it can be shown that there is a lattice Λ with the fo
 
 ### T37. Formula / identity · PDF p.70-100 · `medium`
 
-(This number equals 2 22 · 3 9 · 5 4 · 7 2 · 11 · 13 · 23.) If you take the quotient [I.3 §3.3] of its symmetry group by the subgroup consisting of the identity and minus the identity, then you obtain the Conway group Co 1 , which is one of the famous sporadic simple groups [V.7].
+(This number equals 2 22 · 3 9 · 5 4 · 7 2 · 11 · 13 · 23.) If you take the quotient [I.3 §3.3] of its symmetry group by the subgroup consisting of the identity and minus the identity, then you obtain the Conway group Co 1, which is one of the famous sporadic simple groups [V.7].
 
 ### T38. Theory statement · PDF p.70-100 · `medium`
 
@@ -4257,7 +4383,7 @@ These facts about the Leech lattice illustrate a general principle of mathematic
 
 ### T39. Conjecture · PDF p.70-100 · `high`
 
-After studying the coefficients in the series for j(z) , McKay and John Thompson were led to a conjecture that related them all (and not just 196 884) to the Monster group.
+After studying the coefficients in the series for j(z), McKay and John Thompson were led to a conjecture that related them all (and not just 196 884) to the Monster group.
 
 ### T40. Conjecture · PDF p.70-100 · `high`
 
@@ -4285,7 +4411,7 @@ It can be shown that L 4 intersects the surface S in exactly two points, P and Q
 
 ### T46. Formula / identity · PDF p.70-100 · `medium`
 
-A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an approximation α(n) to p(n) that is so accurate that p(n) is always the nearest integer to α(n) .
+A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an approximation α(n) to p(n) that is so accurate that p(n) is always the nearest integer to α(n).
 
 ### T47. Formula / identity · PDF p.70-100 · `medium`
 
@@ -4297,19 +4423,19 @@ It is generally believed that the answer to this question is no, and certainly n
 
 ### T49. Formula / identity · PDF p.70-100 · `medium`
 
-However, there does not seem to be a useful formula for π(n) , and although it is easy to think of a brute-force algorithm for computing π(n) —look at every number up to n , test whether it is prime, and keep count as you go along—such a procedure takes a prohibitively long time if n is at all large.
+However, there does not seem to be a useful formula for π(n), and although it is easy to think of a brute-force algorithm for computing π(n) —look at every number up to n, test whether it is prime, and keep count as you go along—such a procedure takes a prohibitively long time if n is at all large.
 
 ### T50. Theorem · PDF p.70-100 · `high`
 
-In particular, the famous prime number theorem [V.26], proved by hadamard [VI.65] and de la vallée poussin [VI.67] at the end of the nineteenth century, states that π(n) is approximately equal to n/ log n , in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
+In particular, the famous prime number theorem [V.26], proved by hadamard [VI.65] and de la vallée poussin [VI.67] at the end of the nineteenth century, states that π(n) is approximately equal to n/ log n, in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
 
 ### T51. Formula / identity · PDF p.70-100 · `medium`
 
-There is no known formula for S(n) , and it is very unlikely that such a formula exists.
+There is no known formula for S(n), and it is very unlikely that such a formula exists.
 
 ### T52. Theorem · PDF p.70-100 · `high`
 
-With the help of the prime number theorem, one can show that the order of magnitude of k is log n/ log log n , which is much bigger than log log n .
+With the help of the prime number theorem, one can show that the order of magnitude of k is log n/ log log n, which is much bigger than log log n.
 
 ### T53. Theorem · PDF p.70-100 · `high`
 
@@ -4321,7 +4447,7 @@ That is because a general principle from physics tells us that the chain will se
 
 ### T55. Theorem · PDF p.70-100 · `high`
 
-As was mentioned earlier in this section, the prime number theorem states that the density of primes near n is about 1 / log n , so an average gap between two primes near n will be about log n .
+As was mentioned earlier in this section, the prime number theorem states that the density of primes near n is about 1 / log n, so an average gap between two primes near n will be about log n.
 
 ### T56. Conjecture · PDF p.70-100 · `high`
 
@@ -4333,27 +4459,27 @@ For instance, as we saw in section 3.2, Lagrange’s theorem can be used to prov
 
 ### T58. Theorem · PDF p.70-100 · `high`
 
-Lagrange’s theorem is a general fact about groups: that if G is a group of size n , then the size of any subgroup of G must be a factor of n .
+Lagrange’s theorem is a general fact about groups: that if G is a group of size n, then the size of any subgroup of G must be a factor of n.
 
 ### T59. Theorem · PDF p.70-100 · `high`
 
-To obtain Fermat’s little theorem, one applies Lagrange’s theorem to the particular case when G is the multiplicative group of nonzero integers mod p .
+To obtain Fermat’s little theorem, one applies Lagrange’s theorem to the particular case when G is the multiplicative group of nonzero integers mod p.
 
 ### T60. Formula / identity · PDF p.70-100 · `medium`
 
-The General Goals of Mathematical Research positive, but if we apply the quadratic formula to the √ 5 )/ 2.
+The General Goals of Mathematical Research positive, but if we apply the quadratic formula to the √ 5)/ 2.
 
 ### T61. Theorem · PDF p.70-100 · `high`
 
-An second, we find that p(x) = 0 when x = ( 3 ± alternative method, which uses a bit of general theory, is to notice that p( 1 ) is negative (in fact, it equals - 3) and that p(x) is large when x is large (because then the x 4 term is far bigger than anything else), and then to use the intermediate value theorem , the result that any continuous function that is negative somewhere and positive somewhere else must be zero somewhere in between.
+An second, we find that p(x) = 0 when x = (3 ± alternative method, which uses a bit of general theory, is to notice that p(1) is negative (in fact, it equals - 3) and that p(x) is large when x is large (because then the x 4 term is far bigger than anything else), and then to use the intermediate value theorem, the result that any continuous function that is negative somewhere and positive somewhere else must be zero somewhere in between.
 
 ### T62. Theorem · PDF p.70-100 · `high`
 
-In the second approach, we established that p had the rather general property of being negative somewhere , and used the intermediate value theorem to finish offthe argument.
+In the second approach, we established that p had the rather general property of being negative somewhere, and used the intermediate value theorem to finish offthe argument.
 
 ### T63. Formula / identity · PDF p.70-100 · `medium`
 
-If x is an element of a group G , then x is said to have finite order if there is some power of x that equals the identity.
+If x is an element of a group G, then x is said to have finite order if there is some power of x that equals the identity.
 
 ### T64. Formula / identity · PDF p.70-100 · `medium`
 
@@ -4361,15 +4487,15 @@ For example, in the multiplicative group of nonzero integers mod 7, the identity
 
 ### T65. Formula / identity · PDF p.70-100 · `medium`
 
-Now some groups have the very special property that there is some integer n such that x n equals the identity for every x —or, equivalently, the order of every x is a factor of n .
+Now some groups have the very special property that there is some integer n such that x n equals the identity for every x —or, equivalently, the order of every x is a factor of n.
 
 ### T66. Formula / identity · PDF p.70-100 · `medium`
 
-Writing e for the identity element, we are assuming that a 2 = e for every element a .
+Writing e for the identity element, we are assuming that a 2 = e for every element a.
 
 ### T67. Formula / identity · PDF p.70-100 · `medium`
 
-For any two elements a and b of any group we have the identity (ab) - 1 = b - 1 a - 1 (simply because abb - 1 a - 1 = aa - 1 = e ), and in our special group where all elements equal their inverses we can deduce from this that ab = ba .
+For any two elements a and b of any group we have the identity (ab) - 1 = b - 1 a - 1 (simply because abb - 1 a - 1 = aa - 1 = e), and in our special group where all elements equal their inverses we can deduce from this that ab = ba.
 
 ### T68. Formula / identity · PDF p.70-100 · `medium`
 
@@ -4433,11 +4559,11 @@ This illustrates a general phenomenon: the more precise the predictions that fol
 
 ### T83. Formula / identity · PDF p.70-100 · `medium`
 
-If the equation had been x 2 - x - 13 = 0, then we could have used an argument of a very different sort: the formula for quadratic equations tells us that there are precisely two solutions, and it even tells us what they are √ √ 53 )/ 2 and ( 1 - 53 )/ 2).
+If the equation had been x 2 - x - 13 = 0, then we could have used an argument of a very different sort: the formula for quadratic equations tells us that there are precisely two solutions, and it even tells us what they are √ √ 53)/ 2 and (1 - 53)/ 2).
 
 ### T84. Formula / identity · PDF p.70-100 · `medium`
 
-However, there (they are ( 1 + is no similar formula for quintic equations.
+However, there (they are (1 + is no similar formula for quintic equations.
 
 ### T85. Formula / identity · PDF p.70-100 · `medium`
 
@@ -4473,11 +4599,11 @@ Here is a quick example of a statement that one might choose to call a propositi
 
 ### T93. Theory statement · PDF p.70-100 · `high`
 
-The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z .
+The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z.
 
 ### T94. Theory statement · PDF p.70-100 · `high`
 
-One often describes this law informally by saying that “brackets do not matter.” However, while it shows that we can write x ∗ y ∗ z without fear of ambiguity, it does not show quite so obviously that we can write a ∗ b ∗ c ∗ d ∗ e , for example.
+One often describes this law informally by saying that “brackets do not matter.” However, while it shows that we can write x ∗ y ∗ z without fear of ambiguity, it does not show quite so obviously that we can write a ∗ b ∗ c ∗ d ∗ e, for example.
 
 ### T95. Theory statement · PDF p.70-100 · `high`
 
@@ -4697,7 +4823,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Evidence PDF pages:** 74, 81, 88
 > discussed in some fundamental mathematical definitions [I.3 §5.4]. For many reasons, differential equations represent a
 > ilarly, we have seen that partial differential equations [I.3 §5.4], which can be thought of as differential equations involving several variables, are typically
-> that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations . For more about this style of minimization
+> that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations. For more about this style of minimization
 
 ### R2. Computational Complexity (IV.20)
 
@@ -4725,7 +4851,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `core-axiom`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 71, 97
-> are closely related to questions about the invertibility of the function f , which were discussed in [I.2]. Because x and y can be very much more general objects than
+> are closely related to questions about the invertibility of the function f, which were discussed in [I.2]. Because x and y can be very much more general objects than
 > guage of mathematics was formalized (see the language and grammar of mathematics [I.2], and especially section 4, for an idea of what this means). Then it
 
 ### R5. Binary Operations (I.2 §2.4)
@@ -4734,8 +4860,8 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `section-core-axiom-2-4-binary-operations-6c87fa7`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 80, 96
-> is noncommutative geometry . The word “commutative” applies to binary operations [I.2 §2.4] and therefore belongs to algebra rather than geometry, so what could
-> choose to call a proposition. The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z . One often describes this law informally
+> is noncommutative geometry. The word “commutative” applies to binary operations [I.2 §2.4] and therefore belongs to algebra rather than geometry, so what could
+> choose to call a proposition. The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z. One often describes this law informally
 
 ### R6. Groups (I.3 §2.1)
 
@@ -4744,7 +4870,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Occurrences:** 2
 - **Evidence PDF pages:** 75, 78
 > If one is trying to understand a new mathematical structure, such as a group [I.3 §2.1] or a manifold [I.3 §6.9], one of the first tasks is to come up with a good supply
-> Here is the argument in outline. The first step is to show that the numbers 1 , 2 , . . . , p - 1 form a group [I.3 §2.1] under multiplication mod p . (This means multiplica-
+> Here is the argument in outline. The first step is to show that the numbers 1, 2,..., p - 1 form a group [I.3 §2.1] under multiplication mod p. (This means multiplica-
 
 ### R7. Vector Spaces (I.3 §2.3)
 
@@ -4752,7 +4878,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 75, 80
-> single one. For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n . This means that just one positive inte-
+> single one. For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n. This means that just one positive inte-
 > and this rough conception can be made mathematically precise (using the notion of a vector space [I.3 §2.3]). If we are given any shape, then its dimension, as one
 
 ### R8. Topology (I.3 §6.4)
@@ -4779,7 +4905,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `concept-exp-log`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 74, 79
-> it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2 . How-
+> it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2. How-
 > is discussed in more detail in the exponential and logarithmic functions [III.25]. There is an interesting relationship between abstrac-
 
 ### R11. The Fourier Transform (III.27)
@@ -4807,7 +4933,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Occurrences:** 2
 - **Evidence PDF pages:** 87
 > In fact, much more is known than this. If all you know about a random variable [III.71 §4] is its average, then a great deal of its behavior is not determined,
-> ∫ [III.71 §4] of ω(n) , showing that it is about Then Erd˝os and Kac went even further and gave a pre-
+> ∫ [III.71 §4] of ω(n), showing that it is about Then Erd˝os and Kac went even further and gave a pre-
 
 ### R14. The Normal Distribution and the Central Limit Theorem (III.71 §5)
 
@@ -4833,7 +4959,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `section-field-algebraic-numbers-8-the-elliptic-modular-function-and-the-unique-fac-c158d23`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 83, 84
-> ics. If you look at the article about algebraic numbers [IV.1 §8] you will see a definition of a function j(z) , called the elliptic modular function , of central impor-
+> ics. If you look at the article about algebraic numbers [IV.1 §8] you will see a definition of a function j(z), called the elliptic modular function, of central impor-
 > a coincidence at all: for an explanation see algebraic numbers [IV.1 §8]. Counting and Measuring
 
 ### R17. Mirror Symmetry (IV.16)
@@ -4905,8 +5031,8 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `result-finite-simple-groups`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 76, 82
-> are called simple . the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
-> you obtain the Conway group Co 1 , which is one of the famous sporadic simple groups [V.7]. The existence of so many symmetries makes it easier still to determine
+> are called simple. the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
+> you obtain the Conway group Co 1, which is one of the famous sporadic simple groups [V.7]. The existence of so many symmetries makes it easier still to determine
 
 ### R25. The Mathematics of Algorithm Design (VII.5)
 
@@ -4923,7 +5049,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `section-core-axiom-2-2-functions-2e3888a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 71
-> To use more abstract language, suppose that f is a function [I.2 §2.2] and that we are faced with a statement of the form f(x) = y . The direct question is to
+> To use more abstract language, suppose that f is a function [I.2 §2.2] and that we are faced with a statement of the form f(x) = y. The direct question is to
 
 ### R27. Relations (I.2 §2.3)
 
@@ -4947,7 +5073,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-3-2-products-651c7fb`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 90
-> ( 1 0 - 1 1 ) using matrix multiplication. (See [I.3 §3.2] for a discussion of matrices. A first step toward proving this
+> (1 0 - 1 1) using matrix multiplication. (See [I.3 §3.2] for a discussion of matrices. A first step toward proving this
 
 ### R30. Quotients (I.3 §3.3)
 
@@ -4987,7 +5113,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `section-core-algorithm-2-3-the-newton-raphson-method-recurrence-formulas-65af597`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 94
-> to 1 . 71 than to 1 . 72). And in fact there are much better ways, such as newton’s method [II.4 §2.3], of approximating solutions. For many purposes, a pretty formula
+> to 1. 71 than to 1. 72). And in fact there are much better ways, such as newton’s method [II.4 §2.3], of approximating solutions. For many purposes, a pretty formula
 
 ### R35. Does an Algorithm Always Exist? (II.4 §3)
 
@@ -5011,7 +5137,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `concept-determinants`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 82
-> (iv) There is a 24 × 24 matrix M with determinant [III.15] equal to 1 such that Λ consists of all integer combinations of the columns of M .
+> (iv) There is a 24 × 24 matrix M with determinant [III.15] equal to 1 such that Λ consists of all integer combinations of the columns of M.
 
 ### R38. Dimension (III.17)
 
@@ -5019,7 +5145,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `concept-dimension`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 80
-> choice of r , this tells us that the dimension of X is 1 . 4. For more details, see dimension [III.17]. Another concept that seems at first to make no sense
+> choice of r, this tells us that the dimension of X is 1. 4. For more details, see dimension [III.17]. Another concept that seems at first to make no sense
 
 ### R39. Duality (III.19)
 
@@ -5035,7 +5161,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `concept-elliptic-curves`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 74
-> is a cubic polynomial in x , may look rather special, but in fact the elliptic curves [III.21] that they define are central to modern number theory, including the proof
+> is a cubic polynomial in x, may look rather special, but in fact the elliptic curves [III.21] that they define are central to modern number theory, including the proof
 
 ### R41. The Euclidean Algorithm and Continued Fractions (III.22)
 
@@ -5051,7 +5177,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `concept-fft`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 88
-> fastest known method uses the fast fourier transform [III.26] to reduce the number of steps from n 2 to Cn log n log log n . Since the logarithm of a number
+> fastest known method uses the fast fourier transform [III.26] to reduce the number of steps from n 2 to Cn log n log log n. Since the logarithm of a number
 
 ### R43. Knot Polynomials (III.44)
 
@@ -5083,7 +5209,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 78
-> A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p , then a p - 1 leaves
+> A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p, then a p - 1 leaves
 
 ### R47. Calabi-Yau Manifolds (III.6)
 
@@ -5107,7 +5233,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `concept-permutation-groups`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 84
-> to go further and show that the group of rotations of the icosahedron is A 5 , the alternating group [III.68] on five elements.
+> to go further and show that the group of rotations of the icosahedron is A 5, the alternating group [III.68] on five elements.
 
 ### R50. Rings (III.81 §1)
 
@@ -5131,7 +5257,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `concept-trigonometric-functions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 74
-> polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2 . However, in another sense the equation is easy to solve—
+> polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2. However, in another sense the equation is easy to solve—
 
 ### R53. Variational Methods (III.94)
 
@@ -5139,7 +5265,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `concept-variational-methods`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 88
-> equations . For more about this style of minimization or maximization, see variational methods [III.94] (and also optimization and lagrange multipliers
+> equations. For more about this style of minimization or maximization, see variational methods [III.94] (and also optimization and lagrange multipliers
 
 ### R54. The Degree of an Algebraic Number (IV.1 §14)
 
@@ -5243,7 +5369,7 @@ A conjecture is a mathematical statement that the author firmly believes but can
 - **Graph node:** `field-critical-phenomena`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 93
-> described in probabilistic models of critical phenomena [IV.25]. At each point of Z d one places a unit vector in R n . This gives rise to a random configuration
+> described in probabilistic models of critical phenomena [IV.25]. At each point of Z d one places a unit vector in R n. This gives rise to a random configuration
 
 ### R67. Deviation in Probability (IV.26 §6)
 

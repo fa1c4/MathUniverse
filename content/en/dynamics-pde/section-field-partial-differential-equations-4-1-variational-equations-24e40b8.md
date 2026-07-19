@@ -156,7 +156,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Variational Equations：complete mathematical theory card
+# Variational Equations: complete mathematical theory card
 
 > 中文: **Variational Equations**
 
@@ -177,40 +177,40 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 做
 - **Evidence:** PDF p.501-502; confidence `medium`
 
-In other words, if T : R 1 + 3 → R 1 + 3 is a function that does not change the metric and we define a new function by ψ(t, x) = φ(T(t, x)) , then L [φ] = L [ψ] and S [φ] = S [ψ] .
+In other words, if T : R 1 + 3 → R 1 + 3 is a function that does not change the metric and we define a new function by ψ(t, x) = φ(T(t, x)), then L [φ] = L [ψ] and S [φ] = S [ψ].
 
 ### D2. compact variation
 
 - **Chinese term:** compact variation
 - **Evidence:** PDF p.501-502; confidence `high`
 
-To deal with this problem, we define a compact variation of φ to be a smooth oneparameter family of functions φ (s) : R 1 + 3 → R , defined for each s in some interval ( - ϵ, ϵ) , such that φ ( 0 ) (x) = R 3 and φ (s) (x) = φ(x) for φ(x) for every x ∈ every (s, x) outside some bounded subset of R 1 + 3 .
+To deal with this problem, we define a compact variation of φ to be a smooth oneparameter family of functions φ (s) : R 1 + 3 → R, defined for each s in some interval (- ϵ, ϵ), such that φ (0) (x) = R 3 and φ (s) (x) = φ(x) for φ(x) for every x ∈ every (s, x) outside some bounded subset of R 1 + 3.
 
 ### D3. compact variation
 
 - **Chinese term:** compact variation
 - **Evidence:** PDF p.501-502; confidence `medium`
 
-A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ , we have d d s S [φ (s) ] = 0 . s = 0 The variational principle.
+A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ, we have d d s S [φ (s)] = 0. s = 0 The variational principle.
 
 ### D4. total energy
 
 - **Chinese term:** total 能量
 - **Evidence:** PDF p.501-502; confidence `high`
 
-(The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E( 0 ), (57) where the quantity E(t) , which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t .
+(The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E(0), (57) where the quantity E(t), which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t.
 
 ### D5. coercive
 
 - **Chinese term:** coercive
 - **Evidence:** PDF p.501-502; confidence `high`
 
-Indeed, if the energy of the initial data at t = 0 is finite (that is, if E( 0 ) < ∞ ), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E( 0 ). Σ t i = 1 We say that the energy identity (57) is coercive , which means that it leads to an absolute bound on all solutions with finite initial energy.
+Indeed, if the energy of the initial data at t = 0 is finite (that is, if E(0) < ∞), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E(0). Σ t i = 1 We say that the energy identity (57) is coercive, which means that it leads to an absolute bound on all solutions with finite initial energy.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.501 · `high`
 
@@ -224,9 +224,11 @@ $$
 
 ### F2. transform · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S[\phi ] =
-$$
+```
 
 - **Source transcription:** `S[φ] =`
 - **Context:** integral: R3+1 L[φ]. Notice that both L[φ] and S[φ] are invariant under translations and Lorentz transformations. In other
@@ -244,9 +246,11 @@ $$
 
 ### F4. definition · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S\psi (t, x)[\psi ]. = \phi (T(t, x)), then L[\phi ] = L[\psi ] and S[\phi ] =
-$$
+```
 
 - **Source transcription:** `Sψ(t, x)[ψ]. = φ(T(t, x)), then L[φ] = L[ψ] and S[φ] =`
 - **Context:** words, if T : R1+3→R1+3is a function that does not change the metric and we define a new function by We shall consider a function φ that minimizes the action integral. From this we wish to deduce that the
@@ -264,9 +268,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi ^{( 0 )} (x) =
-$$
+```
 
 - **Source transcription:** `φ(0)(x) =`
 - **Context:** for each s in some interval (-ϵ, ϵ), such that φ(0)(x) =
@@ -285,7 +291,7 @@ $$
 ### F8. definition · PDF p.501 · `high`
 
 $$
-\mathbb{R}^{3} and \phi ^{(s)} (x) = \phi (x)
+\mathbb{R}^{3} \text{and} \phi ^{(s)} (x) = \phi (x)
 $$
 
 - **Source transcription:** `R3and φ(s)(x) = φ(x)`
@@ -334,9 +340,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.501 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{s = 0} 0.
-$$
+```
 
 - **Source transcription:** `s=0= 0.`
 - **Context:** d dsS[φ(s)] The variational principle. The variational principle, or principle of least action, states that an acceptable
@@ -345,7 +353,7 @@ $$
 ### F14. definition · PDF p.501 · `high`
 
 $$
-L[\phi ] =_{\mu ,\nu = 0} m^{\mu \nu} \partial _{\mu}\phi \partial _{\nu}\phi -V(\phi ),
+L[\phi ] =_{\mu,\nu = 0} m^{\mu \nu} \partial _{\mu}\phi \partial _{\nu}\phi -V(\phi ),
 $$
 
 - **Source transcription:** `L[φ] =μ,ν=0mμν∂μφ∂νφ -V(φ),`
@@ -355,7 +363,7 @@ $$
 ### F15. equation-or-identity · PDF p.501 · `high`
 
 $$
-□\phi -V^{′}(\phi ) = 0,
+□\phi -V^{\\text{prime}}(\phi ) = 0,
 $$
 
 - **Source transcription:** `□φ -V′(φ) = 0,`
@@ -364,9 +372,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 V(\phi ) =
-$$
+```
 
 - **Source transcription:** `V(φ) =`
 - **Context:** some real function of φ such as, for example, V(φ) =
@@ -375,7 +385,7 @@ $$
 ### F17. matrix · PDF p.501 · `high`
 
 $$
-x^{\mu}, \mu = 0, 1, 2, 3, and m^{\mu \nu} = m_{\mu \nu} ,
+x^{\mu}, \mu = 0, 1, 2, 3, \text{and} m^{\mu \nu} = m_{\mu \nu},
 $$
 
 - **Source transcription:** `xμ, μ = 0, 1, 2, 3, and mμν= mμν,`
@@ -404,9 +414,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [_{\mathbb{R} 3 + 1}-m^{\mu \nu} \partial _{\mu}
-$$
+```
 
 - **Source transcription:** `R3+1[-mμν∂μ`
 - **Context:** d φ∂νφ -V′(φ)˙ dsS(s)
@@ -415,7 +427,7 @@ $$
 ### F21. mathematical-expression · PDF p.501 · `high`
 
 $$
-\phi \partial _{\nu}\phi -V^{′}(\phi )
+\phi \partial _{\nu}\phi -V^{\\text{prime}}(\phi )
 $$
 
 - **Source transcription:** `φ∂νφ -V′(φ)`
@@ -435,7 +447,7 @@ $$
 ### F23. equation-or-identity · PDF p.501 · `high`
 
 $$
-\phi [_{\mathbb{R} 3 + 1}^{s = 0}□\phi -V^{′}(\phi )].
+\phi [_{\mathbb{R} 3 + 1}^{s = 0}□\phi -V^{\\text{prime}}(\phi )].
 $$
 
 - **Source transcription:** `s=0R3+1φ[□φ -V′(φ)].`
@@ -455,7 +467,7 @@ $$
 ### F25. mathematical-expression · PDF p.501 · `high`
 
 $$
-c \to \infty .
+c \to \infty.
 $$
 
 - **Source transcription:** `c →∞.`
@@ -535,7 +547,7 @@ $$
 ### F33. equation-or-identity · PDF p.502 · `high`
 
 $$
-□\phi -V^{′}(\phi ) = 0, and take V(\phi )
+□\phi -V^{\\text{prime}}(\phi ) = 0, \text{and} take V(\phi )
 $$
 
 - **Source transcription:** `□φ -V′(φ) = 0, and take V(φ)`
@@ -577,7 +589,7 @@ $$
 
 ### T1. Theory statement · PDF p.501-502 · `medium`
 
-A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ , we have d d s S [φ (s) ] = 0 . s = 0 The variational principle.
+A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ, we have d d s S [φ (s)] = 0. s = 0 The variational principle.
 
 ### T2. Theory statement · PDF p.501-502 · `medium`
 
@@ -585,7 +597,7 @@ The variational principle, or principle of least action, states that an acceptab
 
 ### T3. Theory statement · PDF p.501-502 · `medium`
 
-The variational principle enables us to associate with the given Lagrangian a system of PDEs, obtained from the fact that φ is stationary, called the Euler-Lagrange (55) equations .
+The variational principle enables us to associate with the given Lagrangian a system of PDEs, obtained from the fact that φ is stationary, called the Euler-Lagrange (55) equations.
 
 ### T4. Theory statement · PDF p.501-502 · `medium`
 
@@ -613,11 +625,11 @@ This is true, in general, only for sufficiently short geodesics, i.e., ones that
 
 ### T10. Theory statement · PDF p.501-502 · `high`
 
-(The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E( 0 ), (57) where the quantity E(t) , which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t .
+(The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E(0), (57) where the quantity E(t), which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t.
 
 ### T11. Formula / identity · PDF p.501-502 · `medium`
 
-Indeed, if the energy of the initial data at t = 0 is finite (that is, if E( 0 ) < ∞ ), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E( 0 ). Σ t i = 1 We say that the energy identity (57) is coercive , which means that it leads to an absolute bound on all solutions with finite initial energy.
+Indeed, if the energy of the initial data at t = 0 is finite (that is, if E(0) < ∞), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E(0). Σ t i = 1 We say that the energy identity (57) is coercive, which means that it leads to an absolute bound on all solutions with finite initial energy.
 
 
 ## Mathematical concept inventory

@@ -125,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Shift of Focus around 1800：complete mathematical theory card
+# The Shift of Focus around 1800: complete mathematical theory card
 
 > 中文: **The Shift of Focus around 1800**
 

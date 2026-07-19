@@ -227,7 +227,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The Gradient and Contours One of the most common ways of representing surfaces (landscapes on maps, for example) is by means of contour lines , or curves of constant height.
+> The Gradient and Contours One of the most common ways of representing surfaces (landscapes on maps, for example) is by means of contour lines, or curves of constant height.
 
 ### D3. Lagrange multiplier
 
@@ -238,18 +238,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Taking λ = - 1 yields the minimum.) The number λ that we introduced to solve the problem is called a Lagrange multiplier .
+> (Taking λ = - 1 yields the minimum.) The number λ that we introduced to solve the problem is called a Lagrange multiplier.
 
 ### D4. Definition 4
 
 - **英文术语:** Definition 4
 - **证据位置:** PDF p.278-280; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：G i (x 1 , . . . , x n ) = 0。
+**中文结构化表述：** 的充要条件为：G i (x 1,..., x n) = 0。
 
 **原文严谨表述：**
 
-> The partial derivative of L with respect to λ i is zero if and only if G i (x 1 , . . . , x n ) = 0.
+> The partial derivative of L with respect to λ i is zero if and only if G i (x 1,..., x n) = 0.
 
 ### D5. Definition 5
 
@@ -260,12 +260,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> And the partial derivatives with respect to the x i will all be zero if and only if m ∇ F = 1 λ i ∇ G i .
+> And the partial derivatives with respect to the x i will all be zero if and only if m ∇ F = 1 λ i ∇ G i.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.278 · `high`
 
@@ -299,9 +299,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.279 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(x, y) =
-$$
+```
 
 - **原始转写:** `F(x, y) =`
 - **英文上下文:** keeping y fixed: so to find a, we differentiate F(x, y) =
@@ -379,9 +381,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.279 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = 4, y =
-$$
+```
 
 - **原始转写:** `x = 4, y =`
 - **英文上下文:** to get x = 4, y = 3. Thus, the only candidate for the
@@ -479,9 +483,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.279 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G(x, y) =
-$$
+```
 
 - **原始转写:** `G(x, y) =`
 - **英文上下文:** G(x, y) = 0 (an ellipse), and also a number of contour
@@ -509,9 +515,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.280 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y -x =
-$$
+```
 
 - **原始转写:** `y -x =`
 - **英文上下文:** touches the curve is the one labeled 4y -x = 7. So the
@@ -530,51 +538,55 @@ $$
 ### F27. definition · PDF p.280 · `high`
 
 $$
-G_{m} (x_{1}, . . . , x G_{1}(x_{n 1}), . . . , x_{n}) = 0, G_{2}(x_{1}, . . . , x_{n}) = 0, . . . ,
+G_{m} (x_{1},..., x G_{1}(x_{n 1}),..., x_{n}) = 0, G_{2}(x_{1},..., x_{n}) = 0,...,
 $$
 
-- **原始转写:** `Gm(x1, . . . , x G1(xn1), . . . , xn) = 0, G2(x1, . . . , xn) = 0, . . . ,`
-- **英文上下文:** tion F of many variables x1, . . . , xn under many conthe optimizing line is tangent to the curve: the line and was chosen to be a contour of the function F. The curve Lagrange multiplier for each constraint and define the
+- **原始转写:** `Gm(x1,..., x G1(xn1),..., xn) = 0, G2(x1,..., xn) = 0,...,`
+- **英文上下文:** tion F of many variables x1,..., xn under many conthe optimizing line is tangent to the curve: the line and was chosen to be a contour of the function F. The curve Lagrange multiplier for each constraint and define the
 - **转写说明:** clean mathematical typography
 
 ### F28. mathematical-expression · PDF p.280 · `high`
 
 $$
-L(x_{1}, . . . , x_{n}, \lambda _{1}, . . . , \lambda _{m} )
+L(x_{1},..., x_{n}, \lambda _{1},..., \lambda _{m} )
 $$
 
-- **原始转写:** `L(x1, . . . , xn, λ1, . . . , λm)`
+- **原始转写:** `L(x1,..., xn, λ1,..., λm)`
 - **英文上下文:** sion in the previous section we know that these contours are perpendicular to the gradients of F and G, respectively (at the point in question). So the two gradient vectors are parallel to one another and are therefore
 - **转写说明:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.280 · `low`
 
-$$
-= F(x_{1}, . . . , x_{n}) -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= F(x1, . . . , xn) -`
-- **英文上下文:** m \sum λiGi(x1, . . . , xn).
+```text
+= F(x_{1}, . . . , x_{n}) -
+```
+
+- **原始转写:** `= F(x1,..., xn) -`
+- **英文上下文:** m \sum λiGi(x1,..., xn).
 - **转写说明:** expression appears truncated
 
 ### F30. mathematical-expression · PDF p.280 · `high`
 
 $$
-\lambda _{i}G_{i}(x_{1}, . . . , x_{n}).
+\lambda _{i}G_{i}(x_{1},..., x_{n}).
 $$
 
-- **原始转写:** `λiGi(x1, . . . , xn).`
-- **英文上下文:** \sum = F(x1, . . . , xn) - m 1λi∇Gi. This tells us that any direction that is
+- **原始转写:** `λiGi(x1,..., xn).`
+- **英文上下文:** \sum = F(x1,..., xn) - m 1λi∇Gi. This tells us that any direction that is
 - **转写说明:** clean mathematical typography
 
 ### F31. equation-or-identity · PDF p.280 · `low`
 
-$$
-G_{i}(x_{1}, . . . , x_{n}) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `Gi(x1, . . . , xn) =`
-- **英文上下文:** and only if Gi(x1, . . . , xn) = 0. And the partial deriva-
+```text
+G_{i}(x_{1}, . . . , x_{n}) =
+```
+
+- **原始转写:** `Gi(x1,..., xn) =`
+- **英文上下文:** and only if Gi(x1,..., xn) = 0. And the partial deriva-
 - **转写说明:** expression appears truncated
 
 ### F32. equation-or-identity · PDF p.280 · `high`
@@ -609,9 +621,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.280 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \nabla F =
-$$
+```
 
 - **原始转写:** `∇F =`
 - **英文上下文:** maximize F(x, y) subject to G(x, y) = 0. We look for a point (x, y) and a number λ such that perpendicular to all the gradients ∇Gi (and therefore
@@ -654,7 +668,7 @@ y =7 -\lambda
 $$
 
 - **原始转写:** `y =7 -λ`
-- **英文上下文:** from which we conclude that probably trying to minimize), and the constraints force x =2 + λ 3λ ,
+- **英文上下文:** from which we conclude that probably trying to minimize), and the constraints force x =2 + λ 3λ,
 - **转写说明:** clean mathematical typography
 
 ### F40. equation-or-identity · PDF p.280 · `high`
@@ -664,7 +678,7 @@ x =2 + \lambda
 $$
 
 - **原始转写:** `x =2 + λ`
-- **英文上下文:** probably trying to minimize), and the constraints force y =7 -λ 3λ , 3λ .
+- **英文上下文:** probably trying to minimize), and the constraints force y =7 -λ 3λ, 3λ.
 - **转写说明:** clean mathematical typography
 
 ### F41. equation-or-identity · PDF p.280 · `high`
@@ -714,13 +728,13 @@ $$
 
 **中文导读：** 这是“优化与拉格朗日乘子”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The vector equation (1) shows that the direction h in which F is instantaneously constant is the direction which makes the scalar product h · ∇ F equal to 0: the direction perpendicular to ∇ F .
+> The vector equation (1) shows that the direction h in which F is instantaneously constant is the direction which makes the scalar product h · ∇ F equal to 0: the direction perpendicular to ∇ F.
 
 ### T2. 公式性陈述 · PDF p.278-280 · `medium`
 
 **中文导读：** 这是“优化与拉格朗日乘子”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In this case we introduce a = Lagrange multiplier for each constraint and define the Lagrangian L by the formula L (x 1 , . . . , x n , λ 1 , . . . , λ m ) m ∑ = F(x 1 , . . . , x n ) - λ i G i (x 1 , . . . , x n ).
+> In this case we introduce a = Lagrange multiplier for each constraint and define the Lagrangian L by the formula L (x 1,..., x n, λ 1,..., λ m) m ∑ = F(x 1,..., x n) - λ i G i (x 1,..., x n).
 
 
 ## 数学概念清单

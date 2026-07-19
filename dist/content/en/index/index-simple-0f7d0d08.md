@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.255 / book p.232
 
-> In classifying Lie groups and Lie algebras, the first In the case of linear Lie groups, the exponential can step is to restrict attention to simple Lie groups and Lie be described by the familiar formula algebras; these are analogous to prime numbers in the 1 n sense that they cannot be “factored” into smaller comexp(X) = lim I + . n→∞ nX ponents.
+> In classifying Lie groups and Lie algebras, the first In the case of linear Lie groups, the exponential can step is to restrict attention to simple Lie groups and Lie be described by the familiar formula algebras; these are analogous to prime numbers in the 1 n sense that they cannot be “factored” into smaller comexp(X) = lim I +. n→∞ nX ponents.
 
 ## Linked knowledge cards
 

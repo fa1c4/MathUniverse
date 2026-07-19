@@ -155,11 +155,11 @@ relations:
 
 ### PDF p.53 / book p.30
 
-> 5.1 LimitsIndeed, suppose that the basis vectors are v1, v2, . . . , vn and that each vi is an eigenvector with corresponding In our discussion of real numbers (section 1.4) there eigenvalue λi.
+> 5.1 LimitsIndeed, suppose that the basis vectors are v1, v2,..., vn and that each vi is an eigenvector with corresponding In our discussion of real numbers (section 1.4) there eigenvalue λi.
 
 ### PDF p.54 / book p.31
 
-> (In the is true that eventually the sequence gets as close as you second case it is less obvious how to define distance— like to 0 and remains at least that close. there are many natural ways to do it.) A further example This last phrase serves as a definition of the mathecomes in the theory of fractals (see dynamics [IV.14]): matical notion of a limit: the limit of the sequence of the very complicated shapes that appear there are best numbers a1, a2, a3, . . . is l if eventually the sequence defined as limits of…
+> (In the is true that eventually the sequence gets as close as you second case it is less obvious how to define distance— like to 0 and remains at least that close. there are many natural ways to do it.) A further example This last phrase serves as a definition of the mathecomes in the theory of fractals (see dynamics [IV.14]): matical notion of a limit: the limit of the sequence of the very complicated shapes that appear there are best numbers a1, a2, a3,... is l if eventually the sequence defined as limits of…
 
 ### PDF p.55 / book p.32
 

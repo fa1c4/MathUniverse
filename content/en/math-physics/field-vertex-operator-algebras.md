@@ -24,20 +24,17 @@ objects:
 - state
 - observable
 - Hamiltonian operator
-- con-
-- served quantities
+- conserved quantities
 - The Lagrangian Formulation and
 - Feynman Diagrams
 - Lagrangian
-- Hamilto-
-- nian
+- Hamiltonian
 - Poisson bracket
 - action principle
 - action
 - Planck’s constant
 - vertex operator
-- world-
-- sheets
+- worldsheets
 - anti-commutative
 - Jacobi identity
 - The Hamiltonian Formulation and Algebra
@@ -45,7 +42,7 @@ objects:
 - quantum spring
 - harmonic oscillator
 - vacuum
-- creation and annihila-
+- creation and annihila…
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -77,20 +74,17 @@ keywords:
 - state
 - observable
 - Hamiltonian operator
-- con-
-- served quantities
+- conserved quantities
 - The Lagrangian Formulation and
 - Feynman Diagrams
 - Lagrangian
-- Hamilto-
-- nian
+- Hamiltonian
 - Poisson bracket
 - action principle
 - action
 - Planck’s constant
 - vertex operator
-- world-
-- sheets
+- worldsheets
 - anti-commutative
 - Jacobi identity
 - The Hamiltonian Formulation and Algebra
@@ -98,8 +92,7 @@ keywords:
 - quantum spring
 - harmonic oscillator
 - vacuum
-- creation and annihila-
-- tion operators
+- creation and annihilation operators
 - quantum
 - particles
 - Fields
@@ -120,10 +113,8 @@ keywords:
 - almost
 - Virasoro algebra
 - central charge
-- projec-
-- tive representation
-- state-
-- field correspondence
+- projective representation
+- statefield correspondence
 - operator product expansion
 - chiral algebra
 - rational
@@ -138,20 +129,17 @@ keywords:
 - reductive
 - module
 - character
-- affine Kac-
-- Moody algebras
+- affine Kac-Moody algebras
 - cusps
 - Monstrous Moonshine
 - Proceedings of the National Academy of
 - Sciences of the USA
 - Inventiones Mathematicae
-- Confor-
-- mal Field Theory
+- Conformal Field Theory
 - 'Moonshine Beyond the Monster: The Bridge'
 - Connecting Algebra, Modular Forms and Physics
 - Vertex Algebras for Beginners
-- Introduction to Vertex Oper-
-- ator Algebras and their Representations
+- Introduction to Vertex Operator Algebras and their Representations
 source_synopsis_en: This branch survey maps the central objects, questions, methods, and representative results of Vertex
   Operator Algebras. It also shows how the field interacts with the wider landscape of Mathematical Physics and other branches.
 outline:
@@ -655,7 +643,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Vertex Operator Algebras：complete mathematical theory card
+# Vertex Operator Algebras: complete mathematical theory card
 
 > 中文: **顶点算子代数**
 
@@ -690,35 +678,35 @@ Indeed, naive calculations suggest that the space-time “continuum” at distan
 - **Chinese term:** particle
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-A state of that system is a complete mathematical description of the system at a particular time: for instance, if the system consists of a single particle, then we could take its state to be its position x and momentum p = m( d / d t)x (where m is its mass).
+A state of that system is a complete mathematical description of the system at a particular time: for instance, if the system consists of a single particle, then we could take its state to be its position x and momentum p = m(d / d t)x (where m is its mass).
 
 ### D4. Planck’s constant
 
 - **Chinese term:** Planck’s constant
 - **Evidence:** PDF p.562-573; confidence `high`
 
-The intuition behind the path integral formulation is that the particle simultaneously follows every one of those histories, and each of them contributes to the probability. ℏ is called Planck’s constant ; in the “classical limit” as ℏ → 0, the contribution from the path that satisfies Hamilton’s principle dominates everything else.
+The intuition behind the path integral formulation is that the particle simultaneously follows every one of those histories, and each of them contributes to the probability. ℏ is called Planck’s constant; in the “classical limit” as ℏ → 0, the contribution from the path that satisfies Hamilton’s principle dominates everything else.
 
 ### D5. vertex operator
 
 - **Chinese term:** vertex 算子
 - **Evidence:** PDF p.562-573; confidence `high`
 
-Since these spheres with legs play the role of vertices in the Feynman diagram, the factor they contribute to the integrand of the path integral is called a vertex operator , and now it describes the absorption or emission of one string by another.
+Since these spheres with legs play the role of vertices in the Feynman diagram, the factor they contribute to the integrand of the path integral is called a vertex operator, and now it describes the absorption or emission of one string by another.
 
 ### D6. The Hamiltonian Formulation and Algebra
 
 - **Chinese term:** Hamiltonian 表述与代数
 - **Evidence:** PDF p.562-573; confidence `high`
 
-2.1.3 The Hamiltonian Formulation and Algebra The Poisson bracket { A, B } P of two classical observables A and B is defined to be ∂A ∂p - ∂B ∂B ∂A ∂p . ∂x ∂x Note that { A, B } P = -{ B, A } P : in other words, the Poisson bracket is anti-commutative .
+2.1.3 The Hamiltonian Formulation and Algebra The Poisson bracket {A, B} P of two classical observables A and B is defined to be ∂A ∂p - ∂B ∂B ∂A ∂p. ∂x ∂x Note that {A, B} P = -{B, A} P : in other words, the Poisson bracket is anti-commutative.
 
 ### D7. observable
 
 - **Chinese term:** observable
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-The Hamiltonian formulation of classical physics expresses the evolution of an observable A by means of the differential equation ˙ A = { A, H } P , where H is the hamiltonian Figure 2 Dissecting a surface. [III.35]: that is, the energy observable.
+The Hamiltonian formulation of classical physics expresses the evolution of an observable A by means of the differential equation ˙ A = {A, H} P, where H is the hamiltonian Figure 2 Dissecting a surface. [III.35]: that is, the energy observable.
 
 ### D8. creation and annihila-
 
@@ -753,21 +741,21 @@ This allows us to say what we mean by conformal symmetries of the cylinder.
 - **Chinese term:** 形式化 power series
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-We call ϕ holomora formal power series phic if this formal power series can be identified with ϕ , in a sense that we shall discuss more in section 3.1.
+We call ϕ holomora formal power series phic if this formal power series can be identified with ϕ, in a sense that we shall discuss more in section 3.1.
 
 ### D13. Fields
 
 - **Chinese term:** 域
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-We will focus on the space of holomorphic fields ϕ(z) , which we call V .
+We will focus on the space of holomorphic fields ϕ(z), which we call V.
 
 ### D14. Virasoro algebra
 
 - **Chinese term:** Virasoro 代数
 - **Evidence:** PDF p.562-573; confidence `high`
 
-The resulting infinite-dimensional Lie algebra is called the Virasoro algebra Vir .
+The resulting infinite-dimensional Lie algebra is called the Virasoro algebra Vir.
 
 ### D15. central charge
 
@@ -781,7 +769,7 @@ The number c appearing in (4) is called the central charge of the CFT and is a r
 - **Chinese term:** Virasoro 代数
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-In our case, the state space H carries inside it a true representation of the Virasoro algebra Vir , which is useful as it means Vir can be used to organize H .
+In our case, the state space H carries inside it a true representation of the Virasoro algebra Vir, which is useful as it means Vir can be used to organize H.
 
 ### D17. field correspondence
 
@@ -802,14 +790,14 @@ This means we can identify H and V and use states to label all fields.
 - **Chinese term:** 算子 product expansion
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-By the operator product expansion , we mean expanding products ϕ 1 (z 1 )ϕ 2 (z 2 ) as sums of the form h (z 1 - z 2 ) h O h (z 1 ) .
+By the operator product expansion, we mean expanding products ϕ 1 (z 1)ϕ 2 (z 2) as sums of the form h (z 1 - z 2) h O h (z 1).
 
 ### D20. observable
 
 - **Chinese term:** observable
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-Being an observable, L 0 is diagonalizable on H , which means that any state v ∈ h v h , where v h ∈H has H can be written as a sum energy h : that is, L 0 v h = hv h .
+Being an observable, L 0 is diagonalizable on H, which means that any state v ∈ h v h, where v h ∈H has H can be written as a sum energy h : that is, L 0 v h = hv h.
 
 ### D21. Definition 21
 
@@ -830,7 +818,7 @@ We call the CFT rational if V ⊕ ¯ V is so large that it has finite index, in 
 - **Chinese term:** chiral 基本块
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-These chiral quantities are called conformal or chiral blocks , and are found using simple Feynman-like rules applied to dissections like figure 2.
+These chiral quantities are called conformal or chiral blocks, and are found using simple Feynman-like rules applied to dissections like figure 2.
 
 ### D24. Definition 24
 
@@ -858,42 +846,42 @@ By inspection, these formal power series are “holomorphic” throughout the pu
 - **Chinese term:** 量子
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-(Recall that in our model z = 0 corresponds to t = -∞ .) Among other things, this means that v - 1 ( | 0 ⟩ ) = v , so indeed the modes applied to | 0 ⟩ generate V , as is required in any quantum field theory.
+(Recall that in our model z = 0 corresponds to t = -∞.) Among other things, this means that v - 1 (| 0 ⟩) = v, so indeed the modes applied to | 0 ⟩ generate V, as is required in any quantum field theory.
 
 ### D28. conformal vector
 
 - **Chinese term:** conformal vector
 - **Evidence:** PDF p.562-573; confidence `high`
 
-The corresponding state is called the conformal vector ω : Y(ω, z) = T(z) .
+The corresponding state is called the conformal vector ω : Y(ω, z) = T(z).
 
 ### D29. Virasoro algebra
 
 - **Chinese term:** Virasoro 代数
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-This means that ω has modes ω n = L n - 1 that form a representation (4) of the Virasoro algebra Vir .
+This means that ω has modes ω n = L n - 1 that form a representation (4) of the Virasoro algebra Vir.
 
 ### D30. Definition 30
 
 - **Chinese term:** Definition 30
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-This means that if u has energy k and v has energy l , then u n (v) has energy k + l - n - 1.
+This means that if u has energy k and v has energy l, then u n (v) has energy k + l - n - 1.
 
 ### D31. derivation
 
 - **Chinese term:** derivation
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-It also has a derivation T = L - 1 , with respect to the product u ∗ v = u - 1 (v) : this means a linear map that obeys the product rule satisfied by derivatives, namely T(u ∗ v) = (Tu) ∗ v + u ∗ (Tv) .
+It also has a derivation T = L - 1, with respect to the product u ∗ v = u - 1 (v) : this means a linear map that obeys the product rule satisfied by derivatives, namely T(u ∗ v) = (Tu) ∗ v + u ∗ (Tv).
 
 ### D32. reductive
 
 - **Chinese term:** reductive
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-For instance, for the VOAs associated with rational CFT, they are reductive , which means that they are a direct sum of copies of the trivial Lie algebra C with simple Lie algebras.
+For instance, for the VOAs associated with rational CFT, they are reductive, which means that they are a direct sum of copies of the trivial Lie algebra C with simple Lie algebras.
 
 ### D33. rational
 
@@ -914,12 +902,12 @@ They are called rational VOAs because they are the VOAs that come from rational 
 - **Chinese term:** vertex 算子代数
 - **Evidence:** PDF p.562-573; confidence `medium`
 
-Vertex Operator Algebras meromorphic at the boundary points Q ∪{ i ∞} , which are called cusps ; we did not mention this condition earlier.
+Vertex Operator Algebras meromorphic at the boundary points Q ∪{i ∞}, which are called cusps; we did not mention this condition earlier.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.562 · `high`
 
@@ -944,7 +932,7 @@ $$
 ### F3. mathematical-expression · PDF p.562 · `medium`
 
 $$
-ba and a(bc)
+ba \text{and} a(bc)
 $$
 
 - **Source transcription:** `ba and a(bc)`
@@ -953,9 +941,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.562 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a(bc) =
-$$
+```
 
 - **Source transcription:** `a(bc) =`
 - **Context:** gested that the identities ab = -ba and a(bc) =
@@ -983,9 +973,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.562 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (10^{- 35}
-$$
+```
 
 - **Source transcription:** `(10-35`
 - **Context:** (10-35m is extremely small: for instance, the order of
@@ -993,9 +985,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.562 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 m.)^{- 10}
-$$
+```
 
 - **Source transcription:** `-10m.)`
 - **Context:** magnitude of the size of an atom is 10-10m.)
@@ -1003,9 +997,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.563 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p = m(
-$$
+```
 
 - **Source transcription:** `p = m(`
 - **Context:** to be its position x and momentum p = m(d/dt)x
@@ -1044,18 +1040,20 @@ $$
 ### F13. mathematical-expression · PDF p.564 · `medium`
 
 $$
-\partial x\partial B \partial x\partial A\partial p .
+\partial x\partial B \partial x\partial A\partial p.
 $$
 
-- **Source transcription:** `∂x∂B∂x∂A∂p .`
+- **Source transcription:** `∂x∂B∂x∂A∂p.`
 - **Context:** ∂A ∂p-∂B A = {A, H}P, where H is the hamiltonian
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F14. equation-or-identity · PDF p.564 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -{B, A}
-$$
+```
 
 - **Source transcription:** `= -{B, A}`
 - **Context:** Note that {A, B}P = -{B, A}P: in other words, the Pois-
@@ -1084,7 +1082,7 @@ $$
 ### F17. mathematical-expression · PDF p.565 · `medium`
 
 $$
-a|0⟩
+a|0\rangle
 $$
 
 - **Source transcription:** `a|0⟩`
@@ -1094,7 +1092,7 @@ $$
 ### F18. equation-or-identity · PDF p.565 · `high`
 
 $$
-H|0⟩=^{1}
+H|0\rangle =^{1}
 $$
 
 - **Source transcription:** `H|0⟩=1`
@@ -1103,9 +1101,11 @@ $$
 
 ### F19. definition · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a|0⟩=
-$$
+```
 
 - **Source transcription:** `a|0⟩=`
 - **Context:** E0, which is a contradiction. H|0⟩=1 2l|0⟩, so E0 = 2l. We now define, for each positive integer n, a state
@@ -1113,22 +1113,24 @@ $$
 
 ### F20. definition · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 l_{2}|0⟩, so E_{0} =
-$$
+```
 
 - **Source transcription:** `2l|0⟩, so E0 =`
-- **Context:** H|0⟩=1 Since ^a|0⟩= 0, it follows that ^ 2l. We now define, for each positive integer n, a state |n⟩to be (a^†)n|0⟩∈H . Similar calculations to the one
+- **Context:** H|0⟩=1 Since ^a|0⟩= 0, it follows that ^ 2l. We now define, for each positive integer n, a state |n⟩to be (a^†)n|0⟩∈H. Similar calculations to the one
 - **Transcription note:** expression appears truncated
 
 ### F21. mathematical-expression · PDF p.565 · `high`
 
 $$
-(a^^{†})^{n}|0⟩\in H
+(a^{†})^{n}|0\rangle \in H
 $$
 
 - **Source transcription:** `(a^†)n|0⟩∈H`
-- **Context:** |n⟩to be (a^†)n|0⟩∈H . Similar calculations to the one
+- **Context:** |n⟩to be (a^†)n|0⟩∈H. Similar calculations to the one
 - **Transcription note:** clean mathematical typography
 
 ### F22. equation-or-identity · PDF p.565 · `high`
@@ -1143,9 +1145,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.565 · `high`
 
-$$
-)_{2}a^^{†}|0⟩= l(a^^{†}(a^^{†} ^a + I) + 1
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+)_{2}a^{†}|0\rangle = l(a^{†}(a^{†} ^a + I) + 1
+```
 
 - **Source transcription:** `2)a^†|0⟩= l(a^†(a^† ^a + I) + 1`
 - **Context:** For example, H|1⟩= l(a^†a^ +1 ^ 2a^†)|0⟩
@@ -1153,9 +1157,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H|1⟩= l(a^^{†}a^ +^{1}
-$$
+```
 
 - **Source transcription:** `H|1⟩= l(a^†a^ +1`
 - **Context:** just given show that |n⟩has energy En = (2n + 1)E0. For example, 2)a^†|0⟩= l(a^†(a^† ^a + I) + 1 ^
@@ -1163,9 +1169,11 @@ $$
 
 ### F25. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{2}^^{†})|0⟩
-$$
+```
 
 - **Source transcription:** `2a^†)|0⟩`
 - **Context:** 2)a^†|0⟩= l(a^†(a^† ^a + I) + 1 ^ =3 2la^†|0⟩= E1|1⟩.
@@ -1174,7 +1182,7 @@ $$
 ### F26. equation-or-identity · PDF p.565 · `high`
 
 $$
-l_{2}a^^{†}|0⟩= E_{1}|1⟩.
+l_{2}a^{†}|0\rangle = E_{1}|1\rangle.
 $$
 
 - **Source transcription:** `2la^†|0⟩= E1|1⟩.`
@@ -1183,9 +1191,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A,B]^ =A^ ◦B^ -B^ ◦
-$$
+```
 
 - **Source transcription:** `A,B]^ =A^ ◦B^ -B^ ◦`
 - **Context:** smooth functions, and the Poisson bracket is replaced by the commutator [^ A of operators. This again has the anti-commuting property [^
@@ -1193,9 +1203,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.565 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A ◦B^ -B^ ◦^
-$$
+```
 
 - **Source transcription:** `A ◦B^ -B^ ◦^`
 - **Context:** A ◦B^ -B^ ◦^
@@ -1203,9 +1215,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A,B]^ =
-$$
+```
 
 - **Source transcription:** `A,B]^ =`
 - **Context:** A of operators. This again has the anti-commuting property [^ -[B,^^ A] and again satisfies the Jacobi identity, so the
@@ -1213,9 +1227,11 @@ $$
 
 ### F30. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -[B,^^
-$$
+```
 
 - **Source transcription:** `-[B,^^`
 - **Context:** -[B,^^
@@ -1223,9 +1239,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -[B,
-$$
+```
 
 - **Source transcription:** `-[B,`
 - **Context:** This again has the anti-commuting property [^ A,B]^ = A] and again satisfies the Jacobi identity, so the process of “quantization” gives rise to a homomor-
@@ -1233,9 +1251,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.565 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^, ^a^{†}
-$$
+```
 
 - **Source transcription:** `a^, ^a†`
 - **Context:** a^, ^a†and the state in terms of the basic states |n⟩. In
@@ -1243,9 +1263,11 @@ $$
 
 ### F33. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A,H]^,
-$$
+```
 
 - **Source transcription:** `A,H]^,`
 - **Context:** A is then the natural analogue of the classical case: it is proportional to [^ where ^ H is the Hamiltonian operator. Thus the Hamil-
@@ -1263,9 +1285,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.565 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [a,^ ^a^{†}] = I
-$$
+```
 
 - **Source transcription:** `[a,^ ^a†] = I`
 - **Context:** which obey the commutator relation [a,^ ^a†] = I, where
@@ -1273,9 +1297,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H is l(a^^{†}a^ +^{1}
-$$
+```
 
 - **Source transcription:** `H is l(a^†a^ +1`
 - **Context:** I is the identity operator. It turns out that all other observables can be built from ^a and ^a†. For example, the Hamiltonian ^ 2) for some positive con-
@@ -1314,7 +1340,7 @@ $$
 ### F40. equation-or-identity · PDF p.565 · `high`
 
 $$
-H|0⟩= E_{0}|0⟩
+H|0\rangle = E_{0}|0\rangle
 $$
 
 - **Source transcription:** `H|0⟩= E0|0⟩`
@@ -1323,9 +1349,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.565 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H on ^a|0⟩:
-$$
+```
 
 - **Source transcription:** `H on ^a|0⟩:`
 - **Context:** H are greater than E0. It follows from this that a^|0⟩= 0. To see why, consider the effect of ^ H ^a|0⟩= l(a^†a^ +1 2)a^|0⟩= l(a^a^† -1
@@ -1333,9 +1361,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^|0⟩=
-$$
+```
 
 - **Source transcription:** `a^|0⟩=`
 - **Context:** a^|0⟩= 0. To see why, consider the effect of ^
@@ -1343,9 +1373,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.565 · `high`
 
-$$
-)_{2}a^|0⟩= l(a^{a}^^{†} -^{1}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+)_{2}a^|0\rangle = l(a^{a}^{†} -^{1}
+```
 
 - **Source transcription:** `2)a^|0⟩= l(a^a^† -1`
 - **Context:** H on ^a|0⟩: H ^a|0⟩= l(a^†a^ +1 ^ 2)a^|0⟩
@@ -1353,9 +1385,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H^{a}|0⟩= l(a^^{†}a^ +^{1}
-$$
+```
 
 - **Source transcription:** `H ^a|0⟩= l(a^†a^ +1`
 - **Context:** a^|0⟩= 0. To see why, consider the effect of ^ H on ^a|0⟩: 2)a^|0⟩= l(a^a^† -1 ^
@@ -1363,29 +1397,35 @@ $$
 
 ### F45. mathematical-expression · PDF p.565 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{2}a^|0⟩
-$$
+```
 
 - **Source transcription:** `2)a^|0⟩`
-- **Context:** 2)a^|0⟩= l(a^a^† -1 ^ = ^al(a^†a^ -1 2)|0⟩= ^a( ^
+- **Context:** 2)a^|0⟩= l(a^a^† -1 ^ = ^al(a^†a^ -1 2)|0⟩= ^a(^
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F46. equation-or-identity · PDF p.565 · `high`
 
-$$
-= ^al(a^^{†}a^ -\frac{1}{2})|0⟩= ^a( ^H -l)|0⟩= (E_{0} -l)a^|0⟩.
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= ^al(a^†a^ -12)|0⟩= ^a( ^H -l)|0⟩= (E0 -l)a^|0⟩.`
+```text
+= ^al(a^^{†}a^ -\frac{1}{2})|0⟩= ^a( ^H -l)|0⟩= (E_{0} -l)a^|0⟩.
+```
+
+- **Source transcription:** `= ^al(a^†a^ -12)|0⟩= ^a(^H -l)|0⟩= (E0 -l)a^|0⟩.`
 - **Context:** ^ 2)a^|0⟩ Here, we have used the fact that ^a†a^ = ^aa^†-I. (The observables ^a and ^a†are called creation and annihila-
 - **Transcription note:** clean mathematical typography
 
 ### F47. equation-or-identity · PDF p.565 · `high`
 
-$$
-a^{†}a^ = ^aa^^{†} -I
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+a^{†}a^ = ^aa^{†} -I
+```
 
 - **Source transcription:** `a†a^ = ^aa^†-I`
 - **Context:** Here, we have used the fact that ^a†a^ = ^aa^†-I. (The
@@ -1394,7 +1434,7 @@ $$
 ### F48. transform · PDF p.566 · `high`
 
 $$
-\varphi (x, t), [\varphi (x, t), \varphi (x\partial t \partial \varphi (x_{′}^{′}, t), t)] = 0,
+\varphi (x, t), [\varphi (x, t), \varphi (x\partial t \partial \varphi (x_{\\text{prime}}^{\\text{prime}}, t), t)] = 0,
 $$
 
 - **Source transcription:** `ϕ(x, t), [ϕ(x, t), ϕ(x∂t ∂ϕ(x′′, t), t)] = 0,`
@@ -1403,9 +1443,11 @@ $$
 
 ### F49. transform · PDF p.566 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = iℏ\delta (x -x^{′}).
-$$
+```
 
 - **Source transcription:** `= iℏδ(x -x′).`
 - **Context:** ⎪⎭ ∂t ϕ(x′, t) include all conformal transformations. We shall explain what this means in the next paragraphs, but for now it
@@ -1413,9 +1455,11 @@ $$
 
 ### F50. mathematical-expression · PDF p.566 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a, ^a^{†}
-$$
+```
 
 - **Source transcription:** `a, ^a†`
 - **Context:** operators ^a, ^a†that we met in section 2.1.3. A mode is
@@ -1453,9 +1497,11 @@ $$
 
 ### F54. equation-or-identity · PDF p.567 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T(z) =
-$$
+```
 
 - **Source transcription:** `T(z) =`
 - **Context:** “conserved charges” here) by Ln = nLnz-n-2, we find that they almost realize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations
@@ -1474,7 +1520,7 @@ $$
 ### F56. equation-or-identity · PDF p.567 · `high`
 
 $$
-[L_{m} , L_{n}] = (m -n)L_{m + n} + \delta _{n, - m}
+[L_{m}, L_{n}] = (m -n)L_{m + n} + \delta _{n, - m}
 $$
 
 - **Source transcription:** `[Lm, Ln] = (m -n)Lm+n + δn,-m`
@@ -1494,7 +1540,7 @@ $$
 ### F58. transform · PDF p.567 · `high`
 
 $$
-[l_{m} , l_{n}] = (m -n)l_{m + n} .
+[l_{m}, l_{n}] = (m -n)l_{m + n}.
 $$
 
 - **Source transcription:** `[lm, ln] = (m -n)lm+n.`
@@ -1503,9 +1549,11 @@ $$
 
 ### F59. inequality · PDF p.567 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta < 2\pi
-$$
+```
 
 - **Source transcription:** `⩽θ < 2π`
 - **Context:** time t < 0 and the angle 0 ⩽θ < 2π around the string.
@@ -1524,7 +1572,7 @@ $$
 ### F61. mathematical-expression · PDF p.567 · `medium`
 
 $$
-\varphi |0⟩
+\varphi |0\rangle
 $$
 
 - **Source transcription:** `ϕ|0⟩`
@@ -1628,17 +1676,17 @@ T(z_{1})T(z_{2}) =^{1}
 $$
 
 - **Source transcription:** `T(z1)T(z2) =1`
-- **Context:** product in the sense that each coefficient Oh(z) lies in V . A typical example is 2c(z1 -z2)-4I + 2(z1 -z2)-2T(z1) + (z1 -z2)d
+- **Context:** product in the sense that each coefficient Oh(z) lies in V. A typical example is 2c(z1 -z2)-4I + 2(z1 -z2)-2T(z1) + (z1 -z2)d
 - **Transcription note:** clean mathematical typography
 
 ### F72. mathematical-expression · PDF p.567 · `high`
 
 $$
-c(z_{2 1} -z_{2})^{-}+^{4}I (z +_{1} 2 -(zz_{1 2} -)dzdz _{2})T(z^{- 2}T(z_{1}) + \cdot \cdot \cdot _{1}) .
+c(z_{2 1} -z_{2})^{-}+^{4}I (z +_{1} 2 -(zz_{1 2} -)dzdz _{2})T(z^{- 2}T(z_{1}) + \cdot \cdot \cdot _{1}).
 $$
 
-- **Source transcription:** `2c(z1 -z2)-+4I (z +1 2 -(zz12 -)dzdz 2)T(z-2T(z1) + · · ·1) .`
-- **Context:** in V . A typical example is T(z1)T(z2) =1 Physicists call V a chiral algebra; for us it is the prototypical example of a vertex operator algebra. It is not an
+- **Source transcription:** `2c(z1 -z2)-+4I (z +1 2 -(zz12 -)dzdz 2)T(z-2T(z1) + · · ·1).`
+- **Context:** in V. A typical example is T(z1)T(z2) =1 Physicists call V a chiral algebra; for us it is the prototypical example of a vertex operator algebra. It is not an
 - **Transcription note:** clean mathematical typography
 
 ### F73. mathematical-expression · PDF p.568 · `high`
@@ -1653,9 +1701,11 @@ $$
 
 ### F74. definition · PDF p.568 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{c d}
-$$
+```
 
 - **Source transcription:** `c d)`
 - **Context:** around the string as well as the time -∞< t < 0 “symmetric” with respect to the group SL2(Z) of 2 × 2 What VOAs Are Their Definition
@@ -1708,17 +1758,17 @@ f ((a\tau + b)/(c\tau + d))
 $$
 
 - **Source transcription:** `f ((aτ + b)/(cτ + d))`
-- **Context:** is closely related (though not necessarily exactly equal) single product ϕ1(z) ∗ϕ2(z) in V but infinitely many products ϕ1(z) ∗h ϕ2(z) = Oh(z), all belonging to V . this further in section 3.2.
+- **Context:** is closely related (though not necessarily exactly equal) single product ϕ1(z) ∗ϕ2(z) in V but infinitely many products ϕ1(z) ∗h ϕ2(z) = Oh(z), all belonging to V. this further in section 3.2.
 - **Transcription note:** clean mathematical typography
 
 ### F80. mathematical-expression · PDF p.568 · `high`
 
 $$
-v_{h h}, where v_{h} \in H
+v_{h h}, \text{where} v_{h} \in H
 $$
 
 - **Source transcription:** `hvh, where vh∈H`
-- **Context:** diagonalizable on H , which means that any state v ∈ The moduli space M1,0 for the torus can be written as H can be written as a sum the quotient of the half-plane H by the action of SL2(Z).
+- **Context:** diagonalizable on H, which means that any state v ∈ The moduli space M1,0 for the torus can be written as H can be written as a sum the quotient of the half-plane H by the action of SL2(Z).
 - **Transcription note:** clean mathematical typography
 
 ### F81. mathematical-expression · PDF p.568 · `high`
@@ -1753,9 +1803,11 @@ $$
 
 ### F84. mathematical-expression · PDF p.568 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M_{g,n} ).
-$$
+```
 
 - **Source transcription:** `Mg,n).`
 - **Context:** the fundamental group π1 of the moduli space Mg,n).
@@ -1763,9 +1815,11 @@ $$
 
 ### F85. equation-or-identity · PDF p.568 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H = {\tau \in \mathbb{C} |
-$$
+```
 
 - **Source transcription:** `H = {τ ∈C |`
 - **Context:** the upper half-plane H = {τ ∈C | Im τ > 0} and that is
@@ -1773,9 +1827,11 @@ $$
 
 ### F86. inequality · PDF p.568 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \tau > 0}
-$$
+```
 
 - **Source transcription:** `τ > 0}`
 - **Context:** the upper half-plane H = {τ ∈C | Im τ > 0} and that is
@@ -1803,9 +1859,11 @@ $$
 
 ### F89. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\theta , t) \mapsto z =
-$$
+```
 
 - **Source transcription:** `(θ, t) ↦z =`
 - **Context:** tured disk was (θ, t) ↦z = et-iθ. We want to restrict
@@ -1814,7 +1872,7 @@ $$
 ### F90. equation-or-identity · PDF p.569 · `high`
 
 $$
-Y(|0⟩, z) = I
+Y(|0\rangle, z) = I
 $$
 
 - **Source transcription:** `Y(|0⟩, z) = I`
@@ -1834,7 +1892,7 @@ $$
 ### F92. mathematical-expression · PDF p.569 · `medium`
 
 $$
-Y(v, 0)|0⟩
+Y(v, 0)|0\rangle
 $$
 
 - **Source transcription:** `Y(v, 0)|0⟩`
@@ -1843,9 +1901,11 @@ $$
 
 ### F93. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t = -\infty .)
-$$
+```
 
 - **Source transcription:** `t = -∞.)`
 - **Context:** (Recall that in our model z = 0 corresponds to t = -∞.)
@@ -1854,7 +1914,7 @@ $$
 ### F94. equation-or-identity · PDF p.569 · `high`
 
 $$
-v_{- 1} (|0⟩) = v,
+v_{- 1} (|0\rangle ) = v,
 $$
 
 - **Source transcription:** `v-1(|0⟩) = v,`
@@ -1923,9 +1983,11 @@ $$
 
 ### F101. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L_{0}|0⟩=
-$$
+```
 
 - **Source transcription:** `L0|0⟩=`
 - **Context:** L0|0⟩= 0. Since |0⟩should have the minimum energy,
@@ -1953,9 +2015,11 @@ $$
 
 ### F104. equation-or-identity · PDF p.569 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =\mathbb{C}|0⟩
-$$
+```
 
 - **Source transcription:** `= C|0⟩`
 - **Context:** = C|0⟩. Each space Vn turns out to be
@@ -1984,7 +2048,7 @@ $$
 ### F107. definition · PDF p.569 · `high`
 
 $$
-\omega : Y(\omega , z) = T(z)
+\omega : Y(\omega, z) = T(z)
 $$
 
 - **Source transcription:** `ω: Y(ω, z) = T(z)`
@@ -2063,9 +2127,11 @@ $$
 
 ### F115. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \delta (z -w) =
-$$
+```
 
 - **Source transcription:** `δ(z -w) =`
 - **Context:** finite linear combination of the Dirac delta δ(z -w) =
@@ -2083,9 +2149,11 @@ $$
 
 ### F117. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w). Now, (z -w)^{k + 1} (\partial ^{k}/\partial w^{k})\delta (z -w) (\partial =^{k}/\partial w^{k})\delta (z -
-$$
+```
 
 - **Source transcription:** `w). Now, (z -w)k+1(∂k/∂wk)δ(z -w) (∂ =k/∂wk)δ(z -`
 - **Context:** ther is locality. With a little work, one can show that this reduces to the condition that the commutator this, look at the case k = 1: (z -w)2 ∂
@@ -2093,9 +2161,11 @@ $$
 
 ### F118. equation-or-identity · PDF p.569 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k = 1:
-$$
+```
 
 - **Source transcription:** `k = 1:`
 - **Context:** this, look at the case k = 1:
@@ -2114,7 +2184,7 @@ $$
 ### F120. mathematical-expression · PDF p.569 · `high`
 
 $$
-v_{n}z^{- n - 1} .
+v_{n}z^{- n - 1}.
 $$
 
 - **Source transcription:** `vnz-n-1.`
@@ -2138,7 +2208,7 @@ u, v \in V
 $$
 
 - **Source transcription:** `u, v ∈V`
-- **Context:** any u, v ∈V , there is a positive number N such that
+- **Context:** any u, v ∈V, there is a positive number N such that
 - **Transcription note:** clean mathematical typography
 
 ### F123. equation-or-identity · PDF p.569 · `high`
@@ -2148,7 +2218,7 @@ $$
 $$
 
 - **Source transcription:** `(z -w)N[Y(u, z), Y(v, w)] = 0.`
-- **Context:** can be recast in an equivalent form as follows: given any u, v ∈V , there is a positive number N such that (7)
+- **Context:** can be recast in an equivalent form as follows: given any u, v ∈V, there is a positive number N such that (7)
 - **Transcription note:** clean mathematical typography
 
 ### F124. mathematical-expression · PDF p.570 · `high`
@@ -2163,9 +2233,11 @@ $$
 
 ### F125. equation-or-identity · PDF p.570 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z_{n \in \mathbb{Z}}^{n} =
-$$
+```
 
 - **Source transcription:** `n∈Zzn =`
 - **Context:** power series are involved, there can be zero divisors. vector space with infinitely many products (namely For example, it is easy to check that (z -1) u ∗n v = un(v)), which obey infinitely many identi-
@@ -2193,9 +2265,11 @@ $$
 
 ### F128. equation-or-identity · PDF p.570 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =\mathbb{C}|0⟩
-$$
+```
 
 - **Source transcription:** `= C|0⟩`
 - **Context:** his proof is extremely long.) Basic Properties
@@ -2203,9 +2277,11 @@ $$
 
 ### F129. equation-or-identity · PDF p.570 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = |0⟩
-$$
+```
 
 - **Source transcription:** `= |0⟩`
 - **Context:** tive associative algebra with a unit 1 = |0⟩. It also
@@ -2243,9 +2319,11 @@ $$
 
 ### F133. definition · PDF p.570 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k + l -n -
-$$
+```
 
 - **Source transcription:** `k + l -n -`
 - **Context:** has energy k + l -n -1. The definition followed here is
@@ -2274,7 +2352,7 @@ $$
 ### F136. equation-or-identity · PDF p.570 · `high`
 
 $$
-V_{1} ̸= {0}
+V_{1} \ne {0}
 $$
 
 - **Source transcription:** `V1 ̸= {0}`
@@ -2294,7 +2372,7 @@ $$
 ### F138. definition · PDF p.571 · `high`
 
 $$
-\chi _{M} (\tau ) = M_{h}e^{2 \pi i \tau (h - c/ 24 )} ,
+\chi _{M} (\tau ) = M_{h}e^{2 \pi i \tau (h - c/ 24 )},
 $$
 
 - **Source transcription:** `χM(τ) = Mhe2πiτ(h-c/24),`
@@ -2333,9 +2411,11 @@ $$
 
 ### F142. matrix · PDF p.571 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \rho (^{a b}
-$$
+```
 
 - **Source transcription:** `ρ(a b`
 - **Context:** N∈Irr(V) where Irr(V) denotes the (finite) set of irreducible Vc d) is a matrix with complex entries, whose rows and columns are labeled by M, N ∈Irr(V).
@@ -2343,9 +2423,11 @@ $$
 
 ### F143. mathematical-expression · PDF p.571 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M, N \in
-$$
+```
 
 - **Source transcription:** `M, N ∈`
 - **Context:** whose rows and columns are labeled by M, N ∈Irr(V).
@@ -2353,9 +2435,11 @@ $$
 
 ### F144. mathematical-expression · PDF p.571 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{c d}
-$$
+```
 
 - **Source transcription:** `c d)`
 - **Context:** whose rows and columns are labeled by M, N ∈Irr(V). Equation (9) holds for any (a b integers a, b, c, d satisfying ad -bc = 1. The lengthy proof of (9), by Zhu, is perhaps the high point of VOA
@@ -2373,9 +2457,11 @@ $$
 
 ### F146. equation-or-identity · PDF p.571 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ad -bc =
-$$
+```
 
 - **Source transcription:** `ad -bc =`
 - **Context:** integers a, b, c, d satisfying ad -bc = 1. The lengthy
@@ -2384,10 +2470,10 @@ $$
 ### F147. equation-or-identity · PDF p.571 · `high`
 
 $$
-j(\tau ) = q^{- 1} + (744+)196 884+ 864 299 970q + 21 493 760q_{3} + \cdot \cdot \cdot q^{2} ,
+j(\tau ) = q^{- 1} + (744+)196 884+ 864 299 970q + 21 493 760q_{3} + \cdot \cdot \cdot q^{2},
 $$
 
-- **Source transcription:** `j(τ) = q-1+ (744+)196 884+ 864 299 970q + 21 493 760q3+ · · ·q2 ,`
+- **Source transcription:** `j(τ) = q-1+ (744+)196 884+ 864 299 970q + 21 493 760q3+ · · ·q2,`
 - **Context:** on the left is the first meaningful coefficient of the jfunction [IV.1 §8] (10) the generator of all modular functions for SL2(Z).
 - **Transcription note:** clean mathematical typography
 
@@ -2413,9 +2499,11 @@ $$
 
 ### F150. mathematical-expression · PDF p.572 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (H \cup \mathbb{Q} \cup {
-$$
+```
 
 - **Source transcription:** `(H ∪Q ∪{`
 - **Context:** identifies (H ∪Q ∪{i∞})/SL2(Z) with the Riemann
@@ -2443,9 +2531,11 @@ $$
 
 ### F153. equation-or-identity · PDF p.572 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g = h =
-$$
+```
 
 - **Source transcription:** `g = h =`
 - **Context:** SL2(Z). The j-function would be assigned in the case this deep connection between modular functions and the Monster is still somewhat mysterious. At the time The first major step toward proving these Moonshine
@@ -2466,11 +2556,11 @@ $$
 
 ### T1. Theory statement · PDF p.562-573 · `medium`
 
-The electron is a particle , i.e., in principle it can be localized to a point.
+The electron is a particle, i.e., in principle it can be localized to a point.
 
 ### T2. Formula / identity · PDF p.562-573 · `medium`
 
-For example, our single particle has energy E , which depends on the position and momentum via a formula of the form E = ( 1 / 2 m)p 2 + V(x) .
+For example, our single particle has energy E, which depends on the position and momentum via a formula of the form E = (1 / 2 m)p 2 + V(x).
 
 ### T3. Theorem · PDF p.562-573 · `high`
 
@@ -2478,7 +2568,7 @@ If ˆ A is an observable, then the spectral theorem [III.50 §3.4] tells us that
 
 ### T4. Theorem · PDF p.562-573 · `high`
 
-First, they lead by noether’s theorem [IV.12 §4.1] to conserved quantities , i.e., quantities independent of time.
+First, they lead by noether’s theorem [IV.12 §4.1] to conserved quantities, i.e., quantities independent of time.
 
 ### T5. Theory statement · PDF p.562-573 · `high`
 
@@ -2486,11 +2576,11 @@ The corresponding conservation law in this case is the conservation of momentum.
 
 ### T6. Theory statement · PDF p.562-573 · `medium`
 
-The Lagrangian formalism can be expressed classically through Hamilton’s action principle .
+The Lagrangian formalism can be expressed classically through Hamilton’s action principle.
 
 ### T7. Theory statement · PDF p.562-573 · `medium`
 
-Hamilton’s principle explains how this idea generalizes to arbitrary forces: instead of minimizing length, the particle minimizes a related quantity S called the action .
+Hamilton’s principle explains how this idea generalizes to arbitrary forces: instead of minimizing length, the particle minimizes a related quantity S called the action.
 
 ### T8. Theory statement · PDF p.562-573 · `medium`
 
@@ -2498,23 +2588,23 @@ The quantum version of Hamilton’s principle is due to Feynman.
 
 ### T9. Formula / identity · PDF p.562-573 · `medium`
 
-The intuition behind the path integral formulation is that the particle simultaneously follows every one of those histories, and each of them contributes to the probability. ℏ is called Planck’s constant ; in the “classical limit” as ℏ → 0, the contribution from the path that satisfies Hamilton’s principle dominates everything else.
+The intuition behind the path integral formulation is that the particle simultaneously follows every one of those histories, and each of them contributes to the probability. ℏ is called Planck’s constant; in the “classical limit” as ℏ → 0, the contribution from the path that satisfies Hamilton’s principle dominates everything else.
 
 ### T10. Formula / identity · PDF p.562-573 · `medium`
 
-It also satisfies the Jacobi identity { A, { B, C } P } P + { B, { C, A } P } P + { C, { A, B } P } P = 0 , and therefore defines a Lie algebra.
+It also satisfies the Jacobi identity {A, {B, C} P} P + {B, {C, A} P} P + {C, {A, B} P} P = 0, and therefore defines a Lie algebra.
 
 ### T11. Formula / identity · PDF p.562-573 · `medium`
 
-This again has the anti-commuting property [ ˆ - [ B, ˆ ˆ A] and again satisfies the Jacobi identity, so the process of “quantization” gives rise to a homomorphism of Lie algebras.
+This again has the anti-commuting property [ˆ - [B, ˆ ˆ A] and again satisfies the Jacobi identity, so the process of “quantization” gives rise to a homomorphism of Lie algebras.
 
 ### T12. Formula / identity · PDF p.562-573 · `medium`
 
-It is more convenient to work with certain combinations of them called ˆ a and ˆ a † (the dagger denotes the “Hermitian adjoint,” or complex-conjugate transpose), which obey the commutator relation [ a, ˆ ˆ a † ] = I , where I is the identity operator.
+It is more convenient to work with certain combinations of them called ˆ a and ˆ a † (the dagger denotes the “Hermitian adjoint,” or complex-conjugate transpose), which obey the commutator relation [a, ˆ ˆ a †] = I, where I is the identity operator.
 
 ### T13. Theory statement · PDF p.562-573 · `medium`
 
-Showing this uses the fact that they produce ± I when you interchange their order.) This calculation shows that if ˆ a | 0 ⟩ is not zero, then it is an eigenvector of ˆ H with an eigenvalue smaller than E 0 , which is a contradiction.
+Showing this uses the fact that they produce ± I when you interchange their order.) This calculation shows that if ˆ a | 0 ⟩ is not zero, then it is an eigenvector of ˆ H with an eigenvalue smaller than E 0, which is a contradiction.
 
 ### T14. Theory statement · PDF p.562-573 · `medium`
 
@@ -2522,7 +2612,7 @@ This is a mathematical way of expressing, in the context of quantum field theory
 
 ### T15. Formula / identity · PDF p.562-573 · `medium`
 
-First, you calculate its modes ϕ n , one for each n ∈ Z , which are linear maps from the state space H to itself, given by the formula ϕ(z)z n - 1 d z, ϕ n = where the integral is around a small circle about the origin.
+First, you calculate its modes ϕ n, one for each n ∈ Z, which are linear maps from the state space H to itself, given by the formula ϕ(z)z n - 1 d z, ϕ n = where the integral is around a small circle about the origin.
 
 ### T16. Theorem · PDF p.562-573 · `high`
 
@@ -2530,7 +2620,7 @@ For example, the most important vertex operator comes directly from the conforma
 
 ### T17. Formula / identity · PDF p.562-573 · `medium`
 
-Branches of Mathematics T(z)z - n - 3 d z , so “conserved charges” here) by L n = n L n z - n - 2 , we find that they almost realthat T(z) = ize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations m(m 2 - 1 ) cI, (4) [L m , L n ] = (m - n)L m + n + δ n, - m where I is the identity.
+Branches of Mathematics T(z)z - n - 3 d z, so “conserved charges” here) by L n = n L n z - n - 2, we find that they almost realthat T(z) = ize the conformal algebra: instead of (3), however, they obey the slightly more complicated relations m(m 2 - 1) cI, (4) [L m, L n] = (m - n)L m + n + δ n, - m where I is the identity.
 
 ### T18. Theorem · PDF p.562-573 · `high`
 
@@ -2538,7 +2628,7 @@ This Γ g,n -representation is the source, for instance, of Jones’s relation o
 
 ### T19. Formula / identity · PDF p.562-573 · `medium`
 
-It corresponds to the identity vertex operator: Y( | 0 ⟩ , z) = I .
+It corresponds to the identity vertex operator: Y(| 0 ⟩, z) = I.
 
 ### T20. Axiom · PDF p.562-573 · `high`
 
@@ -2672,7 +2762,7 @@ Although his definition of VOAs required a deep understanding of the physics of 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 566
-> identify R 2 with the complex plane C , then any holomorphic function [I.3 §5.6] f(z) that does not have
+> identify R 2 with the complex plane C, then any holomorphic function [I.3 §5.6] f(z) that does not have
 
 ### R4. Discovering Patterns (I.4 §4)
 
@@ -2688,7 +2778,7 @@ Although his definition of VOAs required a deep understanding of the physics of 
 - **Graph node:** `concept-distributions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 565
-> time, but a more general object called a distribution [III.18]. The prototypical example of a distribution is the Dirac delta function δ(x - a) . Despite its name, this is
+> time, but a more general object called a distribution [III.18]. The prototypical example of a distribution is the Dirac delta function δ(x - a). Despite its name, this is
 
 ### R6. Hamiltonians (III.35)
 
@@ -2760,7 +2850,7 @@ Although his definition of VOAs required a deep understanding of the physics of 
 - **Graph node:** `section-field-algebraic-numbers-8-the-elliptic-modular-function-and-the-unique-fac-c158d23`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 571
-> on the left is the first meaningful coefficient of the j - function [IV.1 §8] j(τ) = q - 1 + ( 744 + ) 196 884 q + 21 493 760 q 2
+> on the left is the first meaningful coefficient of the j - function [IV.1 §8] j(τ) = q - 1 + (744 +) 196 884 q + 21 493 760 q 2
 
 ### R15. Variational Equations (IV.12 §4.1)
 
@@ -2768,7 +2858,7 @@ Although his definition of VOAs required a deep understanding of the physics of 
 - **Graph node:** `section-field-partial-differential-equations-4-1-variational-equations-24e40b8`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 563
-> able because of two consequences that they have. First, they lead by noether’s theorem [IV.12 §4.1] to conserved quantities , i.e., quantities independent of time.
+> able because of two consequences that they have. First, they lead by noether’s theorem [IV.12 §4.1] to conserved quantities, i.e., quantities independent of time.
 
 ### R16. General Relativity and the Einstein Equations (IV.13)
 

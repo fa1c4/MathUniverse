@@ -241,12 +241,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such maps are called multipliers .
+> Such maps are called multipliers.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.262 · `high`
 
@@ -260,9 +260,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.262 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (Av)_{i} =
-$$
+```
 
 - **原始转写:** `(Av)i =`
 - **英文上下文:** \sum Aijvj, j ∞
@@ -305,7 +307,7 @@ f(x)e^{- i \alpha x} dx.
 $$
 
 - **原始转写:** `f(x)e-iαxdx.`
-- **英文上下文:** j ∞ (Ff )(α) = -∞
+- **英文上下文:** j ∞ (Ff)(α) = -∞
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.262 · `high`
@@ -314,15 +316,17 @@ $$
 (Ff )(\alpha ) =_{-\infty}
 $$
 
-- **原始转写:** `(Ff )(α) =-∞`
+- **原始转写:** `(Ff)(α) =-∞`
 - **英文上下文:** ∞ f(x)e-iαxdx. Algebras of Operators
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.262 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 K(\alpha , x) =
-$$
+```
 
 - **原始转写:** `K(α, x) =`
 - **英文上下文:** The kernel in this case is the function K(α, x) = e-iαx.
@@ -341,21 +345,21 @@ $$
 ### F10. mathematical-expression · PDF p.262 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . )
+(a_{1}, a_{2}, a_{3},... )
 $$
 
-- **原始转写:** `(a1, a2, a3, . . . )`
-- **英文上下文:** to X, which takes the sequence (a1, a2, a3, . . . ) to the
+- **原始转写:** `(a1, a2, a3,...)`
+- **英文上下文:** to X, which takes the sequence (a1, a2, a3,...) to the
 - **转写说明:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.262 · `high`
 
 $$
-(0, a_{1}, a_{2}, a_{3}, . . . )
+(0, a_{1}, a_{2}, a_{3},... )
 $$
 
-- **原始转写:** `(0, a1, a2, a3, . . . )`
-- **英文上下文:** sequence (0, a1, a2, a3, . . . ). (In other words, it puts a
+- **原始转写:** `(0, a1, a2, a3,...)`
+- **英文上下文:** sequence (0, a1, a2, a3,...). (In other words, it puts a
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.262 · `medium`
@@ -391,7 +395,7 @@ $$
 
 **中文导读：** 这是“Some Examples of Linear Operators”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (1) Note the formal similarity between this and the formula ∑ A ij v j , (Av) i = j which defines the product of a matrix with a column vector.
+> (1) Note the formal similarity between this and the formula ∑ A ij v j, (Av) i = j which defines the product of a matrix with a column vector.
 
 ### T3. 公式性陈述 · PDF p.262 · `medium`
 

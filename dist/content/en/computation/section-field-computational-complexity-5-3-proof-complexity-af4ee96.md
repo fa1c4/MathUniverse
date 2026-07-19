@@ -37,16 +37,13 @@ objects:
 - cut rule
 - Logical Proof Systems
 - resolution
-- automated theo-
-- rem provers
+- automated theorem provers
 - resolution rule
 - Algebraic Proof Systems
 - conjunctive normal form
-- poly-
-- nomial calculus
+- polynomial calculus
 - Geometric Proof Systems
-- combinato-
-- rial optimization
+- combinatorial optimization
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -89,16 +86,13 @@ keywords:
 - cut rule
 - Logical Proof Systems
 - resolution
-- automated theo-
-- rem provers
+- automated theorem provers
 - resolution rule
 - Algebraic Proof Systems
 - conjunctive normal form
-- poly-
-- nomial calculus
+- polynomial calculus
 - Geometric Proof Systems
-- combinato-
-- rial optimization
+- combinatorial optimization
 source_synopsis_en: ''
 outline: []
 parent: section-field-computational-complexity-5-lower-bounds-94141b4
@@ -209,7 +203,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Proof Complexity：complete mathematical theory card
+# Proof Complexity: complete mathematical theory card
 
 > 中文: **Proof Complexity**
 
@@ -237,14 +231,14 @@ This can be used to describe a hypothetical mapping if we interpret x ij = 1 to 
 - **Chinese term:** propositional
 - **Evidence:** PDF p.614-618; confidence `medium`
 
-A ( propositional ) proof system is a polynomial-time Turing machine M with the property that T is a tautology if and only if there exists a (“ proof ”) π such that M(π, T) = 1.
+A (propositional) proof system is a polynomial-time Turing machine M with the property that T is a tautology if and only if there exists a (“ proof ”) π such that M(π, T) = 1.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.614-618; confidence `medium`
 
-A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n , and for each such string σ we have T(σ) = 1.
+A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n, and for each such string σ we have T(σ) = 1.
 
 ### D4. tautology
 
@@ -258,14 +252,14 @@ That is, if T is a tautology, we define its complexity L M (T) to be the length 
 - **Chinese term:** propositional 公式
 - **Evidence:** PDF p.614-618; confidence `medium`
 
-It follows quite easily from the NP-completeness of SAT , the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
+It follows quite easily from the NP-completeness of SAT, the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
 
 ### D6. proof system
 
 - **Chinese term:** 证明系统
 - **Evidence:** PDF p.614-618; confidence `medium`
 
-There exists a proof system M such that L M is polynomial if and only if NP = co NP .
+There exists a proof system M such that L M is polynomial if and only if NP = co NP.
 
 ### D7. proof
 
@@ -293,7 +287,7 @@ The major open n problem in proof complexity is to find any tautology (as usual 
 - **Chinese term:** resolution
 - **Evidence:** PDF p.614-618; confidence `high`
 
-The most widely studied system is called resolution .
+The most widely studied system is called resolution.
 
 ### D11. proof system
 
@@ -305,13 +299,15 @@ The most basic proof system is called Cutting Planes (CP).
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.615 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{ij} =
-$$
+```
 
 - **Source transcription:** `xij =`
 - **Context:** pret xij = 1 to mean that the ith pigeon is placed
@@ -320,7 +316,7 @@ $$
 ### F2. mathematical-expression · PDF p.615 · `high`
 
 $$
-i \ne i^{′}
+i \ne i^{\\text{prime}}
 $$
 
 - **Source transcription:** `i ≠i′`
@@ -330,7 +326,7 @@ $$
 ### F3. equation-or-identity · PDF p.615 · `high`
 
 $$
-x_{ij} = x_{i ′ j} = 1.^{5}
+x_{ij} = x_{i \\text{prime} j} = 1.^{5}
 $$
 
 - **Source transcription:** `xij = xi′j = 1.5`
@@ -350,7 +346,7 @@ $$
 ### F5. equation-or-identity · PDF p.615 · `high`
 
 $$
-M(\pi , T) = 1.^{7}
+M(\pi, T) = 1.^{7}
 $$
 
 - **Source transcription:** `M(π, T) = 1.7`
@@ -359,9 +355,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.615 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\pi , T) =
-$$
+```
 
 - **Source transcription:** `(π, T) =`
 - **Context:** MTT(π, T) = 1 if and only if π is a list of all binary
@@ -389,9 +387,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.616 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M(\pi , T) =
-$$
+```
 
 - **Source transcription:** `M(π, T) =`
 - **Context:** that M(π, T) = 1. We then measure the efficiency of the
@@ -420,7 +420,7 @@ $$
 ### F12. mathematical-expression · PDF p.616 · `medium`
 
 $$
-(A ∨C), (B ∨\neg C)
+(A \lor C), (B \lor \neg C)
 $$
 
 - **Source transcription:** `(A ∨C), (B ∨¬C)`
@@ -429,12 +429,14 @@ $$
 
 ### F13. mathematical-expression · PDF p.617 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L_{Frege} (PHP^{n + 1}
-$$
+```
 
 - **Source transcription:** `LFrege(PHPn+1`
-- **Context:** ciple can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that ) is polynomial in n. The major open n
+- **Context:** ciple can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that) is polynomial in n. The major open n
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F14. mathematical-expression · PDF p.617 · `high`
@@ -444,13 +446,13 @@ g_{i i}f_{i}\equiv
 $$
 
 - **Source transcription:** `igifi≡`
-- **Context:** variables) that have no common root, then there exist polynomials g1, . . . , gn such that cient are such proofs? Can we always have proofs (i.e., gis) of length polynomial in the description of the fis?
+- **Context:** variables) that have no common root, then there exist polynomials g1,..., gn such that cient are such proofs? Can we always have proofs (i.e., gis) of length polynomial in the description of the fis?
 - **Transcription note:** clean mathematical typography
 
 ### F15. definition · PDF p.617 · `medium`
 
 $$
-(A ∨x), (B ∨\neg x)
+(A \lor x), (B \lor \neg x)
 $$
 
 - **Source transcription:** `(A ∨x), (B ∨¬x)`
@@ -459,9 +461,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) = 2^{\Omega (n)}
-$$
+```
 
 - **Source transcription:** `) = 2Ω(n)`
 - **Context:** pigeonhole principle is hard in the resolution system. Theorem. Lresolution(PHPn+1 n The proof of this result is related in an interest-
@@ -469,9 +473,11 @@ $$
 
 ### F17. inequality · PDF p.617 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{n} \ge
-$$
+```
 
 - **Source transcription:** `n) ⩾`
 - **Context:** we have the following theorem. Theorem. For every n and every m > n, LPC(PHPm 2n/2, over every field. 5.3.3
@@ -499,9 +505,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {f_{1} = xy +
-$$
+```
 
 - **Source transcription:** `{f1 = xy +`
 - **Context:** How would you prove that the system {f1 = xy +
@@ -509,9 +517,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1, f_{2} = 2yz -1, f_{3} = xz + 1, f_{4} = x + y + z -1}
-$$
+```
 
 - **Source transcription:** `1, f2 = 2yz -1, f3 = xz + 1, f4 = x + y + z -1}`
 - **Context:** polynomials without a common root.10 How would you prove that the system {f1 = xy + has no common root (over any field)? A quick way is to observe that zf1 -xf2 + yf3 -f4 ≡1. Clearly, a com-
@@ -556,7 +566,7 @@ We warn the reader in advance that the theorem we are about to discuss may seem 
 
 ### T2. Theorem · PDF p.614-618 · `high`
 
-The theorem in question is the well-known pigeonhole principle , which states that if you have more pigeons than holes then at least two pigeons will have to share a hole.
+The theorem in question is the well-known pigeonhole principle, which states that if you have more pigeons than holes then at least two pigeons will have to share a hole.
 
 ### T3. Theorem · PDF p.614-618 · `high`
 
@@ -576,7 +586,7 @@ Our proof system must be strong enough to capture this symmetry (which amounts t
 
 ### T7. Formula / identity · PDF p.614-618 · `medium`
 
-As there are mn variables, the proof length is 2 mn , which is exponential in the size of the formula describing the assertion PHP m n . • A more sophisticated (“mechanical”) proof uses counting.
+As there are mn variables, the proof length is 2 mn, which is exponential in the size of the formula describing the assertion PHP m n. • A more sophisticated (“mechanical”) proof uses counting.
 
 ### T8. Theory statement · PDF p.614-618 · `medium`
 
@@ -596,11 +606,11 @@ Basically, this machine will declare a formula T to be a theorem if evaluating T
 
 ### T12. Formula / identity · PDF p.614-618 · `medium`
 
-A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n , and for each such string σ we have T(σ) = 1.
+A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n, and for each such string σ we have T(σ) = 1.
 
 ### T13. Theorem · PDF p.614-618 · `high`
 
-Here, efficiency of the verification procedure refers to its running time measured in terms of the total length of the alleged theorem and proof .
+Here, efficiency of the verification procedure refers to its running time measured in terms of the total length of the alleged theorem and proof.
 
 ### T14. Theorem · PDF p.614-618 · `high`
 
@@ -620,7 +630,7 @@ The following theorem provides a basic connection between this question and comp
 
 ### T18. Formula / identity · PDF p.614-618 · `medium`
 
-It follows quite easily from the NP-completeness of SAT , the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
+It follows quite easily from the NP-completeness of SAT, the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
 
 ### T19. Formula / identity · PDF p.614-618 · `medium`
 
@@ -628,11 +638,11 @@ Each line of the proof consists of a mathematical statement, or formula, which f
 
 ### T20. Theory statement · PDF p.614-618 · `medium`
 
-The counting-based proof of the pigeonhole principle can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that L Frege ( PHP n + 1 ) is polynomial in n .
+The counting-based proof of the pigeonhole principle can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that L Frege (PHP n + 1) is polynomial in n.
 
 ### T21. Theorem · PDF p.614-618 · `high`
 
-Its importance stems from its use by most propositional (as well as first-order) automated theorem provers .
+Its importance stems from its use by most propositional (as well as first-order) automated theorem provers.
 
 ### T22. Theory statement · PDF p.614-618 · `medium`
 
@@ -640,7 +650,7 @@ A major result of proof complexity is that proving the pigeonhole principle is h
 
 ### T23. Formula / identity · PDF p.614-618 · `medium`
 
-First, one puts such a formula into conjunctive normal form , or CNF: that is, one expresses it as the conjunction of a collection of clauses.
+First, one puts such a formula into conjunctive normal form, or CNF: that is, one expresses it as the conjunction of a collection of clauses.
 
 ### T24. Theorem · PDF p.614-618 · `high`
 
@@ -648,7 +658,7 @@ Branches of Mathematics A famous theorem known as hilbert’s nullstellensatz [V
 
 ### T25. Theory statement · PDF p.614-618 · `medium`
 
-It states that if f 1 , f 2 , . . . , f n are polynomials (with any number of variables) that have no common root, then there exist polynomials g 1 , . . . , g n such that i g i f i ≡ 1.
+It states that if f 1, f 2,..., f n are polynomials (with any number of variables) that have no common root, then there exist polynomials g 1,..., g n such that i g i f i ≡ 1.
 
 ### T26. Theorem · PDF p.614-618 · `high`
 
@@ -695,7 +705,7 @@ For example, encoding the pigeonhole principle as a contradicting set of constan
 - **Graph node:** `section-core-axiom-2-2-functions-2e3888a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 615
-> [I.2 §2.2] f from a finite set X to a smaller finite set Y . Let us reformulate this theorem and then discuss
+> [I.2 §2.2] f from a finite set X to a smaller finite set Y. Let us reformulate this theorem and then discuss
 
 ### R2. Gödel’s Theorem (V.15)
 
@@ -711,7 +721,7 @@ For example, encoding the pigeonhole principle as a contradicting set of constan
 - **Graph node:** `result-nullstellensatz`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 617
-> A famous theorem known as hilbert’s nullstellensatz [V.17] tells us that the answer is yes. It states that if f 1 , f 2 , . . . , f n are polynomials (with any number of
+> A famous theorem known as hilbert’s nullstellensatz [V.17] tells us that the answer is yes. It states that if f 1, f 2,..., f n are polynomials (with any number of
 
 
 ## Verification boundary

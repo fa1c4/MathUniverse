@@ -262,11 +262,11 @@ formula_confidence:
 - **英文术语:** holomorphic
 - **证据位置:** PDF p.305-306; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“holomorphic”： it exists for every w in D , then f is said to be analytic , or holomorphic , on D 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“holomorphic”： it exists for every w in D, then f is said to be analytic, or holomorphic, on D 。
 
 **原文严谨表述：**
 
-> Of course, this limit does not necessarily exist, but if it exists for every w in D , then f is said to be analytic , or holomorphic , on D .
+> Of course, this limit does not necessarily exist, but if it exists for every w in D, then f is said to be analytic, or holomorphic, on D.
 
 ### D2. conformally equivalent
 
@@ -277,7 +277,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> When this is the case, we say that D and D ′ are conformally equivalent .
+> When this is the case, we say that D and D ′ are conformally equivalent.
 
 ### D3. region
 
@@ -288,7 +288,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that at each point w of S , we map a neighborhood N of w onto a plane region, and so obtain coordinates that are restricted to N .
+> This means that at each point w of S, we map a neighborhood N of w onto a plane region, and so obtain coordinates that are restricted to N.
 
 ### D4. 转变映射
 
@@ -310,7 +310,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is an extremely important example, because it allows one to handle questions involving infinity in a satisfactory way; it is known as the Riemann sphere .
+> This is an extremely important example, because it allows one to handle questions involving infinity in a satisfactory way; it is known as the Riemann sphere.
 
 ### D6. 黎曼 surface
 
@@ -332,7 +332,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These are known as compact surfaces .
+> These are known as compact surfaces.
 
 ### D8. 黎曼 surface
 
@@ -343,7 +343,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is easy to define what we mean by an analytic function f on a Riemann surface R .
+> It is easy to define what we mean by an analytic function f on a Riemann surface R.
 
 ### D9. 解析
 
@@ -354,7 +354,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Given a coordinate system on part of R , we can think of f as a function of the coordinates, and we then regard f as analytic if and only if it depends analytically on the coordinates.
+> Given a coordinate system on part of R, we can think of f as a function of the coordinates, and we then regard f as analytic if and only if it depends analytically on the coordinates.
 
 ### D10. 转变映射
 
@@ -376,12 +376,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that virtually every region in the complex plane comes equipped with a natural and intrinsic geometry whose character is hyperbolic and not , as one might expect, Euclidean.
+> This means that virtually every region in the complex plane comes equipped with a natural and intrinsic geometry whose character is hyperbolic and not, as one might expect, Euclidean.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.305 · `medium`
 
@@ -396,7 +396,7 @@ $$
 ### F2. mathematical-expression · PDF p.305 · `high`
 
 $$
-f^{- 1} : D^{′}\to D
+f^{- 1} : D^{\\text{prime}}\to D
 $$
 
 - **原始转写:** `f-1: D′→D`
@@ -405,9 +405,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.306 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w^{3} + wz + z^{2} =
-$$
+```
 
 - **原始转写:** `w3+ wz + z2=`
 - **英文上下文:** w3+ wz + z2= 0. For each z this can be solved to give
@@ -415,9 +417,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.306 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p^{- s} )^{- 1} as 1+p^{- s} +p^{- 2 s} +\cdot \cdot \cdot
-$$
+```
 
 - **原始转写:** `p-s)-1as 1+p-s+p-2s+· · ·`
 - **英文上下文:** primes. The formula can be proved by writing (1 - It turns out that analysis on Riemann surfaces goes beyond analytic functions. Harmonic functions (soluuct, and using the fundamental theorem of arith-

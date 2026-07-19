@@ -107,7 +107,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Studying Functions Locally：complete mathematical theory card
+# Studying Functions Locally: complete mathematical theory card
 
 > 中文: **Studying Functions Locally**
 
@@ -127,7 +127,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.264 · `high`
 
@@ -142,10 +142,10 @@ $$
 ### F2. mathematical-expression · PDF p.264 · `high`
 
 $$
-x_{32}^{5} + \cdot \cdot \cdot .
+x_{32}^{5} + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `32x5 + · · · .`
+- **Source transcription:** `32x5 + · · ·.`
 - **Context:** 8x3 - 16x4 + 2+ x + 1 3(x -2)-1 +
 - **Transcription note:** clean mathematical typography
 
@@ -161,22 +161,26 @@ $$
 
 ### F4. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{8}^{3} -
-$$
+```
 
 - **Source transcription:** `8x3 -`
-- **Context:** x3-2x2+ 2x -4. 2x2 -3 16x4 + 32x5 + · · · .
+- **Context:** x3-2x2+ 2x -4. 2x2 -3 16x4 + 32x5 + · · ·.
 - **Transcription note:** expression appears truncated
 
 ### F5. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{16}^{4} +
-$$
+```
 
 - **Source transcription:** `16x4 +`
-- **Context:** 2x2 -3 8x3 - 32x5 + · · · . 2+ x + 1
+- **Context:** 2x2 -3 8x3 - 32x5 + · · ·. 2+ x + 1
 - **Transcription note:** expression appears truncated
 
 ### F6. mathematical-expression · PDF p.264 · `high`
@@ -186,17 +190,19 @@ $$
 $$
 
 - **Source transcription:** `2+ x + 1`
-- **Context:** 16x4 + 32x5 + · · · . 3(x -2)-1 + 54(x -2)
+- **Context:** 16x4 + 32x5 + · · ·. 3(x -2)-1 + 54(x -2)
 - **Transcription note:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x_{3} -2)^{- 1} +
-$$
+```
 
 - **Source transcription:** `3(x -2)-1 +`
-- **Context:** 32x5 + · · · . 2+ x + 1 54(x -2) 18+
+- **Context:** 32x5 + · · ·. 2+ x + 1 54(x -2) 18+
 - **Transcription note:** expression appears truncated
 
 ### F8. mathematical-expression · PDF p.264 · `high`
@@ -211,9 +217,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x_{324} -2)^{2} +
-$$
+```
 
 - **Source transcription:** `324(x -2)2 +`
 - **Context:** 54(x -2) 18+ 972(x -2)3 -
@@ -226,16 +234,16 @@ $$
 $$
 
 - **Source transcription:** `5832(x -2)4 +972(x -2)3`
-- **Context:** 18+ 324(x -2)2 + 17496(x -2)5 + · · · . -
+- **Context:** 18+ 324(x -2)2 + 17496(x -2)5 + · · ·. -
 - **Transcription note:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.264 · `high`
 
 $$
-(x_{17496} -2)^{5} + \cdot \cdot \cdot .
+(x_{17496} -2)^{5} + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `17496(x -2)5 + · · · .`
+- **Source transcription:** `17496(x -2)5 + · · ·.`
 - **Context:** - 5832(x -2)4 + 3.
 - **Transcription note:** clean mathematical typography
 
@@ -261,9 +269,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(0) =
-$$
+```
 
 - **Source transcription:** `f(0) =`
 - **Context:** see at once that if we plug in x = 0, we get f(0) =
@@ -301,9 +311,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(2) =
-$$
+```
 
 - **Source transcription:** `f(2) =`
 - **Context:** we could see at once that f(2) = 0. (Of course, one
@@ -344,7 +356,7 @@ $$
 
 ### T1. Formula / identity · PDF p.264 · `medium`
 
-On the other hand, a formula like f (x) = (x - 2 )(x - 3 ) 2 (x 2 + 1 ) (which is also correct) is clearly more “global.” It tells √ - 1, with the us where all the roots are: at 2, 3, and ± 3 being a double root.
+On the other hand, a formula like f (x) = (x - 2)(x - 3) 2 (x 2 + 1) (which is also correct) is clearly more “global.” It tells √ - 1, with the us where all the roots are: at 2, 3, and ± 3 being a double root.
 
 
 ## Mathematical concept inventory

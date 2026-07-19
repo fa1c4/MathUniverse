@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Critical Phenomena：complete mathematical theory card
+# Critical Phenomena: complete mathematical theory card
 
 > 中文: **Critical Phenomena**
 

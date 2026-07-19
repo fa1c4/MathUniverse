@@ -18,19 +18,16 @@ summary_en: Within “Some Fundamental Mathematical Definitions,” this section
   source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- com-
-- plex analysis
+- complex analysis
 - holomorphic
-- lin-
-- ear approximation
+- linear approximation
 - path
 - integral
 - simply connected domain
 - topology
 - Taylor
 - expansion
-- analytic continua-
-- tion
+- analytic continuation
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -54,19 +51,16 @@ keywords:
 - I.3 §5.6
 - 若干基础数学定义
 - Some Fundamental Mathematical Definitions
-- com-
-- plex analysis
+- complex analysis
 - holomorphic
-- lin-
-- ear approximation
+- linear approximation
 - path
 - integral
 - simply connected domain
 - topology
 - Taylor
 - expansion
-- analytic continua-
-- tion
+- analytic continuation
 source_synopsis_en: ''
 outline: []
 parent: section-article-i-3-some-fundamental-mathematical-definitions-5-basic-concepts-of-mathematical-analysis-c06d5d0
@@ -177,7 +171,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Holomorphic Functions：complete mathematical theory card
+# Holomorphic Functions: complete mathematical theory card
 
 > 中文: **Holomorphic Functions**
 
@@ -198,28 +192,28 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** holomorphic
 - **Evidence:** PDF p.60-61; confidence `medium`
 
-Functions of this kind are called holomorphic .
+Functions of this kind are called holomorphic.
 
 ### D2. tion
 
 - **Chinese term:** tion
 - **Evidence:** PDF p.60-61; confidence `high`
 
-At first, there seems to be nothing special about such functions, since the definition of a derivative in this context is no different from the definition for functions of a real variable: if f is a function then the derivative f ′ (z) at a complex number z is defined to be the limit as h tends to zero of (f(z + h) - f(z))/h .
+At first, there seems to be nothing special about such functions, since the definition of a derivative in this context is no different from the definition for functions of a real variable: if f is a function then the derivative f ′ (z) at a complex number z is defined to be the limit as h tends to zero of (f(z + h) - f(z))/h.
 
 ### D3. ear approximation
 
 - **Chinese term:** ear 近似
 - **Evidence:** PDF p.60-61; confidence `medium`
 
-Recall from that section that differentiation means linear approximation .
+Recall from that section that differentiation means linear approximation.
 
 ### D4. tion
 
 - **Chinese term:** tion
 - **Evidence:** PDF p.60-61; confidence `medium`
 
-In the case of a complex function, this means that we would like to approximate it by functions of the form g(w) = λw + μ , where λ and μ are complex numbers.
+In the case of a complex function, this means that we would like to approximate it by functions of the form g(w) = λw + μ, where λ and μ are complex numbers.
 
 ### D5. tion
 
@@ -233,19 +227,19 @@ This means that many transformations of the plane that we would ordinarily consi
 - **Chinese term:** simply connected domain
 - **Evidence:** PDF p.60-61; confidence `high`
 
-It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain , which means an open set [III.90] with no holes in it.
+It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain, which means an open set [III.90] with no holes in it.
 
 ### D7. expansion
 
 - **Chinese term:** expansion
 - **Evidence:** PDF p.60-61; confidence `high`
 
-This is called the Taylor expansion of f .
+This is called the Taylor expansion of f.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.60 · `medium`
 
@@ -259,9 +253,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.60 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{- b a}
-$$
+```
 
 - **Source transcription:** `-b a)`
 - **Context:** -b a), from which we deduce that
@@ -290,10 +286,10 @@ $$
 ### F5. mathematical-expression · PDF p.60 · `medium`
 
 $$
-\partial x .
+\partial x.
 $$
 
-- **Source transcription:** `∂x .`
+- **Source transcription:** `∂x.`
 - **Context:** ∂u and ∂y ∂2u
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -314,14 +310,16 @@ $$
 $$
 
 - **Source transcription:** `∂∂x2u2 + ∂2u`
-- **Context:** ∂x . ∂y ∂2v
+- **Context:** ∂x. ∂y ∂2v
 - **Transcription note:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.60 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial x\partial y-
-$$
+```
 
 - **Source transcription:** `∂x∂y-`
 - **Context:** ∂2v ∂y∂x= 0. ∂y2 =
@@ -329,9 +327,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.60 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial y2 =
-$$
+```
 
 - **Source transcription:** `∂y2 =`
 - **Context:** ∂y∂x= 0. ∂x∂y-
@@ -340,7 +340,7 @@ $$
 ### F10. definition · PDF p.60 · `high`
 
 $$
-f^{′}(z)
+f^{\\text{prime}}(z)
 $$
 
 - **Source transcription:** `f′(z)`
@@ -360,7 +360,7 @@ $$
 ### F12. inequality · PDF p.61 · `high`
 
 $$
-f where f(x) = 0 when x < 0 and f (x) = x^{2}
+f \text{where} f(x) = 0 when x < 0 \text{and} f (x) = x^{2}
 $$
 
 - **Source transcription:** `f where f(x) = 0 when x < 0 and f (x) = x2`
@@ -370,20 +370,22 @@ $$
 ### F13. equation-or-identity · PDF p.61 · `high`
 
 $$
-z_{0}, z_{1}, . . . , z_{n} with z_{0} = u and z_{n} = w
+z_{0}, z_{1},..., z_{n} with z_{0} = u \text{and} z_{n} = w
 $$
 
-- **Source transcription:** `z0, z1, . . . , zn with z0 = u and zn = w`
+- **Source transcription:** `z0, z1,..., zn with z0 = u and zn = w`
 - **Context:** method is as follows. Let w be another complex number and let us try to work out F(w). We take a sequence all small. We can then approximate F(zi+1) -F(zi) by (zi+1 -zi)f(zi). It follows that F(w) -F(u), which
 - **Transcription note:** clean mathematical typography
 
 ### F14. mathematical-expression · PDF p.61 · `high`
 
-$$
-|z_{1} -z_{0}|, |z_{2} -z_{1}|, . . . , |z_{n} -z_{n - 1} |
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `|z1 -z0|, |z2 -z1|, . . . , |zn -zn-1|`
+```text
+|z_{1} -z_{0}|, |z_{2} -z_{1}|, . . . , |z_{n} -z_{n - 1} |
+```
+
+- **Source transcription:** `|z1 -z0|, |z2 -z1|,..., |zn -zn-1|`
 - **Context:** method is as follows. Let w be another complex number and let us try to work out F(w). We take a sequence all small. We can then approximate F(zi+1) -F(zi) by (zi+1 -zi)f(zi). It follows that F(w) -F(u), which
 - **Transcription note:** clean mathematical typography
 
@@ -404,7 +406,7 @@ F(w) -F(u)
 $$
 
 - **Source transcription:** `F(w) -F(u)`
-- **Context:** with the differences |z1 -z0|, |z2 -z1|, . . . , |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
+- **Context:** with the differences |z1 -z0|, |z2 -z1|,..., |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F17. mathematical-expression · PDF p.61 · `high`
@@ -414,7 +416,7 @@ $$
 $$
 
 - **Source transcription:** `(zi+1 -zi)f(zi)`
-- **Context:** with the differences |z1 -z0|, |z2 -z1|, . . . , |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
+- **Context:** with the differences |z1 -z0|, |z2 -z1|,..., |zn -zn-1| all small. We can then approximate F(zi+1) -F(zi) by equals F(zn) -F(z0), is approximated by the sum of all the (zi+1 -zi)f(zi). (Since we have added together
 - **Transcription note:** clean mathematical typography
 
 ### F18. mathematical-expression · PDF p.61 · `high`
@@ -514,7 +516,7 @@ Cauchy’s theorem says that the same conclusion is true if f is holomorphic.
 
 ### T4. Theorem · PDF p.60-61 · `high`
 
-It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain , which means an open set [III.90] with no holes in it.
+It is not necessary for the function f to be defined on the whole of C for Cauchy’s theorem to be valid: everything remains true if we restrict attention to a simply connected domain, which means an open set [III.90] with no holes in it.
 
 ### T5. Theorem · PDF p.60-61 · `high`
 
@@ -522,11 +524,11 @@ A very surprising fact, which can be deduced from Cauchy’s theorem, is that if
 
 ### T6. Formula / identity · PDF p.60-61 · `medium`
 
-That is, if f is defined and differentiable everywhere on an open disk of radius R about w , then it will be given by a formula of the form ∞ ∑ a n (z - w) n , f(z) = n = 0 valid everywhere in that disk.
+That is, if f is defined and differentiable everywhere on an open disk of radius R about w, then it will be given by a formula of the form ∞ ∑ a n (z - w) n, f(z) = n = 0 valid everywhere in that disk.
 
 ### T7. Theorem · PDF p.60-61 · `high`
 
-Finally, we mention a theorem of liouville [VI.39], which states that if f is a holomorphic function defined on the whole complex plane, and if f is bounded (that is, if there is some constant C such that | f (z) | ⩽ C for every complex number z ), then f must be constant.
+Finally, we mention a theorem of liouville [VI.39], which states that if f is a holomorphic function defined on the whole complex plane, and if f is bounded (that is, if there is some constant C such that | f (z) | ⩽ C for every complex number z), then f must be constant.
 
 ### T8. Theorem · PDF p.60-61 · `high`
 
@@ -557,7 +559,7 @@ Finally, we mention a theorem of liouville [VI.39], which states that if f is a 
 - **Graph node:** `concept-topological-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 61
-> simply connected domain , which means an open set [III.90] with no holes in it. If there are holes, then two path integrals may differ if the paths go around
+> simply connected domain, which means an open set [III.90] with no holes in it. If there are holes, then two path integrals may differ if the paths go around
 
 ### R2. The “Analysis” in Analytic Number Theory (IV.2 §3)
 

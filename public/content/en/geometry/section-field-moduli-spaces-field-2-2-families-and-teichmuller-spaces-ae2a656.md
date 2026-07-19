@@ -122,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Families and Teichmüller Spaces：complete mathematical theory card
+# Families and Teichmüller Spaces: complete mathematical theory card
 
 > 中文: **Families and Teichmüller Spaces**
 
@@ -143,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** surface bundle
 - **Evidence:** PDF p.436-437; confidence `high`
 
-The result is called a Riemann surface bundle .
+The result is called a Riemann surface bundle.
 
 ### D2. continuous
 
@@ -157,12 +157,12 @@ We define a continuous or IV.
 - **Chinese term:** universal
 - **Evidence:** PDF p.436-437; confidence `high`
 
-This family is called the universal family , since by the theorem any family is “deduced” (or pulled back) from this one universal example.
+This family is called the universal family, since by the theorem any family is “deduced” (or pulled back) from this one universal example.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.437 · `high`
 
@@ -196,9 +196,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.437 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {X_{s}, s \in
-$$
+```
 
 - **Source transcription:** `{Xs, s ∈`
 - **Context:** complex-analytic family of Riemann surfaces {Xs, s ∈
@@ -235,7 +237,7 @@ At the other extreme, we could take S = H itself, mapping S to H by the identity
 
 ### T5. Theorem · PDF p.436-437 · `high`
 
-This family is called the universal family , since by the theorem any family is “deduced” (or pulled back) from this one universal example.
+This family is called the universal family, since by the theorem any family is “deduced” (or pulled back) from this one universal example.
 
 
 ## Mathematical concept inventory

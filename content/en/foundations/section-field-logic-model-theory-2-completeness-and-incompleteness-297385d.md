@@ -22,8 +22,7 @@ objects:
 - decidable
 - theory of the natural numbers
 - halting problem
-- first-order Peano arith-
-- metic
+- first-order Peano arithmetic
 - compactness theorem
 - Hilbert’s tenth problem
 - the theory of
@@ -55,8 +54,7 @@ keywords:
 - decidable
 - theory of the natural numbers
 - halting problem
-- first-order Peano arith-
-- metic
+- first-order Peano arithmetic
 - compactness theorem
 - Hilbert’s tenth problem
 - the theory of
@@ -190,7 +188,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Completeness and Incompleteness：complete mathematical theory card
+# Completeness and Incompleteness: complete mathematical theory card
 
 > 中文: **Completeness and Incompleteness**
 
@@ -218,7 +216,7 @@ One of the first tasks in mathematical logic is to say precisely what this means
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.660-662; confidence `medium`
 
-A proof of φ from T is a finite sequence of L -formulas ψ 1 , . . . , ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T , or a formula that follows from the previous formulas ψ 1 , . . . , ψ i - 1 by means of simple logical rules; (ii) ψ m = φ .
+A proof of φ from T is a finite sequence of L -formulas ψ 1,..., ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T, or a formula that follows from the previous formulas ψ 1,..., ψ i - 1 by means of simple logical rules; (ii) ψ m = φ.
 
 ### D3. Definition 3
 
@@ -232,28 +230,28 @@ This result is known as Gödel’s completeness theorem.
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.660-662; confidence `medium`
 
-Then T 2 φ if and only if T ⊢ φ .
+Then T 2 φ if and only if T ⊢ φ.
 
 ### D5. recursively enumerable
 
 - **Chinese term:** recursively enumerable
 - **Evidence:** PDF p.660-662; confidence `medium`
 
-We say that { φ : T 2 φ } is recursively enumerable .
+We say that {φ : T 2 φ} is recursively enumerable.
 
 ### D6. decidable
 
 - **Chinese term:** decidable
 - **Evidence:** PDF p.660-662; confidence `medium`
 
-We say that an L -theory T is decidable if there is a computer program which, when given an L -sentence φ as input, will always halt and tell us, one way or another, whether T 2 φ .
+We say that an L -theory T is decidable if there is a computer program which, when given an L -sentence φ as input, will always halt and tell us, one way or another, whether T 2 φ.
 
 ### D7. theory of the natural numbers
 
 - **Chinese term:** 自然数的理论
 - **Evidence:** PDF p.660-662; confidence `medium`
 
-Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure ( N , + , · , 0 , 1 ) .
+Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure (N, +, ·, 0, 1).
 
 ### D8. Definition 8
 
@@ -267,21 +265,21 @@ So a sentence φ is provable from T if and only if it has a one-line proof (the 
 - **Chinese term:** halting 问题
 - **Evidence:** PDF p.660-662; confidence `medium`
 
-The theory of N then determines whether a program P halts on input x , thus solving what is known as the halting problem .
+The theory of N then determines whether a program P halts on input x, thus solving what is known as the halting problem.
 
 ### D10. Definition 10
 
 - **Chinese term:** Definition 10
 - **Evidence:** PDF p.660-662; confidence `medium`
 
-Recall that the notation N 2 ψ means simply that ψ is true in N .
+Recall that the notation N 2 ψ means simply that ψ is true in N.
 
 ### D11. Definition 11
 
 - **Chinese term:** Definition 11
 - **Evidence:** PDF p.660-662; confidence `medium`
 
-But this means that we can decide which by simply going through all possible proofs in PA until we find a proof of ψ or a proof of ¬ ψ .
+But this means that we can decide which by simply going through all possible proofs in PA until we find a proof of ψ or a proof of ¬ ψ.
 
 ### D12. Definition 12
 
@@ -295,27 +293,27 @@ Gödel’s original example of a true but unprovable sentence was a self-referen
 - **Chinese term:** recursively enumerable
 - **Evidence:** PDF p.660-662; confidence `medium`
 
-For any recursively enumerable S ⊆ N there is n > 0 and p(X, Y 1 , . . . , Y n ) ∈ Z [X, Y 1 , . . . , Y n ] such that m ∈ S if and only if p(m, Y 1 , . . . , Y n ) has an integer zero.
+For any recursively enumerable S ⊆ N there is n > 0 and p(X, Y 1,..., Y n) ∈ Z [X, Y 1,..., Y n] such that m ∈ S if and only if p(m, Y 1,..., Y n) has an integer zero.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.660 · `high`
 
 $$
-\psi _{1}, . . . , \psi _{i - 1}
+\psi _{1},..., \psi _{i - 1}
 $$
 
-- **Source transcription:** `ψ1, . . . , ψi-1`
-- **Context:** formulas ψ1, . . . , ψi-1 by means of simple logical
+- **Source transcription:** `ψ1,..., ψi-1`
+- **Context:** formulas ψ1,..., ψi-1 by means of simple logical
 - **Transcription note:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.661 · `high`
 
 $$
-L(+, \cdot , 0, 1)
+L(+, \cdot, 0, 1)
 $$
 
 - **Source transcription:** `L(+, ·, 0, 1)`
@@ -345,7 +343,7 @@ $$
 ### F5. mathematical-expression · PDF p.661 · `high`
 
 $$
-\forall A (0 \in A ∧\forall x x \in A \to x + 1 \in A) \to \forall x x \in A,
+\forall A (0 \in A \land \forall x x \in A \to x + 1 \in A) \to \forall x x \in A,
 $$
 
 - **Source transcription:** `∀A (0 ∈A ∧∀x x ∈A →x + 1 ∈A) →∀x x ∈A,`
@@ -355,7 +353,7 @@ $$
 ### F6. mathematical-expression · PDF p.661 · `high`
 
 $$
-[\phi (0) ∧\forall x (\phi (x) \to \phi (x + 1))] \to \forall x \phi (x).
+[\phi (0) \land \forall x (\phi (x) \to \phi (x + 1))] \to \forall x \phi (x).
 $$
 
 - **Source transcription:** `[φ(0) ∧∀x (φ(x) →φ(x + 1))] →∀x φ(x).`
@@ -385,7 +383,7 @@ $$
 ### F9. mathematical-expression · PDF p.661 · `high`
 
 $$
-(\mathbb{N}, +, \cdot , 0, 1).
+(\mathbb{N}, +, \cdot, 0, 1).
 $$
 
 - **Source transcription:** `(N, +, ·, 0, 1).`
@@ -395,30 +393,30 @@ $$
 ### F10. mathematical-expression · PDF p.662 · `high`
 
 $$
-p(X_{1}, . . . , X_{n})
+p(X_{1},..., X_{n})
 $$
 
-- **Source transcription:** `p(X1, . . . , Xn)`
-- **Context:** p(X1, . . . , Xn) with integer coefficients has an integer
+- **Source transcription:** `p(X1,..., Xn)`
+- **Context:** p(X1,..., Xn) with integer coefficients has an integer
 - **Transcription note:** clean mathematical typography
 
 ### F11. inequality · PDF p.662 · `medium`
 
 $$
-that n > m 0 \in andS p(X, Y_{1}, . . . , Y_{n}) \in \mathbb{Z}[X, Y_{1}, . . . , Y_{n}] such
+that n > m 0 \in andS p(X, Y_{1},..., Y_{n}) \in \mathbb{Z}[X, Y_{1},..., Y_{n}] such
 $$
 
-- **Source transcription:** `that n > m 0 ∈ andS p(X, Y1, . . . , Yn) ∈Z[X, Y1, . . . , Yn] such`
+- **Source transcription:** `that n > m 0 ∈ andS p(X, Y1,..., Yn) ∈Z[X, Y1,..., Yn] such`
 - **Context:** Theorem. For any recursively enumerable S ⊆N there that is, for the set of all L-sentences that are true in M. gle formulas to collections of formulas, so if M is an zero.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F12. mathematical-expression · PDF p.662 · `high`
 
 $$
-p(m, Y_{1}, . . . , Y_{n})
+p(m, Y_{1},..., Y_{n})
 $$
 
-- **Source transcription:** `p(m, Y1, . . . , Yn)`
+- **Source transcription:** `p(m, Y1,..., Yn)`
 - **Context:** Theorem. For any recursively enumerable S ⊆N there that is, for the set of all L-sentences that are true in M. gle formulas to collections of formulas, so if M is an zero.
 - **Transcription note:** clean mathematical typography
 
@@ -447,11 +445,11 @@ $$
 
 ### T1. Formula / identity · PDF p.660-662 · `medium`
 
-Suppose also that φ is a formula of L .
+Suppose also that φ is a formula of L.
 
 ### T2. Axiom · PDF p.660-662 · `high`
 
-A proof of φ from T is a finite sequence of L -formulas ψ 1 , . . . , ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T , or a formula that follows from the previous formulas ψ 1 , . . . , ψ i - 1 by means of simple logical rules; (ii) ψ m = φ .
+A proof of φ from T is a finite sequence of L -formulas ψ 1,..., ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T, or a formula that follows from the previous formulas ψ 1,..., ψ i - 1 by means of simple logical rules; (ii) ψ m = φ.
 
 ### T3. Theorem · PDF p.660-662 · `high`
 
@@ -459,15 +457,15 @@ This result is known as Gödel’s completeness theorem.
 
 ### T4. Formula / identity · PDF p.660-662 · `medium`
 
-(In the case of T grp this algorithm is particularly simple, but some theories might have infinitely many sentences.) We could write a computer program which, given a formula φ as its input, would systematically generate all possible proofs σ from T and check to see whether σ was a proof of φ .
+(In the case of T grp this algorithm is particularly simple, but some theories might have infinitely many sentences.) We could write a computer program which, given a formula φ as its input, would systematically generate all possible proofs σ from T and check to see whether σ was a proof of φ.
 
 ### T5. Theorem · PDF p.660-662 · `high`
 
-Such a program would have to be cleverer than the one that just checks all possible proofs σ , and unfortunately such a program does not have to exist: as gödel [VI.92] proved in his famous incompleteness theorem [V.15], many important theories are undecidable.
+Such a program would have to be cleverer than the one that just checks all possible proofs σ, and unfortunately such a program does not have to exist: as gödel [VI.92] proved in his famous incompleteness theorem [V.15], many important theories are undecidable.
 
 ### T6. Theorem · PDF p.660-662 · `high`
 
-Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure ( N , + , · , 0 , 1 ) .
+Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure (N, +, ·, 0, 1).
 
 ### T7. Theorem · PDF p.660-662 · `high`
 
@@ -479,11 +477,11 @@ Why do we need more than one axiom of induction?
 
 ### T9. Theory statement · PDF p.660-662 · `medium`
 
-The reason is that the obvious statement that expresses the principle of mathematical induction, namely ∀ A ( 0 ∈ A ∧∀ x x ∈ A → x + 1 ∈ A) →∀ x x ∈ A, is not a first-order sentence, because the quantifier is applied to all subsets A of N .
+The reason is that the obvious statement that expresses the principle of mathematical induction, namely ∀ A (0 ∈ A ∧∀ x x ∈ A → x + 1 ∈ A) →∀ x x ∈ A, is not a first-order sentence, because the quantifier is applied to all subsets A of N.
 
 ### T10. Axiom · PDF p.660-662 · `high`
 
-(It is also not a sentence in L rng since it uses the symbol “ ∈ ”, but this is a less fundamental problem.) To get around this difficulty, one has a separate axiom of induction for each formula φ .
+(It is also not a sentence in L rng since it uses the symbol “ ∈ ”, but this is a less fundamental problem.) To get around this difficulty, one has a separate axiom of induction for each formula φ.
 
 ### T11. Theorem · PDF p.660-662 · `high`
 
@@ -491,7 +489,7 @@ Here is a second version of Gödel’s incompleteness theorem.
 
 ### T12. Theorem · PDF p.660-662 · `high`
 
-Therefore, if the theorem is false, then PA must prove either ψ or ¬ ψ .
+Therefore, if the theorem is false, then PA must prove either ψ or ¬ ψ.
 
 ### T13. Theorem · PDF p.660-662 · `high`
 

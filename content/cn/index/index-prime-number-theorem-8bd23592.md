@@ -81,7 +81,7 @@ relations:
 
 ### PDF p.361 / book p.338
 
-> To prove unconditionally that To focus on the overcount in Gauss’s guesstimate for x dt the number of primes up to x, we use the following #{primes ⩽x} ∼ , 2 log t approximation, which can be deduced from (7) if, and the so-called prime number theorem, we can take the only if, the Riemann hypothesis is true: same approach as above but, since we are not asking for x (1/ log t) dt -#{primes ⩽x} such a strong approximation to the number of primes 2 √x/ log x up to x, we need to show only that the zeros near to sin(γ…
+> To prove unconditionally that To focus on the overcount in Gauss’s guesstimate for x dt the number of primes up to x, we use the following #{primes ⩽x} ∼, 2 log t approximation, which can be deduced from (7) if, and the so-called prime number theorem, we can take the only if, the Riemann hypothesis is true: same approach as above but, since we are not asking for x (1/ log t) dt -#{primes ⩽x} such a strong approximation to the number of primes 2 √x/ log x up to x, we need to show only that the zeros near to sin(γ…
 
 ## 关联知识卡
 

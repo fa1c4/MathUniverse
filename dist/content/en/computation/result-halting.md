@@ -16,14 +16,11 @@ summary_en: This result entry situates Insolubility of the Halting Problem in it
   the item is a theorem, conjecture, paradox, or problem, why it matters, and which concepts and fields it connects.
 intuition: ''
 objects:
-- mechan-
-- ically
+- mechanically
 - all
-- Diophantine equa-
-- tions
+- Diophantine equations
 - polynomial
-- Pell equa-
-- tion
+- Pell equation
 - any
 - Entscheidungsproblem
 - halting problem
@@ -64,14 +61,11 @@ keywords:
 - V.20
 - 计算、算法与数值
 - Computation, Algorithms & Numerics
-- mechan-
-- ically
+- mechanically
 - all
-- Diophantine equa-
-- tions
+- Diophantine equations
 - polynomial
-- Pell equa-
-- tion
+- Pell equation
 - any
 - Entscheidungsproblem
 - halting problem
@@ -352,7 +346,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Insolubility of the Halting Problem：complete mathematical theory card
+# The Insolubility of the Halting Problem: complete mathematical theory card
 
 > 中文: **停机问题不可解**
 
@@ -394,7 +388,7 @@ Their definitions were quite different, but later shown to be equivalent, which 
 - **Chinese term:** halting 问题
 - **Evidence:** PDF p.729-731; confidence `high`
 
-This is called the halting problem .
+This is called the halting problem.
 
 ### D5. halting problem
 
@@ -422,19 +416,19 @@ Well, given any algorithm, there is a clever way of devising a set of tiles (thi
 - **Chinese term:** tions
 - **Evidence:** PDF p.729-731; confidence `medium`
 
-Matiyasevitch managed to produce a system of ten equations, involving two parameters m and n , that could be solved in integers if and only if m was the 2 n th Fibonacci number.
+Matiyasevitch managed to produce a system of ten equations, involving two parameters m and n, that could be solved in integers if and only if m was the 2 n th Fibonacci number.
 
 ### D9. tions
 
 - **Chinese term:** tions
 - **Evidence:** PDF p.729-731; confidence `medium`
 
-From Robinson’s work it followed that, given any algorithm with integer inputs, there was a system of Diophantine equations, involving a parameter q , that could be solved if and only if the algorithm halted at q .
+From Robinson’s work it followed that, given any algorithm with integer inputs, there was a system of Diophantine equations, involving a parameter q, that could be solved if and only if the algorithm halted at q.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.729 · `high`
 
@@ -458,9 +452,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.729 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y -5x =
-$$
+```
 
 - **Source transcription:** `y -5x =`
 - **Context:** rearranged to give 3y -5x = 24; substituting y = 2x
@@ -488,9 +484,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.729 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -xy + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2-xy + y2=`
 - **Context:** equations, such as x2-xy + y2= 157. Is there a sys-
@@ -538,9 +536,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.729 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2x^{2} -y^{2} =
-$$
+```
 
 - **Source transcription:** `2x2-y2=`
 - **Context:** 2x2-y2= 1. This is a special case of the Pell equa-
@@ -575,7 +575,7 @@ This has become another famous and very hard theorem, due to Yuri Matiyasevitch 
 
 ### T7. Theorem · PDF p.729-731 · `high`
 
-Turing’s argument for the insolubility of the halting problem is closely related to gödel’s theorem [V.15], and both proofs use diagonal arguments , which are discussed in countable and uncountable sets [III.11].
+Turing’s argument for the insolubility of the halting problem is closely related to gödel’s theorem [V.15], and both proofs use diagonal arguments, which are discussed in countable and uncountable sets [III.11].
 
 
 ## Mathematical concept inventory
@@ -638,7 +638,7 @@ Turing’s argument for the insolubility of the halting problem is closely relat
 - **Graph node:** `section-field-algebraic-numbers-1-the-square-root-of-2-7e13a2f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 729
-> 2 x 2 - y 2 = 1. This is a special case of the Pell equation , discussed in algebraic numbers [IV.1 §1]. The Pell equation can be solved systematically, with the
+> 2 x 2 - y 2 = 1. This is a special case of the Pell equation, discussed in algebraic numbers [IV.1 §1]. The Pell equation can be solved systematically, with the
 
 ### R5. Geometric and Combinatorial Group Theory (IV.10)
 
@@ -686,7 +686,7 @@ Turing’s argument for the insolubility of the halting problem is closely relat
 - **Graph node:** `result-godel`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 731
-> ing problem is closely related to gödel’s theorem [V.15], and both proofs use diagonal arguments , which are discussed in countable and uncountable sets
+> ing problem is closely related to gödel’s theorem [V.15], and both proofs use diagonal arguments, which are discussed in countable and uncountable sets
 
 ### R11. Problems and Results in Additive Number Theory (V.27)
 
@@ -694,7 +694,7 @@ Turing’s argument for the insolubility of the halting problem is closely relat
 - **Graph node:** `result-additive-number-theory`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 730
-> the answer is no for all m , then it halts. This program will halt if and only if the goldbach conjecture [V.27] is false.
+> the answer is no for all m, then it halts. This program will halt if and only if the goldbach conjecture [V.27] is false.
 
 
 ## Verification boundary

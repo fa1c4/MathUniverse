@@ -22,8 +22,7 @@ objects:
 - explicit
 - degree
 - univariate
-- multivari-
-- ate
+- multivariate
 - Univariate Polynomials
 - If
 - is bounded above by a power
@@ -39,8 +38,7 @@ objects:
 - proof
 - permanent
 - proof systems
-- pigeon-
-- hole principle
+- pigeonhole principle
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -68,8 +66,7 @@ keywords:
 - explicit
 - degree
 - univariate
-- multivari-
-- ate
+- multivariate
 - Univariate Polynomials
 - If
 - is bounded above by a power
@@ -85,8 +82,7 @@ keywords:
 - proof
 - permanent
 - proof systems
-- pigeon-
-- hole principle
+- pigeonhole principle
 source_synopsis_en: ''
 outline: []
 parent: section-field-computational-complexity-5-lower-bounds-94141b4
@@ -199,7 +195,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Arithmetic Circuits：complete mathematical theory card
+# Arithmetic Circuits: complete mathematical theory card
 
 > 中文: **Arithmetic Circuits**
 
@@ -227,12 +223,12 @@ We shall now leave Boolean functions and operations and look instead at arithmet
 - **Chinese term:** projection
 - **Evidence:** PDF p.612-614; confidence `high`
 
-One restricted type of reduction that makes sense in this algebraic context is called projection .
+One restricted type of reduction that makes sense in this algebraic context is called projection.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.613 · `high`
 
@@ -246,9 +242,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.613 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{d}(x) =
-$$
+```
 
 - **Source transcription:** `pd(x) =`
 - **Context:** Two concrete examples are illuminating. Let pd(x) =
@@ -257,7 +255,7 @@ $$
 ### F3. equation-or-identity · PDF p.613 · `high`
 
 $$
-x^{d}, and q_{d}(x) = (x + 1)(x + 2) \cdot \cdot \cdot (x + d)
+x^{d}, \text{and} q_{d}(x) = (x + 1)(x + 2) \cdot \cdot \cdot (x + d)
 $$
 
 - **Source transcription:** `xd, and qd(x) = (x + 1)(x + 2) · · · (x + d)`
@@ -337,7 +335,7 @@ $$
 ### F11. equation-or-identity · PDF p.614 · `high`
 
 $$
-M = 3^{m} ,
+M = 3^{m},
 $$
 
 - **Source transcription:** `M = 3m,`
@@ -397,7 +395,7 @@ $$
 ### F17. inequality · PDF p.614 · `high`
 
 $$
-S_{F}(MM) \le cn^{1 . 19} .
+S_{F}(MM) \le cn^{1. 19}.
 $$
 
 - **Source transcription:** `SF(MM) ⩽cn1.19.`
@@ -409,11 +407,11 @@ $$
 
 ### T1. Theory statement · PDF p.612-614 · `medium`
 
-A simple dimension argument shows that for most degreed polynomials p , S (p) is proportional to d .
+A simple dimension argument shows that for most degreed polynomials p, S (p) is proportional to d.
 
 ### T2. Conjecture · PDF p.612-614 · `high`
 
-On the other hand, it is a major open problem to determine S (q d ) , and the conjecture is that S (q d ) grows more quickly than any power of log d .
+On the other hand, it is a major open problem to determine S (q d), and the conjecture is that S (q d) grows more quickly than any power of log d.
 
 ### T3. Theorem · PDF p.612-614 · `high`
 
@@ -421,11 +419,11 @@ The following theorem is proved using elementary tools from algebraic geometry.
 
 ### T4. Formula / identity · PDF p.612-614 · `medium`
 
-We have already mentioned the determinant, but we shall also look at the permanent , which is defined by the determinant formula, except that now all the signs are positive.
+We have already mentioned the determinant, but we shall also look at the permanent, which is defined by the determinant formula, except that now all the signs are positive.
 
 ### T5. Conjecture · PDF p.612-614 · `high`
 
-Thus, it is natural to conjecture that PER is not polynomial-time reducible to DET .
+Thus, it is natural to conjecture that PER is not polynomial-time reducible to DET.
 
 
 ## Mathematical concept inventory
@@ -470,7 +468,7 @@ Thus, it is natural to conjecture that PER is not polynomial-time reducible to D
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-2-linear-maps-and-matrices-10518ab`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 614
-> date for the last open problem is matrix multiplication [I.3 §4.2]: given two m × m matrices A , B , how many operations are needed to compute their product?
+> date for the last open problem is matrix multiplication [I.3 §4.2]: given two m × m matrices A, B, how many operations are needed to compute their product?
 
 ### R3. Determinants (III.15)
 

@@ -169,7 +169,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Probability Distributions [a, b] , we now calculate b b λ e - λx d x = e - λa - e - λb . f (x) d x = a a The resulting probability distribution is called the exponential distribution with parameter λ .
+> Probability Distributions [a, b], we now calculate b b λ e - λx d x = e - λa - e - λb. f (x) d x = a a The resulting probability distribution is called the exponential distribution with parameter λ.
 
 ### D2. 随机变量
 
@@ -185,7 +185,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.287 · `medium`
 
@@ -199,9 +199,11 @@ $$
 
 ### F2. probability · PDF p.287 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ])_{2} =_{1 / 3} 1 dx = 1
-$$
+```
 
 - **原始转写:** `2]) =1/31 dx = 1`
 - **英文上下文:** integral P([1 3, 1 6. More generally, the probability associated with an interval [a, b] will just
@@ -209,9 +211,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.287 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P([^{1}
-$$
+```
 
 - **原始转写:** `P([1`
 - **英文上下文:** 2] say, by calculating the 1/2 3, 1 1/31 dx = 1
@@ -219,9 +223,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.287 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,^{- \lambda x}
-$$
+```
 
 - **原始转写:** `-λx,`
 - **英文上下文:** stant λ. Consider the density function f(x) = λe-λx,
@@ -250,7 +256,7 @@ $$
 ### F7. equation-or-identity · PDF p.288 · `high`
 
 $$
-\lambda e^{- \lambda x} dx = e^{- \lambda a} -e^{- \lambda b} .
+\lambda e^{- \lambda x} dx = e^{- \lambda a} -e^{- \lambda b}.
 $$
 
 - **原始转写:** `λe-λxdx = e-λa-e-λb.`
@@ -259,9 +265,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) dx =
-$$
+```
 
 - **原始转写:** `f (x) dx =`
 - **英文上下文:** b λe-λxdx = e-λa-e-λb. a
@@ -289,9 +297,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G(t) =
-$$
+```
 
 - **原始转写:** `G(t) =`
 - **英文上下文:** [III.25], that is, functions of the form G(t) = e-λtfor
@@ -309,9 +319,11 @@ $$
 
 ### F13. probability · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(X_{1} \in
-$$
+```
 
 - **原始转写:** `P(X1 ∈`
 - **英文上下文:** for all i has probability given by the product P(X1 ∈
@@ -319,9 +331,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.288 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A_{1}) \times \cdot \cdot \cdot \times P(X_{n} \in A_{n})
-$$
+```
 
 - **原始转写:** `A1) × · · · × P(Xn ∈An)`
 - **英文上下文:** 0f (x) dx, from which it is easy to deduce that equal f (x) = λe-λx. Ai.
@@ -330,7 +344,7 @@ $$
 ### F15. equation-or-identity · PDF p.288 · `high`
 
 $$
-f (x) = \lambda e^{- \lambda x} .
+f (x) = \lambda e^{- \lambda x}.
 $$
 
 - **原始转写:** `f (x) = λe-λx.`

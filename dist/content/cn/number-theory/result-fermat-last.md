@@ -363,12 +363,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This modular form is the unique complex function (up to scaling) that satisfies a certain periodicity property with respect to the group Γ 0 ( 11 ) , which consists of all matrices ( a b c d ) such that a , b , c , and d are integers, c is a multiple of 11, and the determinant [III.15] ad - bc is 1.
+> This modular form is the unique complex function (up to scaling) that satisfies a certain periodicity property with respect to the group Γ 0 (11), which consists of all matrices (a b c d) such that a, b, c, and d are integers, c is a multiple of 11, and the determinant [III.15] ad - bc is 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.715 · `high`
 
@@ -393,7 +393,7 @@ $$
 ### F3. mathematical-expression · PDF p.715 · `high`
 
 $$
-z^{n} -y^{n} .
+z^{n} -y^{n}.
 $$
 
 - **原始转写:** `zn-yn.`
@@ -402,12 +402,14 @@ $$
 
 ### F4. mathematical-expression · PDF p.715 · `high`
 
-$$
-, \zeta , \zeta ^{2}, . . . , \zeta ^{n - 1}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, ζ, ζ2, . . . , ζn-1`
-- **英文上下文:** Indeed, if we write 1, ζ, ζ2, . . . , ζn-1for the nth roots
+```text
+, \zeta , \zeta ^{2}, . . . , \zeta ^{n - 1}
+```
+
+- **原始转写:** `, ζ, ζ2,..., ζn-1`
+- **英文上下文:** Indeed, if we write 1, ζ, ζ2,..., ζn-1for the nth roots
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.715 · `high`
@@ -417,7 +419,7 @@ $$
 $$
 
 - **原始转写:** `(z -y)(z -ζy)(z -ζ2y) · · · (z -ζn-1y).`
-- **英文上下文:** Indeed, if we write 1, ζ, ζ2, . . . , ζn-1for the nth roots of 1, then we can factorize it as Therefore, if xn+ yn= znthen we have two rather different-looking factorizations of xninside the ring
+- **英文上下文:** Indeed, if we write 1, ζ, ζ2,..., ζn-1for the nth roots of 1, then we can factorize it as Therefore, if xn+ yn= znthen we have two rather different-looking factorizations of xninside the ring
 - **转写说明:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.715 · `high`
@@ -463,11 +465,11 @@ $$
 ### F10. transform · PDF p.715 · `high`
 
 $$
-f(q) = a_{1}(f )q + a_{2}(f )q^{2} + a_{3}(f )q^{3} + \cdot \cdot \cdot .
+f(q) = a_{1}(f )q + a_{2}(f )q^{2} + a_{3}(f )q^{3} + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `f(q) = a1(f )q + a2(f )q2+ a3(f )q3+ · · · .`
-- **英文上下文:** associated with each modular form f is a fourier series [III.27] that takes the form Let us call an elliptic curve E modular if there is a modular form f such that ap(E) = ap(f ) for all but finitely
+- **原始转写:** `f(q) = a1(f)q + a2(f)q2+ a3(f)q3+ · · ·.`
+- **英文上下文:** associated with each modular form f is a fourier series [III.27] that takes the form Let us call an elliptic curve E modular if there is a modular form f such that ap(E) = ap(f) for all but finitely
 - **转写说明:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.715 · `high`
@@ -476,8 +478,8 @@ $$
 a_{p}(E) = a_{p}(f )
 $$
 
-- **原始转写:** `ap(E) = ap(f )`
-- **英文上下文:** ular form f such that ap(E) = ap(f ) for all but finitely
+- **原始转写:** `ap(E) = ap(f)`
+- **英文上下文:** ular form f such that ap(E) = ap(f) for all but finitely
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.716 · `medium`
@@ -492,9 +494,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.716 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y^{2} + y = x^{3} -x^{2} -10x -
-$$
+```
 
 - **原始转写:** `y2+ y = x3-x2-10x -`
 - **英文上下文:** tic curve y2+ y = x3-x2-10x -20, then there is
@@ -542,9 +546,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.716 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{c d}
-$$
+```
 
 - **原始转写:** `c d)`
 - **英文上下文:** [0, 1] to R such that g(0) ⩽0 and g(1) ⩾0, then there which consists of all matrices (a b must be some x such that g(x) = 0.) and d are integers, c is a multiple of 11, and the deter-
@@ -552,9 +558,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.716 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(x) = 0.)
-$$
+```
 
 - **原始转写:** `g(x) = 0.)`
 - **英文上下文:** must be some x such that g(x) = 0.)
@@ -577,7 +585,7 @@ $$
 
 **中文导读：** 这是“费马大定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Fermat’s Last Theorem Many people, even if they are not mathematicians, are aware of the existence of Pythagorean triples : that is, triples of positive integers (x, y, z) such that x 2 + y 2 = z 2 .
+> Fermat’s Last Theorem Many people, even if they are not mathematicians, are aware of the existence of Pythagorean triples : that is, triples of positive integers (x, y, z) such that x 2 + y 2 = z 2.
 
 ### T2. 定理 · PDF p.714-716 · `high`
 
@@ -601,7 +609,7 @@ $$
 
 **中文导读：** 这是“费马大定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An important observation that had been made by Euler is that it can be fruitful to study Fermat’s last theorem in larger rings [III.81 §1], since these, if appropriately chosen, allow one to factorize the polynomial z n - y n .
+> An important observation that had been made by Euler is that it can be fruitful to study Fermat’s last theorem in larger rings [III.81 §1], since these, if appropriately chosen, allow one to factorize the polynomial z n - y n.
 
 ### T6. 定理 · PDF p.714-716 · `high`
 
@@ -619,7 +627,7 @@ $$
 
 **中文导读：** 这是“费马大定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Theorems and Problems It turned out that more complicated ideas could be used for individual irregular primes, and eventually an algorithm was developed that could check for any given n whether Fermat’s last theorem was true for that n .
+> Theorems and Problems It turned out that more complicated ideas could be used for individual irregular primes, and eventually an algorithm was developed that could check for any given n whether Fermat’s last theorem was true for that n.
 
 ### T9. 定理 · PDF p.714-716 · `high`
 
@@ -631,7 +639,7 @@ $$
 
 **中文导读：** 这是“费马大定理”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Wiles did not study Fermat’s last theorem directly, but instead solved an important special case of the Shimura-Taniyama-Weil conjecture , which connects elliptic curves [III.21] and modular forms [III.59].
+> Wiles did not study Fermat’s last theorem directly, but instead solved an important special case of the Shimura-Taniyama-Weil conjecture, which connects elliptic curves [III.21] and modular forms [III.59].
 
 ### T11. 猜想 · PDF p.714-716 · `high`
 

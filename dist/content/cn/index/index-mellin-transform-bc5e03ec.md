@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.237 / book p.214
 
-> One III.32 Generating Functions reason is that Γ , as defined in (1), is the Mellin transform of the unarguably natural function f(x) = e-x.
+> One III.32 Generating Functions reason is that Γ, as defined in (1), is the Mellin transform of the unarguably natural function f(x) = e-x.
 
 ## 关联知识卡
 

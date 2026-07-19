@@ -193,7 +193,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.656 · `medium`
 
@@ -222,7 +222,7 @@ $$
 
 **中文导读：** 这是“Forcing Axioms”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> From the construction of Solovay and Tennenbaum, Martin isolated a new principle now known as Martin’s axiom (MA), which generalizes the well-known Baire category theorem .
+> From the construction of Solovay and Tennenbaum, Martin isolated a new principle now known as Martin’s axiom (MA), which generalizes the well-known Baire category theorem.
 
 ### T2. 理论陈述 · PDF p.655-657 · `medium`
 
@@ -234,7 +234,7 @@ $$
 
 **中文导读：** 这是“Forcing Axioms”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The original formulation of Martin was more closely connected with forcing—hence the term forcing axiom .
+> The original formulation of Martin was more closely connected with forcing—hence the term forcing axiom.
 
 ### T4. 公理 · PDF p.655-657 · `high`
 
@@ -246,7 +246,7 @@ $$
 
 **中文导读：** 这是“Forcing Axioms”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An important such strengthening is the proper forcing axiom (PFA), which is formulated for partial orderings that are proper .
+> An important such strengthening is the proper forcing axiom (PFA), which is formulated for partial orderings that are proper.
 
 ### T6. 公理 · PDF p.655-657 · `high`
 
@@ -258,13 +258,13 @@ $$
 
 **中文导读：** 这是“Forcing Axioms”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, PFA, and therefore also MM, implies the axiom of projective determinacy (PD), the singular cardinal hypothesis (SCH), and that the cardinality of R is ℵ 2 .
+> For example, PFA, and therefore also MM, implies the axiom of projective determinacy (PD), the singular cardinal hypothesis (SCH), and that the cardinality of R is ℵ 2.
 
 ### T8. 公理 · PDF p.655-657 · `high`
 
 **中文导读：** 这是“Forcing Axioms”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A very good example of this is PFA and some combinatorial principles derived from it, like the so-called open coloring axiom , which have been used with great success by Stevo Todorcevic to solve many outstanding problems in general topology and infinite combinatorics.
+> A very good example of this is PFA and some combinatorial principles derived from it, like the so-called open coloring axiom, which have been used with great success by Stevo Todorcevic to solve many outstanding problems in general topology and infinite combinatorics.
 
 ### T9. 公理 · PDF p.655-657 · `high`
 
@@ -282,31 +282,31 @@ $$
 
 **中文导读：** 这是“Forcing Axioms”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Most notably, Justin Moore has recently proved, following a series of results by Woodin, David Asperó, and Todorcevic, that BPFA implies that the cardinality of R is ℵ 2 .
+> Most notably, Justin Moore has recently proved, following a series of results by Woodin, David Asperó, and Todorcevic, that BPFA implies that the cardinality of R is ℵ 2.
 
 ### T12. 理论陈述 · PDF p.655-657 · `medium`
 
 **中文导读：** 这是“Forcing Axioms”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This kind of generic absoluteness implies that all sets of reals in L( R ) , and in particular the projective sets, are Lebesgue measurable, have the Baire property, etc.
+> This kind of generic absoluteness implies that all sets of reals in L(R), and in particular the projective sets, are Lebesgue measurable, have the Baire property, etc.
 
 ### T13. 公理 · PDF p.655-657 · `high`
 
 **中文导读：** 这是“Forcing Axioms”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another result of Woodin is that there is an axiom, which he calls ( ∗ ) , that is intended to play the role for subsets of ω 1 that PD plays for sets of natural numbers, in the sense that it decides “practically all” questions about those sets.
+> Another result of Woodin is that there is an axiom, which he calls (∗), that is intended to play the role for subsets of ω 1 that PD plays for sets of natural numbers, in the sense that it decides “practically all” questions about those sets.
 
 ### T14. 定理 · PDF p.655-657 · `high`
 
 **中文导读：** 这是“Forcing Axioms”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Of course, no consistent axiom can really decide all questions that refer only to subsets of ω 1 , since by Gödel’s incompleteness theorem there will always be undecidable arithmetical statements.
+> Of course, no consistent axiom can really decide all questions that refer only to subsets of ω 1, since by Gödel’s incompleteness theorem there will always be undecidable arithmetical statements.
 
 ### T15. 猜想 · PDF p.655-657 · `high`
 
 **中文导读：** 这是“Forcing Axioms”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The main open problem is the Ω -conjecture , whose formulation is quite technical and beyond the scope of this article.
+> The main open problem is the Ω -conjecture, whose formulation is quite technical and beyond the scope of this article.
 
 ### T16. 猜想 · PDF p.655-657 · `high`
 

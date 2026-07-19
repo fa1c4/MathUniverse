@@ -125,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Formulas and Models：complete mathematical theory card
+# Formulas and Models: complete mathematical theory card
 
 > 中文: **Formulas and Models**
 
@@ -146,38 +146,38 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.644-645; confidence `medium`
 
-The symbols of first-order logic are variables such as x, y, z, . . . ; the quantifiers “ ∀ ” (for all) and “ ∃ ” (there exists); the logical connectives “ ¬ ” (not), “ ∧ ” (and), “ ∨ ” (or), “ → ” (if …, then …), and “ ↔ ” (if and only if); the equality symbol “ = ”; and parentheses.
+The symbols of first-order logic are variables such as x, y, z,...; the quantifiers “ ∀ ” (for all) and “ ∃ ” (there exists); the logical connectives “ ¬ ” (not), “ ∧ ” (and), “ ∨ ” (or), “ → ” (if …, then …), and “ ↔ ” (if and only if); the equality symbol “ = ”; and parentheses.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.644-645; confidence `medium`
 
-This reads as: for every set x and every set y , if every set z belongs to x if and only if it belongs to y (i.e., if x and y have the same elements), then x and y are equal.
+This reads as: for every set x and every set y, if every set z belongs to x if and only if it belongs to y (i.e., if x and y have the same elements), then x and y are equal.
 
 ### D3. in
 
 - **Chinese term:** in
 - **Evidence:** PDF p.644-645; confidence `medium`
 
-Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩ , where E is a binary relation on M .
+Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩, where E is a binary relation on M.
 
 ### D4. definable with parameters
 
 - **Chinese term:** definable parameters
 - **Evidence:** PDF p.644-645; confidence `high`
 
-For example, the function-class that, for a fixed set b , takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b) , which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters .
+For example, the function-class that, for a fixed set b, takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b), which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.644 · `high`
 
 $$
-\forall x\forall y(\forall z(z \in x ↔z \in y) \to x = y).
+\forall x\forall y(\forall z(z \in x \leftrightarrow z \in y) \to x = y).
 $$
 
 - **Source transcription:** `∀x∀y(∀z(z ∈x ↔z ∈y) →x = y).`
@@ -187,7 +187,7 @@ $$
 ### F2. definition · PDF p.645 · `high`
 
 $$
-\forall z(z \in y ↔z \in x ∧z \in b)
+\forall z(z \in y \leftrightarrow z \in x \land z \in b)
 $$
 
 - **Source transcription:** `∀z(z ∈y ↔z ∈x ∧z ∈b)`
@@ -197,7 +197,7 @@ $$
 ### F3. equation-or-identity · PDF p.645 · `high`
 
 $$
-M = ⟨M, E⟩
+M = \langle M, E\rangle
 $$
 
 - **Source transcription:** `M = ⟨M, E⟩`
@@ -209,7 +209,7 @@ $$
 
 ### T1. Axiom · PDF p.644-645 · `high`
 
-Here is how the axiom of extensionality is expressed in this language: ∀ x ∀ y( ∀ z(z ∈ x ↔ z ∈ y) → x = y).
+Here is how the axiom of extensionality is expressed in this language: ∀ x ∀ y(∀ z(z ∈ x ↔ z ∈ y) → x = y).
 
 ### T2. Formula / identity · PDF p.644-645 · `medium`
 
@@ -221,7 +221,7 @@ It is an example of a formula in our language.
 
 ### T4. Formula / identity · PDF p.644-645 · `medium`
 
-Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩ , where E is a binary relation on M .
+Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩, where E is a binary relation on M.
 
 ### T5. Axiom · PDF p.644-645 · `high`
 
@@ -237,15 +237,15 @@ Once we have defined what a formula is, we are in a position to make many statem
 
 ### T8. Axiom · PDF p.644-645 · `high`
 
-For example, the axiom of replacement involves the notion of a function-class .
+For example, the axiom of replacement involves the notion of a function-class.
 
 ### T9. Formula / identity · PDF p.644-645 · `medium`
 
-For example, the operation that takes each set a to the singleton { a } is definable, and this depends on the fact that the statement y = { x } can be expressed by the formula ∀ z(z ∈ y ↔ z = x) .
+For example, the operation that takes each set a to the singleton {a} is definable, and this depends on the fact that the statement y = {x} can be expressed by the formula ∀ z(z ∈ y ↔ z = x).
 
 ### T10. Formula / identity · PDF p.644-645 · `medium`
 
-For example, the function-class that, for a fixed set b , takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b) , which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters .
+For example, the function-class that, for a fixed set b, takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b), which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters.
 
 ### T11. Formula / identity · PDF p.644-645 · `medium`
 
@@ -269,7 +269,7 @@ Does the theorem not lead to a contradiction and therefore imply that there are 
 
 ### T16. Theorem · PDF p.644-645 · `high`
 
-Branches of Mathematics or even some set M , and therefore by the Löwenheim- Skolem theorem also some countable set M , which is a model of ZFC.
+Branches of Mathematics or even some set M, and therefore by the Löwenheim- Skolem theorem also some countable set M, which is a model of ZFC.
 
 
 ## Mathematical concept inventory

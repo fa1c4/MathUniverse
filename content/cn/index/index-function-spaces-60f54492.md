@@ -128,7 +128,7 @@ relations:
 
 ### PDF p.52 / book p.29
 
-> Then fg stands for made into vector spaces in a simple way: if f and g the linear map from U to W obtained by doing first g, are functions, then their sum is the function h defined then f .
+> Then fg stands for made into vector spaces in a simple way: if f and g the linear map from U to W obtained by doing first g, are functions, then their sum is the function h defined then f.
 
 ## 关联知识卡
 

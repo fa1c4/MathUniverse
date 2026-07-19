@@ -256,7 +256,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Languages and Theories：complete mathematical theory card
+# Languages and Theories: complete mathematical theory card
 
 > 中文: **Languages and Theories**
 
@@ -277,35 +277,35 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 逻辑联结词
 - **Evidence:** PDF p.658-660; confidence `high`
 
-The statements, or formulas , of this language are made up of the following components: variables , which are denoted by letters of the alphabet such as x or y , or letters with subscripts such as v 1 , v 2 , . . . ; the parentheses “ ( ” and “ ) ”; the equality symbol “ = ”; the logical connectives ∧ , ∨ , ¬ , → , ↔ , which we read as “and,” “or,” “not,” “implies,” and “if and only if”; and the quantifiers ∃ and ∀ , which we read as “there exists” and “for all.” (If these symbols are unfamiliar to you, then you should read the language and grammar of mathematics [I.2] before attempting to read this article.) Here are a couple of formulas of L 0 : (i) ∀ x ∀ y ∃ z ( z ̸= x ∧ z ̸= y ); (ii) ∀ x ( x = y ∨ x = z ).
+The statements, or formulas, of this language are made up of the following components: variables, which are denoted by letters of the alphabet such as x or y, or letters with subscripts such as v 1, v 2,...; the parentheses “ (” and “) ”; the equality symbol “ = ”; the logical connectives ∧, ∨, ¬, →, ↔, which we read as “and,” “or,” “not,” “implies,” and “if and only if”; and the quantifiers ∃ and ∀, which we read as “there exists” and “for all.” (If these symbols are unfamiliar to you, then you should read the language and grammar of mathematics [I.2] before attempting to read this article.) Here are a couple of formulas of L 0 : (i) ∀ x ∀ y ∃ z (z ̸= x ∧ z ̸= y); (ii) ∀ x (x = y ∨ x = z).
 
 ### D2. quantifiers
 
 - **Chinese term:** 量词
 - **Evidence:** PDF p.658-660; confidence `medium`
 
-There is an important difference between the two formulas: the variables x , y , and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free .
+There is an important difference between the two formulas: the variables x, y, and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free.
 
 ### D3. structure
 
 - **Chinese term:** 结构
 - **Evidence:** PDF p.658-660; confidence `medium`
 
-This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z .
+This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z.
 
 ### D4. Boolean combination
 
 - **Chinese term:** Boolean combination
 - **Evidence:** PDF p.658-660; confidence `medium`
 
-In general, if φ is built out of smaller formulas φ 1 , . . . , φ n using logical connectives (and parentheses), then we call φ a Boolean combination of φ 1 , . . . , φ n .
+In general, if φ is built out of smaller formulas φ 1,..., φ n using logical connectives (and parentheses), then we call φ a Boolean combination of φ 1,..., φ n.
 
 ### D5. structure
 
 - **Chinese term:** 结构
 - **Evidence:** PDF p.658-660; confidence `medium`
 
-We can think of this as studying the “mathematical structure” R exp = ( R , + , · , exp , <, 0 , 1 ), where the right-hand side is a septuple that consists of the set R of real numbers, the binary operations of addition and multiplication, the exponential function [III.25], the “less than” relation, and the real numbers 0 and 1.
+We can think of this as studying the “mathematical structure” R exp = (R, +, ·, exp, <, 0, 1), where the right-hand side is a septuple that consists of the set R of real numbers, the binary operations of addition and multiplication, the exponential function [III.25], the “less than” relation, and the real numbers 0 and 1.
 
 ### D6. variables
 
@@ -319,48 +319,48 @@ We can think of this as studying the “mathematical structure” R exp = ( R , 
 - **Chinese term:** 结构
 - **Evidence:** PDF p.658-660; confidence `medium`
 
-Logic and Model Theory In order to interpret this language in some mathematical structure M we need M to consist of a set M , a binary operation f : M 2 → M , and an element a ∈ M .
+Logic and Model Theory In order to interpret this language in some mathematical structure M we need M to consist of a set M, a binary operation f : M 2 → M, and an element a ∈ M.
 
 ### D8. logical consequence
 
 - **Chinese term:** 逻辑 consequence
 - **Evidence:** PDF p.658-660; confidence `medium`
 
-We say that an L -sentence φ is a logical consequence of a theory T , and write T 2 φ , if φ is true in every model of T .
+We say that an L -sentence φ is a logical consequence of a theory T, and write T 2 φ, if φ is true in every model of T.
 
 ### D9. model
 
 - **Chinese term:** 模型
 - **Evidence:** PDF p.658-660; confidence `medium`
 
-However, these two meanings are closely related in that they are both concerned with truth in models: M 2 φ means that φ is true in the model M , and T 2 φ , as we have just said, means that φ is true in every possible model of T .
+However, these two meanings are closely related in that they are both concerned with truth in models: M 2 φ means that φ is true in the model M, and T 2 φ, as we have just said, means that φ is true in every possible model of T.
 
 ### D10. sentence
 
 - **Chinese term:** sentence
 - **Evidence:** PDF p.658-660; confidence `medium`
 
-Returning to the example of groups, if φ is a sentence in L grp , then T grp 2 φ if and only if φ is true for every group.
+Returning to the example of groups, if φ is a sentence in L grp, then T grp 2 φ if and only if φ is true for every group.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.658 · `high`
 
 $$
-\phi ∨\psi , \phi ∧\psi , \phi \to \psi , and \phi ↔\psi
+\phi \lor \psi, \phi \land \psi, \phi \to \psi, \text{and} \phi \leftrightarrow \psi
 $$
 
 - **Source transcription:** `φ ∨ψ, φ ∧ψ, φ →ψ, and φ ↔ψ`
-- **Context:** all, but for example if φ and ψ are formulas, then ¬φ, Languages and Theories general, if φ is built out of smaller formulas φ1, . . . , φn Mathematical logic is the study of formal languages
+- **Context:** all, but for example if φ and ψ are formulas, then ¬φ, Languages and Theories general, if φ is built out of smaller formulas φ1,..., φn Mathematical logic is the study of formal languages
 - **Transcription note:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.658 · `medium`
 
 $$
-\forall x\phi (x) and \exists x\phi (x)
+\forall x\phi (x) \text{and} \exists x\phi (x)
 $$
 
 - **Source transcription:** `∀xφ(x) and ∃xφ(x)`
@@ -370,7 +370,7 @@ $$
 ### F3. inequality · PDF p.658 · `high`
 
 $$
-\mathbb{R}_{\exp} = (\mathbb{R}, +, \cdot , \exp, <, 0, 1),
+\mathbb{R}_{\exp} = (\mathbb{R}, +, \cdot, \exp, <, 0, 1),
 $$
 
 - **Source transcription:** `Rexp = (R, +, ·, exp, <, 0, 1),`
@@ -380,7 +380,7 @@ $$
 ### F4. mathematical-expression · PDF p.658 · `high`
 
 $$
-∧, ∨, \neg , \to , ↔
+\land, \lor, \neg, \to, \leftrightarrow
 $$
 
 - **Source transcription:** `∧, ∨, ¬, →, ↔`
@@ -410,7 +410,7 @@ $$
 ### F7. equation-or-identity · PDF p.658 · `high`
 
 $$
-(ii) \forall \forall xx \forall (xy = \exists yz ∨ (zx ̸= = x z ∧).z ̸= y);
+(ii) \forall \forall xx \forall (xy = \exists yz \lor (zx \ne = x z \land ).z \ne y);
 $$
 
 - **Source transcription:** `(ii) ∀ ∀xx ∀ (xy = ∃ yz ∨ (zx ̸= = x z ∧).z ̸= y);`
@@ -450,38 +450,40 @@ $$
 ### F11. inequality · PDF p.659 · `high`
 
 $$
-\forall x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨\cdot \cdot \cdot ),
+\forall x > 0 (x < 1 \lor x < 1 + 1 \lor x < 1 + 1 + 1 \lor \cdot \cdot \cdot ),
 $$
 
-- **Source transcription:** `∀x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨· · · ),`
+- **Source transcription:** `∀x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨· · ·),`
 - **Context:** particular. • Formulas are finite. We do not allow formulas like which would express the fact that R has the socalled Archimedean property. (If we did, then it
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.659 · `high`
 
 $$
-\phi (a_{1}, . . . , a_{n})
+\phi (a_{1},..., a_{n})
 $$
 
-- **Source transcription:** `φ(a1, . . . , an)`
-- **Context:** φ(a1, . . . , an) if the formula φ is true for the partic-
+- **Source transcription:** `φ(a1,..., an)`
+- **Context:** φ(a1,..., an) if the formula φ is true for the partic-
 - **Transcription note:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.659 · `high`
 
 $$
-(a_{1}, . . . , a_{n})
+(a_{1},..., a_{n})
 $$
 
-- **Source transcription:** `(a1, . . . , an)`
-- **Context:** ular sequence (a1, . . . , an). We think of the formula as
+- **Source transcription:** `(a1,..., an)`
+- **Context:** ular sequence (a1,..., an). We think of the formula as
 - **Transcription note:** clean mathematical typography
 
 ### F14. mathematical-expression · PDF p.659 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \forall S \subseteq \mathbb{R} (if S
-$$
+```
 
 - **Source transcription:** `∀S ⊆R(if S`
 - **Context:** and not subsets. This rules out a “second-order” formula such as then S has a least upper bound), which would express the completeness of R by
@@ -490,17 +492,17 @@ $$
 ### F15. mathematical-expression · PDF p.659 · `high`
 
 $$
-{(a_{1}, . . . , a_{n}) \in \mathbb{R}^{n} :\mathbb{R}_{\exp} 2 \phi (a_{1}, . . . , a_{n})},
+{(a_{1},..., a_{n}) \in \mathbb{R}^{n} :\mathbb{R}_{\exp} 2 \phi (a_{1},..., a_{n})},
 $$
 
-- **Source transcription:** `{(a1, . . . , an) ∈Rn: Rexp 2 φ(a1, . . . , an)},`
-- **Context:** ular sequence (a1, . . . , an). We think of the formula as defining the set that is, the set of all sequences (a1, . . . , an) for which the formula is true when you set xi to equal ai for every
+- **Source transcription:** `{(a1,..., an) ∈Rn: Rexp 2 φ(a1,..., an)},`
+- **Context:** ular sequence (a1,..., an). We think of the formula as defining the set that is, the set of all sequences (a1,..., an) for which the formula is true when you set xi to equal ai for every
 - **Transcription note:** clean mathematical typography
 
 ### F16. definition · PDF p.659 · `high`
 
 $$
-\exists z (x = z^{2} + 1 ∧y = z \cdot \exp(\exp(z)))
+\exists z (x = z^{2} + 1 \land y = z \cdot \exp(\exp(z)))
 $$
 
 - **Source transcription:** `∃z (x = z2+ 1 ∧y = z · exp(exp(z)))`
@@ -510,7 +512,7 @@ $$
 ### F17. definition · PDF p.659 · `high`
 
 $$
-t^{2} + 1, te^{e t} ,
+t^{2} + 1, te^{e t},
 $$
 
 - **Source transcription:** `t2+ 1, teet,`
@@ -524,14 +526,16 @@ $$
 $$
 
 - **Source transcription:** `: t ∈R`
-- **Context:** t2+ 1, teet, /+ . For another example, one that illustrates an impor-
+- **Context:** t2+ 1, teet, /+. For another example, one that illustrates an impor-
 - **Transcription note:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.659 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\mathbb{Z}, +, \cdot , 0, 1):
-$$
+```
 
 - **Source transcription:** `(Z, +, ·, 0, 1):`
 - **Context:** tant point, let us consider the structure (Z, +, ·, 0, 1):
@@ -539,9 +543,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.659 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = L(+, \cdot , 0, 1)
-$$
+```
 
 - **Source transcription:** `= L(+, ·, 0, 1)`
 - **Context:** the language of rings, Lrng = L(+, ·, 0, 1). (The nota-
@@ -559,9 +565,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.659 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = L(◦, e)
-$$
+```
 
 - **Source transcription:** `= L(◦, e)`
 - **Context:** Lgrp = L(◦, e). Here, ◦is a binary operation symbol
@@ -600,7 +608,7 @@ $$
 ### F26. equation-or-identity · PDF p.660 · `high`
 
 $$
-\psi _{m} = \phi .
+\psi _{m} = \phi.
 $$
 
 - **Source transcription:** `ψm = φ.`
@@ -610,7 +618,7 @@ $$
 ### F27. equation-or-identity · PDF p.660 · `high`
 
 $$
-T_{grp} 2 \forall x\forall y\forall z (xy ̸= xz ∨y = z),
+T_{grp} 2 \forall x\forall y\forall z (xy \ne xz \lor y = z),
 $$
 
 - **Source transcription:** `Tgrp 2 ∀x∀y∀z (xy ̸= xz ∨y = z),`
@@ -649,9 +657,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.660 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 • from \phi (x)
-$$
+```
 
 - **Source transcription:** `• from φ(x)`
 - **Context:** • from φ ∧ψ it follows that φ; by the inverse of x to deduce that y = z. We can now describe some of the basic problems in The other possible rules are similarly elementary.
@@ -660,7 +670,7 @@ $$
 ### F32. mathematical-expression · PDF p.660 · `high`
 
 $$
-(\mathbb{N}, +, \cdot , 0, 1)
+(\mathbb{N}, +, \cdot, 0, 1)
 $$
 
 - **Source transcription:** `(N, +, ·, 0, 1)`
@@ -672,23 +682,23 @@ $$
 
 ### T1. Formula / identity · PDF p.658-660 · `medium`
 
-There is an important difference between the two formulas: the variables x , y , and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free .
+There is an important difference between the two formulas: the variables x, y, and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free.
 
 ### T2. Formula / identity · PDF p.658-660 · `medium`
 
-This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z .
+This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z.
 
 ### T3. Formula / identity · PDF p.658-660 · `medium`
 
-Another important way to modify a formula is quantification: if φ(x) is a formula involving a free variable x , then ∀ xφ(x) and ∃ xφ(x) are both formulas.
+Another important way to modify a formula is quantification: if φ(x) is a formula involving a free variable x, then ∀ xφ(x) and ∃ xφ(x) are both formulas.
 
 ### T4. Formula / identity · PDF p.658-660 · `medium`
 
-Here we have two quantifiers, two bound variables x and y , and the equals sign, but the rest of the formula involves extraneous elements such as “ + ”, “ · ”, and “exp”.
+Here we have two quantifiers, two bound variables x and y, and the equals sign, but the rest of the formula involves extraneous elements such as “ + ”, “ · ”, and “exp”.
 
 ### T5. Formula / identity · PDF p.658-660 · `medium`
 
-Formula (iv) is different because x is a free variable: thus, it expresses a property of x .
+Formula (iv) is different because x is a free variable: thus, it expresses a property of x.
 
 ### T6. Formula / identity · PDF p.658-660 · `medium`
 
@@ -696,15 +706,15 @@ Formula (iv) is different because x is a free variable: thus, it expresses a pro
 
 ### T7. Formula / identity · PDF p.658-660 · `medium`
 
-If φ is a formula with free variables x 1 , . . . , x n , and a 1 , . . . , a n are real numbers, then we write R exp φ(a 1 , . . . , a n ) if the formula φ is true for the particular sequence (a 1 , . . . , a n ) .
+If φ is a formula with free variables x 1,..., x n, and a 1,..., a n are real numbers, then we write R exp φ(a 1,..., a n) if the formula φ is true for the particular sequence (a 1,..., a n).
 
 ### T8. Formula / identity · PDF p.658-660 · `medium`
 
-We think of the formula as defining the set { (a 1 , . . . , a n ) ∈ R n : R exp 2 φ(a 1 , . . . , a n ) } , that is, the set of all sequences (a 1 , . . . , a n ) for which the formula is true when you set x i to equal a i for every i .
+We think of the formula as defining the set {(a 1,..., a n) ∈ R n : R exp 2 φ(a 1,..., a n)}, that is, the set of all sequences (a 1,..., a n) for which the formula is true when you set x i to equal a i for every i.
 
 ### T9. Formula / identity · PDF p.658-660 · `medium`
 
-For example, the formula ∃ z (x = z 2 + 1 ∧ y = z · exp ( exp (z))) defines the parametrized curve t 2 + 1 , t e e t , /+ : t ∈ R .
+For example, the formula ∃ z (x = z 2 + 1 ∧ y = z · exp (exp (z))) defines the parametrized curve t 2 + 1, t e e t, /+ : t ∈ R.
 
 ### T10. Theorem · PDF p.658-660 · `high`
 
@@ -720,7 +730,7 @@ Branches of Mathematics the reformulation was not obvious—it depended on a gen
 
 ### T13. Formula / identity · PDF p.658-660 · `medium`
 
-This rules out a “second-order” formula such as ∀ S ⊆ R ( if S is bounded above , then S has a least upper bound ), which would express the completeness of R by quantifying over all subsets S of R .
+This rules out a “second-order” formula such as ∀ S ⊆ R (if S is bounded above, then S has a least upper bound), which would express the completeness of R by quantifying over all subsets S of R.
 
 
 ## Mathematical concept inventory
@@ -765,7 +775,7 @@ This rules out a “second-order” formula such as ∀ S ⊆ R ( if S is bounde
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 659
-> The justification for the word “theory” is clearer in another example, the language of groups [I.3 §2.1], 4 .
+> The justification for the word “theory” is clearer in another example, the language of groups [I.3 §2.1], 4.
 
 ### R3. Fields (I.3 §2.2)
 

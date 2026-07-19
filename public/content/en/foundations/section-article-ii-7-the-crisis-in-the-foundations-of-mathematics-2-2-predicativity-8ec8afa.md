@@ -162,7 +162,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Predicativity：complete mathematical theory card
+# Predicativity: complete mathematical theory card
 
 > 中文: **Predicativity**
 
@@ -183,14 +183,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** successor
 - **Evidence:** PDF p.169-170; confidence `high`
 
-(The function σ is called the successor function .) His idea was to characterize N as minimal, but in his procedure the set N is first introduced by appeal to a totality of sets that should already include N itself.
+(The function σ is called the successor function.) His idea was to characterize N as minimal, but in his procedure the set N is first introduced by appeal to a totality of sets that should already include N itself.
 
 ### D2. lexicographic order
 
 - **Chinese term:** lexicographic order
 - **Evidence:** PDF p.169-170; confidence `medium`
 
-(This is known as the lexicographic order .) Richard’s idea was to apply to this list a diagonal process, of the kind used by Cantor to prove that R is not countable [III.11].
+(This is known as the lexicographic order.) Richard’s idea was to apply to this list a diagonal process, of the kind used by Cantor to prove that R is not countable [III.11].
 
 ### D3. Definition 3
 
@@ -209,7 +209,7 @@ This system, together with axioms of infinity, choice, and “reducibility” (a
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.169 · `medium`
 
@@ -260,7 +260,7 @@ As a particular example, he cited cauchy ’s [VI.29] proof of the fundamental t
 
 ### T2. Theory statement · PDF p.169-170 · `medium`
 
-Poincaré’s idea of abolishing impredicative definitions became important for Russell, who incorporated it as the “vicious circle principle” in his influential theory of types .
+Poincaré’s idea of abolishing impredicative definitions became important for Russell, who incorporated it as the “vicious circle principle” in his influential theory of types.
 
 ### T3. Axiom · PDF p.169-170 · `high`
 
@@ -303,7 +303,7 @@ Thus, unlike Brouwer, Weyl accepted the principle of the excluded middle.
 - **Graph node:** `concept-countability`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 169
-> to this list a diagonal process, of the kind used by Cantor to prove that R is not countable [III.11]. Let the definable numbers be a 1 , a 2 , a 3 , . . . . Define a new num-
+> to this list a diagonal process, of the kind used by Cantor to prove that R is not countable [III.11]. Let the definable numbers be a 1, a 2, a 3,.... Define a new num-
 
 ### R2. The Fundamental Theorem of Algebra (V.13)
 

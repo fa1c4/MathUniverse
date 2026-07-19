@@ -37,14 +37,10 @@ objects:
 - plane partitions
 - Discrete Mathematics
 - Proceedings of the Organic Mathematics
-- Workshop, 12-14 December 1995, Simon Fraser Univer-
-- sity
+- Workshop, 12-14 December 1995, Simon Fraser University
 - Mathematics of Computation
-- Mathematics by Experi-
-- 'ment: Plausible Reasoning in the 21st Century'
-- Exper-
-- 'imentation in Mathematics: Computational Paths to Dis-'
-- covery
+- 'Mathematics by Experiment: Plausible Reasoning in the 21st Century'
+- 'Experimentation in Mathematics: Computational Paths to Discovery'
 - American Mathematical Monthly
 key_ideas: []
 questions:
@@ -90,14 +86,10 @@ keywords:
 - plane partitions
 - Discrete Mathematics
 - Proceedings of the Organic Mathematics
-- Workshop, 12-14 December 1995, Simon Fraser Univer-
-- sity
+- Workshop, 12-14 December 1995, Simon Fraser University
 - Mathematics of Computation
-- Mathematics by Experi-
-- 'ment: Plausible Reasoning in the 21st Century'
-- Exper-
-- 'imentation in Mathematics: Computational Paths to Dis-'
-- covery
+- 'Mathematics by Experiment: Plausible Reasoning in the 21st Century'
+- 'Experimentation in Mathematics: Computational Paths to Discovery'
 - American Mathematical Monthly
 - Bulletin of the American
 - Mathematical Society
@@ -309,7 +301,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics: An Experimental Science：complete mathematical theory card
+# Mathematics: An Experimental Science: complete mathematical theory card
 
 > 中文: **实验数学**
 
@@ -344,7 +336,7 @@ The key point, as it turns out, is that in Gessel’s determinant (5), the matri
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.1014-1023; confidence `medium`
 
-Then 1 ⩾ 1 n trace (A) ( since all A i,i ⩽ 1 ) = 1 n (λ 1 + λ 2 + · · · + λ n ) ⩾ (λ 1 λ 2 · · · λ n ) 1 /n = ( det A) 1 /n ⩾ 1 , in which the third line uses the arithmetic-geometric mean inequality, and the last line uses the fact that det A is a positive integer.
+Then 1 ⩾ 1 n trace (A) (since all A i,i ⩽ 1) = 1 n (λ 1 + λ 2 + · · · + λ n) ⩾ (λ 1 λ 2 · · · λ n) 1 /n = (det A) 1 /n ⩾ 1, in which the third line uses the arithmetic-geometric mean inequality, and the last line uses the fact that det A is a positive integer.
 
 ### D4. Definition 4
 
@@ -358,21 +350,21 @@ Since the arithmetic and geometric means of the eigenvalues are equal, the eigen
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.1014-1023; confidence `medium`
 
-The condition that E n (μ) is upper triangular with 1s on the diagonal means that j - 1 ∑ (M n ) i,k e k,j = - (M n ) i,j , k = 0 for 0 ⩽ i ⩽ j - 1 and 1 ⩽ j ⩽ n - 1.
+The condition that E n (μ) is upper triangular with 1s on the diagonal means that j - 1 ∑ (M n) i,k e k,j = - (M n) i,j, k = 0 for 0 ⩽ i ⩽ j - 1 and 1 ⩽ j ⩽ n - 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.1015 · `high`
 
 $$
-n = 1, 2, . . . ,
+n = 1, 2,...,
 $$
 
-- **Source transcription:** `n = 1, 2, . . . ,`
-- **Context:** n = 1, 2, . . . , 10 are 1, 1, 1, 1, 2, 3, 6, 11, 23, 47. The
+- **Source transcription:** `n = 1, 2,...,`
+- **Context:** n = 1, 2,..., 10 are 1, 1, 1, 1, 2, 3, 6, 11, 23, 47. The
 - **Transcription note:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.1016 · `high`
@@ -408,7 +400,7 @@ $$
 ### F5. mathematical-expression · PDF p.1016 · `medium`
 
 $$
-{\log \pi , 1, \log 2, \log 3}
+{\log \pi, 1, \log 2, \log 3}
 $$
 
 - **Source transcription:** `{log π, 1, log 2, log 3}`
@@ -417,12 +409,14 @@ $$
 
 ### F6. equation-or-identity · PDF p.1016 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t_{n} =
-$$
+```
 
 - **Source transcription:** `tn =`
-- **Context:** n then tn+1/tn works out to be as our basis. If we then find integers m, m1, . . . , m4 (n + 1)/(n -6), which is a rational function of n, so
+- **Context:** n then tn+1/tn works out to be as our basis. If we then find integers m, m1,..., m4 (n + 1)/(n -6), which is a rational function of n, so
 - **Transcription note:** expression appears truncated
 
 ### F7. mathematical-expression · PDF p.1016 · `high`
@@ -462,13 +456,13 @@ $$
 $$
 
 - **Source transcription:** `(7n + 3)!,`
-- **Context:** tn, n!, , mystery number β is extremely close to
+- **Context:** tn, n!,, mystery number β is extremely close to
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.1016 · `high`
 
 $$
-\beta = \pi ^{- m 1 /m} e^{- m 2 /m} 2^{- m 3 /m} 3^{- m 4 /m} .
+\beta = \pi ^{- m 1 /m} e^{- m 2 /m} 2^{- m 3 /m} 3^{- m 4 /m}.
 $$
 
 - **Source transcription:** `β = π-m1/me-m2/m2-m3/m3-m4/m.`
@@ -537,9 +531,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.1016 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \beta = \pi ^{3}\sqrt{}
-$$
+```
 
 - **Source transcription:** `β = π3√`
 - **Context:** which tells us that β = π3√
@@ -578,7 +574,7 @@ $$
 ### F22. equation-or-identity · PDF p.1017 · `high`
 
 $$
-(1 -=\alpha x y(\beta - +\alpha ^{′} \beta y)_{′}y)\partial u(x, y)\partial u(x, y)\partial x
+(1 -=\alpha x y(\beta - +\alpha ^{\\text{prime}} \beta y)_{\\text{prime}}y)\partial u(x, y)\partial u(x, y)\partial x
 $$
 
 - **Source transcription:** `(1 -=αx y(β - +α′ βy)′y)∂u(x, y)∂u(x, y)∂x`
@@ -598,7 +594,7 @@ $$
 ### F24. mathematical-expression · PDF p.1017 · `high`
 
 $$
-\partial y + (\gamma + (\beta ^{′}+ \gamma ^{′})y)u(x, y)
+\partial y + (\gamma + (\beta ^{\\text{prime}}+ \gamma ^{\\text{prime}})y)u(x, y)
 $$
 
 - **Source transcription:** `∂y+ (γ + (β′+ γ′)y)u(x, y)`
@@ -638,7 +634,7 @@ $$
 ### F28. equation-or-identity · PDF p.1017 · `high`
 
 $$
-u(x, y)=(1 + (\beta ^{′}/\beta )y(1 -(1 -\alpha x)^{- \beta /\alpha} ))^{1 + \gamma ′ /\beta ′}
+u(x, y)=(1 + (\beta ^{\\text{prime}}/\beta )y(1 -(1 -\alpha x)^{- \beta /\alpha} ))^{1 + \gamma \\text{prime} /\beta \\text{prime} }
 $$
 
 - **Source transcription:** `u(x, y)=(1 + (β′/β)y(1 -(1 -αx)-β/α))1+γ′/β′`
@@ -678,10 +674,10 @@ $$
 ### F32. mathematical-expression · PDF p.1017 · `high`
 
 $$
-a + 2b + 4c + 8d + 16e + 32f + \cdot \cdot \cdot ,
+a + 2b + 4c + 8d + 16e + 32f + \cdot \cdot \cdot,
 $$
 
-- **Source transcription:** `a + 2b + 4c + 8d + 16e + 32f + · · · ,`
+- **Source transcription:** `a + 2b + 4c + 8d + 16e + 32f + · · ·,`
 - **Context:** Stan Wagon for the Problem of the Week archive). How many ways can 90 316 be written as where the coefficients can be any of 0, 1, or 2? In standard combinatorial terminology, the question
 - **Transcription note:** clean mathematical typography
 
@@ -697,9 +693,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.1017 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b(5) =
-$$
+```
 
 - **Source transcription:** `b(5) =`
 - **Context:** subject to the same restrictions. Thus b(5) = 2 and the
@@ -707,9 +705,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.1017 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2 + 2 + 1.
-$$
+```
 
 - **Source transcription:** `= 2 + 2 + 1.`
 - **Context:** two relevant partitions are 5 = 4 + 1 and 5 = 2 + 2 + 1.
@@ -718,10 +718,10 @@ $$
 ### F36. recurrence · PDF p.1017 · `high`
 
 $$
-b(n =2n 0 +, 1 1, 2) = . . . b(n) , with and b( b(0) =2n 1. + 2) = b(n) + b(n + 1), for
+b(n =2n 0 +, 1 1, 2) =... b(n), with \text{and} b( b(0) =2n 1. + 2) = b(n) + b(n + 1), \text{for}
 $$
 
-- **Source transcription:** `b(n =2n 0 +, 1 1, 2) = . . . b(n) , with and b( b(0) =2n 1. + 2) = b(n) + b(n + 1), for`
+- **Source transcription:** `b(n =2n 0 +, 1 1, 2) =... b(n), with and b(b(0) =2n 1. + 2) = b(n) + b(n + 1), for`
 - **Context:** two relevant partitions are 5 = 4 + 1 and 5 = 2 + 2 + 1. Then it is easy to see that b(n) satisfies the recurrences It is now easy to calculate particular values of b(n). This can be done directly from the recurrence, which is
 - **Transcription note:** clean mathematical typography
 
@@ -747,9 +747,11 @@ $$
 
 ### F39. recurrence · PDF p.1017 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 m = 2k +
-$$
+```
 
 - **Source transcription:** `m = 2k +`
 - **Context:** both of them. If m = 2k + 1 is odd, then the recurrence
@@ -807,9 +809,11 @@ $$
 
 ### F45. equation-or-identity · PDF p.1018 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 3+2+
-$$
+```
 
 - **Source transcription:** `= 3+2+`
 - **Context:** ger n = 6 and the partition 6 = 3+2+1 as an example.
@@ -897,9 +901,11 @@ $$
 
 ### F54. matrix · PDF p.1019 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |i -j|
-$$
+```
 
 - **Source transcription:** `|i -j|`
 - **Context:** minant (5), the matrix entries depend only on |i -j|
@@ -912,13 +918,13 @@ a_{- i} = a_{i},
 $$
 
 - **Source transcription:** `a-i = ai,`
-- **Context:** follows. If a0, a1, . . . is some sequence, and a-i = ai,
+- **Context:** follows. If a0, a1,... is some sequence, and a-i = ai,
 - **Transcription note:** clean mathematical typography
 
 ### F56. inequality · PDF p.1019 · `high`
 
 $$
-u_{n \ge 0}^{k}(n)x^{2 n} = \det(I_{| i - j |} (2x))_{i,j = 1 ,...,k} ,
+u_{n \ge 0}^{k}(n)x^{2 n} = \det(I_{| i - j |} (2x))_{i,j = 1,...,k},
 $$
 
 - **Source transcription:** `n⩾0uk(n)x2n= det(I|i-j|(2x))i,j=1,...,k,`
@@ -927,9 +933,11 @@ $$
 
 ### F57. equation-or-identity · PDF p.1019 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =(a \det^{i - j})(a\frac{2}{i,j}_{i}^{m}\frac{=}{-}\frac{1}{j} + a_{i + j - 1} )^{m}
-$$
+```
 
 - **Source transcription:** `=(a deti-j)(a2i,jmi=-1j + ai+j-1)m`
 - **Context:** (5) then we have i,j=1det(ai-j -ai+j-1)m i,j=1.
@@ -948,7 +956,7 @@ $$
 ### F59. equation-or-identity · PDF p.1019 · `high`
 
 $$
-\det_{i,j = 1}(a_{i - j} -a_{i + j - 1} )\frac{m}{i,j}_{= 1} .
+\det_{i,j = 1}(a_{i - j} -a_{i + j - 1} )\frac{m}{i,j}_{= 1}.
 $$
 
 - **Source transcription:** `i,j=1det(ai-j -ai+j-1)mi,j=1.`
@@ -957,9 +965,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.1019 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 j!^{2}(jt) +^{2 j} \nu )^{+ \nu}!.
-$$
+```
 
 - **Source transcription:** `j!2(jt) +2j ν)+ν!.`
 - **Context:** (1 ∞ Iν(t) = j=0
@@ -997,9 +1007,11 @@ $$
 
 ### F64. equation-or-identity · PDF p.1019 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 U_{k}(x) =
-$$
+```
 
 - **Source transcription:** `Uk(x) =`
 - **Context:** x2n xn. and Yk(x) =
@@ -1007,9 +1019,11 @@ $$
 
 ### F65. equation-or-identity · PDF p.1019 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Y_{k}(x) =
-$$
+```
 
 - **Source transcription:** `Yk(x) =`
 - **Context:** Uk(x) = and n!2 n!
@@ -1032,16 +1046,16 @@ U_{k}(x) = Y_{k}(x)Y_{k}(-x)
 $$
 
 - **Source transcription:** `Uk(x) = Yk(x)Yk(-x)`
-- **Context:** In terms of these two generating functions, the general factorization theorem states that (k = 2, 4, 6, . . . ). Why is it useful to have such factorizations? For one
+- **Context:** In terms of these two generating functions, the general factorization theorem states that (k = 2, 4, 6,...). Why is it useful to have such factorizations? For one
 - **Transcription note:** clean mathematical typography
 
 ### F68. equation-or-identity · PDF p.1019 · `high`
 
 $$
-(k = 2, 4, 6, . . . ).
+(k = 2, 4, 6,... ).
 $$
 
-- **Source transcription:** `(k = 2, 4, 6, . . . ).`
+- **Source transcription:** `(k = 2, 4, 6,...).`
 - **Context:** factorization theorem states that Uk(x) = Yk(x)Yk(-x) Why is it useful to have such factorizations? For one thing we can equate the coefficients of like powers of x
 - **Transcription note:** clean mathematical typography
 
@@ -1058,7 +1072,7 @@ $$
 ### F70. equation-or-identity · PDF p.1019 · `high`
 
 $$
-(I_{| i - j |} (2x))_{i,j = 1 , 2} = I^{2}
+(I_{| i - j |} (2x))_{i,j = 1, 2} = I^{2}
 $$
 
 - **Source transcription:** `(I|i-j|(2x))i,j=1,2 = I2`
@@ -1098,10 +1112,10 @@ $$
 ### F74. equation-or-identity · PDF p.1020 · `high`
 
 $$
-(for n = 1, 2, . . . , 5).
+(\text{for} n = 1, 2,..., 5).
 $$
 
-- **Source transcription:** `(for n = 1, 2, . . . , 5).`
+- **Source transcription:** `(for n = 1, 2,..., 5).`
 - **Context:** encyclopedia! 1, 3, 25, 543, 29 281 Upon looking up this sequence in Sloane’s database, Weisstein found, interestingly, that this sequence is
 - **Transcription note:** clean mathematical typography
 
@@ -1187,9 +1201,11 @@ $$
 
 ### F83. inequality · PDF p.1020 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A_{i,i} \le 1)
-$$
+```
 
 - **Source transcription:** `Ai,i ⩽1)`
 - **Context:** 1 ⩾1 ntrace(A) in which =1
@@ -1197,19 +1213,23 @@ $$
 
 ### F84. mathematical-expression · PDF p.1020 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mu _{2} + 2j +\frac{3}{2})_{j - 1}
-$$
+```
 
 - **Source transcription:** `2μ + 2j + 32)j-1`
-- **Context:** k=0 (μ + 2j + 2)j(1 Δ2j(μ) = ,
+- **Context:** k=0 (μ + 2j + 2)j(1 Δ2j(μ) =,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F85. mathematical-expression · PDF p.1020 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\mu + 2j + 2)_{j}(^{1}
-$$
+```
 
 - **Source transcription:** `(μ + 2j + 2)j(1`
 - **Context:** (7) k=0 2μ + 2j + 3 2)j-1
@@ -1217,9 +1237,11 @@ $$
 
 ### F86. inequality · PDF p.1020 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \ge (\lambda n(\lambda _{1}\lambda _{2}^{1} + \cdot \cdot \cdot \lambda ^{2} \lambda + \cdot \cdot \cdot +_{n})_{1 /n} \lambda ^{n})
-$$
+```
 
 - **Source transcription:** `⩾(λn(λ1λ12 + · · · λ2 λ + · · · +n)1/n λn)`
 - **Context:** in which =1 and (x)j is the rising factorial x(x + 1) · · · (x + j -1). = (det A)1/n
@@ -1227,12 +1249,14 @@ $$
 
 ### F87. equation-or-identity · PDF p.1020 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta _{2 j} (\mu ) =
-$$
+```
 
 - **Source transcription:** `Δ2j(μ) =`
-- **Context:** 2μ + 2j + 3 2)j-1 , (j)j(1
+- **Context:** 2μ + 2j + 3 2)j-1, (j)j(1
 - **Transcription note:** expression appears truncated
 
 ### F88. mathematical-expression · PDF p.1020 · `high`
@@ -1242,7 +1266,7 @@ $$
 $$
 
 - **Source transcription:** `(j)j(12μ + j + 32)j-1`
-- **Context:** Δ2j(μ) = , Mn(μ)En(μ) = Ln(μ) (8)
+- **Context:** Δ2j(μ) =, Mn(μ)En(μ) = Ln(μ) (8)
 - **Transcription note:** clean mathematical typography
 
 ### F89. mathematical-expression · PDF p.1020 · `high`
@@ -1267,9 +1291,11 @@ $$
 
 ### F91. inequality · PDF p.1020 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =\ge (1\det, A)^{1 /n}
-$$
+```
 
 - **Source transcription:** `=⩾ (1det, A)1/n`
 - **Context:** ⩾(λ1λ2 · · · λn)1/n and (x)j is the rising factorial x(x + 1) · · · (x + j -1). tion and difficult in execution: we are going to find an upper triangular matrix En(μ), whose diagonal entries
@@ -1297,9 +1323,11 @@ $$
 
 ### F94. equation-or-identity · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta _{2 2 j} (2\mu )}\frac{n}{j}\frac{-}{=}_{0}^{1}
-$$
+```
 
 - **Source transcription:** `2Δ2j(2μ)}jn=-01`
 - **Context:** is lower triangular, with the numbers {1 on its diagonal. Of course, if we can do this, then from (8), since det En(μ) = 1, we will have proved the the-
@@ -1307,9 +1335,11 @@ $$
 
 ### F95. equation-or-identity · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E_{n}(\mu ) =
-$$
+```
 
 - **Source transcription:** `En(μ) =`
 - **Context:** (8), since det En(μ) = 1, we will have proved the the-
@@ -1337,19 +1367,23 @@ $$
 
 ### F98. inequality · PDF p.1021 · `low`
 
-$$
-i > j4_{j - i} ((j- and1 -)^{j}i)^{- i}!(i)(\mu +_{2 (j} i_{-} +_{i)}( 12)\mu _{j} +_{- i}(\mu 2j + + j i + + i 2 +)_{j}\frac{-}{1}_{i}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `i > j4j-i((jand1 -)ji)-i!(i)(μ +2(j i- +i)( 12)μj +-i(μ 2j + + j i + + i 2 +)j-1i`
+```text
+i > j4_{j - i} ((j- and1 -)^{j}i)^{- i}!(i)(\mu +_{2 (j} i_{-} +_{i)}( 12)\mu _{j} +_{- i}(\mu 2j + + j i + + i 2 +)_{j}\frac{-}{1}_{i}
+```
+
+- **Source transcription:** `i > j4j-i((jand1 -)ji)-i!(i)(μ +2(j i- +i)(12)μj +-i(μ 2j + + j i + + i 2 +)j-1i`
 - **Context:** which is to find general formulas for the entries of the E matrix. The final result is that the (i, j) entry of En(μ) 2)j-i otherwise.
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F99. matrix · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{2 j - i}
-$$
+```
 
 - **Source transcription:** `2)j-i`
 - **Context:** (-1)j-i(i)2(j-i)(2μ + 2j + i + 2)j-i 4j-i(j -i)!(μ + i + 1)j-i(μ + j + i +1 otherwise. After divining that the E matrix has the above form,
@@ -1368,7 +1402,7 @@ $$
 ### F101. equation-or-identity · PDF p.1021 · `high`
 
 $$
-(M_{k = 0 n}^{j - 1})_{i,k} e_{k,j} = -(M_{n})_{i,j} ,
+(M_{k = 0 n}^{j - 1})_{i,k} e_{k,j} = -(M_{n})_{i,j},
 $$
 
 - **Source transcription:** `kj-=10(Mn)i,kek,j = -(Mn)i,j,`
@@ -1377,9 +1411,11 @@ $$
 
 ### F102. inequality · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le i \le j -
-$$
+```
 
 - **Source transcription:** `⩽i ⩽j -`
 - **Context:** for 0 ⩽i ⩽j -1 and 1 ⩽j ⩽n-1. We can regard these
@@ -1387,9 +1423,11 @@ $$
 
 ### F103. inequality · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le j \le n-
-$$
+```
 
 - **Source transcription:** `⩽j ⩽n-`
 - **Context:** for 0 ⩽i ⩽j -1 and 1 ⩽j ⩽n-1. We can regard these
@@ -1397,9 +1435,11 @@ $$
 
 ### F104. mathematical-expression · PDF p.1021 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E_{4}(\mu ):
-$$
+```
 
 - **Source transcription:** `E4(μ):`
 - **Context:** some small values of n. Here is E4(μ):
@@ -1421,18 +1461,20 @@ $$
 \mu + 2 (\mu +(\mu 2)(\mu +6 3 +(\mu )( 3 +2)(\mu 5 +2)\mu 11 + 11) )
 $$
 
-- **Source transcription:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)( 3 +2)(μ 5 +2)μ 11 + 11))`
+- **Source transcription:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)(3 +2)(μ 5 +2)μ 11 + 11))`
 - **Context:** 6(μ + 5) - VIII. Final Perspectives
 - **Transcription note:** clean mathematical typography
 
 ### F107. equation-or-identity · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi = 8i + 1-
-$$
+```
 
 - **Source transcription:** `π =8i + 1-`
-- **Context:** \sum . (9) 8i + 4- 8i + 5-
+- **Context:** \sum. (9) 8i + 4- 8i + 5-
 - **Transcription note:** expression appears truncated
 
 ### F108. mathematical-expression · PDF p.1021 · `high`
@@ -1447,9 +1489,11 @@ $$
 
 ### F109. mathematical-expression · PDF p.1021 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 8i + 4-
-$$
+```
 
 - **Source transcription:** `8i + 4-`
 - **Context:** π = 8i + 1- 8i + 5- 16i
@@ -1481,7 +1525,7 @@ $$
 (\mu +(\mu 2 +)(\mu (\mu 3)(\mu + +30630( 3 4 +2(\mu (\mu )(\mu )(\mu 4 + +2 +)(\mu + 6 13 6 +2) 4\mu ) 15))( +2 15)\mu +) 15)
 $$
 
-- **Source transcription:** `(μ +(μ 2 +)(μ(μ 3)(μ + +30630( 3 4 +2(μ(μ)(μ)(μ 4 + +2 +)(μ + 6 13 6 +2) 4μ) 15))( +2 15)μ +) 15)`
+- **Source transcription:** `(μ +(μ 2 +)(μ(μ 3)(μ + +30630(3 4 +2(μ(μ)(μ)(μ 4 + +2 +)(μ + 6 13 6 +2) 4μ) 15))(+2 15)μ +) 15)`
 - **Context:** ⎞ ⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎠
 - **Transcription note:** clean mathematical typography
 
@@ -1491,7 +1535,7 @@ $$
 \mu + 2 (\mu +(\mu 2)(\mu +6 3 +(\mu )( 3 +2)(\mu 5 +2)\mu 11 + 11) )
 $$
 
-- **Source transcription:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)( 3 +2)(μ 5 +2)μ 11 + 11))`
+- **Source transcription:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)(3 +2)(μ 5 +2)μ 11 + 11))`
 - **Context:** - Figure 3 The upper triangular matrix E5(μ). a computer can never investigate infinitely many cases,
 - **Transcription note:** clean mathematical typography
 
@@ -1528,21 +1572,23 @@ $$
 ### F117. equation-or-identity · PDF p.1022 · `high`
 
 $$
-(_{i = 0}8i + k)16i (k = 1, . . . , 7)
+(_{i = 0}8i + k)16i (k = 1,..., 7)
 $$
 
-- **Source transcription:** `i=0(8i + k)16i(k = 1, . . . , 7)`
+- **Source transcription:** `i=0(8i + k)16i(k = 1,..., 7)`
 - **Context:** far-reaching role for computers. Perhaps one day we αk = conclusion, press the “Enter” key, and get a printout that sums to 0. As in equation (3), we now compute the
 - **Transcription note:** clean mathematical typography
 
 ### F118. equation-or-identity · PDF p.1022 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha _{k} =
-$$
+```
 
 - **Source transcription:** `αk =`
-- **Context:** \sum far-reaching role for computers. Perhaps one day we (k = 1, . . . , 7) (8i + k)16i
+- **Context:** \sum far-reaching role for computers. Perhaps one day we (k = 1,..., 7) (8i + k)16i
 - **Transcription note:** expression appears truncated
 
 ### F119. equation-or-identity · PDF p.1022 · `high`
@@ -1558,10 +1604,10 @@ $$
 ### F120. equation-or-identity · PDF p.1022 · `high`
 
 $$
-(m, m_{1}, m_{2}, . . . , m_{7}) = (1, -4, 0, 0, 2, 1, 1, 0),
+(m, m_{1}, m_{2},..., m_{7}) = (1, -4, 0, 0, 2, 1, 1, 0),
 $$
 
-- **Source transcription:** `(m, m1, m2, . . . , m7) = (1, -4, 0, 0, 2, 1, 1, 0),`
+- **Source transcription:** `(m, m1, m2,..., m7) = (1, -4, 0, 0, 2, 1, 1, 0),`
 - **Context:** package. The output vector, Further Reading Andrews, G. E. 1998. Pfaff’s method. I. The Mills-Robbinsyields the identity (9). You should do this calculation
 - **Transcription note:** clean mathematical typography
 
@@ -1594,7 +1640,7 @@ The examples have been chosen subject to fairly severe restrictions: (i) the use
 
 ### T2. Formula / identity · PDF p.1014-1023 · `medium`
 
-Suppose further that you’ve found the answer for n = 1 , 2 , 3 , . . . , 10, say, but you haven’t been able to find any simple formula for the general answer.
+Suppose further that you’ve found the answer for n = 1, 2, 3,..., 10, say, but you haven’t been able to find any simple formula for the general answer.
 
 ### T3. Theory statement · PDF p.1014-1023 · `medium`
 
@@ -1602,15 +1648,15 @@ It was a first-order linear PDE, so in principle the method of characteristics [
 
 ### T4. Theory statement · PDF p.1014-1023 · `medium`
 
-Mathematics: An Experimental Science Table 1 The first ninety-five values of b(n) . implies that p divides b(k) and b(k + 1 ) , contradicting the minimality, whereas if m = 2 k is even, the recurrence again gives that result, finishing the proof.
+Mathematics: An Experimental Science Table 1 The first ninety-five values of b(n). implies that p divides b(k) and b(k + 1), contradicting the minimality, whereas if m = 2 k is even, the recurrence again gives that result, finishing the proof.
 
 ### T5. Theorem · PDF p.1014-1023 · `high`
 
-A spectacular theorem of Gessel (1990) states that ∑ u k (n) x 2 n = det (I | i - j | ( 2 x)) i,j = 1 ,...,k , n !
+A spectacular theorem of Gessel (1990) states that ∑ u k (n) x 2 n = det (I | i - j | (2 x)) i,j = 1,...,k, n!
 
 ### T6. Theorem · PDF p.1014-1023 · `high`
 
-2 n ! n ⩾ 0 n ⩾ 0 In terms of these two generating functions, the general factorization theorem states that U k (x) = Y k (x)Y k ( - x) (k = 2 , 4 , 6 , . . . ).
+2 n! n ⩾ 0 n ⩾ 0 In terms of these two generating functions, the general factorization theorem states that U k (x) = Y k (x)Y k (- x) (k = 2, 4, 6,...).
 
 ### T7. Formula / identity · PDF p.1014-1023 · `medium`
 
@@ -1634,7 +1680,7 @@ Of course, if we can do this, then from (8), since det E n (μ) = 1, we will hav
 
 ### T12. Conjecture · PDF p.1014-1023 · `high`
 
-More precisely, (i) we will look at the matrix E n (μ) for various small values of n , and from those data we will conjecture the formula for the general (i, j) entry of the matrix; and then (ii) we will (well actually “we” won’t, but Andrews did) prove that the conjectured entries of the matrix are correct.
+More precisely, (i) we will look at the matrix E n (μ) for various small values of n, and from those data we will conjecture the formula for the general (i, j) entry of the matrix; and then (ii) we will (well actually “we” won’t, but Andrews did) prove that the conjectured entries of the matrix are correct.
 
 ### T13. Formula / identity · PDF p.1014-1023 · `medium`
 
@@ -1642,7 +1688,7 @@ What he did was to set up a system of twenty-one propositions, each of them a fa
 
 ### T14. Theory statement · PDF p.1014-1023 · `medium`
 
-That is to say, he showed that if, say, the thirteenth proposition was true for a certain value of n , then so was the fourteenth, etc., and if they were all true for that value of n , then the first proposition was true for n + 1.
+That is to say, he showed that if, say, the thirteenth proposition was true for a certain value of n, then so was the fourteenth, etc., and if they were all true for that value of n, then the first proposition was true for n + 1.
 
 ### T15. Formula / identity · PDF p.1014-1023 · `medium`
 
@@ -1650,11 +1696,11 @@ The Computation of π In 1997, a remarkable formula for π was found (Bailey et 
 
 ### T16. Formula / identity · PDF p.1014-1023 · `medium`
 
-This formula permits the computation of just a single hexadecimal digit of π , if desired, using minimal space and time.
+This formula permits the computation of just a single hexadecimal digit of π, if desired, using minimal space and time.
 
 ### T17. Formula / identity · PDF p.1014-1023 · `medium`
 
-The output vector, (m, m 1 , m 2 , . . . , m 7 ) = ( 1 , - 4 , 0 , 0 , 2 , 1 , 1 , 0 ), yields the identity (9).
+The output vector, (m, m 1, m 2,..., m 7) = (1, - 4, 0, 0, 2, 1, 1, 0), yields the identity (9).
 
 ### T18. Formula / identity · PDF p.1014-1023 · `medium`
 

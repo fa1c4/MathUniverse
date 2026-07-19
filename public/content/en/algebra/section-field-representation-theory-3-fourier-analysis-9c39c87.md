@@ -173,7 +173,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Fourier Analysis：complete mathematical theory card
+# Fourier Analysis: complete mathematical theory card
 
 > 中文: **Fourier Analysis**
 
@@ -201,19 +201,19 @@ The homology groups discussed in the article just referred to consist of formal 
 - **Chinese term:** f(w - 1 z
 - **Evidence:** PDF p.448-449; confidence `high`
 
-This action linearizes to an action on L 2 (S 1 ) : if f is a squareintegrable function defined on S 1 and w belongs to the circle, then (w · f )(z) is defined to be f(w - 1 z) .
+This action linearizes to an action on L 2 (S 1) : if f is a squareintegrable function defined on S 1 and w belongs to the circle, then (w · f)(z) is defined to be f(w - 1 z).
 
 ### D3. Laplacian
 
 - **Chinese term:** Laplacian
 - **Evidence:** PDF p.448-449; confidence `medium`
 
-In particular, if f is an eigenfunction for the Laplacian (which means that Δ f = λf for some λ ∈ C ), then for each g ∈ SO ( 3 ) we have Δ gf = g Δ f = gλf = λgf , so gf is also an eigenfunction for Δ .
+In particular, if f is an eigenfunction for the Laplacian (which means that Δ f = λf for some λ ∈ C), then for each g ∈ SO (3) we have Δ gf = g Δ f = gλf = λgf, so gf is also an eigenfunction for Δ.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.448 · `high`
 
@@ -282,7 +282,7 @@ $$
 $$
 
 - **Source transcription:** `∂y2 + ∂2`
-- **Context:** ∂x2 + ∂2 ∂2 ∂z2 . Δ =
+- **Context:** ∂x2 + ∂2 ∂2 ∂z2. Δ =
 - **Transcription note:** clean mathematical typography
 
 ### F8. definition · PDF p.449 · `high`
@@ -298,10 +298,10 @@ $$
 ### F9. mathematical-expression · PDF p.449 · `high`
 
 $$
-\partial z_{2} .
+\partial z_{2}.
 $$
 
-- **Source transcription:** `∂z2 .`
+- **Source transcription:** `∂z2.`
 - **Context:** ∂2 ∂y2 + ∂2 Δ = That is, g(Δf) = Δ(gf) for any g ∈G and any
 - **Transcription note:** clean mathematical typography
 
@@ -312,7 +312,7 @@ g \in G
 $$
 
 - **Source transcription:** `g ∈G`
-- **Context:** ∂z2 . Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
+- **Context:** ∂z2. Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.449 · `high`
@@ -322,7 +322,7 @@ g(\Delta f) = \Delta (gf)
 $$
 
 - **Source transcription:** `g(Δf) = Δ(gf)`
-- **Context:** ∂z2 . Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
+- **Context:** ∂z2. Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
 - **Transcription note:** clean mathematical typography
 
 ### F12. equation-or-identity · PDF p.449 · `high`
@@ -338,17 +338,17 @@ $$
 ### F13. equation-or-identity · PDF p.449 · `high`
 
 $$
-\Delta gf = g\Delta f = g\lambda f = \lambda gf ,
+\Delta gf = g\Delta f = g\lambda f = \lambda gf,
 $$
 
-- **Source transcription:** `Δgf = gΔf = gλf = λgf ,`
+- **Source transcription:** `Δgf = gΔf = gλf = λgf,`
 - **Context:** Δf = λf for some λ ∈C), then for each g ∈SO(3) we have so gf is also an eigenfunction for Δ. Therefore, the space Vλ of all eigenvectors for the Laplacian with
 - **Transcription note:** clean mathematical typography
 
 ### F14. inequality · PDF p.449 · `high`
 
 $$
-L^{2}(S^{2}) =_{n \ge 0} V_{2 n( 2 n + 2 )} ,
+L^{2}(S^{2}) =_{n \ge 0} V_{2 n( 2 n + 2 )},
 $$
 
 - **Source transcription:** `L2(S2) =n⩾0V2n(2n+2),`
@@ -400,7 +400,7 @@ $$
 
 ### T1. Theory statement · PDF p.448-449 · `medium`
 
-It can be shown that the action of G on L 2 (S 2 ) commutes with the Laplacian , the differential operator Δ on L 2 (S 2 ) defined by ∂x 2 + ∂ 2 ∂ 2 ∂y 2 + ∂ 2 ∂z 2 . Δ = That is, g( Δ f) = Δ (gf) for any g ∈ G and any (sufficiently smooth) function f .
+It can be shown that the action of G on L 2 (S 2) commutes with the Laplacian, the differential operator Δ on L 2 (S 2) defined by ∂x 2 + ∂ 2 ∂ 2 ∂y 2 + ∂ 2 ∂z 2. Δ = That is, g(Δ f) = Δ (gf) for any g ∈ G and any (sufficiently smooth) function f.
 
 ### T2. Theorem · PDF p.448-449 · `high`
 
@@ -430,7 +430,7 @@ It can be shown that the action of G on L 2 (S 2 ) commutes with the Laplacian ,
 - **Graph node:** `section-concept-probability-distributions-2-probability-spaces-de71a72`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 448
-> compact group such as SO (n + 1 ) has a natural probability measure [III.71 §2] on it (called Haar measure ) in terms of which we can define averages. Roughly
+> compact group such as SO (n + 1) has a natural probability measure [III.71 §2] on it (called Haar measure) in terms of which we can define averages. Roughly
 
 ### R3. Special Functions (III.85)
 
@@ -446,7 +446,7 @@ It can be shown that the action of G on L 2 (S 2 ) commutes with the Laplacian ,
 - **Graph node:** `concept-spherical-harmonics`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 449
-> is discrete . (These eigenspaces are discussed further in spherical harmonics [III.87].) The nice feature that each irreducible representation
+> is discrete. (These eigenspaces are discussed further in spherical harmonics [III.87].) The nice feature that each irreducible representation
 
 
 ## Verification boundary

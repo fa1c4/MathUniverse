@@ -124,7 +124,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.274 · `medium`
 
@@ -169,17 +169,17 @@ $$
 ### F5. mathematical-expression · PDF p.274 · `high`
 
 $$
-\tau \in H .
+\tau \in H.
 $$
 
-- **原始转写:** `τ ∈H .`
+- **原始转写:** `τ ∈H.`
 - **英文上下文:** lar form is in fact determined by its values on Λτ for It may seem like an odd thing to do, but one can apply this scaling trick to Λτ itself. The lattice Λτ is generated However, an arbitrary function on H does not give
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.274 · `medium`
 
 $$
-(\tau , 1)
+(\tau, 1)
 $$
 
 - **原始转写:** `(τ, 1)`
@@ -239,10 +239,10 @@ $$
 ### F12. equation-or-identity · PDF p.274 · `high`
 
 $$
-c\tau + d\Lambda _{\tau} = \Lambda _{\sigma} .
+c\tau + d\Lambda _{\tau} = \Lambda _{\sigma}.
 $$
 
-- **原始转写:** `cτ + dΛτ = Λσ .`
+- **原始转写:** `cτ + dΛτ = Λσ.`
 - **英文上下文:** F(τ) = f(Λτ), then F must satisfy the equation then we see that (1) w
 - **转写说明:** clean mathematical typography
 

@@ -120,7 +120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Splitting Laws and the Race between Residues and Nonresidues：complete mathematical theory card
+# Splitting Laws and the Race between Residues and Nonresidues: complete mathematical theory card
 
 > 中文: **Splitting Laws and the Race between Residues and Nonresidues**
 
@@ -146,7 +146,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Theorem · PDF p.348 · `high`
 
-between Residues and Nonresidues The simple splitting law for ordinary prime integers p in the ring of Gaussian integers, which states that p splits if p ≡ 1 mod 4 and not if p ≡- 1 mod 4, invites us to ask how often each of these cases occurs (see figure 4). dirichlet [VI.36] proved a famous theorem that says that there are infinitely many primes in the arithmetic progression c, m + c, 2 m + c, . . . if the integers m and c are relatively prime.
+between Residues and Nonresidues The simple splitting law for ordinary prime integers p in the ring of Gaussian integers, which states that p splits if p ≡ 1 mod 4 and not if p ≡- 1 mod 4, invites us to ask how often each of these cases occurs (see figure 4). dirichlet [VI.36] proved a famous theorem that says that there are infinitely many primes in the arithmetic progression c, m + c, 2 m + c,... if the integers m and c are relatively prime.
 
 ### T2. Theorem · PDF p.348 · `high`
 

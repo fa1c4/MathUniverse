@@ -164,7 +164,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> In fact, their cardinality is denoted by 2 ℵ 0 .
+> In fact, their cardinality is denoted by 2 ℵ 0.
 
 
 ## 完整公式与数学表达式

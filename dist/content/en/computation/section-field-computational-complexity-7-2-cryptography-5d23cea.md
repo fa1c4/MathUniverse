@@ -26,8 +26,7 @@ objects:
 - cannot feasibly be used
 - public-key encryption schemes
 - public key
-- every such multiparty com-
-- putation can be performed without yielding anything
+- every such multiparty computation can be performed without yielding anything
 - beyond the designated outputs
 - Bob
 - can convince the others of his proper behavior without
@@ -63,8 +62,7 @@ keywords:
 - cannot feasibly be used
 - public-key encryption schemes
 - public key
-- every such multiparty com-
-- putation can be performed without yielding anything
+- every such multiparty computation can be performed without yielding anything
 - beyond the designated outputs
 - Bob
 - can convince the others of his proper behavior without
@@ -147,7 +145,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Cryptography：complete mathematical theory card
+# Cryptography: complete mathematical theory card
 
 > 中文: **Cryptography**
 

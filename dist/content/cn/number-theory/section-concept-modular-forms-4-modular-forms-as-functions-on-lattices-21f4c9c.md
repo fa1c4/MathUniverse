@@ -139,7 +139,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.274 · `high`
 
@@ -154,7 +154,7 @@ $$
 ### F2. mathematical-expression · PDF p.274 · `high`
 
 $$
-\lambda ^{- k} .
+\lambda ^{- k}.
 $$
 
 - **原始转写:** `λ-k.`
@@ -193,9 +193,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.275 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ad -bc =
-$$
+```
 
 - **原始转写:** `ad -bc =`
 - **英文上下文:** reason we exclude the case ad -bc = -1 is that (aτ + b)/(cτ +d) would not be in the upper half-plane in this
@@ -203,9 +205,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.275 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ad -bc = -
-$$
+```
 
 - **原始转写:** `ad -bc = -`
 - **英文上下文:** reason we exclude the case ad -bc = -1 is that (aτ +
@@ -213,9 +217,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.275 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b)/(c\tau +d)
-$$
+```
 
 - **原始转写:** `b)/(cτ +d)`
 - **英文上下文:** b)/(cτ +d) would not be in the upper half-plane in this
@@ -228,7 +234,7 @@ $$
 
 **中文导读：** 这是“Modular Forms as Functions on Lattices”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If k is even and at least 4, then an example of a modular form of weight k is the Eisenstein series G k defined by the formula ∑ λ - k .
+> If k is even and at least 4, then an example of a modular form of weight k is the Eisenstein series G k defined by the formula ∑ λ - k.
 
 ### T2. 理论陈述 · PDF p.274-275 · `medium`
 
@@ -240,7 +246,7 @@ $$
 
 **中文导读：** 这是“Modular Forms as Functions on Lattices”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We have seen that any lattice can be scaled so that it takes the form Λ τ for some τ , so (2) implies that a modular form will be determined by its values on such lattices.
+> We have seen that any lattice can be scaled so that it takes the form Λ τ for some τ, so (2) implies that a modular form will be determined by its values on such lattices.
 
 
 ## 数学概念清单

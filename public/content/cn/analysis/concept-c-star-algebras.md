@@ -212,11 +212,11 @@ formula_confidence:
 - **英文术语:** algebra
 - **证据位置:** PDF p.195; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“代数”： the vector space is also a Banach space, and if the multiplication has the property that ∥ xy ∥ ⩽ ∥ x ∥∥ y ∥ for any two elements x and y , then it is called a Banach algebra 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“代数”： the vector space is also a Banach space, and if the multiplication has the property that ∥ xy ∥ ⩽ ∥ x ∥∥ y ∥ for any two elements x and y, then it is called a Banach algebra 。
 
 **原文严谨表述：**
 
-> However, sometimes one can: a vector space with a multiplicative structure is called an algebra , and if the vector space is also a Banach space, and if the multiplication has the property that ∥ xy ∥ ⩽ ∥ x ∥∥ y ∥ for any two elements x and y , then it is called a Banach algebra .
+> However, sometimes one can: a vector space with a multiplicative structure is called an algebra, and if the vector space is also a Banach space, and if the multiplication has the property that ∥ xy ∥ ⩽ ∥ x ∥∥ y ∥ for any two elements x and y, then it is called a Banach algebra.
 
 ### D2. involution
 
@@ -227,7 +227,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A more appropriate name might have been Gelfand algebras.) A C ∗ -algebra is a Banach algebra with an involution , which means a function that associates with each element x another element x ∗ in such a way that x ∗∗ = x , ∥ x ∗ ∥= ∥ x ∥ , (x + y) ∗ = x ∗ + y ∗ , and (xy) ∗ = y ∗ x ∗ for any elements x and y ; this involution is required to satisfy the C ∗ - identity ∥ xx ∗ ∥= ∥ x ∥ 2 .
+> A more appropriate name might have been Gelfand algebras.) A C ∗ -algebra is a Banach algebra with an involution, which means a function that associates with each element x another element x ∗ in such a way that x ∗∗ = x, ∥ x ∗ ∥= ∥ x ∥, (x + y) ∗ = x ∗ + y ∗, and (xy) ∗ = y ∗ x ∗ for any elements x and y; this involution is required to satisfy the C ∗ - identity ∥ xx ∗ ∥= ∥ x ∥ 2.
 
 ### D3. involution
 
@@ -238,12 +238,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The norm of T is defined to be the smallest constant M such that ∥ Tx ∥ ⩽ M ∥ x ∥ for every x ∈ H , and the involution takes T to its adjoint .
+> The norm of T is defined to be the smallest constant M such that ∥ Tx ∥ ⩽ M ∥ x ∥ for every x ∈ H, and the involution takes T to its adjoint.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.195 · `high`
 
@@ -268,7 +268,7 @@ $$
 ### F3. equation-or-identity · PDF p.195 · `high`
 
 $$
-∥x^{\ast}∥= ∥x∥, (x + y)^{\ast} = x^{\ast} + y^{\ast} , and (xy)^{\ast} = y^{\ast} x^{\ast}
+∥x^{\ast}∥= ∥x∥, (x + y)^{\ast} = x^{\ast} + y^{\ast}, \text{and} (xy)^{\ast} = y^{\ast} x^{\ast}
 $$
 
 - **原始转写:** `∥x∗∥= ∥x∥, (x + y)∗= x∗+ y∗, and (xy)∗= y∗x∗`
@@ -308,7 +308,7 @@ $$
 ### F7. equation-or-identity · PDF p.195 · `high`
 
 $$
-⟨x, Ty⟩= ⟨T^{\ast} x, y⟩
+\langle x, Ty\rangle = \langle T^{\ast} x, y\rangle
 $$
 
 - **原始转写:** `⟨x, Ty⟩= ⟨T∗x, y⟩`
@@ -322,19 +322,19 @@ $$
 
 **中文导读：** 这是“C* 代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A more appropriate name might have been Gelfand algebras.) A C ∗ -algebra is a Banach algebra with an involution , which means a function that associates with each element x another element x ∗ in such a way that x ∗∗ = x , ∥ x ∗ ∥= ∥ x ∥ , (x + y) ∗ = x ∗ + y ∗ , and (xy) ∗ = y ∗ x ∗ for any elements x and y ; this involution is required to satisfy the C ∗ - identity ∥ xx ∗ ∥= ∥ x ∥ 2 .
+> A more appropriate name might have been Gelfand algebras.) A C ∗ -algebra is a Banach algebra with an involution, which means a function that associates with each element x another element x ∗ in such a way that x ∗∗ = x, ∥ x ∗ ∥= ∥ x ∥, (x + y) ∗ = x ∗ + y ∗, and (xy) ∗ = y ∗ x ∗ for any elements x and y; this involution is required to satisfy the C ∗ - identity ∥ xx ∗ ∥= ∥ x ∥ 2.
 
 ### T2. 理论陈述 · PDF p.195 · `medium`
 
 **中文导读：** 这是“C* 代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (It can be shown that there is exactly one map with this property.) If H is finite dimensional, then T can be thought of as an n × n matrix for some n , and T ∗ is then the complex conjugate of the transpose of T .
+> (It can be shown that there is exactly one map with this property.) If H is finite dimensional, then T can be thought of as an n × n matrix for some n, and T ∗ is then the complex conjugate of the transpose of T.
 
 ### T3. 定理 · PDF p.195 · `high`
 
 **中文导读：** 这是“C* 代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A fundamental theorem of Gelfand and Naimark states that every C ∗ -algebra can be represented as a subalgebra of B(H) for some Hilbert space H .
+> A fundamental theorem of Gelfand and Naimark states that every C ∗ -algebra can be represented as a subalgebra of B(H) for some Hilbert space H.
 
 
 ## 数学概念清单

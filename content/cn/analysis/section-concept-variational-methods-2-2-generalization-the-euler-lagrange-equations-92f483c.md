@@ -136,18 +136,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This nonlinear ordinary differential equation for the function u 0 is called the Euler-Lagrange equation .
+> This nonlinear ordinary differential equation for the function u 0 is called the Euler-Lagrange equation.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -(L_{v}(u\frac{′}{0}, u_{0}, x))^{′} + L_{z}(u^{′}
-$$
+```
 
 - **原始转写:** `-(Lv(u′0, u0, x))′ + Lz(u′`
 - **英文上下文:** that can be computed in terms of the gij. Solutions 0, u0, x). This expression 0, u0, x) = 0 (4)
@@ -155,9 +157,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , u_{0 0}, x) = 0
-$$
+```
 
 - **原始转写:** `0, u0, x) = 0`
 - **英文上下文:** 0, u0, x))′ + Lz(u′ -(Lv(u′ (4) 2mv2 -W(z), which
@@ -175,9 +179,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.334 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -_{0}W ′(u_{0}),
-$$
+```
 
 - **原始转写:** `0= -W ′(u0),`
 - **英文上下文:** 2mv2 -W(z), which mu′′ Systems L(u′, u, x) dx,
@@ -186,7 +192,7 @@ $$
 ### F5. equation-or-identity · PDF p.334 · `high`
 
 $$
-F[u] = L(u^{′}, u, x) dx,
+F[u] = L(u^{\\text{prime}}, u, x) dx,
 $$
 
 - **原始转写:** `F[u] =L(u′, u, x) dx,`
@@ -205,9 +211,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (u^{′}
-$$
+```
 
 - **原始转写:** `(u′`
 - **英文上下文:** derivatives of L with respect to the kth variables of u′ where L = L(v, z, x) is a given function, sometimes called the Lagrangian. Then F[u] can be interpreted as a system of coupled ordinary differential equations for
@@ -215,9 +223,11 @@ $$
 
 ### F8. definition · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{0} = (u^{1}
-$$
+```
 
 - **原始转写:** `u0 = (u1`
 - **英文上下文:** a system of coupled ordinary differential equations for the “energy” (or “action”) of a given function u defined on the interval I. For a geometric example, put
@@ -255,9 +265,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t)(0) =
-$$
+```
 
 - **原始转写:** `t)(0) =`
 - **英文上下文:** (df /dt)(0) = 0. As in the previous calculation, we then
@@ -266,7 +278,7 @@ $$
 ### F13. mathematical-expression · PDF p.334 · `high`
 
 $$
-(-(L_{v})^{′}+ L_{z})w dx.
+(-(L_{v})^{\\text{prime}}+ L_{z})w dx.
 $$
 
 - **原始转写:** `(-(Lv)′+ Lz)w dx.`
@@ -275,9 +287,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L_{v}w^{′}+ L_{z}w dx =
-$$
+```
 
 - **原始转写:** `Lvw′+ Lzw dx =`
 - **英文上下文:** explicitly compute this derivative: df (-(Lv)′+ Lz)w dx. dt (0) =
@@ -285,9 +299,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t (0) =
-$$
+```
 
 - **原始转写:** `t (0) =`
 - **英文上下文:** Lvw′+ Lzw dx = (-(Lv)′+ Lz)w dx. I
@@ -305,9 +321,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.334 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , u_{0 0}, x)
-$$
+```
 
 - **原始转写:** `0, u0, x)`
 - **英文上下文:** and ∂L/∂z, evaluated at (u′ that can be computed in terms of the gij. Solutions 0, u0, x))′ + Lz(u′ -(Lv(u′
@@ -320,7 +338,7 @@ $$
 
 **中文导读：** 这是“Generalization: The Euler-Lagrange Equations”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Euler-Lagrange equation (4) is then mu ′′ 0 = - W ′ (u 0 ), which is Newton’s second law of motion .
+> The Euler-Lagrange equation (4) is then mu ′′ 0 = - W ′ (u 0), which is Newton’s second law of motion.
 
 ### T2. 理论陈述 · PDF p.334 · `high`
 

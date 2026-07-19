@@ -179,7 +179,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Recall that in our model z = 0 corresponds to t = -∞ .) Among other things, this means that v - 1 ( | 0 ⟩ ) = v , so indeed the modes applied to | 0 ⟩ generate V , as is required in any quantum field theory.
+> (Recall that in our model z = 0 corresponds to t = -∞.) Among other things, this means that v - 1 (| 0 ⟩) = v, so indeed the modes applied to | 0 ⟩ generate V, as is required in any quantum field theory.
 
 ### D5. conformal vector
 
@@ -190,7 +190,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The corresponding state is called the conformal vector ω : Y(ω, z) = T(z) .
+> The corresponding state is called the conformal vector ω : Y(ω, z) = T(z).
 
 ### D6. Definition 6
 
@@ -201,7 +201,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that ω has modes ω n = L n - 1 that form a representation (4) of the Virasoro algebra Vir .
+> This means that ω has modes ω n = L n - 1 that form a representation (4) of the Virasoro algebra Vir.
 
 ### D7. Definition 7
 
@@ -212,18 +212,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that if u has energy k and v has energy l , then u n (v) has energy k + l - n - 1.
+> This means that if u has energy k and v has energy l, then u n (v) has energy k + l - n - 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\theta , t) \mapsto z =
-$$
+```
 
 - **原始转写:** `(θ, t) ↦z =`
 - **英文上下文:** tured disk was (θ, t) ↦z = et-iθ. We want to restrict
@@ -232,7 +234,7 @@ $$
 ### F2. equation-or-identity · PDF p.569 · `high`
 
 $$
-Y(|0⟩, z) = I
+Y(|0\rangle, z) = I
 $$
 
 - **原始转写:** `Y(|0⟩, z) = I`
@@ -252,7 +254,7 @@ $$
 ### F4. mathematical-expression · PDF p.569 · `medium`
 
 $$
-Y(v, 0)|0⟩
+Y(v, 0)|0\rangle
 $$
 
 - **原始转写:** `Y(v, 0)|0⟩`
@@ -261,9 +263,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t = -\infty .)
-$$
+```
 
 - **原始转写:** `t = -∞.)`
 - **英文上下文:** (Recall that in our model z = 0 corresponds to t = -∞.)
@@ -272,7 +276,7 @@ $$
 ### F6. equation-or-identity · PDF p.569 · `high`
 
 $$
-v_{- 1} (|0⟩) = v,
+v_{- 1} (|0\rangle ) = v,
 $$
 
 - **原始转写:** `v-1(|0⟩) = v,`
@@ -341,9 +345,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L_{0}|0⟩=
-$$
+```
 
 - **原始转写:** `L0|0⟩=`
 - **英文上下文:** L0|0⟩= 0. Since |0⟩should have the minimum energy,
@@ -371,9 +377,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.569 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =\mathbb{C}|0⟩
-$$
+```
 
 - **原始转写:** `= C|0⟩`
 - **英文上下文:** = C|0⟩. Each space Vn turns out to be
@@ -402,7 +410,7 @@ $$
 ### F19. definition · PDF p.569 · `high`
 
 $$
-\omega : Y(\omega , z) = T(z)
+\omega : Y(\omega, z) = T(z)
 $$
 
 - **原始转写:** `ω: Y(ω, z) = T(z)`
@@ -481,9 +489,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \delta (z -w) =
-$$
+```
 
 - **原始转写:** `δ(z -w) =`
 - **英文上下文:** finite linear combination of the Dirac delta δ(z -w) =
@@ -501,9 +511,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w). Now, (z -w)^{k + 1} (\partial ^{k}/\partial w^{k})\delta (z -w) (\partial =^{k}/\partial w^{k})\delta (z -
-$$
+```
 
 - **原始转写:** `w). Now, (z -w)k+1(∂k/∂wk)δ(z -w) (∂ =k/∂wk)δ(z -`
 - **英文上下文:** ther is locality. With a little work, one can show that this reduces to the condition that the commutator this, look at the case k = 1: (z -w)2 ∂
@@ -511,9 +523,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.569 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 k = 1:
-$$
+```
 
 - **原始转写:** `k = 1:`
 - **英文上下文:** this, look at the case k = 1:
@@ -532,7 +546,7 @@ $$
 ### F32. mathematical-expression · PDF p.569 · `high`
 
 $$
-v_{n}z^{- n - 1} .
+v_{n}z^{- n - 1}.
 $$
 
 - **原始转写:** `vnz-n-1.`
@@ -556,7 +570,7 @@ u, v \in V
 $$
 
 - **原始转写:** `u, v ∈V`
-- **英文上下文:** any u, v ∈V , there is a positive number N such that
+- **英文上下文:** any u, v ∈V, there is a positive number N such that
 - **转写说明:** clean mathematical typography
 
 ### F35. equation-or-identity · PDF p.569 · `high`
@@ -566,7 +580,7 @@ $$
 $$
 
 - **原始转写:** `(z -w)N[Y(u, z), Y(v, w)] = 0.`
-- **英文上下文:** can be recast in an equivalent form as follows: given any u, v ∈V , there is a positive number N such that (7)
+- **英文上下文:** can be recast in an equivalent form as follows: given any u, v ∈V, there is a positive number N such that (7)
 - **转写说明:** clean mathematical typography
 
 ### F36. mathematical-expression · PDF p.570 · `high`
@@ -581,9 +595,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.570 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z_{n \in \mathbb{Z}}^{n} =
-$$
+```
 
 - **原始转写:** `n∈Zzn =`
 - **英文上下文:** power series are involved, there can be zero divisors. vector space with infinitely many products (namely For example, it is easy to check that (z -1) u ∗n v = un(v)), which obey infinitely many identi-
@@ -611,9 +627,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.570 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = |0⟩
-$$
+```
 
 - **原始转写:** `= |0⟩`
 - **英文上下文:** tive associative algebra with a unit 1 = |0⟩. It also
@@ -651,9 +669,11 @@ $$
 
 ### F44. definition · PDF p.570 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 k + l -n -
-$$
+```
 
 - **原始转写:** `k + l -n -`
 - **英文上下文:** has energy k + l -n -1. The definition followed here is
@@ -682,7 +702,7 @@ $$
 ### F47. equation-or-identity · PDF p.570 · `high`
 
 $$
-V_{1} ̸= {0}
+V_{1} \ne {0}
 $$
 
 - **原始转写:** `V1 ̸= {0}`
@@ -696,7 +716,7 @@ $$
 
 **中文导读：** 这是“Their Definition”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It corresponds to the identity vertex operator: Y( | 0 ⟩ , z) = I .
+> It corresponds to the identity vertex operator: Y(| 0 ⟩, z) = I.
 
 ### T2. 公理 · PDF p.568-570 · `high`
 

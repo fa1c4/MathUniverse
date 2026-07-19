@@ -135,16 +135,16 @@ formula_confidence: {}
 
 ## 严谨定义与定义性陈述
 
-### D1. pair ( M
+### D1. pair (M
 
-- **英文术语:** the pair ( M
+- **英文术语:** the pair (M
 - **证据位置:** PDF p.512; confidence `medium`
 
-**中文结构化表述：** “pair ( M”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
+**中文结构化表述：** “pair (M”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
 
 **原文严谨表述：**
 
-> We call the pair ( M , g ) a Lorentzian manifold .
+> We call the pair (M, g) a Lorentzian manifold.
 
 
 ## 完整公式与数学表达式
@@ -157,7 +157,7 @@ formula_confidence: {}
 
 ## 数学概念清单
 
-- **pair ( M — the pair ( M** · PDF p.512
+- **pair (M — the pair (M** · PDF p.512
 
 ## 展开的原书交叉引用
 

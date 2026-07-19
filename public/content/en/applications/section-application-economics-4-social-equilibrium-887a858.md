@@ -26,8 +26,7 @@ objects:
 - private
 - goods
 - public goods
-- mar-
-- ket equilibrium
+- market equilibrium
 - not
 key_ideas: []
 questions:
@@ -60,8 +59,7 @@ keywords:
 - private
 - goods
 - public goods
-- mar-
-- ket equilibrium
+- market equilibrium
 - not
 source_synopsis_en: ''
 outline: []
@@ -145,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Social Equilibrium：complete mathematical theory card
+# Social Equilibrium: complete mathematical theory card
 
 > 中文: **Social Equilibrium**
 
@@ -166,35 +164,35 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 非
 - **Evidence:** PDF p.922-924; confidence `medium`
 
-To save space, we shall denote this sequence, which consists of every household’s consumption vector except h ’s, by X - h .
+To save space, we shall denote this sequence, which consists of every household’s consumption vector except h ’s, by X - h.
 
 ### D2. social equilibrium
 
 - **Chinese term:** 社会均衡
 - **Evidence:** PDF p.922-924; confidence `medium`
 
-We call any such state of affairs a social equilibrium .
+We call any such state of affairs a social equilibrium.
 
 ### D3. social equilibrium
 
 - **Chinese term:** 社会均衡
 - **Evidence:** PDF p.922-924; confidence `high`
 
-Formally, a sequence ( X ∗ 1 , . . . , X ∗ H ) of household choices is called a social equilibrium if, for every h , the choice X ∗ h of household h maximizes the well-being W h ( X h ) over all choices of X h in its feasible set F h ( X ∗ - h ) .
+Formally, a sequence (X ∗ 1,..., X ∗ H) of household choices is called a social equilibrium if, for every h, the choice X ∗ h of household h maximizes the well-being W h (X h) over all choices of X h in its feasible set F h (X ∗ - h).
 
 ### D4. quasi-concave
 
 - **Chinese term:** quasi-concave
 - **Evidence:** PDF p.922-924; confidence `medium`
 
-Assume that each well-being function W h is continuous and quasi-concave (which means that for any potentially feasible choice X ′ h in J h , the set of X h in J h for which W h ( X h ) is greater than or equal to W h ( X ′ h ) is convex).
+Assume that each well-being function W h is continuous and quasi-concave (which means that for any potentially feasible choice X ′ h in J h, the set of X h in J h for which W h (X h) is greater than or equal to W h (X ′ h) is convex).
 
 ### D5. social equilibrium
 
 - **Chinese term:** 社会均衡
 - **Evidence:** PDF p.922-924; confidence `high`
 
-In Becky’s world, a social equilibrium is called a market equilibrium .
+In Becky’s world, a social equilibrium is called a market equilibrium.
 
 ### D6. social equilibrium
 
@@ -206,7 +204,7 @@ Moreover, except for the most artificial examples, social equilibrium is not uni
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.922 · `high`
 
@@ -220,9 +218,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.922 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Y_{i}. (Thus, X(j) =
-$$
+```
 
 - **Source transcription:** `Yi. (Thus, X(j) =`
 - **Context:** tionships explain why Becky’s father’s skills as a lawyer Social Equilibrium Yi(j) is the
@@ -240,22 +240,26 @@ $$
 
 ### F4. mathematical-expression · PDF p.923 · `low`
 
-$$
-(X_{1}, . . . ,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(X1, . . . ,`
-- **Context:** holds. That is, it is a function of the sequence (X1, . . . ,
+```text
+(X_{1}, . . . ,
+```
+
+- **Source transcription:** `(X1,...,`
+- **Context:** holds. That is, it is a function of the sequence (X1,...,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F5. mathematical-expression · PDF p.923 · `low`
 
-$$
-X_{h - 1} ,X_{h + 1} , . . . ,X_{H} )
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `Xh-1,Xh+1, . . . ,XH)`
-- **Context:** that Fh depends on the consumptions of other households. That is, it is a function of the sequence (X1, . . . , this sequence, which consists of every household’s consumption vector except h’s, by X-h. Formally, Fh
+```text
+X_{h - 1} ,X_{h + 1} , . . . ,X_{H} )
+```
+
+- **Source transcription:** `Xh-1,Xh+1,...,XH)`
+- **Context:** that Fh depends on the consumptions of other households. That is, it is a function of the sequence (X1,..., this sequence, which consists of every household’s consumption vector except h’s, by X-h. Formally, Fh
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. mathematical-expression · PDF p.923 · `high`
@@ -281,18 +285,20 @@ $$
 ### F8. mathematical-expression · PDF p.923 · `medium`
 
 $$
-(X\frac{\ast}{1}, . . . , X\frac{\ast}{H})
+(X\frac{\ast}{1},..., X\frac{\ast}{H})
 $$
 
-- **Source transcription:** `(X1∗, . . . , XH∗)`
+- **Source transcription:** `(X1∗,..., XH∗)`
 - **Context:** that give rise to those very feedbacks. We call any such state of affairs a social equilibrium. Formally, a a social equilibrium if, for every h, the choice X∗ hof
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F9. mathematical-expression · PDF p.923 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F_{h}(X^{\ast}
-$$
+```
 
 - **Source transcription:** `Fh(X∗`
 - **Context:** choices of Xh in its feasible set Fh(X∗
@@ -300,9 +306,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.923 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{- h}.
-$$
+```
 
 - **Source transcription:** `-h).`
 - **Context:** household h maximizes the well-being Wh(Xh) over all choices of Xh in its feasible set Fh(X∗
@@ -310,9 +318,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.924 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 W_{h}(X^{′}
-$$
+```
 
 - **Source transcription:** `Wh(X′`
 - **Context:** equilibria here. of Xh in Jh for which Wh(Xh) is greater than or equal to h) is convex). Assume also that for every household h, the feasible set Fh (recall that this is a subset
@@ -320,9 +330,11 @@ $$
 
 ### F12. inequality · PDF p.924 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P^{\ast} (\ge 0
-$$
+```
 
 - **Source transcription:** `P∗(⩾0`
 - **Context:** tor P∗(⩾0) and a consumption vector X∗

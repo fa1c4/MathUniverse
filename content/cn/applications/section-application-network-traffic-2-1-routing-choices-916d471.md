@@ -128,13 +128,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H_{sr} =
-$$
+```
 
 - **原始转写:** `Hsr =`
 - **英文上下文:** destination pair s and each route r, let Hsr = 1 if s
@@ -143,31 +145,33 @@ $$
 ### F2. equation-or-identity · PDF p.887 · `high`
 
 $$
-H = (H_{sr} , s \in S, r \in R);
+H = (H_{sr}, s \in S, r \in R);
 $$
 
-- **原始转写:** `H = (Hsr , s ∈S, r ∈R);`
+- **原始转写:** `H = (Hsr, s ∈S, r ∈R);`
 - **英文上下文:** destination pair s and each route r, let Hsr = 1 if s can be served by the route r, and let Hsr = 0 otherfigure 1 gives an example. Observe that the row labeled ca has 1s for the two routes, r = ca1, ca2, that serve the
 - **转写说明:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 s(ca1) =
-$$
+```
 
 - **原始转写:** `s(ca1) =`
-- **英文上下文:** each route r let us write s(r) for the source-destination pair served by r: for example, in figure 1, s(ac) = ac and From the vector x = (xr , r ∈R) we can calculate the total flow from a source to a destination: for example,
+- **英文上下文:** each route r let us write s(r) for the source-destination pair served by r: for example, in figure 1, s(ac) = ac and From the vector x = (xr, r ∈R) we can calculate the total flow from a source to a destination: for example,
 - **转写说明:** expression appears truncated
 
 ### F4. equation-or-identity · PDF p.887 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **原始转写:** `x = (xr , r ∈R)`
-- **英文上下文:** From the vector x = (xr , r ∈R) we can calculate the
+- **原始转写:** `x = (xr, r ∈R)`
+- **英文上下文:** From the vector x = (xr, r ∈R) we can calculate the
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.888 · `high`
@@ -177,7 +181,7 @@ s \in S.
 $$
 
 - **原始转写:** `s ∈S.`
-- **英文上下文:** \sum Hsr xr , fs = r∈R
+- **英文上下文:** \sum Hsr xr, fs = r∈R
 - **转写说明:** clean mathematical typography
 
 ### F6. matrix · PDF p.888 · `high`
@@ -187,7 +191,7 @@ f_{s} =_{r \in R}
 $$
 
 - **原始转写:** `fs =r∈R`
-- **英文上下文:** Hsr xr , s ∈S. Thus the vector f = (fs, s ∈S) of source-destination flows can be expressed succinctly in matrix form as
+- **英文上下文:** Hsr xr, s ∈S. Thus the vector f = (fs, s ∈S) of source-destination flows can be expressed succinctly in matrix form as
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.888 · `high`

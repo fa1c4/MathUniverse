@@ -158,7 +158,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Essentially Normal Operators”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, it follows easily from Atkinson’s theorem that if essentially normal operators T 1 and T 2 are to be essentially equivalent, then not only must they have the same essential spectrum but also, for every λ not in the essential spectrum, the Fredholm index of T 1 - λI must be equal to the Fredholm index of T 2 - λI .
+> In fact, it follows easily from Atkinson’s theorem that if essentially normal operators T 1 and T 2 are to be essentially equivalent, then not only must they have the same essential spectrum but also, for every λ not in the essential spectrum, the Fredholm index of T 1 - λI must be equal to the Fredholm index of T 2 - λI.
 
 
 ## 数学概念清单

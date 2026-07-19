@@ -187,17 +187,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Finite groups, for example, are all “products” of certain basic groups that are called simple . the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
+> Finite groups, for example, are all “products” of certain basic groups that are called simple. the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.75 · `high`
 
 $$
-(v^{′}, e^{′}, f^{′})
+(v^{\\text{prime}}, e^{\\text{prime}}, f^{\\text{prime}})
 $$
 
 - **原始转写:** `(v′, e′, f′)`
@@ -206,9 +206,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.75 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v to v^{′}, e to e^{′}, and f to f^{′}.)
-$$
+```
 
 - **原始转写:** `v to v′, e to e′, and f to f′.)`
 - **英文上下文:** polyhedron is regular if for any two flags (v, e, f) and (v′, e′, f′) there is a symmetry of the polyhedron that It is easy to see what the regular polygons are in two dimensions: for every k greater than 2 there is exactly
@@ -217,10 +219,10 @@ $$
 ### F3. inequality · PDF p.75 · `medium`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n}) with 0 \le x_{i} \le 1 for every i
+(x_{1}, x_{2},..., x_{n}) with 0 \le x_{i} \le 1 \text{\text{for} \text{every}} i
 $$
 
-- **原始转写:** `(x1, x2, . . . , xn) with 0 ⩽xi ⩽1 for every i`
+- **原始转写:** `(x1, x2,..., xn) with 0 ⩽xi ⩽1 for every i`
 - **英文上下文:** of a regular simplex, which is an equilateral triangle or regular tetrahedron when n = 2 or 3. The set of
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -257,10 +259,10 @@ $$
 ### F7. mathematical-expression · PDF p.76 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n})
+(x_{1}, x_{2},..., x_{n})
 $$
 
-- **原始转写:** `(x1, x2, . . . , xn)`
+- **原始转写:** `(x1, x2,..., xn)`
 - **英文上下文:** 2.2 the analogue of this in n dimensions is the set of all There are many situations in mathematics where two It is not obvious how the dodecahedron and icosa-
 - **转写说明:** clean mathematical typography
 
@@ -287,7 +289,7 @@ $$
 ### F10. mathematical-expression · PDF p.76 · `medium`
 
 $$
-(0, 0, \pm 2, 0), and (0, 0, 0, \pm 2).
+(0, 0, \pm 2, 0), \text{and} (0, 0, 0, \pm 2).
 $$
 
 - **原始转写:** `(0, 0, ±2, 0), and (0, 0, 0, ±2).`

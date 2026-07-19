@@ -579,7 +579,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The statements, or formulas , of this language are made up of the following components: variables , which are denoted by letters of the alphabet such as x or y , or letters with subscripts such as v 1 , v 2 , . . . ; the parentheses “ ( ” and “ ) ”; the equality symbol “ = ”; the logical connectives ∧ , ∨ , ¬ , → , ↔ , which we read as “and,” “or,” “not,” “implies,” and “if and only if”; and the quantifiers ∃ and ∀ , which we read as “there exists” and “for all.” (If these symbols are unfamiliar to you, then you should read the language and grammar of mathematics [I.2] before attempting to read this article.) Here are a couple of formulas of L 0 : (i) ∀ x ∀ y ∃ z ( z ̸= x ∧ z ̸= y ); (ii) ∀ x ( x = y ∨ x = z ).
+> The statements, or formulas, of this language are made up of the following components: variables, which are denoted by letters of the alphabet such as x or y, or letters with subscripts such as v 1, v 2,...; the parentheses “ (” and “) ”; the equality symbol “ = ”; the logical connectives ∧, ∨, ¬, →, ↔, which we read as “and,” “or,” “not,” “implies,” and “if and only if”; and the quantifiers ∃ and ∀, which we read as “there exists” and “for all.” (If these symbols are unfamiliar to you, then you should read the language and grammar of mathematics [I.2] before attempting to read this article.) Here are a couple of formulas of L 0 : (i) ∀ x ∀ y ∃ z (z ̸= x ∧ z ̸= y); (ii) ∀ x (x = y ∨ x = z).
 
 ### D2. 量词
 
@@ -590,7 +590,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There is an important difference between the two formulas: the variables x , y , and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free .
+> There is an important difference between the two formulas: the variables x, y, and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free.
 
 ### D3. 结构
 
@@ -601,7 +601,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z .
+> This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z.
 
 ### D4. Boolean combination
 
@@ -612,7 +612,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In general, if φ is built out of smaller formulas φ 1 , . . . , φ n using logical connectives (and parentheses), then we call φ a Boolean combination of φ 1 , . . . , φ n .
+> In general, if φ is built out of smaller formulas φ 1,..., φ n using logical connectives (and parentheses), then we call φ a Boolean combination of φ 1,..., φ n.
 
 ### D5. 结构
 
@@ -623,7 +623,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We can think of this as studying the “mathematical structure” R exp = ( R , + , · , exp , <, 0 , 1 ), where the right-hand side is a septuple that consists of the set R of real numbers, the binary operations of addition and multiplication, the exponential function [III.25], the “less than” relation, and the real numbers 0 and 1.
+> We can think of this as studying the “mathematical structure” R exp = (R, +, ·, exp, <, 0, 1), where the right-hand side is a septuple that consists of the set R of real numbers, the binary operations of addition and multiplication, the exponential function [III.25], the “less than” relation, and the real numbers 0 and 1.
 
 ### D6. 变量
 
@@ -645,7 +645,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Logic and Model Theory In order to interpret this language in some mathematical structure M we need M to consist of a set M , a binary operation f : M 2 → M , and an element a ∈ M .
+> Logic and Model Theory In order to interpret this language in some mathematical structure M we need M to consist of a set M, a binary operation f : M 2 → M, and an element a ∈ M.
 
 ### D8. 逻辑 consequence
 
@@ -656,7 +656,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that an L -sentence φ is a logical consequence of a theory T , and write T 2 φ , if φ is true in every model of T .
+> We say that an L -sentence φ is a logical consequence of a theory T, and write T 2 φ, if φ is true in every model of T.
 
 ### D9. 模型
 
@@ -667,7 +667,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, these two meanings are closely related in that they are both concerned with truth in models: M 2 φ means that φ is true in the model M , and T 2 φ , as we have just said, means that φ is true in every possible model of T .
+> However, these two meanings are closely related in that they are both concerned with truth in models: M 2 φ means that φ is true in the model M, and T 2 φ, as we have just said, means that φ is true in every possible model of T.
 
 ### D10. sentence
 
@@ -678,7 +678,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Returning to the example of groups, if φ is a sentence in L grp , then T grp 2 φ if and only if φ is true for every group.
+> Returning to the example of groups, if φ is a sentence in L grp, then T grp 2 φ if and only if φ is true for every group.
 
 ### D11. 数理逻辑
 
@@ -700,7 +700,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A proof of φ from T is a finite sequence of L -formulas ψ 1 , . . . , ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T , or a formula that follows from the previous formulas ψ 1 , . . . , ψ i - 1 by means of simple logical rules; (ii) ψ m = φ .
+> A proof of φ from T is a finite sequence of L -formulas ψ 1,..., ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T, or a formula that follows from the previous formulas ψ 1,..., ψ i - 1 by means of simple logical rules; (ii) ψ m = φ.
 
 ### D13. Definition 13
 
@@ -722,7 +722,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then T 2 φ if and only if T ⊢ φ .
+> Then T 2 φ if and only if T ⊢ φ.
 
 ### D15. recursively enumerable
 
@@ -733,7 +733,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that { φ : T 2 φ } is recursively enumerable .
+> We say that {φ : T 2 φ} is recursively enumerable.
 
 ### D16. decidable
 
@@ -744,7 +744,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that an L -theory T is decidable if there is a computer program which, when given an L -sentence φ as input, will always halt and tell us, one way or another, whether T 2 φ .
+> We say that an L -theory T is decidable if there is a computer program which, when given an L -sentence φ as input, will always halt and tell us, one way or another, whether T 2 φ.
 
 ### D17. 自然数的理论
 
@@ -755,7 +755,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure ( N , + , · , 0 , 1 ) .
+> Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure (N, +, ·, 0, 1).
 
 ### D18. sentence
 
@@ -777,7 +777,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The theory of N then determines whether a program P halts on input x , thus solving what is known as the halting problem .
+> The theory of N then determines whether a program P halts on input x, thus solving what is known as the halting problem.
 
 ### D20. 所有
 
@@ -788,7 +788,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Recall that the notation N 2 ψ means simply that ψ is true in N .
+> Recall that the notation N 2 ψ means simply that ψ is true in N.
 
 ### D21. 证明
 
@@ -799,7 +799,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> But this means that we can decide which by simply going through all possible proofs in PA until we find a proof of ψ or a proof of ¬ ψ .
+> But this means that we can decide which by simply going through all possible proofs in PA until we find a proof of ψ or a proof of ¬ ψ.
 
 ### D22. sentence
 
@@ -817,11 +817,11 @@ formula_confidence:
 - **英文术语:** recursively enumerable
 - **证据位置:** PDF p.658-670; confidence `medium`
 
-**中文结构化表述：** recursively enumerable 的充要条件为：p(m, Y 1 , . . . , Y n ) has an integer zero。
+**中文结构化表述：** recursively enumerable 的充要条件为：p(m, Y 1,..., Y n) has an integer zero。
 
 **原文严谨表述：**
 
-> For any recursively enumerable S ⊆ N there is n > 0 and p(X, Y 1 , . . . , Y n ) ∈ Z [X, Y 1 , . . . , Y n ] such that m ∈ S if and only if p(m, Y 1 , . . . , Y n ) has an integer zero.
+> For any recursively enumerable S ⊆ N there is n > 0 and p(X, Y 1,..., Y n) ∈ Z [X, Y 1,..., Y n] such that m ∈ S if and only if p(m, Y 1,..., Y n) has an integer zero.
 
 ### D24. satisfiable
 
@@ -832,7 +832,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Compactness A theory T is called satisfiable if there are structures that satisfy all of the sentences in T (that is, if T has a model), and we call T consistent if we cannot derive a contradiction from T .
+> Compactness A theory T is called satisfiable if there are structures that satisfy all of the sentences in T (that is, if T has a model), and we call T consistent if we cannot derive a contradiction from T.
 
 ### D25. satisfiable
 
@@ -843,7 +843,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The reason this is true is that if T is not satisfiable then it is inconsistent (as we have just seen), which means that a contradiction can be proved from T .
+> The reason this is true is that if T is not satisfiable then it is inconsistent (as we have just seen), which means that a contradiction can be proved from T.
 
 ### D26. 结构
 
@@ -854,7 +854,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We also extend our earlier notation M 2 φ from single formulas to collections of formulas, so if M is an L -structure and T is an L -theory, then M 2 T means that every sentence of T is true in M , or in other words that M is a model of T .
+> We also extend our earlier notation M 2 φ from single formulas to collections of formulas, so if M is an L -structure and T is an L -theory, then M 2 T means that every sentence of T is true in M, or in other words that M is a model of T.
 
 ### D27. 结构
 
@@ -865,7 +865,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There exists an L exp -structure M containing an infinite element a (which means that a > 1 , a > 1 + 1 , a > 1 + 1 + 1 , etc.), such that M 2 Th ( R exp ) .
+> There exists an L exp -structure M containing an infinite element a (which means that a > 1, a > 1 + 1, a > 1 + 1 + 1, etc.), such that M 2 Th (R exp).
 
 ### D28. language
 
@@ -876,7 +876,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To prove this, we add one more constant symbol c to our language and consider the theory T that consists of all the statements of Th ( R exp ) (that is, all true statements about R exp ), together with the infinite sequence of statements c > 1, c > 1 + 1, c > 1 + 1 + 1, and so on.
+> To prove this, we add one more constant symbol c to our language and consider the theory T that consists of all the statements of Th (R exp) (that is, all true statements about R exp), together with the infinite sequence of statements c > 1, c > 1 + 1, c > 1 + 1 + 1, and so on.
 
 ### D29. infinitesimal
 
@@ -887,7 +887,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The element 1 /a will be an infinitesimal element of M (which means that it satisfies statements that effectively say that it is smaller than 1 /n for every positive integer n ).
+> The element 1 /a will be an infinitesimal element of M (which means that it satisfies statements that effectively say that it is smaller than 1 /n for every positive integer n).
 
 ### D30. 有限的理论
 
@@ -898,7 +898,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call T the theory of finite fields .
+> We call T the theory of finite fields.
 
 ### D31. 理论
 
@@ -920,18 +920,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Logic and Model Theory The usual rule for solving quadratics tells us that, as long as a ̸= 0, this is true in R if and only if b 2 ⩾ 4 ac .
+> Logic and Model Theory The usual rule for solving quadratics tells us that, as long as a ̸= 0, this is true in R if and only if b 2 ⩾ 4 ac.
 
 ### D33. Definition 33
 
 - **英文术语:** Definition 33
 - **证据位置:** PDF p.658-670; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：[(a ̸= 0 ∧ b 2 - 4 ac ⩾ 0 ) ∨ (a = 0 ∧ (b ̸= 0 ∨ c = 0 ))]。
+**中文结构化表述：** 的充要条件为：[(a ̸= 0 ∧ b 2 - 4 ac ⩾ 0) ∨ (a = 0 ∧ (b ̸= 0 ∨ c = 0))]。
 
 **原文严谨表述：**
 
-> Therefore, R 2 φ(a, b, c) if and only if [(a ̸= 0 ∧ b 2 - 4 ac ⩾ 0 ) ∨ (a = 0 ∧ (b ̸= 0 ∨ c = 0 ))].
+> Therefore, R 2 φ(a, b, c) if and only if [(a ̸= 0 ∧ b 2 - 4 ac ⩾ 0) ∨ (a = 0 ∧ (b ̸= 0 ∨ c = 0))].
 
 ### D34. Definition 34
 
@@ -942,7 +942,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> As for the complex numbers, it is easy to see that C 2 φ(a, b, c) if and only if a ̸= 0 ∨ b ̸= 0 ∨ c = 0 .
+> As for the complex numbers, it is easy to see that C 2 φ(a, b, c) if and only if a ̸= 0 ∨ b ̸= 0 ∨ c = 0.
 
 ### D35. Definition 35
 
@@ -953,7 +953,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, by the determinant [III.15] test, we know that, for any field F , F 2 φ(a, b, c, d) if and only if ad - bc ̸= 0.
+> However, by the determinant [III.15] test, we know that, for any field F, F 2 φ(a, b, c, d) if and only if ad - bc ̸= 0.
 
 ### D36. Boolean combination
 
@@ -986,7 +986,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg .
+> A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg.
 
 ### D39. 是
 
@@ -1008,7 +1008,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since, as we have already mentioned, quantifier-free formulas are just Boolean combinations of equalities between polynomials, the statement ψ(a 1 , . . . , a n ) involves just the elements of K , and is therefore true in K if and only if it is true in F .
+> Since, as we have already mentioned, quantifier-free formulas are just Boolean combinations of equalities between polynomials, the statement ψ(a 1,..., a n) involves just the elements of K, and is therefore true in K if and only if it is true in F.
 
 ### D41. 是
 
@@ -1041,7 +1041,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then K 2 φ if and only if R 2 φ .
+> Then K 2 φ if and only if R 2 φ.
 
 ### D44. sentences
 
@@ -1063,7 +1063,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since φ and ψ are equivalent in all real closed fields, it follows that K 2 φ if and only if R 2 φ .
+> Since φ and ψ are equivalent in all real closed fields, it follows that K 2 φ if and only if R 2 φ.
 
 ### D46. real closed
 
@@ -1081,11 +1081,11 @@ formula_confidence:
 - **英文术语:** definable
 - **证据位置:** PDF p.658-670; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“definable”： there is an L -formula φ with a free variable x such that X = { x ∈ M : φ(x) } 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“definable”： there is an L -formula φ with a free variable x such that X = {x ∈ M : φ(x)} 。
 
 **原文严谨表述：**
 
-> A subset X of M is called definable , with respect to some language L that describes M , if there is an L -formula φ with a free variable x such that X = { x ∈ M : φ(x) } .
+> A subset X of M is called definable, with respect to some language L that describes M, if there is an L -formula φ with a free variable x such that X = {x ∈ M : φ(x)}.
 
 ### D48. Boolean combination
 
@@ -1096,7 +1096,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If K is an ordered field, we say that X ⊆ K n is semialgebraic if it is a finite Boolean combination of sets of the form { x ∈ K n : p(x) = 0 } { x ∈ K n : q(x) > 0 } , and where p, q ∈ K[X 1 , . . . , X n ] .
+> If K is an ordered field, we say that X ⊆ K n is semialgebraic if it is a finite Boolean combination of sets of the form {x ∈ K n : p(x) = 0} {x ∈ K n : q(x) > 0}, and where p, q ∈ K[X 1,..., X n].
 
 ### D49. definable
 
@@ -1114,11 +1114,11 @@ formula_confidence:
 - **英文术语:** definable
 - **证据位置:** PDF p.658-670; confidence `medium`
 
-**中文结构化表述：** definable 的充要条件为：it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R , then the graph of f (which is a subset of R n + 1 ) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X , then { (x, y) : x ∈ X and f(x) > y > g(x) } is a cell, as are { (x, y) : x ∈ X and…。
+**中文结构化表述：** definable 的充要条件为：it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R, then the graph of f (which is a subset of R n + 1) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X, then {(x, y) : x ∈ X and f(x) > y > g(x)} is a cell, as are {(x, y) : x ∈ X and…。
 
 **原文严谨表述：**
 
-> To explain this, we inductively define a collection of basic sets called cells as follows. • A subset X of R is a cell if and only if it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R , then the graph of f (which is a subset of R n + 1 ) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X , then { (x, y) : x ∈ X and f(x) > y > g(x) } is a cell, as are { (x, y) : x ∈ X and f(x) > y } and { (x, y) : x ∈ X and y > f(x) } .
+> To explain this, we inductively define a collection of basic sets called cells as follows. • A subset X of R is a cell if and only if it is either a point or an interval. • If X is a cell in R n and f is a continuous definable function from X to R, then the graph of f (which is a subset of R n + 1) is a cell. • If X is a cell in R n and f and g are continuous definable functions from X to R such that f(x) > g(x) for every x ∈ X, then {(x, y) : x ∈ X and f(x) > y > g(x)} is a cell, as are {(x, y) : x ∈ X and f(x) > y} and {(x, y) : x ∈ X and y > f(x)}.
 
 ### D51. exponential variety
 
@@ -1140,7 +1140,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To decide whether we will have an edge between x and y (with x ̸= y ) we flip a coin, putting an edge there if and only if we get heads.
+> To decide whether we will have an edge between x and y (with x ̸= y) we flip a coin, putting an edge there if and only if we get heads.
 
 ### D53. 同构
 
@@ -1151,7 +1151,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Recall that an isomorphism between G 1 and G 2 means a bijection f from the vertex set of G 1 to the vertex set of G 2 such that x is joined to y in G 1 if and only if f(x) is joined to f(y) in G 2 .
+> Recall that an isomorphism between G 1 and G 2 means a bijection f from the vertex set of G 1 to the vertex set of G 2 such that x is joined to y in G 1 if and only if f(x) is joined to f(y) in G 2.
 
 ### D54. 是
 
@@ -1162,7 +1162,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The particular cases we use here are Φ 1 , 0 and Φ 0 , 1 .) It is tempting to continue finding images for a 2 , a 3 , and so on, in each case using the extension property to make sure that the images are joined to each other if and only if the original vertices are.
+> (The particular cases we use here are Φ 1, 0 and Φ 0, 1.) It is tempting to continue finding images for a 2, a 3, and so on, in each case using the extension property to make sure that the images are joined to each other if and only if the original vertices are.
 
 ### D55. 一个law
 
@@ -1173,27 +1173,27 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The following result is called a zeroone law .
+> The following result is called a zeroone law.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.658 · `high`
 
 $$
-\phi ∨\psi , \phi ∧\psi , \phi \to \psi , and \phi ↔\psi
+\phi \lor \psi, \phi \land \psi, \phi \to \psi, \text{and} \phi \leftrightarrow \psi
 $$
 
 - **原始转写:** `φ ∨ψ, φ ∧ψ, φ →ψ, and φ ↔ψ`
-- **英文上下文:** all, but for example if φ and ψ are formulas, then ¬φ, Languages and Theories general, if φ is built out of smaller formulas φ1, . . . , φn Mathematical logic is the study of formal languages
+- **英文上下文:** all, but for example if φ and ψ are formulas, then ¬φ, Languages and Theories general, if φ is built out of smaller formulas φ1,..., φn Mathematical logic is the study of formal languages
 - **转写说明:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.658 · `medium`
 
 $$
-\forall x\phi (x) and \exists x\phi (x)
+\forall x\phi (x) \text{and} \exists x\phi (x)
 $$
 
 - **原始转写:** `∀xφ(x) and ∃xφ(x)`
@@ -1203,7 +1203,7 @@ $$
 ### F3. inequality · PDF p.658 · `high`
 
 $$
-\mathbb{R}_{\exp} = (\mathbb{R}, +, \cdot , \exp, <, 0, 1),
+\mathbb{R}_{\exp} = (\mathbb{R}, +, \cdot, \exp, <, 0, 1),
 $$
 
 - **原始转写:** `Rexp = (R, +, ·, exp, <, 0, 1),`
@@ -1213,7 +1213,7 @@ $$
 ### F4. mathematical-expression · PDF p.658 · `high`
 
 $$
-∧, ∨, \neg , \to , ↔
+\land, \lor, \neg, \to, \leftrightarrow
 $$
 
 - **原始转写:** `∧, ∨, ¬, →, ↔`
@@ -1243,7 +1243,7 @@ $$
 ### F7. equation-or-identity · PDF p.658 · `high`
 
 $$
-(ii) \forall \forall xx \forall (xy = \exists yz ∨ (zx ̸= = x z ∧).z ̸= y);
+(ii) \forall \forall xx \forall (xy = \exists yz \lor (zx \ne = x z \land ).z \ne y);
 $$
 
 - **原始转写:** `(ii) ∀ ∀xx ∀ (xy = ∃ yz ∨ (zx ̸= = x z ∧).z ̸= y);`
@@ -1283,38 +1283,40 @@ $$
 ### F11. inequality · PDF p.659 · `high`
 
 $$
-\forall x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨\cdot \cdot \cdot ),
+\forall x > 0 (x < 1 \lor x < 1 + 1 \lor x < 1 + 1 + 1 \lor \cdot \cdot \cdot ),
 $$
 
-- **原始转写:** `∀x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨· · · ),`
+- **原始转写:** `∀x > 0 (x < 1 ∨x < 1 + 1 ∨x < 1 + 1 + 1 ∨· · ·),`
 - **英文上下文:** particular. • Formulas are finite. We do not allow formulas like which would express the fact that R has the socalled Archimedean property. (If we did, then it
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.659 · `high`
 
 $$
-\phi (a_{1}, . . . , a_{n})
+\phi (a_{1},..., a_{n})
 $$
 
-- **原始转写:** `φ(a1, . . . , an)`
-- **英文上下文:** φ(a1, . . . , an) if the formula φ is true for the partic-
+- **原始转写:** `φ(a1,..., an)`
+- **英文上下文:** φ(a1,..., an) if the formula φ is true for the partic-
 - **转写说明:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.659 · `high`
 
 $$
-(a_{1}, . . . , a_{n})
+(a_{1},..., a_{n})
 $$
 
-- **原始转写:** `(a1, . . . , an)`
-- **英文上下文:** ular sequence (a1, . . . , an). We think of the formula as
+- **原始转写:** `(a1,..., an)`
+- **英文上下文:** ular sequence (a1,..., an). We think of the formula as
 - **转写说明:** clean mathematical typography
 
 ### F14. mathematical-expression · PDF p.659 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \forall S \subseteq \mathbb{R} (if S
-$$
+```
 
 - **原始转写:** `∀S ⊆R(if S`
 - **英文上下文:** and not subsets. This rules out a “second-order” formula such as then S has a least upper bound), which would express the completeness of R by
@@ -1323,17 +1325,17 @@ $$
 ### F15. mathematical-expression · PDF p.659 · `high`
 
 $$
-{(a_{1}, . . . , a_{n}) \in \mathbb{R}^{n} :\mathbb{R}_{\exp} 2 \phi (a_{1}, . . . , a_{n})},
+{(a_{1},..., a_{n}) \in \mathbb{R}^{n} :\mathbb{R}_{\exp} 2 \phi (a_{1},..., a_{n})},
 $$
 
-- **原始转写:** `{(a1, . . . , an) ∈Rn: Rexp 2 φ(a1, . . . , an)},`
-- **英文上下文:** ular sequence (a1, . . . , an). We think of the formula as defining the set that is, the set of all sequences (a1, . . . , an) for which the formula is true when you set xi to equal ai for every
+- **原始转写:** `{(a1,..., an) ∈Rn: Rexp 2 φ(a1,..., an)},`
+- **英文上下文:** ular sequence (a1,..., an). We think of the formula as defining the set that is, the set of all sequences (a1,..., an) for which the formula is true when you set xi to equal ai for every
 - **转写说明:** clean mathematical typography
 
 ### F16. definition · PDF p.659 · `high`
 
 $$
-\exists z (x = z^{2} + 1 ∧y = z \cdot \exp(\exp(z)))
+\exists z (x = z^{2} + 1 \land y = z \cdot \exp(\exp(z)))
 $$
 
 - **原始转写:** `∃z (x = z2+ 1 ∧y = z · exp(exp(z)))`
@@ -1343,7 +1345,7 @@ $$
 ### F17. definition · PDF p.659 · `high`
 
 $$
-t^{2} + 1, te^{e t} ,
+t^{2} + 1, te^{e t},
 $$
 
 - **原始转写:** `t2+ 1, teet,`
@@ -1357,14 +1359,16 @@ $$
 $$
 
 - **原始转写:** `: t ∈R`
-- **英文上下文:** t2+ 1, teet, /+ . For another example, one that illustrates an impor-
+- **英文上下文:** t2+ 1, teet, /+. For another example, one that illustrates an impor-
 - **转写说明:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.659 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\mathbb{Z}, +, \cdot , 0, 1):
-$$
+```
 
 - **原始转写:** `(Z, +, ·, 0, 1):`
 - **英文上下文:** tant point, let us consider the structure (Z, +, ·, 0, 1):
@@ -1372,9 +1376,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.659 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = L(+, \cdot , 0, 1)
-$$
+```
 
 - **原始转写:** `= L(+, ·, 0, 1)`
 - **英文上下文:** the language of rings, Lrng = L(+, ·, 0, 1). (The nota-
@@ -1392,9 +1398,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.659 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = L(◦, e)
-$$
+```
 
 - **原始转写:** `= L(◦, e)`
 - **英文上下文:** Lgrp = L(◦, e). Here, ◦is a binary operation symbol
@@ -1433,17 +1441,17 @@ $$
 ### F26. mathematical-expression · PDF p.660 · `high`
 
 $$
-\psi _{1}, . . . , \psi _{i - 1}
+\psi _{1},..., \psi _{i - 1}
 $$
 
-- **原始转写:** `ψ1, . . . , ψi-1`
-- **英文上下文:** formulas ψ1, . . . , ψi-1 by means of simple logical
+- **原始转写:** `ψ1,..., ψi-1`
+- **英文上下文:** formulas ψ1,..., ψi-1 by means of simple logical
 - **转写说明:** clean mathematical typography
 
 ### F27. equation-or-identity · PDF p.660 · `high`
 
 $$
-\psi _{m} = \phi .
+\psi _{m} = \phi.
 $$
 
 - **原始转写:** `ψm = φ.`
@@ -1453,7 +1461,7 @@ $$
 ### F28. equation-or-identity · PDF p.660 · `high`
 
 $$
-T_{grp} 2 \forall x\forall y\forall z (xy ̸= xz ∨y = z),
+T_{grp} 2 \forall x\forall y\forall z (xy \ne xz \lor y = z),
 $$
 
 - **原始转写:** `Tgrp 2 ∀x∀y∀z (xy ̸= xz ∨y = z),`
@@ -1492,9 +1500,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.660 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 • from \phi (x)
-$$
+```
 
 - **原始转写:** `• from φ(x)`
 - **英文上下文:** • from φ ∧ψ it follows that φ; by the inverse of x to deduce that y = z. We can now describe some of the basic problems in The other possible rules are similarly elementary.
@@ -1503,7 +1513,7 @@ $$
 ### F33. mathematical-expression · PDF p.660 · `high`
 
 $$
-(\mathbb{N}, +, \cdot , 0, 1)
+(\mathbb{N}, +, \cdot, 0, 1)
 $$
 
 - **原始转写:** `(N, +, ·, 0, 1)`
@@ -1513,7 +1523,7 @@ $$
 ### F34. mathematical-expression · PDF p.661 · `high`
 
 $$
-L(+, \cdot , 0, 1)
+L(+, \cdot, 0, 1)
 $$
 
 - **原始转写:** `L(+, ·, 0, 1)`
@@ -1543,7 +1553,7 @@ $$
 ### F37. mathematical-expression · PDF p.661 · `high`
 
 $$
-\forall A (0 \in A ∧\forall x x \in A \to x + 1 \in A) \to \forall x x \in A,
+\forall A (0 \in A \land \forall x x \in A \to x + 1 \in A) \to \forall x x \in A,
 $$
 
 - **原始转写:** `∀A (0 ∈A ∧∀x x ∈A →x + 1 ∈A) →∀x x ∈A,`
@@ -1553,7 +1563,7 @@ $$
 ### F38. mathematical-expression · PDF p.661 · `high`
 
 $$
-[\phi (0) ∧\forall x (\phi (x) \to \phi (x + 1))] \to \forall x \phi (x).
+[\phi (0) \land \forall x (\phi (x) \to \phi (x + 1))] \to \forall x \phi (x).
 $$
 
 - **原始转写:** `[φ(0) ∧∀x (φ(x) →φ(x + 1))] →∀x φ(x).`
@@ -1583,7 +1593,7 @@ $$
 ### F41. mathematical-expression · PDF p.661 · `high`
 
 $$
-(\mathbb{N}, +, \cdot , 0, 1).
+(\mathbb{N}, +, \cdot, 0, 1).
 $$
 
 - **原始转写:** `(N, +, ·, 0, 1).`
@@ -1593,30 +1603,30 @@ $$
 ### F42. mathematical-expression · PDF p.662 · `high`
 
 $$
-p(X_{1}, . . . , X_{n})
+p(X_{1},..., X_{n})
 $$
 
-- **原始转写:** `p(X1, . . . , Xn)`
-- **英文上下文:** p(X1, . . . , Xn) with integer coefficients has an integer
+- **原始转写:** `p(X1,..., Xn)`
+- **英文上下文:** p(X1,..., Xn) with integer coefficients has an integer
 - **转写说明:** clean mathematical typography
 
 ### F43. inequality · PDF p.662 · `medium`
 
 $$
-that n > m 0 \in andS p(X, Y_{1}, . . . , Y_{n}) \in \mathbb{Z}[X, Y_{1}, . . . , Y_{n}] such
+that n > m 0 \in andS p(X, Y_{1},..., Y_{n}) \in \mathbb{Z}[X, Y_{1},..., Y_{n}] such
 $$
 
-- **原始转写:** `that n > m 0 ∈ andS p(X, Y1, . . . , Yn) ∈Z[X, Y1, . . . , Yn] such`
+- **原始转写:** `that n > m 0 ∈ andS p(X, Y1,..., Yn) ∈Z[X, Y1,..., Yn] such`
 - **英文上下文:** Theorem. For any recursively enumerable S ⊆N there that is, for the set of all L-sentences that are true in M. gle formulas to collections of formulas, so if M is an zero.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F44. mathematical-expression · PDF p.662 · `high`
 
 $$
-p(m, Y_{1}, . . . , Y_{n})
+p(m, Y_{1},..., Y_{n})
 $$
 
-- **原始转写:** `p(m, Y1, . . . , Yn)`
+- **原始转写:** `p(m, Y1,..., Yn)`
 - **英文上下文:** Theorem. For any recursively enumerable S ⊆N there that is, for the set of all L-sentences that are true in M. gle formulas to collections of formulas, so if M is an zero.
 - **转写说明:** clean mathematical typography
 
@@ -1652,9 +1662,11 @@ $$
 
 ### F48. inequality · PDF p.662 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c > 1 + 1 +
-$$
+```
 
 - **原始转写:** `c > 1 + 1 +`
 - **英文上下文:** c > 1 + 1 + 1, and so on. If Δ is any finite subset of T,
@@ -1672,9 +1684,11 @@ $$
 
 ### F50. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n = d =
-$$
+```
 
 - **原始转写:** `n = d =`
 - **英文上下文:** our attention to the case n = d = 2. This is just for
@@ -1687,14 +1701,16 @@ F_{i} = a_{i}X^{2} + b_{i}Y^{2} + c_{i}XY + d_{i}X + e_{i}Y + f_{i}.
 $$
 
 - **原始转写:** `Fi = aiX2+ biY2+ ciXY + diX + eiY + fi.`
-- **英文上下文:** notational simplicity: the proof is almost identical in larger cases. For each i between 1 and m let For each k write down a formula φk that asserts that there are no polynomials G1, . . . , Gm with degree at
+- **英文上下文:** notational simplicity: the proof is almost identical in larger cases. For each i between 1 and m let For each k write down a formula φk that asserts that there are no polynomials G1,..., Gm with degree at
 - **转写说明:** clean mathematical typography
 
 ### F52. equation-or-identity · PDF p.663 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = L(+, \cdot , 0, 1)
-$$
+```
 
 - **原始转写:** `= L(+, ·, 0, 1)`
 - **英文上下文:** For another example, let Lrng = L(+, ·, 0, 1) be the
@@ -1702,9 +1718,11 @@ $$
 
 ### F53. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + 1 + \cdot \cdot \cdot + 1 =
-$$
+```
 
 - **原始转写:** `+ 1 + · · · + 1 =`
 - **英文上下文:** prime) such that 1 + 1 + · · · + 1 = 0 in the field, where
@@ -1712,18 +1730,20 @@ $$
 
 ### F54. equation-or-identity · PDF p.663 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G_{i}F_{i} =
-$$
+```
 
 - **原始转写:** `GiFi =`
-- **英文上下文:** no common zero, but it is impossible to find polynomials G1, . . . , Gm such that Hilbert’s Nullstellensatz. Notice that in the above argument we did not say
+- **英文上下文:** no common zero, but it is impossible to find polynomials G1,..., Gm such that Hilbert’s Nullstellensatz. Notice that in the above argument we did not say
 - **转写说明:** expression appears truncated
 
 ### F55. equation-or-identity · PDF p.663 · `low`
 
 $$
-+ 1 ̸=
++ 1 \ne
 $$
 
 - **原始转写:** `+ 1 ̸=`
@@ -1733,7 +1753,7 @@ $$
 ### F56. equation-or-identity · PDF p.663 · `low`
 
 $$
-+ 1 + 1 ̸=
++ 1 + 1 \ne
 $$
 
 - **原始转写:** `+ 1 + 1 ̸=`
@@ -1767,7 +1787,7 @@ g_{i}f_{i} = 1.
 $$
 
 - **原始转写:** `gifi = 1.`
-- **英文上下文:** d and no common zero, then there are polynomials g1, . . . , gm of degree at most l such that IV. Branches of Mathematics
+- **英文上下文:** d and no common zero, then there are polynomials g1,..., gm of degree at most l such that IV. Branches of Mathematics
 - **转写说明:** clean mathematical typography
 
 ### F60. inequality · PDF p.664 · `high`
@@ -1793,7 +1813,7 @@ $$
 ### F62. inequality · PDF p.664 · `high`
 
 $$
-[(a ̸= 0 ∧b^{2} -4ac \ge 0) ∨(a = 0 ∧(b ̸= 0 ∨c = 0))].
+[(a \ne 0 \land b^{2} -4ac \ge 0) \lor (a = 0 \land (b \ne 0 \lor c = 0))].
 $$
 
 - **原始转写:** `[(a ̸= 0 ∧b2-4ac ⩾0) ∨(a = 0 ∧(b ̸= 0 ∨c = 0))].`
@@ -1803,7 +1823,7 @@ $$
 ### F63. equation-or-identity · PDF p.664 · `high`
 
 $$
-a ̸= 0 ∨b ̸= 0 ∨c = 0.
+a \ne 0 \lor b \ne 0 \lor c = 0.
 $$
 
 - **原始转写:** `a ̸= 0 ∨b ̸= 0 ∨c = 0.`
@@ -1813,7 +1833,7 @@ $$
 ### F64. equation-or-identity · PDF p.664 · `high`
 
 $$
-\exists x\exists y\exists u\exists v (xa +∧ ycua = + 1 vc ∧ =xb 0 ∧ + ydub = + 0 vd = 1).
+\exists x\exists y\exists u\exists v (xa +\land ycua = + 1 vc \land =xb 0 \land + ydub = + 0 vd = 1).
 $$
 
 - **原始转写:** `∃x∃y∃u∃v (xa +∧ ycua = + 1 vc ∧ =xb 0 ∧ + ydub = + 0 vd = 1).`
@@ -1822,9 +1842,11 @@ $$
 
 ### F65. matrix · PDF p.664 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{c d}
-$$
+```
 
 - **原始转写:** `c d)`
 - **英文上下文:** of the quantifier-free sentences of Lrng means that their ing that the matrix (a b truth or falsity in any given field depends only on the determinant [III.15] test, we know that, for any field
@@ -1833,7 +1855,7 @@ $$
 ### F66. equation-or-identity · PDF p.664 · `low`
 
 $$
-ad -bc ̸=
+ad -bc \ne
 $$
 
 - **原始转写:** `ad -bc ̸=`
@@ -1853,7 +1875,7 @@ $$
 ### F68. equation-or-identity · PDF p.664 · `high`
 
 $$
-ad -bc ̸= 0.
+ad -bc \ne 0.
 $$
 
 - **原始转写:** `ad -bc ̸= 0.`
@@ -1863,18 +1885,20 @@ $$
 ### F69. equation-or-identity · PDF p.664 · `high`
 
 $$
-p(v_{1}, . . . , v_{n}) = q(v_{1}, . . . , v_{n}), where p and q
+p(v_{1},..., v_{n}) = q(v_{1},..., v_{n}), \text{where} p \text{and} q
 $$
 
-- **原始转写:** `p(v1, . . . , vn) = q(v1, . . . , vn), where p and q`
+- **原始转写:** `p(v1,..., vn) = q(v1,..., vn), where p and q`
 - **英文上下文:** both finite Boolean combinations of formulas of the a wholly obvious fact.) Thus, rather surprisingly, if we wish to prove something about Qalg, we have the option polynomials in n variables with integer coefficients. It
 - **转写说明:** clean mathematical typography
 
 ### F70. equation-or-identity · PDF p.664 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + 1 + \cdot \cdot \cdot + 1 =
-$$
+```
 
 - **原始转写:** `+ 1 + · · · + 1 =`
 - **英文上下文:** regarded as an abbreviation for 1 + 1 + · · · + 1 =
@@ -1882,9 +1906,11 @@ $$
 
 ### F71. mathematical-expression · PDF p.664 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1 + 1 + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `1 + 1 + · · · +`
 - **英文上下文:** 1 + 1 + · · · + 1, with k 1s on the left-hand side and
@@ -1913,7 +1939,7 @@ $$
 ### F74. equation-or-identity · PDF p.665 · `high`
 
 $$
-+ 1 ̸= 0,
++ 1 \ne 0,
 $$
 
 - **原始转写:** `+ 1 ̸= 0,`
@@ -1923,7 +1949,7 @@ $$
 ### F75. equation-or-identity · PDF p.665 · `low`
 
 $$
-1+1+1 ̸=
+1+1+1 \ne
 $$
 
 - **原始转写:** `1+1+1 ̸=`
@@ -1932,9 +1958,11 @@ $$
 
 ### F76. mathematical-expression · PDF p.665 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{p}^{n} to (\mathbb{F}\frac{alg}{p})^{n}
-$$
+```
 
 - **原始转写:** `p)n to (Falgp)n`
 - **英文上下文:** that some φd fails for Falg p. Then there must be an injective polynomial map f from (Falg surjective. Since every finite subset of Falg
@@ -1953,21 +1981,21 @@ $$
 ### F78. mathematical-expression · PDF p.665 · `high`
 
 $$
-\psi (v_{1}, . . . , v_{n})
+\psi (v_{1},..., v_{n})
 $$
 
-- **原始转写:** `ψ(v1, . . . , vn)`
-- **英文上下文:** Let F be a field, let K be a subfield of F, let ψ(v1, . . . , vn)
+- **原始转写:** `ψ(v1,..., vn)`
+- **英文上下文:** Let F be a field, let K be a subfield of F, let ψ(v1,..., vn)
 - **转写说明:** clean mathematical typography
 
 ### F79. mathematical-expression · PDF p.665 · `high`
 
 $$
-\psi (a_{1}, . . . , a_{n})
+\psi (a_{1},..., a_{n})
 $$
 
-- **原始转写:** `ψ(a1, . . . , an)`
-- **英文上下文:** ψ(a1, . . . , an) involves just the elements of K, and is
+- **原始转写:** `ψ(a1,..., an)`
+- **英文上下文:** ψ(a1,..., an) involves just the elements of K, and is
 - **转写说明:** clean mathematical typography
 
 ### F80. mathematical-expression · PDF p.665 · `medium`
@@ -1983,30 +2011,32 @@ $$
 ### F81. mathematical-expression · PDF p.665 · `high`
 
 $$
-K[X_{1}, . . . , X_{n}] and ¯v
+K[X_{1},..., X_{n}] \text{and} ¯v
 $$
 
-- **原始转写:** `K[X1, . . . , Xn] and ¯v`
+- **原始转写:** `K[X1,..., Xn] and ¯v`
 - **英文上下文:** degree of familiarity with the basics of ring theory [III.81]. We shall also write K[X] for the polynomial ring Proposition. Suppose that K is an algebraically closed field, P is a prime ideal in K[X], and g is a polynomial
 - **转写说明:** clean mathematical typography
 
 ### F82. mathematical-expression · PDF p.665 · `low`
 
-$$
-n-tuple (v_{1}, . . . , v_{n}).)
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `n-tuple (v1, . . . , vn).)`
+```text
+n-tuple (v_{1}, . . . , v_{n}).)
+```
+
+- **原始转写:** `n-tuple (v1,..., vn).)`
 - **英文上下文:** degree of familiarity with the basics of ring theory [III.81]. We shall also write K[X] for the polynomial ring Proposition. Suppose that K is an algebraically closed field, P is a prime ideal in K[X], and g is a polynomial
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F83. equation-or-identity · PDF p.665 · `high`
 
 $$
-a = (a_{1}, . . . , a_{n}) in K^{n}
+a = (a_{1},..., a_{n}) in K^{n}
 $$
 
-- **原始转写:** `a = (a1, . . . , an) in Kn`
+- **原始转写:** `a = (a1,..., an) in Kn`
 - **英文上下文:** field, P is a prime ideal in K[X], and g is a polynomial in K[X] that does not belong to P. Then there is some that belongs to P, and such that g(a) ̸= 0. Proof. Let F be the algebraic closure of the fraction field
 - **转写说明:** clean mathematical typography
 
@@ -2023,7 +2053,7 @@ $$
 ### F85. equation-or-identity · PDF p.665 · `high`
 
 $$
-g(a) ̸= 0.
+g(a) \ne 0.
 $$
 
 - **原始转写:** `g(a) ̸= 0.`
@@ -2063,10 +2093,10 @@ $$
 ### F89. equation-or-identity · PDF p.665 · `medium`
 
 $$
-(b_{1}, . . . , b_{n}). Then f(b) = 0 for all f \in P and g(b) ̸= 0.
+(b_{1},..., b_{n}). \text{then} f(b) = 0 \text{for} all f \in P \text{and} g(b) \ne 0.
 $$
 
-- **原始转写:** `(b1, . . . , bn). Then f(b) = 0 for all f ∈P and g(b) ̸= 0.`
+- **原始转写:** `(b1,..., bn). Then f(b) = 0 for all f ∈P and g(b) ̸= 0.`
 - **英文上下文:** of the integral domain K[X]/P. We can view F as an extension field of K with a natural homomorphism η : We would like to find such an element in K. Since ideals in polynomial rings are finitely generated, we can find
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -2083,41 +2113,43 @@ $$
 ### F91. equation-or-identity · PDF p.665 · `high`
 
 $$
-\exists v_{1} \cdot \cdot \cdot \exists v_{n}(f_{1}(v)¯ = \cdot \cdot \cdot = f_{m} (v)¯ = 0 ∧g(v)¯ ̸= 0)
+\exists v_{1} \cdot \cdot \cdot \exists v_{n}(f_{1}(v)¯ = \cdot \cdot \cdot = f_{m} (v)¯ = 0 \land g(v)¯ \ne 0)
 $$
 
 - **原始转写:** `∃v1 · · · ∃vn(f1(v)¯ = · · · = fm(v)¯ = 0 ∧g(v)¯ ̸= 0)`
-- **英文上下文:** in polynomial rings are finitely generated, we can find polynomials f1, . . . , fm that generate P. The sentence is true in F. Thus it is also true in K and we can find a ∈ Knsuch that each f ∈P vanishes at a but g(a) ̸= 0.
+- **英文上下文:** in polynomial rings are finitely generated, we can find polynomials f1,..., fm that generate P. The sentence is true in F. Thus it is also true in K and we can find a ∈ Knsuch that each f ∈P vanishes at a but g(a) ̸= 0.
 - **转写说明:** clean mathematical typography
 
 ### F92. equation-or-identity · PDF p.666 · `low`
 
-$$
-p(v_{1}, . . . , v_{n}) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `p(v1, . . . , vn) =`
-- **英文上下文:** combinations of formulas of the form p(v1, . . . , vn) =
+```text
+p(v_{1}, . . . , v_{n}) =
+```
+
+- **原始转写:** `p(v1,..., vn) =`
+- **英文上下文:** combinations of formulas of the form p(v1,..., vn) =
 - **转写说明:** expression appears truncated
 
 ### F93. mathematical-expression · PDF p.666 · `high`
 
 $$
-q(v_{1}, . . . , v_{n})
+q(v_{1},..., v_{n})
 $$
 
-- **原始转写:** `q(v1, . . . , vn)`
-- **英文上下文:** combinations of formulas of the form p(v1, . . . , vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1, . . . , vn), where, as in the case of Lrng, p and q are
+- **原始转写:** `q(v1,..., vn)`
+- **英文上下文:** combinations of formulas of the form p(v1,..., vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1,..., vn), where, as in the case of Lrng, p and q are
 - **转写说明:** clean mathematical typography
 
 ### F94. inequality · PDF p.666 · `high`
 
 $$
-p(v_{1}, . . . , v_{n}) <
+p(v_{1},..., v_{n}) <
 $$
 
-- **原始转写:** `p(v1, . . . , vn) <`
-- **英文上下文:** combinations of formulas of the form p(v1, . . . , vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1, . . . , vn), where, as in the case of Lrng, p and q are
+- **原始转写:** `p(v1,..., vn) <`
+- **英文上下文:** combinations of formulas of the form p(v1,..., vn) = idea was to come up with a different field, in this case F, where the result was easy to prove, and use logiq(v1,..., vn), where, as in the case of Lrng, p and q are
 - **转写说明:** clean mathematical typography
 
 ### F95. inequality · PDF p.666 · `high`
@@ -2143,7 +2175,7 @@ $$
 ### F97. inequality · PDF p.666 · `high`
 
 $$
-\forall x\forall y (x > 0 ∧y > 0) \to x \cdot y > 0;
+\forall x\forall y (x > 0 \land y > 0) \to x \cdot y > 0;
 $$
 
 - **原始转写:** `∀x∀y (x > 0 ∧y > 0) →x · y > 0;`
@@ -2153,7 +2185,7 @@ $$
 ### F98. inequality · PDF p.666 · `high`
 
 $$
-a < b and p(a) < 0 <
+a < b \text{and} p(a) < 0 <
 $$
 
 - **原始转写:** `a < b and p(a) < 0 <`
@@ -2163,7 +2195,7 @@ $$
 ### F99. inequality · PDF p.666 · `high`
 
 $$
-a < c < b and p(c) = 0.
+a < c < b \text{and} p(c) = 0.
 $$
 
 - **原始转写:** `a < c < b and p(c) = 0.`
@@ -2172,9 +2204,11 @@ $$
 
 ### F100. inequality · PDF p.666 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \forall d_{0} \cdot \cdot \cdot \forall \sumd_{n}\forall d_{i}aa\forall _{i}b< 0 <
-$$
+```
 
 - **原始转写:** `∀d0 · · · ∀ \sumdn∀diaa∀ib< 0 <`
 - **英文上下文:** then ¬φ is true in R, so for the same reason ¬φ has a proof. Therefore, to decide whether φ is true, one can dibi→∃c dici= 0
@@ -2187,7 +2221,7 @@ d_{i}b^{i}\to \exists c d_{i}c^{i} = 0
 $$
 
 - **原始转写:** `dibi→∃cdici= 0`
-- **英文上下文:** \sum diai< 0 < , real closed fields until one proves either φ or ¬φ.
+- **英文上下文:** \sum diai< 0 <, real closed fields until one proves either φ or ¬φ.
 - **转写说明:** clean mathematical typography
 
 ### F102. mathematical-expression · PDF p.666 · `high`
@@ -2233,11 +2267,11 @@ $$
 ### F106. mathematical-expression · PDF p.667 · `high`
 
 $$
-p, q \in K[X_{1}, . . . , X_{n}]
+p, q \in K[X_{1},..., X_{n}]
 $$
 
-- **原始转写:** `p, q ∈K[X1, . . . , Xn]`
-- **英文上下文:** where p, q ∈K[X1, . . . , Xn]. By quantifier elimination,
+- **原始转写:** `p, q ∈K[X1,..., Xn]`
+- **英文上下文:** where p, q ∈K[X1,..., Xn]. By quantifier elimination,
 - **转写说明:** clean mathematical typography
 
 ### F107. mathematical-expression · PDF p.667 · `high`
@@ -2257,7 +2291,7 @@ x \in \mathbb{R}^{n} : \forall ϵ > 0 \exists y \in A
 $$
 
 - **原始转写:** `x ∈Rn: ∀ϵ > 0 ∃y ∈A`
-- **英文上下文:** n \sum (xi -yi)2< ϵ .
+- **英文上下文:** n \sum (xi -yi)2< ϵ.
 - **转写说明:** clean mathematical typography
 
 ### F109. inequality · PDF p.667 · `high`
@@ -2322,9 +2356,11 @@ $$
 
 ### F115. mathematical-expression · PDF p.667 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mathbb{R}^{n} : (x, a) \in X}
-$$
+```
 
 - **原始转写:** `Rn: (x, a) ∈X}`
 - **英文上下文:** Rn: (x, a) ∈X}. Then there are only finitely many
@@ -2342,9 +2378,11 @@ $$
 
 ### F117. equation-or-identity · PDF p.667 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {(x, y, z) : x = \exp(y)^{2} -z^{3} ∧
-$$
+```
 
 - **原始转写:** `{(x, y, z) : x = exp(y)2-z3∧`
 - **英文上下文:** true. We say that Rnis an exponential variety if it is the zero set of a finite system of exponential terms. exp(exp(z)) = y -x} is an exponential variety. Theorem. Every Lexp-definable subset of Rnis of the
@@ -2352,9 +2390,11 @@ $$
 
 ### F118. equation-or-identity · PDF p.667 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (z)) = y -x}
-$$
+```
 
 - **原始转写:** `(z)) = y -x}`
 - **英文上下文:** exp(exp(z)) = y -x} is an exponential variety.
@@ -2373,7 +2413,7 @@ $$
 ### F120. mathematical-expression · PDF p.667 · `high`
 
 $$
-V \subseteq \mathbb{R}^{n + m} .
+V \subseteq \mathbb{R}^{n + m}.
 $$
 
 - **原始转写:** `V ⊆Rn+m.`
@@ -2392,9 +2432,11 @@ $$
 
 ### F122. inequality · PDF p.667 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \in X and f(x) > y > g(x) x \in X}, then {(x, y) :
-$$
+```
 
 - **原始转写:** `x ∈X and f(x) > y > g(x) x ∈X}, then {(x, y) :`
 - **英文上下文:** • If X is a cell in Rnand f and g are continuous definable functions from X to R such that Cells are topologically simple definable sets that play the role of open intervals in R. It is not hard to see
@@ -2412,9 +2454,11 @@ $$
 
 ### F124. inequality · PDF p.667 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X{(x, y) and y > f(x) : x \in X and}. f(x) > y} and {(x, y) : x \in
-$$
+```
 
 - **原始转写:** `X{(x, y) and y > f(x) : x ∈X and}. f(x) > y} and {(x, y) : x ∈`
 - **英文上下文:** • If X is a cell in Rnand f and g are continuous definable functions from X to R such that Cells are topologically simple definable sets that play the role of open intervals in R. It is not hard to see
@@ -2433,17 +2477,17 @@ $$
 ### F126. probability · PDF p.668 · `high`
 
 $$
-\mathbb{Q}(\lambda _{1}, . . . , \lambda _{n}, e^{\lambda 1} , . . . , e^{\lambda n} )
+\mathbb{Q}(\lambda _{1},..., \lambda _{n}, e^{\lambda 1},..., e^{\lambda n} )
 $$
 
-- **原始转写:** `Q(λ1, . . . , λn, eλ1, . . . , eλn)`
+- **原始转写:** `Q(λ1,..., λn, eλ1,..., eλn)`
 - **英文上下文:** bers that are linearly independent over Q. Then the field sets of vertices. The argument above shows that with probability 1 least n.
 - **转写说明:** clean mathematical typography
 
 ### F127. equation-or-identity · PDF p.668 · `high`
 
 $$
-x ̸= y
+x \ne y
 $$
 
 - **原始转写:** `x ̸= y`
@@ -2472,9 +2516,11 @@ $$
 
 ### F130. mathematical-expression · PDF p.668 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Phi _{0 , 1} .)
-$$
+```
 
 - **原始转写:** `Φ0,1.)`
 - **英文上下文:** we use here are Φ1,0 and Φ0,1.)
@@ -2482,9 +2528,11 @@ $$
 
 ### F131. equation-or-identity · PDF p.668 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = L(∼)
-$$
+```
 
 - **原始转写:** `= L(∼)`
 - **英文上下文:** retic way. Let Lg = L(∼), where “∼” is a binary relation
@@ -2513,7 +2561,7 @@ $$
 ### F134. equation-or-identity · PDF p.668 · `high`
 
 $$
-x_{i} ̸= y_{j} \to \exists z
+x_{i} \ne y_{j} \to \exists z
 $$
 
 - **原始转写:** `xi ̸= yj →∃z`
@@ -2527,7 +2575,7 @@ $$
 $$
 
 - **原始转写:** `¬(yi ∼z)`
-- **英文上下文:** xi ̸= yj →∃z xi ∼z . ∧
+- **英文上下文:** xi ̸= yj →∃z xi ∼z. ∧
 - **转写说明:** clean mathematical typography
 
 ### F136. equation-or-identity · PDF p.668 · `high`
@@ -2553,11 +2601,11 @@ $$
 ### F138. probability · PDF p.669 · `medium`
 
 $$
-{1, 2, . . . , N}
+{1, 2,..., N}
 $$
 
-- **原始转写:** `{1, 2, . . . , N}`
-- **英文上下文:** tices {1, 2, . . . , N}. We consider the probability measure
+- **原始转写:** `{1, 2,..., N}`
+- **英文上下文:** tices {1, 2,..., N}. We consider the probability measure
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F139. probability · PDF p.669 · `high`
@@ -2582,9 +2630,11 @@ $$
 
 ### F141. inequality · PDF p.669 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Phi _{n,m} with n, m \le M.
-$$
+```
 
 - **原始转写:** `Φn,m with n, m ⩽M.`
 - **英文上下文:** if N is sufficiently large, then with very high probability a random graph on N vertices satisfies all the axioms This observation allows us to use the theory T to get a good understanding of the asymptotic properties of
@@ -2607,31 +2657,31 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is an important difference between the two formulas: the variables x , y , and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free .
+> There is an important difference between the two formulas: the variables x, y, and z that occur in the first formula are all bound variables, which means that they are all attached to quantifiers, whereas in the second formula, only the variable x is bound, while the variables y and z are free.
 
 ### T2. 公式性陈述 · PDF p.658-670 · `medium`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z .
+> This means that the first formula expresses a statement about some mathematical structure, while the second is a statement about not just a structure but also the particular elements y and z.
 
 ### T3. 公式性陈述 · PDF p.658-670 · `medium`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another important way to modify a formula is quantification: if φ(x) is a formula involving a free variable x , then ∀ xφ(x) and ∃ xφ(x) are both formulas.
+> Another important way to modify a formula is quantification: if φ(x) is a formula involving a free variable x, then ∀ xφ(x) and ∃ xφ(x) are both formulas.
 
 ### T4. 公式性陈述 · PDF p.658-670 · `medium`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here we have two quantifiers, two bound variables x and y , and the equals sign, but the rest of the formula involves extraneous elements such as “ + ”, “ · ”, and “exp”.
+> Here we have two quantifiers, two bound variables x and y, and the equals sign, but the rest of the formula involves extraneous elements such as “ + ”, “ · ”, and “exp”.
 
 ### T5. 公式性陈述 · PDF p.658-670 · `medium`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Formula (iv) is different because x is a free variable: thus, it expresses a property of x .
+> Formula (iv) is different because x is a free variable: thus, it expresses a property of x.
 
 ### T6. 公式性陈述 · PDF p.658-670 · `medium`
 
@@ -2643,19 +2693,19 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If φ is a formula with free variables x 1 , . . . , x n , and a 1 , . . . , a n are real numbers, then we write R exp φ(a 1 , . . . , a n ) if the formula φ is true for the particular sequence (a 1 , . . . , a n ) .
+> If φ is a formula with free variables x 1,..., x n, and a 1,..., a n are real numbers, then we write R exp φ(a 1,..., a n) if the formula φ is true for the particular sequence (a 1,..., a n).
 
 ### T8. 公式性陈述 · PDF p.658-670 · `medium`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We think of the formula as defining the set { (a 1 , . . . , a n ) ∈ R n : R exp 2 φ(a 1 , . . . , a n ) } , that is, the set of all sequences (a 1 , . . . , a n ) for which the formula is true when you set x i to equal a i for every i .
+> We think of the formula as defining the set {(a 1,..., a n) ∈ R n : R exp 2 φ(a 1,..., a n)}, that is, the set of all sequences (a 1,..., a n) for which the formula is true when you set x i to equal a i for every i.
 
 ### T9. 公式性陈述 · PDF p.658-670 · `medium`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the formula ∃ z (x = z 2 + 1 ∧ y = z · exp ( exp (z))) defines the parametrized curve t 2 + 1 , t e e t , /+ : t ∈ R .
+> For example, the formula ∃ z (x = z 2 + 1 ∧ y = z · exp (exp (z))) defines the parametrized curve t 2 + 1, t e e t, /+ : t ∈ R.
 
 ### T10. 定理 · PDF p.658-670 · `high`
 
@@ -2679,19 +2729,19 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This rules out a “second-order” formula such as ∀ S ⊆ R ( if S is bounded above , then S has a least upper bound ), which would express the completeness of R by quantifying over all subsets S of R .
+> This rules out a “second-order” formula such as ∀ S ⊆ R (if S is bounded above, then S has a least upper bound), which would express the completeness of R by quantifying over all subsets S of R.
 
 ### T14. 公式性陈述 · PDF p.658-670 · `medium`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Suppose also that φ is a formula of L .
+> Suppose also that φ is a formula of L.
 
 ### T15. 公理 · PDF p.658-670 · `high`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A proof of φ from T is a finite sequence of L -formulas ψ 1 , . . . , ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T , or a formula that follows from the previous formulas ψ 1 , . . . , ψ i - 1 by means of simple logical rules; (ii) ψ m = φ .
+> A proof of φ from T is a finite sequence of L -formulas ψ 1,..., ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T, or a formula that follows from the previous formulas ψ 1,..., ψ i - 1 by means of simple logical rules; (ii) ψ m = φ.
 
 ### T16. 定理 · PDF p.658-670 · `high`
 
@@ -2703,19 +2753,19 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (In the case of T grp this algorithm is particularly simple, but some theories might have infinitely many sentences.) We could write a computer program which, given a formula φ as its input, would systematically generate all possible proofs σ from T and check to see whether σ was a proof of φ .
+> (In the case of T grp this algorithm is particularly simple, but some theories might have infinitely many sentences.) We could write a computer program which, given a formula φ as its input, would systematically generate all possible proofs σ from T and check to see whether σ was a proof of φ.
 
 ### T18. 定理 · PDF p.658-670 · `high`
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Such a program would have to be cleverer than the one that just checks all possible proofs σ , and unfortunately such a program does not have to exist: as gödel [VI.92] proved in his famous incompleteness theorem [V.15], many important theories are undecidable.
+> Such a program would have to be cleverer than the one that just checks all possible proofs σ, and unfortunately such a program does not have to exist: as gödel [VI.92] proved in his famous incompleteness theorem [V.15], many important theories are undecidable.
 
 ### T19. 定理 · PDF p.658-670 · `high`
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure ( N , + , · , 0 , 1 ) .
+> Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure (N, +, ·, 0, 1).
 
 ### T20. 定理 · PDF p.658-670 · `high`
 
@@ -2733,13 +2783,13 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The reason is that the obvious statement that expresses the principle of mathematical induction, namely ∀ A ( 0 ∈ A ∧∀ x x ∈ A → x + 1 ∈ A) →∀ x x ∈ A, is not a first-order sentence, because the quantifier is applied to all subsets A of N .
+> The reason is that the obvious statement that expresses the principle of mathematical induction, namely ∀ A (0 ∈ A ∧∀ x x ∈ A → x + 1 ∈ A) →∀ x x ∈ A, is not a first-order sentence, because the quantifier is applied to all subsets A of N.
 
 ### T23. 公理 · PDF p.658-670 · `high`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (It is also not a sentence in L rng since it uses the symbol “ ∈ ”, but this is a less fundamental problem.) To get around this difficulty, one has a separate axiom of induction for each formula φ .
+> (It is also not a sentence in L rng since it uses the symbol “ ∈ ”, but this is a less fundamental problem.) To get around this difficulty, one has a separate axiom of induction for each formula φ.
 
 ### T24. 定理 · PDF p.658-670 · `high`
 
@@ -2751,7 +2801,7 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Therefore, if the theorem is false, then PA must prove either ψ or ¬ ψ .
+> Therefore, if the theorem is false, then PA must prove either ψ or ¬ ψ.
 
 ### T26. 定理 · PDF p.658-670 · `high`
 
@@ -2763,13 +2813,13 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But the completeness theorem then tells us that T ⊢ φ for every φ .
+> But the completeness theorem then tells us that T ⊢ φ for every φ.
 
 ### T28. 定理 · PDF p.658-670 · `high`
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This way of reformulating the completeness theorem has the following simple consequence, called the compactness theorem , which turns out to be surprisingly important, as we shall see.
+> This way of reformulating the completeness theorem has the following simple consequence, called the compactness theorem, which turns out to be surprisingly important, as we shall see.
 
 ### T29. 定理 · PDF p.658-670 · `high`
 
@@ -2781,7 +2831,7 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since we can model every finite subset Δ of T , the compactness theorem tells us that we can model T itself.
+> Since we can model every finite subset Δ of T, the compactness theorem tells us that we can model T itself.
 
 ### T31. 定理 · PDF p.658-670 · `high`
 
@@ -2799,7 +2849,7 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> ( the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.) Proposition.
+> (the fundamental theorem of algebra [V.13] is the assertion that C is an algebraically closed field.) Proposition.
 
 ### T34. 理论陈述 · PDF p.658-670 · `medium`
 
@@ -2811,7 +2861,7 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For each k write down a formula φ k that asserts that there are no polynomials G 1 , . . . , G m with degree at F i G i .
+> For each k write down a formula φ k that asserts that there are no polynomials G 1,..., G m with degree at F i G i.
 
 ### T36. 理论陈述 · PDF p.658-670 · `medium`
 
@@ -2859,7 +2909,7 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, let φ(a, b, c) be the formula ∃ x ax 2 + bx + c = 0 .
+> For example, let φ(a, b, c) be the formula ∃ x ax 2 + bx + c = 0.
 
 ### T44. 公式性陈述 · PDF p.658-670 · `medium`
 
@@ -2871,13 +2921,13 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For a second example, let φ(a, b, c, d) be the formula ∃ x ∃ y ∃ u ∃ v (xa + yc = 1 ∧ xb + yd = 0 ∧ ua + vc = 0 ∧ ub + vd = 1 ).
+> For a second example, let φ(a, b, c, d) be the formula ∃ x ∃ y ∃ u ∃ v (xa + yc = 1 ∧ xb + yd = 0 ∧ ua + vc = 0 ∧ ub + vd = 1).
 
 ### T46. 公式性陈述 · PDF p.658-670 · `medium`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The formula φ(a, b, c, d) is the obvious way of asserting that the matrix ( a b c d ) is invertible.
+> The formula φ(a, b, c, d) is the obvious way of asserting that the matrix (a b c d) is invertible.
 
 ### T47. 公式性陈述 · PDF p.658-670 · `medium`
 
@@ -2907,13 +2957,13 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Tarski’s theorem tells us that there is a quantifier-free sentence ψ that is equivalent to φ in all algebraically closed fields of characteristic p .
+> Tarski’s theorem tells us that there is a quantifier-free sentence ψ that is equivalent to φ in all algebraically closed fields of characteristic p.
 
 ### T52. 定理 · PDF p.658-670 · `high`
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg .
+> A consequence of this theorem is that an L rng -sentence φ is true of the complex numbers if and only if it is true of the algebraic numbers Q alg.
 
 ### T53. 定理 · PDF p.658-670 · `high`
 
@@ -2931,7 +2981,7 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If p is some prime bigger than m , then this proof shows that φ holds in algebraically closed fields of characteristic p , since all the sentences we used are true in such fields.
+> If p is some prime bigger than m, then this proof shows that φ holds in algebraically closed fields of characteristic p, since all the sentences we used are true in such fields.
 
 ### T56. 理论陈述 · PDF p.658-670 · `medium`
 
@@ -2949,13 +2999,13 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The first step is a routine exercise: one shows that for each positive integer d there is a sentence φ d in L rng that expresses the fact that every injective polynomial map from F n to F n , with the n polynomials all of degree at most d , is surjective.
+> The first step is a routine exercise: one shows that for each positive integer d there is a sentence φ d in L rng that expresses the fact that every injective polynomial map from F n to F n, with the n polynomials all of degree at most d, is surjective.
 
 ### T59. 定理 · PDF p.658-670 · `high`
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The equivalences in the previous theorem imply that it is enough to prove that the sentences φ d are true when F is the field F alg p , the algebraic closure of the IV.
+> The equivalences in the previous theorem imply that it is enough to prove that the sentences φ d are true when F is the field F alg p, the algebraic closure of the IV.
 
 ### T60. 理论陈述 · PDF p.658-670 · `medium`
 
@@ -2967,13 +3017,13 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let F be a field, let K be a subfield of F , let ψ(v 1 , . . . , v n ) be a quantifier-free formula, and let a 1 , . . . , a n be elements of K .
+> Let F be a field, let K be a subfield of F, let ψ(v 1,..., v n) be a quantifier-free formula, and let a 1,..., a n be elements of K.
 
 ### T62. 理论陈述 · PDF p.658-670 · `medium`
 
 **中文导读：** 这是“逻辑与模型论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We shall also write K[ X ] for the polynomial ring K[X 1 , . . . , X n ] and ¯ v for the n -tuple (v 1 , . . . , v n ) .) Proposition.
+> We shall also write K[X] for the polynomial ring K[X 1,..., X n] and ¯ v for the n -tuple (v 1,..., v n).) Proposition.
 
 ### T63. 公式性陈述 · PDF p.658-670 · `medium`
 
@@ -2991,7 +3041,7 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Some of the properties of R that we can formalize in L or include: (i) the axioms for ordered fields, such as the sentence ∀ x ∀ y (x > 0 ∧ y > 0 ) → x · y > 0; (ii) the intermediate-value property for polynomials, which states that if p(x) is a polynomial and there exist a and b such that a < b and p(a) < 0 < p(b) , then there exists a real number c such that a < c < b and p(c) = 0.
+> Some of the properties of R that we can formalize in L or include: (i) the axioms for ordered fields, such as the sentence ∀ x ∀ y (x > 0 ∧ y > 0) → x · y > 0; (ii) the intermediate-value property for polynomials, which states that if p(x) is a polynomial and there exist a and b such that a < b and p(a) < 0 < p(b), then there exists a real number c such that a < c < b and p(c) = 0.
 
 ### T66. 定理 · PDF p.658-670 · `high`
 
@@ -3021,13 +3071,13 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的推论。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, if φ is true in R , then by the corollary above, it is true in every real closed field, so it has a proof.
+> Indeed, if φ is true in R, then by the corollary above, it is true in every real closed field, so it has a proof.
 
 ### T71. 公式性陈述 · PDF p.658-670 · `medium`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A subset X of M is called definable , with respect to some language L that describes M , if there is an L -formula φ with a free variable x such that X = { x ∈ M : φ(x) } .
+> A subset X of M is called definable, with respect to some language L that describes M, if there is an L -formula φ with a free variable x such that X = {x ∈ M : φ(x)}.
 
 ### T72. 定理 · PDF p.658-670 · `high`
 
@@ -3057,7 +3107,7 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The argument above shows that with probability 1 the random graphs we constructed are models of T .
+> The argument above shows that with probability 1 the random graphs we constructed are models of T.
 
 ### T77. 定理 · PDF p.658-670 · `high`
 
@@ -3069,7 +3119,7 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To prove this, one first applies a slight strengthening of the compactness theorem, which allows one to conclude that if the result is false then there are countable models G 1 and G 2 of T such that φ is true in G 1 and ¬ φ is true in G 2 .
+> To prove this, one first applies a slight strengthening of the compactness theorem, which allows one to conclude that if the result is false then there are countable models G 1 and G 2 of T such that φ is true in G 1 and ¬ φ is true in G 2.
 
 ### T79. 定理 · PDF p.658-670 · `high`
 
@@ -3081,37 +3131,37 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By the completeness theorem, one or other of the statements has a proof, so we will eventually find either a proof of φ or a proof of ¬ φ .
+> By the completeness theorem, one or other of the statements has a proof, so we will eventually find either a proof of φ or a proof of ¬ φ.
 
 ### T81. 公理 · PDF p.658-670 · `high`
 
 **中文导读：** 这是“逻辑与模型论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An easy variant of the argument for infinite graphs shows that for each extension axiom Φ n,m , the probability p N (Φ n,m ) tends to 1.
+> An easy variant of the argument for infinite graphs shows that for each extension axiom Φ n,m, the probability p N (Φ n,m) tends to 1.
 
 ### T82. 理论陈述 · PDF p.658-670 · `high`
 
 **中文导读：** 这是“逻辑与模型论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The following result is called a zeroone law .
+> The following result is called a zeroone law.
 
 ### T83. 定理 · PDF p.658-670 · `high`
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the first case, by the completeness theorem there must be a proof of φ from T .
+> In the first case, by the completeness theorem there must be a proof of φ from T.
 
 ### T84. 理论陈述 · PDF p.658-670 · `medium`
 
 **中文导读：** 这是“逻辑与模型论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The same argument holds if ¬ φ is true in every model of T and shows that p N ( ¬ φ) tends to 1, which implies that p N (φ) tends to 0.
+> The same argument holds if ¬ φ is true in every model of T and shows that p N (¬ φ) tends to 1, which implies that p N (φ) tends to 0.
 
 ### T85. 定理 · PDF p.658-670 · `high`
 
 **中文导读：** 这是“逻辑与模型论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Combining this simple observation with the theorem we can deduce that the property “contains at least as many edges as nonedges” cannot be expressed by a first-order formula in L g .
+> Combining this simple observation with the theorem we can deduce that the property “contains at least as many edges as nonedges” cannot be expressed by a first-order formula in L g.
 
 ### T86. 猜想 · PDF p.658-670 · `high`
 
@@ -3123,7 +3173,7 @@ $$
 
 **中文导读：** 这是“逻辑与模型论”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture .
+> Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture.
 
 
 ## 数学概念清单

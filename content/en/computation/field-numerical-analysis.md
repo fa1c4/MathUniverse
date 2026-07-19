@@ -18,28 +18,21 @@ intuition: ''
 objects:
 - Lloyd N. Trefethen
 - algorithms
-- Math-
-- ematics of Computation
-- Numerische Mathe-
-- matik
+- Mathematics of Computation
+- Numerische Mathematik
 - approximation theory
 - floating-point arithmetic
 - IEEE arithmetic
 - machine epsilon
 - numerical instability
-- Gaussian elimi-
-- nation
-- lower-triangular upper-
-- triangularization
+- Gaussian elimination
+- lower-triangular upper triangularization
 - QR factorization
-- Gram-Schmidt orthog-
-- onalization
-- piv-
-- triangular
+- Gram-Schmidt orthogonalization
+- pivtriangular
 - oting
 - orthogonalization
-- orthogonal tri-
-- angularization
+- orthogonal tri angularization
 - eigenvalue decomposition
 - QR algorithm
 - cubically
@@ -71,28 +64,21 @@ keywords:
 - Computation, Algorithms & Numerics
 - Lloyd N. Trefethen
 - algorithms
-- Math-
-- ematics of Computation
-- Numerische Mathe-
-- matik
+- Mathematics of Computation
+- Numerische Mathematik
 - approximation theory
 - floating-point arithmetic
 - IEEE arithmetic
 - machine epsilon
 - numerical instability
-- Gaussian elimi-
-- nation
-- lower-triangular upper-
-- triangularization
+- Gaussian elimination
+- lower-triangular upper triangularization
 - QR factorization
-- Gram-Schmidt orthog-
-- onalization
-- piv-
-- triangular
+- Gram-Schmidt orthogonalization
+- pivtriangular
 - oting
 - orthogonalization
-- orthogonal tri-
-- angularization
+- orthogonal tri angularization
 - eigenvalue decomposition
 - QR algorithm
 - cubically
@@ -102,16 +88,13 @@ keywords:
 - Krylov subspace iterations
 - quadrature
 - Krylov subspace
-- Newton-
-- Cotes formulas
+- Newton-Cotes formulas
 - Runge
 - phenomenon
 - Gauss quadrature
 - Clenshaw-Curtis quadrature
-- precon-
-- ditioning
-- Adams formu-
-- las
+- preconditioning
+- Adams formulas
 - multistep methods
 - convergence
 - error
@@ -122,14 +105,10 @@ keywords:
 - fundamental theorem
 - of numerical analysis
 - Consistency
-- Sta-
-- bility
-- Conver-
-- gence
-- com-
-- putational fluid dynamics
-- Lax-
-- Wendroffformula
+- Stability
+- Convergence
+- computational fluid dynamics
+- Lax-Wendroffformula
 - Lax equivalence theorem
 - implicit formulas
 - Newton’s method
@@ -140,22 +119,18 @@ keywords:
 - KKT conditions
 - line searches
 - trust regions
-- quasi-Newton meth-
-- ods
-- BFGS for-
-- mula
+- quasi-Newton methods
+- BFGS formula
 - objective function
 - feasible region
-- automatic differen-
-- tiation
+- automatic differentiation
 - vertex
 - adaptive algorithms
 - interval arithmetic
 - Acta Numerica
 - Numerical Optimization
 - Approximation Theory and Methods
-- Difference Meth-
-- ods for Initial-Value Problems
+- Difference Methods for Initial-Value Problems
 - The Finite Element Method for Elliptic
 - Problems
 - Matrix Computations
@@ -607,7 +582,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Numerical Analysis：complete mathematical theory card
+# Numerical Analysis: complete mathematical theory card
 
 > 中文: **数值分析**
 
@@ -642,14 +617,14 @@ An IEEE (double precision) real number consists of a 64-bit word divided into 53
 - **Chinese term:** machine epsilon
 - **Evidence:** PDF p.627-638; confidence `medium`
 
-Here ε is a very small quantity, no greater in absolute value than a number known as machine epsilon , denoted by ε mach , that measures the accuracy of the computer.
+Here ε is a very small quantity, no greater in absolute value than a number known as machine epsilon, denoted by ε mach, that measures the accuracy of the computer.
 
 ### D4. Newton’s method
 
 - **Chinese term:** 牛顿法
 - **Evidence:** PDF p.627-638; confidence `medium`
 
-Newton’s method then takes the matrix form x (k + 1 ) = x (k) - (J(x (k) )) - 1 F(x (k) ), which in practice means that to get x (k + 1 ) from x (k) , we solve a linear system of equations: J(x (k) )(x (k + 1 ) - x (k) ) = - F(x (k) ).
+Newton’s method then takes the matrix form x (k + 1) = x (k) - (J(x (k))) - 1 F(x (k)), which in practice means that to get x (k + 1) from x (k), we solve a linear system of equations: J(x (k))(x (k + 1) - x (k)) = - F(x (k)).
 
 ### D5. vertex
 
@@ -661,7 +636,7 @@ Newton’s method then takes the matrix form x (k + 1 ) = x (k) - (J(x (k) )) - 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.627 · `high`
 
@@ -696,7 +671,7 @@ $$
 ### F4. mathematical-expression · PDF p.629 · `high`
 
 $$
-\approx ^{\pm 2 10}10^{\pm 308} ,
+\approx ^{\pm 2 10}10^{\pm 308},
 $$
 
 - **Source transcription:** `±210≈10±308,`
@@ -735,9 +710,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.629 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2^{- 53} \approx 1.1 \times
-$$
+```
 
 - **Source transcription:** `= 2-53≈1.1 ×`
 - **Context:** computer. In the IEEE system, εmach = 2-53≈1.1 ×
@@ -746,7 +723,7 @@ $$
 ### F9. mathematical-expression · PDF p.629 · `high`
 
 $$
-10^{- 16} .
+10^{- 16}.
 $$
 
 - **Source transcription:** `10-16.`
@@ -795,9 +772,11 @@ $$
 
 ### F14. matrix · PDF p.630 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 MA = U with M = M_{k} \cdot \cdot \cdot M_{2}M_{1}
-$$
+```
 
 - **Source transcription:** `MA = U with M = Mk · · · M2M1`
 - **Context:** If k steps convert A to an upper-triangular matrix U, ces, Gaussian elimination is still unstable, even with ancy represents an embarrassing gap at the heart of A = LU.
@@ -806,7 +785,7 @@ $$
 ### F15. matrix · PDF p.630 · `high`
 
 $$
-L = M^{- 1} ,
+L = M^{- 1},
 $$
 
 - **Source transcription:** `L = M-1,`
@@ -886,7 +865,7 @@ $$
 ### F23. equation-or-identity · PDF p.631 · `high`
 
 $$
-A = XDX^{- 1} ,
+A = XDX^{- 1},
 $$
 
 - **Source transcription:** `A = XDX-1,`
@@ -906,7 +885,7 @@ $$
 ### F25. matrix · PDF p.631 · `high`
 
 $$
-A = U\Sigma V^{\ast} ,
+A = U\Sigma V^{\ast},
 $$
 
 - **Source transcription:** `A = UΣV∗,`
@@ -986,7 +965,7 @@ $$
 ### F33. matrix · PDF p.632 · `high`
 
 $$
-Ax = b if A
+Ax = b \text{if} A
 $$
 
 - **Source transcription:** `Ax = b if A`
@@ -1006,7 +985,7 @@ $$
 ### F35. equation-or-identity · PDF p.632 · `high`
 
 $$
-Ax = \lambda x if A
+Ax = \lambda x \text{if} A
 $$
 
 - **Source transcription:** `Ax = λx if A`
@@ -1016,18 +995,20 @@ $$
 ### F36. equation-or-identity · PDF p.632 · `high`
 
 $$
-K_{k}(A, q) = span(q, Aq, . . . , A^{k - 1} q)
+K_{k}(A, q) = span(q, Aq,..., A^{k - 1} q)
 $$
 
-- **Source transcription:** `Kk(A, q) = span(q, Aq, . . . , Ak-1q)`
+- **Source transcription:** `Kk(A, q) = span(q, Aq,..., Ak-1q)`
 - **Context:** The magical choice of Kk is a Krylov subspace newton [VI.14], and even to archimedes [VI.3]. The classic quadrature formulas are derived from the idea of interpolating data at n + 1 points by a polynomial
 - **Transcription note:** clean mathematical typography
 
 ### F37. inequality · PDF p.632 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le j \le n
-$$
+```
 
 - **Source transcription:** `⩽j ⩽n`
 - **Context:** polation points become cos(jπ/n), 0 ⩽j ⩽n. This
@@ -1106,7 +1087,7 @@ $$
 ### F45. equation-or-identity · PDF p.633 · `high`
 
 $$
-v^{n + 1} = v^{n} + \Delta tf^{n} .
+v^{n + 1} = v^{n} + \Delta tf^{n}.
 $$
 
 - **Source transcription:** `vn+1= vn+ Δtfn.`
@@ -1215,9 +1196,11 @@ $$
 
 ### F56. equation-or-identity · PDF p.633 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b = \Delta tf (t_{n} +^{1}
-$$
+```
 
 - **Source transcription:** `b = Δtf (tn +1`
 - **Context:** a = Δtf (tn, vn), 2Δt, vn + 1 2a),
@@ -1225,9 +1208,11 @@ $$
 
 ### F57. mathematical-expression · PDF p.633 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta _{2}t, v^{n} +\frac{2}{1}a),
-$$
+```
 
 - **Source transcription:** `2Δt, vn + 12a),`
 - **Context:** 2Δt, vn + 1 b = Δtf (tn +1 c = Δtf (tn +1 2b),
@@ -1235,9 +1220,11 @@ $$
 
 ### F58. equation-or-identity · PDF p.633 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c = \Delta tf (t_{n} +^{1}
-$$
+```
 
 - **Source transcription:** `c = Δtf (tn +1`
 - **Context:** 2a), 2Δt, vn + 1 2b), d = Δtf (tn + Δt, vn+ c),
@@ -1245,9 +1232,11 @@ $$
 
 ### F59. mathematical-expression · PDF p.633 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b),_{2}
-$$
+```
 
 - **Source transcription:** `2b),`
 - **Context:** 2Δt, vn + 1 c = Δtf (tn +1 d = Δtf (tn + Δt, vn+ c), vn+1= vn+1
@@ -1315,9 +1304,11 @@ $$
 
 ### F66. mathematical-expression · PDF p.634 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{j - 1}+ 1
-$$
+```
 
 - **Source transcription:** `j-1)+ 1`
 - **Context:** tion is obtained by solving a variational form of the j+ 1 vn+1 = vn
@@ -1325,9 +1316,11 @@ $$
 
 ### F67. equation-or-identity · PDF p.634 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v^{n + 1} = v_{2}^{n} \lambda (v\frac{n}{j}_{+ 1} -v_{2}^{n} \lambda ^{2}(v\frac{n}{j}_{+ 1} -2v\frac{n}{j}+v\frac{n}{j}_{- 1} ),
-$$
+```
 
 - **Source transcription:** `vn+1= vn2λ(vjn+1-vn2λ2(vjn+1-2vjn+vjn-1),`
 - **Context:** j+ 1 j-1)+ 1 j PDE within the corresponding finite-dimensional sub-
@@ -1345,9 +1338,11 @@ $$
 
 ### F69. mathematical-expression · PDF p.634 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta x, \Delta t \to
-$$
+```
 
 - **Source transcription:** `Δx, Δt →`
 - **Context:** rect solution as Δx, Δt →0 (ignoring rounding errors).
@@ -1366,7 +1361,7 @@ $$
 ### F71. definition · PDF p.635 · `high`
 
 $$
-F^{′}(x^{(k)} )
+F^{\\text{prime}}(x^{(k)} )
 $$
 
 - **Source transcription:** `F′(x(k))`
@@ -1375,9 +1370,11 @@ $$
 
 ### F72. mathematical-expression · PDF p.635 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{(k + 1 )} :
-$$
+```
 
 - **Source transcription:** `x(k+1):`
 - **Context:** derive a better estimate x(k+1):
@@ -1386,7 +1383,7 @@ $$
 ### F73. definition · PDF p.635 · `high`
 
 $$
-x^{(k + 1 )} = x^{(k)} -F(x^{(k)} )/F^{′}(x^{(k)} ).
+x^{(k + 1 )} = x^{(k)} -F(x^{(k)} )/F^{\\text{prime}}(x^{(k)} ).
 $$
 
 - **Source transcription:** `x(k+1)= x(k)-F(x(k))/F′(x(k)).`
@@ -1446,7 +1443,7 @@ $$
 ### F79. mathematical-expression · PDF p.635 · `high`
 
 $$
-x^{(k)} ,
+x^{(k)},
 $$
 
 - **Source transcription:** `x(k),`
@@ -1525,9 +1522,11 @@ $$
 
 ### F87. matrix · PDF p.635 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H_{ij} (x^{(k)} ) =
-$$
+```
 
 - **Source transcription:** `Hij(x(k)) =`
 - **Context:** Jacobian matrix known as the Hessian of f, with entries ∂2f (x(k)), 1 ⩽i, j ⩽n,
@@ -1555,9 +1554,11 @@ $$
 
 ### F90. inequality · PDF p.636 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c_{j}(x) =
-$$
+```
 
 - **Source transcription:** `cj(x) =`
 - **Context:** ity constraints cj(x) = 0 and inequality constraints
@@ -1614,11 +1615,11 @@ Did the computer use an explicit formula?
 
 ### T5. Theory statement · PDF p.627-638 · `medium`
 
-Here are three more examples of problems that can be solved in principle by a finite sequence of elementary operations, like finding the roots of p .
+Here are three more examples of problems that can be solved in principle by a finite sequence of elementary operations, like finding the roots of p.
 
 ### T6. Formula / identity · PDF p.627-638 · `medium`
 
-This operation can be interpreted as the multiplication of A on the left by the lower-triangular matrix M 1 consisting of the identity with the additional nonzero entry m 21 = - α .
+This operation can be interpreted as the multiplication of A on the left by the lower-triangular matrix M 1 consisting of the identity with the additional nonzero entry m 21 = - α.
 
 ### T7. Formula / identity · PDF p.627-638 · `medium`
 
@@ -1626,11 +1627,11 @@ The matrix factorization corresponding to Gaussian elimination with pivoting is 
 
 ### T8. Theorem · PDF p.627-638 · `high`
 
-Experiments suggest that the fraction of matrices (for example, among random matrices with independent normally distributed entries) for which Gaussian elimination amplifies rounding errors by a factor greater than ρn 1 / 2 is in a certain sense exponentially small as a function of ρ as ρ →∞ , where n is the dimension, but a theorem to this effect has never been proved.
+Experiments suggest that the fraction of matrices (for example, among random matrices with independent normally distributed entries) for which Gaussian elimination amplifies rounding errors by a factor greater than ρn 1 / 2 is in a certain sense exponentially small as a function of ρ as ρ →∞, where n is the dimension, but a theorem to this effect has never been proved.
 
 ### T9. Formula / identity · PDF p.627-638 · `medium`
 
-One can interpret this formula as a matrix expression of the familiar idea of Gram-Schmidt orthogonalization , in which the columns q 1 , q 2 , . . . of Q are determined one after another.
+One can interpret this formula as a matrix expression of the familiar idea of Gram-Schmidt orthogonalization, in which the columns q 1, q 2,... of Q are determined one after another.
 
 ### T10. Formula / identity · PDF p.627-638 · `medium`
 
@@ -1642,7 +1643,7 @@ The QR algorithm is therefore necessarily an iterative one, involving a sequence
 
 ### T12. Formula / identity · PDF p.627-638 · `medium`
 
-(The superscript here is just a superscript, not a power.) The simplest such approximate formula, going back to euler [VI.19], is v n + 1 = v n + Δ tf(t n , v n ), or, using the abbreviation f n = f(t n , v n ) , v n + 1 = v n + Δ tf n .
+(The superscript here is just a superscript, not a power.) The simplest such approximate formula, going back to euler [VI.19], is v n + 1 = v n + Δ tf(t n, v n), or, using the abbreviation f n = f(t n, v n), v n + 1 = v n + Δ tf n.
 
 ### T13. Formula / identity · PDF p.627-638 · `medium`
 
@@ -1650,19 +1651,19 @@ The Adams formulas are higher-order generalizations of Euler’s formula that ar
 
 ### T14. Formula / identity · PDF p.627-638 · `medium`
 
-For example, the fourth-order Adams-Bashforth formula is v n + 1 = v n + 1 24 Δ t( 55 f n - 59 f n - 1 + 37 f n - 2 - 9 f n - 3 ).
+For example, the fourth-order Adams-Bashforth formula is v n + 1 = v n + 1 24 Δ t(55 f n - 59 f n - 1 + 37 f n - 2 - 9 f n - 3).
 
 ### T15. Formula / identity · PDF p.627-638 · `medium`
 
-The formula above is of fourth order in the sense that it will normally converge at the rate O(( Δ t) 4 ) .
+The formula above is of fourth order in the sense that it will normally converge at the rate O((Δ t) 4).
 
 ### T16. Formula / identity · PDF p.627-638 · `medium`
 
-For example, for any s , it is a trivial matter to derive the coefficients of the s -step Adams-Bashforth formula, which has order of accuracy p = s .
+For example, for any s, it is a trivial matter to derive the coefficients of the s -step Adams-Bashforth formula, which has order of accuracy p = s.
 
 ### T17. Theorem · PDF p.627-638 · `high`
 
-This landmark paper introduced what might be called the fundamental theorem of numerical analysis : consistency + stability = convergence .
+This landmark paper introduced what might be called the fundamental theorem of numerical analysis : consistency + stability = convergence.
 
 ### T18. Formula / identity · PDF p.627-638 · `medium`
 
@@ -1670,7 +1671,7 @@ Consistency is the property that the discrete formula has locally positive order
 
 ### T19. Theorem · PDF p.627-638 · `high`
 
-A theory soon appeared that gave rigor to this observation: the Lax equivalence theorem , published by Lax and Richtmyer in 1956, the same year as Dahlquist’s paper.
+A theory soon appeared that gave rigor to this observation: the Lax equivalence theorem, published by Lax and Richtmyer in 1956, the same year as Dahlquist’s paper.
 
 ### T20. Theory statement · PDF p.627-638 · `medium`
 
@@ -1678,11 +1679,11 @@ Mathematically, the key point was the uniform boundedness principle.
 
 ### T21. Theory statement · PDF p.627-638 · `high`
 
-Here are some examples that illustrate the successful reliance of today’s science and engineering on the numerical solution of PDEs: chemistry (the schrödinger equation [III.83]); structural mechanics (the equations of elasticity); weather prediction (the geostrophic equations); turbine design (the navierstokes equations [III.23]); acoustics (the Helmholtz equation); telecommunications ( maxwell’s equations [IV.13 §1.1]); cosmology (the Einstein equations); oil discovery (the migration equations); groundwater remediation (Darcy’s law); integrated circuit design (the drift diffusion equations); tsunami modeling (the shallowwater equations); optical fibers (the nonlinear wave equations [III.49]); image…
+Here are some examples that illustrate the successful reliance of today’s science and engineering on the numerical solution of PDEs: chemistry (the schrödinger equation [III.83]); structural mechanics (the equations of elasticity); weather prediction (the geostrophic equations); turbine design (the navierstokes equations [III.23]); acoustics (the Helmholtz equation); telecommunications (maxwell’s equations [IV.13 §1.1]); cosmology (the Einstein equations); oil discovery (the migration equations); groundwater remediation (Darcy’s law); integrated circuit design (the drift diffusion equations); tsunami modeling (the shallowwater equations); optical fibers (the nonlinear wave equations [III.49]); image…
 
 ### T22. Formula / identity · PDF p.627-638 · `medium`
 
-An illustration of the urgency of this subject at the time is the fact that in 1970 the optimal rank-two symmetric positivedefinite quasi-Newton updating formula was published independently by no fewer than four different authors, namely Broyden, Fletcher, Goldfarb, and Shanno; their discovery has been known ever since as the BFGS formula .
+An illustration of the urgency of this subject at the time is the fact that in 1970 the optimal rank-two symmetric positivedefinite quasi-Newton updating formula was published independently by no fewer than four different authors, namely Broyden, Fletcher, Goldfarb, and Shanno; their discovery has been known ever since as the BFGS formula.
 
 ### T23. Theory statement · PDF p.627-638 · `medium`
 
@@ -1796,8 +1797,8 @@ This story will have a mathematical corollary.
 - **Occurrences:** 3
 - **Evidence PDF pages:** 630, 631
 > numerical linear algebra expanded in another direction: the use of algorithms based on orthogonal [III.50 §3] or unitary [III.50 §3] matrices, that is, real matrices
-> the use of algorithms based on orthogonal [III.50 §3] or unitary [III.50 §3] matrices, that is, real matrices with Q - 1 = Q T or complex ones with Q - 1 = Q ∗ , where
-> the eigenvalue decomposition . In the special case in which A is hermitian [III.50 §3], a complete set of orthonormal eigenvectors always exists, giving
+> the use of algorithms based on orthogonal [III.50 §3] or unitary [III.50 §3] matrices, that is, real matrices with Q - 1 = Q T or complex ones with Q - 1 = Q ∗, where
+> the eigenvalue decomposition. In the special case in which A is hermitian [III.50 §3], a complete set of orthonormal eigenvectors always exists, giving
 
 ### R2. Eigenvalues and Eigenvectors (I.3 §4.3)
 
@@ -1813,7 +1814,7 @@ This story will have a mathematical corollary.
 - **Graph node:** `concept-navier-stokes`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 635
-> geostrophic equations); turbine design (the navierstokes equations [III.23]); acoustics (the Helmholtz equation); telecommunications ( maxwell’s equations
+> geostrophic equations); turbine design (the navierstokes equations [III.23]); acoustics (the Helmholtz equation); telecommunications (maxwell’s equations
 
 ### R4. The Fast Fourier Transform (III.26)
 
@@ -1853,7 +1854,7 @@ This story will have a mathematical corollary.
 - **Graph node:** `concept-banach-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 631
-> that does not square A . Computing the SVD is the standard route to determining the norm [III.62] ∥ A ∥= σ 1 (here ∥·∥ is the hilbert space [III.37] or “2” norm), the
+> that does not square A. Computing the SVD is the standard route to determining the norm [III.62] ∥ A ∥= σ 1 (here ∥·∥ is the hilbert space [III.37] or “2” norm), the
 
 ### R9. Optimization and Lagrange Multipliers (III.64)
 
@@ -1885,7 +1886,7 @@ This story will have a mathematical corollary.
 - **Graph node:** `concept-special-functions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 632
-> are clustered near the endpoints. (A proof is sketched in special functions [III.85].) Equally good for most purposes is Clenshaw-Curtis quadrature , where the inter-
+> are clustered near the endpoints. (A proof is sketched in special functions [III.85].) Equally good for most purposes is Clenshaw-Curtis quadrature, where the inter-
 
 ### R13. Harmonic Analysis (IV.11)
 
@@ -1901,7 +1902,7 @@ This story will have a mathematical corollary.
 - **Graph node:** `section-field-general-relativity-1-1-einstein-1905-f34c6a2`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 635
-> equation); telecommunications ( maxwell’s equations [IV.13 §1.1]); cosmology (the Einstein equations); oil discovery (the migration equations); groundwater remedi-
+> equation); telecommunications (maxwell’s equations [IV.13 §1.1]); cosmology (the Einstein equations); oil discovery (the migration equations); groundwater remedi-
 
 ### R15. The Insolubility of the Quintic (V.21)
 

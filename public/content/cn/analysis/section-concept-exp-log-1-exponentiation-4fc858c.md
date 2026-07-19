@@ -157,7 +157,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This product is called “ a to the m ,” and numbers of the form a m are called the powers of a .
+> This product is called “ a to the m,” and numbers of the form a m are called the powers of a.
 
 ### D2. 幂运算
 
@@ -168,7 +168,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The process of raising a number to a power is known as exponentiation .
+> The process of raising a number to a power is known as exponentiation.
 
 ### D3. 数 M
 
@@ -179,7 +179,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The number m is called the exponent .) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
+> (The number m is called the exponent.) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
 
 ### D4. 2 3 / 2 √ be 8
 
@@ -201,12 +201,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It follows that as we choose fractions p/q and r/s that are closer and closer together, so the resulting numbers 2 p/q and 2 r/s converge to some √ 2 . limit, and this limit we call 2
+> It follows that as we choose fractions p/q and r/s that are closer and closer together, so the resulting numbers 2 p/q and 2 r/s converge to some √ 2. limit, and this limit we call 2
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.222 · `high`
 
@@ -224,7 +224,7 @@ $$
 2^{7} === 2 ( 22_{3} \times \times \times 2 2 2 \times \times _{4} 2. 2 \times ) \times 2 \times (2 2 \times \times 2 2 \times \times 2 2 \times 2)
 $$
 
-- **原始转写:** `27=== 2 ( 223 × ×× 2 2 2 × ×4 2. 2 ×) × 2 × (2 2 × × 2 2 × × 2 2 × 2)`
+- **原始转写:** `27=== 2 (223 × ×× 2 2 2 × ×4 2. 2 ×) × 2 × (2 2 × × 2 2 × × 2 2 × 2)`
 - **英文上下文:** Exponentiation am+n= am· an
 - **转写说明:** clean mathematical typography
 
@@ -290,9 +290,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.223 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{0} 1.
-$$
+```
 
 - **原始转写:** `0= 1.`
 - **英文上下文:** Dividing both sides by 2 gives the answer 20= 1.
@@ -300,9 +302,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(t + u) =
-$$
+```
 
 - **原始转写:** `f(t + u) =`
 - **英文上下文:** we are given is the fundamental property f(t + u) =
@@ -310,9 +314,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(1) =
-$$
+```
 
 - **原始转写:** `f(1) =`
 - **英文上下文:** f (t)f (u) together with one value, f(1) = 2, to get us
@@ -355,19 +361,19 @@ $$
 
 **中文导读：** 这是“Exponentiation”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The number m is called the exponent .) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
+> (The number m is called the exponent.) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
 
 ### T2. 理论陈述 · PDF p.222-223 · `medium`
 
 **中文导读：** 这是“Exponentiation”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A similar argument shows that 2 0 should be defined to be 1: if we wish to keep the fundamental property, then 2 = 2 1 = 2 1 + 0 = 2 1 · 2 0 = 2 · 2 0 .
+> A similar argument shows that 2 0 should be defined to be 1: if we wish to keep the fundamental property, then 2 = 2 1 = 2 1 + 0 = 2 1 · 2 0 = 2 · 2 0.
 
 ### T3. 理论陈述 · PDF p.222-223 · `medium`
 
 **中文导读：** 这是“Exponentiation”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let us see how the first property can in principle be √ 2 .
+> Let us see how the first property can in principle be √ 2.
 
 ### T4. 理论陈述 · PDF p.222-223 · `medium`
 

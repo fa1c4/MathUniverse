@@ -170,7 +170,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The difference between these two intervals is known as the syntonic comma , which corresponds to the ratio 81:80, or 1.0125.
+> The difference between these two intervals is known as the syntonic comma, which corresponds to the ratio 81:80, or 1.0125.
 
 ### D2. Definition 2
 
@@ -186,7 +186,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.959 · `high`
 
@@ -200,9 +200,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.959 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{2}^{12}
-$$
+```
 
 - **原始转写:** `2)12`
 - **英文上下文:** 2)12 does not
@@ -210,9 +212,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.959 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{2}^{12} /2^{7},
-$$
+```
 
 - **原始转写:** `2)12/27,`
 - **英文上下文:** ference is a small interval known as the Pythagorean comma, which corresponds to a ratio of (3 which is about 1.013643. Pythagorean tuning was originally conceived in terms
@@ -220,9 +224,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.960 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{2}^{4}/2^{2}, or 81
-$$
+```
 
 - **原始转写:** `2)4/22, or 81`
 - **英文上下文:** Pythagorean major third, which has the relatively complex ratio of (3 is that, while modulation to closely related keys sounds 64, was replaced by the slightly
@@ -230,12 +236,14 @@ $$
 
 ### F5. mathematical-expression · PDF p.960 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2)^{n},
-$$
+```
 
 - **原始转写:** `2)n,`
-- **英文上下文:** 128, which is 1.498307 . . . , whereas a just perfect 12√
+- **英文上下文:** 128, which is 1.498307..., whereas a just perfect 12√
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. equation-or-identity · PDF p.960 · `high`
@@ -250,9 +258,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.960 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n = 1200.)
-$$
+```
 
 - **原始转写:** `n = 1200.)`
 - **英文上下文:** notice that if a = 2b then one does indeed get the comma among the major thirds or the perfect fifths of the scale, thereby compromising the purity of one interval to preserve the purity of another. This prac-
@@ -265,7 +275,7 @@ $$
 
 **中文导读：** 这是“Tuning and Temperament”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If a and b are two frequencies, then the distance in cents between the corresponding pitches is given by the formula n = 1200 log 2 (a/b) .
+> If a and b are two frequencies, then the distance in cents between the corresponding pitches is given by the formula n = 1200 log 2 (a/b).
 
 
 ## 数学概念清单

@@ -131,7 +131,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Geometry without Geometry：complete mathematical theory card
+# Geometry without Geometry: complete mathematical theory card
 
 > 中文: **Geometry without Geometry**
 
@@ -152,7 +152,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 方程
 - **Evidence:** PDF p.396-398; confidence `medium`
 
-(The four solutions ( ± 1 , 0 ) and ( 0 , ± 1 ) are the ones that would be said, in the usual mathematical parlance, to be “staring you in the face.”) Equation (5) is, of course, immediately recognizable as “the equation of a circle.” What, precisely, do we mean by that assertion?
+(The four solutions (± 1, 0) and (0, ± 1) are the ones that would be said, in the usual mathematical parlance, to be “staring you in the face.”) Equation (5) is, of course, immediately recognizable as “the equation of a circle.” What, precisely, do we mean by that assertion?
 
 ### D2. is
 
@@ -173,7 +173,7 @@ We mean that the set of pairs of real numbers (x, y) satisfying (5) forms a circ
 - **Chinese term:** 是
 - **Evidence:** PDF p.396-398; confidence `medium`
 
-We conclude that the intersection between the unit circle and L m consists of ( 1 , 0 ) and the point P m with coordinates m 2 - 1 m 2 + 1 , - 2 m .
+We conclude that the intersection between the unit circle and L m consists of (1, 0) and the point P m with coordinates m 2 - 1 m 2 + 1, - 2 m.
 
 ### D5. rational varieties
 
@@ -199,7 +199,7 @@ Arithmetic Geometry The fact that our argument can stand without any reference t
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.396 · `high`
 
@@ -223,9 +223,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.397 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{5} y = -^{4}
-$$
+```
 
 - **Source transcription:** `5, y = -4`
 - **Context:** by contrast, has infinitely many rational solutions. The solutions x = 0, y = 1 and x =3 5are representative examples. (The four solutions (±1, 0) and
@@ -234,7 +236,7 @@ $$
 ### F4. equation-or-identity · PDF p.397 · `high`
 
 $$
-x = 0, y = 1 and x =^{3}
+x = 0, y = 1 \text{and} x =^{3}
 $$
 
 - **Source transcription:** `x = 0, y = 1 and x =3`
@@ -243,9 +245,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = (m^{2} -1)/(m^{2} +
-$$
+```
 
 - **Source transcription:** `x = (m2-1)/(m2+`
 - **Context:** solutions of (6) are x = 1 and x = (m2-1)/(m2+
@@ -284,7 +288,7 @@ $$
 ### F9. mathematical-expression · PDF p.397 · `medium`
 
 $$
-Equation (7) establishes a correspondencemm\frac{2}{2} -+ 11, -m^{2}2+m 1 m \mapsto P_{m} ,
+Equation (7) establishes a correspondencemm\frac{2}{2} -+ 11, -m^{2}2+m 1 m \mapsto P_{m},
 $$
 
 - **Source transcription:** `Equation (7) establishes a correspondencemm22 -+ 11, -m22+m 1 m ↦Pm,`
@@ -293,9 +297,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.397 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{5} -^{4}
-$$
+```
 
 - **Source transcription:** `5, -4`
 - **Context:** yielded by (7). For example, taking m = 2 yields the solution (3 5). In fact, not only does (7) show us that (5) admits infinitely many solutions over Q, it also gives
@@ -313,9 +319,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** tions y = m(x -1) and x2+ y2= 1; that is, we need
@@ -323,9 +331,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + m^{2}(x -1)^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ m2(x -1)2=`
 - **Context:** to solve x2+ m2(x -1)2= 1 or, equivalently,
@@ -373,12 +383,14 @@ $$
 
 ### F18. mathematical-expression · PDF p.398 · `low`
 
-$$
-, . . . }.^{3}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, . . . }.3`
-- **Context:** banana, sun, . . . }.3And anyone would agree that Γ (A)
+```text
+, . . . }.^{3}
+```
+
+- **Source transcription:** `,...}.3`
+- **Context:** banana, sun,...}.3And anyone would agree that Γ (A)
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 
@@ -386,11 +398,11 @@ $$
 
 ### T1. Theorem · PDF p.396-398 · `high`
 
-Branches of Mathematics Of course, the conclusion of statement (A) holds for any nontrivial quadratic equation in x , not just (6); it is a consequence of the factor theorem.
+Branches of Mathematics Of course, the conclusion of statement (A) holds for any nontrivial quadratic equation in x, not just (6); it is a consequence of the factor theorem.
 
 ### T2. Theorem · PDF p.396-398 · `high`
 
-In this case, it is not really necessary to appeal to any theorem; one can find by direct computation that the solutions of (6) are x = 1 and x = (m 2 - 1 )/(m 2 + 1 ) .
+In this case, it is not really necessary to appeal to any theorem; one can find by direct computation that the solutions of (6) are x = 1 and x = (m 2 - 1)/(m 2 + 1).
 
 
 ## Mathematical concept inventory

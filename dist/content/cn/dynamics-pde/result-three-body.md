@@ -302,7 +302,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.749 · `high`
 
@@ -341,17 +341,19 @@ $$
 $$
 
 - **原始转写:** `+ k2m3`
-- **英文上下文:** ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎬ = k2m2 , r3
+- **英文上下文:** ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎬ = k2m2, r3
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.749 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = k^{2}m_{2}
-$$
+```
 
 - **原始转写:** `= k2m2`
-- **英文上下文:** q3i -q1i ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎬ + k2m3 ,
+- **英文上下文:** q3i -q1i ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎬ + k2m3,
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.749 · `high`
@@ -376,12 +378,14 @@ $$
 
 ### F8. equation-or-identity · PDF p.749 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = k^{2}m_{1}
-$$
+```
 
 - **原始转写:** `= k2m1`
-- **英文上下文:** q1i -q2i q3i -q2i + k2m3 ,
+- **英文上下文:** q1i -q2i q3i -q2i + k2m3,
 - **转写说明:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.749 · `high`
@@ -411,7 +415,7 @@ $$
 $$
 
 - **原始转写:** `+ k2m2`
-- **英文上下文:** q2i -q3i = k2m1 . r3
+- **英文上下文:** q2i -q3i = k2m1. r3
 - **转写说明:** clean mathematical typography
 
 ### F12. equation-or-identity · PDF p.749 · `high`
@@ -431,7 +435,7 @@ $$
 $$
 
 - **原始转写:** `-m1m2`
-- **英文上下文:** V = -m2m3 -m3m1 . r23
+- **英文上下文:** V = -m2m3 -m3m1. r23
 - **转写说明:** clean mathematical typography
 
 ### F14. mathematical-expression · PDF p.749 · `high`
@@ -441,7 +445,7 @@ $$
 $$
 
 - **原始转写:** `-m3m1`
-- **英文上下文:** potential energy V of the system is given by V = -m2m3 -m1m2 .
+- **英文上下文:** potential energy V of the system is given by V = -m2m3 -m1m2.
 - **转写说明:** clean mathematical typography
 
 ### F15. equation-or-identity · PDF p.749 · `high`
@@ -466,22 +470,26 @@ $$
 
 ### F17. equation-or-identity · PDF p.749 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -\partial H
-$$
+```
 
 - **原始转写:** `= -∂H`
-- **英文上下文:** dpij =∂H ,
+- **英文上下文:** dpij =∂H,
 - **转写说明:** clean mathematical typography
 
 ### F18. equation-or-identity · PDF p.749 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \partial H
-$$
+```
 
 - **原始转写:** `=∂H`
-- **英文上下文:** dqij dpij = -∂H ,
+- **英文上下文:** dqij dpij = -∂H,
 - **转写说明:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.749 · `high`

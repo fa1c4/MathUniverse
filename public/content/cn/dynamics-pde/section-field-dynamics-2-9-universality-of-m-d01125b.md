@@ -142,7 +142,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For this reason, M is said to be universal .
+> For this reason, M is said to be universal.
 
 ### D2. quadratic-like mapping
 
@@ -153,7 +153,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By a quadratic-like mapping we mean a triple (f, V, W) where V and W are open simply connected domains (that is, connected open sets without holes), V ¯ ⊂ W , and f is a holomorphic map that maps V onto W with degree 2.
+> By a quadratic-like mapping we mean a triple (f, V, W) where V and W are open simply connected domains (that is, connected open sets without holes), V ¯ ⊂ W, and f is a holomorphic map that maps V onto W with degree 2.
 
 ### D3. Definition 3
 
@@ -164,7 +164,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This means that every point in W has two preimages, up to multiplicity, in V .) Such a map f has a single critical point ω in V , and behaves in many ways like a quadratic polynomial.
+> (This means that every point in W has two preimages, up to multiplicity, in V.) Such a map f has a single critical point ω in V, and behaves in many ways like a quadratic polynomial.
 
 ### D4. filled Julia 集合 K f
 
@@ -186,7 +186,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A dichotomy similar to the one for quadratic polynomials holds for quadratic-like mappings as well: K f is connected if and only if the critical point ω is contained in K f .
+> A dichotomy similar to the one for quadratic polynomials holds for quadratic-like mappings as well: K f is connected if and only if the critical point ω is contained in K f.
 
 ### D6. quadratic-like mapping
 
@@ -197,7 +197,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For a family of quadratic-like mappings { f λ } λ ∈ Λ the Mandelbrot set M Λ is defined as the set of λ for which K f λ is connected.
+> For a family of quadratic-like mappings {f λ} λ ∈ Λ the Mandelbrot set M Λ is defined as the set of λ for which K f λ is connected.
 
 ### D7. totically similar
 
@@ -208,12 +208,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It turns out that the pictures are asymptotically similar , which means that the greater the magnification, and the smaller the neighborhood, the more similar the two pictures become.
+> It turns out that the pictures are asymptotically similar, which means that the greater the magnification, and the smaller the neighborhood, the more similar the two pictures become.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.531 · `high`
 
@@ -267,9 +267,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.532 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 is quadratic-like from_{c 0} V_{0}
-$$
+```
 
 - **原始转写:** `c0is quadratic-like from V0`
 - **英文上下文:** fourth iterate fc0 = Q4 that all points in the half-plane containing ri, i = 1, 2, are therefore attracted to ri under iteration by NP. its image W0. Moreover, there is a neighborhood V0
@@ -297,9 +299,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{\lambda}(z) = (z -1)(z -^{1}
-$$
+```
 
 - **原始转写:** `Pλ(z) = (z -1)(z -1`
 - **英文上下文:** cient to consider the one-parameter family of polynohoods of c = ˜c. It turns out that the pictures are asymptotically similar, which means that the greater the magcritical point for the corresponding Newton function

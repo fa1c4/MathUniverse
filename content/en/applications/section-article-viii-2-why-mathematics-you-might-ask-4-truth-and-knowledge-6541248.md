@@ -26,8 +26,7 @@ objects:
 - Libération
 - What Mathematics Has
 - Done
-- Scientific Ameri-
-- can
+- Scientific American
 - Notices of the American Mathematical Society
 - semi-rigorous
 - Scientific
@@ -63,8 +62,7 @@ keywords:
 - Libération
 - What Mathematics Has
 - Done
-- Scientific Ameri-
-- can
+- Scientific American
 - Notices of the American Mathematical Society
 - semi-rigorous
 - Scientific
@@ -147,7 +145,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Truth and Knowledge：complete mathematical theory card
+# Truth and Knowledge: complete mathematical theory card
 
 > 中文: **Truth and Knowledge**
 

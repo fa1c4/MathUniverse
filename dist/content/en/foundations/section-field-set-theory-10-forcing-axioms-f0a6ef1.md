@@ -155,7 +155,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Forcing Axioms：complete mathematical theory card
+# Forcing Axioms: complete mathematical theory card
 
 > 中文: **Forcing Axioms**
 
@@ -188,7 +188,7 @@ The analogous principle of generic absoluteness, but for proper partial ordering
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.656 · `medium`
 
@@ -215,7 +215,7 @@ $$
 
 ### T1. Theorem · PDF p.655-657 · `high`
 
-From the construction of Solovay and Tennenbaum, Martin isolated a new principle now known as Martin’s axiom (MA), which generalizes the well-known Baire category theorem .
+From the construction of Solovay and Tennenbaum, Martin isolated a new principle now known as Martin’s axiom (MA), which generalizes the well-known Baire category theorem.
 
 ### T2. Theory statement · PDF p.655-657 · `medium`
 
@@ -223,7 +223,7 @@ The latter states that in every compact Hausdorfftopological space, the intersec
 
 ### T3. Axiom · PDF p.655-657 · `high`
 
-The original formulation of Martin was more closely connected with forcing—hence the term forcing axiom .
+The original formulation of Martin was more closely connected with forcing—hence the term forcing axiom.
 
 ### T4. Axiom · PDF p.655-657 · `high`
 
@@ -231,7 +231,7 @@ Stronger forcing axioms can be obtained by expanding the class of partial orderi
 
 ### T5. Axiom · PDF p.655-657 · `high`
 
-An important such strengthening is the proper forcing axiom (PFA), which is formulated for partial orderings that are proper .
+An important such strengthening is the proper forcing axiom (PFA), which is formulated for partial orderings that are proper.
 
 ### T6. Axiom · PDF p.655-657 · `high`
 
@@ -239,11 +239,11 @@ The strongest possible forcing axiom of this type was discovered by Foreman, Mag
 
 ### T7. Axiom · PDF p.655-657 · `high`
 
-For example, PFA, and therefore also MM, implies the axiom of projective determinacy (PD), the singular cardinal hypothesis (SCH), and that the cardinality of R is ℵ 2 .
+For example, PFA, and therefore also MM, implies the axiom of projective determinacy (PD), the singular cardinal hypothesis (SCH), and that the cardinality of R is ℵ 2.
 
 ### T8. Axiom · PDF p.655-657 · `high`
 
-A very good example of this is PFA and some combinatorial principles derived from it, like the so-called open coloring axiom , which have been used with great success by Stevo Todorcevic to solve many outstanding problems in general topology and infinite combinatorics.
+A very good example of this is PFA and some combinatorial principles derived from it, like the so-called open coloring axiom, which have been used with great success by Stevo Todorcevic to solve many outstanding problems in general topology and infinite combinatorics.
 
 ### T9. Axiom · PDF p.655-657 · `high`
 
@@ -255,23 +255,23 @@ The analogous principle of generic absoluteness, but for proper partial ordering
 
 ### T11. Theory statement · PDF p.655-657 · `medium`
 
-Most notably, Justin Moore has recently proved, following a series of results by Woodin, David Asperó, and Todorcevic, that BPFA implies that the cardinality of R is ℵ 2 .
+Most notably, Justin Moore has recently proved, following a series of results by Woodin, David Asperó, and Todorcevic, that BPFA implies that the cardinality of R is ℵ 2.
 
 ### T12. Theory statement · PDF p.655-657 · `medium`
 
-This kind of generic absoluteness implies that all sets of reals in L( R ) , and in particular the projective sets, are Lebesgue measurable, have the Baire property, etc.
+This kind of generic absoluteness implies that all sets of reals in L(R), and in particular the projective sets, are Lebesgue measurable, have the Baire property, etc.
 
 ### T13. Axiom · PDF p.655-657 · `high`
 
-Another result of Woodin is that there is an axiom, which he calls ( ∗ ) , that is intended to play the role for subsets of ω 1 that PD plays for sets of natural numbers, in the sense that it decides “practically all” questions about those sets.
+Another result of Woodin is that there is an axiom, which he calls (∗), that is intended to play the role for subsets of ω 1 that PD plays for sets of natural numbers, in the sense that it decides “practically all” questions about those sets.
 
 ### T14. Theorem · PDF p.655-657 · `high`
 
-Of course, no consistent axiom can really decide all questions that refer only to subsets of ω 1 , since by Gödel’s incompleteness theorem there will always be undecidable arithmetical statements.
+Of course, no consistent axiom can really decide all questions that refer only to subsets of ω 1, since by Gödel’s incompleteness theorem there will always be undecidable arithmetical statements.
 
 ### T15. Conjecture · PDF p.655-657 · `high`
 
-The main open problem is the Ω -conjecture , whose formulation is quite technical and beyond the scope of this article.
+The main open problem is the Ω -conjecture, whose formulation is quite technical and beyond the scope of this article.
 
 ### T16. Conjecture · PDF p.655-657 · `high`
 

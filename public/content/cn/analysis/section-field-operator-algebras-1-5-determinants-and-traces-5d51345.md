@@ -153,16 +153,16 @@ formula_confidence:
 - **英文术语:** trace class
 - **证据位置:** PDF p.537-538; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“trace class”：, for every two sequences { u j } and { v j } of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j , v j ⟩ is absolutely convergent。
+**中文结构化表述：** 当满足以下条件时，称该对象为“trace class”：, for every two sequences {u j} and {v j} of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j, v j ⟩ is absolutely convergent。
 
 **原文严谨表述：**
 
-> An operator T is said to be of trace class if, for every two sequences { u j } and { v j } of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j , v j ⟩ is absolutely convergent.
+> An operator T is said to be of trace class if, for every two sequences {u j} and {v j} of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j, v j ⟩ is absolutely convergent.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. matrix · PDF p.538 · `high`
 
@@ -176,9 +176,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.538 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (A)) =
-$$
+```
 
 - **原始转写:** `(A)) =`
 - **英文上下文:** nant by the formula det(exp(A)) = exp(tr(A)) (because
@@ -217,7 +219,7 @@ $$
 ### F6. equation-or-identity · PDF p.538 · `high`
 
 $$
-⟨_{j = 1}Tu_{j}, v_{j}⟩
+\langle _{j = 1}Tu_{j}, v_{j}\rangle
 $$
 
 - **原始转写:** `j=1⟨Tuj, vj⟩`
@@ -227,7 +229,7 @@ $$
 ### F7. equation-or-identity · PDF p.538 · `high`
 
 $$
-⟨_{j = 1}Tu_{j}, u_{j}⟩
+\langle _{j = 1}Tu_{j}, u_{j}\rangle
 $$
 
 - **原始转写:** `j=1⟨Tuj, uj⟩`
@@ -246,9 +248,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.538 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {u_{j}}).
-$$
+```
 
 - **原始转写:** `{uj}).`
 - **英文上下文:** choice of orthonormal basis {uj}).
@@ -266,9 +270,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.538 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Tu(y) =
-$$
+```
 
 - **原始转写:** `Tu(y) =`
 - **英文上下文:** class operators. If k(y, x) is a smooth function, then theory can be thought of as the study of the ways in k(y, x)u(x) dx is of trace which unitary representations can be decomposed into
@@ -291,7 +297,7 @@ $$
 
 **中文导读：** 这是“Determinants and Traces”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, the trace is related to the determinant by the formula det ( exp (A)) = exp ( tr (A)) (because of the invariance properties of trace and determinant, it is enough to check this for diagonal matrices, where it is easy).
+> In fact, the trace is related to the determinant by the formula det (exp (A)) = exp (tr (A)) (because of the invariance properties of trace and determinant, it is enough to check this for diagonal matrices, where it is easy).
 
 ### T2. 公式性陈述 · PDF p.537-538 · `medium`
 

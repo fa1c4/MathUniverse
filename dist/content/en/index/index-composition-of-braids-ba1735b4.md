@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.183 / book p.160
 
-> For further discussion, see mathematics and medical statistics [VII.11] and mathematical statistics 3 3 [VII.10]. } Y III.4 Braid Groups Figure 1 Two 3-braids.
+> For further discussion, see mathematics and medical statistics [VII.11] and mathematical statistics 3 3 [VII.10].} Y III.4 Braid Groups Figure 1 Two 3-braids.
 
 ## Linked knowledge cards
 

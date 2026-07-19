@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.397 / book p.374
 
-> We conclude that the intersection between the unit (0, ±1) are the ones that would be said, in the usual circle and Lm consists of (1, 0) and the point Pm with mathematical parlance, to be “staring you in the face.”) coordinates Equation (5) is, of course, immediately recognizable m2 -1 -2m .
+> We conclude that the intersection between the unit (0, ±1) are the ones that would be said, in the usual circle and Lm consists of (1, 0) and the point Pm with mathematical parlance, to be “staring you in the face.”) coordinates Equation (5) is, of course, immediately recognizable m2 -1 -2m.
 
 ## Linked knowledge cards
 

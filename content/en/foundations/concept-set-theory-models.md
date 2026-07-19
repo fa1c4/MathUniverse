@@ -188,7 +188,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Models of Set Theory：complete mathematical theory card
+# Models of Set Theory: complete mathematical theory card
 
 > 中文: **集合论模型**
 
@@ -228,7 +228,7 @@ This might seem to mean that there is a “universal” set (a set that has ever
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.272 · `high`
 
@@ -243,11 +243,11 @@ $$
 ### F2. mathematical-expression · PDF p.272 · `high`
 
 $$
-r \in {0, 1, . . . , 9}
+r \in {0, 1,..., 9}
 $$
 
-- **Source transcription:** `r ∈{0, 1, . . . , 9}`
-- **Context:** where r ∈{0, 1, . . . , 9}. Now, if we square n we get
+- **Source transcription:** `r ∈{0, 1,..., 9}`
+- **Context:** where r ∈{0, 1,..., 9}. Now, if we square n we get
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.272 · `high`
@@ -263,7 +263,7 @@ $$
 ### F4. mathematical-expression · PDF p.272 · `medium`
 
 $$
-aand^{′}mod a + m b \equiv anda_{′} b+ \equiv b_{′}bmod^{′}mod m m. , then ab \equiv a^{′}b^{′} mod m
+aand^{\\text{prime}}\operatorname{mod} a + m b \equiv anda_{\\text{prime}} b+ \equiv b_{\\text{prime}}bmod^{\\text{prime}}\operatorname{mod} m m., \text{then} ab \equiv a^{\\text{prime}}b^{\\text{prime}} \operatorname{mod} m
 $$
 
 - **Source transcription:** `aand′mod a + m b ≡ anda′ b+ ≡ b′bmod′mod m m., then ab ≡a′b′mod m`

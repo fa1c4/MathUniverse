@@ -103,7 +103,7 @@ relations:
 
 ### PDF p.277 / book p.254
 
-> Take finitely many algebraic numbers α1, . . . , αk unique factorization into primes fails to hold: for exam- √ √ √ (that is, roots of polynomials with integer coefficients) ple, 2 · 3 = (1 + -5)(1 - -5) in the field Q( -5). and consider the field K of all rational functions in The numbers on both sides are integers in this field, the αi.
+> Take finitely many algebraic numbers α1,..., αk unique factorization into primes fails to hold: for exam- √ √ √ (that is, roots of polynomials with integer coefficients) ple, 2 · 3 = (1 + -5)(1 - -5) in the field Q(-5). and consider the field K of all rational functions in The numbers on both sides are integers in this field, the αi.
 
 ### PDF p.338 / book p.315
 

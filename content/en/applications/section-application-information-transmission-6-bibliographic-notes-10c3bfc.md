@@ -120,7 +120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Bibliographic Notes：complete mathematical theory card
+# Bibliographic Notes: complete mathematical theory card
 
 > 中文: **Bibliographic Notes**
 

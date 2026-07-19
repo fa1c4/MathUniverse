@@ -197,20 +197,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Vertex Operator Algebras meromorphic at the boundary points Q ∪{ i ∞} , which are called cusps ; we did not mention this condition earlier.
+> Vertex Operator Algebras meromorphic at the boundary points Q ∪{i ∞}, which are called cusps; we did not mention this condition earlier.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.571 · `high`
 
 $$
-j(\tau ) = q^{- 1} + (744+)196 884+ 864 299 970q + 21 493 760q_{3} + \cdot \cdot \cdot q^{2} ,
+j(\tau ) = q^{- 1} + (744+)196 884+ 864 299 970q + 21 493 760q_{3} + \cdot \cdot \cdot q^{2},
 $$
 
-- **原始转写:** `j(τ) = q-1+ (744+)196 884+ 864 299 970q + 21 493 760q3+ · · ·q2 ,`
+- **原始转写:** `j(τ) = q-1+ (744+)196 884+ 864 299 970q + 21 493 760q3+ · · ·q2,`
 - **英文上下文:** on the left is the first meaningful coefficient of the jfunction [IV.1 §8] (10) the generator of all modular functions for SL2(Z).
 - **转写说明:** clean mathematical typography
 
@@ -236,9 +236,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.572 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (H \cup \mathbb{Q} \cup {
-$$
+```
 
 - **原始转写:** `(H ∪Q ∪{`
 - **英文上下文:** identifies (H ∪Q ∪{i∞})/SL2(Z) with the Riemann
@@ -266,9 +268,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.572 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g = h =
-$$
+```
 
 - **原始转写:** `g = h =`
 - **英文上下文:** SL2(Z). The j-function would be assigned in the case this deep connection between modular functions and the Monster is still somewhat mysterious. At the time The first major step toward proving these Moonshine

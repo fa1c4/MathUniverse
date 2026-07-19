@@ -22,8 +22,7 @@ objects:
 - subject
 - name
 - abstraction of the concrete
-- con-
-- cretization of the abstract
+- concretization of the abstract
 - categorization
 - conceptualization
 - structuralization
@@ -75,8 +74,7 @@ keywords:
 - subject
 - name
 - abstraction of the concrete
-- con-
-- cretization of the abstract
+- concretization of the abstract
 - categorization
 - conceptualization
 - structuralization
@@ -104,8 +102,7 @@ keywords:
 - nonlocal
 - transform
 - formal power series
-- weight enumer-
-- ators
+- weight enumerators
 - formal
 - weight
 - average
@@ -126,8 +123,7 @@ keywords:
 - colored
 - theory
 - classification
-- enumer-
-- ation paradigms
+- enumeration paradigms
 - quasi-polynomial
 - C-recursive
 - rational
@@ -140,20 +136,17 @@ keywords:
 - classes
 - proof
 - explains why
-- auto-
-- matically
+- automatically
 - partition
 - manipulations
-- real enumerators do not manip-
-- ulate
+- real enumerators do not manipulate
 - odd
 - distinct
 - manipulates
 - generating
 - functions
 - nice
-- bijec-
-- tion
+- bijection
 - aesthetically
 - philosophically
 - number
@@ -163,8 +156,7 @@ keywords:
 - power series
 - everything is combinatorics
 - specific
-- let-
-- ter
+- letter
 - spirit
 - really
 - cycles
@@ -174,8 +166,7 @@ keywords:
 - leaves
 - Prüfer bijection
 - Prüfer code
-- ordinary generating func-
-- tions
+- ordinary generating functions
 - sets
 - exponential generating
 - function
@@ -193,8 +184,7 @@ keywords:
 - unlabeled
 - equivalent
 - orbits
-- up-
-- down
+- updown
 - zigzag
 - stabilizer
 - Burnside’s lemma
@@ -208,10 +198,8 @@ keywords:
 - Frobenius
 - reciprocity
 - Young-Frobenius identity
-- New Per-
-- spectives in Algebraic Combinatorics
-- New Perspectives in Algebraic Combi-
-- natorics
+- New Perspectives in Algebraic Combinatorics
+- New Perspectives in Algebraic Combinatorics
 - American Mathematical Monthly
 - Young tableaux
 - Zeitschrift für
@@ -650,7 +638,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Enumerative and Algebraic Combinatorics：complete mathematical theory card
+# Enumerative and Algebraic Combinatorics: complete mathematical theory card
 
 > 中文: **枚举与代数组合**
 
@@ -678,63 +666,63 @@ The former trend dominated the first half of the twentieth century, starting wit
 - **Chinese term:** conceptualization
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-The abstraction trend consists of the categorization , conceptualization , structuralization , and fancification (in short, “bourbakization” [VI.96]) of mathematics.
+The abstraction trend consists of the categorization, conceptualization, structuralization, and fancification (in short, “bourbakization” [VI.96]) of mathematics.
 
 ### D3. infinite
 
 - **Chinese term:** 无限
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-To be precise, given an infinite sequence of sets { A n } ∞ n = 0 , where each set A n consists of objects satisfying some combinatorial specifications that depend on the parameter n , answer the question: How many elements does A n have?
+To be precise, given an infinite sequence of sets {A n} ∞ n = 0, where each set A n consists of objects satisfying some combinatorial specifications that depend on the parameter n, answer the question: How many elements does A n have?
 
 ### D4. sets
 
 - **Chinese term:** 集合
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-This can be split into a disjoint union of subsets B nk , where each B nk consists of the sequences in A n that have exactly k 2s.
+This can be split into a disjoint union of subsets B nk, where each B nk consists of the sequences in A n that have exactly k 2s.
 
 ### D5. power series
 
 - **Chinese term:** power series
 - **Evidence:** PDF p.573-585; confidence `high`
 
-In other ing function f(x) is defined to be words, the terms of the sequence are regarded as the coefficients of a power series in x .
+In other ing function f(x) is defined to be words, the terms of the sequence are regarded as the coefficients of a power series in x.
 
 ### D6. power series
 
 - **Chinese term:** power series
 - **Evidence:** PDF p.573-585; confidence `high`
 
-(Usually, but not always, these sets are infinite: for a finite set the corresponding “power series” has only finitely many nonzero terms and is therefore a polynomial.) ∞ n = 0 a n x n is called formal when one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n ! n ! x n is perconvergence.
+(Usually, but not always, these sets are infinite: for a finite set the corresponding “power series” has only finitely many nonzero terms and is therefore a polynomial.) ∞ n = 0 a n x n is called formal when one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n! n! x n is perconvergence.
 
 ### D7. tion
 
 - **Chinese term:** tion
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-But since “paradigm” is such a pretentious word, let us use the much humbler German word “ansatz,” which roughly means “form of solution.” Let (a n ) ∞ n = 0 be a sequence, and let ∞ ∑ a n x n f(x) = n = 0 IV.
+But since “paradigm” is such a pretentious word, let us use the much humbler German word “ansatz,” which roughly means “form of solution.” Let (a n) ∞ n = 0 be a sequence, and let ∞ ∑ a n x n f(x) = n = 0 IV.
 
 ### D8. P-recursive
 
 - **Chinese term:** P-recursive
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-(iv) If a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d , where the coefficients c i (n) are polynomial in n , then it is said to be P-recursive .
+(iv) If a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d, where the coefficients c i (n) are polynomial in n, then it is said to be P-recursive.
 
 ### D9. P-recursive
 
 - **Chinese term:** P-recursive
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-(For example, a n = n ! is P-recursive since we have the recurrence a n = na n - 1 .) If this is the case, then f(x) is D-finite , which means that it satisfies a linear differential equation with polynomial coefficients (in x ).
+(For example, a n = n! is P-recursive since we have the recurrence a n = na n - 1.) If this is the case, then f(x) is D-finite, which means that it satisfies a linear differential equation with polynomial coefficients (in x).
 
 ### D10. Definition 10
 
 - **Chinese term:** Definition 10
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-The “ugly way” is to get, by some means or other, algebraic or analytic expressions for a n = | A n | and b n = | B n | .
+The “ugly way” is to get, by some means or other, algebraic or analytic expressions for a n = | A n | and b n = | B n |.
 
 ### D11. partition
 
@@ -748,63 +736,63 @@ It is convenient to write the partitions with their numbers in decreasing order,
 - **Chinese term:** leaves
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-Every tree has at least two vertices with only one neighbor (these are called leaves ).
+Every tree has at least two vertices with only one neighbor (these are called leaves).
 
 ### D13. Prüfer code
 
 - **Chinese term:** Prüfer 码
 - **Evidence:** PDF p.573-585; confidence `high`
 
-This vector is called its Prüfer code .
+This vector is called its Prüfer code.
 
 ### D14. irreducible
 
 - **Chinese term:** irreducible
 - **Evidence:** PDF p.573-585; confidence `high`
 
-The EGF of a sequence { a(n) } ∞ n = 0 is defined to be ∞ ∑ a(n) x n . n ! n = 0 Labeled objects can be often viewed as sets of smaller irreducible objects.
+The EGF of a sequence {a(n)} ∞ n = 0 is defined to be ∞ ∑ a(n) x n. n! n = 0 Labeled objects can be often viewed as sets of smaller irreducible objects.
 
 ### D15. Enumeration
 
 - **Chinese term:** 枚举
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-It was fully “categorized” by means of Joyal’s theory of species, which grew to be a beautiful theory of enumeration in the hands of the école Québecoise (the Labelle and Bergeron frères , Leroux, and others).
+It was fully “categorized” by means of Joyal’s theory of species, which grew to be a beautiful theory of enumeration in the hands of the école Québecoise (the Labelle and Bergeron frères, Leroux, and others).
 
 ### D16. ter
 
 - **Chinese term:** ter
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-Branches of Mathematics same as (a 2 , a 3 , . . . , a n , a 1 ) , which is the same as (a 3 , . . . , a n , a 1 , a 2 ) , etc., which means that we can pick the first entry arbitrarily, after which we have (n - 1 ) ! choices for placing the remaining entries.
+Branches of Mathematics same as (a 2, a 3,..., a n, a 1), which is the same as (a 3,..., a n, a 1, a 2), etc., which means that we can pick the first entry arbitrarily, after which we have (n - 1)! choices for placing the remaining entries.
 
 ### D17. zigzag
 
 - **Chinese term:** zigzag
 - **Evidence:** PDF p.573-585; confidence `high`
 
-A permutation of a 1 · · · a n is called up-down (or sometimes zigzag ) if a 1 < a 2 > a 3 < a 4 > a 5 < · · · .
+A permutation of a 1 · · · a n is called up-down (or sometimes zigzag) if a 1 < a 2 > a 3 < a 4 > a 5 < · · ·.
 
 ### D18. transform
 
 - **Chinese term:** transform
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-This means that there is some symmetry g in the group G that transforms a to b .
+This means that there is some symmetry g in the group G that transforms a to b.
 
 ### D19. equivalence
 
 - **Chinese term:** 等价性
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-This is easily seen to be an equivalence relation and the equivalence classes are the sets Orbit (a) = { g(a) | g ∈ G } , a ∈ A, which are known as orbits .
+This is easily seen to be an equivalence relation and the equivalence classes are the sets Orbit (a) = {g(a) | g ∈ G}, a ∈ A, which are known as orbits.
 
 ### D20. then
 
 - **Chinese term:** then
 - **Evidence:** PDF p.573-585; confidence `medium`
 
-But then f(u) = f(gu) = f(g 2 u) = · · · , which means that, given any cycle of g , f must assign the same color to all members of that cycle.
+But then f(u) = f(gu) = f(g 2 u) = · · ·, which means that, given any cycle of g, f must assign the same color to all members of that cycle.
 
 ### D21. colors
 
@@ -816,7 +804,7 @@ How many necklaces (without a clasp) are there that consist of p beads (where p 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.573 · `high`
 
@@ -830,9 +818,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.573 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A_{n}|
-$$
+```
 
 - **Source transcription:** `|An|`
 - **Context:** instead of |An|. That is, an will stand for the number
@@ -841,11 +831,11 @@ $$
 ### F3. mathematical-expression · PDF p.573 · `medium`
 
 $$
-{1, . . . , n},
+{1,..., n},
 $$
 
-- **Source transcription:** `{1, . . . , n},`
-- **Context:** (i) I Ching. If An is the set of all subsets of {1, . . . , n},
+- **Source transcription:** `{1,..., n},`
+- **Context:** (i) I Ching. If An is the set of all subsets of {1,..., n},
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F4. equation-or-identity · PDF p.573 · `high`
@@ -855,16 +845,16 @@ a_{n} = 2^{n}.
 $$
 
 - **Source transcription:** `an = 2n.`
-- **Context:** of elements of An. (i) I Ching. If An is the set of all subsets of {1, . . . , n}, (ii) Rabbi Levi Ben Gerson. If An is the set of permutations [III.68] on {1, . . . , n}, then an = n!.
+- **Context:** of elements of An. (i) I Ching. If An is the set of all subsets of {1,..., n}, (ii) Rabbi Levi Ben Gerson. If An is the set of permutations [III.68] on {1,..., n}, then an = n!.
 - **Transcription note:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.573 · `high`
 
 $$
-{1, . . . , n}, then a_{n} = n
+{1,..., n}, \text{then} a_{n} = n
 $$
 
-- **Source transcription:** `{1, . . . , n}, then an = n`
+- **Source transcription:** `{1,..., n}, then an = n`
 - **Context:** then an = 2n. (ii) Rabbi Levi Ben Gerson. If An is the set of permu- (iii) Catalan. If An is the set of legal bracketings with n opening brackets and n closing brackets, then an =
 - **Transcription note:** clean mathematical typography
 
@@ -880,11 +870,13 @@ $$
 
 ### F7. mathematical-expression · PDF p.573 · `low`
 
-$$
-[ ][ ] and [ [ ] ].)
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `[ ][ ] and [ [ ] ].)`
+```text
+[ ][ ] and [ [ ] ].)
+```
+
+- **Source transcription:** `[][] and [[]].)`
 - **Context:** brackets exceeded the number of opening brackets. For instance, when n = 2 the legal bracketings are (iv) leonardo of pisa [VI.6]. Let An be the set of finite sequences that consist only of 1s and 2s and
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -905,7 +897,7 @@ a_{n} =1
 $$
 
 - **Source transcription:** `an =1`
-- **Context:** 1+ 1- √ .
+- **Context:** 1+ 1- √.
 - **Transcription note:** clean mathematical typography
 
 ### F10. recurrence · PDF p.573 · `high`
@@ -990,9 +982,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.574 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n (n \times n
-$$
+```
 
 - **Source transcription:** `n (n × n`
 - **Context:** (viii) If An is the set of Latin squares of size n (n × n
@@ -1001,17 +995,17 @@ $$
 ### F19. mathematical-expression · PDF p.574 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **Source transcription:** `{1, . . . , n}`
-- **Context:** mutation of {1, . . . , n}), then not even a good approx-
+- **Source transcription:** `{1,..., n}`
+- **Context:** mutation of {1,..., n}), then not even a good approx-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F20. equation-or-identity · PDF p.574 · `high`
 
 $$
-(if A \cap B = \varnothing ).
+(\text{if} A \cap B = \varnothing ).
 $$
 
 - **Source transcription:** `(if A ∩B = ∅).`
@@ -1020,9 +1014,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.574 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A \cap B = \varnothing ).
-$$
+```
 
 - **Source transcription:** `A ∩B = ∅).`
 - **Context:** Decomposition |A ∪B| = |A| + |B| |A × B| = |A| · |B|. |AB| = |A||B|.
@@ -1030,9 +1026,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.574 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A \cup B| = |A| + |B|
-$$
+```
 
 - **Source transcription:** `|A ∪B| = |A| + |B|`
 - **Context:** Methods Decomposition (if A ∩B = ∅). |A × B| = |A| · |B|.
@@ -1040,9 +1038,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.574 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A \times B| = |A| \cdot |B|.
-$$
+```
 
 - **Source transcription:** `|A × B| = |A| · |B|.`
 - **Context:** |A ∪B| = |A| + |B| (if A ∩B = ∅). |AB| = |A||B|. Refinement
@@ -1051,11 +1051,11 @@ $$
 ### F24. equation-or-identity · PDF p.574 · `high`
 
 $$
-|A^{B}| = |A|^{| B |} .
+|A^{B}| = |A|^{| B |}.
 $$
 
 - **Source transcription:** `|AB| = |A||B|.`
-- **Context:** (if A ∩B = ∅). |A × B| = |A| · |B|. Refinement .
+- **Context:** (if A ∩B = ∅). |A × B| = |A| · |B|. Refinement.
 - **Transcription note:** clean mathematical typography
 
 ### F25. equation-or-identity · PDF p.574 · `high`
@@ -1071,7 +1071,7 @@ $$
 ### F26. equation-or-identity · PDF p.574 · `high`
 
 $$
-else n = a_{n} 0 = then 2 \cdot a a\frac{n}{n}_{-} =_{1}, 1,
+else n = a_{n} 0 = \text{then} 2 \cdot a a\frac{n}{n}_{-} =_{1}, 1,
 $$
 
 - **Source transcription:** `else n = an 0 = then 2 · a ann- =1, 1,`
@@ -1081,11 +1081,11 @@ $$
 ### F27. mathematical-expression · PDF p.574 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **Source transcription:** `{1, 2, . . . , n}`
-- **Context:** which can be viewed as functions from {1, 2, . . . , n} to
+- **Source transcription:** `{1, 2,..., n}`
+- **Context:** which can be viewed as functions from {1, 2,..., n} to
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F28. mathematical-expression · PDF p.574 · `high`
@@ -1095,13 +1095,13 @@ $$
 $$
 
 - **Source transcription:** `{0, 1}, equals 2n.`
-- **Context:** which can be viewed as functions from {1, 2, . . . , n} to else an = 2 · an-1, which takes O(n) steps. However, using the algorithm 2.2
+- **Context:** which can be viewed as functions from {1, 2,..., n} to else an = 2 · an-1, which takes O(n) steps. However, using the algorithm 2.2
 - **Transcription note:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.574 · `high`
 
 $$
-n = 0 then a_{n} = 1,
+n = 0 \text{then} a_{n} = 1,
 $$
 
 - **Source transcription:** `n = 0 then an = 1,`
@@ -1111,7 +1111,7 @@ $$
 ### F30. equation-or-identity · PDF p.574 · `high`
 
 $$
-a_{n} = 2a_{n - 1} ,
+a_{n} = 2a_{n - 1},
 $$
 
 - **Source transcription:** `an = 2an-1,`
@@ -1130,12 +1130,14 @@ $$
 
 ### F32. equation-or-identity · PDF p.574 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A_{n} =
-$$
+```
 
 - **Source transcription:** `An =`
-- **Context:** Refinement . Bnk (disjoint union),
+- **Context:** Refinement. Bnk (disjoint union),
 - **Transcription note:** expression appears truncated
 
 ### F33. mathematical-expression · PDF p.574 · `high`
@@ -1165,7 +1167,7 @@ n-k
 $$
 
 - **Source transcription:** `n-k`
-- **Context:** . This 2s, then there must be n -2k 1s, so bnk =
+- **Context:**. This 2s, then there must be n -2k 1s, so bnk =
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F36. mathematical-expression · PDF p.575 · `medium`
@@ -1180,9 +1182,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b_{nk} =
-$$
+```
 
 - **Source transcription:** `bnk =`
 - **Context:** 2s, then there must be n -2k 1s, so bnk =
@@ -1220,9 +1224,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.575 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x):
-$$
+```
 
 - **Source transcription:** `f(x):`
 - **Context:** mation about the sequence. For example, if a0 = a1 = 1 and an = an-1 + an-2 when n ⩾2, then we can do the ∞
@@ -1231,18 +1237,20 @@ $$
 ### F42. mathematical-expression · PDF p.575 · `high`
 
 $$
-A_{n - 1} , A_{n - 2} , . . . , A_{0}
+A_{n - 1}, A_{n - 2},..., A_{0}
 $$
 
-- **Source transcription:** `An-1, An-2, . . . , A0`
-- **Context:** applied to the sets An-1, An-2, . . . , A0. Then an satisfies
+- **Source transcription:** `An-1, An-2,..., A0`
+- **Context:** applied to the sets An-1, An-2,..., A0. Then an satisfies
 - **Transcription note:** clean mathematical typography
 
 ### F43. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =_{n = 0} a_{n}x^{n} = a_{0} + a_{1}x +
-$$
+```
 
 - **Source transcription:** `f(x) =n=0anxn= a0 + a1x +`
 - **Context:** \sum n=2 ∞
@@ -1251,18 +1259,20 @@ $$
 ### F44. recurrence · PDF p.575 · `high`
 
 $$
-a_{n} = P(a_{n - 1} , a_{n - 2} , . . . , a_{0}).
+a_{n} = P(a_{n - 1}, a_{n - 2},..., a_{0}).
 $$
 
-- **Source transcription:** `an = P(an-1, an-2, . . . , a0).`
-- **Context:** applied to the sets An-1, An-2, . . . , A0. Then an satisfies a recurrence relation of the form For example, let An be the set of example (iv). If a sequence in An starts with a 1, then the rest of the
+- **Source transcription:** `an = P(an-1, an-2,..., a0).`
+- **Context:** applied to the sets An-1, An-2,..., A0. Then an satisfies a recurrence relation of the form For example, let An be the set of example (iv). If a sequence in An starts with a 1, then the rest of the
 - **Transcription note:** clean mathematical typography
 
 ### F45. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + x +_{n = 2} (aa_{n n - - 1 1} x +_{n} a+_{n - 2}^{n} )x^{= 2 n}
-$$
+```
 
 - **Source transcription:** `= 1 + x +n=2(aann--11x +n a+n-2n)x=2n`
 - **Context:** f(x) = n=0 an-2xn = 1 + x +
@@ -1280,9 +1290,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + x +_{n = 2}
-$$
+```
 
 - **Source transcription:** `= 1 + x +n=2`
 - **Context:** an-1xn+ an-2xn n=2 ∞
@@ -1311,7 +1323,7 @@ $$
 ### F50. mathematical-expression · PDF p.575 · `high`
 
 $$
-A_{n - 2} ,
+A_{n - 2},
 $$
 
 - **Source transcription:** `An-2,`
@@ -1330,9 +1342,11 @@ $$
 
 ### F52. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + x + x_{n = 2}
-$$
+```
 
 - **Source transcription:** `= 1 + x + xn=2`
 - **Context:** an-1xn-1+ x2 an-2xn-2 n=2 = 1 + x + x(f (x) -1) + x2f(x)
@@ -1340,12 +1354,14 @@ $$
 
 ### F53. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 == 1 1 + + x (x + + x(f (x) x_{2})f (x). -1) + x^{2}f(x)^{n = 2}
-$$
+```
 
 - **Source transcription:** `== 1 1 + + x (x + + x(f (x) x2)f (x). -1) + x2f(x)n=2`
-- **Context:** = 1 + x + x n=2 It follows that 1 -x -x2 .
+- **Context:** = 1 + x + x n=2 It follows that 1 -x -x2.
 - **Transcription note:** clean mathematical typography
 
 ### F54. definition · PDF p.575 · `high`
@@ -1381,21 +1397,23 @@ $$
 ### F57. mathematical-expression · PDF p.575 · `high`
 
 $$
-1 -x -x^{2} .
+1 -x -x^{2}.
 $$
 
-- **Source transcription:** `1 -x -x2 .`
+- **Source transcription:** `1 -x -x2.`
 - **Context:** = 1 + (x + x2)f (x). It follows that f(x) = If one performs a partial-fraction decomposition, and
 - **Transcription note:** clean mathematical typography
 
 ### F58. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
-- **Context:** It follows that 1 -x -x2 . If one performs a partial-fraction decomposition, and expands the two resulting terms in a Taylor series, then
+- **Context:** It follows that 1 -x -x2. If one performs a partial-fraction decomposition, and expands the two resulting terms in a Taylor series, then
 - **Transcription note:** expression appears truncated
 
 ### F59. mathematical-expression · PDF p.575 · `high`
@@ -1411,10 +1429,10 @@ $$
 ### F60. equation-or-identity · PDF p.575 · `medium`
 
 $$
-L_{1} = [ ] [ ] and L_{2} = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"\frac{n}{k}\frac{-}{=}\frac{1}{0}A_{k}\times A. If_{n -} L_{1 - 1 k} has k pairs, then
+L_{1} = [ ] [ ] \text{and} L_{2} = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"\frac{n}{k}\frac{-}{=}\frac{1}{0}A_{k}\times A. If_{n -} L_{1 - 1 k} has k pairs, \text{then}
 $$
 
-- **Source transcription:** `L1 = [ ] [ ] and L2 = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"nk=-01Ak×A. Ifn- L1-1k has k pairs, then`
+- **Source transcription:** `L1 = [] [] and L2 = [[]] [[] [[]]] [[] []] [[]] [[] [[]]]"nk=-01Ak×A. Ifn- L1-1k has k pairs, then`
 - **Context:** written recursively as [L1]L2, where L1 and L2 are smaller (possibly empty) legal bracketings. For examk=0akan-1-k. This is a nonlinear cardinalities, an =
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -1430,9 +1448,11 @@ $$
 
 ### F62. recurrence · PDF p.575 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{n} =
-$$
+```
 
 - **Source transcription:** `an =`
 - **Context:** n-1 k=0akan-1-k. This is a nonlinear (in fact, quadratic) and nonlocal recurrence, but it is nevertheless one that satisfies Wilf’s dictum.
@@ -1561,7 +1581,7 @@ $$
 ### F75. mathematical-expression · PDF p.576 · `high`
 
 $$
-x^{age ( person )} ,
+x^{age ( person )},
 $$
 
 - **Source transcription:** `xage(person),`
@@ -1570,9 +1590,11 @@ $$
 
 ### F76. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) =
-$$
+```
 
 - **Source transcription:** `f (x) =`
 - **Context:** \sum xage(person), persons which is a natural extension of the caveman’s formula
@@ -1600,9 +1622,11 @@ $$
 
 ### F79. equation-or-identity · PDF p.576 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = |A|_{x} \cdot |B|_{x}.
-$$
+```
 
 - **Source transcription:** `= |A|x · |B|x.`
 - **Context:** a∈A b∈B A = {φ} ∪1A ∪2A, |A|x = 1 + x|A|x + x2|A|x,
@@ -1611,7 +1635,7 @@ $$
 ### F80. equation-or-identity · PDF p.576 · `high`
 
 $$
-f^{′}(1)/f(1) and \sigma ^{2} = f^{′′} (1)/f(1)+\mu -\mu ^{2}
+f^{\\text{prime}}(1)/f(1) \text{and} \sigma ^{2} = f^{\\text{prime} \\text{prime} } (1)/f(1)+\mu -\mu ^{2}
 $$
 
 - **Source transcription:** `f′(1)/f(1) and σ2= f′′(1)/f(1)+μ-μ2`
@@ -1620,19 +1644,23 @@ $$
 
 ### F81. mathematical-expression · PDF p.576 · `high`
 
-$$
-(a_{1} \cdot \cdot \cdot a_{r} ) is x^{a 1 +\cdot \cdot \cdot + a k}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(a1 · · · ar ) is xa1+···+ak`
+```text
+(a_{1} \cdot \cdot \cdot a_{r} ) is x^{a 1 +\cdot \cdot \cdot + a k}
+```
+
+- **Source transcription:** `(a1 · · · ar) is xa1+···+ak`
 - **Context:** the weight of 1221 is x6, and, in general, the weight of The general scenario is that we have an interesting (finite or infinite) combinatorial set, let us call it A, and a certain numerical attribute, α : A →N, which assigns
 - **Transcription note:** clean mathematical typography
 
 ### F82. mathematical-expression · PDF p.576 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , \alpha : A \to \mathbb{N}
-$$
+```
 
 - **Source transcription:** `, α : A →N`
 - **Context:** a certain numerical attribute, α : A →N, which assigns
@@ -1645,13 +1673,13 @@ A = {\phi } \cup 1A \cup 2A,
 $$
 
 - **Source transcription:** `A = {φ} ∪1A ∪2A,`
-- **Context:** b∈B = |A|x · |B|x. |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2 .
+- **Context:** b∈B = |A|x · |B|x. |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2.
 - **Transcription note:** clean mathematical typography
 
 ### F84. equation-or-identity · PDF p.576 · `high`
 
 $$
-f(x) =_{a \in A} x^{\alpha (a)} .
+f(x) =_{a \in A} x^{\alpha (a)}.
 $$
 
 - **Source transcription:** `f(x) =a∈Axα(a).`
@@ -1675,7 +1703,7 @@ $$
 $$
 
 - **Source transcription:** `|A|x = 1 + x|A|x + x2|A|x,`
-- **Context:** = |A|x · |B|x. A = {φ} ∪1A ∪2A, 1 -x -x2 . |A|x =
+- **Context:** = |A|x · |B|x. A = {φ} ∪1A ∪2A, 1 -x -x2. |A|x =
 - **Transcription note:** clean mathematical typography
 
 ### F87. equation-or-identity · PDF p.576 · `high`
@@ -1690,21 +1718,23 @@ $$
 
 ### F88. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A|_{x} =
-$$
+```
 
 - **Source transcription:** `|A|x =`
-- **Context:** |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2 . L = {φ} ∪([L] × L), |L|x = 1 + x|L|2
+- **Context:** |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2. L = {φ} ∪([L] × L), |L|x = 1 + x|L|2
 - **Transcription note:** expression appears truncated
 
 ### F89. mathematical-expression · PDF p.576 · `high`
 
 $$
-1 -x -x^{2} .
+1 -x -x^{2}.
 $$
 
-- **Source transcription:** `1 -x -x2 .`
+- **Source transcription:** `1 -x -x2.`
 - **Context:** A = {φ} ∪1A ∪2A, |A|x = 1 + x|A|x + x2|A|x, |A|x = L = {φ} ∪([L] × L),
 - **Transcription note:** clean mathematical typography
 
@@ -1740,22 +1770,26 @@ $$
 
 ### F93. mathematical-expression · PDF p.576 · `high`
 
-$$
-[ [ ] [ [ ] [ ] ] ] is x^{5}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `[ [ ] [ [ ] [ ] ] ] is x5`
-- **Context:** number of bracket pairs [ ]. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
+```text
+[ [ ] [ [ ] [ ] ] ] is x^{5}
+```
+
+- **Source transcription:** `[[] [[] []]] is x5`
+- **Context:** number of bracket pairs []. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
 - **Transcription note:** clean mathematical typography
 
 ### F94. mathematical-expression · PDF p.576 · `medium`
 
-$$
-[ ] is x
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `[ ] is x`
-- **Context:** number of bracket pairs [ ]. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
+```text
+[ ] is x
+```
+
+- **Source transcription:** `[] is x`
+- **Context:** number of bracket pairs []. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F95. equation-or-identity · PDF p.576 · `high`
@@ -1775,14 +1809,16 @@ L = {\phi } \cup ([L] \times L),
 $$
 
 - **Source transcription:** `L = {φ} ∪([L] × L),`
-- **Context:** 1 -x -x2 . |A|x = |L|x = 1 + x|L|2 x,
+- **Context:** 1 -x -x2. |A|x = |L|x = 1 + x|L|2 x,
 - **Transcription note:** clean mathematical typography
 
 ### F97. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (if A \cap B = \varnothing
-$$
+```
 
 - **Source transcription:** `(if A ∩B = ∅`
 - **Context:** (if A ∩B = ∅) and
@@ -1835,37 +1871,41 @@ $$
 $$
 
 - **Source transcription:** `|L|x =1 -1 -4x`
-- **Context:** expression √ . 2x
+- **Context:** expression √. 2x
 - **Transcription note:** clean mathematical typography
 
 ### F103. mathematical-expression · PDF p.577 · `high`
 
 $$
-(1 -P(x)x)^{d + 1} ,
+(1 -P(x)x)^{d + 1},
 $$
 
-- **Source transcription:** `(1 -P(x)x)d+1 ,`
+- **Source transcription:** `(1 -P(x)x)d+1,`
 - **Context:** we can often deduce the form of f(x) (and vice versa). (i) If an is a polynomial in n, then f(x) has the form f(x) = where P is a polynomial function and d is the
 - **Transcription note:** clean mathematical typography
 
 ### F104. equation-or-identity · PDF p.577 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
-- **Context:** P(x) (1 -x)d+1 , where P is a polynomial function and d is the degree of the polynomial that describes an.
+- **Context:** P(x) (1 -x)d+1, where P is a polynomial function and d is the degree of the polynomial that describes an.
 - **Transcription note:** expression appears truncated
 
 ### F105. equation-or-identity · PDF p.577 · `low`
 
-$$
-r = 0, . . . , N -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `r = 0, . . . , N -`
-- **Context:** integer N such that for each r = 0, . . . , N -1, the
+```text
+r = 0, . . . , N -
+```
+
+- **Source transcription:** `r = 0,..., N -`
+- **Context:** integer N such that for each r = 0,..., N -1, the
 - **Transcription note:** expression appears truncated
 
 ### F106. mathematical-expression · PDF p.577 · `medium`
@@ -1874,8 +1914,8 @@ $$
 [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]
 $$
 
-- **Source transcription:** `[ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]`
-- **Context:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [ ], while L2’s are [ ] and [ [ ] [ [ ] ] ]. This process continues until we have reached φ down every
+- **Source transcription:** `[[] []] [[]] [[] [[]]]`
+- **Context:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [], while L2’s are [] and [[] [[]]]. This process continues until we have reached φ down every
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F107. mathematical-expression · PDF p.577 · `high`
@@ -1891,21 +1931,21 @@ $$
 ### F108. equation-or-identity · PDF p.577 · `high`
 
 $$
-L_{1} = [ ] [ ] and L_{2} = [ [ ] ] [ [ ] [ [ ] ] ]. Then L_{1}
+L_{1} = [ ] [ ] \text{and} L_{2} = [ [ ] ] [ [ ] [ [ ] ] ]. \text{then} L_{1}
 $$
 
-- **Source transcription:** `L1 = [ ] [ ] and L2 = [ [ ] ] [ [ ] [ [ ] ] ]. Then L1`
-- **Context:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [ ], while L2’s are [ ] and [ [ ] [ [ ] ] ]. This process continues until we have reached φ down every
+- **Source transcription:** `L1 = [] [] and L2 = [[]] [[] [[]]]. Then L1`
+- **Context:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [], while L2’s are [] and [[] [[]]]. This process continues until we have reached φ down every
 - **Transcription note:** clean mathematical typography
 
 ### F109. mathematical-expression · PDF p.577 · `high`
 
 $$
-(1 -x)^{d 1} (1 -xP(x)^{2})^{d 2} (1 -x^{3})^{d 3} \cdot \cdot \cdot .
+(1 -x)^{d 1} (1 -xP(x)^{2})^{d 2} (1 -x^{3})^{d 3} \cdot \cdot \cdot.
 $$
 
 - **Source transcription:** `(1 -x)d1(1 -xP(x)2)d2(1 -x3)d3· · ·.`
-- **Context:** for some (finite) sequence of integers d1, d2, . . . and some polynomial function P, f(x) = (iii) If an is C-recursive, that is, if it satisfies a linear
+- **Context:** for some (finite) sequence of integers d1, d2,... and some polynomial function P, f(x) = (iii) If an is C-recursive, that is, if it satisfies a linear
 - **Transcription note:** clean mathematical typography
 
 ### F110. recurrence · PDF p.577 · `high`
@@ -1941,7 +1981,7 @@ $$
 ### F113. recurrence · PDF p.577 · `high`
 
 $$
-c_{0}(n)a_{n} = c_{1}(n)a_{n - 1} + c_{2}(n)a+ \cdot \cdot \cdot +_{n - 2} c_{d}(n)a_{n - d} ,
+c_{0}(n)a_{n} = c_{1}(n)a_{n - 1} + c_{2}(n)a+ \cdot \cdot \cdot +_{n - 2} c_{d}(n)a_{n - d},
 $$
 
 - **Source transcription:** `c0(n)an = c1(n)an-1 + c2(n)a+ · · · +n-2 cd(n)an-d,`
@@ -1960,9 +2000,11 @@ $$
 
 ### F115. mathematical-expression · PDF p.577 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (k-1)m+
-$$
+```
 
 - **Source transcription:** `(k-1)m+`
 - **Context:** number of complete k-ary trees with (k-1)m+1 leaves
@@ -2011,11 +2053,11 @@ $$
 ### F120. mathematical-expression · PDF p.577 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **Source transcription:** `{1, . . . , n}`
-- **Context:** ber of involutions on {1, . . . , n}. (An involution is a
+- **Source transcription:** `{1,..., n}`
+- **Context:** ber of involutions on {1,..., n}. (An involution is a
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F121. recurrence · PDF p.577 · `high`
@@ -2031,7 +2073,7 @@ $$
 ### F122. recurrence · PDF p.577 · `high`
 
 $$
-w_{n} = w_{n - 1} + (n -1)w_{n - 2} .
+w_{n} = w_{n - 1} + (n -1)w_{n - 2}.
 $$
 
 - **Source transcription:** `wn = wn-1 + (n -1)wn-2.`
@@ -2080,22 +2122,24 @@ $$
 
 ### F127. mathematical-expression · PDF p.577 · `low`
 
-$$
-{1, . . . , i -1, i + 1, . . . , n -1}.)
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `{1, . . . , i -1, i + 1, . . . , n -1}.)`
+```text
+{1, . . . , i -1, i + 1, . . . , n -1}.)
+```
+
+- **Source transcription:** `{1,..., i -1, i + 1,..., n -1}.)`
 - **Context:** ways of choosing the cycle-mate, i, say, of n, and deleting the resulting cycle leaves an involution of the n -2
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F128. mathematical-expression · PDF p.578 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **Source transcription:** `{1, . . . , n}`
-- **Context:** The number of involutions of {1, . . . , n} with exactly
+- **Source transcription:** `{1,..., n}`
+- **Context:** The number of involutions of {1,..., n} with exactly
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F129. mathematical-expression · PDF p.578 · `medium`
@@ -2120,12 +2164,14 @@ $$
 
 ### F131. definition · PDF p.578 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w_{n} =
-$$
+```
 
 - **Source transcription:** `wn =`
-- **Context:** the set M of males and the set F of females: the funck!2k . 2k tion w : M →F defined by w(x) = WifeOf(x) is a
+- **Context:** the set M of males and the set F of females: the funck!2k. 2k tion w : M →F defined by w(x) = WifeOf(x) is a
 - **Transcription note:** expression appears truncated
 
 ### F132. definition · PDF p.578 · `high`
@@ -2150,9 +2196,11 @@ $$
 
 ### F134. definition · PDF p.578 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h(y) =
-$$
+```
 
 - **Source transcription:** `h(y) =`
 - **Context:** bijection, with inverse h : F →M defined by h(y) =
@@ -2190,9 +2238,11 @@ $$
 
 ### F138. mathematical-expression · PDF p.578 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + 1 + 1 +
-$$
+```
 
 - **Source transcription:** `+ 1 + 1 +`
 - **Context:** 3111 is shorthand for the sum 3 + 1 + 1 + 1, and so on.
@@ -2200,9 +2250,11 @@ $$
 
 ### F139. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A_{n}| = |B_{n}|
-$$
+```
 
 - **Source transcription:** `|An| = |Bn|`
 - **Context:** Suppose one has to prove that |An| = |Bn| for every
@@ -2210,9 +2262,11 @@ $$
 
 ### F140. equation-or-identity · PDF p.578 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (6) =
-$$
+```
 
 - **Source transcription:** `(6) =`
 - **Context:** partitions of n, respectively. For example, Odd(6) =
@@ -2220,9 +2274,11 @@ $$
 
 ### F141. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{n} = |A_{n}|
-$$
+```
 
 - **Source transcription:** `an = |An|`
 - **Context:** or analytic expressions for an = |An| and bn = |Bn|.
@@ -2230,9 +2286,11 @@ $$
 
 ### F142. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b_{n} = |B_{n}|.
-$$
+```
 
 - **Source transcription:** `bn = |Bn|.`
 - **Context:** or analytic expressions for an = |An| and bn = |Bn|.
@@ -2260,9 +2318,11 @@ $$
 
 ### F145. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n)| = |
-$$
+```
 
 - **Source transcription:** `(n)| = |`
 - **Context:** Euler proved that |Odd(n)| = |Dis(n)| for all n. His
@@ -2320,9 +2380,11 @@ $$
 
 ### F151. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A_{n}| = |B_{n}|.
-$$
+```
 
 - **Source transcription:** `|An| = |Bn|.`
 - **Context:** |An| = |Bn| is by constructing a (preferably nice) bijection Tn : An →Bn, which immediately implies, as a With the help of the “multiplication principle” for In addition to being more aesthetically pleasing, a
@@ -2380,9 +2442,11 @@ $$
 
 ### F157. equation-or-identity · PDF p.579 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 + q^{i}) =
-$$
+```
 
 - **Source transcription:** `(1 + qi) =`
 - **Context:** 1 -q2i 1 -qi i=0
@@ -2421,10 +2485,10 @@ $$
 ### F161. equation-or-identity · PDF p.579 · `high`
 
 $$
-Hence g(q) = f(q)^{i = 0}1 -q^{2 i + 1} .
+Hence g(q) = f(q)^{i = 0}1 -q^{2 i + 1}.
 $$
 
-- **Source transcription:** `Hence g(q) = f(q)i=01 -q2i+1 .`
+- **Source transcription:** `Hence g(q) = f(q)i=01 -q2i+1.`
 - **Context:** ∞ follows by extracting the coefficient of qn. For a very long time, these kinds of manipulation
 - **Transcription note:** clean mathematical typography
 
@@ -2470,9 +2534,11 @@ $$
 
 ### F166. definition · PDF p.579 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A| = |B|, and |C| = |D|,
-$$
+```
 
 - **Source transcription:** `|A| = |B|, and |C| = |D|,`
 - **Context:** into a bijective argument, in the sense that if C ⊂A and D ⊂B, and there are natural bijections f : A →B and then it is possible to construct an explicit bijection between A\C and B\D. Let us define it in terms of peo-
@@ -2510,9 +2576,11 @@ $$
 
 ### F170. mathematical-expression · PDF p.579 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 3 + 3 + 3 +
-$$
+```
 
 - **Source transcription:** `3 + 3 + 3 +`
 - **Context:** 3 + 3 + 3 + 3.) The output is obviously a partition of the
@@ -2590,9 +2658,11 @@ $$
 
 ### F178. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c(n) =
-$$
+```
 
 - **Source transcription:** `c(n) =`
 - **Context:** \sum n a(k)b(n -k), k
@@ -2620,11 +2690,13 @@ $$
 
 ### F181. definition · PDF p.580 · `high`
 
-$$
-(a_{1}, . . . , a_{n - 2} ), with 1 \le a_{i} \le n
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(a1, . . . , an-2), with 1 ⩽ai ⩽n`
+```text
+(a_{1}, . . . , a_{n - 2} ), with 1 \le a_{i} \le n
+```
+
+- **Source transcription:** `(a1,..., an-2), with 1 ⩽ai ⩽n`
 - **Context:** (iii) pick the objects for each component from the A associates with every labeled tree T a vector of integers tor is called its Prüfer code. Since there are nn-2such vectors, Cayley’s formula follows once we have defined
 - **Transcription note:** clean mathematical typography
 
@@ -2680,9 +2752,11 @@ $$
 
 ### F187. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n! x^{n} =
-$$
+```
 
 - **Source transcription:** `n!xn =`
 - **Context:** a(k) xk b(n -k) (n -k)!xn-k k!
@@ -2715,7 +2789,7 @@ b(n(n - -k)k)!x^{n - k}
 $$
 
 - **Source transcription:** `b(n(n - -k)k)!xn-k`
-- **Context:** \sum a(k) . =
+- **Context:** \sum a(k). =
 - **Transcription note:** clean mathematical typography
 
 ### F191. equation-or-identity · PDF p.580 · `high`
@@ -2740,9 +2814,11 @@ $$
 
 ### F193. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (C) =
-$$
+```
 
 - **Source transcription:** `(C) =`
 - **Context:** Hence EGF(C) = EGF(A) EGF(B). Iterating, we get
@@ -2751,11 +2827,11 @@ $$
 ### F194. mathematical-expression · PDF p.580 · `high`
 
 $$
-(a_{2}, . . . , a_{n - 2} )
+(a_{2},..., a_{n - 2} )
 $$
 
-- **Source transcription:** `(a2, . . . , an-2)`
-- **Context:** the smallest leaf and let (a2, . . . , an-2) be the code of
+- **Source transcription:** `(a2,..., an-2)`
+- **Context:** the smallest leaf and let (a2,..., an-2) be the code of
 - **Transcription note:** clean mathematical typography
 
 ### F195. equation-or-identity · PDF p.580 · `high`
@@ -2765,14 +2841,16 @@ $$
 $$
 
 - **Source transcription:** `(A1 × A2 × · · · × Ak) = EGF(A1) · · · EGF(Ak).`
-- **Context:** sequence. Otherwise, let a1 be the (sole) neighbor of the smallest leaf and let (a2, . . . , an-2) be the code of the smaller tree obtained by deleting that leaf. In particular, if all the Ai are the same, we have that
+- **Context:** sequence. Otherwise, let a1 be the (sole) neighbor of the smallest leaf and let (a2,..., an-2) be the code of the smaller tree obtained by deleting that leaf. In particular, if all the Ai are the same, we have that
 - **Transcription note:** clean mathematical typography
 
 ### F196. mathematical-expression · PDF p.580 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (A)]^{k}/k
-$$
+```
 
 - **Source transcription:** `(A)]k/k`
 - **Context:** objects is [EGF(A)]k/k!, since there are exactly k! ways
@@ -2821,21 +2899,21 @@ $$
 ### F201. mathematical-expression · PDF p.581 · `high`
 
 $$
-(a_{2}, a_{3}, . . . , a_{n}, a_{1})
+(a_{2}, a_{3},..., a_{n}, a_{1})
 $$
 
-- **Source transcription:** `(a2, a3, . . . , an, a1)`
-- **Context:** IV. Branches of Mathematics (a3, . . . , an, a1, a2), etc., which means that we can pick the first entry arbitrarily, after which we have (n -1)!
+- **Source transcription:** `(a2, a3,..., an, a1)`
+- **Context:** IV. Branches of Mathematics (a3,..., an, a1, a2), etc., which means that we can pick the first entry arbitrarily, after which we have (n -1)!
 - **Transcription note:** clean mathematical typography
 
 ### F202. mathematical-expression · PDF p.581 · `high`
 
 $$
-(a_{3}, . . . , a_{n}, a_{1}, a_{2})
+(a_{3},..., a_{n}, a_{1}, a_{2})
 $$
 
-- **Source transcription:** `(a3, . . . , an, a1, a2)`
-- **Context:** (a3, . . . , an, a1, a2), etc., which means that we can pick
+- **Source transcription:** `(a3,..., an, a1, a2)`
+- **Context:** (a3,..., an, a1, a2), etc., which means that we can pick
 - **Transcription note:** clean mathematical typography
 
 ### F203. mathematical-expression · PDF p.581 · `medium`
@@ -2850,9 +2928,11 @@ $$
 
 ### F204. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n_{n = 1} -1)!x_{n} =
-$$
+```
 
 - **Source transcription:** `n=1(n -1)!xn=`
 - **Context:** \sum n=1 = -log(1 -x) = log(1 -x)-1.
@@ -2860,9 +2940,11 @@ $$
 
 ### F205. equation-or-identity · PDF p.581 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -^{n =}\log^{1}(1 -x) = \log(1 -x)^{- 1} .
-$$
+```
 
 - **Source transcription:** `= -n=log1(1 -x) = log(1 -x)-1.`
 - **Context:** n! n=1 Using the fundamental theorem, we get that the EGF of permutations is
@@ -2880,9 +2962,11 @@ $$
 
 ### F207. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\log(1 -x)^{- 1} ) = (1 -x)^{- 1} =
-$$
+```
 
 - **Source transcription:** `(log(1 -x)-1) = (1 -x)-1=`
 - **Context:** \sum n! xn= n!xn,
@@ -2901,11 +2985,11 @@ $$
 ### F209. mathematical-expression · PDF p.581 · `high`
 
 $$
-A, {A_{1}, . . . , A_{r} }
+A, {A_{1},..., A_{r} }
 $$
 
-- **Source transcription:** `A, {A1, . . . , Ar }`
-- **Context:** disjoint nonempty subsets of A, {A1, . . . , Ar }, such that
+- **Source transcription:** `A, {A1,..., Ar}`
+- **Context:** disjoint nonempty subsets of A, {A1,..., Ar}, such that
 - **Transcription note:** clean mathematical typography
 
 ### F210. mathematical-expression · PDF p.581 · `medium`
@@ -2941,11 +3025,11 @@ $$
 ### F213. mathematical-expression · PDF p.581 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **Source transcription:** `{1, . . . , n}`
-- **Context:** {1, . . . , n} with exactly k cycles, which we shall denote
+- **Source transcription:** `{1,..., n}`
+- **Context:** {1,..., n} with exactly k cycles, which we shall denote
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F214. equation-or-identity · PDF p.581 · `high`
@@ -2960,9 +3044,11 @@ $$
 
 ### F215. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 C_{n}(\alpha ) =
-$$
+```
 
 - **Source transcription:** `Cn(α) =`
 - **Context:** the generating function is Cn(α) =
@@ -3011,7 +3097,7 @@ $$
 ### F220. equation-or-identity · PDF p.581 · `high`
 
 $$
-b(n)_{n = 0}x^{n} = e^{e x - 1} ,
+b(n)_{n = 0}x^{n} = e^{e x - 1},
 $$
 
 - **Source transcription:** `n=0b(n)xn= eex-1,`
@@ -3030,9 +3116,11 @@ $$
 
 ### F222. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\alpha \cdot \log(1 -x)^{- 1} ) = (1 -x)^{- \alpha} =
-$$
+```
 
 - **Source transcription:** `(α · log(1 -x)-1) = (1 -x)-α=`
 - **Context:** (α)n (1) n!xn, n=0
@@ -3070,9 +3158,11 @@ $$
 
 ### F226. mathematical-expression · PDF p.581 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-1)^{[}
-$$
+```
 
 - **Source transcription:** `(-1)[`
 - **Context:** tively, with weight (-1)[length/2]. Hence the left-hand
@@ -3085,47 +3175,47 @@ a_{1} < \cdot \cdot \cdot < a_{k},
 $$
 
 - **Source transcription:** `a1 < · · · < ak,`
-- **Context:** side is the weighted EGF for ordered pairs of increasing sequences b1 < · · · < br ,
+- **Context:** side is the weighted EGF for ordered pairs of increasing sequences b1 < · · · < br,
 - **Transcription note:** clean mathematical typography
 
 ### F228. inequality · PDF p.581 · `high`
 
 $$
-b_{1} < \cdot \cdot \cdot < b_{r} ,
+b_{1} < \cdot \cdot \cdot < b_{r},
 $$
 
-- **Source transcription:** `b1 < · · · < br ,`
+- **Source transcription:** `b1 < · · · < br,`
 - **Context:** sequences a1 < · · · < ak,
 - **Transcription note:** clean mathematical typography
 
 ### F229. mathematical-expression · PDF p.581 · `high`
 
 $$
-(n -1)!, since (a_{1}, a_{2}, . . . , a_{n})
+(n -1)!, \text{since} (a_{1}, a_{2},..., a_{n})
 $$
 
-- **Source transcription:** `(n -1)!, since (a1, a2, . . . , an)`
+- **Source transcription:** `(n -1)!, since (a1, a2,..., an)`
 - **Context:** disjoint union of cycles, so the atomic objects are now cycles. How many n-cycles are there? The answer IV. Branches of Mathematics
 - **Transcription note:** clean mathematical typography
 
 ### F230. mathematical-expression · PDF p.582 · `high`
 
 $$
-{a_{1}, . . . , a_{k}} and {b_{1}, . . . , b_{r} }
+{a_{1},..., a_{k}} \text{and} {b_{1},..., b_{r} }
 $$
 
-- **Source transcription:** `{a1, . . . , ak} and {b1, . . . , br }`
-- **Context:** such that k and r have the same parity, the sets mers was Pólya’s initial motivation (see mathematics and chemistry [VII.1 §2.3]). of the two sets is {1, 2, . . . , k + r}. There is a killer
+- **Source transcription:** `{a1,..., ak} and {b1,..., br}`
+- **Context:** such that k and r have the same parity, the sets mers was Pólya’s initial motivation (see mathematics and chemistry [VII.1 §2.3]). of the two sets is {1, 2,..., k + r}. There is a killer
 - **Transcription note:** clean mathematical typography
 
 ### F231. mathematical-expression · PDF p.582 · `high`
 
 $$
-{1, 2, . . . , k + r}
+{1, 2,..., k + r}
 $$
 
-- **Source transcription:** `{1, 2, . . . , k + r}`
-- **Context:** of the two sets is {1, 2, . . . , k + r}. There is a killer
+- **Source transcription:** `{1, 2,..., k + r}`
+- **Context:** of the two sets is {1, 2,..., k + r}. There is a killer
 - **Transcription note:** clean mathematical typography
 
 ### F232. inequality · PDF p.582 · `high`
@@ -3141,20 +3231,20 @@ $$
 ### F233. inequality · PDF p.582 · `high`
 
 $$
-b_{1} < \cdot \cdot \cdot < b_{r - 1} .
+b_{1} < \cdot \cdot \cdot < b_{r - 1}.
 $$
 
 - **Source transcription:** `b1 < · · · < br-1.`
-- **Context:** count these equivalence classes. But what is the equiva1 < · · · < ak < br , alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural
+- **Context:** count these equivalence classes. But what is the equiva1 < · · · < ak < br, alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural
 - **Transcription note:** clean mathematical typography
 
 ### F234. inequality · PDF p.582 · `high`
 
 $$
-a_{1} < \cdot \cdot \cdot < a_{k} < b_{r} ,
+a_{1} < \cdot \cdot \cdot < a_{k} < b_{r},
 $$
 
-- **Source transcription:** `a1 < · · · < ak < br ,`
+- **Source transcription:** `a1 < · · · < ak < br,`
 - **Context:** If ak < br then map the pair to count these equivalence classes. But what is the equivb1 < · · · < br-1. alence? The answer is that there is always a symme-
 - **Transcription note:** clean mathematical typography
 
@@ -3171,7 +3261,7 @@ $$
 ### F236. inequality · PDF p.582 · `high`
 
 $$
-a_{1} < \cdot \cdot \cdot < a_{k - 1} ,
+a_{1} < \cdot \cdot \cdot < a_{k - 1},
 $$
 
 - **Source transcription:** `a1 < · · · < ak-1,`
@@ -3190,9 +3280,11 @@ $$
 
 ### F238. equation-or-identity · PDF p.582 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-1)^{2} \cdot (-1)^{4} =
-$$
+```
 
 - **Source transcription:** `(-1)2· (-1)4=`
 - **Context:** whose sign is (-1)2· (-1)4= 1, goes to the pair
@@ -3220,9 +3312,11 @@ $$
 
 ### F241. equation-or-identity · PDF p.582 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-1)^{2} \cdot (-1)^{3} = -
-$$
+```
 
 - **Source transcription:** `(-1)2· (-1)3= -`
 - **Context:** whose sign is (-1)2· (-1)3= -1 (and vice versa).
@@ -3255,7 +3349,7 @@ a_{3} < a_{4} > a_{5} < \cdot \cdot \cdot
 $$
 
 - **Source transcription:** `a3 < a4 > a5 < · · ·`
-- **Context:** a3 < a4 > a5 < · · · . Let an be the number of up-down
+- **Context:** a3 < a4 > a5 < · · ·. Let an be the number of up-down
 - **Transcription note:** expression appears truncated
 
 ### F245. equation-or-identity · PDF p.582 · `high`
@@ -3290,9 +3384,11 @@ $$
 
 ### F248. mathematical-expression · PDF p.582 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{a \in A}Orbit(a)|.
-$$
+```
 
 - **Source transcription:** `a∈A|Orbit(a)|.`
 - **Context:** a ∈A, \sum Fix(a) = {g ∈G | g(a) = a}.
@@ -3330,9 +3426,11 @@ $$
 
 ### F252. mathematical-expression · PDF p.583 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a)|/|G|
-$$
+```
 
 - **Source transcription:** `(a)|/|G|`
 - **Context:** is |G/ Fix(a)|. We can therefore substitute |Fix(a)|/|G|
@@ -3341,18 +3439,20 @@ $$
 ### F253. mathematical-expression · PDF p.583 · `medium`
 
 $$
-{0, . . . , p -1}
+{0,..., p -1}
 $$
 
-- **Source transcription:** `{0, . . . , p -1}`
-- **Context:** The underlying set is {0, . . . , p -1}, and the symme-
+- **Source transcription:** `{0,..., p -1}`
+- **Context:** The underlying set is {0,..., p -1}, and the symme-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F254. mathematical-expression · PDF p.583 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |G|_{a \in A} |Fix(a)|.
-$$
+```
 
 - **Source transcription:** `|G|a∈A|Fix(a)|.`
 - **Context:** that the number of orbits is \sum Let us use the notation χ(statement) to stand for 1 if the statement is true and 0 if it is false. Then
@@ -3360,9 +3460,11 @@ $$
 
 ### F255. equation-or-identity · PDF p.583 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |Fix(a)| =
-$$
+```
 
 - **Source transcription:** `|Fix(a)| =`
 - **Context:** \sum χ(g(a) = a) |G|
@@ -3380,9 +3482,11 @@ $$
 
 ### F257. mathematical-expression · PDF p.583 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |G|
-$$
+```
 
 - **Source transcription:** `|G|`
 - **Context:** |Fix(a)| = χ(g(a) = a) |G| a∈A
@@ -3401,7 +3505,7 @@ $$
 ### F259. equation-or-identity · PDF p.583 · `high`
 
 $$
-||GG||_{g g \in \in G G a}^{a \in A g} ﬁx_{\in A}^{\in G}(g),\chi (g(a) = a)
+||GG||_{g g \in \in G G a}^{a \in A g} fix_{\in A}^{\in G}(g),\chi (g(a) = a)
 $$
 
 - **Source transcription:** `||GG||agg∈∈∈AGGgafix∈∈GA(g),χ(g(a) = a)`
@@ -3415,7 +3519,7 @@ p ((p -1) \cdot a + 1 \cdot a^{p}) = a + a^{p} -a
 $$
 
 - **Source transcription:** `p ((p -1) · a + 1 · ap) = a + ap -a`
-- **Context:** (all of length 1). It follows that the number of necklaces is . p
+- **Context:** (all of length 1). It follows that the number of necklaces is. p
 - **Transcription note:** clean mathematical typography
 
 ### F261. mathematical-expression · PDF p.583 · `high`
@@ -3430,9 +3534,11 @@ $$
 
 ### F262. mathematical-expression · PDF p.583 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + \cdot \cdot \cdot +_{1} x\frac{2}{c})^{\alpha 2} \cdot \cdot \cdot
-$$
+```
 
 - **Source transcription:** `1+ · · · + xc2)α2 · · ·`
 - **Context:** by weighted counting, and c#cycles(g)is replaced by (x1 + · · · + xc)α1· (x2 (assuming that g has α1 1-cycles, α2 2-cycles, etc.). The resulting expression is the celebrated cycle-index
@@ -3440,9 +3546,11 @@ $$
 
 ### F263. mathematical-expression · PDF p.583 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x_{1} + \cdot \cdot \cdot + x_{c})^{\alpha 1} \cdot (x^{2}
-$$
+```
 
 - **Source transcription:** `(x1 + · · · + xc)α1· (x2`
 - **Context:** are of each color, one simply replaces straight counting by weighted counting, and c#cycles(g)is replaced by c)α2 · · · 1+ · · · + x2
@@ -3490,9 +3598,11 @@ $$
 
 ### F268. mathematical-expression · PDF p.583 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-1)^{| S |} |A_{S}|.
-$$
+```
 
 - **Source transcription:** `(-1)|S||AS|.`
 - **Context:** Then the number of good people (without sins) is \sum S For example, if the set A is the set of all permutations
@@ -3500,9 +3610,11 @@ $$
 
 ### F269. equation-or-identity · PDF p.583 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c = |C|
-$$
+```
 
 - **Source transcription:** `c = |C|`
 - **Context:** c = |C| is the number of colors.
@@ -3511,10 +3623,10 @@ $$
 ### F270. mathematical-expression · PDF p.583 · `medium`
 
 $$
-\pi of {1, . . . , n}
+\pi of {1,..., n}
 $$
 
-- **Source transcription:** `π of {1, . . . , n}`
+- **Source transcription:** `π of {1,..., n}`
 - **Context:** S For example, if the set A is the set of all permutations then |AS| = (n -|S|)!, and we get that the number of derangements (permutations without fixed points) is
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -3541,7 +3653,7 @@ $$
 ### F273. mathematical-expression · PDF p.583 · `high`
 
 $$
-|G|_{g \in G} c^{#cycles (g)} ,
+|G|_{g \in G} c^{\#cycles (g)},
 $$
 
 - **Source transcription:** `|G|g∈Gc#cycles(g),`
@@ -3581,18 +3693,20 @@ $$
 ### F277. mathematical-expression · PDF p.584 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **Source transcription:** `{1, 2, . . . , n}`
-- **Context:** set of entries is {1, 2, . . . , n}. For example, there are two
+- **Source transcription:** `{1, 2,..., n}`
+- **Context:** set of entries is {1, 2,..., n}. For example, there are two
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F278. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n = 4: f_{4} = 1, f_{31} = 3, f_{22} =
-$$
+```
 
 - **Source transcription:** `n = 4: f4 = 1, f31 = 3, f22 =`
 - **Context:** shape λ. For example, for n = 4: f4 = 1, f31 = 3, f22 =
@@ -3600,9 +3714,11 @@ $$
 
 ### F279. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2, f_{211} =
-$$
+```
 
 - **Source transcription:** `2, f211 =`
 - **Context:** 2, f211 = 3, and f1111 = 1. The sum of the squares of
@@ -3610,9 +3726,11 @@ $$
 
 ### F280. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f_{1111} =
-$$
+```
 
 - **Source transcription:** `f1111 =`
 - **Context:** 2, f211 = 3, and f1111 = 1. The sum of the squares of
@@ -3620,9 +3738,11 @@ $$
 
 ### F281. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +^{2} 3^{2} + 2^{2} + 3^{2} + 1^{2} = 24 =
-$$
+```
 
 - **Source transcription:** `2+ 32+ 22+ 32+ 12= 24 =`
 - **Context:** these numbers is 12+ 32+ 22+ 32+ 12= 24 = 4!.
@@ -3630,9 +3750,11 @@ $$
 
 ### F282. equation-or-identity · PDF p.584 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{\lambda} n!,
-$$
+```
 
 - **Source transcription:** `λ= n!,`
 - **Context:** \sum f2 λ⊢n
@@ -3677,7 +3799,7 @@ The former trend dominated the first half of the twentieth century, starting wit
 
 ### T2. Theorem · PDF p.573-585 · `high`
 
-1.1 Enumeration The fundamental theorem of enumeration, independently discovered by several anonymous cave dwellers, states that ∑ 1 . | A | = a ∈ A In words: the number of elements in A is the sum over all elements of A of the constant function 1.
+1.1 Enumeration The fundamental theorem of enumeration, independently discovered by several anonymous cave dwellers, states that ∑ 1. | A | = a ∈ A In words: the number of elements in A is the sum over all elements of A of the constant function 1.
 
 ### T3. Formula / identity · PDF p.573-585 · `medium`
 
@@ -3689,15 +3811,15 @@ Wilf arrived at this definition after he refereed a paper proposing a “formula
 
 ### T5. Formula / identity · PDF p.573-585 · `medium`
 
-That is, ∑ x age ( person ) , f (x) = persons which is a natural extension of the caveman’s formula of naive counting.
+That is, ∑ x age (person), f (x) = persons which is a natural extension of the caveman’s formula of naive counting.
 
 ### T6. Formula / identity · PDF p.573-585 · `medium`
 
-(Here we allow 0 as a natural number.) Then the weight enumerator of A with respect to α is defined by the formula ∑ x α(a) . f(x) = a ∈ A We shall also use the notation | A | x for f(x) .
+(Here we allow 0 as a natural number.) Then the weight enumerator of A with respect to α is defined by the formula ∑ x α(a). f(x) = a ∈ A We shall also use the notation | A | x for f(x).
 
 ### T7. Formula / identity · PDF p.573-585 · `medium`
 
-Even if one does not, then it is still often possible to get a “nice” formula for a n , or, failing this, to extract the asymptotics.
+Even if one does not, then it is still often possible to get a “nice” formula for a n, or, failing this, to extract the asymptotics.
 
 ### T8. Theorem · PDF p.573-585 · `high`
 
@@ -3705,7 +3827,7 @@ Even if one does not, then it is still often possible to get a “nice” formul
 
 ### T9. Formula / identity · PDF p.573-585 · `medium`
 
-More than 200 years ago, lagrange [VI.22] devised a beautiful and extremely useful formula for extracting the coefficients of the generating function from the equation it satisfies, now called the Lagrange inversion formula .
+More than 200 years ago, lagrange [VI.22] devised a beautiful and extremely useful formula for extracting the coefficients of the generating function from the equation it satisfies, now called the Lagrange inversion formula.
 
 ### T10. Formula / identity · PDF p.573-585 · `medium`
 
@@ -3713,7 +3835,7 @@ A multivariate generalization of the Lagrange inversion formula, discovered by t
 
 ### T11. Corollary · PDF p.573-585 · `medium`
 
-On the other hand, the nice way of proving that | A n | = | B n | is by constructing a (preferably nice) bijection T n : A n → B n , which immediately implies, as a corollary, that | A n | = | B n | .
+On the other hand, the nice way of proving that | A n | = | B n | is by constructing a (preferably nice) bijection T n : A n → B n, which immediately implies, as a corollary, that | A n | = | B n |.
 
 ### T12. Theorem · PDF p.573-585 · `high`
 
@@ -3721,15 +3843,15 @@ A classic example of a bijective proof is Glaisher’s proof of euler ’s [VI.1
 
 ### T13. Formula / identity · PDF p.573-585 · `medium`
 
-Let o(n) and d(n) be the number of odd and distinct partitions of n , respectively, and let us define the generating functions ∞ ∞ ∑ ∑ o(n)q n d(n)q n . and g(q) = f(q) = n = 0 n = 0 With the help of the “multiplication principle” for weighted counting, Euler showed that ∞ ∞ ( 1 + q i ). and g(q) = f(q) = 1 - q 2 i + 1 i = 0 i = 0 Using the algebraic identity 1 + y = ( 1 - y 2 )/( 1 - y) , we have ∞ ∞ 1 - q 2 i ( 1 + q i ) = 1 - q i i = 0 i = 0 ∞ i = 0 ( 1 - q 2 i ) ∞ ∞ = i = 0 ( 1 - q 2 i ) i = 0 ( 1 - q 2 i + 1 ) ∞ 1 - q 2 i + 1 . = i = 0 Hence g(q) = f(q) , and the identity o(n) = d(n) follows by extracting the coefficient of q n .
+Let o(n) and d(n) be the number of odd and distinct partitions of n, respectively, and let us define the generating functions ∞ ∞ ∑ ∑ o(n)q n d(n)q n. and g(q) = f(q) = n = 0 n = 0 With the help of the “multiplication principle” for weighted counting, Euler showed that ∞ ∞ (1 + q i). and g(q) = f(q) = 1 - q 2 i + 1 i = 0 i = 0 Using the algebraic identity 1 + y = (1 - y 2)/(1 - y), we have ∞ ∞ 1 - q 2 i (1 + q i) = 1 - q i i = 0 i = 0 ∞ i = 0 (1 - q 2 i) ∞ ∞ = i = 0 (1 - q 2 i) i = 0 (1 - q 2 i + 1) ∞ 1 - q 2 i + 1. = i = 0 Hence g(q) = f(q), and the identity o(n) = d(n) follows by extracting the coefficient of q n.
 
 ### T14. Theorem · PDF p.573-585 · `high`
 
-For a very long time, these kinds of manipulation were considered to belong to the realm of analysis , and in order to justify the manipulations of the infinite series and products, one talked about the “region of convergence,” usually | q | < 1, and every step had to be justified by the appropriate analytical theorem.
+For a very long time, these kinds of manipulation were considered to belong to the realm of analysis, and in order to justify the manipulations of the infinite series and products, one talked about the “region of convergence,” usually | q | < 1, and every step had to be justified by the appropriate analytical theorem.
 
 ### T15. Theory statement · PDF p.573-585 · `medium`
 
-In 1982, Garsia and Steven Milne filled this gap by producing an ingenious “involution principle” that enables one to translate the implication a = b and c = d a - c = b - d ⇒ into a bijective argument, in the sense that if C ⊂ A and D ⊂ B , and there are natural bijections f : A → B and g : C → D establishing that | A | = | B | , and | C | = | D | , then it is possible to construct an explicit bijection between A \ C and B \ D .
+In 1982, Garsia and Steven Milne filled this gap by producing an ingenious “involution principle” that enables one to translate the implication a = b and c = d a - c = b - d ⇒ into a bijective argument, in the sense that if C ⊂ A and D ⊂ B, and there are natural bijections f : A → B and g : C → D establishing that | A | = | B |, and | C | = | D |, then it is possible to construct an explicit bijection between A \ C and B \ D.
 
 ### T16. Theory statement · PDF p.573-585 · `medium`
 
@@ -3757,11 +3879,11 @@ Since there are n n - 2 such vectors, Cayley’s formula follows once we have de
 
 ### T22. Formula / identity · PDF p.573-585 · `medium`
 
-This really needs four steps: defining f , defining its alleged inverse map g , and proving that g ◦ f and f ◦ g are the identity maps on their respective domains.
+This really needs four steps: defining f, defining its alleged inverse map g, and proving that g ◦ f and f ◦ g are the identity maps on their respective domains.
 
 ### T23. Theorem · PDF p.573-585 · `high`
 
-Summing from k = 0 to k = ∞ we get the “fundamental theorem of exponential generating functions.” If B is a labeled combinatorial family that can be viewed as sets of “connected components” that belong to a combinatorial family A , then EGF (B) = exp [ EGF (A)].
+Summing from k = 0 to k = ∞ we get the “fundamental theorem of exponential generating functions.” If B is a labeled combinatorial family that can be viewed as sets of “connected components” that belong to a combinatorial family A, then EGF (B) = exp [EGF (A)].
 
 ### T24. Theorem · PDF p.573-585 · `high`
 
@@ -3769,15 +3891,15 @@ This useful theorem was part of the physics folklore for many years, and was als
 
 ### T25. Theorem · PDF p.573-585 · `high`
 
-A(x) = 0 + n = 1 It follows immediately from the fundamental theorem that ∞ ∑ b(n) x n = e e x - 1 , n ! n = 0 an identity of Bell.
+A(x) = 0 + n = 1 It follows immediately from the fundamental theorem that ∞ ∑ b(n) x n = e e x - 1, n! n = 0 an identity of Bell.
 
 ### T26. Formula / identity · PDF p.573-585 · `medium`
 
-How about an EGF-style proof of Levi Ben Gerson’s celebrated formula for the number of permutations on n objects, n !
+How about an EGF-style proof of Levi Ben Gerson’s celebrated formula for the number of permutations on n objects, n!
 
 ### T27. Theorem · PDF p.573-585 · `high`
 
-Using the fundamental theorem, we get that the EGF of permutations is ∞ ∞ ∑ ∑ n ! exp ( log ( 1 - x) - 1 ) = ( 1 - x) - 1 = x n = n ! x n , n = 0 n = 0 and voilà we have a beautiful new proof that the number of permutations on n objects is n !.
+Using the fundamental theorem, we get that the EGF of permutations is ∞ ∞ ∑ ∑ n! exp (log (1 - x) - 1) = (1 - x) - 1 = x n = n! x n, n = 0 n = 0 and voilà we have a beautiful new proof that the number of permutations on n objects is n!.
 
 ### T28. Theorem · PDF p.573-585 · `high`
 
@@ -3785,31 +3907,31 @@ The fundamental theorem of exponential generating functions carries over word-fo
 
 ### T29. Theorem · PDF p.573-585 · `high`
 
-About ten years ago (Ehrenpreis and Zeilberger 1994) I used this technique to give a combinatorial proof of the Pythagorean theorem in the form sin 2 z + cos 2 z = 1 .
+About ten years ago (Ehrenpreis and Zeilberger 1994) I used this technique to give a combinatorial proof of the Pythagorean theorem in the form sin 2 z + cos 2 z = 1.
 
 ### T30. Formula / identity · PDF p.573-585 · `medium`
 
-We can therefore substitute | Fix (a) | / | G | for 1 / | Orbit (a) | in the previous formula, which implies that the number of orbits is ∑ | Fix (a) | . | G | a ∈ A Let us use the notation χ( statement ) to stand for 1 if the statement is true and 0 if it is false.
+We can therefore substitute | Fix (a) | / | G | for 1 / | Orbit (a) | in the previous formula, which implies that the number of orbits is ∑ | Fix (a) |. | G | a ∈ A Let us use the notation χ(statement) to stand for 1 if the statement is true and 0 if it is false.
 
 ### T31. Lemma · PDF p.573-585 · `medium`
 
-We have just proved what used to be called Burnside’s lemma , but it goes back to cauchy [VI.29] and frobenius [VI.58].
+We have just proved what used to be called Burnside’s lemma, but it goes back to cauchy [VI.29] and frobenius [VI.58].
 
 ### T32. Theory statement · PDF p.573-585 · `medium`
 
-It states that the total number of orbits equals the average number of fixed points of g , over all transformations g in G .
+It states that the total number of orbits equals the average number of fixed points of g, over all transformations g in G.
 
 ### T33. Lemma · PDF p.573-585 · `medium`
 
-Applying Burnside’s lemma, we may deduce that the number of different colorings of U (up to G -equivalence) is ∑ c #cycles (g) , | G | g ∈ G since an equivalence class of colorings is simply an orbit of one of the colorings in that class.
+Applying Burnside’s lemma, we may deduce that the number of different colorings of U (up to G -equivalence) is ∑ c #cycles (g), | G | g ∈ G since an equivalence class of colorings is simply an orbit of one of the colorings in that class.
 
 ### T34. Formula / identity · PDF p.573-585 · `medium`
 
-Since p is a prime, there are p - 1 elements of Z p with one cycle (of length p ), and one element (the identity permutation) with p cycles (all of length 1).
+Since p is a prime, there are p - 1 elements of Z p with one cycle (of length p), and one element (the identity permutation) with p cycles (all of length 1).
 
 ### T35. Theorem · PDF p.573-585 · `high`
 
-It follows that the number of necklaces is p ((p - 1 ) · a + 1 · a p ) = a + a p - a . p In particular, since this number is necessarily an integer, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p .
+It follows that the number of necklaces is p ((p - 1) · a + 1 · a p) = a + a p - a. p In particular, since this number is necessarily an integer, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p.
 
 ### T36. Theorem · PDF p.573-585 · `high`
 
@@ -3825,7 +3947,7 @@ Möbius’s original inversion formula is recovered when the partially ordered s
 
 ### T39. Formula / identity · PDF p.573-585 · `medium`
 
-In other words, ∑ f 2 λ = n ! , λ ⊢ n a result known as the Young-Frobenius identity .
+In other words, ∑ f 2 λ = n!, λ ⊢ n a result known as the Young-Frobenius identity.
 
 ### T40. Formula / identity · PDF p.573-585 · `medium`
 
@@ -3833,7 +3955,7 @@ A gorgeous bijective proof of this identity, which has many beautiful properties
 
 ### T41. Formula / identity · PDF p.573-585 · `medium`
 
-It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of Young tableaux of the same shape, thereby proving the identity.
+It inputs a permutation π = π 1 π 2 · · · π n, and outputs a pair of Young tableaux of the same shape, thereby proving the identity.
 
 
 ## Mathematical concept inventory
@@ -3995,8 +4117,8 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `concept-permutation-groups`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 573, 584
-> (ii) Rabbi Levi Ben Gerson. If A n is the set of permutations [III.68] on { 1 , . . . , n } , then a n = n !. (iii) Catalan. If A n is the set of legal bracketings with n
-> explicit bases for the irreducible representations [IV.9 §2] of the symmetric group [III.68]. For any partition λ = λ 1 · · · λ k of n , a Young tableau of shape λ is
+> (ii) Rabbi Levi Ben Gerson. If A n is the set of permutations [III.68] on {1,..., n}, then a n = n!. (iii) Catalan. If A n is the set of legal bracketings with n
+> explicit bases for the irreducible representations [IV.9 §2] of the symmetric group [III.68]. For any partition λ = λ 1 · · · λ k of n, a Young tableau of shape λ is
 
 ### R2. Functions (I.2 §2.2)
 
@@ -4004,7 +4126,7 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `section-core-axiom-2-2-functions-2e3888a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 578
-> ulate , or at least try to avoid it whenever possible. The preferred method of proof is by bijection [I.2 §2.2]. Suppose one has to prove that | A n | = | B n | for every
+> ulate, or at least try to avoid it whenever possible. The preferred method of proof is by bijection [I.2 §2.2]. Suppose one has to prove that | A n | = | B n | for every
 
 ### R3. Relations (I.2 §2.3)
 
@@ -4012,7 +4134,7 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 578
-> to frege [VI.56], the cardinal numbers are equivalence classes , where the equivalence relation [I.2 §2.3] is “is in bijective correspondence with.” Saharon Shelah
+> to frege [VI.56], the cardinal numbers are equivalence classes, where the equivalence relation [I.2 §2.3] is “is in bijective correspondence with.” Saharon Shelah
 
 ### R4. Groups (I.3 §2.1)
 
@@ -4020,7 +4142,7 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 582
-> alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural equivalence relation. Let the symmetry group be G , and
+> alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural equivalence relation. Let the symmetry group be G, and
 
 ### R5. Graphs (III.34)
 
@@ -4028,7 +4150,7 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `concept-graphs`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 574
-> n vertices, then a n = n n - 2 . (A tree is a connected graph [III.34] without cycles, and it is labeled if the vertices have distinct names.)
+> n vertices, then a n = n n - 2. (A tree is a connected graph [III.34] without cycles, and it is labeled if the vertices have distinct names.)
 
 ### R6. Modular Arithmetic (III.58)
 
@@ -4036,7 +4158,7 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 583
-> ger, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p . Perhaps one day there will be an equally
+> ger, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p. Perhaps one day there will be an equally
 
 ### R7. Transforms (III.91)
 
@@ -4044,7 +4166,7 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `concept-transforms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 575
-> transform , is a discrete analogue of the laplace transform [III.91], and indeed goes back to laplace [VI.23] himself. If the sequence is (a n ) ∞
+> transform, is a discrete analogue of the laplace transform [III.91], and indeed goes back to laplace [VI.23] himself. If the sequence is (a n) ∞
 
 ### R8. Computational Complexity (IV.20)
 
@@ -4068,7 +4190,7 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `field-representation-theory`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 584
-> representation parametrized by λ . It follows by a result in representation theory [IV.9] known as Frobenius reciprocity that the same is true for all n . In other
+> representation parametrized by λ. It follows by a result in representation theory [IV.9] known as Frobenius reciprocity that the same is true for all n. In other
 
 ### R11. Why Vector Spaces? (IV.9 §2)
 
@@ -4076,7 +4198,7 @@ It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of You
 - **Graph node:** `section-field-representation-theory-2-why-vector-spaces-482f10f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 584
-> explicit bases for the irreducible representations [IV.9 §2] of the symmetric group [III.68]. For any partition λ = λ 1 · · · λ k of n , a Young tableau of shape λ is
+> explicit bases for the irreducible representations [IV.9 §2] of the symmetric group [III.68]. For any partition λ = λ 1 · · · λ k of n, a Young tableau of shape λ is
 
 ### R12. The Insolubility of the Quintic (V.21)
 

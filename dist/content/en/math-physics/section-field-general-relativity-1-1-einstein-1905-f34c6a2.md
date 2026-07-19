@@ -25,8 +25,7 @@ objects:
 - Maxwell
 - equations
 - Galilean relativity
-- strong Huygens princi-
-- ple
+- strong Huygens principle
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -57,8 +56,7 @@ keywords:
 - Maxwell
 - equations
 - Galilean relativity
-- strong Huygens princi-
-- ple
+- strong Huygens principle
 source_synopsis_en: ''
 outline: []
 parent: section-field-general-relativity-1-special-relativity-9f7caf7
@@ -124,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Einstein, 1905：complete mathematical theory card
+# Einstein, 1905: complete mathematical theory card
 
 > 中文: **Einstein, 1905**
 
@@ -150,7 +148,7 @@ Thus, Einstein’s stipulation was that if one changes coordinates by means of a
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.507 · `medium`
 
@@ -165,10 +163,10 @@ $$
 ### F2. equation-or-identity · PDF p.507 · `high`
 
 $$
-x˜t˜ = = t1 - -vx/cv^{2}/c_{2}^{2} ,
+x˜t˜ = = t1 - -vx/cv^{2}/c_{2}^{2},
 $$
 
-- **Source transcription:** `x˜t˜ = =t1 - -vx/cv2/c22 ,`
+- **Source transcription:** `x˜t˜ = =t1 - -vx/cv2/c22,`
 - **Context:** \int y˜ = y, z˜ = z,
 - **Transcription note:** clean mathematical typography
 
@@ -179,7 +177,7 @@ y˜ = y,
 $$
 
 - **Source transcription:** `y˜ = y,`
-- **Context:** ⎪⎪⎪⎬ \int x˜ = 1 -v2/c2 ,
+- **Context:** ⎪⎪⎪⎬ \int x˜ = 1 -v2/c2,
 - **Transcription note:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.507 · `high`
@@ -189,16 +187,16 @@ z˜ = z,
 $$
 
 - **Source transcription:** `z˜ = z,`
-- **Context:** t˜ =t -vx/c2 \int 1 -v2/c2 , where c is a certain constant and |v| < c. Thus, Ein-
+- **Context:** t˜ =t -vx/c2 \int 1 -v2/c2, where c is a certain constant and |v| < c. Thus, Ein-
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.507 · `high`
 
 $$
-1 -v^{2}/c^{2} ,
+1 -v^{2}/c^{2},
 $$
 
-- **Source transcription:** `1 -v2/c2 ,`
+- **Source transcription:** `1 -v2/c2,`
 - **Context:** \int z˜ = z, where c is a certain constant and |v| < c. Thus, Einstein’s stipulation was that if one changes coordinates
 - **Transcription note:** clean mathematical typography
 
@@ -255,7 +253,7 @@ $$
 ### F11. transform · PDF p.507 · `high`
 
 $$
-(t, x, y, z) and (t, x^{′}, y^{′}, z^{′})
+(t, x, y, z) \text{and} (t, x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **Source transcription:** `(t, x, y, z) and (t, x′, y′, z′)`
@@ -267,15 +265,15 @@ $$
 
 ### T1. Theory statement · PDF p.506-507 · `medium`
 
-However, it was Einstein’s profound insight to elevate this invariance to the status of fundamental physical principle, despite its incompatibility with what we now usually call Galilean relativity , which corresponds to taking c →∞ in (3).
+However, it was Einstein’s profound insight to elevate this invariance to the status of fundamental physical principle, despite its incompatibility with what we now usually call Galilean relativity, which corresponds to taking c →∞ in (3).
 
 ### T2. Theory statement · PDF p.506-507 · `medium`
 
-It follows from a celebrated result in partial differential equations known as the strong Huygens principle , applied to (4), that electromagnetic disturbances in vacuum propagate with speed c , which we thus identify as the speed of light.
+It follows from a celebrated result in partial differential equations known as the strong Huygens principle, applied to (4), that electromagnetic disturbances in vacuum propagate with speed c, which we thus identify as the speed of light.
 
 ### T3. Theory statement · PDF p.506-507 · `medium`
 
-A further postulate of the principle of relativity is that physical theories should not allow massive particles to move at speeds (as measured in any frame) greater than or equal to c .
+A further postulate of the principle of relativity is that physical theories should not allow massive particles to move at speeds (as measured in any frame) greater than or equal to c.
 
 
 ## Mathematical concept inventory

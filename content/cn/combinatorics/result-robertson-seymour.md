@@ -181,7 +181,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> The Robertson-Seymour Theorem Bruce Reed A graph G is a mathematical structure that consists of a set V(G) of vertices and a set E(G) of edges , where each edge links a pair of vertices.
+> The Robertson-Seymour Theorem Bruce Reed A graph G is a mathematical structure that consists of a set V(G) of vertices and a set E(G) of edges, where each edge links a pair of vertices.
 
 ### D2. complete graphs
 
@@ -210,11 +210,11 @@ formula_confidence: {}
 - **英文术语:** connected
 - **证据位置:** PDF p.748-749; confidence `high`
 
-**中文结构化表述：** connected 的充要条件为：we can find a collection of disjoint subsets of G , one for each vertex of H , with the following properties: they should be connected , which means that any two vertices in one of the subsets are joined to each other by a path in that subset, and for any pair of vertices in H that are linked by an edge in H the two corresponding subsets of G should be linked by an edge。
+**中文结构化表述：** connected 的充要条件为：we can find a collection of disjoint subsets of G, one for each vertex of H, with the following properties: they should be connected, which means that any two vertices in one of the subsets are joined to each other by a path in that subset, and for any pair of vertices in H that are linked by an edge in H the two corresponding subsets of G should be linked by an edge。
 
 **原文严谨表述：**
 
-> It is not hard to check that a graph H is a minor of G if and only if we can find a collection of disjoint subsets of G , one for each vertex of H , with the following properties: they should be connected , which means that any two vertices in one of the subsets are joined to each other by a path in that subset, and for any pair of vertices in H that are linked by an edge in H the two corresponding subsets of G should be linked by an edge.
+> It is not hard to check that a graph H is a minor of G if and only if we can find a collection of disjoint subsets of G, one for each vertex of H, with the following properties: they should be connected, which means that any two vertices in one of the subsets are joined to each other by a path in that subset, and for any pair of vertices in H that are linked by an edge in H the two corresponding subsets of G should be linked by an edge.
 
 ### D5. 图
 
@@ -225,18 +225,18 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> For example, a graph has a 3-cycle (or triangle ) as a minor if and only if it contains a cycle.
+> For example, a graph has a 3-cycle (or triangle) as a minor if and only if it contains a cycle.
 
 ### D6. complete bipartite
 
 - **英文术语:** complete bipartite
 - **证据位置:** PDF p.748-749; confidence `high`
 
-**中文结构化表述：** complete bipartite 的充要条件为：it does not have either K 5 or K 3 , 3 as a minor, where K 5 denotes the complete graph of order 5, and K 3 , 3 denotes the complete bipartite graph that consists of two sets of three vertices, with every vertex in one set joined to every vertex in the other set。
+**中文结构化表述：** complete bipartite 的充要条件为：it does not have either K 5 or K 3, 3 as a minor, where K 5 denotes the complete graph of order 5, and K 3, 3 denotes the complete bipartite graph that consists of two sets of three vertices, with every vertex in one set joined to every vertex in the other set。
 
 **原文严谨表述：**
 
-> One form that this theorem takes is the following statement: a graph is planar if and only if it does not have either K 5 or K 3 , 3 as a minor, where K 5 denotes the complete graph of order 5, and K 3 , 3 denotes the complete bipartite graph that consists of two sets of three vertices, with every vertex in one set joined to every vertex in the other set.
+> One form that this theorem takes is the following statement: a graph is planar if and only if it does not have either K 5 or K 3, 3 as a minor, where K 5 denotes the complete graph of order 5, and K 3, 3 denotes the complete bipartite graph that consists of two sets of three vertices, with every vertex in one set joined to every vertex in the other set.
 
 ### D7. 图
 
@@ -247,7 +247,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> In other words, for any minor-closed class G there exist graphs G 1 , . . . , G k such that a graph G belongs to the family G if and only if G does not have any G i as a minor.
+> In other words, for any minor-closed class G there exist graphs G 1,..., G k such that a graph G belongs to the family G if and only if G does not have any G i as a minor.
 
 ### D8. 图
 
@@ -258,7 +258,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> There is also a pleasant form of the theorem (which is easily seen to be equivalent) that says that the class of all graphs is “wellquasi-ordered” by the minor relation: this means that given any sequence G 1 , G 2 , . . . of graphs there must exist one that is a minor of a later one.
+> There is also a pleasant form of the theorem (which is easily seen to be equivalent) that says that the class of all graphs is “wellquasi-ordered” by the minor relation: this means that given any sequence G 1, G 2,... of graphs there must exist one that is a minor of a later one.
 
 ### D9. 图
 
@@ -282,7 +282,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Robertson-Seymour 定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Robertson-Seymour Theorem Bruce Reed A graph G is a mathematical structure that consists of a set V(G) of vertices and a set E(G) of edges , where each edge links a pair of vertices.
+> The Robertson-Seymour Theorem Bruce Reed A graph G is a mathematical structure that consists of a set V(G) of vertices and a set E(G) of edges, where each edge links a pair of vertices.
 
 ### T2. 定理 · PDF p.748-749 · `high`
 
@@ -294,7 +294,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Robertson-Seymour 定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One form that this theorem takes is the following statement: a graph is planar if and only if it does not have either K 5 or K 3 , 3 as a minor, where K 5 denotes the complete graph of order 5, and K 3 , 3 denotes the complete bipartite graph that consists of two sets of three vertices, with every vertex in one set joined to every vertex in the other set.
+> One form that this theorem takes is the following statement: a graph is planar if and only if it does not have either K 5 or K 3, 3 as a minor, where K 5 denotes the complete graph of order 5, and K 3, 3 denotes the complete bipartite graph that consists of two sets of three vertices, with every vertex in one set joined to every vertex in the other set.
 
 ### T4. 定理 · PDF p.748-749 · `high`
 
@@ -324,7 +324,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Robertson-Seymour 定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is also a pleasant form of the theorem (which is easily seen to be equivalent) that says that the class of all graphs is “wellquasi-ordered” by the minor relation: this means that given any sequence G 1 , G 2 , . . . of graphs there must exist one that is a minor of a later one.
+> There is also a pleasant form of the theorem (which is easily seen to be equivalent) that says that the class of all graphs is “wellquasi-ordered” by the minor relation: this means that given any sequence G 1, G 2,... of graphs there must exist one that is a minor of a later one.
 
 ### T9. 定理 · PDF p.748-749 · `high`
 

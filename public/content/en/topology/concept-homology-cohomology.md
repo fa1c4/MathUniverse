@@ -199,7 +199,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Homology and Cohomology：complete mathematical theory card
+# Homology and Cohomology: complete mathematical theory card
 
 > 中文: **同调与上同调**
 
@@ -219,7 +219,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.244 · `high`
 
@@ -274,7 +274,7 @@ $$
 ### F6. mathematical-expression · PDF p.244 · `high`
 
 $$
-H^{n} (X, R) and H^{m} (X, R),
+H^{n} (X, R) \text{and} H^{m} (X, R),
 $$
 
 - **Source transcription:** `Hn(X, R) and Hm(X, R),`
@@ -284,7 +284,7 @@ $$
 ### F7. mathematical-expression · PDF p.244 · `medium`
 
 $$
-[Y] and [Z]
+[Y] \text{and} [Z]
 $$
 
 - **Source transcription:** `[Y] and [Z]`
@@ -313,9 +313,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.244 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -5).
-$$
+```
 
 - **Source transcription:** `-5).`
 - **Context:** √ tal properties of homology theories follow from the axioms. The ideal class group is a way of measuring how badly
@@ -343,7 +345,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 244
-> ment of the cohomology group H n (X) is an equivalence class [I.2 §2.3] [Y] of a subspace Y of codimension n . (Of course, for this to make true sense X should
+> ment of the cohomology group H n (X) is an equivalence class [I.2 §2.3] [Y] of a subspace Y of codimension n. (Of course, for this to make true sense X should
 
 ### R2. Manifolds and Differential Geometry (I.3 §6.9)
 
@@ -351,7 +353,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 244
-> sion n . (Of course, for this to make true sense X should be a fairly nice space such as a manifold [I.3 §6.9].) Then, if [Y] and [Z] belong to H n (X, R) and H m (X, R) ,
+> sion n. (Of course, for this to make true sense X should be a fairly nice space such as a manifold [I.3 §6.9].) Then, if [Y] and [Z] belong to H n (X, R) and H m (X, R),
 
 ### R3. Rings (III.81 §1)
 
@@ -359,7 +361,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-concept-rings-ideals-modules-1-rings-f9476d9`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 244
-> ciate with it a sequence of groups H n (X, R) , where R is a commutative ring [III.81 §1] such as Z or C . These groups, the homology groups of X (with coefficients
+> ciate with it a sequence of groups H n (X, R), where R is a commutative ring [III.81 §1] such as Z or C. These groups, the homology groups of X (with coefficients
 
 ### R4. Topological Spaces (III.90)
 
@@ -367,7 +369,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-topological-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 244
-> If X is a topological space [III.90], then one can associate with it a sequence of groups H n (X, R) , where R is
+> If X is a topological space [III.90], then one can associate with it a sequence of groups H n (X, R), where R is
 
 ### R5. Algebraic Topology (IV.6)
 

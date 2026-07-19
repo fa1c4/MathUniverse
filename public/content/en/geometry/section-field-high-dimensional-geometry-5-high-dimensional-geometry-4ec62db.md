@@ -22,8 +22,7 @@ objects:
 - Dvoretzky’s theorem
 - equilateral
 - expected number
-- inde-
-- pendent
+- independent
 - strong law of large numbers
 - stretched ball in n -dimensional space
 key_ideas: []
@@ -53,8 +52,7 @@ keywords:
 - Dvoretzky’s theorem
 - equilateral
 - expected number
-- inde-
-- pendent
+- independent
 - strong law of large numbers
 - stretched ball in n -dimensional space
 source_synopsis_en: ''
@@ -138,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# High-Dimensional Geometry：complete mathematical theory card
+# High-Dimensional Geometry: complete mathematical theory card
 
 > 中文: **High-Dimensional Geometry**
 
@@ -185,7 +183,7 @@ A stretched ball in n -dimensional space is called an ellipsoid (in two dimensio
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.698 · `medium`
 
@@ -210,37 +208,37 @@ $$
 ### F3. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, 1, . . . , 1)
+(1, 1,..., 1)
 $$
 
-- **Source transcription:** `(1, 1, . . . , 1)`
-- **Context:** gin. The corners of the cube are points like (1, 1, . . . , 1)
+- **Source transcription:** `(1, 1,..., 1)`
+- **Context:** gin. The corners of the cube are points like (1, 1,..., 1)
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F4. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, -1, -1, . . . , 1)
+(1, -1, -1,..., 1)
 $$
 
-- **Source transcription:** `(1, -1, -1, . . . , 1)`
-- **Context:** or (1, -1, -1, . . . , 1), whose coordinates are all equal to
+- **Source transcription:** `(1, -1, -1,..., 1)`
+- **Context:** or (1, -1, -1,..., 1), whose coordinates are all equal to
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F5. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, 0, 0, . . . , 0)
+(1, 0, 0,..., 0)
 $$
 
-- **Source transcription:** `(1, 0, 0, . . . , 0)`
-- **Context:** (1, 0, 0, . . . , 0) which has just one coordinate equal to
+- **Source transcription:** `(1, 0, 0,..., 0)`
+- **Context:** (1, 0, 0,..., 0) which has just one coordinate equal to
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F6. inequality · PDF p.699 · `high`
 
 $$
-(K \cap B)^{1 /n} \le vol(K)^{1 /n} .
+(K \cap B)^{1 /n} \le vol(K)^{1 /n}.
 $$
 
 - **Source transcription:** `(K ∩B)1/n⩽vol(K)1/n.`
@@ -250,7 +248,7 @@ $$
 ### F7. inequality · PDF p.699 · `high`
 
 $$
-(K \cap E)^{1 /n} \ge \alpha vol(K)^{1 /n} ,
+(K \cap E)^{1 /n} \ge \alpha vol(K)^{1 /n},
 $$
 
 - **Source transcription:** `(K ∩E)1/n⩾α vol(K)1/n,`
@@ -308,7 +306,7 @@ It can be shown that this happens if we choose the slice at random from among al
 
 ### T5. Theorem · PDF p.698-700 · `high`
 
-Dvoretzky’s theorem can be recast as a statement about the behavior of the entire body K , rather than just its sections, by using the Minkowski sums defined in the previous section.
+Dvoretzky’s theorem can be recast as a statement about the behavior of the entire body K, rather than just its sections, by using the Minkowski sums defined in the previous section.
 
 ### T6. Theory statement · PDF p.698-700 · `medium`
 
@@ -316,11 +314,11 @@ The strongest principle discovered to date showing that most bodies behave like 
 
 ### T7. Theory statement · PDF p.698-700 · `medium`
 
-The reverse Brunn-Minkowski inequality states that for every convex body K , there is an ellipsoid E of the same volume for which vol (K ∩E ) 1 /n ⩾ α vol (K) 1 /n , where α is a fixed positive number.
+The reverse Brunn-Minkowski inequality states that for every convex body K, there is an ellipsoid E of the same volume for which vol (K ∩E) 1 /n ⩾ α vol (K) 1 /n, where α is a fixed positive number.
 
 ### T8. Theory statement · PDF p.698-700 · `medium`
 
-There is a widespread (but not quite universal) belief that an apparently much stronger principle is true: that if we are allowed to enlarge the ellipsoid by a factor of (say) 10, then we can ensure that it includes half the volume of K .
+There is a widespread (but not quite universal) belief that an apparently much stronger principle is true: that if we are allowed to enlarge the ellipsoid by a factor of (say) 10, then we can ensure that it includes half the volume of K.
 
 ### T9. Theory statement · PDF p.698-700 · `medium`
 

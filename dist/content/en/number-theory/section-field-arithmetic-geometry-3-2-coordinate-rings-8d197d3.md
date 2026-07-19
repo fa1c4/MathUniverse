@@ -186,7 +186,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Coordinate Rings：complete mathematical theory card
+# Coordinate Rings: complete mathematical theory card
 
 > 中文: **Coordinate Rings**
 
@@ -207,14 +207,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** coordinate 环
 - **Evidence:** PDF p.399-400; confidence `high`
 
-This ring is called the coordinate ring of X , and is denoted Γ (X) .
+This ring is called the coordinate ring of X, and is denoted Γ (X).
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.399-400; confidence `medium`
 
-This ring is denoted by C [x, y]/(x 2 + y 2 - 1 ) .
+This ring is denoted by C [x, y]/(x 2 + y 2 - 1).
 
 ### D3. irreducible
 
@@ -228,7 +228,7 @@ A variety is called irreducible if it is not reducible.
 - **Chinese term:** integral domain
 - **Evidence:** PDF p.399-400; confidence `high`
 
-Moving from geometry to algebra, we recall that a ring R is called an integral domain if, whenever f , g are nonzero elements of R , their product fg is also nonzero; the ring C [x, y] is a good example.
+Moving from geometry to algebra, we recall that a ring R is called an integral domain if, whenever f, g are nonzero elements of R, their product fg is also nonzero; the ring C [x, y] is a good example.
 
 ### D5. integral domain
 
@@ -242,38 +242,40 @@ A variety X is irreducible if and only if Γ (X) is an integral domain.
 - **Chinese term:** Definition 6
 - **Evidence:** PDF p.399-400; confidence `medium`
 
-This function on V 1 is denoted by G ∗ (f) .
+This function on V 1 is denoted by G ∗ (f).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.399 · `high`
 
 $$
-f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/ 2) = 7, f(i, 2) = 7, . . . ,
+f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/ 2) = 7, f(i, 2) = 7,...,
 $$
 
-- **Source transcription:** `f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/2) = 7, f(i,2) = 7, . . . ,`
+- **Source transcription:** `f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/2) = 7, f(i,2) = 7,...,`
 - **Context:** Branches of Mathematics at various points on V, we notice that f keeps taking the same value; indeed, since x2+ y2= 1 for all (x, y) ∈V, we see that f =
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.399 · `high`
 
 $$
-x^{2} + y^{2} = 1 for all (x, y) \in V
+x^{2} + y^{2} = 1 \text{for} all (x, y) \in V
 $$
 
 - **Source transcription:** `x2+ y2= 1 for all (x, y) ∈V`
-- **Context:** 2) = 7, . . . , we notice that f keeps taking the same value; indeed, 2(x2+ y2) + 5 takes the value 7 at every point on V. So 2x2+ 2y2+ 5 and 7 are just different names for the
+- **Context:** 2) = 7,..., we notice that f keeps taking the same value; indeed, 2(x2+ y2) + 5 takes the value 7 at every point on V. So 2x2+ 2y2+ 5 and 7 are just different names for the
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2(x^{2} + y^{2}) +
-$$
+```
 
 - **Source transcription:** `2(x2+ y2) +`
 - **Context:** 2(x2+ y2) + 5 takes the value 7 at every point on V.
@@ -281,9 +283,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 2y^{2} +
-$$
+```
 
 - **Source transcription:** `x2+ 2y2+`
 - **Context:** So 2x2+ 2y2+ 5 and 7 are just different names for the
@@ -291,9 +295,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}+y^{2} -
-$$
+```
 
 - **Source transcription:** `x2+y2-`
 - **Context:** ence is a multiple of x2+y2-1. Thus, the ring of poly-
@@ -341,9 +347,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.399 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f = 2x^{2}+2y^{2} +
-$$
+```
 
 - **Source transcription:** `f = 2x2+2y2+`
 - **Context:** function f = 2x2+2y2+5. If we evaluate this function
@@ -411,9 +419,11 @@ $$
 
 ### F17. definition · PDF p.400 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 xyz =
-$$
+```
 
 - **Source transcription:** `xyz =`
 - **Context:** equation xyz = 1. Then the map F : C3→C2defined
@@ -431,9 +441,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.400 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(x, y, z) =
-$$
+```
 
 - **Source transcription:** `F(x, y, z) =`
 - **Context:** 2(x + yz), 1 2i(x -yz) We have seen that each variety X gives rise to a ring Γ (X), and furthermore that the algebraic study of these
@@ -547,7 +559,7 @@ What is more, one has the following theorem.
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 399
-> value at every point of V . (More formally, we are defining an equivalence relation [I.2 §2.3] on the set of complex polynomials in two variables.) It turns out that
+> value at every point of V. (More formally, we are defining an equivalence relation [I.2 §2.3] on the set of complex polynomials in two variables.) It turns out that
 
 ### R2. Homomorphisms, Isomorphisms, and Automorphisms (I.3 §4.1)
 

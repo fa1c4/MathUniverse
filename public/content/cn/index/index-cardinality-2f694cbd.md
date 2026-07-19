@@ -149,7 +149,7 @@ relations:
 
 ### PDF p.649 / book p.626
 
-> If we enumerate them as ϕ1, ϕ2, . . . , then we can The same kind of forcing argument allows one to conpick a finite sequence q1 such that no infinite extension struct models where the cardinality of R is ℵ3, or ℵ27, of q1 satisfies ϕ1.
+> If we enumerate them as ϕ1, ϕ2,..., then we can The same kind of forcing argument allows one to conpick a finite sequence q1 such that no infinite extension struct models where the cardinality of R is ℵ3, or ℵ27, of q1 satisfies ϕ1.
 
 ## 关联知识卡
 

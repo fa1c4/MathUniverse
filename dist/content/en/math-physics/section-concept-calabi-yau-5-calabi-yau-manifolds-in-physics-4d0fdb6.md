@@ -19,8 +19,7 @@ summary_en: Within “Calabi-Yau Manifolds,” this section develops the topic's
 intuition: ''
 objects:
 - Einstein manifold
-- quan-
-- tum gravity
+- quantum gravity
 - worldsheets
 - composed
 - See
@@ -49,8 +48,7 @@ keywords:
 - 卡拉比–丘流形
 - Calabi-Yau Manifolds
 - Einstein manifold
-- quan-
-- tum gravity
+- quantum gravity
 - worldsheets
 - composed
 - See
@@ -228,7 +226,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Calabi-Yau Manifolds in Physics：complete mathematical theory card
+# Calabi-Yau Manifolds in Physics: complete mathematical theory card
 
 > 中文: **Calabi-Yau Manifolds in Physics**
 
@@ -249,7 +247,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** tum gravity
 - **Evidence:** PDF p.187-188; confidence `medium`
 
-This enterprise is known as quantum gravity , and Calabi-Yau manifolds figure prominently in the leading theory of quantum gravity, string theory [IV.17 §2].
+This enterprise is known as quantum gravity, and Calabi-Yau manifolds figure prominently in the leading theory of quantum gravity, string theory [IV.17 §2].
 
 ### D2. tum gravity
 
@@ -307,7 +305,7 @@ By Yau’s theorem, the choices of such M can easily be described by algebraic g
 - **Graph node:** `concept-riemann-surfaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 187
-> tum field theory of maps from two-dimensional riemann surfaces [III.79] to a space-time manifold M . The two-dimensional surface should be given a Rie-
+> tum field theory of maps from two-dimensional riemann surfaces [III.79] to a space-time manifold M. The two-dimensional surface should be given a Rie-
 
 ### R3. Symplectic Manifolds (III.88)
 

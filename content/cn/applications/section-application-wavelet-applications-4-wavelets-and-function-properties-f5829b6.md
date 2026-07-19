@@ -159,12 +159,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For this reason, A N f is called a nonlinear approximation of f .
+> For this reason, A N f is called a nonlinear approximation of f.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.878 · `high`
 
@@ -178,9 +178,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.878 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 3)\pi ^{- 1 / 4} (1 -4x^{2})e^{- 2 x 2} ;
-$$
+```
 
 - **原始转写:** `3)π-1/4(1 -4x2)e-2x2;`
 - **英文上下文:** √ 2/ ψ(x) = (2
@@ -188,9 +190,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.878 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi (x) = (2
-$$
+```
 
 - **原始转写:** `ψ(x) = (2`
 - **英文上下文:** 3)π-1/4(1 -4x2)e-2x2; 2/
@@ -223,7 +227,7 @@ $$
 $$
 
 - **原始转写:** `ψ[MH]`
-- **英文上下文:** approximated by finite linear combinations of Mexican hat ; the graph of ψ[MH]is at the bottom of the j,l figure. Adding finer scales leads to increased precision. Left:
+- **英文上下文:** approximated by finite linear combinations of Mexican hat; the graph of ψ[MH]is at the bottom of the j,l figure. Adding finer scales leads to increased precision. Left:
 - **转写说明:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.879 · `high`

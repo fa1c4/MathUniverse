@@ -134,11 +134,11 @@ formula_confidence:
 - **英文术语:** choice number
 - **证据位置:** PDF p.597; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“choice 数”： you can always do so, no matter what the lists are, then G is called k - choosable , and the smallest k for which G is k -choosable is called the choice number ch (G) 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“choice 数”： you can always do so, no matter what the lists are, then G is called k - choosable, and the smallest k for which G is k -choosable is called the choice number ch (G) 。
 
 **原文严谨表述：**
 
-> If you can always do so, no matter what the lists are, then G is called k - choosable , and the smallest k for which G is k -choosable is called the choice number ch (G) .
+> If you can always do so, no matter what the lists are, then G is called k - choosable, and the smallest k for which G is k -choosable is called the choice number ch (G).
 
 ### D2. Definition 2
 
@@ -154,7 +154,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.597 · `high`
 
@@ -179,7 +179,7 @@ $$
 
 **中文导读：** 这是“Proving Deterministic Theorems”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The proof is probabilistic, and applies a tool called the Lovász local lemma , which, unlike many probabilistic techniques, allows one to show that certain events hold with nonzero probability even when this probability is extremely small.
+> The proof is probabilistic, and applies a tool called the Lovász local lemma, which, unlike many probabilistic techniques, allows one to show that certain events hold with nonzero probability even when this probability is extremely small.
 
 ### T3. 引理 · PDF p.597 · `medium`
 

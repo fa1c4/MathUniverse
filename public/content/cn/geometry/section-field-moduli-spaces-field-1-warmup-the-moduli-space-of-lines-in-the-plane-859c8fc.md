@@ -213,12 +213,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Put more abstractly, we have an intuitive notion of what it means for a collection of lines through the origin to depend continuously on some parameters, and this notion is captured precisely by the geometry of RP 1 : for instance, if you tell me you have a continuous 37-parameter family of lines in R 2 , this is the same as saying that you have a continuous map from R 37 to RP 1 , which sends a point v ∈ R 37 to a line L(v) ∈ RP 1 .
+> Put more abstractly, we have an intuitive notion of what it means for a collection of lines through the origin to depend continuously on some parameters, and this notion is captured precisely by the geometry of RP 1 : for instance, if you tell me you have a continuous 37-parameter family of lines in R 2, this is the same as saying that you have a continuous map from R 37 to RP 1, which sends a point v ∈ R 37 to a line L(v) ∈ RP 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.432 · `high`
 
@@ -232,9 +232,11 @@ $$
 
 ### F2. inequality · PDF p.432 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta < \pi
-$$
+```
 
 - **原始转写:** `⩽θ < π`
 - **英文上下文:** of θ are those for which 0 ⩽θ < π, and that for every
@@ -242,9 +244,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.432 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, \pi ).
-$$
+```
 
 - **原始转写:** `[0, π).`
 - **英文上下文:** correspondence with the half-open interval [0, π).
@@ -272,9 +276,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.432 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, \pi )
-$$
+```
 
 - **原始转写:** `[0, π)`
 - **英文上下文:** interval [0, π) so that π becomes close to 0.

@@ -18,8 +18,7 @@ summary_en: Within “Symplectic Manifolds,” this section develops the topic's
   explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- man-
-- ifold
+- manifold
 - local model
 - smooth
 - infinitesimal
@@ -28,10 +27,8 @@ objects:
 - Kähler manifolds
 - complex manifolds
 - complex manifold
-- Mathematical Methods of Classical Me-
-- chanics
-- Introduction to Symplec-
-- tic Topology
+- Mathematical Methods of Classical Mechanics
+- Introduction to Symplectic Topology
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -53,8 +50,7 @@ keywords:
 - 辛流形
 - Symplectic Manifolds
 - III.88 §3
-- man-
-- ifold
+- manifold
 - local model
 - smooth
 - infinitesimal
@@ -63,10 +59,8 @@ keywords:
 - Kähler manifolds
 - complex manifolds
 - complex manifold
-- Mathematical Methods of Classical Me-
-- chanics
-- Introduction to Symplec-
-- tic Topology
+- Mathematical Methods of Classical Mechanics
+- Introduction to Symplectic Topology
 source_synopsis_en: ''
 outline: []
 parent: concept-symplectic-manifolds
@@ -238,7 +232,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Symplectic Manifolds：complete mathematical theory card
+# Symplectic Manifolds: complete mathematical theory card
 
 > 中文: **辛流形**
 
@@ -266,12 +260,12 @@ This means that if ψ : U → R d and ϕ : V → R d are coordinate charts, then
 - **Chinese term:** 复流形
 - **Evidence:** PDF p.323-324; confidence `medium`
 
-(A smooth map f : U ⊂ C n → C n is said to be holomorphic if each coordinate component of f(z 1 , . . . , z n ) is holomorphic in each variable z k .) On a complex manifold we can multiply tangent vectors by i.
+(A smooth map f : U ⊂ C n → C n is said to be holomorphic if each coordinate component of f(z 1,..., z n) is holomorphic in each variable z k.) On a complex manifold we can multiply tangent vectors by i.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. transform · PDF p.323 · `high`
 
@@ -306,10 +300,10 @@ $$
 ### F4. transform · PDF p.323 · `high`
 
 $$
-J : (z_{1}, . . . , z_{n}) \mapsto (iz_{1}, . . . , iz_{n}).
+J : (z_{1},..., z_{n}) \mapsto (iz_{1},..., iz_{n}).
 $$
 
-- **Source transcription:** `J : (z1, . . . , zn) ↦(iz1, . . . , izn).`
+- **Source transcription:** `J : (z1,..., zn) ↦(iz1,..., izn).`
 - **Context:** then the linear transformation J : R2n→R2nbecomes the operation of multiplication by i: Thus the identity (1) relates the symplectic structure (as given by ω0), the complex structure (as given by J),
 - **Transcription note:** clean mathematical typography
 
@@ -346,7 +340,7 @@ $$
 ### F8. mathematical-expression · PDF p.323 · `high`
 
 $$
-(\mathbb{R}^{2 n} , \omega _{0}).
+(\mathbb{R}^{2 n}, \omega _{0}).
 $$
 
 - **Source transcription:** `(R2n, ω0).`
@@ -366,17 +360,17 @@ $$
 ### F10. mathematical-expression · PDF p.323 · `high`
 
 $$
-f(z_{1}, . . . , z_{n})
+f(z_{1},..., z_{n})
 $$
 
-- **Source transcription:** `f(z1, . . . , zn)`
-- **Context:** phic if each coordinate component of f(z1, . . . , zn) is
+- **Source transcription:** `f(z1,..., zn)`
+- **Context:** phic if each coordinate component of f(z1,..., zn) is
 - **Transcription note:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.323 · `high`
 
 $$
-(\mathbb{R}^{2 n} , \omega _{0})
+(\mathbb{R}^{2 n}, \omega _{0})
 $$
 
 - **Source transcription:** `(R2n, ω0)`
@@ -406,7 +400,7 @@ $$
 ### F14. mathematical-expression · PDF p.323 · `high`
 
 $$
-g_{p}(v, v^{′})
+g_{p}(v, v^{\\text{prime}})
 $$
 
 - **Source transcription:** `gp(v, v′)`
@@ -416,7 +410,7 @@ $$
 ### F15. equation-or-identity · PDF p.323 · `high`
 
 $$
-\omega _{p}(v, v^{′}) = g_{p}(v^{′}, J_{p}v).
+\omega _{p}(v, v^{\\text{prime}}) = g_{p}(v^{\\text{prime}}, J_{p}v).
 $$
 
 - **Source transcription:** `ωp(v, v′) = gp(v′, Jpv).`
@@ -426,7 +420,7 @@ $$
 ### F16. mathematical-expression · PDF p.323 · `high`
 
 $$
-\omega _{0}(v, v^{′})
+\omega _{0}(v, v^{\\text{prime}})
 $$
 
 - **Source transcription:** `ω0(v, v′)`
@@ -436,7 +430,7 @@ $$
 ### F17. mathematical-expression · PDF p.323 · `high`
 
 $$
-\omega _{p}(v, v^{′})
+\omega _{p}(v, v^{\\text{prime}})
 $$
 
 - **Source transcription:** `ωp(v, v′)`
@@ -462,7 +456,7 @@ Mathematical Concepts sical theorem of Darboux asserts that this abstract defini
 
 ### T2. Formula / identity · PDF p.323-324 · `medium`
 
-Thus the identity (1) relates the symplectic structure (as given by ω 0 ), the complex structure (as given by J ), and the Riemannian structure (as given by the dot product “ · ”).
+Thus the identity (1) relates the symplectic structure (as given by ω 0), the complex structure (as given by J), and the Riemannian structure (as given by the dot product “ · ”).
 
 
 ## Mathematical concept inventory
@@ -490,7 +484,7 @@ Thus the identity (1) relates the symplectic structure (as given by ω 0 ), the 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 323
-> distance scales looks like regions of C n , with the transition functions required to be holomorphic [I.3 §5.6]. (A smooth map f : U ⊂ C n → C n is said to be holomor-
+> distance scales looks like regions of C n, with the transition functions required to be holomorphic [I.3 §5.6]. (A smooth map f : U ⊂ C n → C n is said to be holomor-
 
 ### R2. Differential Forms and Integration (III.16)
 

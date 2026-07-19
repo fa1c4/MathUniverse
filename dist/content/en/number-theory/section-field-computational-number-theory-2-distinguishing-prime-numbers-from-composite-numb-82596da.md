@@ -19,8 +19,7 @@ summary_en: Within “Computational Number Theory,” this section develops the 
 intuition: ''
 objects:
 - cannot
-- strong Fer-
-- every
+- strong Fer every
 - mat congruence
 - Carmichael numbers
 - probabilistic
@@ -52,8 +51,7 @@ keywords:
 - 计算数论
 - Computational Number Theory
 - cannot
-- strong Fer-
-- every
+- strong Fer every
 - mat congruence
 - Carmichael numbers
 - probabilistic
@@ -195,7 +193,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Distinguishing Prime Numbers from Composite Numbers：complete mathematical theory card
+# Distinguishing Prime Numbers from Composite Numbers: complete mathematical theory card
 
 > 中文: **Distinguishing Prime Numbers from Composite Numbers**
 
@@ -230,18 +228,20 @@ We call this the “powermod” algorithm.
 - **Chinese term:** Carmichael 数
 - **Evidence:** PDF p.372-376; confidence `medium`
 
-These numbers n are called Carmichael numbers , and unfortunately (from the point of view of testing primality) there are infinitely many of them, a result due to Alford, Granville, and me.
+These numbers n are called Carmichael numbers, and unfortunately (from the point of view of testing primality) there are infinitely many of them, a result due to Alford, Granville, and me.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.373 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^{n} \equiv a (
-$$
+```
 
 - **Source transcription:** `an≡a (`
 - **Context:** an≡a (mod n). If computing a large factorial modulo
@@ -260,7 +260,7 @@ $$
 ### F3. mathematical-expression · PDF p.373 · `high`
 
 $$
-(_{1}mod 91)
+(_{1}\operatorname{mod} 91)
 $$
 
 - **Source transcription:** `1(mod 91)`
@@ -279,9 +279,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.373 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 720,
-$$
+```
 
 - **Source transcription:** `= 720,`
 - **Context:** of Wilson might just fit the bill. Note that 6! = 720,
@@ -299,9 +301,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.373 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \equiv -1 (
-$$
+```
 
 - **Source transcription:** `≡-1 (`
 - **Context:** 268! ≡-1 (mod 269), as we have already seen that
@@ -350,7 +354,7 @@ $$
 ### F12. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{2 i t} \equiv -1 (mod n)
+a^{2 i t} \equiv -1 (\operatorname{mod} n)
 $$
 
 - **Source transcription:** `a2it≡-1 (mod n)`
@@ -360,7 +364,7 @@ $$
 ### F13. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{t} \equiv 1 (mod n)
+a^{t} \equiv 1 (\operatorname{mod} n)
 $$
 
 - **Source transcription:** `at≡1 (mod n)`
@@ -379,19 +383,23 @@ $$
 
 ### F15. equation-or-identity · PDF p.374 · `low`
 
-$$
-i = 0, 1, . . . , s -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `i = 0, 1, . . . , s -`
-- **Context:** for some i = 0, 1, . . . , s -1. Call this the strong Fer-
+```text
+i = 0, 1, . . . , s -
+```
+
+- **Source transcription:** `i = 0, 1,..., s -`
+- **Context:** for some i = 0, 1,..., s -1. Call this the strong Fer-
 - **Transcription note:** expression appears truncated
 
 ### F16. inequality · PDF p.374 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a with 1 \le a \le n -1.
-$$
+```
 
 - **Source transcription:** `a with 1 ⩽a ⩽n -1.`
 - **Context:** if one were to choose randomly among all pairs a, n for which an≡a (mod n), with a < n and n bounded If you want only to be able to distinguish between by a large number x, almost certainly (as x grows) you
@@ -409,9 +417,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.374 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} \equiv 1 (
-$$
+```
 
 - **Source transcription:** `x2≡1 (`
 - **Context:** tions to the congruence x2≡1 (mod n), namely ±1.
@@ -419,9 +429,11 @@ $$
 
 ### F19. inequality · PDF p.374 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le a \le n-
-$$
+```
 
 - **Source transcription:** `⩽a ⩽n-`
 - **Context:** we pick some number a with 1 ⩽a ⩽n-1 and discover
@@ -430,7 +442,7 @@ $$
 ### F20. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{n - 1} \equiv 1 (mod n)
+a^{n - 1} \equiv 1 (\operatorname{mod} n)
 $$
 
 - **Source transcription:** `an-1≡1 (mod n)`
@@ -449,9 +461,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.374 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} = a^{n - 1} \equiv 1 (
-$$
+```
 
 - **Source transcription:** `x2= an-1≡1 (`
 - **Context:** x2= an-1≡1 (mod n); so, by the simple property
@@ -469,9 +483,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.374 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a = 2, n =
-$$
+```
 
 - **Source transcription:** `a = 2, n =`
 - **Context:** Let us try this idea with a = 2, n = 561. We
@@ -479,9 +495,11 @@ $$
 
 ### F25. mathematical-expression · PDF p.374 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \equiv ^{560}1 (
-$$
+```
 
 - **Source transcription:** `560≡1 (`
 - **Context:** know already that 2560≡1 (mod 561), so what is
@@ -519,9 +537,11 @@ $$
 
 ### F29. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x + 1)^{7} \equiv x^{7} + 1 (
-$$
+```
 
 - **Source transcription:** `(x + 1)7≡x7+ 1 (`
 - **Context:** Thus, we have (x + 1)7≡x7+ 1 (mod 7). (Two poly-
@@ -530,7 +550,7 @@ $$
 ### F30. mathematical-expression · PDF p.375 · `high`
 
 $$
-(x + a)^{n} \equiv x^{n} + a^{n} \equiv x^{n} + a (mod n).
+(x + a)^{n} \equiv x^{n} + a^{n} \equiv x^{n} + a (\operatorname{mod} n).
 $$
 
 - **Source transcription:** `(x + a)n≡xn+ an≡xn+ a (mod n).`
@@ -560,7 +580,7 @@ $$
 ### F33. mathematical-expression · PDF p.375 · `medium`
 
 $$
-g(x) \equiv h(x) (mod f(x))
+g(x) \equiv h(x) (\operatorname{mod} f(x))
 $$
 
 - **Source transcription:** `g(x) ≡h(x) (mod f(x))`
@@ -589,9 +609,11 @@ $$
 
 ### F36. inequality · PDF p.375 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a \le 2(
-$$
+```
 
 - **Source transcription:** `a ⩽2(`
 - **Context:** holds for every positive integer a ⩽2(log n)2, then n
@@ -600,7 +622,7 @@ $$
 ### F37. mathematical-expression · PDF p.375 · `high`
 
 $$
-g(x)^{n} (mod n, f (x))
+g(x)^{n} (\operatorname{mod} n, f (x))
 $$
 
 - **Source transcription:** `g(x)n(mod n, f (x))`
@@ -610,21 +632,21 @@ $$
 ### F38. mathematical-expression · PDF p.375 · `high`
 
 $$
-(x + a)^{n} \equiv x^{n} + a (mod n, f (x))
+(x + a)^{n} \equiv x^{n} + a (\operatorname{mod} n, f (x))
 $$
 
 - **Source transcription:** `(x + a)n≡xn+ a (mod n, f (x))`
-- **Context:** They have an auxiliary polynomial f(x) of not-too-high degree such that, if for each a = 1, 2, . . . , B, for a not-too-high bound B, then n must be in a set that contains the primes and
+- **Context:** They have an auxiliary polynomial f(x) of not-too-high degree such that, if for each a = 1, 2,..., B, for a not-too-high bound B, then n must be in a set that contains the primes and
 - **Transcription note:** clean mathematical typography
 
 ### F39. equation-or-identity · PDF p.375 · `high`
 
 $$
-a = 1, 2, . . . , B
+a = 1, 2,..., B
 $$
 
-- **Source transcription:** `a = 1, 2, . . . , B`
-- **Context:** for each a = 1, 2, . . . , B, for a not-too-high bound B,
+- **Source transcription:** `a = 1, 2,..., B`
+- **Context:** for each a = 1, 2,..., B, for a not-too-high bound B,
 - **Transcription note:** clean mathematical typography
 
 ### F40. mathematical-expression · PDF p.375 · `high`
@@ -649,9 +671,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n)^{10 . 5}
-$$
+```
 
 - **Source transcription:** `n)10.5`
 - **Context:** about (log n)10.5for the algorithm. Using a numeri-
@@ -659,9 +683,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n)^{7 . 5}
-$$
+```
 
 - **Source transcription:** `n)7.5`
 - **Context:** to (log n)7.5. Recently, Lenstra and I presented a not-so-
@@ -670,7 +696,7 @@ $$
 ### F44. mathematical-expression · PDF p.376 · `high`
 
 $$
-n^{1 / 2} ,
+n^{1 / 2},
 $$
 
 - **Source transcription:** `n1/2,`
@@ -700,7 +726,7 @@ An old theorem of Wilson might just fit the bill.
 
 ### T3. Theorem · PDF p.372-376 · `high`
 
-Wilson’s theorem asserts that if n is prime, then (n - 1 ) ! ≡- 1 ( mod n) .
+Wilson’s theorem asserts that if n is prime, then (n - 1)! ≡- 1 (mod n).
 
 ### T4. Theory statement · PDF p.372-376 · `medium`
 
@@ -712,11 +738,11 @@ However, the Wilson criterion does not meet the standard of being simply compute
 
 ### T6. Theorem · PDF p.372-376 · `high`
 
-It is hard to prove that something cannot be done, and in fact there is no theorem that says we cannot compute a ! mod b in polynomial time.
+It is hard to prove that something cannot be done, and in fact there is no theorem that says we cannot compute a! mod b in polynomial time.
 
 ### T7. Theorem · PDF p.372-376 · `high`
 
-So, Wilson’s theorem initially seems promising, but in fact it is no help at all unless we can find a fast way to compute a ! mod b .
+So, Wilson’s theorem initially seems promising, but in fact it is no help at all unless we can find a fast way to compute a! mod b.
 
 ### T8. Theorem · PDF p.372-376 · `high`
 
@@ -736,7 +762,7 @@ Computational Number Theory Quite remarkably, here is an example of a computatio
 
 ### T12. Theorem · PDF p.372-376 · `high`
 
-The answer you should come to is that 3 91 ≡ 3 ( mod 91 ) : that is, the congruence for Fermat’s little theorem holds.
+The answer you should come to is that 3 91 ≡ 3 (mod 91) : that is, the congruence for Fermat’s little theorem holds.
 
 ### T13. Theorem · PDF p.372-376 · `high`
 
@@ -760,11 +786,11 @@ Here is the general principle that we have illustrated.
 
 ### T18. Theorem · PDF p.372-376 · `high`
 
-Indeed, if n were composite, the Monier-Rabin theorem says that the chance that the strong Fermat congruence would hold for twenty random bases is at most 4 - 20 , which is less than one chance in a trillion.
+Indeed, if n were composite, the Monier-Rabin theorem says that the chance that the strong Fermat congruence would hold for twenty random bases is at most 4 - 20, which is less than one chance in a trillion.
 
 ### T19. Theorem · PDF p.372-376 · `high`
 
-Up to log n log log n there are about log n primes (via the prime number theorem [V.26] discussed later in this article); so, heuristically, the probability that n is composite, but that none of these primes help us to prove it, is about 4 - log n < n - 4 / 3 .
+Up to log n log log n there are about log n primes (via the prime number theorem [V.26] discussed later in this article); so, heuristically, the probability that n is composite, but that none of these primes help us to prove it, is about 4 - log n < n - 4 / 3.
 
 ### T20. Theorem · PDF p.372-376 · `high`
 
@@ -772,15 +798,15 @@ Their idea begins with a combination of the binomial theorem and Fermat’s litt
 
 ### T21. Theorem · PDF p.372-376 · `high`
 
-Given an integer a , consider the polynomial (x + a) n and expand it in the usual way through the binomial theorem.
+Given an integer a, consider the polynomial (x + a) n and expand it in the usual way through the binomial theorem.
 
 ### T22. Theorem · PDF p.372-376 · `high`
 
-(Two polynomials are congruent mod n if corresponding coefficients are congruent mod n .) In general, if n is prime and a is any integer, then via this binomial-theorem idea and Fermat’s little theorem we have (x + a) n ≡ x n + a n ≡ x n + a ( mod n).
+(Two polynomials are congruent mod n if corresponding coefficients are congruent mod n.) In general, if n is prime and a is any integer, then via this binomial-theorem idea and Fermat’s little theorem we have (x + a) n ≡ x n + a n ≡ x n + a (mod n).
 
 ### T23. Theory statement · PDF p.372-376 · `medium`
 
-It is an easy exercise to show that this congruence in the simple case a = 1 is actually equivalent to primality. n - 4 / 3 But as with the Wilson criterion we know no way of quickly verifying that all these coefficients are indeed divisible by n .
+It is an easy exercise to show that this congruence in the simple case a = 1 is actually equivalent to primality. n - 4 / 3 But as with the Wilson criterion we know no way of quickly verifying that all these coefficients are indeed divisible by n.
 
 
 ## Mathematical concept inventory
@@ -804,8 +830,8 @@ It is an easy exercise to show that this congruence in the simple case a = 1 is 
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 373
-> ( mod n) . (The meaning of this and similar statements is explained in modular arithmetic [III.58].) This cannot hold when n is composite, for if p is a prime
-> compute a ! mod b . How about fermat’s little theorem [III.58]? Note that 2 7 = 128, which is 2 more than a multiple of 7. Or
+> (mod n). (The meaning of this and similar statements is explained in modular arithmetic [III.58].) This cannot hold when n is composite, for if p is a prime
+> compute a! mod b. How about fermat’s little theorem [III.58]? Note that 2 7 = 128, which is 2 more than a multiple of 7. Or
 
 ### R2. The Prime Number Theorem and the Riemann Hypothesis (V.26)
 

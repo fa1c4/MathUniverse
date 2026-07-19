@@ -119,7 +119,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Goals：complete mathematical theory card
+# Goals: complete mathematical theory card
 
 > 中文: **Goals**
 
@@ -139,7 +139,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. probability · PDF p.903 · `medium`
 
@@ -153,9 +153,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.903 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p^{′}= p^{3}(1 -p)^{2} +
-$$
+```
 
 - **Source transcription:** `p′=p3(1 -p)2+`
 - **Context:** p4(1 -p) + p5.
@@ -163,9 +165,11 @@ $$
 
 ### F3. probability · PDF p.903 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p^{4}(1 -p) +
-$$
+```
 
 - **Source transcription:** `p4(1 -p) +`
 - **Context:** p′= p3(1 -p)2+ p5. The probability that that block does not give rise to a
@@ -174,7 +178,7 @@ $$
 ### F4. probability · PDF p.903 · `high`
 
 $$
-(1 -p^{′})^{k}
+(1 -p^{\\text{prime}})^{k}
 $$
 
 - **Source transcription:** `(1 -p′)k`
@@ -184,7 +188,7 @@ $$
 ### F5. mathematical-expression · PDF p.903 · `high`
 
 $$
--(1 -p^{′})^{k}
+-(1 -p^{\\text{prime}})^{k}
 $$
 
 - **Source transcription:** `-(1 -p′)k`
@@ -204,10 +208,10 @@ $$
 ### F7. equation-or-identity · PDF p.904 · `high`
 
 $$
-x = (x_{1}, x_{2}, . . . , x_{n}) and y = (y_{1}, y_{2}, . . . , y_{n})
+x = (x_{1}, x_{2},..., x_{n}) \text{and} y = (y_{1}, y_{2},..., y_{n})
 $$
 
-- **Source transcription:** `x = (x1, x2, . . . , xn) and y = (y1, y2, . . . , yn)`
+- **Source transcription:** `x = (x1, x2,..., xn) and y = (y1, y2,..., yn)`
 - **Context:** the alphabet is {0, 1} and the code contains two strings therefore not practical, but we can now see, with the benefit of hindsight, that ignoring the goal of efficient fer in precisely d places. If errors are introduced with
 - **Transcription note:** clean mathematical typography
 
@@ -223,9 +227,11 @@ $$
 
 ### F9. probability · PDF p.904 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y is p^{d}(1-p)^{n - d}
-$$
+```
 
 - **Source transcription:** `y is pd(1-p)n-d`
 - **Context:** probability p, then the probability that x is converted into the channels was extraordinarily fruitful. A general rule of thumb seems to operate: that the perforability gets smaller as d increases, so the smaller d is,

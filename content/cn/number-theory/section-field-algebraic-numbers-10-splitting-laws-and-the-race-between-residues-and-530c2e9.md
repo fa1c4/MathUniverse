@@ -145,7 +145,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Splitting Laws and the Race between Residues and Nonresidues”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> between Residues and Nonresidues The simple splitting law for ordinary prime integers p in the ring of Gaussian integers, which states that p splits if p ≡ 1 mod 4 and not if p ≡- 1 mod 4, invites us to ask how often each of these cases occurs (see figure 4). dirichlet [VI.36] proved a famous theorem that says that there are infinitely many primes in the arithmetic progression c, m + c, 2 m + c, . . . if the integers m and c are relatively prime.
+> between Residues and Nonresidues The simple splitting law for ordinary prime integers p in the ring of Gaussian integers, which states that p splits if p ≡ 1 mod 4 and not if p ≡- 1 mod 4, invites us to ask how often each of these cases occurs (see figure 4). dirichlet [VI.36] proved a famous theorem that says that there are infinitely many primes in the arithmetic progression c, m + c, 2 m + c,... if the integers m and c are relatively prime.
 
 ### T2. 定理 · PDF p.348 · `high`
 

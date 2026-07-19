@@ -190,7 +190,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# More L -Functions：complete mathematical theory card
+# More L -Functions: complete mathematical theory card
 
 > 中文: **More L -Functions**
 
@@ -211,14 +211,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 解 (x的P minus 数
 - **Evidence:** PDF p.370-371; confidence `high`
 
-(17) L(E, s) = p s + p 2 s p Here a p is an integer which, for primes p not dividing 4 a 3 + 27 b 2 , is defined to be p minus the number of solutions (x, y) ( mod p) to the equation y 2 ≡ x 3 + ax + b ( mod p) .
+(17) L(E, s) = p s + p 2 s p Here a p is an integer which, for primes p not dividing 4 a 3 + 27 b 2, is defined to be p minus the number of solutions (x, y) (mod p) to the equation y 2 ≡ x 3 + ax + b (mod p).
 
 ### D2. the Weil number
 
 - **Chinese term:** 韦伊数
 - **Evidence:** PDF p.370-371; confidence `high`
 
-As discussed in algebraic numbers [IV.1] one can write a p = α p + ¯ α p , where | α p | = √ p , and α p is called the Weil number.
+As discussed in algebraic numbers [IV.1] one can write a p = α p + ¯ α p, where | α p | = √ p, and α p is called the Weil number.
 
 ### D3. Definition 3
 
@@ -230,7 +230,7 @@ The surprise is that for almost all elliptic curves the θ p are not uniformly d
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.370 · `high`
 
@@ -244,9 +244,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.370 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ps +
-$$
+```
 
 - **Source transcription:** `ps +`
 - **Context:** (17) L(E, s) = p2s p
@@ -254,9 +256,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.371 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (s) =
-$$
+```
 
 - **Source transcription:** `(s) =`
 - **Context:** on the line Re(s) = 1. This is believed to be true. More-
@@ -264,9 +268,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.371 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h_{- q} ).
-$$
+```
 
 - **Source transcription:** `h-q).`
 - **Context:** functions (which is what was used by Goldfeld, Gross, and Zagier, as mentioned in section 4, to get their lower L-functions arise in many areas of arithmetic geometry, and their coefficients typically describe the num-
@@ -294,12 +300,14 @@ $$
 
 ### F7. definition · PDF p.371 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{p}1 + b_{p}/p^{s} + b_{p 2} /p^{2 s} +
-$$
+```
 
 - **Source transcription:** `p(1 + bp/ps + bp2/p2s +`
-- **Context:** A(s) = • are well-defined when Re(s) > 1, • have an Euler product · · · ) in this (or an even smaller) region,
+- **Context:** A(s) = • are well-defined when Re(s) > 1, • have an Euler product · · ·) in this (or an even smaller) region,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F8. inequality · PDF p.371 · `high`
@@ -337,7 +345,7 @@ $$
 
 ### T1. Theory statement · PDF p.370-371 · `medium`
 
-It can be shown that each | a p | is less than 2 √ p , so the Euler product above converges absolutely when Re (s) > 3 2 .
+It can be shown that each | a p | is less than 2 √ p, so the Euler product above converges absolutely when Re (s) > 3 2.
 
 ### T2. Theorem · PDF p.370-371 · `high`
 
@@ -345,7 +353,7 @@ This is a very deep problem—the answer is yes; in fact, it is the celebrated t
 
 ### T3. Conjecture · PDF p.370-371 · `high`
 
-These L -functions often have zeros at s = 1 (which is linked to the birch-swinnerton-dyer conjecture [V.4]) and these zeros repel zeros of Dirichlet L - functions (which is what was used by Goldfeld, Gross, and Zagier, as mentioned in section 4, to get their lower bound on h - q ).
+These L -functions often have zeros at s = 1 (which is linked to the birch-swinnerton-dyer conjecture [V.4]) and these zeros repel zeros of Dirichlet L - functions (which is what was used by Goldfeld, Gross, and Zagier, as mentioned in section 4, to get their lower bound on h - q).
 
 
 ## Mathematical concept inventory
@@ -370,7 +378,7 @@ These L -functions often have zeros at s = 1 (which is linked to the birch-swinn
 - **Graph node:** `field-algebraic-numbers`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 370
-> val, but in fact this is never the case. As discussed in algebraic numbers [IV.1] one can write a p = α p + ¯ α p , where | α p | = √ p , and α p is called the Weil number. If
+> val, but in fact this is never the case. As discussed in algebraic numbers [IV.1] one can write a p = α p + ¯ α p, where | α p | = √ p, and α p is called the Weil number. If
 
 ### R3. From Fermat to Birch-Swinnerton-Dyer (IV.5 §5.1)
 
@@ -378,7 +386,7 @@ These L -functions often have zeros at s = 1 (which is linked to the birch-swinn
 - **Graph node:** `section-field-arithmetic-geometry-5-1-from-fermat-to-birch-swinnerton-dyer-868d138`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 370
-> can be associated with elliptic curves (see arithmetic geometry [IV.5 §5.1]). An elliptic curve E is given by an equation of the form y 2 = x 3 + ax + b , where the
+> can be associated with elliptic curves (see arithmetic geometry [IV.5 §5.1]). An elliptic curve E is given by an equation of the form y 2 = x 3 + ax + b, where the
 
 ### R4. Fermat’s Last Theorem (V.10)
 

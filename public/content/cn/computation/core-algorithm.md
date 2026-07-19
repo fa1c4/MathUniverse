@@ -520,7 +520,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Algorithms the seventeenth century, according to d’alembert ’s [VI.20] Encyclopédie , the word was used in a more general sense, referring not just to arithmetic but also to methods in algebra and to other calculational procedures such as “the algorithm of the integral calculus” or “the algorithm of sines.” Gradually, the term came to mean any process of systematic calculation that could be carried out by means of very precise rules.
+> Algorithms the seventeenth century, according to d’alembert ’s [VI.20] Encyclopédie, the word was used in a more general sense, referring not just to arithmetic but also to methods in algebra and to other calculational procedures such as “the algorithm of the integral calculus” or “the algorithm of sines.” Gradually, the term came to mean any process of systematic calculation that could be carried out by means of very precise rules.
 
 ### D3. greatest common divisor
 
@@ -531,18 +531,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Sometimes the greatest common divisor is known as the highest common factor (hcf).) When one first meets the concept of the greatest common divisor of a and b , it is usually defined to be the largest positive integer that is a divisor (or factor) of both a and b .
+> (Sometimes the greatest common divisor is known as the highest common factor (hcf).) When one first meets the concept of the greatest common divisor of a and b, it is usually defined to be the largest positive integer that is a divisor (or factor) of both a and b.
 
 ### D4. tions
 
 - **英文术语:** tions
 - **证据位置:** PDF p.129-140; confidence `medium`
 
-**中文结构化表述：** tions 的充要条件为：it is a common divisor of a - b and b , which implies that the gcd of a and b is the same as the gcd of a - b and b 。
+**中文结构化表述：** tions 的充要条件为：it is a common divisor of a - b and b, which implies that the gcd of a and b is the same as the gcd of a - b and b 。
 
 **原文严谨表述：**
 
-> It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a ); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b , which implies that the gcd of a and b is the same as the gcd of a - b and b .
+> It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b, which implies that the gcd of a and b is the same as the gcd of a - b and b.
 
 ### D5. 迭代
 
@@ -564,7 +564,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The basic fact underlying this procedure is that if a and b are two positive integers then there are (unique) integers q and r such that 0 ⩽ r < b. a = bq + r and The number q is called the quotient and r is the remainder .
+> The basic fact underlying this procedure is that if a and b are two positive integers then there are (unique) integers q and r such that 0 ⩽ r < b. a = bq + r and The number q is called the quotient and r is the remainder.
 
 ### D7. tion
 
@@ -597,7 +597,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We define the domain of attraction , denoted A(z) , to be the set of all complex numbers z 0 such that the resulting sequence does indeed converge to z .
+> We define the domain of attraction, denoted A(z), to be the set of all complex numbers z 0 such that the resulting sequence does indeed converge to z.
 
 ### D10. Definition 10
 
@@ -608,7 +608,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Note that if a 0 is close to √ c , then c/a 0 is also close, √ c lies between them, and a 1 = 1 2 (a 0 + c/a 0 ) is their arithmetic mean.
+> Note that if a 0 is close to √ c, then c/a 0 is also close, √ c lies between them, and a 1 = 1 2 (a 0 + c/a 0) is their arithmetic mean.
 
 ### D11. tion
 
@@ -619,7 +619,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, this is by no means always the case: consider, for instance, the Fermat equation x n + y n = z n (n ⩾ 3 ) .
+> However, this is by no means always the case: consider, for instance, the Fermat equation x n + y n = z n (n ⩾ 3).
 
 ### D12. 递归函数
 
@@ -641,7 +641,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To give an idea of what this means, let us consider addition and multiplication as functions from N × N to N .
+> To give an idea of what this means, let us consider addition and multiplication as functions from N × N to N.
 
 ### D14. 函数
 
@@ -652,7 +652,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We can define the function “prod” in terms of the function “sum” by means of the following two rules: prod ( 1 , y) equals y and prod (x + 1 , y) equals sum ( prod (x, y), y) .
+> We can define the function “prod” in terms of the function “sum” by means of the following two rules: prod (1, y) equals y and prod (x + 1, y) equals sum (prod (x, y), y).
 
 ### D15. substitution
 
@@ -663,7 +663,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, (x + y) 2 = prod ( sum (x, y), sum (x, y)) , so we can obtain the function (x, y) ↦ (x + y) 2 from the functions “sum” and “prod” by means of substitution.
+> For example, (x + y) 2 = prod (sum (x, y), sum (x, y)), so we can obtain the function (x, y) ↦ (x + y) 2 from the functions “sum” and “prod” by means of substitution.
 
 ### D16. tive 递归
 
@@ -674,7 +674,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The second method of construction is called primitive recursion .
+> The second method of construction is called primitive recursion.
 
 ### D17. 所有
 
@@ -740,7 +740,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2 , but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
+> The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2, but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
 
 ### D23. Definition 23
 
@@ -762,17 +762,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Of course, we now know that it has no nontrivial solutions, but the Mordell conjecture was proved before Fermat’s last theorem, and it has many other consequences.) However, Faltings’s proof is ineffective , which means that it does not give any information about how many solutions there are (except that there are not infinitely many), or how large they can be, so one cannot use a computer to find them all and know that one has finished the job.
+> (Of course, we now know that it has no nontrivial solutions, but the Mordell conjecture was proved before Fermat’s last theorem, and it has many other consequences.) However, Faltings’s proof is ineffective, which means that it does not give any information about how many solutions there are (except that there are not infinitely many), or how large they can be, so one cannot use a computer to find them all and know that one has finished the job.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.130 · `medium`
 
 $$
-b (or a);
+b (\text{or} a);
 $$
 
 - **原始转写:** `b (or a);`
@@ -782,7 +782,7 @@ $$
 ### F2. mathematical-expression · PDF p.130 · `medium`
 
 $$
-a -b and b.
+a -b \text{and} b.
 $$
 
 - **原始转写:** `a -b and b.`
@@ -791,9 +791,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.130 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{1} = b_{1} = b),
-$$
+```
 
 - **原始转写:** `a1 = b1 = b),`
 - **英文上下文:** course, if they are equal then we just set a1 = b1 = b),
@@ -891,9 +893,11 @@ $$
 
 ### F13. inequality · PDF p.132 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le _{71}\pi \le 3 + 1
-$$
+```
 
 - **原始转写:** `71⩽π ⩽3 + 1`
 - **英文上下文:** ninety-six-sided polygons, obtaining the estimates 3 +10 7. This process clearly involves iteration, but is it right
@@ -971,9 +975,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.132 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} -2x -5 =
-$$
+```
 
 - **原始转写:** `x3-2x -5 =`
 - **英文上下文:** erence to the example x3-2x -5 = 0. His explanation
@@ -1001,9 +1007,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.132 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p^{3} + 6p^{2} + 10p -1 =
-$$
+```
 
 - **原始转写:** `p3+ 6p2+ 10p -1 =`
 - **英文上下文:** be p3+ 6p2+ 10p -1 = 0. Because x is close to 2, p is
@@ -1031,9 +1039,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.133 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y -f(a) =
-$$
+```
 
 - **原始转写:** `y -f(a) =`
 - **英文上下文:** point of x-coordinate a has the equation y -f(a) =
@@ -1042,7 +1052,7 @@ $$
 ### F28. mathematical-expression · PDF p.133 · `high`
 
 $$
-f^{′}(a)(x -a)
+f^{\\text{prime}}(a)(x -a)
 $$
 
 - **原始转写:** `f′(a)(x -a)`
@@ -1052,7 +1062,7 @@ $$
 ### F29. mathematical-expression · PDF p.133 · `high`
 
 $$
-a -f (a)/f^{′}(a)
+a -f (a)/f^{\\text{prime}}(a)
 $$
 
 - **原始转写:** `a -f (a)/f′(a)`
@@ -1072,7 +1082,7 @@ $$
 ### F31. recurrence · PDF p.133 · `high`
 
 $$
-a_{n + 1} = a_{n} -ff(a_{′}(a\frac{n}{n})).
+a_{n + 1} = a_{n} -ff(a_{\\text{prime}}(a\frac{n}{n})).
 $$
 
 - **原始转写:** `an+1 = an -ff(a′(ann)).`
@@ -1081,9 +1091,11 @@ $$
 
 ### F32. equation-or-identity · PDF p.133 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) =
-$$
+```
 
 - **原始转写:** `f (x) =`
 - **英文上下文:** As an example, let us consider the function f (x) =
@@ -1101,9 +1113,11 @@ $$
 
 ### F34. recurrence · PDF p.133 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{n + 1} =
-$$
+```
 
 - **原始转写:** `an+1 =`
 - **英文上下文:** the recurrence formula an+1 =
@@ -1192,20 +1206,20 @@ $$
 ### F43. definition · PDF p.134 · `high`
 
 $$
-(x_{1}, . . . , x_{n}) in\mathbb{N}^{n}
+(x_{1},..., x_{n}) in\mathbb{N}^{n}
 $$
 
-- **原始转写:** `(x1, . . . , xn) in Nn`
-- **英文上下文:** Another rough definition of a recursive function is as follows: a recursive function is one that has an induc- φ(1, x2, . . . , xn) = ψ(x2, . . . , xn)
+- **原始转写:** `(x1,..., xn) in Nn`
+- **英文上下文:** Another rough definition of a recursive function is as follows: a recursive function is one that has an induc- φ(1, x2,..., xn) = ψ(x2,..., xn)
 - **转写说明:** clean mathematical typography
 
 ### F44. definition · PDF p.134 · `high`
 
 $$
-(x_{1}, . . . , x_{n}) \mapsto \phi (\psi _{1}(x_{1}, . . . , x_{n}), . . . , \psi _{m} (x_{1}, . . . , x_{n})).
+(x_{1},..., x_{n}) \mapsto \phi (\psi _{1}(x_{1},..., x_{n}),..., \psi _{m} (x_{1},..., x_{n})).
 $$
 
-- **原始转写:** `(x1, . . . , xn) ↦φ(ψ1(x1, . . . , xn), . . . , ψm(x1, . . . , xn)).`
+- **原始转写:** `(x1,..., xn) ↦φ(ψ1(x1,..., xn),..., ψm(x1,..., xn)).`
 - **英文上下文:** one defines an n-ary function by peano [VI.62] tried to formalize mathematical reason- 1931 and 1936, gödel [VI.92], church [VI.89], and so we can obtain the function (x, y) ↦(x + y)2
 - **转写说明:** clean mathematical typography
 
@@ -1252,11 +1266,11 @@ $$
 ### F49. equation-or-identity · PDF p.134 · `high`
 
 $$
-\phi (1, x_{2}, . . . , x_{n}) = \psi (x_{2}, . . . , x_{n})
+\phi (1, x_{2},..., x_{n}) = \psi (x_{2},..., x_{n})
 $$
 
-- **原始转写:** `φ(1, x2, . . . , xn) = ψ(x2, . . . , xn)`
-- **英文上下文:** follows: a recursive function is one that has an inducktakes a sequence (x1, . . . , xn) in Nn and
+- **原始转写:** `φ(1, x2,..., xn) = ψ(x2,..., xn)`
+- **英文上下文:** follows: a recursive function is one that has an inducktakes a sequence (x1,..., xn) in Nn and
 - **转写说明:** clean mathematical typography
 
 ### F50. mathematical-expression · PDF p.135 · `high`
@@ -1272,17 +1286,17 @@ $$
 ### F51. equation-or-identity · PDF p.135 · `high`
 
 $$
-\phi (k + 1, x^{2}=, . . . , x \mu (k, \phi (k, x^{n})_{2} , . . . , x_{n}), x_{2}, . . . , x_{n}).
+\phi (k + 1, x^{2}=,..., x \mu (k, \phi (k, x^{n})_{2},..., x_{n}), x_{2},..., x_{n}).
 $$
 
-- **原始转写:** `φ(k + 1, x2=, . . . , x μ(k, φ(k, xn)2, . . . , xn), x2, . . . , xn).`
+- **原始转写:** `φ(k + 1, x2=,..., x μ(k, φ(k, xn)2,..., xn), x2,..., xn).`
 - **英文上下文:** and In other words, ψ tells you the “initial values” of φ (the values when the first coordinate is 1) and μ tells
 - **转写说明:** clean mathematical typography
 
 ### F52. equation-or-identity · PDF p.135 · `high`
 
 $$
-A(4, y + 1) = 2^{A( 4 ,y)} ,
+A(4, y + 1) = 2^{A( 4,y)},
 $$
 
 - **原始转写:** `A(4, y + 1) = 2A(4,y),`
@@ -1311,9 +1325,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.135 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 16, A(4, 4) = 2^{16}
-$$
+```
 
 - **原始转写:** `= 16, A(4, 4) = 216`
 - **英文上下文:** of height y. We have A(4, 1) = 2, A(4, 2) = 22= 4, A(4, 3) = 24 = 65 536, and A(4, 5) = 265 536, which is too large a number for its
@@ -1332,10 +1348,10 @@ $$
 ### F57. mathematical-expression · PDF p.135 · `high`
 
 $$
-\phi (k + 1, x_{2}, . . . , x_{n})
+\phi (k + 1, x_{2},..., x_{n})
 $$
 
-- **原始转写:** `φ(k + 1, x2, . . . , xn)`
+- **原始转写:** `φ(k + 1, x2,..., xn)`
 - **英文上下文:** In other words, ψ tells you the “initial values” of φ (the values when the first coordinate is 1) and μ tells uct example was simpler because we did not have a dependence on k.)
 - **转写说明:** clean mathematical typography
 
@@ -1352,10 +1368,10 @@ $$
 ### F59. mathematical-expression · PDF p.135 · `high`
 
 $$
-\phi (k, x_{2}, . . . , x_{n}), x_{2}, . . . , x_{n} and k
+\phi (k, x_{2},..., x_{n}), x_{2},..., x_{n} \text{and} k
 $$
 
-- **原始转写:** `φ(k, x2, . . . , xn), x2, . . . , xn and k`
+- **原始转写:** `φ(k, x2,..., xn), x2,..., xn and k`
 - **英文上下文:** In other words, ψ tells you the “initial values” of φ (the values when the first coordinate is 1) and μ tells uct example was simpler because we did not have a dependence on k.)
 - **转写说明:** clean mathematical typography
 
@@ -1382,40 +1398,42 @@ $$
 ### F62. mathematical-expression · PDF p.135 · `high`
 
 $$
-g(x_{1}, . . . , x_{n})
+g(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `g(x1, . . . , xn)`
-- **英文上下文:** by taking g(x1, . . . , xn) to be the smallest y such that
+- **原始转写:** `g(x1,..., xn)`
+- **英文上下文:** by taking g(x1,..., xn) to be the smallest y such that
 - **转写说明:** clean mathematical typography
 
 ### F63. equation-or-identity · PDF p.135 · `low`
 
-$$
-f(x_{1}, . . . , x_{n}, y) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `f(x1, . . . , xn, y) =`
-- **英文上下文:** f(x1, . . . , xn, y) = 0. (If there is no such y, one regards
+```text
+f(x_{1}, . . . , x_{n}, y) =
+```
+
+- **原始转写:** `f(x1,..., xn, y) =`
+- **英文上下文:** f(x1,..., xn, y) = 0. (If there is no such y, one regards
 - **转写说明:** expression appears truncated
 
 ### F64. definition · PDF p.135 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
-- **英文上下文:** g as undefined for (x1, . . . , xn). We shall ignore this
+- **原始转写:** `(x1,..., xn)`
+- **英文上下文:** g as undefined for (x1,..., xn). We shall ignore this
 - **转写说明:** clean mathematical typography
 
 ### F65. recurrence · PDF p.135 · `medium`
 
 $$
-(iii)(ii) A( A(x, A(xand1 y >, y)+ 11), y = = 1. 2 for every y+1 +) = 2 for every A(x, A(x x; y+;1, y)) whenever x > 1
+(iii)(ii) A( A(x, A(xand1 y >, y)+ 11), y = = 1. 2 \text{\text{for} \text{every}} y+1 +) = 2 \text{\text{for} \text{every}} A(x, A(x x; y+;1, y)) \text{\text{whenever}} x > 1
 $$
 
-- **原始转写:** `(iii)(ii) A( A(x, A(xand1 y >, y)+ 11), y = = 1. 2 for every y+1 +) = 2 for every A(x, A(x x; y+;1, y)) whenever x > 1`
+- **原始转写:** `(iii)(ii) A(A(x, A(xand1 y >, y)+ 11), y = = 1. 2 for every y+1 +) = 2 for every A(x, A(x x; y+;1, y)) whenever x > 1`
 - **英文上下文:** lar. It is the function A(x, y) that is determined by the following recurrence rules: For example, A(2, y + 1) = A(1, A(2, y)) = A(2, y) + 2. From this and the fact that A(2, 1) = 2 it follows that
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -1431,9 +1449,11 @@ $$
 
 ### F67. equation-or-identity · PDF p.135 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A(2, 1) =
-$$
+```
 
 - **原始转写:** `A(2, 1) =`
 - **英文上下文:** From this and the fact that A(2, 1) = 2 it follows that
@@ -1481,9 +1501,11 @@ $$
 
 ### F72. recurrence · PDF p.136 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = n \cdot (n -1)
-$$
+```
 
 - **原始转写:** `= n · (n -1)`
 - **英文上下文:** the recurrence relation n! = n · (n -1)! and the ini-
@@ -1491,9 +1513,11 @@ $$
 
 ### F73. equation-or-identity · PDF p.136 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n) =
-$$
+```
 
 - **原始转写:** `(n) =`
 - **英文上下文:** the result of a procedure that leads to n!, then fact(n) =
@@ -1532,7 +1556,7 @@ $$
 ### F77. definition · PDF p.137 · `high`
 
 $$
-(u^{′}, v^{′})
+(u^{\\text{prime}}, v^{\\text{prime}})
 $$
 
 - **原始转写:** `(u′, v′)`
@@ -1541,9 +1565,11 @@ $$
 
 ### F78. definition · PDF p.137 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{′}b+v^{′}r =
-$$
+```
 
 - **原始转写:** `u′b+v′r =`
 - **英文上下文:** II. The Origins of Modern Mathematics can be defined using recursion. Suppose we can find a d. Since a = qb + r, we can substitute r = a -qb into this equation and deduce that d = u′b + v′(a -qb) =
@@ -1571,9 +1597,11 @@ $$
 
 ### F81. equation-or-identity · PDF p.137 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v_{′}a+(u_{′}-v_{′}q)b d = u^{′}b + v^{′}(a -qb) =
-$$
+```
 
 - **原始转写:** `v′a+(u′-v′q)b d = u′b + v′(a -qb) =`
 - **英文上下文:** pair (u′, v′) that works for b and r: that is, u′b+v′r = d. Since a = qb + r, we can substitute r = a -qb into we have ua + vb = d. Since a pair (u, v) that works for a and b can be easily calculated from a pair (u′, v′)
@@ -1582,7 +1610,7 @@ $$
 ### F82. equation-or-identity · PDF p.137 · `high`
 
 $$
-u = v^{′}and v = u^{′}-v^{′}q,
+u = v^{\\text{prime}}\text{and} v = u^{\\text{prime}}-v^{\\text{prime}}q,
 $$
 
 - **原始转写:** `u = v′and v = u′-v′q,`
@@ -1631,9 +1659,11 @@ $$
 
 ### F87. inequality · PDF p.137 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le r < b
-$$
+```
 
 - **原始转写:** `⩽r < b`
 - **英文上下文:** can write a = qb + r with 0 ⩽r < b. The algo-
@@ -1641,9 +1671,11 @@ $$
 
 ### F88. equation-or-identity · PDF p.137 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a, b) =
-$$
+```
 
 - **原始转写:** `(a, b) =`
 - **英文上下文:** rithm depended on the observation that gcd(a, b) =
@@ -1701,9 +1733,11 @@ $$
 
 ### F94. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 5 \times 38 -9 \times
-$$
+```
 
 - **原始转写:** `= 5 × 38 -9 ×`
 - **英文上下文:** Rearranging this, we find that 1 = 5 × 38 -9 × 21, and
@@ -1721,9 +1755,11 @@ $$
 
 ### F96. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (n) =
-$$
+```
 
 - **原始转写:** `f (n) =`
 - **英文上下文:** between 1030and 1031have f (n) = 0. There does not
@@ -1731,9 +1767,11 @@ $$
 
 ### F97. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a = 38, b =
-$$
+```
 
 - **原始转写:** `a = 38, b =`
 - **英文上下文:** set a = 38, b = 21, and find integers u and v such that
@@ -1741,9 +1779,11 @@ $$
 
 ### F98. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 38u + 21v =
-$$
+```
 
 - **原始转写:** `38u + 21v =`
 - **英文上下文:** 38u + 21v = 1. We begin by writing down the first step
@@ -1761,9 +1801,11 @@ $$
 
 ### F100. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 38 -
-$$
+```
 
 - **原始转写:** `= 38 -`
 - **英文上下文:** This tells us that 17 = 38 -21. Now we write down the
@@ -1791,9 +1833,11 @@ $$
 
 ### F103. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2\times 21-
-$$
+```
 
 - **原始转写:** `= 2×21-`
 - **英文上下文:** Rearranging this, we discover that 4 = 2×21-38. Now
@@ -1846,19 +1890,19 @@ $$
 
 **中文导读：** 这是“算法”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a ); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b , which implies that the gcd of a and b is the same as the gcd of a - b and b .
+> It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b, which implies that the gcd of a and b is the same as the gcd of a - b and b.
 
 ### T2. 理论陈述 · PDF p.129-140 · `medium`
 
 **中文导读：** 这是“算法”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is the following fundamental fact about the positive integers, sometimes known as the well-ordering principle .
+> It is the following fundamental fact about the positive integers, sometimes known as the well-ordering principle.
 
 ### T3. 理论陈述 · PDF p.129-140 · `medium`
 
 **中文导读：** 这是“算法”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As Euclid noticed ( Elements , Book X, proposition 2), one may also carry out the procedure on pairs of numbers a and b that are not necessarily integers.
+> As Euclid noticed (Elements, Book X, proposition 2), one may also carry out the procedure on pairs of numbers a and b that are not necessarily integers.
 
 ### T4. 公式性陈述 · PDF p.129-140 · `medium`
 
@@ -1876,13 +1920,13 @@ $$
 
 **中文导读：** 这是“算法”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One starts with an initial approximation a 0 = a and then defines successive approximations using the recurrence formula a n + 1 = a n - f(a n ) f ′ (a n ) .
+> One starts with an initial approximation a 0 = a and then defines successive approximations using the recurrence formula a n + 1 = a n - f(a n) f ′ (a n).
 
 ### T7. 公式性陈述 · PDF p.129-140 · `medium`
 
 **中文导读：** 这是“算法”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here, Newton’s method provides a sequence of approximations of the square root √ c of c , given by 2 (a n + c/a n ) (which the recurrence formula a n + 1 = we obtain by substituting x 2 + c for f in the general formula above).
+> Here, Newton’s method provides a sequence of approximations of the square root √ c of c, given by 2 (a n + c/a n) (which the recurrence formula a n + 1 = we obtain by substituting x 2 + c for f in the general formula above).
 
 ### T8. 定理 · PDF p.129-140 · `high`
 
@@ -1894,13 +1938,13 @@ $$
 
 **中文导读：** 这是“算法”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since you also know the “base case” prod ( 1 , y) , a simple inductive argument shows that these simple rules completely determine the function “prod.” We have just seen how one function can be “recursively defined” in terms of another.
+> Since you also know the “base case” prod (1, y), a simple inductive argument shows that these simple rules completely determine the function “prod.” We have just seen how one function can be “recursively defined” in terms of another.
 
 ### T10. 理论陈述 · PDF p.129-140 · `medium`
 
 **中文导读：** 这是“算法”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that for every primitive recursive function φ there is some x such that the function A(x, y) grows faster than φ(y) .
+> It can be shown that for every primitive recursive function φ there is some x such that the function A(x, y) grows faster than φ(y).
 
 ### T11. 理论陈述 · PDF p.129-140 · `medium`
 
@@ -1918,7 +1962,7 @@ $$
 
 **中文导读：** 这是“算法”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An important extension of Euclid’s algorithm is Bé- zout’s lemma , which states that for any pair of positive integers (a, b) there exist (not necessarily positive) integers u and v such that ua + vb = d = gcd (a, b).
+> An important extension of Euclid’s algorithm is Bé- zout’s lemma, which states that for any pair of positive integers (a, b) there exist (not necessarily positive) integers u and v such that ua + vb = d = gcd (a, b).
 
 ### T14. 引理 · PDF p.129-140 · `medium`
 
@@ -1936,7 +1980,7 @@ $$
 
 **中文导读：** 这是“算法”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2 , but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
+> The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2, but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
 
 ### T17. 理论陈述 · PDF p.129-140 · `medium`
 
@@ -1960,7 +2004,7 @@ $$
 
 **中文导读：** 这是“算法”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Of course, we now know that it has no nontrivial solutions, but the Mordell conjecture was proved before Fermat’s last theorem, and it has many other consequences.) However, Faltings’s proof is ineffective , which means that it does not give any information about how many solutions there are (except that there are not infinitely many), or how large they can be, so one cannot use a computer to find them all and know that one has finished the job.
+> (Of course, we now know that it has no nontrivial solutions, but the Mordell conjecture was proved before Fermat’s last theorem, and it has many other consequences.) However, Faltings’s proof is ineffective, which means that it does not give any information about how many solutions there are (except that there are not infinitely many), or how large they can be, so one cannot use a computer to find them all and know that one has finished the job.
 
 ### T21. 猜想 · PDF p.129-140 · `high`
 

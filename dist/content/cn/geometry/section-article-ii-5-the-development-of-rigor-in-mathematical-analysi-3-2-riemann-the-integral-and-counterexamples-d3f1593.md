@@ -173,7 +173,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If it has the property that it approaches infinitely closely a fixed limit A no matter how the δ and ϵ are chosen, as δ becomes infinitely small, then we call this b value a f(x) d x .
+> If it has the property that it approaches infinitely closely a fixed limit A no matter how the δ and ϵ are chosen, as δ becomes infinitely small, then we call this b value a f(x) d x.
 
 ### D2. Dirichlet 原理
 
@@ -189,13 +189,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.147 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = a_{0} +
-$$
+```
 
 - **原始转写:** `f(x) = a0 +`
 - **英文上下文:** ∞ \sum (an cos(nx) + bn sin(nx)) n=1
@@ -218,27 +220,27 @@ x_{1}-a
 $$
 
 - **原始转写:** `x1-a`
-- **英文上下文:** values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **英文上下文:** values x1, x2,..., xn-1, and for brevity designate x1-a
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.147 · `high`
 
 $$
-x_{1}, x_{2}, . . . , x_{n - 1}
+x_{1}, x_{2},..., x_{n - 1}
 $$
 
-- **原始转写:** `x1, x2, . . . , xn-1`
-- **英文上下文:** values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **原始转写:** `x1, x2,..., xn-1`
+- **英文上下文:** values x1, x2,..., xn-1, and for brevity designate x1-a
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.147 · `high`
 
 $$
-\delta _{1}, x_{2} -x_{1} by \delta _{2}, . . . , b -x_{n - 1} by \delta _{n}
+\delta _{1}, x_{2} -x_{1} by \delta _{2},..., b -x_{n - 1} by \delta _{n}
 $$
 
-- **原始转写:** `δ1, x2 -x1 by δ2, . . . , b -xn-1 by δn`
-- **英文上下文:** We take between a and b an increasing sequence of values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **原始转写:** `δ1, x2 -x1 by δ2,..., b -xn-1 by δn`
+- **英文上下文:** We take between a and b an increasing sequence of values x1, x2,..., xn-1, and for brevity designate x1-a
 - **转写说明:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.148 · `high`

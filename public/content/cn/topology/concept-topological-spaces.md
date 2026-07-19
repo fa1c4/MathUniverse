@@ -252,7 +252,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that f is continuous at x if an appropriate δ can be found, regardless of how small ε was chosen to be ( δ is allowed, of course, to depend on ε ).
+> We say that f is continuous at x if an appropriate δ can be found, regardless of how small ε was chosen to be (δ is allowed, of course, to depend on ε).
 
 ### D3. Definition 3
 
@@ -270,11 +270,11 @@ formula_confidence:
 - **英文术语:** open
 - **证据位置:** PDF p.324-326; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“open”： for any point x in U there is an interval (a, b) that contains x (that is, a < x < b ) and is contained in U 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“open”： for any point x in U there is an interval (a, b) that contains x (that is, a < x < b) and is contained in U 。
 
 **原文严谨表述：**
 
-> A set U ⊂ R is said to be open if for any point x in U there is an interval (a, b) that contains x (that is, a < x < b ) and is contained in U .
+> A set U ⊂ R is said to be open if for any point x in U there is an interval (a, b) that contains x (that is, a < x < b) and is contained in U.
 
 ### D5. 拓扑
 
@@ -285,7 +285,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The collection U is called a topology on X .
+> The collection U is called a topology on X.
 
 ### D6. topological
 
@@ -307,18 +307,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Note that “closed” does not mean “not open”: for example, in the space R , the half-open interval [ 0 , 1 ) is neither open nor closed, and the empty set is both open and closed.
+> Note that “closed” does not mean “not open”: for example, in the space R, the half-open interval [0, 1) is neither open nor closed, and the empty set is both open and closed.
 
 ### D8. topological
 
 - **英文术语:** topological
 - **证据位置:** PDF p.324-326; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“topological”：, for any two distinct points x 1 and x 2 in X , there are disjoint open sets U 1 and U 2 that III。
+**中文结构化表述：** 当满足以下条件时，称该对象为“topological”：, for any two distinct points x 1 and x 2 in X, there are disjoint open sets U 1 and U 2 that III。
 
 **原文严谨表述：**
 
-> For instance, a topological space X is called Hausdorff if, for any two distinct points x 1 and x 2 in X , there are disjoint open sets U 1 and U 2 that III.
+> For instance, a topological space X is called Hausdorff if, for any two distinct points x 1 and x 2 in X, there are disjoint open sets U 1 and U 2 that III.
 
 ### D9. topological
 
@@ -329,7 +329,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that we can define continuity for functions between topological spaces: if X and Y are two topological spaces and if f : X → Y is a function between them, then we simply define f to be continuous if f - 1 (U) is open for every open set U ⊂ Y .
+> This means that we can define continuity for functions between topological spaces: if X and Y are two topological spaces and if f : X → Y is a function between them, then we simply define f to be continuous if f - 1 (U) is open for every open set U ⊂ Y.
 
 ### D10. homeomorphism
 
@@ -340,7 +340,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A continuous map that has a continuous inverse is known as a homeomorphism .
+> A continuous map that has a continuous inverse is known as a homeomorphism.
 
 ### D11. 拓扑
 
@@ -351,7 +351,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, is the space S = (( Q × R ) ∪ ( R × Q )) \ ( Q × Q ), which consists of all points with exactly one rational coordinate, connected or not (with the subspace topology)?
+> For example, is the space S = ((Q × R) ∪ (R × Q)) \ (Q × Q), which consists of all points with exactly one rational coordinate, connected or not (with the subspace topology)?
 
 ### D12. open 集合
 
@@ -373,7 +373,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that X is compact if, given any collection C of open sets U that cover X (i.e., whose union is X ), we may find a finite subcollection { U 1 , . . . , U k } ⊆C that still covers X .
+> We say that X is compact if, given any collection C of open sets U that cover X (i.e., whose union is X), we may find a finite subcollection {U 1,..., U k} ⊆C that still covers X.
 
 ### D14. 拓扑
 
@@ -389,12 +389,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.325 · `high`
 
 $$
-x, x^{′}\in X
+x, x^{\\text{prime}}\in X
 $$
 
 - **原始转写:** `x, x′∈X`
@@ -463,12 +463,14 @@ $$
 
 ### F8. mathematical-expression · PDF p.325 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 U_{i \in I i}).
-$$
+```
 
 - **原始转写:** `i∈IUi).`
-- **英文上下文:** (Ui)i∈I is a collection of open sets, then so is " • U is closed under taking finite intersections (so if U1, . . . , Uk are open sets, then so is U1 ∩· · · ∩Uk).
+- **英文上下文:** (Ui)i∈I is a collection of open sets, then so is " • U is closed under taking finite intersections (so if U1,..., Uk are open sets, then so is U1 ∩· · · ∩Uk).
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F9. inequality · PDF p.325 · `high`
@@ -483,9 +485,11 @@ $$
 
 ### F10. definition · PDF p.325 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 U_{1} \cap \cdot \cdot \cdot \cap U_{k}).
-$$
+```
 
 - **原始转写:** `U1 ∩· · · ∩Uk).`
 - **英文上下文:** i∈IUi). • U is closed under taking finite intersections (so if The collection U is called a topology on X. It is easy to verify that the usual open subsets of R satisfy the
@@ -503,9 +507,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.325 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, 1)
-$$
+```
 
 - **原始转写:** `[0, 1)`
 - **英文上下文:** half-open interval [0, 1) is neither open nor closed, and
@@ -524,11 +530,11 @@ $$
 ### F14. mathematical-expression · PDF p.326 · `high`
 
 $$
-{U_{1}, . . . , U_{k}} \subseteq C
+{U_{1},..., U_{k}} \subseteq C
 $$
 
-- **原始转写:** `{U1, . . . , Uk} ⊆C`
-- **英文上下文:** {U1, . . . , Uk} ⊆C that still covers X. Specializing this
+- **原始转写:** `{U1,..., Uk} ⊆C`
+- **英文上下文:** {U1,..., Uk} ⊆C that still covers X. Specializing this
 - **转写说明:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.326 · `high`
@@ -543,9 +549,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.326 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {(z_{1}, z_{2}) : f_{1}(z_{1}, z_{2}) = f_{2}(z_{1}, z_{2})
-$$
+```
 
 - **原始转写:** `{(z1, z2) : f1(z1, z2) = f2(z1, z2)`
 - **英文上下文:** sets of the form information. = · · · = fk(z1, z2) = 0}, III.91
@@ -553,12 +561,14 @@ $$
 
 ### F17. equation-or-identity · PDF p.326 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \cdot \cdot \cdot = f_{k}(z_{1}, z_{2}) = 0},
-$$
+```
 
 - **原始转写:** `= · · · = fk(z1, z2) = 0},`
-- **英文上下文:** information. {(z1, z2) : f1(z1, z2) = f2(z1, z2) III.91 where f1, . . . , fk are polynomials. To show that this
+- **英文上下文:** information. {(z1, z2) : f1(z1, z2) = f2(z1, z2) III.91 where f1,..., fk are polynomials. To show that this
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F18. equation-or-identity · PDF p.326 · `high`
@@ -613,9 +623,11 @@ $$
 
 ### F23. transform · PDF p.326 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Aand^{1} = B A_{1} =^{4} = B_{3} = B_{4} = B_{5} = B_{6} = B_{8} =
-$$
+```
 
 - **原始转写:** `Aand1 = B A1 =4 = B3 = B4 = B5 = B6 = B8 =`
 - **英文上下文:** notion of a closed and bounded set (in R2, say) to a where A and B are two different sequences, given by given any collection C of open sets U that cover X (i.e., Transforms

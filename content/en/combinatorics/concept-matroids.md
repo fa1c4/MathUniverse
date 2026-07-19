@@ -21,8 +21,7 @@ objects:
 - independent sets
 - exchange axiom
 - cycle
-- span-
-- ning tree
+- spanning tree
 - rank
 - basis
 - minimum connector problem
@@ -32,8 +31,7 @@ objects:
 - for all weight
 - functions
 - if and only if
-- is the collection of indepen-
-- dent sets of a matroid
+- is the collection of independent sets of a matroid
 key_ideas: []
 questions:
 - How many objects are there?
@@ -62,8 +60,7 @@ keywords:
 - independent sets
 - exchange axiom
 - cycle
-- span-
-- ning tree
+- spanning tree
 - rank
 - basis
 - minimum connector problem
@@ -73,8 +70,7 @@ keywords:
 - for all weight
 - functions
 - if and only if
-- is the collection of indepen-
-- dent sets of a matroid
+- is the collection of independent sets of a matroid
 source_synopsis_en: Matroids is presented as a central concept associated with Combinatorics. The knowledge card records its
   mathematical role, motivating questions, representative structure, and links to neighboring topics.
 outline: []
@@ -180,7 +176,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Matroids：complete mathematical theory card
+# Matroids: complete mathematical theory card
 
 > 中文: **拟阵**
 
@@ -208,7 +204,7 @@ Thus, formally, a matroid is defined to be a finite set E together with a family
 - **Chinese term:** exchange axiom
 - **Evidence:** PDF p.267-269; confidence `high`
 
-Property (iii) is called the exchange axiom .
+Property (iii) is called the exchange axiom.
 
 ### D3. independent sets
 
@@ -236,33 +232,33 @@ Note that the collection of the independent sets (in a graph) conveys part of th
 - **Chinese term:** ning tree
 - **Evidence:** PDF p.267-269; confidence `high`
 
-Such a tree is called a spanning tree of G .
+Such a tree is called a spanning tree of G.
 
 ### D7. matroid
 
 - **Chinese term:** matroid
 - **Evidence:** PDF p.267-269; confidence `high`
 
-This common size is called the rank of the matroid and, by analogy with vector spaces, a maximal independent set in a matroid is called a basis .
+This common size is called the rank of the matroid and, by analogy with vector spaces, a maximal independent set in a matroid is called a basis.
 
 ### D8. greedy algorithm
 
 - **Chinese term:** greedy 算法
 - **Evidence:** PDF p.267-269; confidence `medium`
 
-Because of the way it works, the algorithm is known as a greedy algorithm .
+Because of the way it works, the algorithm is known as a greedy algorithm.
 
 ### D9. the greedy algorithm works on
 
 - **Chinese term:** greedy 算法 works
 - **Evidence:** PDF p.267-269; confidence `medium`
 
-It turns out that the following is true: the greedy algorithm works on I for all weight functions w if and only if I is the collection of independent sets of a matroid .
+It turns out that the following is true: the greedy algorithm works on I for all weight functions w if and only if I is the collection of independent sets of a matroid.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.267 · `medium`
 
@@ -277,17 +273,17 @@ $$
 ### F2. mathematical-expression · PDF p.268 · `high`
 
 $$
-(v_{1}, v_{2}), (v_{2}, v_{3}), . . . ,
+(v_{1}, v_{2}), (v_{2}, v_{3}),...,
 $$
 
-- **Source transcription:** `(v1, v2), (v2, v3), . . . ,`
-- **Context:** collection of edges of the form (v1, v2), (v2, v3), . . . ,
+- **Source transcription:** `(v1, v2), (v2, v3),...,`
+- **Context:** collection of edges of the form (v1, v2), (v2, v3),...,
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.268 · `high`
 
 $$
-(v_{k - 1} , v_{k}), (v_{k}, v_{1})
+(v_{k - 1}, v_{k}), (v_{k}, v_{1})
 $$
 
 - **Source transcription:** `(vk-1, vk), (vk, v1)`
@@ -310,15 +306,17 @@ $$
 (d, f ), (e, f ), (c, d)
 $$
 
-- **Source transcription:** `(d, f ), (e, f ), (c, d)`
+- **Source transcription:** `(d, f), (e, f), (c, d)`
 - **Context:** rithm would successively select the edges (a, b), (b, c), graph, but by no means all of it. For example, consider the graphs G and H in figure 1. As graphs, G and H weight 1 + 2 + 3 + 5 + 7 = 18. Because of the way it
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F6. equation-or-identity · PDF p.268 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + 2 + 3 + 5 + 7 =
-$$
+```
 
 - **Source transcription:** `+ 2 + 3 + 5 + 7 =`
 - **Context:** weight 1 + 2 + 3 + 5 + 7 = 18. Because of the way it
@@ -359,7 +357,7 @@ $$
 
 ### T1. Axiom · PDF p.267-269 · `high`
 
-Property (iii) is called the exchange axiom .
+Property (iii) is called the exchange axiom.
 
 ### T2. Lemma · PDF p.267-269 · `high`
 

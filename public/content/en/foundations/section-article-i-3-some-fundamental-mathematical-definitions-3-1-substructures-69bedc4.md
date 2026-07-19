@@ -155,7 +155,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Substructures：complete mathematical theory card
+# Substructures: complete mathematical theory card
 
 > 中文: **Substructures**
 
@@ -185,7 +185,7 @@ But a moment’s further thought shows that it certainly can: for example, the s
 
 ### T2. Theorem · PDF p.46 · `high`
 
-As for fields, the fundamental theorem of algebra [V.13] tells us that every polynomial equation has a solution in C .
+As for fields, the fundamental theorem of algebra [V.13] tells us that every polynomial equation has a solution in C.
 
 
 ## Mathematical concept inventory

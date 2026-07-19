@@ -404,7 +404,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> See also hilbert spaces [III.37], function spaces [III.29], and vector spaces [I.3 §2.3].) If f is a function, then the notation f(x) = y means that f turns the object x into the object y .
+> See also hilbert spaces [III.37], function spaces [III.29], and vector spaces [I.3 §2.3].) If f is a function, then the notation f(x) = y means that f turns the object x into the object y.
 
 ### D5. 像
 
@@ -415,7 +415,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The set { f(x) : x ∈ A } of values actually taken by f is called the image of f .
+> The set {f(x) : x ∈ A} of values actually taken by f is called the image of f.
 
 ### D6. 函数
 
@@ -426,7 +426,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The expression f : A → B means that f is a function with domain A and range B .
+> The expression f : A → B means that f is a function with domain A and range B.
 
 ### D7. injection
 
@@ -437,7 +437,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If this condition holds, then f is called an injection .
+> If this condition holds, then f is called an injection.
 
 ### D8. surjection
 
@@ -448,7 +448,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If this condition holds, then f is called a surjection .
+> If this condition holds, then f is called a surjection.
 
 ### D9. surjection
 
@@ -459,7 +459,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If f is both an injection and a surjection, then f is called a bijection .
+> If f is both an injection and a surjection, then f is called a bijection.
 
 ### D10. similar
 
@@ -470,7 +470,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> So there is no symbol for “less than”: instead, it is combined with the previous word “is” to make the phrase “is less than,” which is Figure 1 Similar shapes. denoted by the symbol “ < .” The grammatical rules for this symbol are once again simple.
+> So there is no symbol for “less than”: instead, it is combined with the previous word “is” to make the phrase “is less than,” which is Figure 1 Similar shapes. denoted by the symbol “ <.” The grammatical rules for this symbol are once again simple.
 
 ### D11. 关系
 
@@ -481,7 +481,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A mathematical “object” that behaves like this is called a relation , though it might be more accurate to call it a potential relationship.
+> A mathematical “object” that behaves like this is called a relation, though it might be more accurate to call it a potential relationship.
 
 ### D12. 关系
 
@@ -503,7 +503,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The answer is that they both take a set (in the first case the set of all geometrical shapes, and in the second the set of all whole numbers) and split it into parts, called equivalence classes , where each part consists of objects that one wishes to regard as essentially the same.
+> The answer is that they both take a set (in the first case the set of all geometrical shapes, and in the second the set of all whole numbers) and split it into parts, called equivalence classes, where each part consists of objects that one wishes to regard as essentially the same.
 
 ### D14. 性质
 
@@ -514,7 +514,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An alternative definition of what it means for a relation ∼ , defined on a set A , to be an equivalence relation is that it has the following three properties.
+> An alternative definition of what it means for a relation ∼, defined on a set A, to be an equivalence relation is that it has the following three properties.
 
 ### D15. reflexive
 
@@ -525,7 +525,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> First, it is reflexive , which means that x ∼ x for every x in A .
+> First, it is reflexive, which means that x ∼ x for every x in A.
 
 ### D16. symmetric
 
@@ -536,18 +536,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Second, it is symmetric , which means that if x and y are elements of A and x ∼ y , then it must also be the case that y ∼ x .
+> Second, it is symmetric, which means that if x and y are elements of A and x ∼ y, then it must also be the case that y ∼ x.
 
 ### D17. commutative
 
 - **英文术语:** commutative
 - **证据位置:** PDF p.31-39; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“commutative”： x ∗ y is always equal to y ∗ x , and associative if x ∗ (y ∗ z) is always equal to (x ∗ y) ∗ z 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“commutative”： x ∗ y is always equal to y ∗ x, and associative if x ∗ (y ∗ z) is always equal to (x ∗ y) ∗ z 。
 
 **原文严谨表述：**
 
-> The operation ∗ is said to be commutative if x ∗ y is always equal to y ∗ x , and associative if x ∗ (y ∗ z) is always equal to (x ∗ y) ∗ z .
+> The operation ∗ is said to be commutative if x ∗ y is always equal to y ∗ x, and associative if x ∗ (y ∗ z) is always equal to (x ∗ y) ∗ z.
 
 ### D18. identity
 
@@ -558,7 +558,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An element e of A is called an identity for ∗ if e ∗ x = x ∗ e = x for every element x of A .
+> An element e of A is called an identity for ∗ if e ∗ x = x ∗ e = x for every element x of A.
 
 ### D19. 非
 
@@ -580,7 +580,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The mathematical use is illustrated by the tiresome joke of responding, “Yes please,” to a question such as, “Would you like your coffee with or without sugar?” The symbol for “or,” if one wishes to use a symbol, is “ ∨ ,” and the statement P ∨ Q is true if and only if P is true or Q is true.
+> The mathematical use is illustrated by the tiresome joke of responding, “Yes please,” to a question such as, “Would you like your coffee with or without sugar?” The symbol for “or,” if one wishes to use a symbol, is “ ∨,” and the statement P ∨ Q is true if and only if P is true or Q is true.
 
 ### D21. 非
 
@@ -591,7 +591,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A third important connective is “implies,” which is usually written “ ⇒ .” The statement P ⇒ Q means, roughly speaking, that Q is a consequence of P , and is sometimes read as “if P then Q .” However, as with “or,” this does not mean quite what it would in English.
+> A third important connective is “implies,” which is usually written “ ⇒.” The statement P ⇒ Q means, roughly speaking, that Q is a consequence of P, and is sometimes read as “if P then Q.” However, as with “or,” this does not mean quite what it would in English.
 
 ### D22. thing
 
@@ -613,7 +613,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Words like “all,” “some,” “any,” “every,” and “nothing” are called quantifiers , and in the English language they are highly prone to this kind of ambiguity.
+> Words like “all,” “some,” “any,” “every,” and “nothing” are called quantifiers, and in the English language they are highly prone to this kind of ambiguity.
 
 ### D24. 数学
 
@@ -624,7 +624,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The Language and Grammar of Mathematics 3.3 Negation The basic idea of negation in mathematics is very simple: there is a symbol, “ ¬ ,” which means “not,” and if P is any mathematical statement, then ¬ P stands for the statement that is true if and only if P is not true.
+> The Language and Grammar of Mathematics 3.3 Negation The basic idea of negation in mathematics is very simple: there is a symbol, “ ¬,” which means “not,” and if P is any mathematical statement, then ¬ P stands for the statement that is true if and only if P is not true.
 
 ### D25. 变量
 
@@ -635,7 +635,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If that comes to have the feel of a particular number n , then we may feel that the negation of “ n is odd” is “ n is even.” The remedy is not to think of the phrase “every element of A ” on its own: it should always be part of the longer phrase, “ for every element of A .” 3.4 Free and Bound Variables Suppose we say something like, “At time t the speed of the projectile is v .” The letters t and v stand for real numbers, and they are called variables , because in the back of our mind is the idea that they are changing.
+> If that comes to have the feel of a particular number n, then we may feel that the negation of “ n is odd” is “ n is even.” The remedy is not to think of the phrase “every element of A ” on its own: it should always be part of the longer phrase, “ for every element of A.” 3.4 Free and Bound Variables Suppose we say something like, “At time t the speed of the projectile is v.” The letters t and v stand for real numbers, and they are called variables, because in the back of our mind is the idea that they are changing.
 
 ### D26. 自由
 
@@ -646,7 +646,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A variable such as m , which denotes a specific object, is called a free variable.
+> A variable such as m, which denotes a specific object, is called a free variable.
 
 ### D27. 约束
 
@@ -657,7 +657,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A variable like a and b , of the kind that does not denote a specific object, is called a bound variable, or sometimes a dummy variable.
+> A variable like a and b, of the kind that does not denote a specific object, is called a bound variable, or sometimes a dummy variable.
 
 ### D28. 做
 
@@ -684,7 +684,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.32 · `medium`
 
@@ -699,28 +699,30 @@ $$
 ### F2. mathematical-expression · PDF p.32 · `medium`
 
 $$
-{1, 2, 3, . . . , 100}
+{1, 2, 3,..., 100}
 $$
 
-- **原始转写:** `{1, 2, 3, . . . , 100}`
-- **英文上下文:** down: for example, the expressions {1, 2, 3, . . . , 100}
+- **原始转写:** `{1, 2, 3,..., 100}`
+- **英文上下文:** down: for example, the expressions {1, 2, 3,..., 100}
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F3. mathematical-expression · PDF p.32 · `medium`
 
 $$
-{2, 4, 6, 8, . . . }
+{2, 4, 6, 8,... }
 $$
 
-- **原始转写:** `{2, 4, 6, 8, . . . }`
-- **英文上下文:** and {2, 4, 6, 8, . . . } can be used to represent the set of
+- **原始转写:** `{2, 4, 6, 8,...}`
+- **英文上下文:** and {2, 4, 6, 8,...} can be used to represent the set of
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F4. inequality · PDF p.32 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x < 20}
-$$
+```
 
 - **原始转写:** `x < 20}`
 - **英文上下文:** sion {x : x is prime and x < 20}. To read an expres-
@@ -728,9 +730,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.32 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {x : x
-$$
+```
 
 - **原始转写:** `{x : x`
 - **英文上下文:** sion {x : x is prime and x < 20}. To read an expres-
@@ -738,9 +742,11 @@ $$
 
 ### F6. inequality · PDF p.32 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \in {n : n < 10}
-$$
+```
 
 - **原始转写:** `∈{n : n < 10}`
 - **英文上下文:** could be written as 5 ∈{n : n < 10}. Often there is
@@ -788,9 +794,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.32 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} +y^{2} =
-$$
+```
 
 - **原始转写:** `x2+y2=`
 - **英文上下文:** “x2+y2= 1” can be reexpressed geometrically as “the
@@ -829,7 +837,7 @@ $$
 ### F15. mathematical-expression · PDF p.34 · `high`
 
 $$
-f(x^{′})
+f(x^{\\text{prime}})
 $$
 
 - **原始转写:** `f(x′)`
@@ -838,9 +846,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.34 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (113) = 100, f (3879) =
-$$
+```
 
 - **原始转写:** `f (113) = 100, f (3879) =`
 - **英文上下文:** f (113) = 100, f (3879) = 3900, and f(1050) = 1100.
@@ -898,9 +908,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.34 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (n) =
-$$
+```
 
 - **原始转写:** `f (n) =`
 - **英文上下文:** than 1, and f (n) = 13 for all other positive integers n.
@@ -948,11 +960,13 @@ $$
 
 ### F27. definition · PDF p.35 · `low`
 
-$$
-{. . . , -16, -9, -2, 5, 12, 19, . . . }).
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `{. . . , -16, -9, -2, 5, 12, 19, . . . }).`
+```text
+{. . . , -16, -9, -2, 5, 12, 19, . . . }).
+```
+
+- **原始转写:** `{..., -16, -9, -2, 5, 12, 19,...}).`
 - **英文上下文:** that leave a given remainder when you divide by m (for example, if m = 7 then one of the equivalence classes An alternative definition of what it means for a relation ∼, defined on a set A, to be an equivalence relation
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -988,9 +1002,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.36 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -(5 -3) =
-$$
+```
 
 - **原始转写:** `-(5 -3) =`
 - **英文上下文:** power” are neither (for instance, 9 -(5 -3) = 7 while
@@ -998,9 +1014,11 @@ $$
 
 ### F32. equation-or-identity · PDF p.36 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (9-5)-3 =
-$$
+```
 
 - **原始转写:** `(9-5)-3 =`
 - **英文上下文:** (9-5)-3 = 1). These last two operations raise another
@@ -1008,9 +1026,11 @@ $$
 
 ### F33. definition · PDF p.36 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 e\ast x =
-$$
+```
 
 - **原始转写:** `e∗x =`
 - **英文上下文:** An element e of A is called an identity for ∗if e∗x =
@@ -1039,7 +1059,7 @@ $$
 ### F36. inequality · PDF p.37 · `high`
 
 $$
-(9) \forall n \exists m (m > n) ∧(m \in P).
+(9) \forall n \exists m (m > n) \land (m \in P).
 $$
 
 - **原始转写:** `(9) ∀n ∃m(m > n) ∧(m ∈P).`
@@ -1059,7 +1079,7 @@ $$
 ### F38. equation-or-identity · PDF p.37 · `high`
 
 $$
-(10) \forall a, b ab = m \Rightarrow ((a = 1) ∨(b = 1)).
+(10) \forall a, b ab = m \Rightarrow ((a = 1) \lor (b = 1)).
 $$
 
 - **原始转写:** `(10) ∀a, bab = m ⇒((a = 1) ∨(b = 1)).`
@@ -1089,7 +1109,7 @@ $$
 ### F41. equation-or-identity · PDF p.38 · `high`
 
 $$
-ab = m \Rightarrow ((a = 1) ∨(b = 1)).
+ab = m \Rightarrow ((a = 1) \lor (b = 1)).
 $$
 
 - **原始转写:** `ab = m ⇒((a = 1) ∨(b = 1)).`
@@ -1128,9 +1148,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.38 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \neg (n
-$$
+```
 
 - **原始转写:** `¬(n`
 - **英文上下文:** is completely unaffected if one uses different letters for (12) ∀n ∈A a and b, as in the reformulation but rather
@@ -1139,7 +1161,7 @@ $$
 ### F46. mathematical-expression · PDF p.38 · `high`
 
 $$
-(10^{′}) \forall c, d
+(10^{\\text{prime}}) \forall c, d
 $$
 
 - **原始转写:** `(10′) ∀c, d`
@@ -1149,7 +1171,7 @@ $$
 ### F47. equation-or-identity · PDF p.38 · `high`
 
 $$
-cd = m \Rightarrow ((c = 1) ∨(d = 1)).
+cd = m \Rightarrow ((c = 1) \lor (d = 1)).
 $$
 
 - **原始转写:** `cd = m ⇒((c = 1) ∨(d = 1)).`
@@ -1158,9 +1180,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.38 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (13) \neg (\forall n \in A
-$$
+```
 
 - **原始转写:** `(13) ¬(∀n ∈A`
 - **英文上下文:** (10′) ∀c, d One cannot, however, change m to n without estabn is odd), lishing first that n denotes the same integer as m. A
@@ -1229,7 +1253,7 @@ $$
 ### F55. inequality · PDF p.39 · `high`
 
 $$
-\forall y \in A (y > x) ∨(y = x).
+\forall y \in A (y > x) \lor (y = x).
 $$
 
 - **原始转写:** `∀y ∈A(y > x) ∨(y = x).`
@@ -1238,19 +1262,23 @@ $$
 
 ### F56. mathematical-expression · PDF p.39 · `low`
 
-$$
-(18) \forall A[( \subset \exists \Rightarrow n\mathbb{N}( \in \exists x\mathbb{N} \in nA \in \forall A)y \in A
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(18) ∀A[( ⊂∃⇒nN( ∈∃xN ∈nA ∈ ∀A)y ∈A`
+```text
+(18) \forall A[( \subset \exists \Rightarrow n\mathbb{N}( \in \exists x\mathbb{N} \in nA \in \forall A)y \in A
+```
+
+- **原始转写:** `(18) ∀A[(⊂∃⇒nN(∈∃xN ∈nA ∈ ∀A)y ∈A`
 - **英文上下文:** of positive integers. Thus, it can be written symbolically as follows: (y > x) ∨(y = x))]. Here we have two very different modes of presenta-
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F57. inequality · PDF p.39 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (y > x) ∨(y = x))].
-$$
+```
 
 - **原始转写:** `(y > x) ∨(y = x))].`
 - **英文上下文:** n ∈A) ⇒(∃x ∈A ∀y ∈A Here we have two very different modes of presentation of the same mathematical fact. Obviously (15) is
@@ -1263,7 +1291,7 @@ $$
 
 **中文导读：** 这是“公理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is because, by the Pythagorean theorem, the dis- ∫ x 2 + y 2 , so the sentence tance from ( 0 , 0 ) to (x, y) is “ x 2 + y 2 = 1” can be reexpressed geometrically as “the distance from ( 0 , 0 ) to (x, y) is 1.” If all we ever cared about was which points were in the circle, then we could make do with sentences such as “ x 2 + y 2 = 1,” but in geometry one often wants to consider the entire circle as a single object (rather than as a multiplicity of points, or as a property that points might have), and then set-theoretic language is indispensable.
+> That is because, by the Pythagorean theorem, the dis- ∫ x 2 + y 2, so the sentence tance from (0, 0) to (x, y) is “ x 2 + y 2 = 1” can be reexpressed geometrically as “the distance from (0, 0) to (x, y) is 1.” If all we ever cared about was which points were in the circle, then we could make do with sentences such as “ x 2 + y 2 = 1,” but in geometry one often wants to consider the entire circle as a single object (rather than as a multiplicity of points, or as a property that points might have), and then set-theoretic language is indispensable.
 
 ### T2. 理论陈述 · PDF p.31-39 · `medium`
 
@@ -1275,19 +1303,19 @@ $$
 
 **中文导读：** 这是“公理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An element e of A is called an identity for ∗ if e ∗ x = x ∗ e = x for every element x of A .
+> An element e of A is called an identity for ∗ if e ∗ x = x ∗ e = x for every element x of A.
 
 ### T4. 公式性陈述 · PDF p.31-39 · `medium`
 
 **中文导读：** 这是“公理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Finally, if ∗ has an identity e and x belongs to A , then an inverse for x is an element y such that x ∗ y = y ∗ x = e .
+> Finally, if ∗ has an identity e and x belongs to A, then an inverse for x is an element y such that x ∗ y = y ∗ x = e.
 
 ### T5. 理论陈述 · PDF p.31-39 · `medium`
 
 **中文导读：** 这是“公理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This illustrates an important general principle: if you take a sentence that begins “for every x there exists y such that . . . ” and interchange the two parts so that it now begins “there exists y such that, for every x , . . . ,” then you obtain a much stronger statement, since y is no longer allowed to depend on x .
+> This illustrates an important general principle: if you take a sentence that begins “for every x there exists y such that... ” and interchange the two parts so that it now begins “there exists y such that, for every x,...,” then you obtain a much stronger statement, since y is no longer allowed to depend on x.
 
 ### T6. 理论陈述 · PDF p.31-39 · `medium`
 

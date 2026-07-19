@@ -28,16 +28,14 @@ objects:
 - cipher block chaining
 - output feedback
 - Data Encryption Standard
-- Advanced Encryption Stan-
-- dard
+- Advanced Encryption Standard
 - Feistel cipher
 - Rijndael
 - one-time
 - it is
 - possible for two entities to communicate information
 - in such a way that they start with no secret shared
-- information; an adversary has access to all commu-
-- nications between them; at the end the entities have
+- information; an adversary has access to all communications between them; at the end the entities have
 - shared secret knowledge that the adversary is unable
 - to determine
 - one-way function
@@ -81,16 +79,14 @@ keywords:
 - cipher block chaining
 - output feedback
 - Data Encryption Standard
-- Advanced Encryption Stan-
-- dard
+- Advanced Encryption Standard
 - Feistel cipher
 - Rijndael
 - one-time
 - it is
 - possible for two entities to communicate information
 - in such a way that they start with no secret shared
-- information; an adversary has access to all commu-
-- nications between them; at the end the entities have
+- information; an adversary has access to all communications between them; at the end the entities have
 - shared secret knowledge that the adversary is unable
 - to determine
 - one-way function
@@ -123,8 +119,7 @@ keywords:
 - The Code Book
 - Advances in Cryptology—
 - CRYPTO 2001
-- Split Knowledge Generation of RSA Parame-
-- ters. Cryptography and Coding
+- Split Knowledge Generation of RSA Parameters. Cryptography and Coding
 - Journal of
 - Cryptology
 - The Design of Rijndael
@@ -471,7 +466,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics and Cryptography：complete mathematical theory card
+# Mathematics and Cryptography: complete mathematical theory card
 
 > 中文: **数学与密码学**
 
@@ -499,35 +494,35 @@ Suppose that a message to be enciphered consists of a piece of English text.
 - **Chinese term:** key
 - **Evidence:** PDF p.910-918; confidence `high`
 
-The information needed to do this is called the key .
+The information needed to do this is called the key.
 
 ### D3. key management
 
 - **Chinese term:** key management
 - **Evidence:** PDF p.910-918; confidence `high`
 
-Making sure that keys are known only by the right people is called key management .
+Making sure that keys are known only by the right people is called key management.
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.910-918; confidence `medium`
 
-The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4 .
+The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4.
 
 ### D5. feedback positions
 
 - **Chinese term:** feedback positions
 - **Evidence:** PDF p.910-918; confidence `medium`
 
-More generally, one specifies some positive integers a 1 , a 2 , . . . , a r , called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r , where again the addition is mod 2.
+More generally, one specifies some positive integers a 1, a 2,..., a r, called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r, where again the addition is mod 2.
 
 ### D6. Definition 6
 
 - **Chinese term:** Definition 6
 - **Evidence:** PDF p.910-918; confidence `medium`
 
-To see what this means, let us take the polynomial x 3 + x + 1 and calculate the remainder when, for the first few positive integers m , we divide x m by x 3 + x + 1 (with all coefficients in F 2 ).
+To see what this means, let us take the polynomial x 3 + x + 1 and calculate the remainder when, for the first few positive integers m, we divide x m by x 3 + x + 1 (with all coefficients in F 2).
 
 ### D7. encryption
 
@@ -555,7 +550,7 @@ A number of what are called “modes of use” of DES have been developed.
 - **Chinese term:** electronic codebook
 - **Evidence:** PDF p.910-918; confidence `high`
 
-Simply using the algorithm to encrypt each 64-bit block of data in turn is called ECB (for electronic codebook ) mode.
+Simply using the algorithm to encrypt each 64-bit block of data in turn is called ECB (for electronic codebook) mode.
 
 ### D11. Definition 11
 
@@ -583,7 +578,7 @@ A round consists of a series of steps, typically as follows.
 - **Chinese term:** one-time
 - **Evidence:** PDF p.910-918; confidence `high`
 
-This system is called one-time key .
+This system is called one-time key.
 
 ### D15. parameters
 
@@ -597,21 +592,21 @@ The values N and e are called the public parameters because it does not matter i
 - **Chinese term:** Definition 16
 - **Evidence:** PDF p.910-918; confidence `high`
 
-Next, he computes H(x) , which is defined to be x e mod N , that is, the remainder when x e is divided by N .
+Next, he computes H(x), which is defined to be x e mod N, that is, the remainder when x e is divided by N.
 
 ### D17. primitive element
 
 - **Chinese term:** primitive element
 - **Evidence:** PDF p.910-918; confidence `medium`
 
-To do this, they agree on a large prime number P and a primitive element g modulo P , which means a number g such that g P - 1 ≡ 1 mod P , but g m ̸≡ 1 mod P for any m < P - 1.
+To do this, they agree on a large prime number P and a primitive element g modulo P, which means a number g such that g P - 1 ≡ 1 mod P, but g m ̸≡ 1 mod P for any m < P - 1.
 
 ### D18. discrete logarithm problem
 
 - **Chinese term:** 离散 logarithm 问题
 - **Evidence:** PDF p.910-918; confidence `high`
 
-One method is to solve what is called the discrete logarithm problem .
+One method is to solve what is called the discrete logarithm problem.
 
 ### D19. Diffie-Hellman problem
 
@@ -625,7 +620,7 @@ It is not known for certain whether there is a faster way for the adversary to c
 - **Chinese term:** Sophie Germain 素数
 - **Evidence:** PDF p.910-918; confidence `medium`
 
-For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes ), then it can be shown that for any a , exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P , and this one is a primitive element.
+For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes), then it can be shown that for any a, exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P, and this one is a primitive element.
 
 ### D21. any
 
@@ -639,7 +634,7 @@ Since there is a so-called birthday attack that allows one to solve this problem
 - **Chinese term:** collision 自由
 - **Evidence:** PDF p.910-918; confidence `medium`
 
-However, the hash function should ideally also be collision free , which means that, even though there are many pairs of messages that hash to the same value, it is not easy to find any.
+However, the hash function should ideally also be collision free, which means that, even though there are many pairs of messages that hash to the same value, it is not easy to find any.
 
 ### D23. dard
 
@@ -651,7 +646,7 @@ Such hash functions need to be carefully designed, but there are some recognized
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.911 · `high`
 
@@ -685,9 +680,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + x +
-$$
+```
 
 - **Source transcription:** `x3+ x +`
 - **Context:** us take the polynomial x3+ x + 1 and calculate the
@@ -695,9 +692,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{F}_{2}).
-$$
+```
 
 - **Source transcription:** `F2).`
 - **Context:** we divide xmby x3+ x + 1 (with all coefficients in F2).
@@ -705,9 +704,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}, x + 1, x^{2} + x, x^{2} + x + 1, x^{2} +
-$$
+```
 
 - **Source transcription:** `x2, x + 1, x2+ x, x2+ x + 1, x2+`
 - **Context:** x2, x + 1, x2+ x, x2+ x + 1, x2+ 1, 1. For instance,
@@ -726,7 +727,7 @@ $$
 ### F8. recurrence · PDF p.911 · `high`
 
 $$
-x_{t} = x_{t - 3} + x_{t - 4} .
+x_{t} = x_{t - 3} + x_{t - 4}.
 $$
 
 - **Source transcription:** `xt = xt-3 + xt-4.`
@@ -745,9 +746,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.911 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2^{3} -
-$$
+```
 
 - **Source transcription:** `= 23-`
 - **Context:** was when m = 7, and 7 = 23-1. This shows that
@@ -756,7 +759,7 @@ $$
 ### F11. mathematical-expression · PDF p.911 · `high`
 
 $$
-x_{t - 3} , x_{t - 4}
+x_{t - 3}, x_{t - 4}
 $$
 
 - **Source transcription:** `xt-3, xt-4`
@@ -786,10 +789,10 @@ $$
 ### F14. recurrence · PDF p.911 · `high`
 
 $$
-x_{t} = x_{t - a 1} + x_{t - a 2} + \cdot \cdot \cdot + x_{t - a r} ,
+x_{t} = x_{t - a 1} + x_{t - a 2} + \cdot \cdot \cdot + x_{t - a r},
 $$
 
-- **Source transcription:** `xt = xt-a1 + xt-a2 + · · · + xt-ar ,`
+- **Source transcription:** `xt = xt-a1 + xt-a2 + · · · + xt-ar,`
 - **Context:** 3 and 4 in the above example—and defines a sequence by means of the recurrence formula where again the addition is mod 2. A sequence produced in this way usually looks fairly
 - **Transcription note:** clean mathematical typography
 
@@ -815,9 +818,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.912 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [R \oplus F(L), L]. (Here R \oplus F(L)
-$$
+```
 
 - **Source transcription:** `[R ⊕F(L), L]. (Here R ⊕F(L)`
 - **Context:** bit sequences to 32-bit sequences. You then replace the ment of F256, the field of order 256. Encryption consists of ten or more rounds (the exact number depending denotes the result of taking the mod-2 sum of R and
@@ -936,7 +941,7 @@ $$
 ### F29. mathematical-expression · PDF p.914 · `medium`
 
 $$
-de \equiv 1 mod (P -1)(Q -1).
+de \equiv 1 \operatorname{mod} (P -1)(Q -1).
 $$
 
 - **Source transcription:** `de ≡1mod (P -1)(Q -1).`
@@ -946,7 +951,7 @@ $$
 ### F30. mathematical-expression · PDF p.915 · `high`
 
 $$
-g^{m} ̸\equiv
+g^{m} \not\equiv
 $$
 
 - **Source transcription:** `gm̸≡`
@@ -1035,9 +1040,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.916 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 + 2\sqrt{}p.
-$$
+```
 
 - **Source transcription:** `p + 1 + 2√p.`
 - **Context:** over Fp will lie between p + 1 -2√p and p + 1 + 2√p.
@@ -1045,9 +1052,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.916 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 -2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `p + 1 -2√p`
 - **Context:** over Fp will lie between p + 1 -2√p and p + 1 + 2√p.
@@ -1096,7 +1105,7 @@ $$
 ### F45. definition · PDF p.917 · `high`
 
 $$
-w(A, C)w(B, C) and w(A, B + C) = w(A, B)w(A, C),
+w(A, C)w(B, C) \text{and} w(A, B + C) = w(A, B)w(A, C),
 $$
 
 - **Source transcription:** `w(A, C)w(B, C) and w(A, B + C) = w(A, B)w(A, C),`
@@ -1112,11 +1121,11 @@ It is interesting that the principle on which Enigma operates is a development o
 
 ### T2. Formula / identity · PDF p.910-918 · `medium`
 
-The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4 .
+The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4.
 
 ### T3. Formula / identity · PDF p.910-918 · `medium`
 
-More generally, one specifies some positive integers a 1 , a 2 , . . . , a r , called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r , where again the addition is mod 2.
+More generally, one specifies some positive integers a 1, a 2,..., a r, called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r, where again the addition is mod 2.
 
 ### T4. Theory statement · PDF p.910-918 · `medium`
 
@@ -1124,11 +1133,11 @@ This shows that the polynomial x 3 + x + 1 is primitive.
 
 ### T5. Theory statement · PDF p.910-918 · `medium`
 
-The following remarkable, counterintuitive proposition forms the basis of public-key cryptography: it is possible for two entities to communicate information in such a way that they start with no secret shared information; an adversary has access to all communications between them; at the end the entities have shared secret knowledge that the adversary is unable to determine .
+The following remarkable, counterintuitive proposition forms the basis of public-key cryptography: it is possible for two entities to communicate information in such a way that they start with no secret shared information; an adversary has access to all communications between them; at the end the entities have shared secret knowledge that the adversary is unable to determine.
 
 ### T6. Theorem · PDF p.910-918 · `high`
 
-Indeed, the significance of the number (P - 1 )(Q - 1 ) is that it equals φ(N) , the number of integers less than N and coprime to N . euler’s theorem [III.58] states that x φ(N) ≡ 1 mod N whenever x is coprime to N .
+Indeed, the significance of the number (P - 1)(Q - 1) is that it equals φ(N), the number of integers less than N and coprime to N. euler’s theorem [III.58] states that x φ(N) ≡ 1 mod N whenever x is coprime to N.
 
 ### T7. Theorem · PDF p.910-918 · `high`
 
@@ -1136,11 +1145,11 @@ This assumption was needed when we applied Euler’s theorem, and if it does not
 
 ### T8. Theory statement · PDF p.910-918 · `medium`
 
-For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes ), then it can be shown that for any a , exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P , and this one is a primitive element.
+For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes), then it can be shown that for any a, exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P, and this one is a primitive element.
 
 ### T9. Theory statement · PDF p.910-918 · `high`
 
-It is possible to define an “addition rule” (often called a group law ) on the points of this curve, as follows.
+It is possible to define an “addition rule” (often called a group law) on the points of this curve, as follows.
 
 ### T10. Theory statement · PDF p.910-918 · `high`
 
@@ -1270,7 +1279,7 @@ Identity-based encryption from the Weil pairing.
 - **Graph node:** `concept-euclidean-algorithm`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 914
-> To do this efficiently, Alice can use euclid’s algorithm [III.22]. Notice, however, that this would not be possible if she did not know the values of P and Q . In
+> To do this efficiently, Alice can use euclid’s algorithm [III.22]. Notice, however, that this would not be possible if she did not know the values of P and Q. In
 
 ### R5. Modular Arithmetic (III.58)
 
@@ -1278,7 +1287,7 @@ Identity-based encryption from the Weil pairing.
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 914
-> is that it equals φ(N) , the number of integers less than N and coprime to N . euler’s theorem [III.58] states that x φ(N) ≡ 1 mod N whenever x is coprime
+> is that it equals φ(N), the number of integers less than N and coprime to N. euler’s theorem [III.58] states that x φ(N) ≡ 1 mod N whenever x is coprime
 
 ### R6. Computational Complexity (IV.20)
 
@@ -1310,7 +1319,7 @@ Identity-based encryption from the Weil pairing.
 - **Graph node:** `result-weil`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 916
-> over F p will lie between p + 1 - 2 √ p and p + 1 + 2 √ p . (See the weil conjectures [V.35].) The reason this group is used is that for general
+> over F p will lie between p + 1 - 2 √ p and p + 1 + 2 √ p. (See the weil conjectures [V.35].) The reason this group is used is that for general
 
 
 ## Verification boundary

@@ -21,8 +21,7 @@ objects:
 - it is
 - possible for two entities to communicate information
 - in such a way that they start with no secret shared
-- information; an adversary has access to all commu-
-- nications between them; at the end the entities have
+- information; an adversary has access to all communications between them; at the end the entities have
 - shared secret knowledge that the adversary is unable
 - to determine
 - one-way function
@@ -53,8 +52,7 @@ keywords:
 - it is
 - possible for two entities to communicate information
 - in such a way that they start with no secret shared
-- information; an adversary has access to all commu-
-- nications between them; at the end the entities have
+- information; an adversary has access to all communications between them; at the end the entities have
 - shared secret knowledge that the adversary is unable
 - to determine
 - one-way function
@@ -139,7 +137,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Public-Key Cryptography：complete mathematical theory card
+# Public-Key Cryptography: complete mathematical theory card
 
 > 中文: **Public-Key Cryptography**
 
@@ -159,7 +157,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.913 · `high`
 
@@ -216,7 +214,7 @@ $$
 
 ### T1. Theory statement · PDF p.913-914 · `medium`
 
-The following remarkable, counterintuitive proposition forms the basis of public-key cryptography: it is possible for two entities to communicate information in such a way that they start with no secret shared information; an adversary has access to all communications between them; at the end the entities have shared secret knowledge that the adversary is unable to determine .
+The following remarkable, counterintuitive proposition forms the basis of public-key cryptography: it is possible for two entities to communicate information in such a way that they start with no secret shared information; an adversary has access to all communications between them; at the end the entities have shared secret knowledge that the adversary is unable to determine.
 
 
 ## Mathematical concept inventory

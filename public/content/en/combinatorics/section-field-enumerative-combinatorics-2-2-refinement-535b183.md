@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Refinement：complete mathematical theory card
+# Refinement: complete mathematical theory card
 
 > 中文: **Refinement**
 
@@ -127,21 +127,23 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.574-575; confidence `medium`
 
-This can be split into a disjoint union of subsets B nk , where each B nk consists of the sequences in A n that have exactly k 2s.
+This can be split into a disjoint union of subsets B nk, where each B nk consists of the sequences in A n that have exactly k 2s.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.574 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A_{n} =
-$$
+```
 
 - **Source transcription:** `An =`
-- **Context:** Refinement . Bnk (disjoint union),
+- **Context:** Refinement. Bnk (disjoint union),
 - **Transcription note:** expression appears truncated
 
 ### F2. mathematical-expression · PDF p.575 · `medium`
@@ -151,7 +153,7 @@ n-k
 $$
 
 - **Source transcription:** `n-k`
-- **Context:** . This 2s, then there must be n -2k 1s, so bnk =
+- **Context:**. This 2s, then there must be n -2k 1s, so bnk =
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F3. mathematical-expression · PDF p.575 · `medium`
@@ -166,9 +168,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b_{nk} =
-$$
+```
 
 - **Source transcription:** `bnk =`
 - **Context:** 2s, then there must be n -2k 1s, so bnk =

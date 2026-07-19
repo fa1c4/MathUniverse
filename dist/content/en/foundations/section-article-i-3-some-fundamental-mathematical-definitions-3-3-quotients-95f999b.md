@@ -27,8 +27,7 @@ objects:
 - left coset
 - normal subgroup
 - conjugates
-- sim-
-- ple groups
+- simple groups
 - torus
 - number
 - functions and binary operations
@@ -64,8 +63,7 @@ keywords:
 - left coset
 - normal subgroup
 - conjugates
-- sim-
-- ple groups
+- simple groups
 - torus
 - number
 - functions and binary operations
@@ -226,7 +224,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Quotients：complete mathematical theory card
+# Quotients: complete mathematical theory card
 
 > 中文: **Quotients**
 
@@ -254,7 +252,7 @@ Therefore, what our process amounts to is this: two polynomials are equivalent i
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.47-50; confidence `medium`
 
-The inverse of P is then Q .) In what sense does this mean that we have a field?
+The inverse of P is then Q.) In what sense does this mean that we have a field?
 
 ### D3. Definition 3
 
@@ -282,28 +280,28 @@ If we do this, then we must be careful whenever we define functions and binary o
 - **Chinese term:** left coset
 - **Evidence:** PDF p.47-50; confidence `high`
 
-(It is called a left coset of H .) There is a natural candidate for a binary operation ∗ on the set of all left cosets: g 1 H ∗ g 2 H = g 1 g 2 H .
+(It is called a left coset of H.) There is a natural candidate for a binary operation ∗ on the set of all left cosets: g 1 H ∗ g 2 H = g 1 g 2 H.
 
 ### D7. normal subgroup
 
 - **Chinese term:** 正态 subgroup
 - **Evidence:** PDF p.47-50; confidence `medium`
 
-It turns out that this is not always the case: one needs the additional assumption that H is a normal subgroup , which means that if h is any element of H , then ghg - 1 is an element of H for every element g of G .
+It turns out that this is not always the case: one needs the additional assumption that H is a normal subgroup, which means that if h is any element of H, then ghg - 1 is an element of H for every element g of G.
 
 ### D8. normal subgroup
 
 - **Chinese term:** 正态 subgroup
 - **Evidence:** PDF p.47-50; confidence `high`
 
-Elements of the form ghg - 1 are called conjugates of h ; thus, a normal subgroup is a subgroup that is “closed under conjugation.” If H is a normal subgroup, then the set of left cosets forms a group under the binary operation just defined.
+Elements of the form ghg - 1 are called conjugates of h; thus, a normal subgroup is a subgroup that is “closed under conjugation.” If H is a normal subgroup, then the set of left cosets forms a group under the binary operation just defined.
 
 ### D9. all
 
 - **Chinese term:** 所有
 - **Evidence:** PDF p.47-50; confidence `high`
 
-This group is written G/H and is called the quotient of G by H .
+This group is written G/H and is called the quotient of G by H.
 
 ### D10. normal subgroup
 
@@ -317,12 +315,12 @@ Therefore, groups G that do not have normal subgroups (other than G itself and t
 - **Chinese term:** ple 群
 - **Evidence:** PDF p.47-50; confidence `medium`
 
-They are called simple groups .
+They are called simple groups.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.47 · `high`
 
@@ -336,9 +334,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.47 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} -x -
-$$
+```
 
 - **Source transcription:** `x3-x -`
 - **Context:** nomial x3-x -1 as “equivalent” to the zero polyno-
@@ -376,9 +376,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.48 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x^{3} -
-$$
+```
 
 - **Source transcription:** `(x3-`
 - **Context:** replaced x3x2by (x + 1)x2the difference was (x3-
@@ -386,9 +388,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.48 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x -1)x^{2}
-$$
+```
 
 - **Source transcription:** `x -1)x2`
 - **Context:** x -1)x2. Therefore, what our process amounts to is
@@ -446,9 +450,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.48 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 PQ+R(x^{3}-x -1) =
-$$
+```
 
 - **Source transcription:** `PQ+R(x3-x -1) =`
 - **Context:** such that PQ+R(x3-x -1) = 1. The reason we obtain
@@ -517,7 +523,7 @@ $$
 ### F20. mathematical-expression · PDF p.49 · `high`
 
 $$
-P + Q and P^{′}+ Q^{′}
+P + Q \text{and} P^{\\text{prime}}+ Q^{\\text{prime}}
 $$
 
 - **Source transcription:** `P + Q and P′+ Q′`
@@ -527,7 +533,7 @@ $$
 ### F21. definition · PDF p.49 · `high`
 
 $$
-(x^{′}, y^{′})
+(x^{\\text{prime}}, y^{\\text{prime}})
 $$
 
 - **Source transcription:** `(x′, y′)`
@@ -537,7 +543,7 @@ $$
 ### F22. mathematical-expression · PDF p.49 · `high`
 
 $$
-x -x^{′}
+x -x^{\\text{prime}}
 $$
 
 - **Source transcription:** `x -x′`
@@ -547,7 +553,7 @@ $$
 ### F23. mathematical-expression · PDF p.49 · `high`
 
 $$
-y -y^{′}
+y -y^{\\text{prime}}
 $$
 
 - **Source transcription:** `y -y′`
@@ -619,7 +625,7 @@ $$
 
 ### T1. Formula / identity · PDF p.47-50 · `medium`
 
-For example, suppose we tried to define a binary operation “ ◦ ” on Q by the natural-looking formula a b ◦ c d = a + c b + d .
+For example, suppose we tried to define a binary operation “ ◦ ” on Q by the natural-looking formula a b ◦ c d = a + c b + d.
 
 ### T2. Formula / identity · PDF p.47-50 · `medium`
 
@@ -627,7 +633,7 @@ Now let us replace 1 2 by the equivalent fraction 3 6 and apply the formula agai
 
 ### T3. Formula / identity · PDF p.47-50 · `medium`
 
-Thus, although the formula defines a perfectly good binary operation on the set of expressions of the form a b , it does not make any sense as a binary operation on the set of rational numbers .
+Thus, although the formula defines a perfectly good binary operation on the set of expressions of the form a b, it does not make any sense as a binary operation on the set of rational numbers.
 
 ### T4. Formula / identity · PDF p.47-50 · `medium`
 
@@ -659,7 +665,7 @@ Therefore, groups G that do not have normal subgroups (other than G itself and t
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 48
-> relations and equivalence classes (discussed in the language and grammar of mathematics [I.2 §2.3]): one says that the elements of Q [x]/(x 3 - x - 1 ) are not
+> relations and equivalence classes (discussed in the language and grammar of mathematics [I.2 §2.3]): one says that the elements of Q [x]/(x 3 - x - 1) are not
 
 ### R2. The Euclidean Algorithm and Continued Fractions (III.22)
 
@@ -667,7 +673,7 @@ Therefore, groups G that do not have normal subgroups (other than G itself and t
 - **Graph node:** `concept-euclidean-algorithm`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 48
-> inverse for a polynomial P one applies the generalized euclid algorithm [III.22] to find polynomials Q and R such that PQ + R(x 3 - x - 1 ) = 1. The reason we obtain
+> inverse for a polynomial P one applies the generalized euclid algorithm [III.22] to find polynomials Q and R such that PQ + R(x 3 - x - 1) = 1. The reason we obtain
 
 ### R3. Homotopy Groups (IV.6 §2)
 
@@ -699,7 +705,7 @@ Therefore, groups G that do not have normal subgroups (other than G itself and t
 - **Graph node:** `result-finite-simple-groups`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 49
-> ple groups . (See the classification of finite simple groups [V.7].) Why is the word “quotient” used? Well, a quotient is
+> ple groups. (See the classification of finite simple groups [V.7].) Why is the word “quotient” used? Well, a quotient is
 
 
 ## Verification boundary

@@ -19,8 +19,7 @@ summary_en: Within “Computational Number Theory,” this section develops the 
 intuition: ''
 objects:
 - smooth numbers
-- exponent vec-
-- tor
+- exponent vector
 - elliptic curve
 - method
 - Scientific
@@ -50,8 +49,7 @@ keywords:
 - 计算数论
 - Computational Number Theory
 - smooth numbers
-- exponent vec-
-- tor
+- exponent vector
 - elliptic curve
 - method
 - Scientific
@@ -233,7 +231,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Factoring Composite Numbers：complete mathematical theory card
+# Factoring Composite Numbers: complete mathematical theory card
 
 > 中文: **Factoring Composite Numbers**
 
@@ -253,7 +251,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.376 · `high`
 
@@ -288,7 +286,7 @@ $$
 ### F4. equation-or-identity · PDF p.376 · `high`
 
 $$
-(a_{2} + b) and v = 1
+(a_{2} + b) \text{and} v = 1
 $$
 
 - **Source transcription:** `2(a + b) and v = 1`
@@ -338,11 +336,11 @@ $$
 ### F9. mathematical-expression · PDF p.377 · `high`
 
 $$
-(a_{1}, a_{2}, . . . , a_{k})
+(a_{1}, a_{2},..., a_{k})
 $$
 
-- **Source transcription:** `(a1, a2, . . . , ak)`
-- **Context:** tor (a1, a2, . . . , ak). Since squares are detected by all
+- **Source transcription:** `(a1, a2,..., ak)`
+- **Context:** tor (a1, a2,..., ak). Since squares are detected by all
 - **Transcription note:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.377 · `high`
@@ -352,14 +350,16 @@ $$
 $$
 
 - **Source transcription:** `414342222---164916491649 = = = 32 115 200,,,`
-- **Context:** a square, and so be able to use Fermat’s method. Let’s try it: ... Well, no squares yet, which is not surprising, since the
+- **Context:** a square, and so be able to use Fermat’s method. Let’s try it:... Well, no squares yet, which is not surprising, since the
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.377 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2^{5}3^{0}5^{0}
-$$
+```
 
 - **Source transcription:** `= 253050`
 - **Context:** third numbers, which are 32 = 253050and 200 =
@@ -418,7 +418,7 @@ $$
 ### F17. mathematical-expression · PDF p.377 · `high`
 
 $$
-(41 \cdot 43)^{2} \equiv 80^{2} (mod 1649).
+(41 \cdot 43)^{2} \equiv 80^{2} (\operatorname{mod} 1649).
 $$
 
 - **Source transcription:** `(41 · 43)2≡802(mod 1649).`
@@ -427,9 +427,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{2} \equiv v^{2} (
-$$
+```
 
 - **Source transcription:** `u2≡v2(`
 - **Context:** That is, we have a pair u, v with u2≡v2(mod 1649).
@@ -437,9 +439,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{2}-v^{2} =
-$$
+```
 
 - **Source transcription:** `u2-v2=`
 - **Context:** This is not quite the same as having u2-v2= 1649, but
@@ -477,9 +481,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u -v (or u + v
-$$
+```
 
 - **Source transcription:** `u -v (or u + v`
 - **Context:** computation of the GCD of u -v (or u + v) with
@@ -487,9 +493,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u = 41\cdot 43 \equiv 114 (
-$$
+```
 
 - **Source transcription:** `u = 41·43 ≡114 (`
 - **Context:** u = 41·43 ≡114 (mod 1649), and so we see instantly
@@ -507,9 +515,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u ̸\equiv \pm v (
-$$
+```
 
 - **Source transcription:** `u ̸≡±v (`
 - **Context:** that u ̸≡±v (mod 1649), so we are in business. The
@@ -517,9 +527,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -80 =
-$$
+```
 
 - **Source transcription:** `-80 =`
 - **Context:** GCD of 114 -80 = 34 with 1649 is 17. Dividing, we see
@@ -527,9 +539,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 17 \cdot
-$$
+```
 
 - **Source transcription:** `= 17 ·`
 - **Context:** that 1649 = 17 · 97, and we are done.
@@ -557,9 +571,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 j^{2} \equiv f(j) (
-$$
+```
 
 - **Source transcription:** `j2≡f(j) (`
 - **Context:** viewed these as congruences j2≡f(j) (mod n). Then
@@ -578,7 +594,7 @@ $$
 ### F33. mathematical-expression · PDF p.377 · `high`
 
 $$
-u^{2} \equiv v^{2} (mod n). Since u ̸\equiv \pm v (mod n)
+u^{2} \equiv v^{2} (\operatorname{mod} n). \text{since} u \not\equiv \pm v (\operatorname{mod} n)
 $$
 
 - **Source transcription:** `u2≡v2(mod n). Since u ̸≡±v (mod n)`
@@ -587,9 +603,11 @@ $$
 
 ### F34. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{k} \equiv 1 (
-$$
+```
 
 - **Source transcription:** `uk≡1 (`
 - **Context:** orem there are many numbers u with uk≡1 (mod p)
@@ -597,9 +615,11 @@ $$
 
 ### F35. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{k} ̸\equiv 1 (
-$$
+```
 
 - **Source transcription:** `uk̸≡1 (`
 - **Context:** and uk̸≡1 (mod q). Say you have one of these, and let
@@ -607,9 +627,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n)^{2 / 3} ),
-$$
+```
 
 - **Source transcription:** `n)2/3),`
 - **Context:** conjectured time complexity of the type prime p we have the multiplicative group [I.3 §2.1] of the p -1 nonzero residues mod p. Furthermore, when for a value of c slightly below 2. For composite numbers
@@ -617,9 +639,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (c(\log n)^{1 / 3} (
-$$
+```
 
 - **Source transcription:** `(c(log n)1/3(`
 - **Context:** conjectured time complexity of the type prime p we have the multiplicative group [I.3 §2.1] of the p -1 nonzero residues mod p. Furthermore, when for a value of c slightly below 2. For composite numbers
@@ -627,9 +651,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + ax + b (
-$$
+```
 
 - **Source transcription:** `x3+ ax + b (`
 - **Context:** x3+ ax + b (mod p), for given integers a, b with
@@ -647,9 +673,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 + 2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `p + 1 + 2√p`
 - **Context:** always lies between p + 1 -2√p and p + 1 + 2√p (see
@@ -657,9 +685,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 -2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `p + 1 -2√p`
 - **Context:** always lies between p + 1 -2√p and p + 1 + 2√p (see
@@ -688,7 +718,7 @@ $$
 ### F44. mathematical-expression · PDF p.379 · `high`
 
 $$
-y^{2}z \equiv x^{3} + axz^{2} + bz^{3} (mod p).
+y^{2}z \equiv x^{3} + axz^{2} + bz^{3} (\operatorname{mod} p).
 $$
 
 - **Source transcription:** `y2z ≡x3+ axz2+ bz3(mod p).`
@@ -727,9 +757,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z_{k} \equiv 0 (
-$$
+```
 
 - **Source transcription:** `zk ≡0 (`
 - **Context:** point at infinity mod p, then zk ≡0 (mod p), and if it
@@ -737,9 +769,11 @@ $$
 
 ### F49. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z_{k} ̸\equiv 0 (
-$$
+```
 
 - **Source transcription:** `zk ̸≡0 (`
 - **Context:** is not the point at infinity mod q, then zk ̸≡0 (mod q).
@@ -762,11 +796,11 @@ Unfortunately, we do not have a theorem that tells us, but we IV.3.
 
 ### T4. Theorem · PDF p.376-379 · `high`
 
-First of all, by Fermat’s little theorem there are many numbers u with u k ≡ 1 ( mod p) and u k ̸≡ 1 ( mod q) .
+First of all, by Fermat’s little theorem there are many numbers u with u k ≡ 1 (mod p) and u k ̸≡ 1 (mod q).
 
 ### T5. Formula / identity · PDF p.376-379 · `medium`
 
-We are exploiting the fact that u k is the group identity mod p , but not mod q .
+We are exploiting the fact that u k is the group identity mod p, but not mod q.
 
 ### T6. Conjecture · PDF p.376-379 · `high`
 
@@ -774,7 +808,7 @@ A fairly simple addition law (but not as simple as adding coordinatewise!) makes
 
 ### T7. Conjecture · PDF p.376-379 · `high`
 
-We conjecture that the expected time for the elliptic curve method to find the least prime factor p of n is about exp 2 log p log log p arithmetic operations mod n .
+We conjecture that the expected time for the elliptic curve method to find the least prime factor p of n is about exp 2 log p log log p arithmetic operations mod n.
 
 ### T8. Conjecture · PDF p.376-379 · `high`
 
@@ -800,7 +834,7 @@ What is holding us back from proving this conjecture is not lack of knowledge ab
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 378
-> What is going on here is that corresponding to the prime p we have the multiplicative group [I.3 §2.1] of the p - 1 nonzero residues mod p . Furthermore, when
+> What is going on here is that corresponding to the prime p we have the multiplicative group [I.3 §2.1] of the p - 1 nonzero residues mod p. Furthermore, when
 
 ### R2. Projective Geometry (I.3 §6.7)
 
@@ -808,7 +842,7 @@ What is holding us back from proving this conjecture is not lack of knowledge ab
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-7-projective-geometry-137b1a2`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 379
-> (x 1 , y 1 , 1 ) . (This is the mod p version of classical projective geometry [I.3 §6.7].) Say we work mod n and compute the point kP = (x k , y k , z k ) . Then the candi-
+> (x 1, y 1, 1). (This is the mod p version of classical projective geometry [I.3 §6.7].) Say we work mod n and compute the point kP = (x k, y k, z k). Then the candi-
 
 ### R3. Elliptic Curves (III.21)
 

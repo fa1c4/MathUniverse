@@ -21,8 +21,7 @@ objects:
 - Elements
 - Arithmetica
 - geometrical
-- geomet-
-- rical
+- geometrical
 - six
 - sides
 - measured
@@ -74,8 +73,7 @@ keywords:
 - Elements
 - Arithmetica
 - geometrical
-- geomet-
-- rical
+- geometrical
 - six
 - sides
 - measured
@@ -102,11 +100,9 @@ keywords:
 - letters
 - La Géométrie
 - Discours de la Méthode
-- geo-
-- metrical
+- geometrical
 - Arithmetica Universalis
-- Univer-
-- sal Arithmetic
+- Universal Arithmetic
 - one
 - both
 - not
@@ -125,20 +121,16 @@ keywords:
 - Équations Algébriques
 - invariant
 - Disquisitiones Arithmeticae
-- perfect num-
-- ber
+- perfect number
 - Elements of Algebra
 - Gaussian integers
 - quadratic residue
-- Vorlesun-
-- gen über Zahlentheorie
+- Vorlesungen über Zahlentheorie
 - Lectures on Number Theory
-- Mod-
-- erne Algebra
+- Moderne Algebra
 - The Beginnings and
 - Evolution of Algebra
-- Modern Algebra and the Rise of Mathe-
-- matical Structures
+- Modern Algebra and the Rise of Mathematical Structures
 - Galois Theory
 - The Thirteen Books of Euclid’s Elements
 - 'Lengths, Widths, Surfaces: A Portrait of Old'
@@ -151,12 +143,9 @@ keywords:
 - of Science
 - The History of Modern Mathematics
 - Une Introduction à l’histoire de l’algèbre
-- Résolution des équations des Mésopotamiens à la Renais-
-- sance
-- A History of Algebra from al-
-- Khw¯arizm¯ı to Emmy Noether
-- The Genesis of the Abstract Group Con-
-- 'cept: A Contribution to the History of the Origin of Abstract'
+- Résolution des équations des Mésopotamiens à la Renaissance
+- A History of Algebra from al-Khw¯arizm¯ı to Emmy Noether
+- 'The Genesis of the Abstract Group Concept: A Contribution to the History of the Origin of Abstract'
 - Group Theory
 source_synopsis_en: This historical article traces the development of The Development of Abstract Algebra. It highlights the
   problems and conceptual changes that helped shape modern Algebra.
@@ -579,7 +568,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Development of Abstract Algebra：complete mathematical theory card
+# The Development of Abstract Algebra: complete mathematical theory card
 
 > 中文: **The Development of Abstract Algebra**
 
@@ -600,19 +589,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** radical
 - **Evidence:** PDF p.118-129; confidence `medium`
 
-We call y a radical .
+We call y a radical.
 
 ### D2. quadratic residue
 
 - **Chinese term:** 二次 residue
 - **Evidence:** PDF p.118-129; confidence `medium`
 
-If a and m are integers with m ⩾ 2, then we say that a is a quadratic residue mod m if the equation x 2 = a has a solution mod m ; that is, if there is an integer x such that x 2 is congruent to a mod m .
+If a and m are integers with m ⩾ 2, then we say that a is a quadratic residue mod m if the equation x 2 = a has a solution mod m; that is, if there is an integer x such that x 2 is congruent to a mod m.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.119 · `high`
 
@@ -626,9 +615,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.119 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{60} 3
-$$
+```
 
 - **Source transcription:** `60= 3`
 - **Context:** 60= 3
@@ -636,9 +627,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.119 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (2a + b)b + a^{2} =
-$$
+```
 
 - **Source transcription:** `(2a + b)b + a2=`
 - **Context:** square” and to the algebraic equation (2a + b)b + a2=
@@ -667,7 +660,7 @@ $$
 ### F6. equation-or-identity · PDF p.120 · `high`
 
 $$
-(x+1)^{2}-(2x+1) = x^{2} and (2x+1)^{2}-(4x+1) = 4x^{2}
+(x+1)^{2}-(2x+1) = x^{2} \text{and} (2x+1)^{2}-(4x+1) = 4x^{2}
 $$
 
 - **Source transcription:** `(x+1)2-(2x+1) = x2and (2x+1)2-(4x+1) = 4x2`
@@ -686,9 +679,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.120 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 7x =
-$$
+```
 
 - **Source transcription:** `x2+ 7x =`
 - **Context:** to be a square as well. Arbitrarily setting 16x2+ 7x =
@@ -716,9 +711,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.122 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3}),
-$$
+```
 
 - **Source transcription:** `x3),`
 - **Context:** modern notation), (A square) (or x2), (A cube) (or x3),
@@ -756,9 +753,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.123 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 6x^{2} + 13x -10 =
-$$
+```
 
 - **Source transcription:** `6x2+ 13x -10 =`
 - **Context:** 6x2+ 13x -10 = 0 has three roots: the real root 2 and
@@ -776,9 +775,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{4} -1 =
-$$
+```
 
 - **Source transcription:** `x4-1 =`
 - **Context:** and x4-1 = 0, respectively. It was thus natural to
@@ -786,9 +787,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{n} -1 =
-$$
+```
 
 - **Source transcription:** `xn-1 =`
 - **Context:** equation xn-1 = 0 and ask for what values n the
@@ -796,9 +799,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + ax^{2} + bx + c =
-$$
+```
 
 - **Source transcription:** `x3+ ax2+ bx + c =`
 - **Context:** cubic of the form x3+ ax2+ bx + c = 0 could always
@@ -806,9 +811,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + px + q =
-$$
+```
 
 - **Source transcription:** `x3+ px + q =`
 - **Context:** x3+ px + q = 0 and that the roots of this could be
@@ -876,9 +883,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.125 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) =
-$$
+```
 
 - **Source transcription:** `f (x) =`
 - **Context:** tion f (x) = 0 of degree n was reducible over its domain
@@ -896,9 +905,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.125 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 1 = (x +
-$$
+```
 
 - **Source transcription:** `x2+ 1 = (x +`
 - **Context:** √ -1)(x - -1). Thus, if we take all
@@ -906,9 +917,11 @@ $$
 
 ### F30. mathematical-expression · PDF p.125 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -1)(x -
-$$
+```
 
 - **Source transcription:** `-1)(x -`
 - **Context:** √ x2+ 1 = (x + -1). Thus, if we take all
@@ -927,7 +940,7 @@ $$
 ### F32. transform · PDF p.126 · `high`
 
 $$
-x = \alpha x^{′}+ \beta y^{′}, y = \gamma x^{′}+ \delta y^{′}
+x = \alpha x^{\\text{prime}}+ \beta y^{\\text{prime}}, y = \gamma x^{\\text{prime}}+ \delta y^{\\text{prime}}
 $$
 
 - **Source transcription:** `x = αx′+ βy′, y = γx′+ δy′`
@@ -936,9 +949,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.126 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{1} a_{1}^{1}\alpha (x^{2} +^{′})^{2} 2 +a 2_{3 2}a=\alpha \gamma \frac{′}{2} ax +_{1}^{′}y\beta a_{2}^{′} + +_{3}\gamma 2 a^{2}a\frac{′}{3}, a(y_{2}\beta \delta ^{′ ′}) +^{2},
-$$
+```
 
 - **Source transcription:** `1= a11α(x2 +′)2 2 +a 232a=αγ′2 ax +1′yβ a2′ + +3γ 2 a2a′3, a(y2βδ′′) +2,`
 - **Context:** algebra. the theory of invariants, and this too has its origins in 3= (a2 2-a′
@@ -947,7 +962,7 @@ $$
 ### F34. mathematical-expression · PDF p.126 · `high`
 
 $$
-a_{1}\alpha \beta + a_{2}(\alpha \delta + \beta \gamma ) + a_{3}\gamma \delta , and a^{′}
+a_{1}\alpha \beta + a_{2}(\alpha \delta + \beta \gamma ) + a_{3}\gamma \delta, \text{and} a^{\\text{prime}}
 $$
 
 - **Source transcription:** `a1αβ + a2(αδ + βγ) + a3γδ, and a′`
@@ -956,9 +971,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.126 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -_{2}a_{3}^{′} = (a^{2}
-$$
+```
 
 - **Source transcription:** `2-a′3= (a2`
 - **Context:** 2= 3= a1β2 + 2a2βδ + 1a′ 2-a1a3)(αδ -βγ)2. To
@@ -966,9 +983,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.126 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -_{2}a_{1}a_{3})(\alpha \delta -\beta \gamma )^{2}
-$$
+```
 
 - **Source transcription:** `2-a1a3)(αδ -βγ)2`
 - **Context:** 2-a′ 1a′ 2-a1a3 in
@@ -986,9 +1005,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.126 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{3}z_{2} + 2 aa_{4 1}xyx^{2} ++ 2 2aa_{2 5}xyxz + + a 2_{3}ay_{6}^{2}yzand a_{1}x^{2} + a_{2}y^{2} +
-$$
+```
 
 - **Source transcription:** `a3z2+ 2 aa41xyx2 ++ 2 2aa25xyxz + + a 23ay62yzand a1x2+ a2y2+`
 - **Context:** ants proper, which aimed to determine all invariants for ratic forms with integer coefficients—expressions of as well as simultaneous invariants for systems of such polynomials.
@@ -997,7 +1018,7 @@ $$
 ### F39. transform · PDF p.126 · `high`
 
 $$
-z = \alpha x_{′′} =x \alpha x_{′}+ \beta ^{′}+_{′′}y \beta y_{′}+^{′} \gamma +_{′′} \gamma zz_{′}^{′} , y = \alpha ^{′}x^{′}+ \beta ^{′}y^{′}+ \gamma ^{′}z^{′}, and
+z = \alpha x_{\\text{prime} \\text{prime} } =x \alpha x_{\\text{prime}}+ \beta ^{\\text{prime}}+_{\\text{prime} \\text{prime} }y \beta y_{\\text{prime}}+^{\\text{prime}} \gamma +_{\\text{prime} \\text{prime} } \gamma zz_{\\text{prime}}^{\\text{prime}}, y = \alpha ^{\\text{prime}}x^{\\text{prime}}+ \beta ^{\\text{prime}}y^{\\text{prime}}+ \gamma ^{\\text{prime}}z^{\\text{prime}}, \text{and}
 $$
 
 - **Source transcription:** `z = α x′′ =x αx′+ β′+′′y βy′+′ γ+′′ γzz′′, y = α′x′+ β′y′+ γ′z′, and`
@@ -1016,9 +1037,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.127 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + 2 + 3
-$$
+```
 
 - **Source transcription:** `= 1 + 2 + 3`
 - **Context:** ber, which is a positive integer, such as 6 = 1 + 2 + 3
@@ -1026,9 +1049,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.127 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + 2 + 4 + 7 +
-$$
+```
 
 - **Source transcription:** `= 1 + 2 + 4 + 7 +`
 - **Context:** and 28 = 1 + 2 + 4 + 7 + 14, which is the sum of its
@@ -1087,7 +1112,7 @@ $$
 ### F48. equation-or-identity · PDF p.128 · `high`
 
 $$
-(a, b, c, d) = a+bi+cj+dk, where a, b, c, and d
+(a, b, c, d) = a+bi+cj+dk, \text{where} a, b, c, \text{and} d
 $$
 
 - **Source transcription:** `(a, b, c, d) = a+bi+cj+dk, where a, b, c, and d`
@@ -1096,29 +1121,35 @@ $$
 
 ### F49. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (- -1, 0, 1, 0) = -
-$$
+```
 
 - **Source transcription:** `(--1, 0, 1, 0) = -`
-- **Context:** √ out in 1930 in van der Waerden’s classic textbook Mod- -1+j and ( -1, 0, 1, 0) =
+- **Context:** √ out in 1930 in van der Waerden’s classic textbook Mod- -1+j and (-1, 0, 1, 0) =
 - **Transcription note:** expression appears truncated
 
 ### F50. mathematical-expression · PDF p.128 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -1+
-$$
+```
 
 - **Source transcription:** `-1+`
-- **Context:** -1+j and ( -1, 0, 1, 0) = is 1 + j2= 1 + (-1) = 0. In other words, the complex erne Algebra, codified the structurally oriented “mod-
+- **Context:** -1+j and (-1, 0, 1, 0) = is 1 + j2= 1 + (-1) = 0. In other words, the complex erne Algebra, codified the structurally oriented “mod-
 - **Transcription note:** expression appears truncated
 
 ### F51. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -1+j and ( -1, 0, 1, 0) =
-$$
+```
 
 - **Source transcription:** `-1+j and (-1, 0, 1, 0) =`
 - **Context:** (- -1, 0, 1, 0) = - -1+j is 1 + j2= 1 + (-1) = 0. In other words, the complex
@@ -1126,9 +1157,11 @@ $$
 
 ### F52. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{2} 1 + (-1) =
-$$
+```
 
 - **Source transcription:** `2= 1 + (-1) =`
 - **Context:** is 1 + j2= 1 + (-1) = 0. In other words, the complex
@@ -1159,7 +1192,7 @@ He called his techniques “specious logistics.” Dimensionality—in the form 
 
 ### T6. Theory statement · PDF p.118-129 · `high`
 
-In the light of his law of homogeneity, then, Viète could legitimately perform the operation (A cube ) + (B plane )(A side ) (or x 3 + bx in our notation), since the dimension of ( A cube) is three, as is that of the product of the two-dimensional coefficient ( B plane) and the one-dimensional variable ( A side), but he could not legally add the threedimensional variable ( A cube) to the two-dimensional product of the one-dimensional coefficient ( B length) and the one-dimensional variable ( A side) (or, again, x 3 + bx in our notation).
+In the light of his law of homogeneity, then, Viète could legitimately perform the operation (A cube) + (B plane)(A side) (or x 3 + bx in our notation), since the dimension of (A cube) is three, as is that of the product of the two-dimensional coefficient (B plane) and the one-dimensional variable (A side), but he could not legally add the threedimensional variable (A cube) to the two-dimensional product of the one-dimensional coefficient (B length) and the one-dimensional variable (A side) (or, again, x 3 + bx in our notation).
 
 ### T7. Theory statement · PDF p.118-129 · `high`
 
@@ -1191,7 +1224,7 @@ To derive this formula, one transforms the given polynomial into one that can be
 
 ### T14. Formula / identity · PDF p.118-129 · `medium`
 
-When there is such a formula, one says that the equation is solvable by radicals .
+When there is such a formula, one says that the equation is solvable by radicals.
 
 ### T15. Formula / identity · PDF p.118-129 · `medium`
 
@@ -1215,7 +1248,7 @@ He showed that, like the integers, the Gaussian integers are closed under additi
 
 ### T20. Theorem · PDF p.118-129 · `high`
 
-By 1796, Gauss had come up with the first rigorous proof of the theorem (he would ultimately give eight different proofs of it), and by the 1820s he was asking the analogous question for the case of two biquadratic equivalences x 4 ≡ p (mod q ) and y 4 ≡ q (mod p ).
+By 1796, Gauss had come up with the first rigorous proof of the theorem (he would ultimately give eight different proofs of it), and by the 1820s he was asking the analogous question for the case of two biquadratic equivalences x 4 ≡ p (mod q) and y 4 ≡ q (mod p).
 
 
 ## Mathematical concept inventory
@@ -1359,7 +1392,7 @@ By 1796, Gauss had come up with the first rigorous proof of the theorem (he woul
 - **Graph node:** `history-geometry`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 119
-> ics in around 300 b.c.e. in his magisterial, geometrical treatise, the Elements . (See geometry [II.2] for a further discussion of this work.) There, building on explicit
+> ics in around 300 b.c.e. in his magisterial, geometrical treatise, the Elements. (See geometry [II.2] for a further discussion of this work.) There, building on explicit
 
 ### R7. Determinants (III.15)
 
@@ -1375,7 +1408,7 @@ By 1796, Gauss had come up with the first rigorous proof of the theorem (he woul
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 124
-> oped by Lagrange but also developed key concepts such as modular arithmetic [III.58] and the properties of the modular “worlds” Z p , for p a prime, and, more gen-
+> oped by Lagrange but also developed key concepts such as modular arithmetic [III.58] and the properties of the modular “worlds” Z p, for p a prime, and, more gen-
 
 ### R9. Quaternions, Octonions, and Normed Division Algebras (III.76)
 
@@ -1383,7 +1416,7 @@ By 1796, Gauss had come up with the first rigorous proof of the theorem (he woul
 - **Graph node:** `concept-division-algebras`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 128
-> answered it not for triples but for quadruples, the socalled quaternions [III.76], “numbers” of the form (a, b, c, d) = a + b i + c j + d k, where a , b , c , and d are real
+> answered it not for triples but for quadruples, the socalled quaternions [III.76], “numbers” of the form (a, b, c, d) = a + b i + c j + d k, where a, b, c, and d are real
 
 ### R10. Rings (III.81 §1)
 

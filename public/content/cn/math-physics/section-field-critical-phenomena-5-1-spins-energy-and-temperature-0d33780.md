@@ -151,7 +151,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The particular number chosen at x is denoted σ x , and a collection of choices, one for each x in the lattice, is called a configuration of the Ising model.
+> The particular number chosen at x is denoted σ x, and a collection of choices, one for each x in the lattice, is called a configuration of the Ising model.
 
 ### D2. Definition 2
 
@@ -162,18 +162,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If there is no external field, the energy of σ consists of the sum, taken over all pairs of neighboring vertices ⟨ x, y ⟩ , of the quantity - σ x σ y .
+> If there is no external field, the energy of σ consists of the sum, taken over all pairs of neighboring vertices ⟨ x, y ⟩, of the quantity - σ x σ y.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.689 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {-1, 1}.)
-$$
+```
 
 - **原始转写:** `{-1, 1}.)`
 - **英文上下文:** a function from the lattice to the set {-1, 1}.)
@@ -211,9 +213,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.690 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E(\sigma ) = -
-$$
+```
 
 - **原始转写:** `E(σ) = -`
 - **英文上下文:** σxσy -h σx, which of these two competing considerations will prex
@@ -242,17 +246,17 @@ $$
 ### F8. probability · PDF p.690 · `high`
 
 $$
-P(\sigma ) =Z1e^{- E(\sigma )/T} ,
+P(\sigma ) =Z1e^{- E(\sigma )/T},
 $$
 
-- **原始转写:** `P(σ) =Z1e-E(σ)/T ,`
+- **原始转写:** `P(σ) =Z1e-E(σ)/T,`
 - **英文上下文:** represents the temperature. Thus, the probability is are overwhelmingly more likely (because their energy is lower), and the magnetization satisfies where the normalization constant, or partition function,
 - **转写说明:** clean mathematical typography
 
 ### F9. definition · PDF p.690 · `high`
 
 $$
-Z =^{- E(\sigma )/T} ,
+Z =^{- E(\sigma )/T},
 $$
 
 - **原始转写:** `Z =-E(σ)/T,`
@@ -281,9 +285,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.690 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M_{+}(0) =
-$$
+```
 
 - **原始转写:** `M+(0) =`
 - **英文上下文:** how small the external field becomes, so M+(0) = 1. On

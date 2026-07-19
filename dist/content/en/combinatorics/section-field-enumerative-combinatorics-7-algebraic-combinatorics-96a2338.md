@@ -20,9 +20,8 @@ intuition: ''
 objects:
 - Young-Frobenius identity
 - bijective
-- New Per-
-- spectives in Algebraic Combinatorics
-- New Perspectives in Algebraic Combi-
+- New Perspectives in Algebraic Combinatorics
+- New Perspectives in Algebraic Combi…
 key_ideas: []
 questions:
 - How many objects are there?
@@ -48,9 +47,8 @@ keywords:
 - Enumerative and Algebraic Combinatorics
 - Young-Frobenius identity
 - bijective
-- New Per-
-- spectives in Algebraic Combinatorics
-- New Perspectives in Algebraic Combi-
+- New Perspectives in Algebraic Combinatorics
+- New Perspectives in Algebraic Combi…
 source_synopsis_en: ''
 outline: []
 parent: field-enumerative-combinatorics
@@ -115,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algebraic Combinatorics：complete mathematical theory card
+# Algebraic Combinatorics: complete mathematical theory card
 
 > 中文: **Algebraic Combinatorics**
 
@@ -135,7 +133,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.584 · `high`
 

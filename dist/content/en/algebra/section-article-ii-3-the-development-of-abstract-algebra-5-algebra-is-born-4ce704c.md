@@ -22,11 +22,9 @@ objects:
 - La Géométrie
 - Discours de la Méthode
 - algebraic
-- geo-
-- metrical
+- geometrical
 - Arithmetica Universalis
-- Univer-
-- sal Arithmetic
+- Universal Arithmetic
 key_ideas: []
 questions:
 - What structure does an object carry?
@@ -54,11 +52,9 @@ keywords:
 - La Géométrie
 - Discours de la Méthode
 - algebraic
-- geo-
-- metrical
+- geometrical
 - Arithmetica Universalis
-- Univer-
-- sal Arithmetic
+- Universal Arithmetic
 source_synopsis_en: ''
 outline: []
 parent: article-ii-3-the-development-of-abstract-algebra
@@ -140,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algebra Is Born：complete mathematical theory card
+# Algebra Is Born: complete mathematical theory card
 
 > 中文: **Algebra Is Born**
 
@@ -160,7 +156,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.123 · `high`
 
@@ -194,9 +190,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.123 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 6x^{2} + 13x -10 =
-$$
+```
 
 - **Source transcription:** `6x2+ 13x -10 =`
 - **Context:** 6x2+ 13x -10 = 0 has three roots: the real root 2 and
@@ -211,7 +209,7 @@ He called his techniques “specious logistics.” Dimensionality—in the form 
 
 ### T2. Theory statement · PDF p.122-124 · `high`
 
-In the light of his law of homogeneity, then, Viète could legitimately perform the operation (A cube ) + (B plane )(A side ) (or x 3 + bx in our notation), since the dimension of ( A cube) is three, as is that of the product of the two-dimensional coefficient ( B plane) and the one-dimensional variable ( A side), but he could not legally add the threedimensional variable ( A cube) to the two-dimensional product of the one-dimensional coefficient ( B length) and the one-dimensional variable ( A side) (or, again, x 3 + bx in our notation).
+In the light of his law of homogeneity, then, Viète could legitimately perform the operation (A cube) + (B plane)(A side) (or x 3 + bx in our notation), since the dimension of (A cube) is three, as is that of the product of the two-dimensional coefficient (B plane) and the one-dimensional variable (A side), but he could not legally add the threedimensional variable (A cube) to the two-dimensional product of the one-dimensional coefficient (B length) and the one-dimensional variable (A side) (or, again, x 3 + bx in our notation).
 
 ### T3. Theory statement · PDF p.122-124 · `high`
 

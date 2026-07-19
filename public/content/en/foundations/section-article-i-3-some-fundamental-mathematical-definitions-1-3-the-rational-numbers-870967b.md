@@ -114,7 +114,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Rational Numbers：complete mathematical theory card
+# The Rational Numbers: complete mathematical theory card
 
 > 中文: **The Rational Numbers**
 
@@ -135,7 +135,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 域
 - **Evidence:** PDF p.40-41; confidence `medium`
 
-This fact, together with some basic properties of the arithmetical operations, means that Q is a field .
+This fact, together with some basic properties of the arithmetical operations, means that Q is a field.
 
 
 ## Formulae and mathematical expressions

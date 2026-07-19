@@ -34,8 +34,7 @@ objects:
 - riskless profit
 - Black-Scholes
 - equation
-- dy-
-- namic replication
+- dynamic replication
 - payofffunction
 - market completeness
 - risk-neutral pricing
@@ -43,8 +42,7 @@ objects:
 - equivalent
 - risk neutral
 - only
-- vari-
-- ance gamma model
+- variance gamma model
 - barrier option
 key_ideas: []
 questions:
@@ -87,8 +85,7 @@ keywords:
 - riskless profit
 - Black-Scholes
 - equation
-- dy-
-- namic replication
+- dynamic replication
 - payofffunction
 - market completeness
 - risk-neutral pricing
@@ -96,8 +93,7 @@ keywords:
 - equivalent
 - risk neutral
 - only
-- vari-
-- ance gamma model
+- variance gamma model
 - barrier option
 - Asian option
 - vanilla option
@@ -108,12 +104,10 @@ keywords:
 - residual
 - Value-at-Risk
 - joint
-- capital asset pric-
-- ing model
+- capital asset pricing model
 - La Théorie de la Spéculation
 - Journal of Political Economy
-- Investigations on the Theory of the Brown-
-- ian Movement
+- Investigations on the Theory of the Brownian Movement
 - Journal of
 - Economic Theory
 - Stochastic Processes and Applications
@@ -380,7 +374,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Mathematics of Money：complete mathematical theory card
+# The Mathematics of Money: complete mathematical theory card
 
 > 中文: **货币与金融数学**
 
@@ -408,7 +402,7 @@ In this context, “making money” is defined to mean making more money than co
 - **Chinese term:** strike
 - **Evidence:** PDF p.933-939; confidence `high`
 
-The pre-agreed price is called the strike .
+The pre-agreed price is called the strike.
 
 ### D3. logarithm
 
@@ -422,14 +416,14 @@ It is natural to model them by means of a Brownian motion with an extra “drift
 - **Chinese term:** drift
 - **Evidence:** PDF p.933-939; confidence `high`
 
-(3) Notice that the expectation of log S is log S 0 + μt , so it changes at a rate μ , which is called the drift .
+(3) Notice that the expectation of log S is log S 0 + μt, so it changes at a rate μ, which is called the drift.
 
 ### D5. volatility
 
 - **Chinese term:** volatility
 - **Evidence:** PDF p.933-939; confidence `medium`
 
-The term σ is known as the volatility .
+The term σ is known as the volatility.
 
 ### D6. call option
 
@@ -443,14 +437,14 @@ This means that the expected behavior of the share’s future mean price does no
 - **Chinese term:** 更多
 - **Evidence:** PDF p.933-939; confidence `medium`
 
-This means that the value of an option behaves in a similar way to time-reversed heat: it diffuses and spreads out the farther back one gets from the option’s expiry and the more uncertainty there is about the value of the share at time T .
+This means that the value of an option behaves in a similar way to time-reversed heat: it diffuses and spreads out the farther back one gets from the option’s expiry and the more uncertainty there is about the value of the share at time T.
 
 ### D8. market completeness
 
 - **Chinese term:** market 完备性
 - **Evidence:** PDF p.933-939; confidence `high`
 
-The property that the payoffof any derivative can be replicated is called market completeness .
+The property that the payoffof any derivative can be replicated is called market completeness.
 
 ### D9. risk
 
@@ -464,14 +458,14 @@ After all, why buy shares if their mean return is no better than that of a bond 
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.933-939; confidence `medium`
 
-Two measures with the same sets of measure zero are said to be equivalent .
+Two measures with the same sets of measure zero are said to be equivalent.
 
 ### D11. Definition 11
 
 - **Chinese term:** Definition 11
 - **Evidence:** PDF p.933-939; confidence `medium`
 
-This means that we can change the term μ .
+This means that we can change the term μ.
 
 ### D12. drift
 
@@ -485,7 +479,7 @@ This means that we can change the term μ .
 - **Chinese term:** risk neutral
 - **Evidence:** PDF p.933-939; confidence `medium`
 
-(An investor who does not demand such compensation is said to be risk neutral .) However, now that we are measuring expectations differently, we have managed to build an equivalent model in which this is no longer the case.
+(An investor who does not demand such compensation is said to be risk neutral.) However, now that we are measuring expectations differently, we have managed to build an equivalent model in which this is no longer the case.
 
 ### D14. volatility
 
@@ -499,7 +493,7 @@ Such models are called stochastic volatility models.
 - **Chinese term:** ance gamma 模型
 - **Evidence:** PDF p.933-939; confidence `medium`
 
-An example of such a model is known as the variance gamma model .
+An example of such a model is known as the variance gamma model.
 
 ### D16. Definition 16
 
@@ -513,7 +507,7 @@ However, these tend to be the exception rather than the rule, and this means tha
 - **Chinese term:** vanilla option
 - **Evidence:** PDF p.933-939; confidence `medium`
 
-2.6 Vanilla versus Exotics Generally, a simple option to buy or sell an asset is known as a vanilla option , whereas a more complicated derivative is known as an exotic option .
+2.6 Vanilla versus Exotics Generally, a simple option to buy or sell an asset is known as a vanilla option, whereas a more complicated derivative is known as an exotic option.
 
 ### D18. vanilla option
 
@@ -527,14 +521,14 @@ This means that when one prices exotic options, one wishes not just to capture t
 - **Chinese term:** 局部 volatility 模型
 - **Evidence:** PDF p.933-939; confidence `medium`
 
-Such models are known as local volatility models or Dupire models .
+Such models are known as local volatility models or Dupire models.
 
 ### D20. diversifiable
 
 - **Chinese term:** diversifiable
 - **Evidence:** PDF p.933-939; confidence `high`
 
-(A risk that can be canceled out by other risks that have a tendency to move in the opposite direction is called diversifiable .) The control of risk becomes particularly important when dealing with portfolios of derivatives, which are often of zero value initially but which can very quickly change value.
+(A risk that can be canceled out by other risks that have a tendency to move in the opposite direction is called diversifiable.) The control of risk becomes particularly important when dealing with portfolios of derivatives, which are often of zero value initially but which can very quickly change value.
 
 ### D21. Value-at-Risk
 
@@ -553,13 +547,15 @@ The theory requires assumptions to be made about the joint distribution of share
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.933 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{, €} FX_{$ , ¥} FX_{¥ , €} .
-$$
+```
 
 - **Source transcription:** `,€ = FX$,¥FX¥,€.`
 - **Context:** simple relationship between the three foreign exchange (FX) rates: Of course, occasional anomalies and exceptions to this relationship can occur, but these will be spotted
@@ -568,7 +564,7 @@ $$
 ### F2. equation-or-identity · PDF p.934 · `high`
 
 $$
-(S, t, r, \sigma , T) = S\Phi (d_{1}) -Ke^{- r(T - t)} \Phi (d_{2}),
+(S, t, r, \sigma, T) = S\Phi (d_{1}) -Ke^{- r(T - t)} \Phi (d_{2}),
 $$
 
 - **Source transcription:** `(S, t, r, σ, T) = SΦ(d1) -Ke-r(T-t)Φ(d2),`
@@ -608,7 +604,7 @@ $$
 ### F6. mathematical-expression · PDF p.934 · `high`
 
 $$
--\infty , \Phi (x)
+-\infty, \Phi (x)
 $$
 
 - **Source transcription:** `-∞, Φ(x)`
@@ -617,9 +613,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.934 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \infty , \Phi (x)
-$$
+```
 
 - **Source transcription:** `∞, Φ(x)`
 - **Context:** to ∞, Φ(x) tends to 1, and as x tends to -∞, Φ(x) tends
@@ -627,9 +625,11 @@ $$
 
 ### F8. inequality · PDF p.934 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \infty if S_{T} > K
-$$
+```
 
 - **Source transcription:** `∞if ST > K`
 - **Context:** to 0. If we let t tend to T, we find that d1 and d2 tend tively rather than additively. (For example, we measure inflation in terms of percentage increases.) They also if ST < K. It follows that the price C(S, t) converges to
@@ -637,9 +637,11 @@ $$
 
 ### F9. inequality · PDF p.934 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (S_{T} /K) > 0) and to -\infty
-$$
+```
 
 - **Source transcription:** `(ST /K) > 0) and to -∞`
 - **Context:** to 0. If we let t tend to T, we find that d1 and d2 tend tively rather than additively. (For example, we measure inflation in terms of percentage increases.) They also if ST < K. It follows that the price C(S, t) converges to
@@ -757,12 +759,14 @@ $$
 
 ### F21. mathematical-expression · PDF p.935 · `high`
 
-$$
-, f(t_{1}, . . . , t_{n}).
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, f(t1, . . . , tn).`
-- **Context:** be expressed in terms of a payofffunction, f(t1, . . . , tn).
+```text
+, f(t_{1}, . . . , t_{n}).
+```
+
+- **Source transcription:** `, f(t1,..., tn).`
+- **Context:** be expressed in terms of a payofffunction, f(t1,..., tn).
 - **Transcription note:** clean mathematical typography
 
 ### F22. equation-or-identity · PDF p.935 · `high`
@@ -850,7 +854,7 @@ There are a number of interesting aspects to this result that go far beyond the 
 
 ### T11. Formula / identity · PDF p.933-939 · `medium`
 
-A second fact, which may seem rather paradoxical, is that μ , the drift, does not appear anywhere in the Black- Scholes formula.
+A second fact, which may seem rather paradoxical, is that μ, the drift, does not appear anywhere in the Black- Scholes formula.
 
 ### T12. Theory statement · PDF p.933-939 · `medium`
 
@@ -874,11 +878,11 @@ Not surprisingly, a theorem from pure mathematics, the Feynman- Kac theorem, joi
 
 ### T17. Theory statement · PDF p.933-939 · `high`
 
-The basis of this method is very simple: both intuitively and (via the law of large numbers) mathematically, an expectation is the long-run average of a series of independent samples of a random variable X .
+The basis of this method is very simple: both intuitively and (via the law of large numbers) mathematically, an expectation is the long-run average of a series of independent samples of a random variable X.
 
 ### T18. Theorem · PDF p.933-939 · `high`
 
-It follows from the central limit theorem [III.71 §5] that the error after N draws is approximately distributed as a normal distribution with variance equal to N - 1 / 2 times the variance of f (X) .
+It follows from the central limit theorem [III.71 §5] that the error after N draws is approximately distributed as a normal distribution with variance equal to N - 1 / 2 times the variance of f (X).
 
 ### T19. Corollary · PDF p.933-939 · `medium`
 
@@ -949,7 +953,7 @@ It therefore contradicts the principle of market efficiency, which says that all
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 935
-> ables, setting τ = T - t and X = log S , then the BS equation becomes the heat equation [I.3 §5.4] with an extra first-order term which can easily be removed. This
+> ables, setting τ = T - t and X = log S, then the BS equation becomes the heat equation [I.3 §5.4] with an extra first-order term which can easily be removed. This
 
 ### R2. Probability Spaces (III.71 §2)
 

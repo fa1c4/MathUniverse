@@ -18,8 +18,7 @@ summary_en: Within “Fixed Point Theorems,” this section develops application
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- contraction map-
-- ping theorem
+- contraction mapping theorem
 - completeness
 - Schauder fixed
 - point theorem
@@ -46,8 +45,7 @@ keywords:
 - V.11 §4
 - 不动点定理
 - Fixed Point Theorems
-- contraction map-
-- ping theorem
+- contraction mapping theorem
 - completeness
 - Schauder fixed
 - point theorem
@@ -181,7 +179,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Infinite-Dimensional Fixed Point Theorems and Applications to Analysis：complete mathematical theory card
+# Infinite-Dimensional Fixed Point Theorems and Applications to Analysis: complete mathematical theory card
 
 > 中文: **Infinite-Dimensional Fixed Point Theorems and Applications to Analysis**
 
@@ -201,7 +199,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.719 · `high`
 
@@ -216,11 +214,11 @@ $$
 ### F2. mathematical-expression · PDF p.719 · `high`
 
 $$
-(a_{1}, a_{2}, . . . )
+(a_{1}, a_{2},... )
 $$
 
-- **Source transcription:** `(a1, a2, . . . )`
-- **Context:** B be the set of all sequences (a1, a2, . . . ) such that
+- **Source transcription:** `(a1, a2,...)`
+- **Context:** B be the set of all sequences (a1, a2,...) such that
 - **Transcription note:** clean mathematical typography
 
 ### F3. inequality · PDF p.719 · `high`
@@ -246,38 +244,44 @@ $$
 ### F5. equation-or-identity · PDF p.719 · `high`
 
 $$
-a = (a_{1}, a_{2}, . . . )
+a = (a_{1}, a_{2},... )
 $$
 
-- **Source transcription:** `a = (a1, a2, . . . )`
-- **Context:** sequence a = (a1, a2, . . . ), we write ∥a∥for its norm
+- **Source transcription:** `a = (a1, a2,...)`
+- **Context:** sequence a = (a1, a2,...), we write ∥a∥for its norm
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.719 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{n}a_{n}|^{2})^{1 / 2}
-$$
+```
 
 - **Source transcription:** `n|an|2)1/2`
-- **Context:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2, . . . ), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
+- **Context:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2,...), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F7. mathematical-expression · PDF p.719 · `high`
 
-$$
-((1 -∥a∥^{2})^{1 / 2} , a_{1}, a_{2}, . . . ) f : (a^{1}, a^{2}, . . . ) \mapsto
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `((1 -∥a∥2)1/2, a1, a2, . . . ) f : (a1, a2, . . . ) ↦`
-- **Context:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2, . . . ), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
+```text
+((1 -∥a∥^{2})^{1 / 2} , a_{1}, a_{2}, . . . ) f : (a^{1}, a^{2}, . . . ) \mapsto
+```
+
+- **Source transcription:** `((1 -∥a∥2)1/2, a1, a2,...) f : (a1, a2,...) ↦`
+- **Context:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2,...), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
 - **Transcription note:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.719 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥f(a)∥=
-$$
+```
 
 - **Source transcription:** `∥f(a)∥=`
 - **Context:** continuous and that ∥f(a)∥= 1 for every a. There-
@@ -295,9 +299,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.719 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥a∥=
-$$
+```
 
 - **Source transcription:** `∥a∥=`
 - **Context:** fore, if a is a fixed point, we must have ∥a∥= 1, from
@@ -316,7 +322,7 @@ $$
 ### F12. inequality · PDF p.719 · `high`
 
 $$
-\rho < 1 such that d(f (x), f (y)) \le
+\rho < 1 \text{such that} d(f (x), f (y)) \le
 $$
 
 - **Source transcription:** `ρ < 1 such that d(f (x), f (y)) ⩽`
@@ -330,7 +336,7 @@ x, f(x), f(f(x)), f(f(f(x))),
 $$
 
 - **Source transcription:** `x, f(x), f(f(x)), f(f(f(x))),`
-- **Context:** ρd(x, y) for every x and y in X, then f must have a fixed point. To prove this, one picks any point x ∈X and so on. Denoting these by x0, x1, x2, . . . , one can prove quite easily that d(xn, xm) tends to 0 as m and
+- **Context:** ρd(x, y) for every x and y in X, then f must have a fixed point. To prove this, one picks any point x ∈X and so on. Denoting these by x0, x1, x2,..., one can prove quite easily that d(xn, xm) tends to 0 as m and
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F14. mathematical-expression · PDF p.719 · `high`
@@ -372,31 +378,31 @@ Theorems and Applications to Analysis What happens if we try to generalize the B
 
 ### T2. Theorem · PDF p.719 · `high`
 
-An easy result of this type is the contraction mapping theorem .
+An easy result of this type is the contraction mapping theorem.
 
 ### T3. Theory statement · PDF p.719 · `medium`
 
-This states that if X is a metric space [III.56] with a property known as completeness (which is briefly discussed in normed spaces and banach spaces [III.62]) and f is a map from X to X such that there exists a constant ρ < 1 such that d(f (x), f (y)) ⩽ ρd(x, y) for every x and y in X , then f must have a fixed point.
+This states that if X is a metric space [III.56] with a property known as completeness (which is briefly discussed in normed spaces and banach spaces [III.62]) and f is a map from X to X such that there exists a constant ρ < 1 such that d(f (x), f (y)) ⩽ ρd(x, y) for every x and y in X, then f must have a fixed point.
 
 ### T4. Theory statement · PDF p.719 · `medium`
 
-Denoting these by x 0 , x 1 , x 2 , . . . , one can prove quite easily that d(x n , x m ) tends to 0 as m and n both tend to infinity, and the completeness property then guarantees that the sequence (x n ) has a limit.
+Denoting these by x 0, x 1, x 2,..., one can prove quite easily that d(x n, x m) tends to 0 as m and n both tend to infinity, and the completeness property then guarantees that the sequence (x n) has a limit.
 
 ### T5. Theorem · PDF p.719 · `high`
 
-A more sophisticated example is the Schauder fixed point theorem , which states that if X is a Banach space, K is a compact [III.9] convex subset of X , and f is a continuous function from K to K , then f has a fixed point.
+A more sophisticated example is the Schauder fixed point theorem, which states that if X is a Banach space, K is a compact [III.9] convex subset of X, and f is a continuous function from K to K, then f has a fixed point.
 
 ### T6. Theorem · PDF p.719 · `high`
 
-Brouwer’s fixed point theorem gives a sequence (x n ) such that f n (x n ) = x n for each n .
+Brouwer’s fixed point theorem gives a sequence (x n) such that f n (x n) = x n for each n.
 
 ### T7. Theory statement · PDF p.719 · `medium`
 
-The compactness of K implies that the sequence (x n ) has a convergent subsequence: its limit can be shown to be a fixed point of f .
+The compactness of K implies that the sequence (x n) has a convergent subsequence: its limit can be shown to be a fixed point of f.
 
 ### T8. Theory statement · PDF p.719 · `medium`
 
-(It is possible to identify the operator L - 1 explicitly.) If we now let X be the Banach space of continuous functions defined on R that tend to 0 at ±∞ , with the uniform norm, then it can be shown that the right-hand side of this last equation defines a continuous function from X to a compact convex subset of X .
+(It is possible to identify the operator L - 1 explicitly.) If we now let X be the Banach space of continuous functions defined on R that tend to 0 at ±∞, with the uniform norm, then it can be shown that the right-hand side of this last equation defines a continuous function from X to a compact convex subset of X.
 
 ### T9. Theorem · PDF p.719 · `high`
 
@@ -419,7 +425,7 @@ Therefore, by the Schauder fixed point theorem, this highly nonlinear equation h
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 719
-> n | a n | 2 ⩽ 1. This is our closed ball; it is the unit ball of the hilbert space [III.37] ℓ 2 . Given an infinite sequence a = (a 1 , a 2 , . . . ) , we write ∥ a ∥ for its norm
+> n | a n | 2 ⩽ 1. This is our closed ball; it is the unit ball of the hilbert space [III.37] ℓ 2. Given an infinite sequence a = (a 1, a 2,...), we write ∥ a ∥ for its norm
 
 ### R2. Metric Spaces (III.56)
 
@@ -427,7 +433,7 @@ Therefore, by the Schauder fixed point theorem, this highly nonlinear equation h
 - **Graph node:** `concept-metric-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 719
-> ping theorem . This states that if X is a metric space [III.56] with a property known as completeness (which is briefly discussed in normed spaces and banach
+> ping theorem. This states that if X is a metric space [III.56] with a property known as completeness (which is briefly discussed in normed spaces and banach
 
 ### R3. Normed Spaces and Banach Spaces (III.62)
 
@@ -443,7 +449,7 @@ Therefore, by the Schauder fixed point theorem, this highly nonlinear equation h
 - **Graph node:** `concept-compactness`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 719
-> point theorem , which states that if X is a Banach space, K is a compact [III.9] convex subset of X , and f is a continuous function from K to K , then f has a fixed
+> point theorem, which states that if X is a Banach space, K is a compact [III.9] convex subset of X, and f is a continuous function from K to K, then f has a fixed
 
 
 ## Verification boundary

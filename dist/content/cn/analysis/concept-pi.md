@@ -223,12 +223,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If f : R → C is a periodic function with period 2 π , and for every integer n (positive or negative) we define its n th Fourier coefficient a n by the formula π f(x) e i nx d x, a n = 2 π - π then π ∞ ∑ | f(x) | 2 d x = | a n | 2 .
+> If f : R → C is a periodic function with period 2 π, and for every integer n (positive or negative) we define its n th Fourier coefficient a n by the formula π f(x) e i nx d x, a n = 2 π - π then π ∞ ∑ | f(x) | 2 d x = | a n | 2.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.284 · `high`
 
@@ -267,7 +267,7 @@ $$
 $$
 
 - **原始转写:** `9-· · ·`
-- **英文上下文:** . 4= ∞ √
+- **英文上下文:**. 4= ∞ √
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F5. equation-or-identity · PDF p.285 · `high`
@@ -292,9 +292,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.285 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|^{2}dx =
-$$
+```
 
 - **原始转写:** `|f(x)|2dx =`
 - **英文上下文:** ∞ \sum |an|2. 2π
@@ -317,7 +319,7 @@ $$
 $$
 
 - **原始转写:** `8k + 1-8k + 4`
-- **英文上下文:** \sum (vi) π = k=0 .
+- **英文上下文:** \sum (vi) π = k=0.
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.285 · `high`
@@ -337,7 +339,7 @@ k=0
 $$
 
 - **原始转写:** `k=0`
-- **英文上下文:** 16k 8k + 4 . 8k + 5-
+- **英文上下文:** 16k 8k + 4. 8k + 5-
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.285 · `high`
@@ -347,13 +349,13 @@ $$
 $$
 
 - **原始转写:** `8k + 5-8k + 6`
-- **英文上下文:** k=0 . The integrals on the right-hand sides of the second and third properties above are expressions for half
+- **英文上下文:** k=0. The integrals on the right-hand sides of the second and third properties above are expressions for half
 - **转写说明:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.285 · `high`
 
 $$
-)\pi _{2} and (2n + 1
+)\pi _{2} \text{and} (2n + 1
 $$
 
 - **原始转写:** `2)π and (2n + 1`
@@ -362,9 +364,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.285 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (2n -^{1}
-$$
+```
 
 - **原始转写:** `(2n -1`
 - **英文上下文:** n=-∞ If you now take as f the function that is 1 whenever x 2)π and (2n + 1 2)π for some integer
@@ -392,9 +396,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.285 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |a_{n}|^{2} =
-$$
+```
 
 - **原始转写:** `|an|2=`
 - **英文上下文:** and that |an|2= 0 whenever n is even and nonzero.
@@ -422,9 +428,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.285 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 +1
-$$
+```
 
 - **原始转写:** `= 1 +1`
 - **英文上下文:** that π2 32 + 1 52 + 1
@@ -453,10 +461,10 @@ $$
 ### F23. mathematical-expression · PDF p.285 · `high`
 
 $$
-7_{2} + \cdot \cdot \cdot .
+7_{2} + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `72 + · · · .`
+- **原始转写:** `72 + · · ·.`
 - **英文上下文:** 32 + 1 52 + 1 This closely resembles the identity we were trying to prove, which we can get by noticing that the right-hand
 - **转写说明:** clean mathematical typography
 
@@ -472,9 +480,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.285 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x, y) =
-$$
+```
 
 - **原始转写:** `f(x, y) =`
 - **英文上下文:** function f(x, y) = e-(x2+y2)/2is rotationally invariant,
@@ -527,7 +537,7 @@ $$
 $$
 
 - **原始转写:** `+ x5`
-- **英文上下文:** the power series x -x3 5!-· · · . Then π is the smallest positive number x such that
+- **英文上下文:** the power series x -x3 5!-· · ·. Then π is the smallest positive number x such that
 - **转写说明:** clean mathematical typography
 
 ### F31. definition · PDF p.285 · `high`
@@ -537,26 +547,26 @@ x -x^{3}
 $$
 
 - **原始转写:** `x -x3`
-- **英文上下文:** (i) Define a function sin x to be equal to the sum of the power series 3!+ x5 5!-· · · .
+- **英文上下文:** (i) Define a function sin x to be equal to the sum of the power series 3!+ x5 5!-· · ·.
 - **转写说明:** clean mathematical typography
 
 ### F32. mathematical-expression · PDF p.285 · `medium`
 
 $$
--\cdot \cdot \cdot .
+-\cdot \cdot \cdot.
 $$
 
-- **原始转写:** `-· · · .`
+- **原始转写:** `-· · ·.`
 - **英文上下文:** x -x3 3!+ x5 Then π is the smallest positive number x such that sin x = 0. (For more on sin x, see trigonometric
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F33. mathematical-expression · PDF p.285 · `high`
 
 $$
-1 -x^{2} .
+1 -x^{2}.
 $$
 
-- **原始转写:** `1 -x2 .`
+- **原始转写:** `1 -x2.`
 - **英文上下文:** √ (ii) π = -1 \int
 - **转写说明:** clean mathematical typography
 
@@ -583,7 +593,7 @@ $$
 
 **中文导读：** 这是“圆周率 π”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the following is a famous theorem of euler [VI.19]: ∞ ∑ 25 + · · · = π 2 4 + 1 9 + 1 16 + 1 n 2 = 1 + 1 6 . n = 1 What on earth, one might wonder, has π to do with adding up reciprocals of squares?
+> For example, the following is a famous theorem of euler [VI.19]: ∞ ∑ 25 + · · · = π 2 4 + 1 9 + 1 16 + 1 n 2 = 1 + 1 6. n = 1 What on earth, one might wonder, has π to do with adding up reciprocals of squares?
 
 ### T3. 理论陈述 · PDF p.284-286 · `medium`
 
@@ -601,19 +611,19 @@ $$
 
 **中文导读：** 这是“圆周率 π”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In this case, one can use a basic fact from fourier analysis [III.27], known as Plancherel’s identity , which states the following.
+> In this case, one can use a basic fact from fourier analysis [III.27], known as Plancherel’s identity, which states the following.
 
 ### T6. 公式性陈述 · PDF p.284-286 · `medium`
 
 **中文导读：** 这是“圆周率 π”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If f : R → C is a periodic function with period 2 π , and for every integer n (positive or negative) we define its n th Fourier coefficient a n by the formula π f(x) e i nx d x, a n = 2 π - π then π ∞ ∑ | f(x) | 2 d x = | a n | 2 .
+> If f : R → C is a periodic function with period 2 π, and for every integer n (positive or negative) we define its n th Fourier coefficient a n by the formula π f(x) e i nx d x, a n = 2 π - π then π ∞ ∑ | f(x) | 2 d x = | a n | 2.
 
 ### T7. 公式性陈述 · PDF p.284-286 · `medium`
 
 **中文导读：** 这是“圆周率 π”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This closely resembles the identity we were trying to prove, which we can get by noticing that the right-hand n 1 /n 2 - n 1 /( 2 n) 2 , which is three side is equal to n 1 /n 2 = π 2 / 6. n 1 /n 2 .
+> This closely resembles the identity we were trying to prove, which we can get by noticing that the right-hand n 1 /n 2 - n 1 /(2 n) 2, which is three side is equal to n 1 /n 2 = π 2 / 6. n 1 /n 2.
 
 ### T8. 公式性陈述 · PDF p.284-286 · `medium`
 
@@ -625,13 +635,13 @@ $$
 
 **中文导读：** 这是“圆周率 π”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another fundamental property of e - x 2 / 2 is that the function f(x, y) = e - (x 2 + y 2 )/ 2 is rotationally invariant , and rotations involve circles, which involve π .) The last formula above is a remarkable recent discovery of David Bailey, Peter Borwein, and Simon Plouffe.
+> Another fundamental property of e - x 2 / 2 is that the function f(x, y) = e - (x 2 + y 2)/ 2 is rotationally invariant, and rotations involve circles, which involve π.) The last formula above is a remarkable recent discovery of David Bailey, Peter Borwein, and Simon Plouffe.
 
 ### T10. 公式性陈述 · PDF p.284-286 · `medium`
 
 **中文导读：** 这是“圆周率 π”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (See mathematics: an experimental science [VIII.5 §7] for a further discussion of this formula.) A fact that seems paradoxical to many nonmathematicians is that a number as natural as π turns out to be irrational , and also transcendental [III.41].
+> (See mathematics: an experimental science [VIII.5 §7] for a further discussion of this formula.) A fact that seems paradoxical to many nonmathematicians is that a number as natural as π turns out to be irrational, and also transcendental [III.41].
 
 ### T11. 猜想 · PDF p.284-286 · `high`
 

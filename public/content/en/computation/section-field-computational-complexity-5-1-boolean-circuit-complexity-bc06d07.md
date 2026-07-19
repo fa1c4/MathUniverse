@@ -41,8 +41,7 @@ objects:
 - monotone
 - is
 - super-polynomial
-- mono-
-- tone circuit
+- monotone circuit
 - approximation method
 - depth
 - parallel time
@@ -94,8 +93,7 @@ keywords:
 - monotone
 - is
 - super-polynomial
-- mono-
-- tone circuit
+- monotone circuit
 - approximation method
 - depth
 - parallel time
@@ -107,18 +105,15 @@ keywords:
 - random restriction method
 - Formula Size
 - tree
-- mem-
-- ory
+- memory
 - communication complexity method
 - there is no natural proof that
 - pseudorandomness
 - monotone communication complexity
-- communi-
-- cation complexity
+- communication complexity
 - Why Is It so Difficult to Prove Lower Bounds?
 - general
-- nat-
-- ural proofs
+- natural proofs
 source_synopsis_en: ''
 outline: []
 parent: section-field-computational-complexity-5-lower-bounds-94141b4
@@ -248,7 +243,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Boolean Circuit Complexity：complete mathematical theory card
+# Boolean Circuit Complexity: complete mathematical theory card
 
 > 中文: **Boolean Circuit Complexity**
 
@@ -283,14 +278,14 @@ At an OR gate we have a similar rule: the value at v is 1 if and only if at leas
 - **Chinese term:** gate
 - **Evidence:** PDF p.607-612; confidence `medium`
 
-Finally, v is a NOT gate if it has exactly one predecessor u , and v takes the value 1 if and only if u takes the value 0.
+Finally, v is a NOT gate if it has exactly one predecessor u, and v takes the value 1 if and only if u takes the value 0.
 
 ### D4. complete basis
 
 - **Chinese term:** complete basis
 - **Evidence:** PDF p.607-612; confidence `medium`
 
-Thus, we say that AND, OR, and NOT gates, or more briefly “ ∧ ”, “ ∨ ”, and “ ¬ ”, form a complete basis .
+Thus, we say that AND, OR, and NOT gates, or more briefly “ ∧ ”, “ ∨ ”, and “ ¬ ”, form a complete basis.
 
 ### D5. every
 
@@ -304,7 +299,7 @@ It may be easy to show that every Boolean function f can be computed by means of
 - **Chinese term:** 与
 - **Evidence:** PDF p.607-612; confidence `medium`
 
-This can be coded as a function f from I to { 0 , 1 } , with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
+This can be coded as a function f from I to {0, 1}, with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
 
 ### D7. circuits
 
@@ -318,7 +313,7 @@ However, by no means all families of circuits are uniform.
 - **Chinese term:** nonuniform
 - **Evidence:** PDF p.607-612; confidence `medium`
 
-Such families are called nonuniform .
+Such families are called nonuniform.
 
 ### D9. NOT
 
@@ -332,7 +327,7 @@ We do not quite know that, but we do know that if it is false then “the polyno
 - **Chinese term:** 显式
 - **Evidence:** PDF p.607-612; confidence `medium`
 
-That is, we cannot prove such hardness for any explicit function f , where “explicit” means that we place some algorithmic restriction on f , such as belonging to NP or EXP .
+That is, we cannot prove such hardness for any explicit function f, where “explicit” means that we place some algorithmic restriction on f, such as belonging to NP or EXP.
 
 ### D11. clique
 
@@ -346,21 +341,21 @@ If G is a graph with n vertices, then a clique in G is defined to be a set of ve
 - **Chinese term:** monotone
 - **Evidence:** PDF p.607-612; confidence `medium`
 
-Boolean functions with this property are called monotone .
+Boolean functions with this property are called monotone.
 
 ### D13. tone circuit
 
 - **Chinese term:** tone circuit
 - **Evidence:** PDF p.607-612; confidence `high`
 
-A circuit that uses just “ ∧ ” and “ ∨ ” is called a monotone circuit .
+A circuit that uses just “ ∧ ” and “ ∨ ” is called a monotone circuit.
 
 ### D14. and
 
 - **Chinese term:** 与
 - **Evidence:** PDF p.607-612; confidence `medium`
 
-For example, let PAR (x) (for “parity”) equal 1 if and only if the binary string has an odd number of 1s, and let MAJ (x) (for “majority”) equal 1 if and only if there are more 1s than 0s in x .
+For example, let PAR (x) (for “parity”) equal 1 if and only if the binary string has an odd number of 1s, and let MAJ (x) (for “majority”) equal 1 if and only if there are more 1s than 0s in x.
 
 ### D15. NOT
 
@@ -381,20 +376,20 @@ The smallest number of bits needed (in the worst case) is called the monotone co
 - **Chinese term:** monotone 通信复杂性
 - **Evidence:** PDF p.607-612; confidence `medium`
 
-It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′ .
+It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.608 · `high`
 
 $$
-{0, 1}-string x = (x_{1}, . . . , x_{n})
+{0, 1}-string x = (x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `{0, 1}-string x = (x1, . . . , xn)`
+- **Source transcription:** `{0, 1}-string x = (x1,..., xn)`
 - **Context:** it a function f from In to Im as follows. Given a different from the time taken by the Turing machine. This provides us with a potential method of proving take the value xi. Then use the gates of the circuit to
 - **Transcription note:** clean mathematical typography
 
@@ -411,11 +406,11 @@ $$
 ### F3. equation-or-identity · PDF p.608 · `high`
 
 $$
-y_{1}, . . . , y_{m} , then f(x_{1}, . . . , x_{n}) = (y_{1}, . . . , y_{m} ).
+y_{1},..., y_{m}, \text{then} f(x_{1},..., x_{n}) = (y_{1},..., y_{m} ).
 $$
 
-- **Source transcription:** `y1, . . . , ym, then f(x1, . . . , xn) = (y1, . . . , ym).`
-- **Context:** find the values at the outputs v1, . . . , vm. If these are can prove that S(fn) grows very rapidly with n, then we have proved that the Turing complexity of f is very It is not hard to prove that any function from In to
+- **Source transcription:** `y1,..., ym, then f(x1,..., xn) = (y1,..., ym).`
+- **Context:** find the values at the outputs v1,..., vm. If these are can prove that S(fn) grows very rapidly with n, then we have proved that the Turing complexity of f is very It is not hard to prove that any function from In to
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.608 · `medium`
@@ -440,9 +435,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.608 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \to {_{n}0, 1}
-$$
+```
 
 - **Source transcription:** `n →{0, 1}`
 - **Context:** then we obtain a function fn : In →{0, 1}, and we can
@@ -471,11 +468,11 @@ $$
 ### F9. definition · PDF p.608 · `high`
 
 $$
-(f_{1}, f_{2}, . . . )
+(f_{1}, f_{2},... )
 $$
 
-- **Source transcription:** `(f1, f2, . . . )`
-- **Context:** (f1, f2, . . . ), let us define S(f) to be the function that
+- **Source transcription:** `(f1, f2,...)`
+- **Context:** (f1, f2,...), let us define S(f) to be the function that
 - **Transcription note:** clean mathematical typography
 
 ### F10. definition · PDF p.608 · `high`
@@ -485,7 +482,7 @@ n to S(f_{n}).
 $$
 
 - **Source transcription:** `n to S(fn).`
-- **Context:** (f1, f2, . . . ), let us define S(f) to be the function that is false then “the polynomial-time hierarchy collapses.” Roughly speaking, this means that a whole system of This is an important definition because of the fol-
+- **Context:** (f1, f2,...), let us define S(f) to be the function that is false then “the polynomial-time hierarchy collapses.” Roughly speaking, this means that a whole system of This is an important definition because of the fol-
 - **Transcription note:** clean mathematical typography
 
 ### F11. inequality · PDF p.609 · `high`
@@ -531,7 +528,7 @@ $$
 ### F15. mathematical-expression · PDF p.611 · `high`
 
 $$
-(\neg x_{1} ∧x_{2}) ∨(x_{1} ∧\neg x_{2}).
+(\neg x_{1} \land x_{2}) \lor (x_{1} \land \neg x_{2}).
 $$
 
 - **Source transcription:** `(¬x1 ∧x2) ∨(x1 ∧¬x2).`
@@ -541,21 +538,21 @@ $$
 ### F16. mathematical-expression · PDF p.611 · `high`
 
 $$
-(x_{1}, . . . , x_{2 n} )
+(x_{1},..., x_{2 n} )
 $$
 
-- **Source transcription:** `(x1, . . . , x2n)`
-- **Context:** is, by using the fact that PAR(x1, . . . , x2n) is equal to
+- **Source transcription:** `(x1,..., x2n)`
+- **Context:** is, by using the fact that PAR(x1,..., x2n) is equal to
 - **Transcription note:** clean mathematical typography
 
 ### F17. mathematical-expression · PDF p.611 · `high`
 
 $$
-(PAR(x_{1}, . . . , x_{n}), PAR(x_{n + 1} , . . . , x_{2 n} ))
+(PAR(x_{1},..., x_{n}), PAR(x_{n + 1},..., x_{2 n} ))
 $$
 
-- **Source transcription:** `(PAR(x1, . . . , xn), PAR(xn+1, . . . , x2n))`
-- **Context:** By recursively using the above formula for PAR, that is, by using the fact that PAR(x1, . . . , x2n) is equal to formula for the parity of n variables that has size n2. Given the fact that PAR has a simple circuit of linear
+- **Source transcription:** `(PAR(x1,..., xn), PAR(xn+1,..., x2n))`
+- **Context:** By recursively using the above formula for PAR, that is, by using the fact that PAR(x1,..., x2n) is equal to formula for the parity of n variables that has size n2. Given the fact that PAR has a simple circuit of linear
 - **Transcription note:** clean mathematical typography
 
 ### F18. mathematical-expression · PDF p.611 · `high`
@@ -580,9 +577,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.611 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b^{2} -4ac)/2a
-$$
+```
 
 - **Source transcription:** `b2-4ac)/2a`
 - **Context:** b2-4ac)/2a. This is an arithmetic formula. In
@@ -590,9 +589,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.611 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-b +
-$$
+```
 
 - **Source transcription:** `(-b +`
 - **Context:** √ b2-4ac)/2a. This is an arithmetic formula. In Boolean formulas the logical operations “¬”, “∧”, “∨” IV.
@@ -610,9 +611,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.612 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (y) =
-$$
+```
 
 - **Source transcription:** `f (y) =`
 - **Context:** f (x) = 0 and f (y) = 1. If f is not monotone, then one
@@ -620,9 +623,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.612 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) =
-$$
+```
 
 - **Source transcription:** `f (x) =`
 - **Context:** f (x) = 0 and f (y) = 1. If f is not monotone, then one
@@ -673,11 +678,11 @@ $$
 
 ### T1. Formula / identity · PDF p.607-612 · `medium`
 
-This can be coded as a function f from I to { 0 , 1 } , with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
+This can be coded as a function f from I to {0, 1}, with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
 
 ### T2. Theory statement · PDF p.607-612 · `medium`
 
-If f is a problem in NP , then this proves that P ≠ NP .
+If f is a problem in NP, then this proves that P ≠ NP.
 
 ### T3. Conjecture · PDF p.607-612 · `high`
 
@@ -693,7 +698,7 @@ But then, in 1985, a new technique called the approximation method was invented 
 
 ### T6. Conjecture · PDF p.607-612 · `high`
 
-CLIQUE is a well-known NP-complete problem, so the above theorem provides us with an explicit monotone function, conjectured not to be in P , that cannot be computed by small monotone circuits.
+CLIQUE is a well-known NP-complete problem, so the above theorem provides us with an explicit monotone function, conjectured not to be in P, that cannot be computed by small monotone circuits.
 
 ### T7. Formula / identity · PDF p.607-612 · `medium`
 
@@ -701,7 +706,7 @@ CLIQUE is a well-known NP-complete problem, so the above theorem provides us wit
 
 ### T8. Formula / identity · PDF p.607-612 · `medium`
 
-For example, given a quadratic polynomial at 2 + bt + c with b 2 > 4 ac , the larger of its two roots is represented in terms of its (input) coefficients a , b , and c by the formula √ b 2 - 4 ac)/ 2 a .
+For example, given a quadratic polynomial at 2 + bt + c with b 2 > 4 ac, the larger of its two roots is represented in terms of its (input) coefficients a, b, and c by the formula √ b 2 - 4 ac)/ 2 a.
 
 ### T9. Formula / identity · PDF p.607-612 · `medium`
 
@@ -709,15 +714,15 @@ This is an arithmetic formula.
 
 ### T10. Formula / identity · PDF p.607-612 · `medium`
 
-For example, if x = (x 1 , x 2 ) is a Boolean string of length 2, then PAR (x) is given by the formula ( ¬ x 1 ∧ x 2 ) ∨ (x 1 ∧¬ x 2 ) .
+For example, if x = (x 1, x 2) is a Boolean string of length 2, then PAR (x) is given by the formula (¬ x 1 ∧ x 2) ∨ (x 1 ∧¬ x 2).
 
 ### T11. Formula / identity · PDF p.607-612 · `medium`
 
-Any formula can be represented by a circuit, but this circuit has the additional property that its underlying DAG is a tree .
+Any formula can be represented by a circuit, but this circuit has the additional property that its underlying DAG is a tree.
 
 ### T12. Formula / identity · PDF p.607-612 · `medium`
 
-By recursively using the above formula for PAR , that is, by using the fact that PAR (x 1 , . . . , x 2 n ) is equal to PAR ( PAR (x 1 , . . . , x n ), PAR (x n + 1 , . . . , x 2 n )) , we obtain a formula for the parity of n variables that has size n 2 .
+By recursively using the above formula for PAR, that is, by using the fact that PAR (x 1,..., x 2 n) is equal to PAR (PAR (x 1,..., x n), PAR (x n + 1,..., x 2 n)), we obtain a formula for the parity of n variables that has size n 2.
 
 ### T13. Formula / identity · PDF p.607-612 · `medium`
 
@@ -725,7 +730,7 @@ Can we give super-polynomial lower bounds on formula size?
 
 ### T14. Formula / identity · PDF p.607-612 · `medium`
 
-It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′ .
+It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′.
 
 ### T15. Formula / identity · PDF p.607-612 · `medium`
 
@@ -799,7 +804,7 @@ One interpretation of this result is that it shows that general circuit lower bo
 - **Graph node:** `concept-fft`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 609
-> ber of steps is proportional to n 2 . This can be greatly improved (via fast fourier transforms [III.26]) to an algorithm that yields S ( MULT ) < n( log n) 2 . Since
+> ber of steps is proportional to n 2. This can be greatly improved (via fast fourier transforms [III.26]) to an algorithm that yields S (MULT) < n(log n) 2. Since
 
 ### R2. The Peano Axioms (III.67)
 

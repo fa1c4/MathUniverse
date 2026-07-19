@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - commutant
 - algebra
-- unitary rep-
-- resentation
+- unitary representation
 - von Neumann algebra
 key_ideas: []
 questions:
@@ -48,8 +47,7 @@ keywords:
 - Operator Algebras
 - commutant
 - algebra
-- unitary rep-
-- resentation
+- unitary representation
 - von Neumann algebra
 source_synopsis_en: ''
 outline: []
@@ -124,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Von Neumann Algebras：complete mathematical theory card
+# Von Neumann Algebras: complete mathematical theory card
 
 > 中文: **冯·诺伊曼代数**
 
@@ -144,7 +142,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.538 · `high`
 
@@ -168,9 +166,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.538 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T_{n}v \to
-$$
+```
 
 - **Source transcription:** `Tnv →`
 - **Context:** operators in a von Neumann algebra M, and if Tnv →

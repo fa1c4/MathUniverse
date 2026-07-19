@@ -173,7 +173,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (If it goes backwards n times, then we say that the degree is - n .) Another way to think of the degree is as the number of times a typical point in S 1 is passed by f(x) as x goes around the circle, where we count this as + 1 if it is passed in the counterclockwise direction and - 1 if it is passed in the clockwise direction.
+> (If it goes backwards n times, then we say that the degree is - n.) Another way to think of the degree is as the number of times a typical point in S 1 is passed by f(x) as x goes around the circle, where we count this as + 1 if it is passed in the counterclockwise direction and - 1 if it is passed in the clockwise direction.
 
 ### D2. degree
 
@@ -184,12 +184,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The degree of the resulting composite map will be twice the number of times that γ , and hence C , winds around 0, so half this number is defined to be the winding number of γ .
+> The degree of the resulting composite map will be twice the number of times that γ, and hence C, winds around 0, so half this number is defined to be the winding number of γ.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.433 · `medium`
 
@@ -214,7 +214,7 @@ $$
 ### F3. mathematical-expression · PDF p.434 · `high`
 
 $$
-CP^{2} (or CP^{n}).
+CP^{2} (\text{or} CP^{n}).
 $$
 
 - **原始转写:** `CP2(or CPn).`

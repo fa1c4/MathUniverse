@@ -147,7 +147,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Basic Definition：complete mathematical theory card
+# Basic Definition: complete mathematical theory card
 
 > 中文: **Basic Definition**
 
@@ -167,26 +167,26 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.186 · `high`
 
 $$
-x = (x^{1}, . . . , x^{m} )
+x = (x^{1},..., x^{m} )
 $$
 
-- **Source transcription:** `x = (x1, . . . , xm)`
-- **Context:** a way that any two systems x = (x1, . . . , xm) and
+- **Source transcription:** `x = (x1,..., xm)`
+- **Context:** a way that any two systems x = (x1,..., xm) and
 - **Transcription note:** clean mathematical typography
 
 ### F2. definition · PDF p.186 · `high`
 
 $$
-y = (y^{1}, . . . , y^{m} )
+y = (y^{1},..., y^{m} )
 $$
 
-- **Source transcription:** `y = (y1, . . . , ym)`
-- **Context:** y = (y1, . . . , ym) that are defined on overlapping sets
+- **Source transcription:** `y = (y1,..., ym)`
+- **Context:** y = (y1,..., ym) that are defined on overlapping sets
 - **Transcription note:** clean mathematical typography
 
 ### F3. inequality · PDF p.186 · `high`
@@ -202,18 +202,20 @@ $$
 ### F4. equation-or-identity · PDF p.186 · `high`
 
 $$
-z = (z^{1}, . . . , z^{n})
+z = (z^{1},..., z^{n})
 $$
 
-- **Source transcription:** `z = (z1, . . . , zn)`
-- **Context:** and for each local coordinate system z = (z1, . . . , zn)
+- **Source transcription:** `z = (z1,..., zn)`
+- **Context:** and for each local coordinate system z = (z1,..., zn)
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.186 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 /\partial z^{a b})
-$$
+```
 
 - **Source transcription:** `a/∂zb)`
 - **Context:** f =f˜ det(∂z˜a/∂zb). Note that if we replace all complex
@@ -250,7 +252,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 186
-> and for each local coordinate system z = (z 1 , . . . , z n ) one has a holomorphic function [I.3 §5.6] f(z) . It is vital that f should be nonvanishing : that is, it never
+> and for each local coordinate system z = (z 1,..., z n) one has a holomorphic function [I.3 §5.6] f(z). It is vital that f should be nonvanishing : that is, it never
 
 ### R2. Manifolds and Differential Geometry (I.3 §6.9)
 

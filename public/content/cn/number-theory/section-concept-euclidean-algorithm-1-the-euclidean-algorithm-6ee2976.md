@@ -145,12 +145,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The usual proof depends upon what is known as the Euclidean algorithm, which constructs the highest common factor ( h , say) of two numbers m and n .
+> The usual proof depends upon what is known as the Euclidean algorithm, which constructs the highest common factor (h, say) of two numbers m and n.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.214 · `high`
 
@@ -225,13 +225,13 @@ $$
 
 **中文导读：** 这是“The Euclidean Algorithm”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In doing so, it shows that h can be written in the form am + bn for some pair of integers a , b (not necessarily positive).
+> In doing so, it shows that h can be written in the form am + bn for some pair of integers a, b (not necessarily positive).
 
 ### T3. 理论陈述 · PDF p.214-215 · `medium`
 
 **中文导读：** 这是“The Euclidean Algorithm”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (6) The process guarantees that the last nonzero remainder, 5 in this case, is the highest common factor of m and n .
+> (6) The process guarantees that the last nonzero remainder, 5 in this case, is the highest common factor of m and n.
 
 ### T4. 理论陈述 · PDF p.214-215 · `medium`
 
@@ -255,7 +255,7 @@ $$
 
 **中文导读：** 这是“The Euclidean Algorithm”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since the previous line shows that 20 can be written as a combination of 70 and 25 we can write 5 in terms of 70 and 25: 5 = 25 - 20 = 25 - ( 70 - 2 × 25 ) = 3 × 25 - 70 .
+> Since the previous line shows that 20 can be written as a combination of 70 and 25 we can write 5 in terms of 70 and 25: 5 = 25 - 20 = 25 - (70 - 2 × 25) = 3 × 25 - 70.
 
 ### T8. 理论陈述 · PDF p.214-215 · `medium`
 

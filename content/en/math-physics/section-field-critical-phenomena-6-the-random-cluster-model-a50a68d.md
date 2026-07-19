@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Random-Cluster Model：complete mathematical theory card
+# The Random-Cluster Model: complete mathematical theory card
 
 > 中文: **The Random-Cluster Model**
 
@@ -131,7 +131,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.692; confidence `medium`
 
-A percolation configuration consists of a random subgraph of a given graph (usually a lattice as in the examples earlier), with edges included independently with probability p .
+A percolation configuration consists of a random subgraph of a given graph (usually a lattice as in the examples earlier), with edges included independently with probability p.
 
 ### D2. Definition 2
 
@@ -143,7 +143,7 @@ A configuration of the Ising model consists of an assignment of values ± 1 to s
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.692 · `high`
 
@@ -168,17 +168,17 @@ $$
 ### F3. equation-or-identity · PDF p.692 · `high`
 
 $$
-P(\sigma ) =Z1e^{- E(\sigma )/T} ,
+P(\sigma ) =Z1e^{- E(\sigma )/T},
 $$
 
-- **Source transcription:** `P(σ) =Z1e-E(σ)/T ,`
+- **Source transcription:** `P(σ) =Z1e-E(σ)/T,`
 - **Context:** to a Boltzmann factor, namely the random-cluster model. The latter provides a unified for the Ising and Potts models. where the partition function Z is once again there to
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.692 · `high`
 
 $$
-p_{S \subset G}^{| S |} (1 -p)^{| G \ S |} q^{n(S)} .
+p_{S \subset G}^{| S |} (1 -p)^{| G \ S |} q^{n(S)}.
 $$
 
 - **Source transcription:** `S⊂Gp|S|(1 -p)|G\S|qn(S).`
@@ -187,9 +187,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.692 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G, |S|
-$$
+```
 
 - **Source transcription:** `G, |S|`
 - **Context:** be obtained by deleting edges from G, |S| is the number
@@ -197,9 +199,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.692 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S, |G\S|
-$$
+```
 
 - **Source transcription:** `S, |G\S|`
 - **Context:** of edges in S, |G\S| is the number of edges deleted from
@@ -218,7 +222,7 @@ $$
 ### F8. equation-or-identity · PDF p.692 · `high`
 
 $$
-p = 1 -e^{- 1 /T} .
+p = 1 -e^{- 1 /T}.
 $$
 
 - **Source transcription:** `p = 1 -e-1/T.`
@@ -230,7 +234,7 @@ $$
 
 ### T1. Formula / identity · PDF p.692 · `medium`
 
-S ⊂ G In this formula, the sum is over all subgraphs S that can be obtained by deleting edges from G , | S | is the number of edges in S , | G \ S | is the number of edges deleted from G to obtain S , n(S) is the number of distinct connected clusters of S , and p is related to the temperature by p = 1 - e - 1 /T .
+S ⊂ G In this formula, the sum is over all subgraphs S that can be obtained by deleting edges from G, | S | is the number of edges in S, | G \ S | is the number of edges deleted from G to obtain S, n(S) is the number of distinct connected clusters of S, and p is related to the temperature by p = 1 - e - 1 /T.
 
 
 ## Mathematical concept inventory

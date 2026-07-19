@@ -194,7 +194,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Riemann Zeta Function：complete mathematical theory card
+# The Riemann Zeta Function: complete mathematical theory card
 
 > 中文: **黎曼 ζ 函数**
 
@@ -220,7 +220,7 @@ However, because the resulting function is holomorphic [I.3 §5.6], it is possib
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.306 · `high`
 
@@ -245,7 +245,7 @@ $$
 ### F3. equation-or-identity · PDF p.306 · `high`
 
 $$
-\zeta (s) = (1 -p^{- s} )^{- 1} .
+\zeta (s) = (1 -p^{- s} )^{- 1}.
 $$
 
 - **Source transcription:** `ζ(s) =(1 -p-s)-1.`
@@ -257,11 +257,11 @@ $$
 
 ### T1. Formula / identity · PDF p.306-307 · `medium`
 
-A first clue to why this function is related to the distribution of primes is Euler’s product formula : ( 1 - p - s ) - 1 . ζ(s) = p Here, the product on the right-hand side is over all primes.
+A first clue to why this function is related to the distribution of primes is Euler’s product formula : (1 - p - s) - 1. ζ(s) = p Here, the product on the right-hand side is over all primes.
 
 ### T2. Theorem · PDF p.306-307 · `high`
 
-The formula can be proved by writing ( 1 - p - s ) - 1 as 1 + p - s + p - 2 s +· · · , expanding out the product, and using the fundamental theorem of arithmetic [V.14].
+The formula can be proved by writing (1 - p - s) - 1 as 1 + p - s + p - 2 s +· · ·, expanding out the product, and using the fundamental theorem of arithmetic [V.14].
 
 
 ## Mathematical concept inventory

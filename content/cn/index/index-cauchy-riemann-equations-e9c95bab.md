@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.60 / book p.37
 
-> However, ∂u ∂v ∂uthe gradient of J suddenly changes at 0, so J is not = and = -∂v . ∂x ∂y ∂y ∂x differentiable there and one cannot say that J′(0) = These are the Cauchy-Riemann equations.
+> However, ∂u ∂v ∂uthe gradient of J suddenly changes at 0, so J is not = and = -∂v. ∂x ∂y ∂y ∂x differentiable there and one cannot say that J′(0) = These are the Cauchy-Riemann equations.
 
 ## 关联知识卡
 

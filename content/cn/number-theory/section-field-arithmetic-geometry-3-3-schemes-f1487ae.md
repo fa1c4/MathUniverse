@@ -164,7 +164,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Clearly we cannot mean by this the elements of the ring; for in the case R = Γ (X) , the elements of R are functions on X , not points on X .
+> Clearly we cannot mean by this the elements of the ring; for in the case R = Γ (X), the elements of R are functions on X, not points on X.
 
 ### D2. ated
 
@@ -175,7 +175,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics Spec R , and it is Spec R that we call the scheme associated with R .
+> Branches of Mathematics Spec R, and it is Spec R that we call the scheme associated with R.
 
 ### D3. prime
 
@@ -186,7 +186,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (More precisely, Spec R is defined to be a “locally ringed topological space” whose points are the prime ideals of R , but we will not need the full power of this definition for our discussion here.) We are now in a position to elucidate our claim, made in the first section, that a scheme incorporates into one package Diophantine problems over many different rings.
+> (More precisely, Spec R is defined to be a “locally ringed topological space” whose points are the prime ideals of R, but we will not need the full power of this definition for our discussion here.) We are now in a position to elucidate our claim, made in the first section, that a scheme incorporates into one package Diophantine problems over many different rings.
 
 ### D4. 在
 
@@ -235,7 +235,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.401 · `high`
 
@@ -269,9 +269,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.401 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x)^{2}+f(y)^{2}-1 =
-$$
+```
 
 - **原始转写:** `f(x)2+f(y)2-1 =`
 - **英文上下文:** in R, it must be the case that f(x)2+f(y)2-1 = 0 in Z.
@@ -309,9 +311,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.401 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** over S to x2+ y2= 1, and vice versa. In summary,
@@ -344,13 +348,13 @@ $$
 
 **中文导读：** 这是“概形”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> What is more, the same argument shows that, for any ring S , a homomorphism f : R → S yields a solution over S to x 2 + y 2 = 1, and vice versa.
+> What is more, the same argument shows that, for any ring S, a homomorphism f : R → S yields a solution over S to x 2 + y 2 = 1, and vice versa.
 
 ### T2. 公式性陈述 · PDF p.400-402 · `medium`
 
 **中文导读：** 这是“概形”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> At the point ( 0 ) , the evaluation homomorphism is the identity map Z → Z ; so the value of n at ( 0 ) is just n .
+> At the point (0), the evaluation homomorphism is the identity map Z → Z; so the value of n at (0) is just n.
 
 
 ## 数学概念清单

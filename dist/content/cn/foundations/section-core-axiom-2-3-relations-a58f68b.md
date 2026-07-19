@@ -193,7 +193,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> So there is no symbol for “less than”: instead, it is combined with the previous word “is” to make the phrase “is less than,” which is Figure 1 Similar shapes. denoted by the symbol “ < .” The grammatical rules for this symbol are once again simple.
+> So there is no symbol for “less than”: instead, it is combined with the previous word “is” to make the phrase “is less than,” which is Figure 1 Similar shapes. denoted by the symbol “ <.” The grammatical rules for this symbol are once again simple.
 
 ### D2. 关系
 
@@ -204,7 +204,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A mathematical “object” that behaves like this is called a relation , though it might be more accurate to call it a potential relationship.
+> A mathematical “object” that behaves like this is called a relation, though it might be more accurate to call it a potential relationship.
 
 ### D3. 关系
 
@@ -226,7 +226,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The answer is that they both take a set (in the first case the set of all geometrical shapes, and in the second the set of all whole numbers) and split it into parts, called equivalence classes , where each part consists of objects that one wishes to regard as essentially the same.
+> The answer is that they both take a set (in the first case the set of all geometrical shapes, and in the second the set of all whole numbers) and split it into parts, called equivalence classes, where each part consists of objects that one wishes to regard as essentially the same.
 
 ### D5. 关系
 
@@ -237,7 +237,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An alternative definition of what it means for a relation ∼ , defined on a set A , to be an equivalence relation is that it has the following three properties.
+> An alternative definition of what it means for a relation ∼, defined on a set A, to be an equivalence relation is that it has the following three properties.
 
 ### D6. reflexive
 
@@ -248,7 +248,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> First, it is reflexive , which means that x ∼ x for every x in A .
+> First, it is reflexive, which means that x ∼ x for every x in A.
 
 ### D7. symmetric
 
@@ -259,20 +259,22 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Second, it is symmetric , which means that if x and y are elements of A and x ∼ y , then it must also be the case that y ∼ x .
+> Second, it is symmetric, which means that if x and y are elements of A and x ∼ y, then it must also be the case that y ∼ x.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.35 · `low`
 
-$$
-{. . . , -16, -9, -2, 5, 12, 19, . . . }).
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `{. . . , -16, -9, -2, 5, 12, 19, . . . }).`
+```text
+{. . . , -16, -9, -2, 5, 12, 19, . . . }).
+```
+
+- **原始转写:** `{..., -16, -9, -2, 5, 12, 19,...}).`
 - **英文上下文:** that leave a given remainder when you divide by m (for example, if m = 7 then one of the equivalence classes An alternative definition of what it means for a relation ∼, defined on a set A, to be an equivalence relation
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 

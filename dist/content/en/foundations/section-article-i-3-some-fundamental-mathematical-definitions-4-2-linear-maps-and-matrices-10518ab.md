@@ -18,8 +18,7 @@ summary_en: Within “Some Fundamental Mathematical Definitions,” this section
   Theory and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- lin-
-- ear maps
+- linear maps
 - matrix
 - relative to
 - all
@@ -50,8 +49,7 @@ keywords:
 - I.3 §4.2
 - 若干基础数学定义
 - Some Fundamental Mathematical Definitions
-- lin-
-- ear maps
+- linear maps
 - matrix
 - relative to
 - all
@@ -202,7 +200,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Linear Maps and Matrices：complete mathematical theory card
+# Linear Maps and Matrices: complete mathematical theory card
 
 > 中文: **Linear Maps and Matrices**
 
@@ -223,40 +221,40 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** ear 映射
 - **Evidence:** PDF p.51-53; confidence `medium`
 
-For this reason they are called linear maps , as was mentioned in the previous subsection.
+For this reason they are called linear maps, as was mentioned in the previous subsection.
 
 ### D2. matrix
 
 - **Chinese term:** 矩阵
 - **Evidence:** PDF p.51-53; confidence `high`
 
-Some Fundamental Mathematical Definitions These numbers can be written in an array, as follows: ⎞ ⎛ a 11 a 12 a 1 n · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ a 21 a 22 a 2 n · · · . ... ... ... ... a m 2 a mn a m 1 · · · An array like this is called a matrix .
+Some Fundamental Mathematical Definitions These numbers can be written in an array, as follows: ⎞ ⎛ a 11 a 12 a 1 n · · · ⎟⎟⎟⎟⎟⎠ ⎜⎜⎜⎜⎜⎝ a 21 a 22 a 2 n · · ·............. a m 2 a mn a m 1 · · · An array like this is called a matrix.
 
 ### D3. product
 
 - **Chinese term:** product
 - **Evidence:** PDF p.51-53; confidence `high`
 
-This matrix P is called the product of A and B and is written AB .
+This matrix P is called the product of A and B and is written AB.
 
 ### D4. all
 
 - **Chinese term:** 所有
 - **Evidence:** PDF p.51-53; confidence `high`
 
-If V is n dimensional and the scalars come from the field F , then this group is called GL n ( F ) .
+If V is n dimensional and the scalars come from the field F, then this group is called GL n (F).
 
 ### D5. Definition 5
 
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.51-53; confidence `medium`
 
-At the bottom we have real numbers, denoted by x and y .
+At the bottom we have real numbers, denoted by x and y.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.51 · `high`
 
@@ -305,7 +303,7 @@ f : V \to W
 $$
 
 - **Source transcription:** `f : V →W`
-- **Context:** W has a basis w1, . . . , wm, and that f : V →W is the lin-
+- **Context:** W has a basis w1,..., wm, and that f : V →W is the lin-
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.51 · `high`
@@ -320,22 +318,24 @@ $$
 
 ### F7. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{n}f(v_{n}) a_{1}f(v_{1})+\cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `anf(vn) a1f(v1)+· · ·+`
-- **Context:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1, . . . , wm:
+- **Context:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1,..., wm:
 - **Transcription note:** expression appears truncated
 
 ### F8. mathematical-expression · PDF p.51 · `high`
 
 $$
-f(v_{1}), . . . , f(v_{n})
+f(v_{1}),..., f(v_{n})
 $$
 
-- **Source transcription:** `f(v1), . . . , f(vn)`
-- **Context:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1, . . . , wm:
+- **Source transcription:** `f(v1),..., f(vn)`
+- **Context:** ear map we would like to specify. Since every vector in V can be written in the form a1v1+· · ·+anvn and since have specified f completely. But each vector f (vj) is a linear combination of the basis vectors w1,..., wm:
 - **Transcription note:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.51 · `high`
@@ -351,11 +351,11 @@ $$
 ### F10. equation-or-identity · PDF p.51 · `high`
 
 $$
-f(v_{j}) = a_{1 j} w_{1} + \cdot \cdot \cdot + a_{mj} w_{m} .
+f(v_{j}) = a_{1 j} w_{1} + \cdot \cdot \cdot + a_{mj} w_{m}.
 $$
 
 - **Source transcription:** `f(vj) = a1jw1 + · · · + amjwm.`
-- **Context:** a linear combination of the basis vectors w1, . . . , wm: that is, it can be written in the form Thus, to specify an individual f(vj) needs m numbers, the scalars a1j, . . . , amj. Since there are n different vec-
+- **Context:** a linear combination of the basis vectors w1,..., wm: that is, it can be written in the form Thus, to specify an individual f(vj) needs m numbers, the scalars a1j,..., amj. Since there are n different vec-
 - **Transcription note:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.52 · `medium`
@@ -365,7 +365,7 @@ $$
 $$
 
 - **Source transcription:** `· · ·· · ·`
-- **Context:** a12 a1n representation theory [IV.9 §§5,6]). .
+- **Context:** a12 a1n representation theory [IV.9 §§5,6])..
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F12. definition · PDF p.52 · `medium`
@@ -385,7 +385,7 @@ h(x) = f(x) + g(x)
 $$
 
 - **Source transcription:** `h(x) = f(x) + g(x)`
-- **Context:** are functions, then their sum is the function h defined the linear map from U to W obtained by doing first g, then f . If the matrices of f and g, relative to certain number then af is the function k defined by the for-
+- **Context:** are functions, then their sum is the function h defined the linear map from U to W obtained by doing first g, then f. If the matrices of f and g, relative to certain number then af is the function k defined by the for-
 - **Transcription note:** clean mathematical typography
 
 ### F14. equation-or-identity · PDF p.52 · `high`
@@ -400,9 +400,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.52 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 3x +
-$$
+```
 
 - **Source transcription:** `x2+ 3x +`
 - **Context:** the polynomial x2+ 3x + 2 as a linear combination of
@@ -421,7 +423,7 @@ $$
 ### F17. mathematical-expression · PDF p.52 · `high`
 
 $$
-af^{′} + bg^{′}
+af^{\\text{prime}} + bg^{\\text{prime}}
 $$
 
 - **Source transcription:** `af′+ bg′`
@@ -431,7 +433,7 @@ $$
 ### F18. mathematical-expression · PDF p.52 · `high`
 
 $$
-(af + bg)^{′}
+(af + bg)^{\\text{prime}}
 $$
 
 - **Source transcription:** `(af + bg)′`
@@ -445,14 +447,16 @@ $$
 $$
 
 - **Source transcription:** `(af + bg) = a Df + b Dg.`
-- **Context:** write Df for the derivative of f: then we are saying that of linear combinations of the basis vectors w1, . . . , wm of W. A second example uses integration. Let V be another
+- **Context:** write Df for the derivative of f: then we are saying that of linear combinations of the basis vectors w1,..., wm of W. A second example uses integration. Let V be another
 - **Transcription note:** clean mathematical typography
 
 ### F20. matrix · PDF p.52 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{i 1} b_{1 j} +
-$$
+```
 
 - **Source transcription:** `ai1b1j +`
 - **Context:** row i and column j of the matrix P of fg is ai1b1j +
@@ -474,7 +478,7 @@ $$
 (Tf )(x) = u(x, y)f (y) dy.
 $$
 
-- **Source transcription:** `(Tf )(x) =u(x, y)f (y) dy.`
+- **Source transcription:** `(Tf)(x) =u(x, y)f (y) dy.`
 - **Context:** “general” and “linear”; some of the most important and kernels (which should not be confused with kernels of
 - **Transcription note:** clean mathematical typography
 
@@ -490,9 +494,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.52 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 fg(v) =
-$$
+```
 
 - **Source transcription:** `fg(v) =`
 - **Context:** exists a linear map g : V →V such that fg(v) =
@@ -533,11 +539,11 @@ $$
 
 ### T1. Formula / identity · PDF p.51-53 · `medium`
 
-These can be made into vector spaces in a simple way: if f and g are functions, then their sum is the function h defined by the formula h(x) = f(x) + g(x) , and if a is a real number then af is the function k defined by the formula k(x) = af (x) .
+These can be made into vector spaces in a simple way: if f and g are functions, then their sum is the function h defined by the formula h(x) = f(x) + g(x), and if a is a real number then af is the function k defined by the formula k(x) = af (x).
 
 ### T2. Formula / identity · PDF p.51-53 · `medium`
 
-(The functions involved have to have certain properties for the definition to work, but let us ignore the technicalities.) Then we can define a linear map T on the space V by the formula (Tf )(x) = u(x, y)f (y) d y.
+(The functions involved have to have certain properties for the definition to work, but let us ignore the technicalities.) Then we can define a linear map T on the space V by the formula (Tf)(x) = u(x, y)f (y) d y.
 
 
 ## Mathematical concept inventory

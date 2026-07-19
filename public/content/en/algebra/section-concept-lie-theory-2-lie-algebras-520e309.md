@@ -139,7 +139,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Lie Algebras：complete mathematical theory card
+# Lie Algebras: complete mathematical theory card
 
 > 中文: **Lie Algebras**
 
@@ -160,7 +160,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Lie bracket
 - **Evidence:** PDF p.254-255; confidence `high`
 
-This quantity [X, Y] is called the Lie bracket of X and Y .
+This quantity [X, Y] is called the Lie bracket of X and Y.
 
 ### D2. Lie bracket
 
@@ -172,7 +172,7 @@ Mathematical Concepts where the missing terms consist of a moderately complicate
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.254 · `high`
 
@@ -277,7 +277,7 @@ $$
 ### F11. definition · PDF p.254 · `high`
 
 $$
-I + ϵ^{2}[X, Y], where [X, Y] = XY -YX
+I + ϵ^{2}[X, Y], \text{where} [X, Y] = XY -YX
 $$
 
 - **Source transcription:** `I + ϵ2[X, Y], where [X, Y] = XY -YX`
@@ -317,18 +317,20 @@ $$
 ### F15. mathematical-expression · PDF p.255 · `medium`
 
 $$
-[\cdot , \cdot ]
+[\cdot, \cdot ]
 $$
 
-- **Source transcription:** `[· , ·]`
-- **Context:** erates the bracket operation [· , ·] on its Lie algebra
+- **Source transcription:** `[·, ·]`
+- **Context:** erates the bracket operation [·, ·] on its Lie algebra
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F16. mathematical-expression · PDF p.255 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\theta +2\pi )).
-$$
+```
 
 - **Source transcription:** `(θ+2π)).`
 - **Context:** sentation is not unique, since exp(iθ) = exp(i(θ+2π)).
@@ -341,7 +343,7 @@ I +1
 $$
 
 - **Source transcription:** `I +1`
-- **Context:** be described by the familiar formula n nX .
+- **Context:** be described by the familiar formula n nX.
 - **Transcription note:** clean mathematical typography
 
 ### F18. limit · PDF p.255 · `high`
@@ -351,7 +353,7 @@ $$
 $$
 
 - **Source transcription:** `(X) = limn→∞`
-- **Context:** nX . For more abstract Lie groups, the exponential is best described in the language of ordinary differential equa-
+- **Context:** nX. For more abstract Lie groups, the exponential is best described in the language of ordinary differential equa-
 - **Transcription note:** clean mathematical typography
 
 ### F19. equation-or-identity · PDF p.255 · `high`
@@ -376,21 +378,25 @@ $$
 
 ### F21. equation-or-identity · PDF p.255 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (X) \exp(Y) = \exp(X + Y +^{1}
-$$
+```
 
 - **Source transcription:** `(X) exp(Y) = exp(X + Y +1`
-- **Context:** the correct identity is the Baker-Campbell-Hausdorff formula 2[X, Y] + · · · ), 1. Indeed, Lie groups and Lie algebras are an excellent tool for
+- **Context:** the correct identity is the Baker-Campbell-Hausdorff formula 2[X, Y] + · · ·), 1. Indeed, Lie groups and Lie algebras are an excellent tool for
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F22. mathematical-expression · PDF p.255 · `low`
 
-$$
-[X, Y]_{2} + \cdot \cdot \cdot ),
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `2[X, Y] + · · · ),`
+```text
+[X, Y]_{2} + \cdot \cdot \cdot ),
+```
+
+- **Source transcription:** `2[X, Y] + · · ·),`
 - **Context:** formula exp(X) exp(Y) = exp(X + Y +1 1. Indeed, Lie groups and Lie algebras are an excellent tool for describing the algebraic aspects of ordinary and partial differential
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -403,11 +409,11 @@ The Lie algebra uses the tangent space to the Lie group at the identity element,
 
 ### T2. Formula / identity · PDF p.254-255 · `medium`
 
-In general, two matrices A and B do not commute (that is, AB does not have to equal BA ), but the situation becomes simpler if one looks at matrices that are very close to the identity matrix I .
+In general, two matrices A and B do not commute (that is, AB does not have to equal BA), but the situation becomes simpler if one looks at matrices that are very close to the identity matrix I.
 
 ### T3. Formula / identity · PDF p.254-255 · `medium`
 
-One can view the Lie algebra as describing all possible instantaneous directions and speeds within the group G , and a more precise definition is the collection of all derivatives R ′ 0 of smooth curves ϵ ↦ R ϵ in G that pass through the identity element R 0 .
+One can view the Lie algebra as describing all possible instantaneous directions and speeds within the group G, and a more precise definition is the collection of all derivatives R ′ 0 of smooth curves ϵ ↦ R ϵ in G that pass through the identity element R 0.
 
 ### T4. Formula / identity · PDF p.254-255 · `medium`
 
@@ -415,11 +421,11 @@ For instance, let A and B be two elements of the Lie group G that are very close
 
 ### T5. Theory statement · PDF p.254-255 · `medium`
 
-A little matrix algebra shows that the commutator ABA - 1 B - 1 of A and B , which is the element of G that measures the extent to which A and B fail to commute, can be approximated by I + ϵ 2 [X, Y] , where [X, Y] = XY - YX .
+A little matrix algebra shows that the commutator ABA - 1 B - 1 of A and B, which is the element of G that measures the extent to which A and B fail to commute, can be approximated by I + ϵ 2 [X, Y], where [X, Y] = XY - YX.
 
 ### T6. Formula / identity · PDF p.254-255 · `medium`
 
-The Lie bracket obeys a number of nice identities, such as the antisymmetric identity [X, Y] = - [Y, X] and the Jacobi identity [[X, Y], Z] + [[Y, Z], X] + [[Z, X], Y] = 0 .
+The Lie bracket obeys a number of nice identities, such as the antisymmetric identity [X, Y] = - [Y, X] and the Jacobi identity [[X, Y], Z] + [[Y, Z], X] + [[Z, X], Y] = 0.
 
 ### T7. Theory statement · PDF p.254-255 · `high`
 
@@ -427,11 +433,11 @@ Notice that the Lie bracket does not satisfy the associative law (unless it is t
 
 ### T8. Formula / identity · PDF p.254-255 · `medium`
 
-In the case of linear Lie groups, the exponential can be described by the familiar formula n I + 1 n X . exp (X) = lim n →∞ For more abstract Lie groups, the exponential is best described in the language of ordinary differential equations, 1 using a suitable generalization of the identity d d t e tX = X e tX from single-variable calculus.
+In the case of linear Lie groups, the exponential can be described by the familiar formula n I + 1 n X. exp (X) = lim n →∞ For more abstract Lie groups, the exponential is best described in the language of ordinary differential equations, 1 using a suitable generalization of the identity d d t e tX = X e tX from single-variable calculus.
 
 ### T9. Formula / identity · PDF p.254-255 · `medium`
 
-However, owing to the noncommutativity of the Lie group, it is not quite true that exp (X + Y) equals exp (X) exp (Y) ; instead, the correct identity is the Baker-Campbell-Hausdorff formula exp (X) exp (Y) = exp (X + Y + 1 2 [X, Y] + · · · ), 1.
+However, owing to the noncommutativity of the Lie group, it is not quite true that exp (X + Y) equals exp (X) exp (Y); instead, the correct identity is the Baker-Campbell-Hausdorff formula exp (X) exp (Y) = exp (X + Y + 1 2 [X, Y] + · · ·), 1.
 
 
 ## Mathematical concept inventory

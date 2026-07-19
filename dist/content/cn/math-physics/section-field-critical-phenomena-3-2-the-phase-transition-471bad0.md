@@ -151,7 +151,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (If the vertices are represented by points and the edges by lines, then a path is a way of getting from x to y by traveling along the lines.) If x and y are joined by a path, then they are said to be connected .
+> (If the vertices are represented by points and the edges by lines, then a path is a way of getting from x to y by traveling along the lines.) If x and y are joined by a path, then they are said to be connected.
 
 ### D2. connected
 
@@ -162,7 +162,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics from 1, the value it takes when no edges are present and every cluster consists of a single vertex, to n , when there is just one connected cluster consisting of all the vertices.
+> Branches of Mathematics from 1, the value it takes when no edges are present and every cluster consists of a single vertex, to n, when there is just one connected cluster consisting of all the vertices.
 
 ### D3. neighbors
 
@@ -173,7 +173,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means the number of neighbors of x , that is, other vertices that are directly linked to x by a single edge.
+> This means the number of neighbors of x, that is, other vertices that are directly linked to x by a single edge.
 
 ### D4. subcritical 相
 
@@ -184,12 +184,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The small clusters present for p < p c correspond to what is called a subcritical phase , whereas in the so-called supercritical phase , where p > p c , there is a “giant cluster” whose size is of the same order of magnitude as the entire graph (see figure 4).
+> The small clusters present for p < p c correspond to what is called a subcritical phase, whereas in the so-called supercritical phase, where p > p c, there is a “giant cluster” whose size is of the same order of magnitude as the entire graph (see figure 4).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.683 · `medium`
 
@@ -223,9 +223,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.683 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1/(n-1)
-$$
+```
 
 - **原始转写:** `= 1/(n-1)`
 - **英文上下文:** suggests that pc = 1/(n-1) will be a critical value, with
@@ -244,7 +246,7 @@ $$
 ### F6. equation-or-identity · PDF p.683 · `high`
 
 $$
--1 and +1, then \varepsilon = p(n -1) -1. Since p(n -1)
+-1 \text{and} +1, \text{then} \varepsilon = p(n -1) -1. \text{since} p(n -1)
 $$
 
 - **原始转写:** `-1 and +1, then ε = p(n -1) -1. Since p(n -1)`
@@ -343,9 +345,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.684 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , P_{k}(p)
-$$
+```
 
 - **原始转写:** `, Pk(p)`
 - **英文上下文:** ever, at the critical point p = pc, Pk(p) decays like
@@ -353,9 +357,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.684 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = (1/n)
-$$
+```
 
 - **原始转写:** `= (1/n)`
 - **英文上下文:** has a sharp threshold, at pconn = (1/n) log n, in the
@@ -374,7 +380,7 @@ $$
 
 **中文导读：** 这是“The Phase Transition”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> When ε = 0 and n is large, the formula will tell us, for any a < b , the approximate probability that N lies between an 2 / 3 and bn 2 / 3 .
+> When ε = 0 and n is large, the formula will tell us, for any a < b, the approximate probability that N lies between an 2 / 3 and bn 2 / 3.
 
 
 ## 数学概念清单

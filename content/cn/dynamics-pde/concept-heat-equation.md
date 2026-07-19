@@ -389,7 +389,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The first methods of this type are called energy identities .
+> The first methods of this type are called energy identities.
 
 ### D2. conservation
 
@@ -400,7 +400,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The simplest two identities of this type are the conservation of total heat of an insulated body, d u(t, x ) d x = 0 , d t Ω and the energy identity, t |∇ u(s, x ) | 2 d x d s u 2 (t, x ) d x + 2 Ω Ω u 2 ( 0 , x ) d x. = Ω The second identity already captures a fundamental smoothing property of the heat equation: since all three integrands are nonnegative and the first and third integrals are finite, the average of the mean-square gradient of u is finite, even if the initial mean-square gradient is infinite, and it even decreases to zero with t .
+> The simplest two identities of this type are the conservation of total heat of an insulated body, d u(t, x) d x = 0, d t Ω and the energy identity, t |∇ u(s, x) | 2 d x d s u 2 (t, x) d x + 2 Ω Ω u 2 (0, x) d x. = Ω The second identity already captures a fundamental smoothing property of the heat equation: since all three integrands are nonnegative and the first and third integrals are finite, the average of the mean-square gradient of u is finite, even if the initial mean-square gradient is infinite, and it even decreases to zero with t.
 
 ### D3. morphogenesis
 
@@ -416,7 +416,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.239 · `medium`
 
@@ -450,9 +450,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.239 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = (x, y, z):
-$$
+```
 
 - **原始转写:** `x = (x, y, z):`
 - **英文上下文:** Ω is governed by the following classical heat equation, where u(t, x) is the temperature at time t at the point ∂ ∂t u(t, x) -Δu(t, x) = 0.
@@ -540,9 +542,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.240 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{0}(x, y, z) =
-$$
+```
 
 - **原始转写:** `u0(x, y, z) =`
 - **英文上下文:** \sum methods that apply to general classes of solutions Ckml sin(πkx) while also being sufficiently robust to be useful in the
@@ -580,9 +584,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.240 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(t, x, y, z) =
-$$
+```
 
 - **原始转写:** `u(t, x, y, z) =`
 - **英文上下文:** heat equation by a certain quantity, which may depend e-π2(k2+m2+l2)tCkml sin(πkx) on the given solution, and integrates by parts. The simk,m,l=0
@@ -621,7 +627,7 @@ $$
 ### F21. probability · PDF p.240 · `high`
 
 $$
-u^{\ast}(x) = C_{000} .
+u^{\ast}(x) = C_{000}.
 $$
 
 - **原始转写:** `u∗(x) = C000.`
@@ -671,7 +677,7 @@ $$
 ### F26. inequality · PDF p.240 · `high`
 
 $$
-u(t,_{x \in \Omega , 0 \le t \le T} x)
+u(t,_{x \in \Omega, 0 \le t \le T} x)
 $$
 
 - **原始转写:** `x∈Ω, 0⩽t⩽Tu(t, x)`
@@ -691,18 +697,20 @@ $$
 ### F28. inequality · PDF p.240 · `high`
 
 $$
-u(0, x),_{x \in \partial \Omega , 0 \le t \le T} u(t, x)
+u(0, x),_{x \in \partial \Omega, 0 \le t \le T} u(t, x)
 $$
 
 - **原始转写:** `u(0, x),x∈∂Ω, 0⩽t⩽Tu(t, x)`
-- **英文上下文:** ⩽max max ,
+- **英文上下文:** ⩽max max,
 - **转写说明:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.240 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(t) =
-$$
+```
 
 - **原始转写:** `u(t) =`
 - **英文上下文:** The solution u(t) is given by the formula u(t) =
@@ -780,9 +788,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.241 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial t u -
-$$
+```
 
 - **原始转写:** `∂t u -`
 - **英文上下文:** ∂ aij(x) ∂ u = 0,
@@ -790,9 +800,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.241 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 0,
-$$
+```
 
 - **原始转写:** `= 0,`
 - **英文上下文:** ∂t u - u ∂xi ∂xj
@@ -871,7 +883,7 @@ $$
 ### F46. mathematical-expression · PDF p.241 · `high`
 
 $$
-(4\pi t)^{n/ 2} e^{-| x - y | 2 / 4 t} .
+(4\pi t)^{n/ 2} e^{-| x - y | 2 / 4 t}.
 $$
 
 - **原始转写:** `(4πt)n/2 e-|x-y|2/4t.`
@@ -880,9 +892,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.241 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p(t, x, y) =
-$$
+```
 
 - **原始转写:** `p(t, x, y) =`
 - **英文上下文:** called the heat kernel: (4πt)n/2 e-|x-y|2/4t. One of its many uses is that it allows one to construct solutions of the heat equation in the whole of space
@@ -915,17 +929,19 @@ g^{ij} (x) g(x) \partial
 $$
 
 - **原始转写:** `gij(x) g(x) ∂`
-- **英文上下文:** \sum ∂ \int .
+- **英文上下文:** \sum ∂ \int.
 - **转写说明:** clean mathematical typography
 
 ### F51. equation-or-identity · PDF p.241 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Delta _{M} =
-$$
+```
 
 - **原始转写:** `ΔM =`
-- **英文上下文:** \int . ∂xi ∂xj
+- **英文上下文:** \int. ∂xi ∂xj
 - **转写说明:** expression appears truncated
 
 ### F52. mathematical-expression · PDF p.241 · `high`
@@ -945,7 +961,7 @@ $$
 $$
 
 - **原始转写:** `∂xi`
-- **英文上下文:** . ΔM = ∂xj det g(x)
+- **英文上下文:**. ΔM = ∂xj det g(x)
 - **转写说明:** clean mathematical typography
 
 ### F54. inequality · PDF p.241 · `high`
@@ -970,19 +986,23 @@ $$
 
 ### F56. mathematical-expression · PDF p.241 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )]_{t}
-$$
+```
 
 - **原始转写:** `t)]`
-- **英文上下文:** 2Bx u(t, x) = E[u0( computed with the help of expectation value E is precisely the solution of the heat equation in Rnwith initial
+- **英文上下文:** 2Bx u(t, x) = E[u0(computed with the help of expectation value E is precisely the solution of the heat equation in Rnwith initial
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F57. equation-or-identity · PDF p.241 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(t, x) = E[u_{0}(
-$$
+```
 
 - **原始转写:** `u(t, x) = E[u0(`
 - **英文上下文:** √ 2Bx t)] computed with the help of expectation value E is pre-
@@ -1025,7 +1045,7 @@ u(t, x) = E
 $$
 
 - **原始转写:** `u(t, x) = E`
-- **英文上下文:** t) , - which connects Brownian motion with solutions of the
+- **英文上下文:** t), - which connects Brownian motion with solutions of the
 - **转写说明:** clean mathematical typography
 
 ### F62. mathematical-expression · PDF p.241 · `high`
@@ -1035,7 +1055,7 @@ V(_{s} ) ds u_{0}(_{t} )
 $$
 
 - **原始转写:** `V(s) dsu0(t)`
-- **英文上下文:** 2Bx exp , u(t, x) = E
+- **英文上下文:** 2Bx exp, u(t, x) = E
 - **转写说明:** clean mathematical typography
 
 ### F63. equation-or-identity · PDF p.241 · `high`
@@ -1070,9 +1090,11 @@ $$
 
 ### F66. equation-or-identity · PDF p.242 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{- t\lambda i} \operatorname{tr} e^{- t \Delta M} =
-$$
+```
 
 - **原始转写:** `-tλi= tr e-tΔM=`
 - **英文上下文:** ∞ \sum p(t, x, x) dx, M
@@ -1091,7 +1113,7 @@ $$
 ### F68. mathematical-expression · PDF p.242 · `high`
 
 $$
-\Phi (+\infty , \cdot )
+\Phi (+\infty, \cdot )
 $$
 
 - **原始转写:** `Φ(+∞, ·)`
@@ -1120,9 +1142,11 @@ $$
 
 ### F71. equation-or-identity · PDF p.242 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial u/\partial t -\Delta _{M} u = 0 with u(0, x) = u_{0}(x)
-$$
+```
 
 - **原始转写:** `∂u/∂t -ΔMu = 0 with u(0, x) = u0(x)`
 - **英文上下文:** where p(t, x, y) is such that any solution of the heat ble for the crucial monotonicity properties of the harmonic map heat flow, which come to light through the given by the expression
@@ -1191,10 +1215,10 @@ $$
 ### F78. equation-or-identity · PDF p.242 · `high`
 
 $$
-v = (v_{1}, . . . , v_{n}) and w = (w_{1}, . . . , w_{n})
+v = (v_{1},..., v_{n}) \text{and} w = (w_{1},..., w_{n})
 $$
 
-- **原始转写:** `v = (v1, . . . , vn) and w = (w1, . . . , wn)`
+- **原始转写:** `v = (v1,..., vn) and w = (w1,..., wn)`
 - **英文上下文:** space of all real sequences of length n, as follows. If in the context of planar domains, is captured by Marc Kac’s well-known question, “Can one hear the shape of sequences, then their scalar product, denoted ⟨v, w⟩,
 - **转写说明:** clean mathematical typography
 
@@ -1230,9 +1254,11 @@ $$
 
 ### F82. equation-or-identity · PDF p.242 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{- t\lambda i}(4\pi t)_{n/ 2} (Vol(M) + O(t))
-$$
+```
 
 - **原始转写:** `-tλi=(4πt)n/2 (Vol(M) + O(t))`
 - **英文上下文:** \sum the scalar product of (3, 2, -1) and (1, 4, 4) is 3 × 1 + 2 × 4 + (-1) × 4 = 7.) i=0
@@ -1240,9 +1266,11 @@ $$
 
 ### F83. equation-or-identity · PDF p.242 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2 \times 4 + (-1) \times 4 = 7.)
-$$
+```
 
 - **原始转写:** `2 × 4 + (-1) × 4 = 7.)`
 - **英文上下文:** e-tλi= (4πt)n/2 (Vol(M) + O(t)) i=0 ∞
@@ -1255,7 +1283,7 @@ $$
 
 **中文导读：** 这是“热方程”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Its influence has subsequently been felt in many corners of mathematics: it provides explanations for such disparate phenomena as the formation of ice (the Stefan problem ), the theory of incompressible viscous fluids (the navierstokes equation [III.23]), geometric flows (e.g., curve shortening, and the harmonic-map heat flow problem), brownian motion [IV.24], liquid filtration in porous media (the Hele-Shaw problem ), index theorems (e.g., the Gauss-Bonnet-Chern formula ), the price of stock options (the black-scholes formula [VII.9 §2]), and the topology of three-dimensional manifolds ( the poincaré conjecture [V.25]).
+> Its influence has subsequently been felt in many corners of mathematics: it provides explanations for such disparate phenomena as the formation of ice (the Stefan problem), the theory of incompressible viscous fluids (the navierstokes equation [III.23]), geometric flows (e.g., curve shortening, and the harmonic-map heat flow problem), brownian motion [IV.24], liquid filtration in porous media (the Hele-Shaw problem), index theorems (e.g., the Gauss-Bonnet-Chern formula), the price of stock options (the black-scholes formula [VII.9 §2]), and the topology of three-dimensional manifolds (the poincaré conjecture [V.25]).
 
 ### T2. 理论陈述 · PDF p.239-242 · `medium`
 
@@ -1267,7 +1295,7 @@ $$
 
 **中文导读：** 这是“热方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The solution u(t) is given by the formula u(t) = e - tH u 0 , where e - tH is the heat semigroup generated by H , which also takes the more explicit form ∞ ∑ e - λ n t C n ψ n ( x ). u(t, x ) = n = 0 Here the coefficients C n are the Fourier coefficients of u 0 relative to H : that is, they are the coefficients that ∞ arise when we write u 0 as a sum n = 0 C n ψ n .
+> The solution u(t) is given by the formula u(t) = e - tH u 0, where e - tH is the heat semigroup generated by H, which also takes the more explicit form ∞ ∑ e - λ n t C n ψ n (x). u(t, x) = n = 0 Here the coefficients C n are the Fourier coefficients of u 0 relative to H : that is, they are the coefficients that ∞ arise when we write u 0 as a sum n = 0 C n ψ n.
 
 ### T4. 定理 · PDF p.239-242 · `high`
 
@@ -1285,19 +1313,19 @@ $$
 
 **中文导读：** 这是“热方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The simplest two identities of this type are the conservation of total heat of an insulated body, d u(t, x ) d x = 0 , d t Ω and the energy identity, t |∇ u(s, x ) | 2 d x d s u 2 (t, x ) d x + 2 Ω Ω u 2 ( 0 , x ) d x. = Ω The second identity already captures a fundamental smoothing property of the heat equation: since all three integrands are nonnegative and the first and third integrals are finite, the average of the mean-square gradient of u is finite, even if the initial mean-square gradient is infinite, and it even decreases to zero with t .
+> The simplest two identities of this type are the conservation of total heat of an insulated body, d u(t, x) d x = 0, d t Ω and the energy identity, t |∇ u(s, x) | 2 d x d s u 2 (t, x) d x + 2 Ω Ω u 2 (0, x) d x. = Ω The second identity already captures a fundamental smoothing property of the heat equation: since all three integrands are nonnegative and the first and third integrals are finite, the average of the mean-square gradient of u is finite, even if the initial mean-square gradient is infinite, and it even decreases to zero with t.
 
 ### T7. 理论陈述 · PDF p.239-242 · `medium`
 
 **中文导读：** 这是“热方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The second fundamental principle of the heat equation is the global maximum principle x ∈ Ω, 0 ⩽ t ⩽ T u(t, x ) max ⩽ max u( 0 , x ), x ∈ ∂Ω, 0 ⩽ t ⩽ T u(t, x ) max , which tells us the familiar fact that the hottest spot in the body, over all time, is either on its boundary or in the initial distribution.
+> The second fundamental principle of the heat equation is the global maximum principle x ∈ Ω, 0 ⩽ t ⩽ T u(t, x) max ⩽ max u(0, x), x ∈ ∂Ω, 0 ⩽ t ⩽ T u(t, x) max, which tells us the familiar fact that the hottest spot in the body, over all time, is either on its boundary or in the initial distribution.
 
 ### T8. 公式性陈述 · PDF p.239-242 · `medium`
 
 **中文导读：** 这是“热方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This form of the Harnack inequality features a very important object in the study of the heat equation, called the heat kernel : ( 4 πt) n/ 2 e -| x - y | 2 / 4 t . p(t, x , y ) = One of its many uses is that it allows one to construct solutions of the heat equation in the whole of space (that is, in R n ) from initial data u 0 , by the formula u(t, x ) = R n p(t, x , y )u 0 ( y ) d y .
+> This form of the Harnack inequality features a very important object in the study of the heat equation, called the heat kernel : (4 πt) n/ 2 e -| x - y | 2 / 4 t. p(t, x, y) = One of its many uses is that it allows one to construct solutions of the heat equation in the whole of space (that is, in R n) from initial data u 0, by the formula u(t, x) = R n p(t, x, y)u 0 (y) d y.
 
 ### T9. 理论陈述 · PDF p.239-242 · `medium`
 
@@ -1309,13 +1337,13 @@ $$
 
 **中文导读：** 这是“热方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Among the most profitable applications of this relationship is the Feynman-Kac formula t √ √ 2 B x exp V( s ) d s u 0 ( u(t, x ) = E - which connects Brownian motion with solutions of the heat equation ∂ ∂t u(t, x ) - Δ u(t, x ) + V( x )u(t, x ) = 0 with initial data u 0 ( x ) .
+> Among the most profitable applications of this relationship is the Feynman-Kac formula t √ √ 2 B x exp V(s) d s u 0 (u(t, x) = E - which connects Brownian motion with solutions of the heat equation ∂ ∂t u(t, x) - Δ u(t, x) + V(x)u(t, x) = 0 with initial data u 0 (x).
 
 ### T11. 理论陈述 · PDF p.239-242 · `medium`
 
 **中文导读：** 这是“热方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Under the assumption that the sectional curvature of N is nonpositive, it can be shown that the harmonic map heat flow is regular and converges, as t →+∞ , to a harmonic map between M and N , which is a critical III.37.
+> Under the assumption that the sectional curvature of N is nonpositive, it can be shown that the harmonic map heat flow is regular and converges, as t →+∞, to a harmonic map between M and N, which is a critical III.37.
 
 ### T12. 理论陈述 · PDF p.239-242 · `medium`
 
@@ -1333,19 +1361,19 @@ $$
 
 **中文导读：** 这是“热方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The former aspect, in the context of planar domains, is captured by Marc Kac’s well-known question, “Can one hear the shape of a drum?” For manifolds it begins with the Weyl formula ∞ ∑ e - tλ i = ( 4 πt) n/ 2 ( Vol (M) + O(t)) i = 0 as t tends to 0.
+> The former aspect, in the context of planar domains, is captured by Marc Kac’s well-known question, “Can one hear the shape of a drum?” For manifolds it begins with the Weyl formula ∞ ∑ e - tλ i = (4 πt) n/ 2 (Vol (M) + O(t)) i = 0 as t tends to 0.
 
 ### T15. 公式性陈述 · PDF p.239-242 · `medium`
 
 **中文导读：** 这是“热方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The left-hand side of the identity is the trace of the heat kernel of Δ M .
+> The left-hand side of the identity is the trace of the heat kernel of Δ M.
 
 ### T16. 公式性陈述 · PDF p.239-242 · `medium`
 
 **中文导读：** 这是“热方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> M The right-hand side of the Weyl identity reflects the short-term asymptotics of the heat kernel p(t, x, y) .
+> M The right-hand side of the Weyl identity reflects the short-term asymptotics of the heat kernel p(t, x, y).
 
 ### T17. 定理 · PDF p.239-242 · `medium`
 
@@ -1363,7 +1391,7 @@ $$
 
 **中文导读：** 这是“热方程”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A proof of a general atiyah-singer index theorem [V.2] involves heat flows associated with an operator given by the square of a Dirac operator .
+> A proof of a general atiyah-singer index theorem [V.2] involves heat flows associated with an operator given by the square of a Dirac operator.
 
 
 ## 数学概念清单

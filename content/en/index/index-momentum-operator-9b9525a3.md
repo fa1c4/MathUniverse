@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.309 / book p.286
 
-> Similarly, while ψ does 1 not have a specific momentum p(t), it does have an (Physically, the quantity |p|2/2m = 2m|v|2 represents average momentum ⟨p(t)⟩, defined askinetic energy, while V(q) represents potential energy.) The system then evolves according to Hamilton’s equa- ⟨p(t)⟩= ⟨Pψ(t), ψ(t)⟩= ℏ q))ψ(t, q) dq, i Rn(∇qψ(t,tions of motion: where the momentum operator P is defined by Planck’s ∂H q′(t) = , p′(t) = -∂H , (1) law ∂p ∂q ℏ Pψ(t, q) = ∇qψ(t, q). where we keep in mind that p and q are vectors, so that…
+> Similarly, while ψ does 1 not have a specific momentum p(t), it does have an (Physically, the quantity |p|2/2m = 2m|v|2 represents average momentum ⟨p(t)⟩, defined askinetic energy, while V(q) represents potential energy.) The system then evolves according to Hamilton’s equa- ⟨p(t)⟩= ⟨Pψ(t), ψ(t)⟩= ℏ q))ψ(t, q) dq, i Rn(∇qψ(t,tions of motion: where the momentum operator P is defined by Planck’s ∂H q′(t) =, p′(t) = -∂H, (1) law ∂p ∂q ℏ Pψ(t, q) = ∇qψ(t, q). where we keep in mind that p and q are vectors, so that…
 
 ## Linked knowledge cards
 

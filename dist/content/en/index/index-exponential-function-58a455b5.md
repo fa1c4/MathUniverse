@@ -96,7 +96,7 @@ relations:
 
 ### PDF p.216 / book p.193
 
-> For denominator q; specifically, it is always true that example, the exponential function [III.25] has the x -p ⩽1 .
+> For denominator q; specifically, it is always true that example, the exponential function [III.25] has the x -p ⩽1.
 
 ## Linked knowledge cards
 

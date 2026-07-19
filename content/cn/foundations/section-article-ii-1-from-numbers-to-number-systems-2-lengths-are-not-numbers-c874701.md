@@ -154,7 +154,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> From the beginning, “irrational” ( alogos in Greek) could mean both “without a ratio” and “unreasonable.” Inevitably, this austere theoretical system was somewhat disconnected from the everyday needs of people who needed to measure things such as lengths and angles.
+> From the beginning, “irrational” (alogos in Greek) could mean both “without a ratio” and “unreasonable.” Inevitably, this austere theoretical system was somewhat disconnected from the everyday needs of people who needed to measure things such as lengths and angles.
 
 
 ## 完整公式与数学表达式

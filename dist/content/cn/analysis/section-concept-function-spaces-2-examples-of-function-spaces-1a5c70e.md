@@ -212,7 +212,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Function Spaces C 0 [ - 1 , 1 ] 2.1 This space consists of all continuous functions [I.3 §5.2] from [ - 1 , 1 ] to R , and is sometimes denoted C[ - 1 , 1 ] .
+> Function Spaces C 0 [- 1, 1] 2.1 This space consists of all continuous functions [I.3 §5.2] from [- 1, 1] to R, and is sometimes denoted C[- 1, 1].
 
 ### D2. supremum norm
 
@@ -223,7 +223,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Formally, it is defined to be sup {| f(x) | : x ∈ [ - 1 , 1 ] } , but for continuous functions on [ - 1 , 1 ] the two definitions are equivalent.) The supremum norm is the norm associated with uniform convergence: a sequence f 1 , f 2 , . . . converges uniformly to f if and only if ∥ f n - f ∥ ∞ tends to 0 as n tends to ∞ .
+> (Formally, it is defined to be sup {| f(x) | : x ∈ [- 1, 1]}, but for continuous functions on [- 1, 1] the two definitions are equivalent.) The supremum norm is the norm associated with uniform convergence: a sequence f 1, f 2,... converges uniformly to f if and only if ∥ f n - f ∥ ∞ tends to 0 as n tends to ∞.
 
 ### D3. norm
 
@@ -234,7 +234,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Instead, the right norm here is the C 1 - norm ∥ f ∥ C 1 [ - 1 , 1 ] , which is defined to be ∥ f ∥ ∞ + ∥ f ′ ∥ ∞ .
+> Instead, the right norm here is the C 1 - norm ∥ f ∥ C 1 [- 1, 1], which is defined to be ∥ f ∥ ∞ + ∥ f ′ ∥ ∞.
 
 ### D4. Definition 4
 
@@ -267,12 +267,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The space L ∞ [ - 1 , 1 ] consists of those measurable functions f for which ∥ f ∥ ∞ is finite.
+> The space L ∞ [- 1, 1] consists of those measurable functions f for which ∥ f ∥ ∞ is finite.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.233 · `medium`
 
@@ -306,9 +306,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.234 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|
-$$
+```
 
 - **原始转写:** `|f(x)|`
 - **英文上下文:** of x for which |f(x)| is very large, then ∥f∥∞is very
@@ -346,9 +348,11 @@ $$
 
 ### F8. definition · PDF p.234 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le p < \infty
-$$
+```
 
 - **原始转写:** `⩽p < ∞`
 - **英文上下文:** This is defined for 1 ⩽p < ∞and for any measurable f.
@@ -447,7 +451,7 @@ $$
 ### F18. definition · PDF p.234 · `high`
 
 $$
-∥f∥_{C 1 [ - 1 , 1 ]}
+∥f∥_{C 1 [ - 1, 1 ]}
 $$
 
 - **原始转写:** `∥f∥C1[-1,1]`
@@ -457,7 +461,7 @@ $$
 ### F19. definition · PDF p.234 · `high`
 
 $$
-∥f ∥_{\infty} + ∥f^{′}∥_{\infty} .
+∥f ∥_{\infty} + ∥f^{\\text{prime}}∥_{\infty}.
 $$
 
 - **原始转写:** `∥f ∥∞+ ∥f′∥∞.`
@@ -467,7 +471,7 @@ $$
 ### F20. inequality · PDF p.234 · `high`
 
 $$
-∥f∥_{W k,p [ - 1 , 1 ]} , deﬁned for 1 \le p \le \infty and k \ge
+∥f∥_{W k,p [ - 1, 1 ]}, defined \text{for} 1 \le p \le \infty \text{and} k \ge
 $$
 
 - **原始转写:** `∥f∥W k,p[-1,1], defined for 1 ⩽p ⩽∞and k ⩾`
@@ -476,12 +480,14 @@ $$
 
 ### F21. equation-or-identity · PDF p.234 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥f∥_{W k,p [ - 1 , 1 ]} =
-$$
+```
 
 - **原始转写:** `∥f∥W k,p[-1,1] =`
-- **英文上下文:** djf . dxj p
+- **英文上下文:** djf. dxj p
 - **转写说明:** expression appears truncated
 
 ### F22. equation-or-identity · PDF p.234 · `high`
@@ -517,7 +523,7 @@ $$
 ### F25. mathematical-expression · PDF p.234 · `high`
 
 $$
-C^{0 ,\alpha} [-1, 1]
+C^{0,\alpha} [-1, 1]
 $$
 
 - **原始转写:** `C0,α[-1, 1]`
@@ -526,9 +532,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.234 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = |x|
-$$
+```
 
 - **原始转写:** `f(x) = |x|`
 - **英文上下文:** the function f(x) = |x| is not differentiable at zero,
@@ -537,7 +545,7 @@ $$
 ### F27. mathematical-expression · PDF p.234 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **原始转写:** `f′(x)`
@@ -557,7 +565,7 @@ $$
 ### F29. mathematical-expression · PDF p.234 · `high`
 
 $$
-f^{′}(0)
+f^{\\text{prime}}(0)
 $$
 
 - **原始转写:** `f′(0)`
@@ -567,7 +575,7 @@ $$
 ### F30. mathematical-expression · PDF p.234 · `high`
 
 $$
-W^{1 , \infty} [-1, 1]
+W^{1, \infty} [-1, 1]
 $$
 
 - **原始转写:** `W1,∞[-1, 1]`

@@ -236,18 +236,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These numbers n are called Carmichael numbers , and unfortunately (from the point of view of testing primality) there are infinitely many of them, a result due to Alford, Granville, and me.
+> These numbers n are called Carmichael numbers, and unfortunately (from the point of view of testing primality) there are infinitely many of them, a result due to Alford, Granville, and me.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.373 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^{n} \equiv a (
-$$
+```
 
 - **原始转写:** `an≡a (`
 - **英文上下文:** an≡a (mod n). If computing a large factorial modulo
@@ -266,7 +268,7 @@ $$
 ### F3. mathematical-expression · PDF p.373 · `high`
 
 $$
-(_{1}mod 91)
+(_{1}\operatorname{mod} 91)
 $$
 
 - **原始转写:** `1(mod 91)`
@@ -285,9 +287,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.373 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 720,
-$$
+```
 
 - **原始转写:** `= 720,`
 - **英文上下文:** of Wilson might just fit the bill. Note that 6! = 720,
@@ -305,9 +309,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.373 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \equiv -1 (
-$$
+```
 
 - **原始转写:** `≡-1 (`
 - **英文上下文:** 268! ≡-1 (mod 269), as we have already seen that
@@ -356,7 +362,7 @@ $$
 ### F12. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{2 i t} \equiv -1 (mod n)
+a^{2 i t} \equiv -1 (\operatorname{mod} n)
 $$
 
 - **原始转写:** `a2it≡-1 (mod n)`
@@ -366,7 +372,7 @@ $$
 ### F13. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{t} \equiv 1 (mod n)
+a^{t} \equiv 1 (\operatorname{mod} n)
 $$
 
 - **原始转写:** `at≡1 (mod n)`
@@ -385,19 +391,23 @@ $$
 
 ### F15. equation-or-identity · PDF p.374 · `low`
 
-$$
-i = 0, 1, . . . , s -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `i = 0, 1, . . . , s -`
-- **英文上下文:** for some i = 0, 1, . . . , s -1. Call this the strong Fer-
+```text
+i = 0, 1, . . . , s -
+```
+
+- **原始转写:** `i = 0, 1,..., s -`
+- **英文上下文:** for some i = 0, 1,..., s -1. Call this the strong Fer-
 - **转写说明:** expression appears truncated
 
 ### F16. inequality · PDF p.374 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a with 1 \le a \le n -1.
-$$
+```
 
 - **原始转写:** `a with 1 ⩽a ⩽n -1.`
 - **英文上下文:** if one were to choose randomly among all pairs a, n for which an≡a (mod n), with a < n and n bounded If you want only to be able to distinguish between by a large number x, almost certainly (as x grows) you
@@ -415,9 +425,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.374 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} \equiv 1 (
-$$
+```
 
 - **原始转写:** `x2≡1 (`
 - **英文上下文:** tions to the congruence x2≡1 (mod n), namely ±1.
@@ -425,9 +437,11 @@ $$
 
 ### F19. inequality · PDF p.374 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le a \le n-
-$$
+```
 
 - **原始转写:** `⩽a ⩽n-`
 - **英文上下文:** we pick some number a with 1 ⩽a ⩽n-1 and discover
@@ -436,7 +450,7 @@ $$
 ### F20. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{n - 1} \equiv 1 (mod n)
+a^{n - 1} \equiv 1 (\operatorname{mod} n)
 $$
 
 - **原始转写:** `an-1≡1 (mod n)`
@@ -455,9 +469,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.374 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} = a^{n - 1} \equiv 1 (
-$$
+```
 
 - **原始转写:** `x2= an-1≡1 (`
 - **英文上下文:** x2= an-1≡1 (mod n); so, by the simple property
@@ -475,9 +491,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.374 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a = 2, n =
-$$
+```
 
 - **原始转写:** `a = 2, n =`
 - **英文上下文:** Let us try this idea with a = 2, n = 561. We
@@ -485,9 +503,11 @@ $$
 
 ### F25. mathematical-expression · PDF p.374 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \equiv ^{560}1 (
-$$
+```
 
 - **原始转写:** `560≡1 (`
 - **英文上下文:** know already that 2560≡1 (mod 561), so what is
@@ -525,9 +545,11 @@ $$
 
 ### F29. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x + 1)^{7} \equiv x^{7} + 1 (
-$$
+```
 
 - **原始转写:** `(x + 1)7≡x7+ 1 (`
 - **英文上下文:** Thus, we have (x + 1)7≡x7+ 1 (mod 7). (Two poly-
@@ -536,7 +558,7 @@ $$
 ### F30. mathematical-expression · PDF p.375 · `high`
 
 $$
-(x + a)^{n} \equiv x^{n} + a^{n} \equiv x^{n} + a (mod n).
+(x + a)^{n} \equiv x^{n} + a^{n} \equiv x^{n} + a (\operatorname{mod} n).
 $$
 
 - **原始转写:** `(x + a)n≡xn+ an≡xn+ a (mod n).`
@@ -566,7 +588,7 @@ $$
 ### F33. mathematical-expression · PDF p.375 · `medium`
 
 $$
-g(x) \equiv h(x) (mod f(x))
+g(x) \equiv h(x) (\operatorname{mod} f(x))
 $$
 
 - **原始转写:** `g(x) ≡h(x) (mod f(x))`
@@ -595,9 +617,11 @@ $$
 
 ### F36. inequality · PDF p.375 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a \le 2(
-$$
+```
 
 - **原始转写:** `a ⩽2(`
 - **英文上下文:** holds for every positive integer a ⩽2(log n)2, then n
@@ -606,7 +630,7 @@ $$
 ### F37. mathematical-expression · PDF p.375 · `high`
 
 $$
-g(x)^{n} (mod n, f (x))
+g(x)^{n} (\operatorname{mod} n, f (x))
 $$
 
 - **原始转写:** `g(x)n(mod n, f (x))`
@@ -616,21 +640,21 @@ $$
 ### F38. mathematical-expression · PDF p.375 · `high`
 
 $$
-(x + a)^{n} \equiv x^{n} + a (mod n, f (x))
+(x + a)^{n} \equiv x^{n} + a (\operatorname{mod} n, f (x))
 $$
 
 - **原始转写:** `(x + a)n≡xn+ a (mod n, f (x))`
-- **英文上下文:** They have an auxiliary polynomial f(x) of not-too-high degree such that, if for each a = 1, 2, . . . , B, for a not-too-high bound B, then n must be in a set that contains the primes and
+- **英文上下文:** They have an auxiliary polynomial f(x) of not-too-high degree such that, if for each a = 1, 2,..., B, for a not-too-high bound B, then n must be in a set that contains the primes and
 - **转写说明:** clean mathematical typography
 
 ### F39. equation-or-identity · PDF p.375 · `high`
 
 $$
-a = 1, 2, . . . , B
+a = 1, 2,..., B
 $$
 
-- **原始转写:** `a = 1, 2, . . . , B`
-- **英文上下文:** for each a = 1, 2, . . . , B, for a not-too-high bound B,
+- **原始转写:** `a = 1, 2,..., B`
+- **英文上下文:** for each a = 1, 2,..., B, for a not-too-high bound B,
 - **转写说明:** clean mathematical typography
 
 ### F40. mathematical-expression · PDF p.375 · `high`
@@ -655,9 +679,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n)^{10 . 5}
-$$
+```
 
 - **原始转写:** `n)10.5`
 - **英文上下文:** about (log n)10.5for the algorithm. Using a numeri-
@@ -665,9 +691,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n)^{7 . 5}
-$$
+```
 
 - **原始转写:** `n)7.5`
 - **英文上下文:** to (log n)7.5. Recently, Lenstra and I presented a not-so-
@@ -676,7 +704,7 @@ $$
 ### F44. mathematical-expression · PDF p.376 · `high`
 
 $$
-n^{1 / 2} ,
+n^{1 / 2},
 $$
 
 - **原始转写:** `n1/2,`
@@ -712,7 +740,7 @@ $$
 
 **中文导读：** 这是“Distinguishing Prime Numbers from Composite Numbers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Wilson’s theorem asserts that if n is prime, then (n - 1 ) ! ≡- 1 ( mod n) .
+> Wilson’s theorem asserts that if n is prime, then (n - 1)! ≡- 1 (mod n).
 
 ### T4. 理论陈述 · PDF p.372-376 · `medium`
 
@@ -730,13 +758,13 @@ $$
 
 **中文导读：** 这是“Distinguishing Prime Numbers from Composite Numbers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is hard to prove that something cannot be done, and in fact there is no theorem that says we cannot compute a ! mod b in polynomial time.
+> It is hard to prove that something cannot be done, and in fact there is no theorem that says we cannot compute a! mod b in polynomial time.
 
 ### T7. 定理 · PDF p.372-376 · `high`
 
 **中文导读：** 这是“Distinguishing Prime Numbers from Composite Numbers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> So, Wilson’s theorem initially seems promising, but in fact it is no help at all unless we can find a fast way to compute a ! mod b .
+> So, Wilson’s theorem initially seems promising, but in fact it is no help at all unless we can find a fast way to compute a! mod b.
 
 ### T8. 定理 · PDF p.372-376 · `high`
 
@@ -766,7 +794,7 @@ $$
 
 **中文导读：** 这是“Distinguishing Prime Numbers from Composite Numbers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The answer you should come to is that 3 91 ≡ 3 ( mod 91 ) : that is, the congruence for Fermat’s little theorem holds.
+> The answer you should come to is that 3 91 ≡ 3 (mod 91) : that is, the congruence for Fermat’s little theorem holds.
 
 ### T13. 定理 · PDF p.372-376 · `high`
 
@@ -802,13 +830,13 @@ $$
 
 **中文导读：** 这是“Distinguishing Prime Numbers from Composite Numbers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, if n were composite, the Monier-Rabin theorem says that the chance that the strong Fermat congruence would hold for twenty random bases is at most 4 - 20 , which is less than one chance in a trillion.
+> Indeed, if n were composite, the Monier-Rabin theorem says that the chance that the strong Fermat congruence would hold for twenty random bases is at most 4 - 20, which is less than one chance in a trillion.
 
 ### T19. 定理 · PDF p.372-376 · `high`
 
 **中文导读：** 这是“Distinguishing Prime Numbers from Composite Numbers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Up to log n log log n there are about log n primes (via the prime number theorem [V.26] discussed later in this article); so, heuristically, the probability that n is composite, but that none of these primes help us to prove it, is about 4 - log n < n - 4 / 3 .
+> Up to log n log log n there are about log n primes (via the prime number theorem [V.26] discussed later in this article); so, heuristically, the probability that n is composite, but that none of these primes help us to prove it, is about 4 - log n < n - 4 / 3.
 
 ### T20. 定理 · PDF p.372-376 · `high`
 
@@ -820,19 +848,19 @@ $$
 
 **中文导读：** 这是“Distinguishing Prime Numbers from Composite Numbers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Given an integer a , consider the polynomial (x + a) n and expand it in the usual way through the binomial theorem.
+> Given an integer a, consider the polynomial (x + a) n and expand it in the usual way through the binomial theorem.
 
 ### T22. 定理 · PDF p.372-376 · `high`
 
 **中文导读：** 这是“Distinguishing Prime Numbers from Composite Numbers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Two polynomials are congruent mod n if corresponding coefficients are congruent mod n .) In general, if n is prime and a is any integer, then via this binomial-theorem idea and Fermat’s little theorem we have (x + a) n ≡ x n + a n ≡ x n + a ( mod n).
+> (Two polynomials are congruent mod n if corresponding coefficients are congruent mod n.) In general, if n is prime and a is any integer, then via this binomial-theorem idea and Fermat’s little theorem we have (x + a) n ≡ x n + a n ≡ x n + a (mod n).
 
 ### T23. 理论陈述 · PDF p.372-376 · `medium`
 
 **中文导读：** 这是“Distinguishing Prime Numbers from Composite Numbers”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is an easy exercise to show that this congruence in the simple case a = 1 is actually equivalent to primality. n - 4 / 3 But as with the Wilson criterion we know no way of quickly verifying that all these coefficients are indeed divisible by n .
+> It is an easy exercise to show that this congruence in the simple case a = 1 is actually equivalent to primality. n - 4 / 3 But as with the Wilson criterion we know no way of quickly verifying that all these coefficients are indeed divisible by n.
 
 
 ## 数学概念清单

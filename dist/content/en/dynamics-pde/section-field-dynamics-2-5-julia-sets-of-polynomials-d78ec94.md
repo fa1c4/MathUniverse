@@ -139,7 +139,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Julia Sets of Polynomials：complete mathematical theory card
+# Julia Sets of Polynomials: complete mathematical theory card
 
 > 中文: **Julia Sets of Polynomials**
 
@@ -160,33 +160,33 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** attracting basin
 - **Evidence:** PDF p.524; confidence `high`
 
-The attracting basin of ∞ , denoted by A P ( ∞ ) , consists of all initial points z such that P k (z) →∞ as k →∞ .
+The attracting basin of ∞, denoted by A P (∞), consists of all initial points z such that P k (z) →∞ as k →∞.
 
 ### D2. filled Julia set
 
 - **Chinese term:** filled Julia 集合
 - **Evidence:** PDF p.524; confidence `high`
 
-(Here, P k (z) stands for the result of applying P to z k times.) The complement of A P ( ∞ ) is called the filled Julia set , and is denoted by K P .
+(Here, P k (z) stands for the result of applying P to z k times.) The complement of A P (∞) is called the filled Julia set, and is denoted by K P.
 
 ### D3. Julia set
 
 - **Chinese term:** Julia 集合
 - **Evidence:** PDF p.524; confidence `high`
 
-The common boundary is called the Julia set of P and is denoted by J P .
+The common boundary is called the Julia set of P and is denoted by J P.
 
 ### D4. Julia set
 
 - **Chinese term:** Julia 集合
 - **Evidence:** PDF p.524; confidence `high`
 
-The complement of the Julia set is called the Fatou set and any connected component of it is called a Fatou component .
+The complement of the Julia set is called the Fatou set and any connected component of it is called a Fatou component.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.524 · `high`
 
@@ -220,9 +220,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.524 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P^{k}(z) \to \infty as k \to \infty . (Here, P^{k}(z)
-$$
+```
 
 - **Source transcription:** `Pk(z) →∞as k →∞. (Here, Pk(z)`
 - **Context:** denoted by AP(∞), consists of all initial points z such repeated applications of Q1/4) to the rationally indifferent fixed point1 result of applying P to z k times.) The complement of
@@ -231,7 +233,7 @@ $$
 ### F5. mathematical-expression · PDF p.524 · `high`
 
 $$
-J_{1 / 4} .
+J_{1 / 4}.
 $$
 
 - **Source transcription:** `J1/4.`
@@ -241,10 +243,10 @@ $$
 ### F6. definition · PDF p.524 · `high`
 
 $$
-z, P(z), P^{2}(z), P^{3}(z), . . .
+z, P(z), P^{2}(z), P^{3}(z),...
 $$
 
-- **Source transcription:** `z, P(z), P2(z), P3(z), . . .`
+- **Source transcription:** `z, P(z), P2(z), P3(z),...`
 - **Context:** AP(∞) is called the filled Julia set, and is denoted by KP. It can be defined as the set of all points z such that the hard to show that sequences of this kind either tend to ∞or are bounded.)
 - **Transcription note:** clean mathematical typography
 
@@ -270,9 +272,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.524 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 5-1)/2
-$$
+```
 
 - **Source transcription:** `5-1)/2`
 - **Context:** 5-1)/2. The corresponding c-value is equal to
@@ -280,9 +284,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.524 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \rho _{2} =\rho - e_{1}^{2 \pi i (}
-$$
+```
 
 - **Source transcription:** `ρ2 =ρ - e12πi(`
 - **Context:** around an irrationally indifferent fixed point of multiplier those of P. filled Julia set is the closed unit disk, {z : |z| ⩽1}; the ing the fixed point, the action of Qc can, after a suitable
@@ -331,7 +337,7 @@ $$
 ### F15. equation-or-identity · PDF p.524 · `high`
 
 $$
-K_{Q c} = K_{c}, A_{Q c} (\infty ) = A_{c}(\infty ), and J_{Q c} = J_{c}
+K_{Q c} = K_{c}, A_{Q c} (\infty ) = A_{c}(\infty ), \text{and} J_{Q c} = J_{c}
 $$
 
 - **Source transcription:** `KQc = Kc, AQc (∞) = Ac(∞), and JQc = Jc`
@@ -357,7 +363,7 @@ It can be shown that the only invertible holomorphic maps from C to C are polyno
 
 ### T2. Formula / identity · PDF p.524 · `medium`
 
-Note that all Julia sets J c are symmetric around 0, owing to the symmetry in the formula: Q c ( - z) = Q c (z) , which implies that if a point z belongs to J c , then so does - z .
+Note that all Julia sets J c are symmetric around 0, owing to the symmetry in the formula: Q c (- z) = Q c (z), which implies that if a point z belongs to J c, then so does - z.
 
 
 ## Mathematical concept inventory

@@ -130,12 +130,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The condition that E n (μ) is upper triangular with 1s on the diagonal means that j - 1 ∑ (M n ) i,k e k,j = - (M n ) i,j , k = 0 for 0 ⩽ i ⩽ j - 1 and 1 ⩽ j ⩽ n - 1.
+> The condition that E n (μ) is upper triangular with 1s on the diagonal means that j - 1 ∑ (M n) i,k e k,j = - (M n) i,j, k = 0 for 0 ⩽ i ⩽ j - 1 and 1 ⩽ j ⩽ n - 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.1020 · `high`
 
@@ -179,19 +179,23 @@ $$
 
 ### F5. mathematical-expression · PDF p.1020 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mu _{2} + 2j +\frac{3}{2})_{j - 1}
-$$
+```
 
 - **原始转写:** `2μ + 2j + 32)j-1`
-- **英文上下文:** k=0 (μ + 2j + 2)j(1 Δ2j(μ) = ,
+- **英文上下文:** k=0 (μ + 2j + 2)j(1 Δ2j(μ) =,
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. mathematical-expression · PDF p.1020 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\mu + 2j + 2)_{j}(^{1}
-$$
+```
 
 - **原始转写:** `(μ + 2j + 2)j(1`
 - **英文上下文:** (7) k=0 2μ + 2j + 3 2)j-1
@@ -199,12 +203,14 @@ $$
 
 ### F7. equation-or-identity · PDF p.1020 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Delta _{2 j} (\mu ) =
-$$
+```
 
 - **原始转写:** `Δ2j(μ) =`
-- **英文上下文:** 2μ + 2j + 3 2)j-1 , (j)j(1
+- **英文上下文:** 2μ + 2j + 3 2)j-1, (j)j(1
 - **转写说明:** expression appears truncated
 
 ### F8. mathematical-expression · PDF p.1020 · `high`
@@ -214,7 +220,7 @@ $$
 $$
 
 - **原始转写:** `(j)j(12μ + j + 32)j-1`
-- **英文上下文:** Δ2j(μ) = , Mn(μ)En(μ) = Ln(μ) (8)
+- **英文上下文:** Δ2j(μ) =, Mn(μ)En(μ) = Ln(μ) (8)
 - **转写说明:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.1020 · `high`
@@ -229,9 +235,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.1021 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Delta _{2 2 j} (2\mu )}\frac{n}{j}\frac{-}{=}_{0}^{1}
-$$
+```
 
 - **原始转写:** `2Δ2j(2μ)}jn=-01`
 - **英文上下文:** is lower triangular, with the numbers {1 on its diagonal. Of course, if we can do this, then from (8), since det En(μ) = 1, we will have proved the the-
@@ -239,9 +247,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.1021 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E_{n}(\mu ) =
-$$
+```
 
 - **原始转写:** `En(μ) =`
 - **英文上下文:** (8), since det En(μ) = 1, we will have proved the the-
@@ -269,19 +279,23 @@ $$
 
 ### F14. inequality · PDF p.1021 · `low`
 
-$$
-i > j4_{j - i} ((j- and1 -)^{j}i)^{- i}!(i)(\mu +_{2 (j} i_{-} +_{i)}( 12)\mu _{j} +_{- i}(\mu 2j + + j i + + i 2 +)_{j}\frac{-}{1}_{i}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `i > j4j-i((jand1 -)ji)-i!(i)(μ +2(j i- +i)( 12)μj +-i(μ 2j + + j i + + i 2 +)j-1i`
+```text
+i > j4_{j - i} ((j- and1 -)^{j}i)^{- i}!(i)(\mu +_{2 (j} i_{-} +_{i)}( 12)\mu _{j} +_{- i}(\mu 2j + + j i + + i 2 +)_{j}\frac{-}{1}_{i}
+```
+
+- **原始转写:** `i > j4j-i((jand1 -)ji)-i!(i)(μ +2(j i- +i)(12)μj +-i(μ 2j + + j i + + i 2 +)j-1i`
 - **英文上下文:** which is to find general formulas for the entries of the E matrix. The final result is that the (i, j) entry of En(μ) 2)j-i otherwise.
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F15. matrix · PDF p.1021 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{2 j - i}
-$$
+```
 
 - **原始转写:** `2)j-i`
 - **英文上下文:** (-1)j-i(i)2(j-i)(2μ + 2j + i + 2)j-i 4j-i(j -i)!(μ + i + 1)j-i(μ + j + i +1 otherwise. After divining that the E matrix has the above form,
@@ -300,7 +314,7 @@ $$
 ### F17. equation-or-identity · PDF p.1021 · `high`
 
 $$
-(M_{k = 0 n}^{j - 1})_{i,k} e_{k,j} = -(M_{n})_{i,j} ,
+(M_{k = 0 n}^{j - 1})_{i,k} e_{k,j} = -(M_{n})_{i,j},
 $$
 
 - **原始转写:** `kj-=10(Mn)i,kek,j = -(Mn)i,j,`
@@ -309,9 +323,11 @@ $$
 
 ### F18. inequality · PDF p.1021 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le i \le j -
-$$
+```
 
 - **原始转写:** `⩽i ⩽j -`
 - **英文上下文:** for 0 ⩽i ⩽j -1 and 1 ⩽j ⩽n-1. We can regard these
@@ -319,9 +335,11 @@ $$
 
 ### F19. inequality · PDF p.1021 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le j \le n-
-$$
+```
 
 - **原始转写:** `⩽j ⩽n-`
 - **英文上下文:** for 0 ⩽i ⩽j -1 and 1 ⩽j ⩽n-1. We can regard these
@@ -329,9 +347,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.1021 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E_{4}(\mu ):
-$$
+```
 
 - **原始转写:** `E4(μ):`
 - **英文上下文:** some small values of n. Here is E4(μ):
@@ -353,7 +373,7 @@ $$
 \mu + 2 (\mu +(\mu 2)(\mu +6 3 +(\mu )( 3 +2)(\mu 5 +2)\mu 11 + 11) )
 $$
 
-- **原始转写:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)( 3 +2)(μ 5 +2)μ 11 + 11))`
+- **原始转写:** `μ + 2(μ +(μ 2)(μ +6 3 +(μ)(3 +2)(μ 5 +2)μ 11 + 11))`
 - **英文上下文:** 6(μ + 5) - VIII. Final Perspectives
 - **转写说明:** clean mathematical typography
 
@@ -370,7 +390,7 @@ $$
 
 **中文导读：** 这是“The Twenty-One-Stage Rocket”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More precisely, (i) we will look at the matrix E n (μ) for various small values of n , and from those data we will conjecture the formula for the general (i, j) entry of the matrix; and then (ii) we will (well actually “we” won’t, but Andrews did) prove that the conjectured entries of the matrix are correct.
+> More precisely, (i) we will look at the matrix E n (μ) for various small values of n, and from those data we will conjecture the formula for the general (i, j) entry of the matrix; and then (ii) we will (well actually “we” won’t, but Andrews did) prove that the conjectured entries of the matrix are correct.
 
 ### T3. 公式性陈述 · PDF p.1020-1021 · `medium`
 
@@ -382,7 +402,7 @@ $$
 
 **中文导读：** 这是“The Twenty-One-Stage Rocket”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is to say, he showed that if, say, the thirteenth proposition was true for a certain value of n , then so was the fourteenth, etc., and if they were all true for that value of n , then the first proposition was true for n + 1.
+> That is to say, he showed that if, say, the thirteenth proposition was true for a certain value of n, then so was the fourteenth, etc., and if they were all true for that value of n, then the first proposition was true for n + 1.
 
 
 ## 数学概念清单

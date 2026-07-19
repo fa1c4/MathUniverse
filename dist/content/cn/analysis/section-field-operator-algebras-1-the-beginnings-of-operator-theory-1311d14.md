@@ -205,7 +205,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> On the other hand, for a general function f , solutions exist if and only if the single linear con- 0 f (y) d y = 0 is satisfied.
+> On the other hand, for a general function f, solutions exist if and only if the single linear con- 0 f (y) d y = 0 is satisfied.
 
 ### D2. 算子
 
@@ -216,12 +216,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> ( Unitary means that U is invertible and preserves the lengths of vectors: ∥ Uv ∥= ∥ v ∥ for all vectors v .) Hilbert obtained an analogous theory for all symmetric integral operators.
+> (Unitary means that U is invertible and preserves the lengths of vectors: ∥ Uv ∥= ∥ v ∥ for all vectors v.) Hilbert obtained an analogous theory for all symmetric integral operators.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.533 · `high`
 
@@ -230,7 +230,7 @@ kk\frac{11}{21}uu\frac{1}{1} + + k k\frac{12}{22}uu\frac{2}{2} + \cdot \cdot \cd
 $$
 
 - **原始转写:** `kk1121uu11 + + k k1222uu22 + · · · + + · · · + k k12nnuunn = = f f12,,`
-- **英文上下文:** ness of solutions more precise, consider a general system of linear equations of the form ... kn1u1 + kn2u2 + · · · + knnun = fn
+- **英文上下文:** ness of solutions more precise, consider a general system of linear equations of the form... kn1u1 + kn2u2 + · · · + knnun = fn
 - **转写说明:** clean mathematical typography
 
 ### F2. matrix · PDF p.533 · `high`
@@ -240,7 +240,7 @@ k_{n 1} u_{1} + k_{n 2} u_{2} + \cdot \cdot \cdot + k_{nn} u_{n} = f_{n}
 $$
 
 - **原始转写:** `kn1u1 + kn2u2 + · · · + knnun = fn`
-- **英文上下文:** k21u1 + k22u2 + · · · + k2nun = f2, ... consisting of n equations in n unknowns. The scalars kji form a matrix of coefficients and the problem is to
+- **英文上下文:** k21u1 + k22u2 + · · · + k2nun = f2,... consisting of n equations in n unknowns. The scalars kji form a matrix of coefficients and the problem is to
 - **转写说明:** clean mathematical typography
 
 ### F3. matrix · PDF p.533 · `high`
@@ -345,9 +345,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.533 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f \equiv 0),
-$$
+```
 
 - **原始转写:** `f ≡0),`
 - **英文上下文:** is a constant. Thus in the homogeneous case (f ≡0),
@@ -385,9 +387,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 k(x, y) =
-$$
+```
 
 - **原始转写:** `k(x, y) =`
 - **英文上下文:** The analogue of the symmetry condition k(x, y) =
@@ -416,7 +420,7 @@ $$
 ### F20. equation-or-identity · PDF p.534 · `high`
 
 $$
-⟨Tu, v⟩= ⟨u, Tv⟩
+\langle Tu, v\rangle = \langle u, Tv\rangle
 $$
 
 - **原始转写:** `⟨Tu, v⟩= ⟨u, Tv⟩`
@@ -426,10 +430,10 @@ $$
 ### F21. mathematical-expression · PDF p.534 · `high`
 
 $$
-u_{1}(y), u_{2}(y), . . .
+u_{1}(y), u_{2}(y),...
 $$
 
-- **原始转写:** `u1(y), u2(y), . . .`
+- **原始转写:** `u1(y), u2(y),...`
 - **英文上下文:** ric integral operators. He showed that there exist funcproduct). A simple example of a self-adjoint operator is the multiplication operator by a real-valued function such that
 - **转写说明:** clean mathematical typography
 
@@ -465,9 +469,11 @@ $$
 
 ### F25. matrix · PDF p.534 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 k_{jj} .)
-$$
+```
 
 - **原始转写:** `kjj.)`
 - **英文上下文:** the matrix entry kjj.)
@@ -506,21 +512,21 @@ $$
 ### F29. equation-or-identity · PDF p.534 · `high`
 
 $$
-(2k\pi y), k = 0, 1, 2, . . .
+(2k\pi y), k = 0, 1, 2,...
 $$
 
-- **原始转写:** `(2kπy), k = 0, 1, 2, . . .`
-- **英文上下文:** the eigenfunctions are cos(2kπy), k = 0, 1, 2, . . . , and
+- **原始转写:** `(2kπy), k = 0, 1, 2,...`
+- **英文上下文:** the eigenfunctions are cos(2kπy), k = 0, 1, 2,..., and
 - **转写说明:** clean mathematical typography
 
 ### F30. equation-or-identity · PDF p.534 · `high`
 
 $$
-(2k\pi y), k = 1, 2, . . .
+(2k\pi y), k = 1, 2,...
 $$
 
-- **原始转写:** `(2kπy), k = 1, 2, . . .`
-- **英文上下文:** sin(2kπy), k = 1, 2, . . . . In this case, the theory of
+- **原始转写:** `(2kπy), k = 1, 2,...`
+- **英文上下文:** sin(2kπy), k = 1, 2,.... In this case, the theory of
 - **转写说明:** clean mathematical typography
 
 ### F31. mathematical-expression · PDF p.534 · `high`
@@ -555,9 +561,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(y) =
-$$
+```
 
 - **原始转写:** `u(y) =`
 - **英文上下文:** every y, which implies that u(y) = 0 for every y not
@@ -576,7 +584,7 @@ $$
 
 **中文导读：** 这是“The Beginnings of Operator Theory”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Now if K is such a matrix, then a standard result from linear algebra asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K , or equivalently that there is a unitary matrix U such that U - 1 TU is diagonal.
+> Now if K is such a matrix, then a standard result from linear algebra asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K, or equivalently that there is a unitary matrix U such that U - 1 TU is diagonal.
 
 ### T3. 定理 · PDF p.533-534 · `high`
 

@@ -265,7 +265,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here “alternating” means that in going along the knot the crossings go: … over, under, over, under, over, … .
+> Here “alternating” means that in going along the knot the crossings go: … over, under, over, under, over, ….
 
 ### D5. distinct
 
@@ -281,7 +281,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.249 · `high`
 
@@ -290,7 +290,7 @@ v^{- 1} P -vP = zP
 $$
 
 - **原始转写:** `v-1P-vP= zP`
-- **英文上下文:** Mathematical Concepts second usage of the skein relation is . (1)
+- **英文上下文:** Mathematical Concepts second usage of the skein relation is. (1)
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.249 · `high`
@@ -340,17 +340,19 @@ $$
 $$
 
 - **原始转写:** `-vP`
-- **英文上下文:** instance of the skein relation: v-1P = zP .
+- **英文上下文:** instance of the skein relation: v-1P = zP.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F7. equation-or-identity · PDF p.249 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = zP
-$$
+```
 
 - **原始转写:** `= zP`
-- **英文上下文:** v-1P -vP . Substitution of the polynomial already calculated for
+- **英文上下文:** v-1P -vP. Substitution of the polynomial already calculated for
 - **转写说明:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.249 · `high`
@@ -366,7 +368,7 @@ $$
 ### F9. equation-or-identity · PDF p.249 · `high`
 
 $$
-P(trefoil) = -v^{- 4} + 2v^{- 2} + z^{2}v^{- 2} .
+P(trefoil) = -v^{- 4} + 2v^{- 2} + z^{2}v^{- 2}.
 $$
 
 - **原始转写:** `P(trefoil) = -v-4+ 2v-2+ z2v-2.`
@@ -375,9 +377,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.249 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ) = v^{2} -1 + v^{- 2} -z^{2}.
-$$
+```
 
 - **原始转写:** `) = v2-1 + v-2-z2.`
 - **英文上下文:** P(trefoil) = -v-4+ 2v-2+ z2v-2. A similar calculation shows that The trefoil and the figure eight thus have different polynomials; this proves they are different knots. Experi-
@@ -410,23 +414,25 @@ $$
 $$
 
 - **原始转写:** `-v-4+ 2v-2+ z2v-2`
-- **英文上下文:** , have polynomials -v4+ 2v2+ z2v2. and
+- **英文上下文:**, have polynomials -v4+ 2v2+ z2v2. and
 - **转写说明:** clean mathematical typography
 
 ### F14. equation-or-identity · PDF p.249 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v^{- 1} P( ) -vP( ) = zP(
-$$
+```
 
 - **原始转写:** `v-1P() -vP() = zP(`
-- **英文上下文:** following is a calculation of P(trefoil). Firstly, consider the following instance of the skein relation: ). Substituting the polynomial 1 for the polynomials of
+- **英文上下文:** following is a calculation of P(trefoil). Firstly, consider the following instance of the skein relation:). Substituting the polynomial 1 for the polynomials of
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F15. equation-or-identity · PDF p.249 · `high`
 
 $$
-v = t and z = t^{1 / 2} -t^{- 1 / 2}
+v = t \text{and} z = t^{1 / 2} -t^{- 1 / 2}
 $$
 
 - **原始转写:** `v = t and z = t1/2-t-1/2`
@@ -560,7 +566,7 @@ $$
 
 **中文导读：** 这是“结多项式”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This turns out to be good notation, although one could in principle use x and y in place of v - 1 and - v .
+> This turns out to be good notation, although one could in principle use x and y in place of v - 1 and - v.
 
 ### T2. 定理 · PDF p.248-250 · `high`
 
@@ -572,25 +578,25 @@ $$
 
 **中文导读：** 这是“结多项式”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Firstly, consider the following instance of the skein relation: v - 1 P( ) - vP( ) = zP( Substituting the polynomial 1 for the polynomials of the two unknots, this shows that the HOMFLY polynomial of the two-component unlink is z - 1 (v - 1 - v) .
+> Firstly, consider the following instance of the skein relation: v - 1 P() - vP() = zP(Substituting the polynomial 1 for the polynomials of the two unknots, this shows that the HOMFLY polynomial of the two-component unlink is z - 1 (v - 1 - v).
 
 ### T4. 理论陈述 · PDF p.248-250 · `medium`
 
 **中文导读：** 这是“结多项式”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (1) Substituting the previous answer for the unlink shows that the HOMFLY polynomial of the Hopf link is equal to z - 1 (v - 3 - v - 1 ) - zv - 1 .
+> (1) Substituting the previous answer for the unlink shows that the HOMFLY polynomial of the Hopf link is equal to z - 1 (v - 3 - v - 1) - zv - 1.
 
 ### T5. 理论陈述 · PDF p.248-250 · `medium`
 
 **中文导读：** 这是“结多项式”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Substitution of the polynomial already calculated for the Hopf link and of course the value 1 for the unknot , shows that P( trefoil ) = - v - 4 + 2 v - 2 + z 2 v - 2 .
+> Substitution of the polynomial already calculated for the Hopf link and of course the value 1 for the unknot, shows that P(trefoil) = - v - 4 + 2 v - 2 + z 2 v - 2.
 
 ### T6. 理论陈述 · PDF p.248-250 · `medium`
 
 **中文导读：** 这是“结多项式”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A similar calculation shows that P( figure eight ) = v 2 - 1 + v - 2 - z 2 .
+> A similar calculation shows that P(figure eight) = v 2 - 1 + v - 2 - z 2.
 
 
 ## 数学概念清单

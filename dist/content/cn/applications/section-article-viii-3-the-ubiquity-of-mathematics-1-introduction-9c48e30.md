@@ -179,7 +179,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> (It is called a catenary .
+> (It is called a catenary.
 
 ### D2. 欧拉-拉格朗日方程
 
@@ -190,7 +190,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> In general, the differential equations that arise from this technique are called the Euler-Lagrange equations .) Even the way that wet sand behaves when you walk across it involves interesting mathematics, as Reynolds realized in 1885.
+> In general, the differential equations that arise from this technique are called the Euler-Lagrange equations.) Even the way that wet sand behaves when you walk across it involves interesting mathematics, as Reynolds realized in 1885.
 
 
 ## 完整公式与数学表达式

@@ -607,7 +607,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call R 4 endowed with the metric (5) Minkowski space-time and denote it R 3 + 1 .
+> We call R 4 endowed with the metric (5) Minkowski space-time and denote it R 3 + 1.
 
 ### D4. 世界直线
 
@@ -629,7 +629,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Now, instead of particles we consider matter fields ; the unification of dynamical concepts encompasses what is known as stress , and its complete expression is embodied by the so-called stress-energy-momentum tensor T .
+> Now, instead of particles we consider matter fields; the unification of dynamical concepts encompasses what is known as stress, and its complete expression is embodied by the so-called stress-energy-momentum tensor T.
 
 ### D6. the
 
@@ -640,7 +640,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By R 4 q we mean the space of vectors at q .
+> By R 4 q we mean the space of vectors at q.
 
 ### D7. covariant
 
@@ -651,7 +651,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (In Minkowski coordinates, we often identify R 4 with R 4 q , but it will be important to distinguish between the two when considering arbitrary coordinates in section 3.2.) Bilinear maps of the form (9) are known as covariant 2 -tensors .
+> (In Minkowski coordinates, we often identify R 4 with R 4 q, but it will be important to distinguish between the two when considering arbitrary coordinates in section 3.2.) Bilinear maps of the form (9) are known as covariant 2 -tensors.
 
 ### D8. perfect fluid
 
@@ -662,7 +662,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If the only matter present is described by what is known as a perfect fluid , then the components of T are given by T 00 = (ρ + p)u 0 u 0 - p, T 0 i = (ρ + p)u i u 0 , T ij = (ρ + p)u i u j + pδ ij , where u is the 4-velocity, a timelike vector normalized such that ⟨ u , u ⟩= - c 2 , ρ is the mass-energy , p is the pressure , and where δ ij = 1 if i = j , 0 if i ̸= j , and i and j range over 1, 2, 3.
+> If the only matter present is described by what is known as a perfect fluid, then the components of T are given by T 00 = (ρ + p)u 0 u 0 - p, T 0 i = (ρ + p)u i u 0, T ij = (ρ + p)u i u j + pδ ij, where u is the 4-velocity, a timelike vector normalized such that ⟨ u, u ⟩= - c 2, ρ is the mass-energy, p is the pressure, and where δ ij = 1 if i = j, 0 if i ̸= j, and i and j range over 1, 2, 3.
 
 ### D9. 等价性原理
 
@@ -684,7 +684,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (21) These are known as the vacuum equations .
+> (21) These are known as the vacuum equations.
 
 ### D11. 曲率
 
@@ -695,7 +695,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The part of the curvature tensor R μνλρ that is not forced to vanish from (21) is known as the Weyl curvature .
+> The part of the curvature tensor R μνλρ that is not forced to vanish from (21) is known as the Weyl curvature.
 
 ### D12. Lorentzian 流形
 
@@ -706,7 +706,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call the pair ( M , g ) a Lorentzian manifold .
+> We call the pair (M, g) a Lorentzian manifold.
 
 ### D13. second-order 非线性 (but quasilinear) hyperbolic
 
@@ -717,7 +717,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In view of the Lorentzian signature of the metric, the above system constitutes what is known as a second-order nonlinear (but quasilinear) hyperbolic system .
+> In view of the Lorentzian signature of the metric, the above system constitutes what is known as a second-order nonlinear (but quasilinear) hyperbolic system.
 
 ### D14. the
 
@@ -728,7 +728,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Well-posedness means that one could associate a unique solution (in the vacuum case, a Lorentzian 4-manifold ( M , g) satisfying (21)) with a suitable notion of initial data.
+> Well-posedness means that one could associate a unique solution (in the vacuum case, a Lorentzian 4-manifold (M, g) satisfying (21)) with a suitable notion of initial data.
 
 ### D15. 会非
 
@@ -761,7 +761,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Thus, the region 0 < r < 2 m is the black hole region of M , and H + is known as the event horizon .
+> Thus, the region 0 < r < 2 m is the black hole region of M, and H + is known as the event horizon.
 
 ### D18. 方程
 
@@ -783,7 +783,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The study of this latter problem is known as cosmology .
+> The study of this latter problem is known as cosmology.
 
 ### D20. mological constant
 
@@ -794,12 +794,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The constant Λ is known as the cosmological constant .
+> The constant Λ is known as the cosmological constant.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.506 · `medium`
 
@@ -814,7 +814,7 @@ $$
 ### F2. equation-or-identity · PDF p.506 · `high`
 
 $$
-R_{\mu \nu} -\frac{1}{2}Rg_{\mu \nu} = 8\pi T_{\mu \nu} ,
+R_{\mu \nu} -\frac{1}{2}Rg_{\mu \nu} = 8\pi T_{\mu \nu},
 $$
 
 - **原始转写:** `Rμν -12Rgμν = 8πTμν,`
@@ -874,10 +874,10 @@ $$
 ### F8. equation-or-identity · PDF p.507 · `high`
 
 $$
-x˜t˜ = = t1 - -vx/cv^{2}/c_{2}^{2} ,
+x˜t˜ = = t1 - -vx/cv^{2}/c_{2}^{2},
 $$
 
-- **原始转写:** `x˜t˜ = =t1 - -vx/cv2/c22 ,`
+- **原始转写:** `x˜t˜ = =t1 - -vx/cv2/c22,`
 - **英文上下文:** \int y˜ = y, z˜ = z,
 - **转写说明:** clean mathematical typography
 
@@ -888,7 +888,7 @@ y˜ = y,
 $$
 
 - **原始转写:** `y˜ = y,`
-- **英文上下文:** ⎪⎪⎪⎬ \int x˜ = 1 -v2/c2 ,
+- **英文上下文:** ⎪⎪⎪⎬ \int x˜ = 1 -v2/c2,
 - **转写说明:** clean mathematical typography
 
 ### F10. mathematical-expression · PDF p.507 · `high`
@@ -908,16 +908,16 @@ z˜ = z,
 $$
 
 - **原始转写:** `z˜ = z,`
-- **英文上下文:** t˜ =t -vx/c2 \int 1 -v2/c2 , where c is a certain constant and |v| < c. Thus, Ein-
+- **英文上下文:** t˜ =t -vx/c2 \int 1 -v2/c2, where c is a certain constant and |v| < c. Thus, Ein-
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.507 · `high`
 
 $$
-1 -v^{2}/c^{2} ,
+1 -v^{2}/c^{2},
 $$
 
-- **原始转写:** `1 -v2/c2 ,`
+- **原始转写:** `1 -v2/c2,`
 - **英文上下文:** \int z˜ = z, where c is a certain constant and |v| < c. Thus, Einstein’s stipulation was that if one changes coordinates
 - **转写说明:** clean mathematical typography
 
@@ -944,7 +944,7 @@ $$
 ### F15. transform · PDF p.507 · `high`
 
 $$
-⟨v, w⟩= -v^{0}w^{0} + v^{1}w^{1} + v^{2}w^{2} + v^{3}w^{3}.
+\langle v, w\rangle = -v^{0}w^{0} + v^{1}w^{1} + v^{2}w^{2} + v^{3}w^{3}.
 $$
 
 - **原始转写:** `⟨v, w⟩= -v0w0+ v1w1+ v2w2+ v3w3.`
@@ -994,7 +994,7 @@ $$
 ### F20. mathematical-expression · PDF p.507 · `high`
 
 $$
-\mathbb{R}^{3 + 1} .
+\mathbb{R}^{3 + 1}.
 $$
 
 - **原始转写:** `R3+1.`
@@ -1004,7 +1004,7 @@ $$
 ### F21. transform · PDF p.507 · `high`
 
 $$
-(t, x, y, z) and (t, x^{′}, y^{′}, z^{′})
+(t, x, y, z) \text{and} (t, x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **原始转写:** `(t, x, y, z) and (t, x′, y′, z′)`
@@ -1014,17 +1014,17 @@ $$
 ### F22. mathematical-expression · PDF p.507 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **原始转写:** `⟨· , ·⟩`
-- **英文上下文:** the inner product ⟨· , ·⟩into three types, called time-
+- **原始转写:** `⟨·, ·⟩`
+- **英文上下文:** the inner product ⟨·, ·⟩into three types, called time-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F23. inequality · PDF p.507 · `high`
 
 $$
-⟨v, v⟩<
+\langle v, v\rangle <
 $$
 
 - **原始转写:** `⟨v, v⟩<`
@@ -1034,7 +1034,7 @@ $$
 ### F24. inequality · PDF p.507 · `high`
 
 $$
-⟨v, v⟩>
+\langle v, v\rangle >
 $$
 
 - **原始转写:** `⟨v, v⟩>`
@@ -1043,9 +1043,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.507 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 0, ⟨v, v⟩=
-$$
+```
 
 - **原始转写:** `0, ⟨v, v⟩=`
 - **英文上下文:** 0, ⟨v, v⟩= 0, or ⟨v, v⟩> 0, respectively. Idealized
@@ -1054,7 +1056,7 @@ $$
 ### F26. inequality · PDF p.507 · `high`
 
 $$
-s, (c^{- 1} , 0, 0, 0)⟩<
+s, (c^{- 1}, 0, 0, 0)\rangle <
 $$
 
 - **原始转写:** `s, (c-1, 0, 0, 0)⟩<`
@@ -1063,9 +1065,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t) = f
-$$
+```
 
 - **原始转写:** `t) = f`
 - **英文上下文:** to generalize Newton’s second law m(dv/dt) = f to a
@@ -1074,7 +1078,7 @@ $$
 ### F28. equation-or-identity · PDF p.508 · `high`
 
 $$
-L(\gamma ) = -⟨\gamma ˙, ˙\gamma ⟩ds
+L(\gamma ) = -\langle \gamma ˙, ˙\gamma \rangle ds
 $$
 
 - **原始转写:** `L(γ) =-⟨γ˙, ˙γ⟩ds`
@@ -1134,7 +1138,7 @@ $$
 ### F34. equation-or-identity · PDF p.508 · `high`
 
 $$
-T(w, ˜w) =_{\alpha ,\beta = 0}
+T(w, ˜w) =_{\alpha,\beta = 0}
 $$
 
 - **原始转写:** `T(w, ˜w) =α,β=0`
@@ -1173,9 +1177,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.508 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1 -x dx^{2} +
-$$
+```
 
 - **原始转写:** `1 -xdx2+`
 - **英文上下文:** 1 -y 1 -z dy2+ dz2
@@ -1183,9 +1189,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.508 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y^{2} +
-$$
+```
 
 - **原始转写:** `y2+`
 - **英文上下文:** 1 -x dx2+ dz2 often identify R4with R4
@@ -1193,9 +1201,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t = c^{- 1} r =
-$$
+```
 
 - **原始转写:** `t = c-1r =`
 - **英文上下文:** when it is restricted to the hypersurface t = c-1r =
@@ -1244,7 +1254,7 @@ $$
 ### F45. equation-or-identity · PDF p.508 · `high`
 
 $$
-⟨u, u⟩= -c^{2}, \rho
+\langle u, u\rangle = -c^{2}, \rho
 $$
 
 - **原始转写:** `⟨u, u⟩= -c2, ρ`
@@ -1253,9 +1263,11 @@ $$
 
 ### F46. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \delta _{ij} =
-$$
+```
 
 - **原始转写:** `δij =`
 - **英文上下文:** pressure, and where δij = 1 if i = j, 0 if i ̸= j, and i and
@@ -1264,7 +1276,7 @@ $$
 ### F47. equation-or-identity · PDF p.508 · `high`
 
 $$
-i ̸= j
+i \ne j
 $$
 
 - **原始转写:** `i ̸= j`
@@ -1363,9 +1375,11 @@ $$
 
 ### F57. equation-or-identity · PDF p.509 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T_{t = t 2 0 \alpha} dx^{1} dx^{2} dx^{3} =
-$$
+```
 
 - **原始转写:** `t=t2T0α dx1dx2dx3=`
 - **英文上下文:** one assumes that Tαβ is compactly supported, then, integrating between t = t1 and t = t2, one obtains t=t1 With respect to the chosen Lorentz frame, the zeroth
@@ -1413,9 +1427,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.509 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v(f) =
-$$
+```
 
 - **原始转写:** `v(f) =`
 - **英文上下文:** (using Einstein’s summation convention) by v(f) =
@@ -1427,7 +1443,7 @@ $$
 v(f ) = v^{\mu ¯}\partial _{\mu ¯}f
 $$
 
-- **原始转写:** `v(f ) = vμ¯∂μ¯f`
+- **原始转写:** `v(f) = vμ¯∂μ¯f`
 - **英文上下文:** tor field v as a first-order differential operator defined (using Einstein’s summation convention) by v(f) = functions f. The chain rule then gives us our answer: vμ¯=∂x¯μ¯
 - **转写说明:** clean mathematical typography
 
@@ -1444,7 +1460,7 @@ $$
 ### F65. equation-or-identity · PDF p.509 · `high`
 
 $$
-f = -m\nabla \phi ,
+f = -m\nabla \phi,
 $$
 
 - **原始转写:** `f = -m∇φ,`
@@ -1458,13 +1474,13 @@ v^{\mu ¯} =\partial x\partial x¯\frac{\mu}{\nu}^{¯} v^{\nu}.
 $$
 
 - **原始转写:** `vμ¯=∂x∂x¯νμ¯ vν.`
-- **英文上下文:** vμ∂μf. So we seek vμ¯such that v(f ) = vμ¯∂μ¯f for all functions f. The chain rule then gives us our answer: (14) What about tensors, such as the stress-energy-mo-
+- **英文上下文:** vμ∂μf. So we seek vμ¯such that v(f) = vμ¯∂μ¯f for all functions f. The chain rule then gives us our answer: (14) What about tensors, such as the stress-energy-mo-
 - **转写说明:** clean mathematical typography
 
 ### F67. equation-or-identity · PDF p.509 · `high`
 
 $$
-t= -\nabla \phi .
+t= -\nabla \phi.
 $$
 
 - **原始转写:** `t= -∇φ.`
@@ -1488,7 +1504,7 @@ $$
 $$
 
 - **原始转写:** `∂xν∂xμ`
-- **英文上下文:** qfrom R4.) Again, the chain rule gives us the answer: metric η by a general map Tμ¯ν¯ = Tμν ∂x¯μ¯ .
+- **英文上下文:** qfrom R4.) Again, the chain rule gives us the answer: metric η by a general map Tμ¯ν¯ = Tμν ∂x¯μ¯.
 - **转写说明:** clean mathematical typography
 
 ### F70. mathematical-expression · PDF p.510 · `high`
@@ -1508,16 +1524,16 @@ T_{\mu ¯ \nu ¯} = T_{\mu \nu}
 $$
 
 - **原始转写:** `Tμ¯ν¯ = Tμν`
-- **英文上下文:** ∂xν ∂xμ ∂x¯μ¯ . ∂x¯ν¯
+- **英文上下文:** ∂xν ∂xμ ∂x¯μ¯. ∂x¯ν¯
 - **转写说明:** clean mathematical typography
 
 ### F72. mathematical-expression · PDF p.510 · `high`
 
 $$
-\partial x¯^{\nu} \partial x¯^{\mu ¯} .
+\partial x¯^{\nu} \partial x¯^{\mu ¯}.
 $$
 
-- **原始转写:** `∂x¯ν∂x¯μ¯ .`
+- **原始转写:** `∂x¯ν∂x¯μ¯.`
 - **英文上下文:** ∂xμ Tμ¯ν¯ = Tμν Classically, we write In other words, we replace η by a symmetric covariant
 - **转写说明:** clean mathematical typography
 
@@ -1534,41 +1550,43 @@ $$
 ### F74. mathematical-expression · PDF p.510 · `medium`
 
 $$
-g(\cdot , \cdot )
+g(\cdot, \cdot )
 $$
 
-- **原始转写:** `g(· , ·)`
-- **英文上下文:** ear form g(· , ·) can be diagonalized to the Minkowski
+- **原始转写:** `g(·, ·)`
+- **英文上下文:** ear form g(·, ·) can be diagonalized to the Minkowski
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F75. definition · PDF p.510 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \eta _{00} = -1, \eta _{0 i} = 0, \eta _{ij} = 1 if i = j, and \eta _{ij} =
-$$
+```
 
 - **原始转写:** `η00 = -1, η0i = 0, ηij = 1 if i = j, and ηij =`
-- **英文上下文:** Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors vq at a point q as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **英文上下文:** Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors vq at a point q as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **转写说明:** expression appears truncated
 
 ### F76. mathematical-expression · PDF p.510 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **原始转写:** `⟨· , ·⟩`
-- **英文上下文:** i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **原始转写:** `⟨·, ·⟩`
+- **英文上下文:** i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F77. equation-or-identity · PDF p.510 · `high`
 
 $$
-i ̸= j
+i \ne j
 $$
 
 - **原始转写:** `i ̸= j`
-- **英文上下文:** i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **英文上下文:** i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **转写说明:** clean mathematical typography
 
 ### F78. definition · PDF p.510 · `high`
@@ -1578,14 +1596,16 @@ $$
 $$
 
 - **原始转写:** `γ(s) = (x0(s), x1(s), x2(s), x3(s))`
-- **英文上下文:** as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us refer to the Minkowski metric as η. Following the above, the formula (7), but with ⟨γ˙, ˙γ⟩replaced by gμν ˙xμx˙ν.
+- **英文上下文:** as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us refer to the Minkowski metric as η. Following the above, the formula (7), but with ⟨γ˙, ˙γ⟩replaced by gμν ˙xμx˙ν.
 - **转写说明:** clean mathematical typography
 
 ### F79. equation-or-identity · PDF p.511 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{\mu \nu}\frac{1}{2}g^{\lambda \rho} (\partial _{\mu}g_{\rho \nu} + \partial _{\nu}g_{\mu \rho} -\partial _{\rho}g_{\mu \nu} ).
-$$
+```
 
 - **原始转写:** `μν= 12gλρ(∂μgρν + ∂νgμρ -∂ρgμν).`
 - **英文上下文:** bols Γλ μνby Here, the numbers gμνare the components of the “inverse metric” of g: that is, they are the unique solu-
@@ -1603,9 +1623,11 @@ $$
 
 ### F81. equation-or-identity · PDF p.511 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R_{\mu \nu \lambda \rho} = g_{\mu \sigma} (\partial _{\rho}Γ^{\sigma}
-$$
+```
 
 - **原始转写:** `Rμνλρ = gμσ (∂ρΓσ`
 - **英文上下文:** Rμνλρ dxμdxνdxλdxρ with components given by νρΓ σ νρ+ Γ τ
@@ -1623,9 +1645,11 @@ $$
 
 ### F83. definition · PDF p.511 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -_{\tau \rho}Γ \tau _{\tau \lambda} ).
-$$
+```
 
 - **原始转写:** `τρ-Γ ττλ).`
 - **英文上下文:** νλ-∂λΓ σ νλΓ σ One can also define the Ricci curvature Rμν dxμdxν,
@@ -1648,7 +1672,7 @@ $$
 $$
 
 - **原始转写:** `∇λTμν = ∂λTμν -Γσ`
-- **英文上下文:** (16) and on covariant 2-tensors by λμTσν -Γ σ λνTμσ .
+- **英文上下文:** (16) and on covariant 2-tensors by λμTσν -Γ σ λνTμσ.
 - **转写说明:** clean mathematical typography
 
 ### F86. mathematical-expression · PDF p.511 · `high`
@@ -1658,13 +1682,13 @@ T_{\lambda \mu \sigma \nu} -Γ \sigma
 $$
 
 - **原始转写:** `λμTσν -Γ σ`
-- **英文上下文:** and on covariant 2-tensors by ∇λTμν = ∂λTμν -Γσ λνTμσ . (17)
+- **英文上下文:** and on covariant 2-tensors by ∇λTμν = ∂λTμν -Γσ λνTμσ. (17)
 - **转写说明:** clean mathematical typography
 
 ### F87. equation-or-identity · PDF p.511 · `high`
 
 $$
-R_{\mu \nu} = g^{\lambda \rho} R_{\mu \nu \lambda \rho} ,
+R_{\mu \nu} = g^{\lambda \rho} R_{\mu \nu \lambda \rho},
 $$
 
 - **原始转写:** `Rμν = gλρRμνλρ,`
@@ -1674,7 +1698,7 @@ $$
 ### F88. equation-or-identity · PDF p.511 · `high`
 
 $$
-R = g^{\mu \nu} R_{\mu \nu} .
+R = g^{\mu \nu} R_{\mu \nu}.
 $$
 
 - **原始转写:** `R = gμνRμν.`
@@ -1724,7 +1748,7 @@ $$
 ### F93. mathematical-expression · PDF p.511 · `high`
 
 $$
-g_{ij} ∼(1 -2\phi /c^{2})\delta _{ij} .
+g_{ij} ∼(1 -2\phi /c^{2})\delta _{ij}.
 $$
 
 - **原始转写:** `gij ∼(1 -2φ/c2)δij.`
@@ -1753,9 +1777,11 @@ $$
 
 ### F96. equation-or-identity · PDF p.512 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T_{\mu \nu} =
-$$
+```
 
 - **原始转写:** `Tμν =`
 - **英文上下文:** Tμν = 0. The equations then simplify to
@@ -1833,9 +1859,11 @@ $$
 
 ### F104. definition · PDF p.513 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sqrt{}-g \partial _{\mu}(\int-gg^{\mu \nu} \partial _{\nu}).
-$$
+```
 
 - **原始转写:** `√-g ∂μ(\int-ggμν∂ν).`
 - **英文上下文:** where the d’Alembertian operator is defined by the formula □g = Such coordinates always exist locally and they are tradi-
@@ -1843,9 +1871,11 @@ $$
 
 ### F105. equation-or-identity · PDF p.513 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 □_{g} =
-$$
+```
 
 - **原始转写:** `□g =`
 - **英文上下文:** formula √-g ∂μ(\int-ggμν∂ν). Such coordinates always exist locally and they are traditionally called harmonic coordinates, although the term
@@ -1873,9 +1903,11 @@ $$
 
 ### F108. definition · PDF p.513 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E_{i} = -\partial _{i}A_{0} -c^{- 1} \partial _{t}A_{i}, and B_{i} =
-$$
+```
 
 - **原始转写:** `Ei = -∂iA0 -c-1∂tAi, and Bi =`
 - **英文上下文:** an electric field E and a magnetic field B defined on Minkowski space. A 4-potential is a vector field A such j,k=1ϵijk∂jAk. (Here ϵ123 = 1, and ϵijk is totally antisymmetric, i.e., it
@@ -1893,9 +1925,11 @@ $$
 
 ### F110. equation-or-identity · PDF p.513 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ϵ_{123} =
-$$
+```
 
 - **原始转写:** `ϵ123 =`
 - **英文上下文:** (Here ϵ123 = 1, and ϵijk is totally antisymmetric, i.e., it
@@ -1904,7 +1938,7 @@ $$
 ### F111. definition · PDF p.513 · `high`
 
 $$
-A = A + (-c^{- 1} \partial _{t}\psi , \partial _{1}\psi , \partial _{2}\psi , \partial _{3}\psi ),
+A = A + (-c^{- 1} \partial _{t}\psi, \partial _{1}\psi, \partial _{2}\psi, \partial _{3}\psi ),
 $$
 
 - **原始转写:** `A = A + (-c-1∂tψ, ∂1ψ, ∂2ψ, ∂3ψ),`
@@ -2073,9 +2107,11 @@ $$
 
 ### F128. mathematical-expression · PDF p.514 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 m \to 0 as r \to 0.)
-$$
+```
 
 - **原始转写:** `m →0 as r →0.)`
 - **英文上下文:** is again of the form (22), but with m = m(r) such that not be continued indefinitely. They thus “observe” the breakdown of the geometry of the space-time metric. From the theoretical point of view, a natural problem
@@ -2118,31 +2154,31 @@ $$
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The definitive form of the equations, R μν - 1 2 Rg μν = 8 πT μν , (1) was attained in November 1915; this was the final act of Einstein’s eight-year struggle to generalize his principle of relativity so as to encompass gravitation, which had been described in the earlier “Newtonian” theory by the Poisson equation ∂ 2 φ ∂x 2 + ∂ 2 φ ∂y 2 + ∂ 2 φ ∂z 2 = 4 πμ (2) for the potential φ and mass density μ .
+> The definitive form of the equations, R μν - 1 2 Rg μν = 8 πT μν, (1) was attained in November 1915; this was the final act of Einstein’s eight-year struggle to generalize his principle of relativity so as to encompass gravitation, which had been described in the earlier “Newtonian” theory by the Poisson equation ∂ 2 φ ∂x 2 + ∂ 2 φ ∂y 2 + ∂ 2 φ ∂z 2 = 4 πμ (2) for the potential φ and mass density μ.
 
 ### T2. 理论陈述 · PDF p.506-516 · `medium`
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, it was Einstein’s profound insight to elevate this invariance to the status of fundamental physical principle, despite its incompatibility with what we now usually call Galilean relativity , which corresponds to taking c →∞ in (3).
+> However, it was Einstein’s profound insight to elevate this invariance to the status of fundamental physical principle, despite its incompatibility with what we now usually call Galilean relativity, which corresponds to taking c →∞ in (3).
 
 ### T3. 理论陈述 · PDF p.506-516 · `medium`
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It follows from a celebrated result in partial differential equations known as the strong Huygens principle , applied to (4), that electromagnetic disturbances in vacuum propagate with speed c , which we thus identify as the speed of light.
+> It follows from a celebrated result in partial differential equations known as the strong Huygens principle, applied to (4), that electromagnetic disturbances in vacuum propagate with speed c, which we thus identify as the speed of light.
 
 ### T4. 理论陈述 · PDF p.506-516 · `medium`
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A further postulate of the principle of relativity is that physical theories should not allow massive particles to move at speeds (as measured in any frame) greater than or equal to c .
+> A further postulate of the principle of relativity is that physical theories should not allow massive particles to move at speeds (as measured in any frame) greater than or equal to c.
 
 ### T5. 理论陈述 · PDF p.506-516 · `medium`
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics its underlying geometric structure, namely, that the content of the principle was contained in the metric element - c 2 d t 2 + d x 2 + d y 2 + d z 2 (5) defined on R 4 with coordinates (t, x, y, z) .
+> Branches of Mathematics its underlying geometric structure, namely, that the content of the principle was contained in the metric element - c 2 d t 2 + d x 2 + d y 2 + d z 2 (5) defined on R 4 with coordinates (t, x, y, z).
 
 ### T6. 理论陈述 · PDF p.506-516 · `medium`
 
@@ -2160,13 +2196,13 @@ $$
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This relation arises naturally when one attempts to generalize Newton’s second law m( d v / d t) = f to a relation between 4-vectors in Minkowski space.
+> This relation arises naturally when one attempts to generalize Newton’s second law m(d v / d t) = f to a relation between 4-vectors in Minkowski space.
 
 ### T9. 公式性陈述 · PDF p.506-516 · `medium`
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For each point q ∈ R 3 + 1 , the stress-energy-momentum tensor field T gives us a map T : R 4 q × R 4 (9) q → R defined by the formula ∑ T αβ w α ˜ w β .
+> For each point q ∈ R 3 + 1, the stress-energy-momentum tensor field T gives us a map T : R 4 q × R 4 (9) q → R defined by the formula ∑ T αβ w α ˜ w β.
 
 ### T10. 定理 · PDF p.506-516 · `high`
 
@@ -2178,7 +2214,7 @@ $$
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the case of a perfect fluid, if we close the system (10) by adjoining a conservation law for particle number ∇ α (n u α ) = 0 and postulate constitutive relations between ρ , p , particle number density n , and entropy per particle s , compatible with the laws of thermodynamics, then we arrive at the so-called relativistic Euler equations .
+> In the case of a perfect fluid, if we close the system (10) by adjoining a conservation law for particle number ∇ α (n u α) = 0 and postulate constitutive relations between ρ, p, particle number density n, and entropy per particle s, compatible with the laws of thermodynamics, then we arrive at the so-called relativistic Euler equations.
 
 ### T12. 公式性陈述 · PDF p.506-516 · `medium`
 
@@ -2190,19 +2226,19 @@ $$
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This aspect is what he called the equivalence principle .
+> This aspect is what he called the equivalence principle.
 
 ### T14. 理论陈述 · PDF p.506-516 · `medium`
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The easiest setting in which to understand this principle is that of the “test particle” with velocity v (t) in a fixed gravitational field φ .
+> The easiest setting in which to understand this principle is that of the “test particle” with velocity v (t) in a fixed gravitational field φ.
 
 ### T15. 理论陈述 · PDF p.506-516 · `high`
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In this case, we have that the classical gravitational force is given by f = - m ∇ φ , and we may rewrite Newton’s second law m( d v / d t) = f as d v d t = -∇ φ.
+> In this case, we have that the classical gravitational force is given by f = - m ∇ φ, and we may rewrite Newton’s second law m(d v / d t) = f as d v d t = -∇ φ.
 
 ### T16. 理论陈述 · PDF p.506-516 · `medium`
 
@@ -2220,7 +2256,7 @@ $$
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors v q at a point q as timelike , null , or spacelike and to define proper times of world lines γ(s) = (x 0 (s), x 1 (s), x 2 (s), x 3 (s)) by the formula (7), but with ⟨ γ ˙ , ˙ γ ⟩ replaced by g μν ˙ x μ x ˙ ν .
+> Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors v q at a point q as timelike, null, or spacelike and to define proper times of world lines γ(s) = (x 0 (s), x 1 (s), x 2 (s), x 3 (s)) by the formula (7), but with ⟨ γ ˙, ˙ γ ⟩ replaced by g μν ˙ x μ x ˙ ν.
 
 ### T19. 公式性陈述 · PDF p.506-516 · `medium`
 
@@ -2232,7 +2268,7 @@ $$
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is the principle that the equations of physics refer to the space-time coordinates only via geometric quantities naturally associated with g .
+> It is the principle that the equations of physics refer to the space-time coordinates only via geometric quantities naturally associated with g.
 
 ### T21. 理论陈述 · PDF p.506-516 · `medium`
 
@@ -2244,7 +2280,7 @@ $$
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Finally, it is important to remark that for a general metric g , the identity (18) does not imply global conservation laws (11) for “total energy” and “total momentum.” Such laws hold only if g has symmetries.
+> Finally, it is important to remark that for a general metric g, the identity (18) does not imply global conservation laws (11) for “total energy” and “total momentum.” Such laws hold only if g has symmetries.
 
 ### T23. 公式性陈述 · PDF p.506-516 · `medium`
 
@@ -2256,13 +2292,13 @@ $$
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Specifically, one requires the coordinate functions x α to satisfy the wave equation □ g x α = 0, where the d’Alembertian operator is defined by the formula √- g ∂ μ ( ∫ - gg μν ∂ ν ). □ g = Such coordinates always exist locally and they are traditionally called harmonic coordinates , although the term wave coordinates would perhaps be more appropriate.
+> Specifically, one requires the coordinate functions x α to satisfy the wave equation □ g x α = 0, where the d’Alembertian operator is defined by the formula √- g ∂ μ (∫ - gg μν ∂ ν). □ g = Such coordinates always exist locally and they are traditionally called harmonic coordinates, although the term wave coordinates would perhaps be more appropriate.
 
 ### T25. 公式性陈述 · PDF p.506-516 · `medium`
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Here ϵ 123 = 1, and ϵ ijk is totally antisymmetric, i.e., it transforms to its negative under permutation of any two indices.) If one wishes to view A as the fundamental physical object, then one notices that if A is replaced by the field ˜ A , defined by the formula ˜ A = A + ( - c - 1 ∂ t ψ, ∂ 1 ψ, ∂ 2 ψ, ∂ 3 ψ), where ψ is an arbitrary function, then ˜ A is also a 4- potential for E and B .
+> (Here ϵ 123 = 1, and ϵ ijk is totally antisymmetric, i.e., it transforms to its negative under permutation of any two indices.) If one wishes to view A as the fundamental physical object, then one notices that if A is replaced by the field ˜ A, defined by the formula ˜ A = A + (- c - 1 ∂ t ψ, ∂ 1 ψ, ∂ 2 ψ, ∂ 3 ψ), where ψ is an arbitrary function, then ˜ A is also a 4- potential for E and B.
 
 ### T26. 定理 · PDF p.506-516 · `high`
 
@@ -2298,7 +2334,7 @@ $$
 
 **中文导读：** 这是“广义相对论与爱因斯坦方程”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is sometimes known as the Copernican principle .
+> This is sometimes known as the Copernican principle.
 
 
 ## 数学概念清单

@@ -230,13 +230,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.619 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M(x, y) =
-$$
+```
 
 - **原始转写:** `M(x, y) =`
 - **英文上下文:** nomial in x with M(x, y) = 1. In other words, we can
@@ -265,7 +267,7 @@ $$
 ### F4. mathematical-expression · PDF p.620 · `high`
 
 $$
-x ̸\in S
+x \notin S
 $$
 
 - **原始转写:** `x ̸∈S`
@@ -274,9 +276,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.621 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P \ne NP).
-$$
+```
 
 - **原始转写:** `P ≠NP).`
 - **英文上下文:** plexity theory: it allows us to prove that several natural approximation problems are hard (assuming that For example, suppose we are given n linear equations over the two-element field F2. If we choose random val-
@@ -339,7 +343,7 @@ $$
 
 **中文导读：** 这是“Probabilistic Proof Systems”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 13 On top of its direct conceptual appeal, the PCP theorem (and its variants) has a major application to complexity theory: it allows us to prove that several natural approximation problems are hard (assuming that P ≠ NP ).
+> 13 On top of its direct conceptual appeal, the PCP theorem (and its variants) has a major application to complexity theory: it allows us to prove that several natural approximation problems are hard (assuming that P ≠ NP).
 
 ### T7. 定理 · PDF p.619-622 · `high`
 
@@ -351,7 +355,7 @@ $$
 
 **中文导读：** 这是“Probabilistic Proof Systems”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Hence, if S is an NP-complete decision problem, the PCP theorem implies that this optimization problem is NP-hard (that is, at least as hard as any problem in NP ).
+> Hence, if S is an NP-complete decision problem, the PCP theorem implies that this optimization problem is NP-hard (that is, at least as hard as any problem in NP).
 
 
 ## 数学概念清单

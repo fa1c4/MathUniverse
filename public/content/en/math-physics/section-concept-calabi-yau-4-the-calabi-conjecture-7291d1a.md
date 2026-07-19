@@ -105,7 +105,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Calabi Conjecture：complete mathematical theory card
+# The Calabi Conjecture: complete mathematical theory card
 
 > 中文: **The Calabi Conjecture**
 
@@ -125,7 +125,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.187 · `high`
 
@@ -134,16 +134,16 @@ $$
 $$
 
 - **Source transcription:** `∂2u`
-- **Context:** there exists a function u and a new Kähler metric ˜g, given in coordinates by g˜ab¯ = gab¯ + ∂za∂z¯b ,
+- **Context:** there exists a function u and a new Kähler metric ˜g, given in coordinates by g˜ab¯ = gab¯ + ∂za∂z¯b,
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.187 · `high`
 
 $$
-g˜_{a b}^{¯} = g_{a b}^{¯} +\partial z_{a}\partial \bar z_{b} ,
+g˜_{a b}^{¯} = g_{a b}^{¯} +\partial z_{a}\partial \bar z_{b},
 $$
 
-- **Source transcription:** `g˜ab¯ = gab¯ +∂za∂z¯b ,`
+- **Source transcription:** `g˜ab¯ = gab¯ +∂za∂z¯b,`
 - **Context:** given in coordinates by ∂2u that is compatible with the orientation. In equations, the compatibility condition states that
 - **Transcription note:** clean mathematical typography
 
@@ -172,7 +172,7 @@ $$
 
 ### T1. Theory statement · PDF p.187 · `medium`
 
-In equations, the compatibility condition states that ∂ 2 u = | f | 2 , det g a b ¯ + ∂z a ∂ z ¯ b where f is the holomorphic orientation function discussed above.
+In equations, the compatibility condition states that ∂ 2 u = | f | 2, det g a b ¯ + ∂z a ∂ z ¯ b where f is the holomorphic orientation function discussed above.
 
 ### T2. Theorem · PDF p.187 · `high`
 

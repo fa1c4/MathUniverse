@@ -151,7 +151,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The GCH, which, as we saw, holds in the constructible universe L , states precisely that 2 κ has the least possible value, namely, the least cardinal greater than κ , usually denoted by κ + .
+> The GCH, which, as we saw, holds in the constructible universe L, states precisely that 2 κ has the least possible value, namely, the least cardinal greater than κ, usually denoted by κ +.
 
 ### D2. singular
 
@@ -162,18 +162,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Nonregular cardinals are called singular .
+> Nonregular cardinals are called singular.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{\kappa} F(\kappa )
-$$
+```
 
 - **原始转写:** `κ= F(κ)`
 - **英文上下文:** ing extension of L in which 2κ= F(κ), for all regu-
@@ -191,9 +193,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \aleph _{7}^{\aleph 0}
-$$
+```
 
 - **原始转写:** `ℵ0= ℵ7`
 - **英文上下文:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -201,9 +205,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \aleph _{20}^{\aleph 2}
-$$
+```
 
 - **原始转写:** `ℵ2= ℵ20`
 - **英文上下文:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -211,9 +217,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \aleph _{101}^{\aleph 3} ,
-$$
+```
 
 - **原始转写:** `ℵ3= ℵ101,`
 - **英文上下文:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -221,9 +229,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \aleph _{20}^{\aleph 1}
-$$
+```
 
 - **原始转写:** `ℵ1= ℵ20`
 - **英文上下文:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -271,9 +281,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{\kappa} \kappa ^{+}
-$$
+```
 
 - **原始转写:** `κ= κ+`
 - **英文上下文:** 2α= α+for all α < κ, then 2κ= κ+. That is, if the

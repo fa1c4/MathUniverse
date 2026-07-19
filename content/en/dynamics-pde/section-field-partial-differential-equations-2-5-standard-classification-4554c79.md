@@ -24,22 +24,19 @@ objects:
 - dispersive
 - boundary-value problems
 - symmetric hyperbolic
-- energy type a priori esti-
-- mates
+- energy type a priori estimates
 - finite speed of propagation
 - Kirchhoffformula
 - linear field theories
 - gauge field theories
-- Yang-Mills equa-
-- tions
+- Yang-Mills equations
 - steady-state
 - Lewy operator
 - local solvability
 - dispersion
 - dissipate
 - nonrelativistic limit
-- analytic con-
-- tinuation
+- analytic continuation
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -69,22 +66,19 @@ keywords:
 - dispersive
 - boundary-value problems
 - symmetric hyperbolic
-- energy type a priori esti-
-- mates
+- energy type a priori estimates
 - finite speed of propagation
 - Kirchhoffformula
 - linear field theories
 - gauge field theories
-- Yang-Mills equa-
-- tions
+- Yang-Mills equations
 - steady-state
 - Lewy operator
 - local solvability
 - dispersion
 - dissipate
 - nonrelativistic limit
-- analytic con-
-- tinuation
+- analytic continuation
 source_synopsis_en: ''
 outline: []
 parent: section-field-partial-differential-equations-2-general-equations-59a8417
@@ -195,7 +189,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Standard Classification：complete mathematical theory card
+# Standard Classification: complete mathematical theory card
 
 > 中文: **Standard Classification**
 
@@ -216,14 +210,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** hyperbolic
 - **Evidence:** PDF p.491-494; confidence `medium`
 
-The equations modeled by the Laplace equation are called elliptic , while those modeled by the wave equation are called hyperbolic .
+The equations modeled by the Laplace equation are called elliptic, while those modeled by the wave equation are called hyperbolic.
 
 ### D2. dispersive
 
 - **Chinese term:** dispersive
 - **Evidence:** PDF p.491-494; confidence `medium`
 
-The general classes of equations that they resemble are called parabolic and dispersive , respectively.
+The general classes of equations that they resemble are called parabolic and dispersive, respectively.
 
 ### D3. elliptic
 
@@ -258,21 +252,21 @@ This problem is well-posed for all continuous functions f defined on ∂D with z
 - **Chinese term:** Definition 7
 - **Evidence:** PDF p.491-494; confidence `medium`
 
-This means that for any smooth initial data u 0 , u 1 we can find a unique solution of the equation, which depends continuously on u 0 , u 1 .
+This means that for any smooth initial data u 0, u 1 we can find a unique solution of the equation, which depends continuously on u 0, u 1.
 
 ### D8. hyperbolic
 
 - **Chinese term:** hyperbolic
 - **Evidence:** PDF p.491-494; confidence `medium`
 
-One of the most useful classes of hyperbolic equations, which includes most of the important known examples, consists of equations of the form d ∑ A 0 (t, x, u)∂ t u + A i (t, x, u)∂ i u = F(t, x, u), i = 1 u | H = u 0 , (42) where all the coefficients A 0 , A 1 , . . . , A d are symmetric N × N matrices and H is given by ψ(t, x) = 0.
+One of the most useful classes of hyperbolic equations, which includes most of the important known examples, consists of equations of the form d ∑ A 0 (t, x, u)∂ t u + A i (t, x, u)∂ i u = F(t, x, u), i = 1 u | H = u 0, (42) where all the coefficients A 0, A 1,..., A d are symmetric N × N matrices and H is given by ψ(t, x) = 0.
 
 ### D9. symmetric hyperbolic
 
 - **Chinese term:** symmetric hyperbolic
 - **Evidence:** PDF p.491-494; confidence `high`
 
-A system (42) that satisfies these conditions is called symmetric hyperbolic .
+A system (42) that satisfies these conditions is called symmetric hyperbolic.
 
 ### D10. symmetric hyperbolic
 
@@ -286,12 +280,12 @@ It is called the local existence and uniqueness of solutions for symmetric hyper
 - **Chinese term:** Definition 11
 - **Evidence:** PDF p.491-494; confidence `medium`
 
-By “point” we mean that p is a spacetime point (t, x) ∈ R 1 + d .
+By “point” we mean that p is a spacetime point (t, x) ∈ R 1 + d.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.492 · `high`
 
@@ -315,9 +309,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.492 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (t, x) =
-$$
+```
 
 - **Source transcription:** `ψ(t, x) =`
 - **Context:** spacelike hypersurface ψ(t, x) = 0 (see (41)). However,
@@ -360,17 +356,19 @@ n[u]|_{\partial D} = f
 $$
 
 - **Source transcription:** `n[u]|∂D = f`
-- **Context:** n[u]|∂D = f , where n is the exterior unit normal to the
+- **Context:** n[u]|∂D = f, where n is the exterior unit normal to the
 - **Transcription note:** clean mathematical typography
 
 ### F8. definition · PDF p.492 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A^{0}(t, x, u)\partial _{t}u +
-$$
+```
 
 - **Source transcription:** `A0(t, x, u)∂tu +`
-- **Context:** n[u]|∂D = f , where n is the exterior unit normal to the boundary. This problem is well-posed for all continuous functions f defined on ∂D with zero mean average. A typical problem of general theory is to classify
+- **Context:** n[u]|∂D = f, where n is the exterior unit normal to the boundary. This problem is well-posed for all continuous functions f defined on ∂D with zero mean average. A typical problem of general theory is to classify
 - **Transcription note:** expression appears truncated
 
 ### F9. equation-or-identity · PDF p.492 · `high`
@@ -395,9 +393,11 @@ $$
 
 ### F11. matrix · PDF p.492 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A^{0}(t, x, u)\partial _{t}\psi (t, x) +
-$$
+```
 
 - **Source transcription:** `A0(t, x, u)∂tψ(t, x) +`
 - **Context:** system is well-posed provided that the matrix ing general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are
@@ -416,7 +416,7 @@ $$
 ### F13. mathematical-expression · PDF p.492 · `high`
 
 $$
-\forall \xi \in \mathbb{R}^{N} .
+\forall \xi \in \mathbb{R}^{N}.
 $$
 
 - **Source transcription:** `∀ξ ∈RN.`
@@ -426,7 +426,7 @@ $$
 ### F14. inequality · PDF p.492 · `high`
 
 $$
-(A^{0}\xi , \xi ) \ge c|\xi |^{2}
+(A^{0}\xi, \xi ) \ge c|\xi |^{2}
 $$
 
 - **Source transcription:** `(A0ξ, ξ) ⩾c|ξ|2`
@@ -435,9 +435,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.493 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial ^{\alpha}F_{\alpha \beta} =
-$$
+```
 
 - **Source transcription:** `∂αFαβ =`
 - **Context:** tions [IV.13 §1.1] ∂αFαβ = 0 or the Yang-Mills equa-
@@ -445,9 +447,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.493 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 D^{\alpha}F_{\alpha \beta} =
-$$
+```
 
 - **Source transcription:** `DαFαβ =`
 - **Context:** tions DαFαβ = 0. Finally, the Einstein equations (14) are
@@ -465,9 +469,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.493 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A^{0}(t, x, u_{(n - 1 )} )\partial _{t}u_{(n)} +
-$$
+```
 
 - **Source transcription:** `A0(t, x, u(n-1))∂tu(n) +`
 - **Context:** d \sum Ai(t, x, u(n-1))∂iu(n) i=1
@@ -475,9 +481,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.493 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = F(t, x, u_{i = 1}A_{i}(t, x, u_{(n - 1 )}),_{(n - 1 )} )\partial _{i}u_{(n)}
-$$
+```
 
 - **Source transcription:** `= F(t, x, ui=1Ai(t, x, u(n-1)),(n-1))∂iu(n)`
 - **Context:** \sum A0(t, x, u(n-1))∂tu(n) + u(n)|H = u0. Notice that at each stage of the iteration we have to
@@ -616,7 +624,7 @@ $$
 ### F33. mathematical-expression · PDF p.493 · `high`
 
 $$
-(t, x) \in \mathbb{R}^{1 + d} .
+(t, x) \in \mathbb{R}^{1 + d}.
 $$
 
 - **Source transcription:** `(t, x) ∈R1+d.`
@@ -662,7 +670,7 @@ $$
 
 ### T2. Theory statement · PDF p.491-494 · `medium`
 
-As a consequence of our propagation-of-singularities principle, we deduce, heuristically at least, the following general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are smooth (or real analytic) in the interior of D , whatever the degree of smoothness of the boundary conditions.
+As a consequence of our propagation-of-singularities principle, we deduce, heuristically at least, the following general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are smooth (or real analytic) in the interior of D, whatever the degree of smoothness of the boundary conditions.
 
 ### T3. Theorem · PDF p.491-494 · `high`
 
@@ -690,11 +698,11 @@ A precise version of the theorem above gives a lower bound on how large D can be
 
 ### T9. Formula / identity · PDF p.491-494 · `medium`
 
-The formula allows us to conclude that if the initial data at t = 0 is zero outside a ball B a (x 0 ) of radius a > 0 centered at x 0 ∈ R 3 , then at time t > 0 the solution u is zero outside the ball B a + ct (x 0 ) .
+The formula allows us to conclude that if the initial data at t = 0 is zero outside a ball B a (x 0) of radius a > 0 centered at x 0 ∈ R 3, then at time t > 0 the solution u is zero outside the ball B a + ct (x 0).
 
 ### T10. Theory statement · PDF p.491-494 · `medium`
 
-For example, one can show that if the coefficients a ij and f are smooth (or real analytic), then the solution u must be smooth (or real analytic in x ) for t > t 0 even if the initial data u 0 is not smooth, which is consistent with our propagation-of-singularities principle.
+For example, one can show that if the coefficients a ij and f are smooth (or real analytic), then the solution u must be smooth (or real analytic in x) for t > t 0 even if the initial data u 0 is not smooth, which is consistent with our propagation-of-singularities principle.
 
 
 ## Mathematical concept inventory

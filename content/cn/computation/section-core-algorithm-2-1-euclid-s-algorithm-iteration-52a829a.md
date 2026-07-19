@@ -202,18 +202,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Sometimes the greatest common divisor is known as the highest common factor (hcf).) When one first meets the concept of the greatest common divisor of a and b , it is usually defined to be the largest positive integer that is a divisor (or factor) of both a and b .
+> (Sometimes the greatest common divisor is known as the highest common factor (hcf).) When one first meets the concept of the greatest common divisor of a and b, it is usually defined to be the largest positive integer that is a divisor (or factor) of both a and b.
 
 ### D2. Definition 2
 
 - **英文术语:** Definition 2
 - **证据位置:** PDF p.130-131; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：it is a common divisor of a - b and b , which implies that the gcd of a and b is the same as the gcd of a - b and b 。
+**中文结构化表述：** 的充要条件为：it is a common divisor of a - b and b, which implies that the gcd of a and b is the same as the gcd of a - b and b 。
 
 **原文严谨表述：**
 
-> It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a ); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b , which implies that the gcd of a and b is the same as the gcd of a - b and b .
+> It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b, which implies that the gcd of a and b is the same as the gcd of a - b and b.
 
 ### D3. Definition 3
 
@@ -235,7 +235,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The basic fact underlying this procedure is that if a and b are two positive integers then there are (unique) integers q and r such that 0 ⩽ r < b. a = bq + r and The number q is called the quotient and r is the remainder .
+> The basic fact underlying this procedure is that if a and b are two positive integers then there are (unique) integers q and r such that 0 ⩽ r < b. a = bq + r and The number q is called the quotient and r is the remainder.
 
 ### D5. Definition 5
 
@@ -251,12 +251,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.130 · `medium`
 
 $$
-a -b and b.
+a -b \text{and} b.
 $$
 
 - **原始转写:** `a -b and b.`
@@ -340,19 +340,19 @@ $$
 
 **中文导读：** 这是“Euclid’s Algorithm: Iteration”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a ); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b , which implies that the gcd of a and b is the same as the gcd of a - b and b .
+> It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b, which implies that the gcd of a and b is the same as the gcd of a - b and b.
 
 ### T2. 理论陈述 · PDF p.130-131 · `medium`
 
 **中文导读：** 这是“Euclid’s Algorithm: Iteration”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is the following fundamental fact about the positive integers, sometimes known as the well-ordering principle .
+> It is the following fundamental fact about the positive integers, sometimes known as the well-ordering principle.
 
 ### T3. 理论陈述 · PDF p.130-131 · `medium`
 
 **中文导读：** 这是“Euclid’s Algorithm: Iteration”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As Euclid noticed ( Elements , Book X, proposition 2), one may also carry out the procedure on pairs of numbers a and b that are not necessarily integers.
+> As Euclid noticed (Elements, Book X, proposition 2), one may also carry out the procedure on pairs of numbers a and b that are not necessarily integers.
 
 
 ## 数学概念清单

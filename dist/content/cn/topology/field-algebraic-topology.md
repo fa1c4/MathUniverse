@@ -723,7 +723,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This can be defined in various ways, as we shall see in a moment, but once we have a notion of what it means for a space to be connected we can then divide a topological space up into connected pieces, called components .
+> This can be defined in various ways, as we shall see in a moment, but once we have a notion of what it means for a space to be connected we can then divide a topological space up into connected pieces, called components.
 
 ### D2. path
 
@@ -734,7 +734,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The first interpretation of connectedness uses the notion of a path , which is defined to be a continuous mapping f from the unit interval [ 0 , 1 ] to a given space X .
+> The first interpretation of connectedness uses the notion of a path, which is defined to be a continuous mapping f from the unit interval [0, 1] to a given space X.
 
 ### D3. path components
 
@@ -745,7 +745,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X) .
+> The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X).
 
 ### D4. 上同调群
 
@@ -756,7 +756,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Consider all the realvalued functions on X whose derivative is everywhere equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R ) (the “zeroth cohomology group of X with real coefficients”).
+> Consider all the realvalued functions on X whose derivative is everywhere equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R) (the “zeroth cohomology group of X with real coefficients”).
 
 ### D5. 交
 
@@ -767,7 +767,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The linking number of K with L is defined to be the intersection number of L with the surface S .
+> The linking number of K with L is defined to be the intersection number of L with the surface S.
 
 ### D6. homotopic
 
@@ -778,7 +778,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If this is the case, we say that they are homotopic .
+> If this is the case, we say that they are homotopic.
 
 ### D7. 基本群
 
@@ -789,7 +789,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is this group that we call the fundamental group of X .
+> It is this group that we call the fundamental group of X.
 
 ### D8. winding 数
 
@@ -800,7 +800,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This integer is known as the winding number .
+> This integer is known as the winding number.
 
 ### D9. 数
 
@@ -811,7 +811,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For any natural number n , this is defined to be the set of points in R n + 1 at distance 1 from the origin.
+> For any natural number n, this is defined to be the set of points in R n + 1 at distance 1 from the origin.
 
 ### D10. Definition 10
 
@@ -888,7 +888,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Notice that if we replaced the word “homotopic” with “equal,” we would obtain the definition of a homeomorphism.) When there is a homotopy equivalence from X to Y , we say that X and Y are homotopy equivalent , and also that X and Y have the same homotopy type .
+> (Notice that if we replaced the word “homotopic” with “equal,” we would obtain the definition of a homeomorphism.) When there is a homotopy equivalence from X to Y, we say that X and Y are homotopy equivalent, and also that X and Y have the same homotopy type.
 
 ### D17. homotopy equivalent
 
@@ -899,7 +899,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Indeed, they are all homotopy equivalent to a point: such spaces are called contractible , and one thinks of them as the spaces that have no hole of any sort.
+> Indeed, they are all homotopy equivalent to a point: such spaces are called contractible, and one thinks of them as the spaces that have no hole of any sort.
 
 ### D18. Definition 18
 
@@ -921,7 +921,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Another important property of homology groups is that they are “functorial” in the sense that a continuous map f from a space X to a space Y leads in a natural way to a homomorphism f ∗ from H i (X) to H i (Y) for each i : f ∗ ([A]) is defined to be [f(A)] .
+> Another important property of homology groups is that they are “functorial” in the sense that a continuous map f from a space X to a space Y leads in a natural way to a homomorphism f ∗ from H i (X) to H i (Y) for each i : f ∗ ([A]) is defined to be [f(A)].
 
 ### D20. 上同调群
 
@@ -932,7 +932,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then we define the i th cohomology group H i (X) to be the homology group H n - i (X) .
+> Then we define the i th cohomology group H i (X) to be the homology group H n - i (X).
 
 ### D21. class
 
@@ -943,7 +943,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This means that the dimension of S is n - i .) We write [S] for the corresponding cohomology class.
+> (This means that the dimension of S is n - i.) We write [S] for the corresponding cohomology class.
 
 ### D22. 交数
 
@@ -965,7 +965,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that p is a fiber bundle , with fiber F , if every fiber of p is homeomorphic to the same space F .
+> We say that p is a fiber bundle, with fiber F, if every fiber of p is homeomorphic to the same space F.
 
 ### D24. total 空间
 
@@ -976,7 +976,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call B the base space and E the total space .
+> We call B the base space and E the total space.
 
 ### D25. vector
 
@@ -998,7 +998,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A line bundle means a vector bundle of rank 1; for example, we can view the Möbius strip (not including its boundary) as a line bundle over the circle S 1 .
+> A line bundle means a vector bundle of rank 1; for example, we can view the Möbius strip (not including its boundary) as a line bundle over the circle S 1.
 
 ### D27. fiber bundle
 
@@ -1009,7 +1009,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For any fiber bundle, a section means a continuous map from the base space B to the total space E that maps each point x in B to some point in the fiber over x .
+> For any fiber bundle, a section means a continuous map from the base space B to the total space E that maps each point x in B to some point in the fiber over x.
 
 ### D28. vector 域
 
@@ -1020,7 +1020,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A section of the tangent bundle of a manifold is called a vector field .
+> A section of the tangent bundle of a manifold is called a vector field.
 
 ### D29. vector 域
 
@@ -1031,7 +1031,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The tangent bundle of an n -manifold M is trivial if and only if we can find n vector fields that are linearly independent at every point of M .
+> The tangent bundle of an n -manifold M is trivial if and only if we can find n vector fields that are linearly independent at every point of M.
 
 ### D30. 交数
 
@@ -1042,7 +1042,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since the dimension of TM is precisely double that of M , the discussion of intersection numbers in section 1 gives a well-defined integer M 2 = M · M , the self-intersection number of M inside TM ; this is called the Euler characteristic χ(M) .
+> Since the dimension of TM is precisely double that of M, the discussion of intersection numbers in section 1 gives a well-defined integer M 2 = M · M, the self-intersection number of M inside TM; this is called the Euler characteristic χ(M).
 
 ### D31. Chern classes
 
@@ -1064,7 +1064,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For a topological space X , we define an Abelian group K 0 (X) , the K -theory of X , whose elements can be written as formal differences [E] - [F] , where E and F are any two complex vector bundles over X .
+> For a topological space X, we define an Abelian group K 0 (X), the K -theory of X, whose elements can be written as formal differences [E] - [F], where E and F are any two complex vector bundles over X.
 
 ### D33. vector
 
@@ -1075,12 +1075,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In fact, let us merely assume that we have a finite-dimensional real vector space V with a bilinear map V × V → V , which we call the “product,” such that if x and y are vectors in V with xy = 0, then either x = 0 or y = 0.
+> In fact, let us merely assume that we have a finite-dimensional real vector space V with a bilinear map V × V → V, which we call the “product,” such that if x and y are vectors in V with xy = 0, then either x = 0 or y = 0.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.406 · `medium`
 
@@ -1144,9 +1144,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.407 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a) A \cdot B =
-$$
+```
 
 - **原始转写:** `(a) A · B =`
 - **英文上下文:** (a) A · B = 1; (b) A · C = -1.
@@ -1164,9 +1166,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.407 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + 3x -4 =
-$$
+```
 
 - **原始转写:** `x3+ 3x -4 =`
 - **英文上下文:** real number x such that x3+ 3x -4 = 0. The basic
@@ -1194,9 +1198,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.407 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 N).
-$$
+```
 
 - **原始转写:** `N).`
 - **英文上下文:** In particular, this will happen if M is compact [III.9] (that is, we can think of it as a closed bounded subset The important point about the intersection number is that it is an invariant, in the following sense: if you
@@ -1205,7 +1211,7 @@ $$
 ### F13. mathematical-expression · PDF p.407 · `high`
 
 $$
-A^{′}\cdot B^{′}
+A^{\\text{prime}}\cdot B^{\\text{prime}}
 $$
 
 - **原始转写:** `A′· B′`
@@ -1244,9 +1250,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.408 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mathbb{R}^{2}\{0}
-$$
+```
 
 - **原始转写:** `R2\{0}`
 - **英文上下文:** other hand, the fundamental group of R2\{0}, the plane
@@ -1365,10 +1373,10 @@ $$
 ### F29. mathematical-expression · PDF p.410 · `high`
 
 $$
-u^{2} + v^{2} , u^{2} + v^{2}
+u^{2} + v^{2}, u^{2} + v^{2}
 $$
 
-- **原始转写:** `u2+ v2 ,u2+ v2`
+- **原始转写:** `u2+ v2,u2+ v2`
 - **英文上下文:** √ is trivial. The two-dimensional torus S1×S1has funda- (Note that u2+v2is never zero because the origin is not
 - **转写说明:** clean mathematical typography
 
@@ -1505,7 +1513,7 @@ $$
 ### F43. mathematical-expression · PDF p.412 · `high`
 
 $$
-\pi _{2}(S^{2}) ≊
+\pi _{2}(S^{2}) \cong
 $$
 
 - **原始转写:** `π2(S2) ≊`
@@ -1544,9 +1552,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.412 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |z_{1}|^{2} + |z_{2}|^{2} =
-$$
+```
 
 - **原始转写:** `|z1|2+ |z2|2=`
 - **英文上下文:** numbers (z1, z2) such that |z1|2+ |z2|2= 1. This we
@@ -1564,9 +1574,11 @@ $$
 
 ### F49. equation-or-identity · PDF p.412 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z_{1} = x_{1} +
-$$
+```
 
 - **原始转写:** `z1 = x1 +`
 - **英文上下文:** do by setting z1 = x1 + ix2 and z2 = x3 + ix4. We then
@@ -1574,9 +1586,11 @@ $$
 
 ### F50. equation-or-identity · PDF p.412 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z_{2} = x_{3} +
-$$
+```
 
 - **原始转写:** `z2 = x3 +`
 - **英文上下文:** do by setting z1 = x1 + ix2 and z2 = x3 + ix4. We then
@@ -1795,7 +1809,7 @@ $$
 ### F72. equation-or-identity · PDF p.414 · `high`
 
 $$
-Aand^{2}= B A_{2} \cdot = A B^{′} \cdot = B 0,_{′} A= 0. \cdot B = [point],
+Aand^{2}= B A_{2} \cdot = A B^{\\text{prime}} \cdot = B 0,_{\\text{prime}} A= 0. \cdot B = [point],
 $$
 
 - **原始转写:** `Aand2= B A2 ·= A B′ ·= B 0,′ A= 0. · B = [point],`
@@ -1814,9 +1828,11 @@ $$
 
 ### F74. mathematical-expression · PDF p.414 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [B] \in H^{j}(X), then [A] \cdot [B] \in H^{i + j} (X).)
-$$
+```
 
 - **原始转写:** `[B] ∈Hj(X), then [A] · [B] ∈Hi+j(X).)`
 - **英文上下文:** a so-called graded ring. In particular, if [A] ∈Hi(X) X to a space Y leads in a natural way to a homomorphism f∗from Hi(X) to Hi(Y) for each i: f∗([A]) is The multiplication of cohomology classes has a rich
@@ -1924,9 +1940,11 @@ $$
 
 ### F85. equation-or-identity · PDF p.414 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [CP^{1}][CP^{1}] = [
-$$
+```
 
 - **原始转写:** `[CP1][CP1] = [`
 - **英文上下文:** ring is described by saying that [CP1][CP1] = [point],
@@ -1984,9 +2002,11 @@ $$
 
 ### F91. equation-or-identity · PDF p.415 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [CP^{1}][CP^{1}] =
-$$
+```
 
 - **原始转写:** `[CP1][CP1] =`
 - **英文上下文:** zero, unlike what happens in CP2where [CP1][CP1] =
@@ -2024,9 +2044,11 @@ $$
 
 ### F95. inequality · PDF p.416 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le x \le 1}
-$$
+```
 
 - **原始转写:** `⩽x ⩽1}`
 - **英文上下文:** structing it: one is to take the strip {(x, y) : 0 ⩽x ⩽1}
@@ -2175,11 +2197,11 @@ $$
 ### F110. mathematical-expression · PDF p.417 · `high`
 
 $$
-c_{1}(E), . . . , c_{n}(E)
+c_{1}(E),..., c_{n}(E)
 $$
 
-- **原始转写:** `c1(E), . . . , cn(E)`
-- **英文上下文:** the Chern classes of E are a sequence c1(E), . . . , cn(E)
+- **原始转写:** `c1(E),..., cn(E)`
+- **英文上下文:** the Chern classes of E are a sequence c1(E),..., cn(E)
 - **转写说明:** clean mathematical typography
 
 ### F111. mathematical-expression · PDF p.417 · `high`
@@ -2214,9 +2236,11 @@ $$
 
 ### F114. inequality · PDF p.417 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le j \le n,
-$$
+```
 
 - **原始转写:** `⩽j ⩽n,`
 - **英文上下文:** classes have a similar interpretation. For any 1 ⩽j ⩽n,
@@ -2295,7 +2319,7 @@ $$
 ### F122. mathematical-expression · PDF p.418 · `high`
 
 $$
-\pi _{n + 3} (S^{n} ) ≊\mathbb{Z}/
+\pi _{n + 3} (S^{n} ) \cong \mathbb{Z}/
 $$
 
 - **原始转写:** `πn+3(Sn) ≊Z/`
@@ -2431,25 +2455,25 @@ $$
 
 **中文导读：** 这是“代数拓扑”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Next, a homotopy equivalence from a space X to a space Y is a continuous map f : X → Y such that there is another continuous map g : Y → X with the property that the composition g ◦ f : X → X is homotopic to the identity map on X , and f ◦ g : Y → Y is homotopic to the identity map on Y .
+> Next, a homotopy equivalence from a space X to a space Y is a continuous map f : X → Y such that there is another continuous map g : Y → X with the property that the composition g ◦ f : X → X is homotopic to the identity map on X, and f ◦ g : Y → Y is homotopic to the identity map on Y.
 
 ### T9. 公式性陈述 · PDF p.406-419 · `medium`
 
 **中文导读：** 这是“代数拓扑”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let g : Y → X be the map that takes (u, v) to v u √ √ u 2 + v 2 , . u 2 + v 2 (Note that u 2 + v 2 is never zero because the origin is not contained in Y .) Then g ◦ f is easily seen to equal the identity on the unit circle, so it is certainly homotopic to the identity.
+> Let g : Y → X be the map that takes (u, v) to v u √ √ u 2 + v 2,. u 2 + v 2 (Note that u 2 + v 2 is never zero because the origin is not contained in Y.) Then g ◦ f is easily seen to equal the identity on the unit circle, so it is certainly homotopic to the identity.
 
 ### T10. 公式性陈述 · PDF p.406-419 · `medium`
 
 **中文导读：** 这是“代数拓扑”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As for f ◦ g , it is given by the same formula as g itself.
+> As for f ◦ g, it is given by the same formula as g itself.
 
 ### T11. 公式性陈述 · PDF p.406-419 · `medium`
 
 **中文导读：** 这是“代数拓扑”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is not hard to show that this map is homotopic to the identity on Y .
+> It is not hard to show that this map is homotopic to the identity on Y.
 
 ### T12. 理论陈述 · PDF p.406-419 · `medium`
 
@@ -2461,19 +2485,19 @@ $$
 
 **中文导读：** 这是“代数拓扑”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Algebraic Topology π 2 (S 1 × S 1 ) is the trivial group: there are no interesting maps from the 2-sphere to the 2-torus, but homology shows that there are interesting maps from other closed 2-manifolds to the 2-torus.
+> Algebraic Topology π 2 (S 1 × S 1) is the trivial group: there are no interesting maps from the 2-sphere to the 2-torus, but homology shows that there are interesting maps from other closed 2-manifolds to the 2-torus.
 
 ### T14. 理论陈述 · PDF p.406-419 · `medium`
 
 **中文导读：** 这是“代数拓扑”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By moving S slightly (which does not change its class in H i (X) ) we can assume that S and T intersect transversely, which implies that the intersection of S and T is a smooth submanifold of codimension i + j in X .
+> By moving S slightly (which does not change its class in H i (X)) we can assume that S and T intersect transversely, which implies that the intersection of S and T is a smooth submanifold of codimension i + j in X.
 
 ### T15. 公式性陈述 · PDF p.406-419 · `medium`
 
 **中文导读：** 这是“代数拓扑”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For another example, it is not hard to show that the cohomology of the complex projective plane [III.72] CP 2 has a basis given by three basic submanifolds: a point, which belongs to H 4 ( CP 2 ) because it is a submanifold of codimension 4; a complex projective line CP 1 = S 2 , which belongs to H 2 ( CP 2 ) ; and the whole manifold CP 2 , which is in H 0 ( CP 2 ) and represents the identity element 1 of the cohomology ring.
+> For another example, it is not hard to show that the cohomology of the complex projective plane [III.72] CP 2 has a basis given by three basic submanifolds: a point, which belongs to H 4 (CP 2) because it is a submanifold of codimension 4; a complex projective line CP 1 = S 2, which belongs to H 2 (CP 2); and the whole manifold CP 2, which is in H 0 (CP 2) and represents the identity element 1 of the cohomology ring.
 
 ### T16. 定理 · PDF p.406-419 · `high`
 
@@ -2485,7 +2509,7 @@ $$
 
 **中文导读：** 这是“代数拓扑”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A more careful version of this argument shows that π 3 (S 2 ) is isomorphic to the integers, and the Hopf map f : S 3 → S 2 is a generator of this group.
+> A more careful version of this argument shows that π 3 (S 2) is isomorphic to the integers, and the Hopf map f : S 3 → S 2 is a generator of this group.
 
 ### T18. 定理 · PDF p.406-419 · `high`
 
@@ -2527,19 +2551,19 @@ $$
 
 **中文导读：** 这是“代数拓扑”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let us see why the existence of a real division algebra of dimension n implies that the (n - 1 ) -sphere has trivial tangent bundle.
+> Let us see why the existence of a real division algebra of dimension n implies that the (n - 1) -sphere has trivial tangent bundle.
 
 ### T25. 公式性陈述 · PDF p.406-419 · `medium`
 
 **中文导读：** 这是“代数拓扑”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For convenience, let us also assume that there is an identity element 1 in V , so 1 · x = x · 1 = x for all x ∈ V ; one can, however, do without this assumption.
+> For convenience, let us also assume that there is an identity element 1 in V, so 1 · x = x · 1 = x for all x ∈ V; one can, however, do without this assumption.
 
 ### T26. 定理 · PDF p.406-419 · `high`
 
 **中文导读：** 这是“代数拓扑”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Notably, denominators of Bernoulli numbers appear among those groups (such as π n + 3 (S n ) ≊ Z / 24 for n at least 5), and this pattern was explained using K -theory by Milnor, Kervaire, and Adams. the atiyah-singer index theorem [V.2] provides a deep analysis of linear differential equations on closed manifolds using K -theory.
+> Notably, denominators of Bernoulli numbers appear among those groups (such as π n + 3 (S n) ≊ Z / 24 for n at least 5), and this pattern was explained using K -theory by Milnor, Kervaire, and Adams. the atiyah-singer index theorem [V.2] provides a deep analysis of linear differential equations on closed manifolds using K -theory.
 
 ### T27. 定理 · PDF p.406-419 · `high`
 

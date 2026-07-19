@@ -19,8 +19,7 @@ summary_en: Within “Probabilistic Models of Critical Phenomena,” this sectio
 intuition: ''
 objects:
 - graph
-- ver-
-- tices
+- vertices
 - edges
 - networks
 - nodes
@@ -51,8 +50,7 @@ keywords:
 - 临界现象的概率模型
 - Probabilistic Models of Critical Phenomena
 - graph
-- ver-
-- tices
+- vertices
 - edges
 - networks
 - nodes
@@ -137,7 +135,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Random Graphs：complete mathematical theory card
+# Random Graphs: complete mathematical theory card
 
 > 中文: **Random Graphs**
 

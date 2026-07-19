@@ -269,7 +269,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f , are the exception rather than the rule, even when the equations are natural and important.
+> A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f, are the exception rather than the rule, even when the equations are natural and important.
 
 ### D2. 能够
 
@@ -291,7 +291,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The heat equation has the same property: if we define ψ(T) to be ∂ 2 T ∂x 2 + ∂ 2 T ∂y 2 + ∂ 2 T ∂T ∂t - κ , ∂z 2 then ψ is another linear map.
+> The heat equation has the same property: if we define ψ(T) to be ∂ 2 T ∂x 2 + ∂ 2 T ∂y 2 + ∂ 2 T ∂T ∂t - κ, ∂z 2 then ψ is another linear map.
 
 ### D4. Definition 4
 
@@ -302,7 +302,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such differential equations are called linear , and the link with linear algebra makes them markedly easier to solve.
+> Such differential equations are called linear, and the link with linear algebra makes them markedly easier to solve.
 
 ### D5. asymptotic 行为
 
@@ -313,12 +313,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These more qualitative questions concern what is known as asymptotic behavior , and there are techniques for answering some of them even when a solution is not given by a tidy formula.
+> These more qualitative questions concern what is known as asymptotic behavior, and there are techniques for answering some of them even when a solution is not given by a tidy formula.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.74 · `high`
 
@@ -347,7 +347,7 @@ $$
 $$
 
 - **原始转写:** `∂T∂t-κ`
-- **英文上下文:** ∂x2 + ∂2T ∂y2 + ∂2T , ∂z2
+- **英文上下文:** ∂x2 + ∂2T ∂y2 + ∂2T, ∂z2
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F4. mathematical-expression · PDF p.74 · `high`
@@ -357,7 +357,7 @@ $$
 $$
 
 - **原始转写:** `∂z2`
-- **英文上下文:** ∂t-κ , √ 2π) is the nor-
+- **英文上下文:** ∂t-κ, √ 2π) is the nor-
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.74 · `high`
@@ -377,14 +377,16 @@ $$
 $$
 
 - **原始转写:** `∂T∂t= κ`
-- **英文上下文:** ∂y2 + ∂2T ever, in another sense the equation is easy to solve— . all you have to do is integrate the function e-x2. The
+- **英文上下文:** ∂y2 + ∂2T ever, in another sense the equation is easy to solve—. all you have to do is integrate the function e-x2. The
 - **转写说明:** clean mathematical typography
 
 ### F7. probability · PDF p.74 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A \sin kt +
-$$
+```
 
 - **原始转写:** `A sin kt +`
 - **英文上下文:** mal distribution [III.71 §5] function. The normal diswhich has the general solution x(t) = tribution is of fundamental importance in probability,
@@ -392,22 +394,24 @@ $$
 
 ### F8. mathematical-expression · PDF p.74 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t^{2}) + k^{2}f
-$$
+```
 
 - **原始转写:** `t2) + k2f`
-- **英文上下文:** (d2f /dt2) + k2f . Then φ is a linear map, in the sense
+- **英文上下文:** (d2f /dt2) + k2f. Then φ is a linear map, in the sense
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F9. equation-or-identity · PDF p.74 · `high`
 
 $$
-\phi (f + g) = \phi (f) + \phi (g) and \phi (af) = a\phi (f)
+\phi (f + g) = \phi (f) + \phi (g) \text{and} \phi (af) = a\phi (f)
 $$
 
 - **原始转写:** `φ(f + g) = φ(f) + φ(g) and φ(af) = aφ(f)`
-- **英文上下文:** (d2f /dt2) + k2f . Then φ is a linear map, in the sense Sometimes there are ways of proving that solutions exist even if they cannot be easily specified. Then ∂2T
+- **英文上下文:** (d2f /dt2) + k2f. Then φ is a linear map, in the sense Sometimes there are ways of proving that solutions exist even if they cannot be easily specified. Then ∂2T
 - **转写说明:** clean mathematical typography
 
 
@@ -417,13 +421,13 @@ $$
 
 **中文导读：** 这是“Differential Equations”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f , are the exception rather than the rule, even when the equations are natural and important.
+> A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f, are the exception rather than the rule, even when the equations are natural and important.
 
 ### T2. 理论陈述 · PDF p.74-75 · `medium`
 
 **中文导读：** 这是“Differential Equations”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In a certain sense, this cannot be solved: it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2 .
+> In a certain sense, this cannot be solved: it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2.
 
 ### T3. 公式性陈述 · PDF p.74-75 · `medium`
 
@@ -435,7 +439,7 @@ $$
 
 **中文导读：** 这是“Differential Equations”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These more qualitative questions concern what is known as asymptotic behavior , and there are techniques for answering some of them even when a solution is not given by a tidy formula.
+> These more qualitative questions concern what is known as asymptotic behavior, and there are techniques for answering some of them even when a solution is not given by a tidy formula.
 
 
 ## 数学概念清单

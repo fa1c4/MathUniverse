@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Decimal Place Value：complete mathematical theory card
+# Decimal Place Value: complete mathematical theory card
 
 > 中文: **Decimal Place Value**
 

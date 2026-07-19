@@ -114,7 +114,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Issue of Criticality：complete mathematical theory card
+# The Issue of Criticality: complete mathematical theory card
 
 > 中文: **The Issue of Criticality**
 
@@ -147,7 +147,7 @@ An evolutionary PDE is said to be regular if all smooth finite-energy initial co
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.502 · `high`
 
@@ -161,9 +161,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.502 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E(t) =
-$$
+```
 
 - **Source transcription:** `E(t) =`
 - **Context:** The Issue of Criticality Rd(2-1|∂φ|2 + |φ|p+1) dx,
@@ -171,9 +173,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.503 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L^{c}, c = d-2+(4/(1-p)), with d
-$$
+```
 
 - **Source transcription:** `Lc, c = d-2+(4/(1-p)), with d`
 - **Context:** responding to the volume element dx = dx1dx2· · · dxd, which scales like Ld. We say that the equation is
@@ -201,9 +205,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.503 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 □\phi -\phi ^{5} =
-$$
+```
 
 - **Source transcription:** `□φ -φ5=`
 - **Context:** if c > 0. Thus, for example, □φ -φ5= 0 is critical in

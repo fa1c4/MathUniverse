@@ -124,7 +124,7 @@ relations:
 
 ### PDF p.291 / book p.268
 
-> This correspondence between quadratic forms and A remarkable theorem of Conway and Schneeberger symmetric bilinear forms works just as well when R states that if a quadratic form a1x21 + a2x22 + a3x23 + is replaced by any field k, except that there are some a4x24 with a1, . . . , a4 ∈N represents all the positive serious technical issues when k has characteristic two integers less than or equal to 15, then it represents (due to the presence of the fraction 12 in the above all positive integers. ramanujan [VI.82]…
+> This correspondence between quadratic forms and A remarkable theorem of Conway and Schneeberger symmetric bilinear forms works just as well when R states that if a quadratic form a1x21 + a2x22 + a3x23 + is replaced by any field k, except that there are some a4x24 with a1,..., a4 ∈N represents all the positive serious technical issues when k has characteristic two integers less than or equal to 15, then it represents (due to the presence of the fraction 12 in the above all positive integers. ramanujan [VI.82]…
 
 ## Linked knowledge cards
 

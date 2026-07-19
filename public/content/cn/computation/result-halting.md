@@ -396,7 +396,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is called the halting problem .
+> This is called the halting problem.
 
 ### D5. halting 问题
 
@@ -440,7 +440,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Matiyasevitch managed to produce a system of ten equations, involving two parameters m and n , that could be solved in integers if and only if m was the 2 n th Fibonacci number.
+> Matiyasevitch managed to produce a system of ten equations, involving two parameters m and n, that could be solved in integers if and only if m was the 2 n th Fibonacci number.
 
 ### D9. tions
 
@@ -451,12 +451,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> From Robinson’s work it followed that, given any algorithm with integer inputs, there was a system of Diophantine equations, involving a parameter q , that could be solved if and only if the algorithm halted at q .
+> From Robinson’s work it followed that, given any algorithm with integer inputs, there was a system of Diophantine equations, involving a parameter q, that could be solved if and only if the algorithm halted at q.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.729 · `high`
 
@@ -480,9 +480,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.729 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y -5x =
-$$
+```
 
 - **原始转写:** `y -5x =`
 - **英文上下文:** rearranged to give 3y -5x = 24; substituting y = 2x
@@ -510,9 +512,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.729 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -xy + y^{2} =
-$$
+```
 
 - **原始转写:** `x2-xy + y2=`
 - **英文上下文:** equations, such as x2-xy + y2= 157. Is there a sys-
@@ -560,9 +564,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.729 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2x^{2} -y^{2} =
-$$
+```
 
 - **原始转写:** `2x2-y2=`
 - **英文上下文:** 2x2-y2= 1. This is a special case of the Pell equa-
@@ -611,7 +617,7 @@ $$
 
 **中文导读：** 这是“停机问题不可解”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Turing’s argument for the insolubility of the halting problem is closely related to gödel’s theorem [V.15], and both proofs use diagonal arguments , which are discussed in countable and uncountable sets [III.11].
+> Turing’s argument for the insolubility of the halting problem is closely related to gödel’s theorem [V.15], and both proofs use diagonal arguments, which are discussed in countable and uncountable sets [III.11].
 
 
 ## 数学概念清单

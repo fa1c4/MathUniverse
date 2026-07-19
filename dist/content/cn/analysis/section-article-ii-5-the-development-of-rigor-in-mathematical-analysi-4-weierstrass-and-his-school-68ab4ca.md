@@ -146,12 +146,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The limit definition given by Weierstrass has thoroughly modern features: That a variable quantity x becomes infinitely small simultaneously with another quantity y means: “After the assumption of an arbitrarily small quantity ϵ a bound δ for x may be found, such that for every value of x for which | x | < δ , the corresponding value of | y | will be less than ϵ .” Weierstrass (1988, p.
+> The limit definition given by Weierstrass has thoroughly modern features: That a variable quantity x becomes infinitely small simultaneously with another quantity y means: “After the assumption of an arbitrarily small quantity ϵ a bound δ for x may be found, such that for every value of x for which | x | < δ, the corresponding value of | y | will be less than ϵ.” Weierstrass (1988, p.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.149 · `high`
 
@@ -195,9 +195,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.149 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** an everywhere-continuous but nowhere-differentiable bncos(anx), which is uniformly convergent for b < 1 but fails to be differentiable at any x if ab > 1 +3
@@ -206,7 +208,7 @@ $$
 ### F6. inequality · PDF p.149 · `high`
 
 $$
-x if ab > 1 +^{3}
+x \text{if} ab > 1 +^{3}
 $$
 
 - **原始转写:** `x if ab > 1 +3`

@@ -24,10 +24,8 @@ objects:
 - Le Triparty
 - plus
 - minus
-- quadratic residue mod-
-- ulo
-- con-
-- gruent modulo
+- quadratic residue modulo
+- congruent modulo
 - quadratic residue
 - quadratic nonresidue
 key_ideas: []
@@ -59,10 +57,8 @@ keywords:
 - Le Triparty
 - plus
 - minus
-- quadratic residue mod-
-- ulo
-- con-
-- gruent modulo
+- quadratic residue modulo
+- congruent modulo
 - quadratic residue
 - quadratic nonresidue
 source_synopsis_en: ''
@@ -146,7 +142,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Golden Mean：complete mathematical theory card
+# The Golden Mean: complete mathematical theory card
 
 > 中文: **The Golden Mean**
 
@@ -167,14 +163,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** golden 含义
 - **Evidence:** PDF p.339-340; confidence `medium`
 
-If you are looking for quadratic irrationalities that have been the subject of geometric fascination through the √ 2 has a strong competitor in the numages, then √ ber 1 2 ( 1 + 5 ) , known as the golden mean .
+If you are looking for quadratic irrationalities that have been the subject of geometric fascination through the √ 2 has a strong competitor in the numages, then √ ber 1 2 (1 + 5), known as the golden mean.
 
 ### D2. golden mean
 
 - **Chinese term:** golden 含义
 - **Evidence:** PDF p.339-340; confidence `medium`
 
-619047619047619047 . . . and is closer to the golden mean than any fraction with denominator less than 21.
+619047619047619047... and is closer to the golden mean than any fraction with denominator less than 21.
 
 ### D3. golden mean
 
@@ -195,46 +191,48 @@ If you remove a square from it as indicated in the figure, you are left with a r
 - **Chinese term:** approximated 有理数
 - **Evidence:** PDF p.339-340; confidence `medium`
 
-Nevertheless, the exclusive appearance of 1s in this continued fraction 1 can be used to show that, among all irrational real numbers, the golden mean is the number that is, in a specific technical sense, least well (6) approximated by rational numbers .
+Nevertheless, the exclusive appearance of 1s in this continued fraction 1 can be used to show that, among all irrational real numbers, the golden mean is the number that is, in a specific technical sense, least well (6) approximated by rational numbers.
 
 ### D6. golden mean
 
 - **Chinese term:** golden 含义
 - **Evidence:** PDF p.339-340; confidence `medium`
 
-(9) This time, if you replace the ± 1 on the right-hand side of the equation by 0, you get the equation X 2 + XY - (8) Y 2 = 0, whose positive real-number solutions (X, Y) √ have the ratio Y/X = 2 ( 1 + 5 ) , that is, the golden mean.
+(9) This time, if you replace the ± 1 on the right-hand side of the equation by 0, you get the equation X 2 + XY - (8) Y 2 = 0, whose positive real-number solutions (X, Y) √ have the ratio Y/X = 2 (1 + 5), that is, the golden mean.
 
 ### D7. golden mean
 
 - **Chinese term:** golden 含义
 - **Evidence:** PDF p.339-340; confidence `medium`
 
-The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log ( 1 2 ( 1 + 5 )) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · · , (10) 1.
+The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log (1 2 (1 + 5)) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · ·, (10) 1.
 
 ### D8. gruent modulo
 
 - **Chinese term:** gruent modulo
 - **Evidence:** PDF p.339-340; confidence `medium`
 
-If m is an integer, two integers a , b are said to be congruent modulo m (in symbols we write a ≡ b mod m ) if the difference a - b is an integral multiple of m ; if a , b , and m are positive numbers, it is equivalent to ask that a and b have the same “remainder” (sometimes also called “residue”) when each is divided by m (see modular arithmetic [III.58]).
+If m is an integer, two integers a, b are said to be congruent modulo m (in symbols we write a ≡ b mod m) if the difference a - b is an integral multiple of m; if a, b, and m are positive numbers, it is equivalent to ask that a and b have the same “remainder” (sometimes also called “residue”) when each is divided by m (see modular arithmetic [III.58]).
 
 ### D9. quadratic nonresidue
 
 - **Chinese term:** 二次 nonresidue
 - **Evidence:** PDF p.339-340; confidence `high`
 
-An integer a relatively prime to m is called a quadratic residue modulo m if a is congruent to the square of some integer, modulo m ; otherwise it is called a quadratic nonresidue modulo m .
+An integer a relatively prime to m is called a quadratic residue modulo m if a is congruent to the square of some integer, modulo m; otherwise it is called a quadratic nonresidue modulo m.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 +^{2}(1 +
-$$
+```
 
 - **Source transcription:** `2(1 +2(1 +`
 - **Context:** √ ber1 5):1 gives the proportions of a rectangle with the property that when you remove a square from it, as
@@ -242,9 +240,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 5) =_{5}^{1} \pi -\cos 4
-$$
+```
 
 - **Source transcription:** `5) =15π -cos 4`
 - **Context:** trigonometric sum description is √ 2(1 + 5π.
@@ -252,9 +252,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 +
-$$
+```
 
 - **Source transcription:** `2(1 +`
 - **Context:** 2+ cos 2 5π -cos 4 5π. Its continued-fraction expansion is
@@ -262,12 +264,14 @@ $$
 
 ### F4. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 + 5) = 1 +
-$$
+```
 
 - **Source transcription:** `2(1 +5) = 1 +`
-- **Context:** √ , 1 + 1+...
+- **Context:** √, 1 + 1+...
 - **Transcription note:** expression appears truncated
 
 ### F5. mathematical-expression · PDF p.339 · `high`
@@ -292,9 +296,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X^{2} + XY -
-$$
+```
 
 - **Source transcription:** `X2+ XY -`
 - **Context:** of the equation by 0, you get the equation X2+ XY -
@@ -302,9 +308,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.339 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{x} 1
-$$
+```
 
 - **Source transcription:** `x= 1`
 - **Context:** truncations of this continued fraction, y 1, 2 1, 3
@@ -312,9 +320,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Y/X =
-$$
+```
 
 - **Source transcription:** `Y/X =`
 - **Context:** have the ratio Y/X =
@@ -323,18 +333,20 @@ $$
 ### F10. equation-or-identity · PDF p.339 · `high`
 
 $$
-(_{2}1 + 5) = 1.618033988749894848 . . . ,
+(_{2}1 + 5) = 1.618033988749894848...,
 $$
 
-- **Source transcription:** `2(1 +5) = 1.618033988749894848 . . . ,`
+- **Source transcription:** `2(1 +5) = 1.618033988749894848...,`
 - **Context:** is a sequence of best rational-number approximants to √ where “best” has the sense already mentioned. For example, the fraction
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 21= 1 +
-$$
+```
 
 - **Source transcription:** `21= 1 +`
 - **Context:** where “best” has the sense already mentioned. For example, the fraction 1 + 1+
@@ -342,9 +354,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 + 5))= 1 -_{1}
-$$
+```
 
 - **Source transcription:** `2(1 +5))= 1 -1`
 - **Context:** √ 2 log(1 2-1 3+ 1
@@ -353,10 +367,10 @@ $$
 ### F13. mathematical-expression · PDF p.339 · `high`
 
 $$
-+ \cdot \cdot \cdot \pm _{6}\frac{1}{n}+ \cdot \cdot \cdot ,
++ \cdot \cdot \cdot \pm _{6}\frac{1}{n}+ \cdot \cdot \cdot,
 $$
 
-- **Source transcription:** `6+ · · · ± 1n+ · · · ,`
+- **Source transcription:** `6+ · · · ± 1n+ · · ·,`
 - **Context:** 3+ 1 4+ 1 (10) 1. The continued-fraction expansion of any real quadratic algebraic
 - **Transcription note:** clean mathematical typography
 
@@ -382,9 +396,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.340 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \tau _{d} =
-$$
+```
 
 - **Source transcription:** `τd =`
 - **Context:** that integer. is, if d -1 is a multiple of 4), then τd = Quadratic Irrationalities irrationalities τd as fundamental algebraic integers of
@@ -395,11 +411,11 @@ $$
 
 ### T1. Formula / identity · PDF p.339-340 · `medium`
 
-The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log ( 1 2 ( 1 + 5 )) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · · , (10) 1.
+The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log (1 2 (1 + 5)) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · ·, (10) 1.
 
 ### T2. Formula / identity · PDF p.339-340 · `medium`
 
-A generalization of equations (5) and (10) (the “analytic formula for the L -function attached to quadratic Dirichlet characters”) gives a very surprising formula for the conditionally convergent sum of terms ± 1 /n , where n runs through positive integers relatively prime to a fixed integer and the sign of ± 1 /n corresponds to whether n is a quadratic residue, or nonresidue modulo that integer.
+A generalization of equations (5) and (10) (the “analytic formula for the L -function attached to quadratic Dirichlet characters”) gives a very surprising formula for the conditionally convergent sum of terms ± 1 /n, where n runs through positive integers relatively prime to a fixed integer and the sign of ± 1 /n corresponds to whether n is a quadratic residue, or nonresidue modulo that integer.
 
 
 ## Mathematical concept inventory

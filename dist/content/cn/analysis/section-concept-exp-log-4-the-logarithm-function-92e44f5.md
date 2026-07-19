@@ -126,13 +126,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.225 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \exp(b) (s) + \log(t). Write s = \exp(a) and t =
-$$
+```
 
 - **原始转写:** `exp(b)(s) + log(t). Write s = exp(a) and t =`
 - **英文上下文:** Mathematical Concepts Let us use the first definition of log to see why log(st) The result follows. In general, the properties of log closely follow those
@@ -141,10 +143,10 @@ $$
 ### F2. definition · PDF p.225 · `high`
 
 $$
-\log(st)(s) = === a \log \log a, \log +(( b.\exp\exp(t)(a)(a = + b \exp b)), and(b))
+\log(st)(s) = === a \log \log a, \log +(( b.\exp\exp(t)(a)(a = + b \exp b)), \text{and}(b))
 $$
 
-- **原始转写:** `log(st)(s) = === a log log a, log +(( b.expexp(t)(a)(a = + b exp b)), and(b))`
+- **原始转写:** `log(st)(s) = === a log log a, log +((b.expexp(t)(a)(a = + b exp b)), and(b))`
 - **英文上下文:** Mathematical Concepts Let us use the first definition of log to see why log(st) The result follows. In general, the properties of log closely follow those
 - **转写说明:** clean mathematical typography
 
@@ -160,9 +162,11 @@ $$
 
 ### F4. inequality · PDF p.225 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta < 2\pi ,
-$$
+```
 
 - **原始转写:** `⩽θ < 2π,`
 - **英文上下文:** vention is to write z = reiθwith r > 0 and 0 ⩽θ < 2π,
@@ -180,32 +184,34 @@ $$
 
 ### F6. equation-or-identity · PDF p.225 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (t) =
-$$
+```
 
 - **原始转写:** `(t) =`
-- **英文上下文:** dx x . 2x2 + 1 3x3 -· · · .
+- **英文上下文:** dx x. 2x2 + 1 3x3 -· · ·.
 - **转写说明:** expression appears truncated
 
 ### F7. definition · PDF p.225 · `high`
 
 $$
-x_{2}^{2} +\frac{1}{3}x^{3} -\cdot \cdot \cdot .
+x_{2}^{2} +\frac{1}{3}x^{3} -\cdot \cdot \cdot.
 $$
 
-- **原始转写:** `2x2 + 13x3 -· · · .`
-- **英文上下文:** x . log(t) = (iii) If |x| < 1 then log(1 + x) = x -1 This defines log(t) for 0 < t < 2. If t ⩾2 then
+- **原始转写:** `2x2 + 13x3 -· · ·.`
+- **英文上下文:** x. log(t) = (iii) If |x| < 1 then log(1 + x) = x -1 This defines log(t) for 0 < t < 2. If t ⩾2 then
 - **转写说明:** clean mathematical typography
 
 ### F8. definition · PDF p.225 · `high`
 
 $$
-|x| < 1 then \log(1 + x) = x -^{1}
+|x| < 1 \text{then} \log(1 + x) = x -^{1}
 $$
 
 - **原始转写:** `|x| < 1 then log(1 + x) = x -1`
-- **英文上下文:** 2x2 + 1 3x3 -· · · . This defines log(t) for 0 < t < 2. If t ⩾2 then log(t) can be defined as -log(1/t).
+- **英文上下文:** 2x2 + 1 3x3 -· · ·. This defines log(t) for 0 < t < 2. If t ⩾2 then log(t) can be defined as -log(1/t).
 - **转写说明:** clean mathematical typography
 
 ### F9. definition · PDF p.225 · `medium`
@@ -220,9 +226,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.225 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (st) =
-$$
+```
 
 - **原始转写:** `(st) =`
 - **英文上下文:** functional equation for exp, namely log(st) = log(s) +

@@ -19,12 +19,10 @@ summary_en: Within “Moduli Spaces,” this section develops the topic's defini
 intuition: ''
 objects:
 - degree
-- winding num-
-- bers
+- winding numbers
 - twice
 - Euler class
-- iso-
-- morphism
+- isomorphism
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -49,12 +47,10 @@ keywords:
 - 模空间理论
 - Moduli Spaces
 - degree
-- winding num-
-- bers
+- winding numbers
 - twice
 - Euler class
-- iso-
-- morphism
+- isomorphism
 source_synopsis_en: ''
 outline: []
 parent: section-field-moduli-spaces-field-1-warmup-the-moduli-space-of-lines-in-the-plane-859c8fc
@@ -152,7 +148,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Invariants of Families：complete mathematical theory card
+# Invariants of Families: complete mathematical theory card
 
 > 中文: **Invariants of Families**
 
@@ -173,19 +169,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** degree
 - **Evidence:** PDF p.433-434; confidence `medium`
 
-(If it goes backwards n times, then we say that the degree is - n .) Another way to think of the degree is as the number of times a typical point in S 1 is passed by f(x) as x goes around the circle, where we count this as + 1 if it is passed in the counterclockwise direction and - 1 if it is passed in the clockwise direction.
+(If it goes backwards n times, then we say that the degree is - n.) Another way to think of the degree is as the number of times a typical point in S 1 is passed by f(x) as x goes around the circle, where we count this as + 1 if it is passed in the counterclockwise direction and - 1 if it is passed in the clockwise direction.
 
 ### D2. degree
 
 - **Chinese term:** degree
 - **Evidence:** PDF p.433-434; confidence `high`
 
-The degree of the resulting composite map will be twice the number of times that γ , and hence C , winds around 0, so half this number is defined to be the winding number of γ .
+The degree of the resulting composite map will be twice the number of times that γ, and hence C, winds around 0, so half this number is defined to be the winding number of γ.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.433 · `medium`
 
@@ -210,7 +206,7 @@ $$
 ### F3. mathematical-expression · PDF p.434 · `high`
 
 $$
-CP^{2} (or CP^{n}).
+CP^{2} (\text{or} CP^{n}).
 $$
 
 - **Source transcription:** `CP2(or CPn).`
@@ -250,7 +246,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-field-algebraic-topology-4-homology-groups-and-the-cohomology-ring-66693a7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 434
-> invariant of φ . What it does depend on is the class that φ belongs to in the first cohomology group [IV.6 §4] of X , H 1 (X, Z ) . Equivalently, to any line bundle on a
+> invariant of φ. What it does depend on is the class that φ belongs to in the first cohomology group [IV.6 §4] of X, H 1 (X, Z). Equivalently, to any line bundle on a
 
 ### R2. Vector Bundles and Characteristic Classes (IV.6 §5)
 

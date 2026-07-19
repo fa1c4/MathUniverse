@@ -155,7 +155,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Identifying Building Blocks and Families：complete mathematical theory card
+# Identifying Building Blocks and Families: complete mathematical theory card
 
 > 中文: **Identifying Building Blocks and Families**
 
@@ -183,17 +183,17 @@ This constraint means that the only possibilities for the faces at a vertex are 
 - **Chinese term:** simple
 - **Evidence:** PDF p.75-76; confidence `medium`
 
-Finite groups, for example, are all “products” of certain basic groups that are called simple . the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
+Finite groups, for example, are all “products” of certain basic groups that are called simple. the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.75 · `high`
 
 $$
-(v^{′}, e^{′}, f^{′})
+(v^{\\text{prime}}, e^{\\text{prime}}, f^{\\text{prime}})
 $$
 
 - **Source transcription:** `(v′, e′, f′)`
@@ -202,9 +202,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.75 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v to v^{′}, e to e^{′}, and f to f^{′}.)
-$$
+```
 
 - **Source transcription:** `v to v′, e to e′, and f to f′.)`
 - **Context:** polyhedron is regular if for any two flags (v, e, f) and (v′, e′, f′) there is a symmetry of the polyhedron that It is easy to see what the regular polygons are in two dimensions: for every k greater than 2 there is exactly
@@ -213,10 +215,10 @@ $$
 ### F3. inequality · PDF p.75 · `medium`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n}) with 0 \le x_{i} \le 1 for every i
+(x_{1}, x_{2},..., x_{n}) with 0 \le x_{i} \le 1 \text{\text{for} \text{every}} i
 $$
 
-- **Source transcription:** `(x1, x2, . . . , xn) with 0 ⩽xi ⩽1 for every i`
+- **Source transcription:** `(x1, x2,..., xn) with 0 ⩽xi ⩽1 for every i`
 - **Context:** of a regular simplex, which is an equilateral triangle or regular tetrahedron when n = 2 or 3. The set of
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -253,10 +255,10 @@ $$
 ### F7. mathematical-expression · PDF p.76 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n})
+(x_{1}, x_{2},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, x2, . . . , xn)`
+- **Source transcription:** `(x1, x2,..., xn)`
 - **Context:** 2.2 the analogue of this in n dimensions is the set of all There are many situations in mathematics where two It is not obvious how the dodecahedron and icosa-
 - **Transcription note:** clean mathematical typography
 
@@ -283,7 +285,7 @@ $$
 ### F10. mathematical-expression · PDF p.76 · `medium`
 
 $$
-(0, 0, \pm 2, 0), and (0, 0, 0, \pm 2).
+(0, 0, \pm 2, 0), \text{and} (0, 0, 0, \pm 2).
 $$
 
 - **Source transcription:** `(0, 0, ±2, 0), and (0, 0, 0, ±2).`
@@ -350,7 +352,7 @@ For more on this style of classification theorem, see also lie theory [III.48].
 - **Graph node:** `result-finite-simple-groups`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 76
-> are called simple . the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
+> are called simple. the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
 
 
 ## Verification boundary

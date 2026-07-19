@@ -164,7 +164,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Liouville’s Theorem and Roth’s Theorem：complete mathematical theory card
+# Liouville’s Theorem and Roth’s Theorem: complete mathematical theory card
 
 > 中文: **刘维尔定理与 Roth 定理**
 
@@ -185,19 +185,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.733-734; confidence `medium`
 
-This means that there √ is no pair of integers p and q such that 2 = p/q , or equivalently that the equation p 2 = 2 q 2 has no integer solutions apart from the trivial solution p = q = 0.
+This means that there √ is no pair of integers p and q such that 2 = p/q, or equivalently that the equation p 2 = 2 q 2 has no integer solutions apart from the trivial solution p = q = 0.
 
 ### D2. every
 
 - **Chinese term:** every
 - **Evidence:** PDF p.733-734; confidence `medium`
 
-It is not immediately obvious what this question means, since every irrational number can be approximated as closely as you like by rational numbers. √ 2 begins For example, the decimal expansion of √ 2 is within 1 / 100 000 1 .
+It is not immediately obvious what this question means, since every irrational number can be approximated as closely as you like by rational numbers. √ 2 begins For example, the decimal expansion of √ 2 is within 1 / 100 000 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.733 · `high`
 
@@ -221,9 +221,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.733 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p = q =
-$$
+```
 
 - **Source transcription:** `p = q =`
 - **Context:** solutions apart from the trivial solution p = q = 0. The
@@ -231,9 +233,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.733 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + x -
-$$
+```
 
 - **Source transcription:** `x3+ x -`
 - **Context:** since x3+ x -1 is negative when x = 0 and positive
@@ -262,7 +266,7 @@ $$
 ### F7. inequality · PDF p.733 · `high`
 
 $$
-2 = m+\beta , then |2\alpha =- n\beta | \le -m1/N+\gamma .
+2 = m+\beta, \text{then} |2\alpha =- n\beta | \le -m1/N+\gamma.
 $$
 
 - **Source transcription:** `2 = m+β, then |2α =- nβ| ⩽-m1/N+γ.`
@@ -272,7 +276,7 @@ $$
 ### F8. equation-or-identity · PDF p.733 · `high`
 
 $$
-2 = n+\alpha and s
+2 = n+\alpha \text{and} s
 $$
 
 - **Source transcription:** `2 = n+α and s`
@@ -282,7 +286,7 @@ $$
 ### F9. inequality · PDF p.733 · `high`
 
 $$
-and |\gamma | \le 1/N (s-r)
+\text{and} |\gamma | \le 1/N (s-r)
 $$
 
 - **Source transcription:** `and |γ| ⩽1/N (s-r)`
@@ -302,7 +306,7 @@ $$
 ### F11. equation-or-identity · PDF p.733 · `high`
 
 $$
-2 = p/q + \gamma /q, so | q = s -r and p = n -m,
+2 = p/q + \gamma /q, so | q = s -r \text{and} p = n -m,
 $$
 
 - **Source transcription:** `2 = p/q + γ/q, so | q = s -r and p = n -m,`
@@ -361,9 +365,11 @@ $$
 
 ### F17. inequality · PDF p.734 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2) \ge 1/q^{2}
-$$
+```
 
 - **Source transcription:** `2) ⩾1/q2`
 - **Context:** √ of objects is much smaller than one might expect. To inequality |p/q - make this notion clear, let us look at some examples of
@@ -371,9 +377,11 @@ $$
 
 ### F18. inequality · PDF p.734 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2|(p/q +
-$$
+```
 
 - **Source transcription:** `2|(p/q +`
 - **Context:** √ of objects is much smaller than one might expect. To inequality |p/q - make this notion clear, let us look at some examples of
@@ -381,9 +389,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.734 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |p/q -
-$$
+```
 
 - **Source transcription:** `|p/q -`
 - **Context:** 2) ⩾1/q2. We may 2|(p/q + make this notion clear, let us look at some examples of as well assume that p/q is less than 2, since other-
@@ -391,9 +401,11 @@ $$
 
 ### F20. inequality · PDF p.734 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p/q|p/q + -
-$$
+```
 
 - **Source transcription:** `p/q|p/q + -`
 - **Context:** spaces of a certain type would in general be large. 2 is less than 4, so the inequality implies that cannot achieve an accuracy better than 1/4q2. A generalization of this argument proves Liouville’s
@@ -421,9 +433,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.734 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |p/q -x|
-$$
+```
 
 - **Source transcription:** `|p/q -x|`
 - **Context:** degree d and p and q are integers, then |p/q -x| can-
@@ -431,9 +445,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.734 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -2 =
-$$
+```
 
 - **Source transcription:** `x2-2 =`
 - **Context:** x2-2 = 0 and we can set d = 2. However, from
@@ -441,9 +457,11 @@ $$
 
 ### F25. mathematical-expression · PDF p.734 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 than 1/q |_{3}p/q. -
-$$
+```
 
 - **Source transcription:** `than 1/q |3p/q. -`
 - **Context:** shall consider flat metrics on a torus. We shall consider 2| cannot be substantially smaller shall discuss occur in higher dimensions as well. Roth’s theorem, proved in 1955, is the astonishing
@@ -461,9 +479,11 @@ $$
 
 ### F27. definition · PDF p.734 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r and x.)
-$$
+```
 
 - **Source transcription:** `r and x.)`
 - **Context:** open problem to understand something about how c it to Z2, and then define the torus as R2/A(Z2), which gives rise to another metric. A natural question to ask To see why this is a much deeper result than Liou-
@@ -528,7 +548,7 @@ Roth’s Theorem One of the most famous theorems in mathematics is the √ state
 
 ### T2. Theorem · PDF p.733-734 · `high`
 
-Mostow’s Strong Rigidity Theorem integers q we can achieve an accuracy of 1 /q 2 using a denominator of q .
+Mostow’s Strong Rigidity Theorem integers q we can achieve an accuracy of 1 /q 2 using a denominator of q.
 
 ### T3. Theory statement · PDF p.733-734 · `medium`
 
@@ -540,23 +560,23 @@ Since tinct positive integers, which implies that | p 2 - 2 q 2 | ⩾ √ √ 1.
 
 ### T5. Theory statement · PDF p.733-734 · `medium`
 
-But then wise it is not a good approximation to √ 2 is less than 4, so the inequality implies that p/q + √ 2 | ⩾ 1 / 4 q 2 .
+But then wise it is not a good approximation to √ 2 is less than 4, so the inequality implies that p/q + √ 2 | ⩾ 1 / 4 q 2.
 
 ### T6. Theorem · PDF p.733-734 · `high`
 
-A generalization of this argument proves Liouville’s theorem : if x is an irrational root of a polynomial of degree d and p and q are integers, then | p/q - x | can- √ not be substantially smaller than 1 /q d .
+A generalization of this argument proves Liouville’s theorem : if x is an irrational root of a polynomial of degree d and p and q are integers, then | p/q - x | can- √ not be substantially smaller than 1 /q d.
 
 ### T7. Theorem · PDF p.733-734 · `high`
 
-However, from Liouville’s theorem we know many similar facts, such √ 3 2 | cannot be substantially smaller as that | p/q - than 1 /q 3 .
+However, from Liouville’s theorem we know many similar facts, such √ 3 2 | cannot be substantially smaller as that | p/q - than 1 /q 3.
 
 ### T8. Theorem · PDF p.733-734 · `high`
 
-Roth’s theorem , proved in 1955, is the astonishing assertion that the power d that appears in Liouville’s theorem can be improved—almost as far as 2.
+Roth’s theorem, proved in 1955, is the astonishing assertion that the power d that appears in Liouville’s theorem can be improved—almost as far as 2.
 
 ### T9. Theorem · PDF p.733-734 · `high`
 
-It is a major open problem to understand something about how c depends on r and x .) To see why this is a much deeper result than Liou- √ 3 ville’s theorem, consider the example of 2.
+It is a major open problem to understand something about how c depends on r and x.) To see why this is a much deeper result than Liou- √ 3 ville’s theorem, consider the example of 2.
 
 ### T10. Theorem · PDF p.733-734 · `high`
 
@@ -564,7 +584,7 @@ In order to prove a substantially better result such as Roth’s theorem, one mu
 
 ### T11. Theorem · PDF p.733-734 · `high`
 
-For example, if one wishes to prove Roth’s theorem when r = 5 2 , it is necessary to show that p 3 and 2 q 3 must always differ by an amount comparable to or greater than √ p , and it is far from obvious why this should be so.
+For example, if one wishes to prove Roth’s theorem when r = 5 2, it is necessary to show that p 3 and 2 q 3 must always differ by an amount comparable to or greater than √ p, and it is far from obvious why this should be so.
 
 ### T12. Conjecture · PDF p.733-734 · `high`
 

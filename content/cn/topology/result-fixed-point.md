@@ -379,7 +379,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This x we call a fixed point of f .
+> This x we call a fixed point of f.
 
 ### D2. retraction
 
@@ -390,7 +390,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such a function is called a retraction from D to ∂D .
+> Such a function is called a retraction from D to ∂D.
 
 ### D3. Definition 3
 
@@ -401,7 +401,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{ 0 } and ψ : { 0 } → Z such that ψ ◦ φ is the identity on Z , which is obviously impossible.
+> (That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{0} and ψ : {0} → Z such that ψ ◦ φ is the identity on Z, which is obviously impossible.
 
 ### D4. index
 
@@ -412,12 +412,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We define the index of the fixed point x to be the number of turns made by the vector from y(t) to f(y(t)) , counting this negatively if these turns are in the opposite direction to the way that y(t) goes around x .
+> We define the index of the fixed point x to be the number of turns made by the vector from y(t) to f(y(t)), counting this negatively if these turns are in the opposite direction to the way that y(t) goes around x.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.716 · `high`
 
@@ -432,18 +432,20 @@ $$
 ### F2. mathematical-expression · PDF p.716 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
+- **原始转写:** `(x1,..., xn)`
 - **英文上下文:** which states that if Bnis the unit ball of Rn(that is, the and has a bottle of water with him. Prove that there is at least one moment on the journey when the volume of f is a continuous function from Bnto Bn, then f must
 - **转写说明:** clean mathematical typography
 
 ### F3. inequality · PDF p.716 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le f(x) \le
-$$
+```
 
 - **原始转写:** `⩽f(x) ⩽`
 - **英文上下文:** pleted is x. Then 0 ⩽f(x) ⩽1 for every x, since the
@@ -472,7 +474,7 @@ $$
 ### F6. definition · PDF p.716 · `high`
 
 $$
-g(0) \le 0 and g(1) \ge 0.
+g(0) \le 0 \text{and} g(1) \ge 0.
 $$
 
 - **原始转写:** `g(0) ⩽0 and g(1) ⩾0.`
@@ -481,9 +483,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.716 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(x) =
-$$
+```
 
 - **原始转写:** `g(x) =`
 - **英文上下文:** some moment at which g(x) = 0, so that f(x) = x,
@@ -542,7 +546,7 @@ $$
 ### F13. equation-or-identity · PDF p.717 · `high`
 
 $$
-f(x) ̸= x
+f(x) \ne x
 $$
 
 - **原始转写:** `f(x) ̸= x`
@@ -591,9 +595,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.717 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi , g_{t}(\theta ) =
-$$
+```
 
 - **原始转写:** `π, gt(θ) =`
 - **英文上下文:** θ goes from 0 to 2π, gt(θ) = eiθgoes once around
@@ -632,7 +638,7 @@ $$
 ### F22. mathematical-expression · PDF p.717 · `high`
 
 $$
-\pi , g_{t}(\theta )
+\pi, g_{t}(\theta )
 $$
 
 - **原始转写:** `π, gt(θ)`
@@ -751,9 +757,11 @@ $$
 
 ### F34. mathematical-expression · PDF p.718 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{5} + 3x +
-$$
+```
 
 - **原始转写:** `x5+ 3x +`
 - **英文上下文:** ing that the polynomial x5+ 3x + 8 has a root. This is
@@ -761,9 +769,11 @@ $$
 
 ### F35. mathematical-expression · PDF p.718 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{5} + 4x +
-$$
+```
 
 - **原始转写:** `x5+ 4x +`
 - **英文上下文:** x5+ 4x + 8, since if this equals x then x5+ 3x + 8 = 0.
@@ -822,11 +832,11 @@ $$
 ### F41. mathematical-expression · PDF p.719 · `high`
 
 $$
-(a_{1}, a_{2}, . . . )
+(a_{1}, a_{2},... )
 $$
 
-- **原始转写:** `(a1, a2, . . . )`
-- **英文上下文:** B be the set of all sequences (a1, a2, . . . ) such that
+- **原始转写:** `(a1, a2,...)`
+- **英文上下文:** B be the set of all sequences (a1, a2,...) such that
 - **转写说明:** clean mathematical typography
 
 ### F42. inequality · PDF p.719 · `high`
@@ -852,38 +862,44 @@ $$
 ### F44. equation-or-identity · PDF p.719 · `high`
 
 $$
-a = (a_{1}, a_{2}, . . . )
+a = (a_{1}, a_{2},... )
 $$
 
-- **原始转写:** `a = (a1, a2, . . . )`
-- **英文上下文:** sequence a = (a1, a2, . . . ), we write ∥a∥for its norm
+- **原始转写:** `a = (a1, a2,...)`
+- **英文上下文:** sequence a = (a1, a2,...), we write ∥a∥for its norm
 - **转写说明:** clean mathematical typography
 
 ### F45. mathematical-expression · PDF p.719 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{n}a_{n}|^{2})^{1 / 2}
-$$
+```
 
 - **原始转写:** `n|an|2)1/2`
-- **英文上下文:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2, . . . ), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
+- **英文上下文:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2,...), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F46. mathematical-expression · PDF p.719 · `high`
 
-$$
-((1 -∥a∥^{2})^{1 / 2} , a_{1}, a_{2}, . . . ) f : (a^{1}, a^{2}, . . . ) \mapsto
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `((1 -∥a∥2)1/2, a1, a2, . . . ) f : (a1, a2, . . . ) ↦`
-- **英文上下文:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2, . . . ), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
+```text
+((1 -∥a∥^{2})^{1 / 2} , a_{1}, a_{2}, . . . ) f : (a^{1}, a^{2}, . . . ) \mapsto
+```
+
+- **原始转写:** `((1 -∥a∥2)1/2, a1, a2,...) f : (a1, a2,...) ↦`
+- **英文上下文:** ball of the hilbert space [III.37] ℓ2. Given an infinite sequence a = (a1, a2,...), we write ∥a∥for its norm continuous and that ∥f(a)∥= 1 for every a. Therefore, if a is a fixed point, we must have ∥a∥= 1, from
 - **转写说明:** clean mathematical typography
 
 ### F47. equation-or-identity · PDF p.719 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥f(a)∥=
-$$
+```
 
 - **原始转写:** `∥f(a)∥=`
 - **英文上下文:** continuous and that ∥f(a)∥= 1 for every a. There-
@@ -901,9 +917,11 @@ $$
 
 ### F49. equation-or-identity · PDF p.719 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥a∥=
-$$
+```
 
 - **原始转写:** `∥a∥=`
 - **英文上下文:** fore, if a is a fixed point, we must have ∥a∥= 1, from
@@ -922,7 +940,7 @@ $$
 ### F51. inequality · PDF p.719 · `high`
 
 $$
-\rho < 1 such that d(f (x), f (y)) \le
+\rho < 1 \text{such that} d(f (x), f (y)) \le
 $$
 
 - **原始转写:** `ρ < 1 such that d(f (x), f (y)) ⩽`
@@ -936,7 +954,7 @@ x, f(x), f(f(x)), f(f(f(x))),
 $$
 
 - **原始转写:** `x, f(x), f(f(x)), f(f(f(x))),`
-- **英文上下文:** ρd(x, y) for every x and y in X, then f must have a fixed point. To prove this, one picks any point x ∈X and so on. Denoting these by x0, x1, x2, . . . , one can prove quite easily that d(xn, xm) tends to 0 as m and
+- **英文上下文:** ρd(x, y) for every x and y in X, then f must have a fixed point. To prove this, one picks any point x ∈X and so on. Denoting these by x0, x1, x2,..., one can prove quite easily that d(xn, xm) tends to 0 as m and
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F53. mathematical-expression · PDF p.719 · `high`
@@ -976,7 +994,7 @@ $$
 
 **中文导读：** 这是“不动点定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (We deduced the result from the intermediate value theorem , a basic result in analysis that states that if g is a continuous function from [ 0 , 1 ] to R such that g( 0 ) ⩽ 0 and g( 1 ) ⩾ 0, then there must be some x such that g(x) = 0.) In general, a fixed point theorem is a theorem that asserts that a function that satisfies certain conditions must have a fixed point.
+> (We deduced the result from the intermediate value theorem, a basic result in analysis that states that if g is a continuous function from [0, 1] to R such that g(0) ⩽ 0 and g(1) ⩾ 0, then there must be some x such that g(x) = 0.) In general, a fixed point theorem is a theorem that asserts that a function that satisfies certain conditions must have a fixed point.
 
 ### T2. 定理 · PDF p.716-719 · `high`
 
@@ -988,7 +1006,7 @@ $$
 
 **中文导读：** 这是“不动点定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Brouwer’s Fixed Point Theorem The fixed point theorem we have just proved is the onedimensional version of Brouwer’s fixed point theorem , which states that if B n is the unit ball of R n (that is, the set of all (x 1 , . . . , x n ) such that x 2 1 + · · · + x 2 n ⩽ 1) and f is a continuous function from B n to B n , then f must have a fixed point.
+> Brouwer’s Fixed Point Theorem The fixed point theorem we have just proved is the onedimensional version of Brouwer’s fixed point theorem, which states that if B n is the unit ball of R n (that is, the set of all (x 1,..., x n) such that x 2 1 + · · · + x 2 n ⩽ 1) and f is a continuous function from B n to B n, then f must have a fixed point.
 
 ### T4. 定理 · PDF p.716-719 · `high`
 
@@ -1000,7 +1018,7 @@ $$
 
 **中文导读：** 这是“不动点定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If there is a continuous retraction g from D to ∂D , then we can find continuous maps h : ∂D → D and g : D → ∂D such that g ◦ h is the identity on ∂D .
+> If there is a continuous retraction g from D to ∂D, then we can find continuous maps h : ∂D → D and g : D → ∂D such that g ◦ h is the identity on ∂D.
 
 ### T6. 公式性陈述 · PDF p.716-719 · `medium`
 
@@ -1012,7 +1030,7 @@ $$
 
 **中文导读：** 这是“不动点定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{ 0 } and ψ : { 0 } → Z such that ψ ◦ φ is the identity on Z , which is obviously impossible.
+> (That is, there is a functor [III.8] from the category [III.8] of topological spaces and continuous maps to the category of groups and group homomorphisms.) This means that there must be homomorphisms φ : Z →{0} and ψ : {0} → Z such that ψ ◦ φ is the identity on Z, which is obviously impossible.
 
 ### T8. 定理 · PDF p.716-719 · `high`
 
@@ -1036,19 +1054,19 @@ $$
 
 **中文导读：** 这是“不动点定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An extension of Brouwer’s theorem, called the Kakutani fixed point theorem , was used by John Nash to establish the existence of a “social equilibrium,” a state of affairs in which no household can individually improve its well-being by altering the amount that it consumes of various items.
+> An extension of Brouwer’s theorem, called the Kakutani fixed point theorem, was used by John Nash to establish the existence of a “social equilibrium,” a state of affairs in which no household can individually improve its well-being by altering the amount that it consumes of various items.
 
 ### T12. 定理 · PDF p.716-719 · `high`
 
 **中文导读：** 这是“不动点定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Kakutani’s theorem concerns functions that take points in a closed ball B n not to other points in B n but to subsets of B n .
+> Kakutani’s theorem concerns functions that take points in a closed ball B n not to other points in B n but to subsets of B n.
 
 ### T13. 定理 · PDF p.716-719 · `high`
 
 **中文导读：** 这是“不动点定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If f (x) is a nonempty closed convex subset of B n for each x and if f(x) varies continuously in an appropriate sense, then Fixed Point Theorems the theorem says that there must be some x such that x ∈ f (x) .
+> If f (x) is a nonempty closed convex subset of B n for each x and if f(x) varies continuously in an appropriate sense, then Fixed Point Theorems the theorem says that there must be some x such that x ∈ f (x).
 
 ### T14. 定理 · PDF p.716-719 · `high`
 
@@ -1078,7 +1096,7 @@ $$
 
 **中文导读：** 这是“不动点定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The resulting theorem is (a slight generalization of) the Lefschetz fixed point theorem .
+> The resulting theorem is (a slight generalization of) the Lefschetz fixed point theorem.
 
 ### T19. 定理 · PDF p.716-719 · `high`
 
@@ -1096,43 +1114,43 @@ $$
 
 **中文导读：** 这是“不动点定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An easy result of this type is the contraction mapping theorem .
+> An easy result of this type is the contraction mapping theorem.
 
 ### T22. 理论陈述 · PDF p.716-719 · `medium`
 
 **中文导读：** 这是“不动点定理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This states that if X is a metric space [III.56] with a property known as completeness (which is briefly discussed in normed spaces and banach spaces [III.62]) and f is a map from X to X such that there exists a constant ρ < 1 such that d(f (x), f (y)) ⩽ ρd(x, y) for every x and y in X , then f must have a fixed point.
+> This states that if X is a metric space [III.56] with a property known as completeness (which is briefly discussed in normed spaces and banach spaces [III.62]) and f is a map from X to X such that there exists a constant ρ < 1 such that d(f (x), f (y)) ⩽ ρd(x, y) for every x and y in X, then f must have a fixed point.
 
 ### T23. 理论陈述 · PDF p.716-719 · `medium`
 
 **中文导读：** 这是“不动点定理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Denoting these by x 0 , x 1 , x 2 , . . . , one can prove quite easily that d(x n , x m ) tends to 0 as m and n both tend to infinity, and the completeness property then guarantees that the sequence (x n ) has a limit.
+> Denoting these by x 0, x 1, x 2,..., one can prove quite easily that d(x n, x m) tends to 0 as m and n both tend to infinity, and the completeness property then guarantees that the sequence (x n) has a limit.
 
 ### T24. 定理 · PDF p.716-719 · `high`
 
 **中文导读：** 这是“不动点定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A more sophisticated example is the Schauder fixed point theorem , which states that if X is a Banach space, K is a compact [III.9] convex subset of X , and f is a continuous function from K to K , then f has a fixed point.
+> A more sophisticated example is the Schauder fixed point theorem, which states that if X is a Banach space, K is a compact [III.9] convex subset of X, and f is a continuous function from K to K, then f has a fixed point.
 
 ### T25. 定理 · PDF p.716-719 · `high`
 
 **中文导读：** 这是“不动点定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Brouwer’s fixed point theorem gives a sequence (x n ) such that f n (x n ) = x n for each n .
+> Brouwer’s fixed point theorem gives a sequence (x n) such that f n (x n) = x n for each n.
 
 ### T26. 理论陈述 · PDF p.716-719 · `medium`
 
 **中文导读：** 这是“不动点定理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The compactness of K implies that the sequence (x n ) has a convergent subsequence: its limit can be shown to be a fixed point of f .
+> The compactness of K implies that the sequence (x n) has a convergent subsequence: its limit can be shown to be a fixed point of f.
 
 ### T27. 理论陈述 · PDF p.716-719 · `medium`
 
 **中文导读：** 这是“不动点定理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (It is possible to identify the operator L - 1 explicitly.) If we now let X be the Banach space of continuous functions defined on R that tend to 0 at ±∞ , with the uniform norm, then it can be shown that the right-hand side of this last equation defines a continuous function from X to a compact convex subset of X .
+> (It is possible to identify the operator L - 1 explicitly.) If we now let X be the Banach space of continuous functions defined on R that tend to 0 at ±∞, with the uniform norm, then it can be shown that the right-hand side of this last equation defines a continuous function from X to a compact convex subset of X.
 
 ### T28. 定理 · PDF p.716-719 · `high`
 

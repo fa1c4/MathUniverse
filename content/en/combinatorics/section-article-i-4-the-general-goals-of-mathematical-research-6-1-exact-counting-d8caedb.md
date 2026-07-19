@@ -18,8 +18,7 @@ summary_en: Within “The General Goals of Mathematical Research,” this sectio
   source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- one-
-- dimensional random walk
+- onedimensional random walk
 - and end
 - three
 - quadric surface
@@ -49,8 +48,7 @@ keywords:
 - I.4 §6.1
 - 数学研究的一般目标
 - The General Goals of Mathematical Research
-- one-
-- dimensional random walk
+- onedimensional random walk
 - and end
 - three
 - quadric surface
@@ -168,7 +166,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Exact Counting：complete mathematical theory card
+# Exact Counting: complete mathematical theory card
 
 > 中文: **Exact Counting**
 
@@ -196,33 +194,33 @@ Now a walk will end at 0 if and only if the number of Rs is equal to the number 
 - **Chinese term:** 与end
 - **Evidence:** PDF p.84-85; confidence `medium`
 
-This means that between the initial R and the final L they give a walk of length 2 (k - 1 ) that starts and ends at 1 and is never less than 1.
+This means that between the initial R and the final L they give a walk of length 2 (k - 1) that starts and ends at 1 and is never less than 1.
 
 ### D3. quadric surface
 
 - **Chinese term:** quadric surface
 - **Evidence:** PDF p.84-85; confidence `medium`
 
-(iii) The number of lines in space that meet a given four lines L 1 , L 2 , L 3 , and L 4 when those four are in “general position.” (This means that they do not have special properties such as two of them being parallel or intersecting each other.) It turns out that for any three such lines, there is a subset of R 3 known as a quadric surface that contains them, and this quadric surface is unique.
+(iii) The number of lines in space that meet a given four lines L 1, L 2, L 3, and L 4 when those four are in “general position.” (This means that they do not have special properties such as two of them being parallel or intersecting each other.) It turns out that for any three such lines, there is a subset of R 3 known as a quadric surface that contains them, and this quadric surface is unique.
 
 ### D4. Schubert calculus
 
 - **Chinese term:** Schubert calculus
 - **Evidence:** PDF p.84-85; confidence `medium`
 
-This question can be generalized very considerably, and answered by means of a technique known as Schubert calculus .
+This question can be generalized very considerably, and answered by means of a technique known as Schubert calculus.
 
 ### D5. partition function
 
 - **Chinese term:** partition 函数
 - **Evidence:** PDF p.84-85; confidence `high`
 
-The function p(n) is called the partition function .
+The function p(n) is called the partition function.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.84 · `high`
 
@@ -246,12 +244,14 @@ $$
 
 ### F3. equation-or-identity · PDF p.84 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 W(1) = W(0)W(0) =
-$$
+```
 
 - **Source transcription:** `W(1) = W(0)W(0) =`
-- **Context:** This allows us to calculate the first few values of of integers a0, a1, a2, . . . , an, such that for each i the difference ai -ai-1 is either 1 or -1. For example, ier to see directly: the only possibility is RL. Then
+- **Context:** This allows us to calculate the first few values of of integers a0, a1, a2,..., an, such that for each i the difference ai -ai-1 is either 1 or -1. For example, ier to see directly: the only possibility is RL. Then
 - **Transcription note:** expression appears truncated
 
 ### F4. mathematical-expression · PDF p.84 · `high`
@@ -266,9 +266,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.84 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 0, 1, 2, 1, 2, 1, 0, -
-$$
+```
 
 - **Source transcription:** `0, 1, 2, 1, 2, 1, 0, -`
 - **Context:** 0, 1, 2, 1, 2, 1, 0, -1 is a seven-step random walk. The
@@ -277,7 +279,7 @@ $$
 ### F6. equation-or-identity · PDF p.84 · `high`
 
 $$
-W(2) = W(1)W(0) + W(0)W(1) = 2, and W(3)
+W(2) = W(1)W(0) + W(0)W(1) = 2, \text{and} W(3)
 $$
 
 - **Source transcription:** `W(2) = W(1)W(0) + W(0)W(1) = 2, and W(3)`
@@ -286,9 +288,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.84 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 W(0)W(2) + W(1)W(1) + W(2)W(0) =
-$$
+```
 
 - **Source transcription:** `W(0)W(2) + W(1)W(1) + W(2)W(0) =`
 - **Context:** counts the number of such walks of length 6, equals 2n, since there are two choices for each step (either you add 1 or you subtract 1). our earlier calculation.
@@ -297,7 +301,7 @@ $$
 ### F8. mathematical-expression · PDF p.85 · `high`
 
 $$
-M(s^{′})
+M(s^{\\text{prime}})
 $$
 
 - **Source transcription:** `M(s′)`
@@ -336,9 +340,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.85 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1+1+1+1+1+1 = 2+1+1+
-$$
+```
 
 - **Source transcription:** `= 1+1+1+1+1+1 = 2+1+1+`
 - **Context:** number is 11, since 6 = 1+1+1+1+1+1 = 2+1+1+
@@ -346,9 +352,11 @@ $$
 
 ### F13. definition · PDF p.85 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 31 ++1 3 = = 2 4+ +2 1+ +1 1+ =1 = 4 + 2 2+ =2+ 52 + = 1 3 =+ 6. The function1+1+1 = 3+2 p(n)+1 =
-$$
+```
 
 - **Source transcription:** `31 ++1 3 = = 2 4+ +2 1+ +1 1+ =1 = 4 + 2 2+ =2+ 52 + = 1 3 =+ 6. The function1+1+1 = 3+2 p(n)+1 =`
 - **Context:** integer n as a sum of positive integers. When n = 6 this number is 11, since 6 = 1+1+1+1+1+1 = 2+1+1+ is called the partition function. A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an
@@ -366,9 +374,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.85 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +^{2}(-3)^{2}+
-$$
+```
 
 - **Source transcription:** `2+(-3)2+`
 - **Context:** example, 12+32+42+22, 32+42+12+22, 12+(-3)2+
@@ -406,9 +416,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.85 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 s(12) = 8(1 + 2 + 3 + 6) =
-$$
+```
 
 - **Source transcription:** `s(12) = 8(1 + 2 + 3 + 6) =`
 - **Context:** s(12) = 8(1 + 2 + 3 + 6) = 96. The different ways are
@@ -451,7 +463,7 @@ It can be shown that L 4 intersects the surface S in exactly two points, P and Q
 
 ### T4. Formula / identity · PDF p.84-85 · `medium`
 
-A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an approximation α(n) to p(n) that is so accurate that p(n) is always the nearest integer to α(n) .
+A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an approximation α(n) to p(n) that is so accurate that p(n) is always the nearest integer to α(n).
 
 
 ## Mathematical concept inventory

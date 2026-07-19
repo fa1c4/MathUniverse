@@ -137,7 +137,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Algorithms that convert imperfect randomness into a stream of almost completely independent and unbiased bits are called randomness extractors , and near optimal ones have been constructed.
+> Algorithms that convert imperfect randomness into a stream of almost completely independent and unbiased bits are called randomness extractors, and near optimal ones have been constructed.
 
 ### D2. Definition 2
 
@@ -148,7 +148,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A simple solution consists of tossing the coin twice, outputting 1 if the result is Heads followed by Tails and 0 if the result is Tails followed by Heads , and otherwise continuing to the next attempt.
+> A simple solution consists of tossing the coin twice, outputting 1 if the result is Heads followed by Tails and 0 if the result is Tails followed by Heads, and otherwise continuing to the next attempt.
 
 ### D3. Definition 3
 
@@ -159,12 +159,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here a good solution consists of tossing all coins and outputting the parity of the number of Heads .
+> Here a good solution consists of tossing all coins and outputting the parity of the number of Heads.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.622 · `high`
 
@@ -193,7 +193,7 @@ $$
 
 **中文导读：** 这是“Weak Random Sources”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that the outcome will be 1 with a probability that is exponentially (in n ) close to 1 2 .
+> It can be shown that the outcome will be 1 with a probability that is exponentially (in n) close to 1 2.
 
 ### T2. 理论陈述 · PDF p.622 · `medium`
 

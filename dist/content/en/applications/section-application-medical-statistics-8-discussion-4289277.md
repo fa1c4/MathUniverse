@@ -22,8 +22,7 @@ objects:
 - Journal of the Royal Statistical Society
 - Journal of the American
 - Statistical Association
-- Using and Under-
-- standing Medical Statistics
+- Using and Understanding Medical Statistics
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -51,8 +50,7 @@ keywords:
 - Journal of the Royal Statistical Society
 - Journal of the American
 - Statistical Association
-- Using and Under-
-- standing Medical Statistics
+- Using and Understanding Medical Statistics
 source_synopsis_en: ''
 outline: []
 parent: application-medical-statistics
@@ -116,7 +114,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Discussion：complete mathematical theory card
+# Discussion: complete mathematical theory card
 
 > 中文: **Discussion**
 

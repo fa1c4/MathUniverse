@@ -81,7 +81,7 @@ relations:
 
 ### PDF p.350 / book p.327
 
-> They give us the (14).) factorization Gauss showed that if n > 2 is a prime number then the regular n-gon is classically constructible if and only Xn -1 = (X -1)(X -ζn)(X -ζ2n) · · · (X -ζn-1n ). if n is a Fermat prime, that is, a prime number of the Now the powers of ζn form the vertices of a regular nform 22a + 1.
+> They give us the (14).) factorization Gauss showed that if n > 2 is a prime number then the regular n-gon is classically constructible if and only Xn -1 = (X -1)(X -ζn)(X -ζ2n) · · · (X -ζn-1n). if n is a Fermat prime, that is, a prime number of the Now the powers of ζn form the vertices of a regular nform 22a + 1.
 
 ## Linked knowledge cards
 

@@ -71,7 +71,7 @@ relations:
 
 # Bride Stripped Bare by her Bachelors, Even (The Large Glass), The (Duchamp)
 
-> 中文: **Bride Stripped Bare her Bachelors，Even ( 大 Glass)，(Duchamp)**
+> 中文: **Bride Stripped Bare her Bachelors，Even (大 Glass)，(Duchamp)**
 
 ## Index location
 

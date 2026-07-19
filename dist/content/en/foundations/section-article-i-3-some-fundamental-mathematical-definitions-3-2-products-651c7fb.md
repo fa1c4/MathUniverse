@@ -113,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Products：complete mathematical theory card
+# Products: complete mathematical theory card
 
 > 中文: **Products**
 
@@ -133,7 +133,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.46 · `high`
 
@@ -218,7 +218,7 @@ $$
 ### F9. equation-or-identity · PDF p.47 · `high`
 
 $$
-(T^{i}, R^{j})(T^{i ′} , R^{j ′} ) = (T^{i + ( - 1 ) j i ′} , R^{j + j ′} ).
+(T^{i}, R^{j})(T^{i \\text{prime} }, R^{j \\text{prime} } ) = (T^{i + ( - 1 ) j i \\text{prime} }, R^{j + j \\text{prime} } ).
 $$
 
 - **Source transcription:** `(Ti, Rj)(Ti′, Rj′) = (Ti+(-1)ji′, Rj+j′).`
@@ -248,7 +248,7 @@ $$
 ### F12. mathematical-expression · PDF p.47 · `high`
 
 $$
-\mathbb{F} \times \mathbb{F}^{′}
+\mathbb{F} \times \mathbb{F}^{\\text{prime}}
 $$
 
 - **Source transcription:** `F × F′`
@@ -328,7 +328,7 @@ $$
 ### F20. definition · PDF p.47 · `high`
 
 $$
-\mathbb{F} =\mathbb{F}^{′} =\mathbb{R}
+\mathbb{F} =\mathbb{F}^{\\text{prime}} =\mathbb{R}
 $$
 
 - **Source transcription:** `F = F′= R`
@@ -350,7 +350,7 @@ $$
 
 ### T1. Formula / identity · PDF p.46-47 · `medium`
 
-(Geometrically, this says that you can produce any symmetry by either rotating through a multiple of 90 ◦ or reflecting and then rotating.) This suggests that we might be able to regard D 4 as a product of the group { I, T, T 2 , T 3 } , consisting of four rotations, with the group { I, R } , consisting of the identity I and the reflection R .
+(Geometrically, this says that you can produce any symmetry by either rotating through a multiple of 90 ◦ or reflecting and then rotating.) This suggests that we might be able to regard D 4 as a product of the group {I, T, T 2, T 3}, consisting of four rotations, with the group {I, R}, consisting of the identity I and the reflection R.
 
 
 ## Mathematical concept inventory

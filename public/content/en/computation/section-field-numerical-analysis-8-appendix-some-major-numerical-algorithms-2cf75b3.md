@@ -21,8 +21,7 @@ objects:
 - Acta Numerica
 - Numerical Optimization
 - Approximation Theory and Methods
-- Difference Meth-
-- ods for Initial-Value Problems
+- Difference Methods for Initial-Value Problems
 - The Finite Element Method for Elliptic
 - Problems
 - Matrix Computations
@@ -53,8 +52,7 @@ keywords:
 - Acta Numerica
 - Numerical Optimization
 - Approximation Theory and Methods
-- Difference Meth-
-- ods for Initial-Value Problems
+- Difference Methods for Initial-Value Problems
 - The Finite Element Method for Elliptic
 - Problems
 - Matrix Computations
@@ -122,7 +120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Appendix: Some Major Numerical Algorithms：complete mathematical theory card
+# Appendix: Some Major Numerical Algorithms: complete mathematical theory card
 
 > 中文: **Appendix: Some Major Numerical Algorithms**
 

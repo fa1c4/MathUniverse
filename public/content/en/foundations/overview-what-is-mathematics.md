@@ -19,8 +19,7 @@ objects:
 - definition
 - geometry
 - clockwise
-- methods of think-
-- ing
+- methods of thinking
 - limiting processes
 - branches
 - techniques
@@ -66,8 +65,7 @@ keywords:
 - definition
 - geometry
 - clockwise
-- methods of think-
-- ing
+- methods of thinking
 - limiting processes
 - branches
 - techniques
@@ -747,7 +745,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# What Is Mathematics About?：complete mathematical theory card
+# What Is Mathematics About?: complete mathematical theory card
 
 > 中文: **What Is Mathematics About?**
 
@@ -782,14 +780,14 @@ It is possible to approach the problem as a pure piece of algebra (perhaps provi
 - **Chinese term:** 与
 - **Evidence:** PDF p.24-31; confidence `high`
 
-For example, the derivative of a function f at a point x is the limit of the gradients of a sequence of chords of the graph of f , and the area of a shape with a curved boundary is defined to be the limit of the areas of rectilinear regions that fill up more and more of the shape.
+For example, the derivative of a function f at a point x is the limit of the gradients of a sequence of chords of the graph of f, and the area of a shape with a curved boundary is defined to be the limit of the areas of rectilinear regions that fill up more and more of the shape.
 
 ### D4. is
 
 - **Chinese term:** 是
 - **Evidence:** PDF p.24-31; confidence `medium`
 
-As h “tends to zero,” this gradient “tends to 3 x 2 ,” so we say that the gradient at x is 3 x 2 .
+As h “tends to zero,” this gradient “tends to 3 x 2,” so we say that the gradient at x is 3 x 2.
 
 ### D5. ing
 
@@ -803,7 +801,7 @@ As h “tends to zero,” this gradient “tends to 3 x 2 ,” so we say that th
 - **Chinese term:** 整数
 - **Evidence:** PDF p.24-31; confidence `medium`
 
-(The answer is that 1 + 7 λ is a multiple of 13 if and only if λ has the form 13 m + 11 for some integer m .) However, this description does not do full justice to modern number theory, which has developed into a highly sophisticated subject.
+(The answer is that 1 + 7 λ is a multiple of 13 if and only if λ has the form 13 m + 11 for some integer m.) However, this description does not do full justice to modern number theory, which has developed into a highly sophisticated subject.
 
 ### D7. is
 
@@ -866,18 +864,20 @@ Roughly speaking, an object is discrete if it consists of points that are isolat
 - **Chinese term:** 相转变
 - **Evidence:** PDF p.24-31; confidence `high`
 
-A dramatic difference in behavior like this is called a phase transition .
+A dramatic difference in behavior like this is called a phase transition.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.24 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x + y =
-$$
+```
 
 - **Source transcription:** `x + y =`
 - **Context:** question, “If x + y = 10 and xy = 21, then what is the
@@ -906,7 +906,7 @@ $$
 ### F4. equation-or-identity · PDF p.25 · `high`
 
 $$
-a(b + c) = ab + ac and a(bc) = (ab)c.
+a(b + c) = ab + ac \text{and} a(bc) = (ab)c.
 $$
 
 - **Source transcription:** `a(b + c) = ab + ac and a(bc) = (ab)c.`
@@ -925,9 +925,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.26 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{4} -x^{2} -6x +
-$$
+```
 
 - **Source transcription:** `x4-x2-6x +`
 - **Context:** simply points out that x4-x2-6x + 10 is equal to
@@ -995,9 +997,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.26 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |3xh|
-$$
+```
 
 - **Source transcription:** `|3xh|`
 - **Context:** |h| ⩽ϵ/6x, we know that |3xh| is at most ϵ/2. If in
@@ -1015,9 +1019,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.26 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3}-2x -
-$$
+```
 
 - **Source transcription:** `x3-2x -`
 - **Context:** culate the derivative 4x3-2x -6 (an algebraic process,
@@ -1055,9 +1061,11 @@ $$
 
 ### F19. inequality · PDF p.26 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |3xh + h^{2}| \le ϵ)
-$$
+```
 
 - **Source transcription:** `|3xh + h2| ⩽ϵ)`
 - **Context:** fairly simple inequality (the inequality |3xh + h2| ⩽ϵ)
@@ -1085,9 +1093,11 @@ $$
 
 ### F22. mathematical-expression · PDF p.26 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |x^{4} -x^{2} -6x|
-$$
+```
 
 - **Source transcription:** `|x4-x2-6x|`
 - **Context:** -1 ⩽x ⩽1, then |x4-x2-6x| cannot be greater than
@@ -1105,9 +1115,11 @@ $$
 
 ### F24. inequality · PDF p.26 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{4}+x^{2}+6|x|, which is at most 8, so x^{4}-x^{2}-6x \ge -8,
-$$
+```
 
 - **Source transcription:** `x4+x2+6|x|, which is at most 8, so x4-x2-6x ⩾-8,`
 - **Context:** 10-6x ⩾0, so the result is certainly true in this case. If -1 ⩽x ⩽1, then |x4-x2-6x| cannot be greater than Now that we have discussed the differences between which implies that x4-x2-6x + 10 ⩾2. If 1 ⩽x ⩽3
@@ -1115,9 +1127,11 @@ $$
 
 ### F25. inequality · PDF p.26 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le x \le ^{3}
-$$
+```
 
 - **Source transcription:** `⩽x ⩽3`
 - **Context:** which implies that x4-x2-6x + 10 ⩾2. If 1 ⩽x ⩽3
@@ -1136,7 +1150,7 @@ $$
 ### F27. inequality · PDF p.26 · `high`
 
 $$
-x^{4} \ge x^{2} and 6x \le _{4}9, so, so x x_{4}^{4} --xx_{2}^{2} =- x6x_{2}(x +_{2} 10 - \ge 1) \ge 1.
+x^{4} \ge x^{2} \text{and} 6x \le _{4}9, so, so x x_{4}^{4} --xx_{2}^{2} =- x6x_{2}(x +_{2} 10 - \ge 1) \ge 1.
 $$
 
 - **Source transcription:** `x4⩾x2and 6x ⩽49, so, so x x44 --xx22 =- x6x2(x +2 10 - ⩾1) ⩾1.`
@@ -1145,9 +1159,11 @@ $$
 
 ### F28. inequality · PDF p.26 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le _{2}x \le 2, then x^{2} \ge ^{9}
-$$
+```
 
 - **Source transcription:** `2⩽x ⩽2, then x2 ⩾9`
 - **Context:** ready for a crude classification of the subject matter of 4, so x4 -x2 = x2(x2 -1) ⩾ If3 mathematics. We face a potential confusion, because
@@ -1155,9 +1171,11 @@ $$
 
 ### F29. inequality · PDF p.26 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -6x \ge -
-$$
+```
 
 - **Source transcription:** `-6x ⩾-`
 - **Context:** 4> 2. Also, 6x ⩽12, so 10 -6x ⩾-2. There-
@@ -1195,9 +1213,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.27 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x -7y =
-$$
+```
 
 - **Source transcription:** `x -7y =`
 - **Context:** vided by the equation 13x -7y = 1. An algebraist
@@ -1235,9 +1255,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.27 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 13m +
-$$
+```
 
 - **Source transcription:** `13m +`
 - **Context:** 13m + 11 for some integer m.)
@@ -1255,9 +1277,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.28 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}+y^{2}+z^{2} =
-$$
+```
 
 - **Source transcription:** `x2+y2+z2=`
 - **Context:** x2+y2+z2= 1.) This means that algebraic geometry is
@@ -1328,7 +1352,7 @@ $$
 
 ### T1. Theory statement · PDF p.24-31 · `medium`
 
-If - 1 ⩽ x ⩽ 1, then | x 4 - x 2 - 6 x | cannot be greater than x 4 + x 2 + 6 | x | , which is at most 8, so x 4 - x 2 - 6 x ⩾ - 8, which implies that x 4 - x 2 - 6 x + 10 ⩾ 2.
+If - 1 ⩽ x ⩽ 1, then | x 4 - x 2 - 6 x | cannot be greater than x 4 + x 2 + 6 | x |, which is at most 8, so x 4 - x 2 - 6 x ⩾ - 8, which implies that x 4 - x 2 - 6 x + 10 ⩾ 2.
 
 ### T2. Theorem · PDF p.24-31 · `high`
 
@@ -1449,7 +1473,7 @@ A careful count shows that if N is a large integer, then there are many more exp
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 27
-> A central object of study is the manifold , which is discussed in [I.3 §6.9]. Manifolds are higher-dimensional generalizations of shapes like the surface of a sphere: a
+> A central object of study is the manifold, which is discussed in [I.3 §6.9]. Manifolds are higher-dimensional generalizations of shapes like the surface of a sphere: a
 
 ### R9. The General Goals of Mathematical Research (I.4)
 
@@ -1585,7 +1609,7 @@ A careful count shows that if N is a large integer, then there are many more exp
 - **Graph node:** `field-critical-phenomena`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 30
-> like this is called a phase transition . (See probabilistic models of critical phenomena [IV.25] for further discussion.)
+> like this is called a phase transition. (See probabilistic models of critical phenomena [IV.25] for further discussion.)
 
 ### R26. Algebraic Geometry (IV.4)
 

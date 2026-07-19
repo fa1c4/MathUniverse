@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.198 / book p.175
 
-> To return to the noninfinitesimal problem of comput- These three concepts of integration are of course ing the work required to move from a to b, we arbiclosely related to each other in single-variable calcutrarily select a discrete path x0 = a, x1, x2, . . . , xn = b lus; indeed, the fundamental theorem of calculus b from a to b, and approximate the work as [I.3 §5.5] relates the signed definite integral a f(x) dx b n-1 to any one of the indefinite integrals F = f by the f(x) dx ≈ f(xi)Δxi.
+> To return to the noninfinitesimal problem of comput- These three concepts of integration are of course ing the work required to move from a to b, we arbiclosely related to each other in single-variable calcutrarily select a discrete path x0 = a, x1, x2,..., xn = b lus; indeed, the fundamental theorem of calculus b from a to b, and approximate the work as [I.3 §5.5] relates the signed definite integral a f(x) dx b n-1 to any one of the indefinite integrals F = f by the f(x) dx ≈ f(xi)Δxi.
 
 ## 关联知识卡
 

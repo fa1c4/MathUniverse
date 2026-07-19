@@ -134,7 +134,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# NP versus co NP：complete mathematical theory card
+# NP versus co NP: complete mathematical theory card
 
 > 中文: **NP versus co NP**
 
@@ -155,17 +155,17 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.605; confidence `medium`
 
-To prove this, one uses the following fact from elementary number theory: p is prime if and only if there is an integer a < p such that a p - 1 ≡ 1 (mod p ) and a r ̸≡ 1 whenever r is a factor of p - 1.
+To prove this, one uses the following fact from elementary number theory: p is prime if and only if there is an integer a < p such that a p - 1 ≡ 1 (mod p) and a r ̸≡ 1 whenever r is a factor of p - 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.605 · `high`
 
 $$
-a^{r} ̸\equiv
+a^{r} \not\equiv
 $$
 
 - **Source transcription:** `ar̸≡`
@@ -187,7 +187,7 @@ $$
 
 ### T1. Conjecture · PDF p.605 · `high`
 
-So another big conjecture is that NP is not equal to co NP .
+So another big conjecture is that NP is not equal to co NP.
 
 ### T2. Conjecture · PDF p.605 · `high`
 

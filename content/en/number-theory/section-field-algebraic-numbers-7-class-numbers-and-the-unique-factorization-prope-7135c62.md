@@ -210,7 +210,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Class Numbers and the Unique Factorization Property：complete mathematical theory card
+# Class Numbers and the Unique Factorization Property: complete mathematical theory card
 
 > 中文: **Class Numbers and the Unique Factorization Property**
 
@@ -231,7 +231,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** multiple
 - **Evidence:** PDF p.345-347; confidence `medium`
 
-(The first and third properties imply together that any integer combination of α and β belongs to I .) The basic example of such an ideal is the set of all multiples of some fixed, nonzero element γ of R d , where by a multiple of γ we mean the product of γ and an element of R d .
+(The first and third properties imply together that any integer combination of α and β belongs to I.) The basic example of such an ideal is the set of all multiples of some fixed, nonzero element γ of R d, where by a multiple of γ we mean the product of γ and an element of R d.
 
 ### D2. ideal
 
@@ -245,47 +245,47 @@ The unique factorization principle is valid in R d if and only if every ideal in
 - **Chinese term:** 理想的multiplication
 - **Evidence:** PDF p.345-347; confidence `medium`
 
-With this new notion of multiplication of ideals we can now give the general definition of what it means for a prime number p to split or to remain prime in a ring R d , the definition we promised in section 4.
+With this new notion of multiplication of ideals we can now give the general definition of what it means for a prime number p to split or to remain prime in a ring R d, the definition we promised in section 4.
 
 ### D4. principal ideal
 
 - **Chinese term:** principal ideal
 - **Evidence:** PDF p.345-347; confidence `medium`
 
-Algebraic Numbers necessarily principal ideals, this is the whole point) in R d , and if neither of these is the unit ideal ( 1 ) = R d , then we say that p splits in R d .
+Algebraic Numbers necessarily principal ideals, this is the whole point) in R d, and if neither of these is the unit ideal (1) = R d, then we say that p splits in R d.
 
 ### D5. remains prime
 
 - **Chinese term:** remains prime
 - **Evidence:** PDF p.345-347; confidence `medium`
 
-If, on the other hand, no factorization of the ideal (p) can be made without one of the factors being the ideal ( 1 ) = R d , then we say that p remains prime in R d .
+If, on the other hand, no factorization of the ideal (p) can be made without one of the factors being the ideal (1) = R d, then we say that p remains prime in R d.
 
 ### D6. principal ideal
 
 - **Chinese term:** principal ideal
 - **Evidence:** PDF p.345-347; confidence `medium`
 
-There is also a third important definition: if the principal ideal (p) can be expressed as the square of another ideal I , then we say that p ramifies in R d .
+There is also a third important definition: if the principal ideal (p) can be expressed as the square of another ideal I, then we say that p ramifies in R d.
 
 ### D7. multiplication of ideal classes
 
 - **Chinese term:** ideal classes的multiplication
 - **Evidence:** PDF p.345-347; confidence `medium`
 
-(In other words, if I ′ is in the same ideal class as I and J ′ is in the same ideal class as J ′ , then I ′ · J ′ is in the same ideal class as I · J .) We can therefore say what we mean by multiplication of ideal classes : to multiply two classes, pick an ideal from each, multiply those, and take the ideal class of the resulting product.
+(In other words, if I ′ is in the same ideal class as I and J ′ is in the same ideal class as J ′, then I ′ · J ′ is in the same ideal class as I · J.) We can therefore say what we mean by multiplication of ideal classes : to multiply two classes, pick an ideal from each, multiply those, and take the ideal class of the resulting product.
 
 ### D8. class number
 
 - **Chinese term:** class 数
 - **Evidence:** PDF p.345-347; confidence `medium`
 
-So, the obstruction to unique factorization of R d is given by the nontriviality of the group H d ; equivalently, unique factorization holds for R d if and only if its class number is 1.
+So, the obstruction to unique factorization of R d is given by the nontriviality of the group H d; equivalently, unique factorization holds for R d if and only if its class number is 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.345 · `high`
 
@@ -380,7 +380,7 @@ $$
 ### F10. mathematical-expression · PDF p.346 · `high`
 
 $$
-I^{′}\cdot J^{′}
+I^{\\text{prime}}\cdot J^{\\text{prime}}
 $$
 
 - **Source transcription:** `I′· J′`
@@ -399,9 +399,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.346 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w_{- 1} = 4, w_{- 3} =
-$$
+```
 
 - **Source transcription:** `w-1 = 4, w-3 =`
 - **Context:** of roots of unity in Rd, then w-1 = 4, w-3 = 6 and
@@ -420,7 +422,7 @@ $$
 ### F14. equation-or-identity · PDF p.346 · `high`
 
 $$
-N(x\alpha + y\beta ) == (x\alpha \alpha \alpha ^{′}x +^{2} y\beta )(x\alpha + (\alpha \beta ^{′}+^{′} \alpha + y\beta ^{′}\beta )xy^{′}) + \beta \beta ^{′}y^{2}.
+N(x\alpha + y\beta ) == (x\alpha \alpha \alpha ^{\\text{prime}}x +^{2} y\beta )(x\alpha + (\alpha \beta ^{\\text{prime}}+^{\\text{prime}} \alpha + y\beta ^{\\text{prime}}\beta )xy^{\\text{prime}}) + \beta \beta ^{\\text{prime}}y^{2}.
 $$
 
 - **Source transcription:** `N(xα + yβ) == (xα αα′x +2 yβ)(xα+ (αβ′+′ α+ yβ′β)xy′) + ββ′y2.`
@@ -439,9 +441,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.347 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1 -2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `1 -2√p`
 - **Context:** r < 1 there is a computable constant C(r) such that hd >1
@@ -459,9 +463,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.347 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{p | D} + 1 \cdot \log |D|
-$$
+```
 
 - **Source transcription:** `p|Dp + 1· log |D|`
 - **Context:** hd >1 if (D, 5077) = 1. It is a striking lacuna in our theory that, even today,
@@ -490,7 +496,7 @@ The unique factorization principle is valid in R d if and only if every ideal in
 
 ### T3. Theory statement · PDF p.345-347 · `high`
 
-The set H d of ideal classes of R d , given this operation of multiplication, forms an Abelian group, in the sense that the multiplication law we have just defined is associative and commutative, and there are inverses.
+The set H d of ideal classes of R d, given this operation of multiplication, forms an Abelian group, in the sense that the multiplication law we have just defined is associative and commutative, and there are inverses.
 
 ### T4. Formula / identity · PDF p.345-347 · `medium`
 
@@ -498,7 +504,7 @@ The identity element is the principal ideal R d itself.
 
 ### T5. Theory statement · PDF p.345-347 · `medium`
 
-It can be shown that there are only a finite number of distinct ideal classes of R d ; that is, the ideal class group H d is finite.
+It can be shown that there are only a finite number of distinct ideal classes of R d; that is, the ideal class group H d is finite.
 
 ### T6. Formula / identity · PDF p.345-347 · `medium`
 
@@ -506,11 +512,11 @@ It can be shown that there are only a finite number of distinct ideal classes of
 
 ### T7. Formula / identity · PDF p.345-347 · `medium`
 
-If w d denotes the number of roots of unity in R d , then w - 1 = 4, w - 3 = 6 and otherwise w d = 2, and then one has a formula of the following type: ∑ h d ± 1 ∫ n . | D | = w d n> 0 As d tends to -∞ the class number h d tends to infinity.
+If w d denotes the number of roots of unity in R d, then w - 1 = 4, w - 3 = 6 and otherwise w d = 2, and then one has a formula of the following type: ∑ h d ± 1 ∫ n. | D | = w d n> 0 As d tends to -∞ the class number h d tends to infinity.
 
 ### T8. Conjecture · PDF p.345-347 · `high`
 
-Our expectations are even more precise than that, thanks to Henri Cohen and Hendrik Lenstra, who make use of certain probabilistic expectations (now known as the Cohen-Lenstra heuristics ) to conjecture that the density of positive fundamental discriminants of class number 1 among all positive fundamental discriminants is 0 .
+Our expectations are even more precise than that, thanks to Henri Cohen and Hendrik Lenstra, who make use of certain probabilistic expectations (now known as the Cohen-Lenstra heuristics) to conjecture that the density of positive fundamental discriminants of class number 1 among all positive fundamental discriminants is 0.
 
 
 ## Mathematical concept inventory
@@ -544,7 +550,7 @@ Our expectations are even more precise than that, thanks to Henri Cohen and Hend
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 346
-> ideal you get the same ideal as a result. This is a natural equivalence relation [I.2 §2.3] on ideals. It is also one that respects products , meaning that if I and
+> ideal you get the same ideal as a result. This is a natural equivalence relation [I.2 §2.3] on ideals. It is also one that respects products, meaning that if I and
 
 ### R2. Groups (I.3 §2.1)
 

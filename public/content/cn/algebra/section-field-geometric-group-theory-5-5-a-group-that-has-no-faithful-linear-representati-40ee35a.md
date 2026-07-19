@@ -138,12 +138,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite , which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
+> 5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite, which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.462 · `high`
 
@@ -218,7 +218,7 @@ $$
 ### F8. equation-or-identity · PDF p.462 · `low`
 
 $$
-\pi (c) ̸=
+\pi (c) \ne
 $$
 
 - **原始转写:** `π(c) ̸=`
@@ -238,7 +238,7 @@ $$
 ### F10. inequality · PDF p.462 · `low`
 
 $$
-m > n and \pi ◦\psi ^{n}(c_{n}) = \pi (c) ̸=
+m > n \text{and} \pi ◦\psi ^{n}(c_{n}) = \pi (c) \ne
 $$
 
 - **原始转写:** `m > n and π ◦ψn(cn) = π(c) ̸=`

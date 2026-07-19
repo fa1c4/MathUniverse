@@ -243,7 +243,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Hilbert Spaces：complete mathematical theory card
+# Hilbert Spaces: complete mathematical theory card
 
 > 中文: **希尔伯特空间**
 
@@ -278,26 +278,26 @@ From the notion of angle, we can say what it is for v and w to be orthogonal to 
 - **Chinese term:** Hilbert 空间
 - **Evidence:** PDF p.242-244; confidence `high`
 
-A complete inner product space is called a Hilbert space .
+A complete inner product space is called a Hilbert space.
 
 ### D4. define
 
 - **Chinese term:** define
 - **Evidence:** PDF p.242-244; confidence `high`
 
-The inner product of two functions f and g in L 2 [ 0 , 2 π] is defined to be 2 π f(x)g(x) d x .
+The inner product of two functions f and g in L 2 [0, 2 π] is defined to be 2 π f(x)g(x) d x.
 
 ### D5. trigonometric function
 
 - **Chinese term:** trigonometric 函数
 - **Evidence:** PDF p.242-244; confidence `medium`
 
-This means a set of vectors e i with the following three properties: • ∥ e i ∥= 1 for every i ; • ⟨ e i , e j ⟩= 0 whenever i ̸= j ; and • every vector v in the space can be expressed as a i λ i e i . convergent sum of the form The trigonometric functions do not quite form an orthonormal basis of L 2 [ 0 , 2 π] but suitable multiples of them do.
+This means a set of vectors e i with the following three properties: • ∥ e i ∥= 1 for every i; • ⟨ e i, e j ⟩= 0 whenever i ̸= j; and • every vector v in the space can be expressed as a i λ i e i. convergent sum of the form The trigonometric functions do not quite form an orthonormal basis of L 2 [0, 2 π] but suitable multiples of them do.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.243 · `high`
 
@@ -312,11 +312,11 @@ $$
 ### F2. mathematical-expression · PDF p.243 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . )
+(a_{1}, a_{2}, a_{3},... )
 $$
 
-- **Source transcription:** `(a1, a2, a3, . . . )`
-- **Context:** is the set of all sequences (a1, a2, a3, . . . ) such
+- **Source transcription:** `(a1, a2, a3,...)`
+- **Context:** is the set of all sequences (a1, a2, a3,...) such
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.243 · `low`
@@ -326,13 +326,13 @@ $$
 $$
 
 - **Source transcription:** `|a1|2+ |a2|2+ |a3|2+ · · ·`
-- **Context:** tion of Rnwith the standard scalar product. It is the set of all sequences (a1, a2, a3, . . . ) such converges. The inner product of (a1, a2, a3, . . . ) and (b1, b2, b3, . . . ) is a1b1 + a2b2 + a3b3 + · · ·
+- **Context:** tion of Rnwith the standard scalar product. It is the set of all sequences (a1, a2, a3,...) such converges. The inner product of (a1, a2, a3,...) and (b1, b2, b3,...) is a1b1 + a2b2 + a3b3 + · · ·
 - **Transcription note:** expression appears truncated
 
 ### F4. equation-or-identity · PDF p.243 · `high`
 
 $$
-⟨\lambda u + \mu v, w⟩= \lambda ⟨u, w⟩+ \mu ⟨v, w⟩
+\langle \lambda u + \mu v, w\rangle = \lambda \langle u, w\rangle + \mu \langle v, w\rangle
 $$
 
 - **Source transcription:** `⟨λu + μv, w⟩= λ⟨u, w⟩+ μ⟨v, w⟩`
@@ -341,18 +341,20 @@ $$
 
 ### F5. inequality · PDF p.243 · `low`
 
-$$
-(b_{1}, b_{2}, b_{3}, . . . ) is a_{1}b_{1} + a_{2}b_{2} + a_{3}b_{3} + \cdot \cdot \cdot
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(b1, b2, b3, . . . ) is a1b1 + a2b2 + a3b3 + · · ·`
-- **Context:** that the infinite sum |a1|2+ |a2|2+ |a3|2+ · · · converges. The inner product of (a1, a2, a3, . . . ) (which can be shown to converge by the cauchyschwarz inequality [V.19]).
+```text
+(b_{1}, b_{2}, b_{3}, . . . ) is a_{1}b_{1} + a_{2}b_{2} + a_{3}b_{3} + \cdot \cdot \cdot
+```
+
+- **Source transcription:** `(b1, b2, b3,...) is a1b1 + a2b2 + a3b3 + · · ·`
+- **Context:** that the infinite sum |a1|2+ |a2|2+ |a3|2+ · · · converges. The inner product of (a1, a2, a3,...) (which can be shown to converge by the cauchyschwarz inequality [V.19]).
 - **Transcription note:** expression appears truncated
 
 ### F6. equation-or-identity · PDF p.243 · `high`
 
 $$
-⟨u, \lambda v + \mu w⟩= \lambda ⟨u, v⟩+ \mu ⟨u, w⟩.
+\langle u, \lambda v + \mu w\rangle = \lambda \langle u, v\rangle + \mu \langle u, w\rangle.
 $$
 
 - **Source transcription:** `⟨u, λv + μw⟩= λ⟨u, v⟩+ μ⟨u, w⟩.`
@@ -392,7 +394,7 @@ $$
 ### F10. equation-or-identity · PDF p.243 · `high`
 
 $$
-and ⟨u, \lambda v \lambda and + \mu \mu w, ⟨\lambda u⟩=+\mu v, w\lambda ¯⟨u, v⟩=⟩+ \lambda ¯\mu ⟨u, w⟨u, w⟩+⟩\mu ⟨v, w⟩,
+\text{and} \langle u, \lambda v \lambda \text{and} + \mu \mu w, \langle \lambda u\rangle =+\mu v, w\lambda ¯\langle u, v\rangle =\rangle + \lambda ¯\mu \langle u, w\langle u, w\rangle +\rangle \mu \langle v, w\rangle,
 $$
 
 - **Source transcription:** `and ⟨u, λv λ and + μ μw, ⟨λu⟩=+μv, wλ¯⟨u, v⟩=⟩+ λ ¯μ⟨u, w⟨u, w⟩+⟩μ⟨v, w⟩,`
@@ -402,7 +404,7 @@ $$
 ### F11. definition · PDF p.243 · `medium`
 
 $$
-⟨v, w⟩/∥v∥∥w∥
+\langle v, w\rangle /∥v∥∥w∥
 $$
 
 - **Source transcription:** `⟨v, w⟩/∥v∥∥w∥`
@@ -421,9 +423,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.243 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 • ∥• ⟨ee\frac{i}{i}, e∥=_{j}⟩= 1 for every 0 whenever i; i ̸= j
-$$
+```
 
 - **Source transcription:** `• ∥• ⟨eeii, e∥=j⟩= 1 for every 0 whenever i; i ̸= j`
 - **Context:** an orthonormal basis. This means a set of vectors ei with the following three properties: • every vector v in the space can be expressed as a iλiei.
@@ -432,7 +436,7 @@ $$
 ### F14. equation-or-identity · PDF p.243 · `high`
 
 $$
-⟨v, w⟩= 0.
+\langle v, w\rangle = 0.
 $$
 
 - **Source transcription:** `⟨v, w⟩= 0.`
@@ -505,7 +509,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-banach-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 243
-> erty of completeness , which is briefly discussed at the end of [III.62]. A complete inner product space is called a Hilbert space .
+> erty of completeness, which is briefly discussed at the end of [III.62]. A complete inner product space is called a Hilbert space.
 
 ### R6. Operator Algebras (IV.15)
 
@@ -521,7 +525,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `result-inequalities`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 243
-> (which can be shown to converge by the cauchyschwarz inequality [V.19]). (ii) L 2 [ 0 , 2 π] is the set of all functions f defined on
+> (which can be shown to converge by the cauchyschwarz inequality [V.19]). (ii) L 2 [0, 2 π] is the set of all functions f defined on
 
 
 ## Verification boundary

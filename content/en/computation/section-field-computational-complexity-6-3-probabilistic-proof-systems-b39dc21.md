@@ -24,8 +24,7 @@ objects:
 - Interactive Proof Systems
 - non
 - all
-- random-
-- ness
+- randomness
 - interaction
 - space
 - memory
@@ -40,13 +39,11 @@ objects:
 - is in
 - Zero-Knowledge Proof Systems
 - any
-- zero-
-- knowledge proof system
+- zeroknowledge proof system
 - Probabilistically Checkable Proofs
 - PCP system
 - constant
-- approx-
-- imately
+- approximately
 - exactly once
 key_ideas: []
 questions:
@@ -77,8 +74,7 @@ keywords:
 - Interactive Proof Systems
 - non
 - all
-- random-
-- ness
+- randomness
 - interaction
 - space
 - memory
@@ -93,13 +89,11 @@ keywords:
 - is in
 - Zero-Knowledge Proof Systems
 - any
-- zero-
-- knowledge proof system
+- zeroknowledge proof system
 - Probabilistically Checkable Proofs
 - PCP system
 - constant
-- approx-
-- imately
+- approximately
 - exactly once
 source_synopsis_en: ''
 outline: []
@@ -183,7 +177,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Probabilistic Proof Systems：complete mathematical theory card
+# Probabilistic Proof Systems: complete mathematical theory card
 
 > 中文: **Probabilistic Proof Systems**
 
@@ -223,13 +217,15 @@ Here we take advantage of the fact that PCP systems are defined to be error free
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.619 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M(x, y) =
-$$
+```
 
 - **Source transcription:** `M(x, y) =`
 - **Context:** nomial in x with M(x, y) = 1. In other words, we can
@@ -258,7 +254,7 @@ $$
 ### F4. mathematical-expression · PDF p.620 · `high`
 
 $$
-x ̸\in S
+x \notin S
 $$
 
 - **Source transcription:** `x ̸∈S`
@@ -267,9 +263,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.621 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P \ne NP).
-$$
+```
 
 - **Source transcription:** `P ≠NP).`
 - **Context:** plexity theory: it allows us to prove that several natural approximation problems are hard (assuming that For example, suppose we are given n linear equations over the two-element field F2. If we choose random val-
@@ -320,7 +318,7 @@ This theorem has a dramatic effect on the design of cryptographic protocols (see
 
 ### T6. Theorem · PDF p.619-622 · `high`
 
-13 On top of its direct conceptual appeal, the PCP theorem (and its variants) has a major application to complexity theory: it allows us to prove that several natural approximation problems are hard (assuming that P ≠ NP ).
+13 On top of its direct conceptual appeal, the PCP theorem (and its variants) has a major application to complexity theory: it allows us to prove that several natural approximation problems are hard (assuming that P ≠ NP).
 
 ### T7. Theorem · PDF p.619-622 · `high`
 
@@ -328,7 +326,7 @@ Here we take advantage of the fact that PCP systems are defined to be error free
 
 ### T8. Theorem · PDF p.619-622 · `high`
 
-Hence, if S is an NP-complete decision problem, the PCP theorem implies that this optimization problem is NP-hard (that is, at least as hard as any problem in NP ).
+Hence, if S is an NP-complete decision problem, the PCP theorem implies that this optimization problem is NP-hard (that is, at least as hard as any problem in NP).
 
 
 ## Mathematical concept inventory

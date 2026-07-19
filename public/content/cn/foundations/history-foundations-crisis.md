@@ -664,7 +664,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is called the comprehension principle , and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
+> This is called the comprehension principle, and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
 
 ### D5. successor
 
@@ -675,7 +675,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The function σ is called the successor function .) His idea was to characterize N as minimal, but in his procedure the set N is first introduced by appeal to a totality of sets that should already include N itself.
+> (The function σ is called the successor function.) His idea was to characterize N as minimal, but in his procedure the set N is first introduced by appeal to a totality of sets that should already include N itself.
 
 ### D6. lexicographic order
 
@@ -686,7 +686,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This is known as the lexicographic order .) Richard’s idea was to apply to this list a diagonal process, of the kind used by Cantor to prove that R is not countable [III.11].
+> (This is known as the lexicographic order.) Richard’s idea was to apply to this list a diagonal process, of the kind used by Cantor to prove that R is not countable [III.11].
 
 ### D7. means
 
@@ -774,7 +774,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Axiomatics, logic, and formalization made it possible to study mathematical theories from a purely mathematical standpoint (hence the name metamathematics ), and Hilbert hoped to establish the consistency of the theories by employing very weak means.
+> Axiomatics, logic, and formalization made it possible to study mathematical theories from a purely mathematical standpoint (hence the name metamathematics), and Hilbert hoped to establish the consistency of the theories by employing very weak means.
 
 ### D15. sequence
 
@@ -812,7 +812,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.167 · `high`
 
@@ -897,18 +897,20 @@ $$
 ### F9. equation-or-identity · PDF p.173 · `high`
 
 $$
-K =_{n = 0} (2(n- +1) 1^{n})_{2} .
+K =_{n = 0} (2(n- +1) 1^{n})_{2}.
 $$
 
-- **原始转写:** `K =n=0(2(n- +1) 1n)2 .`
+- **原始转写:** `K =n=0(2(n- +1) 1n)2.`
 - **英文上下文:** ∞ \sum It is not known whether K is transcendental, so if p is the statement “Catalan’s constant is transcendental,”
 - **转写说明:** clean mathematical typography
 
 ### F10. recurrence · PDF p.173 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{n + 1} = (x^{2}
-$$
+```
 
 - **原始转写:** `xn+1 = (x2`
 - **英文上下文:** such as the recurrence relation xn+1 = (x2
@@ -916,9 +918,11 @@ $$
 
 ### F11. recurrence · PDF p.173 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +_{n} 2)/2x_{n}
-$$
+```
 
 - **原始转写:** `n+ 2)/2xn`
 - **英文上下文:** be produced. One way to produce them is to give a rule, such as the recurrence relation xn+1 = (x2 (and the initial condition x1 = 2). But another is to make less rigidly determined choices that obey certain
@@ -936,9 +940,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.174 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** when x < 0 and f(x) = 1 when x ⩾0? For Brouwer,
@@ -1021,13 +1027,13 @@ $$
 
 **中文导读：** 这是“The Crisis in the Foundations of Mathematics”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Later on, in around 1890, Hilbert’s work on invariant theory led to a debate about his purely existential proof of another basic result, the basis theorem , which states (in modern terminology) that every ideal in a polynomial ring is finitely generated.
+> Later on, in around 1890, Hilbert’s work on invariant theory led to a debate about his purely existential proof of another basic result, the basis theorem, which states (in modern terminology) that every ideal in a polynomial ring is finitely generated.
 
 ### T12. 公理 · PDF p.165-180 · `high`
 
 **中文导读：** 这是“The Crisis in the Foundations of Mathematics”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Those two problems, and the axiom of choice [III.1] employed by Hilbert’s young colleague Zermelo to show that R (the continuum ) can be well-ordered, are quintessential examples of the traits (i)-(iv) that were listed above.
+> Those two problems, and the axiom of choice [III.1] employed by Hilbert’s young colleague Zermelo to show that R (the continuum) can be well-ordered, are quintessential examples of the traits (i)-(iv) that were listed above.
 
 ### T13. 理论陈述 · PDF p.165-180 · `medium`
 
@@ -1039,7 +1045,7 @@ $$
 
 **中文导读：** 这是“The Crisis in the Foundations of Mathematics”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is called the comprehension principle , and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
+> This is called the comprehension principle, and it constitutes the basis for the logicistic understanding of set theory, often called naive set theory, although its naivete is only clear with hindsight.
 
 ### T15. 理论陈述 · PDF p.165-180 · `high`
 
@@ -1057,7 +1063,7 @@ $$
 
 **中文导读：** 这是“The Crisis in the Foundations of Mathematics”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The comprehension principle yields the existence of the set R = { x : x ∉ x } , but this leads quickly to a contradiction: if R ∈ R , then R ∉ R (by the definition of R ), and similarly, if R ∉ R , then R ∈ R .
+> The comprehension principle yields the existence of the set R = {x : x ∉ x}, but this leads quickly to a contradiction: if R ∈ R, then R ∉ R (by the definition of R), and similarly, if R ∉ R, then R ∈ R.
 
 ### T18. 公理 · PDF p.165-180 · `high`
 
@@ -1093,7 +1099,7 @@ $$
 
 **中文导读：** 这是“The Crisis in the Foundations of Mathematics”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Poincaré’s idea of abolishing impredicative definitions became important for Russell, who incorporated it as the “vicious circle principle” in his influential theory of types .
+> Poincaré’s idea of abolishing impredicative definitions became important for Russell, who incorporated it as the “vicious circle principle” in his influential theory of types.
 
 ### T24. 公理 · PDF p.165-180 · `high`
 
@@ -1135,7 +1141,7 @@ $$
 
 **中文导读：** 这是“The Crisis in the Foundations of Mathematics”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The axiom of choice (AC) is the principle that, given any infinite family of disjoint nonempty sets, there is a set, known as a choice set , that contains exactly one element from each set in the family.
+> The axiom of choice (AC) is the principle that, given any infinite family of disjoint nonempty sets, there is a set, known as a choice set, that contains exactly one element from each set in the family.
 
 ### T31. 定理 · PDF p.165-180 · `high`
 
@@ -1201,7 +1207,7 @@ $$
 
 **中文导读：** 这是“The Crisis in the Foundations of Mathematics”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> PEM is the logical principle that the statement p ∨¬ p (that is, either p or not p ) must always be true, whatever the proposition p may be.
+> PEM is the logical principle that the statement p ∨¬ p (that is, either p or not p) must always be true, whatever the proposition p may be.
 
 ### T42. 定理 · PDF p.165-180 · `high`
 

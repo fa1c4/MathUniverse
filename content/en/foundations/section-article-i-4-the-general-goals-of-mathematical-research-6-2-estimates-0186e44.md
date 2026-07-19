@@ -157,7 +157,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Estimates：complete mathematical theory card
+# Estimates: complete mathematical theory card
 
 > 中文: **Estimates**
 
@@ -178,19 +178,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** lower 约束
 - **Evidence:** PDF p.85-86; confidence `medium`
 
-If we succeed, then we call L a lower bound for t and U an upper bound .
+If we succeed, then we call L a lower bound for t and U an upper bound.
 
 ### D2. logarithmic integral
 
 - **Chinese term:** logarithmic integral
 - **Evidence:** PDF p.85-86; confidence `medium`
 
-This would n suggest that π(n) should be about 0 d t/ log t , a function of n that is known as the logarithmic integral of n , or li (n) .
+This would n suggest that π(n) should be about 0 d t/ log t, a function of n that is known as the logarithmic integral of n, or li (n).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.85 · `high`
 
@@ -214,9 +214,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.86 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi (20) =
-$$
+```
 
 - **Source transcription:** `π(20) =`
 - **Context:** exactly: for example, π(20) = 8 since the primes less
@@ -244,9 +246,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.86 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |C(t) -\pi t^{2}|
-$$
+```
 
 - **Source transcription:** `|C(t) -πt2|`
 - **Context:** teenth century, states that π(n) is approximately equal To make this question more precise, let us set ϵ(t) to to n/ log n, in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
@@ -284,9 +288,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.86 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t)^{2 . 26}
-$$
+```
 
 - **Source transcription:** `t)2.26`
 - **Context:** At131/208(log t)2.26for some constant A.
@@ -294,9 +300,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.86 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 At^{131 / 208} (
-$$
+```
 
 - **Source transcription:** `At131/208(`
 - **Context:** At131/208(log t)2.26for some constant A.
@@ -305,10 +313,10 @@ $$
 ### F12. mathematical-expression · PDF p.86 · `high`
 
 $$
-(a_{0}, b_{0}),(a_{1}, b_{1}),(a_{2}, b_{2}), . . . ,
+(a_{0}, b_{0}),(a_{1}, b_{1}),(a_{2}, b_{2}),...,
 $$
 
-- **Source transcription:** `(a0, b0),(a1, b1),(a2, b2), . . . ,`
+- **Source transcription:** `(a0, b0),(a1, b1),(a2, b2),...,`
 - **Context:** (ii) A self-avoiding walk of length n in the plane to know not just how large the set is, but also what a typical object in the set looks like. Many questions of (an, bn) with the following properties.
 - **Transcription note:** clean mathematical typography
 
@@ -325,7 +333,7 @@ $$
 ### F14. mathematical-expression · PDF p.86 · `high`
 
 $$
-(a_{i}, b_{i}) from (a_{i - 1} , b_{i - 1} )
+(a_{i}, b_{i}) from (a_{i - 1}, b_{i - 1} )
 $$
 
 - **Source transcription:** `(ai, bi) from (ai-1, bi-1)`
@@ -334,9 +342,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.86 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{i - 1} \pm 1 and b a_{i} =_{i} = b a_{i - i}\frac{-}{1}._{1} and b_{i} = b_{i - 1} \pm 1 or a_{i} =
-$$
+```
 
 - **Source transcription:** `ai-1 ± 1 and b ai =i = b ai-i1-.1 and bi = bi-1 ± 1 or ai =`
 - **Context:** by taking a horizontal or vertical step of length 1. ing point and the endpoint of a self-avoiding walk of walks of length n that start at (0, 0), and the numerical • No two of the points (ai, bi) are equal.
@@ -365,15 +375,15 @@ It is generally believed that the answer to this question is no, and certainly n
 
 ### T3. Formula / identity · PDF p.85-86 · `medium`
 
-However, there does not seem to be a useful formula for π(n) , and although it is easy to think of a brute-force algorithm for computing π(n) —look at every number up to n , test whether it is prime, and keep count as you go along—such a procedure takes a prohibitively long time if n is at all large.
+However, there does not seem to be a useful formula for π(n), and although it is easy to think of a brute-force algorithm for computing π(n) —look at every number up to n, test whether it is prime, and keep count as you go along—such a procedure takes a prohibitively long time if n is at all large.
 
 ### T4. Theorem · PDF p.85-86 · `high`
 
-In particular, the famous prime number theorem [V.26], proved by hadamard [VI.65] and de la vallée poussin [VI.67] at the end of the nineteenth century, states that π(n) is approximately equal to n/ log n , in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
+In particular, the famous prime number theorem [V.26], proved by hadamard [VI.65] and de la vallée poussin [VI.67] at the end of the nineteenth century, states that π(n) is approximately equal to n/ log n, in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
 
 ### T5. Formula / identity · PDF p.85-86 · `medium`
 
-There is no known formula for S(n) , and it is very unlikely that such a formula exists.
+There is no known formula for S(n), and it is very unlikely that such a formula exists.
 
 
 ## Mathematical concept inventory

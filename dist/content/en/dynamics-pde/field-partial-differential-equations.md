@@ -106,12 +106,10 @@ keywords:
 - condition
 - initial time surface
 - Cauchy problem
-- initial value prob-
-- lem
+- initial value problem
 - scalar
 - system
-- initial con-
-- ditions
+- initial conditions
 - initial data
 - data
 - future
@@ -119,8 +117,7 @@ keywords:
 - matrix
 - position
 - velocity
-- deter-
-- mined system
+- determined system
 - overdetermined
 - underdetermined
 - compatibility conditions
@@ -138,8 +135,7 @@ keywords:
 - control
 - control theory
 - determined
-- stochastic differen-
-- tial equations
+- stochastic differential equations
 - order
 - degree
 - semilinear
@@ -153,20 +149,16 @@ keywords:
 - characteristics
 - by this point
 - characteristic system
-- Hamilton-Jacobi equa-
+- Hamilton-Jacobi equation
 - Burgers equation
-- tion
 - characteristic
 - eikonal equation
 - Hamiltonian system
 - bicharacteristic curves
-- Cauchy-Kovalevskaya theo-
-- rem
-- noncharacter-
-- istic condition
+- Cauchy-Kovalevskaya theorem
+- noncharacteristic condition
 - local Lipschitz condition
-- Picard iter-
-- ation method
+- Picard iteration method
 - noncharacteristic
 - blows up
 - all light rays
@@ -183,22 +175,19 @@ keywords:
 - dispersive
 - boundary-value problems
 - symmetric hyperbolic
-- energy type a priori esti-
-- mates
+- energy type a priori estimates
 - finite speed of propagation
 - Kirchhoffformula
 - linear field theories
 - gauge field theories
-- Yang-Mills equa-
-- tions
+- Yang-Mills equations
 - steady-state
 - Lewy operator
 - local solvability
 - dispersion
 - dissipate
 - nonrelativistic limit
-- analytic con-
-- tinuation
+- analytic continuation
 - Holmgren’s theorem
 - Unique Continuation
 - Spectral Theory
@@ -210,8 +199,7 @@ keywords:
 - Laplace-Beltrami operator
 - Hecke-Maas forms
 - Scattering Theory
-- fundamen-
-- tal solution
+- fundamental solution
 - Dirac
 - distribution
 - Ill-posedness
@@ -1132,7 +1120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Partial Differential Equations：complete mathematical theory card
+# Partial Differential Equations: complete mathematical theory card
 
 > 中文: **偏微分方程**
 
@@ -1160,49 +1148,49 @@ Both equations are called evolution equations because they are supposed to descr
 - **Chinese term:** homogeneous 线性
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-Equations that obey this property are known as homogeneous linear equations .
+Equations that obey this property are known as homogeneous linear equations.
 
 ### D3. homogeneous linear
 
 - **Chinese term:** homogeneous 线性
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-If the space of solutions is an affine space (that is, a translate of a vector space) rather than a vector space, we say that the PDE is an inhomogeneous linear equation ; a good example is Poisson’s equation : Δ u = f, (6) where f : R 3 → R is a function that is given to us and u : R 3 → R is the unknown function.
+If the space of solutions is an affine space (that is, a translate of a vector space) rather than a vector space, we say that the PDE is an inhomogeneous linear equation; a good example is Poisson’s equation : Δ u = f, (6) where f : R 3 → R is a function that is given to us and u : R 3 → R is the unknown function.
 
 ### D4. homogeneous linear
 
 - **Chinese term:** homogeneous 线性
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-Equations that are neither homogeneous linear nor inhomogeneous linear are known as nonlinear .
+Equations that are neither homogeneous linear nor inhomogeneous linear are known as nonlinear.
 
 ### D5. differential operator
 
 - **Chinese term:** differential 算子
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-This means that they can be expressed in the form P [u] = 0 , (8) where P is a differential operator that involves linear combinations, with constant real or complex coefficients, of mixed partial derivatives of u .
+This means that they can be expressed in the form P [u] = 0, (8) where P is a differential operator that involves linear combinations, with constant real or complex coefficients, of mixed partial derivatives of u.
 
 ### D6. constant-coefficient linear differential
 
 - **Chinese term:** constant-coefficient 线性 differential
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-(Such operators are called constant-coefficient linear differential operators .) For instance, in the case of the Laplace equation (1), P is simply the Laplacian Δ , while for the wave equation (3), P is the d’Alembertian P = □ = - ∂ 2 t + ∂ 2 1 + ∂ 2 2 + ∂ 2 3 .
+(Such operators are called constant-coefficient linear differential operators.) For instance, in the case of the Laplace equation (1), P is simply the Laplacian Δ, while for the wave equation (3), P is the d’Alembertian P = □ = - ∂ 2 t + ∂ 2 1 + ∂ 2 2 + ∂ 2 3.
 
 ### D7. function
 
 - **Chinese term:** 函数
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-Roughly speaking, this means that if you translate a function u , then you translate P u in the same way.
+Roughly speaking, this means that if you translate a function u, then you translate P u in the same way.
 
 ### D8. and
 
 - **Chinese term:** 与
 - **Evidence:** PDF p.478-506; confidence `high`
 
-More precisely, if v(x) is defined to be u(x - a) (so the value of u at x becomes the value of v at x + a ; note that x and a belong to R 3 here), then P v(x) is equal to P u(x - a) .
+More precisely, if v(x) is defined to be u(x - a) (so the value of u at x becomes the value of v at x + a; note that x and a belong to R 3 here), then P v(x) is equal to P u(x - a).
 
 ### D9. function
 
@@ -1216,7 +1204,7 @@ A symmetry of a PDE is any invertible operation T : u ↦ T(u) from functions to
 - **Chinese term:** Poincaré 变换
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-This means that the Laplacian commutes with all the rigid motions of the Euclidean space R 3 , while the d’Alembertian commutes with the corresponding class of Poincaré transformations of Minkowski spacetime.
+This means that the Laplacian commutes with all the rigid motions of the Euclidean space R 3, while the d’Alembertian commutes with the corresponding class of Poincaré transformations of Minkowski spacetime.
 
 ### D11. tions
 
@@ -1230,21 +1218,21 @@ In the former case this simply means that invariance applies to all transformati
 - **Chinese term:** Galilean invariant
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-They are also ∈ Galilean invariant , which means, in the particular case of the Schrödinger equation (4), that whenever u = u(t, x) is a solution so is the function u v (t, x) = e i (x · v) e i t | v | 2 (t, x - vt) for any vector v ∈ R 3 .
+They are also ∈ Galilean invariant, which means, in the particular case of the Schrödinger equation (4), that whenever u = u(t, x) is a solution so is the function u v (t, x) = e i (x · v) e i t | v | 2 (t, x - vt) for any vector v ∈ R 3.
 
 ### D13. constant-coefficient inhomogeneous linear
 
 - **Chinese term:** constant-coefficient inhomogeneous 线性
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear equation , which means that it takes the form P [u] = f for some constant-coefficient linear differential operator P and known function f .
+Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear equation, which means that it takes the form P [u] = f for some constant-coefficient linear differential operator P and known function f.
 
 ### D14. linear equations with variable coefficients
 
 - **Chinese term:** 线性方程变量 coefficients
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-Equations like this are called linear equations with variable coefficients .
+Equations like this are called linear equations with variable coefficients.
 
 ### D15. system
 
@@ -1258,7 +1246,7 @@ In such cases, we say that we have a system of PDEs.
 - **Chinese term:** 函数
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-It was observed by cauchy [VI.29] that a complex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1 , u 2 satisfy the system (12).
+It was observed by cauchy [VI.29] that a complex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1, u 2 satisfy the system (12).
 
 ### D17. underdetermined
 
@@ -1279,14 +1267,14 @@ The equation D u = ku is called the Dirac equation and it is associated with a f
 - **Chinese term:** characteristic
 - **Evidence:** PDF p.478-506; confidence `high`
 
-This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S) , which is called the euler characteristic [I.4 §2.2] of the surface S .
+This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S), which is called the euler characteristic [I.4 §2.2] of the surface S.
 
 ### D20. control theory
 
 - **Chinese term:** 控制理论
 - **Evidence:** PDF p.478-506; confidence `high`
 
-The mathematical theory dealing with these types of issues is called control theory .
+The mathematical theory dealing with these types of issues is called control theory.
 
 ### D21. equations
 
@@ -1314,7 +1302,7 @@ Thus, in principle, if we know the solutions to (18), which are called character
 - **Chinese term:** Burgers 方程
 - **Evidence:** PDF p.478-506; confidence `high`
 
-As a special example of (19) consider the scalar equation in two space dimensions, ∂ t u + u∂ x u = 0 , u( 0 , x) = u 0 (x), (21) which is called the Burgers equation .
+As a special example of (19) consider the scalar equation in two space dimensions, ∂ t u + u∂ x u = 0, u(0, x) = u 0 (x), (21) which is called the Burgers equation.
 
 ### D25. Hamiltonian system
 
@@ -1335,21 +1323,21 @@ Briefly, we can construct a solution u to (24) based only on the knowledge of th
 - **Chinese term:** characteristic
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-Otherwise, we say that the IVP (28) is characteristic .
+Otherwise, we say that the IVP (28) is characteristic.
 
 ### D28. noncharacteristic
 
 - **Chinese term:** noncharacteristic
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-We say that the system is noncharacteristic at a point x 0 of H if we can use the initial data to determine formally all the other higher partial derivatives of u at x 0 , in terms of the data.
+We say that the system is noncharacteristic at a point x 0 of H if we can use the initial data to determine formally all the other higher partial derivatives of u at x 0, in terms of the data.
 
 ### D29. noncharacteristic
 
 - **Chinese term:** noncharacteristic
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0 , u 1 ) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0 .
+Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0, u 1) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0.
 
 ### D30. bicharacteristic curves
 
@@ -1370,14 +1358,14 @@ Branches of Mathematics It can be shown that H is noncharacteristic (with respec
 - **Chinese term:** propagation的有限 speed
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-A fundamental feature of this equation is finite speed of propagation , which means, roughly speaking, that if at some time t a solution u is zero outside some bounded set, then the same must be true at all later times.
+A fundamental feature of this equation is finite speed of propagation, which means, roughly speaking, that if at some time t a solution u is zero outside some bounded set, then the same must be true at all later times.
 
 ### D33. future
 
 - **Chinese term:** 未来
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-This means a hypersurface ψ(t, x) = 0 such that at every point p = (t 0 , x 0 ) that belongs to it the normal vector at p lies inside the light cone (either in the future direction or in the past direction).
+This means a hypersurface ψ(t, x) = 0 such that at every point p = (t 0, x 0) that belongs to it the normal vector at p lies inside the light cone (either in the future direction or in the past direction).
 
 ### D34. function
 
@@ -1398,14 +1386,14 @@ A problem that is not well-posed is called ill-posed.
 - **Chinese term:** 波动方程
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-The equations modeled by the Laplace equation are called elliptic , while those modeled by the wave equation are called hyperbolic .
+The equations modeled by the Laplace equation are called elliptic, while those modeled by the wave equation are called hyperbolic.
 
 ### D37. dispersive
 
 - **Chinese term:** dispersive
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-The general classes of equations that they resemble are called parabolic and dispersive , respectively.
+The general classes of equations that they resemble are called parabolic and dispersive, respectively.
 
 ### D38. characteristic
 
@@ -1440,21 +1428,21 @@ This problem is well-posed for all continuous functions f defined on ∂D with z
 - **Chinese term:** 初始 data
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-This means that for any smooth initial data u 0 , u 1 we can find a unique solution of the equation, which depends continuously on u 0 , u 1 .
+This means that for any smooth initial data u 0, u 1 we can find a unique solution of the equation, which depends continuously on u 0, u 1.
 
 ### D43. hyperbolic
 
 - **Chinese term:** hyperbolic
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-One of the most useful classes of hyperbolic equations, which includes most of the important known examples, consists of equations of the form d ∑ A 0 (t, x, u)∂ t u + A i (t, x, u)∂ i u = F(t, x, u), i = 1 u | H = u 0 , (42) where all the coefficients A 0 , A 1 , . . . , A d are symmetric N × N matrices and H is given by ψ(t, x) = 0.
+One of the most useful classes of hyperbolic equations, which includes most of the important known examples, consists of equations of the form d ∑ A 0 (t, x, u)∂ t u + A i (t, x, u)∂ i u = F(t, x, u), i = 1 u | H = u 0, (42) where all the coefficients A 0, A 1,..., A d are symmetric N × N matrices and H is given by ψ(t, x) = 0.
 
 ### D44. symmetric hyperbolic
 
 - **Chinese term:** symmetric hyperbolic
 - **Evidence:** PDF p.478-506; confidence `high`
 
-A system (42) that satisfies these conditions is called symmetric hyperbolic .
+A system (42) that satisfies these conditions is called symmetric hyperbolic.
 
 ### D45. symmetric hyperbolic
 
@@ -1468,14 +1456,14 @@ It is called the local existence and uniqueness of solutions for symmetric hyper
 - **Chinese term:** Definition 46
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-By “point” we mean that p is a spacetime point (t, x) ∈ R 1 + d .
+By “point” we mean that p is a spacetime point (t, x) ∈ R 1 + d.
 
 ### D47. eigenfunction
 
 - **Chinese term:** eigenfunction
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-A function u that is localized in space (for example, by being bounded in the L 2 ( R d ) -norm) and that satisfies this equation is mapped by the linear operator - Δ + V to the function λu : we say that u is an eigenfunction with eigenvalue λ .
+A function u that is localized in space (for example, by being bounded in the L 2 (R d) -norm) and that satisfies this equation is mapped by the linear operator - Δ + V to the function λu : we say that u is an eigenfunction with eigenvalue λ.
 
 ### D48. bound states
 
@@ -1489,21 +1477,21 @@ Such solutions are called bound states of the physical system described by (47).
 - **Chinese term:** 热方程
 - **Evidence:** PDF p.478-506; confidence `high`
 
-For example, the solution to the IVP for the heat equation in R 1 + d , that is, the problem of finding a function u that + satisfies - ∂ t u + Δ u = 0 , u( 0 , x) = u 0 (x), for t ⩾ 0, is given by R d E d (t, x - y)u 0 (y) d y u(t, x) = for a certain function E d , which is called the fundamental solution of the heat operator - ∂ t + Δ .
+For example, the solution to the IVP for the heat equation in R 1 + d, that is, the problem of finding a function u that + satisfies - ∂ t u + Δ u = 0, u(0, x) = u 0 (x), for t ⩾ 0, is given by R d E d (t, x - y)u 0 (y) d y u(t, x) = for a certain function E d, which is called the fundamental solution of the heat operator - ∂ t + Δ.
 
 ### D50. distribution
 
 - **Chinese term:** 分布
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-(48) In the language of distribution theory [III.18], formula (48) means that E d , as a distribution, satisfies the equation ( - ∂ t + Δ )E d = δ 0 , where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
+(48) In the language of distribution theory [III.18], formula (48) means that E d, as a distribution, satisfies the equation (- ∂ t + Δ)E d = δ 0, where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
 
 ### D51. qualitative
 
 - **Chinese term:** qualitative
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-(51) Thus we obtain the qualitative fact that, on average (in a mean-square sense), u has “two more degrees of regularity” than f .
+(51) Thus we obtain the qualitative fact that, on average (in a mean-square sense), u has “two more degrees of regularity” than f.
 
 ### D52. tions
 
@@ -1517,14 +1505,14 @@ For example, the solution to the IVP for the heat equation in R 1 + d , that is,
 - **Chinese term:** Dirichlet 问题
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-It was riemann [VI.49] who first had the idea of trying to use this fact to solve the Dirichlet problem: in order to find a solution u to the problem u | ∂D = u 0 , Δ u = 0 , one should find (by some means other than solving the Dirichlet problem) a function u that minimizes the Dirichlet integral while equaling u 0 on ∂D .
+It was riemann [VI.49] who first had the idea of trying to use this fact to solve the Dirichlet problem: in order to find a solution u to the problem u | ∂D = u 0, Δ u = 0, one should find (by some means other than solving the Dirichlet problem) a function u that minimizes the Dirichlet integral while equaling u 0 on ∂D.
 
 ### D54. strictly hyperbolic
 
 - **Chinese term:** strictly hyperbolic
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-Today we have a satisfactory theory of global solutions to a large class of hyperbolic systems of one-dimensional “conservation laws.” These systems, for which the above-mentioned theory applies, are called strictly hyperbolic .
+Today we have a satisfactory theory of global solutions to a large class of hyperbolic systems of one-dimensional “conservation laws.” These systems, for which the above-mentioned theory applies, are called strictly hyperbolic.
 
 ### D55. equations
 
@@ -1545,35 +1533,35 @@ I do not want, by any means, to imply that the equations discussed below are the
 - **Chinese term:** 函数
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-In other words, if T : R 1 + 3 → R 1 + 3 is a function that does not change the metric and we define a new function by ψ(t, x) = φ(T(t, x)) , then L [φ] = L [ψ] and S [φ] = S [ψ] .
+In other words, if T : R 1 + 3 → R 1 + 3 is a function that does not change the metric and we define a new function by ψ(t, x) = φ(T(t, x)), then L [φ] = L [ψ] and S [φ] = S [ψ].
 
 ### D58. compact variation
 
 - **Chinese term:** compact variation
 - **Evidence:** PDF p.478-506; confidence `high`
 
-To deal with this problem, we define a compact variation of φ to be a smooth oneparameter family of functions φ (s) : R 1 + 3 → R , defined for each s in some interval ( - ϵ, ϵ) , such that φ ( 0 ) (x) = R 3 and φ (s) (x) = φ(x) for φ(x) for every x ∈ every (s, x) outside some bounded subset of R 1 + 3 .
+To deal with this problem, we define a compact variation of φ to be a smooth oneparameter family of functions φ (s) : R 1 + 3 → R, defined for each s in some interval (- ϵ, ϵ), such that φ (0) (x) = R 3 and φ (s) (x) = φ(x) for φ(x) for every x ∈ every (s, x) outside some bounded subset of R 1 + 3.
 
 ### D59. compact variation
 
 - **Chinese term:** compact variation
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ , we have d d s S [φ (s) ] = 0 . s = 0 The variational principle.
+A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ, we have d d s S [φ (s)] = 0. s = 0 The variational principle.
 
 ### D60. total energy
 
 - **Chinese term:** total 能量
 - **Evidence:** PDF p.478-506; confidence `high`
 
-(The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E( 0 ), (57) where the quantity E(t) , which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t .
+(The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E(0), (57) where the quantity E(t), which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t.
 
 ### D61. initial data
 
 - **Chinese term:** 初始 data
 - **Evidence:** PDF p.478-506; confidence `high`
 
-Indeed, if the energy of the initial data at t = 0 is finite (that is, if E( 0 ) < ∞ ), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E( 0 ). Σ t i = 1 We say that the energy identity (57) is coercive , which means that it leads to an absolute bound on all solutions with finite initial energy.
+Indeed, if the energy of the initial data at t = 0 is finite (that is, if E(0) < ∞), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E(0). Σ t i = 1 We say that the energy identity (57) is coercive, which means that it leads to an absolute bound on all solutions with finite initial energy.
 
 ### D62. supercritical
 
@@ -1594,7 +1582,7 @@ An evolutionary PDE is said to be regular if all smooth finite-energy initial co
 - **Chinese term:** traveling waves
 - **Evidence:** PDF p.478-506; confidence `medium`
 
-For instance, one can assume that they are stationary (that is, that they do not depend on the time variable), spherically symmetric, self-similar (which means that u(t, x) depends only on x/t a ), or traveling waves (which means that u(t, x) depends only on x - vt for some fixed velocity vector v ).
+For instance, one can assume that they are stationary (that is, that they do not depend on the time variable), spherically symmetric, self-similar (which means that u(t, x) depends only on x/t a), or traveling waves (which means that u(t, x) depends only on x - vt for some fixed velocity vector v).
 
 ### D65. and
 
@@ -1627,7 +1615,7 @@ In addition to the successful use of Ricci flow to settle the Poincaré conjectu
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.479 · `high`
 
@@ -1641,9 +1629,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.479 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v(t, x_{1}, x_{2}, x_{3}) =
-$$
+```
 
 - **Source transcription:** `v(t, x1, x2, x3) =`
 - **Context:** a solution of (3), for example, then v(t, x1, x2, x3) =
@@ -1671,9 +1661,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.479 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial _{t}u =
-$$
+```
 
 - **Source transcription:** `∂tu =`
 - **Context:** is independent of t, then ∂tu = 0, so u must satisfy (1).
@@ -1731,9 +1723,11 @@ $$
 
 ### F11. definition · PDF p.479 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =\Delta \partial u(x\frac{2}{1}u(x^{1}, x_{1}^{2}, x, x_{2}^{3}, x)_{3} ) + \partial ^{2}
-$$
+```
 
 - **Source transcription:** `=Δ ∂u(x12u(x1, x12, x, x23, x)3) + ∂2`
 - **Context:** that transforms functions u = u(x1, x2, x3) defined from R3to R according to the rule 2u(x1, x2, x3) + ∂2 3u(x1, x2, x3),
@@ -1781,9 +1775,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.479 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -\partial \frac{2}{t}u + c^{2}\Delta u -
-$$
+```
 
 - **Source transcription:** `-∂t2u + c2Δu -`
 - **Context:** A further example is the Klein-Gordon equation mc2 u = 0. (5)
@@ -1901,9 +1897,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.480 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 0.
-$$
+```
 
 - **Source transcription:** `= 0.`
 - **Context:** similar in many respects. The Laplacian is fundamen- ∂2u (7) + ∂2
@@ -1952,7 +1950,7 @@ $$
 ### F33. equation-or-identity · PDF p.480 · `high`
 
 $$
-P = (t, x_{1}, x_{2}, x_{3}) and Q(s, y_{1}, y_{2}, y_{3})
+P = (t, x_{1}, x_{2}, x_{3}) \text{and} Q(s, y_{1}, y_{2}, y_{3})
 $$
 
 - **Source transcription:** `P = (t, x1, x2, x3) and Q(s, y1, y2, y3)`
@@ -2011,9 +2009,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.481 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P[0] =
-$$
+```
 
 - **Source transcription:** `P[0] =`
 - **Context:** particular, if P[0] = 0 (as is the case in our example),
@@ -2031,9 +2031,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.481 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 e^{i (x \cdot v)} e^{i t | v | 2} (t, x-vt) u^{v}(t, x) =
-$$
+```
 
 - **Source transcription:** `ei(x·v)eit|v|2(t, x-vt) uv(t, x) =`
 - **Context:** Poisson’s equation (6), on the other hand, is an example of a constant-coefficient inhomogeneous linear
@@ -2176,7 +2178,7 @@ P[u] =_{i = 1}
 $$
 
 - **Source transcription:** `P[u] =i=1`
-- **Context:** (1 + |∂u|2)1/2 ∂iu , where |∂u|2= (∂1u)2+(∂2u)2. Operators such as these are clearly not linear. However, because they are ulti-
+- **Context:** (1 + |∂u|2)1/2 ∂iu, where |∂u|2= (∂1u)2+(∂2u)2. Operators such as these are clearly not linear. However, because they are ulti-
 - **Transcription note:** clean mathematical typography
 
 ### F56. mathematical-expression · PDF p.481 · `high`
@@ -2186,13 +2188,13 @@ $$
 $$
 
 - **Source transcription:** `∂i(1 + |∂u|2)1/2 ∂iu`
-- **Context:** relevant operator for (7) is given by the formula \sum , P[u] =
+- **Context:** relevant operator for (7) is given by the formula \sum, P[u] =
 - **Transcription note:** clean mathematical typography
 
 ### F57. equation-or-identity · PDF p.481 · `high`
 
 $$
-n(x)\cdot \nabla _{x}u(x) = u_{1}(x) on \partial D, where n(x)
+n(x)\cdot \nabla _{x}u(x) = u_{1}(x) on \partial D, \text{where} n(x)
 $$
 
 - **Source transcription:** `n(x)·∇xu(x) = u1(x) on ∂D, where n(x)`
@@ -2241,9 +2243,11 @@ $$
 
 ### F62. definition · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{t} -\partial \frac{2}{x}u =
-$$
+```
 
 - **Source transcription:** `tu -∂x2u =`
 - **Context:** in R × (R3\ D) with a boundary condition on D. dimensional Laplacian Δ. One can define a similar type ∂1u2 -∂2u1 = 0, ∂1u1 + ∂2u2 = 0,
@@ -2321,9 +2325,11 @@ $$
 
 ### F70. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(a) = u(b) =
-$$
+```
 
 - **Source transcription:** `u(a) = u(b) =`
 - **Context:** dition u(a) = u(b) = 0 is what tells us that the two
@@ -2421,9 +2427,11 @@ $$
 
 ### F80. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{R}^{+} \times \mathbb{R}^{3} =
-$$
+```
 
 - **Source transcription:** `R+× R3=`
 - **Context:** tion fails if one replaces the future domain R+× R3=
@@ -2441,9 +2449,11 @@ $$
 
 ### F82. inequality · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {(t, x) : t < 0, x \in \mathbb{R}^{3}}. \mathbb{R}^{-} \times \mathbb{R}^{3} =
-$$
+```
 
 - **Source transcription:** `{(t, x) : t < 0, x ∈R3}. R-× R3=`
 - **Context:** tion fails if one replaces the future domain R+× R3= plex function w(x+iy) = u1(x, y)+iu2(x, y) is holoparts u1, u2 satisfy the system (12). This system can A similar formulation of the IVP holds for the Schrö-
@@ -2461,9 +2471,11 @@ $$
 
 ### F84. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{u 2}, and P
-$$
+```
 
 - **Source transcription:** `u2), and P`
 - **Context:** ∂1u1 + ∂2u2 = 0, (12) ∂2). ∂1
@@ -2471,9 +2483,11 @@ $$
 
 ### F85. matrix · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{- \partial 2 \partial 1}
-$$
+```
 
 - **Source transcription:** `(-∂2 ∂1`
 - **Context:** not a scalar differential operator, but rather a matrix of the wave equation (3) we need to specify not just the initial position u(0, x) = u0(x) on the initial time sur- The system (12) contains two equations and two
@@ -2481,9 +2495,11 @@ $$
 
 ### F86. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{\partial 2}.
-$$
+```
 
 - **Source transcription:** `∂2).`
 - **Context:** (12) u2), and P is ∂1
@@ -2501,9 +2517,11 @@ $$
 
 ### F88. mathematical-expression · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 0 \times D)
-$$
+```
 
 - **Source transcription:** `0 × D)`
 - **Context:** 0 × D) and Dirichlet or Neumann data (on the spatial
@@ -2521,12 +2539,14 @@ $$
 
 ### F90. equation-or-identity · PDF p.482 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P^{2}[u] = P[P[u]] =
-$$
+```
 
 - **Source transcription:** `P2[u] = P[P[u]] =`
-- **Context:** Δu1 . Δu2
+- **Context:** Δu1. Δu2
 - **Transcription note:** expression appears truncated
 
 ### F91. mathematical-expression · PDF p.482 · `high`
@@ -2561,9 +2581,11 @@ $$
 
 ### F94. matrix · PDF p.483 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 when_{2} \alpha =
-$$
+```
 
 - **Source transcription:** `2when α =`
 - **Context:** γαγβ+ γβγα= -2mαβI. Here, I is the unit 4 × 4 matrix and mαβ=1 β = 1, -1 2when α = β ̸= 1, and 0 otherwise. Using
@@ -2582,7 +2604,7 @@ $$
 ### F96. equation-or-identity · PDF p.483 · `low`
 
 $$
-\alpha = \beta ̸=
+\alpha = \beta \ne
 $$
 
 - **Source transcription:** `α = β ̸=`
@@ -2776,7 +2798,7 @@ s u = \partial _{1}u
 $$
 
 - **Source transcription:** `s u = ∂1u`
-- **Context:** dx1 + ∂2udx2 d ds ,
+- **Context:** dx1 + ∂2udx2 d ds,
 - **Transcription note:** clean mathematical typography
 
 ### F116. equation-or-identity · PDF p.485 · `high`
@@ -2791,9 +2813,11 @@ $$
 
 ### F117. equation-or-identity · PDF p.485 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x(s) =
-$$
+```
 
 - **Source transcription:** `x(s) =`
 - **Context:** stant along any parametrized curve of the form x(s) =
@@ -2942,7 +2966,7 @@ $$
 ### F132. definition · PDF p.486 · `high`
 
 $$
-a^{1}(x, u(x)) = 1 and a^{2}(x, u(x)) = u(x)
+a^{1}(x, u(x)) = 1 \text{and} a^{2}(x, u(x)) = u(x)
 $$
 
 - **Source transcription:** `a1(x, u(x)) = 1 and a2(x, u(x)) = u(x)`
@@ -3031,9 +3055,11 @@ $$
 
 ### F141. equation-or-identity · PDF p.486 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial _{t}u = |
-$$
+```
 
 - **Source transcription:** `∂tu = |`
 - **Context:** instance, the eikonal equation ∂tu = |Du| is a special
@@ -3041,9 +3067,11 @@ $$
 
 ### F142. equation-or-identity · PDF p.486 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (d/ds)u(s, x(s)) =
-$$
+```
 
 - **Source transcription:** `(d/ds)u(s, x(s)) =`
 - **Context:** For any given solution u of (21) and any characteristic with (24) the ODE system principle, knowing the solutions to (22) should allow us to determine the solutions to (21). However, this argu-
@@ -3141,9 +3169,11 @@ $$
 
 ### F152. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x, u) =
-$$
+```
 
 - **Source transcription:** `f (x, u) =`
 - **Context:** lytic, as is certainly the case for our function f (x, u) =
@@ -3151,9 +3181,11 @@ $$
 
 ### F153. mathematical-expression · PDF p.487 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{3} -u + 1 +
-$$
+```
 
 - **Source transcription:** `u3-u + 1 +`
 - **Context:** u3-u + 1 + sin x, then there will be some neighbor-
@@ -3181,9 +3213,11 @@ $$
 
 ### F156. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x -x_{0})\partial _{x}u =
-$$
+```
 
 - **Source transcription:** `(x -x0)∂xu =`
 - **Context:** down in the case of the scalar equation (x -x0)∂xu =
@@ -3211,9 +3245,11 @@ $$
 
 ### F159. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x_{0}) =
-$$
+```
 
 - **Source transcription:** `u(x0) =`
 - **Context:** determine ∂xu(x0) from the initial condition u(x0) =
@@ -3221,9 +3257,11 @@ $$
 
 ### F160. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{0})\partial _{x}u = f(x, u)
-$$
+```
 
 - **Source transcription:** `u0)∂xu = f(x, u)`
 - **Context:** u0)∂xu = f(x, u). An obvious condition that allows us
@@ -3332,10 +3370,10 @@ $$
 ### F171. inequality · PDF p.487 · `high`
 
 $$
-u(x) == u(x_{0}^{k \ge 0}) + \partial _{x}u(x_{0})(x_{x} -(xx_{0 0})(x) -x_{0})_{2} + \cdot \cdot \cdot .
+u(x) == u(x_{0}^{k \ge 0}) + \partial _{x}u(x_{0})(x_{x} -(xx_{0 0})(x) -x_{0})_{2} + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `u(x) == u(xk⩾00) + ∂xu(x0)(xx -(xx00)(x) -x0)2 + · · · .`
+- **Source transcription:** `u(x) == u(xk⩾00) + ∂xu(x0)(xx -(xx00)(x) -x0)2 + · · ·.`
 - **Context:** k!∂k xu(x0)(x -x0)k 2!∂2 IV.
 - **Transcription note:** clean mathematical typography
 
@@ -3451,12 +3489,14 @@ $$
 
 ### F183. equation-or-identity · PDF p.488 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k -1 =
-$$
+```
 
 - **Source transcription:** `k -1 =`
-- **Context:** Γ , and since k -1 = 0 we must specify the restriction
+- **Context:** Γ, and since k -1 = 0 we must specify the restriction
 - **Transcription note:** expression appears truncated
 
 ### F184. mathematical-expression · PDF p.488 · `high`
@@ -3481,12 +3521,14 @@ $$
 
 ### F186. matrix · PDF p.488 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = f (x, u(x)),
-$$
+```
 
 - **Source transcription:** `= f (x, u(x)),`
-- **Context:** We denote by n(s) = (n1(s), n2(s)) a unit normal to Γ . by the inverse matrix A-1. u|Γ = u0, (30)
+- **Context:** We denote by n(s) = (n1(s), n2(s)) a unit normal to Γ. by the inverse matrix A-1. u|Γ = u0, (30)
 - **Transcription note:** clean mathematical typography
 
 ### F187. matrix · PDF p.488 · `high`
@@ -3522,7 +3564,7 @@ $$
 ### F190. matrix · PDF p.488 · `high`
 
 $$
-A^{- 1} .
+A^{- 1}.
 $$
 
 - **Source transcription:** `A-1.`
@@ -3541,9 +3583,11 @@ $$
 
 ### F192. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = a^{1}(x(s), u(x(s))),
-$$
+```
 
 - **Source transcription:** `= a1(x(s), u(x(s))),`
 - **Context:** dx1 ⎪⎪⎪⎬ ds x(0) = p.
@@ -3561,9 +3605,11 @@ $$
 
 ### F194. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = a^{2}(x(s), u(x(s))),
-$$
+```
 
 - **Source transcription:** `= a2(x(s), u(x(s))),`
 - **Context:** ⎪⎪⎪⎭ dx2 ds One can prove the following fact:
@@ -3576,7 +3622,7 @@ a_{i,j = 1}^{ij} (x)\partial _{i}\psi (x)\partial _{j}\psi (x) = 0
 $$
 
 - **Source transcription:** `i,j=1aij(x)∂iψ(x)∂jψ(x) = 0`
-- **Context:** d \sum for every x in H . Example. If the coefficients a of (32) satisfy the condi-
+- **Context:** d \sum for every x in H. Example. If the coefficients a of (32) satisfy the condi-
 - **Transcription note:** clean mathematical typography
 
 ### F196. mathematical-expression · PDF p.489 · `high`
@@ -3622,7 +3668,7 @@ $$
 ### F200. matrix · PDF p.489 · `high`
 
 $$
-hwith_{12}(\partial u) h^{11} =(\partial u) h =_{21}^{i,j}(\partial u) 1^{= 1} +^{, 2} = -h (\partial _{2}^{ij}(\partial u)\partial u)\partial _{1}^{2}u\partial , h^{i}\partial _{2}^{j 22}uu(\partial u) = 0, = 1 + (\partial _{1}u)^{2},
+hwith_{12}(\partial u) h^{11} =(\partial u) h =_{21}^{i,j}(\partial u) 1^{= 1} +^{, 2} = -h (\partial _{2}^{ij}(\partial u)\partial u)\partial _{1}^{2}u\partial, h^{i}\partial _{2}^{j 22}uu(\partial u) = 0, = 1 + (\partial _{1}u)^{2},
 $$
 
 - **Source transcription:** `hwith12(∂u) h11 =(∂u) h =21i,j(∂u) 1=1 +,2 = -h (∂ij2(∂u)∂u)∂12u∂, hi∂2j22uu(∂u) = 0, = 1 + (∂1u)2,`
@@ -3636,7 +3682,7 @@ a^{1}(p, u(p))n_{1}(p) + a_{2}(p, u(p))n_{2}(p) \ne 0
 $$
 
 - **Source transcription:** `a1(p, u(p))n1(p) + a2(p, u(p))n2(p) ≠0`
-- **Context:** then you travel along a characteristic curve. Conversely, if the nondegeneracy condition (31) is satisfied at some point p = x(0) ∈Γ , then we can
+- **Context:** then you travel along a characteristic curve. Conversely, if the nondegeneracy condition (31) is satisfied at some point p = x(0) ∈Γ, then we can
 - **Transcription note:** clean mathematical typography
 
 ### F202. equation-or-identity · PDF p.489 · `high`
@@ -3646,14 +3692,16 @@ p = x(0) \in Γ
 $$
 
 - **Source transcription:** `p = x(0) ∈Γ`
-- **Context:** is satisfied at some point p = x(0) ∈Γ , then we can
+- **Context:** is satisfied at some point p = x(0) ∈Γ, then we can
 - **Transcription note:** clean mathematical typography
 
 ### F203. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (x^{1}, x^{2}) =
-$$
+```
 
 - **Source transcription:** `ψ(x1, x2) =`
 - **Context:** curve Γ is given by the equation ψ(x1, x2) = 0, with
@@ -3702,7 +3750,7 @@ $$
 ### F208. mathematical-expression · PDF p.489 · `high`
 
 $$
-\mathbb{R}^{1 + d} .
+\mathbb{R}^{1 + d}.
 $$
 
 - **Source transcription:** `R1+d.`
@@ -3721,9 +3769,11 @@ $$
 
 ### F210. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (t, x) =
-$$
+```
 
 - **Source transcription:** `ψ(t, x) =`
 - **Context:** All hypersurfaces of the form ψ(t, x) = 0 for which
@@ -3751,9 +3801,11 @@ $$
 
 ### F213. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (x) =
-$$
+```
 
 - **Source transcription:** `ψ(x) =`
 - **Context:** equation ψ(x) = 0, where ψ is a function with non-
@@ -3771,9 +3823,11 @@ $$
 
 ### F215. equation-or-identity · PDF p.489 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n_{i} = \partial _{i}\psi /|\partial \psi |
-$$
+```
 
 - **Source transcription:** `ni = ∂iψ/|∂ψ|`
 - **Context:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for
@@ -3791,12 +3845,14 @@ $$
 
 ### F217. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n_{d}(x)\partial n[u](x)u(x)_{d}u(x) = u = on_{0}(x), n H^{1}(x)\partial :^{1} u(x) + n^{2}(x)\partial ^{2}u(x) + \cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `nd(x)∂ n[u](x)u(x)du(x) = u = on0(x), n H1(x)∂ :1u(x) + n2(x)∂2u(x) + · · · +`
-- **Context:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for (32) we prescribe the values of u and its normal derivan[u](x) = u1(x), x ∈H .
+- **Context:** nent form, ni = ∂iψ/|∂ψ|. As initial conditions for (32) we prescribe the values of u and its normal derivan[u](x) = u1(x), x ∈H.
 - **Transcription note:** expression appears truncated
 
 ### F218. equation-or-identity · PDF p.489 · `high`
@@ -3806,24 +3862,26 @@ n[u](x) = u_{1}(x),
 $$
 
 - **Source transcription:** `n[u](x) = u1(x),`
-- **Context:** nd(x)∂du(x) on H : u(x) = u0(x), x ∈H . IV.
+- **Context:** nd(x)∂du(x) on H : u(x) = u0(x), x ∈H. IV.
 - **Transcription note:** clean mathematical typography
 
 ### F219. mathematical-expression · PDF p.489 · `high`
 
 $$
-x \in H .
+x \in H.
 $$
 
-- **Source transcription:** `x ∈H .`
+- **Source transcription:** `x ∈H.`
 - **Context:** u(x) = u0(x), n[u](x) = u1(x), IV. Branches of Mathematics
 - **Transcription note:** clean mathematical typography
 
 ### F220. equation-or-identity · PDF p.489 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi _{+}(t, x) =
-$$
+```
 
 - **Source transcription:** `ψ+(t, x) =`
 - **Context:** tion. As particular solutions of (37) we find ψ+(t, x) =
@@ -3831,9 +3889,11 @@ $$
 
 ### F221. equation-or-identity · PDF p.490 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (t -t_{0}) + |x -x_{0}| and \psi _{-}(t, x) = (t -t_{0}) -|x -x_{0}|,
-$$
+```
 
 - **Source transcription:** `(t -t0) + |x -x0| and ψ-(t, x) = (t -t0) -|x -x0|,`
 - **Context:** Partial Differential Equations In particular, if there are no such characteristic hypersurfaces, then any solution of the equation must be whose level surfaces ψ± = 0 correspond to forward and
@@ -3852,7 +3912,7 @@ $$
 ### F223. equation-or-identity · PDF p.490 · `high`
 
 $$
-(t -t_{0})\omega = (x -x_{0}), for \omega \in \mathbb{R}^{3}
+(t -t_{0})\omega = (x -x_{0}), \text{for} \omega \in \mathbb{R}^{3}
 $$
 
 - **Source transcription:** `(t -t0)ω = (x -x0), for ω ∈R3`
@@ -3861,9 +3921,11 @@ $$
 
 ### F224. equation-or-identity · PDF p.490 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\omega | =
-$$
+```
 
 - **Source transcription:** `|ω| =`
 - **Context:** with |ω| = 1, and are precisely the (t, x) components
@@ -3921,12 +3983,14 @@ $$
 
 ### F230. series-or-sum · PDF p.490 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a^{00} )^{- 1} \suma^{ij} (x)\partial _{i}\psi \partial _{j}\psi
-$$
+```
 
 - **Source transcription:** `(a00)-1 \sumaij(x)∂iψ∂jψ`
-- **Context:** 1/2 smooth there. Moreover, the solution is real analytic if ∂tψ = ± .
+- **Context:** 1/2 smooth there. Moreover, the solution is real analytic if ∂tψ = ±.
 - **Transcription note:** clean mathematical typography
 
 ### F231. equation-or-identity · PDF p.490 · `high`
@@ -3936,7 +4000,7 @@ $$
 $$
 
 - **Source transcription:** `∂tψ = ±`
-- **Context:** (a00)-1 \sum aij(x)∂iψ∂jψ . (40)
+- **Context:** (a00)-1 \sum aij(x)∂iψ∂jψ. (40)
 - **Transcription note:** clean mathematical typography
 
 ### F232. equation-or-identity · PDF p.490 · `high`
@@ -3962,7 +4026,7 @@ $$
 ### F234. equation-or-identity · PDF p.491 · `medium`
 
 $$
-\psi (t, x) = 0 such that at every point p = (t_{0}, x_{0})
+\psi (t, x) = 0 \text{such that} at \text{every} point p = (t_{0}, x_{0})
 $$
 
 - **Source transcription:** `ψ(t, x) = 0 such that at every point p = (t0, x0)`
@@ -3976,7 +4040,7 @@ $$
 $$
 
 - **Source transcription:** `|∂iψ(p)|2`
-- **Context:** d \sum |∂tψ(p)| > .
+- **Context:** d \sum |∂tψ(p)| >.
 - **Transcription note:** clean mathematical typography
 
 ### F236. inequality · PDF p.491 · `high`
@@ -4001,9 +4065,11 @@ $$
 
 ### F238. equation-or-identity · PDF p.491 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x) =
-$$
+```
 
 - **Source transcription:** `u(x) =`
 - **Context:** of finding solutions works: look for a formal expansion αCα(x -x0)α by determining the constants Cα recursively from simple algebraic formulas arising from the equation and initial conditions on
@@ -4032,11 +4098,11 @@ $$
 ### F241. mathematical-expression · PDF p.491 · `high`
 
 $$
-x_{0} \in H .
+x_{0} \in H.
 $$
 
-- **Source transcription:** `x0 ∈H .`
-- **Context:** H . More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small It turns out, however, that the analyticity conditions required by the CK theorem are much too restrictive,
+- **Source transcription:** `x0 ∈H.`
+- **Context:** H. More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small It turns out, however, that the analyticity conditions required by the CK theorem are much too restrictive,
 - **Transcription note:** clean mathematical typography
 
 ### F242. equation-or-identity · PDF p.491 · `high`
@@ -4091,9 +4157,11 @@ $$
 
 ### F247. equation-or-identity · PDF p.492 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (t, x) =
-$$
+```
 
 - **Source transcription:** `ψ(t, x) =`
 - **Context:** spacelike hypersurface ψ(t, x) = 0 (see (41)). However,
@@ -4136,17 +4204,19 @@ n[u]|_{\partial D} = f
 $$
 
 - **Source transcription:** `n[u]|∂D = f`
-- **Context:** n[u]|∂D = f , where n is the exterior unit normal to the
+- **Context:** n[u]|∂D = f, where n is the exterior unit normal to the
 - **Transcription note:** clean mathematical typography
 
 ### F252. definition · PDF p.492 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A^{0}(t, x, u)\partial _{t}u +
-$$
+```
 
 - **Source transcription:** `A0(t, x, u)∂tu +`
-- **Context:** n[u]|∂D = f , where n is the exterior unit normal to the boundary. This problem is well-posed for all continuous functions f defined on ∂D with zero mean average. A typical problem of general theory is to classify
+- **Context:** n[u]|∂D = f, where n is the exterior unit normal to the boundary. This problem is well-posed for all continuous functions f defined on ∂D with zero mean average. A typical problem of general theory is to classify
 - **Transcription note:** expression appears truncated
 
 ### F253. equation-or-identity · PDF p.492 · `high`
@@ -4171,9 +4241,11 @@ $$
 
 ### F255. matrix · PDF p.492 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A^{0}(t, x, u)\partial _{t}\psi (t, x) +
-$$
+```
 
 - **Source transcription:** `A0(t, x, u)∂tψ(t, x) +`
 - **Context:** system is well-posed provided that the matrix ing general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are
@@ -4192,7 +4264,7 @@ $$
 ### F257. mathematical-expression · PDF p.492 · `high`
 
 $$
-\forall \xi \in \mathbb{R}^{N} .
+\forall \xi \in \mathbb{R}^{N}.
 $$
 
 - **Source transcription:** `∀ξ ∈RN.`
@@ -4202,7 +4274,7 @@ $$
 ### F258. inequality · PDF p.492 · `high`
 
 $$
-(A^{0}\xi , \xi ) \ge c|\xi |^{2}
+(A^{0}\xi, \xi ) \ge c|\xi |^{2}
 $$
 
 - **Source transcription:** `(A0ξ, ξ) ⩾c|ξ|2`
@@ -4211,9 +4283,11 @@ $$
 
 ### F259. equation-or-identity · PDF p.493 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial ^{\alpha}F_{\alpha \beta} =
-$$
+```
 
 - **Source transcription:** `∂αFαβ =`
 - **Context:** tions [IV.13 §1.1] ∂αFαβ = 0 or the Yang-Mills equa-
@@ -4221,9 +4295,11 @@ $$
 
 ### F260. equation-or-identity · PDF p.493 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 D^{\alpha}F_{\alpha \beta} =
-$$
+```
 
 - **Source transcription:** `DαFαβ =`
 - **Context:** tions DαFαβ = 0. Finally, the Einstein equations (14) are
@@ -4241,9 +4317,11 @@ $$
 
 ### F262. mathematical-expression · PDF p.493 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A^{0}(t, x, u_{(n - 1 )} )\partial _{t}u_{(n)} +
-$$
+```
 
 - **Source transcription:** `A0(t, x, u(n-1))∂tu(n) +`
 - **Context:** d \sum Ai(t, x, u(n-1))∂iu(n) i=1
@@ -4251,9 +4329,11 @@ $$
 
 ### F263. equation-or-identity · PDF p.493 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = F(t, x, u_{i = 1}A_{i}(t, x, u_{(n - 1 )}),_{(n - 1 )} )\partial _{i}u_{(n)}
-$$
+```
 
 - **Source transcription:** `= F(t, x, ui=1Ai(t, x, u(n-1)),(n-1))∂iu(n)`
 - **Context:** \sum A0(t, x, u(n-1))∂tu(n) + u(n)|H = u0. Notice that at each stage of the iteration we have to
@@ -4392,7 +4472,7 @@ $$
 ### F277. mathematical-expression · PDF p.493 · `high`
 
 $$
-(t, x) \in \mathbb{R}^{1 + d} .
+(t, x) \in \mathbb{R}^{1 + d}.
 $$
 
 - **Source transcription:** `(t, x) ∈R1+d.`
@@ -4461,9 +4541,11 @@ $$
 
 ### F284. equation-or-identity · PDF p.495 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial _{t}\psi + \Delta \psi =
-$$
+```
 
 - **Source transcription:** `∂tψ + Δψ =`
 - **Context:** Schrödinger equation i∂tψ + Δψ = 0. A typical prob-
@@ -4482,7 +4564,7 @@ $$
 ### F286. mathematical-expression · PDF p.495 · `high`
 
 $$
-t \to \infty .
+t \to \infty.
 $$
 
 - **Source transcription:** `t →∞.`
@@ -4566,7 +4648,7 @@ $$
 $$
 
 - **Source transcription:** `-∂tu + Δu = 0,`
-- **Context:** , that is, the problem of finding a function u that + u(0, x) = u0(x), Rd Ed(t, x -y)u0(y) dy
+- **Context:**, that is, the problem of finding a function u that + u(0, x) = u0(x), Rd Ed(t, x -y)u0(y) dy
 - **Transcription note:** clean mathematical typography
 
 ### F295. mathematical-expression · PDF p.496 · `high`
@@ -4581,9 +4663,11 @@ $$
 
 ### F296. equation-or-identity · PDF p.496 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(t, x) =
-$$
+```
 
 - **Source transcription:** `u(t, x) =`
 - **Context:** u(0, x) = u0(x), Rd Ed(t, x -y)u0(y) dy 0(Rd+1), we (48)
@@ -4601,9 +4685,11 @@ $$
 
 ### F298. equation-or-identity · PDF p.496 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E_{d}(t, x) =
-$$
+```
 
 - **Source transcription:** `Ed(t, x) =`
 - **Context:** and when t > 0 it is given by the formula Ed(t, x) =
@@ -4632,7 +4718,7 @@ $$
 ### F301. inequality · PDF p.496 · `high`
 
 $$
-(-\partial _{t} + \Delta )E = 0 in both regions t < 0 and t > 0,
+(-\partial _{t} + \Delta )E = 0 in both regions t < 0 \text{and} t > 0,
 $$
 
 - **Source transcription:** `(-∂t + Δ)E = 0 in both regions t < 0 and t > 0,`
@@ -4711,9 +4797,11 @@ $$
 
 ### F309. equation-or-identity · PDF p.496 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial _{t} -\Delta u =
-$$
+```
 
 - **Source transcription:** `∂t -Δu =`
 - **Context:** ∂t -Δu = 0 in one space dimension, with initial con-
@@ -4792,7 +4880,7 @@ $$
 ### F317. mathematical-expression · PDF p.496 · `high`
 
 $$
-\mathbb{R}^{1 + d} .
+\mathbb{R}^{1 + d}.
 $$
 
 - **Source transcription:** `R1+d.`
@@ -4801,9 +4889,11 @@ $$
 
 ### F318. transform · PDF p.497 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(t, x):
-$$
+```
 
 - **Source transcription:** `u(t, x):`
 - **Context:** the help of the inverse Fourier transform, we derive a +∞ eixξe-t|ξ|2u^0(ξ) dξ.
@@ -4811,9 +4901,11 @@ $$
 
 ### F319. transform · PDF p.497 · `high`
 
-$$
-e^{+\infty i x\xi} e^{- t | \xi | 2} u^_{0}(\xi ) d\xi .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+e^{+\infty i x\xi} e^{- t | \xi | 2} u^_{0}(\xi ) d\xi.
+```
 
 - **Source transcription:** `+∞eixξe-t|ξ|2u^0(ξ) dξ.`
 - **Context:** the help of the inverse Fourier transform, we derive a formula for u(t, x): u(t, x) = (2π)-1 -∞
@@ -4841,9 +4933,11 @@ $$
 
 ### F322. equation-or-identity · PDF p.497 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{t} + \Delta u =
-$$
+```
 
 - **Source transcription:** `tu + Δu =`
 - **Context:** tu + Δu = 0 in three dimensions, subject
@@ -4851,9 +4945,11 @@ $$
 
 ### F323. equation-or-identity · PDF p.497 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{\mathbb{R} d}\partial ^{2}u(x)|^{2} dx =
-$$
+```
 
 - **Source transcription:** `Rd |∂2u(x)|2 dx =`
 - **Context:** tity (which is a very simple example of a so-called Bochner-type identity): Rd |Δu(x)|2 dx. The left-hand side is shorthand for
@@ -4871,9 +4967,11 @@ $$
 
 ### F325. equation-or-identity · PDF p.497 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(0, x) = u_{0}, \partial _{t}u(0, x) =
-$$
+```
 
 - **Source transcription:** `u(0, x) = u0, ∂tu(0, x) =`
 - **Context:** Similar formulas can be derived for our other basic evolution equations. For example, in the case of the wave that R3 eixξ cos(t|ξ|)u^0(ξ) dξ.
@@ -4881,9 +4979,11 @@ $$
 
 ### F326. mathematical-expression · PDF p.497 · `high`
 
-$$
-e_{\mathbb{R} 3}^{i x\xi} \cos(t|\xi |)u^_{0}(\xi ) d\xi .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+e_{\mathbb{R} 3}^{i x\xi} \cos(t|\xi |)u^_{0}(\xi ) d\xi.
+```
 
 - **Source transcription:** `R3 eixξ cos(t|ξ|)u^0(ξ) dξ.`
 - **Context:** to the initial data u(0, x) = u0, ∂tu(0, x) = 0, we find that u(t, x) = (2π)-3 (49)
@@ -4916,7 +5016,7 @@ $$
 $$
 
 - **Source transcription:** `(4πt)-1`
-- **Context:** After some work, one can reexpress formula (49) in the form u0(y) da(y) ,
+- **Context:** After some work, one can reexpress formula (49) in the form u0(y) da(y),
 - **Transcription note:** clean mathematical typography
 
 ### F330. mathematical-expression · PDF p.497 · `high`
@@ -4926,7 +5026,7 @@ u_{0}(y) da(y)
 $$
 
 - **Source transcription:** `u0(y) da(y)`
-- **Context:** form (4πt)-1 , (50)
+- **Context:** form (4πt)-1, (50)
 - **Transcription note:** clean mathematical typography
 
 ### F331. equation-or-identity · PDF p.497 · `high`
@@ -4936,7 +5036,7 @@ u(t, x) = \partial _{t}
 $$
 
 - **Source transcription:** `u(t, x) = ∂t`
-- **Context:** , (50) |x-y|=t where da is the area element of the sphere |x-y| = t of
+- **Context:**, (50) |x-y|=t where da is the area element of the sphere |x-y| = t of
 - **Transcription note:** clean mathematical typography
 
 ### F332. mathematical-expression · PDF p.497 · `high`
@@ -4972,7 +5072,7 @@ $$
 ### F335. inequality · PDF p.497 · `high`
 
 $$
-|_{\mathbb{R} d}f(x)|^{2} dx < \infty .
+|_{\mathbb{R} d}f(x)|^{2} dx < \infty.
 $$
 
 - **Source transcription:** `Rd |f(x)|2 dx < ∞.`
@@ -4991,9 +5091,11 @@ $$
 
 ### F337. mathematical-expression · PDF p.497 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{L 2 ( \mathbb{R} 3 )}
-$$
+```
 
 - **Source transcription:** `L2(R3),`
 - **Context:** the L2bound R3 |u(t, x)|2 dx ⩽C∥u0∥2 while the possibility of obtaining such a bound from (50) seems unlikely since the formula involves a deriva-
@@ -5002,7 +5104,7 @@ $$
 ### F338. inequality · PDF p.497 · `high`
 
 $$
-B_{a} = {|x -x_{0}| \le a}, then u(t, x)
+B_{a} = {|x -x_{0}| \le a}, \text{then} u(t, x)
 $$
 
 - **Source transcription:** `Ba = {|x -x0| ⩽a}, then u(t, x)`
@@ -5061,9 +5163,11 @@ $$
 
 ### F344. equation-or-identity · PDF p.498 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{Dr} 1
-$$
+```
 
 - **Source transcription:** `Dr= 1`
 - **Context:** d \sum |∇u|2=1 ∥u∥2
@@ -5111,11 +5215,13 @@ $$
 
 ### F349. equation-or-identity · PDF p.499 · `low`
 
-$$
-∥v∥_{C 1 (} ¯_{D)} =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `∥v∥C1( ¯D) =`
+```text
+∥v∥_{C 1 (} ¯_{D)} =
+```
+
+- **Source transcription:** `∥v∥C1(¯D) =`
 - **Context:** of continuously differentiable functions on D¯, where the norm of a function v is (|v(x)| + |∂v(x)|). x∈D
 - **Transcription note:** expression appears truncated
 
@@ -5126,14 +5232,16 @@ $$
 $$
 
 - **Source transcription:** `x∈D(|v(x)| + |∂v(x)|).`
-- **Context:** the norm of a function v is ∥v∥C1( ¯D) = sup In particular, the Dirichlet norm ∥v∥Dr is finite when v belongs to this space. In fact, Riemann chose X =
+- **Context:** the norm of a function v is ∥v∥C1(¯D) = sup In particular, the Dirichlet norm ∥v∥Dr is finite when v belongs to this space. In fact, Riemann chose X =
 - **Transcription note:** clean mathematical typography
 
 ### F351. equation-or-identity · PDF p.499 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial _{t}u + u\partial _{x}u =
-$$
+```
 
 - **Source transcription:** `∂tu + u∂xu =`
 - **Context:** tion (21). As we have seen, solutions to ∂tu + u∂xu =
@@ -5231,9 +5339,11 @@ $$
 
 ### F361. equation-or-identity · PDF p.500 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial _{t}u + u\partial _{x}u =
-$$
+```
 
 - **Source transcription:** `∂tu + u∂xu =`
 - **Context:** example, the Burgers equation (21), ∂tu + u∂xu = 0. If
@@ -5251,9 +5361,11 @@ $$
 
 ### F363. transform · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S[\phi ] =
-$$
+```
 
 - **Source transcription:** `S[φ] =`
 - **Context:** integral: R3+1 L[φ]. Notice that both L[φ] and S[φ] are invariant under translations and Lorentz transformations. In other
@@ -5271,9 +5383,11 @@ $$
 
 ### F365. definition · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S\psi (t, x)[\psi ]. = \phi (T(t, x)), then L[\phi ] = L[\psi ] and S[\phi ] =
-$$
+```
 
 - **Source transcription:** `Sψ(t, x)[ψ]. = φ(T(t, x)), then L[φ] = L[ψ] and S[φ] =`
 - **Context:** words, if T : R1+3→R1+3is a function that does not change the metric and we define a new function by We shall consider a function φ that minimizes the action integral. From this we wish to deduce that the
@@ -5281,9 +5395,11 @@ $$
 
 ### F366. mathematical-expression · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial _{t} -\Delta , (1/
-$$
+```
 
 - **Source transcription:** `∂t -Δ, (1/`
 - **Context:** sponding differential operators ∂t -Δ, (1/i)∂t -Δ, and
@@ -5291,9 +5407,11 @@ $$
 
 ### F367. mathematical-expression · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )\partial _{t} -\Delta
-$$
+```
 
 - **Source transcription:** `)∂t -Δ`
 - **Context:** sponding differential operators ∂t -Δ, (1/i)∂t -Δ, and
@@ -5321,9 +5439,11 @@ $$
 
 ### F370. equation-or-identity · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi ^{( 0 )} (x) =
-$$
+```
 
 - **Source transcription:** `φ(0)(x) =`
 - **Context:** for each s in some interval (-ϵ, ϵ), such that φ(0)(x) =
@@ -5352,7 +5472,7 @@ $$
 ### F373. definition · PDF p.501 · `high`
 
 $$
-\mathbb{R}^{3} and \phi ^{(s)} (x) = \phi (x)
+\mathbb{R}^{3} \text{and} \phi ^{(s)} (x) = \phi (x)
 $$
 
 - **Source transcription:** `R3and φ(s)(x) = φ(x)`
@@ -5411,9 +5531,11 @@ $$
 
 ### F379. equation-or-identity · PDF p.501 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{s = 0} 0.
-$$
+```
 
 - **Source transcription:** `s=0= 0.`
 - **Context:** d dsS[φ(s)] The variational principle. The variational principle, or principle of least action, states that an acceptable
@@ -5422,7 +5544,7 @@ $$
 ### F380. definition · PDF p.501 · `high`
 
 $$
-L[\phi ] =_{\mu ,\nu = 0} m^{\mu \nu} \partial _{\mu}\phi \partial _{\nu}\phi -V(\phi ),
+L[\phi ] =_{\mu,\nu = 0} m^{\mu \nu} \partial _{\mu}\phi \partial _{\nu}\phi -V(\phi ),
 $$
 
 - **Source transcription:** `L[φ] =μ,ν=0mμν∂μφ∂νφ -V(φ),`
@@ -5432,7 +5554,7 @@ $$
 ### F381. equation-or-identity · PDF p.501 · `high`
 
 $$
-□\phi -V^{′}(\phi ) = 0,
+□\phi -V^{\\text{prime}}(\phi ) = 0,
 $$
 
 - **Source transcription:** `□φ -V′(φ) = 0,`
@@ -5441,9 +5563,11 @@ $$
 
 ### F382. equation-or-identity · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 V(\phi ) =
-$$
+```
 
 - **Source transcription:** `V(φ) =`
 - **Context:** some real function of φ such as, for example, V(φ) =
@@ -5452,7 +5576,7 @@ $$
 ### F383. matrix · PDF p.501 · `high`
 
 $$
-x^{\mu}, \mu = 0, 1, 2, 3, and m^{\mu \nu} = m_{\mu \nu} ,
+x^{\mu}, \mu = 0, 1, 2, 3, \text{and} m^{\mu \nu} = m_{\mu \nu},
 $$
 
 - **Source transcription:** `xμ, μ = 0, 1, 2, 3, and mμν= mμν,`
@@ -5481,9 +5605,11 @@ $$
 
 ### F386. mathematical-expression · PDF p.501 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [_{\mathbb{R} 3 + 1}-m^{\mu \nu} \partial _{\mu}
-$$
+```
 
 - **Source transcription:** `R3+1[-mμν∂μ`
 - **Context:** d φ∂νφ -V′(φ)˙ dsS(s)
@@ -5492,7 +5618,7 @@ $$
 ### F387. mathematical-expression · PDF p.501 · `high`
 
 $$
-\phi \partial _{\nu}\phi -V^{′}(\phi )
+\phi \partial _{\nu}\phi -V^{\\text{prime}}(\phi )
 $$
 
 - **Source transcription:** `φ∂νφ -V′(φ)`
@@ -5512,7 +5638,7 @@ $$
 ### F389. equation-or-identity · PDF p.501 · `high`
 
 $$
-\phi [_{\mathbb{R} 3 + 1}^{s = 0}□\phi -V^{′}(\phi )].
+\phi [_{\mathbb{R} 3 + 1}^{s = 0}□\phi -V^{\\text{prime}}(\phi )].
 $$
 
 - **Source transcription:** `s=0R3+1φ[□φ -V′(φ)].`
@@ -5532,7 +5658,7 @@ $$
 ### F391. mathematical-expression · PDF p.501 · `high`
 
 $$
-c \to \infty .
+c \to \infty.
 $$
 
 - **Source transcription:** `c →∞.`
@@ -5612,7 +5738,7 @@ $$
 ### F399. equation-or-identity · PDF p.502 · `high`
 
 $$
-□\phi -V^{′}(\phi ) = 0, and take V(\phi )
+□\phi -V^{\\text{prime}}(\phi ) = 0, \text{and} take V(\phi )
 $$
 
 - **Source transcription:** `□φ -V′(φ) = 0, and take V(φ)`
@@ -5661,9 +5787,11 @@ $$
 
 ### F404. equation-or-identity · PDF p.502 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E(t) =
-$$
+```
 
 - **Source transcription:** `E(t) =`
 - **Context:** The Issue of Criticality Rd(2-1|∂φ|2 + |φ|p+1) dx,
@@ -5671,9 +5799,11 @@ $$
 
 ### F405. equation-or-identity · PDF p.503 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L^{c}, c = d-2+(4/(1-p)), with d
-$$
+```
 
 - **Source transcription:** `Lc, c = d-2+(4/(1-p)), with d`
 - **Context:** responding to the volume element dx = dx1dx2· · · dxd, which scales like Ld. We say that the equation is
@@ -5701,9 +5831,11 @@ $$
 
 ### F408. equation-or-identity · PDF p.503 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 □\phi -\phi ^{5} =
-$$
+```
 
 - **Source transcription:** `□φ -φ5=`
 - **Context:** if c > 0. Thus, for example, □φ -φ5= 0 is critical in
@@ -5711,9 +5843,11 @@ $$
 
 ### F409. equation-or-identity · PDF p.503 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r = |x|
-$$
+```
 
 - **Source transcription:** `r = |x|`
 - **Context:** as functions of t and r = |x|, effectively reducing the
@@ -5731,9 +5865,11 @@ $$
 
 ### F411. equation-or-identity · PDF p.504 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{t} + uu_{x} =
-$$
+```
 
 - **Source transcription:** `ut + uux =`
 - **Context:** by the simple-minded Burgers equation ut + uux =
@@ -5741,9 +5877,11 @@ $$
 
 ### F412. equation-or-identity · PDF p.504 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{t} + uu_{x} + u_{xxx} =
-$$
+```
 
 - **Source transcription:** `ut + uux + uxxx =`
 - **Context:** equation ut + uux + uxxx = 0. The nonlinear Schrö-
@@ -5752,7 +5890,7 @@ $$
 ### F413. mathematical-expression · PDF p.504 · `high`
 
 $$
-N \to \infty .
+N \to \infty.
 $$
 
 - **Source transcription:** `N →∞.`
@@ -5768,7 +5906,7 @@ All the PDEs listed so far obey a simple but fundamental property called the pri
 
 ### T2. Formula / identity · PDF p.478-506 · `medium`
 
-In the case of the wave equation, the Euclidean distance has to be replaced by the spacetime distance between points (which would be called events in the language of relativity): if P = (t, x 1 , x 2 , x 3 ) and Q(s, y 1 , y 2 , y 3 ) , then the distance between them is given by the formula d M (P, Q) 2 = - (t - s) 2 + (x 1 - y 1 ) 2 + (x 2 - y 2 ) 2 + (x 3 - y 3 ) 2 .
+In the case of the wave equation, the Euclidean distance has to be replaced by the spacetime distance between points (which would be called events in the language of relativity): if P = (t, x 1, x 2, x 3) and Q(s, y 1, y 2, y 3), then the distance between them is given by the formula d M (P, Q) 2 = - (t - s) 2 + (x 1 - y 1) 2 + (x 2 - y 2) 2 + (x 3 - y 3) 2.
 
 ### T3. Theory statement · PDF p.478-506 · `medium`
 
@@ -5776,11 +5914,11 @@ Linear homogeneous PDEs satisfy the principle of superposition but they do not h
 
 ### T4. Formula / identity · PDF p.478-506 · `medium`
 
-For instance, the relevant operator for (7) is given by the formula ∑ ∂ i ( 1 + | ∂u | 2 ) 1 / 2 ∂ i u , P [u] = i = 1 where | ∂u | 2 = (∂ 1 u) 2 + (∂ 2 u) 2 .
+For instance, the relevant operator for (7) is given by the formula ∑ ∂ i (1 + | ∂u | 2) 1 / 2 ∂ i u, P [u] = i = 1 where | ∂u | 2 = (∂ 1 u) 2 + (∂ 2 u) 2.
 
 ### T5. Theory statement · PDF p.478-506 · `medium`
 
-A basic result in PDEs asserts that if the domain D has a sufficiently smooth boundary, then there is exactly one solution to the problem (10) for any prescribed function u 0 on the boundary ∂D .
+A basic result in PDEs asserts that if the domain D has a sufficiently smooth boundary, then there is exactly one solution to the problem (10) for any prescribed function u 0 on the boundary ∂D.
 
 ### T6. Theory statement · PDF p.478-506 · `medium`
 
@@ -5796,7 +5934,7 @@ Another striking example is the uniformization theorem [V.34] in the theory of s
 
 ### T9. Theorem · PDF p.478-506 · `high`
 
-This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S) , which is called the euler characteristic [I.4 §2.2] of the surface S .
+This theorem is of fundamental importance to the theory of such surfaces: in particular, it allows one to give a topological classification of compact surfaces in terms of a single number χ(S), which is called the euler characteristic [I.4 §2.2] of the surface S.
 
 ### T10. Conjecture · PDF p.478-506 · `high`
 
@@ -5820,7 +5958,7 @@ I say “in principle” because, in general, the nonlinear system (18) is not s
 
 ### T15. Theorem · PDF p.478-506 · `high`
 
-Nevertheless, ODEs are simpler to deal with, and the fundamental theorem of ODEs, which we will discuss later in this section, allows us to solve (18) at least locally and for a small interval in s .
+Nevertheless, ODEs are simpler to deal with, and the fundamental theorem of ODEs, which we will discuss later in this section, allows us to solve (18) at least locally and for a small interval in s.
 
 ### T16. Theory statement · PDF p.478-506 · `medium`
 
@@ -5832,7 +5970,7 @@ Thus, in principle, knowing the solutions to (22) should allow us to determine t
 
 ### T18. Theory statement · PDF p.478-506 · `medium`
 
-Therefore, one can in principle determine u(x) with the help of the Taylor series ∑ k ! ∂ k x u(x 0 )(x - x 0 ) k u(x) = k ⩾ 0 = u(x 0 ) + ∂ x u(x 0 )(x - x 0 ) + 1 x (x 0 )(x - x 0 ) 2 + · · · .
+Therefore, one can in principle determine u(x) with the help of the Taylor series ∑ k! ∂ k x u(x 0)(x - x 0) k u(x) = k ⩾ 0 = u(x 0) + ∂ x u(x 0)(x - x 0) + 1 x (x 0)(x - x 0) 2 + · · ·.
 
 ### T19. Theory statement · PDF p.478-506 · `medium`
 
@@ -5840,11 +5978,11 @@ Branches of Mathematics We say “in principle” because there is no guarantee 
 
 ### T20. Theorem · PDF p.478-506 · `high`
 
-There is, however, a very important theorem, called the Cauchy-Kovalevskaya theorem , which asserts that if the function f is real analytic, as is certainly the case for our function f (x, u) = u 3 - u + 1 + sin x , then there will be some neighborhood J of x 0 where the Taylor series converges to a real-analytic solution u of the equation.
+There is, however, a very important theorem, called the Cauchy-Kovalevskaya theorem, which asserts that if the function f is real analytic, as is certainly the case for our function f (x, u) = u 3 - u + 1 + sin x, then there will be some neighborhood J of x 0 where the Taylor series converges to a real-analytic solution u of the equation.
 
 ### T21. Theorem · PDF p.478-506 · `high`
 
-If both a and f are also real analytic, the Cauchy-Kovalevskaya theorem applies again and we obtain a unique, real-analytic solution of (28) in a small neighborhood of x 0 .
+If both a and f are also real analytic, the Cauchy-Kovalevskaya theorem applies again and we obtain a unique, real-analytic solution of (28) in a small neighborhood of x 0.
 
 ### T22. Theorem · PDF p.478-506 · `high`
 
@@ -5852,7 +5990,7 @@ Theorem (the fundamental theorem of ODEs).
 
 ### T23. Theorem · PDF p.478-506 · `high`
 
-The proof of the theorem is based on the Picard iteration method .
+The proof of the theorem is based on the Picard iteration method.
 
 ### T24. Formula / identity · PDF p.478-506 · `medium`
 
@@ -5872,7 +6010,7 @@ Though it is impossible to develop a general theory that achieves both goals (in
 
 ### T28. Theory statement · PDF p.478-506 · `medium`
 
-Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0 , u 1 ) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0 .
+Branches of Mathematics It can be shown that H is noncharacteristic (with respect to equation (32)) at a point p (that is, we can determine all derivatives of u at p in terms of the initial data u 0, u 1) if and only if d ∑ a ij (p)∂ i ψ(p)∂ j ψ(p) ≠ 0.
 
 ### T29. Theory statement · PDF p.478-506 · `medium`
 
@@ -5880,7 +6018,7 @@ A more refined version of this fact shows that the singularities propagate along
 
 ### T30. Theory statement · PDF p.478-506 · `medium`
 
-The general principle here is that singularities propagate along characteristic hypersurfaces of a PDE .
+The general principle here is that singularities propagate along characteristic hypersurfaces of a PDE.
 
 ### T31. Formula / identity · PDF p.478-506 · `medium`
 
@@ -5896,7 +6034,7 @@ Global versions of the principle can be formulated for linear equations based on
 
 ### T34. Theory statement · PDF p.478-506 · `medium`
 
-(ii) According to the principle, it follows that any solution of the equation Δ u = f , satisfying the boundary condition u | ∂D = u 0 with a boundary value u 0 that merely has to be continuous, is automatically smooth everywhere in the interior of D provided that f itself is smooth there.
+(ii) According to the principle, it follows that any solution of the equation Δ u = f, satisfying the boundary condition u | ∂D = u 0 with a boundary value u 0 that merely has to be continuous, is automatically smooth everywhere in the interior of D provided that f itself is smooth there.
 
 ### T35. Theory statement · PDF p.478-506 · `medium`
 
@@ -5916,15 +6054,15 @@ Theorem (Cauchy-Kovalevskaya (CK)).
 
 ### T39. Theorem · PDF p.478-506 · `high`
 
-In the special case of linear equations, an important companion theorem, due to Holmgren, asserts that the analytic solution given by the CK theorem is unique in the class of all smooth solutions and smooth noncharacteristic hypersurfaces H .
+In the special case of linear equations, an important companion theorem, due to Holmgren, asserts that the analytic solution given by the CK theorem is unique in the class of all smooth solutions and smooth noncharacteristic hypersurfaces H.
 
 ### T40. Theorem · PDF p.478-506 · `high`
 
-The CK theorem shows that, given the noncharacteristic condition and the analyticity assumptions, the following straightforward way of finding solutions works: look for a formal expansion α C α (x - x 0 ) α by determining the of the kind u(x) = constants C α recursively from simple algebraic formulas arising from the equation and initial conditions on H .
+The CK theorem shows that, given the noncharacteristic condition and the analyticity assumptions, the following straightforward way of finding solutions works: look for a formal expansion α C α (x - x 0) α by determining the of the kind u(x) = constants C α recursively from simple algebraic formulas arising from the equation and initial conditions on H.
 
 ### T41. Theorem · PDF p.478-506 · `high`
 
-More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small neighborhood of x 0 ∈H .
+More precisely, the theorem ensures that the naive expansion obtained in this way converges in a small neighborhood of x 0 ∈H.
 
 ### T42. Theorem · PDF p.478-506 · `high`
 
@@ -5932,7 +6070,7 @@ It turns out, however, that the analyticity conditions required by the CK theore
 
 ### T43. Theory statement · PDF p.478-506 · `medium`
 
-But this, according to our heuristic principle (which can easily be made rigorous in this case), must be real analytic everywhere in the interior of B , contradicting our assumptions about the initial data.
+But this, according to our heuristic principle (which can easily be made rigorous in this case), must be real analytic everywhere in the interior of B, contradicting our assumptions about the initial data.
 
 ### T44. Theorem · PDF p.478-506 · `high`
 
@@ -5940,7 +6078,7 @@ But this, according to our heuristic principle (which can easily be made rigorou
 
 ### T45. Theory statement · PDF p.478-506 · `medium`
 
-As a consequence of our propagation-of-singularities principle, we deduce, heuristically at least, the following general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are smooth (or real analytic) in the interior of D , whatever the degree of smoothness of the boundary conditions.
+As a consequence of our propagation-of-singularities principle, we deduce, heuristically at least, the following general fact: Classical solutions of elliptic equations with smooth (or real-analytic) coefficients in a regular domain D are smooth (or real analytic) in the interior of D, whatever the degree of smoothness of the boundary conditions.
 
 ### T46. Theorem · PDF p.478-506 · `high`
 
@@ -5968,11 +6106,11 @@ A precise version of the theorem above gives a lower bound on how large D can be
 
 ### T52. Formula / identity · PDF p.478-506 · `medium`
 
-The formula allows us to conclude that if the initial data at t = 0 is zero outside a ball B a (x 0 ) of radius a > 0 centered at x 0 ∈ R 3 , then at time t > 0 the solution u is zero outside the ball B a + ct (x 0 ) .
+The formula allows us to conclude that if the initial data at t = 0 is zero outside a ball B a (x 0) of radius a > 0 centered at x 0 ∈ R 3, then at time t > 0 the solution u is zero outside the ball B a + ct (x 0).
 
 ### T53. Theory statement · PDF p.478-506 · `medium`
 
-For example, one can show that if the coefficients a ij and f are smooth (or real analytic), then the solution u must be smooth (or real analytic in x ) for t > t 0 even if the initial data u 0 is not smooth, which is consistent with our propagation-of-singularities principle.
+For example, one can show that if the coefficients a ij and f are smooth (or real analytic), then the solution u must be smooth (or real analytic in x) for t > t 0 even if the initial data u 0 is not smooth, which is consistent with our propagation-of-singularities principle.
 
 ### T54. Theorem · PDF p.478-506 · `high`
 
@@ -5980,7 +6118,7 @@ The Cauchy-Kovalevskaya theorem gives a criterion for local solvability when f a
 
 ### T55. Theorem · PDF p.478-506 · `high`
 
-Another example in a similar spirit is Holmgren’s theorem , which asserts that solutions to a linear PDE (9) that has realanalytic coefficients and data are unique, even in the class of smooth functions.
+Another example in a similar spirit is Holmgren’s theorem, which asserts that solutions to a linear PDE (9) that has realanalytic coefficients and data are unique, even in the class of smooth functions.
 
 ### T56. Theorem · PDF p.478-506 · `high`
 
@@ -5992,35 +6130,35 @@ The first step in the study of a nonlinear evolution equation is a proof of a lo
 
 ### T58. Formula / identity · PDF p.478-506 · `medium`
 
-This function can be defined explicitly: when t ⩽ 0 it is 0, and when t > 0 it is given by the formula E d (t, x) = ( 4 πt) - d/ 2 e -| x | 2 / 4 t .
+This function can be defined explicitly: when t ⩽ 0 it is 0, and when t > 0 it is given by the formula E d (t, x) = (4 πt) - d/ 2 e -| x | 2 / 4 t.
 
 ### T59. Formula / identity · PDF p.478-506 · `medium`
 
-(48) In the language of distribution theory [III.18], formula (48) means that E d , as a distribution, satisfies the equation ( - ∂ t + Δ )E d = δ 0 , where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
+(48) In the language of distribution theory [III.18], formula (48) means that E d, as a distribution, satisfies the equation (- ∂ t + Δ)E d = δ 0, where δ 0 is the Dirac distribution in R 1 + d supported at the origin.
 
 ### T60. Formula / identity · PDF p.478-506 · `medium`
 
-This can be solved by a simple integration, which results in the formula ˆ u(t, ξ) = ˆ u 0 (ξ) e - t | ξ | 2 .
+This can be solved by a simple integration, which results in the formula ˆ u(t, ξ) = ˆ u 0 (ξ) e - t | ξ | 2.
 
 ### T61. Formula / identity · PDF p.478-506 · `medium`
 
-That is, any function that is smooth and has compact support in R 1 + d . the help of the inverse Fourier transform, we derive a formula for u(t, x) : +∞ e i xξ e - t | ξ | 2 u ˆ 0 (ξ) d ξ. u(t, x) = ( 2 π) - 1 -∞ Similar formulas can be derived for our other basic evolution equations.
+That is, any function that is smooth and has compact support in R 1 + d. the help of the inverse Fourier transform, we derive a formula for u(t, x) : +∞ e i xξ e - t | ξ | 2 u ˆ 0 (ξ) d ξ. u(t, x) = (2 π) - 1 -∞ Similar formulas can be derived for our other basic evolution equations.
 
 ### T62. Formula / identity · PDF p.478-506 · `medium`
 
-For example, in the case of the wave equation - ∂ 2 t u + Δ u = 0 in three dimensions, subject to the initial data u( 0 , x) = u 0 , ∂ t u( 0 , x) = 0, we find that R 3 e i xξ cos (t | ξ | ) u ˆ 0 (ξ) d ξ. u(t, x) = ( 2 π) - 3 After some work, one can reexpress formula (49) in the form ( 4 πt) - 1 u 0 (y) d a(y) u(t, x) = ∂ t | x - y |= t where d a is the area element of the sphere | x - y | = t of radius t centered at x .
+For example, in the case of the wave equation - ∂ 2 t u + Δ u = 0 in three dimensions, subject to the initial data u(0, x) = u 0, ∂ t u(0, x) = 0, we find that R 3 e i xξ cos (t | ξ |) u ˆ 0 (ξ) d ξ. u(t, x) = (2 π) - 3 After some work, one can reexpress formula (49) in the form (4 πt) - 1 u 0 (y) d a(y) u(t, x) = ∂ t | x - y |= t where d a is the area element of the sphere | x - y | = t of radius t centered at x.
 
 ### T63. Formula / identity · PDF p.478-506 · `medium`
 
-This is the well-known Kirchhoff formula .
+This is the well-known Kirchhoff formula.
 
 ### T64. Formula / identity · PDF p.478-506 · `medium`
 
-Using the Plancherel identity it is very easy to deduce from (49) the L 2 bound R 3 | u(t, x) | 2 d x ⩽ C ∥ u 0 ∥ 2 L 2 ( R 3 ) , while the possibility of obtaining such a bound from (50) seems unlikely since the formula involves a derivative.
+Using the Plancherel identity it is very easy to deduce from (49) the L 2 bound R 3 | u(t, x) | 2 d x ⩽ C ∥ u 0 ∥ 2 L 2 (R 3), while the possibility of obtaining such a bound from (50) seems unlikely since the formula involves a derivative.
 
 ### T65. Formula / identity · PDF p.478-506 · `medium`
 
-Indeed, we can see immediately from the formula that if u 0 is zero outside the ball B a = {| x - x 0 | ⩽ a } , then u(t, x) is zero outside the ball B a +| t | for any time t .
+Indeed, we can see immediately from the formula that if u 0 is zero outside the ball B a = {| x - x 0 | ⩽ a}, then u(t, x) is zero outside the ball B a +| t | for any time t.
 
 ### T66. Formula / identity · PDF p.478-506 · `medium`
 
@@ -6036,15 +6174,15 @@ However, if we are interested in qualitative information about a solution, then 
 
 ### T69. Theory statement · PDF p.478-506 · `medium`
 
-The best-known examples are energy estimates , the maximum principle , and monotonicity arguments .
+The best-known examples are energy estimates, the maximum principle, and monotonicity arguments.
 
 ### T70. Formula / identity · PDF p.478-506 · `medium`
 
-The simplest example of the first type is the following identity (which is a very simple example of a so-called Bochner-type identity ): R d | ∂ 2 u(x) | 2 d x = R d | Δ u(x) | 2 d x.
+The simplest example of the first type is the following identity (which is a very simple example of a so-called Bochner-type identity): R d | ∂ 2 u(x) | 2 d x = R d | Δ u(x) | 2 d x.
 
 ### T71. Formula / identity · PDF p.478-506 · `medium`
 
-The left-hand side is shorthand for (49) ∑ | ∂ i ∂ j u(x) | 2 d x R d 1 ⩽ i,j ⩽ d and the identity holds for all functions u that are twice continuously differentiable and tend to zero as , (50) | x | →∞ .
+The left-hand side is shorthand for (49) ∑ | ∂ i ∂ j u(x) | 2 d x R d 1 ⩽ i,j ⩽ d and the identity holds for all functions u that are twice continuously differentiable and tend to zero as, (50) | x | →∞.
 
 ### T72. Formula / identity · PDF p.478-506 · `medium`
 
@@ -6052,11 +6190,11 @@ This formula can be justified fairly simply by integrating by parts.
 
 ### T73. Formula / identity · PDF p.478-506 · `medium`
 
-As a consequence of the Bochner identity, we obtain the a priori estimate that if u is a smooth solution to the Poisson equation (6) with square-integrable data f , and if it tends to zero at infinity, then the square integral of its second derivatives is bounded: R d | ∂ 2 u(x) | 2 d x ⩽ R d | f(x) | 2 d x < ∞ .
+As a consequence of the Bochner identity, we obtain the a priori estimate that if u is a smooth solution to the Poisson equation (6) with square-integrable data f, and if it tends to zero at infinity, then the square integral of its second derivatives is bounded: R d | ∂ 2 u(x) | 2 d x ⩽ R d | f(x) | 2 d x < ∞.
 
 ### T74. Formula / identity · PDF p.478-506 · `medium`
 
-The Bochner identity can be extended to more general Riemannian manifolds than R d , although one then picks up some additional lower-order terms involving the curvature of those manifolds.
+The Bochner identity can be extended to more general Riemannian manifolds than R d, although one then picks up some additional lower-order terms involving the curvature of those manifolds.
 
 ### T75. Theory statement · PDF p.478-506 · `medium`
 
@@ -6076,7 +6214,7 @@ Perhaps the most familiar example of a monotonicity phenomenon is the second law
 
 ### T79. Theory statement · PDF p.478-506 · `medium`
 
-The best way to introduce generalized solutions in PDEs and explain why they are important is through the Dirichlet principle .
+The best way to introduce generalized solutions in PDEs and explain why they are important is through the Dirichlet principle.
 
 ### T80. Formula / identity · PDF p.478-506 · `medium`
 
@@ -6084,11 +6222,11 @@ The best way to introduce generalized solutions in PDEs and explain why they are
 
 ### T81. Formula / identity · PDF p.478-506 · `medium`
 
-Integrating this by parts (the first term with respect to t and the second with respect to x ) one obtains the following formulation: R 1 + 1 u∂ t φ + 1 R 1 + 1 u 2 ∂ x φ = 0 0 ( R 1 + 1 ). ∀ φ ∈ C ∞ It can be shown that, under additional conditions called entropy conditions , the IVP for the Burgers equation admits a unique generalized solution that is global : that is, valid for every t ∈ R .
+Integrating this by parts (the first term with respect to t and the second with respect to x) one obtains the following formulation: R 1 + 1 u∂ t φ + 1 R 1 + 1 u 2 ∂ x φ = 0 0 (R 1 + 1). ∀ φ ∈ C ∞ It can be shown that, under additional conditions called entropy conditions, the IVP for the Burgers equation admits a unique generalized solution that is global : that is, valid for every t ∈ R.
 
 ### T82. Theory statement · PDF p.478-506 · `medium`
 
-A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ , we have d d s S [φ (s) ] = 0 . s = 0 The variational principle.
+A field φ is said to be stationary with respect to S if, for any compact variation φ (s) of φ, we have d d s S [φ (s)] = 0. s = 0 The variational principle.
 
 ### T83. Theory statement · PDF p.478-506 · `medium`
 
@@ -6096,7 +6234,7 @@ The variational principle, or principle of least action, states that an acceptab
 
 ### T84. Theory statement · PDF p.478-506 · `medium`
 
-The variational principle enables us to associate with the given Lagrangian a system of PDEs, obtained from the fact that φ is stationary, called the Euler-Lagrange (55) equations .
+The variational principle enables us to associate with the given Lagrangian a system of PDEs, obtained from the fact that φ is stationary, called the Euler-Lagrange (55) equations.
 
 ### T85. Theory statement · PDF p.478-506 · `medium`
 
@@ -6124,11 +6262,11 @@ This is true, in general, only for sufficiently short geodesics, i.e., ones that
 
 ### T91. Theory statement · PDF p.478-506 · `high`
 
-(The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E( 0 ), (57) where the quantity E(t) , which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t .
+(The oneparameter group of symmetries for energy, for example, is just translations in time.) In the case of equation (56), the law of conservation of energy takes the form E(t) = E(0), (57) where the quantity E(t), which equals ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 + V(φ) d x, (58) Σ t i = 1 is called the total energy at time t.
 
 ### T92. Formula / identity · PDF p.478-506 · `medium`
 
-Indeed, if the energy of the initial data at t = 0 is finite (that is, if E( 0 ) < ∞ ), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E( 0 ). Σ t i = 1 We say that the energy identity (57) is coercive , which means that it leads to an absolute bound on all solutions with finite initial energy.
+Indeed, if the energy of the initial data at t = 0 is finite (that is, if E(0) < ∞), then ∑ 2 (∂ t φ) 2 + 1 (∂ i φ) 2 d x ⩽ E(0). Σ t i = 1 We say that the energy identity (57) is coercive, which means that it leads to an absolute bound on all solutions with finite initial energy.
 
 ### T93. Theory statement · PDF p.478-506 · `medium`
 
@@ -6136,11 +6274,11 @@ The remarkable simplicity of the relativistic equations is a powerful example of
 
 ### T94. Theory statement · PDF p.478-506 · `medium`
 
-In principle, 20 the equations of continuum mechanics, such as the Navier-Stokes equations, could be derived by letting the number of particles N →∞ .
+In principle, 20 the equations of continuum mechanics, such as the Navier-Stokes equations, could be derived by letting the number of particles N →∞.
 
 ### T95. Conjecture · PDF p.478-506 · `high`
 
-They can be used to construct nontrivial stationary solutions to the corresponding stationary systems, in the limit as t →∞ , or to produce foliations with remarkable properties, such as one that was used recently in the proof of a famous conjecture of Penrose.
+They can be used to construct nontrivial stationary solutions to the corresponding stationary systems, in the limit as t →∞, or to produce foliations with remarkable properties, such as one that was used recently in the proof of a famous conjecture of Penrose.
 
 ### T96. Conjecture · PDF p.478-506 · `high`
 
@@ -6405,8 +6543,8 @@ In addition to the successful use of Ricci flow to settle the Poincaré conjectu
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 3
 - **Evidence PDF pages:** 482, 491
-> important example of a system is that of the cauchyriemann equations [I.3 §5.6]: ∂ 1 u 2 - ∂ 2 u 1 = 0 ,
-> plex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1 , u 2 satisfy the system (12). This system can
+> important example of a system is that of the cauchyriemann equations [I.3 §5.6]: ∂ 1 u 2 - ∂ 2 u 1 = 0,
+> plex function w(x + i y) = u 1 (x, y) + i u 2 (x, y) is holomorphic [I.3 §5.6] if and only if its real and imaginary parts u 1, u 2 satisfy the system (12). This system can
 > unless they are identically zero (see some fundamental mathematical definitions [I.3 §5.6]). Therefore, it is impossible to discuss the wave equation properly
 
 ### R2. The Euler and Navier-Stokes Equations (III.23)
@@ -6425,7 +6563,7 @@ In addition to the successful use of Ricci flow to settle the Poincaré conjectu
 - **Graph node:** `concept-ricci-flow`
 - **Occurrences:** 3
 - **Evidence PDF pages:** 483, 484
-> Ric (g) = 0 , where Ric (g) is the ricci curvature [III.78] tensor of the spacetime manifold M = (M, g) . In this case the
+> Ric (g) = 0, where Ric (g) is the ricci curvature [III.78] tensor of the spacetime manifold M = (M, g). In this case the
 > at all points on the surface (or, more precisely, has constant scalar curvature [III.78]) without changing the conformal class of the metric (i.e., without distort-
 > who did so by solving yet another PDE; in this case, the equation is the ricci flow [III.78] equation ∂ t g = 2 Ric (g),
 
@@ -6435,7 +6573,7 @@ In addition to the successful use of Ricci flow to settle the Poincaré conjectu
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-4-partial-differential-equations-ae45c9a`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 479
-> The simplest example of a PDE is the laplace equation [I.3 §5.4] Δ u = 0 .
+> The simplest example of a PDE is the laplace equation [I.3 §5.4] Δ u = 0.
 > shorthand throughout the article.) Two other fundamental examples (also described in [I.3 §5.4]) are the heat equation and the wave equation :
 
 ### R5. Riemannian Metrics (I.3 §6.10)
@@ -6453,7 +6591,7 @@ In addition to the successful use of Ricci flow to settle the Poincaré conjectu
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-8-lorentz-geometry-6e96ef0`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 480
-> [I.3 §6.2] R 3 and the d’Alembertian is similarly associated with the geometry of minkowski space [I.3 §6.8] R 1 + 3 . This means that the Laplacian commutes with
+> [I.3 §6.2] R 3 and the d’Alembertian is similarly associated with the geometry of minkowski space [I.3 §6.8] R 1 + 3. This means that the Laplacian commutes with
 > solutions to the wave equation (3) are invariant under translations and lorentz transformations [I.3 §6.8]. Our other evolution equations (2) and (4) are clearly
 
 ### R7. Distributions (III.18)
@@ -6463,7 +6601,7 @@ In addition to the successful use of Ricci flow to settle the Poincaré conjectu
 - **Occurrences:** 2
 - **Evidence PDF pages:** 479, 496
 > refined notions of solutions, such as distributions [III.18], which require only weak versions of differentiability.
-> (48) In the language of distribution theory [III.18], formula (48) means that E d , as a distribution, satisfies
+> (48) In the language of distribution theory [III.18], formula (48) means that E d, as a distribution, satisfies
 
 ### R8. The Fourier Transform (III.27)
 
@@ -6480,7 +6618,7 @@ In addition to the successful use of Ricci flow to settle the Poincaré conjectu
 - **Graph node:** `concept-schrodinger-equation`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 479, 483
-> Here are some further examples of important PDEs. The first is the schrödinger equation [III.83], i ∂ t u + k Δ u = 0 ,
+> Here are some further examples of important PDEs. The first is the schrödinger equation [III.83], i ∂ t u + k Δ u = 0,
 > navier-stokes equations [III.23], the heat equation [III.36], the schrödinger equation [III.83], and the einstein equations [IV.13].
 
 ### R10. Variational Methods (III.94)
@@ -6540,7 +6678,7 @@ In addition to the successful use of Ricci flow to settle the Poincaré conjectu
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-3-differentiation-fb9ce5a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 485
-> where u : R n → R is the unknown function, D u is the gradient [I.3 §5.3] of u , D 2 u = (∂ i ∂ j u) 1 ⩽ i,j ⩽ n is the Hessian matrix of u , and F : R n × R × R n → R is a
+> where u : R n → R is the unknown function, D u is the gradient [I.3 §5.3] of u, D 2 u = (∂ i ∂ j u) 1 ⩽ i,j ⩽ n is the Hessian matrix of u, and F : R n × R × R n → R is a
 
 ### R17. Euclidean Geometry (I.3 §6.2)
 
@@ -6564,7 +6702,7 @@ In addition to the successful use of Ricci flow to settle the Poincaré conjectu
 - **Graph node:** `section-article-i-4-the-general-goals-of-mathematical-research-2-2-equivalence-nonequivalence-and-invariants-eb8f0ae`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 484
-> in terms of a single number χ(S) , which is called the euler characteristic [I.4 §2.2] of the surface S . The three-dimensional analogue of the uniformization the-
+> in terms of a single number χ(S), which is called the euler characteristic [I.4 §2.2] of the surface S. The three-dimensional analogue of the uniformization the-
 
 ### R20. Hamiltonians (III.35)
 
@@ -6572,7 +6710,7 @@ In addition to the successful use of Ricci flow to settle the Poincaré conjectu
 - **Graph node:** `concept-hamiltonians`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 486
-> where u : R × R n → R is the unknown function, D u is the gradient of u , and the hamiltonian [III.35] H : R d × R d → R and the initial data u 0 : R d → R are given. For
+> where u : R × R n → R is the unknown function, D u is the gradient of u, and the hamiltonian [III.35] H : R d × R d → R and the initial data u 0 : R d → R are given. For
 
 ### R21. The Heat Equation (III.36)
 
@@ -6628,7 +6766,7 @@ In addition to the successful use of Ricci flow to settle the Poincaré conjectu
 - **Graph node:** `section-concept-variational-methods-3-1-least-area-1b0277d`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 480
-> are known as nonlinear . The following equation, the minimal surface equation [III.94 §3.1], is manifestly nonlinear:
+> are known as nonlinear. The following equation, the minimal surface equation [III.94 §3.1], is manifestly nonlinear:
 
 ### R28. Einstein, 1905 (IV.13 §1.1)
 

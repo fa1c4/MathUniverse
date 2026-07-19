@@ -23,8 +23,7 @@ objects:
 - Euclidean Divisions
 - Euclidean division
 - quotient
-- remain-
-- der
+- remainder
 - Generalizations
 - Gaussian
 - integers
@@ -58,8 +57,7 @@ keywords:
 - Euclidean Divisions
 - Euclidean division
 - quotient
-- remain-
-- der
+- remainder
 - Generalizations
 - Gaussian
 - integers
@@ -181,7 +179,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Euclid’s Algorithm: Iteration：complete mathematical theory card
+# Euclid’s Algorithm: Iteration: complete mathematical theory card
 
 > 中文: **Euclid’s Algorithm: Iteration**
 
@@ -202,14 +200,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** greatest common divisor
 - **Evidence:** PDF p.130-131; confidence `high`
 
-(Sometimes the greatest common divisor is known as the highest common factor (hcf).) When one first meets the concept of the greatest common divisor of a and b , it is usually defined to be the largest positive integer that is a divisor (or factor) of both a and b .
+(Sometimes the greatest common divisor is known as the highest common factor (hcf).) When one first meets the concept of the greatest common divisor of a and b, it is usually defined to be the largest positive integer that is a divisor (or factor) of both a and b.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.130-131; confidence `medium`
 
-It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a ); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b , which implies that the gcd of a and b is the same as the gcd of a - b and b .
+It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b, which implies that the gcd of a and b is the same as the gcd of a - b and b.
 
 ### D3. Definition 3
 
@@ -223,7 +221,7 @@ Since the iterative procedure just described produces exactly such a strictly de
 - **Chinese term:** quotient
 - **Evidence:** PDF p.130-131; confidence `high`
 
-The basic fact underlying this procedure is that if a and b are two positive integers then there are (unique) integers q and r such that 0 ⩽ r < b. a = bq + r and The number q is called the quotient and r is the remainder .
+The basic fact underlying this procedure is that if a and b are two positive integers then there are (unique) integers q and r such that 0 ⩽ r < b. a = bq + r and The number q is called the quotient and r is the remainder.
 
 ### D5. Definition 5
 
@@ -235,12 +233,12 @@ It is easy to check that the process will stop if and only if the ratio a/b is a
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.130 · `medium`
 
 $$
-a -b and b.
+a -b \text{and} b.
 $$
 
 - **Source transcription:** `a -b and b.`
@@ -322,15 +320,15 @@ $$
 
 ### T1. Theory statement · PDF p.130-131 · `medium`
 
-It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a ); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b , which implies that the gcd of a and b is the same as the gcd of a - b and b .
+It is based on two simple observations: (i) if a = b then the gcd of a and b is b (or a); (ii) d is a common divisor of a and b if and only if it is a common divisor of a - b and b, which implies that the gcd of a and b is the same as the gcd of a - b and b.
 
 ### T2. Theory statement · PDF p.130-131 · `medium`
 
-It is the following fundamental fact about the positive integers, sometimes known as the well-ordering principle .
+It is the following fundamental fact about the positive integers, sometimes known as the well-ordering principle.
 
 ### T3. Theory statement · PDF p.130-131 · `medium`
 
-As Euclid noticed ( Elements , Book X, proposition 2), one may also carry out the procedure on pairs of numbers a and b that are not necessarily integers.
+As Euclid noticed (Elements, Book X, proposition 2), one may also carry out the procedure on pairs of numbers a and b that are not necessarily integers.
 
 
 ## Mathematical concept inventory
@@ -365,7 +363,7 @@ As Euclid noticed ( Elements , Book X, proposition 2), one may also carry out th
 - **Graph node:** `section-concept-rings-ideals-modules-1-rings-f9476d9`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 131
-> tion, and multiplication. For example, there is a variant of it that applies to the ring [III.81 §1] Z [i] of Gaussian integers , that is, numbers of the form a + b i, where a
+> tion, and multiplication. For example, there is a variant of it that applies to the ring [III.81 §1] Z [i] of Gaussian integers, that is, numbers of the form a + b i, where a
 
 ### R3. Efficiency and Complexity (IV.20 §2)
 

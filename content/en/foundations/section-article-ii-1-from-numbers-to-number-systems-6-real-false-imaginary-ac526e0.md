@@ -128,7 +128,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Real, False, Imaginary：complete mathematical theory card
+# Real, False, Imaginary: complete mathematical theory card
 
 > 中文: **Real, False, Imaginary**
 
@@ -154,13 +154,15 @@ For example, he explained that the fact that - 3 is a root of x 2 + x - 6 really
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.104 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + x -
-$$
+```
 
 - **Source transcription:** `x2+ x -`
 - **Context:** -3 is a root of x2+ x -6 really means that 3 is a root
@@ -168,9 +170,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.104 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -x -
-$$
+```
 
 - **Source transcription:** `x2-x -`
 - **Context:** of the associated polynomial x2-x -6, obtained by
@@ -188,9 +192,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.104 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} = 15x +
-$$
+```
 
 - **Source transcription:** `x3= 15x +`
 - **Context:** solution. But the equation x3= 15x + 4 clearly did

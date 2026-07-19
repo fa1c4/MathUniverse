@@ -136,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Higher-Genus Moduli Spaces and Teichmüller Spaces：complete mathematical theory card
+# Higher-Genus Moduli Spaces and Teichmüller Spaces: complete mathematical theory card
 
 > 中文: **Higher-Genus Moduli Spaces and Teichmüller Spaces**
 
@@ -164,19 +164,19 @@ This means we consider not “bare” Riemann surfaces, but Riemann surfaces tog
 - **Chinese term:** fuchsian 群 [III
 - **Evidence:** PDF p.439-440; confidence `medium`
 
-A subgroup Γ ⊂ PSL 2 ( R ) that acts on H in such a way that the quotient H /Γ is a Riemann surface (technically, the action should have no fixed points and should be properly discontinuous) is known as a fuchsian group [III.28].
+A subgroup Γ ⊂ PSL 2 (R) that acts on H in such a way that the quotient H /Γ is a Riemann surface (technically, the action should have no fixed points and should be properly discontinuous) is known as a fuchsian group [III.28].
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.439-440; confidence `medium`
 
-This means that our objects are genusg surfaces X plus a set of generators A i , B i of π 1 (X) , which give an isomorphism between π 1 (X) and Γ g , up to conjugation.
+This means that our objects are genusg surfaces X plus a set of generators A i, B i of π 1 (X), which give an isomorphism between π 1 (X) and Γ g, up to conjugation.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.439 · `high`
 
@@ -185,7 +185,7 @@ X = H/Γ
 $$
 
 - **Source transcription:** `X = H/Γ`
-- **Context:** H, so it is represented as a quotient X = H/Γ , where Γ
+- **Context:** H, so it is represented as a quotient X = H/Γ, where Γ
 - **Transcription note:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.439 · `high`
@@ -200,12 +200,14 @@ $$
 
 ### F3. equation-or-identity · PDF p.440 · `low`
 
-$$
-A_{i}, B_{i} (i = 1, . . . , g
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `Ai, Bi (i = 1, . . . , g`
-- **Context:** Γg, with 2g generators Ai, Bi (i = 1, . . . , g) and one rela-
+```text
+A_{i}, B_{i} (i = 1, . . . , g
+```
+
+- **Source transcription:** `Ai, Bi (i = 1,..., g`
+- **Context:** Γg, with 2g generators Ai, Bi (i = 1,..., g) and one rela-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F4. mathematical-expression · PDF p.440 · `high`
@@ -260,9 +262,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.440 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pm Id) A_{i}, B_{i} \in
-$$
+```
 
 - **Source transcription:** `± Id) Ai, Bi ∈`
 - **Context:** (up to ± Id) Ai, Bi ∈PSL2(R) satisfying the commuta-
@@ -273,11 +277,11 @@ $$
 
 ### T1. Theorem · PDF p.439-440 · `high`
 
-To construct the space M g , we return to the uniformization theorem.
+To construct the space M g, we return to the uniformization theorem.
 
 ### T2. Formula / identity · PDF p.439-440 · `medium`
 
-Moduli Spaces Γ g , with 2 g generators A i , B i ( i = 1 , . . . , g ) and one relation: that the product of all commutators A i B i A - 1 i B - 1 i is the identity.
+Moduli Spaces Γ g, with 2 g generators A i, B i (i = 1,..., g) and one relation: that the product of all commutators A i B i A - 1 i B - 1 i is the identity.
 
 
 ## Mathematical concept inventory

@@ -22,8 +22,7 @@ objects:
 - basis
 - span
 - independent
-- dimen-
-- sion
+- dimension
 - infinite dimensional
 - over
 - latter
@@ -54,8 +53,7 @@ keywords:
 - basis
 - span
 - independent
-- dimen-
-- sion
+- dimension
 - infinite dimensional
 - over
 - latter
@@ -148,7 +146,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Vector Spaces：complete mathematical theory card
+# Vector Spaces: complete mathematical theory card
 
 > 中文: **Vector Spaces**
 
@@ -169,33 +167,33 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** latter
 - **Evidence:** PDF p.44-45; confidence `medium`
 
-The latter are known as scalars .
+The latter are known as scalars.
 
 ### D2. independent
 
 - **Chinese term:** independent
 - **Evidence:** PDF p.44-45; confidence `medium`
 
-If every vector is a linear combination then we say that the vectors v 1 , v 2 , . . . , v n span V , and if no vector is a linear combination in more than one way then we say that they are independent .
+If every vector is a linear combination then we say that the vectors v 1, v 2,..., v n span V, and if no vector is a linear combination in more than one way then we say that they are independent.
 
 ### D3. basis
 
 - **Chinese term:** basis
 - **Evidence:** PDF p.44-45; confidence `high`
 
-The number of elements in a basis is called the dimension of V .
+The number of elements in a basis is called the dimension of V.
 
 ### D4. infinite dimensional
 
 - **Chinese term:** 无限 dimensional
 - **Evidence:** PDF p.44-45; confidence `high`
 
-A vector space that does not have a finite basis is called infinite dimensional .
+A vector space that does not have a finite basis is called infinite dimensional.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.44 · `high`
 
@@ -229,9 +227,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a + b)v = av + bv and a(v + w) =
-$$
+```
 
 - **Source transcription:** `(a + b)v = av + bv and a(v + w) =`
 - **Context:** and y stand for the unit vectors in directions X and Y, a(bv) and (ab)v are always equal. We also need two respectively, so their Cartesian coordinates are (1, 0)
@@ -260,48 +260,50 @@ $$
 ### F7. mathematical-expression · PDF p.45 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn)`
-- **Context:** space of all sequences (x1, . . . , xn) of n real num-
+- **Source transcription:** `(x1,..., xn)`
+- **Context:** space of all sequences (x1,..., xn) of n real num-
 - **Transcription note:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.45 · `high`
 
 $$
-(y_{1}, . . . , y_{n})
+(y_{1},..., y_{n})
 $$
 
-- **Source transcription:** `(y1, . . . , yn)`
-- **Context:** bers. To add this to a sequence (y1, . . . , yn) one sim-
+- **Source transcription:** `(y1,..., yn)`
+- **Context:** bers. To add this to a sequence (y1,..., yn) one sim-
 - **Transcription note:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.45 · `high`
 
 $$
-(x_{1} + y_{1}, . . . , x_{n} + y_{n})
+(x_{1} + y_{1},..., x_{n} + y_{n})
 $$
 
-- **Source transcription:** `(x1 + y1, . . . , xn + yn)`
-- **Context:** space of all sequences (x1, . . . , xn) of n real numbers. To add this to a sequence (y1, . . . , yn) one simto multiply it by a scalar c one forms the sequence (cx1, . . . , cxn). This vector space is denoted Rn. Thus,
+- **Source transcription:** `(x1 + y1,..., xn + yn)`
+- **Context:** space of all sequences (x1,..., xn) of n real numbers. To add this to a sequence (y1,..., yn) one simto multiply it by a scalar c one forms the sequence (cx1,..., cxn). This vector space is denoted Rn. Thus,
 - **Transcription note:** clean mathematical typography
 
 ### F10. mathematical-expression · PDF p.45 · `high`
 
 $$
-(cx_{1}, . . . , cx_{n})
+(cx_{1},..., cx_{n})
 $$
 
-- **Source transcription:** `(cx1, . . . , cxn)`
-- **Context:** (cx1, . . . , cxn). This vector space is denoted Rn. Thus,
+- **Source transcription:** `(cx1,..., cxn)`
+- **Context:** (cx1,..., cxn). This vector space is denoted Rn. Thus,
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.45 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x+2y =
-$$
+```
 
 - **Source transcription:** `x+2y =`
 - **Context:** pose one is presented with the two equations 3x+2y =
@@ -309,9 +311,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.45 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x -y =
-$$
+```
 
 - **Source transcription:** `x -y =`
 - **Context:** 6 and x -y = 7. The usual way to solve such a pair of
@@ -354,7 +358,7 @@ a_{1}v_{1} + a_{2}v_{2} + \cdot \cdot \cdot + a_{n}v_{n}
 $$
 
 - **Source transcription:** `a1v1 + a2v2 + · · · + anvn`
-- **Context:** tors v1, v2, . . . , vn with the following property: every vector in V can be written in exactly one way as a are two ways in which this can fail: there may be a vector that cannot be written as a linear combination
+- **Context:** tors v1, v2,..., vn with the following property: every vector in V can be written in exactly one way as a are two ways in which this can fail: there may be a vector that cannot be written as a linear combination
 - **Transcription note:** clean mathematical typography
 
 ### F17. definition · PDF p.45 · `high`
@@ -364,7 +368,7 @@ a_{1} = a_{2} = \cdot \cdot \cdot = a_{n} = 0.
 $$
 
 - **Source transcription:** `a1 = a2 = · · · = an = 0.`
-- **Context:** they are independent. An equivalent definition is that v1, v2, . . . , vn are independent if the only way of writ- The number of elements in a basis is called the dimension of V. It is not immediately obvious that there could
+- **Context:** they are independent. An equivalent definition is that v1, v2,..., vn are independent if the only way of writ- The number of elements in a basis is called the dimension of V. It is not immediately obvious that there could
 - **Transcription note:** clean mathematical typography
 
 ### F18. mathematical-expression · PDF p.45 · `medium`
@@ -412,11 +416,11 @@ $$
 
 ### T1. Formula / identity · PDF p.44-45 · `medium`
 
-Addition of vectors must be commutative and associative, with an identity (the zero vector ) and an inverse for each v (written - v ).
+Addition of vectors must be commutative and associative, with an identity (the zero vector) and an inverse for each v (written - v).
 
 ### T2. Theory statement · PDF p.44-45 · `high`
 
-Scalar multiplication must obey a sort of associative law, namely that a(b v ) and (ab) v are always equal.
+Scalar multiplication must obey a sort of associative law, namely that a(b v) and (ab) v are always equal.
 
 
 ## Mathematical concept inventory

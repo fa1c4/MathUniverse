@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Computer Algebra Systems：complete mathematical theory card
+# Computer Algebra Systems: complete mathematical theory card
 
 > 中文: **Computer Algebra Systems**
 

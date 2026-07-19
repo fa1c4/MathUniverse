@@ -19,8 +19,7 @@ summary_en: Within “What Is Mathematics About?,” this section develops the t
 intuition: ''
 objects:
 - clockwise
-- methods of think-
-- ing
+- methods of thinking
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -45,8 +44,7 @@ keywords:
 - 数学研究什么？
 - What Is Mathematics About?
 - clockwise
-- methods of think-
-- ing
+- methods of thinking
 source_synopsis_en: ''
 outline: []
 parent: section-article-i-1-what-is-mathematics-about-1-algebra-geometry-and-analysis-37e74f3
@@ -140,7 +138,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algebra versus Geometry：complete mathematical theory card
+# Algebra versus Geometry: complete mathematical theory card
 
 > 中文: **Algebra versus Geometry**
 
@@ -166,7 +164,7 @@ It is possible to approach the problem as a pure piece of algebra (perhaps provi
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.25 · `high`
 
@@ -191,7 +189,7 @@ $$
 ### F3. equation-or-identity · PDF p.25 · `high`
 
 $$
-a(b + c) = ab + ac and a(bc) = (ab)c.
+a(b + c) = ab + ac \text{and} a(bc) = (ab)c.
 $$
 
 - **Source transcription:** `a(b + c) = ab + ac and a(bc) = (ab)c.`

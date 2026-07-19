@@ -136,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Circle Method：complete mathematical theory card
+# The Circle Method: complete mathematical theory card
 
 > 中文: **The Circle Method**
 
@@ -157,19 +157,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** major arcs
 - **Evidence:** PDF p.369-370; confidence `medium`
 
-For in this case, ℓ ∑ ∑ e 2i πaℓ/m P = m p ⩽ n, (a,m) = 1 p ≡ a ( mod m) ∑ φ(m) = μ(m) π(n) e 2i πaℓ/m π(n) φ(m) . ≈ (a,m) = 1 If t is sufficiently close to ℓ/m , then P(t) ≈ P(ℓ/m) ; such values of t are called the major arcs and we believe that the integral over the major arcs gives, in total, a very good approximation to r(n) ; indeed, we get something very close to the quantity one predicts from something like (15).
+For in this case, ℓ ∑ ∑ e 2i πaℓ/m P = m p ⩽ n, (a,m) = 1 p ≡ a (mod m) ∑ φ(m) = μ(m) π(n) e 2i πaℓ/m π(n) φ(m). ≈ (a,m) = 1 If t is sufficiently close to ℓ/m, then P(t) ≈ P(ℓ/m); such values of t are called the major arcs and we believe that the integral over the major arcs gives, in total, a very good approximation to r(n); indeed, we get something very close to the quantity one predicts from something like (15).
 
 ### D2. exponential
 
 - **Chinese term:** exponential
 - **Evidence:** PDF p.369-370; confidence `medium`
 
-Sums like P(j/m) in the paragraph above or more n ⩽ N e 2i πn k /m are called exponential simple sums like sums .
+Sums like P(j/m) in the paragraph above or more n ⩽ N e 2i πn k /m are called exponential simple sums like sums.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.369 · `high`
 
@@ -183,9 +183,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.369 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d^{2i \pi nt}t =
-$$
+```
 
 - **Source transcription:** `2iπntdt =`
 - **Context:** ⎨ if n = 0, ⎩ otherwise.
@@ -224,7 +226,7 @@ $$
 ### F6. inequality · PDF p.369 · `high`
 
 $$
--2i\pi nt p prime, p\le n
+-2i\pi nt p \text{prime}, p\le n
 $$
 
 - **Source transcription:** `-2iπntp prime, p⩽n`
@@ -234,7 +236,7 @@ $$
 ### F7. equation-or-identity · PDF p.369 · `high`
 
 $$
-p + q ̸= n
+p + q \ne n
 $$
 
 - **Source transcription:** `p + q ̸= n`
@@ -253,9 +255,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.369 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(t) = ℓ/m with m
-$$
+```
 
 - **Source transcription:** `P(t) = ℓ/m with m`
 - **Context:** is not the case. For instance, the prime number theorem for arithmetic progressions allows us to estimate small. For in this case, ℓ
@@ -284,7 +288,7 @@ $$
 ### F12. equation-or-identity · PDF p.369 · `high`
 
 $$
-\phi (m)^{p \equiv a ( mod}= \mu (m) \pi (n)^{m)}
+\phi (m)^{p \equiv a ( \operatorname{mod}}= \mu (m) \pi (n)^{m)}
 $$
 
 - **Source transcription:** `φ(m)p≡a(mod= μ(m) π(n) m)`
@@ -314,7 +318,7 @@ $$
 ### F15. equation-or-identity · PDF p.369 · `high`
 
 $$
-If t^{(a,m) = 1}
+\text{if} t^{(a,m) = 1}
 $$
 
 - **Source transcription:** `If t(a,m)=1`
@@ -324,7 +328,7 @@ $$
 ### F16. mathematical-expression · PDF p.369 · `medium`
 
 $$
-ℓ/m, then P(t) \approx P(ℓ/m);
+ℓ/m, \text{then} P(t) \approx P(ℓ/m);
 $$
 
 - **Source transcription:** `ℓ/m, then P(t) ≈P(ℓ/m);`
@@ -354,7 +358,7 @@ $$
 ### F19. mathematical-expression · PDF p.370 · `medium`
 
 $$
-n \equiv 0 (mod m),
+n \equiv 0 (\operatorname{mod} m),
 $$
 
 - **Source transcription:** `n ≡0(mod m),`
@@ -363,9 +367,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.370 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d_{j = 0}^{\pi jn/m}t =
-$$
+```
 
 - **Source transcription:** `j=0πjn/mdt =`
 - **Context:** if n ≡0 (mod m), related to the value of a modular function, and subse- (which holds for any given integer m ⩾1), we have that
@@ -373,9 +379,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.370 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha \delta -\beta \gamma =
-$$
+```
 
 - **Source transcription:** `αδ-βγ =`
 - **Context:** ing αδ-βγ = 1. Sometimes an exponential sum can be
@@ -464,7 +472,7 @@ $$
 ### F30. definition · PDF p.370 · `medium`
 
 $$
-(x, y) (mod p)
+(x, y) (\operatorname{mod} p)
 $$
 
 - **Source transcription:** `(x, y) (mod p)`
@@ -483,9 +491,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |a_{p}|
-$$
+```
 
 - **Source transcription:** `|ap|`
 - **Context:** (mod p). It can be shown that each |ap| is less than
@@ -534,7 +544,7 @@ $$
 ### F37. inequality · PDF p.370 · `high`
 
 $$
-e^{n 1 ,n 2 \le N 2i \pi h 2 /m}
+e^{n 1,n 2 \le N 2i \pi h 2 /m}
 $$
 
 - **Source transcription:** `n1,n2⩽eN2iπh2/m`
@@ -543,9 +553,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,^{\pi hn 2 /m}
-$$
+```
 
 - **Source transcription:** `πhn2/m,`
 - **Context:** deep problem—the answer is yes; in fact, it is the celee2iπh2/m = brated theorem of Andrew Wiles that implied fermat’s
@@ -563,9 +575,11 @@ $$
 
 ### F40. inequality · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le {\min0,-{hN,N}<n-^{2}h}
-$$
+```
 
 - **Source transcription:** `⩽{min0,-{hN,N}<n-2h}`
 - **Context:** brated theorem of Andrew Wiles that implied fermat’s |h|⩽N Another interesting question is to understand the and the inner sum is now a geometric progression.
@@ -573,9 +587,11 @@ $$
 
 ### F41. probability · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{p}/2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `ap/2√p`
 - **Context:** distribution of values of ap/2√p as we range over
@@ -593,9 +609,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.370 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{p} = \alpha _{p} +
-$$
+```
 
 - **Source transcription:** `ap = αp +`
 - **Context:** algebraic numbers [IV.1] one can write ap = αp + ¯αp,
@@ -604,7 +622,7 @@ $$
 ### F44. definition · PDF p.370 · `high`
 
 $$
-e_{a 1 a 2 \cdot \cdot \cdot a k \equiv b ( mod p)}^{2i \pi (a 1 + a 2 +\cdot \cdot \cdot + a k )/p}
+e_{a 1 a 2 \cdot \cdot \cdot a k \equiv b ( \operatorname{mod} p)}^{2i \pi (a 1 + a 2 +\cdot \cdot \cdot + a k )/p}
 $$
 
 - **Source transcription:** `a1a2···ak≡b (mod p)e2iπ(a1+a2+···+ak)/p`
@@ -613,9 +631,11 @@ $$
 
 ### F45. definition · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\alpha _{p}| = \sqrt{}p
-$$
+```
 
 - **Source transcription:** `|αp| = √p`
 - **Context:** where |αp| = √p, and αp is called the Weil number. If
@@ -623,9 +643,11 @@ $$
 
 ### F46. equation-or-identity · PDF p.370 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (b, p) =
-$$
+```
 
 - **Source transcription:** `(b, p) =`
 - **Context:** ai run over the integers mod p and (b, p) = 1, appears
@@ -633,9 +655,11 @@ $$
 
 ### F47. definition · PDF p.370 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha = \sqrt{}pe^{\pm i \theta p} , then a_{p} = 2\sqrt{}p \cos(\theta _{p})
-$$
+```
 
 - **Source transcription:** `α = √pe±iθp, then ap = 2√p cos(θp)`
 - **Context:** where |αp| = √p, and αp is called the Weil number. If ai run over the integers mod p and (b, p) = 1, appears naturally in many questions; Deligne showed that it angle θp ∈[0, π]. We can then think of θp as belong-
@@ -690,11 +714,11 @@ For instance, the prime number theorem for arithmetic progressions allows us to 
 
 ### T2. Conjecture · PDF p.369-370 · `high`
 
-Thus to prove the Goldbach conjecture we need to show that the contribution to the integral from the other values of t (that is, from the minor arcs ) is small.
+Thus to prove the Goldbach conjecture we need to show that the contribution to the integral from the other values of t (that is, from the minor arcs) is small.
 
 ### T3. Formula / identity · PDF p.369-370 · `medium`
 
-Also useful is the “discrete analogue” of the above: using the identity ⎧ ⎨ m - 1 ∑ if n ≡ 0 ( mod m), e 2i πjn/m d t = ⎩ m otherwise j = 0 (which holds for any given integer m ⩾ 1), we have that m - 1 ∑ ∑ e 2i πj(p + q - n)/m r(n) = m p,q ⩽ n j = 0 both prime m - 1 ∑ e - 2i πjn/m P(j/m) 2 = j = 0 provided m > n .
+Also useful is the “discrete analogue” of the above: using the identity ⎧ ⎨ m - 1 ∑ if n ≡ 0 (mod m), e 2i πjn/m d t = ⎩ m otherwise j = 0 (which holds for any given integer m ⩾ 1), we have that m - 1 ∑ ∑ e 2i πj(p + q - n)/m r(n) = m p,q ⩽ n j = 0 both prime m - 1 ∑ e - 2i πjn/m P(j/m) 2 = j = 0 provided m > n.
 
 
 ## Mathematical concept inventory

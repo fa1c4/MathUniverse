@@ -289,7 +289,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Birch-Swinnerton-Dyer Conjecture：complete mathematical theory card
+# The Birch-Swinnerton-Dyer Conjecture: complete mathematical theory card
 
 > 中文: **Birch-Swinnerton-Dyer 猜想**
 
@@ -310,19 +310,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 椭圆曲线的rank
 - **Evidence:** PDF p.708-709; confidence `high`
 
-The number r , which measures the maximum number of independent elements of this group that have infinite order, is called the rank of the elliptic curve.
+The number r, which measures the maximum number of independent elements of this group that have infinite order, is called the rank of the elliptic curve.
 
 ### D2. L -function does not take the value 0 at 1, then this order
 
 - **Chinese term:** L -函数会非 take 值 0 在 1，then this order
 - **Evidence:** PDF p.708-709; confidence `high`
 
-(If the L -function does not take the value 0 at 1, then this order is defined to be 0.) This can be thought of as a sophisticated local-to-global principle [III.51], in that it relates the rational solutions to the equation for the elliptic curve to the solutions mod p for each prime p .
+(If the L -function does not take the value 0 at 1, then this order is defined to be 0.) This can be thought of as a sophisticated local-to-global principle [III.51], in that it relates the rational solutions to the equation for the elliptic curve to the solutions mod p for each prime p.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.708 · `high`
 
@@ -347,7 +347,7 @@ Mordell’s theorem tells us that this subgroup is finitely generated.
 
 ### T3. Conjecture · PDF p.708-709 · `high`
 
-(These results are described in rational points on curves and the mordell conjecture [V.29].) Every finitely generated Abelian group is isomorphic to a group of the form Z r × C n 1 × C n 2 ×· · ·× C n k , where C n stands for the cyclic group with n elements.
+(These results are described in rational points on curves and the mordell conjecture [V.29].) Every finitely generated Abelian group is isomorphic to a group of the form Z r × C n 1 × C n 2 ×· · ·× C n k, where C n stands for the cyclic group with n elements.
 
 ### T4. Theorem · PDF p.708-709 · `high`
 
@@ -367,7 +367,7 @@ See fermat’s last theorem [V.10].) Birch and Swinnerton-Dyer conjectured that 
 
 ### T8. Theory statement · PDF p.708-709 · `medium`
 
-(If the L -function does not take the value 0 at 1, then this order is defined to be 0.) This can be thought of as a sophisticated local-to-global principle [III.51], in that it relates the rational solutions to the equation for the elliptic curve to the solutions mod p for each prime p .
+(If the L -function does not take the value 0 at 1, then this order is defined to be 0.) This can be thought of as a sophisticated local-to-global principle [III.51], in that it relates the rational solutions to the equation for the elliptic curve to the solutions mod p for each prime p.
 
 ### T9. Conjecture · PDF p.708-709 · `high`
 
@@ -439,7 +439,7 @@ The Birch-Swinnerton-Dyer conjecture has now been proved for curves with L -func
 - **Graph node:** `section-field-analytic-number-theory-3-the-analysis-in-analytic-number-theory-2e2ebee`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 708
-> ties similar to those of the riemann zeta function [IV.2 §3], but it is defined in terms of a series of numbers N 2 (E), N 3 (E), N 5 (E), . . . , one for each prime p ; the
+> ties similar to those of the riemann zeta function [IV.2 §3], but it is defined in terms of a series of numbers N 2 (E), N 3 (E), N 5 (E),..., one for each prime p; the
 
 ### R8. Arithmetic Geometry (IV.5)
 

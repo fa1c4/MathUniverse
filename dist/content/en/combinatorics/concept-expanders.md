@@ -22,8 +22,7 @@ objects:
 - family of expanders
 - not
 - expected
-- loga-
-- rithm
+- logarithm
 - strongly
 - explicit
 - discrete cube
@@ -33,8 +32,7 @@ objects:
 - transition matrix
 - powers
 - exponentiation
-- expo-
-- nent
+- exponent
 - nothing
 - the inverse of 0
 key_ideas: []
@@ -66,8 +64,7 @@ keywords:
 - family of expanders
 - not
 - expected
-- loga-
-- rithm
+- logarithm
 - strongly
 - explicit
 - discrete cube
@@ -77,8 +74,7 @@ keywords:
 - transition matrix
 - powers
 - exponentiation
-- expo-
-- nent
+- exponent
 - nothing
 - the inverse of 0
 source_synopsis_en: Expanders is presented as a central concept associated with Combinatorics. The knowledge card records
@@ -342,7 +338,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Expanders：complete mathematical theory card
+# Expanders: complete mathematical theory card
 
 > 中文: **扩展图**
 
@@ -363,7 +359,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** expander
 - **Evidence:** PDF p.219-222; confidence `medium`
 
-More precisely, we say that a graph with n vertices is a c -expander if for every m ⩽ 1 2 n and every set S of m vertices there are at least cm edges between S and the complement of S .
+More precisely, we say that a graph with n vertices is a c -expander if for every m ⩽ 1 2 n and every set S of m vertices there are at least cm edges between S and the complement of S.
 
 ### D2. regular of degree
 
@@ -384,14 +380,14 @@ As this comment suggests, we are usually interested not in single graphs but in 
 - **Chinese term:** strongly
 - **Evidence:** PDF p.219-222; confidence `medium`
 
-Graphs that can be efficiently described in this way (so that listing the neighbors of a vertex takes a time that is polynomial in the logarithm of the number of vertices) are called strongly explicit .
+Graphs that can be efficiently described in this way (so that listing the neighbors of a vertex takes a time that is polynomial in the logarithm of the number of vertices) are called strongly explicit.
 
 ### D5. the inverse of 0
 
 - **Chinese term:** 0的inverse
 - **Evidence:** PDF p.219-222; confidence `medium`
 
-This time the vertex set is Z p , and a vertex x is connected to x + 1, x - 1, and x - 1 (where this is the inverse of x mod p , and we define the inverse of 0 to be 0).
+This time the vertex set is Z p, and a vertex x is connected to x + 1, x - 1, and x - 1 (where this is the inverse of x mod p, and we define the inverse of 0 to be 0).
 
 ### D6. adjacency matrix
 
@@ -412,7 +408,7 @@ From this it follows that an infinite family of d -regular graphs is a family of
 - **Chinese term:** 非
 - **Evidence:** PDF p.219-222; confidence `medium`
 
-Another important parameter of a d -regular graph G is the largest absolute value of any eigenvalue apart from λ 1 ; this parameter is denoted by λ(G) .
+Another important parameter of a d -regular graph G is the largest absolute value of any eigenvalue apart from λ 1; this parameter is denoted by λ(G).
 
 ### D9. not
 
@@ -426,7 +422,7 @@ The fact that expanders are highly connected means that such a network is highly
 - **Chinese term:** nothing
 - **Evidence:** PDF p.219-222; confidence `medium`
 
-However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k .
+However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k.
 
 ### D11. Definition 11
 
@@ -438,7 +434,7 @@ However, it can be shown that nothing is lost in accuracy: again, the probabilit
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.219 · `high`
 
@@ -462,9 +458,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.220 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S is d|S|(n -|S|)/n
-$$
+```
 
 - **Source transcription:** `S is d|S|(n -|S|)/n`
 - **Context:** dom, then the expected number of edges leaving a set a vertex takes a time that is polynomial in the loga- 2d)|S|. Stanrithm of the number of vertices) are called strongly
@@ -472,9 +470,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.220 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d)_{2}|S|
-$$
+```
 
 - **Source transcription:** `2d)|S|`
 - **Context:** a vertex takes a time that is polynomial in the loga- S is d|S|(n -|S|)/n, which is at least (1 rithm of the number of vertices) are called strongly dard “tail estimates” are then used to prove that, for
@@ -482,9 +482,11 @@ $$
 
 ### F5. probability · PDF p.220 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c|S|
-$$
+```
 
 - **Source transcription:** `c|S|`
 - **Context:** So with high probability all sets S have at least c|S|
@@ -502,9 +504,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.220 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x, y -x), (x, y) (x +y are +1 (x, y) +, (x y, y) -y, (x +1 -, y)y, y), (x, y, (x, y +x + + x)1),,
-$$
+```
 
 - **Source transcription:** `(x, y -x), (x, y) (x +y are +1 (x, y) +, (x y, y) -y, (x +1 -, y)y, y), (x, y, (x, y +x + + x)1),,`
 - **Context:** Zm is the set of all integers mod m. The neighbors of them to be handled.) description of any expander: it merely proves that (x, y -x + 1) (all operations are mod m). Margulis’s
@@ -562,9 +566,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.221 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A| |B|
-$$
+```
 
 - **Source transcription:** `|A| |B|`
 - **Context:** \int by at most λ(G) fraction of d, then between any two reasonably large sets A and B we get roughly the number of edges that
@@ -593,7 +599,7 @@ $$
 ### F16. inequality · PDF p.221 · `high`
 
 $$
-\lambda (G) \le 2 d -1 + h(n), where h(n)
+\lambda (G) \le 2 d -1 + h(n), \text{where} h(n)
 $$
 
 - **Source transcription:** `λ(G) ⩽2d -1 + h(n), where h(n)`
@@ -723,7 +729,7 @@ $$
 ### F29. probability · PDF p.222 · `high`
 
 $$
-(d_{i}^{- 1} \lambda _{i})^{k}u_{i}. If \lambda (G)
+(d_{i}^{- 1} \lambda _{i})^{k}u_{i}. \text{if} \lambda (G)
 $$
 
 - **Source transcription:** `i(d-1λi)kui. If λ(G)`
@@ -767,7 +773,7 @@ k^{-}1 \int^{k}
 $$
 
 - **Source transcription:** `k-1 k`
-- **Context:** v1, v2, . . . , vk of points in V and calculate the average cations of this kind occur throughout mathematics, it i=1f (vi). If k is large and the viare chosen indeis useful to have a less cumbersome notation for them,
+- **Context:** v1, v2,..., vk of points in V and calculate the average cations of this kind occur throughout mathematics, it i=1f (vi). If k is large and the viare chosen indeis useful to have a less cumbersome notation for them,
 - **Transcription note:** clean mathematical typography
 
 ### F34. equation-or-identity · PDF p.222 · `high`
@@ -843,15 +849,15 @@ The proof that these graphs are expanders depends on a deep result in number the
 
 ### T3. Theory statement · PDF p.219-222 · `medium`
 
-More precisely, it can be shown that c lies between ∫ 2 (d - λ 2 ) and 2 d(d - λ 2 ) .
+More precisely, it can be shown that c lies between ∫ 2 (d - λ 2) and 2 d(d - λ 2).
 
 ### T4. Theory statement · PDF p.219-222 · `medium`
 
-If G were random, a small calculation shows that we would expect the number E(A, B) of edges from A to B to be about d | A | | B | /n .
+If G were random, a small calculation shows that we would expect the number E(A, B) of edges from A to B to be about d | A | | B | /n.
 
 ### T5. Theory statement · PDF p.219-222 · `medium`
 
-It can be shown that, for any two disjoint sets in any d -regular graph G , E(A, B) will differ from this expected amount ∫ by at most λ(G) | A | | B | .
+It can be shown that, for any two disjoint sets in any d -regular graph G, E(A, B) will differ from this expected amount ∫ by at most λ(G) | A | | B |.
 
 ### T6. Theory statement · PDF p.219-222 · `medium`
 
@@ -859,7 +865,7 @@ This shows that graphs for which λ(G) is small “behave like random graphs.”
 
 ### T7. Theory statement · PDF p.219-222 · `medium`
 
-However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k .
+However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k.
 
 ### T8. Conjecture · PDF p.219-222 · `high`
 
@@ -898,8 +904,8 @@ For instance, they were used by Gromov to give counterexamples to certain varian
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-3-eigenvalues-and-eigenvectors-49008f3`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 221
-> and symmetric, and therefore has n real eigenvalues [I.3 §4.3] λ 1 , λ 2 , . . . , λ n , which we name in such a way that λ 1 ⩾ λ 2 ⩾ · · · ⩾ λ n . Moreover, eigenvectors
-> that λ 1 ⩾ λ 2 ⩾ · · · ⩾ λ n . Moreover, eigenvectors [I.3 §4.3] with distinct eigenvalues are orthogonal. It turns out that these eigenvalues encode a great deal
+> and symmetric, and therefore has n real eigenvalues [I.3 §4.3] λ 1, λ 2,..., λ n, which we name in such a way that λ 1 ⩾ λ 2 ⩾ · · · ⩾ λ n. Moreover, eigenvectors
+> that λ 1 ⩾ λ 2 ⩾ · · · ⩾ λ n. Moreover, eigenvectors [I.3 §4.3] with distinct eigenvalues are orthogonal. It turns out that these eigenvalues encode a great deal
 
 ### R2. Graphs (III.34)
 
@@ -915,7 +921,7 @@ For instance, they were used by Gromov to give counterexamples to certain varian
 - **Graph node:** `concept-probability-distributions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 222
-> Suppose that this is the case, and let p be any probability distribution [III.71] on the vertices of G . Then we can write p as a linear combination
+> Suppose that this is the case, and let p be any probability distribution [III.71] on the vertices of G. Then we can write p as a linear combination
 
 ### R4. Harmonic Analysis (IV.11)
 
@@ -947,7 +953,7 @@ For instance, they were used by Gromov to give counterexamples to certain varian
 - **Graph node:** `section-field-computational-complexity-2-efficiency-and-complexity-6dcd541`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 220
-> that is polynomial in n . (See computational complexity [IV.20 §2] for a discussion of polynomial-time algorithms.) Descriptions of this kind are sometimes called
+> that is polynomial in n. (See computational complexity [IV.20 §2] for a discussion of polynomial-time algorithms.) Descriptions of this kind are sometimes called
 
 ### R8. The P versus NP Question (IV.20 §3)
 
@@ -963,7 +969,7 @@ For instance, they were used by Gromov to give counterexamples to certain varian
 - **Graph node:** `field-representation-theory`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 220
-> proof that G m is an expander was based on representation theory [IV.9] and did not provide any specific bound on the expansion constant c . Gabber and Galil
+> proof that G m is an expander was based on representation theory [IV.9] and did not provide any specific bound on the expansion constant c. Gabber and Galil
 
 ### R10. Reliable Transmission of Information (VII.6)
 

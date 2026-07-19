@@ -27,8 +27,7 @@ objects:
 - structures
 - uniformization theorem
 - disk model
-- locally hyper-
-- bolic
+- locally hyperbolic
 - Kleinian groups
 - discontinuously
 - Fuchsian group
@@ -66,8 +65,7 @@ keywords:
 - structures
 - uniformization theorem
 - disk model
-- locally hyper-
-- bolic
+- locally hyperbolic
 - Kleinian groups
 - discontinuously
 - Fuchsian group
@@ -191,7 +189,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Fuchsian Groups：complete mathematical theory card
+# Fuchsian Groups: complete mathematical theory card
 
 > 中文: **富克斯群**
 
@@ -212,7 +210,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.231-233; confidence `medium`
 
-We start with the usual (x, y) coordinate plane and the square in it with vertices at ( 0 , 0 ) , ( 1 , 0 ) , ( 1 , 1 ) , and ( 0 , 1 ) , which consists of the points whose coordinates satisfy 0 ⩽ x ⩽ 1, 0 ⩽ y ⩽ 1.
+We start with the usual (x, y) coordinate plane and the square in it with vertices at (0, 0), (1, 0), (1, 1), and (0, 1), which consists of the points whose coordinates satisfy 0 ⩽ x ⩽ 1, 0 ⩽ y ⩽ 1.
 
 ### D2. Definition 2
 
@@ -233,38 +231,38 @@ The plane is said to be tiled or tessellated (from the Latin word for a marble c
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.231-233; confidence `medium`
 
-We say that the points (x, y) and (x ′ , y ′ ) correspond to the same point in a certain new figure if x - x ′ and y - y ′ are both integers.
+We say that the points (x, y) and (x ′, y ′) correspond to the same point in a certain new figure if x - x ′ and y - y ′ are both integers.
 
 ### D5. locally Euclidean
 
 - **Chinese term:** locally Euclidean
 - **Evidence:** PDF p.231-233; confidence `medium`
 
-In mathematical language we say that the geometry on the torus is induced from the geometry on the plane, and therefore that it is locally Euclidean .
+In mathematical language we say that the geometry on the torus is induced from the geometry on the plane, and therefore that it is locally Euclidean.
 
 ### D6. Möbius transformations
 
 - **Chinese term:** Möbius 变换
 - **Evidence:** PDF p.231-233; confidence `medium`
 
-Take the group of what are called Möbius transformations , which 4 , 1 ) ? are maps of the form z ↦ (az + b)/(cz + d) .
+Take the group of what are called Möbius transformations, which 4, 1)? are maps of the form z ↦ (az + b)/(cz + d).
 
 ### D7. disk model
 
 - **Chinese term:** disk 模型
 - **Evidence:** PDF p.231-233; confidence `high`
 
-The disk model is defined by means of a riemannian metric [I.3 §6.10] on D , the differential of which is given by | d z | ∫ 1 -| z | 2 . d s = The elements of G move figures around in D in a way that preserves hyperbolic distances.
+The disk model is defined by means of a riemannian metric [I.3 §6.10] on D, the differential of which is given by | d z | ∫ 1 -| z | 2. d s = The elements of G move figures around in D in a way that preserves hyperbolic distances.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.231 · `high`
 
 $$
-(m, n) + (m^{′}, n^{′})
+(m, n) + (m^{\\text{prime}}, n^{\\text{prime}})
 $$
 
 - **Source transcription:** `(m, n) + (m′, n′)`
@@ -274,7 +272,7 @@ $$
 ### F2. mathematical-expression · PDF p.231 · `high`
 
 $$
-(m + m^{′}, n + n^{′}).
+(m + m^{\\text{prime}}, n + n^{\\text{prime}}).
 $$
 
 - **Source transcription:** `(m + m′, n + n′).`
@@ -313,9 +311,11 @@ $$
 
 ### F6. inequality · PDF p.231 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n \le y \le n+
-$$
+```
 
 - **Source transcription:** `n ⩽y ⩽n+`
 - **Context:** n ⩽y ⩽n+1. As m and n run through all the integers,
@@ -324,7 +324,7 @@ $$
 ### F7. mathematical-expression · PDF p.231 · `high`
 
 $$
-(x^{′}, y^{′})
+(x^{\\text{prime}}, y^{\\text{prime}})
 $$
 
 - **Source transcription:** `(x′, y′)`
@@ -334,7 +334,7 @@ $$
 ### F8. mathematical-expression · PDF p.231 · `high`
 
 $$
-x -x^{′}
+x -x^{\\text{prime}}
 $$
 
 - **Source transcription:** `x -x′`
@@ -344,7 +344,7 @@ $$
 ### F9. mathematical-expression · PDF p.231 · `high`
 
 $$
-y -y^{′}
+y -y^{\\text{prime}}
 $$
 
 - **Source transcription:** `y -y′`
@@ -363,11 +363,13 @@ $$
 
 ### F11. mathematical-expression · PDF p.231 · `low`
 
-$$
-,_{4} 0) and (\frac{1}{4}, 1)
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `4, 0) and ( 14, 1)`
+```text
+,_{4} 0) and (\frac{1}{4}, 1)
+```
+
+- **Source transcription:** `4, 0) and (14, 1)`
 - **Context:** is an integer. So our new space looks a lot like our original square. But what about the points (1 They correspond to the same point in our new space, as do any corresponding pairs of points on the upper and
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -384,18 +386,20 @@ $$
 ### F13. mathematical-expression · PDF p.232 · `high`
 
 $$
-1| -|dz|z|_{2} .
+1| -|dz|z|_{2}.
 $$
 
-- **Source transcription:** `1| -|dz|z|2 .`
+- **Source transcription:** `1| -|dz|z|2.`
 - **Context:** of which is given by with any possible conformal structure. ds = by poincaré [VI.61] in 1881, who discovered them in
 - **Transcription note:** clean mathematical typography
 
 ### F14. inequality · PDF p.232 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n > 2),
-$$
+```
 
 - **Source transcription:** `n > 2),`
 - **Context:** tion starting with a regular 4n-sided figure (with n > 2),
@@ -406,7 +410,7 @@ $$
 
 ### T1. Theorem · PDF p.231-233 · `high`
 
-The fundamental importance of Fuchsian groups derives from the uniformization theorem , which says that all but the simplest Riemann surfaces arise from some Fuchsian group in the fashion described above.
+The fundamental importance of Fuchsian groups derives from the uniformization theorem, which says that all but the simplest Riemann surfaces arise from some Fuchsian group in the fashion described above.
 
 ### T2. Conjecture · PDF p.231-233 · `high`
 
@@ -444,7 +448,7 @@ Rigorous proofs of this statement, the uniformization theorem, were to be given 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-10-riemannian-metrics-47fe301`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 232
-> bolic geometry. The disk model is defined by means of a riemannian metric [I.3 §6.10] on D , the differential of which is given by
+> bolic geometry. The disk model is defined by means of a riemannian metric [I.3 §6.10] on D, the differential of which is given by
 
 ### R2. Hyperbolic Geometry (I.3 §6.6)
 

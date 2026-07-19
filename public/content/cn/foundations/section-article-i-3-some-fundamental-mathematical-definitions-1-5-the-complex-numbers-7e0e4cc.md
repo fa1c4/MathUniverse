@@ -164,22 +164,24 @@ formula_confidence:
 - **英文术语:** argument
 - **证据位置:** PDF p.41-42; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“argument”： z = r e i θ with r > 0, then r is called the modulus of z , denoted by | z | , and θ is the argument of z 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“argument”： z = r e i θ with r > 0, then r is called the modulus of z, denoted by | z |, and θ is the argument of z 。
 
 **原文严谨表述：**
 
-> If z = r e i θ with r > 0, then r is called the modulus of z , denoted by | z | , and θ is the argument of z .
+> If z = r e i θ with r > 0, then r is called the modulus of z, denoted by | z |, and θ is the argument of z.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.41 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} = -
-$$
+```
 
 - **原始转写:** `x2= -`
 - **英文上下文:** tion x2= -1, which has no real solution since the
@@ -208,7 +210,7 @@ $$
 ### F4. equation-or-identity · PDF p.41 · `high`
 
 $$
-a^{2} + b^{2} and \theta = \tan^{- 1} (b/a)
+a^{2} + b^{2} \text{and} \theta = \tan^{- 1} (b/a)
 $$
 
 - **原始转写:** `a2+ b2and θ = tan-1(b/a)`
@@ -217,9 +219,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.41 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a, b). If r =
-$$
+```
 
 - **原始转写:** `(a, b). If r =`
 - **英文上下文:** √ a2+ b2and θ = tan-1(b/a), then
@@ -237,9 +241,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.42 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^{2} + b^{2} =
-$$
+```
 
 - **原始转写:** `a2+ b2=`
 - **英文上下文:** by θ. In particular, if a2+ b2= 1, then multiplying by
@@ -257,9 +263,11 @@ $$
 
 ### F9. inequality · PDF p.42 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta < 2\pi
-$$
+```
 
 - **原始转写:** `⩽θ < 2π`
 - **英文上下文:** usually understood that 0 ⩽θ < 2π, or sometimes that
@@ -267,9 +275,11 @@ $$
 
 ### F10. definition · PDF p.42 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z = x +
-$$
+```
 
 - **原始转写:** `z = x +`
 - **英文上下文:** -π ⩽θ < π.) One final useful definition: if z = x + iy

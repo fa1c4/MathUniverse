@@ -34,8 +34,7 @@ objects:
 - Dvoretzky’s theorem
 - equilateral
 - expected number
-- inde-
-- pendent
+- independent
 - strong law of large numbers
 - standard normal curve
 - central limit theorem
@@ -87,8 +86,7 @@ keywords:
 - Dvoretzky’s theorem
 - equilateral
 - expected number
-- inde-
-- pendent
+- independent
 - strong law of large numbers
 - standard normal curve
 - central limit theorem
@@ -103,10 +101,8 @@ keywords:
 - rapid mixing
 - Flavors of Geometry
 - Isoperimetric Inequalities
-- Large Deviations Tech-
-- niques and Applications
-- The Concentration of Measure Phenome-
-- non
+- Large Deviations Techniques and Applications
+- The Concentration of Measure Phenomenon
 - Bulletin of
 - the American Mathematical Society
 - The Volume of Convex Bodies and Banach
@@ -378,7 +374,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# High-Dimensional Geometry and Its Probabilistic Analogues：complete mathematical theory card
+# High-Dimensional Geometry and Its Probabilistic Analogues: complete mathematical theory card
 
 > 中文: **高维几何及其概率类比**
 
@@ -413,7 +409,7 @@ The prefix “iso” means “equal.” The name “equal perimeter” refers to
 - **Chinese term:** 含义曲率
 - **Evidence:** PDF p.693-704; confidence `medium`
 
-One, known as mean curvature , is the appropriate one for area-minimization problems.
+One, known as mean curvature, is the appropriate one for area-minimization problems.
 
 ### D4. mean curvature
 
@@ -434,7 +430,7 @@ One can show that the minimal surface (the exact mathematical solution to the mi
 - **Chinese term:** 点 (u 1之间的distance
 - **Evidence:** PDF p.693-704; confidence `medium`
 
-In n dimensions we define the distance between points (u 1 , u 2 , . . . , u n ) and (x 1 , x 2 , . . . , x n ) to be (x 1 - u 1 ) 2 + (x 2 - u 2 ) 2 + · · · + (x n - u n ) 2 .
+In n dimensions we define the distance between points (u 1, u 2,..., u n) and (x 1, x 2,..., x n) to be (x 1 - u 1) 2 + (x 2 - u 2) 2 + · · · + (x n - u n) 2.
 
 ### D7. all
 
@@ -448,7 +444,7 @@ In n -dimensional space the analogous cube consists of those points whose coordi
 - **Chinese term:** 集合
 - **Evidence:** PDF p.693-704; confidence `medium`
 
-If C and D are sets, then the sum C + D consists of all points which can be obtained by adding a point of C to a point of D .
+If C and D are sets, then the sum C + D consists of all points which can be obtained by adding a point of C to a point of D.
 
 ### D9. some
 
@@ -462,7 +458,7 @@ We place a copy of the square at each point of the triangle (some of these are i
 - **Chinese term:** 所有
 - **Evidence:** PDF p.693-704; confidence `medium`
 
-What this means is that only a small fraction of the ball lies in the residual set D .
+What this means is that only a small fraction of the ball lies in the residual set D.
 
 ### D11. Definition 11
 
@@ -476,14 +472,14 @@ To begin with, let us ask ourselves a basic question: what does it mean to choos
 - **Chinese term:** chance
 - **Evidence:** PDF p.693-704; confidence `medium`
 
-It could mean many things but if we want to specify one particular meaning, then our job is to decide what the chance is that the random number will fall into each possible range a ⩽ x ⩽ b : what is the chance that it lies between 0 .
+It could mean many things but if we want to specify one particular meaning, then our job is to decide what the chance is that the random number will fall into each possible range a ⩽ x ⩽ b : what is the chance that it lies between 0.
 
 ### D13. uniform
 
 - **Chinese term:** uniform
 - **Evidence:** PDF p.693-704; confidence `high`
 
-This way of choosing a random number is called uniform .
+This way of choosing a random number is called uniform.
 
 ### D14. volume
 
@@ -532,21 +528,21 @@ The number 2 is called the closer and closer to expected number of heads per tos
 - **Chinese term:** 大数的strong law
 - **Evidence:** PDF p.693-704; confidence `high`
 
-(Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers .
+(Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers.
 
 ### D21. pendent
 
 - **Chinese term:** pendent
 - **Evidence:** PDF p.693-704; confidence `medium`
 
-Instead of thinking of them as independent random choices, we can consider the point (x 1 , . . . , x n ) as a randomly chosen point inside the cube that consists of all points whose coordinates lie between - 1 and 1.
+Instead of thinking of them as independent random choices, we can consider the point (x 1,..., x n) as a randomly chosen point inside the cube that consists of all points whose coordinates lie between - 1 and 1.
 
 ### D22. all
 
 - **Chinese term:** 所有
 - **Evidence:** PDF p.693-704; confidence `medium`
 
-The expresn sion ( 1 / √ n) i = 1 x i measures the distance of the random point from a certain (n - 1 ) -dimensional “plane,” which consists of all points whose coordinates add up to zero (the two-dimensional case is shown in fign ure 11).
+The expresn sion (1 / √ n) i = 1 x i measures the distance of the random point from a certain (n - 1) -dimensional “plane,” which consists of all points whose coordinates add up to zero (the two-dimensional case is shown in fign ure 11).
 
 ### D23. more
 
@@ -560,30 +556,30 @@ The present situation is really the same, because each part of the shaded set co
 - **Chinese term:** rapid mixing
 - **Evidence:** PDF p.693-704; confidence `high`
 
-In order to guarantee this rapid mixing , as it is called, we need an isoperimetric principle or deviation principle.
+In order to guarantee this rapid mixing, as it is called, we need an isoperimetric principle or deviation principle.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.694 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n})
+(x_{1}, x_{2},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, x2, . . . , xn)`
-- **Context:** (x1, x2, . . . , xn). As in two and three dimensions, the
+- **Source transcription:** `(x1, x2,..., xn)`
+- **Context:** (x1, x2,..., xn). As in two and three dimensions, the
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.694 · `high`
 
 $$
-(2, 3, . . . , 7) + (1, 5, . . . , 2) = (3, 8, . . . , 9).
+(2, 3,..., 7) + (1, 5,..., 2) = (3, 8,..., 9).
 $$
 
-- **Source transcription:** `(2, 3, . . . , 7) + (1, 5, . . . , 2) = (3, 8, . . . , 9).`
+- **Source transcription:** `(2, 3,..., 7) + (1, 5,..., 2) = (3, 8,..., 9).`
 - **Context:** corresponding coordinates: Whatever the dimension, a special geometric role is played by the unit sphere: that is, the surface consisting of all points that are a distance of 1 unit from
 - **Transcription note:** clean mathematical typography
 
@@ -640,10 +636,10 @@ $$
 ### F8. definition · PDF p.694 · `high`
 
 $$
-(u_{1}, u_{2}, . . . , u_{n}) and (x_{1}, x_{2}, . . . , x_{n})
+(u_{1}, u_{2},..., u_{n}) \text{and} (x_{1}, x_{2},..., x_{n})
 $$
 
-- **Source transcription:** `(u1, u2, . . . , un) and (x1, x2, . . . , xn)`
+- **Source transcription:** `(u1, u2,..., un) and (x1, x2,..., xn)`
 - **Context:** In n dimensions we define the distance between points of the shell between the two spheres is ((1+ε)n-1)vn. mately the surface area multiplied by ε. So the surface area is approximately
 - **Transcription note:** clean mathematical typography
 
@@ -709,9 +705,11 @@ $$
 
 ### F15. inequality · PDF p.695 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \ge ^{n}1 +
-$$
+```
 
 - **Source transcription:** `n⩾1 +`
 - **Context:** of two cubes, it is certainly true that 2n⩾1 + 1. But the
@@ -720,7 +718,7 @@ $$
 ### F16. inequality · PDF p.695 · `high`
 
 $$
-(C + D)^{1 /n} \ge vol(C)^{1 /n} + vol(D)^{1 /n} .
+(C + D)^{1 /n} \ge vol(C)^{1 /n} + vol(D)^{1 /n}.
 $$
 
 - **Source transcription:** `(C + D)1/n⩾vol(C)1/n+ vol(D)1/n.`
@@ -750,7 +748,7 @@ $$
 ### F19. inequality · PDF p.695 · `high`
 
 $$
-(C + \varepsilon B)^{1 /n} \ge vol(C)^{1 /n} + vol(\varepsilon B)^{1 /n} .
+(C + \varepsilon B)^{1 /n} \ge vol(C)^{1 /n} + vol(\varepsilon B)^{1 /n}.
 $$
 
 - **Source transcription:** `(C + εB)1/n⩾vol(C)1/n+ vol(εB)1/n.`
@@ -849,9 +847,11 @@ $$
 
 ### F29. inequality · PDF p.696 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (C_{2} + D))^{1 /n} \ge ^{1}
-$$
+```
 
 - **Source transcription:** `2(C + D))1/n ⩾1`
 - **Context:** the ball; for example, C might be the set pictured in 2vol(C)1/n + 1 vol(1 2vol(D)1/n.
@@ -859,9 +859,11 @@ $$
 
 ### F30. inequality · PDF p.696 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{2} +^{2}\frac{1}{2}voly \ge (D)\sqrt{}^{1}xy^{/n}. for
-$$
+```
 
 - **Source transcription:** `2x +2 12voly ⩾(D)√1xy/n. for`
 - **Context:** 2(C + D))1/n ⩾1 vol(1 Now extend the set C by including all points of the positive numbers, the right-hand side of this inequality
@@ -869,9 +871,11 @@ $$
 
 ### F31. inequality · PDF p.696 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (C_{2} + D))^{1 /n} \ge
-$$
+```
 
 - **Source transcription:** `2(C + D))1/n ⩾`
 - **Context:** when deducing the isoperimetric inequality (the dashed vol(C)1/nvol(D)1/n vol(1
@@ -889,9 +893,11 @@ $$
 
 ### F33. inequality · PDF p.696 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (C_{2} + D)) \ge
-$$
+```
 
 - **Source transcription:** `2(C + D)) ⩾`
 - **Context:** trated). Then if c is a point in C and d is a point in D, vol(1 vol(C) vol(D). (2)
@@ -919,9 +925,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.696 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 -^{1}
-$$
+```
 
 - **Source transcription:** `(1 -1`
 - **Context:** 2(C + D) lies inside the ball of 8ε2)n times the
@@ -929,9 +937,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.696 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{8}^{2})^{n}
-$$
+```
 
 - **Source transcription:** `8ε2)n`
 - **Context:** 8ε2. So the set 1 2(C + D) lies inside the ball of 8ε2, whose volume is (1 -1
@@ -949,9 +959,11 @@ $$
 
 ### F39. inequality · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 vol(C)(C) vol vol(D)(D). Therefore, \le (1 -^{1}
-$$
+```
 
 - **Source transcription:** `vol(C)(C) vol vol(D)(D). Therefore, ⩽(1 -1`
 - **Context:** \int is at least 8ε2)nvn or, equivalently,
@@ -959,9 +971,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{8}^{2})^{n}v_{n}
-$$
+```
 
 - **Source transcription:** `8ε2)nvn`
 - **Context:** vol(C) vol(D) ⩽(1 -1 or, equivalently,
@@ -969,9 +983,11 @@ $$
 
 ### F41. inequality · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (C) vol(D) \le (1 -^{1}
-$$
+```
 
 - **Source transcription:** `(C) vol(D) ⩽(1 -1`
 - **Context:** 8ε2)nvn or, equivalently, 8ε2)2nv2 n.
@@ -979,9 +995,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{8}^{2})^{2 n} v^{2}
-$$
+```
 
 - **Source transcription:** `8ε2)2nv2`
 - **Context:** or, equivalently, vol(C) vol(D) ⩽(1 -1 n. Since the volume of C is1
@@ -989,9 +1007,11 @@ $$
 
 ### F43. inequality · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (D) \le 2(1 -^{1}
-$$
+```
 
 - **Source transcription:** `(D) ⩽2(1 -1`
 - **Context:** Since the volume of C is1 2vn, we deduce that 8ε2)2nvn. 8ε2)2n by
@@ -999,9 +1019,11 @@ $$
 
 ### F44. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{8}^{2})^{2 n} v_{n}.
-$$
+```
 
 - **Source transcription:** `8ε2)2nvn.`
 - **Context:** 2vn, we deduce that vol(D) ⩽2(1 -1 8ε2)2n by It is convenient to replace the factor (1 -1
@@ -1009,9 +1031,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varepsilon _{8}^{2})^{2 n}
-$$
+```
 
 - **Source transcription:** `8ε2)2n`
 - **Context:** vol(D) ⩽2(1 -1 8ε2)2nvn. It is convenient to replace the factor (1 -1 a (pretty accurate) approximation e-nε2/4, which is
@@ -1070,37 +1094,37 @@ $$
 ### F51. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, 1, . . . , 1)
+(1, 1,..., 1)
 $$
 
-- **Source transcription:** `(1, 1, . . . , 1)`
-- **Context:** gin. The corners of the cube are points like (1, 1, . . . , 1)
+- **Source transcription:** `(1, 1,..., 1)`
+- **Context:** gin. The corners of the cube are points like (1, 1,..., 1)
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F52. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, -1, -1, . . . , 1)
+(1, -1, -1,..., 1)
 $$
 
-- **Source transcription:** `(1, -1, -1, . . . , 1)`
-- **Context:** or (1, -1, -1, . . . , 1), whose coordinates are all equal to
+- **Source transcription:** `(1, -1, -1,..., 1)`
+- **Context:** or (1, -1, -1,..., 1), whose coordinates are all equal to
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F53. mathematical-expression · PDF p.698 · `medium`
 
 $$
-(1, 0, 0, . . . , 0)
+(1, 0, 0,..., 0)
 $$
 
-- **Source transcription:** `(1, 0, 0, . . . , 0)`
-- **Context:** (1, 0, 0, . . . , 0) which has just one coordinate equal to
+- **Source transcription:** `(1, 0, 0,..., 0)`
+- **Context:** (1, 0, 0,..., 0) which has just one coordinate equal to
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F54. inequality · PDF p.699 · `high`
 
 $$
-(K \cap B)^{1 /n} \le vol(K)^{1 /n} .
+(K \cap B)^{1 /n} \le vol(K)^{1 /n}.
 $$
 
 - **Source transcription:** `(K ∩B)1/n⩽vol(K)1/n.`
@@ -1110,7 +1134,7 @@ $$
 ### F55. inequality · PDF p.699 · `high`
 
 $$
-(K \cap E)^{1 /n} \ge \alpha vol(K)^{1 /n} ,
+(K \cap E)^{1 /n} \ge \alpha vol(K)^{1 /n},
 $$
 
 - **Source transcription:** `(K ∩E)1/n⩾α vol(K)1/n,`
@@ -1169,9 +1193,11 @@ $$
 
 ### F61. mathematical-expression · PDF p.701 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2\pi \exp(-^{1}
-$$
+```
 
 - **Source transcription:** `2πexp(-1`
 - **Context:** the so-called standard normal curve, whose equation is 2x2). √
@@ -1179,9 +1205,11 @@ $$
 
 ### F62. mathematical-expression · PDF p.701 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{2}^{2}).
-$$
+```
 
 - **Source transcription:** `2x2).`
 - **Context:** is 2πexp(-1 √ y =
@@ -1200,18 +1228,20 @@ $$
 ### F64. mathematical-expression · PDF p.701 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn)`
-- **Context:** can consider the point (x1, . . . , xn) as a randomly cho-
+- **Source transcription:** `(x1,..., xn)`
+- **Context:** can consider the point (x1,..., xn) as a randomly cho-
 - **Transcription note:** clean mathematical typography
 
 ### F65. mathematical-expression · PDF p.701 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}n.
-$$
+```
 
 - **Source transcription:** `√n.`
 - **Context:** and the ball contain essentially the same information; what is different is that the cube is bigger than the ball In the case of the ball we were able to prove a deviation estimate for any set occupying half the ball, not
@@ -1219,9 +1249,11 @@ $$
 
 ### F66. mathematical-expression · PDF p.701 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1/\sqrt{}n)
-$$
+```
 
 - **Source transcription:** `(1/√n)`
 - **Context:** whose coordinates lie between -1 and 1. The expresn i=1ximeasures the distance of the random point from a certain (n -1)-dimensional “plane,”
@@ -1270,7 +1302,7 @@ The aim of the first part of this article is to describe a branch of mathematics
 
 ### T3. Formula / identity · PDF p.693-704 · `medium`
 
-So the surface area is approximately ( 1 + ε) n - 1 v n . ε By taking the limit as ε approaches 0 we obtain the surface area exactly: ( 1 + ε) n - 1 v n . lim ε ε → 0 One can check that this limit is nv n either by expanding the power ( 1 + ε) n or by observing that the expression is the formula for a derivative.
+So the surface area is approximately (1 + ε) n - 1 v n. ε By taking the limit as ε approaches 0 we obtain the surface area exactly: (1 + ε) n - 1 v n. lim ε ε → 0 One can check that this limit is nv n either by expanding the power (1 + ε) n or by observing that the expression is the formula for a derivative.
 
 ### T4. Theory statement · PDF p.693-704 · `medium`
 
@@ -1286,7 +1318,7 @@ A couple of decades later a different approach to the principle, with far-reachi
 
 ### T7. Theory statement · PDF p.693-704 · `medium`
 
-It states that (as long as the two sets C and D are not empty) vol (C + D) 1 /n ⩾ vol (C) 1 /n + vol (D) 1 /n .
+It states that (as long as the two sets C and D are not empty) vol (C + D) 1 /n ⩾ vol (C) 1 /n + vol (D) 1 /n.
 
 ### T8. Theory statement · PDF p.693-704 · `medium`
 
@@ -1310,7 +1342,7 @@ A simple two-dimensional argument, pictured in figure 7, shows that in this case
 
 ### T13. Theory statement · PDF p.693-704 · `medium`
 
-In order to make use of this we apply inequality (2), which states that the volume of 1 ∫ is at least vol (C) vol (D) .
+In order to make use of this we apply inequality (2), which states that the volume of 1 ∫ is at least vol (C) vol (D).
 
 ### T14. Theory statement · PDF p.693-704 · `medium`
 
@@ -1342,7 +1374,7 @@ It can be shown that this happens if we choose the slice at random from among al
 
 ### T21. Theorem · PDF p.693-704 · `high`
 
-Dvoretzky’s theorem can be recast as a statement about the behavior of the entire body K , rather than just its sections, by using the Minkowski sums defined in the previous section.
+Dvoretzky’s theorem can be recast as a statement about the behavior of the entire body K, rather than just its sections, by using the Minkowski sums defined in the previous section.
 
 ### T22. Theory statement · PDF p.693-704 · `medium`
 
@@ -1350,11 +1382,11 @@ The strongest principle discovered to date showing that most bodies behave like 
 
 ### T23. Theory statement · PDF p.693-704 · `medium`
 
-The reverse Brunn-Minkowski inequality states that for every convex body K , there is an ellipsoid E of the same volume for which vol (K ∩E ) 1 /n ⩾ α vol (K) 1 /n , where α is a fixed positive number.
+The reverse Brunn-Minkowski inequality states that for every convex body K, there is an ellipsoid E of the same volume for which vol (K ∩E) 1 /n ⩾ α vol (K) 1 /n, where α is a fixed positive number.
 
 ### T24. Theory statement · PDF p.693-704 · `medium`
 
-There is a widespread (but not quite universal) belief that an apparently much stronger principle is true: that if we are allowed to enlarge the ellipsoid by a factor of (say) 10, then we can ensure that it includes half the volume of K .
+There is a widespread (but not quite universal) belief that an apparently much stronger principle is true: that if we are allowed to enlarge the ellipsoid by a factor of (say) 10, then we can ensure that it includes half the volume of K.
 
 ### T25. Theory statement · PDF p.693-704 · `medium`
 
@@ -1362,7 +1394,7 @@ The isoperimetric inequality guarantees that sets cannot have a surface that is 
 
 ### T26. Theory statement · PDF p.693-704 · `high`
 
-(Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers .
+(Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers.
 
 ### T27. Theory statement · PDF p.693-704 · `high`
 
@@ -1374,7 +1406,7 @@ As we would expect from the strong law of large numbers, the taller bars are con
 
 ### T29. Theorem · PDF p.693-704 · `high`
 
-It is a shifted and rescaled copy of 0.15 Probability 0.10 0.05 Number of heads Figure 10 Twenty tosses of a fair coin. the so-called standard normal curve , whose equation is 2 π exp ( - 1 2 x 2 ). √ y = The fact that the curve approximates coin-tossing probabilities is an example of the most important principle in probability theory: the central limit theorem .
+It is a shifted and rescaled copy of 0.15 Probability 0.10 0.05 Number of heads Figure 10 Twenty tosses of a fair coin. the so-called standard normal curve, whose equation is 2 π exp (- 1 2 x 2). √ y = The fact that the curve approximates coin-tossing probabilities is an example of the most important principle in probability theory: the central limit theorem.
 
 ### T30. Theory statement · PDF p.693-704 · `medium`
 
@@ -1390,7 +1422,7 @@ When we discussed the geometric deviation principle, we estimated the volume of 
 
 ### T33. Theorem · PDF p.693-704 · `high`
 
-Arguments akin to the central limit theorem show that if we cut the cube in half with a plane, then the set of points which lie more than a distance ε from one of the halves has volume no more than e - ε 2 .
+Arguments akin to the central limit theorem show that if we cut the cube in half with a plane, then the set of points which lie more than a distance ε from one of the halves has volume no more than e - ε 2.
 
 ### T34. Theory statement · PDF p.693-704 · `medium`
 
@@ -1410,7 +1442,7 @@ In principle, one can calculate the volume of a set by laying over it a very fin
 
 ### T38. Theory statement · PDF p.693-704 · `medium`
 
-In order to guarantee this rapid mixing , as it is called, we need an isoperimetric principle or deviation principle.
+In order to guarantee this rapid mixing, as it is called, we need an isoperimetric principle or deviation principle.
 
 ### T39. Theory statement · PDF p.693-704 · `medium`
 
@@ -1496,7 +1528,7 @@ That way one can understand probabilistic deviation principles as analogues of t
 - **Graph node:** `concept-ricci-flow`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 693
-> where along its length. In three or more dimensions, many different kinds of curvature [III.78] are used in different contexts. One, known as mean curvature , is
+> where along its length. In three or more dimensions, many different kinds of curvature [III.78] are used in different contexts. One, known as mean curvature, is
 
 ### R4. The Simplex Algorithm (III.84)
 
@@ -1512,7 +1544,7 @@ That way one can understand probabilistic deviation principles as analogues of t
 - **Graph node:** `concept-compactness`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 695
-> approach to the isoperimetric principle. Let us see why. Let C be a compact set [III.9] in R n whose volume is equal to that of the unit ball B . We want to show that
+> approach to the isoperimetric principle. Let us see why. Let C be a compact set [III.9] in R n whose volume is equal to that of the unit ball B. We want to show that
 
 
 ## Verification boundary

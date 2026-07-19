@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.248 / book p.225
 
-> For example, suppose that A is the matrix ⎛ ⎞ unknot trefoil figure eight 4 0 0 0 0 0 0 1 4 0 0 0 0 0 0 1 4 0 0 0 0 0 0 0 4 0 0 0 , 0 0 0 1 4 0 0 unlink Hopf link Whitehead link ⎜⎜⎜⎜⎜⎜⎜⎜⎜⎜⎜⎜⎝0 0 0 0 0 2 0⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎠ Two knots are equivalent or “the same” if one can 0 0 0 0 0 1 2 be moved continuously, never breaking the “string,” to which is made out of three blocks, of sizes 3, 2, and 2. become the other.
+> For example, suppose that A is the matrix ⎛ ⎞ unknot trefoil figure eight 4 0 0 0 0 0 0 1 4 0 0 0 0 0 0 1 4 0 0 0 0 0 0 0 4 0 0 0, 0 0 0 1 4 0 0 unlink Hopf link Whitehead link ⎜⎜⎜⎜⎜⎜⎜⎜⎜⎜⎜⎜⎝0 0 0 0 0 2 0⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎟⎠ Two knots are equivalent or “the same” if one can 0 0 0 0 0 1 2 be moved continuously, never breaking the “string,” to which is made out of three blocks, of sizes 3, 2, and 2. become the other.
 
 ## 关联知识卡
 

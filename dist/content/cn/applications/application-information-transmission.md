@@ -400,7 +400,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The input consists of a sequence of elements from some finite set: by analogy with the English-language example, these elements are called letters and the finite set, which is typically denoted Σ , is called an alphabet .
+> The input consists of a sequence of elements from some finite set: by analogy with the English-language example, these elements are called letters and the finite set, which is typically denoted Σ, is called an alphabet.
 
 ### D3. alphabet
 
@@ -411,7 +411,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In most communication scenarios, the alphabet is the “binary alphabet” that consists just of the “letters” 0 and 1, which are known as bits .
+> In most communication scenarios, the alphabet is the “binary alphabet” that consists just of the “letters” 0 and 1, which are known as bits.
 
 ### D4. 编码
 
@@ -433,7 +433,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, this is by no means the only way of doing it, so to discuss encoding we use the following general framework: if the sender has a message consisting of a sequence of k elements of Σ , then by some means or another it expands the message into a new sequence, now consisting of n elements of Σ , for some n > k .
+> However, this is by no means the only way of doing it, so to discuss encoding we use the following general framework: if the sender has a message consisting of a sequence of k elements of Σ, then by some means or another it expands the message into a new sequence, now consisting of n elements of Σ, for some n > k.
 
 ### D6. codewords
 
@@ -444,7 +444,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The possible encoded messages are called codewords : that is, a codeword is a string of length n that arises as E(m) for some message m ∈ Σ k .
+> The possible encoded messages are called codewords : that is, a codeword is a string of length n that arises as E(m) for some message m ∈ Σ k.
 
 ### D7. Hamming distance
 
@@ -455,7 +455,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Given an alphabet Σ and two strings x = (x 1 , x 2 , . . . , x n ) and y = (y 1 , y 2 , . . . , y n ) belonging to Σ n , the Hamming distance between x and y is defined to be the number of coordinates i for which x i ̸= y i .
+> Given an alphabet Σ and two strings x = (x 1, x 2,..., x n) and y = (y 1, y 2,..., y n) belonging to Σ n, the Hamming distance between x and y is defined to be the number of coordinates i for which x i ̸= y i.
 
 ### D8. Shannon capacity
 
@@ -477,7 +477,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Note that H(α) is positive, because α and 1 - α are less than 1 and therefore have negative logarithms.) The function H is called the entropy function .
+> (Note that H(α) is positive, because α and 1 - α are less than 1 and therefore have negative logarithms.) The function H is called the entropy function.
 
 ### D10. channel
 
@@ -499,7 +499,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then the polynomial B(x) = (x - α i 1 ) · · · (x - α i s ) has degree at most 1 2 (n - k) and is zero if and only if x is equal to α i j for some j .
+> Then the polynomial B(x) = (x - α i 1) · · · (x - α i s) has degree at most 1 2 (n - k) and is zero if and only if x is equal to α i j for some j.
 
 ### D12. 是
 
@@ -515,12 +515,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.902 · `medium`
 
 $$
-p (or \Sigma -SC(p))
+p (\text{or} \Sigma -SC(p))
 $$
 
 - **原始转写:** `p (or Σ-SC(p))`
@@ -550,21 +550,21 @@ $$
 ### F4. equation-or-identity · PDF p.903 · `high`
 
 $$
-m = (m_{1}, m_{2}, . . . , m_{k})
+m = (m_{1}, m_{2},..., m_{k})
 $$
 
-- **原始转写:** `m = (m1, m2, . . . , mk)`
+- **原始转写:** `m = (m1, m2,..., mk)`
 - **英文上下文:** the set of sequences of length k with letters in Σ, and Σn for the set of sequences of length n.) Thus, to convey sender transmits over the channel not the k symbols of m but the n symbols of E(m).
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.903 · `high`
 
 $$
-r = (r_{1}, r_{2}, . . . , r_{n})
+r = (r_{1}, r_{2},..., r_{n})
 $$
 
-- **原始转写:** `r = (r1, r2, . . . , rn)`
-- **英文上下文:** receiver receives a sequence r = (r1, r2, . . . , rn); its goal
+- **原始转写:** `r = (r1, r2,..., rn)`
+- **英文上下文:** receiver receives a sequence r = (r1, r2,..., rn); its goal
 - **转写说明:** clean mathematical typography
 
 ### F6. probability · PDF p.903 · `medium`
@@ -589,9 +589,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.903 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p^{′}= p^{3}(1 -p)^{2} +
-$$
+```
 
 - **原始转写:** `p′=p3(1 -p)2+`
 - **英文上下文:** p4(1 -p) + p5.
@@ -599,9 +601,11 @@ $$
 
 ### F9. probability · PDF p.903 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p^{4}(1 -p) +
-$$
+```
 
 - **原始转写:** `p4(1 -p) +`
 - **英文上下文:** p′= p3(1 -p)2+ p5. The probability that that block does not give rise to a
@@ -610,7 +614,7 @@ $$
 ### F10. probability · PDF p.903 · `high`
 
 $$
-(1 -p^{′})^{k}
+(1 -p^{\\text{prime}})^{k}
 $$
 
 - **原始转写:** `(1 -p′)k`
@@ -620,7 +624,7 @@ $$
 ### F11. mathematical-expression · PDF p.903 · `high`
 
 $$
--(1 -p^{′})^{k}
+-(1 -p^{\\text{prime}})^{k}
 $$
 
 - **原始转写:** `-(1 -p′)k`
@@ -640,10 +644,10 @@ $$
 ### F13. equation-or-identity · PDF p.904 · `high`
 
 $$
-x = (x_{1}, x_{2}, . . . , x_{n}) and y = (y_{1}, y_{2}, . . . , y_{n})
+x = (x_{1}, x_{2},..., x_{n}) \text{and} y = (y_{1}, y_{2},..., y_{n})
 $$
 
-- **原始转写:** `x = (x1, x2, . . . , xn) and y = (y1, y2, . . . , yn)`
+- **原始转写:** `x = (x1, x2,..., xn) and y = (y1, y2,..., yn)`
 - **英文上下文:** the alphabet is {0, 1} and the code contains two strings therefore not practical, but we can now see, with the benefit of hindsight, that ignoring the goal of efficient fer in precisely d places. If errors are introduced with
 - **转写说明:** clean mathematical typography
 
@@ -659,9 +663,11 @@ $$
 
 ### F15. probability · PDF p.904 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y is p^{d}(1-p)^{n - d}
-$$
+```
 
 - **原始转写:** `y is pd(1-p)n-d`
 - **英文上下文:** probability p, then the probability that x is converted into the channels was extraordinarily fruitful. A general rule of thumb seems to operate: that the perforability gets smaller as d increases, so the smaller d is,
@@ -670,17 +676,17 @@ $$
 ### F16. equation-or-identity · PDF p.904 · `high`
 
 $$
-x = (x_{1}, x_{2}, . . . , x_{n}) and y = (y_{1}, y_{2}, . . . , y_{n})
+x = (x_{1}, x_{2},..., x_{n}) \text{and} y = (y_{1}, y_{2},..., y_{n})
 $$
 
-- **原始转写:** `x = (x1, x2, . . . , xn) and y = (y1, y2, . . . , yn)`
+- **原始转写:** `x = (x1, x2,..., xn) and y = (y1, y2,..., yn)`
 - **英文上下文:** natural in this context. Given an alphabet Σ and two and Decoding Functions belonging to Σn, the Hamming distance between x and In this section we will describe results that demonstrate
 - **转写说明:** clean mathematical typography
 
 ### F17. definition · PDF p.904 · `high`
 
 $$
-x_{i} ̸= y_{i}
+x_{i} \ne y_{i}
 $$
 
 - **原始转写:** `xi ̸= yi`
@@ -690,10 +696,10 @@ $$
 ### F18. definition · PDF p.904 · `medium`
 
 $$
-let n = 6. The strings abccad and \Sigma = { abdcaba, b, c, d} and
+let n = 6. The strings abccad \text{and} \Sigma = { abdcaba, b, c, d} \text{and}
 $$
 
-- **原始转写:** `let n = 6. The strings abccad and Σ = { abdcaba, b, c, d} and`
+- **原始转写:** `let n = 6. The strings abccad and Σ = {abdcaba, b, c, d} and`
 - **英文上下文:** y is defined to be the number of coordinates i for the existence of encoding and decoding functions that describe these results, first proved by Shannon, it will the third and sixth places and are identical otherwise,
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -779,9 +785,11 @@ $$
 
 ### F27. inequality · PDF p.905 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p < 1 -1/|\Sigma |
-$$
+```
 
 - **原始转写:** `p < 1 -1/|Σ|`
 - **英文上下文:** with p < 1 -1/|Σ|, it is easily verified that this will be
@@ -790,7 +798,7 @@ $$
 ### F28. mathematical-expression · PDF p.905 · `high`
 
 $$
-E(m^{′})
+E(m^{\\text{prime}})
 $$
 
 - **原始转写:** `E(m′)`
@@ -810,7 +818,7 @@ $$
 ### F30. mathematical-expression · PDF p.905 · `high`
 
 $$
-E(m^{′}),
+E(m^{\\text{prime}}),
 $$
 
 - **原始转写:** `E(m′),`
@@ -829,9 +837,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.905 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `+ · · · +`
 - **英文上下文:** + r If r = αn and α <1
@@ -840,7 +850,7 @@ $$
 ### F33. inequality · PDF p.905 · `high`
 
 $$
-r = \alpha n and \alpha <^{1}
+r = \alpha n \text{and} \alpha <^{1}
 $$
 
 - **原始转写:** `r = αn and α <1`
@@ -849,12 +859,14 @@ $$
 
 ### F34. equation-or-identity · PDF p.905 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =1 -\alpha
-$$
+```
 
 - **原始转写:** `=1 -α`
-- **英文上下文:** , because each term is at least r n -r
+- **英文上下文:**, because each term is at least r n -r
 - **转写说明:** clean mathematical typography
 
 ### F35. mathematical-expression · PDF p.905 · `medium`
@@ -909,9 +921,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.905 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = (n/
-$$
+```
 
 - **原始转写:** `= (n/`
 - **英文上下文:** approximation n! = (n/e)n, then we find that this is
@@ -919,9 +933,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.905 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (H(\alpha )1/\alpha (1 = - -\alpha ))\alpha \log^{n}, which is 2_{2} \alpha -(1 -^{H(\alpha )n}\alpha ) \log, where_{2}(1 -\alpha ).
-$$
+```
 
 - **原始转写:** `(H(α)1/α(1 = - -α))α logn, which is 22 α -(1 -H(α)nα) log, where2(1 -α).`
 - **英文上下文:** If we now use stirling’s formula [III.31] or the looser approximation n! = (n/e)n, then we find that this is (Note that H(α) is positive, because α and 1-α are less than 1 and therefore have negative logarithms.) The
@@ -929,9 +945,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.905 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0,^{1}
-$$
+```
 
 - **原始转写:** `[0,1`
 - **英文上下文:** uous and strictly increasing on the interval [0,1
@@ -939,9 +957,11 @@ $$
 
 ### F43. inequality · PDF p.905 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{2} = 1. So, if \alpha < 1
-$$
+```
 
 - **原始转写:** `2) = 1. So, if α < 1`
 - **英文上下文:** 2] with H(0) = 0 and H(1 2, then H(α) < 1, and therefore 2H(α)nis exponentially smaller than 2n:
@@ -949,9 +969,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.905 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H(0) = 0 and H(^{1}
-$$
+```
 
 - **原始转写:** `H(0) = 0 and H(1`
 - **英文上下文:** uous and strictly increasing on the interval [0,1 2] with 2) = 1. So, if α < 1 2, then H(α) < 1,
@@ -959,9 +981,11 @@ $$
 
 ### F45. inequality · PDF p.905 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , then_{2} H(\alpha ) < 1,
-$$
+```
 
 - **原始转写:** `2, then H(α) < 1,`
 - **英文上下文:** H(0) = 0 and H(1 2) = 1. So, if α < 1 and therefore 2H(α)nis exponentially smaller than 2n: this is what is meant by saying that the Hamming ball
@@ -1040,18 +1064,20 @@ $$
 ### F53. equation-or-identity · PDF p.906 · `high`
 
 $$
-m = (m_{0}, m_{1}, . . . , m_{k - 1} ) \in \Sigma ^{k}
+m = (m_{0}, m_{1},..., m_{k - 1} ) \in \Sigma ^{k}
 $$
 
-- **原始转写:** `m = (m0, m1, . . . , mk-1) ∈Σk`
-- **英文上下文:** of n distinct field elements α1, . . . , αn wide variety of channels, and for a wide variety of models of (probabilistic) error, his theory pins down the ciate with the message the polynomial M(x) = m0 +
+- **原始转写:** `m = (m0, m1,..., mk-1) ∈Σk`
+- **英文上下文:** of n distinct field elements α1,..., αn wide variety of channels, and for a wide variety of models of (probabilistic) error, his theory pins down the ciate with the message the polynomial M(x) = m0 +
 - **转写说明:** clean mathematical typography
 
 ### F54. equation-or-identity · PDF p.906 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M(x) = m_{0} +
-$$
+```
 
 - **原始转写:** `M(x) = m0 +`
 - **英文上下文:** ciate with the message the polynomial M(x) = m0 +
@@ -1070,18 +1096,20 @@ $$
 ### F56. equation-or-identity · PDF p.906 · `high`
 
 $$
-E(m) = M(\alpha _{1}), M(\alpha _{2}), . . . , M(\alpha _{n})
+E(m) = M(\alpha _{1}), M(\alpha _{2}),..., M(\alpha _{n})
 $$
 
-- **原始转写:** `E(m) = M(α1), M(α2), . . . , M(αn)`
+- **原始转写:** `E(m) = M(α1), M(α2),..., M(αn)`
 - **英文上下文:** ciate with the message the polynomial M(x) = m0 + capacity of the channel and shows that reliable comchannel is less than its capacity. Shannon’s proof is other words, to encode a sequence m, you treat the
 - **转写说明:** clean mathematical typography
 
 ### F57. mathematical-expression · PDF p.906 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E : {0, 1}^{k} \to
-$$
+```
 
 - **原始转写:** `E : {0, 1}k→`
 - **英文上下文:** can consider every encoding function E : {0, 1}k→
@@ -1089,9 +1117,11 @@ $$
 
 ### F58. mathematical-expression · PDF p.906 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \alpha ^{3} -\alpha ^{2} + 5\alpha +
-$$
+```
 
 - **原始转写:** `α3-α2+ 5α +`
 - **英文上下文:** out 3α3-α2+ 5α + 4, you start with 3, multiply by
@@ -1140,7 +1170,7 @@ $$
 ### F63. mathematical-expression · PDF p.907 · `high`
 
 $$
-(n_{2} + k -2), and B(x),
+(n_{2} + k -2), \text{and} B(x),
 $$
 
 - **原始转写:** `2(n + k -2), and B(x),`
@@ -1150,7 +1180,7 @@ $$
 ### F64. equation-or-identity · PDF p.907 · `medium`
 
 $$
-every i. Then R(x) k = - A(x)1, such that-M(x)B(x) A(\alpha _{i}) = z_{i}B(\alpha _{i}) for
+\text{every} i. \text{then} R(x) k = - A(x)1, \text{such that}-M(x)B(x) A(\alpha _{i}) = z_{i}B(\alpha _{i}) \text{for}
 $$
 
 - **原始转写:** `every i. Then R(x) k = - A(x)1, such that-M(x)B(x) A(αi) = ziB(αi) for`
@@ -1170,7 +1200,7 @@ $$
 ### F66. equation-or-identity · PDF p.907 · `high`
 
 $$
-(n^{2}+k-2), and_{2}(n - R(\alpha k) =\frac{i}{2})(n =\frac{1}{2} - 0 whenever(nk) + errors, k)
+(n^{2}+k-2), and_{2}(n - R(\alpha k) =\frac{i}{2})(n =\frac{1}{2} - 0 \text{\text{whenever}}(nk) + errors, k)
 $$
 
 - **原始转写:** `2(n+k-2), and2(n - R(αk) =2i)(n = 12 - 0 whenever(nk) + errors, k)`
@@ -1190,21 +1220,21 @@ $$
 ### F68. equation-or-identity · PDF p.907 · `high`
 
 $$
-E(m_{1}) = (M_{1}(\alpha _{1}), M_{1}(\alpha _{2}), . . . , M_{1}(\alpha _{n}))
+E(m_{1}) = (M_{1}(\alpha _{1}), M_{1}(\alpha _{2}),..., M_{1}(\alpha _{n}))
 $$
 
-- **原始转写:** `E(m1) = (M1(α1), M1(α2), . . . , M1(αn))`
-- **英文上下文:** values of α for which M1(α) = M2(α). It follows that the Hamming distance between the sequences and E(m2) = (M2(α1), M2(α2), . . . , M2(αn))
+- **原始转写:** `E(m1) = (M1(α1), M1(α2),..., M1(αn))`
+- **英文上下文:** values of α for which M1(α) = M2(α). It follows that the Hamming distance between the sequences and E(m2) = (M2(α1), M2(α2),..., M2(αn))
 - **转写说明:** clean mathematical typography
 
 ### F69. equation-or-identity · PDF p.907 · `high`
 
 $$
-E(m_{2}) = (M_{2}(\alpha _{1}), M_{2}(\alpha _{2}), . . . , M_{2}(\alpha _{n}))
+E(m_{2}) = (M_{2}(\alpha _{1}), M_{2}(\alpha _{2}),..., M_{2}(\alpha _{n}))
 $$
 
-- **原始转写:** `E(m2) = (M2(α1), M2(α2), . . . , M2(αn))`
-- **英文上下文:** E(m1) = (M1(α1), M1(α2), . . . , M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
+- **原始转写:** `E(m2) = (M2(α1), M2(α2),..., M2(αn))`
+- **英文上下文:** E(m1) = (M1(α1), M1(α2),..., M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
 - **转写说明:** clean mathematical typography
 
 ### F70. equation-or-identity · PDF p.907 · `high`
@@ -1224,7 +1254,7 @@ n -k + 1.
 $$
 
 - **原始转写:** `n -k + 1.`
-- **英文上下文:** E(m1) = (M1(α1), M1(α2), . . . , M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
+- **英文上下文:** E(m1) = (M1(α1), M1(α2),..., M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
 - **转写说明:** clean mathematical typography
 
 ### F72. equation-or-identity · PDF p.907 · `high`
@@ -1280,7 +1310,7 @@ $$
 ### F77. mathematical-expression · PDF p.907 · `high`
 
 $$
-(n_{2} -k) + 1 coeﬃcients and A
+(n_{2} -k) + 1 coefficients \text{and} A
 $$
 
 - **原始转写:** `2(n -k) + 1 coefficients and A`
@@ -1299,9 +1329,11 @@ $$
 
 ### F79. mathematical-expression · PDF p.907 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n_{2} -k)).
-$$
+```
 
 - **原始转写:** `2(n -k)).`
 - **英文上下文:** cients will give the original message m (if the number of errors is at most1 If there were no errors, then our task would be much easier: one can determine the coefficients of a polyno-
@@ -1310,21 +1342,21 @@ $$
 ### F80. mathematical-expression · PDF p.907 · `high`
 
 $$
-M(\alpha _{1}), . . . , M(\alpha _{n})
+M(\alpha _{1}),..., M(\alpha _{n})
 $$
 
-- **原始转写:** `M(α1), . . . , M(αn)`
-- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **原始转写:** `M(α1),..., M(αn)`
+- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **转写说明:** clean mathematical typography
 
 ### F81. inequality · PDF p.907 · `high`
 
 $$
-s \le \frac{1}{2}(n -k) i^{1}, . . . , i^{s}, where
+s \le \frac{1}{2}(n -k) i^{1},..., i^{s}, \text{where}
 $$
 
-- **原始转写:** `s ⩽12(n -k) i1, . . . , is, where`
-- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **原始转写:** `s ⩽12(n -k) i1,..., is, where`
+- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **转写说明:** clean mathematical typography
 
 ### F82. equation-or-identity · PDF p.907 · `low`
@@ -1334,7 +1366,7 @@ B(x) = (x-\alpha _{i 1} ) \cdot \cdot \cdot
 $$
 
 - **原始转写:** `B(x) = (x-αi1) · · ·`
-- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **英文上下文:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **转写说明:** expression appears truncated
 
 ### F83. mathematical-expression · PDF p.907 · `high`
@@ -1343,8 +1375,8 @@ $$
 (x -\alpha _{i s} )
 $$
 
-- **原始转写:** `(x -αis )`
-- **英文上下文:** (x -αis ) has degree at most1
+- **原始转写:** `(x -αis)`
+- **英文上下文:** (x -αis) has degree at most1
 - **转写说明:** clean mathematical typography
 
 ### F84. mathematical-expression · PDF p.907 · `medium`
@@ -1419,9 +1451,11 @@ $$
 
 ### F91. mathematical-expression · PDF p.908 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n -k +
-$$
+```
 
 - **原始转写:** `n -k +`
 - **英文上下文:** tinct messages differ for at least n -k + 1 elements of
@@ -1470,7 +1504,7 @@ $$
 
 **中文导读：** 这是“可靠信息传输”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (n - r) ! . = r If we now use stirling’s formula [III.31] or the looser approximation n ! = (n/ e ) n , then we find that this is about ( 1 /α( 1 - α)) n , which is 2 H(α)n , where H(α) = - α log 2 α - ( 1 - α) log 2 ( 1 - α).
+> (n - r)!. = r If we now use stirling’s formula [III.31] or the looser approximation n! = (n/ e) n, then we find that this is about (1 /α(1 - α)) n, which is 2 H(α)n, where H(α) = - α log 2 α - (1 - α) log 2 (1 - α).
 
 ### T3. 定理 · PDF p.901-910 · `high`
 

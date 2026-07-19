@@ -166,7 +166,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Manifolds and Differential Geometry：complete mathematical theory card
+# Manifolds and Differential Geometry: complete mathematical theory card
 
 > 中文: **Manifolds and Differential Geometry**
 
@@ -194,14 +194,14 @@ To somebody who has not been taught otherwise, it is natural to think that Earth
 - **Chinese term:** intrinsic
 - **Evidence:** PDF p.67-69; confidence `high`
 
-The object we have just defined, the 3 -sphere S 3 , can also be described in what is known as an intrinsic way: that is, without reference to some surrounding space.
+The object we have just defined, the 3 -sphere S 3, can also be described in what is known as an intrinsic way: that is, without reference to some surrounding space.
 
 ### D3. atlas
 
 - **Chinese term:** atlas
 - **Evidence:** PDF p.67-69; confidence `high`
 
-A different and more general approach is to use what is called an atlas .
+A different and more general approach is to use what is called an atlas.
 
 ### D4. overlaps
 
@@ -236,12 +236,12 @@ A possible atlas of the 3-sphere, generalizing the simple atlas of the 2-sphere 
 - **Chinese term:** 微分流形
 - **Evidence:** PDF p.67-69; confidence `medium`
 
-Manifolds with this property are called differentiable manifolds : manifolds for which the transition functions are continuous but not necessarily differentiable are called topological manifolds .
+Manifolds with this property are called differentiable manifolds : manifolds for which the transition functions are continuous but not necessarily differentiable are called topological manifolds.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.67 · `high`
 
@@ -265,9 +265,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.68 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}+y^{2}+z^{2} =
-$$
+```
 
 - **Source transcription:** `x2+y2+z2=`
 - **Context:** the simple formula x2+y2+z2= 1 and the torus by the
@@ -285,9 +287,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.68 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (r -2)^{2}+z^{2} =
-$$
+```
 
 - **Source transcription:** `(r -2)2+z2=`
 - **Context:** (r -2)2+z2= 1, where r is shorthand for
@@ -306,7 +310,7 @@ Note, however, that it is not always easy to find a simple formula for defining 
 
 ### T3. Formula / identity · PDF p.67-69 · `medium`
 
-For example, while the 2-sphere is described by the simple formula x 2 + y 2 + z 2 = 1 and the torus by the slightly more complicated and more artificial formula ∫ (r - 2 ) 2 + z 2 = 1, where r is shorthand for x 2 + y 2 , it is not easy to come up with a formula that describes a two-holed torus.
+For example, while the 2-sphere is described by the simple formula x 2 + y 2 + z 2 = 1 and the torus by the slightly more complicated and more artificial formula ∫ (r - 2) 2 + z 2 = 1, where r is shorthand for x 2 + y 2, it is not easy to come up with a formula that describes a two-holed torus.
 
 
 ## Mathematical concept inventory

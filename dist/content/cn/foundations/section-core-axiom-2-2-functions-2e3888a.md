@@ -250,7 +250,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> See also hilbert spaces [III.37], function spaces [III.29], and vector spaces [I.3 §2.3].) If f is a function, then the notation f(x) = y means that f turns the object x into the object y .
+> See also hilbert spaces [III.37], function spaces [III.29], and vector spaces [I.3 §2.3].) If f is a function, then the notation f(x) = y means that f turns the object x into the object y.
 
 ### D2. 像
 
@@ -261,7 +261,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The set { f(x) : x ∈ A } of values actually taken by f is called the image of f .
+> The set {f(x) : x ∈ A} of values actually taken by f is called the image of f.
 
 ### D3. 函数
 
@@ -272,7 +272,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The expression f : A → B means that f is a function with domain A and range B .
+> The expression f : A → B means that f is a function with domain A and range B.
 
 ### D4. injection
 
@@ -283,7 +283,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If this condition holds, then f is called an injection .
+> If this condition holds, then f is called an injection.
 
 ### D5. surjection
 
@@ -294,7 +294,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If this condition holds, then f is called a surjection .
+> If this condition holds, then f is called a surjection.
 
 ### D6. surjection
 
@@ -305,12 +305,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If f is both an injection and a surjection, then f is called a bijection .
+> If f is both an injection and a surjection, then f is called a bijection.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.33 · `high`
 
@@ -335,7 +335,7 @@ $$
 ### F3. mathematical-expression · PDF p.34 · `high`
 
 $$
-f(x^{′})
+f(x^{\\text{prime}})
 $$
 
 - **原始转写:** `f(x′)`
@@ -344,9 +344,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.34 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (113) = 100, f (3879) =
-$$
+```
 
 - **原始转写:** `f (113) = 100, f (3879) =`
 - **英文上下文:** f (113) = 100, f (3879) = 3900, and f(1050) = 1100.
@@ -404,9 +406,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.34 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (n) =
-$$
+```
 
 - **原始转写:** `f (n) =`
 - **英文上下文:** than 1, and f (n) = 13 for all other positive integers n.

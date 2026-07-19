@@ -227,7 +227,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An odd prime p can be written as the sum of two squares if and only if it leaves remainder 1 on division by 4 .
+> An odd prime p can be written as the sum of two squares if and only if it leaves remainder 1 on division by 4.
 
 ### D2. inner product
 
@@ -238,7 +238,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The inner product satisfies the relations (i) ⟨ x , x ⟩ ⩾ 0 for all x ∈ R d , with equality if and only if x = 0.
+> The inner product satisfies the relations (i) ⟨ x, x ⟩ ⩾ 0 for all x ∈ R d, with equality if and only if x = 0.
 
 ### D3. inner product
 
@@ -271,18 +271,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> When s = d (as is the case for the form defining the Euclidean distance) the form is said to be positive definite .
+> When s = d (as is the case for the form defining the Euclidean distance) the form is said to be positive definite.
 
 ### D6. Definition 6
 
 - **英文术语:** Definition 6
 - **证据位置:** PDF p.290-292; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：n does not have the form 4 t ( 8 k + 7 ) for integers t and k 。
+**中文结构化表述：** 的充要条件为：n does not have the form 4 t (8 k + 7) for integers t and k 。
 
 **原文严谨表述：**
 
-> Quadratic forms in three variables are more difficult to treat. gauss [VI.26] proved that n = x 2 1 + x 2 2 + x 2 if and only if n does not have the form 4 t ( 8 k + 7 ) for integers t and k .
+> Quadratic forms in three variables are more difficult to treat. gauss [VI.26] proved that n = x 2 1 + x 2 2 + x 2 if and only if n does not have the form 4 t (8 k + 7) for integers t and k.
 
 ### D7. Ramanujan’s ternary form
 
@@ -293,12 +293,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is still not known exactly which integers can be written as x 2 1 + x 2 2 + 10 x 2 3 (this is known as Ramanujan’s ternary form ).
+> It is still not known exactly which integers can be written as x 2 1 + x 2 2 + 10 x 2 3 (this is known as Ramanujan’s ternary form).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.290 · `high`
 
@@ -312,9 +312,11 @@ $$
 
 ### F2. inequality · PDF p.291 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |x -z| \le |x -y| + |y -z|.
-$$
+```
 
 - **原始转写:** `|x -z| ⩽|x -y| + |y -z|.`
 - **英文上下文:** then the distances between them satisfy the triangle inequality Theorem 2. An odd prime p can be written as the sum of two squares if and only if it leaves remainder 1 on
@@ -352,9 +354,11 @@ $$
 
 ### F6. inequality · PDF p.291 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le s \le t \le d
-$$
+```
 
 - **原始转写:** `⩽s ⩽t ⩽d`
 - **英文上下文:** for some s and t satisfying 0 ⩽s ⩽t ⩽d. Here
@@ -383,7 +387,7 @@ $$
 ### F9. equation-or-identity · PDF p.291 · `high`
 
 $$
-⟨x, y⟩= x_{1}y_{1} + \cdot \cdot \cdot + x_{d}y_{d}
+\langle x, y\rangle = x_{1}y_{1} + \cdot \cdot \cdot + x_{d}y_{d}
 $$
 
 - **原始转写:** `⟨x, y⟩= x1y1 + · · · + xdyd`
@@ -413,7 +417,7 @@ $$
 ### F12. inequality · PDF p.291 · `high`
 
 $$
-(i) ⟨x, x⟩\ge
+(i) \langle x, x\rangle \ge
 $$
 
 - **原始转写:** `(i) ⟨x, x⟩⩾`
@@ -423,7 +427,7 @@ $$
 ### F13. definition · PDF p.291 · `high`
 
 $$
-(ii) ⟨x x, y = + 0. z⟩= ⟨x, y⟩+ ⟨x, z⟩
+(ii) \langle x x, y = + 0. z\rangle = \langle x, y\rangle + \langle x, z\rangle
 $$
 
 - **原始转写:** `(ii) ⟨x x, y = + 0. z⟩= ⟨x, y⟩+ ⟨x, z⟩`
@@ -433,7 +437,7 @@ $$
 ### F14. definition · PDF p.291 · `high`
 
 $$
-(iii) ⟨\lambda x, y⟩= ⟨x, \lambda y⟩= \lambda ⟨x, y⟩ x, y, z \in \mathbb{R}^{d}.
+(iii) \langle \lambda x, y\rangle = \langle x, \lambda y\rangle = \lambda \langle x, y\rangle x, y, z \in \mathbb{R}^{d}.
 $$
 
 - **原始转写:** `(iii) ⟨λx, y⟩= ⟨x, λy⟩= λ⟨x, y⟩ x, y, z ∈Rd.`
@@ -453,7 +457,7 @@ $$
 ### F16. definition · PDF p.291 · `high`
 
 $$
-(iv) ⟨xx, y, y \in ⟩= ⟨\mathbb{R}^{d}.y, x⟩ \lambda \in \mathbb{R} and
+(iv) \langle xx, y, y \in \rangle = \langle \mathbb{R}^{d}.y, x\rangle \lambda \in \mathbb{R} \text{and}
 $$
 
 - **原始转写:** `(iv) ⟨xx, y, y ∈⟩= ⟨Rd.y, x⟩ λ ∈R and`
@@ -512,9 +516,11 @@ $$
 
 ### F22. inequality · PDF p.291 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |⟨x, y⟩| \le |x| |y|.
-$$
+```
 
 - **原始转写:** `|⟨x, y⟩| ⩽|x| |y|.`
 - **英文上下文:** tant inequality in mathematics, the cauchy-schwarz inequality [V.19] Not all quadratic forms on Rdcome from inner products, but they do all come from symmetric bilinear
@@ -573,11 +579,11 @@ $$
 ### F28. mathematical-expression · PDF p.291 · `high`
 
 $$
-a_{1}, . . . , a_{4} \in \mathbb{N}
+a_{1},..., a_{4} \in \mathbb{N}
 $$
 
-- **原始转写:** `a1, . . . , a4 ∈N`
-- **英文上下文:** 4with a1, . . . , a4 ∈N represents all the positive
+- **原始转写:** `a1,..., a4 ∈N`
+- **英文上下文:** 4with a1,..., a4 ∈N represents all the positive
 - **转写说明:** clean mathematical typography
 
 ### F29. mathematical-expression · PDF p.292 · `high`
@@ -632,9 +638,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.292 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sigma _{i} = \sigma _{j} =
-$$
+```
 
 - **原始转写:** `σi = σj =`
 - **英文上下文:** bit σk of the current state σ to 1 if σi = σj = 1 and
@@ -679,13 +687,13 @@ $$
 
 **中文导读：** 这是“二次型”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Given a quadratic form q(x) = g(x, x) , one may recover g using the polarization identity g(x, y) = 1 2 (q(x + y) - q(x) - q(y)).
+> Given a quadratic form q(x) = g(x, x), one may recover g using the polarization identity g(x, y) = 1 2 (q(x + y) - q(x) - q(y)).
 
 ### T4. 公式性陈述 · PDF p.290-292 · `medium`
 
 **中文导读：** 这是“二次型”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This correspondence between quadratic forms and symmetric bilinear forms works just as well when R is replaced by any field k , except that there are some serious technical issues when k has characteristic two 2 in the above (due to the presence of the fraction formula).
+> This correspondence between quadratic forms and symmetric bilinear forms works just as well when R is replaced by any field k, except that there are some serious technical issues when k has characteristic two 2 in the above (due to the presence of the fraction formula).
 
 ### T5. 定理 · PDF p.290-292 · `high`
 
@@ -697,13 +705,13 @@ $$
 
 **中文导读：** 这是“二次型”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, the number of such representations of n , r 4 (n) , is given by the formula ∑ r 4 (n) = d. d | n 4 ∤ d This formula can be explained using the theory of modular forms [III.59], one of the most important topics in number theory.
+> In fact, the number of such representations of n, r 4 (n), is given by the formula ∑ r 4 (n) = d. d | n 4 ∤ d This formula can be explained using the theory of modular forms [III.59], one of the most important topics in number theory.
 
 ### T7. 定理 · PDF p.290-292 · `high`
 
 **中文导读：** 这是“二次型”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A remarkable theorem of Conway and Schneeberger states that if a quadratic form a 1 x 2 1 + a 2 x 2 2 + a 3 x 2 3 + a 4 x 2 4 with a 1 , . . . , a 4 ∈ N represents all the positive integers less than or equal to 15, then it represents all positive integers. ramanujan [VI.82] listed fifty-five such forms; actually, one of his forms did not represent 15, but the remaining fifty-four forms constitute III.74.
+> A remarkable theorem of Conway and Schneeberger states that if a quadratic form a 1 x 2 1 + a 2 x 2 2 + a 3 x 2 3 + a 4 x 2 4 with a 1,..., a 4 ∈ N represents all the positive integers less than or equal to 15, then it represents all positive integers. ramanujan [VI.82] listed fifty-five such forms; actually, one of his forms did not represent 15, but the remaining fifty-four forms constitute III.74.
 
 ### T8. 猜想 · PDF p.290-292 · `high`
 

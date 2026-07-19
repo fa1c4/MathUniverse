@@ -383,7 +383,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Quantum Groups：complete mathematical theory card
+# Quantum Groups: complete mathematical theory card
 
 > 中文: **量子群**
 
@@ -399,47 +399,47 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 ## Rigorous definitions and definitional statements
 
-### D1. group SL 2 ( C
+### D1. group SL 2 (C
 
-- **Chinese term:** 群 SL 2 ( C
+- **Chinese term:** 群 SL 2 (C
 - **Evidence:** PDF p.295-298; confidence `high`
 
-For example, the group SL 2 ( C ) is defined as the set of 2 × 2 matrices ( α β γ δ ) of complex numbers such that αδ - βγ = 1.
+For example, the group SL 2 (C) is defined as the set of 2 × 2 matrices (α β γ δ) of complex numbers such that αδ - βγ = 1.
 
 ### D2. coproduct
 
 - **Chinese term:** coproduct
 - **Evidence:** PDF p.295-298; confidence `medium`
 
-The set SL 2 ( C ) × SL 2 ( C ) is a variety in C 8 and the matrix product depends in a polynomial way on the entries in the matrices, so we obtain an algebra homomorphism Δ : C [ SL 2 ] → C [ SL 2 ] ⊗ C [ SL 2 ] , which is known as the coproduct .
+The set SL 2 (C) × SL 2 (C) is a variety in C 8 and the matrix product depends in a polynomial way on the entries in the matrices, so we obtain an algebra homomorphism Δ : C [SL 2] → C [SL 2] ⊗ C [SL 2], which is known as the coproduct.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.295-298; confidence `medium`
 
-To understand what these expressions mean, bear in mind that Δ takes elements of C [ SL 2 ] to elements of C [ SL 2 ] ⊗ C [ SL 2 ] .
+To understand what these expressions mean, bear in mind that Δ takes elements of C [SL 2] to elements of C [SL 2] ⊗ C [SL 2].
 
 ### D4. noncommutative
 
 - **Chinese term:** noncommutative
 - **Evidence:** PDF p.295-298; confidence `high`
 
-For example, the quantum group C q [ SL 2 ] is defined as the free associative noncommutative algebra on symbols a , b , c , and d modulo the relations ba = qab, bc = cb, ca = qac, dc = qcd, db = qbd, da = ad + (q - q - 1 )bc, ad - q - 1 bc = 1 .
+For example, the quantum group C q [SL 2] is defined as the free associative noncommutative algebra on symbols a, b, c, and d modulo the relations ba = qab, bc = cb, ca = qac, dc = qcd, db = qbd, da = ad + (q - q - 1)bc, ad - q - 1 bc = 1.
 
 ### D5. tensor
 
 - **Chinese term:** tensor
 - **Evidence:** PDF p.295-298; confidence `medium`
 
-Extrapolating from these two examples, a general “quantum symmetry” means an algebra H equipped with further structure Δ that allows one to form a tensor product V ⊗ W of any two representations V , W of the algebra in an associative manner.
+Extrapolating from these two examples, a general “quantum symmetry” means an algebra H equipped with further structure Δ that allows one to form a tensor product V ⊗ W of any two representations V, W of the algebra in an associative manner.
 
 ### D6. algebras
 
 - **Chinese term:** algebras
 - **Evidence:** PDF p.295-298; confidence `medium`
 
-This happens for a large class of examples, denoted by U q ( g ) and associated with all complex simple Lie algebras.
+This happens for a large class of examples, denoted by U q (g) and associated with all complex simple Lie algebras.
 
 ### D7. Fourier transform F : H → H ∗
 
@@ -453,18 +453,20 @@ The Fourier transform F : H → H ∗ is defined as ∑ f a e a h F (h) = a and 
 - **Chinese term:** monoidal
 - **Evidence:** PDF p.295-298; confidence `high`
 
-A category of objects with a coherent notion of “tensor product” is called a monoidal (or tensor ) category , and we have seen that this is the case for representations of quantum groups.
+A category of objects with a coherent notion of “tensor product” is called a monoidal (or tensor) category, and we have seen that this is the case for representations of quantum groups.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.295 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ad -bc -
-$$
+```
 
 - **Source transcription:** `ad -bc -`
 - **Context:** erated by the polynomial ad -bc -1. (This construc-
@@ -493,7 +495,7 @@ $$
 ### F4. definition · PDF p.295 · `high`
 
 $$
-x \in X and p \in \mathbb{C}[Y].
+x \in X \text{and} p \in \mathbb{C}[Y].
 $$
 
 - **Source transcription:** `x ∈X and p ∈C[Y].`
@@ -512,9 +514,11 @@ $$
 
 ### F6. definition · PDF p.295 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}\mathbb{C}) \to
-$$
+```
 
 - **Source transcription:** `2(C) →`
 - **Context:** structure SL2(C) × SL2(C) →SL2(C) defined by the
@@ -532,9 +536,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.295 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta :\mathbb{C}[
-$$
+```
 
 - **Source transcription:** `Δ : C[`
 - **Context:** homomorphism Δ : C[SL2] →C[SL2]⊗C[SL2], which is
@@ -582,9 +588,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.295 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \otimes \Delta )\Delta
-$$
+```
 
 - **Source transcription:** `⊗Δ)Δ`
 - **Context:** that (Δ ⊗id)Δ = (id ⊗Δ)Δ. To understand what these
@@ -592,9 +600,11 @@ $$
 
 ### F14. definition · PDF p.295 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{\gamma \delta}
-$$
+```
 
 - **Source transcription:** `γ δ)`
 - **Context:** corresponding algebras. For example, the group SL2(C) is defined as the set of 2 × 2 matrices (α β numbers such that αδ-βγ = 1. We can think of this as a subset of C4, and indeed not just a subset but a vari-
@@ -602,9 +612,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.295 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha \delta -\beta \gamma =
-$$
+```
 
 - **Source transcription:** `αδ-βγ =`
 - **Context:** numbers such that αδ-βγ = 1. We can think of this as
@@ -622,9 +634,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.296 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ϵ :\mathbb{C}[
-$$
+```
 
 - **Source transcription:** `ϵ : C[`
 - **Context:** C[SL2]. There is a counit map ϵ : C[SL2] →k, which
@@ -632,9 +646,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.296 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ]_{2} \to k
-$$
+```
 
 - **Source transcription:** `2] →k`
 - **Context:** C[SL2]. There is a counit map ϵ : C[SL2] →k, which
@@ -642,9 +658,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.296 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S :\mathbb{C}[
-$$
+```
 
 - **Source transcription:** `S : C[`
 - **Context:** S : C[SL2] →C[SL2], which corresponds to the group
@@ -653,7 +671,7 @@ $$
 ### F20. definition · PDF p.296 · `medium`
 
 $$
-(H, \Delta , ϵ, S)
+(H, \Delta, ϵ, S)
 $$
 
 - **Source transcription:** `(H, Δ, ϵ, S)`
@@ -682,9 +700,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.296 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (ϵ \otimes id)\Delta = (id \otimes ϵ)\Delta =
-$$
+```
 
 - **Source transcription:** `(ϵ ⊗id)Δ = (id ⊗ϵ)Δ =`
 - **Context:** morphisms such that (Δ ⊗id)Δ = (id ⊗Δ)Δ and not merely a Hopf algebra but has additional structure analogous to that of a Lie group. (iii) S : H →H is a linear map such that m(id ⊗S)Δ =
@@ -702,9 +722,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.296 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \otimes S)\Delta =
-$$
+```
 
 - **Source transcription:** `⊗S)Δ =`
 - **Context:** (iii) S : H →H is a linear map such that m(id ⊗S)Δ =
@@ -712,9 +734,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.296 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )\Delta = 1ϵ
-$$
+```
 
 - **Source transcription:** `)Δ = 1ϵ`
 - **Context:** m(S⊗id)Δ = 1ϵ, where m is the product operation
@@ -723,17 +747,17 @@ $$
 ### F27. equation-or-identity · PDF p.296 · `high`
 
 $$
-(\Delta f )(g, h) = f(gh) for f \in k(G) and g, h \in G
+(\Delta f )(g, h) = f(gh) \text{for} f \in k(G) \text{and} g, h \in G
 $$
 
-- **Source transcription:** `(Δf )(g, h) = f(gh) for f ∈k(G) and g, h ∈G`
+- **Source transcription:** `(Δf)(g, h) = f(gh) for f ∈k(G) and g, h ∈G`
 - **Context:** tions on G with pointwise product and a coproduct sense over any field. The second is that nowhere did derived from a group, then it certainly is commutative into a function of two variables, and one may check
 - **Transcription note:** clean mathematical typography
 
 ### F28. mathematical-expression · PDF p.296 · `medium`
 
 $$
-k(G)\otimes k(G) and k(G\times G)
+k(G)\otimes k(G) \text{and} k(G\times G)
 $$
 
 - **Source transcription:** `k(G)⊗k(G) and k(G×G)`
@@ -742,9 +766,11 @@ $$
 
 ### F29. mathematical-expression · PDF p.296 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\Omega ^{1},
-$$
+```
 
 - **Source transcription:** `(Ω1,`
 - **Context:** translation-invariant complexes (Ω1, d) on any finite
@@ -772,9 +798,11 @@ $$
 
 ### F32. equation-or-identity · PDF p.296 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X \times Y, with g(x, y) = (gx, gy)
-$$
+```
 
 - **Source transcription:** `X × Y, with g(x, y) = (gx, gy)`
 - **Context:** acts on two objects X and Y, then it also acts on their it is unique up to a scalar multiple, and it does indeed exist in most cases of interest, including all finitewe are making implicit use of a diagonal or “duplica-
@@ -852,9 +880,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.297 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (kG)^{\ast} =
-$$
+```
 
 - **Source transcription:** `(kG)∗=`
 - **Context:** above are dually paired, while if G is finite then (kG)∗=
@@ -892,9 +922,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.297 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(h) =
-$$
+```
 
 - **Source transcription:** `F(h) =`
 - **Context:** fa eah a and has many remarkable properties. A special case is
@@ -912,9 +944,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.297 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 kG ≊k(^
-$$
+```
 
 - **Source transcription:** `kG ≊k(^`
 - **Context:** be Abelian, then kG ≊k(^
@@ -922,9 +956,11 @@ $$
 
 ### F47. transform · PDF p.297 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 kG ≊k(
-$$
+```
 
 - **Source transcription:** `kG ≊k(`
 - **Context:** a Fourier transform F : k(G) →kG for any finite group G, which does not have to be Abelian. If G happens to G), where ^ G is the group of
@@ -932,9 +968,11 @@ $$
 
 ### F48. equation-or-identity · PDF p.298 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -^{2}1.
-$$
+```
 
 - **Source transcription:** `2= -1.`
 - **Context:** the last equality following from the fact that i2= -1.
@@ -963,7 +1001,7 @@ $$
 ### F51. definition · PDF p.298 · `high`
 
 $$
-(a, b) and (c, d) is (ac -bd, ad + bc)
+(a, b) \text{and} (c, d) is (ac -bd, ad + bc)
 $$
 
 - **Source transcription:** `(a, b) and (c, d) is (ac -bd, ad + bc)`
@@ -973,7 +1011,7 @@ $$
 ### F52. definition · PDF p.298 · `high`
 
 $$
-(a, b) and (c, d) as a + ib and c + id.
+(a, b) \text{and} (c, d) as a + ib \text{and} c + id.
 $$
 
 - **Source transcription:** `(a, b) and (c, d) as a + ib and c + id.`
@@ -989,23 +1027,23 @@ This noncommutativity underlies Heisenberg’s “uncertainty principle,” but 
 
 ### T2. Formula / identity · PDF p.295-298 · `medium`
 
-More precisely, the map φ from X to Y has to be polynomial (in a suitable sense) and the resulting map from C [Y] to C [X] is an algebra homomorphism φ ∗ that satisfies the formula φ ∗ (p)(x) = p(φx) for every x ∈ X and p ∈ C [Y] .
+More precisely, the map φ from X to Y has to be polynomial (in a suitable sense) and the resulting map from C [Y] to C [X] is an algebra homomorphism φ ∗ that satisfies the formula φ ∗ (p)(x) = p(φx) for every x ∈ X and p ∈ C [Y].
 
 ### T3. Formula / identity · PDF p.295-298 · `medium`
 
-(The algebra C [ SL 2 ] ⊗ C [ SL 2 ] is isomorphic to C [ SL 2 × SL 2 ] .) It turns out that Δ can be expressed by the formula a b a b a b . Δ = ⊗ c d c d c d This formula needs a word or two of explanation: the variables a , b , c , and d are the four generators of the algebra of polynomials in four variables (and hence of its quotient by ad - bc - 1), and the right-hand side is a shorthand way of saying that Δ a = a ⊗ a + b ⊗ c , and so on.
+(The algebra C [SL 2] ⊗ C [SL 2] is isomorphic to C [SL 2 × SL 2].) It turns out that Δ can be expressed by the formula a b a b a b. Δ = ⊗ c d c d c d This formula needs a word or two of explanation: the variables a, b, c, and d are the four generators of the algebra of polynomials in four variables (and hence of its quotient by ad - bc - 1), and the right-hand side is a shorthand way of saying that Δ a = a ⊗ a + b ⊗ c, and so on.
 
 ### T4. Formula / identity · PDF p.295-298 · `medium`
 
-There is a counit map ϵ : C [ SL 2 ] → k , which corresponds to the group identity, and an antipode map S : C [ SL 2 ] → C [ SL 2 ] , which corresponds to the group inversion.
+There is a counit map ϵ : C [SL 2] → k, which corresponds to the group identity, and an antipode map S : C [SL 2] → C [SL 2], which corresponds to the group inversion.
 
 ### T5. Formula / identity · PDF p.295-298 · `medium`
 
-This forms a Hopf algebra with Δ given by the same formula as it is for C [ SL 2 ] and with suitable maps ϵ and S .
+This forms a Hopf algebra with Δ given by the same formula as it is for C [SL 2] and with suitable maps ϵ and S.
 
 ### T6. Formula / identity · PDF p.295-298 · `medium`
 
-One can write out the requirement (i) of a unital algebra H in terms of linear maps m : H ⊗ H → k and η : k → H (here η specifies the identity element of H as the image of 1 ∈ k ) that have to obey some straightforward commutative diagrams.
+One can write out the requirement (i) of a unital algebra H in terms of linear maps m : H ⊗ H → k and η : k → H (here η specifies the identity element of H as the image of 1 ∈ k) that have to obey some straightforward commutative diagrams.
 
 
 ## Mathematical concept inventory
@@ -1024,7 +1062,7 @@ One can write out the requirement (i) of a unital algebra H in terms of linear m
 - **monoidal — monoidal** · PDF p.298
 - **tensor — tensor** · PDF p.298
 - **category — category** · PDF p.298
-- **group SL 2 ( C — 群 SL 2 ( C** · PDF p.295
+- **group SL 2 (C — 群 SL 2 (C** · PDF p.295
 - **Fourier transform F : H → H ∗ — 傅里叶变换 F：H → H ∗** · PDF p.295
 
 ## Expanded source cross-references
@@ -1035,7 +1073,7 @@ One can write out the requirement (i) of a unital algebra H in terms of linear m
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-3-3-quotients-95f999b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 295
-> the algebra of polynomials in four variables a , b , c , and d and quotient [I.3 §3.3] by the ideal [III.81 §2] generated by the polynomial ad - bc - 1. (This construc-
+> the algebra of polynomials in four variables a, b, c, and d and quotient [I.3 §3.3] by the ideal [III.81 §2] generated by the polynomial ad - bc - 1. (This construc-
 
 ### R2. Curvature (III.13)
 
@@ -1051,7 +1089,7 @@ One can write out the requirement (i) of a unital algebra H in terms of linear m
 - **Graph node:** `concept-differential-forms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 296
-> dimensional Hopf algebras. Likewise, the notion of a complex of differential forms [III.16] (Ω, d ) makes sense over any algebra H as a proxy for a differential
+> dimensional Hopf algebras. Likewise, the notion of a complex of differential forms [III.16] (Ω, d) makes sense over any algebra H as a proxy for a differential
 
 ### R4. Duality (III.19)
 
@@ -1059,7 +1097,7 @@ One can write out the requirement (i) of a unital algebra H in terms of linear m
 - **Graph node:** `concept-duality`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 295
-> tions (see, for example, the discussion of adjoint maps in duality [III.19]), a suitable map from X to Y gives rise to a map from C [Y] to C [X] . More precisely, the
+> tions (see, for example, the discussion of adjoint maps in duality [III.19]), a suitable map from X to Y gives rise to a map from C [Y] to C [X]. More precisely, the
 
 ### R5. The Fourier Transform (III.27)
 
@@ -1083,7 +1121,7 @@ One can write out the requirement (i) of a unital algebra H in terms of linear m
 - **Graph node:** `concept-knot-polynomials`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 297
-> III. Mathematical Concepts [III.44] (the Jones knot invariant comes from the example U q ( sl 2 ) , where sl 2 is the Lie algebra of the group
+> III. Mathematical Concepts [III.44] (the Jones knot invariant comes from the example U q (sl 2), where sl 2 is the Lie algebra of the group
 
 ### R8. Lie Groups (III.48 §1)
 
@@ -1107,7 +1145,7 @@ One can write out the requirement (i) of a unital algebra H in terms of linear m
 - **Graph node:** `section-concept-rings-ideals-modules-2-ideals-df68032`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 295
-> the algebra of polynomials in four variables a , b , c , and d and quotient [I.3 §3.3] by the ideal [III.81 §2] generated by the polynomial ad - bc - 1. (This construc-
+> the algebra of polynomials in four variables a, b, c, and d and quotient [I.3 §3.3] by the ideal [III.81 §2] generated by the polynomial ad - bc - 1. (This construc-
 
 ### R11. Tensor Products (III.89)
 
@@ -1123,7 +1161,7 @@ One can write out the requirement (i) of a unital algebra H in terms of linear m
 - **Graph node:** `concept-varieties`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 295
-> a subset of C 4 , and indeed not just a subset but a variety [III.95]. The natural class of functions associated with this variety is the set of polynomials in four vari-
+> a subset of C 4, and indeed not just a subset but a variety [III.95]. The natural class of functions associated with this variety is the set of polynomials in four vari-
 
 ### R13. Noncommutative Geometry (IV.15 §5)
 
@@ -1139,7 +1177,7 @@ One can write out the requirement (i) of a unital algebra H in terms of linear m
 - **Graph node:** `section-field-arithmetic-geometry-3-2-coordinate-rings-8d197d3`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 295
-> tion is discussed in detail in arithmetic geometry [IV.5 §3.2].) Let us call the resulting algebra C [ SL 2 ] . We can do the same for any subset X ⊂ C n that
+> tion is discussed in detail in arithmetic geometry [IV.5 §3.2].) Let us call the resulting algebra C [SL 2]. We can do the same for any subset X ⊂ C n that
 
 ### R15. Homology Groups and the Cohomology Ring (IV.6 §4)
 
@@ -1147,7 +1185,7 @@ One can write out the requirement (i) of a unital algebra H in terms of linear m
 - **Graph node:** `section-field-algebraic-topology-4-homology-groups-and-the-cohomology-ring-66693a7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 296
-> sense that involves the coproduct Δ . In this case both Ω and its cohomology [IV.6 §4] as a complex are super (or graded) quantum groups. The axioms of a (graded)
+> sense that involves the coproduct Δ. In this case both Ω and its cohomology [IV.6 §4] as a complex are super (or graded) quantum groups. The axioms of a (graded)
 
 
 ## Verification boundary

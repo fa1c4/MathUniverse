@@ -163,7 +163,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Exploring the Behavior of Polynomials in n Unknowns：complete mathematical theory card
+# Exploring the Behavior of Polynomials in n Unknowns: complete mathematical theory card
 
 > 中文: **Exploring the Behavior of Polynomials in n Unknowns**
 
@@ -183,12 +183,12 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. transform · PDF p.126 · `high`
 
 $$
-x = \alpha x^{′}+ \beta y^{′}, y = \gamma x^{′}+ \delta y^{′}
+x = \alpha x^{\\text{prime}}+ \beta y^{\\text{prime}}, y = \gamma x^{\\text{prime}}+ \delta y^{\\text{prime}}
 $$
 
 - **Source transcription:** `x = αx′+ βy′, y = γx′+ δy′`
@@ -197,9 +197,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.126 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{1} a_{1}^{1}\alpha (x^{2} +^{′})^{2} 2 +a 2_{3 2}a=\alpha \gamma \frac{′}{2} ax +_{1}^{′}y\beta a_{2}^{′} + +_{3}\gamma 2 a^{2}a\frac{′}{3}, a(y_{2}\beta \delta ^{′ ′}) +^{2},
-$$
+```
 
 - **Source transcription:** `1= a11α(x2 +′)2 2 +a 232a=αγ′2 ax +1′yβ a2′ + +3γ 2 a2a′3, a(y2βδ′′) +2,`
 - **Context:** algebra. the theory of invariants, and this too has its origins in 3= (a2 2-a′
@@ -208,7 +210,7 @@ $$
 ### F3. mathematical-expression · PDF p.126 · `high`
 
 $$
-a_{1}\alpha \beta + a_{2}(\alpha \delta + \beta \gamma ) + a_{3}\gamma \delta , and a^{′}
+a_{1}\alpha \beta + a_{2}(\alpha \delta + \beta \gamma ) + a_{3}\gamma \delta, \text{and} a^{\\text{prime}}
 $$
 
 - **Source transcription:** `a1αβ + a2(αδ + βγ) + a3γδ, and a′`
@@ -217,9 +219,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.126 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -_{2}a_{3}^{′} = (a^{2}
-$$
+```
 
 - **Source transcription:** `2-a′3= (a2`
 - **Context:** 2= 3= a1β2 + 2a2βδ + 1a′ 2-a1a3)(αδ -βγ)2. To
@@ -227,9 +231,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.126 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -_{2}a_{1}a_{3})(\alpha \delta -\beta \gamma )^{2}
-$$
+```
 
 - **Source transcription:** `2-a1a3)(αδ -βγ)2`
 - **Context:** 2-a′ 1a′ 2-a1a3 in
@@ -247,9 +253,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.126 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{3}z_{2} + 2 aa_{4 1}xyx^{2} ++ 2 2aa_{2 5}xyxz + + a 2_{3}ay_{6}^{2}yzand a_{1}x^{2} + a_{2}y^{2} +
-$$
+```
 
 - **Source transcription:** `a3z2+ 2 aa41xyx2 ++ 2 2aa25xyxz + + a 23ay62yzand a1x2+ a2y2+`
 - **Context:** ants proper, which aimed to determine all invariants for ratic forms with integer coefficients—expressions of as well as simultaneous invariants for systems of such polynomials.
@@ -258,7 +266,7 @@ $$
 ### F8. transform · PDF p.126 · `high`
 
 $$
-z = \alpha x_{′′} =x \alpha x_{′}+ \beta ^{′}+_{′′}y \beta y_{′}+^{′} \gamma +_{′′} \gamma zz_{′}^{′} , y = \alpha ^{′}x^{′}+ \beta ^{′}y^{′}+ \gamma ^{′}z^{′}, and
+z = \alpha x_{\\text{prime} \\text{prime} } =x \alpha x_{\\text{prime}}+ \beta ^{\\text{prime}}+_{\\text{prime} \\text{prime} }y \beta y_{\\text{prime}}+^{\\text{prime}} \gamma +_{\\text{prime} \\text{prime} } \gamma zz_{\\text{prime}}^{\\text{prime}}, y = \alpha ^{\\text{prime}}x^{\\text{prime}}+ \beta ^{\\text{prime}}y^{\\text{prime}}+ \gamma ^{\\text{prime}}z^{\\text{prime}}, \text{and}
 $$
 
 - **Source transcription:** `z = α x′′ =x αx′+ β′+′′y βy′+′ γ+′′ γzz′′, y = α′x′+ β′y′+ γ′z′, and`

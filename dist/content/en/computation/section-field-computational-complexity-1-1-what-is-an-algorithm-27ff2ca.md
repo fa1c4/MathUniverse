@@ -33,8 +33,7 @@ objects:
 - search
 - problems
 - decision problems
-- is a valid solu-
-- tion of problem instance
+- is a valid solution of problem instance
 - solves the search problem
 key_ideas: []
 questions:
@@ -74,8 +73,7 @@ keywords:
 - search
 - problems
 - decision problems
-- is a valid solu-
-- tion of problem instance
+- is a valid solution of problem instance
 - solves the search problem
 source_synopsis_en: ''
 outline: []
@@ -156,7 +154,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# What Is an Algorithm?：complete mathematical theory card
+# What Is an Algorithm?: complete mathematical theory card
 
 > 中文: **What Is an Algorithm?**
 
@@ -177,14 +175,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.598-600; confidence `medium`
 
-If N is composite, then it has a factor between √ 2 and N , so it is prime if and only if the answer to all these questions is no.
+If N is composite, then it has a factor between √ 2 and N, so it is prime if and only if the answer to all these questions is no.
 
 ### D2. simple steps
 
 - **Chinese term:** simple steps
 - **Evidence:** PDF p.598-600; confidence `medium`
 
-There is also a third, more subtle, condition, which goes to the heart of what is meant by the word “algorithm.” It is that it should consist of simple steps .
+There is also a third, more subtle, condition, which goes to the heart of what is meant by the word “algorithm.” It is that it should consist of simple steps.
 
 ### D3. not
 
@@ -210,7 +208,7 @@ For this reason we can define a very simple “environment” for a Turing machi
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.600 · `high`
 

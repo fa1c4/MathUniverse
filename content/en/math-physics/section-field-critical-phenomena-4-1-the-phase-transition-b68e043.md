@@ -111,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Phase Transition：complete mathematical theory card
+# The Phase Transition: complete mathematical theory card
 
 > 中文: **The Phase Transition**
 
@@ -131,7 +131,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. probability · PDF p.685 · `high`
 
@@ -155,9 +155,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.685 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta (p) =
-$$
+```
 
 - **Source transcription:** `θ(p) =`
 - **Context:** connected cluster somewhere in Zd, while when θ(p) =
@@ -188,15 +190,15 @@ $$
 
 ### T1. Theory statement · PDF p.685-686 · `medium`
 
-Using the fact that θ(p) is the probability that any particular vertex lies in an infinite cluster, it can be shown that when θ(p) > 0 there must be an infinite connected cluster somewhere in Z d , while when θ(p) = 0 there will not be one.
+Using the fact that θ(p) is the probability that any particular vertex lies in an infinite cluster, it can be shown that when θ(p) > 0 there must be an infinite connected cluster somewhere in Z d, while when θ(p) = 0 there will not be one.
 
 ### T2. Theory statement · PDF p.685-686 · `medium`
 
-A deeper argument shows that when p > p c there must be exactly one infinite cluster; infinite clusters cannot coexist on Z d .
+A deeper argument shows that when p > p c there must be exactly one infinite cluster; infinite clusters cannot coexist on Z d.
 
 ### T3. Theory statement · PDF p.685-686 · `medium`
 
-It is conceivable that χ(p) could be infinite also for some values of p less than p c , since infinite expectation is in principle compatible with θ(p) = 0.
+It is conceivable that χ(p) could be infinite also for some values of p less than p c, since infinite expectation is in principle compatible with θ(p) = 0.
 
 ### T4. Theorem · PDF p.685-686 · `high`
 

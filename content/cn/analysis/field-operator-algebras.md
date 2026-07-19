@@ -805,7 +805,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> On the other hand, for a general function f , solutions exist if and only if the single linear con- 0 f (y) d y = 0 is satisfied.
+> On the other hand, for a general function f, solutions exist if and only if the single linear con- 0 f (y) d y = 0 is satisfied.
 
 ### D2. 算子
 
@@ -816,7 +816,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> ( Unitary means that U is invertible and preserves the lengths of vectors: ∥ Uv ∥= ∥ v ∥ for all vectors v .) Hilbert obtained an analogous theory for all symmetric integral operators.
+> (Unitary means that U is invertible and preserves the lengths of vectors: ∥ Uv ∥= ∥ v ∥ for all vectors v.) Hilbert obtained an analogous theory for all symmetric integral operators.
 
 ### D3. square-integrable
 
@@ -827,7 +827,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such functions are called such that square-integrable , and the collection of all of them is denoted L 2 [ 0 , 1 ] .
+> Such functions are called such that square-integrable, and the collection of all of them is denoted L 2 [0, 1].
 
 ### D4. spectral 定理
 
@@ -849,7 +849,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf )(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
+> The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf)(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
 
 ### D6. state
 
@@ -882,7 +882,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g , one for each g ∈ G , satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1 , g 2 ∈ G .
+> More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g, one for each g ∈ G, satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1, g 2 ∈ G.
 
 ### D9. positive
 
@@ -893,7 +893,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A function defined on G and having this positivity property is said to be positive definite .
+> A function defined on G and having this positivity property is said to be positive definite.
 
 ### D10. 是
 
@@ -904,29 +904,29 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1 , g 2 ⟩= σ(g - 1 1 g 2 ).
+> We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1, g 2 ⟩= σ(g - 1 1 g 2).
 
 ### D11. trace class
 
 - **英文术语:** trace class
 - **证据位置:** PDF p.533-546; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“trace class”：, for every two sequences { u j } and { v j } of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j , v j ⟩ is absolutely convergent。
+**中文结构化表述：** 当满足以下条件时，称该对象为“trace class”：, for every two sequences {u j} and {v j} of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j, v j ⟩ is absolutely convergent。
 
 **原文严谨表述：**
 
-> An operator T is said to be of trace class if, for every two sequences { u j } and { v j } of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j , v j ⟩ is absolutely convergent.
+> An operator T is said to be of trace class if, for every two sequences {u j} and {v j} of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j, v j ⟩ is absolutely convergent.
 
 ### D12. invariant subspace
 
 - **英文术语:** invariant subspace
 - **证据位置:** PDF p.533-546; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“invariant subspace”： a closed subspace H 0 of H is mapped into itself by all the operators U g , then it is said to be an invariant subspace for the representation。
+**中文结构化表述：** 当满足以下条件时，称该对象为“invariant subspace”： a closed subspace H 0 of H is mapped into itself by all the operators U g, then it is said to be an invariant subspace for the representation。
 
 **原文严谨表述：**
 
-> If a closed subspace H 0 of H is mapped into itself by all the operators U g , then it is said to be an invariant subspace for the representation.
+> If a closed subspace H 0 of H is mapped into itself by all the operators U g, then it is said to be an invariant subspace for the representation.
 
 ### D13. subrepresentation
 
@@ -948,7 +948,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 2.2 Factors The commutant of an isotypical unitary representation is called a factor .
+> 2.2 Factors The commutant of an isotypical unitary representation is called a factor.
 
 ### D15. von Neumann 代数
 
@@ -959,7 +959,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Concretely, a factor is a von Neumann algebra M whose center , the set of all operators in M that commute with every member of M , consists of nothing more than scalar multiples of the identity operator.
+> Concretely, a factor is a von Neumann algebra M whose center, the set of all operators in M that commute with every member of M, consists of nothing more than scalar multiples of the identity operator.
 
 ### D16. irreducible
 
@@ -1014,7 +1014,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M .
+> The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M.
 
 ### D21. commutative
 
@@ -1047,18 +1047,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A This is called the CAR algebra , because it contains elements that represent the canonical anticommutation relations that arise in quantum theory.
+> A This is called the CAR algebra, because it contains elements that represent the canonical anticommutation relations that arise in quantum theory.
 
 ### D24. unitary 表示
 
 - **英文术语:** unitary representation
 - **证据位置:** PDF p.533-546; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“unitary 表示”： G is a group and g ↦ U g is a unitary representation of G on a Hilbert space H , we can consider the smallest C ∗ -algebra of operators on H containing all the U g ; this is called the C ∗ -algebra generated by the representation。
+**中文结构化表述：** 当满足以下条件时，称该对象为“unitary 表示”： G is a group and g ↦ U g is a unitary representation of G on a Hilbert space H, we can consider the smallest C ∗ -algebra of operators on H containing all the U g; this is called the C ∗ -algebra generated by the representation。
 
 **原文严谨表述：**
 
-> Group C ∗ -Algebras 3.2.3 If G is a group and g ↦ U g is a unitary representation of G on a Hilbert space H , we can consider the smallest C ∗ -algebra of operators on H containing all the U g ; this is called the C ∗ -algebra generated by the representation.
+> Group C ∗ -Algebras 3.2.3 If G is a group and g ↦ U g is a unitary representation of G on a Hilbert space H, we can consider the smallest C ∗ -algebra of operators on H containing all the U g; this is called the C ∗ -algebra generated by the representation.
 
 ### D25. 理论
 
@@ -1102,7 +1102,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The index of a Fredholm operator is defined to be the integer difference index (T) = dim ( ker (T)) - dim ( coker (T)).
+> The index of a Fredholm operator is defined to be the integer difference index (T) = dim (ker (T)) - dim (coker (T)).
 
 ### D29. 算子
 
@@ -1151,7 +1151,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.533 · `high`
 
@@ -1160,7 +1160,7 @@ kk\frac{11}{21}uu\frac{1}{1} + + k k\frac{12}{22}uu\frac{2}{2} + \cdot \cdot \cd
 $$
 
 - **原始转写:** `kk1121uu11 + + k k1222uu22 + · · · + + · · · + k k12nnuunn = = f f12,,`
-- **英文上下文:** ness of solutions more precise, consider a general system of linear equations of the form ... kn1u1 + kn2u2 + · · · + knnun = fn
+- **英文上下文:** ness of solutions more precise, consider a general system of linear equations of the form... kn1u1 + kn2u2 + · · · + knnun = fn
 - **转写说明:** clean mathematical typography
 
 ### F2. matrix · PDF p.533 · `high`
@@ -1170,7 +1170,7 @@ k_{n 1} u_{1} + k_{n 2} u_{2} + \cdot \cdot \cdot + k_{nn} u_{n} = f_{n}
 $$
 
 - **原始转写:** `kn1u1 + kn2u2 + · · · + knnun = fn`
-- **英文上下文:** k21u1 + k22u2 + · · · + k2nun = f2, ... consisting of n equations in n unknowns. The scalars kji form a matrix of coefficients and the problem is to
+- **英文上下文:** k21u1 + k22u2 + · · · + k2nun = f2,... consisting of n equations in n unknowns. The scalars kji form a matrix of coefficients and the problem is to
 - **转写说明:** clean mathematical typography
 
 ### F3. matrix · PDF p.533 · `high`
@@ -1275,9 +1275,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.533 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f \equiv 0),
-$$
+```
 
 - **原始转写:** `f ≡0),`
 - **英文上下文:** is a constant. Thus in the homogeneous case (f ≡0),
@@ -1325,9 +1327,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 k(x, y) =
-$$
+```
 
 - **原始转写:** `k(x, y) =`
 - **英文上下文:** The analogue of the symmetry condition k(x, y) =
@@ -1356,7 +1360,7 @@ $$
 ### F21. equation-or-identity · PDF p.534 · `high`
 
 $$
-⟨Tu, v⟩= ⟨u, Tv⟩
+\langle Tu, v\rangle = \langle u, Tv\rangle
 $$
 
 - **原始转写:** `⟨Tu, v⟩= ⟨u, Tv⟩`
@@ -1366,10 +1370,10 @@ $$
 ### F22. mathematical-expression · PDF p.534 · `high`
 
 $$
-u_{1}(y), u_{2}(y), . . .
+u_{1}(y), u_{2}(y),...
 $$
 
-- **原始转写:** `u1(y), u2(y), . . .`
+- **原始转写:** `u1(y), u2(y),...`
 - **英文上下文:** ric integral operators. He showed that there exist funcproduct). A simple example of a self-adjoint operator is the multiplication operator by a real-valued function such that
 - **转写说明:** clean mathematical typography
 
@@ -1405,9 +1409,11 @@ $$
 
 ### F26. matrix · PDF p.534 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 k_{jj} .)
-$$
+```
 
 - **原始转写:** `kjj.)`
 - **英文上下文:** the matrix entry kjj.)
@@ -1446,21 +1452,21 @@ $$
 ### F30. equation-or-identity · PDF p.534 · `high`
 
 $$
-(2k\pi y), k = 0, 1, 2, . . .
+(2k\pi y), k = 0, 1, 2,...
 $$
 
-- **原始转写:** `(2kπy), k = 0, 1, 2, . . .`
-- **英文上下文:** the eigenfunctions are cos(2kπy), k = 0, 1, 2, . . . , and
+- **原始转写:** `(2kπy), k = 0, 1, 2,...`
+- **英文上下文:** the eigenfunctions are cos(2kπy), k = 0, 1, 2,..., and
 - **转写说明:** clean mathematical typography
 
 ### F31. equation-or-identity · PDF p.534 · `high`
 
 $$
-(2k\pi y), k = 1, 2, . . .
+(2k\pi y), k = 1, 2,...
 $$
 
-- **原始转写:** `(2kπy), k = 1, 2, . . .`
-- **英文上下文:** sin(2kπy), k = 1, 2, . . . . In this case, the theory of
+- **原始转写:** `(2kπy), k = 1, 2,...`
+- **英文上下文:** sin(2kπy), k = 1, 2,.... In this case, the theory of
 - **转写说明:** clean mathematical typography
 
 ### F32. mathematical-expression · PDF p.534 · `high`
@@ -1495,9 +1501,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(y) =
-$$
+```
 
 - **原始转写:** `u(y) =`
 - **英文上下文:** every y, which implies that u(y) = 0 for every y not
@@ -1505,9 +1513,11 @@ $$
 
 ### F36. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |u(y)|^{2}dy =
-$$
+```
 
 - **原始转写:** `|u(y)|2dy =`
 - **英文上下文:** From Integral Equations to Functional Analysis |u(y)|2dy < ∞. Such functions are called
@@ -1569,18 +1579,18 @@ $$
 (Uf )(y) = f(\phi ^{- 1} (y)),
 $$
 
-- **原始转写:** `(Uf )(y) = f(φ-1(y)),`
+- **原始转写:** `(Uf)(y) = f(φ-1(y)),`
 - **英文上下文:** the circle. The rearrangement rule gives rise to a unitary operator U on H by means of the formula where φ is the function describing the rearrangement. Von Neumann’s ergodic theorem asserts that if no non-
 - **转写说明:** clean mathematical typography
 
 ### F43. mathematical-expression · PDF p.535 · `medium`
 
 $$
-00100110010110100100 \cdot \cdot \cdot .
+00100110010110100100 \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `00100110010110100100 · · · .`
-- **英文上下文:** or not there is a piece on the square. This produces a succession of readings R1, R2, R3, . . . like this: We might expect that over time, the average number of positive readings Rj = 1 will converge to the num-
+- **原始转写:** `00100110010110100100 · · ·.`
+- **英文上下文:** or not there is a piece on the square. This produces a succession of readings R1, R2, R3,... like this: We might expect that over time, the average number of positive readings Rj = 1 will converge to the num-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F44. equation-or-identity · PDF p.535 · `high`
@@ -1656,17 +1666,17 @@ $$
 ### F51. equation-or-identity · PDF p.536 · `high`
 
 $$
-{(n +\frac{1}{2})ℏ(k/m)^{1 / 2} : n = 0, 1, 2, . . . }.
+{(n +\frac{1}{2})ℏ(k/m)^{1 / 2} : n = 0, 1, 2,... }.
 $$
 
-- **原始转写:** `{(n +12)ℏ(k/m)1/2 : n = 0, 1, 2, . . . }.`
+- **原始转写:** `{(n +12)ℏ(k/m)1/2 : n = 0, 1, 2,...}.`
 - **英文上下文:** 2x2, 2m
 - **转写说明:** clean mathematical typography
 
 ### F52. definition · PDF p.537 · `high`
 
 $$
-\sigma : g \mapsto ⟨U_{g}v, v⟩
+\sigma : g \mapsto \langle U_{g}v, v\rangle
 $$
 
 - **原始转写:** `σ : g ↦⟨Ugv, v⟩`
@@ -1685,29 +1695,35 @@ $$
 
 ### F54. mathematical-expression · PDF p.537 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {-1, -\frac{1}{4}, -^{1}
-$$
+```
 
 - **原始转写:** `{-1, -14, -1`
-- **英文上下文:** ferential operator. It can be shown that the eigenvalues of this operator form a sequence proportional 9, . . . }. A hydrogen atom, when disturbed, may release a photon, resulting in a drop in its total
+- **英文上下文:** ferential operator. It can be shown that the eigenvalues of this operator form a sequence proportional 9,...}. A hydrogen atom, when disturbed, may release a photon, resulting in a drop in its total
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F55. mathematical-expression · PDF p.537 · `low`
 
-$$
-, . . ._{9} }
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `9, . . . }`
-- **英文上下文:** 9, . . . }. A hydrogen atom, when disturbed,
+```text
+, . . ._{9} }
+```
+
+- **原始转写:** `9,...}`
+- **英文上下文:** 9,...}. A hydrogen atom, when disturbed,
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F56. equation-or-identity · PDF p.537 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{g 1} a_{g 2} \sigma (g\frac{-}{1}^{1}g_{2}) =
-$$
+```
 
 - **原始转写:** `ag1 ag2σ(g1-1g2) =`
 - **英文上下文:** \sum agUgv ⩾0,
@@ -1715,9 +1731,11 @@ $$
 
 ### F57. definition · PDF p.537 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \ge 0,
-$$
+```
 
 - **原始转写:** `⩾0,`
 - **英文上下文:** 1g2) = agUgv g1,g2∈G for any scalars ag ∈C. A function defined on G and
@@ -1756,7 +1774,7 @@ $$
 ### F61. definition · PDF p.537 · `high`
 
 $$
-⟨g_{1}, g_{2}⟩= \sigma (g\frac{-}{1}^{1}g_{2}).
+\langle g_{1}, g_{2}\rangle = \sigma (g\frac{-}{1}^{1}g_{2}).
 $$
 
 - **原始转写:** `⟨g1, g2⟩= σ(g1-1g2).`
@@ -1776,7 +1794,7 @@ $$
 ### F63. equation-or-identity · PDF p.537 · `high`
 
 $$
-U_{s}U_{t} = U_{s + t} .
+U_{s}U_{t} = U_{s + t}.
 $$
 
 - **原始转写:** `UsUt = Us+t.`
@@ -1825,9 +1843,11 @@ $$
 
 ### F68. equation-or-identity · PDF p.538 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (A)) =
-$$
+```
 
 - **原始转写:** `(A)) =`
 - **英文上下文:** nant by the formula det(exp(A)) = exp(tr(A)) (because
@@ -1866,7 +1886,7 @@ $$
 ### F72. equation-or-identity · PDF p.538 · `high`
 
 $$
-⟨_{j = 1}Tu_{j}, v_{j}⟩
+\langle _{j = 1}Tu_{j}, v_{j}\rangle
 $$
 
 - **原始转写:** `j=1⟨Tuj, vj⟩`
@@ -1876,7 +1896,7 @@ $$
 ### F73. equation-or-identity · PDF p.538 · `high`
 
 $$
-⟨_{j = 1}Tu_{j}, u_{j}⟩
+\langle _{j = 1}Tu_{j}, u_{j}\rangle
 $$
 
 - **原始转写:** `j=1⟨Tuj, uj⟩`
@@ -1895,9 +1915,11 @@ $$
 
 ### F75. mathematical-expression · PDF p.538 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {u_{j}}).
-$$
+```
 
 - **原始转写:** `{uj}).`
 - **英文上下文:** choice of orthonormal basis {uj}).
@@ -1915,9 +1937,11 @@ $$
 
 ### F77. equation-or-identity · PDF p.538 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Tu(y) =
-$$
+```
 
 - **原始转写:** `Tu(y) =`
 - **英文上下文:** class operators. If k(y, x) is a smooth function, then theory can be thought of as the study of the ways in k(y, x)u(x) dx is of trace which unitary representations can be decomposed into
@@ -1955,9 +1979,11 @@ $$
 
 ### F81. mathematical-expression · PDF p.538 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T_{n}v \to
-$$
+```
 
 - **原始转写:** `Tnv →`
 - **英文上下文:** operators in a von Neumann algebra M, and if Tnv →
@@ -1976,20 +2002,20 @@ $$
 ### F83. mathematical-expression · PDF p.539 · `medium`
 
 $$
-{0, 1, . . . , n}.
+{0, 1,..., n}.
 $$
 
-- **原始转写:** `{0, 1, . . . , n}.`
+- **原始转写:** `{0, 1,..., n}.`
 - **英文上下文:** structure of the (isomorphism classes of) subrepresentations is the same as the order structure of the integers Murray and von Neumann showed that the only order structures that can arise from factors are the following
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F84. mathematical-expression · PDF p.539 · `high`
 
 $$
-{[00,, 1 1], 2 or, . . . , n [0, \infty }] or; {0, 1, 2, . . . , \infty };
+{[00,, 1 1], 2 \text{or},..., n [0, \infty }] \text{or}; {0, 1, 2,..., \infty };
 $$
 
-- **原始转写:** `{[00,, 1 1], 2 or, . . . , n [0, ∞}] or; {0, 1, 2, . . . , ∞};`
+- **原始转写:** `{[00,, 1 1], 2 or,..., n [0, ∞}] or; {0, 1, 2,..., ∞};`
 - **英文上下文:** very simple ones: Type I, The type of a factor is determined from the order structure of its projections according to this table.
 - **转写说明:** clean mathematical typography
 
@@ -2016,7 +2042,7 @@ $$
 ### F87. mathematical-expression · PDF p.539 · `high`
 
 $$
-[g^{′}]
+[g^{\\text{prime}}]
 $$
 
 - **原始转写:** `[g′]`
@@ -2036,7 +2062,7 @@ $$
 ### F89. mathematical-expression · PDF p.539 · `high`
 
 $$
-[gg^{′}]
+[gg^{\\text{prime}}]
 $$
 
 - **原始转写:** `[gg′]`
@@ -2075,9 +2101,11 @@ $$
 
 ### F93. equation-or-identity · PDF p.540 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (T^{\ast} T) =
-$$
+```
 
 - **原始转写:** `φ(T∗T) =`
 - **英文上下文:** which φ(T∗T) = 0 implies T = 0. If φ is a state, then
@@ -2086,7 +2114,7 @@ $$
 ### F94. equation-or-identity · PDF p.540 · `high`
 
 $$
-⟨T_{1}, T_{2}⟩= \phi (T\frac{\ast}{1}T_{2})
+\langle T_{1}, T_{2}\rangle = \phi (T\frac{\ast}{1}T_{2})
 $$
 
 - **原始转写:** `⟨T1, T2⟩= φ(T1∗T2)`
@@ -2145,9 +2173,11 @@ $$
 
 ### F100. equation-or-identity · PDF p.540 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{g} U_{g - 1}
-$$
+```
 
 - **原始转写:** `g= Ug-1`
 - **英文上下文:** n→∞TVn, TV = lim
@@ -2195,9 +2225,11 @@ $$
 
 ### F105. mathematical-expression · PDF p.540 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S : [g] \mapsto
-$$
+```
 
 - **原始转写:** `S : [g] ↦`
 - **英文上下文:** difference is unimportant, because the map S : [g] ↦
@@ -2245,9 +2277,11 @@ $$
 
 ### F110. mathematical-expression · PDF p.541 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {t \in \mathbb{R} : T \mapsto U_{t}TU_{- t}
-$$
+```
 
 - **原始转写:** `{t ∈R : T ↦UtTU-t`
 - **英文上下文:** the modular group of a type III factor is much more complex. For example, the set is a subgroup of R and an invariant of M that can be used to distinguish between uncountably many
@@ -2285,9 +2319,11 @@ $$
 
 ### F114. equation-or-identity · PDF p.541 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r(T) =
-$$
+```
 
 - **原始转写:** `r(T) =`
 - **英文上下文:** further in the same direction. It asserts that r(T) =
@@ -2295,9 +2331,11 @@ $$
 
 ### F115. equation-or-identity · PDF p.541 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥_{n \to \infty}T^{n} ∥^{1 /n} . If T is normal (TT^{\ast} = T^{\ast} T
-$$
+```
 
 - **原始转写:** `n→∞∥Tn∥1/n. If T is normal (TT∗= T∗T`
 - **英文上下文:** The remarkable spectral radius formula goes much further in the same direction. It asserts that r(T) = particular if T is self-adjoint, then it may be shown that ∥Tn∥= ∥T∥n. As a result, the spectral radius of T is
@@ -2335,9 +2373,11 @@ $$
 
 ### F119. equation-or-identity · PDF p.541 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 uu^{\ast} = u^{\ast}u =
-$$
+```
 
 - **原始转写:** `uu∗= u∗u =`
 - **英文上下文:** satisfies uu∗= u∗u = 1, and a projection p satisfies
@@ -2385,9 +2425,11 @@ $$
 
 ### F124. equation-or-identity · PDF p.542 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∥f∥=
-$$
+```
 
 - **原始转写:** `∥f∥=`
 - **英文上下文:** ited from the usual ones on C) and a norm ∥f∥=
@@ -2416,10 +2458,10 @@ $$
 ### F127. mathematical-expression · PDF p.542 · `high`
 
 $$
-M_{1}(\mathbb{C}) \to M_{2}(\mathbb{C}) \to M_{3}(\mathbb{C}) \to \cdot \cdot \cdot ,
+M_{1}(\mathbb{C}) \to M_{2}(\mathbb{C}) \to M_{3}(\mathbb{C}) \to \cdot \cdot \cdot,
 $$
 
-- **原始转写:** `M1(C) →M2(C) →M3(C) →· · · ,`
+- **原始转写:** `M1(C) →M2(C) →M3(C) →· · ·,`
 - **英文上下文:** Further Examples of C∗-Algebras The Compact Operators
 - **转写说明:** clean mathematical typography
 
@@ -2436,7 +2478,7 @@ $$
 ### F129. definition · PDF p.542 · `medium`
 
 $$
-S \mapsto ⟨Sv, v⟩
+S \mapsto \langle Sv, v\rangle
 $$
 
 - **原始转写:** `S ↦⟨Sv, v⟩`
@@ -2465,9 +2507,11 @@ $$
 
 ### F132. mathematical-expression · PDF p.542 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A_{i}.)
-$$
+```
 
 - **原始转写:** `Ai.)`
 - **英文上下文:** morphisms Ai →Ai+1 as well as on the algebras Ai.)
@@ -2486,11 +2530,11 @@ $$
 ### F134. mathematical-expression · PDF p.542 · `high`
 
 $$
-M_{1}(\mathbb{C}) \to M_{2}(\mathbb{C}) \to M_{4}(\mathbb{C}) \to \cdot \cdot \cdot ,
+M_{1}(\mathbb{C}) \to M_{2}(\mathbb{C}) \to M_{4}(\mathbb{C}) \to \cdot \cdot \cdot,
 $$
 
-- **原始转写:** `M1(C) →M2(C) →M4(C) →· · · ,`
-- **英文上下文:** . The CAR Algebra
+- **原始转写:** `M1(C) →M2(C) →M4(C) →· · ·,`
+- **英文上下文:**. The CAR Algebra
 - **转写说明:** clean mathematical typography
 
 ### F135. inequality · PDF p.542 · `high`
@@ -2566,7 +2610,7 @@ $$
 ### F142. definition · PDF p.543 · `high`
 
 $$
-C(S^{1}) ≊C\frac{\ast}{r}(\mathbb{Z})
+C(S^{1}) \cong C\frac{\ast}{r}(\mathbb{Z})
 $$
 
 - **原始转写:** `C(S1) ≊Cr∗(Z)`
@@ -2576,10 +2620,10 @@ $$
 ### F143. mathematical-expression · PDF p.543 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . ) to (0, a_{1}, a_{2}, . . . )
+(a_{1}, a_{2}, a_{3},... ) to (0, a_{1}, a_{2},... )
 $$
 
-- **原始转写:** `(a1, a2, a3, . . . ) to (0, a1, a2, . . . )`
+- **原始转写:** `(a1, a2, a3,...) to (0, a1, a2,...)`
 - **英文上下文:** but in general this need not be so. The unilateral shift operator S, which maps the infinite “row vec- The equation Su = 0 has only the zero solution, but the equation Su = v has a solution only if the first
 - **转写说明:** clean mathematical typography
 
@@ -2745,9 +2789,11 @@ $$
 
 ### F160. equation-or-identity · PDF p.544 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(z) =
-$$
+```
 
 - **原始转写:** `f(z) =`
 - **英文上下文:** ent, beyond the essential spectrum, is needed to clasof coefficients {bn}∞ sify essentially normal operators. In fact, it follows eas- ∞
@@ -2875,9 +2921,11 @@ $$
 
 ### F173. mathematical-expression · PDF p.546 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(p)^ :
-$$
+```
 
 - **原始转写:** `f(p)^:`
 - **英文上下文:** derivative f′(x) relates in a very simple way to f(p)^:
@@ -2886,7 +2934,7 @@ $$
 ### F174. mathematical-expression · PDF p.546 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **原始转写:** `f′(x)`
@@ -2895,9 +2943,11 @@ $$
 
 ### F175. mathematical-expression · PDF p.546 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 pf(p)^
-$$
+```
 
 - **原始转写:** `pf(p)^`
 - **英文上下文:** it is ipf(p)^, where i is the imaginary number
@@ -2906,7 +2956,7 @@ $$
 ### F176. equation-or-identity · PDF p.546 · `high`
 
 $$
-f^{′}(x) + 2f(x) = h(x), where h(x)
+f^{\\text{prime}}(x) + 2f(x) = h(x), \text{where} h(x)
 $$
 
 - **原始转写:** `f′(x) + 2f(x) = h(x), where h(x)`
@@ -2915,9 +2965,11 @@ $$
 
 ### F177. transform · PDF p.546 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 pf(p)^ + 2 f(p)^ =
-$$
+```
 
 - **原始转写:** `pf(p)^ + 2 f(p)^ =`
 - **英文上下文:** to its Fourier transform equation ipf(p)^ + 2 f(p)^ =
@@ -2936,7 +2988,7 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Now if K is such a matrix, then a standard result from linear algebra asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K , or equivalently that there is a unitary matrix U such that U - 1 TU is diagonal.
+> Now if K is such a matrix, then a standard result from linear algebra asserts that there is an orthonormal basis consisting of eigenvectors [I.3 §4.3] for K, or equivalently that there is a unitary matrix U such that U - 1 TU is diagonal.
 
 ### T3. 定理 · PDF p.533-546 · `high`
 
@@ -2954,19 +3006,19 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A simple example of a self-adjoint operator is the multiplication operator by a real-valued function m(y) ; this is the operator M defined by the formula (Mu)(y) = m(y)u(y) .
+> A simple example of a self-adjoint operator is the multiplication operator by a real-valued function m(y); this is the operator M defined by the formula (Mu)(y) = m(y)u(y).
 
 ### T6. 定理 · PDF p.533-546 · `high`
 
 **中文导读：** 这是“算子代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The finite-dimensional counterpart to a multiplication operator is a diagonal matrix K , which multiplies the j th component of the vector by the matrix entry k jj .) Hilbert’s spectral theorem for symmetric integral operators tells us that every such operator can be given a particularly nice form: with respect to a suitable “basis” of L 2 [ 0 , 1 ] , namely a basis of eigenfunctions, it will have an infinite diagonal matrix.
+> (The finite-dimensional counterpart to a multiplication operator is a diagonal matrix K, which multiplies the j th component of the vector by the matrix entry k jj.) Hilbert’s spectral theorem for symmetric integral operators tells us that every such operator can be given a particularly nice form: with respect to a suitable “basis” of L 2 [0, 1], namely a basis of eigenfunctions, it will have an infinite diagonal matrix.
 
 ### T7. 理论陈述 · PDF p.533-546 · `medium`
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y , which implies that u(y) = 0 for every y not | u(y) | 2 d y = 0.
+> This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y, which implies that u(y) = 0 for every y not | u(y) | 2 d y = 0.
 
 ### T8. 公式性陈述 · PDF p.533-546 · `medium`
 
@@ -2990,13 +3042,13 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf )(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
+> The rearrangement rule gives rise to a unitary operator U on H by means of the formula (Uf)(y) = f(φ - 1 (y)), where φ is the function describing the rearrangement.
 
 ### T12. 定理 · PDF p.533-546 · `high`
 
 **中文导读：** 这是“算子代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Von Neumann’s ergodic theorem asserts that if no nonconstant function in H is fixed by U (this is one way of saying that the rearrangement rule is “sufficiently complicated”), then, for every function f ∈ H , the limit n ∑ U j f lim n n →∞ j = 1 exists and is equal to the constant function whose value everywhere is the average value of f .
+> Von Neumann’s ergodic theorem asserts that if no nonconstant function in H is fixed by U (this is one way of saying that the rearrangement rule is “sufficiently complicated”), then, for every function f ∈ H, the limit n ∑ U j f lim n n →∞ j = 1 exists and is equal to the constant function whose value everywhere is the average value of f.
 
 ### T13. 定理 · PDF p.533-546 · `high`
 
@@ -3008,7 +3060,7 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This in turn ( 1 /n) is easily proved using the formula for the sum of a geon j = 1 z j = z( 1 - z n )/( 1 - z) .
+> This in turn (1 /n) is easily proved using the formula for the sum of a geon j = 1 z j = z(1 - z n)/(1 - z).
 
 ### T15. 理论陈述 · PDF p.533-546 · `medium`
 
@@ -3020,7 +3072,7 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is the uncertainty principle .
+> This is the uncertainty principle.
 
 ### T17. 定理 · PDF p.533-546 · `high`
 
@@ -3032,7 +3084,7 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that the eigenvalues of this operator form a sequence proportional to {- 1 , - 1 4 , - 1 9 , . . . } .
+> It can be shown that the eigenvalues of this operator form a sequence proportional to {- 1, - 1 4, - 1 9,...}.
 
 ### T19. 理论陈述 · PDF p.533-546 · `high`
 
@@ -3044,37 +3096,37 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Because the passage of s units of time followed by t further units is the same as the passage of s + t units, the unitary operators U t satisfy the group law U s U t = U s + t .
+> Because the passage of s units of time followed by t further units is the same as the passage of s + t units, the unitary operators U t satisfy the group law U s U t = U s + t.
 
 ### T21. 定理 · PDF p.533-546 · `high`
 
 **中文导读：** 这是“算子代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An important theorem of Marshall Stone asserts that there is a one-to-one correspondence between unitary groups { U t } and self-adjoint operators E given by the formula d U t i E = t (U t - I). = lim d t t → 0 t = 0 The quantum law of motion is that the generator E corresponding in this way to time evolution is the operator associated with the observable “total energy.” When E is realized as a differential operator on a Hilbert space of functions (as in the examples above), this statement becomes a differential equation, the Schrödinger equation .
+> An important theorem of Marshall Stone asserts that there is a one-to-one correspondence between unitary groups {U t} and self-adjoint operators E given by the formula d U t i E = t (U t - I). = lim d t t → 0 t = 0 The quantum law of motion is that the generator E corresponding in this way to time evolution is the operator associated with the observable “total energy.” When E is realized as a differential operator on a Hilbert space of functions (as in the examples above), this statement becomes a differential equation, the Schrödinger equation.
 
 ### T22. 理论陈述 · PDF p.533-546 · `high`
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 1.4 The GNS Construction The time-evolution operators U t of quantum mechanics satisfy the law U s U t = U s + t .
+> 1.4 The GNS Construction The time-evolution operators U t of quantum mechanics satisfy the law U s U t = U s + t.
 
 ### T23. 理论陈述 · PDF p.533-546 · `high`
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g , one for each g ∈ G , satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1 , g 2 ∈ G .
+> More generally, we define a unitary representation of a group [I.3 §2.1] G to be a family of unitary operators U g, one for each g ∈ G, satisfying the law U g 1 g 2 = U g 1 U g 2 for all g 1, g 2 ∈ G.
 
 ### T24. 理论陈述 · PDF p.533-546 · `high`
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The law U g 1 g 2 = U g 1 U g 2 implies that σ has an important positivity property, namely ∑ ∑ a g 1 a g 2 σ(g - 1 1 g 2 ) = a g U g v ⩾ 0 , g 1 ,g 2 ∈ G for any scalars a g ∈ C .
+> The law U g 1 g 2 = U g 1 U g 2 implies that σ has an important positivity property, namely ∑ ∑ a g 1 a g 2 σ(g - 1 1 g 2) = a g U g v ⩾ 0, g 1,g 2 ∈ G for any scalars a g ∈ C.
 
 ### T25. 公式性陈述 · PDF p.533-546 · `medium`
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1 , g 2 ⟩= σ(g - 1 1 g 2 ).
+> We can attempt to define an inner product on this vector space by means of the formula ⟨ g 1, g 2 ⟩= σ(g - 1 1 g 2).
 
 ### T26. 公理 · PDF p.533-546 · `high`
 
@@ -3086,7 +3138,7 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, the trace is related to the determinant by the formula det ( exp (A)) = exp ( tr (A)) (because of the invariance properties of trace and determinant, it is enough to check this for diagonal matrices, where it is easy).
+> In fact, the trace is related to the determinant by the formula det (exp (A)) = exp (tr (A)) (because of the invariance properties of trace and determinant, it is enough to check this for diagonal matrices, where it is easy).
 
 ### T28. 公式性陈述 · PDF p.533-546 · `medium`
 
@@ -3098,7 +3150,7 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Concretely, a factor is a von Neumann algebra M whose center , the set of all operators in M that commute with every member of M , consists of nothing more than scalar multiples of the identity operator.
+> Concretely, a factor is a von Neumann algebra M whose center, the set of all operators in M that commute with every member of M, consists of nothing more than scalar multiples of the identity operator.
 
 ### T30. 定理 · PDF p.533-546 · `high`
 
@@ -3110,7 +3162,7 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Then there is a natural representation of G on H derived from the group multiplication law, called the regular representation : given an element g of G , the corresponding unitary map U g is the linear operator that takes each basis vector [g ′ ] in ℓ 2 (G) to the basis vector [gg ′ ] .
+> Then there is a natural representation of G on H derived from the group multiplication law, called the regular representation : given an element g of G, the corresponding unitary map U g is the linear operator that takes each basis vector [g ′] in ℓ 2 (G) to the basis vector [gg ′].
 
 ### T32. 理论陈述 · PDF p.533-546 · `medium`
 
@@ -3122,37 +3174,37 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is a simple explicit formula for the real-valued dimension of a subrepresentation corresponding to an orthogonal projection P ∈ M .
+> There is a simple explicit formula for the real-valued dimension of a subrepresentation corresponding to an orthogonal projection P ∈ M.
 
 ### T34. 公式性陈述 · PDF p.533-546 · `medium`
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If φ is a state, then the formula ⟨ T 1 , T 2 ⟩= φ(T ∗ 1 T 2 ) defines an inner product on the vector space M .
+> If φ is a state, then the formula ⟨ T 1, T 2 ⟩= φ(T ∗ 1 T 2) defines an inner product on the vector space M.
 
 ### T35. 公式性陈述 · PDF p.533-546 · `medium`
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, a vector V ∈ H M is a limit V = lim n →∞ V n of elements in M , and we can apply an operator T ∈ M to the vector V using the formula n →∞ TV n , TV = lim where on the right-hand side we use multiplication in the algebra M .
+> Indeed, a vector V ∈ H M is a limit V = lim n →∞ V n of elements in M, and we can apply an operator T ∈ M to the vector V using the formula n →∞ TV n, TV = lim where on the right-hand side we use multiplication in the algebra M.
 
 ### T36. 公式性陈述 · PDF p.533-546 · `medium`
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Next, the adjoint operation equips the Hilbert space H M with a natural “antilinear” operator S : H M → H M by the formula 1 S(V) = V ∗ .
+> Next, the adjoint operation equips the Hilbert space H M with a natural “antilinear” operator S : H M → H M by the formula 1 S(V) = V ∗.
 
 ### T37. 定理 · PDF p.533-546 · `high`
 
 **中文导读：** 这是“算子代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The important theorem of Minoru Tomita and Masamichi Takesaki asserts that, as long as the original state φ satisfies a continuity condition, the complex powers U t = (S ∗ S) i t have the property that U t MU - t = M , for all t .
+> The important theorem of Minoru Tomita and Masamichi Takesaki asserts that, as long as the original state φ satisfies a continuity condition, the complex powers U t = (S ∗ S) i t have the property that U t MU - t = M, for all t.
 
 ### T38. 公式性陈述 · PDF p.533-546 · `medium`
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M .
+> The transformations of M given by the formula T ↦ U t TU - t are called the modular automorphisms of M.
 
 ### T39. 公式性陈述 · PDF p.533-546 · `medium`
 
@@ -3182,19 +3234,19 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It asserts that r(T) = lim n →∞ ∥ T n ∥ 1 /n .
+> It asserts that r(T) = lim n →∞ ∥ T n ∥ 1 /n.
 
 ### T44. 公式性陈述 · PDF p.533-546 · `medium`
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A detailed definition would be out of place here, but it is worth mentioning that a crucial condition relating norm, multiplication, and ∗ -operation is ∥ a ∗ a ∥= ∥ a ∥ 2 , a ∈ A, called the C ∗ -identity for A .
+> A detailed definition would be out of place here, but it is worth mentioning that a crucial condition relating norm, multiplication, and ∗ -operation is ∥ a ∗ a ∥= ∥ a ∥ 2, a ∈ A, called the C ∗ -identity for A.
 
 ### T45. 理论陈述 · PDF p.533-546 · `medium`
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A basic result of Gelfand and Naimark asserts that every commutative C ∗ -algebra is isomorphic to some C(X) .
+> A basic result of Gelfand and Naimark asserts that every commutative C ∗ -algebra is isomorphic to some C(X).
 
 ### T46. 定理 · PDF p.533-546 · `high`
 
@@ -3212,13 +3264,13 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By the Gelfand-Naimark theorem, A is isomorphic to C(X) for some space X , which may in fact be identified with the spectrum of T .
+> By the Gelfand-Naimark theorem, A is isomorphic to C(X) for some space X, which may in fact be identified with the spectrum of T.
 
 ### T49. 公式性陈述 · PDF p.533-546 · `medium`
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If v is a unit vector in H , then the formula S ↦⟨ Sv, v ⟩ defines a state φ on A .
+> If v is a unit vector in H, then the formula S ↦⟨ Sv, v ⟩ defines a state φ on A.
 
 ### T50. 理论陈述 · PDF p.533-546 · `medium`
 
@@ -3230,13 +3282,13 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since the Gelfand-Naimark theorem tells us that any self-adjoint element of a C ∗ -algebra A sits inside an algebra isomorphic to the continuous functions on the spectrum of a , we conclude that if a ∈ A is selfadjoint, and if f is a continuous function defined on the spectrum of a , then an operator f(a) exists in A .
+> Since the Gelfand-Naimark theorem tells us that any self-adjoint element of a C ∗ -algebra A sits inside an algebra isomorphic to the continuous functions on the spectrum of a, we conclude that if a ∈ A is selfadjoint, and if f is a continuous function defined on the spectrum of a, then an operator f(a) exists in A.
 
 ### T52. 公式性陈述 · PDF p.533-546 · `medium`
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The path t ↦ e ta , 0 ⩽ t ⩽ 1, is then a continuous path of unitaries in A connecting u to the identity.
+> The path t ↦ e ta, 0 ⩽ t ⩽ 1, is then a continuous path of unitaries in A connecting u to the identity.
 
 ### T53. 公式性陈述 · PDF p.533-546 · `medium`
 
@@ -3254,19 +3306,19 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since this is a commutative group, its C ∗ -algebra is also commutative, and thus it is isomorphic to C(X) for a suitable X , by the Gelfand-Naimark theorem.
+> Since this is a commutative group, its C ∗ -algebra is also commutative, and thus it is isomorphic to C(X) for a suitable X, by the Gelfand-Naimark theorem.
 
 ### T56. 理论陈述 · PDF p.533-546 · `medium`
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that the irrational rotation algebra is simple , which implies that any pair of unitaries U , V satisfying the commutation relation above will generate IV.
+> It can be shown that the irrational rotation algebra is simple, which implies that any pair of unitaries U, V satisfying the commutation relation above will generate IV.
 
 ### T57. 定理 · PDF p.533-546 · `high`
 
 **中文导读：** 这是“算子代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 4.1 Atkinson’s Theorem Consider the two systems of linear equations ⎧ ⎫ ⎧ ⎫ ⎨ ⎬ ⎨ ⎬ 2 x + y = 0 2 .
+> 4.1 Atkinson’s Theorem Consider the two systems of linear equations ⎧ ⎫ ⎧ ⎫ ⎨ ⎬ ⎨ ⎬ 2 x + y = 0 2.
 
 ### T58. 定理 · PDF p.533-546 · `high`
 
@@ -3284,7 +3336,7 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This implies that any operator that is sufficiently close to a Fredholm operator is itself a Fredholm operator with the same index, and that if T is a Fredholm operator and K is a compact operator, then T + K is a Fredholm operator with the same index as T .
+> This implies that any operator that is sufficiently close to a Fredholm operator is itself a Fredholm operator with the same index, and that if T is a Fredholm operator and K is a compact operator, then T + K is a Fredholm operator with the same index as T.
 
 ### T61. 定理 · PDF p.533-546 · `high`
 
@@ -3344,7 +3396,7 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, it follows easily from Atkinson’s theorem that if essentially normal operators T 1 and T 2 are to be essentially equivalent, then not only must they have the same essential spectrum but also, for every λ not in the essential spectrum, the Fredholm index of T 1 - λI must be equal to the Fredholm index of T 2 - λI .
+> In fact, it follows easily from Atkinson’s theorem that if essentially normal operators T 1 and T 2 are to be essentially equivalent, then not only must they have the same essential spectrum but also, for every λ not in the essential spectrum, the Fredholm index of T 1 - λI must be equal to the Fredholm index of T 2 - λI.
 
 ### T71. 定理 · PDF p.533-546 · `high`
 
@@ -3362,7 +3414,7 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics principal organizing problem in this area is the Baum- Connes conjecture , which proposes a description of the K -theory of group C ∗ -algebras in terms of invariants familiar in algebraic topology.
+> Branches of Mathematics principal organizing problem in this area is the Baum- Connes conjecture, which proposes a description of the K -theory of group C ∗ -algebras in terms of invariants familiar in algebraic topology.
 
 ### T74. 猜想 · PDF p.533-546 · `high`
 
@@ -3380,13 +3432,13 @@ $$
 
 **中文导读：** 这是“算子代数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Mirror Symmetry points on the circle can be recovered from C(S 1 ) and D by the formula d(p, q) = max {| f(p) - f(q) | : ∥ Df - fD ∥ ⩽ 1 } .
+> Mirror Symmetry points on the circle can be recovered from C(S 1) and D by the formula d(p, q) = max {| f(p) - f(q) | : ∥ Df - fD ∥ ⩽ 1}.
 
 ### T77. 定理 · PDF p.533-546 · `high`
 
 **中文导读：** 这是“算子代数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We now have two kinds of “noncommutative algebraic topology,” namely K -theory and a new variant of homology called cyclic cohomology ; the connection between the two is provided by a very general index theorem.
+> We now have two kinds of “noncommutative algebraic topology,” namely K -theory and a new variant of homology called cyclic cohomology; the connection between the two is provided by a very general index theorem.
 
 ### T78. 定理 · PDF p.533-546 · `high`
 

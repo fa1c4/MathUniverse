@@ -158,7 +158,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Fast Fourier Transform：complete mathematical theory card
+# The Fast Fourier Transform: complete mathematical theory card
 
 > 中文: **快速傅里叶变换**
 
@@ -179,7 +179,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 离散傅里叶变换
 - **Evidence:** PDF p.225-227; confidence `high`
 
-Given a function g defined on Z N we define the discrete Fourier transform of g to be the function ˆ g , also defined on Z N , which is given by the formula g(r) ˆ = N - 1 ∑ g(n)ω - rn , (1) n ∈ Z N where we are writing ω for e 2 π i /N , so that ω - rn = e - 2 π i rn/N .
+Given a function g defined on Z N we define the discrete Fourier transform of g to be the function ˆ g, also defined on Z N, which is given by the formula g(r) ˆ = N - 1 ∑ g(n)ω - rn, (1) n ∈ Z N where we are writing ω for e 2 π i /N, so that ω - rn = e - 2 π i rn/N.
 
 ### D2. convolution
 
@@ -193,19 +193,19 @@ Another calculation that becomes easy is the convolution of two sequences, which
 - **Chinese term:** convolution
 - **Evidence:** PDF p.225-227; confidence `high`
 
-If a = (a 0 , a 1 , a 2 , . . . , a m ) and b = (b 0 , b 1 , b 2 , . . . , b n ) are two sequences, then their convolution is the sequence c = (c 0 , c 1 , c 2 , . . . , c m + n ) , where each c r is defined to be a 0 b r + a 1 b r - 1 + · · · + a r b 0 .
+If a = (a 0, a 1, a 2,..., a m) and b = (b 0, b 1, b 2,..., b n) are two sequences, then their convolution is the sequence c = (c 0, c 1, c 2,..., c m + n), where each c r is defined to be a 0 b r + a 1 b r - 1 + · · · + a r b 0.
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.225-227; confidence `medium`
 
-This sequence is denoted by a ∗ b .
+This sequence is denoted by a ∗ b.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.225 · `high`
 
@@ -249,9 +249,11 @@ $$
 
 ### F5. inequality · PDF p.226 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le n \le 3,
-$$
+```
 
 - **Source transcription:** `⩽n ⩽3,`
 - **Context:** For instance, if we set h(n) = g(2n) for 0 ⩽n ⩽3,
@@ -280,7 +282,7 @@ $$
 ### F8. definition · PDF p.226 · `high`
 
 $$
-N^{- 1} \int\frac{N}{n}\frac{-}{=}\frac{1}{0}f(n/N)e^{- 2 \pi i rn/N} . If f
+N^{- 1} \int\frac{N}{n}\frac{-}{=}\frac{1}{0}f(n/N)e^{- 2 \pi i rn/N}. \text{if} f
 $$
 
 - **Source transcription:** `N-1Nn=-01f(n/N)e-2πirn/N. If f`
@@ -290,7 +292,7 @@ $$
 ### F9. mathematical-expression · PDF p.226 · `medium`
 
 $$
-h(r)^ .
+h(r)^.
 $$
 
 - **Source transcription:** `h(r)^.`
@@ -320,7 +322,7 @@ $$
 ### F12. transform · PDF p.226 · `high`
 
 $$
-g(n)\omega _{n \in \mathbb{Z} N}^{- rn} ,
+g(n)\omega _{n \in \mathbb{Z} N}^{- rn},
 $$
 
 - **Source transcription:** `n∈ZNg(n)ω-rn,`
@@ -339,9 +341,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.226 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega ^{- rn} =
-$$
+```
 
 - **Source transcription:** `ω-rn=`
 - **Context:** where we are writing ω for e2πi/N, so that ω-rn=
@@ -394,37 +398,39 @@ g(0) + \omega ^{- r} g(1) + \omega ^{- 2 r} g(2) + \cdot \cdot \cdot + \omega ^{
 $$
 
 - **Source transcription:** `g(0) + ω-rg(1) + ω-2rg(2) + · · · + ω-7rg(7)`
-- **Context:** are then lated in a similar way. Another calculation that becomes easy is the convolution of two sequences, which is defined as follows. If a = (a0, a1, a2, . . . , am) and b =
+- **Context:** are then lated in a similar way. Another calculation that becomes easy is the convolution of two sequences, which is defined as follows. If a = (a0, a1, a2,..., am) and b =
 - **Transcription note:** clean mathematical typography
 
 ### F20. equation-or-identity · PDF p.226 · `low`
 
-$$
-a = (a_{0}, a_{1}, a_{2}, . . . , a_{m} ) and b =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `a = (a0, a1, a2, . . . , am) and b =`
-- **Context:** g(0) + ω-rg(1) + ω-2rg(2) + · · · + ω-7rg(7) easy is the convolution of two sequences, which is for each r between 0 and 7. Now a sum like this can be (b0, b1, b2, . . . , bn) are two sequences, then their convo-
+```text
+a = (a_{0}, a_{1}, a_{2}, . . . , a_{m} ) and b =
+```
+
+- **Source transcription:** `a = (a0, a1, a2,..., am) and b =`
+- **Context:** g(0) + ω-rg(1) + ω-2rg(2) + · · · + ω-7rg(7) easy is the convolution of two sequences, which is for each r between 0 and 7. Now a sum like this can be (b0, b1, b2,..., bn) are two sequences, then their convo-
 - **Transcription note:** expression appears truncated
 
 ### F21. mathematical-expression · PDF p.226 · `high`
 
 $$
-(b_{0}, b_{1}, b_{2}, . . . , b_{n})
+(b_{0}, b_{1}, b_{2},..., b_{n})
 $$
 
-- **Source transcription:** `(b0, b1, b2, . . . , bn)`
-- **Context:** (b0, b1, b2, . . . , bn) are two sequences, then their convo-
+- **Source transcription:** `(b0, b1, b2,..., bn)`
+- **Context:** (b0, b1, b2,..., bn) are two sequences, then their convo-
 - **Transcription note:** clean mathematical typography
 
 ### F22. equation-or-identity · PDF p.226 · `high`
 
 $$
-each c_{r} c = (c_{0}, c_{1}, c_{2}, . . . , c_{m + n} ), where
+each c_{r} c = (c_{0}, c_{1}, c_{2},..., c_{m + n} ), \text{where}
 $$
 
-- **Source transcription:** `each cr c = (c0, c1, c2, . . . , cm+n), where`
-- **Context:** (b0, b1, b2, . . . , bn) are two sequences, then their convorewritten as g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6) This sequence is denoted by a ∗b. One of the most
+- **Source transcription:** `each cr c = (c0, c1, c2,..., cm+n), where`
+- **Context:** (b0, b1, b2,..., bn) are two sequences, then their convorewritten as g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6) This sequence is denoted by a ∗b. One of the most
 - **Transcription note:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.226 · `high`
@@ -434,7 +440,7 @@ a_{0}b_{r} + a_{1}b_{r - 1} + \cdot \cdot \cdot + a_{r} b_{0}.
 $$
 
 - **Source transcription:** `a0br + a1br-1 + · · · + ar b0.`
-- **Context:** (b0, b1, b2, . . . , bn) are two sequences, then their convorewritten as g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6) This sequence is denoted by a ∗b. One of the most
+- **Context:** (b0, b1, b2,..., bn) are two sequences, then their convorewritten as g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6) This sequence is denoted by a ∗b. One of the most
 - **Transcription note:** clean mathematical typography
 
 ### F24. definition · PDF p.226 · `high`
@@ -444,14 +450,16 @@ g(+0 \omega ) +^{-} \omega ^{r}(g(^{- 2 r}1g() +2 \omega ) +^{-} \omega ^{2 r -}
 $$
 
 - **Source transcription:** `g(+0 ω) +- ωr(g(-2r1g() +2 ω) +- ω2r-g(4r3g() +4 ω) +- ω4r-g(6r5g() +6 ω)-6rg(7)),`
-- **Context:** lution is the sequence c = (c0, c1, c2, . . . , cm+n), where each cr is defined to be a0br + a1br-1 + · · · + ar b0. important properties of Fourier transforms is that they g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6)
+- **Context:** lution is the sequence c = (c0, c1, c2,..., cm+n), where each cr is defined to be a0br + a1br-1 + · · · + ar b0. important properties of Fourier transforms is that they g(0) + ω-2rg(2) + ω-4rg(4) + ω-6rg(6)
 - **Transcription note:** clean mathematical typography
 
 ### F25. mathematical-expression · PDF p.227 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r \mapsto a(r)^ b(r)^
-$$
+```
 
 - **Source transcription:** `r ↦a(r)^b(r)^`
 - **Context:** function r ↦a(r)^b(r)^. Therefore, to work out a∗b we
@@ -492,15 +500,15 @@ $$
 
 ### T1. Formula / identity · PDF p.225-227 · `medium`
 
-The Fast Fourier Transform The r th Fourier coefficient of f is given by the formula f(x) e - 2 π i rx d x. f (r) ˆ = If we do not have an explicit formula for the integral (as would be the case, for instance, if f were derived from some physical signal rather than a mathematical formula), then we will want to approximate this integral numerically, and a natural way to do that is to discretize it: that is, turn it into a sum of the form N - 1 N - 1 n = 0 f(n/N) e - 2 π i rn/N .
+The Fast Fourier Transform The r th Fourier coefficient of f is given by the formula f(x) e - 2 π i rx d x. f (r) ˆ = If we do not have an explicit formula for the integral (as would be the case, for instance, if f were derived from some physical signal rather than a mathematical formula), then we will want to approximate this integral numerically, and a natural way to do that is to discretize it: that is, turn it into a sum of the form N - 1 N - 1 n = 0 f(n/N) e - 2 π i rn/N.
 
 ### T2. Formula / identity · PDF p.225-227 · `medium`
 
-Given a function g defined on Z N we define the discrete Fourier transform of g to be the function ˆ g , also defined on Z N , which is given by the formula g(r) ˆ = N - 1 ∑ g(n)ω - rn , (1) n ∈ Z N where we are writing ω for e 2 π i /N , so that ω - rn = e - 2 π i rn/N .
+Given a function g defined on Z N we define the discrete Fourier transform of g to be the function ˆ g, also defined on Z N, which is given by the formula g(r) ˆ = N - 1 ∑ g(n)ω - rn, (1) n ∈ Z N where we are writing ω for e 2 π i /N, so that ω - rn = e - 2 π i rn/N.
 
 ### T3. Formula / identity · PDF p.225-227 · `medium`
 
-If we think of h as being defined on Z 4 , then this is precisely the formula for h(r) ˆ .
+If we think of h as being defined on Z 4, then this is precisely the formula for h(r) ˆ.
 
 ### T4. Formula / identity · PDF p.225-227 · `medium`
 

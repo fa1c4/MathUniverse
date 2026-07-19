@@ -173,7 +173,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is the existence of these inverses that allows us to define subtraction and division: x - y means x + ( - y) and x/y means x · ( 1 /y) .
+> It is the existence of these inverses that allows us to define subtraction and division: x - y means x + (- y) and x/y means x · (1 /y).
 
 ### D2. 域
 
@@ -184,7 +184,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This produces an extended field F ′ , which consists of everything that one can produce from this root and from elements of F using addition and multiplication.
+> This produces an extended field F ′, which consists of everything that one can produce from this root and from elements of F using addition and multiplication.
 
 ### D3. 域
 
@@ -195,7 +195,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we do so, then we obtain a new field, which, like C , consists of all combinations of the form a + b i, but now a and b belong to F 3 .
+> If we do so, then we obtain a new field, which, like C, consists of all combinations of the form a + b i, but now a and b belong to F 3.
 
 ### D4. 域
 
@@ -206,12 +206,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Another example is the √ field Q ( 2 ) , which consists of all numbers of the form √ 2, where now a and b are rational numbers.
+> Another example is the √ field Q (2), which consists of all numbers of the form √ 2, where now a and b are rational numbers.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.43 · `high`
 
@@ -305,9 +305,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}) + y =
-$$
+```
 
 - **原始转写:** `x2) + y =`
 - **英文上下文:** equation (d2y/dx2) + y = 0, and happen to know (or
@@ -325,9 +327,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} +1 =
-$$
+```
 
 - **原始转写:** `x2+1 =`
 - **英文上下文:** in which again the equation x2+1 = 0 has no solution.
@@ -335,9 +339,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a + b\mathbb{Q}(
-$$
+```
 
 - **原始转写:** `a + b Q(`
 - **英文上下文:** √ an arbitrary polynomial of degree 3 has the form the four basic polynomials 1, x, x2, and x3. slightly more complicated example is Q(γ), where γ is
@@ -355,9 +361,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} -x -
-$$
+```
 
 - **原始转写:** `x3-x -`
 - **英文上下文:** a root of the polynomial x3-x -1. A typical element
@@ -375,9 +383,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.44 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \gamma ^{3} -\gamma -1 =
-$$
+```
 
 - **原始转写:** `γ3-γ -1 =`
 - **英文上下文:** γ3-γ -1 = 0), just as i2can be replaced by -1 in the
@@ -406,7 +416,7 @@ $$
 
 **中文导读：** 这是“Fields”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But one final property, known as the distributive law , does this, and thereby gives fields their special character.
+> But one final property, known as the distributive law, does this, and thereby gives fields their special character.
 
 
 ## 数学概念清单

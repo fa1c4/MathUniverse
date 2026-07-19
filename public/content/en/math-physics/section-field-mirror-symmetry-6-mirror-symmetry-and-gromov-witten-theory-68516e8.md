@@ -19,8 +19,7 @@ summary_en: Within “Mirror Symmetry,” this section develops the topic's defi
 intuition: ''
 objects:
 - minimal surfaces
-- Gromov-Witten invari-
-- ants
+- Gromov-Witten invariants
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -45,8 +44,7 @@ keywords:
 - 镜像对称
 - Mirror Symmetry
 - minimal surfaces
-- Gromov-Witten invari-
-- ants
+- Gromov-Witten invariants
 source_synopsis_en: ''
 outline: []
 parent: field-mirror-symmetry
@@ -112,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mirror Symmetry and Gromov-Witten Theory：complete mathematical theory card
+# Mirror Symmetry and Gromov-Witten Theory: complete mathematical theory card
 
 > 中文: **Mirror Symmetry and Gromov-Witten Theory**
 
@@ -133,31 +131,31 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.556-557; confidence `medium`
 
-We say that k = k i labels the “class” of the map ϕ .
+We say that k = k i labels the “class” of the map ϕ.
 
 ### D2. ants
 
 - **Chinese term:** ants
 - **Evidence:** PDF p.556-557; confidence `medium`
 
-A k The coefficients n k are called Gromov-Witten invariants .
+A k The coefficients n k are called Gromov-Witten invariants.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.556-557; confidence `medium`
 
-A A B The first equality means we should rewrite ρ in terms of τ , and the second says that the answer should be 11.
+A A B The first equality means we should rewrite ρ in terms of τ, and the second says that the answer should be 11.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.556 · `medium`
 
 $$
-(\tau ). \tau ,
+(\tau ). \tau,
 $$
 
 - **Source transcription:** `(τ). τ,`
@@ -209,7 +207,7 @@ $$
 
 ### T1. Conjecture · PDF p.556-557 · `high`
 
-For Calabi-Yau manifolds, such maps should be discrete, and it is a conjecture, true in all known cases, that they are finite in number if we fix the class, k .
+For Calabi-Yau manifolds, such maps should be discrete, and it is a conjecture, true in all known cases, that they are finite in number if we fix the class, k.
 
 
 ## Mathematical concept inventory

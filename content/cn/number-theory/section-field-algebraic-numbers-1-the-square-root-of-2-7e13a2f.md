@@ -180,13 +180,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2 = |1 -i|,
-$$
+```
 
 - **原始转写:** `2 = |1 -i|,`
 - **英文上下文:** 2 in various forms, e.g., √ (1)
@@ -194,12 +196,14 @@ $$
 
 ### F2. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2 = 1 +
-$$
+```
 
 - **原始转写:** `2 = 1 +`
-- **英文上下文:** √ . (2)
+- **英文上下文:** √. (2)
 - **转写说明:** expression appears truncated
 
 ### F3. mathematical-expression · PDF p.338 · `high`
@@ -224,9 +228,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{2 5}= 1 1 + +\frac{1}{2}= 1.5,
-$$
+```
 
 - **原始转写:** `25== 1 1 + + 12= 1.5,`
 - **英文上下文:** (3) ⎫ = 1.4, 2 +1
@@ -234,9 +240,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1.4,
-$$
+```
 
 - **原始转写:** `= 1.4,`
 - **英文上下文:** 2= 1.5, 5= 1 + 2 +1 (4)
@@ -244,29 +252,35 @@ $$
 
 ### F7. equation-or-identity · PDF p.338 · `high`
 
-$$
-= 1.416 . . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= 1.416 . . . .`
+```text
+= 1.416 . . . .
+```
+
+- **原始转写:** `= 1.416....`
 - **英文上下文:** ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ 12= 1 + 2 + 2+1
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{12} 1 +
-$$
+```
 
 - **原始转写:** `12= 1 +`
-- **英文上下文:** (4) ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ = 1.416 . . . . 2 +
+- **英文上下文:** (4) ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ = 1.416.... 2 +
 - **转写说明:** expression appears truncated
 
 ### F9. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X^{2} -Y^{2} =
-$$
+```
 
 - **原始转写:** `X2-Y2=`
 - **英文上下文:** and you get 2X2-Y2= 0, an equation all of whose
@@ -274,9 +288,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Y/X =
-$$
+```
 
 - **原始转写:** `Y/X =`
 - **英文上下文:** positive real-number solutions (X, Y) have the ratio numbers but rather as obstructions to simple answers to questions in geometry. fractions (4) (these being alternately larger and smaller
@@ -285,10 +301,10 @@ $$
 ### F11. limit · PDF p.338 · `high`
 
 $$
-2 = 1.414 . . .
+2 = 1.414...
 $$
 
-- **原始转写:** `2 = 1.414 . . .`
+- **原始转写:** `2 = 1.414...`
 - **英文上下文:** √ 2 in the limit. Even
 - **转写说明:** clean mathematical typography
 
@@ -304,21 +320,23 @@ $$
 
 ### F13. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2 + 1)= 1 -_{1}
-$$
+```
 
 - **原始转写:** `2 + 1)= 1 -1`
-- **英文上下文:** √ log( 3-1 5+ 1
+- **英文上下文:** √ log(3-1 5+ 1
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F14. mathematical-expression · PDF p.339 · `high`
 
 $$
-+ \cdot \cdot \cdot \pm _{9}\frac{1}{n}+ \cdot \cdot \cdot . (5)
++ \cdot \cdot \cdot \pm _{9}\frac{1}{n}+ \cdot \cdot \cdot. (5)
 $$
 
-- **原始转写:** `9+ · · · ± 1n+ · · · . (5)`
+- **原始转写:** `9+ · · · ± 1n+ · · ·. (5)`
 - **英文上下文:** 5+ 1 7+ 1 Here the n range over positive odd numbers, and the sign of the term ±1/n is plus if n has a remainder of
 - **转写说明:** clean mathematical typography
 

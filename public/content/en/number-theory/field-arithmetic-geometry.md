@@ -108,8 +108,7 @@ keywords:
 - at
 - prime
 - all
-- scheme associ-
-- ated with
+- scheme associated with
 - are
 - not
 - finite
@@ -123,9 +122,8 @@ keywords:
 - sets of points
 - étale cohomology
 - have geometry
-- what this geom-
+- what this geometry is like
 - connectedness
-- etry is like
 - components
 - History of Algebraic Geometry
 - Rational Points on Elliptic
@@ -492,7 +490,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Arithmetic Geometry：complete mathematical theory card
+# Arithmetic Geometry: complete mathematical theory card
 
 > 中文: **算术几何**
 
@@ -513,28 +511,28 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Diophantine 问题
 - **Evidence:** PDF p.395-406; confidence `high`
 
-1 In general, the determination of rational solutions to a polynomial equation like (2) is called a Diophantine problem .
+1 In general, the determination of rational solutions to a polynomial equation like (2) is called a Diophantine problem.
 
 ### D2. Diophantine problem
 
 - **Chinese term:** Diophantine 问题
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-Exercise: why does our argument not obtain a contradiction from the solution x = y = z = 0? to find some solutions.) We call the problem of solving a polynomial equation over R a Diophantine problem over R .
+Exercise: why does our argument not obtain a contradiction from the solution x = y = z = 0? to find some solutions.) We call the problem of solving a polynomial equation over R a Diophantine problem over R.
 
 ### D3. Diophantine problem
 
 - **Chinese term:** Diophantine 问题
 - **Evidence:** PDF p.395-406; confidence `high`
 
-The aggregate we make of all these Diophantine problems is called a scheme .
+The aggregate we make of all these Diophantine problems is called a scheme.
 
 ### D4. equation
 
 - **Chinese term:** 方程
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-(The four solutions ( ± 1 , 0 ) and ( 0 , ± 1 ) are the ones that would be said, in the usual mathematical parlance, to be “staring you in the face.”) Equation (5) is, of course, immediately recognizable as “the equation of a circle.” What, precisely, do we mean by that assertion?
+(The four solutions (± 1, 0) and (0, ± 1) are the ones that would be said, in the usual mathematical parlance, to be “staring you in the face.”) Equation (5) is, of course, immediately recognizable as “the equation of a circle.” What, precisely, do we mean by that assertion?
 
 ### D5. is
 
@@ -555,7 +553,7 @@ We mean that the set of pairs of real numbers (x, y) satisfying (5) forms a circ
 - **Chinese term:** 是
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-We conclude that the intersection between the unit circle and L m consists of ( 1 , 0 ) and the point P m with coordinates m 2 - 1 m 2 + 1 , - 2 m .
+We conclude that the intersection between the unit circle and L m consists of (1, 0) and the point P m with coordinates m 2 - 1 m 2 + 1, - 2 m.
 
 ### D8. rational varieties
 
@@ -604,14 +602,14 @@ Why not take a conceptual leap and redefine the word “adjective” to mean “
 - **Chinese term:** coordinate 环
 - **Evidence:** PDF p.395-406; confidence `high`
 
-This ring is called the coordinate ring of X , and is denoted Γ (X) .
+This ring is called the coordinate ring of X, and is denoted Γ (X).
 
 ### D15. not
 
 - **Chinese term:** 非
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-This ring is denoted by C [x, y]/(x 2 + y 2 - 1 ) .
+This ring is denoted by C [x, y]/(x 2 + y 2 - 1).
 
 ### D16. irreducible
 
@@ -625,7 +623,7 @@ A variety is called irreducible if it is not reducible.
 - **Chinese term:** integral domain
 - **Evidence:** PDF p.395-406; confidence `high`
 
-Moving from geometry to algebra, we recall that a ring R is called an integral domain if, whenever f , g are nonzero elements of R , their product fg is also nonzero; the ring C [x, y] is a good example.
+Moving from geometry to algebra, we recall that a ring R is called an integral domain if, whenever f, g are nonzero elements of R, their product fg is also nonzero; the ring C [x, y] is a good example.
 
 ### D18. integral domain
 
@@ -639,28 +637,28 @@ A variety X is irreducible if and only if Γ (X) is an integral domain.
 - **Chinese term:** 非
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-This function on V 1 is denoted by G ∗ (f) .
+This function on V 1 is denoted by G ∗ (f).
 
 ### D20. functions
 
 - **Chinese term:** 函数
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-Clearly we cannot mean by this the elements of the ring; for in the case R = Γ (X) , the elements of R are functions on X , not points on X .
+Clearly we cannot mean by this the elements of the ring; for in the case R = Γ (X), the elements of R are functions on X, not points on X.
 
 ### D21. ated with
 
 - **Chinese term:** ated
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-Branches of Mathematics Spec R , and it is Spec R that we call the scheme associated with R .
+Branches of Mathematics Spec R, and it is Spec R that we call the scheme associated with R.
 
 ### D22. Diophantine problem
 
 - **Chinese term:** Diophantine 问题
 - **Evidence:** PDF p.395-406; confidence `high`
 
-(More precisely, Spec R is defined to be a “locally ringed topological space” whose points are the prime ideals of R , but we will not need the full power of this definition for our discussion here.) We are now in a position to elucidate our claim, made in the first section, that a scheme incorporates into one package Diophantine problems over many different rings.
+(More precisely, Spec R is defined to be a “locally ringed topological space” whose points are the prime ideals of R, but we will not need the full power of this definition for our discussion here.) We are now in a position to elucidate our claim, made in the first section, that a scheme incorporates into one package Diophantine problems over many different rings.
 
 ### D23. Diophantine
 
@@ -695,21 +693,21 @@ Thus, we say in general that a scheme Spec R is irreducible if and only if R is 
 - **Chinese term:** 是
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-So we might be inclined to think that V( F p ) consists of p + 1 points: namely, the points P m for each m ∈ F p , together with ( 1 , 0 ) .
+So we might be inclined to think that V(F p) consists of p + 1 points: namely, the points P m for each m ∈ F p, together with (1, 0).
 
 ### D28. are
 
 - **Chinese term:** 是
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-We might declare that L 2 is tangent to V ; but this means that V would have multiple tangents at ( 1 , 0 ) , since the vertical line x = 1 should surely still be considered a tangent.
+We might declare that L 2 is tangent to V; but this means that V would have multiple tangents at (1, 0), since the vertical line x = 1 should surely still be considered a tangent.
 
 ### D29. equation
 
 - **Chinese term:** 方程
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-It follows from basic number theory that the equation m 2 + 1 = 0 has a solution in F p if and only if p ≡ 1 ( mod 4 ) , in which case there are exactly two such m .
+It follows from basic number theory that the equation m 2 + 1 = 0 has a solution in F p if and only if p ≡ 1 (mod 4), in which case there are exactly two such m.
 
 ### D30. Geometry
 
@@ -730,40 +728,40 @@ In general, if f(x) is a cubic polynomial with coefficients in Z and no repeated
 - **Chinese term:** 有限
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-L(E, s) = (13) ′ means that this product is evaluated The notation over all primes apart from a finite set, which is easy to determine from the polynomial f .
+L(E, s) = (13) ′ means that this product is evaluated The notation over all primes apart from a finite set, which is easy to determine from the polynomial f.
 
 ### D33. infinitely many
 
 - **Chinese term:** infinitely 许多
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-The elliptic curve E has infinitely many points over Q if and only if L(E, 1 ) = 0.
+The elliptic curve E has infinitely many points over Q if and only if L(E, 1) = 0.
 
 ### D34. algebraic
 
 - **Chinese term:** 代数
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-Then the complex points of X define a certain subset of C 2 , which we call an algebraic curve .
+Then the complex points of X define a certain subset of C 2, which we call an algebraic curve.
 
 ### D35. curve of genus
 
 - **Chinese term:** genus的曲线
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-In this case we say that X is a curve of genus g .
+In this case we say that X is a curve of genus g.
 
 ### D36. étale cohomology
 
 - **Chinese term:** étale 上同调
 - **Evidence:** PDF p.395-406; confidence `medium`
 
-In modern language, we say that there is a theory applying to general schemes, called étale cohomology , which mimics the theory of cohomology applying to the topology of varieties over C .
+In modern language, we say that there is a theory applying to general schemes, called étale cohomology, which mimics the theory of cohomology applying to the topology of varieties over C.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.395 · `high`
 
@@ -857,9 +855,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.396 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = y = z =
-$$
+```
 
 - **Source transcription:** `x = y = z =`
 - **Context:** Suppose we consider the equation 1. Exercise: why does our argument not obtain a contradiction from Geometry without Geometry x2+ y2= 1.
@@ -877,9 +877,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.397 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{5} y = -^{4}
-$$
+```
 
 - **Source transcription:** `5, y = -4`
 - **Context:** by contrast, has infinitely many rational solutions. The solutions x = 0, y = 1 and x =3 5are representative examples. (The four solutions (±1, 0) and
@@ -888,7 +890,7 @@ $$
 ### F13. equation-or-identity · PDF p.397 · `high`
 
 $$
-x = 0, y = 1 and x =^{3}
+x = 0, y = 1 \text{and} x =^{3}
 $$
 
 - **Source transcription:** `x = 0, y = 1 and x =3`
@@ -897,9 +899,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = (m^{2} -1)/(m^{2} +
-$$
+```
 
 - **Source transcription:** `x = (m2-1)/(m2+`
 - **Context:** solutions of (6) are x = 1 and x = (m2-1)/(m2+
@@ -938,7 +942,7 @@ $$
 ### F18. mathematical-expression · PDF p.397 · `medium`
 
 $$
-Equation (7) establishes a correspondencemm\frac{2}{2} -+ 11, -m^{2}2+m 1 m \mapsto P_{m} ,
+Equation (7) establishes a correspondencemm\frac{2}{2} -+ 11, -m^{2}2+m 1 m \mapsto P_{m},
 $$
 
 - **Source transcription:** `Equation (7) establishes a correspondencemm22 -+ 11, -m22+m 1 m ↦Pm,`
@@ -947,9 +951,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.397 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{5} -^{4}
-$$
+```
 
 - **Source transcription:** `5, -4`
 - **Context:** yielded by (7). For example, taking m = 2 yields the solution (3 5). In fact, not only does (7) show us that (5) admits infinitely many solutions over Q, it also gives
@@ -967,9 +973,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** tions y = m(x -1) and x2+ y2= 1; that is, we need
@@ -977,9 +985,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + m^{2}(x -1)^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ m2(x -1)2=`
 - **Context:** to solve x2+ m2(x -1)2= 1 or, equivalently,
@@ -1027,39 +1037,43 @@ $$
 
 ### F27. mathematical-expression · PDF p.398 · `low`
 
-$$
-, . . . }.^{3}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, . . . }.3`
-- **Context:** banana, sun, . . . }.3And anyone would agree that Γ (A)
+```text
+, . . . }.^{3}
+```
+
+- **Source transcription:** `,...}.3`
+- **Context:** banana, sun,...}.3And anyone would agree that Γ (A)
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F28. equation-or-identity · PDF p.399 · `high`
 
 $$
-f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/ 2) = 7, f(i, 2) = 7, . . . ,
+f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/ 2) = 7, f(i, 2) = 7,...,
 $$
 
-- **Source transcription:** `f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/2) = 7, f(i,2) = 7, . . . ,`
+- **Source transcription:** `f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/2) = 7, f(i,2) = 7,...,`
 - **Context:** Branches of Mathematics at various points on V, we notice that f keeps taking the same value; indeed, since x2+ y2= 1 for all (x, y) ∈V, we see that f =
 - **Transcription note:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.399 · `high`
 
 $$
-x^{2} + y^{2} = 1 for all (x, y) \in V
+x^{2} + y^{2} = 1 \text{for} all (x, y) \in V
 $$
 
 - **Source transcription:** `x2+ y2= 1 for all (x, y) ∈V`
-- **Context:** 2) = 7, . . . , we notice that f keeps taking the same value; indeed, 2(x2+ y2) + 5 takes the value 7 at every point on V. So 2x2+ 2y2+ 5 and 7 are just different names for the
+- **Context:** 2) = 7,..., we notice that f keeps taking the same value; indeed, 2(x2+ y2) + 5 takes the value 7 at every point on V. So 2x2+ 2y2+ 5 and 7 are just different names for the
 - **Transcription note:** clean mathematical typography
 
 ### F30. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2(x^{2} + y^{2}) +
-$$
+```
 
 - **Source transcription:** `2(x2+ y2) +`
 - **Context:** 2(x2+ y2) + 5 takes the value 7 at every point on V.
@@ -1067,9 +1081,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 2y^{2} +
-$$
+```
 
 - **Source transcription:** `x2+ 2y2+`
 - **Context:** So 2x2+ 2y2+ 5 and 7 are just different names for the
@@ -1077,9 +1093,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}+y^{2} -
-$$
+```
 
 - **Source transcription:** `x2+y2-`
 - **Context:** ence is a multiple of x2+y2-1. Thus, the ring of poly-
@@ -1127,9 +1145,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.399 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f = 2x^{2}+2y^{2} +
-$$
+```
 
 - **Source transcription:** `f = 2x2+2y2+`
 - **Context:** function f = 2x2+2y2+5. If we evaluate this function
@@ -1197,9 +1217,11 @@ $$
 
 ### F44. definition · PDF p.400 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 xyz =
-$$
+```
 
 - **Source transcription:** `xyz =`
 - **Context:** equation xyz = 1. Then the map F : C3→C2defined
@@ -1217,9 +1239,11 @@ $$
 
 ### F46. equation-or-identity · PDF p.400 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(x, y, z) =
-$$
+```
 
 - **Source transcription:** `F(x, y, z) =`
 - **Context:** 2(x + yz), 1 2i(x -yz) We have seen that each variety X gives rise to a ring Γ (X), and furthermore that the algebraic study of these
@@ -1337,9 +1361,11 @@ $$
 
 ### F58. equation-or-identity · PDF p.401 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x)^{2}+f(y)^{2}-1 =
-$$
+```
 
 - **Source transcription:** `f(x)2+f(y)2-1 =`
 - **Context:** in R, it must be the case that f(x)2+f(y)2-1 = 0 in Z.
@@ -1377,9 +1403,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.401 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** over S to x2+ y2= 1, and vice versa. In summary,
@@ -1407,9 +1435,11 @@ $$
 
 ### F65. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** x2+ y2= 1 is considered over a finite field Fp.
@@ -1467,9 +1497,11 @@ $$
 
 ### F71. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 m^{2} + 1 =
-$$
+```
 
 - **Source transcription:** `m2+ 1 =`
 - **Context:** equation m2+ 1 = 0 has a solution in Fp if and only
@@ -1477,9 +1509,11 @@ $$
 
 ### F72. mathematical-expression · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p \equiv 1 (
-$$
+```
 
 - **Source transcription:** `p ≡1 (`
 - **Context:** if p ≡1 (mod 4), in which case there are exactly two
@@ -1497,9 +1531,11 @@ $$
 
 ### F74. mathematical-expression · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p \equiv 3 (
-$$
+```
 
 - **Source transcription:** `p ≡3 (`
 - **Context:** such m. So, if p ≡3 (mod 4), then every line Lm inter-
@@ -1547,9 +1583,11 @@ $$
 
 ### F79. mathematical-expression · PDF p.402 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |V(\mathbb{F}_{p})|
-$$
+```
 
 - **Source transcription:** `|V(Fp)|`
 - **Context:** We conclude that |V(Fp)| is equal to 2 when p = 2,
@@ -1587,9 +1625,11 @@ $$
 
 ### F83. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 3y^{2} =
-$$
+```
 
 - **Source transcription:** `3y2=`
 - **Context:** 3y2= 1 over Fp? What about x2+ y2= 0?
@@ -1618,21 +1658,21 @@ $$
 ### F86. equation-or-identity · PDF p.402 · `high`
 
 $$
-F_{1}(x_{1}, . . . , x_{n}) = 0, F_{2}(x_{1}, . . . , x_{n}) = 0, . . . ,
+F_{1}(x_{1},..., x_{n}) = 0, F_{2}(x_{1},..., x_{n}) = 0,...,
 $$
 
-- **Source transcription:** `F1(x1, . . . , xn) = 0, F2(x1, . . . , xn) = 0, . . . ,`
+- **Source transcription:** `F1(x1,..., xn) = 0, F2(x1,..., xn) = 0,...,`
 - **Context:** gent to V; but this means that V would have multiple at a single point. (10)
 - **Transcription note:** clean mathematical typography
 
 ### F87. mathematical-expression · PDF p.402 · `high`
 
 $$
-N_{2}(X), N_{3}(X), N_{5}(X), . . . , where N_{p}(X)
+N_{2}(X), N_{3}(X), N_{5}(X),..., \text{where} N_{p}(X)
 $$
 
-- **Source transcription:** `N2(X), N3(X), N5(X), . . . , where Np(X)`
-- **Context:** cients. Then one can associate with F a list of integers What is the geometric story here? Consider the intersection of the line L2, that is, the line y = 2(x -1), of solutions to (10) with x1, . . . , xn ∈Fp. This list of
+- **Source transcription:** `N2(X), N3(X), N5(X),..., where Np(X)`
+- **Context:** cients. Then one can associate with F a list of integers What is the geometric story here? Consider the intersection of the line L2, that is, the line y = 2(x -1), of solutions to (10) with x1,..., xn ∈Fp. This list of
 - **Transcription note:** clean mathematical typography
 
 ### F88. equation-or-identity · PDF p.402 · `high`
@@ -1648,21 +1688,23 @@ $$
 ### F89. mathematical-expression · PDF p.402 · `high`
 
 $$
-x_{1}, . . . , x_{n} \in \mathbb{F}_{p}
+x_{1},..., x_{n} \in \mathbb{F}_{p}
 $$
 
-- **Source transcription:** `x1, . . . , xn ∈Fp`
-- **Context:** of solutions to (10) with x1, . . . , xn ∈Fp. This list of
+- **Source transcription:** `x1,..., xn ∈Fp`
+- **Context:** of solutions to (10) with x1,..., xn ∈Fp. This list of
 - **Transcription note:** clean mathematical typography
 
 ### F90. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}+(2(x-1))^{2} = 1, so 5x^{2}-8x+3 = 0. Since 5 =
-$$
+```
 
 - **Source transcription:** `x2+(2(x-1))2= 1, so 5x2-8x+3 = 0. Since 5 =`
-- **Context:** of solutions to (10) with x1, . . . , xn ∈Fp. This list of with V. If (x, y) belongs to this intersection, then integers turns out to contain a surprising amount of geometric information about the scheme X; even for
+- **Context:** of solutions to (10) with x1,..., xn ∈Fp. This list of with V. If (x, y) belongs to this intersection, then integers turns out to contain a surprising amount of geometric information about the scheme X; even for
 - **Transcription note:** expression appears truncated
 
 ### F91. equation-or-identity · PDF p.402 · `high`
@@ -1707,9 +1749,11 @@ $$
 
 ### F95. equation-or-identity · PDF p.403 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** attached to x2+ y2= 1, the behavior of p -Np(X)
@@ -1738,7 +1782,7 @@ $$
 ### F98. mathematical-expression · PDF p.403 · `high`
 
 $$
-(mod b).^{5}
+(\operatorname{mod} b).^{5}
 $$
 
 - **Source transcription:** `(mod b).5`
@@ -1827,9 +1871,11 @@ $$
 
 ### F107. inequality · PDF p.403 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{p}(E) \le 2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `ap(E) ⩽2√p`
 - **Context:** shows that ap(E) ⩽2√p for all but finitely many p.
@@ -1868,7 +1914,7 @@ $$
 ### F111. equation-or-identity · PDF p.404 · `high`
 
 $$
-L(E, s) =_{p} (1 -a_{p}p^{- s} + p^{1 - 2 s} )^{- 1} .
+L(E, s) =_{p} (1 -a_{p}p^{- s} + p^{1 - 2 s} )^{- 1}.
 $$
 
 - **Source transcription:** `L(E, s) =p(1 -app-s + p1-2s)-1.`
@@ -1877,9 +1923,11 @@ $$
 
 ### F112. equation-or-identity · PDF p.404 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(x, y) =
-$$
+```
 
 - **Source transcription:** `F(x, y) =`
 - **Context:** solutions of F(x, y) = 0. Then the complex points of X
@@ -1917,9 +1965,11 @@ $$
 
 ### F116. mathematical-expression · PDF p.404 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 + 2g\sqrt{}p
-$$
+```
 
 - **Source transcription:** `p + 1 + 2g√p`
 - **Context:** primes p, the number of points of X over Fp is at most is widely believed, and supported by many partial results and numerical experiments. We do not have the space here to state the conjecture in full generality.
@@ -1927,9 +1977,11 @@ $$
 
 ### F117. mathematical-expression · PDF p.404 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 -2g\sqrt{}p -d.
-$$
+```
 
 - **Source transcription:** `p + 1 -2g√p -d.`
 - **Context:** primes p, the number of points of X over Fp is at most is widely believed, and supported by many partial results and numerical experiments. We do not have the space here to state the conjecture in full generality.
@@ -1947,9 +1999,11 @@ $$
 
 ### F119. equation-or-identity · PDF p.405 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(x, y) = x^{2} + y^{2} -
-$$
+```
 
 - **Source transcription:** `F(x, y) = x2+ y2-`
 - **Context:** taking the polynomial F(x, y) = x2+ y2-1. In this
@@ -1957,9 +2011,11 @@ $$
 
 ### F120. equation-or-identity · PDF p.405 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d = 2:
-$$
+```
 
 - **Source transcription:** `d = 2:`
 - **Context:** case, it turns out that X(C) has g = 0 and d = 2:
@@ -1997,9 +2053,11 @@ $$
 
 ### F124. mathematical-expression · PDF p.405 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}(x^{2} -9)^{2} -
-$$
+```
 
 - **Source transcription:** `x2(x2-9)2-`
 - **Context:** y2= 378 371 081x2(x2-9)2-229 833 600(x2-1)2,
@@ -2027,9 +2085,11 @@ $$
 
 ### F127. equation-or-identity · PDF p.405 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** On the other hand, the curve x2+ y2= 7 also has
@@ -2064,11 +2124,11 @@ Therefore, c 2 is a multiple of 7, and this implies that c itself is a multiple 
 
 ### T2. Theorem · PDF p.395-406 · `high`
 
-Branches of Mathematics Of course, the conclusion of statement (A) holds for any nontrivial quadratic equation in x , not just (6); it is a consequence of the factor theorem.
+Branches of Mathematics Of course, the conclusion of statement (A) holds for any nontrivial quadratic equation in x, not just (6); it is a consequence of the factor theorem.
 
 ### T3. Theorem · PDF p.395-406 · `high`
 
-In this case, it is not really necessary to appeal to any theorem; one can find by direct computation that the solutions of (6) are x = 1 and x = (m 2 - 1 )/(m 2 + 1 ) .
+In this case, it is not really necessary to appeal to any theorem; one can find by direct computation that the solutions of (6) are x = 1 and x = (m 2 - 1)/(m 2 + 1).
 
 ### T4. Theorem · PDF p.395-406 · `high`
 
@@ -2076,19 +2136,19 @@ What is more, one has the following theorem.
 
 ### T5. Theory statement · PDF p.395-406 · `medium`
 
-What is more, the same argument shows that, for any ring S , a homomorphism f : R → S yields a solution over S to x 2 + y 2 = 1, and vice versa.
+What is more, the same argument shows that, for any ring S, a homomorphism f : R → S yields a solution over S to x 2 + y 2 = 1, and vice versa.
 
 ### T6. Formula / identity · PDF p.395-406 · `medium`
 
-At the point ( 0 ) , the evaluation homomorphism is the identity map Z → Z ; so the value of n at ( 0 ) is just n .
+At the point (0), the evaluation homomorphism is the identity map Z → Z; so the value of n at (0) is just n.
 
 ### T7. Formula / identity · PDF p.395-406 · `medium`
 
-Computing P m for various m , we quickly discover the problem; when m is 2 or 3, the formula for P m does not make sense, because the denominator m 2 + 1 is zero!
+Computing P m for various m, we quickly discover the problem; when m is 2 or 3, the formula for P m does not make sense, because the denominator m 2 + 1 is zero!
 
 ### T8. Theory statement · PDF p.395-406 · `medium`
 
-Since 5 = 0 and 8 = 3 in F 5 , this equation can be written as 3 - 3 x = 0; in other words, x = 1, which in turn implies that y = 0.
+Since 5 = 0 and 8 = 3 in F 5, this equation can be written as 3 - 3 x = 0; in other words, x = 1, which in turn implies that y = 0.
 
 ### T9. Theorem · PDF p.395-406 · `high`
 
@@ -2096,15 +2156,15 @@ Since 5 = 0 and 8 = 3 in F 5 , this equation can be written as 3 - 3 x = 0; in o
 
 ### T10. Conjecture · PDF p.395-406 · `high`
 
-Fermat’s last theorem (rightly called “Fermat’s conjecture,” since it is almost impossible to imagine that fermat [VI.12] proved it) asserts that the equation A ℓ + B ℓ = C ℓ , where ℓ is an odd prime, has no solutions in positive integers A , B , C .
+Fermat’s last theorem (rightly called “Fermat’s conjecture,” since it is almost impossible to imagine that fermat [VI.12] proved it) asserts that the equation A ℓ + B ℓ = C ℓ, where ℓ is an odd prime, has no solutions in positive integers A, B, C.
 
 ### T11. Theorem · PDF p.395-406 · `high`
 
-In fact, the behavior of the a p is very irregular , as a famous theorem of Mazur shows; not only do the a p fail to vary periodically, even their reductions modulo various primes are irregular!
+In fact, the behavior of the a p is very irregular, as a famous theorem of Mazur shows; not only do the a p fail to vary periodically, even their reductions modulo various primes are irregular!
 
 ### T12. Theorem · PDF p.395-406 · `high`
 
-5 On the other hand—if I may compress a 200-page paper into a slogan—Wiles proved that, when A , B , C is a solution to (11), the reductions mod ℓ of the a p necessarily behaved periodically, contradicting Mazur’s theorem when ℓ> 3.
+5 On the other hand—if I may compress a 200-page paper into a slogan—Wiles proved that, when A, B, C is a solution to (11), the reductions mod ℓ of the a p necessarily behaved periodically, contradicting Mazur’s theorem when ℓ> 3.
 
 ### T13. Theorem · PDF p.395-406 · `high`
 
@@ -2112,11 +2172,11 @@ The case ℓ = 3 is an old theorem of euler [VI.19].
 
 ### T14. Conjecture · PDF p.395-406 · `high`
 
-This completes the proof of Fermat’s conjecture, and, I hope, bolsters our assertion that the careful study of the values N p (X) is an interesting way to study a variety X !
+This completes the proof of Fermat’s conjecture, and, I hope, bolsters our assertion that the careful study of the values N p (X) is an interesting way to study a variety X!
 
 ### T15. Theorem · PDF p.395-406 · `high`
 
-First of all, if our heuristic N p (E) ∼ p is a good estimate, we might expect that a p (E) is small compared with p ; and, in fact, a theorem of Hasse from the 1930s shows that a p (E) ⩽ 2 √ p for all but finitely many p .
+First of all, if our heuristic N p (E) ∼ p is a good estimate, we might expect that a p (E) is small compared with p; and, in fact, a theorem of Hasse from the 1930s shows that a p (E) ⩽ 2 √ p for all but finitely many p.
 
 ### T16. Theorem · PDF p.395-406 · `high`
 
@@ -2124,11 +2184,11 @@ The theorem proved by Mazur is stated by him in a very different and much more g
 
 ### T17. Theory statement · PDF p.395-406 · `medium`
 
-This implies that a version of the fact above is true, not only for X A,B , but for any equation of the form y 2 = f(x) , where f is a cubic polynomial without repeated roots.
+This implies that a version of the fact above is true, not only for X A,B, but for any equation of the form y 2 = f(x), where f is a cubic polynomial without repeated roots.
 
 ### T18. Theorem · PDF p.395-406 · `high`
 
-What is much deeper—following from the theorem of Wiles, together with later theorems of Breuil, Conrad, Diamond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s .
+What is much deeper—following from the theorem of Wiles, together with later theorems of Breuil, Conrad, Diamond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s.
 
 ### T19. Conjecture · PDF p.395-406 · `high`
 
@@ -2144,7 +2204,7 @@ However, the following conjecture would follow from Birch-Swinnerton-Dyer.
 
 ### T22. Conjecture · PDF p.395-406 · `high`
 
-Kolyvagin proved one direction of this conjecture in 1988: that E has finitely many rational points if L(E, 1 ) ≠ 0.
+Kolyvagin proved one direction of this conjecture in 1988: that E has finitely many rational points if L(E, 1) ≠ 0.
 
 ### T23. Theorem · PDF p.395-406 · `high`
 
@@ -2172,7 +2232,7 @@ We also remark that elliptic curves always have genus 1; so the theorem of Hasse
 
 ### T29. Formula / identity · PDF p.395-406 · `medium`
 
-It was this parametrization that enabled us to determine a simple formula for the size of X( F p ) in this case.
+It was this parametrization that enabled us to determine a simple formula for the size of X(F p) in this case.
 
 ### T30. Theory statement · PDF p.395-406 · `medium`
 
@@ -2192,7 +2252,7 @@ This conjecture was proved by Faltings in 1983; in fact, he proved a more genera
 
 ### T34. Theorem · PDF p.395-406 · `high`
 
-For example, if f(x) is a degree 6 polynomial with no repeated roots, the curve y 2 = f(x) turns out to have genus 2; so by Faltings’s theorem there are only finitely many pairs of rational numbers (x, y) satisfying y 2 = f(x) .
+For example, if f(x) is a degree 6 polynomial with no repeated roots, the curve y 2 = f(x) turns out to have genus 2; so by Faltings’s theorem there are only finitely many pairs of rational numbers (x, y) satisfying y 2 = f(x).
 
 ### T35. Conjecture · PDF p.395-406 · `high`
 
@@ -2291,7 +2351,7 @@ In this article we have seen only a glimpse of the modern theory of arithmetic g
 - **Graph node:** `concept-rings-ideals-modules`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 396, 399
-> More generally, one can take an arbitrary commutative ring [III.81] R , and ask whether a certain polynomial equation has solutions in R . For instance, does
+> More generally, one can take an arbitrary commutative ring [III.81] R, and ask whether a certain polynomial equation has solutions in R. For instance, does
 > discussion after reading rings, ideals, and modules [III.81] (see also algebraic numbers [IV.1]). Let us recall that a complex affine variety (from now
 
 ### R2. Relations (I.2 §2.3)
@@ -2300,7 +2360,7 @@ In this article we have seen only a glimpse of the modern theory of arithmetic g
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 399
-> value at every point of V . (More formally, we are defining an equivalence relation [I.2 §2.3] on the set of complex polynomials in two variables.) It turns out that
+> value at every point of V. (More formally, we are defining an equivalence relation [I.2 §2.3] on the set of complex polynomials in two variables.) It turns out that
 
 ### R3. Homomorphisms, Isomorphisms, and Automorphisms (I.3 §4.1)
 
@@ -2316,7 +2376,7 @@ In this article we have seen only a glimpse of the modern theory of arithmetic g
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 404
-> mond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s .
+> mond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s.
 
 ### R5. Elliptic Curves (III.21)
 
@@ -2332,7 +2392,7 @@ In this article we have seen only a glimpse of the modern theory of arithmetic g
 - **Graph node:** `concept-l-functions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 404
-> integers a p . Such a package is given by the L -function [III.47] of the elliptic curve, defined to be the following function of a variable s :
+> integers a p. Such a package is given by the L -function [III.47] of the elliptic curve, defined to be the following function of a variable s :
 
 ### R7. Modular Arithmetic (III.58)
 

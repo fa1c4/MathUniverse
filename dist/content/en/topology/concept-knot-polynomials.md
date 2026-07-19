@@ -210,7 +210,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Knot Polynomials：complete mathematical theory card
+# Knot Polynomials: complete mathematical theory card
 
 > 中文: **结多项式**
 
@@ -252,7 +252,7 @@ This means that equation (2) holds whenever three links have identical diagrams 
 - **Chinese term:** knot
 - **Evidence:** PDF p.248-250; confidence `medium`
 
-Here “alternating” means that in going along the knot the crossings go: … over, under, over, under, over, … .
+Here “alternating” means that in going along the knot the crossings go: … over, under, over, under, over, ….
 
 ### D5. distinct
 
@@ -264,7 +264,7 @@ Here “alternating” means that in going along the knot the crossings go: … 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.249 · `high`
 
@@ -273,7 +273,7 @@ v^{- 1} P -vP = zP
 $$
 
 - **Source transcription:** `v-1P-vP= zP`
-- **Context:** Mathematical Concepts second usage of the skein relation is . (1)
+- **Context:** Mathematical Concepts second usage of the skein relation is. (1)
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.249 · `high`
@@ -323,17 +323,19 @@ $$
 $$
 
 - **Source transcription:** `-vP`
-- **Context:** instance of the skein relation: v-1P = zP .
+- **Context:** instance of the skein relation: v-1P = zP.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F7. equation-or-identity · PDF p.249 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = zP
-$$
+```
 
 - **Source transcription:** `= zP`
-- **Context:** v-1P -vP . Substitution of the polynomial already calculated for
+- **Context:** v-1P -vP. Substitution of the polynomial already calculated for
 - **Transcription note:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.249 · `high`
@@ -349,7 +351,7 @@ $$
 ### F9. equation-or-identity · PDF p.249 · `high`
 
 $$
-P(trefoil) = -v^{- 4} + 2v^{- 2} + z^{2}v^{- 2} .
+P(trefoil) = -v^{- 4} + 2v^{- 2} + z^{2}v^{- 2}.
 $$
 
 - **Source transcription:** `P(trefoil) = -v-4+ 2v-2+ z2v-2.`
@@ -358,9 +360,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.249 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) = v^{2} -1 + v^{- 2} -z^{2}.
-$$
+```
 
 - **Source transcription:** `) = v2-1 + v-2-z2.`
 - **Context:** P(trefoil) = -v-4+ 2v-2+ z2v-2. A similar calculation shows that The trefoil and the figure eight thus have different polynomials; this proves they are different knots. Experi-
@@ -393,23 +397,25 @@ $$
 $$
 
 - **Source transcription:** `-v-4+ 2v-2+ z2v-2`
-- **Context:** , have polynomials -v4+ 2v2+ z2v2. and
+- **Context:**, have polynomials -v4+ 2v2+ z2v2. and
 - **Transcription note:** clean mathematical typography
 
 ### F14. equation-or-identity · PDF p.249 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v^{- 1} P( ) -vP( ) = zP(
-$$
+```
 
 - **Source transcription:** `v-1P() -vP() = zP(`
-- **Context:** following is a calculation of P(trefoil). Firstly, consider the following instance of the skein relation: ). Substituting the polynomial 1 for the polynomials of
+- **Context:** following is a calculation of P(trefoil). Firstly, consider the following instance of the skein relation:). Substituting the polynomial 1 for the polynomials of
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F15. equation-or-identity · PDF p.249 · `high`
 
 $$
-v = t and z = t^{1 / 2} -t^{- 1 / 2}
+v = t \text{and} z = t^{1 / 2} -t^{- 1 / 2}
 $$
 
 - **Source transcription:** `v = t and z = t1/2-t-1/2`
@@ -541,7 +547,7 @@ $$
 
 ### T1. Theory statement · PDF p.248-250 · `medium`
 
-This turns out to be good notation, although one could in principle use x and y in place of v - 1 and - v .
+This turns out to be good notation, although one could in principle use x and y in place of v - 1 and - v.
 
 ### T2. Theorem · PDF p.248-250 · `high`
 
@@ -549,19 +555,19 @@ The theorem that underpins this theory, which is not at all obvious, is that it 
 
 ### T3. Theory statement · PDF p.248-250 · `medium`
 
-Firstly, consider the following instance of the skein relation: v - 1 P( ) - vP( ) = zP( Substituting the polynomial 1 for the polynomials of the two unknots, this shows that the HOMFLY polynomial of the two-component unlink is z - 1 (v - 1 - v) .
+Firstly, consider the following instance of the skein relation: v - 1 P() - vP() = zP(Substituting the polynomial 1 for the polynomials of the two unknots, this shows that the HOMFLY polynomial of the two-component unlink is z - 1 (v - 1 - v).
 
 ### T4. Theory statement · PDF p.248-250 · `medium`
 
-(1) Substituting the previous answer for the unlink shows that the HOMFLY polynomial of the Hopf link is equal to z - 1 (v - 3 - v - 1 ) - zv - 1 .
+(1) Substituting the previous answer for the unlink shows that the HOMFLY polynomial of the Hopf link is equal to z - 1 (v - 3 - v - 1) - zv - 1.
 
 ### T5. Theory statement · PDF p.248-250 · `medium`
 
-Substitution of the polynomial already calculated for the Hopf link and of course the value 1 for the unknot , shows that P( trefoil ) = - v - 4 + 2 v - 2 + z 2 v - 2 .
+Substitution of the polynomial already calculated for the Hopf link and of course the value 1 for the unknot, shows that P(trefoil) = - v - 4 + 2 v - 2 + z 2 v - 2.
 
 ### T6. Theory statement · PDF p.248-250 · `medium`
 
-A similar calculation shows that P( figure eight ) = v 2 - 1 + v - 2 - z 2 .
+A similar calculation shows that P(figure eight) = v 2 - 1 + v - 2 - z 2.
 
 
 ## Mathematical concept inventory

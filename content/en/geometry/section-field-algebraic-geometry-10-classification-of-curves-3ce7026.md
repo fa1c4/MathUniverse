@@ -164,7 +164,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Classification of Curves：complete mathematical theory card
+# Classification of Curves: complete mathematical theory card
 
 > 中文: **Classification of Curves**
 
@@ -185,7 +185,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 不变量
 - **Evidence:** PDF p.392-394; confidence `medium`
 
-Such integers are called discrete invariants .
+Such integers are called discrete invariants.
 
 ### D2. genus
 
@@ -206,12 +206,12 @@ To see what this means in practice, let us look at some examples.
 - **Chinese term:** sphere
 - **Evidence:** PDF p.392-394; confidence `medium`
 
-(This means that y takes two different values for each x , the positive and negative square roots of x(x - 1 )(x - 2 ) , but if one moves x about, one can let y vary in a continuous way.) The sphere minus two slits is topologically like a cylinder, hence the complex cubic is glued together from two cylinders.
+(This means that y takes two different values for each x, the positive and negative square roots of x(x - 1)(x - 2), but if one moves x about, one can let y vary in a continuous way.) The sphere minus two slits is topologically like a cylinder, hence the complex cubic is glued together from two cylinders.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.393 · `high`
 
@@ -245,9 +245,11 @@ $$
 
 ### F4. inequality · PDF p.393 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le x \le +\infty
-$$
+```
 
 - **Source transcription:** `⩽x ⩽+∞`
 - **Context:** 0 ⩽x ⩽1 and the half line 2 ⩽x ⩽+∞from the Rie-
@@ -296,7 +298,7 @@ $$
 ### F9. mathematical-expression · PDF p.393 · `medium`
 
 $$
-f(x), where f
+f(x), \text{where} f
 $$
 
 - **Source transcription:** `f(x), where f`
@@ -325,9 +327,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.394 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x, y) \mapsto (-x, \pm
-$$
+```
 
 - **Source transcription:** `(x, y) ↦(-x, ±`
 - **Context:** tic curve y2 not form a separate family. One can move continuously from any hyperelliptic curve to a general curve of the (An unusual feature of elliptic curves is that they all
@@ -348,7 +352,7 @@ $$
 
 ### T1. Theory statement · PDF p.392-394 · `medium`
 
-The polynomial map t ↦ (t, t 2 ) , with its inverse (x, y) ↦ x , shows that this parabola is isomorphic to a line, so again has genus 0.
+The polynomial map t ↦ (t, t 2), with its inverse (x, y) ↦ x, shows that this parabola is isomorphic to a line, so again has genus 0.
 
 
 ## Mathematical concept inventory
@@ -368,7 +372,7 @@ The polynomial map t ↦ (t, t 2 ) , with its inverse (x, y) ↦ x , shows that 
 - **Graph node:** `concept-elliptic-curves`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 393
-> f(x) , where f has degree 3. Genus-1 curves are usually called elliptic curves [III.21], since they first appeared (in the guise of elliptic integrals) in connec-
+> f(x), where f has degree 3. Genus-1 curves are usually called elliptic curves [III.21], since they first appeared (in the guise of elliptic integrals) in connec-
 
 ### R2. Differential Topology (IV.7)
 

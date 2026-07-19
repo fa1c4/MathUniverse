@@ -149,7 +149,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If C and D are sets, then the sum C + D consists of all points which can be obtained by adding a point of C to a point of D .
+> If C and D are sets, then the sum C + D consists of all points which can be obtained by adding a point of C to a point of D.
 
 ### D2. Definition 2
 
@@ -165,7 +165,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.695 · `high`
 
@@ -189,9 +189,11 @@ $$
 
 ### F3. inequality · PDF p.695 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \ge ^{n}1 +
-$$
+```
 
 - **原始转写:** `n⩾1 +`
 - **英文上下文:** of two cubes, it is certainly true that 2n⩾1 + 1. But the
@@ -200,7 +202,7 @@ $$
 ### F4. inequality · PDF p.695 · `high`
 
 $$
-(C + D)^{1 /n} \ge vol(C)^{1 /n} + vol(D)^{1 /n} .
+(C + D)^{1 /n} \ge vol(C)^{1 /n} + vol(D)^{1 /n}.
 $$
 
 - **原始转写:** `(C + D)1/n⩾vol(C)1/n+ vol(D)1/n.`
@@ -230,7 +232,7 @@ $$
 ### F7. inequality · PDF p.695 · `high`
 
 $$
-(C + \varepsilon B)^{1 /n} \ge vol(C)^{1 /n} + vol(\varepsilon B)^{1 /n} .
+(C + \varepsilon B)^{1 /n} \ge vol(C)^{1 /n} + vol(\varepsilon B)^{1 /n}.
 $$
 
 - **原始转写:** `(C + εB)1/n⩾vol(C)1/n+ vol(εB)1/n.`
@@ -329,9 +331,11 @@ $$
 
 ### F17. inequality · PDF p.696 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (C_{2} + D))^{1 /n} \ge ^{1}
-$$
+```
 
 - **原始转写:** `2(C + D))1/n ⩾1`
 - **英文上下文:** the ball; for example, C might be the set pictured in 2vol(C)1/n + 1 vol(1 2vol(D)1/n.
@@ -339,9 +343,11 @@ $$
 
 ### F18. inequality · PDF p.696 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{2} +^{2}\frac{1}{2}voly \ge (D)\sqrt{}^{1}xy^{/n}. for
-$$
+```
 
 - **原始转写:** `2x +2 12voly ⩾(D)√1xy/n. for`
 - **英文上下文:** 2(C + D))1/n ⩾1 vol(1 Now extend the set C by including all points of the positive numbers, the right-hand side of this inequality
@@ -349,9 +355,11 @@ $$
 
 ### F19. inequality · PDF p.696 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (C_{2} + D))^{1 /n} \ge
-$$
+```
 
 - **原始转写:** `2(C + D))1/n ⩾`
 - **英文上下文:** when deducing the isoperimetric inequality (the dashed vol(C)1/nvol(D)1/n vol(1
@@ -369,9 +377,11 @@ $$
 
 ### F21. inequality · PDF p.696 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (C_{2} + D)) \ge
-$$
+```
 
 - **原始转写:** `2(C + D)) ⩾`
 - **英文上下文:** trated). Then if c is a point in C and d is a point in D, vol(1 vol(C) vol(D). (2)
@@ -406,7 +416,7 @@ $$
 
 **中文导读：** 这是“The Brunn-Minkowski Inequality”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It states that (as long as the two sets C and D are not empty) vol (C + D) 1 /n ⩾ vol (C) 1 /n + vol (D) 1 /n .
+> It states that (as long as the two sets C and D are not empty) vol (C + D) 1 /n ⩾ vol (C) 1 /n + vol (D) 1 /n.
 
 ### T4. 理论陈述 · PDF p.695-696 · `medium`
 

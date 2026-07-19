@@ -171,12 +171,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The scalar in question is called the eigenvalue corresponding to v .
+> The scalar in question is called the eigenvalue corresponding to v.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.53 · `high`
 
@@ -201,7 +201,7 @@ $$
 ### F3. equation-or-identity · PDF p.53 · `high`
 
 $$
-f(x) = e^{x}, then f^{′}(x) = f(x)
+f(x) = e^{x}, \text{then} f^{\\text{prime}}(x) = f(x)
 $$
 
 - **原始转写:** `f(x) = ex, then f′(x) = f(x)`
@@ -211,7 +211,7 @@ $$
 ### F4. equation-or-identity · PDF p.53 · `high`
 
 $$
-f^{′}(x) = f(x)
+f^{\\text{prime}}(x) = f(x)
 $$
 
 - **原始转写:** `f′(x) = f(x)`
@@ -220,9 +220,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.53 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g(x) =
-$$
+```
 
 - **原始转写:** `g(x) =`
 - **英文上下文:** tor with eigenvalue 1. More generally, if g(x) = eλx,
@@ -231,7 +233,7 @@ $$
 ### F6. equation-or-identity · PDF p.53 · `high`
 
 $$
-g^{′}(x) = \lambda e^{\lambda x} = \lambda g(x), so g
+g^{\\text{prime}}(x) = \lambda e^{\lambda x} = \lambda g(x), so g
 $$
 
 - **原始转写:** `g′(x) = λeλx= λg(x), so g`

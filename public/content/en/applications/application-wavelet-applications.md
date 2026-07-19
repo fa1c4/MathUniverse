@@ -29,8 +29,7 @@ objects:
 - whole
 - step functions
 - many
-- wavelet decom-
-- position
+- wavelet decomposition
 - single
 - Haar wavelet
 - orthogonal
@@ -82,8 +81,7 @@ keywords:
 - whole
 - step functions
 - many
-- wavelet decom-
-- position
+- wavelet decomposition
 - single
 - Haar wavelet
 - orthogonal
@@ -106,8 +104,7 @@ keywords:
 - Mexican hat
 - wavelets
 - redundant
-- Con-
-- tinuous wavelet families
+- Continuous wavelet families
 - wavelet frames
 - Lipschitz spaces
 - linear
@@ -120,8 +117,7 @@ keywords:
 - local
 - bandlimited signals
 - bandlimit
-- sam-
-- ples
+- samples
 - filtering
 - filter coefficients
 - downsampling
@@ -139,8 +135,7 @@ keywords:
 - The Story of a Mathematical Technique in the Making
 - 'Wavelets: Algorithms and'
 - Applications
-- Math-
-- ematics Magazine
+- Mathematics Magazine
 - 2 j/ 2 ψ( 2 j x - k
 source_synopsis_en: This application article explains how mathematical structures and methods enter Wavelets and Applications.
   It links abstract ideas to modeling, inference, computation, or practical decision making.
@@ -373,7 +368,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Wavelets and Applications：complete mathematical theory card
+# Wavelets and Applications: complete mathematical theory card
 
 > 中文: **小波及其应用**
 
@@ -408,21 +403,21 @@ Together with the gray value of the whole square, this means we end up with exac
 - **Chinese term:** first
 - **Evidence:** PDF p.871-885; confidence `medium`
 
-The data that are retained consist of • a very coarse approximation, and • additional layers giving detail at successively finer scales j , with j ranging from 0 (the coarsest level) to J - 1 (the first superpixel level).
+The data that are retained consist of • a very coarse approximation, and • additional layers giving detail at successively finer scales j, with j ranging from 0 (the coarsest level) to J - 1 (the first superpixel level).
 
 ### D4. pixels
 
 - **Chinese term:** pixels
 - **Evidence:** PDF p.871-885; confidence `medium`
 
-Moreover, within each scale j the detail layer consists of many pieces, each of which has a definite localization (indicating to which of the super j -pixels it pertains), and all the pieces have “size” 2 j .
+Moreover, within each scale j the detail layer consists of many pieces, each of which has a definite localization (indicating to which of the super j -pixels it pertains), and all the pieces have “size” 2 j.
 
 ### D5. step functions
 
 - **Chinese term:** step 函数
 - **Evidence:** PDF p.871-885; confidence `medium`
 
-The difference P j + 1 (f) - P j (f) of the two approximation functions, over all of [ 0 , 1 ] , consists of a juxtaposition of such up-and-down (or down-and-up) step functions, and can therefore be written as a sum of translates of the same up-and-down function, with appropriate coefficients: 2 j - 1 ∑ a j,k U j (x - 2 - j k), P j + 1 (f)(x) - P j (f)(x) = k = 0 where ⎧ ⎪⎪⎪⎨ for x between 0 and 2 - (j + 1 ) , for x between 2 - (j + 1 ) and 2 × 2 - (j + 1 ) , U j (x) = - 1 ⎪⎪⎪⎩ for all other x.
+The difference P j + 1 (f) - P j (f) of the two approximation functions, over all of [0, 1], consists of a juxtaposition of such up-and-down (or down-and-up) step functions, and can therefore be written as a sum of translates of the same up-and-down function, with appropriate coefficients: 2 j - 1 ∑ a j,k U j (x - 2 - j k), P j + 1 (f)(x) - P j (f)(x) = k = 0 where ⎧ ⎪⎪⎪⎨ for x between 0 and 2 - (j + 1), for x between 2 - (j + 1) and 2 × 2 - (j + 1), U j (x) = - 1 ⎪⎪⎪⎩ for all other x.
 
 ### D6. have
 
@@ -436,21 +431,21 @@ The Influence of Mathematics layer of detail consists of a sum of simple “diff
 - **Chinese term:** orthogonal
 - **Evidence:** PDF p.871-885; confidence `medium`
 
-The functions H( 2 j x - k) constitute an orthogonal set of functions, meaning H( 2 j x - k)H( 2 j ′ x - k ′ ) d x is that the inner product zero except when j = j ′ and k = k ′ ; if we define H j,k (x) = 2 j/ 2 H( 2 j x - k) , then we also have that [H j,k (x)] 2 d x = 1.
+The functions H(2 j x - k) constitute an orthogonal set of functions, meaning H(2 j x - k)H(2 j ′ x - k ′) d x is that the inner product zero except when j = j ′ and k = k ′; if we define H j,k (x) = 2 j/ 2 H(2 j x - k), then we also have that [H j,k (x)] 2 d x = 1.
 
 ### D8. of order
 
 - **Chinese term:** order
 - **Evidence:** PDF p.871-885; confidence `medium`
 
-An approximation scheme is said to be of order L for a class of functions F if ∥ f - A N f ∥ 2 ⩽ CN - L for all functions f in F , where C typically depends on f but must be independent of N .
+An approximation scheme is said to be of order L for a class of functions F if ∥ f - A N f ∥ 2 ⩽ CN - L for all functions f in F, where C typically depends on f but must be independent of N.
 
 ### D9. Definition 9
 
 - **Chinese term:** Definition 9
 - **Evidence:** PDF p.871-885; confidence `medium`
 
-In the Haar case, applied to functions f that differ from zero only between 0 and 1, the building blocks consist of the function ϕ that takes the value 1 on [ 0 , 1 ] and 0 outside, together with the families { H j,k ; k = 0 , . . . , 2 j - 1 } for j = 0 , 1 , 2 , . . . .
+In the Haar case, applied to functions f that differ from zero only between 0 and 1, the building blocks consist of the function ϕ that takes the value 1 on [0, 1] and 0 outside, together with the families {H j,k; k = 0,..., 2 j - 1} for j = 0, 1, 2,....
 
 ### D10. Haar wavelet
 
@@ -459,26 +454,26 @@ In the Haar case, applied to functions f that differ from zero only between 0 an
 
 This means or ∥ f - A Haar N that approximation by Haar wavelets is a first-order approximation scheme.
 
-### D11. 2 j/ 2 ψ( 2 j x - k
+### D11. 2 j/ 2 ψ(2 j x - k
 
-- **Chinese term:** 2 j/ 2 ψ( 2 j x - K
+- **Chinese term:** 2 j/ 2 ψ(2 j x - K
 - **Evidence:** PDF p.871-885; confidence `high`
 
-As in the case of H , ψ j,k (x) is defined to be 2 j/ 2 ψ( 2 j x - k) .
+As in the case of H, ψ j,k (x) is defined to be 2 j/ 2 ψ(2 j x - k).
 
 ### D12. orthonormality
 
 - **Chinese term:** orthonormality
 - **Evidence:** PDF p.871-885; confidence `medium`
 
-The basis part means that every function can be written as a (possibly infinite) linear combination of the ψ j,k ; the orthonormality means that the ψ j,k are orthogonal to each other, except if they are equal, in which case their inner product is 1.
+The basis part means that every function can be written as a (possibly infinite) linear combination of the ψ j,k; the orthonormality means that the ψ j,k are orthogonal to each other, except if they are equal, in which case their inner product is 1.
 
 ### D13. biorthogonal
 
 - **Chinese term:** biorthogonal
 - **Evidence:** PDF p.871-885; confidence `medium`
 
-Such wavelet bases are called biorthogonal .
+Such wavelet bases are called biorthogonal.
 
 ### D14. linear
 
@@ -492,7 +487,7 @@ This is called linear approximation, because the collection of all functions of 
 - **Chinese term:** 非线性
 - **Evidence:** PDF p.871-885; confidence `high`
 
-For this reason, A N f is called a nonlinear approximation of f .
+For this reason, A N f is called a nonlinear approximation of f.
 
 ### D16. pixels
 
@@ -513,18 +508,20 @@ When examining the decay of the Fourier coefficients, we look just at a n and fo
 - **Chinese term:** coherent states
 - **Evidence:** PDF p.871-885; confidence `high`
 
-The elements of H are called states , and for certain Lie groups, if v is some fixed state, then the family of vectors { g v ; g ∈G} is called a family of coherent states .
+The elements of H are called states, and for certain Lie groups, if v is some fixed state, then the family of vectors {g v; g ∈G} is called a family of coherent states.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.871 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 384 =
-$$
+```
 
 - **Source transcription:** `×384 =`
 - **Context:** each of the 256×384 = 98 304 pixels thus gives a total
@@ -542,9 +539,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.873 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + [80 -16 +
-$$
+```
 
 - **Source transcription:** `+ [80 -16 +`
 - **Context:** the top-right subsquare is given by 160 + [80 -16 +
@@ -552,9 +551,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.873 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-32)]/2 = 176.
-$$
+```
 
 - **Source transcription:** `(-32)]/2 = 176.`
 - **Context:** four subsquares of a square. the top-right subsquare is given by 160 + [80 -16 + It is thus this process, rather than simply averaging over smaller and smaller squares as described above,
@@ -562,9 +563,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.873 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 256 =
-$$
+```
 
 - **Source transcription:** `× 256 =`
 - **Context:** 256 × 256 square requires adding 256 × 256 = 65 536
@@ -572,9 +575,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.873 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 128 =
-$$
+```
 
 - **Source transcription:** `×128 =`
 - **Context:** requires adding the 256×128 = 32 768 grayscale num-
@@ -602,9 +607,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.873 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 168 -152 =
-$$
+```
 
 - **Source transcription:** `168 -152 =`
 - **Context:** 168 -152 = 16. Finally, we divide the four squares up
@@ -632,9 +639,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.874 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** look at a function f such that f(x) = 0 except when x
@@ -652,9 +661,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.874 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 + 2^{2} + \cdot \cdot \cdot + 2^{2 (J - 1 )} ) = 2^{2 J} -
-$$
+```
 
 - **Source transcription:** `(1 + 22+ · · · + 22(J-1)) = 22J-`
 - **Context:** Let us now consider successive approximations of f different positions. The total number of differences calby step functions: that is, functions that change value in only finitely many places. More precisely, for each posi-
@@ -696,8 +707,8 @@ $$
 P_{j}(f )
 $$
 
-- **Source transcription:** `Pj(f )`
-- **Context:** function Pj(f ) by setting its value on Ij,k to be the aver-
+- **Source transcription:** `Pj(f)`
+- **Context:** function Pj(f) by setting its value on Ij,k to be the aver-
 - **Transcription note:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.874 · `high`
@@ -706,28 +717,30 @@ $$
 P_{3}(f )
 $$
 
-- **Source transcription:** `P3(f )`
-- **Context:** ure 6, which shows the step function P3(f ) for a func-
+- **Source transcription:** `P3(f)`
+- **Context:** ure 6, which shows the step function P3(f) for a func-
 - **Transcription note:** clean mathematical typography
 
 ### F20. mathematical-expression · PDF p.874 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f in L_{p}.)
-$$
+```
 
 - **Source transcription:** `f in Lp.)`
-- **Context:** p < ∞and f belongs to the function space [III.29] ever a long stretch of Z zeros is encountered, it can be replaced by the statement “insert Z zeros now,” Each approximation Pj(f ) of f can be computed eas-
+- **Context:** p < ∞and f belongs to the function space [III.29] ever a long stretch of Z zeros is encountered, it can be replaced by the statement “insert Z zeros now,” Each approximation Pj(f) of f can be computed eas-
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F21. mathematical-expression · PDF p.874 · `high`
 
 $$
-L_{p}, then P_{j}(f )
+L_{p}, \text{then} P_{j}(f )
 $$
 
-- **Source transcription:** `Lp, then Pj(f )`
-- **Context:** p < ∞and f belongs to the function space [III.29] ever a long stretch of Z zeros is encountered, it can be replaced by the statement “insert Z zeros now,” Each approximation Pj(f ) of f can be computed eas-
+- **Source transcription:** `Lp, then Pj(f)`
+- **Context:** p < ∞and f belongs to the function space [III.29] ever a long stretch of Z zeros is encountered, it can be replaced by the statement “insert Z zeros now,” Each approximation Pj(f) of f can be computed eas-
 - **Transcription note:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.874 · `high`
@@ -736,14 +749,14 @@ $$
 P_{j + 1} (f )
 $$
 
-- **Source transcription:** `Pj+1(f )`
-- **Context:** ily from the approximation Pj+1(f ) at the next-finer
+- **Source transcription:** `Pj+1(f)`
+- **Context:** ily from the approximation Pj+1(f) at the next-finer
 - **Transcription note:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.874 · `high`
 
 $$
-I_{j + 1 , 2 k}
+I_{j + 1, 2 k}
 $$
 
 - **Source transcription:** `Ij+1,2k`
@@ -753,7 +766,7 @@ $$
 ### F24. mathematical-expression · PDF p.874 · `high`
 
 $$
-I_{j + 1 , 2 k + 1}
+I_{j + 1, 2 k + 1}
 $$
 
 - **Source transcription:** `Ij+1,2k+1`
@@ -763,7 +776,7 @@ $$
 ### F25. mathematical-expression · PDF p.874 · `high`
 
 $$
-I_{j + 1 ,l}
+I_{j + 1,l}
 $$
 
 - **Source transcription:** `Ij+1,l`
@@ -773,7 +786,7 @@ $$
 ### F26. mathematical-expression · PDF p.874 · `high`
 
 $$
-(I_{j + 1 , 2 k} , I_{j + 1 , 2 k + 1} ).
+(I_{j + 1, 2 k}, I_{j + 1, 2 k + 1} ).
 $$
 
 - **Source transcription:** `(Ij+1,2k, Ij+1,2k+1).`
@@ -793,7 +806,7 @@ $$
 ### F28. definition · PDF p.875 · `high`
 
 $$
-H(2^{j}x -k)H(2^{j ′} x -k^{′}) dx
+H(2^{j}x -k)H(2^{j \\text{prime} } x -k^{\\text{prime}}) dx
 $$
 
 - **Source transcription:** `H(2jx -k)H(2j′x -k′) dx`
@@ -803,7 +816,7 @@ $$
 ### F29. definition · PDF p.875 · `high`
 
 $$
-k = k^{′}
+k = k^{\\text{prime}}
 $$
 
 - **Source transcription:** `k = k′`
@@ -813,7 +826,7 @@ $$
 ### F30. definition · PDF p.875 · `high`
 
 $$
-j = j^{′}
+j = j^{\\text{prime}}
 $$
 
 - **Source transcription:** `j = j′`
@@ -826,8 +839,8 @@ $$
 P_{3}(f )
 $$
 
-- **Source transcription:** `P3(f )`
-- **Context:** mation P3(f ), which is constant on every interval between
+- **Source transcription:** `P3(f)`
+- **Context:** mation P3(f), which is constant on every interval between
 - **Transcription note:** clean mathematical typography
 
 ### F32. definition · PDF p.875 · `high`
@@ -837,7 +850,7 @@ H_{j,k} (x) = 2^{j/ 2} H(2^{j}x -k)
 $$
 
 - **Source transcription:** `Hj,k(x) = 2j/2H(2jx -k)`
-- **Context:** that the inner product zero except when j = j′and k = k′; if we define [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f ) that appear when we write
+- **Context:** that the inner product zero except when j = j′and k = k′; if we define [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f) that appear when we write
 - **Transcription note:** clean mathematical typography
 
 ### F33. mathematical-expression · PDF p.875 · `high`
@@ -847,17 +860,17 @@ $$
 $$
 
 - **Source transcription:** `(l + 1)/`
-- **Context:** l/8 and (l + 1)/8, with l = 0, 1, . . . , 7, and exactly equal to
+- **Context:** l/8 and (l + 1)/8, with l = 0, 1,..., 7, and exactly equal to
 - **Transcription note:** clean mathematical typography
 
 ### F34. equation-or-identity · PDF p.875 · `high`
 
 $$
-l = 0, 1, . . . ,
+l = 0, 1,...,
 $$
 
-- **Source transcription:** `l = 0, 1, . . . ,`
-- **Context:** l/8 and (l + 1)/8, with l = 0, 1, . . . , 7, and exactly equal to
+- **Source transcription:** `l = 0, 1,...,`
+- **Context:** l/8 and (l + 1)/8, with l = 0, 1,..., 7, and exactly equal to
 - **Transcription note:** clean mathematical typography
 
 ### F35. mathematical-expression · PDF p.875 · `high`
@@ -876,8 +889,8 @@ $$
 w_{j,k} (f )
 $$
 
-- **Source transcription:** `wj,k(f )`
-- **Context:** wavelet coefficients wj,k(f ) that appear when we write
+- **Source transcription:** `wj,k(f)`
+- **Context:** wavelet coefficients wj,k(f) that appear when we write
 - **Transcription note:** clean mathematical typography
 
 ### F37. mathematical-expression · PDF p.875 · `high`
@@ -886,8 +899,8 @@ $$
 P_{j + 1} (f )(x) -P_{j}(f )(x)
 $$
 
-- **Source transcription:** `Pj+1(f )(x) -Pj(f )(x)`
-- **Context:** [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f ) that appear when we write f as a linear combination by the formula wj,k(f ) =
+- **Source transcription:** `Pj+1(f)(x) -Pj(f)(x)`
+- **Context:** [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f) that appear when we write f as a linear combination by the formula wj,k(f) =
 - **Transcription note:** clean mathematical typography
 
 ### F38. mathematical-expression · PDF p.875 · `high`
@@ -906,8 +919,8 @@ $$
 w_{k j,k} (f )H_{j,k} (x)
 $$
 
-- **Source transcription:** `kwj,k(f )Hj,k(x)`
-- **Context:** [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f ) that appear when we write f as a linear combination by the formula wj,k(f ) =
+- **Source transcription:** `kwj,k(f)Hj,k(x)`
+- **Context:** [Hj,k(x)]2dx = 1. A consequence of this is that the wavelet coefficients wj,k(f) that appear when we write f as a linear combination by the formula wj,k(f) =
 - **Transcription note:** clean mathematical typography
 
 ### F40. mathematical-expression · PDF p.875 · `medium`
@@ -927,17 +940,19 @@ f(x)H_{j,k} (x) dx.
 $$
 
 - **Source transcription:** `f(x)Hj,k(x) dx.`
-- **Context:** f as a linear combination by the formula wj,k(f ) = Haar wavelets are a good tool for exposition, but for most applications, including image compression, they
+- **Context:** f as a linear combination by the formula wj,k(f) = Haar wavelets are a good tool for exposition, but for most applications, including image compression, they
 - **Transcription note:** clean mathematical typography
 
 ### F42. equation-or-identity · PDF p.875 · `low`
 
-$$
-w_{j,k} (f ) =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `wj,k(f ) =`
-- **Context:** kwj,k(f )Hj,k(x) are given f as a linear combination f(x)Hj,k(x) dx. Haar wavelets are a good tool for exposition, but for
+```text
+w_{j,k} (f ) =
+```
+
+- **Source transcription:** `wj,k(f) =`
+- **Context:** kwj,k(f)Hj,k(x) are given f as a linear combination f(x)Hj,k(x) dx. Haar wavelets are a good tool for exposition, but for
 - **Transcription note:** expression appears truncated
 
 ### F43. mathematical-expression · PDF p.875 · `high`
@@ -952,9 +967,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.875 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{j + 1} (f)(x) -P_{j}(f)(x) =
-$$
+```
 
 - **Source transcription:** `Pj+1(f)(x) -Pj(f)(x) =`
 - **Context:** \sum aj,kUj(x -2-jk), k=0 where
@@ -976,14 +993,14 @@ $$
 P_{j}(f )
 $$
 
-- **Source transcription:** `Pj(f )`
-- **Context:** (i.e., as the j in Pj(f ) increases), the difference between
+- **Source transcription:** `Pj(f)`
+- **Context:** (i.e., as the j in Pj(f) increases), the difference between
 - **Transcription note:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.875 · `medium`
 
 $$
-for x x between 2 between 0 and 2^{- (j + 1 ) -}and 2^{(j + 1 )} \times , 2^{- (j + 1 )} ,
+\text{for} x x between 2 between 0 \text{and} 2^{- (j + 1 ) -}\text{and} 2^{(j + 1 )} \times, 2^{- (j + 1 )},
 $$
 
 - **Source transcription:** `for x x between 2 between 0 and 2-(j+1)-and 2(j+1) ×, 2-(j+1),`
@@ -992,9 +1009,11 @@ $$
 
 ### F48. equation-or-identity · PDF p.875 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 U_{j}(x) =
-$$
+```
 
 - **Source transcription:** `Uj(x) =`
 - **Context:** for x between 0 and 2-(j+1), for x between 2-(j+1)and 2 × 2-(j+1), -1 ⎪⎪⎪⎩
@@ -1016,7 +1035,7 @@ $$
 P_{J}(f)(x)-P_{0}(f )(x)
 $$
 
-- **Source transcription:** `PJ(f)(x)-P0(f )(x)`
+- **Source transcription:** `PJ(f)(x)-P0(f)(x)`
 - **Context:** combination of the functions H(2jx -k), with k ranging from 0 to 2j-1; adding many such differences, for combination of the collection of functions H(2jx -k), with j ranging from 0 to J -1 and k ranging from 0 to
 - **Transcription note:** clean mathematical typography
 
@@ -1036,15 +1055,17 @@ $$
 f -P_{0}(f )
 $$
 
-- **Source transcription:** `f -P0(f )`
-- **Context:** and closer to f; one finds that f -P0(f ) (i.e., the dif-
+- **Source transcription:** `f -P0(f)`
+- **Context:** and closer to f; one finds that f -P0(f) (i.e., the dif-
 - **Transcription note:** clean mathematical typography
 
 ### F53. equation-or-identity · PDF p.875 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥f -A_{N} f ∥_{2} =
-$$
+```
 
 - **Source transcription:** `∥f -ANf ∥2 =`
 - **Context:** Then one examines how the distance ∥f -ANf ∥2 =
@@ -1052,12 +1073,14 @@ $$
 
 ### F54. mathematical-expression · PDF p.875 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x) -A_{N} f(x)|^{2}dx]^{1 / 2}
-$$
+```
 
 - **Source transcription:** `|f(x) -ANf(x)|2dx]1/2`
-- **Context:** by the L2-norm (though other norms can also be used). Then one examines how the distance ∥f -ANf ∥2 = [ ity. An approximation scheme is said to be of order L
+- **Context:** by the L2-norm (though other norms can also be used). Then one examines how the distance ∥f -ANf ∥2 = [ity. An approximation scheme is said to be of order L
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F55. inequality · PDF p.875 · `high`
@@ -1072,9 +1095,11 @@ $$
 
 ### F56. mathematical-expression · PDF p.876 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [k2^{- 3} , (k + 1)2^{- 3} )
-$$
+```
 
 - **Source transcription:** `[k2-3, (k + 1)2-3)`
 - **Context:** [k2-3, (k + 1)2-3). The best approximation of f by a piecewise-constant function is shown in (b); the best by a continuous
@@ -1096,8 +1121,8 @@ $$
 (f )∥_{2}
 $$
 
-- **Source transcription:** `(f )∥2`
-- **Context:** x j (f ), the
+- **Source transcription:** `(f)∥2`
+- **Context:** x j (f), the
 - **Transcription note:** clean mathematical typography
 
 ### F59. mathematical-expression · PDF p.876 · `high`
@@ -1113,7 +1138,7 @@ $$
 ### F60. mathematical-expression · PDF p.876 · `high`
 
 $$
-C^{′}2^{- 2 j} .
+C^{\\text{prime}}2^{- 2 j}.
 $$
 
 - **Source transcription:** `C′2-2j.`
@@ -1126,25 +1151,27 @@ $$
 (f )
 $$
 
-- **Source transcription:** `(f )`
-- **Context:** (f )∥2 j
+- **Source transcription:** `(f)`
+- **Context:** (f)∥2 j
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F62. inequality · PDF p.876 · `high`
 
 $$
-L -1 and N \ge N_{0}, then A_{N} p = p.
+L -1 \text{and} N \ge N_{0}, \text{then} A_{N} p = p.
 $$
 
 - **Source transcription:** `L -1 and N ⩾N0, then ANp = p.`
-- **Context:** some N0 such that if p is any polynomial of degree at to a higher-order approximation scheme like this, then the difference Pj+1(f )(x)-Pj(f )(x) would be so small In the Haar case, applied to functions f that differ
+- **Context:** some N0 such that if p is any polynomial of degree at to a higher-order approximation scheme like this, then the difference Pj+1(f)(x)-Pj(f)(x) would be so small In the Haar case, applied to functions f that differ
 - **Transcription note:** clean mathematical typography
 
 ### F63. equation-or-identity · PDF p.876 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {H_{j,k} ; k =
-$$
+```
 
 - **Source transcription:** `{Hj,k; k =`
 - **Context:** and 0 outside, together with the families {Hj,k; k =
@@ -1152,11 +1179,13 @@ $$
 
 ### F64. equation-or-identity · PDF p.876 · `low`
 
-$$
-0, . . . , 2^{j} -1} for j = 0, 1, 2, . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `0, . . . , 2j-1} for j = 0, 1, 2, . . .`
+```text
+0, . . . , 2^{j} -1} for j = 0, 1, 2, . . .
+```
+
+- **Source transcription:** `0,..., 2j-1} for j = 0, 1, 2,...`
 - **Context:** and 0 outside, together with the families {Hj,k; k = points where the function was not as smooth, and so only in those places would a contribution be needed PHaar
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -1173,10 +1202,10 @@ $$
 ### F66. mathematical-expression · PDF p.876 · `high`
 
 $$
-H_{0 , 0} , H_{1 , 0} , H_{1 , 1} , H_{2 , 0} , . . . , H_{j - 1 , 2 j - 1 - 1}
+H_{0, 0}, H_{1, 0}, H_{1, 1}, H_{2, 0},..., H_{j - 1, 2 j - 1 - 1}
 $$
 
-- **Source transcription:** `H0,0, H1,0, H1,1, H2,0, . . . , Hj-1,2j-1-1`
+- **Source transcription:** `H0,0, H1,0, H1,1, H2,0,..., Hj-1,2j-1-1`
 - **Context:** first 1 + 20+ 21+ · · · + 2j-1= 2jbuilding blocks ϕ, This is a powerful motivation to develop a framework similar to that for Haar, but with fancier “genwavelets are orthogonal to each other, this is also the
 - **Transcription note:** clean mathematical typography
 
@@ -1187,14 +1216,16 @@ $$
 $$
 
 - **Source transcription:** `(f) = AHaar`
-- **Context:** successive Pj(f ) associated with higher-order approxest to f , so that PHaar . Figure 7 shows (for j
+- **Context:** successive Pj(f) associated with higher-order approxest to f, so that PHaar. Figure 7 shows (for j
 - **Transcription note:** clean mathematical typography
 
 ### F68. equation-or-identity · PDF p.876 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 j = 3) both A^{Haar}
-$$
+```
 
 - **Source transcription:** `j = 3) both AHaar`
 - **Context:** imation schemes. This can be done, and was done in an 2j f and APL 2j f, which is the best approx-
@@ -1202,18 +1233,20 @@ $$
 
 ### F69. equation-or-identity · PDF p.876 · `low`
 
-$$
-k2^{- j} , k = 0, 1, . . . , 2^{j}-
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `k2-j, k = 0, 1, . . . , 2j-`
-- **Context:** with breakpoints at k2-j, k = 0, 1, . . . , 2j-1. It turns out
+```text
+k2^{- j} , k = 0, 1, . . . , 2^{j}-
+```
+
+- **Source transcription:** `k2-j, k = 0, 1,..., 2j-`
+- **Context:** with breakpoints at k2-j, k = 0, 1,..., 2j-1. It turns out
 - **Transcription note:** expression appears truncated
 
 ### F70. inequality · PDF p.876 · `high`
 
 $$
-f ∥_{2} \le CN^{- 1} for N = 2^{j}(f)∥^{2} \le C2^{- j} ,
+f ∥_{2} \le CN^{- 1} \text{for} N = 2^{j}(f)∥^{2} \le C2^{- j},
 $$
 
 - **Source transcription:** `f ∥2 ⩽CN-1for N = 2j(f)∥2 ⩽C2-j,`
@@ -1253,21 +1286,21 @@ $$
 ### F74. inequality · PDF p.876 · `high`
 
 $$
-f_{N}∥_{2} \le CN^{- 2} for N = 2^{j}
+f_{N}∥_{2} \le CN^{- 2} \text{for} N = 2^{j}
 $$
 
 - **Source transcription:** `Nf∥2 ⩽CN-2 for N = 2j`
-- **Context:** piecewise-linear functions is a second-order scheme: ψj,k are again normalized translates and dilates of a for smooth f , ∥f -APL single function; this is due to our using systematically
+- **Context:** piecewise-linear functions is a second-order scheme: ψj,k are again normalized translates and dilates of a for smooth f, ∥f -APL single function; this is due to our using systematically
 - **Transcription note:** clean mathematical typography
 
 ### F75. mathematical-expression · PDF p.876 · `medium`
 
 $$
-f , ∥f -A
+f, ∥f -A
 $$
 
-- **Source transcription:** `f , ∥f -A`
-- **Context:** for smooth f , ∥f -APL
+- **Source transcription:** `f, ∥f -A`
+- **Context:** for smooth f, ∥f -APL
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F76. mathematical-expression · PDF p.877 · `high`
@@ -1283,18 +1316,20 @@ $$
 ### F77. mathematical-expression · PDF p.877 · `high`
 
 $$
-\psi _{j ′ ,k} (x)P_{j}(f )(x) dx
+\psi _{j \\text{prime},k} (x)P_{j}(f )(x) dx
 $$
 
-- **Source transcription:** `ψj′,k(x)Pj(f )(x) dx`
+- **Source transcription:** `ψj′,k(x)Pj(f)(x) dx`
 - **Context:** all polynomials of degree less than L. If the functions ψj,k are orthogonal, then 0 whenever j′ >
 - **Transcription note:** clean mathematical typography
 
 ### F78. equation-or-identity · PDF p.877 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi _{j,k} (x) =
-$$
+```
 
 - **Source transcription:** `ψj,k(x) =`
 - **Context:** Figure 8 Six different choices of ψ for which the ψj,k(x) =
@@ -1333,7 +1368,7 @@ $$
 ### F82. equation-or-identity · PDF p.877 · `medium`
 
 $$
-\psi _{j,k} (x)p(x) dx = 0 for suﬃciently large j
+\psi _{j,k} (x)p(x) dx = 0 \text{for} sufficiently large j
 $$
 
 - **Source transcription:** `ψj,k(x)p(x) dx = 0 for sufficiently large j`
@@ -1342,11 +1377,13 @@ $$
 
 ### F83. equation-or-identity · PDF p.877 · `low`
 
-$$
-x^{l}\psi (x) dx = 0 for l = 0, 1, . . . , L -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `xlψ(x) dx = 0 for l = 0, 1, . . . , L -`
+```text
+x^{l}\psi (x) dx = 0 for l = 0, 1, . . . , L -
+```
+
+- **Source transcription:** `xlψ(x) dx = 0 for l = 0, 1,..., L -`
 - **Context:** for all polynomials p of degree less than L. By scaling and translating, this reduces to the requirement requirement is met, ψ is said to have L vanishing moments.
 - **Transcription note:** expression appears truncated
 
@@ -1383,7 +1420,7 @@ $$
 ### F87. mathematical-expression · PDF p.877 · `high`
 
 $$
-\psi ^{[ 4 ]} , \psi ^{[ 6 ]}
+\psi ^{[ 4 ]}, \psi ^{[ 6 ]}
 $$
 
 - **Source transcription:** `ψ[4], ψ[6]`
@@ -1393,7 +1430,7 @@ $$
 ### F88. mathematical-expression · PDF p.877 · `high`
 
 $$
-P_{j + 1 ,k}
+P_{j + 1,k}
 $$
 
 - **Source transcription:** `Pj+1,k`
@@ -1402,9 +1439,11 @@ $$
 
 ### F89. mathematical-expression · PDF p.877 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi ^{[ 2 n]} .)
-$$
+```
 
 - **Source transcription:** `ψ[2n].)`
 - **Context:** erally, 2n finer-level numbers are used for ψ[2n].)
@@ -1413,7 +1452,7 @@ $$
 ### F90. equation-or-identity · PDF p.877 · `high`
 
 $$
-\psi _{-\infty j,k} (x)\psi _{j ′ ,k ′} (x) dx = 0 unless j = j^{′} and k = k^{′}.
+\psi _{-\infty j,k} (x)\psi _{j \\text{prime},k \\text{prime} } (x) dx = 0 unless j = j^{\\text{prime}} \text{and} k = k^{\\text{prime}}.
 $$
 
 - **Source transcription:** `-∞ψj,k(x)ψj′,k′(x) dx = 0 unless j = j′and k = k′.`
@@ -1422,9 +1461,11 @@ $$
 
 ### F91. mathematical-expression · PDF p.878 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi ^{[ 4 ]} , \psi ^{[ 6 ]} , \psi ^{[ 12 ]} , \psi ^{[}
-$$
+```
 
 - **Source transcription:** `ψ[4], ψ[6], ψ[12], ψ[`
 - **Context:** their power: the wavelets ψ[4], ψ[6], ψ[12], ψ[M], and
@@ -1442,9 +1483,11 @@ $$
 
 ### F93. mathematical-expression · PDF p.878 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 3)\pi ^{- 1 / 4} (1 -4x^{2})e^{- 2 x 2} ;
-$$
+```
 
 - **Source transcription:** `3)π-1/4(1 -4x2)e-2x2;`
 - **Context:** √ 2/ ψ(x) = (2
@@ -1452,9 +1495,11 @@ $$
 
 ### F94. equation-or-identity · PDF p.878 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (x) = (2
-$$
+```
 
 - **Source transcription:** `ψ(x) = (2`
 - **Context:** 3)π-1/4(1 -4x2)e-2x2; 2/
@@ -1487,7 +1532,7 @@ $$
 $$
 
 - **Source transcription:** `ψ[MH]`
-- **Context:** approximated by finite linear combinations of Mexican hat ; the graph of ψ[MH]is at the bottom of the j,l figure. Adding finer scales leads to increased precision. Left:
+- **Context:** approximated by finite linear combinations of Mexican hat; the graph of ψ[MH]is at the bottom of the j,l figure. Adding finer scales leads to increased precision. Left:
 - **Transcription note:** clean mathematical typography
 
 ### F98. mathematical-expression · PDF p.879 · `high`
@@ -1532,9 +1577,11 @@ $$
 
 ### F102. inequality · PDF p.882 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f^_{n}| \le C[1 + |n|]^{- 1}
-$$
+```
 
 - **Source transcription:** `|f^n| ⩽C[1 + |n|]-1`
 - **Context:** form |f^n| ⩽C[1 + |n|]-1. If there were no discontinu-
@@ -1562,9 +1609,11 @@ $$
 
 ### F105. transform · PDF p.882 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |a_{n}|
-$$
+```
 
 - **Source transcription:** `|an|`
 - **Context:** absolute values |an|. Thus, changing phases in Fourier
@@ -1572,9 +1621,11 @@ $$
 
 ### F106. transform · PDF p.882 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi _{[ Sh ]} (\xi ) =\psi ^{[ Sh ]} (\xi ) =
-$$
+```
 
 - **Source transcription:** `ψ[Sh](ξ) =ψ[Sh](ξ) =`
 - **Context:** 2j/2ψ[Sh](2jx -k) constitute an orthonormal basis for Is the smoothness reflected in the Fourier transform? ⩽|ξ| < 2π, and ^ ψ[Sh]denotes the Fourier transform of the
@@ -1582,9 +1633,11 @@ $$
 
 ### F107. inequality · PDF p.882 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le |\xi | < 2\pi
-$$
+```
 
 - **Source transcription:** `⩽|ξ| < 2π`
 - **Context:** ψ[Sh](ξ) = ψ[Sh](ξ) = 0 other- ψ[Sh]denotes the Fourier transform of the j,k(x) =
@@ -1592,9 +1645,11 @@ $$
 
 ### F108. mathematical-expression · PDF p.882 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, 1)
-$$
+```
 
 - **Source transcription:** `[0, 1)`
 - **Context:** in the interval [0, 1) (which is then repeated at all inte-
@@ -1602,9 +1657,11 @@ $$
 
 ### F109. transform · PDF p.882 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x)_{j,k} =
-$$
+```
 
 - **Source transcription:** `j,k(x) =`
 - **Context:** ⩽|ξ| < 2π, and ^ ψ[Sh]denotes the Fourier transform of the
@@ -1612,9 +1669,11 @@ $$
 
 ### F110. mathematical-expression · PDF p.882 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{]}2^{j}x -k)
-$$
+```
 
 - **Source transcription:** `](2jx -k)`
 - **Context:** 2j/2ψ[Sh](2jx -k) constitute an orthonormal basis for
@@ -1622,9 +1681,11 @@ $$
 
 ### F111. mathematical-expression · PDF p.882 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2^{j/ 2} \psi ^{[}
-$$
+```
 
 - **Source transcription:** `2j/2ψ[`
 - **Context:** 2j/2ψ[Sh](2jx -k) constitute an orthonormal basis for
@@ -1633,7 +1694,7 @@ $$
 ### F112. definition · PDF p.883 · `high`
 
 $$
-g(\xi ) =f(\xi )^ if |\xi | \le \Omega /
+g(\xi ) =f(\xi )^ \text{if} |\xi | \le \Omega /
 $$
 
 - **Source transcription:** `g(ξ) =f(ξ)^ if |ξ| ⩽Ω/`
@@ -1642,9 +1703,11 @@ $$
 
 ### F113. equation-or-identity · PDF p.883 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g(\xi ) =f(\xi )^ L(\xi )^
-$$
+```
 
 - **Source transcription:** `g(ξ) =f(ξ)^L(ξ)^`
 - **Context:** Equivalently, we could say that ^g(ξ) =f(ξ)^L(ξ)^, where
@@ -1652,9 +1715,11 @@ $$
 
 ### F114. equation-or-identity · PDF p.883 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(\xi )^ =
-$$
+```
 
 - **Source transcription:** `L(ξ)^ =`
 - **Context:** L(ξ)^ = 1 if |ξ| ⩽Ω/2 and 0 otherwise. The next step
@@ -1672,9 +1737,11 @@ $$
 
 ### F116. limit · PDF p.883 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L_{n \in \mathbb{Z} n}f ((k -n)\pi /\Omega ) g(k\pi /\Omega ) =
-$$
+```
 
 - **Source transcription:** `n∈ZLnf ((k -n)π/Ω) g(kπ/Ω) =`
 - **Context:** Equivalently, we could say that ^g(ξ) =f(ξ)^L(ξ)^, where L(ξ)^ = 1 if |ξ| ⩽Ω/2 and 0 otherwise. The next step n∈ZLnak-n. On the other hand, g clearly has bandlimit Ω/2, so to characterize g it suf-
@@ -1693,7 +1760,7 @@ $$
 ### F118. limit · PDF p.883 · `high`
 
 $$
-a_{n} and b˜_{n} for f (n\pi /\Omega ) and g(n\pi /\Omega )
+a_{n} \text{and} \widetilde b_{n} \text{for} f (n\pi /\Omega ) \text{and} g(n\pi /\Omega )
 $$
 
 - **Source transcription:** `an and b˜n for f (nπ/Ω) and g(nπ/Ω)`
@@ -1702,9 +1769,11 @@ $$
 
 ### F119. limit · PDF p.883 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b˜_{k} =
-$$
+```
 
 - **Source transcription:** `b˜k =`
 - **Context:** Equivalently, we could say that ^g(ξ) =f(ξ)^L(ξ)^, where L(ξ)^ = 1 if |ξ| ⩽Ω/2 and 0 otherwise. The next step n∈ZLnak-n. On the other hand, g clearly has bandlimit Ω/2, so to characterize g it suf-
@@ -1742,9 +1811,11 @@ $$
 
 ### F123. equation-or-identity · PDF p.883 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b_{k} =
-$$
+```
 
 - **Source transcription:** `bk =`
 - **Context:** multiples of 2π/Ω. In other words, we just need to know the numbers bk =b˜2k. The transition from f n∈ZLna2k-n. In the appropriate electrical engineering vocabulary, we have
@@ -1782,12 +1853,14 @@ $$
 
 ### F127. mathematical-expression · PDF p.883 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x)\psi _{-\infty}\frac{[}{j,k}^{Sh ]}(x) dx)_{k \in \mathbb{Z}}
-$$
+```
 
 - **Source transcription:** `-∞f(x)ψj,k[Sh](x) dx)k∈Z`
-- **Context:** L2(R), and for each f and each j the collection of inner ∞ products ( restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
+- **Context:** L2(R), and for each f and each j the collection of inner ∞ products (restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F128. mathematical-expression · PDF p.883 · `medium`
@@ -1797,14 +1870,16 @@ f(\xi )
 $$
 
 - **Source transcription:** `f(ξ)`
-- **Context:** L2(R), and for each f and each j the collection of inner ∞ products ( restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
+- **Context:** L2(R), and for each f and each j the collection of inner ∞ products (restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F129. inequality · PDF p.883 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le ^{j - 1}\pi ^{- 1} |\xi | < 2^{j}
-$$
+```
 
 - **Source transcription:** `j-1⩽π-1|ξ| < 2j`
 - **Context:** restricts to the set 2j-1⩽π-1|ξ| < 2j. In other words,
@@ -1823,7 +1898,7 @@ $$
 ### F131. limit · PDF p.883 · `medium`
 
 $$
-[-\Omega , \Omega ]
+[-\Omega, \Omega ]
 $$
 
 - **Source transcription:** `[-Ω, Ω]`
@@ -1833,7 +1908,7 @@ $$
 ### F132. equation-or-identity · PDF p.884 · `high`
 
 $$
-W_{m,n} (t) = w(t -n\tau ) \cos(m\omega t), where w
+W_{m,n} (t) = w(t -n\tau ) \cos(m\omega t), \text{where} w
 $$
 
 - **Source transcription:** `Wm,n(t) = w(t -nτ) cos(mωt), where w`
@@ -1855,11 +1930,11 @@ $$
 
 ### T1. Theory statement · PDF p.871-885 · `medium`
 
-It follows that each difference P j + 1 (f)(x) - P j (f )(x) is a linear combination of the functions H( 2 j x - k) , with k ranging from 0 to 2 j - 1; adding many such differences, for successive j , shows that P J (f)(x) - P 0 (f )(x) is a linear combination of the collection of functions H( 2 j x - k) , with j ranging from 0 to J - 1 and k ranging from 0 to 2 j - 1.
+It follows that each difference P j + 1 (f)(x) - P j (f)(x) is a linear combination of the functions H(2 j x - k), with k ranging from 0 to 2 j - 1; adding many such differences, for successive j, shows that P J (f)(x) - P 0 (f)(x) is a linear combination of the collection of functions H(2 j x - k), with j ranging from 0 to J - 1 and k ranging from 0 to 2 j - 1.
 
 ### T2. Formula / identity · PDF p.871-885 · `medium`
 
-A consequence of this is that the wavelet coefficients w j,k (f ) that appear when we write the “ j th layer” P j + 1 (f )(x) - P j (f )(x) of the function k w j,k (f )H j,k (x) are given f as a linear combination by the formula w j,k (f ) = f(x)H j,k (x) d x .
+A consequence of this is that the wavelet coefficients w j,k (f) that appear when we write the “ j th layer” P j + 1 (f)(x) - P j (f)(x) of the function k w j,k (f)H j,k (x) are given f as a linear combination by the formula w j,k (f) = f(x)H j,k (x) d x.
 
 ### T3. Theory statement · PDF p.871-885 · `medium`
 
@@ -1867,7 +1942,7 @@ An important general principle in Fourier analysis is that the smoothness of a f
 
 ### T4. Theory statement · PDF p.871-885 · `medium`
 
-In many applications it helps not to use the whole family of coherent states but only those coherent states that correspond to a certain kind of discrete subset of G .
+In many applications it helps not to use the whole family of coherent states but only those coherent states that correspond to a certain kind of discrete subset of G.
 
 ### T5. Theory statement · PDF p.871-885 · `medium`
 
@@ -1956,7 +2031,7 @@ None of the smooth wavelet bases constructed up to that point was supported insi
 - **Applications — 应用** · PDF p.885
 - **Math- — Math** · PDF p.885
 - **ematics Magazine — ematics Magazine** · PDF p.885
-- **2 j/ 2 ψ( 2 j x - k — 2 j/ 2 ψ( 2 j x - K** · PDF p.871
+- **2 j/ 2 ψ(2 j x - k — 2 j/ 2 ψ(2 j x - K** · PDF p.871
 
 ## Expanded source cross-references
 
@@ -1974,7 +2049,7 @@ None of the smooth wavelet bases constructed up to that point was supported insi
 - **Graph node:** `concept-function-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 874
-> closer to f . (In more precise mathematical terms, if p < ∞ and f belongs to the function space [III.29] L p , then P j (f ) converges to f in L p .)
+> closer to f. (In more precise mathematical terms, if p < ∞ and f belongs to the function space [III.29] L p, then P j (f) converges to f in L p.)
 
 ### R3. Hilbert Spaces (III.37)
 

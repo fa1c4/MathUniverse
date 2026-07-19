@@ -112,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# High-Dimensional Spaces：complete mathematical theory card
+# High-Dimensional Spaces: complete mathematical theory card
 
 > 中文: **High-Dimensional Spaces**
 
@@ -133,7 +133,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 点 (u 1之间的distance
 - **Evidence:** PDF p.694-695; confidence `medium`
 
-In n dimensions we define the distance between points (u 1 , u 2 , . . . , u n ) and (x 1 , x 2 , . . . , x n ) to be (x 1 - u 1 ) 2 + (x 2 - u 2 ) 2 + · · · + (x n - u n ) 2 .
+In n dimensions we define the distance between points (u 1, u 2,..., u n) and (x 1, x 2,..., x n) to be (x 1 - u 1) 2 + (x 2 - u 2) 2 + · · · + (x n - u n) 2.
 
 ### D2. Definition 2
 
@@ -145,25 +145,25 @@ In n -dimensional space the analogous cube consists of those points whose coordi
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.694 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n})
+(x_{1}, x_{2},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, x2, . . . , xn)`
-- **Context:** (x1, x2, . . . , xn). As in two and three dimensions, the
+- **Source transcription:** `(x1, x2,..., xn)`
+- **Context:** (x1, x2,..., xn). As in two and three dimensions, the
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.694 · `high`
 
 $$
-(2, 3, . . . , 7) + (1, 5, . . . , 2) = (3, 8, . . . , 9).
+(2, 3,..., 7) + (1, 5,..., 2) = (3, 8,..., 9).
 $$
 
-- **Source transcription:** `(2, 3, . . . , 7) + (1, 5, . . . , 2) = (3, 8, . . . , 9).`
+- **Source transcription:** `(2, 3,..., 7) + (1, 5,..., 2) = (3, 8,..., 9).`
 - **Context:** corresponding coordinates: Whatever the dimension, a special geometric role is played by the unit sphere: that is, the surface consisting of all points that are a distance of 1 unit from
 - **Transcription note:** clean mathematical typography
 
@@ -220,10 +220,10 @@ $$
 ### F8. definition · PDF p.694 · `high`
 
 $$
-(u_{1}, u_{2}, . . . , u_{n}) and (x_{1}, x_{2}, . . . , x_{n})
+(u_{1}, u_{2},..., u_{n}) \text{and} (x_{1}, x_{2},..., x_{n})
 $$
 
-- **Source transcription:** `(u1, u2, . . . , un) and (x1, x2, . . . , xn)`
+- **Source transcription:** `(u1, u2,..., un) and (x1, x2,..., xn)`
 - **Context:** In n dimensions we define the distance between points of the shell between the two spheres is ((1+ε)n-1)vn. mately the surface area multiplied by ε. So the surface area is approximately
 - **Transcription note:** clean mathematical typography
 
@@ -272,7 +272,7 @@ $$
 
 ### T1. Formula / identity · PDF p.694-695 · `medium`
 
-So the surface area is approximately ( 1 + ε) n - 1 v n . ε By taking the limit as ε approaches 0 we obtain the surface area exactly: ( 1 + ε) n - 1 v n . lim ε ε → 0 One can check that this limit is nv n either by expanding the power ( 1 + ε) n or by observing that the expression is the formula for a derivative.
+So the surface area is approximately (1 + ε) n - 1 v n. ε By taking the limit as ε approaches 0 we obtain the surface area exactly: (1 + ε) n - 1 v n. lim ε ε → 0 One can check that this limit is nv n either by expanding the power (1 + ε) n or by observing that the expression is the formula for a derivative.
 
 ### T2. Theory statement · PDF p.694-695 · `medium`
 

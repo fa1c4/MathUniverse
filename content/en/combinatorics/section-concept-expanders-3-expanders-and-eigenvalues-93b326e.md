@@ -146,7 +146,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Expanders and Eigenvalues：complete mathematical theory card
+# Expanders and Eigenvalues: complete mathematical theory card
 
 > 中文: **Expanders and Eigenvalues**
 
@@ -181,12 +181,12 @@ From this it follows that an infinite family of d -regular graphs is a family of
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.221; confidence `medium`
 
-Another important parameter of a d -regular graph G is the largest absolute value of any eigenvalue apart from λ 1 ; this parameter is denoted by λ(G) .
+Another important parameter of a d -regular graph G is the largest absolute value of any eigenvalue apart from λ 1; this parameter is denoted by λ(G).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.221 · `medium`
 
@@ -220,9 +220,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.221 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A| |B|
-$$
+```
 
 - **Source transcription:** `|A| |B|`
 - **Context:** \int by at most λ(G) fraction of d, then between any two reasonably large sets A and B we get roughly the number of edges that
@@ -251,7 +253,7 @@ $$
 ### F7. inequality · PDF p.221 · `high`
 
 $$
-\lambda (G) \le 2 d -1 + h(n), where h(n)
+\lambda (G) \le 2 d -1 + h(n), \text{where} h(n)
 $$
 
 - **Source transcription:** `λ(G) ⩽2d -1 + h(n), where h(n)`
@@ -313,15 +315,15 @@ $$
 
 ### T1. Theory statement · PDF p.221 · `medium`
 
-More precisely, it can be shown that c lies between ∫ 2 (d - λ 2 ) and 2 d(d - λ 2 ) .
+More precisely, it can be shown that c lies between ∫ 2 (d - λ 2) and 2 d(d - λ 2).
 
 ### T2. Theory statement · PDF p.221 · `medium`
 
-If G were random, a small calculation shows that we would expect the number E(A, B) of edges from A to B to be about d | A | | B | /n .
+If G were random, a small calculation shows that we would expect the number E(A, B) of edges from A to B to be about d | A | | B | /n.
 
 ### T3. Theory statement · PDF p.221 · `medium`
 
-It can be shown that, for any two disjoint sets in any d -regular graph G , E(A, B) will differ from this expected amount ∫ by at most λ(G) | A | | B | .
+It can be shown that, for any two disjoint sets in any d -regular graph G, E(A, B) will differ from this expected amount ∫ by at most λ(G) | A | | B |.
 
 ### T4. Theory statement · PDF p.221 · `medium`
 
@@ -342,8 +344,8 @@ This shows that graphs for which λ(G) is small “behave like random graphs.”
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-3-eigenvalues-and-eigenvectors-49008f3`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 221
-> and symmetric, and therefore has n real eigenvalues [I.3 §4.3] λ 1 , λ 2 , . . . , λ n , which we name in such a way that λ 1 ⩾ λ 2 ⩾ · · · ⩾ λ n . Moreover, eigenvectors
-> that λ 1 ⩾ λ 2 ⩾ · · · ⩾ λ n . Moreover, eigenvectors [I.3 §4.3] with distinct eigenvalues are orthogonal. It turns out that these eigenvalues encode a great deal
+> and symmetric, and therefore has n real eigenvalues [I.3 §4.3] λ 1, λ 2,..., λ n, which we name in such a way that λ 1 ⩾ λ 2 ⩾ · · · ⩾ λ n. Moreover, eigenvectors
+> that λ 1 ⩾ λ 2 ⩾ · · · ⩾ λ n. Moreover, eigenvectors [I.3 §4.3] with distinct eigenvalues are orthogonal. It turns out that these eigenvalues encode a great deal
 
 ### R2. The P versus NP Question (IV.20 §3)
 

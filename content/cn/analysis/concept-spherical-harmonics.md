@@ -290,16 +290,16 @@ formula_confidence:
 
 ## 严谨定义与定义性陈述
 
-### D1. F( e i θ
+### D1. F(e i θ
 
-- **英文术语:** F( e i θ
+- **英文术语:** F(e i θ
 - **证据位置:** PDF p.318-320; confidence `medium`
 
-**中文结构化表述：** “F( e i θ”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
+**中文结构化表述：** “F(e i θ”的严格条件保留如下英文数学陈述，以避免自动翻译改变逻辑量词或公式含义。
 
 **原文严谨表述：**
 
-> A typical point on the circle has the form e i θ , and we define F( e i θ ) to be f(θ) .
+> A typical point on the circle has the form e i θ, and we define F(e i θ) to be f(θ).
 
 ### D2. Definition 2
 
@@ -310,7 +310,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The answer is that they are the characters of T , which means that they are the only nonzero continuous complex-valued functions defined on T that satisfy the relation φ(zw) = φ(z)φ(w) for every z and w in T .
+> The answer is that they are the characters of T, which means that they are the only nonzero continuous complex-valued functions defined on T that satisfy the relation φ(zw) = φ(z)φ(w) for every z and w in T.
 
 ### D3. Definition 3
 
@@ -321,7 +321,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Basically, this means that if f is an integrable function from S to R , then S f(x) d μ is its average.
+> Basically, this means that if f is an integrable function from S to R, then S f(x) d μ is its average.
 
 ### D4. Laplace-Beltrami
 
@@ -332,7 +332,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The generalization, denoted Δ M , is called the Laplace-Beltrami operator for M , and its behavior gives one a great deal of information about the geometry of M .
+> The generalization, denoted Δ M, is called the Laplace-Beltrami operator for M, and its behavior gives one a great deal of information about the geometry of M.
 
 ### D5. Laplace-Beltrami
 
@@ -343,7 +343,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In particular, the Laplace-Beltrami operator can be defined for the sphere S d - 1 , where it is called simply the Beltrami operator .
+> In particular, the Laplace-Beltrami operator can be defined for the sphere S d - 1, where it is called simply the Beltrami operator.
 
 ### D6. spherical Radon transform
 
@@ -354,17 +354,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A good example is the spherical Radon transform , which is defined as follows.
+> A good example is the spherical Radon transform, which is defined as follows.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.318 · `high`
 
 $$
-\frac{\infty}{n}_{=-\infty} a_{n}e^{i n\theta} .
+\frac{\infty}{n}_{=-\infty} a_{n}e^{i n\theta}.
 $$
 
 - **原始转写:** `∞n=-∞aneinθ.`
@@ -383,9 +383,11 @@ $$
 
 ### F3. integral · PDF p.318 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \int\frac{\infty}{n}_{=-\infty} a_{n}z_{n} z for e^{i \theta} ,
-$$
+```
 
 - **原始转写:** `∞n=-∞anzn z for eiθ,`
 - **英文上下文:** ∞ n=-∞aneinθ. 1+ · · · + x2 d= 1)? Is
@@ -393,9 +395,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.318 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + \cdot \cdot \cdot +_{1} x\frac{2}{d}=
-$$
+```
 
 - **原始转写:** `1+ · · · + xd2=`
 - **英文上下文:** ∞ n=-∞anzn. Therefore, if we consider
@@ -464,7 +468,7 @@ $$
 ### F11. equation-or-identity · PDF p.319 · `high`
 
 $$
-S = S^{d - 1} .
+S = S^{d - 1}.
 $$
 
 - **原始转写:** `S = Sd-1.`
@@ -483,9 +487,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.319 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** point in S1as (x, y) with x2+ y2= 1, or equiva-
@@ -543,9 +549,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.319 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L^{2}(S, \mu )), where H_{n}
-$$
+```
 
 - **原始转写:** `L2(S, μ)), where Hn`
 - **英文上下文:** S|f(x)|2 dμ exists belongs to L2(S, μ) (meaning that harmonic of order n. (iii) Finite-dimensionality of decomposition. For each
@@ -564,17 +572,17 @@ $$
 ### F21. mathematical-expression · PDF p.319 · `high`
 
 $$
-\partial ^{2}p \partial y_{2} .
+\partial ^{2}p \partial y_{2}.
 $$
 
-- **原始转写:** `∂2p∂y2 .`
+- **原始转写:** `∂2p∂y2.`
 - **英文上下文:** [I.3 §5.4] Δp = 0, where Δp stands for ∂x2 + ∂2p and ∂2p/∂y2= -2, so x2-y2is, as we would hope, a harmonic polynomial. Since the Laplacian Δ is a lin-
 - **转写说明:** clean mathematical typography
 
 ### F22. equation-or-identity · PDF p.319 · `high`
 
 $$
-p(x, y) = x^{2} -y^{2}, then \partial ^{2}p/\partial x^{2} = 2
+p(x, y) = x^{2} -y^{2}, \text{then} \partial ^{2}p/\partial x^{2} = 2
 $$
 
 - **原始转写:** `p(x, y) = x2-y2, then ∂2p/∂x2= 2`
@@ -593,9 +601,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.319 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial ^{2}p/\partial y^{2} = -
-$$
+```
 
 - **原始转写:** `∂2p/∂y2= -`
 - **英文上下文:** and ∂2p/∂y2= -2, so x2-y2is, as we would hope,
@@ -654,7 +664,7 @@ $$
 ### F30. definition · PDF p.320 · `high`
 
 $$
-\Delta p = 0, and p(x, y, z) p(x, y, z) = 3x^{2} - =1 everywhere on 2x^{2} -y^{2} -z^{2} then S^{2},
+\Delta p = 0, \text{and} p(x, y, z) p(x, y, z) = 3x^{2} - =1 everywhere on 2x^{2} -y^{2} -z^{2} \text{then} S^{2},
 $$
 
 - **原始转写:** `Δp = 0, and p(x, y, z) p(x, y, z) = 3x2- =1 everywhere on 2x2-y2-z2then S2,`
@@ -663,9 +673,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.320 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}+y^{2} +z^{2} =
-$$
+```
 
 - **原始转写:** `x2+y2+z2=`
 - **英文上下文:** since x2+y2+z2= 1. Therefore, 3x2-1 is a Legendre
@@ -684,28 +696,30 @@ $$
 ### F33. mathematical-expression · PDF p.320 · `high`
 
 $$
-na_{n \in \mathbb{Z} n}e^{i n\theta} . Writing ^f(n) and !
+na_{n \in \mathbb{Z} n}e^{i n\theta}. Writing ^f(n) \text{and} !
 $$
 
-- **原始转写:** `n∈Znaneinθ. Writing ^f(n) and !`
+- **原始转写:** `n∈Znaneinθ. Writing ^f(n) and!`
 - **英文上下文:** and we write it as orders are orthogonal, the polynomials just described f′(n) for the nth f is
 - **转写说明:** clean mathematical typography
 
 ### F34. mathematical-expression · PDF p.320 · `high`
 
 $$
-f^{′}(n)
+f^{\\text{prime}}(n)
 $$
 
 - **原始转写:** `f′(n)`
-- **英文上下文:** orders are orthogonal, the polynomials just described n∈Znaneinθ. Writing ^f(n) and ! f is also satisfy certain orthogonality relations. When one
+- **英文上下文:** orders are orthogonal, the polynomials just described n∈Znaneinθ. Writing ^f(n) and! f is also satisfy certain orthogonality relations. When one
 - **转写说明:** clean mathematical typography
 
 ### F35. equation-or-identity · PDF p.320 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f^{′}(n) = nf(n)^
-$$
+```
 
 - **原始转写:** `f′(n) = nf(n)^`
 - **英文上下文:** f′(n) = nf(n)^, which tells us that to differentiate
@@ -724,7 +738,7 @@ $$
 ### F37. transform · PDF p.320 · `high`
 
 $$
-(\mathbb{R}^{2 n} , \omega _{0}).
+(\mathbb{R}^{2 n}, \omega _{0}).
 $$
 
 - **原始转写:** `(R2n, ω0).`
@@ -733,9 +747,11 @@ $$
 
 ### F38. transform · PDF p.320 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Tf(x) =
-$$
+```
 
 - **原始转写:** `Tf(x) =`
 - **英文上下文:** transform. More generally, any transform T of the form symplectic space (R2n, ω0). function (or generalized function), is diagonalized by Given two vectors v
@@ -744,7 +760,7 @@ $$
 ### F39. transform · PDF p.320 · `high`
 
 $$
-w(x_{S} \cdot y)f(y) d\mu (y), where w
+w(x_{S} \cdot y)f(y) d\mu (y), \text{where} w
 $$
 
 - **原始转写:** `Sw(x · y)f(y) dμ(y), where w`
@@ -754,7 +770,7 @@ $$
 ### F40. mathematical-expression · PDF p.320 · `high`
 
 $$
-\omega _{0}(v, v^{′})
+\omega _{0}(v, v^{\\text{prime}})
 $$
 
 - **原始转写:** `ω0(v, v′)`
@@ -764,7 +780,7 @@ $$
 ### F41. equation-or-identity · PDF p.320 · `low`
 
 $$
-\omega _{0}(v, v^{′}) = v^{′}\cdot Jv, where J is the 2 \times
+\omega _{0}(v, v^{\\text{prime}}) = v^{\\text{prime}}\cdot Jv, \text{where} J is the 2 \times
 $$
 
 - **原始转写:** `ω0(v, v′) = v′· Jv, where J is the 2 ×`
@@ -793,9 +809,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.320 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \omega _{0}(Av, Av^{′}) =
-$$
+```
 
 - **原始转写:** `ω0(Av, Av′) =`
 - **英文上下文:** ing and orientation preserving, then ω0(Av, Av′) =
@@ -808,7 +826,7 @@ $$
 
 **中文导读：** 这是“球谐函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The eigenvalue associated with a given spherical harmonic can be calculated by the so-called Funk-Hecke formula .
+> The eigenvalue associated with a given spherical harmonic can be calculated by the so-called Funk-Hecke formula.
 
 
 ## 数学概念清单
@@ -828,7 +846,7 @@ $$
 - **辛空间 — symplectic space** · PDF p.320
 - **signed area — signed area** · PDF p.320
 - **Funk-Hecke 公式 — Funk-Hecke formula** · PDF p.320
-- **F( e i θ — F( e i θ** · PDF p.318
+- **F(e i θ — F(e i θ** · PDF p.318
 
 ## 展开的原书交叉引用
 

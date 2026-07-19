@@ -19,8 +19,7 @@ summary_en: Within “Some Fundamental Mathematical Definitions,” this section
 intuition: ''
 objects:
 - approximate
-- continu-
-- ous
+- continuous
 - however
 - continuous at
 - continuous
@@ -48,8 +47,7 @@ keywords:
 - 若干基础数学定义
 - Some Fundamental Mathematical Definitions
 - approximate
-- continu-
-- ous
+- continuous
 - however
 - continuous at
 - continuous
@@ -127,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Continuity：complete mathematical theory card
+# Continuity: complete mathematical theory card
 
 > 中文: **连续性**
 
@@ -155,21 +153,21 @@ Roughly speaking, this means that if two numbers are close, then so are their sq
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.55-56; confidence `medium`
 
-The statement “ x 2 = π 2 to within an accuracy of ϵ ” means that | x 2 - π 2 | < ϵ .
+The statement “ x 2 = π 2 to within an accuracy of ϵ ” means that | x 2 - π 2 | < ϵ.
 
 ### D3. continuous at
 
 - **Chinese term:** 连续在
 - **Evidence:** PDF p.55-56; confidence `medium`
 
-We say that f is continuous at a if ∀ ϵ > 0 ∃ δ > 0 ( | x - a | < δ ⇒| f(x) - f (a) | < ϵ).
+We say that f is continuous at a if ∀ ϵ > 0 ∃ δ > 0 (| x - a | < δ ⇒| f(x) - f (a) | < ϵ).
 
 ### D4. continuous at
 
 - **Chinese term:** 连续在
 - **Evidence:** PDF p.55-56; confidence `medium`
 
-The function f is said to be continuous if it is continuous at every a .
+The function f is said to be continuous if it is continuous at every a.
 
 ### D5. Definition 5
 
@@ -188,7 +186,7 @@ It can be shown that a function f is continuous if and only if, whenever I.3.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.55 · `high`
 
@@ -242,9 +240,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.55 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |x -\pi |
-$$
+```
 
 - **Source transcription:** `|x -π|`
 - **Context:** there is a positive number δ such that if |x -π| is less
@@ -252,9 +252,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.55 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |x^{2} -\pi ^{2}|
-$$
+```
 
 - **Source transcription:** `|x2-π2|`
 - **Context:** than δ then |x2-π2| is less than ϵ.” Earlier, we found
@@ -263,7 +265,7 @@ $$
 ### F8. mathematical-expression · PDF p.55 · `high`
 
 $$
-10^{- 101} .
+10^{- 101}.
 $$
 
 - **Source transcription:** `10-101.`
@@ -272,9 +274,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.55 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) =
-$$
+```
 
 - **Source transcription:** `f (x) =`
 - **Context:** What we have just shown is that the function f (x) =
@@ -293,7 +297,7 @@ $$
 ### F11. equation-or-identity · PDF p.55 · `high`
 
 $$
-x^{2} = \pi ^{2} + 2\delta \pi + \delta ^{2}. Since \delta is small, so is 2\delta \pi + \delta ^{2},
+x^{2} = \pi ^{2} + 2\delta \pi + \delta ^{2}. \text{since} \delta is small, so is 2\delta \pi + \delta ^{2},
 $$
 
 - **Source transcription:** `x2= π2+ 2δπ + δ2. Since δ is small, so is 2δπ + δ2,`
@@ -342,9 +346,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.55 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |x-a|
-$$
+```
 
 - **Source transcription:** `|x-a|`
 - **Context:** X. In other words, we replace differences such as |x-a|
@@ -395,7 +401,7 @@ $$
 
 ### T1. Theory statement · PDF p.55-56 · `medium`
 
-Then x 2 - π 2 = 2 δπ + δ 2 , and an easy calculation shows that this has modulus less than 10 - 100 if δ has modulus less than 10 - 101 .
+Then x 2 - π 2 = 2 δπ + δ 2, and an easy calculation shows that this has modulus less than 10 - 100 if δ has modulus less than 10 - 101.
 
 ### T2. Theory statement · PDF p.55-56 · `medium`
 

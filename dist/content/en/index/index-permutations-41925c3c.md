@@ -133,7 +133,7 @@ relations:
 
 ### PDF p.581 / book p.558
 
-> Using the fundamental theorem, we get that the EGF of n=0 permutations iswhere b(n) (so-called Bell numbers) denotes the number of set partitions of an n-element set. ∞ ∞ n! exp(log(1 -x)-1) = (1 -x)-1 = xn = Recall that a set partition of a set A is a set of pairwisen!xn, n=0 n=0 disjoint nonempty subsets of A, {A1, . . . , Ar }, such that and voilà we have a beautiful new proof that the the union of all the Ai equals A.
+> Using the fundamental theorem, we get that the EGF of n=0 permutations iswhere b(n) (so-called Bell numbers) denotes the number of set partitions of an n-element set. ∞ ∞ n! exp(log(1 -x)-1) = (1 -x)-1 = xn = Recall that a set partition of a set A is a set of pairwisen!xn, n=0 n=0 disjoint nonempty subsets of A, {A1,..., Ar}, such that and voilà we have a beautiful new proof that the the union of all the Ai equals A.
 
 ## Linked knowledge cards
 

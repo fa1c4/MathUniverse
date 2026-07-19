@@ -139,7 +139,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> The mathematical use is illustrated by the tiresome joke of responding, “Yes please,” to a question such as, “Would you like your coffee with or without sugar?” The symbol for “or,” if one wishes to use a symbol, is “ ∨ ,” and the statement P ∨ Q is true if and only if P is true or Q is true.
+> The mathematical use is illustrated by the tiresome joke of responding, “Yes please,” to a question such as, “Would you like your coffee with or without sugar?” The symbol for “or,” if one wishes to use a symbol, is “ ∨,” and the statement P ∨ Q is true if and only if P is true or Q is true.
 
 ### D3. Definition 3
 
@@ -150,7 +150,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> A third important connective is “implies,” which is usually written “ ⇒ .” The statement P ⇒ Q means, roughly speaking, that Q is a consequence of P , and is sometimes read as “if P then Q .” However, as with “or,” this does not mean quite what it would in English.
+> A third important connective is “implies,” which is usually written “ ⇒.” The statement P ⇒ Q means, roughly speaking, that Q is a consequence of P, and is sometimes read as “if P then Q.” However, as with “or,” this does not mean quite what it would in English.
 
 
 ## 完整公式与数学表达式

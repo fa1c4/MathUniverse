@@ -115,7 +115,7 @@ relations:
 
 ### PDF p.507 / book p.484
 
-> (t, x, y, z) and (t, x′, y′, z′), it is easy to find a Lorentz Note that nonzero vectors v are naturally classified by transformation such that the transformed events no the inner product ⟨· , ·⟩into three types, called timelonger have the same t-coordinate. like, null, and spacelike, according to whether ⟨v, v⟩< It follows from a celebrated result in partial differ- 0, ⟨v, v⟩= 0, or ⟨v, v⟩> 0, respectively.
+> (t, x, y, z) and (t, x′, y′, z′), it is easy to find a Lorentz Note that nonzero vectors v are naturally classified by transformation such that the transformed events no the inner product ⟨·, ·⟩into three types, called timelonger have the same t-coordinate. like, null, and spacelike, according to whether ⟨v, v⟩< It follows from a celebrated result in partial differ- 0, ⟨v, v⟩= 0, or ⟨v, v⟩> 0, respectively.
 
 ## 关联知识卡
 

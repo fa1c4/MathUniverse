@@ -825,7 +825,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that in some appropriate coordinate, F ∼- x , so V(x) = kx 2 / 2, for some k .
+> This means that in some appropriate coordinate, F ∼- x, so V(x) = kx 2 / 2, for some k.
 
 ### D2. simple harmonic oscillator
 
@@ -836,7 +836,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This model is called the simple harmonic oscillator .
+> This model is called the simple harmonic oscillator.
 
 ### D3. Least Action 原理
 
@@ -847,7 +847,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle .
+> 2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle.
 
 ### D4. ent
 
@@ -858,7 +858,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We denote position by x , which is shorthand for a three-component position vector, and we denote time derivatives by dots, so acceleration is denoted by ¨ x.
+> We denote position by x, which is shorthand for a three-component position vector, and we denote time derivatives by dots, so acceleration is denoted by ¨ x.
 
 ### D5. action
 
@@ -869,7 +869,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The quantity S(x) , which is known as the action , equals the kinetic energy minus the potential energy.
+> The quantity S(x), which is known as the action, equals the kinetic energy minus the potential energy.
 
 ### D6. 所有
 
@@ -880,7 +880,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (In the example L = 1 already considered, we find that p = m x ˙ , or ˙ x = p/m .) Now let us consider the function H = p x ˙ - L , which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x .
+> (In the example L = 1 already considered, we find that p = m x ˙, or ˙ x = p/m.) Now let us consider the function H = p x ˙ - L, which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x.
 
 ### D7. Poisson bracket
 
@@ -891,7 +891,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More generally, one can consider the time derivative of some quantity f(x, p) constructed from p and x and prove—using the chain rule and the equations of motion—that ∂H ∂p - ∂f ∂H f ˙ = ∂f ∂x = { H, f } . ∂x ∂p The term in the middle is called the Poisson bracket of H and f , denoted { H, f } .
+> More generally, one can consider the time derivative of some quantity f(x, p) constructed from p and x and prove—using the chain rule and the equations of motion—that ∂H ∂p - ∂f ∂H f ˙ = ∂f ∂x = {H, f}. ∂x ∂p The term in the middle is called the Poisson bracket of H and f, denoted {H, f}.
 
 ### D8. 理论
 
@@ -913,7 +913,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (5) This is called the Schrödinger equation .
+> (5) This is called the Schrödinger equation.
 
 ### D10. ent
 
@@ -924,7 +924,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Now the relation [x, p] = i ℏ means that we should represent p as the operator - i ℏ ( d / d x) .
+> Now the relation [x, p] = i ℏ means that we should represent p as the operator - i ℏ (d / d x).
 
 ### D11. occupation
 
@@ -935,7 +935,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 6 The basis { Ψ n } is called the occupation has energy 1 number basis, since the interpretation is that Ψ n has n energy “quanta” above the ground state.
+> 6 The basis {Ψ n} is called the occupation has energy 1 number basis, since the interpretation is that Ψ n has n energy “quanta” above the ground state.
 
 ### D12. 模型
 
@@ -968,7 +968,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call such a term a “correlation function.” If Φ = φ 1 (x 1 ) · · · φ n (x n ) , the answer will depend on the action of the theory, the fields φ i , and the space-time points x i .
+> We call such a term a “correlation function.” If Φ = φ 1 (x 1) · · · φ n (x n), the answer will depend on the action of the theory, the fields φ i, and the space-time points x i.
 
 ### D15. 对称性
 
@@ -1001,7 +1001,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (For the moment, we deliberately neglect to notate the dependence on the points x i .) One special correlation function is ⟨ 1 ⟩ , which we call the partition function and denote by Z .
+> (For the moment, we deliberately neglect to notate the dependence on the points x i.) One special correlation function is ⟨ 1 ⟩, which we call the partition function and denote by Z.
 
 ### D18. 理论
 
@@ -1012,7 +1012,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such a theory is called a sigma model .
+> Such a theory is called a sigma model.
 
 ### D19. instantons
 
@@ -1023,7 +1023,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The nonconstant minima of the Euclidean action are called instantons .
+> The nonconstant minima of the Euclidean action are called instantons.
 
 ### D20. Definition 20
 
@@ -1045,7 +1045,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In this setup, we say that the Calabi-Yau manifolds M and W are “mirror pairs” if Q(M) is equivalent to Q(W) .
+> In this setup, we say that the Calabi-Yau manifolds M and W are “mirror pairs” if Q(M) is equivalent to Q(W).
 
 ### D22. topological twisting
 
@@ -1056,7 +1056,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The distillation procedure is called topological twisting , and the resulting “topological field theory” has correlation functions that are independent of the positions of points.
+> The distillation procedure is called topological twisting, and the resulting “topological field theory” has correlation functions that are independent of the positions of points.
 
 ### D23. 数
 
@@ -1067,7 +1067,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We could choose the lattice to consist of multiples of some other real number r , but since any two such lattices differ only by an overall scaling of R , we would effectively get the same space.
+> We could choose the lattice to consist of multiples of some other real number r, but since any two such lattices differ only by an overall scaling of R, we would effectively get the same space.
 
 ### D24. torus
 
@@ -1089,7 +1089,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter .
+> The study of such structures is called symplectic geometry [III.88], and so we call ρ the symplectic parameter.
 
 ### D26. 二
 
@@ -1100,7 +1100,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The cohomology group H(δ) is formed as the quotient H(δ) = ker (δ)/ image (δ) , which means that we identify any two vectors u and v satisfying δu = δv = 0, so long as the difference u - v can be written as δw for some w .
+> The cohomology group H(δ) is formed as the quotient H(δ) = ker (δ)/ image (δ), which means that we identify any two vectors u and v satisfying δu = δv = 0, so long as the difference u - v can be written as δw for some w.
 
 ### D27. this
 
@@ -1111,7 +1111,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that the value of a field operator φ(z) at one point is identified with its value φ(z ′ ) at another.
+> This means that the value of a field operator φ(z) at one point is identified with its value φ(z ′) at another.
 
 ### D28. Path-Integral 表述
 
@@ -1133,7 +1133,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The requirement that these eigenfunctions are invariant under the translation x → x + 2 πR means that the eigenvalues of momentum are “quantized,” and have the form p = n/R .
+> The requirement that these eigenfunctions are invariant under the translation x → x + 2 πR means that the eigenvalues of momentum are “quantized,” and have the form p = n/R.
 
 ### D30. Definition 30
 
@@ -1144,7 +1144,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that k = k i labels the “class” of the map ϕ .
+> We say that k = k i labels the “class” of the map ϕ.
 
 ### D31. ants
 
@@ -1155,7 +1155,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A k The coefficients n k are called Gromov-Witten invariants .
+> A k The coefficients n k are called Gromov-Witten invariants.
 
 ### D32. Definition 32
 
@@ -1166,7 +1166,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A A B The first equality means we should rewrite ρ in terms of τ , and the second says that the answer should be 11.
+> A A B The first equality means we should rewrite ρ in terms of τ, and the second says that the answer should be 11.
 
 ### D33. this
 
@@ -1188,7 +1188,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is known as the untwisted sector , and Ψ 0 is the ground state of the untwisted sector.
+> This is known as the untwisted sector, and Ψ 0 is the ground state of the untwisted sector.
 
 ### D35. 所有
 
@@ -1210,7 +1210,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A boundary condition that preserves supersymmetry and allows a chosen topological twisting is called a brane .
+> A boundary condition that preserves supersymmetry and allows a chosen topological twisting is called a brane.
 
 ### D37. morphisms
 
@@ -1221,7 +1221,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A category is a way of talking about structure: it consists of objects , and for any pair of objects there is a space of morphisms from one object to the other.
+> A category is a way of talking about structure: it consists of objects, and for any pair of objects there is a space of morphisms from one object to the other.
 
 ### D38. cal 镜像对称猜想
 
@@ -1232,7 +1232,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The mathematical translation of this statement is called the homological mirror symmetry conjecture , due to Kontsevich.
+> The mathematical translation of this statement is called the homological mirror symmetry conjecture, due to Kontsevich.
 
 ### D39. morphisms
 
@@ -1265,7 +1265,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For the complex circle, the space of tangent vectors at (x, y) consists of all multiples of the vector ( - y, x) , an assignment which is clearly complex analytic.
+> For the complex circle, the space of tangent vectors at (x, y) consists of all multiples of the vector (- y, x), an assignment which is clearly complex analytic.
 
 ### D42. relationships
 
@@ -1276,7 +1276,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The equivalence of categories means that not only is there a corresponding Lagrangian A-brane of M for every complex B-brane of W , but that the relationships , or morphisms, between branes are also in correspondence.
+> The equivalence of categories means that not only is there a corresponding Lagrangian A-brane of M for every complex B-brane of W, but that the relationships, or morphisms, between branes are also in correspondence.
 
 ### D43. 数
 
@@ -1298,7 +1298,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that a Lagrangian brane of slope m on the torus with symplectic parameter ρ should correspond to a complex vector bundle with slope m in the mirror torus with complex parameter ρ .
+> This means that a Lagrangian brane of slope m on the torus with symplectic parameter ρ should correspond to a complex vector bundle with slope m in the mirror torus with complex parameter ρ.
 
 ### D45. this
 
@@ -1325,7 +1325,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. transform · PDF p.547 · `high`
 
@@ -1349,9 +1349,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S(x) =_{2} mx˙^{2} -V(x)] dt.
-$$
+```
 
 - **原始转写:** `S(x) =2mx˙2 -V(x)] dt.`
 - **英文上下文:** Branches of Mathematics form the quantity Here and below, the notation x may represent more than one coordinate. If x is used as a point in space-
@@ -1359,9 +1361,11 @@ $$
 
 ### F4. transform · PDF p.547 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 h(p)/(^ 2 +
-$$
+```
 
 - **原始转写:** `h(p)/(^2 +`
 - **英文上下文:** the function which has h(p)/(^2 + ip) as its Fourier
@@ -1419,9 +1423,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + \nabla V(x) =
-$$
+```
 
 - **原始转写:** `+ ∇V(x) =`
 - **英文上下文:** equation can be written mx¨ + ∇V(x) = 0. Stationary
@@ -1479,9 +1485,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = p/m.)
-$$
+```
 
 - **原始转写:** `x = p/m.)`
 - **英文上下文:** already considered, we find that p = mx˙, or ˙x = p/m.)
@@ -1560,7 +1568,7 @@ $$
 ### F24. equation-or-identity · PDF p.548 · `high`
 
 $$
-x = \partial H/\partial p and ˙p = -\partial H/\partial x
+x = \partial H/\partial p \text{and} ˙p = -\partial H/\partial x
 $$
 
 - **原始转写:** `x = ∂H/∂p and ˙p = -∂H/∂x`
@@ -1579,9 +1587,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.548 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -\nabla V
-$$
+```
 
 - **原始转写:** `= -∇V`
 - **英文上下文:** p˙ = -∇V. Using the first equation to replace p by mx˙
@@ -1630,17 +1640,17 @@ $$
 ### F31. definition · PDF p.548 · `medium`
 
 $$
-H and f , denoted {H, f}.
+H \text{and} f, denoted {H, f}.
 $$
 
-- **原始转写:** `H and f , denoted {H, f}.`
+- **原始转写:** `H and f, denoted {H, f}.`
 - **英文上下文:** The term in the middle is called the Poisson bracket of B are not fundamental as they are derived from the electromagnetic potential A = (φ, A) by the equations E = ∇φ -˙
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F32. equation-or-identity · PDF p.548 · `high`
 
 $$
-A = (\phi , A)
+A = (\phi, A)
 $$
 
 - **原始转写:** `A = (φ, A)`
@@ -1659,12 +1669,14 @@ $$
 
 ### F34. equation-or-identity · PDF p.548 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E = \nabla \phi -
-$$
+```
 
 - **原始转写:** `E = ∇φ -`
-- **英文上下文:** H and f , denoted {H, f}. electromagnetic potential A = (φ, A) by the equations Lesson. The Hamiltonian controls time dependence of A, vary A by δA, and set δS = 0, then you recover
+- **英文上下文:** H and f, denoted {H, f}. electromagnetic potential A = (φ, A) by the equations Lesson. The Hamiltonian controls time dependence of A, vary A by δA, and set δS = 0, then you recover
 - **转写说明:** expression appears truncated
 
 ### F35. mathematical-expression · PDF p.548 · `high`
@@ -1689,9 +1701,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.548 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {x, p} =
-$$
+```
 
 - **原始转写:** `{x, p} =`
 - **英文上下文:** functions (not uniquely determined) obeying {x, p} =
@@ -1709,9 +1723,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.548 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (m|x|^{2}
-$$
+```
 
 - **原始转写:** `(m|x|2`
 - **英文上下文:** varying θ is d(m|x|2 ˙θ)/dt = 0, so in this case it is
@@ -1750,28 +1766,30 @@ $$
 ### F43. mathematical-expression · PDF p.549 · `high`
 
 $$
-(c_{0}, c_{1}, . . . )
+(c_{0}, c_{1},... )
 $$
 
-- **原始转写:** `(c0, c1, . . . )`
-- **英文上下文:** dimensional vector (c0, c1, . . . ). The spatial dependence
+- **原始转写:** `(c0, c1,...)`
+- **英文上下文:** dimensional vector (c0, c1,...). The spatial dependence
 - **转写说明:** clean mathematical typography
 
 ### F44. mathematical-expression · PDF p.549 · `high`
 
 $$
-(c_{0}(t), c_{1}(t), . . . )
+(c_{0}(t), c_{1}(t),... )
 $$
 
-- **原始转写:** `(c0(t), c1(t), . . . )`
-- **英文上下文:** (c0(t), c1(t), . . . ), which looks a lot like an infinite set of
+- **原始转写:** `(c0(t), c1(t),...)`
+- **英文上下文:** (c0(t), c1(t),...), which looks a lot like an infinite set of
 - **转写说明:** clean mathematical typography
 
 ### F45. transform · PDF p.549 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (\theta , t) =
-$$
+```
 
 - **原始转写:** `φ(θ, t) =`
 - **英文上下文:** has the Fourier expansion φ(θ, t) =
@@ -1790,7 +1808,7 @@ $$
 ### F47. transform · PDF p.549 · `high`
 
 $$
-2\pi [(\phi )^{2} -(\phi ^{′})^{2}] d\theta dt,
+2\pi [(\phi )^{2} -(\phi ^{\\text{prime}})^{2}] d\theta dt,
 $$
 
 - **原始转写:** `2π [(φ)2-(φ′)2] dθ dt,`
@@ -1800,7 +1818,7 @@ $$
 ### F48. transform · PDF p.549 · `high`
 
 $$
-\phi ^{′} = \partial \phi /\partial \theta
+\phi ^{\\text{prime}} = \partial \phi /\partial \theta
 $$
 
 - **原始转写:** `φ′= ∂φ/∂θ`
@@ -1820,18 +1838,20 @@ $$
 ### F50. equation-or-identity · PDF p.549 · `high`
 
 $$
-{\cdot , \cdot } by i/ℏ[\cdot , \cdot ], where [A, B] = AB-BA
+{\cdot, \cdot } by i/ℏ[\cdot, \cdot ], \text{where} [A, B] = AB-BA
 $$
 
-- **原始转写:** `{· , ·} by i/ℏ[· , ·], where [A, B] = AB-BA`
+- **原始转写:** `{·, ·} by i/ℏ[·, ·], where [A, B] = AB-BA`
 - **英文上下文:** tors [III.50] acting on a hilbert space [III.37] according to the following rule: replace the Poisson bracket tator bracket and ℏis Planck’s constant. Thus, for example, we get from equation (1) the relation [x, p] = iℏ.
 - **转写说明:** clean mathematical typography
 
 ### F51. equation-or-identity · PDF p.549 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [x, p] =
-$$
+```
 
 - **原始转写:** `[x, p] =`
 - **英文上下文:** ple, we get from equation (1) the relation [x, p] = iℏ.
@@ -1859,9 +1879,11 @@ $$
 
 ### F54. mathematical-expression · PDF p.549 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 px/ℏ)
-$$
+```
 
 - **原始转写:** `px/ℏ)`
 - **英文上下文:** ∼exp(ipx/ℏ). Unfortunately, this is not square-
@@ -1919,9 +1941,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S(x)/ℏ),
-$$
+```
 
 - **原始转写:** `S(x)/ℏ),`
 - **英文上下文:** Each path x(t) is weighted by the factor exp(iS(x)/ℏ),
@@ -1929,9 +1953,11 @@ $$
 
 ### F61. equation-or-identity · PDF p.550 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (iS/ℏ) = \cos(S/ℏ) + i \sin(S/ℏ)
-$$
+```
 
 - **原始转写:** `(iS/ℏ) = cos(S/ℏ) + i sin(S/ℏ)`
 - **英文上下文:** square of its absolute value. principle (see operator algebras [IV.15 §1.3]). changes appreciably when we vary x(t), then the real 2.2.2
@@ -1939,9 +1965,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [H, A] =
-$$
+```
 
 - **原始转写:** `[H, A] =`
 - **英文上下文:** [H, A] = 0. That is, A commutes with the Hamiltonian,
@@ -1979,9 +2007,11 @@ $$
 
 ### F66. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a\Psi _{0} =
-$$
+```
 
 - **原始转写:** `aΨ0 =`
 - **英文上下文:** lowest energy, this state must obey aΨ0 = 0. One then
@@ -2029,9 +2059,11 @@ $$
 
 ### F71. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [a, a^{†}] =
-$$
+```
 
 - **原始转写:** `[a, a†] =`
 - **英文上下文:** 5. Here is the calculation: [a, a†] = 1 and H = a†a +1
@@ -2040,7 +2072,7 @@ $$
 ### F72. equation-or-identity · PDF p.550 · `high`
 
 $$
-[H, a^{†}] = a^{†} and [H, a] = -a
+[H, a^{†}] = a^{†} \text{and} [H, a] = -a
 $$
 
 - **原始转写:** `[H, a†] = a†and [H, a] = -a`
@@ -2069,9 +2101,11 @@ $$
 
 ### F75. definition · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2 k}x\exp^{2} + \lambda x(-\frac{1}{2}^{3}x. The^{2} +
-$$
+```
 
 - **原始转写:** `x2kxexp2 + λx(-123x. The2 +`
 - **英文上下文:** defined by x and p. Path-Integral Formulation
@@ -2089,9 +2123,11 @@ $$
 
 ### F77. mathematical-expression · PDF p.550 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \lambda x^{3})
-$$
+```
 
 - **原始转写:** `λx3)`
 - **英文上下文:** λx3) dx, which we denote by ⟨xk⟩. The value at λ = 0
@@ -2104,7 +2140,7 @@ $$
 $$
 
 - **原始转写:** `λx3+λ2x6/2+· · ·`
-- **英文上下文:** λx3+λ2x6/2+· · · , and evaluate each term by the same
+- **英文上下文:** λx3+λ2x6/2+· · ·, and evaluate each term by the same
 - **转写说明:** expression appears truncated
 
 ### F79. equation-or-identity · PDF p.551 · `high`
@@ -2139,12 +2175,14 @@ $$
 
 ### F82. transform · PDF p.551 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \exp(-\frac{1}{2}x^{2} + Jx) dx =
-$$
+```
 
 - **原始转写:** `exp(-12x2 + Jx) dx =`
-- **英文上下文:** we quantize the real field φ, the Fourier components 7. Consider exp(-1 2(x + J)2) exp( 1
+- **英文上下文:** we quantize the real field φ, the Fourier components 7. Consider exp(-1 2(x + J)2) exp(1
 - **转写说明:** expression appears truncated
 
 ### F83. mathematical-expression · PDF p.551 · `high`
@@ -2153,7 +2191,7 @@ $$
 (-\frac{1}{2}(x + J)^{2}) \exp(\frac{1}{2}J^{2}) dx
 $$
 
-- **原始转写:** `(-12(x + J)2) exp( 12J2) dx`
+- **原始转写:** `(-12(x + J)2) exp(12J2) dx`
 - **英文上下文:** 2x2 + Jx) dx = exp(-1 √ 2π exp(1
 - **转写说明:** clean mathematical typography
 
@@ -2190,7 +2228,7 @@ $$
 ### F87. equation-or-identity · PDF p.552 · `high`
 
 $$
-Z = ⟨1⟩= [D\varphi ]e^{i S(\varphi )/ ℏ} ,
+Z = \langle 1\rangle = [D\varphi ]e^{i S(\varphi )/ ℏ},
 $$
 
 - **原始转写:** `Z = ⟨1⟩=[Dϕ]eiS(ϕ)/ℏ,`
@@ -2209,9 +2247,11 @@ $$
 
 ### F89. mathematical-expression · PDF p.552 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S/ℏ)
-$$
+```
 
 - **原始转写:** `S/ℏ)`
 - **英文上下文:** of fields. Each path is weighted by exp(iS/ℏ), where S is
@@ -2220,7 +2260,7 @@ $$
 ### F90. equation-or-identity · PDF p.552 · `high`
 
 $$
-⟨\Phi ⟩_{A} = ⟨\Phi ˜⟩_{B}.
+\langle \Phi \rangle _{A} = \langle \Phi ˜\rangle _{B}.
 $$
 
 - **原始转写:** `⟨Φ⟩A = ⟨Φ˜⟩B.`
@@ -2339,9 +2379,11 @@ $$
 
 ### F102. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \delta ◦\delta =
-$$
+```
 
 - **原始转写:** `δ ◦δ =`
 - **英文上下文:** tion δ ◦δ = 0. We think of this equation as the state-
@@ -2369,9 +2411,11 @@ $$
 
 ### F105. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H(\delta ) =
-$$
+```
 
 - **原始转写:** `H(δ) =`
 - **英文上下文:** is formed as the quotient H(δ) = ker(δ)/ image(δ),
@@ -2389,9 +2433,11 @@ $$
 
 ### F107. equation-or-identity · PDF p.554 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \delta u = \delta v =
-$$
+```
 
 - **原始转写:** `δu = δv =`
 - **英文上下文:** v satisfying δu = δv = 0, so long as the difference
@@ -2400,7 +2446,7 @@ $$
 ### F108. mathematical-expression · PDF p.554 · `high`
 
 $$
-\phi (z^{′})
+\phi (z^{\\text{prime}})
 $$
 
 - **原始转写:** `φ(z′)`
@@ -2459,9 +2505,11 @@ $$
 
 ### F114. transform · PDF p.555 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varphi (\theta ) = mR\theta + x +
-$$
+```
 
 - **原始转写:** `ϕ(θ) = mRθ + x +`
 - **英文上下文:** winding piece, mRθ, plus an honest Fourier series (no n≠0cnexp(inθ). Here we have singled out the constant mode x = c0 of the Fourier series. We have expanded just the θ depend-
@@ -2470,7 +2518,7 @@ $$
 ### F115. mathematical-expression · PDF p.555 · `medium`
 
 $$
-(m, n) ↔(n, m)
+(m, n) \leftrightarrow (n, m)
 $$
 
 - **原始转写:** `(m, n) ↔(n, m)`
@@ -2490,7 +2538,7 @@ $$
 ### F117. mathematical-expression · PDF p.555 · `medium`
 
 $$
-R ↔ 1/R
+R \leftrightarrow 1/R
 $$
 
 - **原始转写:** `R ↔1/R`
@@ -2509,9 +2557,11 @@ $$
 
 ### F119. equation-or-identity · PDF p.555 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 H = (mR)^{2} + ˙x^{2} +
-$$
+```
 
 - **原始转写:** `H = (mR)2+ ˙x2+`
 - **英文上下文:** puted as in section 2.1.3: \sum |c˙n|2+ n2|cn|2. n
@@ -2549,9 +2599,11 @@ $$
 
 ### F123. equation-or-identity · PDF p.555 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{n} [Re(c˙_{n}) -in Re(c_{n})]/
-$$
+```
 
 - **原始转写:** `n= [Re(c˙n) -in Re(cn)]/`
 - **英文上下文:** √ 9. Each a† 2n is a raising operator, and similarly for the imaginary parts of the cn.
@@ -2569,9 +2621,11 @@ $$
 
 ### F125. mathematical-expression · PDF p.556 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z \to z+
-$$
+```
 
 - **原始转写:** `z →z+`
 - **英文上下文:** z →z+iR2. As discussed in section 4.1.1 above, the lat-
@@ -2600,7 +2654,7 @@ $$
 ### F128. mathematical-expression · PDF p.556 · `high`
 
 $$
-\tau ←\to \rho .
+\tau ←\to \rho.
 $$
 
 - **原始转写:** `τ ←→ρ.`
@@ -2620,7 +2674,7 @@ $$
 ### F130. mathematical-expression · PDF p.556 · `medium`
 
 $$
-(\tau ). \tau ,
+(\tau ). \tau,
 $$
 
 - **原始转写:** `(τ). τ,`
@@ -2880,7 +2934,7 @@ $$
 ### F156. equation-or-identity · PDF p.559 · `high`
 
 $$
-m^{′}= d^{′}/r^{′}
+m^{\\text{prime}}= d^{\\text{prime}}/r^{\\text{prime}}
 $$
 
 - **原始转写:** `m′= d′/r′`
@@ -2889,9 +2943,11 @@ $$
 
 ### F157. mathematical-expression · PDF p.559 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |dr^{′} -rd^{′}|
-$$
+```
 
 - **原始转写:** `|dr′-rd′|`
 - **英文上下文:** that have zero length. They are therefore the points of intersection. It is an easy exercise to show that there On the mirror side, we again have a torus, but with a complex parameter τ, and for the two tori to be mir-
@@ -2909,9 +2965,11 @@ $$
 
 ### F159. mathematical-expression · PDF p.560 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |dr^{′} -
-$$
+```
 
 - **原始转写:** `|dr′-`
 - **英文上下文:** roch formula [V.31] counts this number as |dr′-
@@ -2919,9 +2977,11 @@ $$
 
 ### F160. mathematical-expression · PDF p.560 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 rd^{′}|
-$$
+```
 
 - **原始转写:** `rd′|`
 - **英文上下文:** rd′|. This is the same result as for our A-model calcu-
@@ -2944,13 +3004,13 @@ $$
 
 **中文导读：** 这是“镜像对称”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (A reader familiar with physical theories may wish to skip the next section and refer back as needed.) Theories of Physics 2.1 Formulations of Mechanics and Action Principles 2.1.1 Newtonian Physics Newton’s second law states that a particle moving through space accelerates 1 in proportion to the force it experiences: F = m x ¨ .
+> (A reader familiar with physical theories may wish to skip the next section and refer back as needed.) Theories of Physics 2.1 Formulations of Mechanics and Action Principles 2.1.1 Newtonian Physics Newton’s second law states that a particle moving through space accelerates 1 in proportion to the force it experiences: F = m x ¨.
 
 ### T2. 公式性陈述 · PDF p.546-562 · `medium`
 
 **中文导读：** 这是“镜像对称”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle .
+> 2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle.
 
 ### T3. 理论陈述 · PDF p.546-562 · `medium`
 
@@ -2968,13 +3028,13 @@ $$
 
 **中文导读：** 这是“镜像对称”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Notice that when we plug the coordinates x and p themselves into the bracket, we derive the identity { x, p } = - 1 .
+> Notice that when we plug the coordinates x and p themselves into the bracket, we derive the identity {x, p} = - 1.
 
 ### T6. 理论陈述 · PDF p.546-562 · `medium`
 
 **中文导读：** 这是“镜像对称”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If you rewrite S in terms of A , vary A by δ A , and set δS = 0, then you recover Maxwell’s equations from the least action principle.
+> If you rewrite S in terms of A, vary A by δ A, and set δS = 0, then you recover Maxwell’s equations from the least action principle.
 
 ### T7. 理论陈述 · PDF p.546-562 · `medium`
 
@@ -2992,19 +3052,19 @@ $$
 
 **中文导读：** 这是“镜像对称”条目中的推论。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As the field 1 always gets mapped to 1, we derive the corollary that the partition functions must be equal: Z A = Z B .
+> As the field 1 always gets mapped to 1, we derive the corollary that the partition functions must be equal: Z A = Z B.
 
 ### T10. 猜想 · PDF p.546-562 · `high`
 
 **中文导读：** 这是“镜像对称”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For Calabi-Yau manifolds, such maps should be discrete, and it is a conjecture, true in all known cases, that they are finite in number if we fix the class, k .
+> For Calabi-Yau manifolds, such maps should be discrete, and it is a conjecture, true in all known cases, that they are finite in number if we fix the class, k.
 
 ### T11. 猜想 · PDF p.546-562 · `high`
 
 **中文导读：** 这是“镜像对称”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The mathematical translation of this statement is called the homological mirror symmetry conjecture , due to Kontsevich.
+> The mathematical translation of this statement is called the homological mirror symmetry conjecture, due to Kontsevich.
 
 ### T12. 猜想 · PDF p.546-562 · `high`
 
@@ -3034,7 +3094,7 @@ $$
 
 **中文导读：** 这是“镜像对称”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, the minimum-energy open strings between two complex analytic bundles of slope m and m ′ correspond to complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ | .
+> In fact, the minimum-energy open strings between two complex analytic bundles of slope m and m ′ correspond to complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ |.
 
 ### T17. 猜想 · PDF p.546-562 · `high`
 

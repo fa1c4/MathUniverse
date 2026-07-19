@@ -85,7 +85,7 @@ relations:
 
 ### PDF p.492 / book p.469
 
-> A typical problem of general theory is to classify u|H = u0, (42) all well-posed BVPs for a given elliptic system. where all the coefficients A0, A1, . . . , Ad are symmetric As a consequence of our propagation-of-singularities N × N matrices and H is given by ψ(t, x) = 0.
+> A typical problem of general theory is to classify u|H = u0, (42) all well-posed BVPs for a given elliptic system. where all the coefficients A0, A1,..., Ad are symmetric As a consequence of our propagation-of-singularities N × N matrices and H is given by ψ(t, x) = 0.
 
 ## Linked knowledge cards
 

@@ -246,7 +246,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Riemann Surfaces：complete mathematical theory card
+# Riemann Surfaces: complete mathematical theory card
 
 > 中文: **黎曼曲面**
 
@@ -267,21 +267,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** holomorphic
 - **Evidence:** PDF p.305-306; confidence `medium`
 
-Of course, this limit does not necessarily exist, but if it exists for every w in D , then f is said to be analytic , or holomorphic , on D .
+Of course, this limit does not necessarily exist, but if it exists for every w in D, then f is said to be analytic, or holomorphic, on D.
 
 ### D2. conformally equivalent
 
 - **Chinese term:** conformally equivalent
 - **Evidence:** PDF p.305-306; confidence `medium`
 
-When this is the case, we say that D and D ′ are conformally equivalent .
+When this is the case, we say that D and D ′ are conformally equivalent.
 
 ### D3. region
 
 - **Chinese term:** region
 - **Evidence:** PDF p.305-306; confidence `medium`
 
-This means that at each point w of S , we map a neighborhood N of w onto a plane region, and so obtain coordinates that are restricted to N .
+This means that at each point w of S, we map a neighborhood N of w onto a plane region, and so obtain coordinates that are restricted to N.
 
 ### D4. transition maps
 
@@ -295,7 +295,7 @@ This definition resembles that of a two-dimensional manifold [I.3 §6.9], but th
 - **Chinese term:** 黎曼
 - **Evidence:** PDF p.305-306; confidence `medium`
 
-This is an extremely important example, because it allows one to handle questions involving infinity in a satisfactory way; it is known as the Riemann sphere .
+This is an extremely important example, because it allows one to handle questions involving infinity in a satisfactory way; it is known as the Riemann sphere.
 
 ### D6. Riemann surface
 
@@ -309,21 +309,21 @@ The problem with the vertices can be solved by technical means, and this method 
 - **Chinese term:** compact 曲面
 - **Evidence:** PDF p.305-306; confidence `medium`
 
-These are known as compact surfaces .
+These are known as compact surfaces.
 
 ### D8. Riemann surface
 
 - **Chinese term:** 黎曼 surface
 - **Evidence:** PDF p.305-306; confidence `medium`
 
-It is easy to define what we mean by an analytic function f on a Riemann surface R .
+It is easy to define what we mean by an analytic function f on a Riemann surface R.
 
 ### D9. analytic
 
 - **Chinese term:** 解析
 - **Evidence:** PDF p.305-306; confidence `medium`
 
-Given a coordinate system on part of R , we can think of f as a function of the coordinates, and we then regard f as analytic if and only if it depends analytically on the coordinates.
+Given a coordinate system on part of R, we can think of f as a function of the coordinates, and we then regard f as analytic if and only if it depends analytically on the coordinates.
 
 ### D10. transition maps
 
@@ -337,12 +337,12 @@ Because the transition maps are analytic, f will be analytic with respect to one
 - **Chinese term:** region
 - **Evidence:** PDF p.305-306; confidence `medium`
 
-This means that virtually every region in the complex plane comes equipped with a natural and intrinsic geometry whose character is hyperbolic and not , as one might expect, Euclidean.
+This means that virtually every region in the complex plane comes equipped with a natural and intrinsic geometry whose character is hyperbolic and not, as one might expect, Euclidean.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.305 · `medium`
 
@@ -357,7 +357,7 @@ $$
 ### F2. mathematical-expression · PDF p.305 · `high`
 
 $$
-f^{- 1} : D^{′}\to D
+f^{- 1} : D^{\\text{prime}}\to D
 $$
 
 - **Source transcription:** `f-1: D′→D`
@@ -366,9 +366,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.306 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w^{3} + wz + z^{2} =
-$$
+```
 
 - **Source transcription:** `w3+ wz + z2=`
 - **Context:** w3+ wz + z2= 0. For each z this can be solved to give
@@ -376,9 +378,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.306 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p^{- s} )^{- 1} as 1+p^{- s} +p^{- 2 s} +\cdot \cdot \cdot
-$$
+```
 
 - **Source transcription:** `p-s)-1as 1+p-s+p-2s+· · ·`
 - **Context:** primes. The formula can be proved by writing (1 - It turns out that analysis on Riemann surfaces goes beyond analytic functions. Harmonic functions (soluuct, and using the fundamental theorem of arith-
@@ -424,7 +428,7 @@ Perhaps the most profound theorem of all about Riemann surfaces is the uniformiz
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 305
-> is, as its name suggests, an equivalence relation [I.2 §2.3]: the proof depends on the surprising fact that if f is an analytic bijection from D to D ′ , then its inverse
+> is, as its name suggests, an equivalence relation [I.2 §2.3]: the proof depends on the surprising fact that if f is an analytic bijection from D to D ′, then its inverse
 
 ### R2. Partial Differential Equations (I.3 §5.4)
 

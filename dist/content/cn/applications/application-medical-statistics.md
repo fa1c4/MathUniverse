@@ -347,7 +347,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These may include • estimating unknown parameters, such as the mean reduction in blood pressure when giving a certain dose of a certain drug to a defined population; • predicting future quantities, such as the number of people with AIDS in a country in ten years’ time; • testing a hypothesis , such as whether a particular drug improves survival for a particular class of patents, or equivalently assessing the “null hypothesis” that it has no effect; • making decisions , such as whether to provide a particular treatment in a health care system.
+> These may include • estimating unknown parameters, such as the mean reduction in blood pressure when giving a certain dose of a certain drug to a defined population; • predicting future quantities, such as the number of people with AIDS in a country in ten years’ time; • testing a hypothesis, such as whether a particular drug improves survival for a particular class of patents, or equivalently assessing the “null hypothesis” that it has no effect; • making decisions, such as whether to provide a particular treatment in a health care system.
 
 ### D4. risk 集合
 
@@ -358,7 +358,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The tick marks on the curves show the censored survival times.) The set of patients alive just before time t is called the risk set and the hazard at t is estimated to be 1 /m .
+> (The tick marks on the curves show the censored survival times.) The set of patients alive just before time t is called the risk set and the hazard at t is estimated to be 1 /m.
 
 ### D5. survival 函数
 
@@ -369,7 +369,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, we assume that the survival function belongs to some natural class of functions, each of which can be fully parametrized by a small number of parameters, collectively denoted by θ .
+> That is, we assume that the survival function belongs to some natural class of functions, each of which can be fully parametrized by a small number of parameters, collectively denoted by θ.
 
 ### D6. survival 函数
 
@@ -380,7 +380,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, suppose we assume an exponential survival function with mean survival time θ , so that the probability of surviving beyond time t is S(t | θ) = e - t/θ .
+> For example, suppose we assume an exponential survival function with mean survival time θ, so that the probability of surviving beyond time t is S(t | θ) = e - t/θ.
 
 ### D7. 模型
 
@@ -413,7 +413,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More generally, we see that an increase of one unit in a factor x j will multiply the hazard by a factor e β j , for which reason this is known as the “proportional hazards” regression model.
+> More generally, we see that an increase of one unit in a factor x j will multiply the hazard by a factor e β j, for which reason this is known as the “proportional hazards” regression model.
 
 ### D10. likelihood
 
@@ -435,7 +435,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, in the Bayesian framework one could express one’s uncertainty about a survival curve by saying that one had assessed that the probability that the mean survival time was greater than three years was 0 .
+> For example, in the Bayesian framework one could express one’s uncertainty about a survival curve by saying that one had assessed that the probability that the mean survival time was greater than three years was 0.
 
 ### D12. Definition 12
 
@@ -473,7 +473,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.946 · `medium`
 
@@ -487,9 +487,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.946 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E = 11.9).
-$$
+```
 
 - **原始转写:** `E = 11.9).`
 - **英文上下文:** ber one would have expected if H0 were true (E = 11.9).
@@ -517,9 +519,11 @@ $$
 
 ### F5. probability · PDF p.947 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S(t|\theta ) =
-$$
+```
 
 - **原始转写:** `S(t|θ) =`
 - **英文上下文:** probability of surviving beyond time t is S(t|θ) = e-t/θ.
@@ -537,9 +541,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.947 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p(t|\theta ) =
-$$
+```
 
 - **原始转写:** `p(t|θ) =`
 - **英文上下文:** The density is p(t|θ) = e-t/θ/θ. Therefore, the haz-
@@ -597,9 +603,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.947 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{- t i /\theta} \theta ^{- n O} e^{- T/\theta} .
-$$
+```
 
 - **原始转写:** `-ti/θ= θ-nOe-T/θ.`
 - **英文上下文:** θ-1e-ti/θ L(θ) =
@@ -608,7 +616,7 @@ $$
 ### F14. equation-or-identity · PDF p.947 · `high`
 
 $$
-LL(\theta ) = -T/\theta -n_{O} \log \theta .
+LL(\theta ) = -T/\theta -n_{O} \log \theta.
 $$
 
 - **原始转写:** `LL(θ) = -T/θ -nO log θ.`
@@ -617,9 +625,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.947 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S(t|\theta ) = p(x|\theta ) dx = 1 -
-$$
+```
 
 - **原始转写:** `S(t|θ) =p(x|θ) dx = 1 -`
 - **英文上下文:** ∞ t p(x|θ) dx.
@@ -668,7 +678,7 @@ $$
 ### F20. equation-or-identity · PDF p.948 · `high`
 
 $$
-h(t|\theta ) = h_{0}(t)e^{\beta \cdot x} .
+h(t|\theta ) = h_{0}(t)e^{\beta \cdot x}.
 $$
 
 - **原始转写:** `h(t|θ) = h0(t)eβ·x.`
@@ -687,9 +697,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.948 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{\beta \cdot x}
-$$
+```
 
 - **原始转写:** `β·x=`
 - **英文上下文:** risk factor vector is x = 0, since then eβ·x= 1. More
@@ -727,9 +739,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.949 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{1 . 2} 3.3,
-$$
+```
 
 - **原始转写:** `1.2= 3.3,`
 - **英文上下文:** is 1.2: easier to interpret is its exponent e1.2= 3.3,
@@ -758,7 +772,7 @@ $$
 
 **中文导读：** 这是“医学统计”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, ∞ t S(t | θ) = p(x | θ) d x = 1 - p(x | θ) d x. t From this and the fundamental theorem of calculus [I.3 §5.5] it follows that p(t | θ) = - d S(t | θ)/ d t .
+> That is, ∞ t S(t | θ) = p(x | θ) d x = 1 - p(x | θ) d x. t From this and the fundamental theorem of calculus [I.3 §5.5] it follows that p(t | θ) = - d S(t | θ)/ d t.
 
 ### T3. 定理 · PDF p.944-951 · `high`
 
@@ -770,7 +784,7 @@ $$
 
 **中文导读：** 这是“医学统计”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It states that, for two random quantities t and θ , p(θ | t) = p(t | θ)p(θ)/p(t).
+> It states that, for two random quantities t and θ, p(θ | t) = p(t | θ)p(θ)/p(t).
 
 ### T5. 定理 · PDF p.944-951 · `high`
 
@@ -788,7 +802,7 @@ $$
 
 **中文导读：** 这是“医学统计”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To make such an assessment, one can combine a “prior” distribution p(θ) (a distribution representing the relative plausibility of different values of θ before you look at the data) with a likelihood p(t | θ) (how likely you were to observe the data t with that value of θ ) and then use Bayes’s theorem to provide a “posterior” distribution p(θ | t) (a distribution representing the relative plausibility of different values of θ after you look at the data).
+> To make such an assessment, one can combine a “prior” distribution p(θ) (a distribution representing the relative plausibility of different values of θ before you look at the data) with a likelihood p(t | θ) (how likely you were to observe the data t with that value of θ) and then use Bayes’s theorem to provide a “posterior” distribution p(θ | t) (a distribution representing the relative plausibility of different values of θ after you look at the data).
 
 ### T8. 理论陈述 · PDF p.944-951 · `medium`
 

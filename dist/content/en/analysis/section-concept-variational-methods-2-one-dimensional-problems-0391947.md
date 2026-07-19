@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# One-Dimensional Problems：complete mathematical theory card
+# One-Dimensional Problems: complete mathematical theory card
 
 > 中文: **One-Dimensional Problems**
 

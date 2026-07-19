@@ -122,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Modular Forms as Functions on Lattices：complete mathematical theory card
+# Modular Forms as Functions on Lattices: complete mathematical theory card
 
 > 中文: **Modular Forms as Functions on Lattices**
 
@@ -142,7 +142,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.274 · `high`
 
@@ -157,7 +157,7 @@ $$
 ### F2. mathematical-expression · PDF p.274 · `high`
 
 $$
-\lambda ^{- k} .
+\lambda ^{- k}.
 $$
 
 - **Source transcription:** `λ-k.`
@@ -196,9 +196,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.275 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ad -bc =
-$$
+```
 
 - **Source transcription:** `ad -bc =`
 - **Context:** reason we exclude the case ad -bc = -1 is that (aτ + b)/(cτ +d) would not be in the upper half-plane in this
@@ -206,9 +208,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.275 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ad -bc = -
-$$
+```
 
 - **Source transcription:** `ad -bc = -`
 - **Context:** reason we exclude the case ad -bc = -1 is that (aτ +
@@ -216,9 +220,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.275 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b)/(c\tau +d)
-$$
+```
 
 - **Source transcription:** `b)/(cτ +d)`
 - **Context:** b)/(cτ +d) would not be in the upper half-plane in this
@@ -229,7 +235,7 @@ $$
 
 ### T1. Formula / identity · PDF p.274-275 · `medium`
 
-If k is even and at least 4, then an example of a modular form of weight k is the Eisenstein series G k defined by the formula ∑ λ - k .
+If k is even and at least 4, then an example of a modular form of weight k is the Eisenstein series G k defined by the formula ∑ λ - k.
 
 ### T2. Theory statement · PDF p.274-275 · `medium`
 
@@ -237,7 +243,7 @@ G k (Λ) = 0 ≠ λ ∈ Λ The assumption that k is at least 4 guarantees that t
 
 ### T3. Theory statement · PDF p.274-275 · `medium`
 
-We have seen that any lattice can be scaled so that it takes the form Λ τ for some τ , so (2) implies that a modular form will be determined by its values on such lattices.
+We have seen that any lattice can be scaled so that it takes the form Λ τ for some τ, so (2) implies that a modular form will be determined by its values on such lattices.
 
 
 ## Mathematical concept inventory
@@ -252,7 +258,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 275
-> to obey the additional properties that F is holomorphic [I.3 §5.6] and that F(x + i y) does not grow too quickly as y goes to +∞ ; these assumptions imply that
+> to obey the additional properties that F is holomorphic [I.3 §5.6] and that F(x + i y) does not grow too quickly as y goes to +∞; these assumptions imply that
 
 
 ## Verification boundary

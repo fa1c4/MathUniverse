@@ -142,7 +142,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Sociology Aims for the High Ground：complete mathematical theory card
+# Sociology Aims for the High Ground: complete mathematical theory card
 
 > 中文: **Sociology Aims for the High Ground**
 
@@ -168,7 +168,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Theorem · PDF p.992-994 · `high`
 
-Under siege from Gödel’s theorem, Popper’s attack on verificationism, Kuhn’s theory of scientific revolutions, Lakatos’s dialectical approach to the contents of knowledge in Proofs and Refutations , as well as Wittgenstein, certainty in Russell’s sense has largely been scrapped.
+Under siege from Gödel’s theorem, Popper’s attack on verificationism, Kuhn’s theory of scientific revolutions, Lakatos’s dialectical approach to the contents of knowledge in Proofs and Refutations, as well as Wittgenstein, certainty in Russell’s sense has largely been scrapped.
 
 ### T2. Theorem · PDF p.992-994 · `high`
 

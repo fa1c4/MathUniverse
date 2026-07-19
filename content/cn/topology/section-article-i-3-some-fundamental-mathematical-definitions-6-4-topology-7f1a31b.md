@@ -192,7 +192,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> So in that case we say that the two shapes are equivalent .
+> So in that case we say that the two shapes are equivalent.
 
 ### D2. equivalent
 

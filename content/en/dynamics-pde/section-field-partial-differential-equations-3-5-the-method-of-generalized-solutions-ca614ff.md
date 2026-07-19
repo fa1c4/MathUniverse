@@ -21,8 +21,7 @@ objects:
 - regularity theory
 - generalized
 - function
-- par-
-- tial
+- partial
 - entropy conditions
 - global
 - strictly hyperbolic
@@ -54,8 +53,7 @@ keywords:
 - regularity theory
 - generalized
 - function
-- par-
-- tial
+- partial
 - entropy conditions
 - global
 - strictly hyperbolic
@@ -154,7 +152,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Method of Generalized Solutions：complete mathematical theory card
+# The Method of Generalized Solutions: complete mathematical theory card
 
 > 中文: **The Method of Generalized Solutions**
 
@@ -175,25 +173,27 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 函数
 - **Evidence:** PDF p.498-500; confidence `medium`
 
-It was riemann [VI.49] who first had the idea of trying to use this fact to solve the Dirichlet problem: in order to find a solution u to the problem u | ∂D = u 0 , Δ u = 0 , one should find (by some means other than solving the Dirichlet problem) a function u that minimizes the Dirichlet integral while equaling u 0 on ∂D .
+It was riemann [VI.49] who first had the idea of trying to use this fact to solve the Dirichlet problem: in order to find a solution u to the problem u | ∂D = u 0, Δ u = 0, one should find (by some means other than solving the Dirichlet problem) a function u that minimizes the Dirichlet integral while equaling u 0 on ∂D.
 
 ### D2. strictly hyperbolic
 
 - **Chinese term:** strictly hyperbolic
 - **Evidence:** PDF p.498-500; confidence `medium`
 
-Today we have a satisfactory theory of global solutions to a large class of hyperbolic systems of one-dimensional “conservation laws.” These systems, for which the above-mentioned theory applies, are called strictly hyperbolic .
+Today we have a satisfactory theory of global solutions to a large class of hyperbolic systems of one-dimensional “conservation laws.” These systems, for which the above-mentioned theory applies, are called strictly hyperbolic.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.498 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{Dr} 1
-$$
+```
 
 - **Source transcription:** `Dr= 1`
 - **Context:** d \sum |∇u|2=1 ∥u∥2
@@ -241,11 +241,13 @@ $$
 
 ### F6. equation-or-identity · PDF p.499 · `low`
 
-$$
-∥v∥_{C 1 (} ¯_{D)} =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `∥v∥C1( ¯D) =`
+```text
+∥v∥_{C 1 (} ¯_{D)} =
+```
+
+- **Source transcription:** `∥v∥C1(¯D) =`
 - **Context:** of continuously differentiable functions on D¯, where the norm of a function v is (|v(x)| + |∂v(x)|). x∈D
 - **Transcription note:** expression appears truncated
 
@@ -256,14 +258,16 @@ $$
 $$
 
 - **Source transcription:** `x∈D(|v(x)| + |∂v(x)|).`
-- **Context:** the norm of a function v is ∥v∥C1( ¯D) = sup In particular, the Dirichlet norm ∥v∥Dr is finite when v belongs to this space. In fact, Riemann chose X =
+- **Context:** the norm of a function v is ∥v∥C1(¯D) = sup In particular, the Dirichlet norm ∥v∥Dr is finite when v belongs to this space. In fact, Riemann chose X =
 - **Transcription note:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.499 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial _{t}u + u\partial _{x}u =
-$$
+```
 
 - **Source transcription:** `∂tu + u∂xu =`
 - **Context:** tion (21). As we have seen, solutions to ∂tu + u∂xu =
@@ -354,7 +358,7 @@ $$
 
 ### T1. Theory statement · PDF p.498-500 · `medium`
 
-The best way to introduce generalized solutions in PDEs and explain why they are important is through the Dirichlet principle .
+The best way to introduce generalized solutions in PDEs and explain why they are important is through the Dirichlet principle.
 
 ### T2. Formula / identity · PDF p.498-500 · `medium`
 
@@ -362,7 +366,7 @@ The best way to introduce generalized solutions in PDEs and explain why they are
 
 ### T3. Formula / identity · PDF p.498-500 · `medium`
 
-Integrating this by parts (the first term with respect to t and the second with respect to x ) one obtains the following formulation: R 1 + 1 u∂ t φ + 1 R 1 + 1 u 2 ∂ x φ = 0 0 ( R 1 + 1 ). ∀ φ ∈ C ∞ It can be shown that, under additional conditions called entropy conditions , the IVP for the Burgers equation admits a unique generalized solution that is global : that is, valid for every t ∈ R .
+Integrating this by parts (the first term with respect to t and the second with respect to x) one obtains the following formulation: R 1 + 1 u∂ t φ + 1 R 1 + 1 u 2 ∂ x φ = 0 0 (R 1 + 1). ∀ φ ∈ C ∞ It can be shown that, under additional conditions called entropy conditions, the IVP for the Burgers equation admits a unique generalized solution that is global : that is, valid for every t ∈ R.
 
 
 ## Mathematical concept inventory

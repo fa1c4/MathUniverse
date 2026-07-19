@@ -243,7 +243,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One of the simplest “continuous” groups is the group SO ( 2 ) , which consists of all rotations of the plane R 2 about the origin.
+> One of the simplest “continuous” groups is the group SO (2), which consists of all rotations of the plane R 2 about the origin.
 
 ### D2. 群
 
@@ -265,7 +265,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The most obvious such path would be given in parametric form by R ( 1 - t)θ + tϕ , as t goes from 0 to 1.) It is not always the case that every pair of points in a Lie group can be connected by a path: when they can, the Lie group is said to be connected .
+> (The most obvious such path would be given in parametric form by R (1 - t)θ + tϕ, as t goes from 0 to 1.) It is not always the case that every pair of points in a Lie group can be connected by a path: when they can, the Lie group is said to be connected.
 
 ### D4. Lie 群
 
@@ -276,7 +276,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An example of a Lie group that is not connected is O ( 2 ) , which consists of SO ( 2 ) together with all reflections of the plane about lines through the origin.
+> An example of a Lie group that is not connected is O (2), which consists of SO (2) together with all reflections of the plane about lines through the origin.
 
 ### D5. Lie 群
 
@@ -287,7 +287,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Lie groups that consist of invertible linear transformations of R n or C n , like the examples above, are called linear Lie groups, and they are an important subclass.
+> Lie groups that consist of invertible linear transformations of R n or C n, like the examples above, are called linear Lie groups, and they are an important subclass.
 
 ### D6. Lie 群
 
@@ -309,7 +309,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, the general linear group GL n ( R ) is defined to be the group of all invertible linear transformations from R n to R n .
+> For instance, the general linear group GL n (R) is defined to be the group of all invertible linear transformations from R n to R n.
 
 ### D8. Lie 群
 
@@ -325,7 +325,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.253 · `high`
 
@@ -369,9 +369,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.253 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{n}\mathbb{R}) \cap
-$$
+```
 
 - **原始转写:** `n(R) ∩`
 - **英文上下文:** to equal SLn(R) ∩O(n). The Euclidean group E(n) of
@@ -384,13 +386,13 @@ $$
 
 **中文导读：** 这是“Lie Groups”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we write R θ for the counterclockwise rotation by θ , then the group operation is given by R θ R ϕ = R θ + ϕ , where R 2 π is understood to equal R 0 , the identity element of the group.
+> If we write R θ for the counterclockwise rotation by θ, then the group operation is given by R θ R ϕ = R θ + ϕ, where R 2 π is understood to equal R 0, the identity element of the group.
 
 ### T2. 公式性陈述 · PDF p.252-254 · `medium`
 
 **中文导读：** 这是“Lie Groups”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> With O itself we associate the identity map, so the only ambiguity is that a rotation through π radians is associated with two opposite points P and P ′ on the surface of B .
+> With O itself we associate the identity map, so the only ambiguity is that a rotation through π radians is associated with two opposite points P and P ′ on the surface of B.
 
 
 ## 数学概念清单

@@ -124,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Generatingfunctionology：complete mathematical theory card
+# Generatingfunctionology: complete mathematical theory card
 
 > 中文: **Generatingfunctionology**
 
@@ -145,12 +145,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.575; confidence `high`
 
-In other ing function f(x) is defined to be words, the terms of the sequence are regarded as the coefficients of a power series in x .
+In other ing function f(x) is defined to be words, the terms of the sequence are regarded as the coefficients of a power series in x.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.575 · `high`
 
@@ -184,9 +184,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.575 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x):
-$$
+```
 
 - **Source transcription:** `f(x):`
 - **Context:** mation about the sequence. For example, if a0 = a1 = 1 and an = an-1 + an-2 when n ⩾2, then we can do the ∞
@@ -194,9 +196,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =_{n = 0} a_{n}x^{n} = a_{0} + a_{1}x +
-$$
+```
 
 - **Source transcription:** `f(x) =n=0anxn= a0 + a1x +`
 - **Context:** \sum n=2 ∞
@@ -204,9 +208,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + x +_{n = 2} (aa_{n n - - 1 1} x +_{n} a+_{n - 2}^{n} )x^{= 2 n}
-$$
+```
 
 - **Source transcription:** `= 1 + x +n=2(aann--11x +n a+n-2n)x=2n`
 - **Context:** f(x) = n=0 an-2xn = 1 + x +
@@ -224,9 +230,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + x +_{n = 2}
-$$
+```
 
 - **Source transcription:** `= 1 + x +n=2`
 - **Context:** an-1xn+ an-2xn n=2 ∞
@@ -254,9 +262,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + x + x_{n = 2}
-$$
+```
 
 - **Source transcription:** `= 1 + x + xn=2`
 - **Context:** an-1xn-1+ x2 an-2xn-2 n=2 = 1 + x + x(f (x) -1) + x2f(x)
@@ -264,32 +274,36 @@ $$
 
 ### F12. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 == 1 1 + + x (x + + x(f (x) x_{2})f (x). -1) + x^{2}f(x)^{n = 2}
-$$
+```
 
 - **Source transcription:** `== 1 1 + + x (x + + x(f (x) x2)f (x). -1) + x2f(x)n=2`
-- **Context:** = 1 + x + x n=2 It follows that 1 -x -x2 .
+- **Context:** = 1 + x + x n=2 It follows that 1 -x -x2.
 - **Transcription note:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.575 · `high`
 
 $$
-1 -x -x^{2} .
+1 -x -x^{2}.
 $$
 
-- **Source transcription:** `1 -x -x2 .`
+- **Source transcription:** `1 -x -x2.`
 - **Context:** = 1 + (x + x2)f (x). It follows that f(x) = If one performs a partial-fraction decomposition, and
 - **Transcription note:** clean mathematical typography
 
 ### F14. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
-- **Context:** It follows that 1 -x -x2 . If one performs a partial-fraction decomposition, and expands the two resulting terms in a Taylor series, then
+- **Context:** It follows that 1 -x -x2. If one performs a partial-fraction decomposition, and expands the two resulting terms in a Taylor series, then
 - **Transcription note:** expression appears truncated
 
 ### F15. mathematical-expression · PDF p.575 · `high`
@@ -329,7 +343,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-transforms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 575
-> transform , is a discrete analogue of the laplace transform [III.91], and indeed goes back to laplace [VI.23] himself. If the sequence is (a n ) ∞
+> transform, is a discrete analogue of the laplace transform [III.91], and indeed goes back to laplace [VI.23] himself. If the sequence is (a n) ∞
 
 
 ## Verification boundary

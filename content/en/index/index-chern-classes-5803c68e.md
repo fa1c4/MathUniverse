@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.417 / book p.394
 
-> If E is a comdenotes the direct sum of the two bundles; if Ex and Fx plex vector bundle of rank n over a topological space X, denote the fibers at a given point x in X, the fiber of the Chern classes of E are a sequence c1(E), . . . , cn(E) E ⊕F at x is simply Ex × Fx. of cohomology classes on X, with ci(E) belonging to This simple definition leads to a rich theory.
+> If E is a comdenotes the direct sum of the two bundles; if Ex and Fx plex vector bundle of rank n over a topological space X, denote the fibers at a given point x in X, the fiber of the Chern classes of E are a sequence c1(E),..., cn(E) E ⊕F at x is simply Ex × Fx. of cohomology classes on X, with ci(E) belonging to This simple definition leads to a rich theory.
 
 ## Linked knowledge cards
 

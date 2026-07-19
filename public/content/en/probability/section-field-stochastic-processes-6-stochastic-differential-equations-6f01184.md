@@ -143,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Stochastic Differential Equations：complete mathematical theory card
+# Stochastic Differential Equations: complete mathematical theory card
 
 > 中文: **Stochastic Differential Equations**
 
@@ -164,7 +164,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 过程
 - **Evidence:** PDF p.677-678; confidence `high`
 
-More precisely, a solution to the above equation is defined to be a continuous stochastic process (X t ) that satisfies, for every t ⩾ 0, the integral equation t t X t = X 0 + σ(X s ) d B s + b(X s ) d s.
+More precisely, a solution to the above equation is defined to be a continuous stochastic process (X t) that satisfies, for every t ⩾ 0, the integral equation t t X t = X 0 + σ(X s) d B s + b(X s) d s.
 
 ### D2. volatility
 
@@ -176,7 +176,7 @@ In this context, the number σ is called the volatility of the share.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.677 · `high`
 
@@ -230,9 +230,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.678 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{t} = X_{0} + \sigma (X_{s}) dB_{s} +
-$$
+```
 
 - **Source transcription:** `Xt = X0 +σ(Xs) dBs +`
 - **Context:** t large number of two-dimensional models, and their defb(Xs) ds. inition involves both linear Brownian motion and the
@@ -250,9 +252,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.678 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sigma (x) =
-$$
+```
 
 - **Source transcription:** `σ(x) =`
 - **Context:** Notice that if σ(x) = 0 for every x, this boils down to
@@ -261,7 +265,7 @@ $$
 ### F9. equation-or-identity · PDF p.678 · `high`
 
 $$
-x^{′}(t) = b(x(t))
+x^{\\text{prime}}(t) = b(x(t))
 $$
 
 - **Source transcription:** `x′(t) = b(x(t))`
@@ -281,31 +285,31 @@ $$
 ### F11. equation-or-identity · PDF p.678 · `high`
 
 $$
-\sigma (x) = \sigma x and b(x) = bx, where \sigma and b
+\sigma (x) = \sigma x \text{and} b(x) = bx, \text{where} \sigma \text{and} b
 $$
 
 - **Source transcription:** `σ(x) = σx and b(x) = bx, where σ and b`
-- **Context:** stochastic differential equation of the type above with the population to its children. As for the labels, the children of the original ancestor are labeled 1, 2, . . . , left to constants. This is motivated by the simple idea that the
+- **Context:** stochastic differential equation of the type above with the population to its children. As for the labels, the children of the original ancestor are labeled 1, 2,..., left to constants. This is motivated by the simple idea that the
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(1, 1), (1, 2), . . .
+(1, 1), (1, 2),...
 $$
 
-- **Source transcription:** `(1, 1), (1, 2), . . .`
-- **Context:** right, the children of 1 are labeled (1, 1), (1, 2), . . . , the
+- **Source transcription:** `(1, 1), (1, 2),...`
+- **Context:** right, the children of 1 are labeled (1, 1), (1, 2),..., the
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F13. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(2, 1), (2, 2), . . .
+(2, 1), (2, 2),...
 $$
 
-- **Source transcription:** `(2, 1), (2, 2), . . .`
-- **Context:** children of 2 are labeled (2, 1), (2, 2), . . . , and so on. (For
+- **Source transcription:** `(2, 1), (2, 2),...`
+- **Context:** children of 2 are labeled (2, 1), (2, 2),..., and so on. (For
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F14. mathematical-expression · PDF p.678 · `medium`
@@ -321,11 +325,11 @@ $$
 ### F15. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(3, 4, 2, 1), (3, 4, 2, 2), . . .
+(3, 4, 2, 1), (3, 4, 2, 2),...
 $$
 
-- **Source transcription:** `(3, 4, 2, 1), (3, 4, 2, 2), . . .`
-- **Context:** labeled (3, 4, 2, 1), (3, 4, 2, 2), . . . .) See the left-hand side
+- **Source transcription:** `(3, 4, 2, 1), (3, 4, 2, 2),...`
+- **Context:** labeled (3, 4, 2, 1), (3, 4, 2, 2),....) See the left-hand side
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 

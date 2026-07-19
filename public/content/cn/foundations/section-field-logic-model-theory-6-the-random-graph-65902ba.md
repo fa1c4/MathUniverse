@@ -177,7 +177,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To decide whether we will have an edge between x and y (with x ̸= y ) we flip a coin, putting an edge there if and only if we get heads.
+> To decide whether we will have an edge between x and y (with x ̸= y) we flip a coin, putting an edge there if and only if we get heads.
 
 ### D2. 同构
 
@@ -188,7 +188,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Recall that an isomorphism between G 1 and G 2 means a bijection f from the vertex set of G 1 to the vertex set of G 2 such that x is joined to y in G 1 if and only if f(x) is joined to f(y) in G 2 .
+> Recall that an isomorphism between G 1 and G 2 means a bijection f from the vertex set of G 1 to the vertex set of G 2 such that x is joined to y in G 1 if and only if f(x) is joined to f(y) in G 2.
 
 ### D3. Definition 3
 
@@ -199,7 +199,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The particular cases we use here are Φ 1 , 0 and Φ 0 , 1 .) It is tempting to continue finding images for a 2 , a 3 , and so on, in each case using the extension property to make sure that the images are joined to each other if and only if the original vertices are.
+> (The particular cases we use here are Φ 1, 0 and Φ 0, 1.) It is tempting to continue finding images for a 2, a 3, and so on, in each case using the extension property to make sure that the images are joined to each other if and only if the original vertices are.
 
 ### D4. 一个law
 
@@ -210,17 +210,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The following result is called a zeroone law .
+> The following result is called a zeroone law.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.668 · `high`
 
 $$
-x ̸= y
+x \ne y
 $$
 
 - **原始转写:** `x ̸= y`
@@ -249,9 +249,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.668 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Phi _{0 , 1} .)
-$$
+```
 
 - **原始转写:** `Φ0,1.)`
 - **英文上下文:** we use here are Φ1,0 and Φ0,1.)
@@ -259,9 +261,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.668 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = L(∼)
-$$
+```
 
 - **原始转写:** `= L(∼)`
 - **英文上下文:** retic way. Let Lg = L(∼), where “∼” is a binary relation
@@ -290,7 +294,7 @@ $$
 ### F8. equation-or-identity · PDF p.668 · `high`
 
 $$
-x_{i} ̸= y_{j} \to \exists z
+x_{i} \ne y_{j} \to \exists z
 $$
 
 - **原始转写:** `xi ̸= yj →∃z`
@@ -304,7 +308,7 @@ $$
 $$
 
 - **原始转写:** `¬(yi ∼z)`
-- **英文上下文:** xi ̸= yj →∃z xi ∼z . ∧
+- **英文上下文:** xi ̸= yj →∃z xi ∼z. ∧
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.668 · `high`
@@ -330,11 +334,11 @@ $$
 ### F12. probability · PDF p.669 · `medium`
 
 $$
-{1, 2, . . . , N}
+{1, 2,..., N}
 $$
 
-- **原始转写:** `{1, 2, . . . , N}`
-- **英文上下文:** tices {1, 2, . . . , N}. We consider the probability measure
+- **原始转写:** `{1, 2,..., N}`
+- **英文上下文:** tices {1, 2,..., N}. We consider the probability measure
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F13. probability · PDF p.669 · `high`
@@ -359,9 +363,11 @@ $$
 
 ### F15. inequality · PDF p.669 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \Phi _{n,m} with n, m \le M.
-$$
+```
 
 - **原始转写:** `Φn,m with n, m ⩽M.`
 - **英文上下文:** if N is sufficiently large, then with very high probability a random graph on N vertices satisfies all the axioms This observation allows us to use the theory T to get a good understanding of the asymptotic properties of
@@ -384,7 +390,7 @@ $$
 
 **中文导读：** 这是“The Random Graph”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The argument above shows that with probability 1 the random graphs we constructed are models of T .
+> The argument above shows that with probability 1 the random graphs we constructed are models of T.
 
 ### T2. 定理 · PDF p.668-670 · `high`
 
@@ -396,7 +402,7 @@ $$
 
 **中文导读：** 这是“The Random Graph”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To prove this, one first applies a slight strengthening of the compactness theorem, which allows one to conclude that if the result is false then there are countable models G 1 and G 2 of T such that φ is true in G 1 and ¬ φ is true in G 2 .
+> To prove this, one first applies a slight strengthening of the compactness theorem, which allows one to conclude that if the result is false then there are countable models G 1 and G 2 of T such that φ is true in G 1 and ¬ φ is true in G 2.
 
 ### T4. 定理 · PDF p.668-670 · `high`
 
@@ -408,37 +414,37 @@ $$
 
 **中文导读：** 这是“The Random Graph”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By the completeness theorem, one or other of the statements has a proof, so we will eventually find either a proof of φ or a proof of ¬ φ .
+> By the completeness theorem, one or other of the statements has a proof, so we will eventually find either a proof of φ or a proof of ¬ φ.
 
 ### T6. 公理 · PDF p.668-670 · `high`
 
 **中文导读：** 这是“The Random Graph”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An easy variant of the argument for infinite graphs shows that for each extension axiom Φ n,m , the probability p N (Φ n,m ) tends to 1.
+> An easy variant of the argument for infinite graphs shows that for each extension axiom Φ n,m, the probability p N (Φ n,m) tends to 1.
 
 ### T7. 理论陈述 · PDF p.668-670 · `high`
 
 **中文导读：** 这是“The Random Graph”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The following result is called a zeroone law .
+> The following result is called a zeroone law.
 
 ### T8. 定理 · PDF p.668-670 · `high`
 
 **中文导读：** 这是“The Random Graph”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the first case, by the completeness theorem there must be a proof of φ from T .
+> In the first case, by the completeness theorem there must be a proof of φ from T.
 
 ### T9. 理论陈述 · PDF p.668-670 · `medium`
 
 **中文导读：** 这是“The Random Graph”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The same argument holds if ¬ φ is true in every model of T and shows that p N ( ¬ φ) tends to 1, which implies that p N (φ) tends to 0.
+> The same argument holds if ¬ φ is true in every model of T and shows that p N (¬ φ) tends to 1, which implies that p N (φ) tends to 0.
 
 ### T10. 定理 · PDF p.668-670 · `high`
 
 **中文导读：** 这是“The Random Graph”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Combining this simple observation with the theorem we can deduce that the property “contains at least as many edges as nonedges” cannot be expressed by a first-order formula in L g .
+> Combining this simple observation with the theorem we can deduce that the property “contains at least as many edges as nonedges” cannot be expressed by a first-order formula in L g.
 
 ### T11. 猜想 · PDF p.668-670 · `high`
 
@@ -450,7 +456,7 @@ $$
 
 **中文导读：** 这是“The Random Graph”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture .
+> Hrushovski’s Proof of the Geometric Mordell-Lang Conjecture.
 
 
 ## 数学概念清单

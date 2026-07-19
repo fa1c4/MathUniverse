@@ -113,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Ising Model：complete mathematical theory card
+# The Ising Model: complete mathematical theory card
 
 > 中文: **The Ising Model**
 

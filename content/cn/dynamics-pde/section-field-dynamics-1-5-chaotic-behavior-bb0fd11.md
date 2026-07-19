@@ -143,18 +143,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A set A is called an attractor if all orbits that start in A stay in A and if all orbits through nearby points get closer and closer to A .
+> A set A is called an attractor if all orbits that start in A stay in A and if all orbits through nearby points get closer and closer to A.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.519 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, 1)
-$$
+```
 
 - **原始转写:** `[0, 1)`
 - **英文上下文:** val [0, 1), and let F be the function that doubles a num-
@@ -173,7 +175,7 @@ $$
 ### F3. inequality · PDF p.519 · `high`
 
 $$
-0 \le x <\frac{1}{2}and F(x) = 2x -1 when 1
+0 \le x <\frac{1}{2}\text{and} F(x) = 2x -1 when 1
 $$
 
 - **原始转写:** `0 ⩽x <12and F(x) = 2x -1 when 1`
@@ -182,9 +184,11 @@ $$
 
 ### F4. inequality · PDF p.519 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le _{2}x < 1. Let x_{0}
-$$
+```
 
 - **原始转写:** `2⩽x < 1. Let x0`
 - **英文上下文:** 0 ⩽x <1 2and F(x) = 2x -1 when 1 be a number in X and let its iterates be x1 = F(x0), x2 = F(x1), and so on. Then xk is the fractional part of
@@ -223,41 +227,45 @@ $$
 ### F8. equation-or-identity · PDF p.519 · `high`
 
 $$
-x_{1} = 0.10100010100111 . . .
+x_{1} = 0.10100010100111...
 $$
 
-- **原始转写:** `x1 = 0.10100010100111 . . .`
-- **英文上下文:** gives us x1 = 0.10100010100111 . . . . Repeating the
+- **原始转写:** `x1 = 0.10100010100111...`
+- **英文上下文:** gives us x1 = 0.10100010100111.... Repeating the
 - **转写说明:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.519 · `low`
 
-$$
-x_{2} = 0.0100010100111 . . . , x_{3} =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `x2 = 0.0100010100111 . . . , x3 =`
-- **英文上下文:** process we find that x2 = 0.0100010100111 . . . , x3 =
+```text
+x_{2} = 0.0100010100111 . . . , x_{3} =
+```
+
+- **原始转写:** `x2 = 0.0100010100111..., x3 =`
+- **英文上下文:** process we find that x2 = 0.0100010100111..., x3 =
 - **转写说明:** expression appears truncated
 
 ### F10. equation-or-identity · PDF p.519 · `high`
 
 $$
-x_{10} = 0.00111 . . . and x^{′}
+x_{10} = 0.00111... \text{and} x^{\\text{prime}}
 $$
 
-- **原始转写:** `x10 = 0.00111 . . . and x′`
-- **英文上下文:** 0, then their respective eleventh digits have shifted leftwards and become the first digits 10= 0.10110 . . . . These two numbers differ by almost1
+- **原始转写:** `x10 = 0.00111... and x′`
+- **英文上下文:** 0, then their respective eleventh digits have shifted leftwards and become the first digits 10= 0.10110.... These two numbers differ by almost1
 - **转写说明:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.519 · `high`
 
-$$
-=_{10} 0.10110 . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `10= 0.10110 . . .`
-- **英文上下文:** its have shifted leftwards and become the first digits of x10 = 0.00111 . . . and x′ numbers differ by almost1 2, so they are not at all close.
+```text
+=_{10} 0.10110 . . .
+```
+
+- **原始转写:** `10= 0.10110...`
+- **英文上下文:** its have shifted leftwards and become the first digits of x10 = 0.00111... and x′ numbers differ by almost1 2, so they are not at all close.
 - **转写说明:** clean mathematical typography
 
 

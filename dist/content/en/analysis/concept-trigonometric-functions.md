@@ -191,7 +191,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Trigonometric Functions：complete mathematical theory card
+# Trigonometric Functions: complete mathematical theory card
 
 > 中文: **三角函数**
 
@@ -217,7 +217,7 @@ What do we mean by the length of the arc AB?
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.330 · `high`
 
@@ -272,7 +272,7 @@ $$
 ### F6. equation-or-identity · PDF p.331 · `high`
 
 $$
-y^{′′} = -y
+y^{\\text{prime} \\text{prime} } = -y
 $$
 
 - **Source transcription:** `y′′= -y`
@@ -291,9 +291,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.331 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y(0) = 0, y^{′}(0) =
-$$
+```
 
 - **Source transcription:** `y(0) = 0, y′(0) =`
 - **Context:** value conditions y(0) = 0, y′(0) = 1. This is a very
@@ -301,9 +303,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.331 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -^{′′}
-$$
+```
 
 - **Source transcription:** `′′= -`
 - **Context:** that sin′′= -sin using (1)).
@@ -321,12 +325,14 @@ $$
 
 ### F11. equation-or-identity · PDF p.331 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{z} 1 + z +z^{2}
-$$
+```
 
 - **Source transcription:** `z= 1 + z +z2`
-- **Context:** display the most important side of sin and cos, which is their relation with the exponential function [III.25]: 2!+ z3 3!+ · · · .
+- **Context:** display the most important side of sin and cos, which is their relation with the exponential function [III.25]: 2!+ z3 3!+ · · ·.
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.331 · `high`
@@ -336,24 +342,26 @@ $$
 $$
 
 - **Source transcription:** `+ z3`
-- **Context:** their relation with the exponential function [III.25]: ez= 1 + z +z2 3!+ · · · . Comparing this with (2) and (3), one gets the famous
+- **Context:** their relation with the exponential function [III.25]: ez= 1 + z +z2 3!+ · · ·. Comparing this with (2) and (3), one gets the famous
 - **Transcription note:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.331 · `high`
 
 $$
-+ \cdot \cdot \cdot .
++ \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `+ · · · .`
+- **Source transcription:** `+ · · ·.`
 - **Context:** ez= 1 + z +z2 2!+ z3 Comparing this with (2) and (3), one gets the famous formula
 - **Transcription note:** clean mathematical typography
 
 ### F14. equation-or-identity · PDF p.331 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{i \theta} \cos \theta + i \sin \theta .
-$$
+```
 
 - **Source transcription:** `iθ= cos θ + i sin θ.`
 - **Context:** Comparing this with (2) and (3), one gets the famous formula The exponential functions θ ↦einθare characters, that is, homomorphisms [I.3 §4.1] from R/2πZ to the unit
@@ -381,9 +389,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.331 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = (1, 0)
-$$
+```
 
 - **Source transcription:** `= (1, 0)`
 - **Context:** and A = (1, 0) is θ, this gives the formula
@@ -401,9 +411,11 @@ $$
 
 ### F19. inequality · PDF p.331 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta \le \pi /
-$$
+```
 
 - **Source transcription:** `⩽θ ⩽π/`
 - **Context:** for 0 ⩽θ ⩽π/2 (we do not care about what x is). This
@@ -412,18 +424,20 @@ $$
 ### F20. mathematical-expression · PDF p.331 · `high`
 
 $$
-a_{0} + a_{1} \cos x + b_{1} \sin x + a_{2} \cos 2x + b_{2} \sin 2x + \cdot \cdot \cdot .
+a_{0} + a_{1} \cos x + b_{1} \sin x + a_{2} \cos 2x + b_{2} \sin 2x + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `a0 + a1 cos x + b1 sin x + a2 cos 2x + b2 sin 2x + · · · .`
+- **Source transcription:** `a0 + a1 cos x + b1 sin x + a2 cos 2x + b2 sin 2x + · · ·.`
 - **Context:** such a function f(x) not into exponentials, but as a series Under favorable circumstances (if the function f is sufficiently smooth, say) one can recover the coefficients
 - **Transcription note:** clean mathematical typography
 
 ### F21. definition · PDF p.331 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta \le \pi /2.
-$$
+```
 
 - **Source transcription:** `⩽θ ⩽π/2.`
 - **Context:** definition of sin θ for 0 ⩽θ ⩽π/2.
@@ -436,7 +450,7 @@ $$
 $$
 
 - **Source transcription:** `-z7`
-- **Context:** sin z = z -z3 3!+ z5 7!+ · · · . This infinite series converges for all real z. The result-
+- **Context:** sin z = z -z3 3!+ z5 7!+ · · ·. This infinite series converges for all real z. The result-
 - **Transcription note:** clean mathematical typography
 
 ### F23. definition · PDF p.331 · `high`
@@ -456,7 +470,7 @@ $$
 $$
 
 - **Source transcription:** `+ z5`
-- **Context:** one is not obvious) is sin z = z -z3 5!-z7 7!+ · · · .
+- **Context:** one is not obvious) is sin z = z -z3 5!-z7 7!+ · · ·.
 - **Transcription note:** clean mathematical typography
 
 ### F25. inequality · PDF p.331 · `high`
@@ -506,7 +520,7 @@ $$
 $$
 
 - **Source transcription:** `-z6`
-- **Context:** cos(z) = 1 -z2 2!+ z4 6!+ · · · , which may be obtained by differentiating the series for
+- **Context:** cos(z) = 1 -z2 2!+ z4 6!+ · · ·, which may be obtained by differentiating the series for
 - **Transcription note:** clean mathematical typography
 
 ### F30. equation-or-identity · PDF p.331 · `high`
@@ -526,16 +540,16 @@ $$
 $$
 
 - **Source transcription:** `+ z4`
-- **Context:** is cos(z) = 1 -z2 4!-z6 6!+ · · · ,
+- **Context:** is cos(z) = 1 -z2 4!-z6 6!+ · · ·,
 - **Transcription note:** clean mathematical typography
 
 ### F32. mathematical-expression · PDF p.331 · `high`
 
 $$
-+ \cdot \cdot \cdot ,
++ \cdot \cdot \cdot,
 $$
 
-- **Source transcription:** `+ · · · ,`
+- **Source transcription:** `+ · · ·,`
 - **Context:** 2!+ z4 4!-z6 which may be obtained by differentiating the series for sin term by term (naturally, this is an operation that
 - **Transcription note:** clean mathematical typography
 
@@ -544,15 +558,15 @@ $$
 
 ### T1. Formula / identity · PDF p.330-332 · `medium`
 
-(Otherwise one must be careful about sign.) The formula for the arc-length of a curve y = f(x) between y = a and y = b is b 1 + ( d x/ d y) 2 d y.
+(Otherwise one must be careful about sign.) The formula for the arc-length of a curve y = f(x) between y = a and y = b is b 1 + (d x/ d y) 2 d y.
 
 ### T2. Formula / identity · PDF p.330-332 · `medium`
 
-Since the arcthe circle, length of the circle between the points P = (x, sin θ) y (0,1) B θ A O P (-1,0) (0,-1) Figure 1 Interpreting trigonometric functions geometrically. and A = ( 1 , 0 ) is θ , this gives the formula sin θ d y 1 - y 2 = θ for 0 ⩽ θ ⩽ π/ 2 (we do not care about what x is).
+Since the arcthe circle, length of the circle between the points P = (x, sin θ) y (0,1) B θ A O P (-1,0) (0,-1) Figure 1 Interpreting trigonometric functions geometrically. and A = (1, 0) is θ, this gives the formula sin θ d y 1 - y 2 = θ for 0 ⩽ θ ⩽ π/ 2 (we do not care about what x is).
 
 ### T3. Formula / identity · PDF p.330-332 · `medium`
 
-If one differentiates again, one gets the formula ( d 2 / d z 2 ) sin z = - sin z .
+If one differentiates again, one gets the formula (d 2 / d z 2) sin z = - sin z.
 
 ### T4. Formula / identity · PDF p.330-332 · `medium`
 
@@ -575,7 +589,7 @@ Comparing this with (2) and (3), one gets the famous formula e i θ = cos θ + i
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-1-homomorphisms-isomorphisms-and-automorphisms-6e68d91`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 331
-> The exponential functions θ ↦ e i nθ are characters , that is, homomorphisms [I.3 §4.1] from R / 2 π Z to the unit circle S 1 (which form groups under addition mod 2 π
+> The exponential functions θ ↦ e i nθ are characters, that is, homomorphisms [I.3 §4.1] from R / 2 π Z to the unit circle S 1 (which form groups under addition mod 2 π
 
 ### R2. Holomorphic Functions (I.3 §5.6)
 
@@ -583,7 +597,7 @@ Comparing this with (2) and (3), one gets the famous formula e i θ = cos θ + i
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 331
-> therefore allows us to extend sin to a holomorphic function [I.3 §5.6] on C . If the sine function is analytic, then what is its deriva-
+> therefore allows us to extend sin to a holomorphic function [I.3 §5.6] on C. If the sine function is analytic, then what is its deriva-
 
 ### R3. Countable and Uncountable Sets (III.11)
 
@@ -607,7 +621,7 @@ Comparing this with (2) and (3), one gets the famous formula e i θ = cos θ + i
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 331
-> natural objects with which to do a fourier analysis [III.27] of 2 π -periodic functions on R . Because sin and (1)
+> natural objects with which to do a fourier analysis [III.27] of 2 π -periodic functions on R. Because sin and (1)
 
 
 ## Verification boundary

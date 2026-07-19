@@ -143,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Central Limit Theorem：complete mathematical theory card
+# The Central Limit Theorem: complete mathematical theory card
 
 > 中文: **中心极限定理**
 
@@ -171,14 +171,14 @@ Suppose also that they have mean 0 and variance 1.
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.710; confidence `medium`
 
-Then X 1 + · · · + X n has mean 0 and variance n .
+Then X 1 + · · · + X n has mean 0 and variance n.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.710; confidence `medium`
 
-(The variance is n because the X i are independent.) Therefore, Y n = (X 1 + · · · + X n )/ √ n has mean 0 and variance 1.
+(The variance is n because the X i are independent.) Therefore, Y n = (X 1 + · · · + X n)/ √ n has mean 0 and variance 1.
 
 ### D4. Definition 4
 
@@ -200,7 +200,7 @@ The Central Limit Theorem The central limit theorem is a fundamental result in p
 
 ### T2. Theorem · PDF p.710 · `high`
 
-The central limit theorem states that, regardless of the distribution of the X i , the random variable Y n converges to a standard normal distribution.
+The central limit theorem states that, regardless of the distribution of the X i, the random variable Y n converges to a standard normal distribution.
 
 
 ## Mathematical concept inventory

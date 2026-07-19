@@ -255,7 +255,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Let H be a finite group, and choose a maximal normal subgroup H 1 of H (this means that H 1 is not the whole of H , and it is not contained in any larger normal subgroup that is not the whole of H ); then choose a maximal normal subgroup H 2 of H 1 ; and so on.
+> Let H be a finite group, and choose a maximal normal subgroup H 1 of H (this means that H 1 is not the whole of H, and it is not contained in any larger normal subgroup that is not the whole of H); then choose a maximal normal subgroup H 2 of H 1; and so on.
 
 ### D3. Definition 3
 
@@ -277,18 +277,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For each prime power q , there is up to isomorphism a unique field of order q , and the corresponding special linear group in dimension n is denoted by SL n ( F q ) .
+> For each prime power q, there is up to isomorphism a unique field of order q, and the corresponding special linear group in dimension n is denoted by SL n (F q).
 
-### D5. form T JA = J的矩阵 ∈ SL N ( F q ) 该 satisfy 方程的群
+### D5. form T JA = J的矩阵 ∈ SL N (F q) 该 satisfy 方程的群
 
-- **英文术语:** groups of matrices A ∈ SL n ( F q ) that satisfy an equation of the form A T JA = J
+- **英文术语:** groups of matrices A ∈ SL n (F q) that satisfy an equation of the form A T JA = J
 - **证据位置:** PDF p.710-712; confidence `high`
 
-**中文结构化表述：** “form T JA = J的矩阵 ∈ SL N ( F q ) 该 satisfy 方程的群”按英文陈述中的等式、集合或公理条件定义。
+**中文结构化表述：** “form T JA = J的矩阵 ∈ SL N (F q) 该 satisfy 方程的群”按英文陈述中的等式、集合或公理条件定义。
 
 **原文严谨表述：**
 
-> There are a number of other families of finite simple matrix groups, which, very roughly speaking, are defined as groups of matrices A ∈ SL n ( F q ) that satisfy an equation of the form A T JA = J , where J is a nonsingular symmetric or skew-symmetric n × n matrix.
+> There are a number of other families of finite simple matrix groups, which, very roughly speaking, are defined as groups of matrices A ∈ SL n (F q) that satisfy an equation of the form A T JA = J, where J is a nonsingular symmetric or skew-symmetric n × n matrix.
 
 ### D6. 特殊线性
 
@@ -304,7 +304,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.711 · `high`
 
@@ -338,9 +338,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.711 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{n}\mathbb{F}_{q}) =
-$$
+```
 
 - **原始转写:** `n(Fq) =`
 - **英文上下文:** groups PSLn(Fq) = SLn(Fq)/Z are simple (except when
@@ -388,9 +390,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.711 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A = (a
-$$
+```
 
 - **原始转写:** `A = (a`
 - **英文上下文:** A = (a¯ij), and then the group
@@ -398,9 +402,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.711 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {A \in SL_{n}(\mathbb{F}_{q}) : A^{T}
-$$
+```
 
 - **原始转写:** `{A ∈SLn(Fq) : AT`
 - **英文上下文:** if the finite field of order q has an automorphism α →α¯ of order 2, this can be extended to matrices A = I}, factored by its subgroup of scalar matrices, gives the projective unitary family of
@@ -408,9 +414,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.711 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A = I}
-$$
+```
 
 - **原始转写:** `A = I}`
 - **英文上下文:** A = I}, factored by its subgroup of
@@ -487,7 +495,7 @@ $$
 - **Lie type的有限单群 — finite simple groups of Lie type** · PDF p.711
 - **von Neumann’s ergodic 定理 — von Neumann’s ergodic theorem** · PDF p.712
 - **simple — simple** · PDF p.710
-- **form T JA = J的矩阵 ∈ SL N ( F q ) 该 satisfy 方程的群 — groups of matrices A ∈ SL n ( F q ) that satisfy an equation of the form A T JA = J** · PDF p.710
+- **form T JA = J的矩阵 ∈ SL N (F q) 该 satisfy 方程的群 — groups of matrices A ∈ SL n (F q) that satisfy an equation of the form A T JA = J** · PDF p.710
 
 ## 展开的原书交叉引用
 

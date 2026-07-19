@@ -128,13 +128,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.532 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -_{2}\lambda )(z -\frac{1}{2}+ \lambda )
-$$
+```
 
 - **原始转写:** `2-λ)(z -12+ λ)`
 - **英文上下文:** onto ∞, provides a change of variables that turns duced into holomorphic dynamics in the early 1980s by 2+λ, 1 2-λ. We can then color the
@@ -143,7 +145,7 @@ $$
 ### F2. mathematical-expression · PDF p.532 · `high`
 
 $$
-+_{2}\lambda , 1
++_{2}\lambda, 1
 $$
 
 - **原始转写:** `2+λ, 1`
@@ -162,9 +164,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(z) = (z-r_{1})(z-
-$$
+```
 
 - **原始转写:** `P(z) = (z-r1)(z-`
 - **英文上下文:** polynomials with two distinct roots P(z) = (z-r1)(z-
@@ -172,9 +176,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mu (z) = (z -r_{1})/(z -
-$$
+```
 
 - **原始转写:** `μ(z) = (z -r1)/(z -`
 - **英文上下文:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2
@@ -182,9 +188,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.532 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r_{2})
-$$
+```
 
 - **原始转写:** `r2)`
 - **英文上下文:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2

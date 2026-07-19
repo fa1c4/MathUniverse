@@ -117,7 +117,7 @@ relations:
 
 ### PDF p.340 / book p.317
 
-> In fact, the sim- So, 1, 4, 6, 9, . . . are quadratic residues modulo 5, while ple, but true, answer to the problem of how to find an 2, 3, 7, 8, . . . are quadratic nonresidues modulo 5. infinite number of rational numbers that converge to A generalization of equations (5) and (10) (the “anasuch an irrationality is that you cannot!
+> In fact, the sim- So, 1, 4, 6, 9,... are quadratic residues modulo 5, while ple, but true, answer to the problem of how to find an 2, 3, 7, 8,... are quadratic nonresidues modulo 5. infinite number of rational numbers that converge to A generalization of equations (5) and (10) (the “anasuch an irrationality is that you cannot!
 
 ### PDF p.348 / book p.325
 

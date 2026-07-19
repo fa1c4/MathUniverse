@@ -124,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Constrained Optimization and Lagrange Multipliers：complete mathematical theory card
+# Constrained Optimization and Lagrange Multipliers: complete mathematical theory card
 
 > 中文: **Constrained Optimization and Lagrange Multipliers**
 
@@ -145,12 +145,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Lagrange multiplier
 - **Evidence:** PDF p.279-280; confidence `high`
 
-(Taking λ = - 1 yields the minimum.) The number λ that we introduced to solve the problem is called a Lagrange multiplier .
+(Taking λ = - 1 yields the minimum.) The number λ that we introduced to solve the problem is called a Lagrange multiplier.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.279 · `high`
 
@@ -174,9 +174,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.279 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G(x, y) =
-$$
+```
 
 - **Source transcription:** `G(x, y) =`
 - **Context:** G(x, y) = 0 (an ellipse), and also a number of contour
@@ -204,9 +206,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.280 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y -x =
-$$
+```
 
 - **Source transcription:** `y -x =`
 - **Context:** touches the curve is the one labeled 4y -x = 7. So the
@@ -225,31 +229,33 @@ $$
 ### F8. definition · PDF p.280 · `high`
 
 $$
-G_{m} (x_{1}, . . . , x G_{1}(x_{n 1}), . . . , x_{n}) = 0, G_{2}(x_{1}, . . . , x_{n}) = 0, . . . ,
+G_{m} (x_{1},..., x G_{1}(x_{n 1}),..., x_{n}) = 0, G_{2}(x_{1},..., x_{n}) = 0,...,
 $$
 
-- **Source transcription:** `Gm(x1, . . . , x G1(xn1), . . . , xn) = 0, G2(x1, . . . , xn) = 0, . . . ,`
-- **Context:** tion F of many variables x1, . . . , xn under many conthe optimizing line is tangent to the curve: the line and was chosen to be a contour of the function F. The curve Lagrange multiplier for each constraint and define the
+- **Source transcription:** `Gm(x1,..., x G1(xn1),..., xn) = 0, G2(x1,..., xn) = 0,...,`
+- **Context:** tion F of many variables x1,..., xn under many conthe optimizing line is tangent to the curve: the line and was chosen to be a contour of the function F. The curve Lagrange multiplier for each constraint and define the
 - **Transcription note:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.280 · `high`
 
 $$
-L(x_{1}, . . . , x_{n}, \lambda _{1}, . . . , \lambda _{m} )
+L(x_{1},..., x_{n}, \lambda _{1},..., \lambda _{m} )
 $$
 
-- **Source transcription:** `L(x1, . . . , xn, λ1, . . . , λm)`
+- **Source transcription:** `L(x1,..., xn, λ1,..., λm)`
 - **Context:** sion in the previous section we know that these contours are perpendicular to the gradients of F and G, respectively (at the point in question). So the two gradient vectors are parallel to one another and are therefore
 - **Transcription note:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.280 · `low`
 
-$$
-G_{i}(x_{1}, . . . , x_{n}) =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `Gi(x1, . . . , xn) =`
-- **Context:** and only if Gi(x1, . . . , xn) = 0. And the partial deriva-
+```text
+G_{i}(x_{1}, . . . , x_{n}) =
+```
+
+- **Source transcription:** `Gi(x1,..., xn) =`
+- **Context:** and only if Gi(x1,..., xn) = 0. And the partial deriva-
 - **Transcription note:** expression appears truncated
 
 ### F11. equation-or-identity · PDF p.280 · `high`
@@ -274,9 +280,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.280 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \nabla F =
-$$
+```
 
 - **Source transcription:** `∇F =`
 - **Context:** maximize F(x, y) subject to G(x, y) = 0. We look for a point (x, y) and a number λ such that perpendicular to all the gradients ∇Gi (and therefore
@@ -319,7 +327,7 @@ y =7 -\lambda
 $$
 
 - **Source transcription:** `y =7 -λ`
-- **Context:** from which we conclude that probably trying to minimize), and the constraints force x =2 + λ 3λ ,
+- **Context:** from which we conclude that probably trying to minimize), and the constraints force x =2 + λ 3λ,
 - **Transcription note:** clean mathematical typography
 
 ### F18. equation-or-identity · PDF p.280 · `high`
@@ -329,7 +337,7 @@ x =2 + \lambda
 $$
 
 - **Source transcription:** `x =2 + λ`
-- **Context:** probably trying to minimize), and the constraints force y =7 -λ 3λ , 3λ .
+- **Context:** probably trying to minimize), and the constraints force y =7 -λ 3λ, 3λ.
 - **Transcription note:** clean mathematical typography
 
 ### F19. equation-or-identity · PDF p.280 · `high`

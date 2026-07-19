@@ -109,7 +109,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Phase Transition：complete mathematical theory card
+# The Phase Transition: complete mathematical theory card
 
 > 中文: **The Phase Transition**
 
@@ -130,12 +130,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** magnetization M(h，T
 - **Evidence:** PDF p.690-691; confidence `high`
 
-The magnetization M(h, T) is defined to be the expected value of the spin σ x at a given vertex x .
+The magnetization M(h, T) is defined to be the expected value of the spin σ x at a given vertex x.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.690 · `high`
 
@@ -160,7 +160,7 @@ $$
 ### F3. inequality · PDF p.690 · `high`
 
 $$
-if h h > = 0 0,.
+\text{if} h h > = 0 0,.
 $$
 
 - **Source transcription:** `if h h > = 0 0,.`
@@ -189,9 +189,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.691 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M_{+}(T
-$$
+```
 
 - **Source transcription:** `M+(T`
 - **Context:** ature, which is to say that M+(Tc) = 0. It is believed that
@@ -202,7 +204,7 @@ $$
 
 ### T1. Theory statement · PDF p.690-691 · `medium`
 
-The symmetry between up and down implies that M( - h, T) = - M(h, T) (i.e., reversing the external field reverses the magnetization) for all h and T .
+The symmetry between up and down implies that M(- h, T) = - M(h, T) (i.e., reversing the external field reverses the magnetization) for all h and T.
 
 
 ## Mathematical concept inventory

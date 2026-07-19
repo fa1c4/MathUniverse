@@ -401,7 +401,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, one could define a number n to be divisible by a number m if and only if there exists an integer q such that qm = n .
+> For example, one could define a number n to be divisible by a number m if and only if there exists an integer q such that qm = n.
 
 ### D3. 值
 
@@ -456,7 +456,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If it has the property that it approaches infinitely closely a fixed limit A no matter how the δ and ϵ are chosen, as δ becomes infinitely small, then we call this b value a f(x) d x .
+> If it has the property that it approaches infinitely closely a fixed limit A no matter how the δ and ϵ are chosen, as δ becomes infinitely small, then we call this b value a f(x) d x.
 
 ### D8. Dirichlet 原理
 
@@ -489,7 +489,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The limit definition given by Weierstrass has thoroughly modern features: That a variable quantity x becomes infinitely small simultaneously with another quantity y means: “After the assumption of an arbitrarily small quantity ϵ a bound δ for x may be found, such that for every value of x for which | x | < δ , the corresponding value of | y | will be less than ϵ .” Weierstrass (1988, p.
+> The limit definition given by Weierstrass has thoroughly modern features: That a variable quantity x becomes infinitely small simultaneously with another quantity y means: “After the assumption of an arbitrarily small quantity ϵ a bound δ for x may be found, such that for every value of x for which | x | < δ, the corresponding value of | y | will be less than ϵ.” Weierstrass (1988, p.
 
 ### D11. 值
 
@@ -505,7 +505,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.141 · `high`
 
@@ -579,9 +579,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.142 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = 2x +
-$$
+```
 
 - **原始转写:** `x = 2x +`
 - **英文上下文:** (x +dx)2, and so on) shows that dy/dx = 2x +dx. We
@@ -590,21 +592,21 @@ $$
 ### F9. mathematical-expression · PDF p.142 · `high`
 
 $$
-f_{2} ′′(a)(x -a)^{2} + \cdot \cdot \cdot .
+f_{2} \\text{prime} \\text{prime} (a)(x -a)^{2} + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `2f ′′(a)(x -a)2 + · · · .`
+- **原始转写:** `2f ′′(a)(x -a)2 + · · ·.`
 - **英文上下文:** “ultimate” values of ratios of the form dy/dx when the quantities in both numerator and denominator f (x) = f(a) + f′(a)(x -a) +1 approach or actually reach 0. This phrasing uses, once
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.142 · `high`
 
 $$
-f (x) = f(a) + f^{′}(a)(x -a) +^{1}
+f (x) = f(a) + f^{\\text{prime}}(a)(x -a) +^{1}
 $$
 
 - **原始转写:** `f (x) = f(a) + f′(a)(x -a) +1`
-- **英文上下文:** the quantities in both numerator and denominator 2f ′′(a)(x -a)2 + · · · . approach or actually reach 0. This phrasing uses, once For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **英文上下文:** the quantities in both numerator and denominator 2f ′′(a)(x -a)2 + · · ·. approach or actually reach 0. This phrasing uses, once For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **转写说明:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.142 · `high`
@@ -614,7 +616,7 @@ x = x -x^{3}/
 $$
 
 - **原始转写:** `x = x -x3/`
-- **英文上下文:** For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **英文上下文:** For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.142 · `high`
@@ -624,16 +626,16 @@ $$
 $$
 
 - **原始转写:** `+ x5/`
-- **英文上下文:** For example, sin x = x -x3/3! + x5/5! + · · · , a fact
+- **英文上下文:** For example, sin x = x -x3/3! + x5/5! + · · ·, a fact
 - **转写说明:** clean mathematical typography
 
 ### F13. definition · PDF p.143 · `high`
 
 $$
-1 -1 + 1 -1 + 1 -1 + 1 -\cdot \cdot \cdot .
+1 -1 + 1 -1 + 1 -1 + 1 -\cdot \cdot \cdot.
 $$
 
-- **原始转写:** `1 -1 + 1 -1 + 1 -1 + 1 -· · · .`
+- **原始转写:** `1 -1 + 1 -1 + 1 -1 + 1 -· · ·.`
 - **英文上下文:** about the domain of validity of formal expressions. Consider the series In today’s usual elementary definition (due to cauchy [VI.29] around 1820) we would now consider this series
 - **转写说明:** clean mathematical typography
 
@@ -654,7 +656,7 @@ $$
 $$
 
 - **原始转写:** `-x + x2-x3+ · · ·`
-- **英文上下文:** example of 1 -x + x2-x3+ · · · , which comes from
+- **英文上下文:** example of 1 -x + x2-x3+ · · ·, which comes from
 - **转写说明:** expression appears truncated
 
 ### F16. equation-or-identity · PDF p.143 · `high`
@@ -679,19 +681,23 @@ $$
 
 ### F18. equation-or-identity · PDF p.143 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -1 + 1 -1 + \cdot \cdot \cdot =
-$$
+```
 
 - **原始转写:** `-1 + 1 -1 + · · · =`
-- **英文上下文:** example of 1 -x + x2-x3+ · · · , which comes from 1/(1 + x), and later defended the view that this meant 2. His view was not universally accepted. Similar controversies arose in con-
+- **英文上下文:** example of 1 -x + x2-x3+ · · ·, which comes from 1/(1 + x), and later defended the view that this meant 2. His view was not universally accepted. Similar controversies arose in con-
 - **转写说明:** expression appears truncated
 
 ### F19. mathematical-expression · PDF p.143 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sqrt{}x 3!+ x^{2}
-$$
+```
 
 - **原始转写:** `√x3!+ x2`
 - **英文上下文:** His method is as follows. Using the known series expansion for sin x he considered the zeros of 5!-x3 = 1 -x
@@ -704,44 +710,48 @@ $$
 $$
 
 - **原始转写:** `-x3`
-- **英文上下文:** sin√x 3!+ x2 = 1 -x 7!+ · · · .
+- **英文上下文:** sin√x 3!+ x2 = 1 -x 7!+ · · ·.
 - **转写说明:** clean mathematical typography
 
 ### F21. equation-or-identity · PDF p.143 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 -x
-$$
+```
 
 - **原始转写:** `= 1 -x`
-- **英文上下文:** 3!+ x2 5!-x3 7!+ · · · . √x
+- **英文上下文:** 3!+ x2 5!-x3 7!+ · · ·. √x
 - **转写说明:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.143 · `high`
 
 $$
-+ \cdot \cdot \cdot .
++ \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `+ · · · .`
+- **原始转写:** `+ · · ·.`
 - **英文上下文:** 5!-x3 = 1 -x √x
 - **转写说明:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.144 · `high`
 
 $$
-\pi ^{2}, (2\pi )^{2}, (3\pi )^{2}, . . .
+\pi ^{2}, (2\pi )^{2}, (3\pi )^{2},...
 $$
 
-- **原始转写:** `π2, (2π)2, (3π)2, . . .`
-- **英文上下文:** These lie at π2, (2π)2, (3π)2, . . . . Applying (with-
+- **原始转写:** `π2, (2π)2, (3π)2,...`
+- **英文上下文:** These lie at π2, (2π)2, (3π)2,.... Applying (with-
 - **转写说明:** clean mathematical typography
 
 ### F24. mathematical-expression · PDF p.144 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sqrt{}x 1 -x
-$$
+```
 
 - **原始转写:** `√x1 -x`
 - **英文上下文:** equations he expressed this equation as Controversial matters did arise, however, and dex
@@ -750,10 +760,10 @@ $$
 ### F25. mathematical-expression · PDF p.144 · `medium`
 
 $$
-\cdot \cdot \cdot .
+\cdot \cdot \cdot.
 $$
 
-- **原始转写:** `· · · .`
+- **原始转写:** `· · ·.`
 - **英文上下文:** 1 - √x =
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -769,9 +779,11 @@ $$
 
 ### F27. transform · PDF p.144 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi 2 +
-$$
+```
 
 - **原始转写:** `π2 +`
 - **英文上下文:** a vibrating string extended the idea of function, and 6, 4π2 + the work of fourier [VI.25] in the early nineteenth
@@ -779,9 +791,11 @@ $$
 
 ### F28. transform · PDF p.144 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 4\pi ^{2} +
-$$
+```
 
 - **原始转写:** `4π2 +`
 - **英文上下文:** 6, π2 + the work of fourier [VI.25] in the early nineteenth and multiplying both sides by π2gives the required
@@ -810,18 +824,20 @@ $$
 ### F31. definition · PDF p.145 · `high`
 
 $$
-f(x + i) = f(x) + pi + qi^{2} + ri^{3} + \cdot \cdot \cdot ,
+f(x + i) = f(x) + pi + qi^{2} + ri^{3} + \cdot \cdot \cdot,
 $$
 
-- **原始转写:** `f(x + i) = f(x) + pi + qi2+ ri3+ · · · ,`
+- **原始转写:** `f(x + i) = f(x) + pi + qi2+ ri3+ · · ·,`
 - **英文上下文:** with P finite for i = 0. Successive application of this result gave him the expansion where i was a small increment. The number p depends on x, so Lagrange defined a derived function f′(x) =
 - **转写说明:** clean mathematical typography
 
 ### F32. definition · PDF p.145 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f^{′}(x) =
-$$
+```
 
 - **原始转写:** `f′(x) =`
 - **英文上下文:** on x, so Lagrange defined a derived function f′(x) =
@@ -829,9 +845,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.145 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** √ x + i in powers of i. In general, only II. The Origins of Modern Mathematics integer powers will be involved. Terms of the form im/n
@@ -870,7 +888,7 @@ $$
 ### F37. equation-or-identity · PDF p.146 · `high`
 
 $$
-z = b^{′′}
+z = b^{\\text{prime} \\text{prime} }
 $$
 
 - **原始转写:** `z = b′′`
@@ -880,7 +898,7 @@ $$
 ### F38. equation-or-identity · PDF p.146 · `high`
 
 $$
-z = b^{′}
+z = b^{\\text{prime}}
 $$
 
 - **原始转写:** `z = b′`
@@ -890,7 +908,7 @@ $$
 ### F39. mathematical-expression · PDF p.146 · `high`
 
 $$
-\phi _{b ′}^{′}(z) dz
+\phi _{b \\text{prime} }^{\\text{prime}}(z) dz
 $$
 
 - **原始转写:** `b′ φ′(z) dz`
@@ -900,7 +918,7 @@ $$
 ### F40. mathematical-expression · PDF p.146 · `high`
 
 $$
-\phi (b^{′′}) -\phi (b^{′})
+\phi (b^{\\text{prime} \\text{prime} }) -\phi (b^{\\text{prime}})
 $$
 
 - **原始转写:** `φ(b′′) -φ(b′)`
@@ -909,9 +927,11 @@ $$
 
 ### F41. definition · PDF p.146 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (X - Sx =_{n - 1} (x)f (x_{1} -_{n -}x_{1})_{0})f (x_{0}) + (x_{2} -x_{1})f (x_{1}) + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `(X - Sx =n-1 (x)f (x1 -n-x1)0)f (x0) + (x2 -x1)f (x1) + · · · +`
 - **英文上下文:** He then defined the definite integral as the limit of the as conversational, or heuristic: given variable approach a fixed value indefinitely, in large. Cauchy gives a detailed argument for the exis-
@@ -939,9 +959,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.147 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = a_{0} +
-$$
+```
 
 - **原始转写:** `f(x) = a0 +`
 - **英文上下文:** ∞ \sum (an cos(nx) + bn sin(nx)) n=1
@@ -964,27 +986,27 @@ x_{1}-a
 $$
 
 - **原始转写:** `x1-a`
-- **英文上下文:** values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **英文上下文:** values x1, x2,..., xn-1, and for brevity designate x1-a
 - **转写说明:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.147 · `high`
 
 $$
-x_{1}, x_{2}, . . . , x_{n - 1}
+x_{1}, x_{2},..., x_{n - 1}
 $$
 
-- **原始转写:** `x1, x2, . . . , xn-1`
-- **英文上下文:** values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **原始转写:** `x1, x2,..., xn-1`
+- **英文上下文:** values x1, x2,..., xn-1, and for brevity designate x1-a
 - **转写说明:** clean mathematical typography
 
 ### F48. mathematical-expression · PDF p.147 · `high`
 
 $$
-\delta _{1}, x_{2} -x_{1} by \delta _{2}, . . . , b -x_{n - 1} by \delta _{n}
+\delta _{1}, x_{2} -x_{1} by \delta _{2},..., b -x_{n - 1} by \delta _{n}
 $$
 
-- **原始转写:** `δ1, x2 -x1 by δ2, . . . , b -xn-1 by δn`
-- **英文上下文:** We take between a and b an increasing sequence of values x1, x2, . . . , xn-1, and for brevity designate x1-a
+- **原始转写:** `δ1, x2 -x1 by δ2,..., b -xn-1 by δn`
+- **英文上下文:** We take between a and b an increasing sequence of values x1, x2,..., xn-1, and for brevity designate x1-a
 - **转写说明:** clean mathematical typography
 
 ### F49. equation-or-identity · PDF p.148 · `high`
@@ -1049,9 +1071,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.149 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** an everywhere-continuous but nowhere-differentiable bncos(anx), which is uniformly convergent for b < 1 but fails to be differentiable at any x if ab > 1 +3
@@ -1060,7 +1084,7 @@ $$
 ### F56. inequality · PDF p.149 · `high`
 
 $$
-x if ab > 1 +^{3}
+x \text{if} ab > 1 +^{3}
 $$
 
 - **原始转写:** `x if ab > 1 +3`
@@ -1094,25 +1118,25 @@ $$
 
 **中文导读：** 这是“The Development of Rigor in Mathematical Analysis”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These conclusions are usually framed as theorems , which are statements of fact, accompanied by an argument, or proof, that the theorem is indeed true.
+> These conclusions are usually framed as theorems, which are statements of fact, accompanied by an argument, or proof, that the theorem is indeed true.
 
 ### T2. 理论陈述 · PDF p.140-152 · `medium`
 
 **中文导读：** 这是“The Development of Rigor in Mathematical Analysis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Using this definition, we can give a more precise proof: if n is divisible by 6, then n = 6 q for some q , and therefore n = 2 ( 3 q) , which proves that n is divisible by 2.
+> Using this definition, we can give a more precise proof: if n is divisible by 6, then n = 6 q for some q, and therefore n = 2 (3 q), which proves that n is divisible by 2.
 
 ### T3. 理论陈述 · PDF p.140-152 · `medium`
 
 **中文导读：** 这是“The Development of Rigor in Mathematical Analysis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, if you want to work out the derivative of y = x 2 , the calculation corresponding to the one just given (expanding (x + d x) 2 , and so on) shows that d y/ d x = 2 x + d x .
+> For instance, if you want to work out the derivative of y = x 2, the calculation corresponding to the one just given (expanding (x + d x) 2, and so on) shows that d y/ d x = 2 x + d x.
 
 ### T4. 定理 · PDF p.140-152 · `high`
 
 **中文导读：** 这是“The Development of Rigor in Mathematical Analysis”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Applying (without argument) the factor theorem for finite algebraic equations he expressed this equation as sin √ x 1 - x x x 1 - 1 - · · · . √ x = π 2 4 π 2 9 π 2 Now, it can be seen that the coefficient of x in the infinite sum, - 1 6 , should equal the negative of the sum of the coefficients of x in the product.
+> Applying (without argument) the factor theorem for finite algebraic equations he expressed this equation as sin √ x 1 - x x x 1 - 1 - · · ·. √ x = π 2 4 π 2 9 π 2 Now, it can be seen that the coefficient of x in the infinite sum, - 1 6, should equal the negative of the sum of the coefficients of x in the product.
 
 ### T5. 公式性陈述 · PDF p.140-152 · `medium`
 
@@ -1172,7 +1196,7 @@ $$
 
 **中文导读：** 这是“The Development of Rigor in Mathematical Analysis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This idea is also Dedekind’s.) He then showed that the rational numbers satisfy a trichotomy law .
+> (This idea is also Dedekind’s.) He then showed that the rational numbers satisfy a trichotomy law.
 
 
 ## 数学概念清单

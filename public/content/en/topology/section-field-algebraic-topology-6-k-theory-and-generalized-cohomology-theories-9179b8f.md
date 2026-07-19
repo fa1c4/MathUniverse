@@ -21,10 +21,8 @@ objects:
 - -theory
 - direct sum
 - periodic
-- Bott peri-
-- odicity
-- complex cobor-
-- dism
+- Bott periodicity
+- complex cobordism
 - the “product
 key_ideas: []
 questions:
@@ -52,10 +50,8 @@ keywords:
 - -theory
 - direct sum
 - periodic
-- Bott peri-
-- odicity
-- complex cobor-
-- dism
+- Bott periodicity
+- complex cobordism
 - the “product
 source_synopsis_en: ''
 outline: []
@@ -199,7 +195,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# K -Theory and Generalized Cohomology Theories：complete mathematical theory card
+# K -Theory and Generalized Cohomology Theories: complete mathematical theory card
 
 > 中文: **K -Theory and Generalized Cohomology Theories**
 
@@ -220,19 +216,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 理论
 - **Evidence:** PDF p.417-418; confidence `medium`
 
-For a topological space X , we define an Abelian group K 0 (X) , the K -theory of X , whose elements can be written as formal differences [E] - [F] , where E and F are any two complex vector bundles over X .
+For a topological space X, we define an Abelian group K 0 (X), the K -theory of X, whose elements can be written as formal differences [E] - [F], where E and F are any two complex vector bundles over X.
 
 ### D2. the “product
 
 - **Chinese term:** “product
 - **Evidence:** PDF p.417-418; confidence `medium`
 
-In fact, let us merely assume that we have a finite-dimensional real vector space V with a bilinear map V × V → V , which we call the “product,” such that if x and y are vectors in V with xy = 0, then either x = 0 or y = 0.
+In fact, let us merely assume that we have a finite-dimensional real vector space V with a bilinear map V × V → V, which we call the “product,” such that if x and y are vectors in V with xy = 0, then either x = 0 or y = 0.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.417 · `high`
 
@@ -327,7 +323,7 @@ $$
 ### F10. mathematical-expression · PDF p.418 · `high`
 
 $$
-\pi _{n + 3} (S^{n} ) ≊\mathbb{Z}/
+\pi _{n + 3} (S^{n} ) \cong \mathbb{Z}/
 $$
 
 - **Source transcription:** `πn+3(Sn) ≊Z/`
@@ -423,15 +419,15 @@ This has a deep algebraic consequence, in the spirit of the fundamental theorem 
 
 ### T2. Theory statement · PDF p.417-418 · `medium`
 
-Let us see why the existence of a real division algebra of dimension n implies that the (n - 1 ) -sphere has trivial tangent bundle.
+Let us see why the existence of a real division algebra of dimension n implies that the (n - 1) -sphere has trivial tangent bundle.
 
 ### T3. Formula / identity · PDF p.417-418 · `medium`
 
-For convenience, let us also assume that there is an identity element 1 in V , so 1 · x = x · 1 = x for all x ∈ V ; one can, however, do without this assumption.
+For convenience, let us also assume that there is an identity element 1 in V, so 1 · x = x · 1 = x for all x ∈ V; one can, however, do without this assumption.
 
 ### T4. Theorem · PDF p.417-418 · `high`
 
-Notably, denominators of Bernoulli numbers appear among those groups (such as π n + 3 (S n ) ≊ Z / 24 for n at least 5), and this pattern was explained using K -theory by Milnor, Kervaire, and Adams. the atiyah-singer index theorem [V.2] provides a deep analysis of linear differential equations on closed manifolds using K -theory.
+Notably, denominators of Bernoulli numbers appear among those groups (such as π n + 3 (S n) ≊ Z / 24 for n at least 5), and this pattern was explained using K -theory by Milnor, Kervaire, and Adams. the atiyah-singer index theorem [V.2] provides a deep analysis of linear differential equations on closed manifolds using K -theory.
 
 ### T5. Theorem · PDF p.417-418 · `high`
 

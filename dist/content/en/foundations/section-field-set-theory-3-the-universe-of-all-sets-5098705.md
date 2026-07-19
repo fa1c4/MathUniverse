@@ -168,7 +168,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Universe of All Sets：complete mathematical theory card
+# The Universe of All Sets: complete mathematical theory card
 
 > 中文: **The Universe of All Sets**
 
@@ -189,19 +189,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.642-643; confidence `medium`
 
-If κ is such a cardinal and f : X → κ is a bijection (recall that we identify κ with the set of all its predecessors), then we can define an ordering on X by taking x < y if and only if f (x) < f(y) .
+If κ is such a cardinal and f : X → κ is a bijection (recall that we identify κ with the set of all its predecessors), then we can define an ordering on X by taking x < y if and only if f (x) < f(y).
 
 ### D2. being a set that is not an element of itself
 
 - **Chinese term:** itself的being 集合该是非 element
 - **Evidence:** PDF p.642-643; confidence `medium`
 
-Similarly, the property of being a set that is not an element of itself cannot determine a set, for otherwise we fall into Russell’s paradox, that if A is such a set, then A is an element of A if and only if A is not an element of A , which is absurd.
+Similarly, the property of being a set that is not an element of itself cannot determine a set, for otherwise we fall into Russell’s paradox, that if A is such a set, then A is an element of A if and only if A is not an element of A, which is absurd.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.642 · `high`
 
@@ -226,7 +226,7 @@ $$
 ### F3. mathematical-expression · PDF p.642 · `medium`
 
 $$
-{\varnothing , {\varnothing , {\varnothing }}}
+{\varnothing, {\varnothing, {\varnothing }}}
 $$
 
 - **Source transcription:** `{∅, {∅, {∅}}}`
@@ -236,7 +236,7 @@ $$
 ### F4. mathematical-expression · PDF p.642 · `medium`
 
 $$
-{\varnothing , {\varnothing }}
+{\varnothing, {\varnothing }}
 $$
 
 - **Source transcription:** `{∅, {∅}}`
@@ -256,7 +256,7 @@ $$
 ### F6. inequality · PDF p.643 · `high`
 
 $$
-V_{\beta}, \beta < \lambda ,
+V_{\beta}, \beta < \lambda,
 $$
 
 - **Source transcription:** `Vβ, β < λ,`
@@ -280,7 +280,7 @@ Four years later, Ernst Zermelo gave a proof of the well-ordering principle that
 
 ### T4. Theory statement · PDF p.642-643 · `medium`
 
-AC states that for every set X of pairwise-disjoint nonempty sets there is a set that contains exactly one element from each set in X .
+AC states that for every set X of pairwise-disjoint nonempty sets there is a set that contains exactly one element from each set in X.
 
 ### T5. Axiom · PDF p.642-643 · `medium`
 
@@ -292,7 +292,7 @@ But a moment of reflection shows that there cannot be such a set, since it would
 
 ### T7. Axiom · PDF p.642-643 · `high`
 
-It was later improved through contributions from skolem [VI.81], Abraham Fraenkel, and von neumann [VI.91], becoming what is now known as Zermelo-Fraenkel set theory with the axiom of choice , or ZFC.
+It was later improved through contributions from skolem [VI.81], Abraham Fraenkel, and von neumann [VI.91], becoming what is now known as Zermelo-Fraenkel set theory with the axiom of choice, or ZFC.
 
 
 ## Mathematical concept inventory

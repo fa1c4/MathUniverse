@@ -131,7 +131,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Efficient Computation and P：complete mathematical theory card
+# Efficient Computation and P: complete mathematical theory card
 
 > 中文: **Efficient Computation and P**
 
@@ -152,21 +152,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 多项式 time中的terminates
 - **Evidence:** PDF p.602-603; confidence `medium`
 
-If M is an algorithm, then we regard it as efficient if and only if it terminates in polynomial time .
+If M is an algorithm, then we regard it as efficient if and only if it terminates in polynomial time.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.602-603; confidence `medium`
 
-This means that there are constants c and k such that the worst-case complexity T M always satisfies the inequality T M (n) ⩽ cn k .
+This means that there are constants c and k such that the worst-case complexity T M always satisfies the inequality T M (n) ⩽ cn k.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.602-603; confidence `medium`
 
-A decision problem S ⊆ I is solvable in polynomial time if there is a Turing machine M , terminating in polynomial time, such that M(x) = 1 if and only if x ∈ S .
+A decision problem S ⊆ I is solvable in polynomial time if there is a Turing machine M, terminating in polynomial time, such that M(x) = 1 if and only if x ∈ S.
 
 ### D4. Definition 4
 
@@ -178,7 +178,7 @@ A decision problem S ⊆ I is solvable in polynomial time if there is a Turing m
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.602 · `high`
 

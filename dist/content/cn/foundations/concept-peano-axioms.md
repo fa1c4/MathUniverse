@@ -176,7 +176,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Now, how can we say that there are no other natural 3 , 7 4 , . . . } numbers?
+> Now, how can we say that there are no other natural 3, 7 4,...} numbers?
 
 ### D2. 皮亚诺公理
 
@@ -198,7 +198,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that we are allowed variables (that are interpreted as ranging over the natural numbers), as well as the symbols 0 and s , logical connectives, and the like, but nothing more: so there is no “member of” symbol, and no sets are allowed.
+> This means that we are allowed variables (that are interpreted as ranging over the natural numbers), as well as the symbols 0 and s, logical connectives, and the like, but nothing more: so there is no “member of” symbol, and no sets are allowed.
 
 ### D4. 公理
 
@@ -214,16 +214,18 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.281 · `medium`
 
-$$
-, s(0), s(s(0)), . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, s(0), s(s(0)), . . .`
-- **英文上下文:** all the numbers 0, s(0), s(s(0)), . . . are distinct natural
+```text
+, s(0), s(s(0)), . . .
+```
+
+- **原始转写:** `, s(0), s(s(0)),...`
+- **英文上下文:** all the numbers 0, s(0), s(s(0)),... are distinct natural
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.281 · `medium`
@@ -239,7 +241,7 @@ $$
 ### F3. mathematical-expression · PDF p.281 · `medium`
 
 $$
-x and y, if x \ne y, then s(x) \ne s(y).
+x \text{and} y, \text{if} x \ne y, \text{then} s(x) \ne s(y).
 $$
 
 - **原始转写:** `x and y, if x ≠y, then s(x) ≠s(y).`
@@ -268,9 +270,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.281 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 s(s(0)) =
-$$
+```
 
 - **原始转写:** `s(s(0)) =`
 - **英文上下文:** deduce that s(s(0)) = 0, contradicting rule (i).
@@ -279,7 +283,7 @@ $$
 ### F7. equation-or-identity · PDF p.281 · `low`
 
 $$
-x = 0 or x = s(0) or x = s(s(0)) or \cdot \cdot \cdot
+x = 0 \text{or} x = s(0) \text{or} x = s(s(0)) \text{or} \cdot \cdot \cdot
 $$
 
 - **原始转写:** `x = 0 or x = s(0) or x = s(s(0)) or · · ·`
@@ -359,11 +363,11 @@ $$
 ### F15. equation-or-identity · PDF p.282 · `high`
 
 $$
-I_{n} = {1, 2, . . . , n}
+I_{n} = {1, 2,..., n}
 $$
 
-- **原始转写:** `In = {1, 2, . . . , n}`
-- **英文上下文:** set In = {1, 2, . . . , n}, where n is a positive integer.
+- **原始转写:** `In = {1, 2,..., n}`
+- **英文上下文:** set In = {1, 2,..., n}, where n is a positive integer.
 - **转写说明:** clean mathematical typography
 
 ### F16. mathematical-expression · PDF p.282 · `medium`
@@ -418,9 +422,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.282 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S_{n} is n(n -1)(n -2) \cdot \cdot \cdot 1 = n
-$$
+```
 
 - **原始转写:** `Sn is n(n -1)(n -2) · · · 1 = n`
 - **英文上下文:** have just 1 choice for f (n). Therefore the total number (iii) is not. Instead, we have to use an “axiom scheme,” which is an infinite set of axioms, one for each first- If f and g are permutations of a set S, their composi-
@@ -459,7 +465,7 @@ $$
 ### F25. mathematical-expression · PDF p.282 · `medium`
 
 $$
-p(x) implies p(s(x)), then p(x)
+p(x) implies p(s(x)), \text{then} p(x)
 $$
 
 - **原始转写:** `p(x) implies p(s(x)), then p(x)`
@@ -489,7 +495,7 @@ $$
 ### F28. equation-or-identity · PDF p.282 · `high`
 
 $$
-ab ̸= ba.
+ab \ne ba.
 $$
 
 - **原始转写:** `ab ̸= ba.`
@@ -535,13 +541,13 @@ $$
 
 **中文导读：** 这是“皮亚诺公理”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Instead, we have to use an “axiom scheme,” which is an infinite set of axioms, one for each firstorder statement p(x) .
+> Instead, we have to use an “axiom scheme,” which is an infinite set of axioms, one for each firstorder statement p(x).
 
 ### T4. 公理 · PDF p.281-282 · `high`
 
 **中文导读：** 这是“皮亚诺公理”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> So our version of rule (iii) is this: for each statement p(x) , we have an axiom saying that if p( 0 ) is true, and p(x) implies p(s(x)) , then p(x) is true for all x .
+> So our version of rule (iii) is this: for each statement p(x), we have an axiom saying that if p(0) is true, and p(x) implies p(s(x)), then p(x) is true for all x.
 
 
 ## 数学概念清单

@@ -157,12 +157,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The index of a Fredholm operator is defined to be the integer difference index (T) = dim ( ker (T)) - dim ( coker (T)).
+> The index of a Fredholm operator is defined to be the integer difference index (T) = dim (ker (T)) - dim (coker (T)).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.543 · `high`
 
@@ -177,10 +177,10 @@ $$
 ### F2. mathematical-expression · PDF p.543 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . ) to (0, a_{1}, a_{2}, . . . )
+(a_{1}, a_{2}, a_{3},... ) to (0, a_{1}, a_{2},... )
 $$
 
-- **原始转写:** `(a1, a2, a3, . . . ) to (0, a1, a2, . . . )`
+- **原始转写:** `(a1, a2, a3,...) to (0, a1, a2,...)`
 - **英文上下文:** but in general this need not be so. The unilateral shift operator S, which maps the infinite “row vec- The equation Su = 0 has only the zero solution, but the equation Su = v has a solution only if the first
 - **转写说明:** clean mathematical typography
 

@@ -125,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Orbifolds：complete mathematical theory card
+# Orbifolds: complete mathematical theory card
 
 > 中文: **轨形**
 
@@ -153,12 +153,12 @@ This is defined as follows.
 - **Chinese term:** untwisted sector
 - **Evidence:** PDF p.557-558; confidence `medium`
 
-This is known as the untwisted sector , and Ψ 0 is the ground state of the untwisted sector.
+This is known as the untwisted sector, and Ψ 0 is the ground state of the untwisted sector.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.557 · `high`
 

@@ -121,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction：complete mathematical theory card
+# Introduction: complete mathematical theory card
 
 > 中文: **Introduction**
 
@@ -156,7 +156,7 @@ The prefix “iso” means “equal.” The name “equal perimeter” refers to
 - **Chinese term:** 含义曲率
 - **Evidence:** PDF p.693-694; confidence `medium`
 
-One, known as mean curvature , is the appropriate one for area-minimization problems.
+One, known as mean curvature, is the appropriate one for area-minimization problems.
 
 ### D4. mean curvature
 
@@ -200,7 +200,7 @@ The aim of the first part of this article is to describe a branch of mathematics
 - **Graph node:** `concept-ricci-flow`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 693
-> where along its length. In three or more dimensions, many different kinds of curvature [III.78] are used in different contexts. One, known as mean curvature , is
+> where along its length. In three or more dimensions, many different kinds of curvature [III.78] are used in different contexts. One, known as mean curvature, is
 
 
 ## Verification boundary

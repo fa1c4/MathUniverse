@@ -690,11 +690,11 @@ formula_confidence:
 - **英文术语:** algebraic
 - **证据位置:** PDF p.638-658; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“代数”： it is the solution of some polynomial equation a n X n + a n - 1 X n - 1 + · · · + a 1 X + a 0 = 0 , where the coefficients a i are integers (and a n √ 2, 4 , and the golden ratio, 0)。
+**中文结构化表述：** 当满足以下条件时，称该对象为“代数”： it is the solution of some polynomial equation a n X n + a n - 1 X n - 1 + · · · + a 1 X + a 0 = 0, where the coefficients a i are integers (and a n √ 2, 4, and the golden ratio, 0)。
 
 **原文严谨表述：**
 
-> Recall that a real number is called algebraic if it is the solution of some polynomial equation a n X n + a n - 1 X n - 1 + · · · + a 1 X + a 0 = 0 , where the coefficients a i are integers (and a n √ 2, 4 , and the golden ratio, 0).
+> Recall that a real number is called algebraic if it is the solution of some polynomial equation a n X n + a n - 1 X n - 1 + · · · + a 1 X + a 0 = 0, where the coefficients a i are integers (and a n √ 2, 4, and the golden ratio, 0).
 
 ### D2. 代数
 
@@ -716,7 +716,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, if we define a one-to-one correspondence between N and Z by taking 0 , 1 , 2 , 3 , 4 , 5 , 6 , 7 , . . . to 0 , 1 , - 1 , 2 , - 2 , 3 , - 3 , . . . , then we have not only shown that N and Z have the same cardinality, but also used the obvious ordering on N to define an ordering on Z .
+> For instance, if we define a one-to-one correspondence between N and Z by taking 0, 1, 2, 3, 4, 5, 6, 7,... to 0, 1, - 1, 2, - 2, 3, - 3,..., then we have not only shown that N and Z have the same cardinality, but also used the obvious ordering on N to define an ordering on Z.
 
 ### D4. 有限
 
@@ -727,7 +727,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is the first infinite ordinal number, which Cantor denoted by ω .
+> This is the first infinite ordinal number, which Cantor denoted by ω.
 
 ### D5. limit ordinal
 
@@ -738,7 +738,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that ω is a limit ordinal .
+> We say that ω is a limit ordinal.
 
 ### D6. limit ordinal
 
@@ -749,7 +749,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> What we mean by “passing to the limit” is “assigning a new ordinal number to the position in the ordinal sequence that comes straight after all the ordinals obtained so far.” For example, after all the ordinals ω · n + m comes the next limit ordinal, which we write as ω · ω , or ω 2 , and we obtain ω 2 , ω 2 + 1 , . . . , ω 2 + ω, . . . , ω 2 + ω · n, . . . , ω 2 · n, . . . .
+> What we mean by “passing to the limit” is “assigning a new ordinal number to the position in the ordinal sequence that comes straight after all the ordinals obtained so far.” For example, after all the ordinals ω · n + m comes the next limit ordinal, which we write as ω · ω, or ω 2, and we obtain ω 2, ω 2 + 1,..., ω 2 + ω,..., ω 2 + ω · n,..., ω 2 · n,....
 
 ### D7. limit ordinal
 
@@ -760,7 +760,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 0,1,2,3,4,5,6,. . ., n ,. . . . . . . . . . + 1 Figure 1 ω and ω + 1 have the same cardinality. ω ω ωω , . . . comes the limit ordinal denoted by ε 0 .
+> 0,1,2,3,4,5,6,..., n,.......... + 1 Figure 1 ω and ω + 1 have the same cardinality. ω ω ωω,... comes the limit ordinal denoted by ε 0.
 
 ### D8. well-ordered 集合
 
@@ -771,7 +771,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A critically important property of this ordering is that each ordinal is a well-ordered set , which means that every nonempty subset of it has a least element.
+> A critically important property of this ordering is that each ordinal is a well-ordered set, which means that every nonempty subset of it has a least element.
 
 ### D9. countable
 
@@ -782,7 +782,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Two important examples of such ordinals are ω , the first infinite ordinal, and the set of all countable ordinals, which Cantor denoted by ω 1 .
+> Two important examples of such ordinals are ω, the first infinite ordinal, and the set of all countable ordinals, which Cantor denoted by ω 1.
 
 ### D10. 有限
 
@@ -793,7 +793,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (If this seems paradoxical, consider the ordinal ω : it is infinite, but all its elements are finite.) Therefore, it is also a cardinal number, and when we consider this aspect of it rather than its order structure we call it ℵ 1 , again following Cantor.
+> (If this seems paradoxical, consider the ordinal ω : it is infinite, but all its elements are finite.) Therefore, it is also a cardinal number, and when we consider this aspect of it rather than its order structure we call it ℵ 1, again following Cantor.
 
 ### D11. nal
 
@@ -804,7 +804,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Similarly, when we think of ω as a cardinal, we call it ℵ 0 .
+> Similarly, when we think of ω as a cardinal, we call it ℵ 0.
 
 ### D12. nal
 
@@ -815,7 +815,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> As an ordinal it is called ω 2 and as a cardinal it is called ℵ 2 .
+> As an ordinal it is called ω 2 and as a cardinal it is called ℵ 2.
 
 ### D13. Cartesian product
 
@@ -826,7 +826,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (For this set, which is called the Cartesian product , we do not need A and B to be disjoint.) The point of these definitions is that they apply just as well to infinite cardinal numbers: just replace m and n in the above definitions by two infinite cardinals κ and λ .
+> (For this set, which is called the Cartesian product, we do not need A and B to be disjoint.) The point of these definitions is that they apply just as well to infinite cardinal numbers: just replace m and n in the above definitions by two infinite cardinals κ and λ.
 
 ### D14. Cartesian product
 
@@ -837,7 +837,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If κ and λ are two cardinals, then κ λ is defined as the cardinality of the Cartesian product of λ copies of any set of cardinality κ .
+> If κ and λ are two cardinals, then κ λ is defined as the cardinality of the Cartesian product of λ copies of any set of cardinality κ.
 
 ### D15. uncountable
 
@@ -848,7 +848,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Thus, 2 ℵ 0 is uncountable, which means that it is greater than or equal to ℵ 1 .
+> Thus, 2 ℵ 0 is uncountable, which means that it is greater than or equal to ℵ 1.
 
 ### D16. perfect 集合
 
@@ -859,7 +859,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such sets are called perfect sets and it is not too hard to show that they are either empty or have cardinality 2 ℵ 0 .
+> Such sets are called perfect sets and it is not too hard to show that they are either empty or have cardinality 2 ℵ 0.
 
 ### D17. if与only if
 
@@ -870,18 +870,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If κ is such a cardinal and f : X → κ is a bijection (recall that we identify κ with the set of all its predecessors), then we can define an ordering on X by taking x < y if and only if f (x) < f(y) .
+> If κ is such a cardinal and f : X → κ is a bijection (recall that we identify κ with the set of all its predecessors), then we can define an ordering on X by taking x < y if and only if f (x) < f(y).
 
 ### D18. itself的being 集合该是非 element
 
 - **英文术语:** being a set that is not an element of itself
 - **证据位置:** PDF p.638-658; confidence `medium`
 
-**中文结构化表述：** itself的being 集合该是非 element 的充要条件为：A is not an element of A , which is absurd。
+**中文结构化表述：** itself的being 集合该是非 element 的充要条件为：A is not an element of A, which is absurd。
 
 **原文严谨表述：**
 
-> Similarly, the property of being a set that is not an element of itself cannot determine a set, for otherwise we fall into Russell’s paradox, that if A is such a set, then A is an element of A if and only if A is not an element of A , which is absurd.
+> Similarly, the property of being a set that is not an element of itself cannot determine a set, for otherwise we fall into Russell’s paradox, that if A is such a set, then A is an element of A if and only if A is not an element of A, which is absurd.
 
 ### D19. ZFC的模型
 
@@ -892,7 +892,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These are called models of ZFC .
+> These are called models of ZFC.
 
 ### D20. ZFC的模型
 
@@ -914,7 +914,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A model of a fragment A of ZFC is defined to be a pair ⟨ M, E ⟩ , where M is a nonempty set and E is a binary relation on M , IV.22.
+> A model of a fragment A of ZFC is defined to be a pair ⟨ M, E ⟩, where M is a nonempty set and E is a binary relation on M, IV.22.
 
 ### D22. if与only if
 
@@ -925,7 +925,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx .
+> For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx.
 
 ### D23. if与only if
 
@@ -936,7 +936,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, take the pair ⟨ N , E ⟩ , where mEn if and only if the m th digit (counting from right to left) in the binary expansion of n is 1.
+> For example, take the pair ⟨ N, E ⟩, where mEn if and only if the m th digit (counting from right to left) in the binary expansion of n is 1.
 
 ### D24. 是 ordinal与
 
@@ -947,7 +947,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To see this, consider the function defined by F(x) = y if and only if x is an ordinal and y = V x .
+> To see this, consider the function defined by F(x) = y if and only if x is an ordinal and y = V x.
 
 ### D25. then
 
@@ -958,7 +958,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The range of F restricted to λ then consists of all V β with β < λ .
+> The range of F restricted to λ then consists of all V β with β < λ.
 
 ### D26. rank
 
@@ -980,7 +980,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The symbols of first-order logic are variables such as x, y, z, . . . ; the quantifiers “ ∀ ” (for all) and “ ∃ ” (there exists); the logical connectives “ ¬ ” (not), “ ∧ ” (and), “ ∨ ” (or), “ → ” (if …, then …), and “ ↔ ” (if and only if); the equality symbol “ = ”; and parentheses.
+> The symbols of first-order logic are variables such as x, y, z,...; the quantifiers “ ∀ ” (for all) and “ ∃ ” (there exists); the logical connectives “ ¬ ” (not), “ ∧ ” (and), “ ∨ ” (or), “ → ” (if …, then …), and “ ↔ ” (if and only if); the equality symbol “ = ”; and parentheses.
 
 ### D28. if与only if
 
@@ -991,7 +991,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This reads as: for every set x and every set y , if every set z belongs to x if and only if it belongs to y (i.e., if x and y have the same elements), then x and y are equal.
+> This reads as: for every set x and every set y, if every set z belongs to x if and only if it belongs to y (i.e., if x and y have the same elements), then x and y are equal.
 
 ### D29. 公式
 
@@ -1002,7 +1002,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩ , where E is a binary relation on M .
+> Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩, where E is a binary relation on M.
 
 ### D30. definable parameters
 
@@ -1013,7 +1013,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, the function-class that, for a fixed set b , takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b) , which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters .
+> For example, the function-class that, for a fixed set b, takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b), which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters.
 
 ### D31. undecidable
 
@@ -1057,7 +1057,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Gödel’s model is known as the constructible universe and is represented by the letter L .
+> Gödel’s model is known as the constructible universe and is represented by the letter L.
 
 ### D35. 集合论
 
@@ -1068,7 +1068,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, L α + 1 consists of all sets of the form { a : a ∈ L α and ϕ(a) holds in L α } , where ϕ(x) is a formula of the language of set theory that may mention elements of L α .
+> That is, L α + 1 consists of all sets of the form {a : a ∈ L α and ϕ(a) holds in L α}, where ϕ(x) is a formula of the language of set theory that may mention elements of L α.
 
 ### D36. closure
 
@@ -1079,7 +1079,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This model, called L(A) , is built in the same way as L , but instead of beginning with the empty set one begins with the transitive closure of A , which consists of A , the elements of A , the elements of the elements of A , and so on.
+> This model, called L(A), is built in the same way as L, but instead of beginning with the empty set one begins with the transitive closure of A, which consists of A, the elements of A, the elements of the elements of A, and so on.
 
 ### D37. if与only if
 
@@ -1090,18 +1090,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Now choose a bijection g from N to N 2 and let c(n) = 1 if and only if g(n) ∈ A .
+> Now choose a bijection g from N to N 2 and let c(n) = 1 if and only if g(n) ∈ A.
 
 ### D38. avoidable
 
 - **英文术语:** avoidable
 - **证据位置:** PDF p.638-658; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“avoidable”： it avoids all avoidable properties that can be defined in M , that is, properties that can be defined by means of formulas that may mention sets in M 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“avoidable”： it avoids all avoidable properties that can be defined in M, that is, properties that can be defined by means of formulas that may mention sets in M 。
 
 **原文严谨表述：**
 
-> A real number c is called generic , or Cohen , over M if it avoids all avoidable properties that can be defined in M , that is, properties that can be defined by means of formulas that may mention sets in M .
+> A real number c is called generic, or Cohen, over M if it avoids all avoidable properties that can be defined in M, that is, properties that can be defined by means of formulas that may mention sets in M.
 
 ### D39. Cohen-generic extension
 
@@ -1112,7 +1112,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The model M[c] is called a Cohen-generic extension of M .
+> The model M[c] is called a Cohen-generic extension of M.
 
 ### D40. if与only if
 
@@ -1134,7 +1134,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A cardinal κ with those properties is called inaccessible .
+> A cardinal κ with those properties is called inaccessible.
 
 ### D42. uncountable
 
@@ -1145,7 +1145,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact .
+> The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact.
 
 ### D43. measurable
 
@@ -1156,7 +1156,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such a cardinal is called measurable .
+> Such a cardinal is called measurable.
 
 ### D44. inner 模型纲领
 
@@ -1167,7 +1167,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This work is known as the inner model program .
+> This work is known as the inner model program.
 
 ### D45. constructible 宇宙
 
@@ -1178,7 +1178,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The GCH, which, as we saw, holds in the constructible universe L , states precisely that 2 κ has the least possible value, namely, the least cardinal greater than κ , usually denoted by κ + .
+> The GCH, which, as we saw, holds in the constructible universe L, states precisely that 2 κ has the least possible value, namely, the least cardinal greater than κ, usually denoted by κ +.
 
 ### D46. 基数
 
@@ -1189,7 +1189,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Nonregular cardinals are called singular .
+> Nonregular cardinals are called singular.
 
 ### D47. determined
 
@@ -1211,7 +1211,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, in the space C[ 0 , 1 ] of continuous real-valued functions on [ 0 , 1 ] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2 .
+> For example, in the space C[0, 1] of continuous real-valued functions on [0, 1] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2.
 
 ### D49. tive 决定性
 
@@ -1260,16 +1260,18 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.639 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = r_{0}.
-$$
+```
 
 - **原始转写:** `= r0.`
-- **英文上下文:** inal proof. Suppose, aiming for a contradiction, that r0, r1, r2, . . . is an enumeration of R. Let a0 Choose the least k such that a0 < rk and put b0 = rk. Given an and bn, choose the least l such that an <
+- **英文上下文:** inal proof. Suppose, aiming for a contradiction, that r0, r1, r2,... is an enumeration of R. Let a0 Choose the least k such that a0 < rk and put b0 = rk. Given an and bn, choose the least l such that an <
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.639 · `high`
@@ -1354,9 +1356,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.639 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 +
-$$
+```
 
 - **原始转写:** `2(1 +`
 - **英文上下文:** 0). Thus, numbers like √ 5), are algebraic. A transcendental number is one that is not algebraic.
@@ -1375,11 +1379,11 @@ $$
 ### F12. mathematical-expression · PDF p.639 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **原始转写:** `{1, 2, . . . , n}`
-- **英文上下文:** about the set {1, 2, . . . , n}. Sometimes all we care about
+- **原始转写:** `{1, 2,..., n}`
+- **英文上下文:** about the set {1, 2,..., n}. Sometimes all we care about
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F13. mathematical-expression · PDF p.639 · `high`
@@ -1404,9 +1408,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.639 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X +1 =
-$$
+```
 
 - **原始转写:** `X +1 =`
 - **英文上下文:** X +1 = 0, and X -1 = 0, which have as solutions 0, -1,
@@ -1414,9 +1420,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.639 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X -1 =
-$$
+```
 
 - **原始转写:** `X -1 =`
 - **英文上下文:** X +1 = 0, and X -1 = 0, which have as solutions 0, -1,
@@ -1425,11 +1433,11 @@ $$
 ### F17. mathematical-expression · PDF p.640 · `medium`
 
 $$
-0, 1, -1, 2, -2, 3, -3, . . .
+0, 1, -1, 2, -2, 3, -3,...
 $$
 
-- **原始转写:** `0, 1, -1, 2, -2, 3, -3, . . .`
-- **英文上下文:** 0, 1, -1, 2, -2, 3, -3, . . . , then we have not only shown
+- **原始转写:** `0, 1, -1, 2, -2, 3, -3,...`
+- **英文上下文:** 0, 1, -1, 2, -2, 3, -3,..., then we have not only shown
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F18. mathematical-expression · PDF p.640 · `medium`
@@ -1445,41 +1453,41 @@ $$
 ### F19. mathematical-expression · PDF p.640 · `medium`
 
 $$
-{0, 1, . . . , n -1}
+{0, 1,..., n -1}
 $$
 
-- **原始转写:** `{0, 1, . . . , n -1}`
-- **英文上下文:** ber n is identified with the set {0, 1, . . . , n -1} (which
+- **原始转写:** `{0, 1,..., n -1}`
+- **英文上下文:** ber n is identified with the set {0, 1,..., n -1} (which
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F20. mathematical-expression · PDF p.640 · `high`
 
 $$
-{0, 1, 2, 3, . . . , \omega , \omega + 1, \omega + 2}
+{0, 1, 2, 3,..., \omega, \omega + 1, \omega + 2}
 $$
 
-- **原始转写:** `{0, 1, 2, 3, . . . , ω, ω + 1, ω + 2}`
-- **英文上下文:** has cardinality n) and the ordinal ω + 3 is identified finite ordinals come in: they are a continuation of the sequence 0, 1, 2, 3, . . . “beyond infinity,” and they can of ordinals in this way, then the ordering on the set of
+- **原始转写:** `{0, 1, 2, 3,..., ω, ω + 1, ω + 2}`
+- **英文上下文:** has cardinality n) and the ordinal ω + 3 is identified finite ordinals come in: they are a continuation of the sequence 0, 1, 2, 3,... “beyond infinity,” and they can of ordinals in this way, then the ordering on the set of
 - **转写说明:** clean mathematical typography
 
 ### F21. mathematical-expression · PDF p.640 · `medium`
 
 $$
-{0, 1, 2, . . . } and {0, 1, 2, . . . , \omega }
+{0, 1, 2,... } \text{and} {0, 1, 2,..., \omega }
 $$
 
-- **原始转写:** `{0, 1, 2, . . . } and {0, 1, 2, . . . , ω}`
-- **英文上下文:** sequence of ordinal numbers begins as follows: ordinals ω and ω + 1 are different but the correspond- 0, 1, 2, 3, 4, 5, 6, 7, . . . , ω, ω + 1, ω + 2, ω + 3, . . . . cardinality, as figure 1 shows. In fact, all sets that can be
+- **原始转写:** `{0, 1, 2,...} and {0, 1, 2,..., ω}`
+- **英文上下文:** sequence of ordinal numbers begins as follows: ordinals ω and ω + 1 are different but the correspond- 0, 1, 2, 3, 4, 5, 6, 7,..., ω, ω + 1, ω + 2, ω + 3,.... cardinality, as figure 1 shows. In fact, all sets that can be
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F22. limit · PDF p.640 · `high`
 
 $$
-0, 1, 2, 3, 4, 5, 6, 7, . . . , \omega , \omega + 1, \omega + 2, \omega + 3, . . . .
+0, 1, 2, 3, 4, 5, 6, 7,..., \omega, \omega + 1, \omega + 2, \omega + 3,....
 $$
 
-- **原始转写:** `0, 1, 2, 3, 4, 5, 6, 7, . . . , ω, ω + 1, ω + 2, ω + 3, . . . .`
-- **英文上下文:** ordinals ω and ω + 1 are different but the corresponding sets {0, 1, 2, . . . } and {0, 1, 2, . . . , ω} have the same cardinality, as figure 1 shows. In fact, all sets that can be After this comes the next limit ordinal, which it seems
+- **原始转写:** `0, 1, 2, 3, 4, 5, 6, 7,..., ω, ω + 1, ω + 2, ω + 3,....`
+- **英文上下文:** ordinals ω and ω + 1 are different but the corresponding sets {0, 1, 2,...} and {0, 1, 2,..., ω} have the same cardinality, as figure 1 shows. In fact, all sets that can be After this comes the next limit ordinal, which it seems
 - **转写说明:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.640 · `medium`
@@ -1495,11 +1503,11 @@ $$
 ### F24. mathematical-expression · PDF p.640 · `high`
 
 $$
-\omega \cdot 2, \omega \cdot 2 + 1, \omega \cdot 2 + 2, . . . , \omega \cdot n, . . . , \omega \cdot n + m, . . . .
+\omega \cdot 2, \omega \cdot 2 + 1, \omega \cdot 2 + 2,..., \omega \cdot n,..., \omega \cdot n + m,....
 $$
 
-- **原始转写:** `ω · 2, ω · 2 + 1, ω · 2 + 2, . . . , ω · n, . . . , ω · n + m, . . . .`
-- **英文上下文:** The sequence continues as nals different? The point is that although two sets such as {0, 1, 2, . . . } and {0, 1, 2, . . . , ω} have the same cardi- As this discussion indicates, there are two basic rules
+- **原始转写:** `ω · 2, ω · 2 + 1, ω · 2 + 2,..., ω · n,..., ω · n + m,....`
+- **英文上下文:** The sequence continues as nals different? The point is that although two sets such as {0, 1, 2,...} and {0, 1, 2,..., ω} have the same cardi- As this discussion indicates, there are two basic rules
 - **转写说明:** clean mathematical typography
 
 ### F25. inequality · PDF p.640 · `high`
@@ -1525,7 +1533,7 @@ $$
 ### F27. limit · PDF p.640 · `high`
 
 $$
-\omega \cdot \omega , or \omega ^{2}
+\omega \cdot \omega, \text{or} \omega ^{2}
 $$
 
 - **原始转写:** `ω · ω, or ω2`
@@ -1535,20 +1543,20 @@ $$
 ### F28. limit · PDF p.640 · `high`
 
 $$
-\omega ^{2}, \omega ^{2} + 1, . . . , \omega ^{2} + \omega , . . . , \omega ^{2} + \omega \cdot n, . . . , \omega ^{2} \cdot n, . . . .
+\omega ^{2}, \omega ^{2} + 1,..., \omega ^{2} + \omega,..., \omega ^{2} + \omega \cdot n,..., \omega ^{2} \cdot n,....
 $$
 
-- **原始转写:** `ω2, ω2+ 1, . . . , ω2+ ω, . . . , ω2+ ω · n, . . . , ω2· n, . . . .`
+- **原始转写:** `ω2, ω2+ 1,..., ω2+ ω,..., ω2+ ω · n,..., ω2· n,....`
 - **英文上下文:** ω · n + m comes the next limit ordinal, which we write nal number is that it is an ordinal number that is bigof such ordinals are ω, the first infinite ordinal, and the set of all countable ordinals, which Cantor denoted
 - **转写说明:** clean mathematical typography
 
 ### F29. limit · PDF p.640 · `high`
 
 $$
-\omega ^{3}, \omega ^{3} + 1, . . . , \omega ^{3} + \omega , . . . , \omega ^{3} + \omega ^{2}, . . . , \omega ^{3} \cdot n, . . . .
+\omega ^{3}, \omega ^{3} + 1,..., \omega ^{3} + \omega,..., \omega ^{3} + \omega ^{2},..., \omega ^{3} \cdot n,....
 $$
 
-- **原始转写:** `ω3, ω3+ 1, . . . , ω3+ ω, . . . , ω3+ ω2, . . . , ω3· n, . . . .`
+- **原始转写:** `ω3, ω3+ 1,..., ω3+ ω,..., ω3+ ω2,..., ω3· n,....`
 - **英文上下文:** Eventually, we reach ω3and the sequence continues as by ω1. The second of these is the first uncountable ordinal: uncountable since it cannot include itself as The next limit ordinal is ω4, and so on. The first limit
 - **转写说明:** clean mathematical typography
 
@@ -1565,7 +1573,7 @@ $$
 ### F31. equation-or-identity · PDF p.641 · `high`
 
 $$
-x =_{n \in \mathbb{N}} f (n)2^{- (n + 1 )} ,
+x =_{n \in \mathbb{N}} f (n)2^{- (n + 1 )},
 $$
 
 - **原始转写:** `x =n∈Nf (n)2-(n+1),`
@@ -1585,31 +1593,35 @@ $$
 ### F33. mathematical-expression · PDF p.641 · `high`
 
 $$
-\aleph _{0}, \aleph _{1}, . . . , \aleph _{\omega} , \aleph _{\omega + 1} , . . . , \aleph _{\omega \omega} , . . . ,
+\aleph _{0}, \aleph _{1},..., \aleph _{\omega}, \aleph _{\omega + 1},..., \aleph _{\omega \omega},...,
 $$
 
-- **原始转写:** `ℵ0, ℵ1, . . . , ℵω, ℵω+1, . . . , ℵωω, . . . ,`
-- **英文上下文:** also produce the sequence of infinite, or transfinite, cardinals: ℵω1, . . . , ℵω2, . . . , ℵωω, . . . . Given two natural numbers, we can calculate their
+- **原始转写:** `ℵ0, ℵ1,..., ℵω, ℵω+1,..., ℵωω,...,`
+- **英文上下文:** also produce the sequence of infinite, or transfinite, cardinals: ℵω1,..., ℵω2,..., ℵωω,.... Given two natural numbers, we can calculate their
 - **转写说明:** clean mathematical typography
 
 ### F34. mathematical-expression · PDF p.641 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {0} \cup {1,^{1}
-$$
+```
 
 - **原始转写:** `{0} ∪{1,1`
-- **英文上下文:** can find a small neighborhood around x that contains no other points in X. For example, if X is the 2, 1 3, . . . }, then all points in X are isolated
+- **英文上下文:** can find a small neighborhood around x that contains no other points in X. For example, if X is the 2, 1 3,...}, then all points in X are isolated
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F35. mathematical-expression · PDF p.641 · `low`
 
-$$
-, . . ._{3} }
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `3, . . . }`
-- **英文上下文:** 3, . . . }, then all points in X are isolated
+```text
+, . . ._{3} }
+```
+
+- **原始转写:** `3,...}`
+- **英文上下文:** 3,...}, then all points in X are isolated
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F36. mathematical-expression · PDF p.641 · `medium`
@@ -1639,7 +1651,7 @@ X^{n + 1}
 $$
 
 - **原始转写:** `Xn+1`
-- **英文上下文:** X0⊇X1⊇X2⊇· · · , where Xn+1is the derivative
+- **英文上下文:** X0⊇X1⊇X2⊇· · ·, where Xn+1is the derivative
 - **转写说明:** clean mathematical typography
 
 ### F39. mathematical-expression · PDF p.641 · `low`
@@ -1649,7 +1661,7 @@ X^{0} \supseteq X^{1} \supseteq X^{2} \supseteq \cdot \cdot \cdot
 $$
 
 - **原始转写:** `X0⊇X1⊇X2⊇· · ·`
-- **英文上下文:** X0⊇X1⊇X2⊇· · · , where Xn+1is the derivative
+- **英文上下文:** X0⊇X1⊇X2⊇· · ·, where Xn+1is the derivative
 - **转写说明:** expression appears truncated
 
 ### F40. definition · PDF p.641 · `high`
@@ -1665,7 +1677,7 @@ $$
 ### F41. definition · PDF p.641 · `high`
 
 $$
-\aleph _{\alpha} + \aleph _{\beta} = \aleph _{\alpha}\aleph _{\beta} = \max(\aleph _{\alpha}, \aleph _{\beta}) = \aleph _{\max (\alpha ,\beta )} .
+\aleph _{\alpha} + \aleph _{\beta} = \aleph _{\alpha}\aleph _{\beta} = \max(\aleph _{\alpha}, \aleph _{\beta}) = \aleph _{\max (\alpha,\beta )}.
 $$
 
 - **原始转写:** `ℵα + ℵβ = ℵαℵβ = max(ℵα, ℵβ) = ℵmax(α,β).`
@@ -1705,7 +1717,7 @@ $$
 ### F45. mathematical-expression · PDF p.642 · `medium`
 
 $$
-{\varnothing , {\varnothing , {\varnothing }}}
+{\varnothing, {\varnothing, {\varnothing }}}
 $$
 
 - **原始转写:** `{∅, {∅, {∅}}}`
@@ -1715,7 +1727,7 @@ $$
 ### F46. mathematical-expression · PDF p.642 · `medium`
 
 $$
-{\varnothing , {\varnothing }}
+{\varnothing, {\varnothing }}
 $$
 
 - **原始转写:** `{∅, {∅}}`
@@ -1745,7 +1757,7 @@ $$
 ### F49. inequality · PDF p.643 · `high`
 
 $$
-V_{\beta}, \beta < \lambda ,
+V_{\beta}, \beta < \lambda,
 $$
 
 - **原始转写:** `Vβ, β < λ,`
@@ -1754,9 +1766,11 @@ $$
 
 ### F50. equation-or-identity · PDF p.643 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y = {\phi (u) :
-$$
+```
 
 - **原始转写:** `y = {φ(u) :`
 - **英文上下文:** class1restricted to x, then there is a set y = {φ(u) :
@@ -1764,9 +1778,11 @@ $$
 
 ### F51. mathematical-expression · PDF p.643 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u \in x}.
-$$
+```
 
 - **原始转写:** `u ∈x}.`
 - **英文上下文:** (iv) Replacement. If x is a set and φ is a functionclass1restricted to x, then there is a set y = {φ(u) : " (v) Union. For every set x, there is a set
@@ -1775,7 +1791,7 @@ $$
 ### F52. mathematical-expression · PDF p.644 · `high`
 
 $$
-⟨V_{\omega} , \in ⟩
+\langle V_{\omega}, \in \rangle
 $$
 
 - **原始转写:** `⟨Vω, ∈⟩`
@@ -1785,7 +1801,7 @@ $$
 ### F53. mathematical-expression · PDF p.644 · `high`
 
 $$
-⟨V_{\omega + \omega} , \in ⟩
+\langle V_{\omega + \omega}, \in \rangle
 $$
 
 - **原始转写:** `⟨Vω+ω, ∈⟩`
@@ -1805,7 +1821,7 @@ $$
 ### F55. equation-or-identity · PDF p.644 · `high`
 
 $$
-\forall x\forall y(\forall z(z \in x ↔z \in y) \to x = y).
+\forall x\forall y(\forall z(z \in x \leftrightarrow z \in y) \to x = y).
 $$
 
 - **原始转写:** `∀x∀y(∀z(z ∈x ↔z ∈y) →x = y).`
@@ -1824,9 +1840,11 @@ $$
 
 ### F57. mathematical-expression · PDF p.644 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 V_{\omega + n} .)
-$$
+```
 
 - **原始转写:** `Vω+n.)`
 - **英文上下文:** any set Vω+n and Vω+ω is the union of the sets Vω+n.)
@@ -1845,7 +1863,7 @@ $$
 ### F59. mathematical-expression · PDF p.644 · `medium`
 
 $$
-\neg \varphi , (\varphi ∧\psi ), (\varphi ∨\psi ),
+\neg \varphi, (\varphi \land \psi ), (\varphi \lor \psi ),
 $$
 
 - **原始转写:** `¬ϕ, (ϕ ∧ψ), (ϕ ∨ψ),`
@@ -1855,7 +1873,7 @@ $$
 ### F60. mathematical-expression · PDF p.644 · `high`
 
 $$
-(\varphi \to \psi ), (\varphi ↔\psi ), \forall x\varphi , and \exists x\varphi
+(\varphi \to \psi ), (\varphi \leftrightarrow \psi ), \forall x\varphi, \text{and} \exists x\varphi
 $$
 
 - **原始转写:** `(ϕ →ψ), (ϕ ↔ψ), ∀xϕ, and ∃xϕ`
@@ -1935,7 +1953,7 @@ $$
 ### F68. equation-or-identity · PDF p.644 · `high`
 
 $$
-\forall z(z \in y ↔z = x)
+\forall z(z \in y \leftrightarrow z = x)
 $$
 
 - **原始转写:** `∀z(z ∈y ↔z = x)`
@@ -1945,7 +1963,7 @@ $$
 ### F69. definition · PDF p.645 · `high`
 
 $$
-\forall z(z \in y ↔z \in x ∧z \in b)
+\forall z(z \in y \leftrightarrow z \in x \land z \in b)
 $$
 
 - **原始转写:** `∀z(z ∈y ↔z ∈x ∧z ∈b)`
@@ -1965,7 +1983,7 @@ $$
 ### F71. equation-or-identity · PDF p.645 · `high`
 
 $$
-M = ⟨M, E⟩
+M = \langle M, E\rangle
 $$
 
 - **原始转写:** `M = ⟨M, E⟩`
@@ -1974,9 +1992,11 @@ $$
 
 ### F72. equation-or-identity · PDF p.646 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 0 = 1 is not provable in ZFC.
-$$
+```
 
 - **原始转写:** `0 = 1 is not provable in ZFC.`
 - **英文上下文:** translation into the language of set theory of: so is ZFC plus the negation of ϕ. That is, one assumes that there is a model M of ZFC and proves the existence of two models of ZFC: one where ϕ holds, and
@@ -1984,9 +2004,11 @@ $$
 
 ### F73. equation-or-identity · PDF p.646 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \aleph _{1}^{\aleph 0}
-$$
+```
 
 - **原始转写:** `ℵ0= ℵ1`
 - **英文上下文:** lently, that 2ℵ0= ℵ1, the version of the statement that
@@ -1995,7 +2017,7 @@ $$
 ### F74. mathematical-expression · PDF p.647 · `high`
 
 $$
-\aleph _{\alpha + 1} .
+\aleph _{\alpha + 1}.
 $$
 
 - **原始转写:** `ℵα+1.`
@@ -2024,9 +2046,11 @@ $$
 
 ### F77. mathematical-expression · PDF p.647 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {a : a \in
-$$
+```
 
 - **原始转写:** `{a : a ∈`
 - **英文上下文:** That is, Lα+1 consists of all sets of the form {a : a ∈
@@ -2075,7 +2099,7 @@ $$
 ### F82. definition · PDF p.648 · `high`
 
 $$
-c(n) = 1 if and only if g(n) \in A.
+c(n) = 1 \text{\text{if} \text{and} only \text{if}} g(n) \in A.
 $$
 
 - **原始转写:** `c(n) = 1 if and only if g(n) ∈A.`
@@ -2145,7 +2169,7 @@ $$
 ### F89. inequality · PDF p.649 · `high`
 
 $$
-⟨c_{\alpha} : \alpha < \aleph ^{M}
+\langle c_{\alpha} : \alpha < \aleph ^{M}
 $$
 
 - **原始转写:** `⟨cα : α < ℵM`
@@ -2155,7 +2179,7 @@ $$
 ### F90. inequality · PDF p.649 · `high`
 
 $$
-M[⟨c_{\alpha} : \alpha < \aleph \frac{M}{2}⟩].
+M[\langle c_{\alpha} : \alpha < \aleph \frac{M}{2}\rangle ].
 $$
 
 - **原始转写:** `M[⟨cα : α < ℵM2⟩].`
@@ -2175,7 +2199,7 @@ $$
 ### F92. mathematical-expression · PDF p.649 · `high`
 
 $$
-⟨c_{n} : n \in \mathbb{N}⟩
+\langle c_{n} : n \in \mathbb{N}\rangle
 $$
 
 - **原始转写:** `⟨cn : n ∈N⟩`
@@ -2185,7 +2209,7 @@ $$
 ### F93. mathematical-expression · PDF p.649 · `high`
 
 $$
-M[⟨c_{n} : n \in \mathbb{N}⟩]
+M[\langle c_{n} : n \in \mathbb{N}\rangle ]
 $$
 
 - **原始转写:** `M[⟨cn : n ∈N⟩]`
@@ -2314,9 +2338,11 @@ $$
 
 ### F106. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{\kappa} F(\kappa )
-$$
+```
 
 - **原始转写:** `κ= F(κ)`
 - **英文上下文:** ing extension of L in which 2κ= F(κ), for all regu-
@@ -2334,9 +2360,11 @@ $$
 
 ### F108. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \aleph _{7}^{\aleph 0}
-$$
+```
 
 - **原始转写:** `ℵ0= ℵ7`
 - **英文上下文:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -2344,9 +2372,11 @@ $$
 
 ### F109. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \aleph _{20}^{\aleph 2}
-$$
+```
 
 - **原始转写:** `ℵ2= ℵ20`
 - **英文上下文:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -2354,9 +2384,11 @@ $$
 
 ### F110. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \aleph _{101}^{\aleph 3} ,
-$$
+```
 
 - **原始转写:** `ℵ3= ℵ101,`
 - **英文上下文:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -2364,9 +2396,11 @@ $$
 
 ### F111. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \aleph _{20}^{\aleph 1}
-$$
+```
 
 - **原始转写:** `ℵ1= ℵ20`
 - **英文上下文:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -2424,9 +2458,11 @@ $$
 
 ### F117. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{\kappa} \kappa ^{+}
-$$
+```
 
 - **原始转写:** `κ= κ+`
 - **英文上下文:** 2α= α+for all α < κ, then 2κ= κ+. That is, if the
@@ -2434,9 +2470,11 @@ $$
 
 ### F118. mathematical-expression · PDF p.653 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0,^{1}
-$$
+```
 
 - **原始转写:** `[0,1`
 - **英文上下文:** For example, if A is the interval [0,1
@@ -2444,9 +2482,11 @@ $$
 
 ### F119. equation-or-identity · PDF p.653 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A = [0,^{1}
-$$
+```
 
 - **原始转写:** `A = [0,1`
 - **英文上下文:** 2], then a winning strategy for player I is simply to start by play- 4), then player II wins the game by playing 1 in her first move. But for most
@@ -2505,21 +2545,21 @@ $$
 ### F125. mathematical-expression · PDF p.653 · `high`
 
 $$
-f(n_{0}, n_{1}, . . . , n_{2 k} )
+f(n_{0}, n_{1},..., n_{2 k} )
 $$
 
-- **原始转写:** `f(n0, n1, . . . , n2k)`
-- **英文上下文:** f(n0, n1, . . . , n2k) in her kth turn, whatever moves are
+- **原始转写:** `f(n0, n1,..., n2k)`
+- **英文上下文:** f(n0, n1,..., n2k) in her kth turn, whatever moves are
 - **转写说明:** clean mathematical typography
 
 ### F126. equation-or-identity · PDF p.654 · `high`
 
 $$
-a = ⟨n_{0}, n_{2}, n_{4}, . . . ⟩
+a = \langle n_{0}, n_{2}, n_{4},... \rangle
 $$
 
-- **原始转写:** `a = ⟨n0, n2, n4, . . . ⟩`
-- **英文上下文:** so that the sequence a = ⟨n0, n2, n4, . . . ⟩represents
+- **原始转写:** `a = ⟨n0, n2, n4,... ⟩`
+- **英文上下文:** so that the sequence a = ⟨n0, n2, n4,... ⟩represents
 - **转写说明:** clean mathematical typography
 
 ### F127. mathematical-expression · PDF p.654 · `high`
@@ -2613,7 +2653,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> AC states that for every set X of pairwise-disjoint nonempty sets there is a set that contains exactly one element from each set in X .
+> AC states that for every set X of pairwise-disjoint nonempty sets there is a set that contains exactly one element from each set in X.
 
 ### T6. 公理 · PDF p.638-658 · `medium`
 
@@ -2631,37 +2671,37 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It was later improved through contributions from skolem [VI.81], Abraham Fraenkel, and von neumann [VI.91], becoming what is now known as Zermelo-Fraenkel set theory with the axiom of choice , or ZFC.
+> It was later improved through contributions from skolem [VI.81], Abraham Fraenkel, and von neumann [VI.91], becoming what is now known as Zermelo-Fraenkel set theory with the axiom of choice, or ZFC.
 
 ### T9. 公理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Usually a further axiom appears on this list, called the pairing axiom .
+> Usually a further axiom appears on this list, called the pairing axiom.
 
 ### T10. 理论陈述 · PDF p.638-658 · `medium`
 
 **中文导读：** 这是“集合论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It asserts that for any two sets A and B the set { A, B } exists.
+> It asserts that for any two sets A and B the set {A, B} exists.
 
 ### T11. 公理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Applying the union axiom to the set { A, B } one then gets the union A ∪ B of A and B .
+> Applying the union axiom to the set {A, B} one then gets the union A ∪ B of A and B.
 
 ### T12. 公理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another important axiom that appeared in Zermelo’s original list, one that is both natural and very useful, is the axiom of separation .
+> Another important axiom that appeared in Zermelo’s original list, one that is both natural and very useful, is the axiom of separation.
 
 ### T13. 理论陈述 · PDF p.638-658 · `medium`
 
 **中文导读：** 这是“集合论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It states that for every set A and every definable property P , the set of elements of A that have the property P is also a set.
+> It states that for every set A and every definable property P, the set of elements of A that have the property P is also a set.
 
 ### T14. 公理 · PDF p.638-658 · `high`
 
@@ -2673,7 +2713,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Using the axiom of separation one can easily prove the existence of the empty set ∅ , as well as the intersection A ∩ B and difference A - B of any two sets A and B .
+> Using the axiom of separation one can easily prove the existence of the empty set ∅, as well as the intersection A ∩ B and difference A - B of any two sets A and B.
 
 ### T16. 公理 · PDF p.638-658 · `high`
 
@@ -2697,13 +2737,13 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx .
+> For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx.
 
 ### T20. 公理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (If we replaced E by ∈ and “element of M ” by “set” in the last sentence, then we would recover the usual union axiom.) The set ⟨ V ω , ∈⟩ is a model of all the axioms of ZFC except infinity, and ⟨ V ω + ω , ∈⟩ is a model of ZFC except replacement.
+> (If we replaced E by ∈ and “element of M ” by “set” in the last sentence, then we would recover the usual union axiom.) The set ⟨ V ω, ∈⟩ is a model of all the axioms of ZFC except infinity, and ⟨ V ω + ω, ∈⟩ is a model of ZFC except replacement.
 
 ### T21. 公理 · PDF p.638-658 · `high`
 
@@ -2721,7 +2761,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The powerset axiom is what we use to get from V α to V α + 1 .
+> The powerset axiom is what we use to get from V α to V α + 1.
 
 ### T24. 公理 · PDF p.638-658 · `high`
 
@@ -2739,7 +2779,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The axiom of replacement is used to continue the construction of V at limit stages λ .
+> The axiom of replacement is used to continue the construction of V at limit stages λ.
 
 ### T27. 公理 · PDF p.638-658 · `high`
 
@@ -2751,13 +2791,13 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Now, by an application of the union axiom to this set one obtains V λ .
+> Now, by an application of the union axiom to this set one obtains V λ.
 
 ### T29. 公理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Finally, the axiom of regularity states that all sets are obtained in this way: that is, the universe of all sets is precisely V .
+> Finally, the axiom of regularity states that all sets are obtained in this way: that is, the universe of all sets is precisely V.
 
 ### T30. 公理 · PDF p.638-658 · `high`
 
@@ -2769,7 +2809,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here is how the axiom of extensionality is expressed in this language: ∀ x ∀ y( ∀ z(z ∈ x ↔ z ∈ y) → x = y).
+> Here is how the axiom of extensionality is expressed in this language: ∀ x ∀ y(∀ z(z ∈ x ↔ z ∈ y) → x = y).
 
 ### T32. 公式性陈述 · PDF p.638-658 · `medium`
 
@@ -2787,7 +2827,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩ , where E is a binary relation on M .
+> Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩, where E is a binary relation on M.
 
 ### T35. 公理 · PDF p.638-658 · `high`
 
@@ -2811,19 +2851,19 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the axiom of replacement involves the notion of a function-class .
+> For example, the axiom of replacement involves the notion of a function-class.
 
 ### T39. 公式性陈述 · PDF p.638-658 · `medium`
 
 **中文导读：** 这是“集合论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the operation that takes each set a to the singleton { a } is definable, and this depends on the fact that the statement y = { x } can be expressed by the formula ∀ z(z ∈ y ↔ z = x) .
+> For example, the operation that takes each set a to the singleton {a} is definable, and this depends on the fact that the statement y = {x} can be expressed by the formula ∀ z(z ∈ y ↔ z = x).
 
 ### T40. 公式性陈述 · PDF p.638-658 · `medium`
 
 **中文导读：** 这是“集合论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the function-class that, for a fixed set b , takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b) , which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters .
+> For example, the function-class that, for a fixed set b, takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b), which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters.
 
 ### T41. 公式性陈述 · PDF p.638-658 · `medium`
 
@@ -2859,7 +2899,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics or even some set M , and therefore by the Löwenheim- Skolem theorem also some countable set M , which is a model of ZFC.
+> Branches of Mathematics or even some set M, and therefore by the Löwenheim- Skolem theorem also some countable set M, which is a model of ZFC.
 
 ### T47. 理论陈述 · PDF p.638-658 · `medium`
 
@@ -2901,25 +2941,25 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Continuum Hypothesis Cantor’s continuum hypothesis (CH), first formulated in 1878, states that every infinite set of real numbers is either countable or has the same cardinality as R .
+> The Continuum Hypothesis Cantor’s continuum hypothesis (CH), first formulated in 1878, states that every infinite set of real numbers is either countable or has the same cardinality as R.
 
 ### T54. 理论陈述 · PDF p.638-658 · `medium`
 
 **中文导读：** 这是“集合论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In ZFC, since AC implies that every set, and in particular every infinite set of real numbers, can be put into one-to-one and onto correspondence with a cardinal number, one can easily see that CH is equivalent to the assertion that the cardinality of R is ℵ 1 , or equivalently, that 2 ℵ 0 = ℵ 1 , the version of the statement that we mentioned earlier.
+> In ZFC, since AC implies that every set, and in particular every infinite set of real numbers, can be put into one-to-one and onto correspondence with a cardinal number, one can easily see that CH is equivalent to the assertion that the cardinality of R is ℵ 1, or equivalently, that 2 ℵ 0 = ℵ 1, the version of the statement that we mentioned earlier.
 
 ### T55. 公式性陈述 · PDF p.638-658 · `medium`
 
 **中文导读：** 这是“集合论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, L α + 1 consists of all sets of the form { a : a ∈ L α and ϕ(a) holds in L α } , where ϕ(x) is a formula of the language of set theory that may mention elements of L α .
+> That is, L α + 1 consists of all sets of the form {a : a ∈ L α and ϕ(a) holds in L α}, where ϕ(x) is a formula of the language of set theory that may mention elements of L α.
 
 ### T56. 公式性陈述 · PDF p.638-658 · `medium`
 
 **中文导读：** 这是“集合论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The verification of AC is based on the fact that every element of L is defined at some stage α , and so it is uniquely determined by a formula and some ordinals.
+> The verification of AC is based on the fact that every element of L is defined at some stage α, and so it is uniquely determined by a formula and some ordinals.
 
 ### T57. 理论陈述 · PDF p.638-658 · `medium`
 
@@ -2931,31 +2971,31 @@ $$
 
 **中文导读：** 这是“集合论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Then, with the help of the Löwenheim-Skolem theorem, one can show that there is a countable subset X of L β that contains r and satisfies the same axioms as L β .
+> Then, with the help of the Löwenheim-Skolem theorem, one can show that there is a countable subset X of L β that contains r and satisfies the same axioms as L β.
 
 ### T59. 公式性陈述 · PDF p.638-658 · `medium`
 
 **中文导读：** 这是“集合论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> And then one shows that X must be isomorphic to L α for some countable ordinal α , via an isomorphism that is the identity on r ; this finishes the proof that r appears at a countable stage.
+> And then one shows that X must be isomorphic to L α for some countable ordinal α, via an isomorphism that is the identity on r; this finishes the proof that r appears at a countable stage.
 
 ### T60. 猜想 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> He showed that in L a well-known conjecture called Suslin’s hypothesis was false (see section 10 below) and isolated two important combinatorial principles, known as ♦ (diamond) and □ (square), that hold in L .
+> He showed that in L a well-known conjecture called Suslin’s hypothesis was false (see section 10 below) and isolated two important combinatorial principles, known as ♦ (diamond) and □ (square), that hold in L.
 
 ### T61. 定理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, by the Löwenheim-Skolem theorem, every model M of ZFC has a countable submodel N that satisfies exactly the same sentences of the language of set theory as M .
+> However, by the Löwenheim-Skolem theorem, every model M of ZFC has a countable submodel N that satisfies exactly the same sentences of the language of set theory as M.
 
 ### T62. 公理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The reason for this is that if, as before, M = L α , and we want to ensure that M[c] = L α (c) is still a model of ZFC, then we do not want c to have any special property that would interfere in the construction of M[c] and cause some ZFC axiom not to hold any more.
+> The reason for this is that if, as before, M = L α, and we want to ensure that M[c] = L α (c) is still a model of ZFC, then we do not want c to have any special property that would interfere in the construction of M[c] and cause some ZFC axiom not to hold any more.
 
 ### T63. 公式性陈述 · PDF p.638-658 · `medium`
 
@@ -2967,7 +3007,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But since the whole sequence of c n s is generic over L , no formula can distinguish one of the c n s from another unless they appear as parameters in the formula.
+> But since the whole sequence of c n s is generic over L, no formula can distinguish one of the c n s from another unless they appear as parameters in the formula.
 
 ### T65. 猜想 · PDF p.638-658 · `high`
 
@@ -2979,7 +3019,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another important development has been the use of class forcing by Anthony Dodd and Ronald Jensen for coding the universe into a single real number, which shows that, amazingly, one can always use forcing to turn any model M into a model of the form L(r) for some real number r .
+> Another important development has been the use of class forcing by Anthony Dodd and Ronald Jensen for coding the universe into a single real number, which shows that, amazingly, one can always use forcing to turn any model M into a model of the form L(r) for some real number r.
 
 ### T67. 定理 · PDF p.638-658 · `high`
 
@@ -2997,7 +3037,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This axiom, with the further requirement that κ be regular , that is, not the limit of fewer than κ smaller cardinals, was proposed in 1930 by sierpi´nski [VI.77] and tarski [VI.87], and it is the first of the largecardinal axioms .
+> This axiom, with the further requirement that κ be regular, that is, not the limit of fewer than κ smaller cardinals, was proposed in 1930 by sierpi´nski [VI.77] and tarski [VI.87], and it is the first of the largecardinal axioms.
 
 ### T70. 定理 · PDF p.638-658 · `high`
 
@@ -3015,7 +3055,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact .
+> The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact.
 
 ### T73. 定理 · PDF p.638-658 · `high`
 
@@ -3051,13 +3091,13 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, there are largecardinal axioms A 1 and A 2 such that the consistency of ZFC plus ϕ implies that of ZFC plus A 1 and is implied by the consistency of ZFC plus A 2 .
+> That is, there are largecardinal axioms A 1 and A 2 such that the consistency of ZFC plus ϕ implies that of ZFC plus A 1 and is implied by the consistency of ZFC plus A 2.
 
 ### T79. 定理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, if the lower bound for a sentence ϕ is greater than the upper bound for another sentence ψ , then we can conclude, via Gödel’s incompleteness theorem, that ψ does not imply ϕ .
+> Indeed, if the lower bound for a sentence ϕ is greater than the upper bound for another sentence ψ, then we can conclude, via Gödel’s incompleteness theorem, that ψ does not imply ϕ.
 
 ### T80. 理论陈述 · PDF p.638-658 · `medium`
 
@@ -3105,7 +3145,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, in the space C[ 0 , 1 ] of continuous real-valued functions on [ 0 , 1 ] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2 .
+> For example, in the space C[0, 1] of continuous real-valued functions on [0, 1] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2.
 
 ### T88. 公理 · PDF p.638-658 · `high`
 
@@ -3123,13 +3163,13 @@ $$
 
 **中文导读：** 这是“集合论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, since every uncountable perfect set has the same cardinality as R , it implies that there is no projective counterexample to CH.
+> In particular, since every uncountable perfect set has the same cardinality as R, it implies that there is no projective counterexample to CH.
 
 ### T91. 定理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> From the construction of Solovay and Tennenbaum, Martin isolated a new principle now known as Martin’s axiom (MA), which generalizes the well-known Baire category theorem .
+> From the construction of Solovay and Tennenbaum, Martin isolated a new principle now known as Martin’s axiom (MA), which generalizes the well-known Baire category theorem.
 
 ### T92. 理论陈述 · PDF p.638-658 · `medium`
 
@@ -3141,7 +3181,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The original formulation of Martin was more closely connected with forcing—hence the term forcing axiom .
+> The original formulation of Martin was more closely connected with forcing—hence the term forcing axiom.
 
 ### T94. 公理 · PDF p.638-658 · `high`
 
@@ -3153,7 +3193,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An important such strengthening is the proper forcing axiom (PFA), which is formulated for partial orderings that are proper .
+> An important such strengthening is the proper forcing axiom (PFA), which is formulated for partial orderings that are proper.
 
 ### T96. 公理 · PDF p.638-658 · `high`
 
@@ -3165,13 +3205,13 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, PFA, and therefore also MM, implies the axiom of projective determinacy (PD), the singular cardinal hypothesis (SCH), and that the cardinality of R is ℵ 2 .
+> For example, PFA, and therefore also MM, implies the axiom of projective determinacy (PD), the singular cardinal hypothesis (SCH), and that the cardinality of R is ℵ 2.
 
 ### T98. 公理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A very good example of this is PFA and some combinatorial principles derived from it, like the so-called open coloring axiom , which have been used with great success by Stevo Todorcevic to solve many outstanding problems in general topology and infinite combinatorics.
+> A very good example of this is PFA and some combinatorial principles derived from it, like the so-called open coloring axiom, which have been used with great success by Stevo Todorcevic to solve many outstanding problems in general topology and infinite combinatorics.
 
 ### T99. 公理 · PDF p.638-658 · `high`
 
@@ -3189,31 +3229,31 @@ $$
 
 **中文导读：** 这是“集合论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Most notably, Justin Moore has recently proved, following a series of results by Woodin, David Asperó, and Todorcevic, that BPFA implies that the cardinality of R is ℵ 2 .
+> Most notably, Justin Moore has recently proved, following a series of results by Woodin, David Asperó, and Todorcevic, that BPFA implies that the cardinality of R is ℵ 2.
 
 ### T102. 理论陈述 · PDF p.638-658 · `medium`
 
 **中文导读：** 这是“集合论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This kind of generic absoluteness implies that all sets of reals in L( R ) , and in particular the projective sets, are Lebesgue measurable, have the Baire property, etc.
+> This kind of generic absoluteness implies that all sets of reals in L(R), and in particular the projective sets, are Lebesgue measurable, have the Baire property, etc.
 
 ### T103. 公理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another result of Woodin is that there is an axiom, which he calls ( ∗ ) , that is intended to play the role for subsets of ω 1 that PD plays for sets of natural numbers, in the sense that it decides “practically all” questions about those sets.
+> Another result of Woodin is that there is an axiom, which he calls (∗), that is intended to play the role for subsets of ω 1 that PD plays for sets of natural numbers, in the sense that it decides “practically all” questions about those sets.
 
 ### T104. 定理 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Of course, no consistent axiom can really decide all questions that refer only to subsets of ω 1 , since by Gödel’s incompleteness theorem there will always be undecidable arithmetical statements.
+> Of course, no consistent axiom can really decide all questions that refer only to subsets of ω 1, since by Gödel’s incompleteness theorem there will always be undecidable arithmetical statements.
 
 ### T105. 猜想 · PDF p.638-658 · `high`
 
 **中文导读：** 这是“集合论”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The main open problem is the Ω -conjecture , whose formulation is quite technical and beyond the scope of this article.
+> The main open problem is the Ω -conjecture, whose formulation is quite technical and beyond the scope of this article.
 
 ### T106. 猜想 · PDF p.638-658 · `high`
 
@@ -3231,7 +3271,7 @@ $$
 
 **中文导读：** 这是“集合论”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal .
+> The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal.
 
 
 ## 数学概念清单

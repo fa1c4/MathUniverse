@@ -242,7 +242,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Poincaré Conjecture：complete mathematical theory card
+# The Poincaré Conjecture: complete mathematical theory card
 
 > 中文: **庞加莱猜想**
 
@@ -263,12 +263,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** simply connected
 - **Evidence:** PDF p.737; confidence `high`
 
-(The open unit disk does not have a boundary in an intrinsic sense, but its realization as the set { (x, y) : x 2 + y 2 < 1 } has the set { (x, y) : x 2 + y 2 = 1 } as its boundary.) A manifold is called simply connected if every loop in the manifold can be continuously contracted to a point.
+(The open unit disk does not have a boundary in an intrinsic sense, but its realization as the set {(x, y) : x 2 + y 2 < 1} has the set {(x, y) : x 2 + y 2 = 1} as its boundary.) A manifold is called simply connected if every loop in the manifold can be continuously contracted to a point.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.737 · `high`
 
@@ -282,9 +282,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.737 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {(x, y) : x^{2} +
-$$
+```
 
 - **Source transcription:** `{(x, y) : x2+`
 - **Context:** sense, but its realization as the set {(x, y) : x2+
@@ -302,9 +304,11 @@ $$
 
 ### F4. definition · PDF p.737 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y^{2} < 1}
-$$
+```
 
 - **Source transcription:** `y2< 1}`
 - **Context:** unit disk does not have a boundary in an intrinsic sense, but its realization as the set {(x, y) : x2+ boundary.) A manifold is called simply connected if every loop in the manifold can be continuously con-
@@ -315,7 +319,7 @@ $$
 
 ### T1. Conjecture · PDF p.737 · `high`
 
-The Poincaré conjecture is the statement that a compact [III.9] smooth n -dimensional manifold that is homotopy equivalent [IV.6 §2] to the n -sphere S n must in fact be homeomorphic to S n .
+The Poincaré conjecture is the statement that a compact [III.9] smooth n -dimensional manifold that is homotopy equivalent [IV.6 §2] to the n -sphere S n must in fact be homeomorphic to S n.
 
 ### T2. Conjecture · PDF p.737 · `high`
 
@@ -327,7 +331,7 @@ In 1961, Stephen Smale proved the conjecture for n ⩾ 5, and Michael Freedman p
 
 ### T4. Conjecture · PDF p.737 · `high`
 
-Also in 1982, William Thurston put forward his famous geometrization conjecture , which was a proposed classification of three-dimensional manifolds.
+Also in 1982, William Thurston put forward his famous geometrization conjecture, which was a proposed classification of three-dimensional manifolds.
 
 ### T5. Conjecture · PDF p.737 · `high`
 
@@ -391,7 +395,7 @@ V.26 The Prime Number Theorem and
 - **Graph node:** `section-field-algebraic-topology-2-homotopy-groups-5b70090`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 737
-> pact [III.9] smooth n -dimensional manifold that is homotopy equivalent [IV.6 §2] to the n -sphere S n must in fact be homeomorphic to S n . One can think
+> pact [III.9] smooth n -dimensional manifold that is homotopy equivalent [IV.6 §2] to the n -sphere S n must in fact be homeomorphic to S n. One can think
 
 ### R6. Differential Topology (IV.7)
 

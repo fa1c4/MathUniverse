@@ -555,7 +555,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we do this, then the function φ is called a coordinate chart of the neighborhood, and any chosen basis for the linear functions on the Euclidean space is called a coordinate system .
+> If we do this, then the function φ is called a coordinate chart of the neighborhood, and any chosen basis for the linear functions on the Euclidean space is called a coordinate system.
 
 ### D4. 转变函数
 
@@ -566,29 +566,29 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This composition of maps is called a transition function , and it tells you how the coordinates from one of the charts on the intersecting region relate to those of the other.
+> This composition of maps is called a transition function, and it tells you how the coordinates from one of the charts on the intersecting region relate to those of the other.
 
 ### D5. 转变函数
 
 - **英文术语:** transition function
 - **证据位置:** PDF p.419-431; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“转变函数”： a manifold has a collection of charts for which all the transition functions are infinitely differentiable, then it is said to have a smooth structure , and it is called a smooth manifold 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“转变函数”： a manifold has a collection of charts for which all the transition functions are infinitely differentiable, then it is said to have a smooth structure, and it is called a smooth manifold 。
 
 **原文严谨表述：**
 
-> If a manifold has a collection of charts for which all the transition functions are infinitely differentiable, then it is said to have a smooth structure , and it is called a smooth manifold .
+> If a manifold has a collection of charts for which all the transition functions are infinitely differentiable, then it is said to have a smooth structure, and it is called a smooth manifold.
 
 ### D6. coordinate chart
 
 - **英文术语:** coordinate chart
 - **证据位置:** PDF p.419-431; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“coordinate chart”：, given any of its coordinate charts φ : N → R d , the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d ) is differentiable [I.3 §5.3]。
+**中文结构化表述：** 当满足以下条件时，称该对象为“coordinate chart”：, given any of its coordinate charts φ : N → R d, the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d) is differentiable [I.3 §5.3]。
 
 **原文严谨表述：**
 
-> A function f , defined on a manifold, is said to be differentiable if, given any of its coordinate charts φ : N → R d , the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d ) is differentiable [I.3 §5.3].
+> A function f, defined on a manifold, is said to be differentiable if, given any of its coordinate charts φ : N → R d, the function g(y) = f(φ - 1 (y)) (which is defined on a region of R d) is differentiable [I.3 §5.3].
 
 ### D7. 转变函数
 
@@ -599,7 +599,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Here the cube root of a negative number x is defined to be minus the cube root of - x .) What is the transition function between these two charts?
+> (Here the cube root of a negative number x is defined to be minus the cube root of - x.) What is the transition function between these two charts?
 
 ### D8. ean
 
@@ -610,7 +610,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To see what this means, let us call the sets of charts K and L .
+> To see what this means, let us call the sets of charts K and L.
 
 ### D9. ean
 
@@ -654,7 +654,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This sort of cutting and gluing operation is an example of what is called a surgery .
+> This sort of cutting and gluing operation is an example of what is called a surgery.
 
 ### D13. 射影 plane
 
@@ -665,7 +665,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The manifold obtained from the surgery of a Möbius strip with a sphere is called the projective plane .
+> The manifold obtained from the surgery of a Möbius strip with a sphere is called the projective plane.
 
 ### D14. Klein bottle
 
@@ -676,7 +676,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The one that uses the Möbius strip and the torus is called the Klein bottle .
+> The one that uses the Möbius strip and the torus is called the Klein bottle.
 
 ### D15. ean
 
@@ -709,7 +709,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The second defines what is called spherical geometry because the distance between any two points is the angle between certain corresponding points in the sphere of radius 1 in (n + 1 ) -dimensional Euclidean space.
+> The second defines what is called spherical geometry because the distance between any two points is the angle between certain corresponding points in the sphere of radius 1 in (n + 1) -dimensional Euclidean space.
 
 ### D18. bolic 几何
 
@@ -731,7 +731,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To be more precise, suppose that I am defining a coordinate system in a small neighborhood N of x by means of a function φ : N → R d .
+> To be more precise, suppose that I am defining a coordinate system in a small neighborhood N of x by means of a function φ : N → R d.
 
 ### D20. 几何结构
 
@@ -742,7 +742,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In particular, a geometric structure is said to be Euclidean , spherical , or hyperbolic when the structure on the ball is Euclidean, spherical, or hyperbolic, respectively.
+> In particular, a geometric structure is said to be Euclidean, spherical, or hyperbolic when the structure on the ball is Euclidean, spherical, or hyperbolic, respectively.
 
 ### D21. 几何结构
 
@@ -786,7 +786,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Not surprisingly, the bilinear form here is called the intersection form ; it plays a prominent role in Freedman’s classification theorems.
+> Not surprisingly, the bilinear form here is called the intersection form; it plays a prominent role in Freedman’s classification theorems.
 
 ### D25. Seiberg-Witten 不变量
 
@@ -797,12 +797,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Donaldson’s invariants were recently superseded by a suite of more here computable invariants; these were proposed by Edward Witten and are called the Seiberg-Witten invariants .
+> Donaldson’s invariants were recently superseded by a suite of more here computable invariants; these were proposed by Edward Witten and are called the Seiberg-Witten invariants.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.419 · `high`
 
@@ -827,7 +827,7 @@ $$
 ### F3. mathematical-expression · PDF p.419 · `high`
 
 $$
-\phi (M \cap N) and \psi (M \cap N) of\mathbb{R}^{d}
+\phi (M \cap N) \text{and} \psi (M \cap N) of\mathbb{R}^{d}
 $$
 
 - **原始转写:** `φ(M ∩N) and ψ(M ∩N) of Rd`
@@ -847,7 +847,7 @@ $$
 ### F5. mathematical-expression · PDF p.419 · `medium`
 
 $$
-\phi (M \cap N) and \psi (M \cap N).
+\phi (M \cap N) \text{and} \psi (M \cap N).
 $$
 
 - **原始转写:** `φ(M ∩N) and ψ(M ∩N).`
@@ -877,7 +877,7 @@ $$
 ### F8. equation-or-identity · PDF p.420 · `high`
 
 $$
-\psi (x) = x^{1 / 3} , so f(x) = h(x^{1 / 3} ) = x^{1 / 3} .
+\psi (x) = x^{1 / 3}, so f(x) = h(x^{1 / 3} ) = x^{1 / 3}.
 $$
 
 - **原始转写:** `ψ(x) = x1/3, so f(x) = h(x1/3) = x1/3.`
@@ -897,7 +897,7 @@ $$
 ### F10. equation-or-identity · PDF p.420 · `high`
 
 $$
-g(t) = t^{1 / 3} .
+g(t) = t^{1 / 3}.
 $$
 
 - **原始转写:** `g(t) = t1/3.`
@@ -906,9 +906,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.420 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi : N \to
-$$
+```
 
 - **原始转写:** `φ : N →`
 - **英文上下文:** ferentiable if, given any of its coordinate charts φ : N →
@@ -926,9 +928,11 @@ $$
 
 ### F13. definition · PDF p.420 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (x) = x.)
-$$
+```
 
 - **原始转写:** `φ(x) = x.)`
 - **英文上下文:** tion φ to be defined by the simple formula φ(x) = x.)
@@ -986,9 +990,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.421 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** all points (x, y) with x2+ y2= 1. This can be cov-
@@ -1026,9 +1032,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.424 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n + 1)-
-$$
+```
 
 - **原始转写:** `(n + 1)-`
 - **英文上下文:** ean space. The correspondence comes from an (n + 1)-
@@ -1106,9 +1114,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.425 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x, y) = (
-$$
+```
 
 - **原始转写:** `(x, y) = (`
 - **英文上下文:** this equivalence class the point (x, y) = (cos t, sin t)
@@ -1137,18 +1147,20 @@ $$
 ### F34. mathematical-expression · PDF p.428 · `high`
 
 $$
-(x_{1}, . . . , x_{n + 1} )
+(x_{1},..., x_{n + 1} )
 $$
 
-- **原始转写:** `(x1, . . . , xn+1)`
-- **英文上下文:** the set of points (x1, . . . , xn+1) in the Euclidean space
+- **原始转写:** `(x1,..., xn+1)`
+- **英文上下文:** the set of points (x1,..., xn+1) in the Euclidean space
 - **转写说明:** clean mathematical typography
 
 ### F35. equation-or-identity · PDF p.428 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + \cdot \cdot \cdot +_{1} x\frac{2}{n}_{+ 1} =
-$$
+```
 
 - **原始转写:** `1+ · · · + xn2+1=`
 - **英文上下文:** of any dimension if you can find the required disk. The Rnsuch that x2 problem is to find the disk. Figure 13 is a drawing of a product manifold, Sn× Sn. This is the set of pairs of
@@ -1167,30 +1179,30 @@ $$
 ### F37. equation-or-identity · PDF p.428 · `high`
 
 $$
-y = (1, 0, . . . )
+y = (1, 0,... )
 $$
 
-- **原始转写:** `y = (1, 0, . . . )`
-- **英文上下文:** the form (x, y) with y = (1, 0, . . . ) and the other con-
+- **原始转写:** `y = (1, 0,...)`
+- **英文上下文:** the form (x, y) with y = (1, 0,...) and the other con-
 - **转写说明:** clean mathematical typography
 
 ### F38. equation-or-identity · PDF p.428 · `high`
 
 $$
-x = (1, 0, . . . )
+x = (1, 0,... )
 $$
 
-- **原始转写:** `x = (1, 0, . . . )`
-- **英文上下文:** sisting of all points (x, y) with x = (1, 0, . . . ). Let us
+- **原始转写:** `x = (1, 0,...)`
+- **英文上下文:** sisting of all points (x, y) with x = (1, 0,...). Let us
 - **转写说明:** clean mathematical typography
 
 ### F39. mathematical-expression · PDF p.428 · `medium`
 
 $$
-((1, 0, . . . ), (1, 0, . . . )).
+((1, 0,... ), (1, 0,... )).
 $$
 
-- **原始转写:** `((1, 0, . . . ), (1, 0, . . . )).`
+- **原始转写:** `((1, 0,...), (1, 0,...)).`
 - **英文上下文:** ular interest here is the fact that SR and SL intersect in direction that is parallel to the disk itself will help, for any such wiggle only changes the position of the inter- By the way, in the n = 1 case, the space S1× S1is
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -1206,9 +1218,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.428 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n-(n+2) = n-
-$$
+```
 
 - **原始转写:** `n-(n+2) = n-`
 - **英文上下文:** there are 2n-(n+2) = n-2 remaining dimensions to
@@ -1217,7 +1231,7 @@ $$
 ### F42. mathematical-expression · PDF p.428 · `high`
 
 $$
-S^{n} \times S^{n} ,
+S^{n} \times S^{n},
 $$
 
 - **原始转写:** `Sn×Sn,`
@@ -1286,9 +1300,11 @@ $$
 
 ### F49. equation-or-identity · PDF p.430 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial f /\partial x + \tau f -f^{3} =
-$$
+```
 
 - **原始转写:** `∂f /∂x + τf -f3=`
 - **英文上下文:** ∂f /∂x + τf -f3= 0, where τ is a constant that is
@@ -1297,7 +1313,7 @@ $$
 ### F50. inequality · PDF p.430 · `high`
 
 $$
-\partial _{\tau}(g_{\tau})_{ij} = -2R_{ij} [g_{\tau}], where {R_{ij} }_{1 \le i, j \le n}
+\partial _{\tau}(g_{\tau})_{ij} = -2R_{ij} [g_{\tau}], \text{where} {R_{ij} }_{1 \le i, j \le n}
 $$
 
 - **原始转写:** `∂τ(gτ)ij = -2Rij[gτ], where {Rij}1⩽i, j⩽n`
@@ -1341,7 +1357,7 @@ $$
 
 **中文导读：** 这是“微分拓扑”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Formally speaking, one is taking the function φ to be defined by the simple formula φ(x) = x .) The second represents x by the point x 1 / 3 .
+> (Formally speaking, one is taking the function φ to be defined by the simple formula φ(x) = x.) The second represents x by the point x 1 / 3.
 
 ### T2. 公式性陈述 · PDF p.419-431 · `medium`
 
@@ -1365,7 +1381,7 @@ $$
 
 **中文导读：** 这是“微分拓扑”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, he made what was known as the geometrization conjecture , which says, roughly speaking, that every three-dimensional manifold is made up of “nice” pieces: Every smooth three-dimensional manifold can be cut in a canonical fashion along a predetermined set of twodimensional spheres and one-holed tori so that each of the resulting parts has precisely one of a list of eight possible geometric structures.
+> In particular, he made what was known as the geometrization conjecture, which says, roughly speaking, that every three-dimensional manifold is made up of “nice” pieces: Every smooth three-dimensional manifold can be cut in a canonical fashion along a predetermined set of twodimensional spheres and one-holed tori so that each of the resulting parts has precisely one of a list of eight possible geometric structures.
 
 ### T6. 猜想 · PDF p.419-431 · `high`
 
@@ -1401,7 +1417,7 @@ $$
 
 **中文导读：** 这是“微分拓扑”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By the way, Perelman’s proof of the geometrization theorem gives as a special case a proof of the Poincaré conjecture , proposed by Poincaré in 1904.
+> By the way, Perelman’s proof of the geometrization theorem gives as a special case a proof of the Poincaré conjecture, proposed by Poincaré in 1904.
 
 ### T12. 猜想 · PDF p.419-431 · `high`
 
@@ -1473,7 +1489,7 @@ $$
 
 **中文导读：** 这是“微分拓扑”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A full account of Perelman’s proof of the Poincaré conjecture can be found in Ricci Flow and the Poincaré Conjecture , by J.
+> A full account of Perelman’s proof of the Poincaré conjecture can be found in Ricci Flow and the Poincaré Conjecture, by J.
 
 ### T24. 定理 · PDF p.419-431 · `high`
 

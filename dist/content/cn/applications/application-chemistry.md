@@ -675,7 +675,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, consider Boltzmann’s fundamental equation of statistical thermodynamics, which links entropy, S , to Ω , the number of possible ways of arranging the particles: S = k log Ω , where k is known as the Boltzmann constant.
+> For example, consider Boltzmann’s fundamental equation of statistical thermodynamics, which links entropy, S, to Ω, the number of possible ways of arranging the particles: S = k log Ω, where k is known as the Boltzmann constant.
 
 ### D2. Rydberg constant
 
@@ -686,7 +686,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There is also the expression derived by Balmer for the wavelength, λ , of spectral lines from hydrogen in the visible portion of the spectrum: - 1 λ = R , n 2 n 2 where n 1 and n 2 are integers, n 1 < n 2 , and R is known as the Rydberg constant.
+> There is also the expression derived by Balmer for the wavelength, λ, of spectral lines from hydrogen in the visible portion of the spectrum: - 1 λ = R, n 2 n 2 where n 1 and n 2 are integers, n 1 < n 2, and R is known as the Rydberg constant.
 
 ### D3. decagonal quasicrystals
 
@@ -697,7 +697,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The Fourier transform of such a 3D structure with atoms placed in the rhombohedral cells explains the observed diffraction patterns of 3D quasicrystals, while Penrose’s 2D pattern corresponds to decagonal quasicrystals , which consist of stacked layers of the 2D pattern and which have been experimentally observed.
+> The Fourier transform of such a 3D structure with atoms placed in the rhombohedral cells explains the observed diffraction patterns of 3D quasicrystals, while Penrose’s 2D pattern corresponds to decagonal quasicrystals, which consist of stacked layers of the 2D pattern and which have been experimentally observed.
 
 ### D4. Definition 4
 
@@ -741,7 +741,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The geometric dual of the Voronoi diagram, a system of triangles with the sites as vertices, is called the Delaunay triangulation .
+> The geometric dual of the Voronoi diagram, a system of triangles with the sites as vertices, is called the Delaunay triangulation.
 
 ### D8. 计算化学
 
@@ -785,7 +785,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (An umbilic point is one where the two principal curvatures are the same.) The inverse of this composite map is called the Enneper-Weierstrass representation .
+> (An umbilic point is one where the two principal curvatures are the same.) The inverse of this composite map is called the Enneper-Weierstrass representation.
 
 ### D12. uninodal
 
@@ -823,7 +823,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.850 · `high`
 
@@ -832,7 +832,7 @@ $$
 $$
 
 - **原始转写:** `λ= R`
-- **英文上下文:** Part VII -1 , n2
+- **英文上下文:** Part VII -1, n2
 - **转写说明:** clean mathematical typography
 
 ### F2. inequality · PDF p.850 · `high`
@@ -857,9 +857,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.850 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P + F = C +
-$$
+```
 
 - **原始转写:** `P + F = C +`
 - **英文上下文:** rule,” P + F = C + 2, which links the number of phases,
@@ -872,24 +874,26 @@ $$
 $$
 
 - **原始转写:** `|θi| < 1,`
-- **英文上下文:** that if θ2, . . . , θm are the other roots, then |θi| < 1,
+- **英文上下文:** that if θ2,..., θm are the other roots, then |θi| < 1,
 - **转写说明:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.851 · `high`
 
 $$
-i = 2, . . . , m
+i = 2,..., m
 $$
 
-- **原始转写:** `i = 2, . . . , m`
-- **英文上下文:** i = 2, . . . , m. A real quadratic algebraic integer
+- **原始转写:** `i = 2,..., m`
+- **英文上下文:** i = 2,..., m. A real quadratic algebraic integer
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.855 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{n}6 -n)f_{n} =
-$$
+```
 
 - **原始转写:** `n(6 -n)fn=`
 - **英文上下文:** n(6 -n)fn= 12, where fnis the number of
@@ -898,7 +902,7 @@ $$
 ### F8. mathematical-expression · PDF p.856 · `high`
 
 $$
-(1 -\tau ^{2})R(\tau ) d\tau ,
+(1 -\tau ^{2})R(\tau ) d\tau,
 $$
 
 - **原始转写:** `(1 -τ2)R(τ) dτ,`
@@ -907,9 +911,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = x_{0} +
-$$
+```
 
 - **原始转写:** `x = x0 +`
 - **英文上下文:** ω (1 -τ2)R(τ) dτ, ω0
@@ -918,7 +924,7 @@ $$
 ### F10. mathematical-expression · PDF p.856 · `high`
 
 $$
-(1 + \tau ^{2})R(\tau ) d\tau ,
+(1 + \tau ^{2})R(\tau ) d\tau,
 $$
 
 - **原始转写:** `(1 + τ2)R(τ) dτ,`
@@ -927,9 +933,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y = y_{0} +
-$$
+```
 
 - **原始转写:** `y = y0 +`
 - **英文上下文:** ω i(1 + τ2)R(τ) dτ, ω0
@@ -938,7 +946,7 @@ $$
 ### F12. mathematical-expression · PDF p.856 · `medium`
 
 $$
-2\tau R(\tau ) d\tau .
+2\tau R(\tau ) d\tau.
 $$
 
 - **原始转写:** `2τR(τ) dτ.`
@@ -947,9 +955,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z = z_{0} +
-$$
+```
 
 - **原始转写:** `z = z0 +`
 - **英文上下文:** ω0 ω 2τR(τ) dτ.
@@ -962,7 +972,7 @@ R(\tau ) = \tau ^{8} + 2\mu \tau ^{6} + \lambda \tau ^{4} + 2\mu \tau ^{2} + 1
 $$
 
 - **原始转写:** `R(τ) =τ8+ 2μτ6+ λτ4+ 2μτ2+ 1`
-- **英文上下文:** , Enumeration of Crystalline Structures
+- **英文上下文:**, Enumeration of Crystalline Structures
 - **转写说明:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.858 · `medium`
@@ -1008,7 +1018,7 @@ $$
 
 **中文导读：** 这是“数学与化学”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Information can be stored in a device which has two or more clearly identifiable states that are metastable .
+> Information can be stored in a device which has two or more clearly identifiable states that are metastable.
 
 ### T3. 定理 · PDF p.850-860 · `high`
 
@@ -1026,7 +1036,7 @@ $$
 
 **中文导读：** 这是“数学与化学”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are independent of the path of integration from ω 0 to ω .
+> Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are independent of the path of integration from ω 0 to ω.
 
 
 ## 数学概念清单

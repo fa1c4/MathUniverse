@@ -18,8 +18,7 @@ summary_en: Within “The Mathematics of Algorithm Design,” this section devel
   Mathematics and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- traveling salesman prob-
-- lem
+- traveling salesman problem
 - minimum spanning tree
 - problem
 - brute-force search
@@ -48,8 +47,7 @@ keywords:
 - VII.5 §2
 - 算法设计的数学
 - The Mathematics of Algorithm Design
-- traveling salesman prob-
-- lem
+- traveling salesman problem
 - minimum spanning tree
 - problem
 - brute-force search
@@ -120,7 +118,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Two Representative Problems：complete mathematical theory card
+# Two Representative Problems: complete mathematical theory card
 
 > 中文: **Two Representative Problems**
 
@@ -146,7 +144,7 @@ The first in this pair is the traveling salesman problem (TSP), which is defined
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.896 · `medium`
 

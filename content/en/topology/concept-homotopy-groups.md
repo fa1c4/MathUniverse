@@ -168,7 +168,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Homotopy Groups：complete mathematical theory card
+# Homotopy Groups: complete mathematical theory card
 
 > 中文: **同伦群**
 
@@ -189,7 +189,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** base 点
 - **Evidence:** PDF p.244; confidence `high`
 
-The point where the path begins and ends is called the base point .
+The point where the path begins and ends is called the base point.
 
 ### D2. base point
 
@@ -203,12 +203,12 @@ If two loops have the same base point, they are called homotopic if one can be c
 - **Chinese term:** base 点
 - **Evidence:** PDF p.244; confidence `medium`
 
-Homotopy is an equivalence relation [I.2 §2.3], and the equivalence classes of paths with base point x form the fundamental group of X , relative to x , which is denoted by π 1 (X, x) .
+Homotopy is an equivalence relation [I.2 §2.3], and the equivalence classes of paths with base point x form the fundamental group of X, relative to x, which is denoted by π 1 (X, x).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.244 · `high`
 

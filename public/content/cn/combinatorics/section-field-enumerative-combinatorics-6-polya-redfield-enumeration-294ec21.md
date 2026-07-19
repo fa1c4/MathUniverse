@@ -195,7 +195,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that there is some symmetry g in the group G that transforms a to b .
+> This means that there is some symmetry g in the group G that transforms a to b.
 
 ### D2. orbits
 
@@ -206,7 +206,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is easily seen to be an equivalence relation and the equivalence classes are the sets Orbit (a) = { g(a) | g ∈ G } , a ∈ A, which are known as orbits .
+> This is easily seen to be an equivalence relation and the equivalence classes are the sets Orbit (a) = {g(a) | g ∈ G}, a ∈ A, which are known as orbits.
 
 ### D3. Definition 3
 
@@ -217,7 +217,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> But then f(u) = f(gu) = f(g 2 u) = · · · , which means that, given any cycle of g , f must assign the same color to all members of that cycle.
+> But then f(u) = f(gu) = f(g 2 u) = · · ·, which means that, given any cycle of g, f must assign the same color to all members of that cycle.
 
 ### D4. colors
 
@@ -233,7 +233,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.582 · `high`
 
@@ -257,9 +257,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.582 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{a \in A}Orbit(a)|.
-$$
+```
 
 - **原始转写:** `a∈A|Orbit(a)|.`
 - **英文上下文:** a ∈A, \sum Fix(a) = {g ∈G | g(a) = a}.
@@ -297,9 +299,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.583 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a)|/|G|
-$$
+```
 
 - **原始转写:** `(a)|/|G|`
 - **英文上下文:** is |G/ Fix(a)|. We can therefore substitute |Fix(a)|/|G|
@@ -308,18 +312,20 @@ $$
 ### F8. mathematical-expression · PDF p.583 · `medium`
 
 $$
-{0, . . . , p -1}
+{0,..., p -1}
 $$
 
-- **原始转写:** `{0, . . . , p -1}`
-- **英文上下文:** The underlying set is {0, . . . , p -1}, and the symme-
+- **原始转写:** `{0,..., p -1}`
+- **英文上下文:** The underlying set is {0,..., p -1}, and the symme-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F9. mathematical-expression · PDF p.583 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |G|_{a \in A} |Fix(a)|.
-$$
+```
 
 - **原始转写:** `|G|a∈A|Fix(a)|.`
 - **英文上下文:** that the number of orbits is \sum Let us use the notation χ(statement) to stand for 1 if the statement is true and 0 if it is false. Then
@@ -327,9 +333,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.583 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |Fix(a)| =
-$$
+```
 
 - **原始转写:** `|Fix(a)| =`
 - **英文上下文:** \sum χ(g(a) = a) |G|
@@ -347,9 +355,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.583 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |G|
-$$
+```
 
 - **原始转写:** `|G|`
 - **英文上下文:** |Fix(a)| = χ(g(a) = a) |G| a∈A
@@ -368,7 +378,7 @@ $$
 ### F14. equation-or-identity · PDF p.583 · `high`
 
 $$
-||GG||_{g g \in \in G G a}^{a \in A g} ﬁx_{\in A}^{\in G}(g),\chi (g(a) = a)
+||GG||_{g g \in \in G G a}^{a \in A g} fix_{\in A}^{\in G}(g),\chi (g(a) = a)
 $$
 
 - **原始转写:** `||GG||agg∈∈∈AGGgafix∈∈GA(g),χ(g(a) = a)`
@@ -382,7 +392,7 @@ p ((p -1) \cdot a + 1 \cdot a^{p}) = a + a^{p} -a
 $$
 
 - **原始转写:** `p ((p -1) · a + 1 · ap) = a + ap -a`
-- **英文上下文:** (all of length 1). It follows that the number of necklaces is . p
+- **英文上下文:** (all of length 1). It follows that the number of necklaces is. p
 - **转写说明:** clean mathematical typography
 
 ### F16. mathematical-expression · PDF p.583 · `high`
@@ -397,9 +407,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.583 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + \cdot \cdot \cdot +_{1} x\frac{2}{c})^{\alpha 2} \cdot \cdot \cdot
-$$
+```
 
 - **原始转写:** `1+ · · · + xc2)α2 · · ·`
 - **英文上下文:** by weighted counting, and c#cycles(g)is replaced by (x1 + · · · + xc)α1· (x2 (assuming that g has α1 1-cycles, α2 2-cycles, etc.). The resulting expression is the celebrated cycle-index
@@ -407,9 +419,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.583 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x_{1} + \cdot \cdot \cdot + x_{c})^{\alpha 1} \cdot (x^{2}
-$$
+```
 
 - **原始转写:** `(x1 + · · · + xc)α1· (x2`
 - **英文上下文:** are of each color, one simply replaces straight counting by weighted counting, and c#cycles(g)is replaced by c)α2 · · · 1+ · · · + x2
@@ -457,9 +471,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.583 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c = |C|
-$$
+```
 
 - **原始转写:** `c = |C|`
 - **英文上下文:** c = |C| is the number of colors.
@@ -468,7 +484,7 @@ $$
 ### F24. mathematical-expression · PDF p.583 · `high`
 
 $$
-|G|_{g \in G} c^{#cycles (g)} ,
+|G|_{g \in G} c^{\#cycles (g)},
 $$
 
 - **原始转写:** `|G|g∈Gc#cycles(g),`
@@ -482,37 +498,37 @@ $$
 
 **中文导读：** 这是“Pólya-Redfield Enumeration”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We can therefore substitute | Fix (a) | / | G | for 1 / | Orbit (a) | in the previous formula, which implies that the number of orbits is ∑ | Fix (a) | . | G | a ∈ A Let us use the notation χ( statement ) to stand for 1 if the statement is true and 0 if it is false.
+> We can therefore substitute | Fix (a) | / | G | for 1 / | Orbit (a) | in the previous formula, which implies that the number of orbits is ∑ | Fix (a) |. | G | a ∈ A Let us use the notation χ(statement) to stand for 1 if the statement is true and 0 if it is false.
 
 ### T2. 引理 · PDF p.582-583 · `medium`
 
 **中文导读：** 这是“Pólya-Redfield Enumeration”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We have just proved what used to be called Burnside’s lemma , but it goes back to cauchy [VI.29] and frobenius [VI.58].
+> We have just proved what used to be called Burnside’s lemma, but it goes back to cauchy [VI.29] and frobenius [VI.58].
 
 ### T3. 理论陈述 · PDF p.582-583 · `medium`
 
 **中文导读：** 这是“Pólya-Redfield Enumeration”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It states that the total number of orbits equals the average number of fixed points of g , over all transformations g in G .
+> It states that the total number of orbits equals the average number of fixed points of g, over all transformations g in G.
 
 ### T4. 引理 · PDF p.582-583 · `medium`
 
 **中文导读：** 这是“Pólya-Redfield Enumeration”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Applying Burnside’s lemma, we may deduce that the number of different colorings of U (up to G -equivalence) is ∑ c #cycles (g) , | G | g ∈ G since an equivalence class of colorings is simply an orbit of one of the colorings in that class.
+> Applying Burnside’s lemma, we may deduce that the number of different colorings of U (up to G -equivalence) is ∑ c #cycles (g), | G | g ∈ G since an equivalence class of colorings is simply an orbit of one of the colorings in that class.
 
 ### T5. 公式性陈述 · PDF p.582-583 · `medium`
 
 **中文导读：** 这是“Pólya-Redfield Enumeration”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since p is a prime, there are p - 1 elements of Z p with one cycle (of length p ), and one element (the identity permutation) with p cycles (all of length 1).
+> Since p is a prime, there are p - 1 elements of Z p with one cycle (of length p), and one element (the identity permutation) with p cycles (all of length 1).
 
 ### T6. 定理 · PDF p.582-583 · `high`
 
 **中文导读：** 这是“Pólya-Redfield Enumeration”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It follows that the number of necklaces is p ((p - 1 ) · a + 1 · a p ) = a + a p - a . p In particular, since this number is necessarily an integer, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p .
+> It follows that the number of necklaces is p ((p - 1) · a + 1 · a p) = a + a p - a. p In particular, since this number is necessarily an integer, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p.
 
 ### T7. 定理 · PDF p.582-583 · `high`
 

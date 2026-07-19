@@ -123,7 +123,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Their Definition：complete mathematical theory card
+# Their Definition: complete mathematical theory card
 
 > 中文: **Their Definition**
 
@@ -165,39 +165,41 @@ By inspection, these formal power series are “holomorphic” throughout the pu
 - **Chinese term:** any
 - **Evidence:** PDF p.568-570; confidence `medium`
 
-(Recall that in our model z = 0 corresponds to t = -∞ .) Among other things, this means that v - 1 ( | 0 ⟩ ) = v , so indeed the modes applied to | 0 ⟩ generate V , as is required in any quantum field theory.
+(Recall that in our model z = 0 corresponds to t = -∞.) Among other things, this means that v - 1 (| 0 ⟩) = v, so indeed the modes applied to | 0 ⟩ generate V, as is required in any quantum field theory.
 
 ### D5. conformal vector
 
 - **Chinese term:** conformal vector
 - **Evidence:** PDF p.568-570; confidence `high`
 
-The corresponding state is called the conformal vector ω : Y(ω, z) = T(z) .
+The corresponding state is called the conformal vector ω : Y(ω, z) = T(z).
 
 ### D6. Definition 6
 
 - **Chinese term:** Definition 6
 - **Evidence:** PDF p.568-570; confidence `medium`
 
-This means that ω has modes ω n = L n - 1 that form a representation (4) of the Virasoro algebra Vir .
+This means that ω has modes ω n = L n - 1 that form a representation (4) of the Virasoro algebra Vir.
 
 ### D7. Definition 7
 
 - **Chinese term:** Definition 7
 - **Evidence:** PDF p.568-570; confidence `medium`
 
-This means that if u has energy k and v has energy l , then u n (v) has energy k + l - n - 1.
+This means that if u has energy k and v has energy l, then u n (v) has energy k + l - n - 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\theta , t) \mapsto z =
-$$
+```
 
 - **Source transcription:** `(θ, t) ↦z =`
 - **Context:** tured disk was (θ, t) ↦z = et-iθ. We want to restrict
@@ -206,7 +208,7 @@ $$
 ### F2. equation-or-identity · PDF p.569 · `high`
 
 $$
-Y(|0⟩, z) = I
+Y(|0\rangle, z) = I
 $$
 
 - **Source transcription:** `Y(|0⟩, z) = I`
@@ -226,7 +228,7 @@ $$
 ### F4. mathematical-expression · PDF p.569 · `medium`
 
 $$
-Y(v, 0)|0⟩
+Y(v, 0)|0\rangle
 $$
 
 - **Source transcription:** `Y(v, 0)|0⟩`
@@ -235,9 +237,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t = -\infty .)
-$$
+```
 
 - **Source transcription:** `t = -∞.)`
 - **Context:** (Recall that in our model z = 0 corresponds to t = -∞.)
@@ -246,7 +250,7 @@ $$
 ### F6. equation-or-identity · PDF p.569 · `high`
 
 $$
-v_{- 1} (|0⟩) = v,
+v_{- 1} (|0\rangle ) = v,
 $$
 
 - **Source transcription:** `v-1(|0⟩) = v,`
@@ -315,9 +319,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L_{0}|0⟩=
-$$
+```
 
 - **Source transcription:** `L0|0⟩=`
 - **Context:** L0|0⟩= 0. Since |0⟩should have the minimum energy,
@@ -345,9 +351,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.569 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =\mathbb{C}|0⟩
-$$
+```
 
 - **Source transcription:** `= C|0⟩`
 - **Context:** = C|0⟩. Each space Vn turns out to be
@@ -376,7 +384,7 @@ $$
 ### F19. definition · PDF p.569 · `high`
 
 $$
-\omega : Y(\omega , z) = T(z)
+\omega : Y(\omega, z) = T(z)
 $$
 
 - **Source transcription:** `ω: Y(ω, z) = T(z)`
@@ -455,9 +463,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \delta (z -w) =
-$$
+```
 
 - **Source transcription:** `δ(z -w) =`
 - **Context:** finite linear combination of the Dirac delta δ(z -w) =
@@ -475,9 +485,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.569 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w). Now, (z -w)^{k + 1} (\partial ^{k}/\partial w^{k})\delta (z -w) (\partial =^{k}/\partial w^{k})\delta (z -
-$$
+```
 
 - **Source transcription:** `w). Now, (z -w)k+1(∂k/∂wk)δ(z -w) (∂ =k/∂wk)δ(z -`
 - **Context:** ther is locality. With a little work, one can show that this reduces to the condition that the commutator this, look at the case k = 1: (z -w)2 ∂
@@ -485,9 +497,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.569 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k = 1:
-$$
+```
 
 - **Source transcription:** `k = 1:`
 - **Context:** this, look at the case k = 1:
@@ -506,7 +520,7 @@ $$
 ### F32. mathematical-expression · PDF p.569 · `high`
 
 $$
-v_{n}z^{- n - 1} .
+v_{n}z^{- n - 1}.
 $$
 
 - **Source transcription:** `vnz-n-1.`
@@ -530,7 +544,7 @@ u, v \in V
 $$
 
 - **Source transcription:** `u, v ∈V`
-- **Context:** any u, v ∈V , there is a positive number N such that
+- **Context:** any u, v ∈V, there is a positive number N such that
 - **Transcription note:** clean mathematical typography
 
 ### F35. equation-or-identity · PDF p.569 · `high`
@@ -540,7 +554,7 @@ $$
 $$
 
 - **Source transcription:** `(z -w)N[Y(u, z), Y(v, w)] = 0.`
-- **Context:** can be recast in an equivalent form as follows: given any u, v ∈V , there is a positive number N such that (7)
+- **Context:** can be recast in an equivalent form as follows: given any u, v ∈V, there is a positive number N such that (7)
 - **Transcription note:** clean mathematical typography
 
 ### F36. mathematical-expression · PDF p.570 · `high`
@@ -555,9 +569,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.570 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z_{n \in \mathbb{Z}}^{n} =
-$$
+```
 
 - **Source transcription:** `n∈Zzn =`
 - **Context:** power series are involved, there can be zero divisors. vector space with infinitely many products (namely For example, it is easy to check that (z -1) u ∗n v = un(v)), which obey infinitely many identi-
@@ -585,9 +601,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.570 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = |0⟩
-$$
+```
 
 - **Source transcription:** `= |0⟩`
 - **Context:** tive associative algebra with a unit 1 = |0⟩. It also
@@ -625,9 +643,11 @@ $$
 
 ### F44. definition · PDF p.570 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k + l -n -
-$$
+```
 
 - **Source transcription:** `k + l -n -`
 - **Context:** has energy k + l -n -1. The definition followed here is
@@ -656,7 +676,7 @@ $$
 ### F47. equation-or-identity · PDF p.570 · `high`
 
 $$
-V_{1} ̸= {0}
+V_{1} \ne {0}
 $$
 
 - **Source transcription:** `V1 ̸= {0}`
@@ -668,7 +688,7 @@ $$
 
 ### T1. Formula / identity · PDF p.568-570 · `medium`
 
-It corresponds to the identity vertex operator: Y( | 0 ⟩ , z) = I .
+It corresponds to the identity vertex operator: Y(| 0 ⟩, z) = I.
 
 ### T2. Axiom · PDF p.568-570 · `high`
 

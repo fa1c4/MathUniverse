@@ -163,7 +163,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The first is that the set of points is the ordinary plane, together with a “line at infinity.” The group of transformations consists of functions known as projections .
+> The first is that the set of points is the ordinary plane, together with a “line at infinity.” The group of transformations consists of functions known as projections.
 
 ### D2. 射影特殊线性群
 
@@ -174,12 +174,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This group is called the projective special linear group PSL 3 ( R ) , and it is the three-dimensional equivalent of PSL 2 ( R ) , which we have already met.
+> This group is called the projective special linear group PSL 3 (R), and it is the three-dimensional equivalent of PSL 2 (R), which we have already met.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.66 · `high`
 
@@ -214,7 +214,7 @@ $$
 ### F4. mathematical-expression · PDF p.66 · `high`
 
 $$
-(t, x, y, z) and (t^{′}, x^{′}, y^{′}, z^{′})
+(t, x, y, z) \text{and} (t^{\\text{prime}}, x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **原始转写:** `(t, x, y, z) and (t′, x′, y′, z′)`
@@ -224,7 +224,7 @@ $$
 ### F5. mathematical-expression · PDF p.66 · `high`
 
 $$
-(t -t^{′})^{2}
+(t -t^{\\text{prime}})^{2}
 $$
 
 - **原始转写:** `(t -t′)2`
@@ -263,9 +263,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.66 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 B_{ij} = A_{ji} .)
-$$
+```
 
 - **原始转写:** `Bij = Aji.)`
 - **英文上下文:** A second view of the projective plane is that it is the set of all lines in R3that go through the origin. Since a A point (t, x, y, z) is said to be spacelike if -t2+ line is determined by the two points where it intersects
@@ -273,9 +275,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.66 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -t^{2} +
-$$
+```
 
 - **原始转写:** `-t2+`
 - **英文上下文:** A point (t, x, y, z) is said to be spacelike if -t2+
@@ -283,9 +287,11 @@ $$
 
 ### F11. inequality · PDF p.66 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} + z^{2} > 0, and timelike if -t^{2} + x^{2} + y^{2} +
-$$
+```
 
 - **原始转写:** `x2+ y2+ z2> 0, and timelike if -t2+ x2+ y2+`
 - **英文上下文:** A point (t, x, y, z) is said to be spacelike if -t2+ line is determined by the two points where it intersects the unit sphere, one can regard this set as a sphere, but z2< 0. If -t2+ x2+ y2+ z2= 0, then the point
@@ -293,9 +299,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.66 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -t^{2} + x^{2} + y^{2} + z^{2} =
-$$
+```
 
 - **原始转写:** `-t2+ x2+ y2+ z2=`
 - **英文上下文:** z2< 0. If -t2+ x2+ y2+ z2= 0, then the point

@@ -154,7 +154,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The four solutions ( ± 1 , 0 ) and ( 0 , ± 1 ) are the ones that would be said, in the usual mathematical parlance, to be “staring you in the face.”) Equation (5) is, of course, immediately recognizable as “the equation of a circle.” What, precisely, do we mean by that assertion?
+> (The four solutions (± 1, 0) and (0, ± 1) are the ones that would be said, in the usual mathematical parlance, to be “staring you in the face.”) Equation (5) is, of course, immediately recognizable as “the equation of a circle.” What, precisely, do we mean by that assertion?
 
 ### D2. 是
 
@@ -187,7 +187,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We conclude that the intersection between the unit circle and L m consists of ( 1 , 0 ) and the point P m with coordinates m 2 - 1 m 2 + 1 , - 2 m .
+> We conclude that the intersection between the unit circle and L m consists of (1, 0) and the point P m with coordinates m 2 - 1 m 2 + 1, - 2 m.
 
 ### D5. rational 簇
 
@@ -225,7 +225,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.396 · `high`
 
@@ -249,9 +249,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.397 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{5} y = -^{4}
-$$
+```
 
 - **原始转写:** `5, y = -4`
 - **英文上下文:** by contrast, has infinitely many rational solutions. The solutions x = 0, y = 1 and x =3 5are representative examples. (The four solutions (±1, 0) and
@@ -260,7 +262,7 @@ $$
 ### F4. equation-or-identity · PDF p.397 · `high`
 
 $$
-x = 0, y = 1 and x =^{3}
+x = 0, y = 1 \text{and} x =^{3}
 $$
 
 - **原始转写:** `x = 0, y = 1 and x =3`
@@ -269,9 +271,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = (m^{2} -1)/(m^{2} +
-$$
+```
 
 - **原始转写:** `x = (m2-1)/(m2+`
 - **英文上下文:** solutions of (6) are x = 1 and x = (m2-1)/(m2+
@@ -310,7 +314,7 @@ $$
 ### F9. mathematical-expression · PDF p.397 · `medium`
 
 $$
-Equation (7) establishes a correspondencemm\frac{2}{2} -+ 11, -m^{2}2+m 1 m \mapsto P_{m} ,
+Equation (7) establishes a correspondencemm\frac{2}{2} -+ 11, -m^{2}2+m 1 m \mapsto P_{m},
 $$
 
 - **原始转写:** `Equation (7) establishes a correspondencemm22 -+ 11, -m22+m 1 m ↦Pm,`
@@ -319,9 +323,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.397 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{5} -^{4}
-$$
+```
 
 - **原始转写:** `5, -4`
 - **英文上下文:** yielded by (7). For example, taking m = 2 yields the solution (3 5). In fact, not only does (7) show us that (5) admits infinitely many solutions over Q, it also gives
@@ -339,9 +345,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** tions y = m(x -1) and x2+ y2= 1; that is, we need
@@ -349,9 +357,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + m^{2}(x -1)^{2} =
-$$
+```
 
 - **原始转写:** `x2+ m2(x -1)2=`
 - **英文上下文:** to solve x2+ m2(x -1)2= 1 or, equivalently,
@@ -399,12 +409,14 @@ $$
 
 ### F18. mathematical-expression · PDF p.398 · `low`
 
-$$
-, . . . }.^{3}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, . . . }.3`
-- **英文上下文:** banana, sun, . . . }.3And anyone would agree that Γ (A)
+```text
+, . . . }.^{3}
+```
+
+- **原始转写:** `,...}.3`
+- **英文上下文:** banana, sun,...}.3And anyone would agree that Γ (A)
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 
@@ -414,13 +426,13 @@ $$
 
 **中文导读：** 这是“Geometry without Geometry”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics Of course, the conclusion of statement (A) holds for any nontrivial quadratic equation in x , not just (6); it is a consequence of the factor theorem.
+> Branches of Mathematics Of course, the conclusion of statement (A) holds for any nontrivial quadratic equation in x, not just (6); it is a consequence of the factor theorem.
 
 ### T2. 定理 · PDF p.396-398 · `high`
 
 **中文导读：** 这是“Geometry without Geometry”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In this case, it is not really necessary to appeal to any theorem; one can find by direct computation that the solutions of (6) are x = 1 and x = (m 2 - 1 )/(m 2 + 1 ) .
+> In this case, it is not really necessary to appeal to any theorem; one can find by direct computation that the solutions of (6) are x = 1 and x = (m 2 - 1)/(m 2 + 1).
 
 
 ## 数学概念清单

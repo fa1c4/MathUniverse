@@ -290,7 +290,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Finally, v is a NOT gate if it has exactly one predecessor u , and v takes the value 1 if and only if u takes the value 0.
+> Finally, v is a NOT gate if it has exactly one predecessor u, and v takes the value 1 if and only if u takes the value 0.
 
 ### D4. complete basis
 
@@ -301,7 +301,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Thus, we say that AND, OR, and NOT gates, or more briefly “ ∧ ”, “ ∨ ”, and “ ¬ ”, form a complete basis .
+> Thus, we say that AND, OR, and NOT gates, or more briefly “ ∧ ”, “ ∨ ”, and “ ¬ ”, form a complete basis.
 
 ### D5. every
 
@@ -323,7 +323,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This can be coded as a function f from I to { 0 , 1 } , with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
+> This can be coded as a function f from I to {0, 1}, with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
 
 ### D7. circuits
 
@@ -345,7 +345,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such families are called nonuniform .
+> Such families are called nonuniform.
 
 ### D9. 非
 
@@ -367,7 +367,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, we cannot prove such hardness for any explicit function f , where “explicit” means that we place some algorithmic restriction on f , such as belonging to NP or EXP .
+> That is, we cannot prove such hardness for any explicit function f, where “explicit” means that we place some algorithmic restriction on f, such as belonging to NP or EXP.
 
 ### D11. clique
 
@@ -389,7 +389,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Boolean functions with this property are called monotone .
+> Boolean functions with this property are called monotone.
 
 ### D13. tone circuit
 
@@ -400,7 +400,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A circuit that uses just “ ∧ ” and “ ∨ ” is called a monotone circuit .
+> A circuit that uses just “ ∧ ” and “ ∨ ” is called a monotone circuit.
 
 ### D14. 与
 
@@ -411,7 +411,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, let PAR (x) (for “parity”) equal 1 if and only if the binary string has an odd number of 1s, and let MAJ (x) (for “majority”) equal 1 if and only if there are more 1s than 0s in x .
+> For example, let PAR (x) (for “parity”) equal 1 if and only if the binary string has an odd number of 1s, and let MAJ (x) (for “majority”) equal 1 if and only if there are more 1s than 0s in x.
 
 ### D15. 非
 
@@ -444,20 +444,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′ .
+> It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.608 · `high`
 
 $$
-{0, 1}-string x = (x_{1}, . . . , x_{n})
+{0, 1}-string x = (x_{1},..., x_{n})
 $$
 
-- **原始转写:** `{0, 1}-string x = (x1, . . . , xn)`
+- **原始转写:** `{0, 1}-string x = (x1,..., xn)`
 - **英文上下文:** it a function f from In to Im as follows. Given a different from the time taken by the Turing machine. This provides us with a potential method of proving take the value xi. Then use the gates of the circuit to
 - **转写说明:** clean mathematical typography
 
@@ -474,11 +474,11 @@ $$
 ### F3. equation-or-identity · PDF p.608 · `high`
 
 $$
-y_{1}, . . . , y_{m} , then f(x_{1}, . . . , x_{n}) = (y_{1}, . . . , y_{m} ).
+y_{1},..., y_{m}, \text{then} f(x_{1},..., x_{n}) = (y_{1},..., y_{m} ).
 $$
 
-- **原始转写:** `y1, . . . , ym, then f(x1, . . . , xn) = (y1, . . . , ym).`
-- **英文上下文:** find the values at the outputs v1, . . . , vm. If these are can prove that S(fn) grows very rapidly with n, then we have proved that the Turing complexity of f is very It is not hard to prove that any function from In to
+- **原始转写:** `y1,..., ym, then f(x1,..., xn) = (y1,..., ym).`
+- **英文上下文:** find the values at the outputs v1,..., vm. If these are can prove that S(fn) grows very rapidly with n, then we have proved that the Turing complexity of f is very It is not hard to prove that any function from In to
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.608 · `medium`
@@ -503,9 +503,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.608 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \to {_{n}0, 1}
-$$
+```
 
 - **原始转写:** `n →{0, 1}`
 - **英文上下文:** then we obtain a function fn : In →{0, 1}, and we can
@@ -534,11 +536,11 @@ $$
 ### F9. definition · PDF p.608 · `high`
 
 $$
-(f_{1}, f_{2}, . . . )
+(f_{1}, f_{2},... )
 $$
 
-- **原始转写:** `(f1, f2, . . . )`
-- **英文上下文:** (f1, f2, . . . ), let us define S(f) to be the function that
+- **原始转写:** `(f1, f2,...)`
+- **英文上下文:** (f1, f2,...), let us define S(f) to be the function that
 - **转写说明:** clean mathematical typography
 
 ### F10. definition · PDF p.608 · `high`
@@ -548,7 +550,7 @@ n to S(f_{n}).
 $$
 
 - **原始转写:** `n to S(fn).`
-- **英文上下文:** (f1, f2, . . . ), let us define S(f) to be the function that is false then “the polynomial-time hierarchy collapses.” Roughly speaking, this means that a whole system of This is an important definition because of the fol-
+- **英文上下文:** (f1, f2,...), let us define S(f) to be the function that is false then “the polynomial-time hierarchy collapses.” Roughly speaking, this means that a whole system of This is an important definition because of the fol-
 - **转写说明:** clean mathematical typography
 
 ### F11. inequality · PDF p.609 · `high`
@@ -594,7 +596,7 @@ $$
 ### F15. mathematical-expression · PDF p.611 · `high`
 
 $$
-(\neg x_{1} ∧x_{2}) ∨(x_{1} ∧\neg x_{2}).
+(\neg x_{1} \land x_{2}) \lor (x_{1} \land \neg x_{2}).
 $$
 
 - **原始转写:** `(¬x1 ∧x2) ∨(x1 ∧¬x2).`
@@ -604,21 +606,21 @@ $$
 ### F16. mathematical-expression · PDF p.611 · `high`
 
 $$
-(x_{1}, . . . , x_{2 n} )
+(x_{1},..., x_{2 n} )
 $$
 
-- **原始转写:** `(x1, . . . , x2n)`
-- **英文上下文:** is, by using the fact that PAR(x1, . . . , x2n) is equal to
+- **原始转写:** `(x1,..., x2n)`
+- **英文上下文:** is, by using the fact that PAR(x1,..., x2n) is equal to
 - **转写说明:** clean mathematical typography
 
 ### F17. mathematical-expression · PDF p.611 · `high`
 
 $$
-(PAR(x_{1}, . . . , x_{n}), PAR(x_{n + 1} , . . . , x_{2 n} ))
+(PAR(x_{1},..., x_{n}), PAR(x_{n + 1},..., x_{2 n} ))
 $$
 
-- **原始转写:** `(PAR(x1, . . . , xn), PAR(xn+1, . . . , x2n))`
-- **英文上下文:** By recursively using the above formula for PAR, that is, by using the fact that PAR(x1, . . . , x2n) is equal to formula for the parity of n variables that has size n2. Given the fact that PAR has a simple circuit of linear
+- **原始转写:** `(PAR(x1,..., xn), PAR(xn+1,..., x2n))`
+- **英文上下文:** By recursively using the above formula for PAR, that is, by using the fact that PAR(x1,..., x2n) is equal to formula for the parity of n variables that has size n2. Given the fact that PAR has a simple circuit of linear
 - **转写说明:** clean mathematical typography
 
 ### F18. mathematical-expression · PDF p.611 · `high`
@@ -643,9 +645,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.611 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b^{2} -4ac)/2a
-$$
+```
 
 - **原始转写:** `b2-4ac)/2a`
 - **英文上下文:** b2-4ac)/2a. This is an arithmetic formula. In
@@ -653,9 +657,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.611 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-b +
-$$
+```
 
 - **原始转写:** `(-b +`
 - **英文上下文:** √ b2-4ac)/2a. This is an arithmetic formula. In Boolean formulas the logical operations “¬”, “∧”, “∨” IV.
@@ -673,9 +679,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.612 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (y) =
-$$
+```
 
 - **原始转写:** `f (y) =`
 - **英文上下文:** f (x) = 0 and f (y) = 1. If f is not monotone, then one
@@ -683,9 +691,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.612 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) =
-$$
+```
 
 - **原始转写:** `f (x) =`
 - **英文上下文:** f (x) = 0 and f (y) = 1. If f is not monotone, then one
@@ -738,13 +748,13 @@ $$
 
 **中文导读：** 这是“Boolean Circuit Complexity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This can be coded as a function f from I to { 0 , 1 } , with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
+> This can be coded as a function f from I to {0, 1}, with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
 
 ### T2. 理论陈述 · PDF p.607-612 · `medium`
 
 **中文导读：** 这是“Boolean Circuit Complexity”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If f is a problem in NP , then this proves that P ≠ NP .
+> If f is a problem in NP, then this proves that P ≠ NP.
 
 ### T3. 猜想 · PDF p.607-612 · `high`
 
@@ -768,7 +778,7 @@ $$
 
 **中文导读：** 这是“Boolean Circuit Complexity”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> CLIQUE is a well-known NP-complete problem, so the above theorem provides us with an explicit monotone function, conjectured not to be in P , that cannot be computed by small monotone circuits.
+> CLIQUE is a well-known NP-complete problem, so the above theorem provides us with an explicit monotone function, conjectured not to be in P, that cannot be computed by small monotone circuits.
 
 ### T7. 公式性陈述 · PDF p.607-612 · `medium`
 
@@ -780,7 +790,7 @@ $$
 
 **中文导读：** 这是“Boolean Circuit Complexity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, given a quadratic polynomial at 2 + bt + c with b 2 > 4 ac , the larger of its two roots is represented in terms of its (input) coefficients a , b , and c by the formula √ b 2 - 4 ac)/ 2 a .
+> For example, given a quadratic polynomial at 2 + bt + c with b 2 > 4 ac, the larger of its two roots is represented in terms of its (input) coefficients a, b, and c by the formula √ b 2 - 4 ac)/ 2 a.
 
 ### T9. 公式性陈述 · PDF p.607-612 · `medium`
 
@@ -792,19 +802,19 @@ $$
 
 **中文导读：** 这是“Boolean Circuit Complexity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, if x = (x 1 , x 2 ) is a Boolean string of length 2, then PAR (x) is given by the formula ( ¬ x 1 ∧ x 2 ) ∨ (x 1 ∧¬ x 2 ) .
+> For example, if x = (x 1, x 2) is a Boolean string of length 2, then PAR (x) is given by the formula (¬ x 1 ∧ x 2) ∨ (x 1 ∧¬ x 2).
 
 ### T11. 公式性陈述 · PDF p.607-612 · `medium`
 
 **中文导读：** 这是“Boolean Circuit Complexity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Any formula can be represented by a circuit, but this circuit has the additional property that its underlying DAG is a tree .
+> Any formula can be represented by a circuit, but this circuit has the additional property that its underlying DAG is a tree.
 
 ### T12. 公式性陈述 · PDF p.607-612 · `medium`
 
 **中文导读：** 这是“Boolean Circuit Complexity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By recursively using the above formula for PAR , that is, by using the fact that PAR (x 1 , . . . , x 2 n ) is equal to PAR ( PAR (x 1 , . . . , x n ), PAR (x n + 1 , . . . , x 2 n )) , we obtain a formula for the parity of n variables that has size n 2 .
+> By recursively using the above formula for PAR, that is, by using the fact that PAR (x 1,..., x 2 n) is equal to PAR (PAR (x 1,..., x n), PAR (x n + 1,..., x 2 n)), we obtain a formula for the parity of n variables that has size n 2.
 
 ### T13. 公式性陈述 · PDF p.607-612 · `medium`
 
@@ -816,7 +826,7 @@ $$
 
 **中文导读：** 这是“Boolean Circuit Complexity”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′ .
+> It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′.
 
 ### T15. 公式性陈述 · PDF p.607-612 · `medium`
 

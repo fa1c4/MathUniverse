@@ -111,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Recursion：complete mathematical theory card
+# Recursion: complete mathematical theory card
 
 > 中文: **Recursion**
 
@@ -131,26 +131,26 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.575 · `high`
 
 $$
-A_{n - 1} , A_{n - 2} , . . . , A_{0}
+A_{n - 1}, A_{n - 2},..., A_{0}
 $$
 
-- **Source transcription:** `An-1, An-2, . . . , A0`
-- **Context:** applied to the sets An-1, An-2, . . . , A0. Then an satisfies
+- **Source transcription:** `An-1, An-2,..., A0`
+- **Context:** applied to the sets An-1, An-2,..., A0. Then an satisfies
 - **Transcription note:** clean mathematical typography
 
 ### F2. recurrence · PDF p.575 · `high`
 
 $$
-a_{n} = P(a_{n - 1} , a_{n - 2} , . . . , a_{0}).
+a_{n} = P(a_{n - 1}, a_{n - 2},..., a_{0}).
 $$
 
-- **Source transcription:** `an = P(an-1, an-2, . . . , a0).`
-- **Context:** applied to the sets An-1, An-2, . . . , A0. Then an satisfies a recurrence relation of the form For example, let An be the set of example (iv). If a sequence in An starts with a 1, then the rest of the
+- **Source transcription:** `an = P(an-1, an-2,..., a0).`
+- **Context:** applied to the sets An-1, An-2,..., A0. Then an satisfies a recurrence relation of the form For example, let An be the set of example (iv). If a sequence in An starts with a 1, then the rest of the
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.575 · `high`
@@ -166,7 +166,7 @@ $$
 ### F4. mathematical-expression · PDF p.575 · `high`
 
 $$
-A_{n - 2} ,
+A_{n - 2},
 $$
 
 - **Source transcription:** `An-2,`
@@ -216,10 +216,10 @@ $$
 ### F9. equation-or-identity · PDF p.575 · `medium`
 
 $$
-L_{1} = [ ] [ ] and L_{2} = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"\frac{n}{k}\frac{-}{=}\frac{1}{0}A_{k}\times A. If_{n -} L_{1 - 1 k} has k pairs, then
+L_{1} = [ ] [ ] \text{and} L_{2} = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"\frac{n}{k}\frac{-}{=}\frac{1}{0}A_{k}\times A. If_{n -} L_{1 - 1 k} has k pairs, \text{then}
 $$
 
-- **Source transcription:** `L1 = [ ] [ ] and L2 = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"nk=-01Ak×A. Ifn- L1-1k has k pairs, then`
+- **Source transcription:** `L1 = [] [] and L2 = [[]] [[] [[]]] [[] []] [[]] [[] [[]]]"nk=-01Ak×A. Ifn- L1-1k has k pairs, then`
 - **Context:** written recursively as [L1]L2, where L1 and L2 are smaller (possibly empty) legal bracketings. For examk=0akan-1-k. This is a nonlinear cardinalities, an =
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -235,9 +235,11 @@ $$
 
 ### F11. recurrence · PDF p.575 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{n} =
-$$
+```
 
 - **Source transcription:** `an =`
 - **Context:** n-1 k=0akan-1-k. This is a nonlinear (in fact, quadratic) and nonlocal recurrence, but it is nevertheless one that satisfies Wilf’s dictum.

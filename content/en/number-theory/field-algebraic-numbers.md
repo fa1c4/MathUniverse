@@ -32,10 +32,8 @@ objects:
 - least well
 - approximated by rational numbers
 - Le Triparty
-- quadratic residue mod-
-- ulo
-- con-
-- gruent modulo
+- quadratic residue modulo
+- congruent modulo
 - quadratic residue
 - quadratic nonresidue
 - fundamental algebraic integers of
@@ -85,10 +83,8 @@ keywords:
 - least well
 - approximated by rational numbers
 - Le Triparty
-- quadratic residue mod-
-- ulo
-- con-
-- gruent modulo
+- quadratic residue modulo
+- congruent modulo
 - quadratic residue
 - quadratic nonresidue
 - fundamental algebraic integers of
@@ -117,8 +113,7 @@ keywords:
 - ramifies
 - rule
 - splitting law
-- funda-
-- mental quadratic form
+- fundamental quadratic form
 - fundamental discriminant
 - fundamental unit
 - equivalent
@@ -156,15 +151,13 @@ keywords:
 - split
 - monic
 - root
-- alge-
-- braic number
+- algebraic number
 - algebraic
 - integer
 - present
 - radicals
 - eventually recurrent continued fractions
-- trigono-
-- metric sums
+- trigonometric sums
 - some
 - The Icosahedron
 - Jugendtraum
@@ -173,8 +166,7 @@ keywords:
 - Fermat prime
 - unit measure
 - circular unit
-- quad-
-- ratic residue modulo
+- quadratic residue modulo
 - quadratic Gauss sums
 - minimal polynomial
 - be
@@ -185,8 +177,7 @@ keywords:
 - coefficients
 - trace
 - Cayley-Hamilton theorem
-- num-
-- ber field
+- number field
 - all
 - basis
 - splitting
@@ -194,31 +185,26 @@ keywords:
 - Weil number
 - Langlands program
 - Shimura varieties
-- Com-
-- panion to Mathematics
+- Companion to Mathematics
 - Basic Texts
-- 'The Higher Arithmetic: An Introduc-'
-- tion to the Theory of Numbers
+- 'The Higher Arithmetic: An Introduction to the Theory of Numbers'
 - An Introduction to the
 - Theory of Numbers
 - Algebraic Number Theory
-- A Course in Computational Algebraic Num-
-- ber Theory
+- A Course in Computational Algebraic Number Theory
 - A Classical Introduction to
 - Modern Number Theory
 - A Course in Arithmetic
 - Technical Articles and Books
 - Annals of Mathematics (2
 - American Journal of Mathematics
-- Bulletin of the American Mathemat-
-- ical Society
+- Bulletin of the American Mathematical Society
 - American Mathematical Monthly
 - Inventiones Mathematicae
 - Mathematische Zeitschrift
 - Bulletin of the American Mathematical Society
 - Acta Arithmetica
-- Michigan Mathe-
-- matical Journal
+- Michigan Mathematical Journal
 source_synopsis_en: This branch survey maps the central objects, questions, methods, and representative results of Algebraic
   Numbers. It also shows how the field interacts with the wider landscape of Number Theory and other branches.
 outline:
@@ -754,7 +740,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algebraic Numbers：complete mathematical theory card
+# Algebraic Numbers: complete mathematical theory card
 
 > 中文: **代数数论**
 
@@ -775,14 +761,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** golden 含义
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-The Golden Mean If you are looking for quadratic irrationalities that have been the subject of geometric fascination through the √ 2 has a strong competitor in the numages, then √ ber 1 2 ( 1 + 5 ) , known as the golden mean .
+The Golden Mean If you are looking for quadratic irrationalities that have been the subject of geometric fascination through the √ 2 has a strong competitor in the numages, then √ ber 1 2 (1 + 5), known as the golden mean.
 
 ### D2. golden mean
 
 - **Chinese term:** golden 含义
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-619047619047619047 . . . and is closer to the golden mean than any fraction with denominator less than 21.
+619047619047619047... and is closer to the golden mean than any fraction with denominator less than 21.
 
 ### D3. golden mean
 
@@ -803,84 +789,84 @@ If you remove a square from it as indicated in the figure, you are left with a r
 - **Chinese term:** approximated 有理数
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-Nevertheless, the exclusive appearance of 1s in this continued fraction 1 can be used to show that, among all irrational real numbers, the golden mean is the number that is, in a specific technical sense, least well (6) approximated by rational numbers .
+Nevertheless, the exclusive appearance of 1s in this continued fraction 1 can be used to show that, among all irrational real numbers, the golden mean is the number that is, in a specific technical sense, least well (6) approximated by rational numbers.
 
 ### D6. golden mean
 
 - **Chinese term:** golden 含义
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-(9) This time, if you replace the ± 1 on the right-hand side of the equation by 0, you get the equation X 2 + XY - (8) Y 2 = 0, whose positive real-number solutions (X, Y) √ have the ratio Y/X = 2 ( 1 + 5 ) , that is, the golden mean.
+(9) This time, if you replace the ± 1 on the right-hand side of the equation by 0, you get the equation X 2 + XY - (8) Y 2 = 0, whose positive real-number solutions (X, Y) √ have the ratio Y/X = 2 (1 + 5), that is, the golden mean.
 
 ### D7. golden mean
 
 - **Chinese term:** golden 含义
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log ( 1 2 ( 1 + 5 )) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · · , (10) 1.
+The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log (1 2 (1 + 5)) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · ·, (10) 1.
 
 ### D8. gruent modulo
 
 - **Chinese term:** gruent modulo
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-If m is an integer, two integers a , b are said to be congruent modulo m (in symbols we write a ≡ b mod m ) if the difference a - b is an integral multiple of m ; if a , b , and m are positive numbers, it is equivalent to ask that a and b have the same “remainder” (sometimes also called “residue”) when each is divided by m (see modular arithmetic [III.58]).
+If m is an integer, two integers a, b are said to be congruent modulo m (in symbols we write a ≡ b mod m) if the difference a - b is an integral multiple of m; if a, b, and m are positive numbers, it is equivalent to ask that a and b have the same “remainder” (sometimes also called “residue”) when each is divided by m (see modular arithmetic [III.58]).
 
 ### D9. quadratic nonresidue
 
 - **Chinese term:** 二次 nonresidue
 - **Evidence:** PDF p.338-355; confidence `high`
 
-An integer a relatively prime to m is called a quadratic residue modulo m if a is congruent to the square of some integer, modulo m ; otherwise it is called a quadratic nonresidue modulo m .
+An integer a relatively prime to m is called a quadratic residue modulo m if a is congruent to the square of some integer, modulo m; otherwise it is called a quadratic nonresidue modulo m.
 
 ### D10. field
 
 - **Chinese term:** 域
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-If such a ring R has the further property that it is closed under division by nonzero elements (i.e., if a/b is again in R whenever a and b are, and b ̸= 0), then we say that R is a field .
+If such a ring R has the further property that it is closed under division by nonzero elements (i.e., if a/b is again in R whenever a and b are, and b ̸= 0), then we say that R is a field.
 
 ### D11. Gaussian integers
 
 - **Chinese term:** Gaussian 整数
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-For example, when d = - 1 the corresponding ring R - 1 , usually referred to as the ring of Gaussian integers , consists of the set of complex numbers whose real and imaginary parts are ordinary integers.
+For example, when d = - 1 the corresponding ring R - 1, usually referred to as the ring of Gaussian integers, consists of the set of complex numbers whose real and imaginary parts are ordinary integers.
 
 ### D12. integer
 
 - **Chinese term:** 整数
 - **Evidence:** PDF p.338-355; confidence `high`
 
-The most telling integer quantity attached to a number α = x + yτ d in R d is its norm N(α) , which is defined to be the product αα ′ .
+The most telling integer quantity attached to a number α = x + yτ d in R d is its norm N(α), which is defined to be the product αα ′.
 
 ### D13. the unit
 
 - **Chinese term:** unit
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-In fact, an element α ∈ R d is a unit if and only if N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1 )Y 2 = ± 1 (12) following the two cases.
+In fact, an element α ∈ R d is a unit if and only if N(α) = αα ′ = ± 1; in other words, the units are given by the integral solutions to the equations X 2 - dY 2 = ± 1 (11) or X 2 + XY - 1 4 (d - 1)Y 2 = ± 1 (12) following the two cases.
 
 ### D14. fundamental unit
 
 - **Chinese term:** 基本 unit
 - **Evidence:** PDF p.338-355; confidence `high`
 
-The ones that are greater than 1 are powers of a smallest such unit, ε d , and this is called the fundamental unit .
+The ones that are greater than 1 are powers of a smallest such unit, ε d, and this is called the fundamental unit.
 
 ### D15. fundamental unit
 
 - **Chinese term:** 基本 unit
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-For example, when d = 2 the fundamental unit, ε 2 , √ 2, and when d = 5 it is the golden mean, ε 5 = is 1 + √ 2 ( 1 + 5 ) .
+For example, when d = 2 the fundamental unit, ε 2, √ 2, and when d = 5 it is the golden mean, ε 5 = is 1 + √ 2 (1 + 5).
 
 ### D16. golden mean
 
 - **Chinese term:** golden 含义
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-For example, taking powers of the golden mean, we get √ √ ε 5 = 1 5 = 1 ε 2 2 ( 1 + 5 ), 2 ( 3 + 5 ), √ √ 5 = 1 ε 3 ε 4 5 = 2 + 5 , 2 ( 7 + 3 5 ), √ 5 = 1 ε 5 2 ( 11 + 5 5 ), all of which are units in R 5 .
+For example, taking powers of the golden mean, we get √ √ ε 5 = 1 5 = 1 ε 2 2 (1 + 5), 2 (3 + 5), √ √ 5 = 1 ε 3 ε 4 5 = 2 + 5, 2 (7 + 3 5), √ 5 = 1 ε 5 2 (11 + 5 5), all of which are units in R 5.
 
 ### D17. discriminant
 
@@ -894,14 +880,14 @@ So when we talk of “essentially different” binary quadratic forms of discrim
 - **Chinese term:** 基本 discriminant
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d .
+The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d.
 
 ### D19. multiple
 
 - **Chinese term:** multiple
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-(The first and third properties imply together that any integer combination of α and β belongs to I .) The basic example of such an ideal is the set of all multiples of some fixed, nonzero element γ of R d , where by a multiple of γ we mean the product of γ and an element of R d .
+(The first and third properties imply together that any integer combination of α and β belongs to I.) The basic example of such an ideal is the set of all multiples of some fixed, nonzero element γ of R d, where by a multiple of γ we mean the product of γ and an element of R d.
 
 ### D20. ideal
 
@@ -915,49 +901,49 @@ The unique factorization principle is valid in R d if and only if every ideal in
 - **Chinese term:** 理想的multiplication
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-With this new notion of multiplication of ideals we can now give the general definition of what it means for a prime number p to split or to remain prime in a ring R d , the definition we promised in section 4.
+With this new notion of multiplication of ideals we can now give the general definition of what it means for a prime number p to split or to remain prime in a ring R d, the definition we promised in section 4.
 
 ### D22. Algebraic Numbers
 
 - **Chinese term:** 代数数论
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-Algebraic Numbers necessarily principal ideals, this is the whole point) in R d , and if neither of these is the unit ideal ( 1 ) = R d , then we say that p splits in R d .
+Algebraic Numbers necessarily principal ideals, this is the whole point) in R d, and if neither of these is the unit ideal (1) = R d, then we say that p splits in R d.
 
 ### D23. remains prime
 
 - **Chinese term:** remains prime
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-If, on the other hand, no factorization of the ideal (p) can be made without one of the factors being the ideal ( 1 ) = R d , then we say that p remains prime in R d .
+If, on the other hand, no factorization of the ideal (p) can be made without one of the factors being the ideal (1) = R d, then we say that p remains prime in R d.
 
 ### D24. principal ideal
 
 - **Chinese term:** principal ideal
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-There is also a third important definition: if the principal ideal (p) can be expressed as the square of another ideal I , then we say that p ramifies in R d .
+There is also a third important definition: if the principal ideal (p) can be expressed as the square of another ideal I, then we say that p ramifies in R d.
 
 ### D25. multiplication of ideal classes
 
 - **Chinese term:** ideal classes的multiplication
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-(In other words, if I ′ is in the same ideal class as I and J ′ is in the same ideal class as J ′ , then I ′ · J ′ is in the same ideal class as I · J .) We can therefore say what we mean by multiplication of ideal classes : to multiply two classes, pick an ideal from each, multiply those, and take the ideal class of the resulting product.
+(In other words, if I ′ is in the same ideal class as I and J ′ is in the same ideal class as J ′, then I ′ · J ′ is in the same ideal class as I · J.) We can therefore say what we mean by multiplication of ideal classes : to multiply two classes, pick an ideal from each, multiply those, and take the ideal class of the resulting product.
 
 ### D26. class number
 
 - **Chinese term:** class 数
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-So, the obstruction to unique factorization of R d is given by the nontriviality of the group H d ; equivalently, unique factorization holds for R d if and only if its class number is 1.
+So, the obstruction to unique factorization of R d is given by the nontriviality of the group H d; equivalently, unique factorization holds for R d if and only if its class number is 1.
 
 ### D27. equivalent
 
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-If z = x + i y and z ′ = x ′ + i y ′ are two such complex numbers, then j(z) = j(z ′ ) if and only if the lattice generated by z and 1 in the complex plane is the same as the lattice generated by z ′ and 1 (or, equivalently, z ′ = (az + b)/(cz + d) , where a , b , c , and d are ordinary integers such that ad - bc = 1).
+If z = x + i y and z ′ = x ′ + i y ′ are two such complex numbers, then j(z) = j(z ′) if and only if the lattice generated by z and 1 in the complex plane is the same as the lattice generated by z ′ and 1 (or, equivalently, z ′ = (az + b)/(cz + d), where a, b, c, and d are ordinary integers such that ad - bc = 1).
 
 ### D28. unique factorization property
 
@@ -985,35 +971,35 @@ That any prime number p of the form 4 k + 1 admits such an expression as a sum o
 - **Chinese term:** degree
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-By a monic polynomial, we mean a polynomial of the form P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n , i.e., a polynomial of degree n such that the coefficient of X n is 1.
+By a monic polynomial, we mean a polynomial of the form P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n, i.e., a polynomial of degree n such that the coefficient of X n is 1.
 
 ### D32. equivalent
 
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 , we say that Θ is a root of the polynomial P(X) . the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
+If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0, we say that Θ is a root of the polynomial P(X). the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
 
 ### D33. braic number
 
 - **Chinese term:** braic 数
 - **Evidence:** PDF p.338-355; confidence `high`
 
-If Θ is a root of such a polynomial P(X) = X n + a 1 X n - 1 +· · ·+ a n - 1 X + a n and if in addition the coefficients a i are rational numbers, then Θ is called an algebraic number .
+If Θ is a root of such a polynomial P(X) = X n + a 1 X n - 1 +· · ·+ a n - 1 X + a n and if in addition the coefficients a i are rational numbers, then Θ is called an algebraic number.
 
 ### D34. algebraic
 
 - **Chinese term:** 代数
 - **Evidence:** PDF p.338-355; confidence `high`
 
-Branches of Mathematics but are in fact integers, then Θ is called an algebraic integer .
+Branches of Mathematics but are in fact integers, then Θ is called an algebraic integer.
 
 ### D35. coefficients
 
 - **Chinese term:** coefficients
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27 ), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
+By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
 
 ### D36. roots
 
@@ -1027,14 +1013,14 @@ So, for example, the 11-gon and 13-gon are not constructible by classical means,
 - **Chinese term:** circular unit
 - **Evidence:** PDF p.338-355; confidence `high`
 
-(See below: it is called a circular unit .) This satisfies the elegant formula c d = ε h d d , (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d .
+(See below: it is called a circular unit.) This satisfies the elegant formula c d = ε h d d, (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d.
 
 ### D38. circular unit
 
 - **Chinese term:** circular unit
 - **Evidence:** PDF p.338-355; confidence `high`
 
-To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p , it is defined to be (p - 1 )/ 2 (p - 1 )/ 2 p ) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a) , a = 1 a = 1 and this leads to further formulas.
+To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p, it is defined to be (p - 1)/ 2 (p - 1)/ 2 p) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a), a = 1 a = 1 and this leads to further formulas.
 
 ### D39. not
 
@@ -1048,60 +1034,62 @@ As the reader may like to verify, this fact implies the result attributed to The
 - **Chinese term:** braic 数
 - **Evidence:** PDF p.338-355; confidence `high`
 
-Branches of Mathematics The degree of an algebraic number Θ is defined to be the smallest degree, n , of any polynomial relation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 that Θ satisfies, where the coefficients a i are rational numbers.
+Branches of Mathematics The degree of an algebraic number Θ is defined to be the smallest degree, n, of any polynomial relation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 that Θ satisfies, where the coefficients a i are rational numbers.
 
 ### D41. minimal polynomial
 
 - **Chinese term:** minimal 多项式
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-Any root of the minimal polynomial of Θ satisfies all the same polynomial relations with rational coefficients that Θ satisfies; these roots are called conjugates of Θ .
+Any root of the minimal polynomial of Θ satisfies all the same polynomial relations with rational coefficients that Θ satisfies; these roots are called conjugates of Θ.
 
 ### D42. Algebraic Numbers
 
 - **Chinese term:** 代数数论
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-A Few Remarks about the Theory of Polynomials Central to the theory of polynomials in one variable— and, therefore, particularly to the theory of algebraic numbers—is the general relationship that roots have to coefficients : n n ∑ (X - T i ) = X n + ( - 1 ) j A j (T 1 , T 2 , . . . , T n )X n - j . i = 1 j = 1 The polynomial A j (T 1 , T 2 , . . . , T n ) is homogeneous of degree j (this means that every monomial in it has total degree j ), has integer coefficients, and is symmetric in (i.e., unchanged by any permutation of) the variables T 1 , T 2 , . . . , T n .
+A Few Remarks about the Theory of Polynomials Central to the theory of polynomials in one variable— and, therefore, particularly to the theory of algebraic numbers—is the general relationship that roots have to coefficients : n n ∑ (X - T i) = X n + (- 1) j A j (T 1, T 2,..., T n)X n - j. i = 1 j = 1 The polynomial A j (T 1, T 2,..., T n) is homogeneous of degree j (this means that every monomial in it has total degree j), has integer coefficients, and is symmetric in (i.e., unchanged by any permutation of) the variables T 1, T 2,..., T n.
 
 ### D43. roots
 
 - **Chinese term:** 根
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-The constant term is given by the product of the roots: A n (T 1 , T 2 , . . . , T n ) = T 1 · T 2 · · · · · T n , which is known as the norm form.
+The constant term is given by the product of the roots: A n (T 1, T 2,..., T n) = T 1 · T 2 · · · · · T n, which is known as the norm form.
 
 ### D44. braic number
 
 - **Chinese term:** braic 数
 - **Evidence:** PDF p.338-355; confidence `high`
 
-The degree of this algebraic number equals the degree of K , which is defined to be the dimension of K when K is viewed as a vector space over the field Q of rational numbers.
+The degree of this algebraic number equals the degree of K, which is defined to be the dimension of K when K is viewed as a vector space over the field Q of rational numbers.
 
 ### D45. Definition 45
 
 - **Chinese term:** Definition 45
 - **Evidence:** PDF p.338-355; confidence `medium`
 
-(This means that ι sends 1 to 1 and respects the addition and multiplication laws within K .
+(This means that ι sends 1 to 1 and respects the addition and multiplication laws within K.
 
 ### D46. discriminant
 
 - **Chinese term:** discriminant
 - **Evidence:** PDF p.338-355; confidence `high`
 
-The discriminant of K , denoted D(K) , is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i , Θ j ⟩ , for { Θ 1 , Θ 2 , . . . , Θ n } a basis of the lattice IV.
+The discriminant of K, denoted D(K), is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i, Θ j ⟩, for {Θ 1, Θ 2,..., Θ n} a basis of the lattice IV.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2 = |1 -i|,
-$$
+```
 
 - **Source transcription:** `2 = |1 -i|,`
 - **Context:** 2 in various forms, e.g., √ (1)
@@ -1109,12 +1097,14 @@ $$
 
 ### F2. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2 = 1 +
-$$
+```
 
 - **Source transcription:** `2 = 1 +`
-- **Context:** √ . (2)
+- **Context:** √. (2)
 - **Transcription note:** expression appears truncated
 
 ### F3. mathematical-expression · PDF p.338 · `high`
@@ -1159,9 +1149,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{2 5}= 1 1 + +\frac{1}{2}= 1.5,
-$$
+```
 
 - **Source transcription:** `25== 1 1 + + 12= 1.5,`
 - **Context:** (3) ⎫ = 1.4, 2 +1
@@ -1169,9 +1161,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.338 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1.4,
-$$
+```
 
 - **Source transcription:** `= 1.4,`
 - **Context:** 2= 1.5, 5= 1 + 2 +1 (4)
@@ -1179,29 +1173,35 @@ $$
 
 ### F9. equation-or-identity · PDF p.338 · `high`
 
-$$
-= 1.416 . . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= 1.416 . . . .`
+```text
+= 1.416 . . . .
+```
+
+- **Source transcription:** `= 1.416....`
 - **Context:** ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ 12= 1 + 2 + 2+1
 - **Transcription note:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{12} 1 +
-$$
+```
 
 - **Source transcription:** `12= 1 +`
-- **Context:** (4) ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ = 1.416 . . . . 2 +
+- **Context:** (4) ⎪⎪⎪⎪⎪⎪⎪⎪⎪⎭ = 1.416.... 2 +
 - **Transcription note:** expression appears truncated
 
 ### F11. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X^{2} -Y^{2} =
-$$
+```
 
 - **Source transcription:** `X2-Y2=`
 - **Context:** and you get 2X2-Y2= 0, an equation all of whose
@@ -1209,9 +1209,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.338 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Y/X =
-$$
+```
 
 - **Source transcription:** `Y/X =`
 - **Context:** positive real-number solutions (X, Y) have the ratio numbers but rather as obstructions to simple answers to questions in geometry. fractions (4) (these being alternately larger and smaller
@@ -1220,10 +1222,10 @@ $$
 ### F13. limit · PDF p.338 · `high`
 
 $$
-2 = 1.414 . . .
+2 = 1.414...
 $$
 
-- **Source transcription:** `2 = 1.414 . . .`
+- **Source transcription:** `2 = 1.414...`
 - **Context:** √ 2 in the limit. Even
 - **Transcription note:** clean mathematical typography
 
@@ -1239,21 +1241,23 @@ $$
 
 ### F15. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2 + 1)= 1 -_{1}
-$$
+```
 
 - **Source transcription:** `2 + 1)= 1 -1`
-- **Context:** √ log( 3-1 5+ 1
+- **Context:** √ log(3-1 5+ 1
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F16. mathematical-expression · PDF p.339 · `high`
 
 $$
-+ \cdot \cdot \cdot \pm _{9}\frac{1}{n}+ \cdot \cdot \cdot . (5)
++ \cdot \cdot \cdot \pm _{9}\frac{1}{n}+ \cdot \cdot \cdot. (5)
 $$
 
-- **Source transcription:** `9+ · · · ± 1n+ · · · . (5)`
+- **Source transcription:** `9+ · · · ± 1n+ · · ·. (5)`
 - **Context:** 5+ 1 7+ 1 Here the n range over positive odd numbers, and the sign of the term ±1/n is plus if n has a remainder of
 - **Transcription note:** clean mathematical typography
 
@@ -1269,9 +1273,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 +^{2}(1 +
-$$
+```
 
 - **Source transcription:** `2(1 +2(1 +`
 - **Context:** √ ber1 5):1 gives the proportions of a rectangle with the property that when you remove a square from it, as
@@ -1279,9 +1285,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 5) =_{5}^{1} \pi -\cos 4
-$$
+```
 
 - **Source transcription:** `5) =15π -cos 4`
 - **Context:** trigonometric sum description is √ 2(1 + 5π.
@@ -1289,9 +1297,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 +
-$$
+```
 
 - **Source transcription:** `2(1 +`
 - **Context:** 2+ cos 2 5π -cos 4 5π. Its continued-fraction expansion is
@@ -1299,12 +1309,14 @@ $$
 
 ### F21. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 + 5) = 1 +
-$$
+```
 
 - **Source transcription:** `2(1 +5) = 1 +`
-- **Context:** √ , 1 + 1+...
+- **Context:** √, 1 + 1+...
 - **Transcription note:** expression appears truncated
 
 ### F22. mathematical-expression · PDF p.339 · `high`
@@ -1329,9 +1341,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X^{2} + XY -
-$$
+```
 
 - **Source transcription:** `X2+ XY -`
 - **Context:** of the equation by 0, you get the equation X2+ XY -
@@ -1339,9 +1353,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.339 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{x} 1
-$$
+```
 
 - **Source transcription:** `x= 1`
 - **Context:** truncations of this continued fraction, y 1, 2 1, 3
@@ -1349,9 +1365,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Y/X =
-$$
+```
 
 - **Source transcription:** `Y/X =`
 - **Context:** have the ratio Y/X =
@@ -1360,18 +1378,20 @@ $$
 ### F27. equation-or-identity · PDF p.339 · `high`
 
 $$
-(_{2}1 + 5) = 1.618033988749894848 . . . ,
+(_{2}1 + 5) = 1.618033988749894848...,
 $$
 
-- **Source transcription:** `2(1 +5) = 1.618033988749894848 . . . ,`
+- **Source transcription:** `2(1 +5) = 1.618033988749894848...,`
 - **Context:** is a sequence of best rational-number approximants to √ where “best” has the sense already mentioned. For example, the fraction
 - **Transcription note:** clean mathematical typography
 
 ### F28. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 21= 1 +
-$$
+```
 
 - **Source transcription:** `21= 1 +`
 - **Context:** where “best” has the sense already mentioned. For example, the fraction 1 + 1+
@@ -1379,9 +1399,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.339 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 + 5))= 1 -_{1}
-$$
+```
 
 - **Source transcription:** `2(1 +5))= 1 -1`
 - **Context:** √ 2 log(1 2-1 3+ 1
@@ -1390,10 +1412,10 @@ $$
 ### F30. mathematical-expression · PDF p.339 · `high`
 
 $$
-+ \cdot \cdot \cdot \pm _{6}\frac{1}{n}+ \cdot \cdot \cdot ,
++ \cdot \cdot \cdot \pm _{6}\frac{1}{n}+ \cdot \cdot \cdot,
 $$
 
-- **Source transcription:** `6+ · · · ± 1n+ · · · ,`
+- **Source transcription:** `6+ · · · ± 1n+ · · ·,`
 - **Context:** 3+ 1 4+ 1 (10) 1. The continued-fraction expansion of any real quadratic algebraic
 - **Transcription note:** clean mathematical typography
 
@@ -1409,9 +1431,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.340 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 +
-$$
+```
 
 - **Source transcription:** `2(1 +`
 - **Context:** 2 and expres- √ 5)). For complex irrational-
@@ -1439,9 +1463,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.340 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \tau _{d} =
-$$
+```
 
 - **Source transcription:** `τd =`
 - **Context:** that integer. is, if d -1 is a multiple of 4), then τd = Quadratic Irrationalities irrationalities τd as fundamental algebraic integers of
@@ -1469,9 +1495,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.340 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aX^{2}+bX+c =
-$$
+```
 
 - **Source transcription:** `aX2+bX+c =`
 - **Context:** ratic polynomial equation aX2+bX+c = 0 as a rational
@@ -1490,7 +1518,7 @@ $$
 ### F40. equation-or-identity · PDF p.340 · `high`
 
 $$
-D, where D = b^{2} -4ac
+D, \text{where} D = b^{2} -4ac
 $$
 
 - **Source transcription:** `D, where D = b2-4ac`
@@ -1519,9 +1547,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.340 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aX^{2}+bX+
-$$
+```
 
 - **Source transcription:** `aX2+bX+`
 - **Context:** known as the discriminant of the polynomial aX2+bX+
@@ -1539,9 +1569,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.341 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -2 + i -1 +
-$$
+```
 
 - **Source transcription:** `-2 + i-1 +`
 - **Context:** IV. Branches of Mathematics + i 1 + i
@@ -1549,9 +1581,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.341 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1 + i 2 +
-$$
+```
 
 - **Source transcription:** `1 + i2 +`
 - **Context:** -1 + i + i -2 -1
@@ -1569,9 +1603,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.341 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -2 - i -1 -
-$$
+```
 
 - **Source transcription:** `-2 - i-1 -`
 - **Context:** -2 -1 - i 1 - i
@@ -1579,9 +1615,11 @@ $$
 
 ### F49. mathematical-expression · PDF p.341 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1 - i 2 -
-$$
+```
 
 - **Source transcription:** `1 - i2 -`
 - **Context:** -1 - i - i Figure 2 The Gaussian integers are the vertices of this lattice of squares tiling the complex plane.
@@ -1590,11 +1628,11 @@ $$
 ### F50. mathematical-expression · PDF p.341 · `medium`
 
 $$
-{0, \pm 1, \pm 2, . . . }
+{0, \pm 1, \pm 2,... }
 $$
 
-- **Source transcription:** `{0, ±1, ±2, . . . }`
-- **Context:** integers, {0, ±1, ±2, . . . } is our “founding example” of a
+- **Source transcription:** `{0, ±1, ±2,...}`
+- **Context:** integers, {0, ±1, ±2,...} is our “founding example” of a
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F51. mathematical-expression · PDF p.341 · `high`
@@ -1639,9 +1677,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha ^{′} = u -
-$$
+```
 
 - **Source transcription:** `α′= u -`
 - **Context:** to what we may call its algebraic conjugate α′= u -
@@ -1659,9 +1699,11 @@ $$
 
 ### F57. mathematical-expression · PDF p.342 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 -
-$$
+```
 
 - **Source transcription:** `2(1 -`
 - **Context:** √ and ±1 -3); multiplication by any of these units v
@@ -1669,9 +1711,11 @@ $$
 
 ### F58. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \tau _{d} =
-$$
+```
 
 - **Source transcription:** `τd =`
 - **Context:** quadratic irrationalities τd: if d is not congruent to 1 factorize as products of irreducible elements in Rd? We if d is congruent to 1 modulo 4, then τd =1 will see shortly that if a prime number does factorize
@@ -1679,9 +1723,11 @@ $$
 
 ### F59. equation-or-identity · PDF p.342 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -_{2}^{d}\tau (1^{d} +, whiled)
-$$
+```
 
 - **Source transcription:** `d= -2τ(1d +, whiled)`
 - **Context:** √ d, so obviously τ′ d= 1
@@ -1699,9 +1745,11 @@ $$
 
 ### F61. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{d} 1 d) = 1 -\tau _{d}
-$$
+```
 
 - **Source transcription:** `d= 1d) = 1 -τd`
 - **Context:** d) √
@@ -1709,9 +1757,11 @@ $$
 
 ### F62. mathematical-expression · PDF p.342 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 - \alpha \mapsto \alpha ^{′}
-$$
+```
 
 - **Source transcription:** `2(1 - α ↦α′`
 - **Context:** d) √
@@ -1733,14 +1783,14 @@ $$
 13172952 = = = = = ( ( ( ( (11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),
 $$
 
-- **Source transcription:** `13172952 = = = = = ( ( ( ( (11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),`
-- **Context:** out the algebraic conjugate of a polynomial expression like αβ + 2γ2, where α, β, and γ are numbers in Rd, ... τd =
+- **Source transcription:** `13172952 = = = = = (((((11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),`
+- **Context:** out the algebraic conjugate of a polynomial expression like αβ + 2γ2, where α, β, and γ are numbers in Rd,... τd =
 - **Transcription note:** clean mathematical typography
 
 ### F65. mathematical-expression · PDF p.342 · `high`
 
 $$
-\alpha ^{′}\beta ^{′}+ 2\gamma ^{′ 2} .
+\alpha ^{\\text{prime}}\beta ^{\\text{prime}}+ 2\gamma ^{\\text{prime} 2}.
 $$
 
 - **Source transcription:** `α′β′+ 2γ′2.`
@@ -1780,7 +1830,7 @@ $$
 ### F69. mathematical-expression · PDF p.342 · `high`
 
 $$
-d and x^{2}+xy-^{1}
+d \text{and} x^{2}+xy-^{1}
 $$
 
 - **Source transcription:** `d and x2+xy-1`
@@ -1820,7 +1870,7 @@ $$
 ### F73. equation-or-identity · PDF p.342 · `high`
 
 $$
-N(\alpha ) = \alpha \alpha ^{′} = \pm
+N(\alpha ) = \alpha \alpha ^{\\text{prime}} = \pm
 $$
 
 - **Source transcription:** `N(α) = αα′= ±`
@@ -1850,7 +1900,7 @@ $$
 ### F76. equation-or-identity · PDF p.342 · `high`
 
 $$
-\beta = 1/\alpha ,
+\beta = 1/\alpha,
 $$
 
 - **Source transcription:** `β = 1/α,`
@@ -1869,9 +1919,11 @@ $$
 
 ### F78. mathematical-expression · PDF p.343 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aX^{2} + bXY +
-$$
+```
 
 - **Source transcription:** `aX2+ bXY +`
 - **Context:** tially different” binary quadratic forms aX2+ bXY +
@@ -1879,9 +1931,11 @@ $$
 
 ### F79. inequality · PDF p.343 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (if d < -
-$$
+```
 
 - **Source transcription:** `(if d < -`
 - **Context:** (if d < -3 the only ones are ±1) but when d is positive,
@@ -1889,9 +1943,11 @@ $$
 
 ### F80. definition · PDF p.343 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aX^{2} + bXY + cY^{2} is b^{2} -4ac
-$$
+```
 
 - **Source transcription:** `aX2+ bXY + cY2is b2-4ac`
 - **Context:** cY2there are with discriminant equal to the fundamental discriminant D of Rd. (Recall that the discriminant unless d ≡1 mod 4, in which case it equals d.) In order to define a binary quadratic form aX2+
@@ -1899,9 +1955,11 @@ $$
 
 ### F81. definition · PDF p.343 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aX^{2} +
-$$
+```
 
 - **Source transcription:** `aX2+`
 - **Context:** In order to define a binary quadratic form aX2+
@@ -1919,9 +1977,11 @@ $$
 
 ### F83. mathematical-expression · PDF p.343 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 +
-$$
+```
 
 - **Source transcription:** `2(1 +`
 - **Context:** is 1 + √ 5). Since any power of a unit is again a unit, we immediately have a machine for producing infinitely
@@ -1969,9 +2029,11 @@ $$
 
 ### F88. equation-or-identity · PDF p.343 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{5} 2 +
-$$
+```
 
 - **Source transcription:** `5= 2 +`
 - **Context:** ε3 ε4 5, 2(7 + 3
@@ -2020,7 +2082,7 @@ $$
 ### F93. inequality · PDF p.343 · `high`
 
 $$
-\varepsilon _{d} > d^{d \eta} .
+\varepsilon _{d} > d^{d \eta}.
 $$
 
 - **Source transcription:** `εd > ddη.`
@@ -2040,7 +2102,7 @@ $$
 ### F95. equation-or-identity · PDF p.343 · `high`
 
 $$
-rX + sY, Y^{′} = uX + vY
+rX + sY, Y^{\\text{prime}} = uX + vY
 $$
 
 - **Source transcription:** `rX + sY, Y′= uX + vY`
@@ -2100,7 +2162,7 @@ $$
 ### F101. equation-or-identity · PDF p.344 · `high`
 
 $$
-\tau _{- 23} \cdot \tau \frac{′}{-}_{23} = 2 \cdot 3,
+\tau _{- 23} \cdot \tau \frac{\\text{prime} }{-}_{23} = 2 \cdot 3,
 $$
 
 - **Source transcription:** `τ-23 · τ-′23= 2 · 3,`
@@ -2109,9 +2171,11 @@ $$
 
 ### F102. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 D = b^{2} -4ac =
-$$
+```
 
 - **Source transcription:** `D = b2-4ac =`
 - **Context:** of your choice with discriminant D = b2-4ac =
@@ -2120,7 +2184,7 @@ $$
 ### F103. mathematical-expression · PDF p.344 · `high`
 
 $$
-\tau _{- 23} \cdot \tau ^{′}
+\tau _{- 23} \cdot \tau ^{\\text{prime}}
 $$
 
 - **Source transcription:** `τ-23 · τ′`
@@ -2129,9 +2193,11 @@ $$
 
 ### F104. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{- 23} 2 \cdot
-$$
+```
 
 - **Source transcription:** `-23= 2 ·`
 - **Context:** τ-23 · τ′ -23= 2 · 3, α · τ-23 + β · 2 -23u + 2v)
@@ -2170,7 +2236,7 @@ $$
 ### F108. mathematical-expression · PDF p.344 · `high`
 
 $$
-R_{- 23} ,
+R_{- 23},
 $$
 
 - **Source transcription:** `R-23,`
@@ -2199,9 +2265,11 @@ $$
 
 ### F111. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 N(2) =
-$$
+```
 
 - **Source transcription:** `N(2) =`
 - **Context:** and N(2) = 4, and therefore be equal to 2, which can
@@ -2249,9 +2317,11 @@ $$
 
 ### F116. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 N(u \cdot \tau _{- 23} + v \cdot 2) = (\tau _{- 23} u + 2v)(\tau ^{′}
-$$
+```
 
 - **Source transcription:** `N(u · τ-23 + v · 2) = (τ-23u + 2v)(τ′`
 - **Context:** coefficients u, v: keep a and c within bounds as well). A big clue, and aid, here is that for any pair of relatively prime integers x, y if you evaluate your quadratic form aX2+bXY +cY2at
@@ -2259,9 +2329,11 @@ $$
 
 ### F117. mathematical-expression · PDF p.344 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{- 23} + 2v)
-$$
+```
 
 - **Source transcription:** `-23u + 2v)`
 - **Context:** -23= 2 · 3 is that all the α · τ-23 + β · 2 = 6u2+ 2uv + 4v2. 6U2+ 2UV + 4V2= 2 · (3U2+ UV + 2V2).
@@ -2269,9 +2341,11 @@ $$
 
 ### F118. equation-or-identity · PDF p.344 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 6u^{2} + 2uv + 4v^{2}.
-$$
+```
 
 - **Source transcription:** `= 6u2+ 2uv + 4v2.`
 - **Context:** α · τ-23 + β · 2 -23u + 2v) 6U2+ 2UV + 4V2= 2 · (3U2+ UV + 2V2).
@@ -2280,7 +2354,7 @@ $$
 ### F119. equation-or-identity · PDF p.344 · `high`
 
 $$
-a^{′}= ax^{2}+bxy+cy^{2},
+a^{\\text{prime}}= ax^{2}+bxy+cy^{2},
 $$
 
 - **Source transcription:** `a′= ax2+bxy+cy2,`
@@ -2300,7 +2374,7 @@ $$
 ### F121. mathematical-expression · PDF p.344 · `high`
 
 $$
-a^{′}X^{2} +b^{′}XY +c^{′}Y^{2}
+a^{\\text{prime}}X^{2} +b^{\\text{prime}}XY +c^{\\text{prime}}Y^{2}
 $$
 
 - **Source transcription:** `a′X2+b′XY +c′Y2`
@@ -2340,7 +2414,7 @@ $$
 ### F125. equation-or-identity · PDF p.345 · `high`
 
 $$
-u \cdot \tau _{- 23} + v \cdot 2 = \gamma \cdot (r\tau _{- 23} + s) = r\gamma \tau _{- 23} + s\gamma .
+u \cdot \tau _{- 23} + v \cdot 2 = \gamma \cdot (r\tau _{- 23} + s) = r\gamma \tau _{- 23} + s\gamma.
 $$
 
 - **Source transcription:** `u · τ-23 + v · 2 = γ · (rτ-23 + s) = rγτ-23 + sγ.`
@@ -2390,7 +2464,7 @@ $$
 ### F130. mathematical-expression · PDF p.345 · `high`
 
 $$
-\cdot (3U^{2} +UV +2V^{2}) and 2\cdot (6R^{2}+RS +S^{2})
+\cdot (3U^{2} +UV +2V^{2}) \text{and} 2\cdot (6R^{2}+RS +S^{2})
 $$
 
 - **Source transcription:** `·(3U2+UV +2V2) and 2·(6R2+RS +S2)`
@@ -2460,7 +2534,7 @@ $$
 ### F137. mathematical-expression · PDF p.346 · `high`
 
 $$
-I^{′}\cdot J^{′}
+I^{\\text{prime}}\cdot J^{\\text{prime}}
 $$
 
 - **Source transcription:** `I′· J′`
@@ -2479,9 +2553,11 @@ $$
 
 ### F139. equation-or-identity · PDF p.346 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w_{- 1} = 4, w_{- 3} =
-$$
+```
 
 - **Source transcription:** `w-1 = 4, w-3 =`
 - **Context:** of roots of unity in Rd, then w-1 = 4, w-3 = 6 and
@@ -2500,7 +2576,7 @@ $$
 ### F141. equation-or-identity · PDF p.346 · `high`
 
 $$
-N(x\alpha + y\beta ) == (x\alpha \alpha \alpha ^{′}x +^{2} y\beta )(x\alpha + (\alpha \beta ^{′}+^{′} \alpha + y\beta ^{′}\beta )xy^{′}) + \beta \beta ^{′}y^{2}.
+N(x\alpha + y\beta ) == (x\alpha \alpha \alpha ^{\\text{prime}}x +^{2} y\beta )(x\alpha + (\alpha \beta ^{\\text{prime}}+^{\\text{prime}} \alpha + y\beta ^{\\text{prime}}\beta )xy^{\\text{prime}}) + \beta \beta ^{\\text{prime}}y^{2}.
 $$
 
 - **Source transcription:** `N(xα + yβ) == (xα αα′x +2 yβ)(xα+ (αβ′+′ α+ yβ′β)xy′) + ββ′y2.`
@@ -2519,9 +2595,11 @@ $$
 
 ### F143. mathematical-expression · PDF p.347 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1 -2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `1 -2√p`
 - **Context:** r < 1 there is a computable constant C(r) such that hd >1
@@ -2539,9 +2617,11 @@ $$
 
 ### F145. mathematical-expression · PDF p.347 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{p | D} + 1 \cdot \log |D|
-$$
+```
 
 - **Source transcription:** `p|Dp + 1· log |D|`
 - **Context:** hd >1 if (D, 5077) = 1. It is a striking lacuna in our theory that, even today,
@@ -2570,18 +2650,20 @@ $$
 ### F148. equation-or-identity · PDF p.347 · `high`
 
 $$
-j(z) = e+^{-} 21 493 760 e^{2 \pi i z}+ 744 +_{4} 196 884 e_{\pi i z}+ 864 299 970 e_{6 \pi i z}^{2 \pi i z} + \cdot \cdot \cdot .
+j(z) = e+^{-} 21 493 760 e^{2 \pi i z}+ 744 +_{4} 196 884 e_{\pi i z}+ 864 299 970 e_{6 \pi i z}^{2 \pi i z} + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `j(z) = e+- 21 493 760 e2πiz+ 744 +4 196 884 eπiz+ 864 299 970 e2πiz6πiz+ · · · .`
+- **Source transcription:** `j(z) = e+- 21 493 760 e2πiz+ 744 +4 196 884 eπiz+ 864 299 970 e2πiz6πiz+ · · ·.`
 - **Context:** makes a wonderful tool available for us: the classical elliptic modular function of klein [VI.57], (13) This function, also colloquially referred to as the
 - **Transcription note:** clean mathematical typography
 
 ### F149. equation-or-identity · PDF p.347 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = x +
-$$
+```
 
 - **Source transcription:** `z = x +`
 - **Context:** “j-function,” converges for complex numbers z = x +
@@ -2590,7 +2672,7 @@ $$
 ### F150. inequality · PDF p.347 · `high`
 
 $$
-y with y > 0. If z = x + iy and z^{′}= x^{′}+ iy^{′}
+y with y > 0. \text{if} z = x + iy \text{and} z^{\\text{prime}}= x^{\\text{prime}}+ iy^{\\text{prime}}
 $$
 
 - **Source transcription:** `y with y > 0. If z = x + iy and z′= x′+ iy′`
@@ -2600,7 +2682,7 @@ $$
 ### F151. equation-or-identity · PDF p.347 · `high`
 
 $$
-j(z) = j(z^{′})
+j(z) = j(z^{\\text{prime}})
 $$
 
 - **Source transcription:** `j(z) = j(z′)`
@@ -2610,7 +2692,7 @@ $$
 ### F152. equation-or-identity · PDF p.347 · `high`
 
 $$
-z^{′} = (az + b)/(cz + d), where a, b, c, and d
+z^{\\text{prime}} = (az + b)/(cz + d), \text{where} a, b, c, \text{and} d
 $$
 
 - **Source transcription:** `z′= (az + b)/(cz + d), where a, b, c, and d`
@@ -2619,9 +2701,11 @@ $$
 
 ### F153. equation-or-identity · PDF p.347 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ad -bc =
-$$
+```
 
 - **Source transcription:** `ad -bc =`
 - **Context:** are ordinary integers such that ad -bc = 1). We can
@@ -2639,9 +2723,11 @@ $$
 
 ### F155. mathematical-expression · PDF p.347 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 j(\tau _{d}):
-$$
+```
 
 - **Source transcription:** `j(τd):`
 - **Context:** And here are the corresponding nine values of j(τd):
@@ -2649,9 +2735,11 @@ $$
 
 ### F156. equation-or-identity · PDF p.347 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha = x +
-$$
+```
 
 - **Source transcription:** `α = x +`
 - **Context:** algebraic number α = x + iy with y > 0 has the prop-
@@ -2679,9 +2767,11 @@ $$
 
 ### F159. equation-or-identity · PDF p.348 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -^{- 2 \pi i \tau d}e^{\pi}
-$$
+```
 
 - **Source transcription:** `-2πiτd= -eπ`
 - **Context:** √ factorization property of the ring R-1 of Gaussian integers. That any prime number p of the form 4k + 1 is the first term of the power series for j(τ-163) (see
@@ -2709,9 +2799,11 @@ $$
 
 ### F162. inequality · PDF p.348 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{2 \pi n\tau d}n >
-$$
+```
 
 - **Source transcription:** `2πnτd(n >`
 - **Context:** since all the terms e2πnτd(n > 0) that appear in the
@@ -2724,13 +2816,13 @@ $$
 $$
 
 - **Source transcription:** `183353233293+ 744 + · · ·`
-- **Context:** it is 2183353233293+ 744 + · · · , which works out as
+- **Context:** it is 2183353233293+ 744 + · · ·, which works out as
 - **Transcription note:** expression appears truncated
 
 ### F164. mathematical-expression · PDF p.348 · `high`
 
 $$
-.5 \times 10^{- 13} .
+.5 \times 10^{- 13}.
 $$
 
 - **Source transcription:** `.5 × 10-13.`
@@ -2750,10 +2842,10 @@ $$
 ### F166. mathematical-expression · PDF p.348 · `high`
 
 $$
-c, m+c, 2m+c, . . .
+c, m+c, 2m+c,...
 $$
 
-- **Source transcription:** `c, m+c, 2m+c, . . .`
+- **Source transcription:** `c, m+c, 2m+c,...`
 - **Context:** that there are infinitely many primes in the arithmetic may be expressed as a sum of two squares, p = a2+b2 with 0 < a ⩽b, then it has only one such expression. are relatively prime. A more precise version of his result
 - **Transcription note:** clean mathematical typography
 
@@ -2779,9 +2871,11 @@ $$
 
 ### F169. equation-or-identity · PDF p.348 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^{2} + b^{2} = (a + ib)(a -ib), with i =
-$$
+```
 
 - **Source transcription:** `a2+ b2= (a + ib)(a -ib), with i =`
 - **Context:** our query: for q equal either to 4 or to an odd prime, √ -1, then we can let A(x) be the number of primes ℓ< x that are quad-
@@ -2840,7 +2934,7 @@ $$
 ### F175. mathematical-expression · PDF p.349 · `high`
 
 $$
-X^{3} + 3 491 750X^{2} -5 151 296 875+ 12 771 880 859 375X .
+X^{3} + 3 491 750X^{2} -5 151 296 875+ 12 771 880 859 375X.
 $$
 
 - **Source transcription:** `X3+ 3 491 750X2-5 151 296 875+ 12 771 880 859 375X.`
@@ -2859,9 +2953,11 @@ $$
 
 ### F177. equation-or-identity · PDF p.349 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(X) = X^{n} +
-$$
+```
 
 - **Source transcription:** `P(X) = Xn+`
 - **Context:** assumed to be complex numbers. If P(X) = Xn+
@@ -2879,9 +2975,11 @@ $$
 
 ### F179. equation-or-identity · PDF p.349 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(Θ) =
-$$
+```
 
 - **Source transcription:** `P(Θ) =`
 - **Context:** if Θ is a complex number such that P(Θ) = 0, or,
@@ -2914,7 +3012,7 @@ P(X) = (X -Θ_{1})(X -Θ_{2}) \cdot \cdot \cdot (X -Θ_{n})
 $$
 
 - **Source transcription:** `P(X) = (X -Θ1)(X -Θ2) · · · (X -Θn)`
-- **Context:** mial of degree n factors into a product of n linear polynomials. That is, for some complex numbers Θ1, Θ2, . . . , Θn that are in fact precisely the roots of the polynomial P(X).
+- **Context:** mial of degree n factors into a product of n linear polynomials. That is, for some complex numbers Θ1, Θ2,..., Θn that are in fact precisely the roots of the polynomial P(X).
 - **Transcription note:** clean mathematical typography
 
 ### F183. mathematical-expression · PDF p.349 · `high`
@@ -2944,7 +3042,7 @@ $$
 $$
 
 - **Source transcription:** `ζζ56 = = -112(15 + -1) + i1`
-- **Context:** √ , 3) 3X +
+- **Context:** √, 3) 3X +
 - **Transcription note:** clean mathematical typography
 
 ### F186. mathematical-expression · PDF p.350 · `high`
@@ -2959,9 +3057,11 @@ $$
 
 ### F187. mathematical-expression · PDF p.350 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{3} +
-$$
+```
 
 - **Source transcription:** `3X +`
 - **Context:** 2(1 + i 3) cd = εhd d,
@@ -2974,17 +3074,19 @@ $$
 $$
 
 - **Source transcription:** `n) · · · (X -ζn-1`
-- **Context:** the regular n-gon is classically constructible if and only Xn-1 = (X -1)(X -ζn)(X -ζ2 ). n
+- **Context:** the regular n-gon is classically constructible if and only Xn-1 = (X -1)(X -ζn)(X -ζ2). n
 - **Transcription note:** clean mathematical typography
 
 ### F189. equation-or-identity · PDF p.350 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X^{n} -1 = (X -1)(X -\zeta _{n})(X -\zeta ^{2}
-$$
+```
 
 - **Source transcription:** `Xn-1 = (X -1)(X -ζn)(X -ζ2`
-- **Context:** Gauss showed that if n > 2 is a prime number then the regular n-gon is classically constructible if and only n) · · · (X -ζn-1 ).
+- **Context:** Gauss showed that if n > 2 is a prime number then the regular n-gon is classically constructible if and only n) · · · (X -ζn-1).
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F190. equation-or-identity · PDF p.350 · `high`
@@ -3029,9 +3131,11 @@ $$
 
 ### F194. integral · PDF p.351 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pm i^{(p - 1 )/ 2} \intp = \zeta _{p} + \sigma _{p}(2)\zeta ^{2}
-$$
+```
 
 - **Source transcription:** `±i(p-1)/2\intp = ζp + σp(2)ζ2`
 - **Context:** simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums: p+ σp(3)ζ3 p+ · · ·
@@ -3079,12 +3183,14 @@ $$
 
 ### F199. equation-or-identity · PDF p.351 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(X) = X^{n} + a_{1}X^{n - 1} + \cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `P(X) = Xn+ a1Xn-1+ · · · +`
-- **Context:** Θn+ a1Θn-1+ · · · + an-1Θ + an = 0 that Θ satisfies, where the coefficients ai are rational numbers. The cor- . an-1X + an is unique, since if there were two of them
+- **Context:** Θn+ a1Θn-1+ · · · + an-1Θ + an = 0 that Θ satisfies, where the coefficients ai are rational numbers. The cor-. an-1X + an is unique, since if there were two of them
 - **Transcription note:** expression appears truncated
 
 ### F200. mathematical-expression · PDF p.351 · `high`
@@ -3140,7 +3246,7 @@ $$
 ### F205. mathematical-expression · PDF p.351 · `high`
 
 $$
-(\pi a/p)^{\sigma p (a)} ,
+(\pi a/p)^{\sigma p (a)},
 $$
 
 - **Source transcription:** `(πa/p)σp(a),`
@@ -3189,9 +3295,11 @@ $$
 
 ### F210. equation-or-identity · PDF p.351 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =\zeta \frac{5}{5} --\zeta \zeta \frac{-}{-}\frac{1}{2}
-$$
+```
 
 - **Source transcription:** `=ζ55 --ζζ--12`
 - **Context:** √ sin1 sin2 5π
@@ -3200,7 +3308,7 @@ $$
 ### F211. mathematical-expression · PDF p.351 · `high`
 
 $$
-P^{′}(X)
+P^{\\text{prime}}(X)
 $$
 
 - **Source transcription:** `P′(X)`
@@ -3269,9 +3377,11 @@ $$
 
 ### F218. equation-or-identity · PDF p.351 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(X) = X^{3} -X -
-$$
+```
 
 - **Source transcription:** `P(X) = X3-X -`
 - **Context:** Θ is P(X) = X3-X -1, then, according to this view,
@@ -3280,11 +3390,11 @@ $$
 ### F219. mathematical-expression · PDF p.352 · `high`
 
 $$
-A_{j}(T_{1}, T_{2}, . . . , T_{n})
+A_{j}(T_{1}, T_{2},..., T_{n})
 $$
 
-- **Source transcription:** `Aj(T1, T2, . . . , Tn)`
-- **Context:** the symmetric polynomials Aj(T1, T2, . . . , Tn), and sim-
+- **Source transcription:** `Aj(T1, T2,..., Tn)`
+- **Context:** the symmetric polynomials Aj(T1, T2,..., Tn), and sim-
 - **Transcription note:** clean mathematical typography
 
 ### F220. mathematical-expression · PDF p.352 · `high`
@@ -3300,21 +3410,23 @@ $$
 ### F221. mathematical-expression · PDF p.352 · `high`
 
 $$
-(-1)^{j}A_{j}(T_{1}, T_{2}, . . . , T_{n})X^{n - j} .
+(-1)^{j}A_{j}(T_{1}, T_{2},..., T_{n})X^{n - j}.
 $$
 
-- **Source transcription:** `(-1)jAj(T1, T2, . . . , Tn)Xn-j.`
+- **Source transcription:** `(-1)jAj(T1, T2,..., Tn)Xn-j.`
 - **Context:** (X -Ti) = Xn+ tor space that preserves an integer lattice) satisfies a monic polynomial identity with integer coefficients. i=1
 - **Transcription note:** clean mathematical typography
 
 ### F222. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (X -T_{i}) = X^{n} +
-$$
+```
 
 - **Source transcription:** `(X -Ti) = Xn+`
-- **Context:** \sum tor space that preserves an integer lattice) satisfies a (-1)jAj(T1, T2, . . . , Tn)Xn-j.
+- **Context:** \sum tor space that preserves an integer lattice) satisfies a (-1)jAj(T1, T2,..., Tn)Xn-j.
 - **Transcription note:** expression appears truncated
 
 ### F223. equation-or-identity · PDF p.352 · `high`
@@ -3324,7 +3436,7 @@ j=1
 $$
 
 - **Source transcription:** `j=1`
-- **Context:** monic polynomial identity with integer coefficients. i=1 To see just how useful this remark is for finding poly- The polynomial Aj(T1, T2, . . . , Tn) is homogeneous of
+- **Context:** monic polynomial identity with integer coefficients. i=1 To see just how useful this remark is for finding poly- The polynomial Aj(T1, T2,..., Tn) is homogeneous of
 - **Transcription note:** clean mathematical typography
 
 ### F224. equation-or-identity · PDF p.352 · `high`
@@ -3334,26 +3446,26 @@ i=1
 $$
 
 - **Source transcription:** `i=1`
-- **Context:** (-1)jAj(T1, T2, . . . , Tn)Xn-j. monic polynomial identity with integer coefficients. j=1 To see just how useful this remark is for finding poly-
+- **Context:** (-1)jAj(T1, T2,..., Tn)Xn-j. monic polynomial identity with integer coefficients. j=1 To see just how useful this remark is for finding poly-
 - **Transcription note:** clean mathematical typography
 
 ### F225. mathematical-expression · PDF p.352 · `high`
 
 $$
-A_{j}(T_{1}, T_{2}, . . . , T_{n})
+A_{j}(T_{1}, T_{2},..., T_{n})
 $$
 
-- **Source transcription:** `Aj(T1, T2, . . . , Tn)`
-- **Context:** The polynomial Aj(T1, T2, . . . , Tn) is homogeneous of
+- **Source transcription:** `Aj(T1, T2,..., Tn)`
+- **Context:** The polynomial Aj(T1, T2,..., Tn) is homogeneous of
 - **Transcription note:** clean mathematical typography
 
 ### F226. equation-or-identity · PDF p.352 · `high`
 
 $$
-A_{n}(T_{1}, T_{2}, . . . , T_{n}) = T_{1} \cdot T_{2} \cdot \cdot \cdot \cdot \cdot T_{n},
+A_{n}(T_{1}, T_{2},..., T_{n}) = T_{1} \cdot T_{2} \cdot \cdot \cdot \cdot \cdot T_{n},
 $$
 
-- **Source transcription:** `An(T1, T2, . . . , Tn) = T1 · T2 · · · · · Tn,`
+- **Source transcription:** `An(T1, T2,..., Tn) = T1 · T2 · · · · · Tn,`
 - **Context:** roots: beautiful calculation! If, however, you are familiar with linear algebra, then a less painful route is to form the four-dimensional vector space over the rational num-
 - **Transcription note:** clean mathematical typography
 
@@ -3370,18 +3482,20 @@ $$
 ### F228. equation-or-identity · PDF p.352 · `high`
 
 $$
-A_{1}(T_{1}, T_{2}, . . . , T_{n}) = T_{1} + T_{2} + \cdot \cdot \cdot + T_{n},
+A_{1}(T_{1}, T_{2},..., T_{n}) = T_{1} + T_{2} + \cdot \cdot \cdot + T_{n},
 $$
 
-- **Source transcription:** `A1(T1, T2, . . . , Tn) = T1 + T2 + · · · + Tn,`
+- **Source transcription:** `A1(T1, T2,..., Tn) = T1 + T2 + · · · + Tn,`
 - **Context:** Xn-1is given by the sum of the roots: independent when the scalars are rational). Multiplication by this vector space, and one can compute its character-
 - **Transcription note:** clean mathematical typography
 
 ### F229. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(T) =
-$$
+```
 
 - **Source transcription:** `P(T) =`
 - **Context:** that P(T) = 0, and this translates into the statement
@@ -3389,9 +3503,11 @@ $$
 
 ### F230. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A_{2}(T_{1}, T_{2}, T_{3}) = T_{2 1}{T(T_{2} +_{1} + T T_{2}T_{2} +_{3} + T T_{3})_{3 2}T -_{1}(T_{2}
-$$
+```
 
 - **Source transcription:** `A2(T1, T2, T3) = T21{T(T2 +1 + T T2T2 +3 + T T3)32T -1(T 2`
 - **Context:** lead us to study, in complete generality, fields of algebraic numbers and rings of algebraic integers. A num- =1 1+ T 2
@@ -3399,9 +3515,11 @@ $$
 
 ### F231. mathematical-expression · PDF p.352 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +_{1} T\frac{2}{2}+ T\frac{2}{3})}.
-$$
+```
 
 - **Source transcription:** `1+ T 22+ T 23)}.`
 - **Context:** 2{(T1 + T2 + T3)2 -(T 2 =1 many algebraic numbers. A standard result tells us that It is of major importance to this theory, and more
@@ -3420,7 +3538,7 @@ $$
 ### F233. equation-or-identity · PDF p.353 · `high`
 
 $$
-\iota (x + y) = \iota (x) + \iota (y) and \iota (x \cdot y) = \iota (x) \cdot \iota (y)
+\iota (x + y) = \iota (x) + \iota (y) \text{and} \iota (x \cdot y) = \iota (x) \cdot \iota (y)
 $$
 
 - **Source transcription:** `ι(x + y) = ι(x) + ι(y) and ι(x · y) = ι(x) · ι(y)`
@@ -3430,21 +3548,21 @@ $$
 ### F234. equation-or-identity · PDF p.353 · `high`
 
 $$
-a_{j}(x) = A_{j}(x_{1}, x_{2}, . . . , x_{n}),
+a_{j}(x) = A_{j}(x_{1}, x_{2},..., x_{n}),
 $$
 
-- **Source transcription:** `aj(x) = Aj(x1, x2, . . . , xn),`
-- **Context:** the images of x under the n different embeddings of K into C. We then let where Aj(X1, X2, . . . , Xn) is the jth symmetric polynomial of section 14 above. (Because the polynomials Aj
+- **Source transcription:** `aj(x) = Aj(x1, x2,..., xn),`
+- **Context:** the images of x under the n different embeddings of K into C. We then let where Aj(X1, X2,..., Xn) is the jth symmetric polynomial of section 14 above. (Because the polynomials Aj
 - **Transcription note:** clean mathematical typography
 
 ### F235. mathematical-expression · PDF p.353 · `high`
 
 $$
-A_{j}(X_{1}, X_{2}, . . . , X_{n})
+A_{j}(X_{1}, X_{2},..., X_{n})
 $$
 
-- **Source transcription:** `Aj(X1, X2, . . . , Xn)`
-- **Context:** where Aj(X1, X2, . . . , Xn) is the jth symmetric polyno-
+- **Source transcription:** `Aj(X1, X2,..., Xn)`
+- **Context:** where Aj(X1, X2,..., Xn) is the jth symmetric polyno-
 - **Transcription note:** clean mathematical typography
 
 ### F236. mathematical-expression · PDF p.353 · `high`
@@ -3500,7 +3618,7 @@ $$
 ### F241. definition · PDF p.353 · `high`
 
 $$
-⟨x, y⟩= trace_{K/ \mathbb{Q}} (x \cdot y),
+\langle x, y\rangle = trace_{K/ \mathbb{Q}} (x \cdot y),
 $$
 
 - **Source transcription:** `⟨x, y⟩= traceK/Q(x · y),`
@@ -3510,27 +3628,27 @@ $$
 ### F242. mathematical-expression · PDF p.353 · `high`
 
 $$
-a_{j}(Θ_{1}, Θ_{2}, . . . , Θ_{n})
+a_{j}(Θ_{1}, Θ_{2},..., Θ_{n})
 $$
 
-- **Source transcription:** `aj(Θ1, Θ2, . . . , Θn)`
-- **Context:** ordinary integers aj(Θ1, Θ2, . . . , Θn), where the num-
+- **Source transcription:** `aj(Θ1, Θ2,..., Θn)`
+- **Context:** ordinary integers aj(Θ1, Θ2,..., Θn), where the num-
 - **Transcription note:** clean mathematical typography
 
 ### F243. mathematical-expression · PDF p.353 · `high`
 
 $$
-{Θ_{1}, Θ_{2}, . . . , Θ_{n}}
+{Θ_{1}, Θ_{2},..., Θ_{n}}
 $$
 
-- **Source transcription:** `{Θ1, Θ2, . . . , Θn}`
-- **Context:** a finite set {Θ1, Θ2, . . . , Θn}, such that any other alge-
+- **Source transcription:** `{Θ1, Θ2,..., Θn}`
+- **Context:** a finite set {Θ1, Θ2,..., Θn}, such that any other alge-
 - **Transcription note:** clean mathematical typography
 
 ### F244. mathematical-expression · PDF p.353 · `medium`
 
 $$
-(x, y) \mapsto ⟨x, y⟩
+(x, y) \mapsto \langle x, y\rangle
 $$
 
 - **Source transcription:** `(x, y) ↦⟨x, y⟩`
@@ -3550,10 +3668,10 @@ $$
 ### F246. definition · PDF p.353 · `high`
 
 $$
-⟨Θ_{i}, Θ_{j}⟩, for {Θ_{1}, Θ_{2}, . . . , Θ_{n}}
+\langle Θ_{i}, Θ_{j}\rangle, \text{for} {Θ_{1}, Θ_{2},..., Θ_{n}}
 $$
 
-- **Source transcription:** `⟨Θi, Θj⟩, for {Θ1, Θ2, . . . , Θn}`
+- **Source transcription:** `⟨Θi, Θj⟩, for {Θ1, Θ2,..., Θn}`
 - **Context:** The discriminant of K, denoted D(K), is defined to be the determinant [III.15] of the matrix whose ij-entry IV. Branches of Mathematics
 - **Transcription note:** clean mathematical typography
 
@@ -3570,7 +3688,7 @@ $$
 ### F248. mathematical-expression · PDF p.354 · `high`
 
 $$
-|\omega \omega ^{′}|, where \omega ^{′}
+|\omega \omega ^{\\text{prime}}|, \text{where} \omega ^{\\text{prime}}
 $$
 
 - **Source transcription:** `|ωω′|, where ω′`
@@ -3600,7 +3718,7 @@ $$
 ### F251. equation-or-identity · PDF p.354 · `high`
 
 $$
-\omega \omega ^{′}= \pm p
+\omega \omega ^{\\text{prime}}= \pm p
 $$
 
 - **Source transcription:** `ωω′= ±p`
@@ -3619,9 +3737,11 @@ $$
 
 ### F253. equation-or-identity · PDF p.354 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega = -1 +
-$$
+```
 
 - **Source transcription:** `ω = -1 +`
 - **Context:** concrete example, the Gaussian integer ω = -1 + i and
@@ -3629,9 +3749,11 @@ $$
 
 ### F254. equation-or-identity · PDF p.354 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega = -1 -
-$$
+```
 
 - **Source transcription:** `ω = -1 -`
 - **Context:** Basic Texts its complex conjugate) ¯ First, I list three classics that require a minimum of absolute value 2) that control the number of solutions
@@ -3660,7 +3782,7 @@ $$
 ### F257. mathematical-expression · PDF p.354 · `high`
 
 $$
-\alpha \mapsto \alpha ^{′}
+\alpha \mapsto \alpha ^{\\text{prime}}
 $$
 
 - **Source transcription:** `α ↦α′`
@@ -3680,15 +3802,15 @@ When we allude to this, below, we will call it “the analytic formula,” for s
 
 ### T3. Formula / identity · PDF p.338-355 · `medium`
 
-The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log ( 1 2 ( 1 + 5 )) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · · , (10) 1.
+The analogue of formula (5) (the “analytic formula”) for the golden mean is the conditionally convergent infinite sum √ 2 log (1 2 (1 + 5)) = 1 - 1 2 - 1 3 + 1 4 + 1 6 + · · · ± 1 √ n + · · ·, (10) 1.
 
 ### T4. Formula / identity · PDF p.338-355 · `medium`
 
-A generalization of equations (5) and (10) (the “analytic formula for the L -function attached to quadratic Dirichlet characters”) gives a very surprising formula for the conditionally convergent sum of terms ± 1 /n , where n runs through positive integers relatively prime to a fixed integer and the sign of ± 1 /n corresponds to whether n is a quadratic residue, or nonresidue modulo that integer.
+A generalization of equations (5) and (10) (the “analytic formula for the L -function attached to quadratic Dirichlet characters”) gives a very surprising formula for the conditionally convergent sum of terms ± 1 /n, where n runs through positive integers relatively prime to a fixed integer and the sign of ± 1 /n corresponds to whether n is a quadratic residue, or nonresidue modulo that integer.
 
 ### T5. Formula / identity · PDF p.338-355 · `medium`
 
-Quadratic Irrationalities The quadratic formula √ b 2 - 4 ac X = - b ± 2 a gives the solutions (usually two) to the general quadratic polynomial equation aX 2 + bX + c = 0 as a rational √ D , where D = b 2 - 4 ac is expression of the number known as the discriminant of the polynomial aX 2 + bX + c , or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2 .
+Quadratic Irrationalities The quadratic formula √ b 2 - 4 ac X = - b ± 2 a gives the solutions (usually two) to the general quadratic polynomial equation aX 2 + bX + c = 0 as a rational √ D, where D = b 2 - 4 ac is expression of the number known as the discriminant of the polynomial aX 2 + bX + c, or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2.
 
 ### T6. Formula / identity · PDF p.338-355 · `medium`
 
@@ -3696,7 +3818,7 @@ This formula introduces many irrational numbers: Plato’s dialogue “Theaetetu
 
 ### T7. Formula / identity · PDF p.338-355 · `medium`
 
-Nicholas Chuquet, for example, in his 1484 manuscript, Le Triparty , raised the question of whether or not there is a number whose triple is four plus its square and he comes to the conclusion that there is no such number because the quadratic formula applied to this problem yields “impossible” numbers, i.e., complex quadratic irrationalities in our terminology.
+Nicholas Chuquet, for example, in his 1484 manuscript, Le Triparty, raised the question of whether or not there is a number whose triple is four plus its square and he comes to the conclusion that there is no such number because the quadratic formula applied to this problem yields “impossible” numbers, i.e., complex quadratic irrationalities in our terminology.
 
 ### T8. Formula / identity · PDF p.338-355 · `medium`
 
@@ -3712,7 +3834,7 @@ In general, an elementary computable rule that says which primes split and which
 
 ### T11. Formula / identity · PDF p.338-355 · `medium`
 
-This equals x 2 - dy 2 when √ √ 4 (d - 1 )y 2 when τ d = 1 d and x 2 + xy - 1 2 ( 1 + d) . τ d = The norm turns out to be multiplicative , meaning that N(αβ) = N(α)N(β) , as you can directly check by multiplying out the formula for the norm of each factor and comparing with the norm of the product.
+This equals x 2 - dy 2 when √ √ 4 (d - 1)y 2 when τ d = 1 d and x 2 + xy - 1 2 (1 + d). τ d = The norm turns out to be multiplicative, meaning that N(αβ) = N(α)N(β), as you can directly check by multiplying out the formula for the norm of each factor and comparing with the norm of the product.
 
 ### T12. Theory statement · PDF p.338-355 · `medium`
 
@@ -3720,11 +3842,11 @@ This shows that (x, y) is a solution to whichever of equation (11) or (12) is ap
 
 ### T13. Theorem · PDF p.338-355 · `high`
 
-For example, there is a deep theorem of Hua (1942) that tells √ d (for a proof of it along with a us that ε d < ( 4 e 2 d) historical discussion of such estimates, see chapters 3 and 8 in Narkiewicz (1973)).
+For example, there is a deep theorem of Hua (1942) that tells √ d (for a proof of it along with a us that ε d < (4 e 2 d) historical discussion of such estimates, see chapters 3 and 8 in Narkiewicz (1973)).
 
 ### T14. Theorem · PDF p.338-355 · `high`
 
-This follows from a famous theorem of Brauer (1947) and Siegel (1935); for a proof of the Brauer-Siegel theorem, see theorem 8.2 of chapter 8 in Narkiewicz (1973) or Lang (1970).) Binary Quadratic Forms and the Unique Factorization Property The principle of unique factorization is an all-important fact for the ring of ordinary integers Z .
+This follows from a famous theorem of Brauer (1947) and Siegel (1935); for a proof of the Brauer-Siegel theorem, see theorem 8.2 of chapter 8 in Narkiewicz (1973) or Lang (1970).) Binary Quadratic Forms and the Unique Factorization Property The principle of unique factorization is an all-important fact for the ring of ordinary integers Z.
 
 ### T15. Theory statement · PDF p.338-355 · `medium`
 
@@ -3736,7 +3858,7 @@ The condition rv - su = ± 1 guarantees that by a similar operation we can get b
 
 ### T17. Theory statement · PDF p.338-355 · `medium`
 
-The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d .
+The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d.
 
 ### T18. Theory statement · PDF p.338-355 · `medium`
 
@@ -3752,7 +3874,7 @@ The unique factorization principle is valid in R d if and only if every ideal in
 
 ### T21. Theory statement · PDF p.338-355 · `high`
 
-The set H d of ideal classes of R d , given this operation of multiplication, forms an Abelian group, in the sense that the multiplication law we have just defined is associative and commutative, and there are inverses.
+The set H d of ideal classes of R d, given this operation of multiplication, forms an Abelian group, in the sense that the multiplication law we have just defined is associative and commutative, and there are inverses.
 
 ### T22. Formula / identity · PDF p.338-355 · `medium`
 
@@ -3760,7 +3882,7 @@ The identity element is the principal ideal R d itself.
 
 ### T23. Theory statement · PDF p.338-355 · `medium`
 
-It can be shown that there are only a finite number of distinct ideal classes of R d ; that is, the ideal class group H d is finite.
+It can be shown that there are only a finite number of distinct ideal classes of R d; that is, the ideal class group H d is finite.
 
 ### T24. Formula / identity · PDF p.338-355 · `medium`
 
@@ -3768,11 +3890,11 @@ It can be shown that there are only a finite number of distinct ideal classes of
 
 ### T25. Formula / identity · PDF p.338-355 · `medium`
 
-If w d denotes the number of roots of unity in R d , then w - 1 = 4, w - 3 = 6 and otherwise w d = 2, and then one has a formula of the following type: ∑ h d ± 1 ∫ n . | D | = w d n> 0 As d tends to -∞ the class number h d tends to infinity.
+If w d denotes the number of roots of unity in R d, then w - 1 = 4, w - 3 = 6 and otherwise w d = 2, and then one has a formula of the following type: ∑ h d ± 1 ∫ n. | D | = w d n> 0 As d tends to -∞ the class number h d tends to infinity.
 
 ### T26. Conjecture · PDF p.338-355 · `high`
 
-Our expectations are even more precise than that, thanks to Henri Cohen and Hendrik Lenstra, who make use of certain probabilistic expectations (now known as the Cohen-Lenstra heuristics ) to conjecture that the density of positive fundamental discriminants of class number 1 among all positive fundamental discriminants is 0 .
+Our expectations are even more precise than that, thanks to Henri Cohen and Hendrik Lenstra, who make use of certain probabilistic expectations (now known as the Cohen-Lenstra heuristics) to conjecture that the density of positive fundamental discriminants of class number 1 among all positive fundamental discriminants is 0.
 
 ### T27. Theorem · PDF p.338-355 · `high`
 
@@ -3780,15 +3902,15 @@ It turns out (by a theorem of Schneider) that if an algebraic number α = x + i 
 
 ### T28. Theory statement · PDF p.338-355 · `medium`
 
-(This result is one of the great applications of a classical theory known as complex multiplication .) In brief, here is yet another answer to the question of when the unique factorization principle holds for R d when d is negative: if j(τ d ) is an ordinary integer, the answer is yes ; otherwise it is no .
+(This result is one of the great applications of a classical theory known as complex multiplication.) In brief, here is yet another answer to the question of when the unique factorization principle holds for R d when d is negative: if j(τ d) is an ordinary integer, the answer is yes; otherwise it is no.
 
 ### T29. Formula / identity · PDF p.338-355 · `medium`
 
-Algebraic Numbers example, when d = - 163, then √ e - 2 π i τ d = - e π is the first term of the power series for j(τ - 163 ) (see formula (13)).
+Algebraic Numbers example, when d = - 163, then √ e - 2 π i τ d = - e π is the first term of the power series for j(τ - 163) (see formula (13)).
 
 ### T30. Theorem · PDF p.338-355 · `high`
 
-My favorite elementary example of this type is the theorem due to fermat [VI.12] that if a prime number p may be expressed as a sum of two squares, p = a 2 + b 2 with 0 < a ⩽ b , then it has only one such expression.
+My favorite elementary example of this type is the theorem due to fermat [VI.12] that if a prime number p may be expressed as a sum of two squares, p = a 2 + b 2 with 0 < a ⩽ b, then it has only one such expression.
 
 ### T31. Theorem · PDF p.338-355 · `high`
 
@@ -3800,7 +3922,7 @@ That any prime number p of the form 4 k + 1 admits such an expression as a sum o
 
 ### T33. Theorem · PDF p.338-355 · `high`
 
-Splitting Laws and the Race between Residues and Nonresidues The simple splitting law for ordinary prime integers p in the ring of Gaussian integers, which states that p splits if p ≡ 1 mod 4 and not if p ≡- 1 mod 4, invites us to ask how often each of these cases occurs (see figure 4). dirichlet [VI.36] proved a famous theorem that says that there are infinitely many primes in the arithmetic progression c, m + c, 2 m + c, . . . if the integers m and c are relatively prime.
+Splitting Laws and the Race between Residues and Nonresidues The simple splitting law for ordinary prime integers p in the ring of Gaussian integers, which states that p splits if p ≡ 1 mod 4 and not if p ≡- 1 mod 4, invites us to ask how often each of these cases occurs (see figure 4). dirichlet [VI.36] proved a famous theorem that says that there are infinitely many primes in the arithmetic progression c, m + c, 2 m + c,... if the integers m and c are relatively prime.
 
 ### T34. Theorem · PDF p.338-355 · `high`
 
@@ -3808,7 +3930,7 @@ Splitting Laws and the Race between Residues and Nonresidues The simple splittin
 
 ### T35. Theorem · PDF p.338-355 · `high`
 
-If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0 , we say that Θ is a root of the polynomial P(X) . the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
+If P(X) = X n + a 1 X n - 1 + · · · + a n - 1 X + a n is such a polynomial, and if Θ is a complex number such that P(Θ) = 0, or, equivalently, if Θ satisfies the polynomial equation Θ n + a 1 Θ n - 1 + · · · + a n - 1 Θ + a n = 0, we say that Θ is a root of the polynomial P(X). the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polynomial of degree n factors into a product of n linear polynomials.
 
 ### T36. Theorem · PDF p.338-355 · `high`
 
@@ -3816,11 +3938,11 @@ For an example of a different sort, we have already mentioned the theorem that t
 
 ### T37. Theorem · PDF p.338-355 · `high`
 
-For a (random) particular case of that theorem, the complex number j(τ - 23 ) is a root of the monic polynomial X 3 + 3 491 750 X 2 - 5 151 296 875 X + 12 771 880 859 375 .
+For a (random) particular case of that theorem, the complex number j(τ - 23) is a root of the monic polynomial X 3 + 3 491 750 X 2 - 5 151 296 875 X + 12 771 880 859 375.
 
 ### T38. Formula / identity · PDF p.338-355 · `medium`
 
-For example, consider the focus on iterated radical expressions, as in the famous formula for the solution to the general cubic equation X 3 = bX + c given by c c 1 / 3 1 / 3 c 2 2 - b 3 c 2 2 - b 3 , (14) X = 2 + 2 - + or the corresponding general solution to the fourthdegree equation.
+For example, consider the focus on iterated radical expressions, as in the famous formula for the solution to the general cubic equation X 3 = bX + c given by c c 1 / 3 1 / 3 c 2 2 - b 3 c 2 2 - b 3, (14) X = 2 + 2 - + or the corresponding general solution to the fourthdegree equation.
 
 ### T39. Theory statement · PDF p.338-355 · `medium`
 
@@ -3828,11 +3950,11 @@ It can be shown that compass and straightedge constructions allow us, in effect,
 
 ### T40. Theorem · PDF p.338-355 · `high`
 
-The Pythagorean theorem gives us that the third side of that triangle is of length √ x .
+The Pythagorean theorem gives us that the third side of that triangle is of length √ x.
 
 ### T41. Theory statement · PDF p.338-355 · `medium`
 
-By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27 ), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
+By contrast, ζ 7 cannot be expressed solely in terms of the arithmetical operations and square roots (it is the root of a quadratic equation with coefficients that are rational expressions in the roots of the irreducible cubic polynomial X 3 - 7 3 X + 27), which already suggests that the regular heptagon might fail to be constructible by the standard classical means—and indeed it does fail without some act of “angle trisection.” (In principle, though, the reader can work out an expression for ζ 7 in terms of square roots and cube roots by means of the information provided in the parenthetical phrase above, together with equation (14).) Gauss showed that if n > 2 is a prime number then the regular n -gon is…
 
 ### T42. Formula / identity · PDF p.338-355 · `medium`
 
@@ -3840,31 +3962,31 @@ More mysteriously, the elusive fundamental units ε d (for d positive), for whic
 
 ### T43. Formula / identity · PDF p.338-355 · `medium`
 
-(See below: it is called a circular unit .) This satisfies the elegant formula c d = ε h d d , (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d .
+(See below: it is called a circular unit.) This satisfies the elegant formula c d = ε h d d, (15) which establishes yet another explicit test of unique factorization: the equality c d = ε d is a “litmus” requirement for the unique factorization principle to hold in R d.
 
 ### T44. Formula / identity · PDF p.338-355 · `medium`
 
-The simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums : ± i (p - 1 )/ 2 ∫ p = ζ p + σ p ( 2 )ζ 2 p + σ p ( 3 )ζ 3 p + · · · + σ p (p - 2 )ζ p - 2 + σ p (p - 1 )ζ p - 1 p This formula is not too hard to prove, apart from determining which sign is correct in the initial ± , but after considerable efforts Gauss managed to work this out too.
+The simple trigonometric sums of (1) and (6) generalize to quadratic Gauss sums : ± i (p - 1)/ 2 ∫ p = ζ p + σ p (2)ζ 2 p + σ p (3)ζ 3 p + · · · + σ p (p - 2)ζ p - 2 + σ p (p - 1)ζ p - 1 p This formula is not too hard to prove, apart from determining which sign is correct in the initial ±, but after considerable efforts Gauss managed to work this out too.
 
 ### T45. Formula / identity · PDF p.338-355 · `medium`
 
-To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p , it is defined to be (p - 1 )/ 2 (p - 1 )/ 2 p ) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a) , a = 1 a = 1 and this leads to further formulas.
+To see the connection between, say, formula (6) and (16) note that when p = 5, the left-hand side of √ 5 and the right-hand side is (16) is = 2 cos 2 5 π - 2 cos 4 ζ 5 - ζ 2 5 - ζ - 2 + ζ - 1 As for the circular unit c p, it is defined to be (p - 1)/ 2 (p - 1)/ 2 p) σ p (a) = (ζ a p - ζ - a sin (πa/p) σ p (a), a = 1 a = 1 and this leads to further formulas.
 
 ### T46. Formula / identity · PDF p.338-355 · `medium`
 
-For example, when √ p = 5, we have ε p = τ 5 = 1 2 ( 1 + 5 ) , and since h 5 = 1, formula (6) for p = 5 tells us that √ sin 1 = ζ 5 - ζ - 1 5 π 1 + . = ζ 2 5 - ζ - 2 sin 2 5 π The Degree of an Algebraic Number If Θ is an algebraic integer that is also a rational number, then Θ is an “ordinary” integer.
+For example, when √ p = 5, we have ε p = τ 5 = 1 2 (1 + 5), and since h 5 = 1, formula (6) for p = 5 tells us that √ sin 1 = ζ 5 - ζ - 1 5 π 1 +. = ζ 2 5 - ζ - 2 sin 2 5 π The Degree of an Algebraic Number If Θ is an algebraic integer that is also a rational number, then Θ is an “ordinary” integer.
 
 ### T47. Theory statement · PDF p.338-355 · `medium`
 
-Since the terms add up to zero, it follows that p divides C n , which implies that p divides C , which contradicts the assertion that the fraction C/D is in its lowest terms.
+Since the terms add up to zero, it follows that p divides C n, which implies that p divides C, which contradicts the assertion that the fraction C/D is in its lowest terms.
 
 ### T48. Theory statement · PDF p.338-355 · `medium`
 
-(If P(X) had multiple roots, then a little elementary calculus shows that it would share a nontrivial factor with its derivative, P ′ (X) .
+(If P(X) had multiple roots, then a little elementary calculus shows that it would share a nontrivial factor with its derivative, P ′ (X).
 
 ### T49. Theory statement · PDF p.338-355 · `medium`
 
-For example, the equation above shows that T 2 1 + T 2 2 + T 2 3 can be expressed as A 1 (T 1 , T 2 , T 3 ) 2 - 2 A 2 (T 1 , T 2 , T 3 ).
+For example, the equation above shows that T 2 1 + T 2 2 + T 2 3 can be expressed as A 1 (T 1, T 2, T 3) 2 - 2 A 2 (T 1, T 2, T 3).
 
 ### T50. Formula / identity · PDF p.338-355 · `medium`
 
@@ -3872,19 +3994,19 @@ This states that any matrix with integer coefficients (and therefore also any li
 
 ### T51. Theorem · PDF p.338-355 · `high`
 
-The Cayley-Hamilton theorem says that P(T) = 0, and this translates into the statement √ √ that 2 + 3 is a root of P .
+The Cayley-Hamilton theorem says that P(T) = 0, and this translates into the statement √ √ that 2 + 3 is a root of P.
 
 ### T52. Theorem · PDF p.338-355 · `high`
 
-(Because the polynomials A j are symmetric, we do not have to worry about the order of the images x 1 , x 2 , . . . , x n in the above expression.) It is not immediately obvious that the values of a j are rational numbers, but there is a theorem that tells us this.
+(Because the polynomials A j are symmetric, we do not have to worry about the order of the images x 1, x 2,..., x n in the above expression.) It is not immediately obvious that the values of a j are rational numbers, but there is a theorem that tells us this.
 
 ### T53. Theorem · PDF p.338-355 · `high`
 
-By a theorem of minkowski [VI.64], the absolute value of the discriminant D(K) of a number field K of degree n is always greater than π n n n . · n !
+By a theorem of minkowski [VI.64], the absolute value of the discriminant D(K) of a number field K of degree n is always greater than π n n n. · n!
 
 ### T54. Theorem · PDF p.338-355 · `high`
 
-This integer D(K) really is quite a discriminating “tag” for our number field K , for, by a theorem of hermite [VI.47], given any integer D there are only finitely many different number fields with discriminant equal to D .
+This integer D(K) really is quite a discriminating “tag” for our number field K, for, by a theorem of hermite [VI.47], given any integer D there are only finitely many different number fields with discriminant equal to D.
 
 ### T55. Theorem · PDF p.338-355 · `high`
 
@@ -3892,7 +4014,7 @@ By Kronecker’s theorem, which we have just described, the Weil numbers of abso
 
 ### T56. Formula / identity · PDF p.338-355 · `medium`
 
-Specifically, the number of solutions of that equation over a field of order 2 ν is given by the formula 2 ν - ( - 1 - i ) ν - ( - 1 + i ) ν (which is an ordinary integer).
+Specifically, the number of solutions of that equation over a field of order 2 ν is given by the formula 2 ν - (- 1 - i) ν - (- 1 + i) ν (which is an ordinary integer).
 
 
 ## Mathematical concept inventory
@@ -4077,7 +4199,7 @@ Specifically, the number of solutions of that equation over a field of order 2 �
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 346
-> ideal you get the same ideal as a result. This is a natural equivalence relation [I.2 §2.3] on ideals. It is also one that respects products , meaning that if I and
+> ideal you get the same ideal as a result. This is a natural equivalence relation [I.2 §2.3] on ideals. It is also one that respects products, meaning that if I and
 
 ### R4. Groups (I.3 §2.1)
 
@@ -4093,7 +4215,7 @@ Specifically, the number of solutions of that equation over a field of order 2 �
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-2-fields-ac3af6f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 341
-> b ̸= 0), then we say that R is a field . (These concepts are discussed further in fields [I.3 §2.2] and rings, ideals, and modules [III.81].) The ring Z of ordinary
+> b ̸= 0), then we say that R is a field. (These concepts are discussed further in fields [I.3 §2.2] and rings, ideals, and modules [III.81].) The ring Z of ordinary
 
 ### R6. Homomorphisms, Isomorphisms, and Automorphisms (I.3 §4.1)
 
@@ -4101,7 +4223,7 @@ Specifically, the number of solutions of that equation over a field of order 2 �
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-1-homomorphisms-isomorphisms-and-automorphisms-6e68d91`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 342
-> √ phism [I.3 §4.1], defined on the ring R d . It sends d to
+> √ phism [I.3 §4.1], defined on the ring R d. It sends d to
 
 ### R7. Holomorphic Functions (I.3 §5.6)
 
@@ -4117,7 +4239,7 @@ Specifically, the number of solutions of that equation over a field of order 2 �
 - **Graph node:** `concept-determinants`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 353
-> The discriminant of K , denoted D(K) , is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i , Θ j ⟩ , for { Θ 1 , Θ 2 , . . . , Θ n } a basis of the lattice
+> The discriminant of K, denoted D(K), is defined to be the determinant [III.15] of the matrix whose ij -entry is ⟨ Θ i, Θ j ⟩, for {Θ 1, Θ 2,..., Θ n} a basis of the lattice
 
 ### R9. L-Functions (III.47)
 
@@ -4141,7 +4263,7 @@ Specifically, the number of solutions of that equation over a field of order 2 �
 - **Graph node:** `concept-quadratic-forms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 340
-> c , or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2 . This formula introduces many irrational numbers: Plato’s dia-
+> c, or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2. This formula introduces many irrational numbers: Plato’s dia-
 
 ### R12. Rings, Ideals, and Modules (III.81)
 
@@ -4149,7 +4271,7 @@ Specifically, the number of solutions of that equation over a field of order 2 �
 - **Graph node:** `concept-rings-ideals-modules`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 341
-> are discussed further in fields [I.3 §2.2] and rings, ideals, and modules [III.81].) The ring Z of ordinary integers, { 0 , ± 1 , ± 2 , . . . } is our “founding example” of a
+> are discussed further in fields [I.3 §2.2] and rings, ideals, and modules [III.81].) The ring Z of ordinary integers, {0, ± 1, ± 2,...} is our “founding example” of a
 
 ### R13. Ideals (III.81 §2)
 
@@ -4181,7 +4303,7 @@ Specifically, the number of solutions of that equation over a field of order 2 �
 - **Graph node:** `result-fundamental-algebra`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 349
-> we say that Θ is a root of the polynomial P(X) . the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polyno-
+> we say that Θ is a root of the polynomial P(X). the fundamental theorem of algebra [V.13], initially proved by Gauss, guarantees that any such polyno-
 
 ### R17. The Fundamental Theorem of Arithmetic (V.14)
 

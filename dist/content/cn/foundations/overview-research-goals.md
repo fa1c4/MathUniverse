@@ -1713,7 +1713,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f , are the exception rather than the rule, even when the equations are natural and important.
+> A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f, are the exception rather than the rule, even when the equations are natural and important.
 
 ### D8. 维数
 
@@ -1735,7 +1735,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The heat equation has the same property: if we define ψ(T) to be ∂ 2 T ∂x 2 + ∂ 2 T ∂y 2 + ∂ 2 T ∂T ∂t - κ , ∂z 2 then ψ is another linear map.
+> The heat equation has the same property: if we define ψ(T) to be ∂ 2 T ∂x 2 + ∂ 2 T ∂y 2 + ∂ 2 T ∂T ∂t - κ, ∂z 2 then ψ is another linear map.
 
 ### D10. 方程
 
@@ -1746,7 +1746,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such differential equations are called linear , and the link with linear algebra makes them markedly easier to solve.
+> Such differential equations are called linear, and the link with linear algebra makes them markedly easier to solve.
 
 ### D11. asymptotic 行为
 
@@ -1757,7 +1757,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These more qualitative questions concern what is known as asymptotic behavior , and there are techniques for answering some of them even when a solution is not given by a tidy formula.
+> These more qualitative questions concern what is known as asymptotic behavior, and there are techniques for answering some of them even when a solution is not given by a tidy formula.
 
 ### D12. 是
 
@@ -1768,7 +1768,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that just one positive integer, n , is enough to determine the space completely.
+> This means that just one positive integer, n, is enough to determine the space completely.
 
 ### D13. 分类
 
@@ -1801,7 +1801,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Finite groups, for example, are all “products” of certain basic groups that are called simple . the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
+> Finite groups, for example, are all “products” of certain basic groups that are called simple. the classification of finite simple groups [V.7], one of the most famous theorems of twentieth-century mathematics, is discussed in part V.
 
 ### D16. compact orientable 曲面
 
@@ -1812,7 +1812,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The sphere and the torus are examples of compact orientable surfaces , which means, roughly speaking, two-dimensional shapes that occupy a finite portion of space and have no boundary.
+> The sphere and the torus are examples of compact orientable surfaces, which means, roughly speaking, two-dimensional shapes that occupy a finite portion of space and have no boundary.
 
 ### D17. triangulation
 
@@ -1845,7 +1845,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means a function φ , the domain of which is the set of all objects of the kind one is studying, with the property that if X and Y are equivalent objects, then φ(X) = φ(Y) .
+> This means a function φ, the domain of which is the set of all objects of the kind one is studying, with the property that if X and Y are equivalent objects, then φ(X) = φ(Y).
 
 ### D20. equivalent
 
@@ -1863,11 +1863,11 @@ formula_confidence:
 - **英文术语:** compact orientable surfaces
 - **证据位置:** PDF p.70-100; confidence `medium`
 
-**中文结构化表述：** compact orientable 曲面 的充要条件为：it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2 , 0 , - 2 , - 4 , . . . ), and two compact orientable surfaces with the same Euler characteristic are equivalent。
+**中文结构化表述：** compact orientable 曲面 的充要条件为：it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2, 0, - 2, - 4,...), and two compact orientable surfaces with the same Euler characteristic are equivalent。
 
 **原文严谨表述：**
 
-> To be precise, k is the Euler characteristic of a compact orientable surface if and only if it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2 , 0 , - 2 , - 4 , . . . ), and two compact orientable surfaces with the same Euler characteristic are equivalent.
+> To be precise, k is the Euler characteristic of a compact orientable surface if and only if it is of the form 2 - 2 g for some nonnegative integer g (so the possible Euler characteristics are 2, 0, - 2, - 4,...), and two compact orientable surfaces with the same Euler characteristic are equivalent.
 
 ### D22. 亏格
 
@@ -1889,7 +1889,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This means multiplication followed by taking the remainder on division by p .
+> (This means multiplication followed by taking the remainder on division by p.
 
 ### D24. fine
 
@@ -1955,18 +1955,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A subset of a ring with that closure property is called an ideal .
+> A subset of a ring with that closure property is called an ideal.
 
 ### D30. principal ideal
 
 - **英文术语:** principal ideal
 - **证据位置:** PDF p.70-100; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“principal ideal”： the ideal is of the form (γ) for some number γ , then it is called a principal ideal 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“principal ideal”： the ideal is of the form (γ) for some number γ, then it is called a principal ideal 。
 
 **原文严谨表述：**
 
-> If the ideal is of the form (γ) for some number γ , then it is called a principal ideal .
+> If the ideal is of the form (γ) for some number γ, then it is called a principal ideal.
 
 ### D31. 格
 
@@ -1988,7 +1988,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (iv) There is a 24 × 24 matrix M with determinant [III.15] equal to 1 such that Λ consists of all integer combinations of the columns of M .
+> (iv) There is a 24 × 24 matrix M with determinant [III.15] equal to 1 such that Λ consists of all integer combinations of the columns of M.
 
 ### D33. 怪兽群
 
@@ -1999,7 +1999,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Explaining Apparent Coincidences The largest of all the sporadic finite simple groups is called the Monster group .
+> Explaining Apparent Coincidences The largest of all the sporadic finite simple groups is called the Monster group.
 
 ### D34. if
 
@@ -2021,7 +2021,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that between the initial R and the final L they give a walk of length 2 (k - 1 ) that starts and ends at 1 and is never less than 1.
+> This means that between the initial R and the final L they give a walk of length 2 (k - 1) that starts and ends at 1 and is never less than 1.
 
 ### D36. quadric surface
 
@@ -2032,7 +2032,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (iii) The number of lines in space that meet a given four lines L 1 , L 2 , L 3 , and L 4 when those four are in “general position.” (This means that they do not have special properties such as two of them being parallel or intersecting each other.) It turns out that for any three such lines, there is a subset of R 3 known as a quadric surface that contains them, and this quadric surface is unique.
+> (iii) The number of lines in space that meet a given four lines L 1, L 2, L 3, and L 4 when those four are in “general position.” (This means that they do not have special properties such as two of them being parallel or intersecting each other.) It turns out that for any three such lines, there is a subset of R 3 known as a quadric surface that contains them, and this quadric surface is unique.
 
 ### D37. Schubert calculus
 
@@ -2043,7 +2043,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This question can be generalized very considerably, and answered by means of a technique known as Schubert calculus .
+> This question can be generalized very considerably, and answered by means of a technique known as Schubert calculus.
 
 ### D38. partition 函数
 
@@ -2054,7 +2054,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The function p(n) is called the partition function .
+> The function p(n) is called the partition function.
 
 ### D39. lower 约束
 
@@ -2065,7 +2065,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we succeed, then we call L a lower bound for t and U an upper bound .
+> If we succeed, then we call L a lower bound for t and U an upper bound.
 
 ### D40. logarithmic integral
 
@@ -2076,7 +2076,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This would n suggest that π(n) should be about 0 d t/ log t , a function of n that is known as the logarithmic integral of n , or li (n) .
+> This would n suggest that π(n) should be about 0 d t/ log t, a function of n that is known as the logarithmic integral of n, or li (n).
 
 ### D41. 估计
 
@@ -2098,7 +2098,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These are called extremal problems .
+> These are called extremal problems.
 
 ### D43. variations的calculus
 
@@ -2109,7 +2109,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This problem can be solved by means of a technique known as the calculus of variations .
+> This problem can be solved by means of a technique known as the calculus of variations.
 
 ### D44. 线性
 
@@ -2131,7 +2131,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (It is called a catenary , after the Latin word for chain.) Thus, this is another minimization problem that has been answered exactly.
+> (It is called a catenary, after the Latin word for chain.) Thus, this is another minimization problem that has been answered exactly.
 
 ### D46. Euler-Lagrange
 
@@ -2142,7 +2142,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If a minimum or maximum exists (which is by no means automatic when one is working with an infinite-dimensional set, so this can be an interesting and important question), the object that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations .
+> If a minimum or maximum exists (which is by no means automatic when one is working with an infinite-dimensional set, so this can be an interesting and important question), the object that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations.
 
 ### D47. 线性
 
@@ -2153,18 +2153,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Bounds of this form are called linear , and for a problem like this are clearly the best one can hope for, since it takes 2 n steps even to read the digits of the two numbers.
+> Bounds of this form are called linear, and for a problem like this are clearly the best one can hope for, since it takes 2 n steps even to read the digits of the two numbers.
 
 ### D48. 有限生成地生成
 
 - **英文术语:** finitely generated
 - **证据位置:** PDF p.70-100; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“有限生成地生成”： there is some finite set { x 1 , x 2 , . . . , x k } of elements of G such that all the rest can be written as products of elements in that set。
+**中文结构化表述：** 当满足以下条件时，称该对象为“有限生成地生成”： there is some finite set {x 1, x 2,..., x k} of elements of G such that all the rest can be written as products of elements in that set。
 
 **原文严谨表述：**
 
-> A group G is called finitely generated if there is some finite set { x 1 , x 2 , . . . , x k } of elements of G such that all the rest can be written as products of elements in that set.
+> A group G is called finitely generated if there is some finite set {x 1, x 2,..., x k} of elements of G such that all the rest can be written as products of elements in that set.
 
 ### D49. 所有
 
@@ -2175,7 +2175,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, the group SL 2 ( Z ) consists of all 2 × 2 matrices ( a b c d ) such that a , b , c , and d are integers and ad - bc = 1.
+> For example, the group SL 2 (Z) consists of all 2 × 2 matrices (a b c d) such that a, b, c, and d are integers and ad - bc = 1.
 
 ### D50. order
 
@@ -2186,7 +2186,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The smallest such power is called the order of x .
+> The smallest such power is called the order of x.
 
 ### D51. another
 
@@ -2204,11 +2204,11 @@ formula_confidence:
 - **英文术语:** convex
 - **证据位置:** PDF p.70-100; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“convex”：, given any two points x and y in K , the line segment joining x to y lies entirely inside K 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“convex”：, given any two points x and y in K, the line segment joining x to y lies entirely inside K 。
 
 **原文严谨表述：**
 
-> A shape K is called convex if, given any two points x and y in K , the line segment joining x to y lies entirely inside K .
+> A shape K is called convex if, given any two points x and y in K, the line segment joining x to y lies entirely inside K.
 
 ### D53. 维数
 
@@ -2252,7 +2252,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A mathematical statement is established by means of a proof .
+> A mathematical statement is established by means of a proof.
 
 ### D57. formalized
 
@@ -2274,7 +2274,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> From a logician’s point of view a proof is a sequence of mathematical statements, each written in a formal language, with the following properties: the first few statements are the initial assumptions, or premises ; each remaining statement in the sequence follows from earlier ones by means of logical rules that are so simple that the deductions are clearly valid (for instance rules such as “if P ∧ Q is true then P is true,” where “ ∧ ” is the logical symbol for “and”); and the final statement in the sequence is the statement that is to be proved.
+> From a logician’s point of view a proof is a sequence of mathematical statements, each written in a formal language, with the following properties: the first few statements are the initial assumptions, or premises; each remaining statement in the sequence follows from earlier ones by means of logical rules that are so simple that the deductions are clearly valid (for instance rules such as “if P ∧ Q is true then P is true,” where “ ∧ ” is the logical symbol for “and”); and the final statement in the sequence is the statement that is to be proved.
 
 ### D59. palindromic
 
@@ -2296,7 +2296,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Suppose that, given an integer n , we define r(n) to be the reverse of n —that is, the number obtained if you write n in binary and then reverse its digits.
+> Suppose that, given an integer n, we define r(n) to be the reverse of n —that is, the number obtained if you write n in binary and then reverse its digits.
 
 ### D61. palindromic
 
@@ -2312,7 +2312,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.71 · `high`
 
@@ -2326,9 +2326,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x+3 =
-$$
+```
 
 - **原始转写:** `x+3 =`
 - **英文上下文:** cally be ones like 2x+3 = 17. To solve simple equations
@@ -2346,9 +2348,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 7 + 3 =
-$$
+```
 
 - **原始转写:** `× 7 + 3 =`
 - **英文上下文:** that 2 × 7 + 3 = 17. This will obviously be true here,
@@ -2356,9 +2360,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x + 2y =
-$$
+```
 
 - **原始转写:** `x + 2y =`
 - **英文上下文:** unknowns, the equation 3x + 2y = 14. This equation
@@ -2376,9 +2382,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x + 3y =
-$$
+```
 
 - **原始转写:** `x + 3y =`
 - **英文上下文:** second equation as well, 5x + 3y = 22, say, and try to
@@ -2417,11 +2425,11 @@ $$
 ### F11. equation-or-identity · PDF p.72 · `high`
 
 $$
-x = 1.4142135 . . .
+x = 1.4142135...
 $$
 
-- **原始转写:** `x = 1.4142135 . . .`
-- **英文上下文:** satisfactory to say that x = 1.4142135 . . . , since this is
+- **原始转写:** `x = 1.4142135...`
+- **英文上下文:** satisfactory to say that x = 1.4142135..., since this is
 - **转写说明:** clean mathematical typography
 
 ### F12. equation-or-identity · PDF p.72 · `high`
@@ -2436,9 +2444,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(c) =
-$$
+```
 
 - **原始转写:** `f(c) =`
 - **英文上下文:** be a c such that f(c) = 0. This result can be applied
@@ -2446,9 +2456,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = x^{2} -
-$$
+```
 
 - **原始转写:** `f(x) = x2-`
 - **英文上下文:** to the function f(x) = x2-2, since f(1) = -1 and
@@ -2456,9 +2468,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(1) = -
-$$
+```
 
 - **原始转写:** `f(1) = -`
 - **英文上下文:** to the function f(x) = x2-2, since f(1) = -1 and
@@ -2466,9 +2480,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(2) =
-$$
+```
 
 - **原始转写:** `f(2) =`
 - **英文上下文:** f(2) = 2. Therefore, there is some x between 1 and 2
@@ -2476,9 +2492,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}-2 =
-$$
+```
 
 - **原始转写:** `x2-2 =`
 - **英文上下文:** such that x2-2 = 0, that is, x2= 2. For many purposes,
@@ -2486,9 +2504,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -6x + 7 =
-$$
+```
 
 - **原始转写:** `x2-6x + 7 =`
 - **英文上下文:** ple, the equation x2-6x + 7 = 0. We could note that
@@ -2496,9 +2516,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -6x +
-$$
+```
 
 - **原始转写:** `x2-6x +`
 - **英文上下文:** x2-6x + 7 is -1 when x = 4 and 2 when x = 5 and
@@ -2506,9 +2528,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x-3)^{2}-
-$$
+```
 
 - **原始转写:** `(x-3)2-`
 - **英文上下文:** square, rewriting x2-6x+7 as (x-3)2-2. This allows
@@ -2516,9 +2540,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}-6x+
-$$
+```
 
 - **原始转写:** `x2-6x+`
 - **英文上下文:** square, rewriting x2-6x+7 as (x-3)2-2. This allows
@@ -2526,9 +2552,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x-3)^{2} =
-$$
+```
 
 - **原始转写:** `(x-3)2=`
 - **英文上下文:** us to rewrite the equation as (x-3)2= 2, which has the
@@ -2546,9 +2574,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -6x + 7 =
-$$
+```
 
 - **原始转写:** `x2-6x + 7 =`
 - **英文上下文:** we have a solution of x2-6x + 7 = 0 that lies between
@@ -2556,9 +2586,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -7x + 12 =
-$$
+```
 
 - **原始转写:** `x2-7x + 12 =`
 - **英文上下文:** such as x2-7x + 12 = 0. More generally, a polynomial
@@ -2586,9 +2618,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.72 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -6x + 7 = 0:
-$$
+```
 
 - **原始转写:** `x2-6x + 7 = 0:`
 - **英文上下文:** solve the more complicated equation x2-6x + 7 = 0:
@@ -2596,9 +2630,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -2 =
-$$
+```
 
 - **原始转写:** `x2-2 =`
 - **英文上下文:** tion x2-2 = 0, or equivalently x2= 2. The solution to
@@ -2606,9 +2642,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.73 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + 3 =
-$$
+```
 
 - **原始转写:** `x2+ 3 =`
 - **英文上下文:** equation x2+ 3 = 0 has no solution if x is required
@@ -2616,9 +2654,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.73 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** to be real, but in the complex numbers it has the two √ solutions x = ±i infinitely many solutions if we are looking for x and y
@@ -2711,7 +2751,7 @@ $$
 $$
 
 - **原始转写:** `∂T∂t-κ`
-- **英文上下文:** ∂x2 + ∂2T ∂y2 + ∂2T , ∂z2
+- **英文上下文:** ∂x2 + ∂2T ∂y2 + ∂2T, ∂z2
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F41. mathematical-expression · PDF p.74 · `high`
@@ -2721,7 +2761,7 @@ $$
 $$
 
 - **原始转写:** `∂z2`
-- **英文上下文:** ∂t-κ , √ 2π) is the nor-
+- **英文上下文:** ∂t-κ, √ 2π) is the nor-
 - **转写说明:** clean mathematical typography
 
 ### F42. equation-or-identity · PDF p.74 · `high`
@@ -2741,14 +2781,16 @@ $$
 $$
 
 - **原始转写:** `∂T∂t= κ`
-- **英文上下文:** ∂y2 + ∂2T ever, in another sense the equation is easy to solve— . all you have to do is integrate the function e-x2. The
+- **英文上下文:** ∂y2 + ∂2T ever, in another sense the equation is easy to solve—. all you have to do is integrate the function e-x2. The
 - **转写说明:** clean mathematical typography
 
 ### F44. probability · PDF p.74 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A \sin kt +
-$$
+```
 
 - **原始转写:** `A sin kt +`
 - **英文上下文:** mal distribution [III.71 §5] function. The normal diswhich has the general solution x(t) = tribution is of fundamental importance in probability,
@@ -2756,28 +2798,30 @@ $$
 
 ### F45. mathematical-expression · PDF p.74 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t^{2}) + k^{2}f
-$$
+```
 
 - **原始转写:** `t2) + k2f`
-- **英文上下文:** (d2f /dt2) + k2f . Then φ is a linear map, in the sense
+- **英文上下文:** (d2f /dt2) + k2f. Then φ is a linear map, in the sense
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F46. equation-or-identity · PDF p.74 · `high`
 
 $$
-\phi (f + g) = \phi (f) + \phi (g) and \phi (af) = a\phi (f)
+\phi (f + g) = \phi (f) + \phi (g) \text{and} \phi (af) = a\phi (f)
 $$
 
 - **原始转写:** `φ(f + g) = φ(f) + φ(g) and φ(af) = aφ(f)`
-- **英文上下文:** (d2f /dt2) + k2f . Then φ is a linear map, in the sense Sometimes there are ways of proving that solutions exist even if they cannot be easily specified. Then ∂2T
+- **英文上下文:** (d2f /dt2) + k2f. Then φ is a linear map, in the sense Sometimes there are ways of proving that solutions exist even if they cannot be easily specified. Then ∂2T
 - **转写说明:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.75 · `high`
 
 $$
-(v^{′}, e^{′}, f^{′})
+(v^{\\text{prime}}, e^{\\text{prime}}, f^{\\text{prime}})
 $$
 
 - **原始转写:** `(v′, e′, f′)`
@@ -2786,9 +2830,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.75 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v to v^{′}, e to e^{′}, and f to f^{′}.)
-$$
+```
 
 - **原始转写:** `v to v′, e to e′, and f to f′.)`
 - **英文上下文:** polyhedron is regular if for any two flags (v, e, f) and (v′, e′, f′) there is a symmetry of the polyhedron that It is easy to see what the regular polygons are in two dimensions: for every k greater than 2 there is exactly
@@ -2797,20 +2843,20 @@ $$
 ### F49. mathematical-expression · PDF p.75 · `high`
 
 $$
-{0},\mathbb{F},\mathbb{F}^{2},\mathbb{F}^{3},\mathbb{F}^{4}, . . .
+{0},\mathbb{F},\mathbb{F}^{2},\mathbb{F}^{3},\mathbb{F}^{4},...
 $$
 
-- **原始转写:** `{0}, F, F2, F3, F4, . . .`
-- **英文上下文:** this case our “list” will be {0}, F, F2, F3, F4, . . . . In such
+- **原始转写:** `{0}, F, F2, F3, F4,...`
+- **英文上下文:** this case our “list” will be {0}, F, F2, F3, F4,.... In such
 - **转写说明:** clean mathematical typography
 
 ### F50. inequality · PDF p.75 · `medium`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n}) with 0 \le x_{i} \le 1 for every i
+(x_{1}, x_{2},..., x_{n}) with 0 \le x_{i} \le 1 \text{\text{for} \text{every}} i
 $$
 
-- **原始转写:** `(x1, x2, . . . , xn) with 0 ⩽xi ⩽1 for every i`
+- **原始转写:** `(x1, x2,..., xn) with 0 ⩽xi ⩽1 for every i`
 - **英文上下文:** of a regular simplex, which is an equilateral triangle or regular tetrahedron when n = 2 or 3. The set of
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -2847,10 +2893,10 @@ $$
 ### F54. mathematical-expression · PDF p.76 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{n})
+(x_{1}, x_{2},..., x_{n})
 $$
 
-- **原始转写:** `(x1, x2, . . . , xn)`
+- **原始转写:** `(x1, x2,..., xn)`
 - **英文上下文:** 2.2 the analogue of this in n dimensions is the set of all There are many situations in mathematics where two It is not obvious how the dodecahedron and icosa-
 - **转写说明:** clean mathematical typography
 
@@ -2877,7 +2923,7 @@ $$
 ### F57. mathematical-expression · PDF p.76 · `medium`
 
 $$
-(0, 0, \pm 2, 0), and (0, 0, 0, \pm 2).
+(0, 0, \pm 2, 0), \text{and} (0, 0, 0, \pm 2).
 $$
 
 - **原始转写:** `(0, 0, ±2, 0), and (0, 0, 0, ±2).`
@@ -2906,9 +2952,11 @@ $$
 
 ### F60. equation-or-identity · PDF p.77 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 V -E +F =
-$$
+```
 
 - **原始转写:** `V -E +F =`
 - **英文上下文:** Euler’s theorem tells us that V -E +F = 2 regardless
@@ -2927,11 +2975,11 @@ $$
 ### F62. mathematical-expression · PDF p.77 · `medium`
 
 $$
-2, 0, -2, -4, . . .
+2, 0, -2, -4,...
 $$
 
-- **原始转写:** `2, 0, -2, -4, . . .`
-- **英文上下文:** 2, 0, -2, -4, . . . ), and two compact orientable surfaces
+- **原始转写:** `2, 0, -2, -4,...`
+- **英文上下文:** 2, 0, -2, -4,...), and two compact orientable surfaces
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F63. equation-or-identity · PDF p.77 · `high`
@@ -2996,19 +3044,23 @@ $$
 
 ### F69. mathematical-expression · PDF p.78 · `medium`
 
-$$
-, 2, . . . , p -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, 2, . . . , p -`
-- **英文上下文:** that the numbers 1, 2, . . . , p -1 form a group [I.3 §2.1]
+```text
+, 2, . . . , p -
+```
+
+- **原始转写:** `, 2,..., p -`
+- **英文上下文:** that the numbers 1, 2,..., p -1 form a group [I.3 §2.1]
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F70. inequality · PDF p.78 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le a \le p-
-$$
+```
 
 - **原始转写:** `⩽a ⩽p-`
 - **英文上下文:** next step is to note that if 1 ⩽a ⩽p-1 then the powers
@@ -3021,7 +3073,7 @@ $$
 $$
 
 - **原始转写:** `×999×998×`
-- **英文上下文:** from the sequence a1, a2, . . . , a1000 is 1000×999×998×
+- **英文上下文:** from the sequence a1, a2,..., a1000 is 1000×999×998×
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F72. mathematical-expression · PDF p.78 · `medium`
@@ -3066,9 +3118,11 @@ $$
 
 ### F76. mathematical-expression · PDF p.79 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + 1)/
-$$
+```
 
 - **原始转写:** `+ 1)/`
 - **英文上下文:** which implies that (i + 1)/
@@ -3076,9 +3130,11 @@ $$
 
 ### F77. equation-or-identity · PDF p.79 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -^{2}1
-$$
+```
 
 - **原始转写:** `2= -1`
 - **英文上下文:** From these two simple assumptions—that i2= -1
@@ -3116,9 +3172,11 @@ $$
 
 ### F81. equation-or-identity · PDF p.80 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r^{1 . 4} =
-$$
+```
 
 - **原始转写:** `r1.4=`
 - **英文上下文:** of doing it is to let r = 25/7, so that r1.4= 2, and find
@@ -3136,9 +3194,11 @@ $$
 
 ### F83. mathematical-expression · PDF p.81 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 3 or as (1 +
-$$
+```
 
 - **原始转写:** `× 3 or as (1 +`
 - **英文上下文:** -5) × (1 - -5). Since √
@@ -3146,9 +3206,11 @@ $$
 
 ### F84. mathematical-expression · PDF p.81 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -5) \times (1 - -5)
-$$
+```
 
 - **原始转写:** `-5) × (1 --5)`
 - **英文上下文:** √ ten either as 2 × 3 or as (1 +
@@ -3156,9 +3218,11 @@ $$
 
 ### F85. mathematical-expression · PDF p.81 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -5, or 1 -
-$$
+```
 
 - **原始转写:** `-5, or 1 -`
 - **英文上下文:** √ none of the numbers 2, 3, 1 + -5 can be decomposed further, the number 6 has two genuinely
@@ -3231,34 +3295,38 @@ j(z) = e^{- 2 \pi i z} + 744 + 196 884e^{2 \pi i z}
 $$
 
 - **原始转写:** `j(z) = e-2πiz+ 744 + 196 884e2πiz`
-- **英文上下文:** tance in algebraic number theory. It is given as the sum of a series that starts + 21 493 760e4πiz+ 864 299 970e6πiz+ · · · . Rather intriguingly, the coefficient of e2πizin this series
+- **英文上下文:** tance in algebraic number theory. It is given as the sum of a series that starts + 21 493 760e4πiz+ 864 299 970e6πiz+ · · ·. Rather intriguingly, the coefficient of e2πizin this series
 - **转写说明:** clean mathematical typography
 
 ### F93. mathematical-expression · PDF p.83 · `high`
 
 $$
-+ \cdot \cdot \cdot ^{z} .
++ \cdot \cdot \cdot ^{z}.
 $$
 
-- **原始转写:** `z+ · · · .`
-- **英文上下文:** + 21 493 760e4πiz+ 864 299 970e6πiz+ · · · .
+- **原始转写:** `z+ · · ·.`
+- **英文上下文:** + 21 493 760e4πiz+ 864 299 970e6πiz+ · · ·.
 - **转写说明:** clean mathematical typography
 
 ### F94. equation-or-identity · PDF p.83 · `high`
 
-$$
-= 262 537 412 640 768 743.99999999999925 . . . ,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= 262 537 412 640 768 743.99999999999925 . . . ,`
+```text
+= 262 537 412 640 768 743.99999999999925 . . . ,
+```
+
+- **原始转写:** `= 262 537 412 640 768 743.99999999999925...,`
 - **英文上下文:** √ eπ
 - **转写说明:** clean mathematical typography
 
 ### F95. mathematical-expression · PDF p.84 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , 1, 2, 1, 2, 1, 0, -
-$$
+```
 
 - **原始转写:** `, 1, 2, 1, 2, 1, 0, -`
 - **英文上下文:** at 0: for example, the walk 0, 1, 2, 1, 2, 1, 0, -1 would be
@@ -3346,12 +3414,14 @@ $$
 
 ### F104. equation-or-identity · PDF p.84 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 W(1) = W(0)W(0) =
-$$
+```
 
 - **原始转写:** `W(1) = W(0)W(0) =`
-- **英文上下文:** This allows us to calculate the first few values of of integers a0, a1, a2, . . . , an, such that for each i the difference ai -ai-1 is either 1 or -1. For example, ier to see directly: the only possibility is RL. Then
+- **英文上下文:** This allows us to calculate the first few values of of integers a0, a1, a2,..., an, such that for each i the difference ai -ai-1 is either 1 or -1. For example, ier to see directly: the only possibility is RL. Then
 - **转写说明:** expression appears truncated
 
 ### F105. mathematical-expression · PDF p.84 · `high`
@@ -3366,9 +3436,11 @@ $$
 
 ### F106. mathematical-expression · PDF p.84 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 0, 1, 2, 1, 2, 1, 0, -
-$$
+```
 
 - **原始转写:** `0, 1, 2, 1, 2, 1, 0, -`
 - **英文上下文:** 0, 1, 2, 1, 2, 1, 0, -1 is a seven-step random walk. The
@@ -3377,7 +3449,7 @@ $$
 ### F107. equation-or-identity · PDF p.84 · `high`
 
 $$
-W(2) = W(1)W(0) + W(0)W(1) = 2, and W(3)
+W(2) = W(1)W(0) + W(0)W(1) = 2, \text{and} W(3)
 $$
 
 - **原始转写:** `W(2) = W(1)W(0) + W(0)W(1) = 2, and W(3)`
@@ -3386,9 +3458,11 @@ $$
 
 ### F108. equation-or-identity · PDF p.84 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 W(0)W(2) + W(1)W(1) + W(2)W(0) =
-$$
+```
 
 - **原始转写:** `W(0)W(2) + W(1)W(1) + W(2)W(0) =`
 - **英文上下文:** counts the number of such walks of length 6, equals 2n, since there are two choices for each step (either you add 1 or you subtract 1). our earlier calculation.
@@ -3397,7 +3471,7 @@ $$
 ### F109. mathematical-expression · PDF p.85 · `high`
 
 $$
-M(s^{′})
+M(s^{\\text{prime}})
 $$
 
 - **原始转写:** `M(s′)`
@@ -3436,9 +3510,11 @@ $$
 
 ### F113. equation-or-identity · PDF p.85 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1+1+1+1+1+1 = 2+1+1+
-$$
+```
 
 - **原始转写:** `= 1+1+1+1+1+1 = 2+1+1+`
 - **英文上下文:** number is 11, since 6 = 1+1+1+1+1+1 = 2+1+1+
@@ -3446,9 +3522,11 @@ $$
 
 ### F114. definition · PDF p.85 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 31 ++1 3 = = 2 4+ +2 1+ +1 1+ =1 = 4 + 2 2+ =2+ 52 + = 1 3 =+ 6. The function1+1+1 = 3+2 p(n)+1 =
-$$
+```
 
 - **原始转写:** `31 ++1 3 = = 2 4+ +2 1+ +1 1+ =1 = 4 + 2 2+ =2+ 52 + = 1 3 =+ 6. The function1+1+1 = 3+2 p(n)+1 =`
 - **英文上下文:** integer n as a sum of positive integers. When n = 6 this number is 11, since 6 = 1+1+1+1+1+1 = 2+1+1+ is called the partition function. A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an
@@ -3466,9 +3544,11 @@ $$
 
 ### F116. mathematical-expression · PDF p.85 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +^{2}(-3)^{2}+
-$$
+```
 
 - **原始转写:** `2+(-3)2+`
 - **英文上下文:** example, 12+32+42+22, 32+42+12+22, 12+(-3)2+
@@ -3506,9 +3586,11 @@ $$
 
 ### F120. equation-or-identity · PDF p.85 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 s(12) = 8(1 + 2 + 3 + 6) =
-$$
+```
 
 - **原始转写:** `s(12) = 8(1 + 2 + 3 + 6) =`
 - **英文上下文:** s(12) = 8(1 + 2 + 3 + 6) = 96. The different ways are
@@ -3556,9 +3638,11 @@ $$
 
 ### F125. equation-or-identity · PDF p.86 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi (20) =
-$$
+```
 
 - **原始转写:** `π(20) =`
 - **英文上下文:** exactly: for example, π(20) = 8 since the primes less
@@ -3586,9 +3670,11 @@ $$
 
 ### F128. mathematical-expression · PDF p.86 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |C(t) -\pi t^{2}|
-$$
+```
 
 - **原始转写:** `|C(t) -πt2|`
 - **英文上下文:** teenth century, states that π(n) is approximately equal To make this question more precise, let us set ϵ(t) to to n/ log n, in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
@@ -3626,9 +3712,11 @@ $$
 
 ### F132. mathematical-expression · PDF p.86 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 t)^{2 . 26}
-$$
+```
 
 - **原始转写:** `t)2.26`
 - **英文上下文:** At131/208(log t)2.26for some constant A.
@@ -3636,9 +3724,11 @@ $$
 
 ### F133. mathematical-expression · PDF p.86 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 At^{131 / 208} (
-$$
+```
 
 - **原始转写:** `At131/208(`
 - **英文上下文:** At131/208(log t)2.26for some constant A.
@@ -3647,10 +3737,10 @@ $$
 ### F134. mathematical-expression · PDF p.86 · `high`
 
 $$
-(a_{0}, b_{0}),(a_{1}, b_{1}),(a_{2}, b_{2}), . . . ,
+(a_{0}, b_{0}),(a_{1}, b_{1}),(a_{2}, b_{2}),...,
 $$
 
-- **原始转写:** `(a0, b0),(a1, b1),(a2, b2), . . . ,`
+- **原始转写:** `(a0, b0),(a1, b1),(a2, b2),...,`
 - **英文上下文:** (ii) A self-avoiding walk of length n in the plane to know not just how large the set is, but also what a typical object in the set looks like. Many questions of (an, bn) with the following properties.
 - **转写说明:** clean mathematical typography
 
@@ -3667,7 +3757,7 @@ $$
 ### F136. mathematical-expression · PDF p.86 · `high`
 
 $$
-(a_{i}, b_{i}) from (a_{i - 1} , b_{i - 1} )
+(a_{i}, b_{i}) from (a_{i - 1}, b_{i - 1} )
 $$
 
 - **原始转写:** `(ai, bi) from (ai-1, bi-1)`
@@ -3676,9 +3766,11 @@ $$
 
 ### F137. equation-or-identity · PDF p.86 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{i - 1} \pm 1 and b a_{i} =_{i} = b a_{i - i}\frac{-}{1}._{1} and b_{i} = b_{i - 1} \pm 1 or a_{i} =
-$$
+```
 
 - **原始转写:** `ai-1 ± 1 and b ai =i = b ai-i1-.1 and bi = bi-1 ± 1 or ai =`
 - **英文上下文:** by taking a horizontal or vertical step of length 1. ing point and the endpoint of a self-avoiding walk of walks of length n that start at (0, 0), and the numerical • No two of the points (ai, bi) are equal.
@@ -3756,9 +3848,11 @@ $$
 
 ### F145. definition · PDF p.88 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n/e^{c}\sqrt{}
-$$
+```
 
 - **原始转写:** `n/ec√`
 - **英文上下文:** date are very far apart. In 1947, Behrend found a set ing for the stationary points of a function defined on R, since C is an infinite-dimensional set and is therefore much more complicated than R. However, the approach
@@ -3830,15 +3924,17 @@ $$
 )(\frac{1}{0 1}^{n}) = ( 1^{m + n}
 $$
 
-- **原始转写:** `)( 10 1 n) = ( 1 m+n`
-- **英文上下文:** turns out to be fairly easy to prove that two elements -1 1) using matrix multiplication. (See [I.3 §3.2] for a ).)
+- **原始转写:** `)(10 1 n) = (1 m+n`
+- **英文上下文:** turns out to be fairly easy to prove that two elements -1 1) using matrix multiplication. (See [I.3 §3.2] for a).)
 - **转写说明:** clean mathematical typography
 
 ### F153. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p(x) =
-$$
+```
 
 - **原始转写:** `p(x) =`
 - **英文上下文:** second, we find that p(x) = 0 when x = (3±
@@ -3846,9 +3942,11 @@ $$
 
 ### F154. mathematical-expression · PDF p.90 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 5)/
-$$
+```
 
 - **原始转写:** `5)/`
 - **英文上下文:** √ result is to show that (1 m second, we find that p(x) = 0 when x = (3± alternative method, which uses a bit of general theory,
@@ -3856,9 +3954,11 @@ $$
 
 ### F155. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = (3\pm
-$$
+```
 
 - **原始转写:** `x = (3±`
 - **英文上下文:** second, we find that p(x) = 0 when x = (3±
@@ -3876,9 +3976,11 @@ $$
 
 ### F157. equation-or-identity · PDF p.90 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{3} 64 \equiv 1
-$$
+```
 
 - **原始转写:** `3= 64 ≡1`
 - **英文上下文:** 4 is 3, because 41= 4, 42= 16 ≡2 and 43= 64 ≡1
@@ -3886,9 +3988,11 @@ $$
 
 ### F158. equation-or-identity · PDF p.90 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{2} 16 \equiv
-$$
+```
 
 - **原始转写:** `2= 16 ≡`
 - **英文上下文:** 4 is 3, because 41= 4, 42= 16 ≡2 and 43= 64 ≡1
@@ -3907,7 +4011,7 @@ $$
 ### F160. mathematical-expression · PDF p.90 · `high`
 
 $$
-a^{- 1} ,
+a^{- 1},
 $$
 
 - **原始转写:** `a-1,`
@@ -3936,9 +4040,11 @@ $$
 
 ### F163. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 abb^{- 1} a^{- 1} = aa^{- 1} =
-$$
+```
 
 - **原始转写:** `abb-1a-1= aa-1=`
 - **英文上下文:** two elements g and h of G), or that a function taking elements a and b of any group we have the identity complex numbers to complex numbers is holomorphic [I.3 §5.6], then as a consequence of these general
@@ -3967,11 +4073,11 @@ $$
 ### F166. mathematical-expression · PDF p.90 · `high`
 
 $$
-{x_{1}, x_{2}, . . . , x_{k}}
+{x_{1}, x_{2},..., x_{k}}
 $$
 
-- **原始转写:** `{x1, x2, . . . , xk}`
-- **英文上下文:** finite set {x1, x2, . . . , xk} of elements of G such that
+- **原始转写:** `{x1, x2,..., xk}`
+- **英文上下文:** finite set {x1, x2,..., xk} of elements of G such that
 - **转写说明:** clean mathematical typography
 
 ### F167. mathematical-expression · PDF p.90 · `high`
@@ -3986,9 +4092,11 @@ $$
 
 ### F168. mathematical-expression · PDF p.90 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2\times 2 matrices (^{a b}
-$$
+```
 
 - **原始转写:** `2×2 matrices (a b`
 - **英文上下文:** that set. For example, the group SL2(Z) consists of all since for each xi we have the choice of whether or c d) such that a, b, c, and d are integers not to include it in the product (after it has been put
@@ -3996,9 +4104,11 @@ $$
 
 ### F169. equation-or-identity · PDF p.90 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ad -bc =
-$$
+```
 
 - **原始转写:** `ad -bc =`
 - **英文上下文:** and ad -bc = 1. This group is finitely generated: it is
@@ -4010,7 +4120,7 @@ $$
 ), (\frac{1}{0 1}^{- 1}), (
 $$
 
-- **原始转写:** `), ( 10 1 -1), (`
+- **原始转写:** `), (10 1 -1), (`
 - **英文上下文:** a nice exercise to show that every such matrix can be built from the four matrices (1 1 G has order 2” imply the third property “G is finite.” It 1 1), and
 - **转写说明:** clean mathematical typography
 
@@ -4056,9 +4166,11 @@ $$
 
 ### F175. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{5}-x -13 =
-$$
+```
 
 - **原始转写:** `x5-x -13 =`
 - **英文上下文:** There is no doubt that the equation x5-x -13 = 0 has
@@ -4066,9 +4178,11 @@ $$
 
 ### F176. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = x^{5} -x -
-$$
+```
 
 - **原始转写:** `f(x) = x5-x -`
 - **英文上下文:** a solution. After all, if we set f(x) = x5-x -13, then
@@ -4076,9 +4190,11 @@ $$
 
 ### F177. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(2) =
-$$
+```
 
 - **原始转写:** `f(2) =`
 - **英文上下文:** f (1) = -13 and f(2) = 17, so somewhere between 1
@@ -4086,9 +4202,11 @@ $$
 
 ### F178. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (1) = -
-$$
+```
 
 - **原始转写:** `f (1) = -`
 - **英文上下文:** f (1) = -13 and f(2) = 17, so somewhere between 1
@@ -4106,9 +4224,11 @@ $$
 
 ### F180. equation-or-identity · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -x -13 =
-$$
+```
 
 - **原始转写:** `x2-x -13 =`
 - **英文上下文:** tion had been x2-x -13 = 0, then we could have
@@ -4116,9 +4236,11 @@ $$
 
 ### F181. mathematical-expression · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 53)/
-$$
+```
 
 - **原始转写:** `53)/`
 - **英文上下文:** √ 53)/2 and (1 - (they are (1 + dental and demonstrated that it is easy to construct
@@ -4126,9 +4248,11 @@ $$
 
 ### F182. mathematical-expression · PDF p.94 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 +
-$$
+```
 
 - **原始转写:** `(1 +`
 - **英文上下文:** 53)/2 and (1 - 53)/2). However, there dental and demonstrated that it is easy to construct is no similar formula for quintic equations. (See the
@@ -4136,9 +4260,11 @@ $$
 
 ### F183. mathematical-expression · PDF p.94 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 53)/2 and (1 -
-$$
+```
 
 - **原始转写:** `53)/2 and (1 -`
 - **英文上下文:** √ 53)/2). However, there (they are (1 +
@@ -4167,7 +4293,7 @@ $$
 ### F186. mathematical-expression · PDF p.95 · `high`
 
 $$
-K_{i + 1} .
+K_{i + 1}.
 $$
 
 - **原始转写:** `Ki+1.`
@@ -4187,18 +4313,20 @@ $$
 ### F188. mathematical-expression · PDF p.95 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **原始转写:** `(x1, . . . , xn)`
-- **英文上下文:** for each point (x1, . . . , xn), whether or not that point
+- **原始转写:** `(x1,..., xn)`
+- **英文上下文:** for each point (x1,..., xn), whether or not that point
 - **转写说明:** clean mathematical typography
 
 ### F189. mathematical-expression · PDF p.96 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x \ast (y \ast
-$$
+```
 
 - **原始转写:** `x ∗(y ∗`
 - **英文上下文:** a binary operation [I.2 §2.4] “∗” states that x ∗(y ∗
@@ -4206,9 +4334,11 @@ $$
 
 ### F190. equation-or-identity · PDF p.96 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z) = (x\ast y)\ast z
-$$
+```
 
 - **原始转写:** `z) = (x∗y)∗z`
 - **英文上下文:** z) = (x∗y)∗z. One often describes this law informally
@@ -4246,9 +4376,11 @@ $$
 
 ### F194. equation-or-identity · PDF p.97 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = 2x^{3}-3x^{2}-6x+
-$$
+```
 
 - **原始转写:** `f(x) = 2x3-3x2-6x+`
 - **英文上下文:** f(x) = 2x3-3x2-6x+1 takes its smallest value. If you
@@ -4319,7 +4451,7 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The General Goals of Mathematical Research example, equations of the form y 2 = f(x) , where f (x) is a cubic polynomial in x , may look rather special, but in fact the elliptic curves [III.21] that they define are central to modern number theory, including the proof of Fermat’s last theorem.
+> The General Goals of Mathematical Research example, equations of the form y 2 = f(x), where f (x) is a cubic polynomial in x, may look rather special, but in fact the elliptic curves [III.21] that they define are central to modern number theory, including the proof of Fermat’s last theorem.
 
 ### T10. 定理 · PDF p.70-100 · `high`
 
@@ -4331,13 +4463,13 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f , are the exception rather than the rule, even when the equations are natural and important.
+> A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f, are the exception rather than the rule, even when the equations are natural and important.
 
 ### T12. 理论陈述 · PDF p.70-100 · `medium`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In a certain sense, this cannot be solved: it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2 .
+> In a certain sense, this cannot be solved: it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2.
 
 ### T13. 公式性陈述 · PDF p.70-100 · `medium`
 
@@ -4349,13 +4481,13 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These more qualitative questions concern what is known as asymptotic behavior , and there are techniques for answering some of them even when a solution is not given by a tidy formula.
+> These more qualitative questions concern what is known as asymptotic behavior, and there are techniques for answering some of them even when a solution is not given by a tidy formula.
 
 ### T15. 理论陈述 · PDF p.70-100 · `medium`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n .
+> For example, it can be shown that any vector space [I.3 §2.3] of dimension n over a field F is isomorphic to F n.
 
 ### T16. 定理 · PDF p.70-100 · `high`
 
@@ -4397,7 +4529,7 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Moreover, the formula is still valid if the surface we triangulate is not a sphere but another shape that is topologically equivalent to the sphere, since triangulations can be continuously deformed without V , E , or F changing.
+> Moreover, the formula is still valid if the surface we triangulate is not a sphere but another shape that is topologically equivalent to the sphere, since triangulations can be continuously deformed without V, E, or F changing.
 
 ### T23. 定理 · PDF p.70-100 · `high`
 
@@ -4415,13 +4547,13 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 3.2 Proving a More Abstract Result A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p , then a p - 1 leaves a remainder of 1 when you divide by p .
+> 3.2 Proving a More Abstract Result A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p, then a p - 1 leaves a remainder of 1 when you divide by p.
 
 ### T26. 定理 · PDF p.70-100 · `high`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One then applies Lagrange’s theorem , which states that the size of a group is always divisible by the size of any of its subgroups.
+> One then applies Lagrange’s theorem, which states that the size of a group is always divisible by the size of any of its subgroups.
 
 ### T27. 定理 · PDF p.70-100 · `high`
 
@@ -4451,7 +4583,7 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> But if we assume in addition that i obeys the normal rules of arithmetic, then we can do more interesting calculations, such as ( i + 1 ) 2 = i 2 + 2i + 1 = - 1 + 2i + 1 = 2i , √ which implies that ( i + 1 )/ 2 is a square root of i.
+> But if we assume in addition that i obeys the normal rules of arithmetic, then we can do more interesting calculations, such as (i + 1) 2 = i 2 + 2i + 1 = - 1 + 2i + 1 = 2i, √ which implies that (i + 1)/ 2 is a square root of i.
 
 ### T32. 定理 · PDF p.70-100 · `high`
 
@@ -4487,7 +4619,7 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This number equals 2 22 · 3 9 · 5 4 · 7 2 · 11 · 13 · 23.) If you take the quotient [I.3 §3.3] of its symmetry group by the subgroup consisting of the identity and minus the identity, then you obtain the Conway group Co 1 , which is one of the famous sporadic simple groups [V.7].
+> (This number equals 2 22 · 3 9 · 5 4 · 7 2 · 11 · 13 · 23.) If you take the quotient [I.3 §3.3] of its symmetry group by the subgroup consisting of the identity and minus the identity, then you obtain the Conway group Co 1, which is one of the famous sporadic simple groups [V.7].
 
 ### T38. 理论陈述 · PDF p.70-100 · `medium`
 
@@ -4499,7 +4631,7 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> After studying the coefficients in the series for j(z) , McKay and John Thompson were led to a conjecture that related them all (and not just 196 884) to the Monster group.
+> After studying the coefficients in the series for j(z), McKay and John Thompson were led to a conjecture that related them all (and not just 196 884) to the Monster group.
 
 ### T40. 猜想 · PDF p.70-100 · `high`
 
@@ -4541,7 +4673,7 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an approximation α(n) to p(n) that is so accurate that p(n) is always the nearest integer to α(n) .
+> A remarkable formula, due to hardy [VI.73] and ramanujan [VI.82], gives an approximation α(n) to p(n) that is so accurate that p(n) is always the nearest integer to α(n).
 
 ### T47. 公式性陈述 · PDF p.70-100 · `medium`
 
@@ -4559,25 +4691,25 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, there does not seem to be a useful formula for π(n) , and although it is easy to think of a brute-force algorithm for computing π(n) —look at every number up to n , test whether it is prime, and keep count as you go along—such a procedure takes a prohibitively long time if n is at all large.
+> However, there does not seem to be a useful formula for π(n), and although it is easy to think of a brute-force algorithm for computing π(n) —look at every number up to n, test whether it is prime, and keep count as you go along—such a procedure takes a prohibitively long time if n is at all large.
 
 ### T50. 定理 · PDF p.70-100 · `high`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, the famous prime number theorem [V.26], proved by hadamard [VI.65] and de la vallée poussin [VI.67] at the end of the nineteenth century, states that π(n) is approximately equal to n/ log n , in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
+> In particular, the famous prime number theorem [V.26], proved by hadamard [VI.65] and de la vallée poussin [VI.67] at the end of the nineteenth century, states that π(n) is approximately equal to n/ log n, in the sense that the ratio of π(n) to n/ log n converges to 1 as n tends to infinity.
 
 ### T51. 公式性陈述 · PDF p.70-100 · `medium`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is no known formula for S(n) , and it is very unlikely that such a formula exists.
+> There is no known formula for S(n), and it is very unlikely that such a formula exists.
 
 ### T52. 定理 · PDF p.70-100 · `high`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> With the help of the prime number theorem, one can show that the order of magnitude of k is log n/ log log n , which is much bigger than log log n .
+> With the help of the prime number theorem, one can show that the order of magnitude of k is log n/ log log n, which is much bigger than log log n.
 
 ### T53. 定理 · PDF p.70-100 · `high`
 
@@ -4595,7 +4727,7 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As was mentioned earlier in this section, the prime number theorem states that the density of primes near n is about 1 / log n , so an average gap between two primes near n will be about log n .
+> As was mentioned earlier in this section, the prime number theorem states that the density of primes near n is about 1 / log n, so an average gap between two primes near n will be about log n.
 
 ### T56. 猜想 · PDF p.70-100 · `high`
 
@@ -4613,37 +4745,37 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Lagrange’s theorem is a general fact about groups: that if G is a group of size n , then the size of any subgroup of G must be a factor of n .
+> Lagrange’s theorem is a general fact about groups: that if G is a group of size n, then the size of any subgroup of G must be a factor of n.
 
 ### T59. 定理 · PDF p.70-100 · `high`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To obtain Fermat’s little theorem, one applies Lagrange’s theorem to the particular case when G is the multiplicative group of nonzero integers mod p .
+> To obtain Fermat’s little theorem, one applies Lagrange’s theorem to the particular case when G is the multiplicative group of nonzero integers mod p.
 
 ### T60. 公式性陈述 · PDF p.70-100 · `medium`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The General Goals of Mathematical Research positive, but if we apply the quadratic formula to the √ 5 )/ 2.
+> The General Goals of Mathematical Research positive, but if we apply the quadratic formula to the √ 5)/ 2.
 
 ### T61. 定理 · PDF p.70-100 · `high`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An second, we find that p(x) = 0 when x = ( 3 ± alternative method, which uses a bit of general theory, is to notice that p( 1 ) is negative (in fact, it equals - 3) and that p(x) is large when x is large (because then the x 4 term is far bigger than anything else), and then to use the intermediate value theorem , the result that any continuous function that is negative somewhere and positive somewhere else must be zero somewhere in between.
+> An second, we find that p(x) = 0 when x = (3 ± alternative method, which uses a bit of general theory, is to notice that p(1) is negative (in fact, it equals - 3) and that p(x) is large when x is large (because then the x 4 term is far bigger than anything else), and then to use the intermediate value theorem, the result that any continuous function that is negative somewhere and positive somewhere else must be zero somewhere in between.
 
 ### T62. 定理 · PDF p.70-100 · `high`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the second approach, we established that p had the rather general property of being negative somewhere , and used the intermediate value theorem to finish offthe argument.
+> In the second approach, we established that p had the rather general property of being negative somewhere, and used the intermediate value theorem to finish offthe argument.
 
 ### T63. 公式性陈述 · PDF p.70-100 · `medium`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If x is an element of a group G , then x is said to have finite order if there is some power of x that equals the identity.
+> If x is an element of a group G, then x is said to have finite order if there is some power of x that equals the identity.
 
 ### T64. 公式性陈述 · PDF p.70-100 · `medium`
 
@@ -4655,19 +4787,19 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Now some groups have the very special property that there is some integer n such that x n equals the identity for every x —or, equivalently, the order of every x is a factor of n .
+> Now some groups have the very special property that there is some integer n such that x n equals the identity for every x —or, equivalently, the order of every x is a factor of n.
 
 ### T66. 公式性陈述 · PDF p.70-100 · `medium`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Writing e for the identity element, we are assuming that a 2 = e for every element a .
+> Writing e for the identity element, we are assuming that a 2 = e for every element a.
 
 ### T67. 公式性陈述 · PDF p.70-100 · `medium`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For any two elements a and b of any group we have the identity (ab) - 1 = b - 1 a - 1 (simply because abb - 1 a - 1 = aa - 1 = e ), and in our special group where all elements equal their inverses we can deduce from this that ab = ba .
+> For any two elements a and b of any group we have the identity (ab) - 1 = b - 1 a - 1 (simply because abb - 1 a - 1 = aa - 1 = e), and in our special group where all elements equal their inverses we can deduce from this that ab = ba.
 
 ### T68. 公式性陈述 · PDF p.70-100 · `medium`
 
@@ -4763,13 +4895,13 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If the equation had been x 2 - x - 13 = 0, then we could have used an argument of a very different sort: the formula for quadratic equations tells us that there are precisely two solutions, and it even tells us what they are √ √ 53 )/ 2 and ( 1 - 53 )/ 2).
+> If the equation had been x 2 - x - 13 = 0, then we could have used an argument of a very different sort: the formula for quadratic equations tells us that there are precisely two solutions, and it even tells us what they are √ √ 53)/ 2 and (1 - 53)/ 2).
 
 ### T84. 公式性陈述 · PDF p.70-100 · `medium`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, there (they are ( 1 + is no similar formula for quintic equations.
+> However, there (they are (1 + is no similar formula for quintic equations.
 
 ### T85. 公式性陈述 · PDF p.70-100 · `medium`
 
@@ -4823,13 +4955,13 @@ $$
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z .
+> The associative law for a binary operation [I.2 §2.4] “ ∗ ” states that x ∗ (y ∗ z) = (x ∗ y) ∗ z.
 
 ### T94. 理论陈述 · PDF p.70-100 · `high`
 
 **中文导读：** 这是“The General Goals of Mathematical Research”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One often describes this law informally by saying that “brackets do not matter.” However, while it shows that we can write x ∗ y ∗ z without fear of ambiguity, it does not show quite so obviously that we can write a ∗ b ∗ c ∗ d ∗ e , for example.
+> One often describes this law informally by saying that “brackets do not matter.” However, while it shows that we can write x ∗ y ∗ z without fear of ambiguity, it does not show quite so obviously that we can write a ∗ b ∗ c ∗ d ∗ e, for example.
 
 ### T95. 理论陈述 · PDF p.70-100 · `high`
 

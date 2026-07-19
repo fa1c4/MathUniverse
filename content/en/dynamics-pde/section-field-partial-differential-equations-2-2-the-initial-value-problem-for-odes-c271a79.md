@@ -18,14 +18,11 @@ summary_en: Within “Partial Differential Equations,” this section develops t
   and connected to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- Cauchy-Kovalevskaya theo-
-- rem
+- Cauchy-Kovalevskaya theorem
 - characteristic
-- noncharacter-
-- istic condition
+- noncharacteristic condition
 - local Lipschitz condition
-- Picard iter-
-- ation method
+- Picard iteration method
 - noncharacteristic
 - blows up
 key_ideas: []
@@ -51,14 +48,11 @@ keywords:
 - IV.12 §2.2
 - 偏微分方程
 - Partial Differential Equations
-- Cauchy-Kovalevskaya theo-
-- rem
+- Cauchy-Kovalevskaya theorem
 - characteristic
-- noncharacter-
-- istic condition
+- noncharacteristic condition
 - local Lipschitz condition
-- Picard iter-
-- ation method
+- Picard iteration method
 - noncharacteristic
 - blows up
 source_synopsis_en: ''
@@ -127,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Initial Value Problem for ODEs：complete mathematical theory card
+# The Initial Value Problem for ODEs: complete mathematical theory card
 
 > 中文: **The Initial Value Problem for ODEs**
 
@@ -148,18 +142,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** characteristic
 - **Evidence:** PDF p.487-488; confidence `medium`
 
-Otherwise, we say that the IVP (28) is characteristic .
+Otherwise, we say that the IVP (28) is characteristic.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x, u) =
-$$
+```
 
 - **Source transcription:** `f (x, u) =`
 - **Context:** lytic, as is certainly the case for our function f (x, u) =
@@ -167,9 +163,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.487 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{3} -u + 1 +
-$$
+```
 
 - **Source transcription:** `u3-u + 1 +`
 - **Context:** u3-u + 1 + sin x, then there will be some neighbor-
@@ -197,9 +195,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x -x_{0})\partial _{x}u =
-$$
+```
 
 - **Source transcription:** `(x -x0)∂xu =`
 - **Context:** down in the case of the scalar equation (x -x0)∂xu =
@@ -227,9 +227,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x_{0}) =
-$$
+```
 
 - **Source transcription:** `u(x0) =`
 - **Context:** determine ∂xu(x0) from the initial condition u(x0) =
@@ -237,9 +239,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.487 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{0})\partial _{x}u = f(x, u)
-$$
+```
 
 - **Source transcription:** `u0)∂xu = f(x, u)`
 - **Context:** u0)∂xu = f(x, u). An obvious condition that allows us
@@ -348,10 +352,10 @@ $$
 ### F20. inequality · PDF p.487 · `high`
 
 $$
-u(x) == u(x_{0}^{k \ge 0}) + \partial _{x}u(x_{0})(x_{x} -(xx_{0 0})(x) -x_{0})_{2} + \cdot \cdot \cdot .
+u(x) == u(x_{0}^{k \ge 0}) + \partial _{x}u(x_{0})(x_{x} -(xx_{0 0})(x) -x_{0})_{2} + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `u(x) == u(xk⩾00) + ∂xu(x0)(xx -(xx00)(x) -x0)2 + · · · .`
+- **Source transcription:** `u(x) == u(xk⩾00) + ∂xu(x0)(xx -(xx00)(x) -x0)2 + · · ·.`
 - **Context:** k!∂k xu(x0)(x -x0)k 2!∂2 IV.
 - **Transcription note:** clean mathematical typography
 
@@ -467,12 +471,14 @@ $$
 
 ### F32. equation-or-identity · PDF p.488 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k -1 =
-$$
+```
 
 - **Source transcription:** `k -1 =`
-- **Context:** Γ , and since k -1 = 0 we must specify the restriction
+- **Context:** Γ, and since k -1 = 0 we must specify the restriction
 - **Transcription note:** expression appears truncated
 
 ### F33. mathematical-expression · PDF p.488 · `high`
@@ -500,7 +506,7 @@ $$
 
 ### T1. Theory statement · PDF p.487-488 · `medium`
 
-Therefore, one can in principle determine u(x) with the help of the Taylor series ∑ k ! ∂ k x u(x 0 )(x - x 0 ) k u(x) = k ⩾ 0 = u(x 0 ) + ∂ x u(x 0 )(x - x 0 ) + 1 x (x 0 )(x - x 0 ) 2 + · · · .
+Therefore, one can in principle determine u(x) with the help of the Taylor series ∑ k! ∂ k x u(x 0)(x - x 0) k u(x) = k ⩾ 0 = u(x 0) + ∂ x u(x 0)(x - x 0) + 1 x (x 0)(x - x 0) 2 + · · ·.
 
 ### T2. Theory statement · PDF p.487-488 · `medium`
 
@@ -508,11 +514,11 @@ Branches of Mathematics We say “in principle” because there is no guarantee 
 
 ### T3. Theorem · PDF p.487-488 · `high`
 
-There is, however, a very important theorem, called the Cauchy-Kovalevskaya theorem , which asserts that if the function f is real analytic, as is certainly the case for our function f (x, u) = u 3 - u + 1 + sin x , then there will be some neighborhood J of x 0 where the Taylor series converges to a real-analytic solution u of the equation.
+There is, however, a very important theorem, called the Cauchy-Kovalevskaya theorem, which asserts that if the function f is real analytic, as is certainly the case for our function f (x, u) = u 3 - u + 1 + sin x, then there will be some neighborhood J of x 0 where the Taylor series converges to a real-analytic solution u of the equation.
 
 ### T4. Theorem · PDF p.487-488 · `high`
 
-If both a and f are also real analytic, the Cauchy-Kovalevskaya theorem applies again and we obtain a unique, real-analytic solution of (28) in a small neighborhood of x 0 .
+If both a and f are also real analytic, the Cauchy-Kovalevskaya theorem applies again and we obtain a unique, real-analytic solution of (28) in a small neighborhood of x 0.
 
 ### T5. Theorem · PDF p.487-488 · `high`
 
@@ -520,7 +526,7 @@ Theorem (the fundamental theorem of ODEs).
 
 ### T6. Theorem · PDF p.487-488 · `high`
 
-The proof of the theorem is based on the Picard iteration method .
+The proof of the theorem is based on the Picard iteration method.
 
 ### T7. Formula / identity · PDF p.487-488 · `medium`
 

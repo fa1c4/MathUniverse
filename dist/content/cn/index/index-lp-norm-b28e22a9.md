@@ -112,7 +112,7 @@ relations:
 
 ### PDF p.729 / book p.706
 
-> We would now like to bound the size of older child may be able to solve it after some hard f , as measured by some Lp norm, in terms of the size of thought, which will probably include a certain amount its gradient [I.3 §5.3] ∇f, as measured by some other of trial and error.
+> We would now like to bound the size of older child may be able to solve it after some hard f, as measured by some Lp norm, in terms of the size of thought, which will probably include a certain amount its gradient [I.3 §5.3] ∇f, as measured by some other of trial and error.
 
 ## 关联知识卡
 

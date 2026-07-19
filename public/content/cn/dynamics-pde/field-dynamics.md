@@ -570,7 +570,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A solution is called an orbit or trajectory , and is parametrized by a number t , which one usually thinks of as time, that takes real values and varies continuously: hence the name “continuous” dynamical system.
+> A solution is called an orbit or trajectory, and is parametrized by a number t, which one usually thinks of as time, that takes real values and varies continuously: hence the name “continuous” dynamical system.
 
 ### D2. 动力系统
 
@@ -592,7 +592,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In this instance, the sequence of points we saw earlier, x 0 , x 1 , . . . , x k , . . . , where x k = N f (x k - 1 ) , is called the orbit of x 0 .
+> In this instance, the sequence of points we saw earlier, x 0, x 1,..., x k,..., where x k = N f (x k - 1), is called the orbit of x 0.
 
 ### D4. 迭代
 
@@ -603,18 +603,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that it is obtained by iteration of the function N f , i.e., by repeated application of the function.
+> We say that it is obtained by iteration of the function N f, i.e., by repeated application of the function.
 
 ### D5. periodic
 
 - **英文术语:** periodic
 - **证据位置:** PDF p.516-533; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“periodic”： it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k , but none of the x j for 0 ⩽ j < ℓ are periodic。
+**中文结构化表述：** 当满足以下条件时，称该对象为“periodic”： it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k, but none of the x j for 0 ⩽ j < ℓ are periodic。
 
 **原文严谨表述：**
 
-> The orbit is called preperiodic if it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k , but none of the x j for 0 ⩽ j < ℓ are periodic.
+> The orbit is called preperiodic if it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k, but none of the x j for 0 ⩽ j < ℓ are periodic.
 
 ### D6. periodic orbit
 
@@ -647,7 +647,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since G( 0 ) = 0, this orbit has period 1, and we call it a fixed point .
+> Since G(0) = 0, this orbit has period 1, and we call it a fixed point.
 
 ### D9. attractor
 
@@ -658,7 +658,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A set A is called an attractor if all orbits that start in A stay in A and if all orbits through nearby points get closer and closer to A .
+> A set A is called an attractor if all orbits that start in A stay in A and if all orbits through nearby points get closer and closer to A.
 
 ### D10. 结构稳定性
 
@@ -691,7 +691,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Well, if we apply F , then we change x to 4 x( 1 - x) , which means that y = - 4 x + 2 changes F(x) to - 4 F(x) + 2 = - 16 x( 1 - x) + 2.
+> Well, if we apply F, then we change x to 4 x(1 - x), which means that y = - 4 x + 2 changes F(x) to - 4 F(x) + 2 = - 16 x(1 - x) + 2.
 
 ### D13. 动力系统
 
@@ -735,7 +735,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Complex numbers are typically denoted by z .
+> Complex numbers are typically denoted by z.
 
 ### D17. Definition 17
 
@@ -746,7 +746,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> From now on, when we say “the point θ ,” we shall mean the point e 2 π i θ , and when we say “argument” we shall mean modified argument.
+> From now on, when we say “the point θ,” we shall mean the point e 2 π i θ, and when we say “argument” we shall mean modified argument.
 
 ### D18. fixed 点
 
@@ -757,18 +757,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The answer depends crucially on a number ρ , called the multiplier of the fixed point, which is defined to be F ′ (z 0 ) .
+> The answer depends crucially on a number ρ, called the multiplier of the fixed point, which is defined to be F ′ (z 0).
 
 ### D19. fixed 点
 
 - **英文术语:** fixed point
 - **证据位置:** PDF p.516-533; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“fixed 点”： | ρ | < 1, then nearby points will get closer to z 0 , in which case z 0 is called an attracting fixed point。
+**中文结构化表述：** 当满足以下条件时，称该对象为“fixed 点”： | ρ | < 1, then nearby points will get closer to z 0, in which case z 0 is called an attracting fixed point。
 
 **原文严谨表述：**
 
-> If | ρ | < 1, then nearby points will get closer to z 0 , in which case z 0 is called an attracting fixed point.
+> If | ρ | < 1, then nearby points will get closer to z 0, in which case z 0 is called an attracting fixed point.
 
 ### D20. super-attracting
 
@@ -779,7 +779,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If ρ = 0, then this happens very quickly and z 0 is called super-attracting .
+> If ρ = 0, then this happens very quickly and z 0 is called super-attracting.
 
 ### D21. repelling
 
@@ -790,7 +790,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If | ρ | > 1, then nearby points get farther away and z 0 is called repelling .
+> If | ρ | > 1, then nearby points get farther away and z 0 is called repelling.
 
 ### D22. tionally indifferent
 
@@ -812,7 +812,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For this reason we define its multiplier by ρ = (F k ) ′ (z 0 ) .
+> For this reason we define its multiplier by ρ = (F k) ′ (z 0).
 
 ### D24. tions
 
@@ -823,7 +823,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 3 = 1 } The connection between C ˆ and rational functions is expressed by the following fact: a function F : C ˆ → C ˆ is holomorphic everywhere (with suitable definitions at ∞ ) if and only if it is a rational function.
+> 3 = 1} The connection between C ˆ and rational functions is expressed by the following fact: a function F : C ˆ → C ˆ is holomorphic everywhere (with suitable definitions at ∞) if and only if it is a rational function.
 
 ### D25. tion
 
@@ -834,7 +834,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The degree of a rational function P/Q (where P and Q have no common roots) is defined to be the maximal degree of the polynomials P and Q .
+> The degree of a rational function P/Q (where P and Q have no common roots) is defined to be the maximal degree of the polynomials P and Q.
 
 ### D26. attracting basin
 
@@ -845,7 +845,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The attracting basin of ∞ , denoted by A P ( ∞ ) , consists of all initial points z such that P k (z) →∞ as k →∞ .
+> The attracting basin of ∞, denoted by A P (∞), consists of all initial points z such that P k (z) →∞ as k →∞.
 
 ### D27. filled Julia 集合
 
@@ -856,7 +856,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Here, P k (z) stands for the result of applying P to z k times.) The complement of A P ( ∞ ) is called the filled Julia set , and is denoted by K P .
+> (Here, P k (z) stands for the result of applying P to z k times.) The complement of A P (∞) is called the filled Julia set, and is denoted by K P.
 
 ### D28. Julia 集合
 
@@ -867,7 +867,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The common boundary is called the Julia set of P and is denoted by J P .
+> The common boundary is called the Julia set of P and is denoted by J P.
 
 ### D29. Julia 集合
 
@@ -878,7 +878,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The complement of the Julia set is called the Fatou set and any connected component of it is called a Fatou component .
+> The complement of the Julia set is called the Fatou set and any connected component of it is called a Fatou component.
 
 ### D30. attracting basin
 
@@ -889,7 +889,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Compare also with figure 2, where the attracting basins of Q 3 c 0 and A c 0 ( ∞ ) are examples of such completely invariant sets. • The Julia set is either connected or consists of uncountably many connected components.
+> Compare also with figure 2, where the attracting basins of Q 3 c 0 and A c 0 (∞) are examples of such completely invariant sets. • The Julia set is either connected or consists of uncountably many connected components.
 
 ### D31. radial 直线
 
@@ -900,7 +900,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The function ψ - 2 , which we used to change variables, maps circles of radius greater than 1 onto ellipses, and takes radial lines R 0 (θ) that consists of all complex numbers of some given argument θ and modulus greater than 1 to half-branches of hyperbolas.
+> The function ψ - 2, which we used to change variables, maps circles of radius greater than 1 onto ellipses, and takes radial lines R 0 (θ) that consists of all complex numbers of some given argument θ and modulus greater than 1 to half-branches of hyperbolas.
 
 ### D32. Böttcher coordinates
 
@@ -911,7 +911,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The map ψ - 2 described above is the inverse of the Böttcher map in the case c = - 2, rather than the map itself.) After the change of variables, the new coordinates are called Böttcher coordinates .
+> (The map ψ - 2 described above is the inverse of the Böttcher map in the case c = - 2, rather than the map itself.) After the change of variables, the new coordinates are called Böttcher coordinates.
 
 ### D33. potential
 
@@ -922,7 +922,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This function is called the potential , or Green’s function .
+> This function is called the potential, or Green’s function.
 
 ### D34. equipotentials
 
@@ -933,7 +933,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The level sets of g P are called equipotentials .
+> The level sets of g P are called equipotentials.
 
 ### D35. totally disconnected
 
@@ -944,7 +944,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics out to be totally disconnected , which means that the connected components of K c are points.
+> Branches of Mathematics out to be totally disconnected, which means that the connected components of K c are points.
 
 ### D36. totally disconnected
 
@@ -977,7 +977,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This curve is denoted by R P (θ) , and is known as the external ray of argument θ of P .
+> This curve is denoted by R P (θ), and is known as the external ray of argument θ of P.
 
 ### D39. external
 
@@ -988,7 +988,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that an external ray lands if ψ P (r e 2 π i θ ) converges to a limit as r ↘ 1.
+> We say that an external ray lands if ψ P (r e 2 π i θ) converges to a limit as r ↘ 1.
 
 ### D40. landing 点
 
@@ -999,7 +999,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If this happens, then the limit is called the landing point .
+> If this happens, then the limit is called the landing point.
 
 ### D41. filled Julia 集合
 
@@ -1010,7 +1010,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For an arbitrary connected filled Julia set K P , we have the following result of Carathéodory: the inverse ψ P of the Böttcher map has a continuous extension from { w : | w | > 1 } to { w : | w | ⩾ 1 } if and only if K P is locally connected .
+> For an arbitrary connected filled Julia set K P, we have the following result of Carathéodory: the inverse ψ P of the Böttcher map has a continuous extension from {w : | w | > 1} to {w : | w | ⩾ 1} if and only if K P is locally connected.
 
 ### D42. Definition 42
 
@@ -1076,7 +1076,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In particular, they defined a sort of Böttcher map, denoted by Φ M , for the Mandelbrot set, which is a map from the complement of the Mandelbrot set to the complement of the closed unit disk.
+> In particular, they defined a sort of Böttcher map, denoted by Φ M, for the Mandelbrot set, which is a map from the complement of the Mandelbrot set to the complement of the closed unit disk.
 
 ### D48. 非
 
@@ -1087,7 +1087,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The latter is denoted by R M (θ) and it is asymptotic to the radial line of argument θ .
+> The latter is denoted by R M (θ) and it is asymptotic to the radial line of argument θ.
 
 ### D49. equivalent
 
@@ -1098,7 +1098,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To be precise, they are J - equivalent , which means that there is a continuous change of variables that converts the dynamics on one Julia set to the dynamics on the other.
+> To be precise, they are J - equivalent, which means that there is a continuous change of variables that converts the dynamics on one Julia set to the dynamics on the other.
 
 ### D50. multiplier 映射
 
@@ -1109,7 +1109,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The unit disk { λ : | λ | < 1 } corresponds to the central component H 0 , and the function that takes a parameter c in H 0 to the corresponding parameter λ in the unit disk is called the multiplier map , and is denoted by ρ H 0 .
+> The unit disk {λ : | λ | < 1} corresponds to the central component H 0, and the function that takes a parameter c in H 0 to the corresponding parameter λ in the unit disk is called the multiplier map, and is denoted by ρ H 0.
 
 ### D51. hyperbolic component
 
@@ -1120,7 +1120,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call a component H of the Mandelbrot set a hyperbolic component if, for every parameter c in H , the polynomial Q c has an attracting periodic orbit.
+> We call a component H of the Mandelbrot set a hyperbolic component if, for every parameter c in H, the polynomial Q c has an attracting periodic orbit.
 
 ### D52. center
 
@@ -1131,7 +1131,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The points ρ - 1 H ( 0 ) and ρ - 1 H ( 1 ) are called the center and the root of H .
+> The points ρ - 1 H (0) and ρ - 1 H (1) are called the center and the root of H.
 
 ### D53. Julia 集合
 
@@ -1153,7 +1153,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For this reason, M is said to be universal .
+> For this reason, M is said to be universal.
 
 ### D55. quadratic-like mapping
 
@@ -1164,7 +1164,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By a quadratic-like mapping we mean a triple (f, V, W) where V and W are open simply connected domains (that is, connected open sets without holes), V ¯ ⊂ W , and f is a holomorphic map that maps V onto W with degree 2.
+> By a quadratic-like mapping we mean a triple (f, V, W) where V and W are open simply connected domains (that is, connected open sets without holes), V ¯ ⊂ W, and f is a holomorphic map that maps V onto W with degree 2.
 
 ### D56. Definition 56
 
@@ -1175,7 +1175,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (This means that every point in W has two preimages, up to multiplicity, in V .) Such a map f has a single critical point ω in V , and behaves in many ways like a quadratic polynomial.
+> (This means that every point in W has two preimages, up to multiplicity, in V.) Such a map f has a single critical point ω in V, and behaves in many ways like a quadratic polynomial.
 
 ### D57. filled Julia 集合
 
@@ -1197,7 +1197,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A dichotomy similar to the one for quadratic polynomials holds for quadratic-like mappings as well: K f is connected if and only if the critical point ω is contained in K f .
+> A dichotomy similar to the one for quadratic polynomials holds for quadratic-like mappings as well: K f is connected if and only if the critical point ω is contained in K f.
 
 ### D59. quadratic-like mapping
 
@@ -1208,7 +1208,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For a family of quadratic-like mappings { f λ } λ ∈ Λ the Mandelbrot set M Λ is defined as the set of λ for which K f λ is connected.
+> For a family of quadratic-like mappings {f λ} λ ∈ Λ the Mandelbrot set M Λ is defined as the set of λ for which K f λ is connected.
 
 ### D60. totically similar
 
@@ -1219,17 +1219,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It turns out that the pictures are asymptotically similar , which means that the greater the magnification, and the smaller the neighborhood, the more similar the two pictures become.
+> It turns out that the pictures are asymptotically similar, which means that the greater the magnification, and the smaller the neighborhood, the more similar the two pictures become.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.516 · `high`
 
 $$
-j ̸= i
+j \ne i
 $$
 
 - **原始转写:** `j ̸= i`
@@ -1238,9 +1238,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.516 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r_{i} to r_{j} is (r_{j}-r_{i})/∥r_{j}-r_{i}∥,
-$$
+```
 
 - **原始转写:** `ri to rj is (rj-ri)/∥rj-ri∥,`
 - **英文上下文:** body by adding up all these forces for j ̸= i. Since a unit Bodil Branner we obtain a force of Introduction
@@ -1249,18 +1251,20 @@ $$
 ### F3. mathematical-expression · PDF p.516 · `high`
 
 $$
-∥_{j \ne i}rr_{j}^{j} - -rr_{i}^{i}∥^{3} .
+∥_{j \ne i}rr_{j}^{j} - -rr_{i}^{i}∥^{3}.
 $$
 
-- **原始转写:** `j≠i∥rrjj - -rrii∥3 .`
+- **原始转写:** `j≠i∥rrjj - -rrii∥3.`
 - **英文上下文:** Two Basic Examples \sum rj(t) -ri(t)
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.516 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r_{j} -r_{i}.)
-$$
+```
 
 - **原始转写:** `rj -ri.)`
 - **英文上下文:** in order to compensate for the magnitude of rj -ri.)
@@ -1269,11 +1273,11 @@ $$
 ### F5. mathematical-expression · PDF p.516 · `high`
 
 $$
-(r_{1}(t), . . . , r_{N} (t))
+(r_{1}(t),..., r_{N} (t))
 $$
 
-- **原始转写:** `(r1(t), . . . , rN(t))`
-- **英文上下文:** tiable vector functions (r1(t), . . . , rN(t)), depending on
+- **原始转写:** `(r1(t),..., rN(t))`
+- **英文上下文:** tiable vector functions (r1(t),..., rN(t)), depending on
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.516 · `high`
@@ -1293,23 +1297,23 @@ $$
 $$
 
 - **原始转写:** `i(t) = g`
-- **英文上下文:** rj(t) -ri(t) mir′′ mimj ∥rj(t) -ri(t)∥3 ,
+- **英文上下文:** rj(t) -ri(t) mir′′ mimj ∥rj(t) -ri(t)∥3,
 - **转写说明:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.516 · `high`
 
 $$
-∥_{j \ne i}r_{j}(t) -r_{i}(t)∥^{3} ,
+∥_{j \ne i}r_{j}(t) -r_{i}(t)∥^{3},
 $$
 
-- **原始转写:** `j≠i∥rj(t) -ri(t)∥3 ,`
+- **原始转写:** `j≠i∥rj(t) -ri(t)∥3,`
 - **英文上下文:** i(t) = g mimj
 - **转写说明:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.517 · `high`
 
 $$
-x^{′′} (t) = -x(t)
+x^{\\text{prime} \\text{prime} } (t) = -x(t)
 $$
 
 - **原始转写:** `x′′(t) = -x(t)`
@@ -1339,7 +1343,7 @@ $$
 ### F12. equation-or-identity · PDF p.517 · `high`
 
 $$
-r_{i} = (x_{i 1} , x_{i 2} , x_{i 3} )
+r_{i} = (x_{i 1}, x_{i 2}, x_{i 3} )
 $$
 
 - **原始转写:** `ri = (xi1, xi2, xi3)`
@@ -1348,9 +1352,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.517 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{i} (y_{i 1} , y_{i 2} , y_{i 3} )
-$$
+```
 
 - **原始转写:** `i= (yi1, yi2, yi3)`
 - **英文上下文:** i= (yi1, yi2, yi3). Thus, the N-body problem is a good
@@ -1359,18 +1365,20 @@ $$
 ### F14. equation-or-identity · PDF p.517 · `high`
 
 $$
-(t)_{i} = f_{i}(x_{1}(t), . . . , x_{n}(t)),
+(t)_{i} = f_{i}(x_{1}(t),..., x_{n}(t)),
 $$
 
-- **原始转写:** `i(t) = fi(x1(t), . . . , xn(t)),`
+- **原始转写:** `i(t) = fi(x1(t),..., xn(t)),`
 - **英文上下文:** the form x′ or alternatively we can write all the equations at once in the form x′(t) = f(x(t)), where x(t) is the vec-
 - **转写说明:** clean mathematical typography
 
 ### F15. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** that is, a solution to the equation f(x) = 0. Newton’s
@@ -1378,18 +1386,20 @@ $$
 
 ### F16. equation-or-identity · PDF p.517 · `medium`
 
-$$
-tor (x_{1}(t), . . . , x x^{′}(t)_{n}(t)) = f and(x f(t)) = (f, where_{1}, . . . , f x_{n}(t)) is the vec-
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `tor (x1(t), . . . , x x′(t)n(t)) = f and(x f(t)) = (f, where1, . . . , f xn(t)) is the vec-`
-- **英文上下文:** i(t) = fi(x1(t), . . . , xn(t)), or alternatively we can write all the equations at once from Rnto Rn. Note that f is assumed not to depend on t. If it does, then the system can be brought into
+```text
+tor (x_{1}(t), . . . , x x^{′}(t)_{n}(t)) = f and(x f(t)) = (f, where_{1}, . . . , f x_{n}(t)) is the vec-
+```
+
+- **原始转写:** `tor (x1(t),..., x x′(t)n(t)) = f and(x f(t)) = (f, where1,..., f xn(t)) is the vec-`
+- **英文上下文:** i(t) = fi(x1(t),..., xn(t)), or alternatively we can write all the equations at once from Rnto Rn. Note that f is assumed not to depend on t. If it does, then the system can be brought into
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F17. definition · PDF p.517 · `high`
 
 $$
-N_{f} (x) = x -ff(x)_{′}(x).
+N_{f} (x) = x -ff(x)_{\\text{prime}}(x).
 $$
 
 - **原始转写:** `Nf (x) = x -ff(x)′(x).`
@@ -1438,9 +1448,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (t)_{n + 1} =
-$$
+```
 
 - **原始转写:** `n+1(t) =`
 - **英文上下文:** standard form by adding the variable xn+1 = t and the differential equation x′ dimension of the system from n to n + 1. The simplest systems are linear ones, where f is
@@ -1448,9 +1460,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (If f^{′}(x) =
-$$
+```
 
 - **原始转写:** `(If f′(x) =`
 - **英文上下文:** (If f′(x) = 0, then this tangent line is horizontal and
@@ -1478,9 +1492,11 @@ $$
 
 ### F26. matrix · PDF p.517 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (t)_{1} =
-$$
+```
 
 - **原始转写:** `1(t) =`
 - **英文上下文:** a linear map: that is, f(x) is given by Ax for some constant n × n matrix A. The system above, x′ x2(t) and x′ 2(t) = -x1(t), is an example of a linear
@@ -1489,7 +1505,7 @@ $$
 ### F27. matrix · PDF p.517 · `high`
 
 $$
-x_{2}(t) and x\frac{′}{2}(t) = -x_{1}(t)
+x_{2}(t) \text{and} x\frac{\\text{prime} }{2}(t) = -x_{1}(t)
 $$
 
 - **原始转写:** `x2(t) and x2′(t) = -x1(t)`
@@ -1498,12 +1514,14 @@ $$
 
 ### F28. equation-or-identity · PDF p.517 · `low`
 
-$$
-x_{0}, x_{1}, x_{2}, . . . , where x_{1} = N_{f} (x_{0}), x_{2} =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `x0, x1, x2, . . . , where x1 = Nf (x0), x2 =`
-- **英文上下文:** we start with some value x0 and form the sequence obtained by repeated application of Nf , that is, the Nf (x1), and so on, we can expect that this sequence will converge to a zero of f. And this is true: if the
+```text
+x_{0}, x_{1}, x_{2}, . . . , where x_{1} = N_{f} (x_{0}), x_{2} =
+```
+
+- **原始转写:** `x0, x1, x2,..., where x1 = Nf (x0), x2 =`
+- **英文上下文:** we start with some value x0 and form the sequence obtained by repeated application of Nf, that is, the Nf (x1), and so on, we can expect that this sequence will converge to a zero of f. And this is true: if the
 - **转写说明:** expression appears truncated
 
 ### F29. mathematical-expression · PDF p.517 · `high`
@@ -1519,10 +1537,10 @@ $$
 ### F30. definition · PDF p.518 · `high`
 
 $$
-x_{0}, x_{1}, . . . , x_{k}, . . . , where x_{k} = N_{f} (x_{k - 1} )
+x_{0}, x_{1},..., x_{k},..., \text{where} x_{k} = N_{f} (x_{k - 1} )
 $$
 
-- **原始转写:** `x0, x1, . . . , xk, . . . , where xk = Nf (xk-1)`
+- **原始转写:** `x0, x1,..., xk,..., where xk = Nf (xk-1)`
 - **英文上下文:** this instance, the sequence of points we saw earlier, points sufficiently close to it stay close to it at all future times. It is called asymptotically stable if all sufficiently orbit of x0. We say that it is obtained by iteration of
 - **转写说明:** clean mathematical typography
 
@@ -1558,9 +1576,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.518 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G(0) =
-$$
+```
 
 - **原始转写:** `G(0) =`
 - **英文上下文:** one periodic orbit, namely 0. Since G(0) = 0, this orbit
@@ -1579,10 +1599,10 @@ $$
 ### F36. equation-or-identity · PDF p.518 · `high`
 
 $$
-x_{k} = F(x_{k - 1} ) . . . , x_{- 2} , x_{- 1} , x_{0}, x_{1}, x_{2}, . . . , where
+x_{k} = F(x_{k - 1} )..., x_{- 2}, x_{- 1}, x_{0}, x_{1}, x_{2},..., \text{where}
 $$
 
-- **原始转写:** `xk = F(xk-1) . . . , x-2, x-1, x0, x1, x2, . . . , where`
+- **原始转写:** `xk = F(xk-1)..., x-2, x-1, x0, x1, x2,..., where`
 - **英文上下文:** and backwards and obtain the full orbit of x0 as the from a continuous dynamical system, in dimension n, ping in dimension n -1. The idea is as follows. Supinteger values.
 - **转写说明:** clean mathematical typography
 
@@ -1608,12 +1628,14 @@ $$
 
 ### F39. definition · PDF p.518 · `low`
 
-$$
-j = 1, . . . , k -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `j = 1, . . . , k -`
-- **英文上下文:** xj ≠x0 for j = 1, . . . , k -1. The orbit is called pre-
+```text
+j = 1, . . . , k -
+```
+
+- **原始转写:** `j = 1,..., k -`
+- **英文上下文:** xj ≠x0 for j = 1,..., k -1. The orbit is called pre-
 - **转写说明:** expression appears truncated
 
 ### F40. definition · PDF p.518 · `high`
@@ -1623,14 +1645,16 @@ x_{j} \ne x_{0}
 $$
 
 - **原始转写:** `xj ≠x0`
-- **英文上下文:** xj ≠x0 for j = 1, . . . , k -1. The orbit is called pre-
+- **英文上下文:** xj ≠x0 for j = 1,..., k -1. The orbit is called pre-
 - **转写说明:** clean mathematical typography
 
 ### F41. inequality · PDF p.518 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le j < ℓ
-$$
+```
 
 - **原始转写:** `⩽j < ℓ`
 - **英文上下文:** of period k, but none of the xj for 0 ⩽j < ℓare peri-
@@ -1638,9 +1662,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.519 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, 1)
-$$
+```
 
 - **原始转写:** `[0, 1)`
 - **英文上下文:** val [0, 1), and let F be the function that doubles a num-
@@ -1659,7 +1685,7 @@ $$
 ### F44. inequality · PDF p.519 · `high`
 
 $$
-0 \le x <\frac{1}{2}and F(x) = 2x -1 when 1
+0 \le x <\frac{1}{2}\text{and} F(x) = 2x -1 when 1
 $$
 
 - **原始转写:** `0 ⩽x <12and F(x) = 2x -1 when 1`
@@ -1668,9 +1694,11 @@ $$
 
 ### F45. inequality · PDF p.519 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le _{2}x < 1. Let x_{0}
-$$
+```
 
 - **原始转写:** `2⩽x < 1. Let x0`
 - **英文上下文:** 0 ⩽x <1 2and F(x) = 2x -1 when 1 be a number in X and let its iterates be x1 = F(x0), x2 = F(x1), and so on. Then xk is the fractional part of
@@ -1709,41 +1737,45 @@ $$
 ### F49. equation-or-identity · PDF p.519 · `high`
 
 $$
-x_{1} = 0.10100010100111 . . .
+x_{1} = 0.10100010100111...
 $$
 
-- **原始转写:** `x1 = 0.10100010100111 . . .`
-- **英文上下文:** gives us x1 = 0.10100010100111 . . . . Repeating the
+- **原始转写:** `x1 = 0.10100010100111...`
+- **英文上下文:** gives us x1 = 0.10100010100111.... Repeating the
 - **转写说明:** clean mathematical typography
 
 ### F50. equation-or-identity · PDF p.519 · `low`
 
-$$
-x_{2} = 0.0100010100111 . . . , x_{3} =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `x2 = 0.0100010100111 . . . , x3 =`
-- **英文上下文:** process we find that x2 = 0.0100010100111 . . . , x3 =
+```text
+x_{2} = 0.0100010100111 . . . , x_{3} =
+```
+
+- **原始转写:** `x2 = 0.0100010100111..., x3 =`
+- **英文上下文:** process we find that x2 = 0.0100010100111..., x3 =
 - **转写说明:** expression appears truncated
 
 ### F51. equation-or-identity · PDF p.519 · `high`
 
 $$
-x_{10} = 0.00111 . . . and x^{′}
+x_{10} = 0.00111... \text{and} x^{\\text{prime}}
 $$
 
-- **原始转写:** `x10 = 0.00111 . . . and x′`
-- **英文上下文:** 0, then their respective eleventh digits have shifted leftwards and become the first digits 10= 0.10110 . . . . These two numbers differ by almost1
+- **原始转写:** `x10 = 0.00111... and x′`
+- **英文上下文:** 0, then their respective eleventh digits have shifted leftwards and become the first digits 10= 0.10110.... These two numbers differ by almost1
 - **转写说明:** clean mathematical typography
 
 ### F52. equation-or-identity · PDF p.519 · `high`
 
-$$
-=_{10} 0.10110 . . .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `10= 0.10110 . . .`
-- **英文上下文:** its have shifted leftwards and become the first digits of x10 = 0.00111 . . . and x′ numbers differ by almost1 2, so they are not at all close.
+```text
+=_{10} 0.10110 . . .
+```
+
+- **原始转写:** `10= 0.10110...`
+- **英文上下文:** its have shifted leftwards and become the first digits of x10 = 0.00111... and x′ numbers differ by almost1 2, so they are not at all close.
 - **转写说明:** clean mathematical typography
 
 ### F53. mathematical-expression · PDF p.520 · `high`
@@ -1768,9 +1800,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(x) =
-$$
+```
 
 - **原始转写:** `F(x) =`
 - **英文上下文:** tem given by the real quadratic polynomial F(x) =
@@ -1788,9 +1822,11 @@ $$
 
 ### F57. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y = -4x +
-$$
+```
 
 - **原始转写:** `y = -4x +`
 - **英文上下文:** y = -4x + 2. How could we describe the system in
@@ -1802,15 +1838,17 @@ $$
 to -4F(x)- +16 2x( = -1 -16x)x( +1 2 - ===x) y ( y 16 +- = -_{2}x4 2. But-x^{2} +2-4.x 216+)_{2}x2 changes +-2 2 F(x)
 $$
 
-- **原始转写:** `to -4F(x)- +16 2x( = -1 -16x)x( +1 2 - ===x) y ( y 16 +- = -2x4 2. But-x2 +2-4.x 216+)2x2 changes +-2 2 F(x)`
+- **原始转写:** `to -4F(x)- +16 2x(= -1 -16x)x(+1 2 - ===x) y (y 16 +- = -2x4 2. But-x2 +2-4.x 216+)2x2 changes +-2 2 F(x)`
 - **英文上下文:** terms of y? Well, if we apply F, then we change x to of each system in the family, but also the structure of a arbitrarily close to a0 for which the corresponding system has a different qualitative behavior.
 - **转写说明:** clean mathematical typography
 
 ### F59. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Q(y) = y^{2} -
-$$
+```
 
 - **原始转写:** `Q(y) = y2-`
 - **英文上下文:** to y, namely Q(y) = y2-2. Since the change of vari-
@@ -1818,9 +1856,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.520 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -4x +
-$$
+```
 
 - **原始转写:** `-4x +`
 - **英文上下文:** ables from x to -4x + 2 is continuous and invertible,
@@ -1838,9 +1878,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.520 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y_{k} = -4x_{k}+
-$$
+```
 
 - **原始转写:** `yk = -4xk+`
 - **英文上下文:** under Q. That is, for every k we have yk = -4xk+2. The
@@ -1858,9 +1900,11 @@ $$
 
 ### F64. mathematical-expression · PDF p.521 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, 2\pi )
-$$
+```
 
 - **原始转写:** `[0, 2π)`
 - **英文上下文:** lie in the interval [0, 2π). When we square this number,
@@ -1899,11 +1943,11 @@ $$
 ### F68. equation-or-identity · PDF p.521 · `high`
 
 $$
-P_{′}(z)= zP^{′}(z) -P(z)
+P_{\\text{prime}}(z)= zP^{\\text{prime}}(z) -P(z)
 $$
 
 - **原始转写:** `P′(z)= zP ′(z) -P(z)`
-- **英文上下文:** sponding Newton function NP is a rational function, given by the formula NP(z) = z -P(z) .
+- **英文上下文:** sponding Newton function NP is a rational function, given by the formula NP(z) = z -P(z).
 - **转写说明:** clean mathematical typography
 
 ### F69. equation-or-identity · PDF p.521 · `high`
@@ -1913,7 +1957,7 @@ N_{P}(z) = z -P(z)
 $$
 
 - **原始转写:** `NP(z) = z -P(z)`
-- **英文上下文:** given by the formula P′(z)= zP ′(z) -P(z) . P′(z)
+- **英文上下文:** given by the formula P′(z)= zP ′(z) -P(z). P′(z)
 - **转写说明:** clean mathematical typography
 
 ### F70. mathematical-expression · PDF p.521 · `medium`
@@ -1929,18 +1973,20 @@ $$
 ### F71. mathematical-expression · PDF p.521 · `high`
 
 $$
-P^{′}(z)
+P^{\\text{prime}}(z)
 $$
 
 - **原始转写:** `P′(z)`
-- **英文上下文:** NP(z) = z -P(z) . To apply Newton’s method, one iterates this rational function.
+- **英文上下文:** NP(z) = z -P(z). To apply Newton’s method, one iterates this rational function.
 - **转写说明:** clean mathematical typography
 
 ### F72. equation-or-identity · PDF p.521 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Q_{0}(0) =
-$$
+```
 
 - **原始转写:** `Q0(0) =`
 - **英文上下文:** asymptotically stable fixed point, Q0(0) = 0. For any
@@ -1948,9 +1994,11 @@ $$
 
 ### F73. mathematical-expression · PDF p.521 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |z_{k}|
-$$
+```
 
 - **原始转写:** `|zk|`
 - **英文上下文:** unit circle the distance |zk| between the iterates zk and
@@ -1968,9 +2016,11 @@ $$
 
 ### F75. equation-or-identity · PDF p.521 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta _{0}^{k} = \theta _{0}(
-$$
+```
 
 - **原始转写:** `kθ0 = θ0(`
 - **英文上下文:** odic with period k, we must have 2kθ0 = θ0(mod 1):
@@ -2048,9 +2098,11 @@ $$
 
 ### F83. mathematical-expression · PDF p.521 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, 1)
-$$
+```
 
 - **原始转写:** `[0, 1)`
 - **英文上下文:** back into the interval [0, 1).) The points of period 4
@@ -2058,9 +2110,11 @@ $$
 
 ### F84. equation-or-identity · PDF p.521 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{15} 1
-$$
+```
 
 - **原始转写:** `15= 1`
 - **英文上下文:** 15= 1
@@ -2068,9 +2122,11 @@ $$
 
 ### F85. equation-or-identity · PDF p.521 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{15} 2
-$$
+```
 
 - **原始转写:** `15= 2`
 - **英文上下文:** 15= 2
@@ -2089,7 +2145,7 @@ $$
 ### F87. definition · PDF p.522 · `high`
 
 $$
-\rho = (F^{k})^{′}(z_{0})
+\rho = (F^{k})^{\\text{prime}}(z_{0})
 $$
 
 - **原始转写:** `ρ = (Fk)′(z0)`
@@ -2109,7 +2165,7 @@ $$
 ### F89. equation-or-identity · PDF p.522 · `high`
 
 $$
-(F^{k})^{′}(z_{0}) =^{k - 1}
+(F^{k})^{\\text{prime}}(z_{0}) =^{k - 1}
 $$
 
 - **原始转写:** `(Fk)′(z0) =k-1`
@@ -2119,7 +2175,7 @@ $$
 ### F90. equation-or-identity · PDF p.522 · `high`
 
 $$
-F_{j = 0}^{′}(z_{j})
+F_{j = 0}^{\\text{prime}}(z_{j})
 $$
 
 - **原始转写:** `j=0F′(zj)`
@@ -2128,9 +2184,11 @@ $$
 
 ### F91. equation-or-identity · PDF p.522 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (F^{k})^{′}(z_{0}) =
-$$
+```
 
 - **原始转写:** `(Fk)′(z0) =`
 - **英文上下文:** is zero): if (Fk)′(z0) = 0, then at least one F′(zj) must
@@ -2139,7 +2197,7 @@ $$
 ### F92. mathematical-expression · PDF p.522 · `high`
 
 $$
-F^{′}(z_{j})
+F^{\\text{prime}}(z_{j})
 $$
 
 - **原始转写:** `F′(zj)`
@@ -2149,11 +2207,11 @@ $$
 ### F93. equation-or-identity · PDF p.522 · `high`
 
 $$
-\theta _{0} = 0.0100011011000001010011100101110111 . . . ,
+\theta _{0} = 0.0100011011000001010011100101110111...,
 $$
 
-- **原始转写:** `θ0 = 0.0100011011000001010011100101110111 . . . ,`
-- **英文上下文:** θ0 = 0.0100011011000001010011100101110111 . . . ,
+- **原始转写:** `θ0 = 0.0100011011000001010011100101110111...,`
+- **英文上下文:** θ0 = 0.0100011011000001010011100101110111...,
 - **转写说明:** clean mathematical typography
 
 ### F94. equation-or-identity · PDF p.522 · `high`
@@ -2179,7 +2237,7 @@ $$
 ### F96. definition · PDF p.522 · `high`
 
 $$
-F^{′}(z_{0})
+F^{\\text{prime}}(z_{0})
 $$
 
 - **原始转写:** `F′(z0)`
@@ -2199,7 +2257,7 @@ $$
 ### F98. equation-or-identity · PDF p.522 · `high`
 
 $$
-F(z_{0}) + F^{′}(z_{0})(z -z_{0}) = z_{0} + \rho (z -z_{0})
+F(z_{0}) + F^{\\text{prime}}(z_{0})(z -z_{0}) = z_{0} + \rho (z -z_{0})
 $$
 
 - **原始转写:** `F(z0) + F′(z0)(z -z0) = z0 + ρ(z -z0)`
@@ -2258,9 +2316,11 @@ $$
 
 ### F104. equation-or-identity · PDF p.522 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\rho | =
-$$
+```
 
 - **原始转写:** `|ρ| =`
 - **英文上下文:** repelling. Finally, if |ρ| = 1, then one says that z0 is
@@ -2288,9 +2348,11 @@ $$
 
 ### F107. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 0 \mapsto c \mapsto c^{2} + c \mapsto (c^{2} + c)^{2} + c =
-$$
+```
 
 - **原始转写:** `0 ↦c ↦c2+ c ↦(c2+ c)2+ c =`
 - **英文上下文:** that has positive imaginary part. This corresponds to one of the three possible c values for which the critical orbit The critical orbit is marked with three white dots inside the filled Julia set: 0 in the black, c0 in the light gray, and c2
@@ -2339,7 +2401,7 @@ $$
 ### F112. definition · PDF p.523 · `high`
 
 $$
-P(z) = z^{2} + 1, then 1/P(1/z) = z^{2}/(z^{2} + 1). If P
+P(z) = z^{2} + 1, \text{then} 1/P(1/z) = z^{2}/(z^{2} + 1). \text{if} P
 $$
 
 - **原始转写:** `P(z) = z2+ 1, then 1/P(1/z) = z2/(z2+ 1). If P`
@@ -2348,9 +2410,11 @@ $$
 
 ### F113. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +_{1} x\frac{2}{2}+ x\frac{2}{3}= 1}
-$$
+```
 
 - **原始转写:** `1+ x22+ x32= 1}`
 - **英文上下文:** complex plane with the Riemann sphere. This is simply the unit sphere {(x1, x2, x3) : x2 in three-dimensional space. Given a number z in the complex plane, the straight line joining z to the north
@@ -2358,9 +2422,11 @@ $$
 
 ### F114. mathematical-expression · PDF p.523 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {(x_{1}, x_{2}, x_{3}) : x^{2}
-$$
+```
 
 - **原始转写:** `{(x1, x2, x3) : x2`
 - **英文上下文:** ply the unit sphere {(x1, x2, x3) : x2
@@ -2368,9 +2434,11 @@ $$
 
 ### F115. mathematical-expression · PDF p.523 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F : \mathbb{C}^ \to \mathbb{C}^
-$$
+```
 
 - **原始转写:** `F : C^ →C^`
 - **英文上下文:** expressed by the following fact: a function F : C^ →C^
@@ -2388,9 +2456,11 @@ $$
 
 ### F117. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(\infty ) = \infty =
-$$
+```
 
 - **原始转写:** `F(∞) = ∞=`
 - **英文上下文:** polynomials are the ones for which F(∞) = ∞=
@@ -2438,9 +2508,11 @@ $$
 
 ### F122. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 /f(1/0) = 1/f (\infty ) =
-$$
+```
 
 - **原始转写:** `/f(1/0) = 1/f (∞) =`
 - **英文上下文:** has a fixed point at 0 (since 1/f(1/0) = 1/f (∞) =
@@ -2448,9 +2520,11 @@ $$
 
 ### F123. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1/\infty = 0). When f(z) = z^{2}, g(z)
-$$
+```
 
 - **原始转写:** `1/∞= 0). When f(z) = z2, g(z)`
 - **英文上下文:** look instead at the function g(z) = 1/f (1/z), which has a fixed point at 0 (since 1/f(1/0) = 1/f (∞) = also a super-attracting fixed point of Q0. IV.
@@ -2498,9 +2572,11 @@ $$
 
 ### F128. mathematical-expression · PDF p.524 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P^{k}(z) \to \infty as k \to \infty . (Here, P^{k}(z)
-$$
+```
 
 - **原始转写:** `Pk(z) →∞as k →∞. (Here, Pk(z)`
 - **英文上下文:** denoted by AP(∞), consists of all initial points z such repeated applications of Q1/4) to the rationally indifferent fixed point1 result of applying P to z k times.) The complement of
@@ -2509,7 +2585,7 @@ $$
 ### F129. mathematical-expression · PDF p.524 · `high`
 
 $$
-J_{1 / 4} .
+J_{1 / 4}.
 $$
 
 - **原始转写:** `J1/4.`
@@ -2519,10 +2595,10 @@ $$
 ### F130. definition · PDF p.524 · `high`
 
 $$
-z, P(z), P^{2}(z), P^{3}(z), . . .
+z, P(z), P^{2}(z), P^{3}(z),...
 $$
 
-- **原始转写:** `z, P(z), P2(z), P3(z), . . .`
+- **原始转写:** `z, P(z), P2(z), P3(z),...`
 - **英文上下文:** AP(∞) is called the filled Julia set, and is denoted by KP. It can be defined as the set of all points z such that the hard to show that sequences of this kind either tend to ∞or are bounded.)
 - **转写说明:** clean mathematical typography
 
@@ -2548,9 +2624,11 @@ $$
 
 ### F133. mathematical-expression · PDF p.524 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 5-1)/2
-$$
+```
 
 - **原始转写:** `5-1)/2`
 - **英文上下文:** 5-1)/2. The corresponding c-value is equal to
@@ -2558,9 +2636,11 @@ $$
 
 ### F134. equation-or-identity · PDF p.524 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \rho _{2} =\rho - e_{1}^{2 \pi i (}
-$$
+```
 
 - **原始转写:** `ρ2 =ρ - e12πi(`
 - **英文上下文:** around an irrationally indifferent fixed point of multiplier those of P. filled Julia set is the closed unit disk, {z : |z| ⩽1}; the ing the fixed point, the action of Qc can, after a suitable
@@ -2609,7 +2689,7 @@ $$
 ### F139. equation-or-identity · PDF p.524 · `high`
 
 $$
-K_{Q c} = K_{c}, A_{Q c} (\infty ) = A_{c}(\infty ), and J_{Q c} = J_{c}
+K_{Q c} = K_{c}, A_{Q c} (\infty ) = A_{c}(\infty ), \text{and} J_{Q c} = J_{c}
 $$
 
 - **原始转写:** `KQc = Kc, AQc (∞) = Ac(∞), and JQc = Jc`
@@ -2658,9 +2738,11 @@ $$
 
 ### F144. equation-or-identity · PDF p.525 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(\Omega ) = \Omega = F^{- 1} (\Omega )),
-$$
+```
 
 - **原始转写:** `F(Ω) = Ω = F-1(Ω)),`
 - **英文上下文:** pletely invariant (that is, F(Ω) = Ω = F-1(Ω)),
@@ -2739,10 +2821,10 @@ $$
 ### F152. equation-or-identity · PDF p.525 · `high`
 
 $$
-p_{12}, where p = 0, 1, . . . , 11.
+p_{12}, \text{where} p = 0, 1,..., 11.
 $$
 
-- **原始转写:** `12p, where p = 0, 1, . . . , 11.`
+- **原始转写:** `12p, where p = 0, 1,..., 11.`
 - **英文上下文:** numbers not in K-2 = J-2 = [-2, 2]. The external rays that are drawn have arguments θ = The polynomial Q-2(z) is not topologically equivalent to Q0(w) = w2, but when z is big enough, it
 - **转写说明:** clean mathematical typography
 
@@ -2799,7 +2881,7 @@ $$
 ### F158. mathematical-expression · PDF p.525 · `high`
 
 $$
-K_{- 2} .
+K_{- 2}.
 $$
 
 - **原始转写:** `K-2.`
@@ -2848,9 +2930,11 @@ $$
 
 ### F163. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w^{2} -wz + 1 =
-$$
+```
 
 - **原始转写:** `w2-wz + 1 =`
 - **英文上下文:** w + 1/w, then w2-wz + 1 = 0. Solving this quad-
@@ -2899,11 +2983,11 @@ $$
 ### F168. mathematical-expression · PDF p.526 · `high`
 
 $$
-z, P(z), P^{2}(z), . . .
+z, P(z), P^{2}(z),...
 $$
 
-- **原始转写:** `z, P(z), P2(z), . . .`
-- **英文上下文:** that the iterates z, P(z), P2(z), . . . tend to infinity. It
+- **原始转写:** `z, P(z), P2(z),...`
+- **英文上下文:** that the iterates z, P(z), P2(z),... tend to infinity. It
 - **转写说明:** clean mathematical typography
 
 ### F169. equation-or-identity · PDF p.526 · `high`
@@ -2913,7 +2997,7 @@ $$
 $$
 
 - **原始转写:** `ϕP(Pk(z)) = ϕP(z)dk ϕP(P(z)) = ϕP(z)dthat`
-- **英文上下文:** that the iterates z, P(z), P2(z), . . . tend to infinity. It interval [-2, 2]. If we always choose the square root function of z is a continuous function (in fact, holomorthe iterates tend to infinity depends not on |z| but
+- **英文上下文:** that the iterates z, P(z), P2(z),... tend to infinity. It interval [-2, 2]. If we always choose the square root function of z is a continuous function (in fact, holomorthe iterates tend to infinity depends not on |z| but
 - **转写说明:** clean mathematical typography
 
 ### F170. mathematical-expression · PDF p.526 · `medium`
@@ -2928,9 +3012,11 @@ $$
 
 ### F171. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\varphi _{P}(z)|
-$$
+```
 
 - **原始转写:** `|ϕP(z)|`
 - **英文上下文:** on |ϕP(z)|: the larger the value of |ϕP(z)|, the faster
@@ -2948,9 +3034,11 @@ $$
 
 ### F173. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\varphi _{P}|,
-$$
+```
 
 - **原始转写:** `|ϕP|,`
 - **英文上下文:** the convergence. For this reason, the level sets of |ϕP|,
@@ -2968,9 +3056,11 @@ $$
 
 ### F175. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g_{P}(z) =
-$$
+```
 
 - **原始转写:** `gP(z) =`
 - **英文上下文:** tion ϕP itself but at the function gP(z) = log |ϕP(z)|.
@@ -2978,9 +3068,11 @@ $$
 
 ### F176. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\varphi _{P}(z)|.
-$$
+```
 
 - **原始转写:** `|ϕP(z)|.`
 - **英文上下文:** tion ϕP itself but at the function gP(z) = log |ϕP(z)|.
@@ -2999,7 +3091,7 @@ $$
 ### F178. mathematical-expression · PDF p.526 · `high`
 
 $$
-\psi _{- 2} ,
+\psi _{- 2},
 $$
 
 - **原始转写:** `ψ-2,`
@@ -3058,9 +3150,11 @@ $$
 
 ### F184. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d^{- k} \log |\varphi _{P}(P^{k}(z))|
-$$
+```
 
 - **原始转写:** `d-klog |ϕP(Pk(z))|`
 - **英文上下文:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -3068,9 +3162,11 @@ $$
 
 ### F185. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varphi _{P}(P_{k}(z))_{d} \varphi _{P}(P^{k + 1} (z)) =
-$$
+```
 
 - **原始转写:** `ϕP(Pk(z))d ϕP(Pk+1(z)) =`
 - **英文上下文:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -3078,9 +3174,11 @@ $$
 
 ### F186. equation-or-identity · PDF p.526 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\varphi _{P}(P^{k + 1} (z))| = d \log |\varphi _{P}(P^{k}(z))|,
-$$
+```
 
 - **原始转写:** `|ϕP(Pk+1(z))| = d log |ϕP(Pk(z))|,`
 - **英文上下文:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -3088,9 +3186,11 @@ $$
 
 ### F187. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g_{P}(P(z)) =
-$$
+```
 
 - **原始转写:** `gP(P(z)) =`
 - **英文上下文:** by P onto the equipotential of potential gP(P(z)) =
@@ -3108,9 +3208,11 @@ $$
 
 ### F189. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varphi _{c}(Q_{c}(z)) =
-$$
+```
 
 - **原始转写:** `ϕc(Qc(z)) =`
 - **英文上下文:** that Qc turns into Q0, in the sense that ϕc(Qc(z)) =
@@ -3128,9 +3230,11 @@ $$
 
 ### F191. inequality · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 > 1, then it maps it to {z :
-$$
+```
 
 - **原始转写:** `> 1, then it maps it to {z :`
 - **英文上下文:** of P. Therefore, if all the critical points of P belong to Potentials
@@ -3138,9 +3242,11 @@ $$
 
 ### F192. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\varphi _{P}(z)| = r}
-$$
+```
 
 - **原始转写:** `|ϕP(z)| = r}`
 - **英文上下文:** |ϕP(z)| = r}, which is the equipotential of poten-
@@ -3228,9 +3334,11 @@ $$
 
 ### F201. mathematical-expression · PDF p.527 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi _{P}(r
-$$
+```
 
 - **原始转写:** `ψP(r`
 - **英文上下文:** We say that an external ray lands if ψP(re2πiθ) con-
@@ -3258,9 +3366,11 @@ $$
 
 ### F204. definition · PDF p.528 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |w| \ge 1}
-$$
+```
 
 - **原始转写:** `|w| ⩾1}`
 - **英文上下文:** extended to a function defined on the larger set {w : M consists of the c-values for which Jc is connected. That is, then we have ψ-2(e2πiθ) = 2 cos(2πθ), which is the
@@ -3278,9 +3388,11 @@ $$
 
 ### F206. mathematical-expression · PDF p.528 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi _{- 2} (
-$$
+```
 
 - **原始转写:** `ψ-2(`
 - **英文上下文:** then we have ψ-2(e2πiθ) = 2 cos(2πθ), which is the
@@ -3288,9 +3400,11 @@ $$
 
 ### F207. equation-or-identity · PDF p.528 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 M = {c \in \mathbb{C} | Q^{k}
-$$
+```
 
 - **原始转写:** `M = {c ∈C | Qk`
 - **英文上下文:** natural and useful parametrization of the Julia set JP. The Mandelbrot Set M c(0) ↛∞as k →∞}.
@@ -3298,9 +3412,11 @@ $$
 
 ### F208. mathematical-expression · PDF p.528 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{c}0) ↛\infty as k \to \infty }.
-$$
+```
 
 - **原始转写:** `c(0) ↛∞as k →∞}.`
 - **英文上下文:** The Mandelbrot Set M M = {c ∈C | Qk
@@ -3308,9 +3424,11 @@ $$
 
 ### F209. inequality · PDF p.528 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |w| > 1} to {w : |w| \ge 1}
-$$
+```
 
 - **原始转写:** `|w| > 1} to {w : |w| ⩾1}`
 - **英文上下文:** Böttcher map has a continuous extension from {w : to M or not. We have therefore made a start toward our goal, but the division of the plane into M and C \ M connected. To understand what this means, imagine a
@@ -3338,9 +3456,11 @@ $$
 
 ### F212. definition · PDF p.529 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G(c) = g_{c}(c) = \log |\Phi _{M} (c)|.
-$$
+```
 
 - **原始转写:** `G(c) = gc(c) = log |ΦM(c)|.`
 - **英文上下文:** just as we did with the Böttcher map. For instance, we can define a potential G on the complement of the An equipotential is then a level set of ΦM (that is, a set of the form {c ∈C : |ΦM(c)| = r} for some
@@ -3539,11 +3659,11 @@ $$
 ### F232. mathematical-expression · PDF p.530 · `high`
 
 $$
-\rho \frac{-}{H}^{1}(0) and \rho ^{- 1}
+\rho \frac{-}{H}^{1}(0) \text{and} \rho ^{- 1}
 $$
 
 - **原始转写:** `ρH-1(0) and ρ-1`
-- **英文上下文:** extends continuously to the boundary ∂H of H . The above discussion raises an obvious question: we H(1) are called the center have a good understanding of the hyperbolic com-
+- **英文上下文:** extends continuously to the boundary ∂H of H. The above discussion raises an obvious question: we H(1) are called the center have a good understanding of the hyperbolic com-
 - **转写说明:** clean mathematical typography
 
 ### F233. mathematical-expression · PDF p.530 · `high`
@@ -3558,9 +3678,11 @@ $$
 
 ### F234. equation-or-identity · PDF p.531 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c = 0).
-$$
+```
 
 - **原始转写:** `c = 0).`
 - **英文上下文:** the geometry is fractal (except for c = 0).
@@ -3618,9 +3740,11 @@ $$
 
 ### F240. mathematical-expression · PDF p.532 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 is quadratic-like from_{c 0} V_{0}
-$$
+```
 
 - **原始转写:** `c0is quadratic-like from V0`
 - **英文上下文:** fourth iterate fc0 = Q4 that all points in the half-plane containing ri, i = 1, 2, are therefore attracted to ri under iteration by NP. its image W0. Moreover, there is a neighborhood V0
@@ -3648,9 +3772,11 @@ $$
 
 ### F243. mathematical-expression · PDF p.532 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -_{2}\lambda )(z -\frac{1}{2}+ \lambda )
-$$
+```
 
 - **原始转写:** `2-λ)(z -12+ λ)`
 - **英文上下文:** onto ∞, provides a change of variables that turns duced into holomorphic dynamics in the early 1980s by 2+λ, 1 2-λ. We can then color the
@@ -3658,9 +3784,11 @@ $$
 
 ### F244. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{\lambda}(z) = (z -1)(z -^{1}
-$$
+```
 
 - **原始转写:** `Pλ(z) = (z -1)(z -1`
 - **英文上下文:** cient to consider the one-parameter family of polynohoods of c = ˜c. It turns out that the pictures are asymptotically similar, which means that the greater the magcritical point for the corresponding Newton function
@@ -3669,7 +3797,7 @@ $$
 ### F245. mathematical-expression · PDF p.532 · `high`
 
 $$
-+_{2}\lambda , 1
++_{2}\lambda, 1
 $$
 
 - **原始转写:** `2+λ, 1`
@@ -3688,9 +3816,11 @@ $$
 
 ### F247. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P(z) = (z-r_{1})(z-
-$$
+```
 
 - **原始转写:** `P(z) = (z-r1)(z-`
 - **英文上下文:** polynomials with two distinct roots P(z) = (z-r1)(z-
@@ -3698,9 +3828,11 @@ $$
 
 ### F248. equation-or-identity · PDF p.532 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mu (z) = (z -r_{1})/(z -
-$$
+```
 
 - **原始转写:** `μ(z) = (z -r1)/(z -`
 - **英文上下文:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2
@@ -3708,9 +3840,11 @@ $$
 
 ### F249. mathematical-expression · PDF p.532 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r_{2})
-$$
+```
 
 - **原始转写:** `r2)`
 - **英文上下文:** polynomials with two distinct roots P(z) = (z-r1)(ztions that are used for changing variables in J-stability and structural stability are examples of so-called quasir2), which maps the root r1 onto 0 and the root r2
@@ -3723,13 +3857,13 @@ $$
 
 **中文导读：** 这是“动力系统”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Each body is represented by a single point, namely its center of mass, and the motion is determined by Newton’s universal law of gravitation —also called the inverse square law .
+> Each body is represented by a single point, namely its center of mass, and the motion is determined by Newton’s universal law of gravitation —also called the inverse square law.
 
 ### T2. 理论陈述 · PDF p.516-533 · `high`
 
 **中文导读：** 这是“动力系统”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since a unit vector in the direction from r i to r j is ( r j - r i )/ ∥ r j - r i ∥ , we obtain a force of ∑ r j - r i g m i m j ∥ r j - r i ∥ 3 . j ≠ i (There is a cube on the bottom rather than a square in order to compensate for the magnitude of r j - r i .) A solution to the N -body problem is a set of differentiable vector functions ( r 1 (t), . . . , r N (t)) , depending on time t , that satisfy the N differential equations ∑ r j (t) - r i (t) m i r ′′ i (t) = g m i m j ∥ r j (t) - r i (t) ∥ 3 , j ≠ i which result from Newton’s second law, which states that force = mass × acceleration.
+> Since a unit vector in the direction from r i to r j is (r j - r i)/ ∥ r j - r i ∥, we obtain a force of ∑ r j - r i g m i m j ∥ r j - r i ∥ 3. j ≠ i (There is a cube on the bottom rather than a square in order to compensate for the magnitude of r j - r i.) A solution to the N -body problem is a set of differentiable vector functions (r 1 (t),..., r N (t)), depending on time t, that satisfy the N differential equations ∑ r j (t) - r i (t) m i r ′′ i (t) = g m i m j ∥ r j (t) - r i (t) ∥ 3, j ≠ i which result from Newton’s second law, which states that force = mass × acceleration.
 
 ### T3. 理论陈述 · PDF p.516-533 · `medium`
 
@@ -3741,13 +3875,13 @@ $$
 
 **中文导读：** 这是“动力系统”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Given any polynomial P , the corresponding Newton function N P is a rational function, given by the formula P ′ (z) = zP ′ (z) - P(z) N P (z) = z - P(z) P ′ (z) To apply Newton’s method, one iterates this rational function.
+> Given any polynomial P, the corresponding Newton function N P is a rational function, given by the formula P ′ (z) = zP ′ (z) - P(z) N P (z) = z - P(z) P ′ (z) To apply Newton’s method, one iterates this rational function.
 
 ### T5. 公式性陈述 · PDF p.516-533 · `medium`
 
 **中文导读：** 这是“动力系统”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This formula also implies that a super-attracting periodic orbit must contain a critical point (that is, a point where the derivative of F is zero): if (F k ) ′ (z 0 ) = 0, then at least one F ′ (z j ) must be 0.
+> This formula also implies that a super-attracting periodic orbit must contain a critical point (that is, a point where the derivative of F is zero): if (F k) ′ (z 0) = 0, then at least one F ′ (z j) must be 0.
 
 ### T6. 理论陈述 · PDF p.516-533 · `medium`
 
@@ -3759,19 +3893,19 @@ $$
 
 **中文导读：** 这是“动力系统”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Note that all Julia sets J c are symmetric around 0, owing to the symmetry in the formula: Q c ( - z) = Q c (z) , which implies that if a point z belongs to J c , then so does - z .
+> Note that all Julia sets J c are symmetric around 0, owing to the symmetry in the formula: Q c (- z) = Q c (z), which implies that if a point z belongs to J c, then so does - z.
 
 ### T8. 理论陈述 · PDF p.516-533 · `medium`
 
 **中文导读：** 这是“动力系统”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that for one choice | w | < 1 and for the other choice | w | > 1, as long as z does not lie in the interval [ - 2 , 2 ] .
+> It can be shown that for one choice | w | < 1 and for the other choice | w | > 1, as long as z does not lie in the interval [- 2, 2].
 
 ### T9. 公式性陈述 · PDF p.516-533 · `medium`
 
 **中文导读：** 这是“动力系统”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It follows from the formula ϕ P (P(z)) = ϕ P (z) d that ϕ P (P k (z)) = ϕ P (z) d k .
+> It follows from the formula ϕ P (P(z)) = ϕ P (z) d that ϕ P (P k (z)) = ϕ P (z) d k.
 
 ### T10. 理论陈述 · PDF p.516-533 · `medium`
 
@@ -3783,7 +3917,7 @@ $$
 
 **中文导读：** 这是“动力系统”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we use the formula ψ - 2 (w) = w + 1 /w , then we have ψ - 2 ( e 2 π i θ ) = 2 cos ( 2 πθ) , which is the landing point of the external ray R - 2 (θ) .
+> If we use the formula ψ - 2 (w) = w + 1 /w, then we have ψ - 2 (e 2 π i θ) = 2 cos (2 πθ), which is the landing point of the external ray R - 2 (θ).
 
 ### T12. 猜想 · PDF p.516-533 · `high`
 
@@ -3795,7 +3929,7 @@ $$
 
 **中文导读：** 这是“动力系统”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The hyperbolicity conjecture can be stated in greater generality for rational functions, where it says that every rational function can be approximated arbitrarily closely by a hyperbolic rational function .
+> The hyperbolicity conjecture can be stated in greater generality for rational functions, where it says that every rational function can be approximated arbitrarily closely by a hyperbolic rational function.
 
 ### T14. 猜想 · PDF p.516-533 · `high`
 

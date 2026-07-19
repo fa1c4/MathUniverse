@@ -123,7 +123,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Example: Torus：complete mathematical theory card
+# Example: Torus: complete mathematical theory card
 
 > 中文: **Example: Torus**
 
@@ -151,12 +151,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 复
 - **Evidence:** PDF p.559-560; confidence `medium`
 
-This means that a Lagrangian brane of slope m on the torus with symplectic parameter ρ should correspond to a complex vector bundle with slope m in the mirror torus with complex parameter ρ .
+This means that a Lagrangian brane of slope m on the torus with symplectic parameter ρ should correspond to a complex vector bundle with slope m in the mirror torus with complex parameter ρ.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.559 · `high`
 
@@ -171,7 +171,7 @@ $$
 ### F2. equation-or-identity · PDF p.559 · `high`
 
 $$
-m^{′}= d^{′}/r^{′}
+m^{\\text{prime}}= d^{\\text{prime}}/r^{\\text{prime}}
 $$
 
 - **Source transcription:** `m′= d′/r′`
@@ -180,9 +180,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.559 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |dr^{′} -rd^{′}|
-$$
+```
 
 - **Source transcription:** `|dr′-rd′|`
 - **Context:** that have zero length. They are therefore the points of intersection. It is an easy exercise to show that there On the mirror side, we again have a torus, but with a complex parameter τ, and for the two tori to be mir-
@@ -200,9 +202,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.560 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |dr^{′} -
-$$
+```
 
 - **Source transcription:** `|dr′-`
 - **Context:** roch formula [V.31] counts this number as |dr′-
@@ -210,9 +214,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.560 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 rd^{′}|
-$$
+```
 
 - **Source transcription:** `rd′|`
 - **Context:** rd′|. This is the same result as for our A-model calcu-
@@ -231,7 +237,7 @@ It is a theorem that the basic bundles are classified by their IV.16.
 
 ### T3. Formula / identity · PDF p.559-560 · `medium`
 
-In fact, the minimum-energy open strings between two complex analytic bundles of slope m and m ′ correspond to complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ | .
+In fact, the minimum-energy open strings between two complex analytic bundles of slope m and m ′ correspond to complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ |.
 
 ### T4. Conjecture · PDF p.559-560 · `high`
 
@@ -250,7 +256,7 @@ Doing so proves Kontsevich’s conjecture.
 - **Graph node:** `result-riemann-roch`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 560
-> complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ | . This is the same result as for our A-model calcu-
+> complex maps between the bundles, and the riemannroch formula [V.31] counts this number as | dr ′ - rd ′ |. This is the same result as for our A-model calcu-
 
 
 ## Verification boundary

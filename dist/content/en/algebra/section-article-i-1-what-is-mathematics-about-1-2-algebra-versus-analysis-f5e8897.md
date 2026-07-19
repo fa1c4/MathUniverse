@@ -136,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algebra versus Analysis：complete mathematical theory card
+# Algebra versus Analysis: complete mathematical theory card
 
 > 中文: **Algebra versus Analysis**
 
@@ -157,25 +157,27 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 与
 - **Evidence:** PDF p.25-26; confidence `high`
 
-For example, the derivative of a function f at a point x is the limit of the gradients of a sequence of chords of the graph of f , and the area of a shape with a curved boundary is defined to be the limit of the areas of rectilinear regions that fill up more and more of the shape.
+For example, the derivative of a function f at a point x is the limit of the gradients of a sequence of chords of the graph of f, and the area of a shape with a curved boundary is defined to be the limit of the areas of rectilinear regions that fill up more and more of the shape.
 
 ### D2. is
 
 - **Chinese term:** 是
 - **Evidence:** PDF p.25-26; confidence `medium`
 
-As h “tends to zero,” this gradient “tends to 3 x 2 ,” so we say that the gradient at x is 3 x 2 .
+As h “tends to zero,” this gradient “tends to 3 x 2,” so we say that the gradient at x is 3 x 2.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.26 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{4} -x^{2} -6x +
-$$
+```
 
 - **Source transcription:** `x4-x2-6x +`
 - **Context:** simply points out that x4-x2-6x + 10 is equal to
@@ -243,9 +245,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.26 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |3xh|
-$$
+```
 
 - **Source transcription:** `|3xh|`
 - **Context:** |h| ⩽ϵ/6x, we know that |3xh| is at most ϵ/2. If in
@@ -263,9 +267,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.26 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3}-2x -
-$$
+```
 
 - **Source transcription:** `x3-2x -`
 - **Context:** culate the derivative 4x3-2x -6 (an algebraic process,
@@ -303,9 +309,11 @@ $$
 
 ### F14. inequality · PDF p.26 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |3xh + h^{2}| \le ϵ)
-$$
+```
 
 - **Source transcription:** `|3xh + h2| ⩽ϵ)`
 - **Context:** fairly simple inequality (the inequality |3xh + h2| ⩽ϵ)
@@ -333,9 +341,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.26 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |x^{4} -x^{2} -6x|
-$$
+```
 
 - **Source transcription:** `|x4-x2-6x|`
 - **Context:** -1 ⩽x ⩽1, then |x4-x2-6x| cannot be greater than
@@ -353,9 +363,11 @@ $$
 
 ### F19. inequality · PDF p.26 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{4}+x^{2}+6|x|, which is at most 8, so x^{4}-x^{2}-6x \ge -8,
-$$
+```
 
 - **Source transcription:** `x4+x2+6|x|, which is at most 8, so x4-x2-6x ⩾-8,`
 - **Context:** 10-6x ⩾0, so the result is certainly true in this case. If -1 ⩽x ⩽1, then |x4-x2-6x| cannot be greater than Now that we have discussed the differences between which implies that x4-x2-6x + 10 ⩾2. If 1 ⩽x ⩽3
@@ -363,9 +375,11 @@ $$
 
 ### F20. inequality · PDF p.26 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le x \le ^{3}
-$$
+```
 
 - **Source transcription:** `⩽x ⩽3`
 - **Context:** which implies that x4-x2-6x + 10 ⩾2. If 1 ⩽x ⩽3
@@ -384,7 +398,7 @@ $$
 ### F22. inequality · PDF p.26 · `high`
 
 $$
-x^{4} \ge x^{2} and 6x \le _{4}9, so, so x x_{4}^{4} --xx_{2}^{2} =- x6x_{2}(x +_{2} 10 - \ge 1) \ge 1.
+x^{4} \ge x^{2} \text{and} 6x \le _{4}9, so, so x x_{4}^{4} --xx_{2}^{2} =- x6x_{2}(x +_{2} 10 - \ge 1) \ge 1.
 $$
 
 - **Source transcription:** `x4⩾x2and 6x ⩽49, so, so x x44 --xx22 =- x6x2(x +2 10 - ⩾1) ⩾1.`
@@ -393,9 +407,11 @@ $$
 
 ### F23. inequality · PDF p.26 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le _{2}x \le 2, then x^{2} \ge ^{9}
-$$
+```
 
 - **Source transcription:** `2⩽x ⩽2, then x2 ⩾9`
 - **Context:** ready for a crude classification of the subject matter of 4, so x4 -x2 = x2(x2 -1) ⩾ If3 mathematics. We face a potential confusion, because
@@ -403,9 +419,11 @@ $$
 
 ### F24. inequality · PDF p.26 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -6x \ge -
-$$
+```
 
 - **Source transcription:** `-6x ⩾-`
 - **Context:** 4> 2. Also, 6x ⩽12, so 10 -6x ⩾-2. There-
@@ -446,7 +464,7 @@ $$
 
 ### T1. Theory statement · PDF p.25-26 · `medium`
 
-If - 1 ⩽ x ⩽ 1, then | x 4 - x 2 - 6 x | cannot be greater than x 4 + x 2 + 6 | x | , which is at most 8, so x 4 - x 2 - 6 x ⩾ - 8, which implies that x 4 - x 2 - 6 x + 10 ⩾ 2.
+If - 1 ⩽ x ⩽ 1, then | x 4 - x 2 - 6 x | cannot be greater than x 4 + x 2 + 6 | x |, which is at most 8, so x 4 - x 2 - 6 x ⩾ - 8, which implies that x 4 - x 2 - 6 x + 10 ⩾ 2.
 
 
 ## Mathematical concept inventory

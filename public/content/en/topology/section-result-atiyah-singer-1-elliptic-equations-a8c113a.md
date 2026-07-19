@@ -145,7 +145,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Elliptic Equations：complete mathematical theory card
+# Elliptic Equations: complete mathematical theory card
 
 > 中文: **Elliptic Equations**
 
@@ -171,7 +171,7 @@ An equation is said to be elliptic if its symbol is zero only when ξ = η = 0; 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.704 · `high`
 
@@ -226,7 +226,7 @@ $$
 ### F6. mathematical-expression · PDF p.705 · `medium`
 
 $$
-\xi -\eta ,
+\xi -\eta,
 $$
 
 - **Source transcription:** `ξ -η,`
@@ -235,9 +235,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.705 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \xi = \eta =
-$$
+```
 
 - **Source transcription:** `ξ = η =`
 - **Context:** bol is zero only when ξ = η = 0; thus, the second
@@ -248,7 +250,7 @@ $$
 
 ### T1. Theorem · PDF p.704-705 · `high`
 
-The Atiyah-Singer index theorem is concerned with the existence and uniqueness of solutions to linear partial differential equations of elliptic type .
+The Atiyah-Singer index theorem is concerned with the existence and uniqueness of solutions to linear partial differential equations of elliptic type.
 
 ### T2. Theorem · PDF p.704-705 · `high`
 
@@ -256,7 +258,7 @@ For example, the first equation has an infinitedimensional set of bounded soluti
 
 ### T3. Theorem · PDF p.704-705 · `high`
 
-The fundamental regularity theorem , which is proved using fourier analysis [III.27], states that an elliptic partial differential equation (subject to suitable boundary conditions, if needed) has a finite-dimensional solution space.
+The fundamental regularity theorem, which is proved using fourier analysis [III.27], states that an elliptic partial differential equation (subject to suitable boundary conditions, if needed) has a finite-dimensional solution space.
 
 
 ## Mathematical concept inventory
@@ -273,7 +275,7 @@ The fundamental regularity theorem , which is proved using fourier analysis [III
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 704
-> eral solution g(x + i y) of the second equation, g must be a holomorphic function [I.3 §5.6] of the complex variable z = x + i y , and it was already known in the
+> eral solution g(x + i y) of the second equation, g must be a holomorphic function [I.3 §5.6] of the complex variable z = x + i y, and it was already known in the
 > dimensional set of bounded solutions, but liouville’s theorem [I.3 §5.6] in complex analysis asserts that the only bounded solutions of the second equation are the
 
 ### R2. The Fourier Transform (III.27)
@@ -282,7 +284,7 @@ The fundamental regularity theorem , which is proved using fourier analysis [III
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 705
-> tal regularity theorem , which is proved using fourier analysis [III.27], states that an elliptic partial differential equation (subject to suitable boundary conditions,
+> tal regularity theorem, which is proved using fourier analysis [III.27], states that an elliptic partial differential equation (subject to suitable boundary conditions,
 
 
 ## Verification boundary

@@ -483,7 +483,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (It is called a catenary .
+> (It is called a catenary.
 
 ### D2. 数学
 
@@ -494,7 +494,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In general, the differential equations that arise from this technique are called the Euler-Lagrange equations .) Even the way that wet sand behaves when you walk across it involves interesting mathematics, as Reynolds realized in 1885.
+> In general, the differential equations that arise from this technique are called the Euler-Lagrange equations.) Even the way that wet sand behaves when you walk across it involves interesting mathematics, as Reynolds realized in 1885.
 
 ### D3. their
 
@@ -516,7 +516,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that for each point (x, y) in the unit circle we must pick some w such that cos w = x and sin w = y .
+> This means that for each point (x, y) in the unit circle we must pick some w such that cos w = x and sin w = y.
 
 ### D5. 是
 
@@ -631,7 +631,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.1001 · `high`
 
@@ -666,11 +666,11 @@ $$
 ### F4. mathematical-expression · PDF p.1003 · `high`
 
 $$
-(x_{1}, x_{2}, . . . , x_{7})
+(x_{1}, x_{2},..., x_{7})
 $$
 
-- **原始转写:** `(x1, x2, . . . , x7)`
-- **英文上下文:** begins by writing down all sequences (x1, x2, . . . , x7)
+- **原始转写:** `(x1, x2,..., x7)`
+- **英文上下文:** begins by writing down all sequences (x1, x2,..., x7)
 - **转写说明:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.1004 · `high`
@@ -706,10 +706,10 @@ $$
 ### F8. equation-or-identity · PDF p.1004 · `high`
 
 $$
-(y_{1}, . . . , y_{7}) = (0, 0, 0, 1, 0, 0, 1).
+(y_{1},..., y_{7}) = (0, 0, 0, 1, 0, 0, 1).
 $$
 
-- **原始转写:** `(y1, . . . , y7) = (0, 0, 0, 1, 0, 0, 1).`
+- **原始转写:** `(y1,..., y7) = (0, 0, 0, 1, 0, 0, 1).`
 - **英文上下文:** third digit of the sequence above, so we now have the step is to think of any piece of information that they can share secretly—it turns out to be a short step from The first step is to note that y1 + y3 + y5 + y7 and
 - **转写说明:** clean mathematical typography
 
@@ -725,9 +725,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.1004 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y_{4}+y_{5}+y_{6}+
-$$
+```
 
 - **原始转写:** `y4+y5+y6+`
 - **英文上下文:** y2+y3+y6+y7 have become odd, while y4+y5+y6+
@@ -805,9 +807,11 @@ $$
 
 ### F18. inequality · PDF p.1004 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le N \le n
-$$
+```
 
 - **原始转写:** `⩽N ⩽n`
 - **英文上下文:** number N to Bertha. Assuming that 1 ⩽N ⩽n, then
@@ -825,9 +829,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.1004 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (M, N).)
-$$
+```
 
 - **原始转写:** `(M, N).)`
 - **英文上下文:** eavesdroppers will effectively know nothing about the what experimental evidence also corroborates: that the DNA carries a set of general instructions, but the fine Why do we believe that it is “hard” to calculate uab

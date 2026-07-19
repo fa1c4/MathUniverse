@@ -164,18 +164,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One can check that KdV is satisfied for u(x, t) of this form and arbitrary A 1 , A 2 , a 1 , a 2 , d 1 , d 2 , provided that we define A 3 = ((a 2 - a 1 )/(a 1 + a 2 )) 2 A 1 A 2 , and solutions of KdV arising in this way are called the KdV 2 -soliton solutions .
+> One can check that KdV is satisfied for u(x, t) of this form and arbitrary A 1, A 2, a 1, a 2, d 1, d 2, provided that we define A 3 = ((a 2 - a 1)/(a 1 + a 2)) 2 A 1 A 2, and solutions of KdV arising in this way are called the KdV 2 -soliton solutions.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -cf^{′} + 6ff^{′} + f^{′′′} =
-$$
+```
 
 - **原始转写:** `-cf′+ 6ff′+ f′′′=`
 - **英文上下文:** differential equation -cf′+ 6ff′+ f′′′= 0. If we add
@@ -194,7 +196,7 @@ $$
 ### F3. mathematical-expression · PDF p.261 · `high`
 
 $$
-a^{- 1} .
+a^{- 1}.
 $$
 
 - **原始转写:** `a-1.`
@@ -213,9 +215,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x, t)u(x, t) = 2(\partial ^{2}/\partial x^{2}) \log K(x, t)(a(x, where - K(x, t)4a^{2}t + \delta )) = (, or1 +
-$$
+```
 
 - **原始转写:** `u(x, t)u(x, t) = 2(∂2/∂x2) log K(x, t)(a(x, where - K(x, t)4a2t + δ)) = (, or1 +`
 - **英文上下文:** Next, following Toda, we will “derive”1the 2-soliton solutions of KdV. Rewrite the 1-soliton solution as e2a(x-4a2t+δ)). We now try to generalize, looking for solutions of the form u(x, t) = 2(∂2/∂x2) log K(x, t),
@@ -223,9 +227,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )^{2 a(x - 4 a 2 t + \delta )}
-$$
+```
 
 - **原始转写:** `2a(x-4a2t+δ))`
 - **英文上下文:** e2a(x-4a2t+δ)). We now try to generalize, looking for
@@ -233,9 +239,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \eta with_{i} = a K(x, t)_{i}(x - =4a 1_{2} + A_{1}e u(x, t)^{2 \eta 1}+ A_{2} =e^{2} 2^{\eta 2}(\partial + A^{2}/\partial x_{3}e^{2}\frac{2}{(\eta})^{1} \log^{+ \eta 2} K(x, t)^{)}, where,
-$$
+```
 
 - **原始转写:** `ηwithi = a K(x, t)i(x - =4a 12 + A1e u(x, t)2η1+ A2 =e2 2η2(∂+ A2/∂x3e2(η2)1 log+η2 K(x, t)), where,`
 - **英文上下文:** u(x, t) = 2(∂2/∂x2) log K(x, t), where K(x, t) = (1 + e2a(x-4a2t+δ)). We now try to generalize, looking for it + di), and we shall choose the Ai and di by substituting into KdV and seeing what works. One
@@ -263,9 +271,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(x, 0) =
-$$
+```
 
 - **原始转写:** `u(x, 0) =`
 - **英文上下文:** and used the initial condition u(x, 0) = cos(πx). With
@@ -284,10 +294,10 @@ $$
 ### F12. equation-or-identity · PDF p.261 · `high`
 
 $$
-u(x, t) = 123[ +\cosh 4 \cosh(3x -(2x36 -t)8 +t) 3 \cosh + \cosh(x(4 -x -2864t)]t)_{2} .
+u(x, t) = 123[ +\cosh 4 \cosh(3x -(2x36 -t)8 +t) 3 \cosh + \cosh(x(4 -x -2864t)]t)_{2}.
 $$
 
-- **原始转写:** `u(x, t) = 123[ +cosh 4 cosh(3x -(2x36 -t)8 +t) 3 cosh + cosh(x(4 -x -2864t)]t)2 .`
+- **原始转写:** `u(x, t) = 123[+cosh 4 cosh(3x -(2x36 -t)8 +t) 3 cosh + cosh(x(4 -x -2864t)]t)2.`
 - **英文上下文:** It can now be shown that for these choices of a1 and a2, In particular, u(x, 0) = 6 sech2(x), u(x, t) is asymptotically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
 - **转写说明:** clean mathematical typography
 
@@ -303,9 +313,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2}-16t+^{1}
-$$
+```
 
 - **原始转写:** `2(x-16t+1`
 - **英文上下文:** ically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
@@ -313,9 +325,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2}-4t-\phi )+
-$$
+```
 
 - **原始转写:** `2(x-4t-φ)+`
 - **英文上下文:** ically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1
@@ -323,9 +337,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi )_{2}
-$$
+```
 
 - **原始转写:** `2φ)`
 - **英文上下文:** In particular, u(x, 0) = 6 sech2(x), u(x, t) is asymptotically equal to 2 sech2(x-4t-φ)+8 sech2(x-16t+1 when t is large and negative, and u(x, t) is asymptotically equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -333,9 +349,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2}-16t-^{1}
-$$
+```
 
 - **原始转写:** `2(x-16t-1`
 - **英文上下文:** cally equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -343,9 +361,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x^{2}-4t+\phi )+
-$$
+```
 
 - **原始转写:** `2(x-4t+φ)+`
 - **英文上下文:** cally equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1
@@ -353,9 +373,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \log_{3}(3).^{2} \phi )
-$$
+```
 
 - **原始转写:** `3log(3).2φ)`
 - **英文上下文:** when t is large and negative, and u(x, t) is asymptotically equal to 2 sech2(x-4t+φ)+8 sech2(x-16t-1 Note what this says. If we follow the evolution from -T to T (where T is large and positive), we first see the
@@ -363,9 +385,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.261 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x)^{2}),
-$$
+```
 
 - **原始转写:** `2(x)),`
 - **英文上下文:** merge into a single lump (with the shape 6 sech2(x)),

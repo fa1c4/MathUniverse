@@ -105,7 +105,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Neil Sloane’s Database of Integer Sequences：complete mathematical theory card
+# Neil Sloane’s Database of Integer Sequences: complete mathematical theory card
 
 > 中文: **Neil Sloane’s Database of Integer Sequences**
 
@@ -125,16 +125,16 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.1015 · `high`
 
 $$
-n = 1, 2, . . . ,
+n = 1, 2,...,
 $$
 
-- **Source transcription:** `n = 1, 2, . . . ,`
-- **Context:** n = 1, 2, . . . , 10 are 1, 1, 1, 1, 2, 3, 6, 11, 23, 47. The
+- **Source transcription:** `n = 1, 2,...,`
+- **Context:** n = 1, 2,..., 10 are 1, 1, 1, 1, 2, 3, 6, 11, 23, 47. The
 - **Transcription note:** clean mathematical typography
 
 
@@ -142,7 +142,7 @@ $$
 
 ### T1. Formula / identity · PDF p.1015 · `medium`
 
-Suppose further that you’ve found the answer for n = 1 , 2 , 3 , . . . , 10, say, but you haven’t been able to find any simple formula for the general answer.
+Suppose further that you’ve found the answer for n = 1, 2, 3,..., 10, say, but you haven’t been able to find any simple formula for the general answer.
 
 
 ## Mathematical concept inventory

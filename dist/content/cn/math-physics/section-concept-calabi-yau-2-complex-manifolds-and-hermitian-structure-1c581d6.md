@@ -164,21 +164,21 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> On complex manifolds, a Hermitian inner product on the tangent spaces is called a “Hermitian metric,” and is represented in a coordinate basis by a Hermitian matrix g a b ¯ , which depends on position.
+> On complex manifolds, a Hermitian inner product on the tangent spaces is called a “Hermitian metric,” and is represented in a coordinate basis by a Hermitian matrix g a b ¯, which depends on position.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.186 · `high`
 
 $$
-z = (z^{1}, . . . , z^{n})
+z = (z^{1},..., z^{n})
 $$
 
-- **原始转写:** `z = (z1, . . . , zn)`
-- **英文上下文:** that one can find complex coordinates z = (z1, . . . , zn)
+- **原始转写:** `z = (z1,..., zn)`
+- **英文上下文:** that one can find complex coordinates z = (z1,..., zn)
 - **转写说明:** clean mathematical typography
 
 

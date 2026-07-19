@@ -165,7 +165,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Intuitionism：complete mathematical theory card
+# Intuitionism: complete mathematical theory card
 
 > 中文: **Intuitionism**
 
@@ -198,23 +198,25 @@ More precisely, a spread is defined by means of two laws; see Heyting (1956), or
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.173 · `high`
 
 $$
-K =_{n = 0} (2(n- +1) 1^{n})_{2} .
+K =_{n = 0} (2(n- +1) 1^{n})_{2}.
 $$
 
-- **Source transcription:** `K =n=0(2(n- +1) 1n)2 .`
+- **Source transcription:** `K =n=0(2(n- +1) 1n)2.`
 - **Context:** ∞ \sum It is not known whether K is transcendental, so if p is the statement “Catalan’s constant is transcendental,”
 - **Transcription note:** clean mathematical typography
 
 ### F2. recurrence · PDF p.173 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{n + 1} = (x^{2}
-$$
+```
 
 - **Source transcription:** `xn+1 = (x2`
 - **Context:** such as the recurrence relation xn+1 = (x2
@@ -222,9 +224,11 @@ $$
 
 ### F3. recurrence · PDF p.173 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +_{n} 2)/2x_{n}
-$$
+```
 
 - **Source transcription:** `n+ 2)/2xn`
 - **Context:** be produced. One way to produce them is to give a rule, such as the recurrence relation xn+1 = (x2 (and the initial condition x1 = 2). But another is to make less rigidly determined choices that obey certain
@@ -242,9 +246,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.174 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** when x < 0 and f(x) = 1 when x ⩾0? For Brouwer,
@@ -259,7 +265,7 @@ From 1907, Brouwer rejected the principle of the excluded middle (PEM), which he
 
 ### T2. Theory statement · PDF p.172-174 · `medium`
 
-PEM is the logical principle that the statement p ∨¬ p (that is, either p or not p ) must always be true, whatever the proposition p may be.
+PEM is the logical principle that the statement p ∨¬ p (that is, either p or not p) must always be true, whatever the proposition p may be.
 
 ### T3. Theorem · PDF p.172-174 · `high`
 

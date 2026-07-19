@@ -25,8 +25,7 @@ objects:
 - quaternions
 - geometrical
 - that
-- con-
-- jugate
+- conjugate
 - two
 - special unitary group
 - double
@@ -72,8 +71,7 @@ keywords:
 - quaternions
 - geometrical
 - that
-- con-
-- jugate
+- conjugate
 - two
 - special unitary group
 - double
@@ -329,7 +327,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Quaternions, Octonions, and Normed Division Algebras：complete mathematical theory card
+# Quaternions, Octonions, and Normed Division Algebras: complete mathematical theory card
 
 > 中文: **四元数、八元数与赋范除代数**
 
@@ -357,7 +355,7 @@ As it stands, this question is not wholly precise, since we have not been clear 
 - **Chinese term:** jugate
 - **Evidence:** PDF p.298-302; confidence `medium`
 
-Before we try to do that, let us think about what we might mean by the “conjugate” of a pair (z, w) .
+Before we try to do that, let us think about what we might mean by the “conjugate” of a pair (z, w).
 
 ### D3. that
 
@@ -371,40 +369,40 @@ The most obvious justification for introducing those is that one can use them to
 - **Chinese term:** modulus
 - **Evidence:** PDF p.298-302; confidence `high`
 
-(And that is true because the composition of functions is associative: see [I.3 §3.2].) Notice that the determinant [III.15] of the matrix - w ¯ z ) is | z | 2 +| w | 2 , so the modulus of the pair (z, w) ¯ z w ( ∫ | z | 2 + | w | 2 ) is just the determi- (which is defined to be nant of the associated matrix.
+(And that is true because the composition of functions is associative: see [I.3 §3.2].) Notice that the determinant [III.15] of the matrix - w ¯ z) is | z | 2 +| w | 2, so the modulus of the pair (z, w) ¯ z w (∫ | z | 2 + | w | 2) is just the determi- (which is defined to be nant of the associated matrix.
 
 ### D5. Cayley numbers
 
 - **Chinese term:** Cayley 数
 - **Evidence:** PDF p.298-302; confidence `medium`
 
-It is denoted O and its elements are called the octonions (or sometimes the Cayley numbers ).
+It is denoted O and its elements are called the octonions (or sometimes the Cayley numbers).
 
 ### D6. complex
 
 - **Chinese term:** 复
 - **Evidence:** PDF p.298-302; confidence `high`
 
-For √ x ∗ x , a quaternion or octonion x , it is defined to be where x ∗ is the conjugate of x (a definition that works for real and complex numbers as well).
+For √ x ∗ x, a quaternion or octonion x, it is defined to be where x ∗ is the conjugate of x (a definition that works for real and complex numbers as well).
 
 ### D7. Hurwitz’s theorem
 
 - **Chinese term:** Hurwitz’s 定理
 - **Evidence:** PDF p.298-302; confidence `medium`
 
-There are various ways to prove this fact, which is known as Hurwitz’s theorem .
+There are various ways to prove this fact, which is known as Hurwitz’s theorem.
 
 ### D8. that
 
 - **Chinese term:** 该
 - **Evidence:** PDF p.298-302; confidence `medium`
 
-With some algebraic manipulation, one can demonstrate that this consists of elements of the form x + i y , with x and y belonging to O .
+With some algebraic manipulation, one can demonstrate that this consists of elements of the form x + i y, with x and y belonging to O.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.298 · `high`
 
@@ -448,9 +446,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (z,¯ -
-$$
+```
 
 - **Source transcription:** `(z,¯ -`
 - **Context:** of (z, w) should be (z, -w). This leaves us with two reasonable possibilities for a general pair (z, w): either w) or (z,¯ -w). Let us consider the second of these. We would like the product of (z, w) and its conjugate,
@@ -478,9 +478,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y = x^{- 1} xy = x^{- 1} 0 =
-$$
+```
 
 - **Source transcription:** `y = x-1xy = x-10 =`
 - **Context:** y = x-1xy = x-10 = 0. And if we do not have multi-
@@ -498,9 +500,11 @@ $$
 
 ### F10. definition · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 wv, ¯zv + wu),
-$$
+```
 
 - **Source transcription:** `wv, ¯zv + wu),`
 - **Context:** An obvious way of getting the result we want is to take (z, w)(u, v) = (zu -¯ and this modified formula, it turns out, defines an associative binary operation [I.2 §2.4] on the set of pairs
@@ -508,9 +512,11 @@ $$
 
 ### F11. definition · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (z, w)(u, v) = (zu -
-$$
+```
 
 - **Source transcription:** `(z, w)(u, v) = (zu -`
 - **Context:** (z, w)(u, v) = (zu -wv, zv + wu). An obvious way of getting the result we want is to take wv, ¯zv + wu), and this modified formula, it turns out, defines an asso-
@@ -549,7 +555,7 @@ $$
 ### F15. mathematical-expression · PDF p.299 · `medium`
 
 $$
-(1, i) and (1, -i)
+(1, i) \text{and} (1, -i)
 $$
 
 - **Source transcription:** `(1, i) and (1, -i)`
@@ -558,9 +564,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = a +
-$$
+```
 
 - **Source transcription:** `z = a +`
 - **Context:** modulus of a complex number z = a + ib, which mea-
@@ -578,9 +586,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |z| =
-$$
+```
 
 - **Source transcription:** `|z| =`
 - **Context:** a2+ b2. This can also be written as zz¯, where z¯ is the complex conjugate a -ib of z. Now if a and b are allowed to take complex values, then there is no
@@ -588,9 +598,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.299 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , 0) = (0,
-$$
+```
 
 - **Source transcription:** `, 0) = (0,`
 - **Context:** commutative. For example, (0, 1)(i, 0) = (0, i), while
@@ -598,9 +610,11 @@ $$
 
 ### F20. mathematical-expression · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (0, 1)(
-$$
+```
 
 - **Source transcription:** `(0, 1)(`
 - **Context:** commutative. For example, (0, 1)(i, 0) = (0, i), while
@@ -628,9 +642,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a = b =
-$$
+```
 
 - **Source transcription:** `a = b =`
 - **Context:** it does not follow that a = b = 0. The example above
@@ -638,9 +654,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1, -
-$$
+```
 
 - **Source transcription:** `(1, -`
 - **Context:** number (1, i) by its “conjugate” (1, -i).
@@ -658,9 +676,11 @@ $$
 
 ### F26. matrix · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{a - b}
-$$
+```
 
 - **Source transcription:** `(a -b`
 - **Context:** the complex number a+ib, as the matrix (a -b
@@ -668,9 +688,11 @@ $$
 
 ### F27. matrix · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{b a}
-$$
+```
 
 - **Source transcription:** `b a)`
 - **Context:** ticularly clear if we choose yet another way of writing the complex number a+ib, as the matrix (a -b plication by the complex number a+ib can be thought of as a linear map [I.3 §4.2] on the plane R2, and this
@@ -678,9 +700,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w = c +
-$$
+```
 
 - **Source transcription:** `w = c +`
 - **Context:** root. Moreover, if z = a + ib and w = c + id, then
@@ -698,9 +722,11 @@ $$
 
 ### F30. matrix · PDF p.299 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{0 - 1}
-$$
+```
 
 - **Source transcription:** `(0 -1`
 - **Context:** plex number i corresponds to the matrix (0 -1
@@ -749,7 +775,7 @@ $$
 ### F35. matrix · PDF p.300 · `high`
 
 $$
-(ab -v \cdot w, aw + bv + v ∧w), where v \cdot w and v ∧w
+(ab -v \cdot w, aw + bv + v \land w), \text{where} v \cdot w \text{and} v \land w
 $$
 
 - **Source transcription:** `(ab -v · w, aw + bv + v ∧w), where v · w and v ∧w`
@@ -758,9 +784,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.300 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (zu -w
-$$
+```
 
 - **Source transcription:** `(zu -w`
 - **Context:** the pair (zu -w ¯v, zv + w ¯u), which is the quater-
@@ -788,9 +816,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.300 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥u∥^{2} =
-$$
+```
 
 - **Source transcription:** `∥u∥2=`
 - **Context:** ∥u∥2= 1, so we can write q in the form (cos θ, v sin θ)
@@ -808,9 +838,11 @@ $$
 
 ### F41. definition · PDF p.300 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{- w ¯ z} is |z|^{2} +|w|^{2}
-$$
+```
 
 - **Source transcription:** `-w ¯z) is |z|2 +|w|2`
 - **Context:** Notice that the determinant [III.15] of the matrix represent it as the quaternion (0, w). We would now (which is defined to be turns out that (0, Rw) = q(0, w)q∗, where q∗is the
@@ -839,7 +871,7 @@ $$
 ### F44. definition · PDF p.300 · `high`
 
 $$
-(0, Rw) = q(0, w)q^{\ast}, where q^{\ast}
+(0, Rw) = q(0, w)q^{\ast}, \text{where} q^{\ast}
 $$
 
 - **Source transcription:** `(0, Rw) = q(0, w)q∗, where q∗`
@@ -849,7 +881,7 @@ $$
 ### F45. mathematical-expression · PDF p.300 · `medium`
 
 $$
-\theta , -v
+\theta, -v
 $$
 
 - **Source transcription:** `θ, -v`
@@ -858,9 +890,11 @@ $$
 
 ### F46. matrix · PDF p.300 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{z ¯ -}
-$$
+```
 
 - **Source transcription:** `(z¯ -`
 - **Context:** of the matrix (that is, the complex conjugate of the “conjugate,” referring to multiplying on one side by w z), which is the matrix asso-
@@ -868,9 +902,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.300 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |z|^{2} + |w|^{2} =
-$$
+```
 
 - **Source transcription:** `|z|2+ |w|2=`
 - **Context:** ciated with the conjugate pair (z,¯ -w). Finally, notice are quaternions corresponding to rotations R1 and R2, respectively, then
@@ -888,12 +924,14 @@ $$
 
 ### F49. mathematical-expression · PDF p.300 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{- w ¯ z}
-$$
+```
 
 - **Source transcription:** `-w ¯z)`
-- **Context:** z w can easily be shown to have the form ( The unit quaternions form a group, as we have
+- **Context:** z w can easily be shown to have the form (The unit quaternions form a group, as we have
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F50. equation-or-identity · PDF p.300 · `high`
@@ -948,9 +986,11 @@ $$
 
 ### F55. equation-or-identity · PDF p.301 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x(y +z) =
-$$
+```
 
 - **Source transcription:** `x(y +z) =`
 - **Context:** (ii) Multiplication is bilinear, meaning that x(y +z) =
@@ -959,7 +999,7 @@ $$
 ### F56. equation-or-identity · PDF p.301 · `high`
 
 $$
-x, y, and z, and x(ay) = a(xy)
+x, y, \text{and} z, \text{and} x(ay) = a(xy)
 $$
 
 - **Source transcription:** `x, y, and z, and x(ay) = a(xy)`
@@ -999,7 +1039,7 @@ $$
 ### F60. equation-or-identity · PDF p.301 · `high`
 
 $$
-(q, r)(s, t) = (qs -\operatorname{tr}^{\ast} , q^{\ast}t + sr),
+(q, r)(s, t) = (qs -\operatorname{tr}^{\ast}, q^{\ast}t + sr),
 $$
 
 - **Source transcription:** `(q, r)(s, t) = (qs -tr∗, q∗t + sr),`
@@ -1077,7 +1117,7 @@ We want to achieve this by introducing complex conjugates into the formula (z, w
 
 ### T5. Formula / identity · PDF p.298-302 · `medium`
 
-An obvious way of getting the result we want is to take (z, w)(u, v) = (zu - ¯ wv, ¯ zv + wu), and this modified formula, it turns out, defines an associative binary operation [I.2 §2.4] on the set of pairs (z, w) .
+An obvious way of getting the result we want is to take (z, w)(u, v) = (zu - ¯ wv, ¯ zv + wu), and this modified formula, it turns out, defines an associative binary operation [I.2 §2.4] on the set of pairs (z, w).
 
 ### T6. Corollary · PDF p.298-302 · `medium`
 
@@ -1093,7 +1133,7 @@ That is, we can consider pairs (q, r) of quaternions, and multiply these pairs t
 
 ### T9. Formula / identity · PDF p.298-302 · `medium`
 
-Since the conjugate q ∗ of a quaternion q is the analogue of the complex conjugate ¯ z of a complex number z , this is basically the same formula that we used for multiplication of pairs of complex numbers—that is, for quaternions.
+Since the conjugate q ∗ of a quaternion q is the analogue of the complex conjugate ¯ z of a complex number z, this is basically the same formula that we used for multiplication of pairs of complex numbers—that is, for quaternions.
 
 ### T10. Formula / identity · PDF p.298-302 · `medium`
 
@@ -1101,15 +1141,15 @@ It turns out that the formula suggested above leads to zero divisors.
 
 ### T11. Formula / identity · PDF p.298-302 · `medium`
 
-However, the modified formula (q, r)(s, t) = (qs - tr ∗ , q ∗ t + sr), which one can discover fairly quickly if one bears in mind that one would like (q, r)(q ∗ , - r) to work out as ( | q | 2 + | r | 2 , 0 ) , does produce a useful number system.
+However, the modified formula (q, r)(s, t) = (qs - tr ∗, q ∗ t + sr), which one can discover fairly quickly if one bears in mind that one would like (q, r)(q ∗, - r) to work out as (| q | 2 + | r | 2, 0), does produce a useful number system.
 
 ### T12. Formula / identity · PDF p.298-302 · `medium`
 
-(i) There is a multiplicative identity: that is, a number 1 such that 1 x = x 1 = x for every x .
+(i) There is a multiplicative identity: that is, a number 1 such that 1 x = x 1 = x for every x.
 
 ### T13. Theorem · PDF p.298-302 · `high`
 
-There are various ways to prove this fact, which is known as Hurwitz’s theorem .
+There are various ways to prove this fact, which is known as Hurwitz’s theorem.
 
 
 ## Mathematical concept inventory
@@ -1147,7 +1187,7 @@ There are various ways to prove this fact, which is known as Hurwitz’s theorem
 - **Graph node:** `section-core-axiom-2-4-binary-operations-6c87fa7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 299
-> and this modified formula, it turns out, defines an associative binary operation [I.2 §2.4] on the set of pairs (z, w) . If you try the other definition of conjugate, you
+> and this modified formula, it turns out, defines an associative binary operation [I.2 §2.4] on the set of pairs (z, w). If you try the other definition of conjugate, you
 
 ### R2. The Complex Numbers (I.3 §1.5)
 
@@ -1179,7 +1219,7 @@ There are various ways to prove this fact, which is known as Hurwitz’s theorem
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-2-linear-maps-and-matrices-10518ab`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 299
-> plication by the complex number a + i b can be thought of as a linear map [I.3 §4.2] on the plane R 2 , and this is the matrix of that linear map. For example, the com-
+> plication by the complex number a + i b can be thought of as a linear map [I.3 §4.2] on the plane R 2, and this is the matrix of that linear map. For example, the com-
 
 ### R6. Determinants (III.15)
 
@@ -1187,7 +1227,7 @@ There are various ways to prove this fact, which is known as Hurwitz’s theorem
 - **Graph node:** `concept-determinants`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 300
-> associative: see [I.3 §3.2].) Notice that the determinant [III.15] of the matrix - w ¯ z ) is | z | 2 +| w | 2 , so the modulus of the pair (z, w)
+> associative: see [I.3 §3.2].) Notice that the determinant [III.15] of the matrix - w ¯ z) is | z | 2 +| w | 2, so the modulus of the pair (z, w)
 
 ### R7. Hilbert Spaces (III.37)
 
@@ -1203,7 +1243,7 @@ There are various ways to prove this fact, which is known as Hurwitz’s theorem
 - **Graph node:** `section-concept-lie-theory-1-lie-groups-cacc2b5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 300
-> The group of unitary transformations of C 2 of determinant 1 is an important lie group [III.48 §1] called the special unitary group SU ( 2 ) . Another important Lie
+> The group of unitary transformations of C 2 of determinant 1 is an important lie group [III.48 §1] called the special unitary group SU (2). Another important Lie
 
 ### R9. Unitary and Orthogonal Maps (III.50 §3.1)
 
@@ -1219,7 +1259,7 @@ There are various ways to prove this fact, which is known as Hurwitz’s theorem
 - **Graph node:** `concept-banach-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 301
-> All the number systems constructed above have a notion of size given by a norm [III.62]. For real and complex numbers z , the norm of z is just its modulus. For
+> All the number systems constructed above have a notion of size given by a norm [III.62]. For real and complex numbers z, the norm of z is just its modulus. For
 
 ### R11. The Fundamental Theorem of Algebra (V.13)
 

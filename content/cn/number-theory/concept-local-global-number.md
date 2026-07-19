@@ -283,7 +283,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> After all, an expression like 34 291 really means 34 291 = 1 + 9 · 10 + 2 · 10 2 + 4 · 10 3 + 3 · 10 4 .
+> After all, an expression like 34 291 really means 34 291 = 1 + 9 · 10 + 2 · 10 2 + 4 · 10 3 + 3 · 10 4.
 
 ### D2. Definition 2
 
@@ -305,7 +305,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is called the 11 -adic expansion of 1 2 .
+> It is called the 11 -adic expansion of 1 2.
 
 ### D4. adic expansions
 
@@ -316,7 +316,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These we call their p -adic expansions .
+> These we call their p -adic expansions.
 
 ### D5. Definition 5
 
@@ -327,7 +327,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 718 . . . , what we mean is that e = 2 + 7 · 10 - 1 + 1 · 10 - 2 + 8 · 10 - 3 + · · · .
+> 718..., what we mean is that e = 2 + 7 · 10 - 1 + 1 · 10 - 2 + 8 · 10 - 3 + · · ·.
 
 ### D6. 局部—整体原则
 
@@ -338,12 +338,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle .
+> This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.264 · `high`
 
@@ -358,10 +358,10 @@ $$
 ### F2. mathematical-expression · PDF p.264 · `high`
 
 $$
-x_{32}^{5} + \cdot \cdot \cdot .
+x_{32}^{5} + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `32x5 + · · · .`
+- **原始转写:** `32x5 + · · ·.`
 - **英文上下文:** 8x3 - 16x4 + 2+ x + 1 3(x -2)-1 +
 - **转写说明:** clean mathematical typography
 
@@ -377,22 +377,26 @@ $$
 
 ### F4. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{8}^{3} -
-$$
+```
 
 - **原始转写:** `8x3 -`
-- **英文上下文:** x3-2x2+ 2x -4. 2x2 -3 16x4 + 32x5 + · · · .
+- **英文上下文:** x3-2x2+ 2x -4. 2x2 -3 16x4 + 32x5 + · · ·.
 - **转写说明:** expression appears truncated
 
 ### F5. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{16}^{4} +
-$$
+```
 
 - **原始转写:** `16x4 +`
-- **英文上下文:** 2x2 -3 8x3 - 32x5 + · · · . 2+ x + 1
+- **英文上下文:** 2x2 -3 8x3 - 32x5 + · · ·. 2+ x + 1
 - **转写说明:** expression appears truncated
 
 ### F6. equation-or-identity · PDF p.264 · `high`
@@ -412,17 +416,19 @@ $$
 $$
 
 - **原始转写:** `2+ x + 1`
-- **英文上下文:** 16x4 + 32x5 + · · · . 3(x -2)-1 + 54(x -2)
+- **英文上下文:** 16x4 + 32x5 + · · ·. 3(x -2)-1 + 54(x -2)
 - **转写说明:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x_{3} -2)^{- 1} +
-$$
+```
 
 - **原始转写:** `3(x -2)-1 +`
-- **英文上下文:** 32x5 + · · · . 2+ x + 1 54(x -2) 18+
+- **英文上下文:** 32x5 + · · ·. 2+ x + 1 54(x -2) 18+
 - **转写说明:** expression appears truncated
 
 ### F9. equation-or-identity · PDF p.264 · `high`
@@ -447,9 +453,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x_{324} -2)^{2} +
-$$
+```
 
 - **原始转写:** `324(x -2)2 +`
 - **英文上下文:** 54(x -2) 18+ 972(x -2)3 -
@@ -462,16 +470,16 @@ $$
 $$
 
 - **原始转写:** `5832(x -2)4 +972(x -2)3`
-- **英文上下文:** 18+ 324(x -2)2 + 17496(x -2)5 + · · · . -
+- **英文上下文:** 18+ 324(x -2)2 + 17496(x -2)5 + · · ·. -
 - **转写说明:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.264 · `high`
 
 $$
-(x_{17496} -2)^{5} + \cdot \cdot \cdot .
+(x_{17496} -2)^{5} + \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `17496(x -2)5 + · · · .`
+- **原始转写:** `17496(x -2)5 + · · ·.`
 - **英文上下文:** - 5832(x -2)4 + 3.
 - **转写说明:** clean mathematical typography
 
@@ -527,9 +535,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(0) =
-$$
+```
 
 - **原始转写:** `f(0) =`
 - **英文上下文:** see at once that if we plug in x = 0, we get f(0) =
@@ -567,9 +577,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.264 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(2) =
-$$
+```
 
 - **原始转写:** `f(2) =`
 - **英文上下文:** we could see at once that f(2) = 0. (Of course, one
@@ -607,19 +619,23 @@ $$
 
 ### F27. equation-or-identity · PDF p.265 · `high`
 
-$$
-=_{2} 6+5\cdot 11+5\cdot 11^{2} +5\cdot 11^{3} +5\cdot 11^{4} +5\cdot 11^{5} +\cdot \cdot \cdot .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `2= 6+5·11+5·112 +5·113 +5·114 +5·115 +· · · .`
+```text
+=_{2} 6+5\cdot 11+5\cdot 11^{2} +5\cdot 11^{3} +5\cdot 11^{4} +5\cdot 11^{5} +\cdot \cdot \cdot .
+```
+
+- **原始转写:** `2= 6+5·11+5·112 +5·113 +5·114 +5·115 +· · ·.`
 - **英文上下文:** of the remaining terms will have coefficient 5. In other words, It is not clear quite what the equals sign means here, but in any case we have obtained an infinite expansion
 - **转写说明:** clean mathematical typography
 
 ### F28. equation-or-identity · PDF p.265 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + 9 \cdot 10 + 2 \cdot 10^{2} + 4 \cdot 10^{3} + 3 \cdot 10^{4}.
-$$
+```
 
 - **原始转写:** `= 1 + 9 · 10 + 2 · 102+ 4 · 103+ 3 · 104.`
 - **英文上下文:** the right direction. After all, an expression like 34 291 really means If we allow ourselves to think of 10 as being something like the variable x, this looks exactly like a polynomial.
@@ -627,9 +643,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.265 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 6 = 12 = 1 +
-$$
+```
 
 - **原始转写:** `× 6 = 12 = 1 +`
 - **英文上下文:** all the rearranging (2 × 6 = 12 = 1 + 11, so carry a 1,
@@ -647,9 +665,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.265 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 4 + 4 \cdot 11 + 8 \cdot 11^{2} + 3 \cdot 11^{3} + 2 \cdot 11^{4}.
-$$
+```
 
 - **原始转写:** `= 4 + 4 · 11 + 8 · 112+ 3 · 113+ 2 · 114.`
 - **英文上下文:** terms of different expressions (x -a), we can write numbers in other bases. For example, It is easy to see how to find this expansion. First, divide 34 291 by 11, and look at the remainder. It is 4. That
@@ -717,19 +737,23 @@ $$
 
 ### F38. equation-or-identity · PDF p.265 · `high`
 
-$$
-= 2.718 . . . ,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= 2.718 . . . ,`
-- **英文上下文:** their decimal expansions. When we write e = 2.718 . . . ,
+```text
+= 2.718 . . . ,
+```
+
+- **原始转写:** `= 2.718...,`
+- **英文上下文:** their decimal expansions. When we write e = 2.718...,
 - **转写说明:** clean mathematical typography
 
 ### F39. equation-or-identity · PDF p.265 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r = 6.)
-$$
+```
 
 - **原始转写:** `r = 6.)`
 - **英文上下文:** 22, which has a factor of 11 in the denominator. It is this that is not allowed and that does not happen when Now we repeat with the quotient, which was -1 2. We
@@ -737,12 +761,14 @@ $$
 
 ### F40. equation-or-identity · PDF p.265 · `high`
 
-$$
-= 2 + 7 \cdot 10^{- 1} + 1 \cdot 10^{- 2} + 8 \cdot 10^{- 3} + \cdot \cdot \cdot .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= 2 + 7 · 10-1+ 1 · 10-2+ 8 · 10-3+ · · · .`
-- **英文上下文:** their decimal expansions. When we write e = 2.718 . . . , what we mean is that The set of all such expansions is the set of all real numbers. It contains all the rational numbers, but is much
+```text
+= 2 + 7 \cdot 10^{- 1} + 1 \cdot 10^{- 2} + 8 \cdot 10^{- 3} + \cdot \cdot \cdot .
+```
+
+- **原始转写:** `= 2 + 7 · 10-1+ 1 · 10-2+ 8 · 10-3+ · · ·.`
+- **英文上下文:** their decimal expansions. When we write e = 2.718..., what we mean is that The set of all such expansions is the set of all real numbers. It contains all the rational numbers, but is much
 - **转写说明:** clean mathematical typography
 
 ### F41. equation-or-identity · PDF p.265 · `high`
@@ -772,13 +798,13 @@ $$
 
 **中文导读：** 这是“数论中的局部与整体”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Imported into number theory by way of an analogy between functions and numbers, it leads us to a whole new kind of number, the p -adic numbers, and to the local-global principle , which has become one of the guiding ideas of modern number theory.
+> Imported into number theory by way of an analogy between functions and numbers, it leads us to a whole new kind of number, the p -adic numbers, and to the local-global principle, which has become one of the guiding ideas of modern number theory.
 
 ### T2. 公式性陈述 · PDF p.264-267 · `medium`
 
 **中文导读：** 这是“数论中的局部与整体”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> On the other hand, a formula like f (x) = (x - 2 )(x - 3 ) 2 (x 2 + 1 ) (which is also correct) is clearly more “global.” It tells √ - 1, with the us where all the roots are: at 2, 3, and ± 3 being a double root.
+> On the other hand, a formula like f (x) = (x - 2)(x - 3) 2 (x 2 + 1) (which is also correct) is clearly more “global.” It tells √ - 1, with the us where all the roots are: at 2, 3, and ± 3 being a double root.
 
 ### T3. 理论陈述 · PDF p.264-267 · `medium`
 
@@ -790,7 +816,7 @@ $$
 
 **中文导读：** 这是“数论中的局部与整体”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle .
+> This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle.
 
 ### T5. 理论陈述 · PDF p.264-267 · `medium`
 

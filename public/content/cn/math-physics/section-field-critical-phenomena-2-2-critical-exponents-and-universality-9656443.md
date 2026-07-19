@@ -128,12 +128,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> They are called critical exponents , and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
+> They are called critical exponents, and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.682 · `high`
 
@@ -158,7 +158,7 @@ $$
 ### F3. mathematical-expression · PDF p.682 · `high`
 
 $$
-P_{k}(p_{c}) ∼C_{2}k^{- 1 /\delta} ,
+P_{k}(p_{c}) ∼C_{2}k^{- 1 /\delta},
 $$
 
 - **原始转写:** `Pk(pc) ∼C2k-1/δ,`
@@ -168,7 +168,7 @@ $$
 ### F4. mathematical-expression · PDF p.682 · `high`
 
 $$
-k \to \infty ,
+k \to \infty,
 $$
 
 - **原始转写:** `k →∞,`
@@ -178,7 +178,7 @@ $$
 ### F5. mathematical-expression · PDF p.682 · `high`
 
 $$
-\chi (p) ∼C_{3}(p_{c} -p)^{- \gamma} ,
+\chi (p) ∼C_{3}(p_{c} -p)^{- \gamma},
 $$
 
 - **原始转写:** `χ(p) ∼C3(pc -p)-γ,`
@@ -202,7 +202,7 @@ $$
 
 **中文导读：** 这是“Critical Exponents and Universality”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> They are called critical exponents , and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
+> They are called critical exponents, and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
 
 
 ## 数学概念清单

@@ -135,7 +135,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The number ξ(p) is called the correlation length .
+> The number ξ(p) is called the correlation length.
 
 ### D2. 标度关系
 
@@ -146,12 +146,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In view of this, it is important to be aware of a prediction from theoretical physics that the exponents are not independent, but are related to each other by what are called scaling relations .
+> In view of this, it is important to be aware of a prediction from theoretical physics that the exponents are not independent, but are related to each other by what are called scaling relations.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.686 · `high`
 
@@ -166,7 +166,7 @@ $$
 ### F2. mathematical-expression · PDF p.686 · `high`
 
 $$
-k \to \infty .
+k \to \infty.
 $$
 
 - **原始转写:** `k →∞.`
@@ -196,20 +196,20 @@ $$
 ### F5. mathematical-expression · PDF p.686 · `high`
 
 $$
-|x -y| \to \infty ,
+|x -y| \to \infty,
 $$
 
 - **原始转写:** `|x -y| →∞,`
-- **英文上下文:** τpc(x, y) ∼C |x -y|d-2+η , γ + 2β = β(δ + 1), dν = γ + 2β.
+- **英文上下文:** τpc(x, y) ∼C |x -y|d-2+η, γ + 2β = β(δ + 1), dν = γ + 2β.
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.686 · `high`
 
 $$
-|x -y|^{d - 2 + \eta} ,
+|x -y|^{d - 2 + \eta},
 $$
 
-- **原始转写:** `|x -y|d-2+η ,`
+- **原始转写:** `|x -y|d-2+η,`
 - **英文上下文:** c, τpc(x, y) ∼C as |x -y| →∞, γ + 2β = β(δ + 1),
 - **转写说明:** clean mathematical typography
 
@@ -220,13 +220,13 @@ $$
 $$
 
 - **原始转写:** `τpc(x, y) ∼C`
-- **英文上下文:** as p →pc, |x -y|d-2+η , as |x -y| →∞,
+- **英文上下文:** as p →pc, |x -y|d-2+η, as |x -y| →∞,
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.686 · `high`
 
 $$
-d\nu = \gamma + 2\beta .
+d\nu = \gamma + 2\beta.
 $$
 
 - **原始转写:** `dν = γ + 2β.`
@@ -236,7 +236,7 @@ $$
 ### F9. equation-or-identity · PDF p.686 · `high`
 
 $$
-\gamma = (2 -\eta )\nu ,
+\gamma = (2 -\eta )\nu,
 $$
 
 - **原始转写:** `γ = (2 -η)ν,`
@@ -250,7 +250,7 @@ $$
 $$
 
 - **原始转写:** `γ + 2β = β(δ + 1),`
-- **英文上下文:** |x -y|d-2+η , as |x -y| →∞, dν = γ + 2β. Universality
+- **英文上下文:** |x -y|d-2+η, as |x -y| →∞, dν = γ + 2β. Universality
 - **转写说明:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.686 · `high`
@@ -276,7 +276,7 @@ $$
 ### F13. mathematical-expression · PDF p.686 · `high`
 
 $$
-\chi (p) ∼C(p_{c} -p)^{- \gamma} ,
+\chi (p) ∼C(p_{c} -p)^{- \gamma},
 $$
 
 - **原始转写:** `χ(p) ∼C(pc -p)-γ,`
@@ -300,13 +300,13 @@ $$
 
 **中文导读：** 这是“Critical Exponents”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> At the critical point, this exponential decay is predicted to be replaced by a power-law decay involving a number δ , which is another critical exponent: P k (p c ) ∼ Ck - 1 /δ as k →∞ .
+> At the critical point, this exponential decay is predicted to be replaced by a power-law decay involving a number δ, which is another critical exponent: P k (p c) ∼ Ck - 1 /δ as k →∞.
 
 ### T2. 理论陈述 · PDF p.686 · `high`
 
 **中文导读：** 这是“Critical Exponents”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is predicted that τ p c (x, y) decays instead via a power law, traditionally written in the form τ p c (x, y) ∼ C | x - y | d - 2 + η , as | x - y | →∞ , for yet another critical exponent η .
+> It is predicted that τ p c (x, y) decays instead via a power law, traditionally written in the form τ p c (x, y) ∼ C | x - y | d - 2 + η, as | x - y | →∞, for yet another critical exponent η.
 
 
 ## 数学概念清单

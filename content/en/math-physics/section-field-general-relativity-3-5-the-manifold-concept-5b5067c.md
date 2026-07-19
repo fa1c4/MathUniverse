@@ -122,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Manifold Concept：complete mathematical theory card
+# The Manifold Concept: complete mathematical theory card
 
 > 中文: **The Manifold Concept**
 
@@ -138,12 +138,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 ## Rigorous definitions and definitional statements
 
-### D1. the pair ( M
+### D1. the pair (M
 
-- **Chinese term:** pair ( M
+- **Chinese term:** pair (M
 - **Evidence:** PDF p.512; confidence `medium`
 
-We call the pair ( M , g ) a Lorentzian manifold .
+We call the pair (M, g) a Lorentzian manifold.
 
 
 ## Formulae and mathematical expressions
@@ -156,7 +156,7 @@ No explicit theorem-like statement was detected in this source interval.
 
 ## Mathematical concept inventory
 
-- **the pair ( M — pair ( M** · PDF p.512
+- **the pair (M — pair (M** · PDF p.512
 
 ## Expanded source cross-references
 

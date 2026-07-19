@@ -181,7 +181,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Dual Vector Spaces：complete mathematical theory card
+# Dual Vector Spaces: complete mathematical theory card
 
 > 中文: **Dual Vector Spaces**
 
@@ -202,52 +202,52 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 线性 functionals
 - **Evidence:** PDF p.211-212; confidence `high`
 
-The dual space V ∗ is defined to be the set of all linear functionals on V : that is, linear maps from V to R .
+The dual space V ∗ is defined to be the set of all linear functionals on V : that is, linear maps from V to R.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.211-212; confidence `medium`
 
-This map, which is denoted by T ∗ w ∗ , is easily checked to be linear.
+This map, which is denoted by T ∗ w ∗, is easily checked to be linear.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.211-212; confidence `medium`
 
-If V and W are finite dimensional, then (T ∗ ) ∗ = T , so in this case we find that T is an injection if and only if T ∗ is a surjection, and vice versa.
+If V and W are finite dimensional, then (T ∗) ∗ = T, so in this case we find that T is an injection if and only if T ∗ is a surjection, and vice versa.
 
 ### D4. linear functionals
 
 - **Chinese term:** 线性 functionals
 - **Evidence:** PDF p.211-212; confidence `high`
 
-For instance, if X is a real banach space [III.62], then X ∗ is defined to be the space of all continuous linear functionals from X to R , rather than the space of all linear functionals.
+For instance, if X is a real banach space [III.62], then X ∗ is defined to be the space of all continuous linear functionals from X to R, rather than the space of all linear functionals.
 
 ### D5. continuous
 
 - **Chinese term:** 连续
 - **Evidence:** PDF p.211-212; confidence `high`
 
-This space is also a Banach space: the norm of a continuous linear functional f is defined to be sup {| f(x) | : x ∈ X, ∥ x ∥ ⩽ 1 } .
+This space is also a Banach space: the norm of a continuous linear functional f is defined to be sup {| f(x) | : x ∈ X, ∥ x ∥ ⩽ 1}.
 
 ### D6. pairings
 
 - **Chinese term:** pairings
 - **Evidence:** PDF p.211-212; confidence `medium`
 
-Functions like β are called pairings .
+Functions like β are called pairings.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.211 · `high`
 
 $$
-v ̸= v^{′},
+v \ne v^{\\text{prime}},
 $$
 
 - **Source transcription:** `v ̸= v′,`
@@ -257,7 +257,7 @@ $$
 ### F2. equation-or-identity · PDF p.211 · `high`
 
 $$
-v^{\ast} (v) ̸= v^{\ast} (v^{′})
+v^{\ast} (v) \ne v^{\ast} (v^{\\text{prime}})
 $$
 
 - **Source transcription:** `v∗(v) ̸= v∗(v′)`
@@ -287,7 +287,7 @@ $$
 ### F5. equation-or-identity · PDF p.211 · `low`
 
 $$
-T_{\ast} w_{\ast} (v_{′}) T^{\ast} w^{\ast} (v) ̸=
+T_{\ast} w_{\ast} (v_{\\text{prime}}) T^{\ast} w^{\ast} (v) \ne
 $$
 
 - **Source transcription:** `T∗w∗(v′) T∗w∗(v) ̸=`
@@ -297,7 +297,7 @@ $$
 ### F6. equation-or-identity · PDF p.211 · `high`
 
 $$
-w^{\ast} (Tv) ̸= w^{\ast} (Tv^{′})
+w^{\ast} (Tv) \ne w^{\ast} (Tv^{\\text{prime}})
 $$
 
 - **Source transcription:** `w∗(Tv) ̸= w∗(Tv′)`
@@ -307,7 +307,7 @@ $$
 ### F7. equation-or-identity · PDF p.211 · `high`
 
 $$
-Tv ̸= Tv^{′}
+Tv \ne Tv^{\\text{prime}}
 $$
 
 - **Source transcription:** `Tv ̸= Tv′`
@@ -326,9 +326,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.211 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T^{\ast} w^{\ast} =
-$$
+```
 
 - **Source transcription:** `T∗w∗=`
 - **Context:** for every v ∈V, and hence such that T∗w∗= 0, which
@@ -347,7 +349,7 @@ $$
 ### F11. definition · PDF p.211 · `high`
 
 $$
-{|f(x)| : x \in X, ∥x∥\le 1}. If X
+{|f(x)| : x \in X, ∥x∥\le 1}. \text{if} X
 $$
 
 - **Source transcription:** `{|f(x)| : x ∈X, ∥x∥⩽1}. If X`
@@ -377,11 +379,11 @@ $$
 ### F14. mathematical-expression · PDF p.211 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **Source transcription:** `⟨· , ·⟩`
-- **Context:** the map ⟨· , ·⟩, which takes the pair (x, y) to the real
+- **Source transcription:** `⟨·, ·⟩`
+- **Context:** the map ⟨·, ·⟩, which takes the pair (x, y) to the real
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F15. mathematical-expression · PDF p.211 · `high`
@@ -417,7 +419,7 @@ $$
 ### F18. mathematical-expression · PDF p.211 · `high`
 
 $$
-V^{\ast} .
+V^{\ast}.
 $$
 
 - **Source transcription:** `V∗.`
@@ -429,7 +431,7 @@ $$
 
 ### T1. Theory statement · PDF p.211-212 · `medium`
 
-This implies that Tv ̸= Tv ′ , which proves that T is an injection.
+This implies that Tv ̸= Tv ′, which proves that T is an injection.
 
 
 ## Mathematical concept inventory
@@ -450,7 +452,7 @@ This implies that Tv ̸= Tv ′ , which proves that T is an injection.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 211
-> Dual Vector Spaces Let V be a vector space [I.3 §2.3], over R , say. The dual space V ∗ is defined to be the set of all linear functionals
+> Dual Vector Spaces Let V be a vector space [I.3 §2.3], over R, say. The dual space V ∗ is defined to be the set of all linear functionals
 
 ### R2. Linear Maps and Matrices (I.3 §4.2)
 
@@ -458,7 +460,7 @@ This implies that Tv ̸= Tv ′ , which proves that T is an injection.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-2-linear-maps-and-matrices-10518ab`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 211
-> space as well. Suppose that T is a linear map [I.3 §4.2] from a vector space V to a vector space W . If we are given an ele-
+> space as well. Suppose that T is a linear map [I.3 §4.2] from a vector space V to a vector space W. If we are given an ele-
 
 ### R3. Function Spaces (III.29)
 

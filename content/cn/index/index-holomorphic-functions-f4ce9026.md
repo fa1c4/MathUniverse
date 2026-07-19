@@ -85,7 +85,7 @@ relations:
 
 ### PDF p.61 / book p.38
 
-> What is more, these path integrals conventionally defined. can be used to define a function F that differentiates Finally, we mention a theorem of liouville [VI.39], to f , so a function with a derivative automatically has which states that if f is a holomorphic function defined an antiderivative. on the whole complex plane, and if f is bounded (that It is not necessary for the function f to be defined is, if there is some constant C such that |f (z)| ⩽C on the whole of C for Cauchy’s theorem to be valid: for…
+> What is more, these path integrals conventionally defined. can be used to define a function F that differentiates Finally, we mention a theorem of liouville [VI.39], to f, so a function with a derivative automatically has which states that if f is a holomorphic function defined an antiderivative. on the whole complex plane, and if f is bounded (that It is not necessary for the function f to be defined is, if there is some constant C such that |f (z)| ⩽C on the whole of C for Cauchy’s theorem to be valid: for…
 
 ## 关联知识卡
 

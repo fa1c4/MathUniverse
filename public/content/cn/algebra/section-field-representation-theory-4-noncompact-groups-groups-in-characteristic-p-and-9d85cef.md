@@ -142,7 +142,7 @@ formula_confidence:
 
 # 非紧群、特征 p 的群与李代数
 
-> English: **Noncompact Groups, Groups in Characteristic p , and Lie Algebras**
+> English: **Noncompact Groups, Groups in Characteristic p, and Lie Algebras**
 
 ## 概览
 
@@ -176,9 +176,9 @@ formula_confidence:
 
 <!-- MATH-CONTENT:START -->
 
-# Noncompact Groups, Groups in Characteristic p , and Lie Algebras：完整数学理论卡
+# Noncompact Groups, Groups in Characteristic p, and Lie Algebras：完整数学理论卡
 
-> English: **Noncompact Groups, Groups in Characteristic p , and Lie Algebras**
+> English: **Noncompact Groups, Groups in Characteristic p, and Lie Algebras**
 
 ## 来源与覆盖
 
@@ -201,7 +201,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x .
+> First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x.
 
 ### D2. Plancherel
 
@@ -212,7 +212,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X .
+> A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X.
 
 ### D3. 能够
 
@@ -223,7 +223,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We can also split W s up as W + s ⊕ W - s , where W + and W - consist of the s s even and odd functions in W s , respectively.
+> We can also split W s up as W + s ⊕ W - s, where W + and W - consist of the s s even and odd functions in W s, respectively.
 
 ### D4. infinitesimal
 
@@ -239,7 +239,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.449 · `high`
 
@@ -263,9 +263,11 @@ $$
 
 ### F3. definition · PDF p.449 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \chi _{\lambda}(x) =
-$$
+```
 
 - **原始转写:** `χλ(x) =`
 - **英文上下文:** number λ we can define the function χλ by χλ(x) =
@@ -273,9 +275,11 @@ $$
 
 ### F4. definition · PDF p.449 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (\lambda )^ =
-$$
+```
 
 - **原始转写:** `f (λ)^ =`
 - **英文上下文:** we define the Fourier transform f^ of f by the formula f(x)e2πiλxdx. The desired decomposition of ^f (λ)e-2πiλx dλ. This, the Fourier f is then f(x) =
@@ -293,9 +297,11 @@ $$
 
 ### F6. transform · PDF p.449 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** f (λ)^ = ^f (λ)e-2πiλx dλ. This, the Fourier inversion formula, tells us that f is a weighted integral of the functions χλ. We can also think of it as some-
@@ -314,7 +320,7 @@ $$
 ### F8. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = mw_{m} ,
+\cdot w_{m} = mw_{m},
 $$
 
 - **原始转写:** `· wm = mwm,`
@@ -324,7 +330,7 @@ $$
 ### F9. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = (m -s)w_{m + 2} ,
+\cdot w_{m} = (m -s)w_{m + 2},
 $$
 
 - **原始转写:** `· wm = (m -s)wm+2,`
@@ -334,7 +340,7 @@ $$
 ### F10. equation-or-identity · PDF p.450 · `high`
 
 $$
-\cdot w_{m} = (-m -s)w_{m - 2} .
+\cdot w_{m} = (-m -s)w_{m - 2}.
 $$
 
 - **原始转写:** `· wm = (-m -s)wm-2.`
@@ -403,9 +409,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.450 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 W_{s}^{+} \oplus W\frac{-}{s}, where W +
-$$
+```
 
 - **原始转写:** `Ws+⊕W -s, where W +`
 - **英文上下文:** shall denote by Ws, are of this form. We can also split used an averaging process to show that reducible repand Wconsist of the
@@ -423,9 +431,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.450 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{c - a}
-$$
+```
 
 - **原始转写:** `c -a)`
 - **英文上下文:** they contain an invariant subspace of dimension s + 1. matrices of trace 0, with (a b sum of irreducible representations. (One can do some- Every element of Ws is a function on R2. If we restrict
@@ -453,9 +463,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.450 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** x2+ y2= 1. There is a unique extension of this from a
@@ -503,9 +515,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.451 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{1 x}
-$$
+```
 
 - **原始转写:** `(1 x`
 - **英文上下文:** action of Z/pZ on the space F2 pthat takes x to the 2 × 2 1 0). This is reducible, since the column vector (1
@@ -576,79 +590,79 @@ $$
 
 ### T1. 定理 · PDF p.449-452 · `high`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Noncompact Groups, Groups in Characteristic p , and Lie Algebras The “character table is square” theorem focuses our attention on groups with nice conjugacy-class structure.
+> Noncompact Groups, Groups in Characteristic p, and Lie Algebras The “character table is square” theorem focuses our attention on groups with nice conjugacy-class structure.
 
 ### T2. 公式性陈述 · PDF p.449-452 · `medium`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x .
+> First, we define the Fourier transform f ˆ of f by the formula f(x) e 2 π i λx d x.
 
 ### T3. 公式性陈述 · PDF p.449-452 · `medium`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This, the Fourier f is then f(x) = inversion formula , tells us that f is a weighted integral of the functions χ λ .
+> This, the Fourier f is then f(x) = inversion formula, tells us that f is a weighted integral of the functions χ λ.
 
 ### T4. 定理 · PDF p.449-452 · `high`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X .
+> A theorem that explicitly describes such a decomposition is called a Plancherel theorem for X.
 
 ### T5. 公式性陈述 · PDF p.449-452 · `medium`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For those readers unfamiliar with Lie algebras, we will say only that the Lie algebra of a Lie group G keeps track of the action of elements of G that are “infinitesimally close to the identity,” and that in this case the Lie algebra sl 2 can be identified with the space of 2 × 2 matrices of trace 0, with ( a b c - a ) acting as the differential operator ( - ax - by)(∂/∂x) + ( - cx + ay)(∂/∂y) .
+> For those readers unfamiliar with Lie algebras, we will say only that the Lie algebra of a Lie group G keeps track of the action of elements of G that are “infinitesimally close to the identity,” and that in this case the Lie algebra sl 2 can be identified with the space of 2 × 2 matrices of trace 0, with (a b c - a) acting as the differential operator (- ax - by)(∂/∂x) + (- cx + ay)(∂/∂y).
 
 ### T6. 公式性陈述 · PDF p.449-452 · `medium`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For SL 2 ( R ) , the representations we have just constructed (which were subquotients of W ± s ) exhaust all the irreducible representations, 7 and there is a Plancherel formula for L 2 ( R 2 ) that tells us which ones appear in L 2 ( R 2 ) and with what multiplicity: ∞ W - 1 + i t e i t d t.
+> For SL 2 (R), the representations we have just constructed (which were subquotients of W ± s) exhaust all the irreducible representations, 7 and there is a Plancherel formula for L 2 (R 2) that tells us which ones appear in L 2 (R 2) and with what multiplicity: ∞ W - 1 + i t e i t d t.
 
 ### T7. 定理 · PDF p.449-452 · `high`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
 > But one thing does survive: there is still an analogue of the theorem that the character table is square.
 
 ### T8. 定理 · PDF p.449-452 · `high`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
 > It is a major theorem of Harish-Chandra that the distribution that defines a character is given by analytic functions on a dense subset of the semisimple elements of the group.
 
 ### T9. 定理 · PDF p.449-452 · `high`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
 > However, as before, there are only finitely many irreducible representations, so there is some chance of a “character table is square” theorem in which the rows of the square are parametrized by characters of irreducible representations.
 
 ### T10. 定理 · PDF p.449-452 · `high`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Brauer proved just such a theorem, pairing the characters with p -semisimple conjugacy classes in G : that is, conjugacy classes of elements whose order is not divisible by p .
+> Brauer proved just such a theorem, pairing the characters with p -semisimple conjugacy classes in G : that is, conjugacy classes of elements whose order is not divisible by p.
 
 ### T11. 定理 · PDF p.449-452 · `high`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Objects in this category do not necessarily decompose as a direct sum of irreducibles (one says that the category is not semisimple ), and can occur in infinite families, but irreducible objects pair offin some precise way with certain “diagonalizable” conjugacy classes in the group—there is always some kind of analogue of “the character table is square” theorem.
+> Objects in this category do not necessarily decompose as a direct sum of irreducibles (one says that the category is not semisimple), and can occur in infinite families, but irreducible objects pair offin some precise way with certain “diagonalizable” conjugacy classes in the group—there is always some kind of analogue of “the character table is square” theorem.
 
 ### T12. 公式性陈述 · PDF p.449-452 · `medium`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
 > In the case of real reductive groups Harish-Chandra’s work provides such an answer, generalizing the Weyl character formula for compact groups; for arbitrary groups no such answer is known.
 
 ### T13. 猜想 · PDF p.449-452 · `high`
 
-**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p , and Lie Algebras”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
+**中文导读：** 这是“Noncompact Groups, Groups in Characteristic p, and Lie Algebras”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
 > For special classes of groups, there are partially successful general principles (the orbit method, Broué’s conjecture), of which the deepest are the extraordinary circle of conjectures known as the Langlands program, which we shall discuss later.
 

@@ -205,7 +205,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, we can look at a quotient of C by Z , which means that we regard two complex numbers z and w as equivalent if z - w is an integer.
+> For example, we can look at a quotient of C by Z, which means that we regard two complex numbers z and w as equivalent if z - w is an integer.
 
 ### D2. 离散
 
@@ -216,7 +216,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Second, it is discrete , which means that there is a constant d > 0 such that the distance between any two points in L is at least d .
+> Second, it is discrete, which means that there is a constant d > 0 such that the distance between any two points in L is at least d.
 
 ### D3. 椭圆曲线
 
@@ -227,12 +227,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that a marked elliptic curve is an elliptic curve E, e together with the choice of an oriented basis ω 1 , ω 2 for the associated lattice (fundamental group) L of E .
+> We say that a marked elliptic curve is an elliptic curve E, e together with the choice of an oriented basis ω 1, ω 2 for the associated lattice (fundamental group) L of E.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.435 · `high`
 
@@ -256,9 +256,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.435 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v = 1 +
-$$
+```
 
 - **原始转写:** `v = 1 +`
 - **英文上下文:** and v = i, but u = 1 and v = 1 + i would do just as
@@ -371,13 +373,13 @@ $$
 
 **中文导读：** 这是“Moduli of Elliptic Curves”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, since L ⊂ C is a subgroup of the Abelian group C , the elliptic curve E = C /L is naturally an Abelian group, with e as its identity element.
+> In fact, since L ⊂ C is a subgroup of the Abelian group C, the elliptic curve E = C /L is naturally an Abelian group, with e as its identity element.
 
 ### T2. 公式性陈述 · PDF p.435-436 · `medium`
 
 **中文导读：** 这是“Moduli of Elliptic Curves”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We saw earlier that an elliptic curve is defined by a lattice L and an identity e .
+> We saw earlier that an elliptic curve is defined by a lattice L and an identity e.
 
 
 ## 数学概念清单

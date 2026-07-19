@@ -116,7 +116,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Abacists and Algorists：complete mathematical theory card
+# Abacists and Algorists: complete mathematical theory card
 
 > 中文: **Abacists and Algorists**
 

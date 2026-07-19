@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Does an Algorithm Always Exist?：complete mathematical theory card
+# Does an Algorithm Always Exist?: complete mathematical theory card
 
 > 中文: **Does an Algorithm Always Exist?**
 

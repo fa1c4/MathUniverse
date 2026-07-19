@@ -121,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Impact on Communication and Storage：complete mathematical theory card
+# Impact on Communication and Storage: complete mathematical theory card
 
 > 中文: **Impact on Communication and Storage**
 

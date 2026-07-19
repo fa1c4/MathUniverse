@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Some Current Research Topics：complete mathematical theory card
+# Some Current Research Topics: complete mathematical theory card
 
 > 中文: **Some Current Research Topics**
 

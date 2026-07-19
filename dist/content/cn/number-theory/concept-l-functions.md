@@ -306,7 +306,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Given a sequence a 1 , a 2 , a 3 , . . . , we define the Dirichlet series L(s) = a 1 1 s + a 2 2 s + a 3 3 s + · · · ∑ a n /n s . = n ⩾ 1 Here, s could be a positive integer, or a real number, for example.
+> Given a sequence a 1, a 2, a 3,..., we define the Dirichlet series L(s) = a 1 1 s + a 2 2 s + a 3 3 s + · · · ∑ a n /n s. = n ⩾ 1 Here, s could be a positive integer, or a real number, for example.
 
 ### D2. multiplicative
 
@@ -317,7 +317,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The existence of such an expansion is closely related to, but a little stronger than, the property that the sequence a 1 , a 2 , . . . should a m a n be multiplicative , which means that a mn = whenever m and n are coprime.
+> The existence of such an expansion is closely related to, but a little stronger than, the property that the sequence a 1, a 2,... should a m a n be multiplicative, which means that a mn = whenever m and n are coprime.
 
 ### D3. tion
 
@@ -355,7 +355,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.251 · `high`
 
@@ -379,12 +379,14 @@ $$
 
 ### F3. equation-or-identity · PDF p.251 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (12) =
-$$
+```
 
 - **原始转写:** `ζ(12) =`
-- **英文上下文:** 691π12 638 512 875. Thus, even a sequence as simple as 1, 1, 1, . . . leads us to some natural questions that cry out to be answered.
+- **英文上下文:** 691π12 638 512 875. Thus, even a sequence as simple as 1, 1, 1,... leads us to some natural questions that cry out to be answered.
 - **转写说明:** expression appears truncated
 
 ### F4. mathematical-expression · PDF p.251 · `medium`
@@ -399,9 +401,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.251 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (s) =
-$$
+```
 
 - **原始转写:** `ζ(s) =`
 - **英文上下文:** expressed as an infinite product over primes ζ(s) =
@@ -410,10 +414,10 @@ $$
 ### F6. mathematical-expression · PDF p.251 · `high`
 
 $$
-2, 6.023 \times 10^{23} , . . . .
+2, 6.023 \times 10^{23},....
 $$
 
-- **原始转写:** `2, 6.023 × 1023, . . . .`
+- **原始转写:** `2, 6.023 × 1023,....`
 - **英文上下文:** Suppose we are given a sequence of numbers such as √ π, How can we package up this sequence into one object
 - **转写说明:** clean mathematical typography
 
@@ -434,7 +438,7 @@ $$
 $$
 
 - **原始转写:** `1s + a2`
-- **英文上下文:** sequence a1, a2, a3, . . . , we define the Dirichlet series L(s) =a1 2s + a3 3s + · · ·
+- **英文上下文:** sequence a1, a2, a3,..., we define the Dirichlet series L(s) =a1 2s + a3 3s + · · ·
 - **转写说明:** clean mathematical typography
 
 ### F9. definition · PDF p.251 · `high`
@@ -444,7 +448,7 @@ L(s) =a^{1}
 $$
 
 - **原始转写:** `L(s) =a1`
-- **英文上下文:** very fruitful in number theory and elsewhere. Given a sequence a1, a2, a3, . . . , we define the Dirichlet series 1s + a2 2s + a3
+- **英文上下文:** very fruitful in number theory and elsewhere. Given a sequence a1, a2, a3,..., we define the Dirichlet series 1s + a2 2s + a3
 - **转写说明:** clean mathematical typography
 
 ### F10. mathematical-expression · PDF p.251 · `high`
@@ -464,7 +468,7 @@ a_{n \ge 1 n}/n^{s}.3^{s} + \cdot \cdot \cdot
 $$
 
 - **原始转写:** `n⩾1an/ns.3s + · · ·`
-- **英文上下文:** 1s + a2 2s + a3 Here, s could be a positive integer, or a real number, for example. As long as our sequence a1, a2, . . . does not
+- **英文上下文:** 1s + a2 2s + a3 Here, s could be a positive integer, or a real number, for example. As long as our sequence a1, a2,... does not
 - **转写说明:** expression appears truncated
 
 ### F12. inequality · PDF p.251 · `high`
@@ -499,9 +503,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.251 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (s) =
-$$
+```
 
 - **原始转写:** `ζ(s) =`
 - **英文上下文:** the famous riemann zeta function [IV.2 §3] ζ(s) =
@@ -559,11 +565,13 @@ $$
 
 ### F21. mathematical-expression · PDF p.252 · `low`
 
-$$
-a_{1}, a_{2}, . . . .)
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `a1, a2, . . . .)`
+```text
+a_{1}, a_{2}, . . . .)
+```
+
+- **原始转写:** `a1, a2,....)`
 - **英文上下文:** the time of writing it remains open. is the Dirichlet series associated with the series of III.48 There are many examples of Dirichlet series arising
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -589,9 +597,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.252 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R_{\theta}R_{\varphi} =
-$$
+```
 
 - **原始转写:** `RθRϕ =`
 - **英文上下文:** by θ, then the group operation is given by RθRϕ =
@@ -614,13 +624,13 @@ $$
 
 **中文导读：** 这是“L 函数”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> While on the subject of meromorphic continuation, we should briefly mention the riemann hypothesis [V.26], a conjecture which states that, once one has extended ζ(s) to a function on the whole complex plane, the complex numbers s such that 0 < Re (s) < 1 and ζ(s) = 0 all have real part equal to 1 2 .
+> While on the subject of meromorphic continuation, we should briefly mention the riemann hypothesis [V.26], a conjecture which states that, once one has extended ζ(s) to a function on the whole complex plane, the complex numbers s such that 0 < Re (s) < 1 and ζ(s) = 0 all have real part equal to 1 2.
 
 ### T2. 公式性陈述 · PDF p.251-252 · `medium`
 
 **中文导读：** 这是“L 函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The final property we shall emphasize is that there is a relatively simple formula relating ζ(s) and ζ( 1 - s) .
+> The final property we shall emphasize is that there is a relatively simple formula relating ζ(s) and ζ(1 - s).
 
 ### T3. 定理 · PDF p.251-252 · `high`
 

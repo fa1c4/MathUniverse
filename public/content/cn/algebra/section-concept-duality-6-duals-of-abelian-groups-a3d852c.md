@@ -195,7 +195,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This form of duality between groups is called Pontryagin duality .
+> This form of duality between groups is called Pontryagin duality.
 
 ### D2. character
 
@@ -206,12 +206,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Note that there is an easily defined pairing between G and ˆ G : given an element g ∈ G and a character ψ ∈ ˆ G , we define ⟨ g, ψ ⟩ to be ψ(g) .
+> Note that there is an easily defined pairing between G and ˆ G : given an element g ∈ G and a character ψ ∈ ˆ G, we define ⟨ g, ψ ⟩ to be ψ(g).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.212 · `medium`
 
@@ -315,9 +315,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.212 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g\in G \psi \in ^
-$$
+```
 
 - **原始转写:** `g∈Gψ∈^`
 - **英文上下文:** |G|-1 homology group Hi(X) to the homology group Hi(Y), and also to a homomorphism from the cohomology pairing between a complex hilbert space [III.37] of
@@ -365,9 +367,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.212 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(n)^ =
-$$
+```
 
 - **原始转写:** `f(n)^ =`
 - **英文上下文:** instance, the article on differential forms [III.16] disf(eiθ)e-inθdθ. 2π cusses a pairing, and hence a duality, between k-forms
@@ -376,7 +380,7 @@ $$
 ### F17. mathematical-expression · PDF p.212 · `high`
 
 $$
-f(e^{i \theta} )e^{- i n\theta} d\theta .
+f(e^{i \theta} )e^{- i n\theta} d\theta.
 $$
 
 - **原始转写:** `f(eiθ)e-inθdθ.`
@@ -390,7 +394,7 @@ $$
 
 **中文导读：** 这是“Duals of Abelian Groups”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Given a function in the Hilbert space L 2 ( T ) , its Fourier transform is the function f ˆ ∈ ℓ 2 ( Z ) that is defined by the formula 2 π f( e i θ ) e - i nθ d θ. f(n) ˆ = 2 π The Fourier transform, which can be defined similarly for functions on other Abelian groups, is immensely useful in many areas of mathematics.
+> Given a function in the Hilbert space L 2 (T), its Fourier transform is the function f ˆ ∈ ℓ 2 (Z) that is defined by the formula 2 π f(e i θ) e - i nθ d θ. f(n) ˆ = 2 π The Fourier transform, which can be defined similarly for functions on other Abelian groups, is immensely useful in many areas of mathematics.
 
 
 ## 数学概念清单

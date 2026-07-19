@@ -338,7 +338,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This sequence is called the convolution of the sequences a and b .
+> This sequence is called the convolution of the sequences a and b.
 
 ### D2. 与B的this convolution
 
@@ -349,7 +349,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Again, we call this the convolution of a and b .) There is a well-known problem in which we are asked how many ways there are of making change for r units of currency using notes of given denominations.
+> (Again, we call this the convolution of a and b.) There is a well-known problem in which we are asked how many ways there are of making change for r units of currency using notes of given denominations.
 
 ### D3. 傅里叶变换
 
@@ -360,7 +360,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If F is a reasonably well-behaved function F : R → C , then we define its Fourier transform F F by the formula ∞ F(t) e - i λs d s.
+> If F is a reasonably well-behaved function F : R → C, then we define its Fourier transform F F by the formula ∞ F(t) e - i λs d s.
 
 ### D4. F与G ∞ F(t - S)G(S) D S的convolution
 
@@ -376,7 +376,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. transform · PDF p.326 · `high`
 
@@ -421,7 +421,7 @@ $$
 ### F5. inequality · PDF p.326 · `high`
 
 $$
-if 1_{6} \le u \le
+\text{if} 1_{6} \le u \le
 $$
 
 - **原始转写:** `6if 1 ⩽u ⩽`
@@ -434,15 +434,17 @@ $$
 P^{c}(t) == ( P\frac{a}{1}_{6}(t)P(t + t^{b}(t)^{2} + \cdot \cdot \cdot + t^{6}))^{2}.
 $$
 
-- **原始转写:** `Pc(t) == ( Pa16(t)P(t + tb(t)2 + · · · + t6))2.`
+- **原始转写:** `Pc(t) == (Pa16(t)P(t + tb(t)2 + · · · + t6))2.`
 - **英文上下文:** ck = a0bk + a1bk-1 + · · · + akb0, 6if 1 ⩽u ⩽6, and 0 36(t(t + 1)(t2 + t + 1))(t(t4 + t2 + 1)(t3 + 1)) =
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.326 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = P\frac{36}{A}(t(t(t)P +_{B}(t), 1)(t^{2} + t + 1))(t(t^{4} + t^{2} + 1)(t^{3} + 1))
-$$
+```
 
 - **原始转写:** `= P36A(t(t(t)P +B(t), 1)(t2 + t + 1))(t(t4 + t2 + 1)(t3 + 1))`
 - **英文上下文:** 6(t + t2 + · · · + t6))2. = (1 6, A2 = A3 = 6, and Au = 0 otherwise,
@@ -450,9 +452,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.326 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , and^{6} A^{u} =_{6} 0 otherwise,, and B_{v} = 0
-$$
+```
 
 - **原始转写:** `6, and Au =6 0 otherwise,, and Bv = 0`
 - **英文上下文:** = PA(t)PB(t), 6, A2 = A3 =
@@ -460,9 +464,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.326 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{6} A_{2} = A_{3} =
-$$
+```
 
 - **原始转写:** `6, A2 = A3 =`
 - **英文上下文:** = = PA(t)PB(t), 6, and Au = 0 otherwise, 6, and Bv = 0
@@ -505,7 +511,7 @@ a_{r = 0 r}x^{r}
 $$
 
 - **原始转写:** `r=0arxr`
-- **英文上下文:** r=0arxr . (These names are
+- **英文上下文:** r=0arxr. (These names are
 - **转写说明:** clean mathematical typography
 
 ### F14. definition · PDF p.327 · `high`
@@ -515,7 +521,7 @@ $$
 $$
 
 - **原始转写:** `∞r=0artr`
-- **英文上下文:** These general ideas are easily extended to infinite sequences. If a is the sequence a0, a1, . . . , we can define an “infinite polynomial” (Ga)(t) to be the moment, we shall proceed formally, without worry-
+- **英文上下文:** These general ideas are easily extended to infinite sequences. If a is the sequence a0, a1,..., we can define an “infinite polynomial” (Ga)(t) to be the moment, we shall proceed formally, without worry-
 - **转写说明:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.327 · `medium`
@@ -530,9 +536,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.327 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{0} = 0, u_{1} =
-$$
+```
 
 - **原始转写:** `u0 = 0, u1 =`
 - **英文上下文:** sequence un such that u0 = 0, u1 = 1, and
@@ -610,9 +618,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.327 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (Gu)(t) =6t^{2} -5t + 1=
-$$
+```
 
 - **原始转写:** `(Gu)(t) =6t2-5t + 1=`
 - **英文上下文:** t (1 -2t)(1 -3t) -1
@@ -640,9 +650,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.327 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -_{r = 0}^{r =} (3^{0 r} -2^{r})t^{r r =}.^{0}
-$$
+```
 
 - **原始转写:** `= -r=r0=(30r-2r)trr=.0`
 - **英文上下文:** (2t)r+ (3t)r Next consider the rather trivial problem of finding a sequence un such that u0 = 1 and
@@ -651,21 +663,23 @@ $$
 ### F28. equation-or-identity · PDF p.327 · `high`
 
 $$
-t^{r} =1 -t ,
+t^{r} =1 -t,
 $$
 
-- **原始转写:** `tr=1 -t ,`
+- **原始转写:** `tr=1 -t,`
 - **英文上下文:** ∞ \sum (Ga)(t) = r=0
 - **转写说明:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.327 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (Ga)(t) =_{r = 0} t_{2 r} =
-$$
+```
 
 - **原始转写:** `(Ga)(t) =r=0t2r=`
-- **英文上下文:** tr= 1 -t , (Gb)(t) = 1 -t2 ,
+- **英文上下文:** tr= 1 -t, (Gb)(t) = 1 -t2,
 - **转写说明:** expression appears truncated
 
 ### F30. equation-or-identity · PDF p.327 · `high`
@@ -681,21 +695,23 @@ $$
 ### F31. equation-or-identity · PDF p.327 · `high`
 
 $$
-1_{r = 0} -t^{2} ,
+1_{r = 0} -t^{2},
 $$
 
-- **原始转写:** `r=01 -t2 ,`
+- **原始转写:** `r=01 -t2,`
 - **英文上下文:** t2r= (Gb)(t) = and so, using partial fractions, (Gc)(t) = (G(a ∗b))(t) = (Ga)(t)(Gb)(t)
 - **转写说明:** clean mathematical typography
 
 ### F32. equation-or-identity · PDF p.327 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (Gb)(t) =
-$$
+```
 
 - **原始转写:** `(Gb)(t) =`
-- **英文上下文:** \sum t2r= 1 -t2 , r=0
+- **英文上下文:** \sum t2r= 1 -t2, r=0
 - **转写说明:** expression appears truncated
 
 ### F33. equation-or-identity · PDF p.327 · `high`
@@ -740,9 +756,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.327 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2(1 -t)^{2} +
-$$
+```
 
 - **原始转写:** `2(1 -t)2 +`
 - **英文上下文:** = 4(1 + t)+ 4(1 -t) ∞
@@ -761,7 +779,7 @@ $$
 ### F39. equation-or-identity · PDF p.327 · `high`
 
 $$
-(Gu)^{′}(t) + (Gu)(t) = 0.
+(Gu)^{\\text{prime}}(t) + (Gu)(t) = 0.
 $$
 
 - **原始转写:** `(Gu)′(t) + (Gu)(t) = 0.`
@@ -850,9 +868,11 @@ $$
 
 ### F48. transform · PDF p.328 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (Gu)(t) = e^{- t} =
-$$
+```
 
 - **原始转写:** `(Gu)(t) = e-t=`
 - **英文上下文:** periodic function tr, r! “Fourier series transform” (once again, the name is
@@ -881,10 +901,10 @@ $$
 ### F51. transform · PDF p.328 · `high`
 
 $$
-(a^{0} + b^{0}, a^{1} +(a(0 b_{1}(a, a^{1}, 2, a_{0}^{0}a, a, a_{2}^{2} +,_{1}^{1} 3, a, a ba\frac{2}{2}\frac{2}{2}a, . . . ), . . . ), . . . ), . . . ) \ast b ←\to ←\to ←\to ←\to ←\to ((t(((GGGGGaaaaa)(t))(t),))(t)(_{′})(t),(t). +G (bG)(t),b)(t),
+(a^{0} + b^{0}, a^{1} +(a(0 b_{1}(a, a^{1}, 2, a_{0}^{0}a, a, a_{2}^{2} +,_{1}^{1} 3, a, a ba\frac{2}{2}\frac{2}{2}a,... ),... ),... ),... ) \ast b ←\to ←\to ←\to ←\to ←\to ((t(((GGGGGaaaaa)(t))(t),))(t)(_{\\text{prime}})(t),(t). +G (bG)(t),b)(t),
 $$
 
-- **原始转写:** `(a0 + b0, a1 +(a(0 b1(a, a1, 2, a00a, a, a22 +,11 3, a, a ba2222a, . . . ), . . . ), . . . ), . . . ) ∗b ←→ ←→ ←→ ←→ ←→((t(((GGGGGaaaaa)(t))(t),))(t)(′)(t),(t). +G (bG)(t),b)(t),`
+- **原始转写:** `(a0 + b0, a1 +(a(0 b1(a, a1, 2, a00a, a, a22 +,11 3, a, a ba2222a,...),...),...),...) ∗b ←→ ←→ ←→ ←→ ←→((t(((GGGGGaaaaa)(t))(t),))(t)(′)(t),(t). +G (bG)(t),b)(t),`
 - **英文上下文:** We can write down some of the correspondences between sequences and their G-transforms: It is also important that we can recover the sequence a from its G-transform. One way of seeing this is to note
 - **转写说明:** clean mathematical typography
 
@@ -915,7 +935,7 @@ a_{r} =(Ga)^{(r)} (0)
 $$
 
 - **原始转写:** `ar =(Ga)(r)(0)`
-- **英文上下文:** then, arguing formally, that . 2π
+- **英文上下文:** then, arguing formally, that. 2π
 - **转写说明:** clean mathematical typography
 
 ### F55. mathematical-expression · PDF p.328 · `high`
@@ -930,9 +950,11 @@ $$
 
 ### F56. equation-or-identity · PDF p.328 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(\theta )e^{- i k\theta} d\theta =
-$$
+```
 
 - **原始转写:** `f(θ)e-ikθdθ =`
 - **英文上下文:** ∞ \sum ar ei(r-k)θdθ 2π
@@ -971,7 +993,7 @@ $$
 ### F60. mathematical-expression · PDF p.328 · `high`
 
 $$
-f(\theta )e^{- i k\theta} d\theta ,
+f(\theta )e^{- i k\theta} d\theta,
 $$
 
 - **原始转写:** `f(θ)e-ikθdθ,`
@@ -980,9 +1002,11 @@ $$
 
 ### F61. equation-or-identity · PDF p.328 · `high`
 
-$$
-f(\theta ) =_{r =-\infty} f(r)^ e^{i r\theta} .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+f(\theta ) =_{r =-\infty} f(r)^ e^{i r\theta}.
+```
 
 - **原始转写:** `f(θ) =r=-∞f(r)^eirθ.`
 - **英文上下文:** ∞ \sum
@@ -994,25 +1018,29 @@ $$
 (a_{r} )
 $$
 
-- **原始转写:** `(ar )`
-- **英文上下文:** to “two-sided sequences” (ar ), where r runs through
+- **原始转写:** `(ar)`
+- **英文上下文:** to “two-sided sequences” (ar), where r runs through
 - **转写说明:** clean mathematical typography
 
 ### F63. equation-or-identity · PDF p.328 · `high`
 
-$$
-\frac{\infty}{r}_{=-\infty} a_{r}t^{r} . If |t|
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `∞r=-∞artr . If |t|`
+```text
+\frac{\infty}{r}_{=-\infty} a_{r}t^{r} . If |t|
+```
+
+- **原始转写:** `∞r=-∞artr. If |t|`
 - **英文上下文:** all integers rather than just the nonnegative ones, and much longer to settle (see carleson’s theorem [V.5]). to the resulting sums Aspects of the question are still open today.
 - **转写说明:** clean mathematical typography
 
 ### F64. mathematical-expression · PDF p.328 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |t^{r}|
-$$
+```
 
 - **原始转写:** `|tr|`
 - **英文上下文:** |tr| is large when r is large and negative, while if |t|
@@ -1031,7 +1059,7 @@ $$
 ### F66. definition · PDF p.328 · `high`
 
 $$
-t = -1 and t = 1.
+t = -1 \text{and} t = 1.
 $$
 
 - **原始转写:** `t = -1 and t = 1.`
@@ -1050,9 +1078,11 @@ $$
 
 ### F68. mathematical-expression · PDF p.328 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r^{m} ^f(r)
-$$
+```
 
 - **原始转写:** `rm ^f(r)`
 - **英文上下文:** parts shows that the numbers rm ^f(r) form a bounded
@@ -1070,9 +1100,11 @@ $$
 
 ### F70. equation-or-identity · PDF p.328 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |z| =
-$$
+```
 
 - **原始转写:** `|z| =`
 - **英文上下文:** |z| = 1). Since any such z can be written
@@ -1110,9 +1142,11 @@ $$
 
 ### F74. equation-or-identity · PDF p.329 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(t) =
-$$
+```
 
 - **原始转写:** `F(t) =`
 - **英文上下文:** \sum F(s)e-irs/Ndseirt/N 2πN -πN
@@ -1125,7 +1159,7 @@ r=-\infty
 $$
 
 - **原始转写:** `r=-∞`
-- **英文上下文:** cr Tgr (θ) T r=-∞ for all well-behaved function gr and constants cr . Many
+- **英文上下文:** cr Tgr (θ) T r=-∞ for all well-behaved function gr and constants cr. Many
 - **转写说明:** clean mathematical typography
 
 ### F76. equation-or-identity · PDF p.329 · `high`
@@ -1155,7 +1189,7 @@ Te_{k}(\theta ) = \gamma _{k}e_{k}(\theta )
 $$
 
 - **原始转写:** `Tek(θ) = γkek(θ)`
-- **英文上下文:** for all well-behaved function gr and constants cr . Many such systems also have the key property that for some constant γk, where we have written ek(θ) for the quantity e-ikθ. In other words, the functions ek are
+- **英文上下文:** for all well-behaved function gr and constants cr. Many such systems also have the key property that for some constant γk, where we have written ek(θ) for the quantity e-ikθ. In other words, the functions ek are
 - **转写说明:** clean mathematical typography
 
 ### F79. mathematical-expression · PDF p.329 · `high`
@@ -1200,9 +1234,11 @@ $$
 
 ### F83. mathematical-expression · PDF p.329 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(r)Te^_{r}
-$$
+```
 
 - **原始转写:** `f(r)Te^r`
 - **英文上下文:** ∞ \sum Tf(θ) = (θ)
@@ -1220,9 +1256,11 @@ $$
 
 ### F85. equation-or-identity · PDF p.329 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Tf(\theta ) =
-$$
+```
 
 - **原始转写:** `Tf(θ) =`
 - **英文上下文:** \sum f(r)Te^r (θ) r=-∞
@@ -1230,9 +1268,11 @@ $$
 
 ### F86. equation-or-identity · PDF p.329 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \gamma _{r =-\infty r}^{r =-\infty}f(r)e^_{r} (\theta ).
-$$
+```
 
 - **原始转写:** `r=-∞r=-∞γrf(r)e^r (θ).`
 - **英文上下文:** Tf(θ) = (θ) In this context, it makes sense to think of f as the weighted sum of simple signals ek of frequency k.
@@ -1281,7 +1321,7 @@ $$
 ### F91. definition · PDF p.329 · `high`
 
 $$
-F(t)FF(t \ast + +F G(t)G(t)F(t)_{′} u)(t) ←\to ←\to ←\to ←\to ←\to ((i(e\lambda FFF_{-}F_{i u\lambda}F)(\lambda ),F)(\lambda )F)(\lambda )(F(\lambda ).(FF)(\lambda ), +F (G)(\lambda ),FG)(\lambda ),
+F(t)FF(t \ast + +F G(t)G(t)F(t)_{\\text{prime}} u)(t) ←\to ←\to ←\to ←\to ←\to ((i(e\lambda FFF_{-}F_{i u\lambda}F)(\lambda ),F)(\lambda )F)(\lambda )(F(\lambda ).(FF)(\lambda ), +F (G)(\lambda ),FG)(\lambda ),
 $$
 
 - **原始转写:** `F(t)FF(t ∗ + +F G(t)G(t)F(t)′ u)(t) ←→ ←→ ←→ ←→ ←→((i(eλFFF-FiuλF)(λ),F)(λ)F)(λ)(F(λ).(FF)(λ), +F (G)(λ),FG)(λ),`
@@ -1320,9 +1360,11 @@ $$
 
 ### F95. equation-or-identity · PDF p.329 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (LF)(x + iy) =
-$$
+```
 
 - **原始转写:** `(LF)(x + iy) =`
 - **英文上下文:** ∞ F(s)e-(x+iy)sds -∞
@@ -1370,9 +1412,11 @@ $$
 
 ### F100. definition · PDF p.330 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta < 2\pi
-$$
+```
 
 - **原始转写:** `⩽θ < 2π`
 - **英文上下文:** This definition makes sense when 0 ⩽θ < 2π. One
@@ -1420,9 +1464,11 @@ $$
 
 ### F105. definition · PDF p.330 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [0, 2\pi )
-$$
+```
 
 - **原始转写:** `[0, 2π)`
 - **英文上下文:** interval [0, 2π). To define it on all of R one simply
@@ -1451,11 +1497,11 @@ $$
 ### F108. equation-or-identity · PDF p.330 · `high`
 
 $$
-y = a and y = b
+y = a \text{and} y = b
 $$
 
 - **原始转写:** `y = a and y = b`
-- **英文上下文:** The formula for the arc-length of a curve y = f(x) ∞ (Rf )(u, v) = f(tu + v) dt,
+- **英文上下文:** The formula for the arc-length of a curve y = f(x) ∞ (Rf)(u, v) = f(tu + v) dt,
 - **转写说明:** clean mathematical typography
 
 ### F109. mathematical-expression · PDF p.330 · `high`
@@ -1465,24 +1511,28 @@ f(t_{-\infty}u + v) dt,
 $$
 
 - **原始转写:** `-∞f(tu + v) dt,`
-- **英文上下文:** between y = a and y = b is (Rf )(u, v) = which tells us how much radiation is absorbed along the line in direction u that goes through a vector v per-
+- **英文上下文:** between y = a and y = b is (Rf)(u, v) = which tells us how much radiation is absorbed along the line in direction u that goes through a vector v per-
 - **转写说明:** clean mathematical typography
 
 ### F110. equation-or-identity · PDF p.330 · `low`
 
-$$
-(Rf )(u, v) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(Rf )(u, v) =`
+```text
+(Rf )(u, v) =
+```
+
+- **原始转写:** `(Rf)(u, v) =`
 - **英文上下文:** ∞ between y = a and y = b is f(tu + v) dt, -∞
 - **转写说明:** expression appears truncated
 
 ### F111. equation-or-identity · PDF p.330 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = (x,
-$$
+```
 
 - **原始转写:** `= (x,`
 - **英文上下文:** length of the circle between the points P = (x, sin θ)
@@ -1495,7 +1545,7 @@ $$
 
 **中文导读：** 这是“变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If ∞ ∑ a r e i rθ , f(θ) = r =-∞ then, arguing formally, π π ∞ ∑ f(θ) e - i kθ d θ = a r e i (r - k)θ d θ 2 π 2 π - π - π r =-∞ π ∞ ∑ a r e i (r - k)θ d θ = 2 π - π r =-∞ π ∞ ∑ a r cos (r - k)θ + i sin (r - k)θ d θ = a k . = 2 π - π r =-∞ If we write π f(θ) e - i kθ d θ, f (k) ˆ = 2 π - π then we obtain the celebrated Fourier sum formula ∞ ∑ f(r) ˆ e i rθ .
+> If ∞ ∑ a r e i rθ, f(θ) = r =-∞ then, arguing formally, π π ∞ ∑ f(θ) e - i kθ d θ = a r e i (r - k)θ d θ 2 π 2 π - π - π r =-∞ π ∞ ∑ a r e i (r - k)θ d θ = 2 π - π r =-∞ π ∞ ∑ a r cos (r - k)θ + i sin (r - k)θ d θ = a k. = 2 π - π r =-∞ If we write π f(θ) e - i kθ d θ, f (k) ˆ = 2 π - π then we obtain the celebrated Fourier sum formula ∞ ∑ f(r) ˆ e i rθ.
 
 ### T2. 定理 · PDF p.326-330 · `high`
 
@@ -1513,25 +1563,25 @@ $$
 
 **中文导读：** 这是“变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We can use the Fourier sum formula to obtain the formula ∞ ∑ f(r)Te ˆ r Tf(θ) = (θ) r =-∞ ∞ ∑ γ r f(r)e ˆ r (θ). = r =-∞ In this context, it makes sense to think of f as the weighted sum of simple signals e k of frequency k .
+> We can use the Fourier sum formula to obtain the formula ∞ ∑ f(r)Te ˆ r Tf(θ) = (θ) r =-∞ ∞ ∑ γ r f(r)e ˆ r (θ). = r =-∞ In this context, it makes sense to think of f as the weighted sum of simple signals e k of frequency k.
 
 ### T5. 公式性陈述 · PDF p.326-330 · `medium`
 
 **中文导读：** 这是“变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If F is a reasonably well-behaved function F : R → C , then we define its Fourier transform F F by the formula ∞ F(t) e - i λs d s.
+> If F is a reasonably well-behaved function F : R → C, then we define its Fourier transform F F by the formula ∞ F(t) e - i λs d s.
 
 ### T6. 公式性陈述 · PDF p.326-330 · `medium`
 
 **中文导读：** 这是“变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Mathematical Concepts By rescaling the Fourier sum formula (1), we obtain the formula πN ∞ ∑ F(s) e - i rs/N d s e i rt/N F(t) = 2 πN - πN r =-∞ when | t | < πN .
+> Mathematical Concepts By rescaling the Fourier sum formula (1), we obtain the formula πN ∞ ∑ F(s) e - i rs/N d s e i rt/N F(t) = 2 πN - πN r =-∞ when | t | < πN.
 
 ### T7. 公式性陈述 · PDF p.326-330 · `medium`
 
 **中文导读：** 这是“变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we let N →∞ , we obtain, more or less formally, ∞ ( F F)(s) e i st d s, F(t) = 2 π -∞ which translates to the marvelous formula ( FF F)(t) = 2 πF( - t).
+> If we let N →∞, we obtain, more or less formally, ∞ (F F)(s) e i st d s, F(t) = 2 π -∞ which translates to the marvelous formula (FF F)(t) = 2 πF(- t).
 
 ### T8. 公式性陈述 · PDF p.326-330 · `medium`
 
@@ -1543,7 +1593,7 @@ $$
 
 **中文导读：** 这是“变换”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Beautiful though the Fourier inversion formula is, it should be noted that, both in practice and in theory, we often need only the observation that F F = F G implies F = G .
+> Beautiful though the Fourier inversion formula is, it should be noted that, both in practice and in theory, we often need only the observation that F F = F G implies F = G.
 
 ### T10. 公式性陈述 · PDF p.326-330 · `medium`
 

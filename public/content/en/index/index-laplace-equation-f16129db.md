@@ -120,7 +120,7 @@ relations:
 
 ### PDF p.306 / book p.283
 
-> Harmonic functions (solup-s)-1 as 1+p-s +p-2s +· · · , expanding out the prodtions of laplace’s equation [I.3 §5.4]) are intimately uct, and using the fundamental theorem of arithconnected to analytic functions, since the real part of an metic [V.14].
+> Harmonic functions (solup-s)-1 as 1+p-s +p-2s +· · ·, expanding out the prodtions of laplace’s equation [I.3 §5.4]) are intimately uct, and using the fundamental theorem of arithconnected to analytic functions, since the real part of an metic [V.14].
 
 ### PDF p.314 / book p.291
 

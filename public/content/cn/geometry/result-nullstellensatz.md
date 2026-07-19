@@ -174,12 +174,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This result is known as the weak Nullstellensatz .
+> This result is known as the weak Nullstellensatz.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.726 · `high`
 
@@ -188,17 +188,17 @@ f_{1}(z)g_{1}(z) + f_{2}(z)g_{2}(z) + \cdot \cdot \cdot + f_{n}(z)g_{n}(z) = 1
 $$
 
 - **原始转写:** `f1(z)g1(z) + f2(z)g2(z) + · · · + fn(z)gn(z) = 1`
-- **英文上下文:** that model is called the “constructible universe.” Roughly speaking, it consists just of those sets that “have to for every complex d-tuple z = (z1, . . . , zd). Then it fol-
+- **英文上下文:** that model is called the “constructible universe.” Roughly speaking, it consists just of those sets that “have to for every complex d-tuple z = (z1,..., zd). Then it fol-
 - **转写说明:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.726 · `high`
 
 $$
-z = (z_{1}, . . . , z_{d})
+z = (z_{1},..., z_{d})
 $$
 
-- **原始转写:** `z = (z1, . . . , zd)`
-- **英文上下文:** for every complex d-tuple z = (z1, . . . , zd). Then it fol-
+- **原始转写:** `z = (z1,..., zd)`
+- **英文上下文:** for every complex d-tuple z = (z1,..., zd). Then it fol-
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.726 · `high`
@@ -208,14 +208,16 @@ f_{1}g_{1} + f_{2}g_{2} + \cdot \cdot \cdot + f_{n}g_{n}
 $$
 
 - **原始转写:** `f1g1 + f2g2 + · · · + fngn`
-- **英文上下文:** is a positive integer, and that the polynomial hrcan be we “add” a real? We need to ensure that what we end up with is still a model of set theory, which is hard enough, collection of polynomials g1, . . . , gn. It follows imme-
+- **英文上下文:** is a positive integer, and that the polynomial hrcan be we “add” a real? We need to ensure that what we end up with is still a model of set theory, which is hard enough, collection of polynomials g1,..., gn. It follows imme-
 - **转写说明:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.726 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f_{i}(z) =
-$$
+```
 
 - **原始转写:** `fi(z) =`
 - **英文上下文:** diately that h(z) = 0 whenever fi(z) = 0 for every i.
@@ -223,9 +225,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.726 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 h(z) =
-$$
+```
 
 - **原始转写:** `h(z) =`
 - **英文上下文:** diately that h(z) = 0 whenever fi(z) = 0 for every i.
@@ -254,7 +258,7 @@ $$
 
 **中文导读：** 这是“希尔伯特零点定理”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Hilbert’s Nullstellensatz states that if h(z) = 0 whenever f i (z) = 0 for every i , then there must be some positive integer r and some collection of polynomials g 1 , . . . , g n such that h r = f 1 g 1 + f 2 g 2 + · · · + f n g n .
+> Hilbert’s Nullstellensatz states that if h(z) = 0 whenever f i (z) = 0 for every i, then there must be some positive integer r and some collection of polynomials g 1,..., g n such that h r = f 1 g 1 + f 2 g 2 + · · · + f n g n.
 
 
 ## 数学概念清单

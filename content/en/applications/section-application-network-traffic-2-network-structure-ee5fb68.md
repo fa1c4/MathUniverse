@@ -114,7 +114,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Network Structure：complete mathematical theory card
+# Network Structure: complete mathematical theory card
 
 > 中文: **Network Structure**
 
@@ -134,7 +134,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.887 · `high`
 
@@ -149,18 +149,20 @@ $$
 ### F2. equation-or-identity · PDF p.887 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **Source transcription:** `x = (xr , r ∈R)`
-- **Context:** x = (xr , r ∈R), and we can think of this sequence
+- **Source transcription:** `x = (xr, r ∈R)`
+- **Context:** x = (xr, r ∈R), and we can think of this sequence
 - **Transcription note:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A_{jr} =
-$$
+```
 
 - **Source transcription:** `Ajr =`
 - **Context:** link 5. In general, since Ajr = 1 when a route r passes
@@ -168,12 +170,14 @@ $$
 
 ### F4. equation-or-identity · PDF p.887 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y_{j} =
-$$
+```
 
 - **Source transcription:** `yj =`
-- **Context:** use it, is \sum Ajr xr , j ∈J.
+- **Context:** use it, is \sum Ajr xr, j ∈J.
 - **Transcription note:** expression appears truncated
 
 ### F5. mathematical-expression · PDF p.887 · `high`
@@ -183,7 +187,7 @@ j_{r \in R} \in J.
 $$
 
 - **Source transcription:** `r∈Rj ∈J.`
-- **Context:** yj = Ajr xr , Again, the numbers (yj, j ∈J) can be thought of as forming a vector. The above equations can then be
+- **Context:** yj = Ajr xr, Again, the numbers (yj, j ∈J) can be thought of as forming a vector. The above equations can then be
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.887 · `high`

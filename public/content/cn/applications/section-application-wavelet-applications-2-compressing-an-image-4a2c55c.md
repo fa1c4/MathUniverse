@@ -180,7 +180,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The data that are retained consist of • a very coarse approximation, and • additional layers giving detail at successively finer scales j , with j ranging from 0 (the coarsest level) to J - 1 (the first superpixel level).
+> The data that are retained consist of • a very coarse approximation, and • additional layers giving detail at successively finer scales j, with j ranging from 0 (the coarsest level) to J - 1 (the first superpixel level).
 
 ### D4. pixels
 
@@ -191,18 +191,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Moreover, within each scale j the detail layer consists of many pieces, each of which has a definite localization (indicating to which of the super j -pixels it pertains), and all the pieces have “size” 2 j .
+> Moreover, within each scale j the detail layer consists of many pieces, each of which has a definite localization (indicating to which of the super j -pixels it pertains), and all the pieces have “size” 2 j.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.871 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 384 =
-$$
+```
 
 - **原始转写:** `×384 =`
 - **英文上下文:** each of the 256×384 = 98 304 pixels thus gives a total
@@ -220,9 +222,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.873 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + [80 -16 +
-$$
+```
 
 - **原始转写:** `+ [80 -16 +`
 - **英文上下文:** the top-right subsquare is given by 160 + [80 -16 +
@@ -230,9 +234,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.873 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-32)]/2 = 176.
-$$
+```
 
 - **原始转写:** `(-32)]/2 = 176.`
 - **英文上下文:** four subsquares of a square. the top-right subsquare is given by 160 + [80 -16 + It is thus this process, rather than simply averaging over smaller and smaller squares as described above,
@@ -240,9 +246,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.873 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 256 =
-$$
+```
 
 - **原始转写:** `× 256 =`
 - **英文上下文:** 256 × 256 square requires adding 256 × 256 = 65 536
@@ -250,9 +258,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.873 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 128 =
-$$
+```
 
 - **原始转写:** `×128 =`
 - **英文上下文:** requires adding the 256×128 = 32 768 grayscale num-
@@ -280,9 +290,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.873 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 168 -152 =
-$$
+```
 
 - **原始转写:** `168 -152 =`
 - **英文上下文:** 168 -152 = 16. Finally, we divide the four squares up
@@ -310,9 +322,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.874 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** look at a function f such that f(x) = 0 except when x
@@ -330,9 +344,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.874 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 + 2^{2} + \cdot \cdot \cdot + 2^{2 (J - 1 )} ) = 2^{2 J} -
-$$
+```
 
 - **原始转写:** `(1 + 22+ · · · + 22(J-1)) = 22J-`
 - **英文上下文:** Let us now consider successive approximations of f different positions. The total number of differences calby step functions: that is, functions that change value in only finitely many places. More precisely, for each posi-
@@ -374,8 +390,8 @@ $$
 P_{j}(f )
 $$
 
-- **原始转写:** `Pj(f )`
-- **英文上下文:** function Pj(f ) by setting its value on Ij,k to be the aver-
+- **原始转写:** `Pj(f)`
+- **英文上下文:** function Pj(f) by setting its value on Ij,k to be the aver-
 - **转写说明:** clean mathematical typography
 
 ### F19. mathematical-expression · PDF p.874 · `high`
@@ -384,28 +400,30 @@ $$
 P_{3}(f )
 $$
 
-- **原始转写:** `P3(f )`
-- **英文上下文:** ure 6, which shows the step function P3(f ) for a func-
+- **原始转写:** `P3(f)`
+- **英文上下文:** ure 6, which shows the step function P3(f) for a func-
 - **转写说明:** clean mathematical typography
 
 ### F20. mathematical-expression · PDF p.874 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f in L_{p}.)
-$$
+```
 
 - **原始转写:** `f in Lp.)`
-- **英文上下文:** p < ∞and f belongs to the function space [III.29] ever a long stretch of Z zeros is encountered, it can be replaced by the statement “insert Z zeros now,” Each approximation Pj(f ) of f can be computed eas-
+- **英文上下文:** p < ∞and f belongs to the function space [III.29] ever a long stretch of Z zeros is encountered, it can be replaced by the statement “insert Z zeros now,” Each approximation Pj(f) of f can be computed eas-
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F21. mathematical-expression · PDF p.874 · `high`
 
 $$
-L_{p}, then P_{j}(f )
+L_{p}, \text{then} P_{j}(f )
 $$
 
-- **原始转写:** `Lp, then Pj(f )`
-- **英文上下文:** p < ∞and f belongs to the function space [III.29] ever a long stretch of Z zeros is encountered, it can be replaced by the statement “insert Z zeros now,” Each approximation Pj(f ) of f can be computed eas-
+- **原始转写:** `Lp, then Pj(f)`
+- **英文上下文:** p < ∞and f belongs to the function space [III.29] ever a long stretch of Z zeros is encountered, it can be replaced by the statement “insert Z zeros now,” Each approximation Pj(f) of f can be computed eas-
 - **转写说明:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.874 · `high`
@@ -414,14 +432,14 @@ $$
 P_{j + 1} (f )
 $$
 
-- **原始转写:** `Pj+1(f )`
-- **英文上下文:** ily from the approximation Pj+1(f ) at the next-finer
+- **原始转写:** `Pj+1(f)`
+- **英文上下文:** ily from the approximation Pj+1(f) at the next-finer
 - **转写说明:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.874 · `high`
 
 $$
-I_{j + 1 , 2 k}
+I_{j + 1, 2 k}
 $$
 
 - **原始转写:** `Ij+1,2k`
@@ -431,7 +449,7 @@ $$
 ### F24. mathematical-expression · PDF p.874 · `high`
 
 $$
-I_{j + 1 , 2 k + 1}
+I_{j + 1, 2 k + 1}
 $$
 
 - **原始转写:** `Ij+1,2k+1`
@@ -441,7 +459,7 @@ $$
 ### F25. mathematical-expression · PDF p.874 · `high`
 
 $$
-I_{j + 1 ,l}
+I_{j + 1,l}
 $$
 
 - **原始转写:** `Ij+1,l`
@@ -451,7 +469,7 @@ $$
 ### F26. mathematical-expression · PDF p.874 · `high`
 
 $$
-(I_{j + 1 , 2 k} , I_{j + 1 , 2 k + 1} ).
+(I_{j + 1, 2 k}, I_{j + 1, 2 k + 1} ).
 $$
 
 - **原始转写:** `(Ij+1,2k, Ij+1,2k+1).`

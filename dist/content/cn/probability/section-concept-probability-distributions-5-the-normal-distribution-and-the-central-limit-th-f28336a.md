@@ -167,7 +167,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If n is large and you plot the formula k points (k, p k ) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np .
+> If n is large and you plot the formula k points (k, p k) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np.
 
 ### D2. Definition 2
 
@@ -178,7 +178,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To put this differently, if you toss a biased coin a large number of times, then the number of heads, minus its mean and divided by its standard deviation, is close to a standard normal random variable. √ 2 π) e - x 2 / 2 occurs in a huge variety The function ( 1 / of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics.
+> To put this differently, if you toss a biased coin a large number of times, then the number of heads, minus its mean and divided by its standard deviation, is close to a standard normal random variable. √ 2 π) e - x 2 / 2 occurs in a huge variety The function (1 / of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics.
 
 ### D3. Definition 3
 
@@ -211,7 +211,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (with finite mean μ and nonzero finite variance σ 2 ), we have √ lim n →∞ P (X 1 + · · · + X n ⩽ nμ + nσx) x 2 π e - y 2 / 2 d y √ = -∞ for every real number x .
+> (with finite mean μ and nonzero finite variance σ 2), we have √ lim n →∞ P (X 1 + · · · + X n ⩽ nμ + nσx) x 2 π e - y 2 / 2 d y √ = -∞ for every real number x.
 
 ### D6. Definition 6
 
@@ -222,12 +222,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This rescales X 1 +· · ·+ X n to have mean 0 and variance 1, and the probability ⩽ x .
+> This rescales X 1 +· · ·+ X n to have mean 0 and variance 1, and the probability ⩽ x.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.289 · `high`
 
@@ -282,7 +282,7 @@ $$
 ### F6. mathematical-expression · PDF p.289 · `high`
 
 $$
-2\pi e^{- x 2 / 2} .
+2\pi e^{- x 2 / 2}.
 $$
 
 - **原始转写:** `2πe-x2/2.`
@@ -291,9 +291,11 @@ $$
 
 ### F7. probability · PDF p.289 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** 2πe-x2/2. √ This is the density function of a famous distribution known as the standard normal distribution on R. It is
@@ -301,9 +303,11 @@ $$
 
 ### F8. probability · PDF p.289 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2\pi )e^{- x 2 / 2}
-$$
+```
 
 - **原始转写:** `2π)e-x2/2`
 - **英文上下文:** a standard normal random variable. √ The function (1/ of mathematical contexts, from probability theory to
@@ -311,9 +315,11 @@ $$
 
 ### F9. transform · PDF p.289 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1/
-$$
+```
 
 - **原始转写:** `(1/`
 - **英文上下文:** √ 2π)e-x2/2occurs in a huge variety of mathematical contexts, from probability theory to fourier analysis [III.27] to quantum mechanics. Why
@@ -361,9 +367,11 @@ $$
 
 ### F14. inequality · PDF p.290 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{n \to \infty}(X_{1} + \cdot \cdot \cdot + X_{n} \le n\mu +
-$$
+```
 
 - **原始转写:** `n→∞P(X1 + · · · + Xn ⩽nμ +`
 - **英文上下文:** to add one “point at infinity” for each possible slope lim nσx) that a line can have. With an appropriate topology, this
@@ -371,9 +379,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.290 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n\sigma x)
-$$
+```
 
 - **原始转写:** `nσx)`
 - **英文上下文:** lim n→∞P(X1 + · · · + Xn ⩽nμ + that a line can have. With an appropriate topology, this x
@@ -391,9 +401,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.290 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sqrt{}n\sigma ,
-$$
+```
 
 - **原始转写:** `√nσ,`
 - **英文上下文:** · · · + Xn is nμ and its standard deviation is√nσ,
@@ -411,9 +423,11 @@ $$
 
 ### F19. probability · PDF p.290 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (X_{1} +\cdot \cdot \cdot +X_{n} -n\mu )/\sqrt{}n\sigma
-$$
+```
 
 - **原始转写:** `(X1 +· · ·+Xn -nμ)/√nσ`
 - **英文上下文:** so another way of thinking about this is to let Yn = site points identified. It is then not hard to see that any two lines meet in exactly one point (since any to have mean 0 and variance 1, and the probability
@@ -432,30 +446,32 @@ $$
 ### F21. limit · PDF p.290 · `high`
 
 $$
-(z_{1}, z_{2}, . . . , z_{n + 1} )
+(z_{1}, z_{2},..., z_{n + 1} )
 $$
 
-- **原始转写:** `(z1, z2, . . . , zn+1)`
+- **原始转写:** `(z1, z2,..., zn+1)`
 - **英文上下文:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **转写说明:** clean mathematical typography
 
 ### F22. limit · PDF p.290 · `high`
 
-$$
-(z_{1}, z_{2}, . . . , z_{n + 1} ) z^{i} is 0, with
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(z1, z2, . . . , zn+1) zi is 0, with`
+```text
+(z_{1}, z_{2}, . . . , z_{n + 1} ) z^{i} is 0, with
+```
+
+- **原始转写:** `(z1, z2,..., zn+1) zi is 0, with`
 - **英文上下文:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **转写说明:** clean mathematical typography
 
 ### F23. limit · PDF p.290 · `high`
 
 $$
-(\lambda z_{1}, \lambda z_{2}, . . . , \lambda z_{n + 1} )
+(\lambda z_{1}, \lambda z_{2},..., \lambda z_{n + 1} )
 $$
 
-- **原始转写:** `(λz1, λz2, . . . , λzn+1)`
+- **原始转写:** `(λz1, λz2,..., λzn+1)`
 - **英文上下文:** plex projective n-space is the set of all points of the of heights of adults in a given town, have a familiar A useful application of the central limit theorem λ is a nonzero complex scalar. This is the set of all
 - **转写说明:** clean mathematical typography
 
@@ -491,9 +507,11 @@ $$
 
 ### F27. inequality · PDF p.290 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P_{n \to \infty}(X \le ^{1}
-$$
+```
 
 - **原始转写:** `n→∞P(X ⩽1`
 - **英文上下文:** √ 2πe-y2/2 dy. 2n + 1
@@ -501,9 +519,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.290 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n_{2} + 1 nx) =_{-\infty}
-$$
+```
 
 - **原始转写:** `2n + 1nx) =-∞`
 - **英文上下文:** 2πe-y2/2 dy. n→∞P(X ⩽1 an example is q(x1, x2, x3) = x2 the coefficients 1, -3, and 4 are integers, but the idea
@@ -516,7 +536,7 @@ q(x_{1}, x_{2}, x_{3}) = x^{2}
 $$
 
 - **原始转写:** `q(x1, x2, x3) = x2`
-- **英文上下文:** degree 2 in some finite set of unknowns x1, x2, . . . , xn: -∞ the coefficients 1, -3, and 4 are integers, but the idea generalizes straightforwardly from Z to any ring R.
+- **英文上下文:** degree 2 in some finite set of unknowns x1, x2,..., xn: -∞ the coefficients 1, -3, and 4 are integers, but the idea generalizes straightforwardly from Z to any ring R.
 - **转写说明:** clean mathematical typography
 
 
@@ -526,25 +546,25 @@ $$
 
 **中文导读：** 这是“The Normal Distribution and the Central Limit Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> the Central Limit Theorem As we have seen, for the binomial distribution with parameters n and p , the probability p k is given by the n p k ( 1 - p) n - k .
+> the Central Limit Theorem As we have seen, for the binomial distribution with parameters n and p, the probability p k is given by the n p k (1 - p) n - k.
 
 ### T2. 公式性陈述 · PDF p.289-290 · `medium`
 
 **中文导读：** 这是“The Normal Distribution and the Central Limit Theorem”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If n is large and you plot the formula k points (k, p k ) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np .
+> If n is large and you plot the formula k points (k, p k) on a graph, then you will notice that they lie in a bell-shaped curve that has a sharp peak around the mean np.
 
 ### T3. 公式性陈述 · PDF p.289-290 · `medium`
 
 **中文导读：** 这是“The Normal Distribution and the Central Limit Theorem”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we do this, then the twodimensional “density function” is given by the formula ( 1 / 2 π) e - x 2 / 2 e - y 2 / 2 , which can conveniently be written as ( 1 / 2 π) e - r 2 / 2 , where r denotes the length of (x, y) .
+> If we do this, then the twodimensional “density function” is given by the formula (1 / 2 π) e - x 2 / 2 e - y 2 / 2, which can conveniently be written as (1 / 2 π) e - r 2 / 2, where r denotes the length of (x, y).
 
 ### T4. 定理 · PDF p.289-290 · `high`
 
 **中文导读：** 这是“The Normal Distribution and the Central Limit Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The central limit theorem states that, for any sequence of independent and identically distributed random variables X 1 , X 2 , . . .
+> The central limit theorem states that, for any sequence of independent and identically distributed random variables X 1, X 2,...
 
 ### T5. 定理 · PDF p.289-290 · `high`
 

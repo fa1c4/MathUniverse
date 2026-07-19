@@ -135,7 +135,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity , which means that adding zero to any number leaves that number unchanged.
+> However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity, which means that adding zero to any number leaves that number unchanged.
 
 
 ## 完整公式与数学表达式
@@ -148,7 +148,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“The Integers”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity , which means that adding zero to any number leaves that number unchanged.
+> However, it is now thought of as much more than just a convenience, and the property that makes it significant is that it is an additive identity, which means that adding zero to any number leaves that number unchanged.
 
 
 ## 数学概念清单

@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - The Tower of Hanoi
 - The Extended Euclid Algorithm
-- Bé-
-- zout’s lemma
+- Bézout’s lemma
 - extended Euclid algorithm
 key_ideas: []
 questions:
@@ -48,8 +47,7 @@ keywords:
 - Algorithms
 - The Tower of Hanoi
 - The Extended Euclid Algorithm
-- Bé-
-- zout’s lemma
+- Bézout’s lemma
 - extended Euclid algorithm
 source_synopsis_en: ''
 outline: []
@@ -117,7 +115,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Iteration versus Recursion：complete mathematical theory card
+# Iteration versus Recursion: complete mathematical theory card
 
 > 中文: **Iteration versus Recursion**
 
@@ -143,7 +141,7 @@ The first is iteration : one computes the first terms, then one obtains succeedi
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.136 · `medium`
 
@@ -168,7 +166,7 @@ $$
 ### F3. definition · PDF p.137 · `high`
 
 $$
-(u^{′}, v^{′})
+(u^{\\text{prime}}, v^{\\text{prime}})
 $$
 
 - **Source transcription:** `(u′, v′)`
@@ -177,9 +175,11 @@ $$
 
 ### F4. definition · PDF p.137 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{′}b+v^{′}r =
-$$
+```
 
 - **Source transcription:** `u′b+v′r =`
 - **Context:** II. The Origins of Modern Mathematics can be defined using recursion. Suppose we can find a d. Since a = qb + r, we can substitute r = a -qb into this equation and deduce that d = u′b + v′(a -qb) =
@@ -207,9 +207,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.137 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v_{′}a+(u_{′}-v_{′}q)b d = u^{′}b + v^{′}(a -qb) =
-$$
+```
 
 - **Source transcription:** `v′a+(u′-v′q)b d = u′b + v′(a -qb) =`
 - **Context:** pair (u′, v′) that works for b and r: that is, u′b+v′r = d. Since a = qb + r, we can substitute r = a -qb into we have ua + vb = d. Since a pair (u, v) that works for a and b can be easily calculated from a pair (u′, v′)
@@ -218,7 +220,7 @@ $$
 ### F8. equation-or-identity · PDF p.137 · `high`
 
 $$
-u = v^{′}and v = u^{′}-v^{′}q,
+u = v^{\\text{prime}}\text{and} v = u^{\\text{prime}}-v^{\\text{prime}}q,
 $$
 
 - **Source transcription:** `u = v′and v = u′-v′q,`
@@ -267,9 +269,11 @@ $$
 
 ### F13. inequality · PDF p.137 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le r < b
-$$
+```
 
 - **Source transcription:** `⩽r < b`
 - **Context:** can write a = qb + r with 0 ⩽r < b. The algo-
@@ -277,9 +281,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.137 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a, b) =
-$$
+```
 
 - **Source transcription:** `(a, b) =`
 - **Context:** rithm depended on the observation that gcd(a, b) =
@@ -314,7 +320,7 @@ The first is iteration : one computes the first terms, then one obtains succeedi
 
 ### T2. Lemma · PDF p.136-137 · `medium`
 
-An important extension of Euclid’s algorithm is Bé- zout’s lemma , which states that for any pair of positive integers (a, b) there exist (not necessarily positive) integers u and v such that ua + vb = d = gcd (a, b).
+An important extension of Euclid’s algorithm is Bé- zout’s lemma, which states that for any pair of positive integers (a, b) there exist (not necessarily positive) integers u and v such that ua + vb = d = gcd (a, b).
 
 ### T3. Lemma · PDF p.136-137 · `medium`
 

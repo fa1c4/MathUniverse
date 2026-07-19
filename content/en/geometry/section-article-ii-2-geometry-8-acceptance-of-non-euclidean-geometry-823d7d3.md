@@ -176,7 +176,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Acceptance of Non-Euclidean Geometry：complete mathematical theory card
+# Acceptance of Non-Euclidean Geometry: complete mathematical theory card
 
 > 中文: **Acceptance of Non-Euclidean Geometry**
 
@@ -204,7 +204,7 @@ This kind of geometry could be done in a variety of ways, he suggested, by means
 - **Chinese term:** geodesics
 - **Evidence:** PDF p.114-116; confidence `medium`
 
-Such curves are called geodesics .
+Such curves are called geodesics.
 
 ### D3. Definition 3
 

@@ -167,21 +167,21 @@ formula_confidence:
 
 > A number of what are called “modes of use” of DES have been developed.
 
-### D4. ECB ( electronic codebook ) mode
+### D4. ECB (electronic codebook) mode
 
-- **英文术语:** ECB (for electronic codebook ) mode
+- **英文术语:** ECB (for electronic codebook) mode
 - **证据位置:** PDF p.912; confidence `high`
 
-**中文结构化表述：** 原文将该对象命名为“ECB ( electronic codebook ) mode”；严格条件见英文陈述。
+**中文结构化表述：** 原文将该对象命名为“ECB (electronic codebook) mode”；严格条件见英文陈述。
 
 **原文严谨表述：**
 
-> Simply using the algorithm to encrypt each 64-bit block of data in turn is called ECB (for electronic codebook ) mode.
+> Simply using the algorithm to encrypt each 64-bit block of data in turn is called ECB (for electronic codebook) mode.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.912 · `high`
 
@@ -195,9 +195,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.912 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [R \oplus F(L), L]. (Here R \oplus F(L)
-$$
+```
 
 - **原始转写:** `[R ⊕F(L), L]. (Here R ⊕F(L)`
 - **英文上下文:** bit sequences to 32-bit sequences. You then replace the ment of F256, the field of order 256. Encryption consists of ten or more rounds (the exact number depending denotes the result of taking the mod-2 sum of R and
@@ -236,7 +238,7 @@ $$
 - **Feistel 密码 — Feistel cipher** · PDF p.912
 - **Rijndael — Rijndael** · PDF p.912
 - **什么的数量 — number of what** · PDF p.912
-- **ECB ( electronic codebook ) mode — ECB (for electronic codebook ) mode** · PDF p.912
+- **ECB (electronic codebook) mode — ECB (for electronic codebook) mode** · PDF p.912
 
 ## 展开的原书交叉引用
 

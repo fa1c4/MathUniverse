@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# From Varieties to Rings to Schemes：complete mathematical theory card
+# From Varieties to Rings to Schemes: complete mathematical theory card
 
 > 中文: **From Varieties to Rings to Schemes**
 

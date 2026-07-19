@@ -19,8 +19,7 @@ objects:
 - Michael Harris
 - Dialogue on Free Will
 - Proceedings of the ICM, Helsinki, 1978
-- A Mathemati-
-- cian’s Apology
+- A Mathematician’s Apology
 - Notices
 - of the American Mathematical Society
 - Principles of Philosophy
@@ -28,12 +27,10 @@ objects:
 - postmodernism
 - Reflections on my Eightieth
 - Birthday
-- Libéra-
-- tion
+- Libération
 - Syntaxis
 - Of Grammatology
-- Kai KeinRe-
-- spekt
+- Kai KeinRespekt
 - Mathematics and the Roots of Postmodern Thought
 - Notices of the American
 - Mathematical Society
@@ -72,8 +69,7 @@ keywords:
 - Michael Harris
 - Dialogue on Free Will
 - Proceedings of the ICM, Helsinki, 1978
-- A Mathemati-
-- cian’s Apology
+- A Mathematician’s Apology
 - Notices
 - of the American Mathematical Society
 - Principles of Philosophy
@@ -81,12 +77,10 @@ keywords:
 - postmodernism
 - Reflections on my Eightieth
 - Birthday
-- Libéra-
-- tion
+- Libération
 - Syntaxis
 - Of Grammatology
-- Kai KeinRe-
-- spekt
+- Kai KeinRespekt
 - Mathematics and the Roots of Postmodern Thought
 - Notices of the American
 - Mathematical Society
@@ -120,8 +114,7 @@ keywords:
 - Towards a Philosophy of Real
 - What Mathematics Has
 - Done
-- Scientific Ameri-
-- can
+- Scientific American
 - Notices of the American Mathematical Society
 - semi-rigorous
 - Scientific
@@ -135,8 +128,7 @@ keywords:
 - help it
 - Idee
 - Begriff
-- Récoltes et Sem-
-- ailles
+- Récoltes et Sem ailles
 - prelude
 - private
 - public
@@ -147,14 +139,11 @@ keywords:
 - Mathematics and the Image of Reason
 - real
 - Imagining Numbers
-- 'Mathematics: Frontiers and Perspec-'
-- tives
+- 'Mathematics: Frontiers and Perspectives'
 - Système de la Mode
 - Knowledge and Social Imagery
-- Mathematics Un-
-- limited—2001 and Beyond
-- Towards a Philosophy of Real Mathemat-
-- ics
+- Mathematics Unlimited—2001 and Beyond
+- Towards a Philosophy of Real Mathematics
 - Analyse Mathématique I
 - 'Mathematics: A Very Short Introduction'
 - Representing and Intervening
@@ -358,7 +347,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# “Why Mathematics?” You Might Ask：complete mathematical theory card
+# “Why Mathematics?” You Might Ask: complete mathematical theory card
 
 > 中文: **“Why Mathematics?” You Might Ask**
 
@@ -419,7 +408,7 @@ Gödel’s theorem, that it is impossible to prove, within a formal system, that
 
 ### T3. Theorem · PDF p.989-1000 · `high`
 
-Under siege from Gödel’s theorem, Popper’s attack on verificationism, Kuhn’s theory of scientific revolutions, Lakatos’s dialectical approach to the contents of knowledge in Proofs and Refutations , as well as Wittgenstein, certainty in Russell’s sense has largely been scrapped.
+Under siege from Gödel’s theorem, Popper’s attack on verificationism, Kuhn’s theory of scientific revolutions, Lakatos’s dialectical approach to the contents of knowledge in Proofs and Refutations, as well as Wittgenstein, certainty in Russell’s sense has largely been scrapped.
 
 ### T4. Theorem · PDF p.989-1000 · `high`
 

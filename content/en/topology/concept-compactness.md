@@ -24,14 +24,11 @@ objects:
 - open
 - cover
 - Heine-Borel theorem
-- maximiz-
-- ing sequence
+- maximizing sequence
 - compact
-- sequential compact-
-- ness
+- sequential compactness
 - Tychonoff’s theorem
-- com-
-- pactification
+- compactification
 - extended real line
 - stereographic projection
 - one-point compactification
@@ -71,14 +68,11 @@ keywords:
 - open
 - cover
 - Heine-Borel theorem
-- maximiz-
-- ing sequence
+- maximizing sequence
 - compact
-- sequential compact-
-- ness
+- sequential compactness
 - Tychonoff’s theorem
-- com-
-- pactification
+- compactification
 - extended real line
 - stereographic projection
 - one-point compactification
@@ -294,7 +288,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Compactness and Compactification：complete mathematical theory card
+# Compactness and Compactification: complete mathematical theory card
 
 > 中文: **紧致性与紧化**
 
@@ -315,61 +309,61 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** compact 空间
 - **Evidence:** PDF p.190-192; confidence `medium`
 
-In the categories of topological spaces and metric spaces, these “almostfinite” objects are known as compact spaces .
+In the categories of topological spaces and metric spaces, these “almostfinite” objects are known as compact spaces.
 
 ### D2. Bolzano-Weierstrass theorem
 
 - **Chinese term:** Bolzano-Weierstrass 定理
 - **Evidence:** PDF p.190-192; confidence `medium`
 
-(This statement is known as the Bolzano-Weierstrass theorem .) To these assertions we can add a fourth (which, like the others, has a rather trivial analogue for finite sets).
+(This statement is known as the Bolzano-Weierstrass theorem.) To these assertions we can add a fourth (which, like the others, has a rather trivial analogue for finite sets).
 
 ### D3. cover
 
 - **Chinese term:** cover
 - **Evidence:** PDF p.190-192; confidence `high`
 
-If V is a collection of open sets and the union of all these open sets contains X (in which case V is called an open cover of X ), then there must exist a finite subcollection V n 1 , V n 2 , . . . , V n k of sets in V that still covers X .
+If V is a collection of open sets and the union of all these open sets contains X (in which case V is called an open cover of X), then there must exist a finite subcollection V n 1, V n 2,..., V n k of sets in V that still covers X.
 
 ### D4. compact
 
 - **Chinese term:** compact
 - **Evidence:** PDF p.190-192; confidence `medium`
 
-To oversimplify a little, we say that a topological space X is compact if one (and hence all) of the above four assertions holds for X .
+To oversimplify a little, we say that a topological space X is compact if one (and hence all) of the above four assertions holds for X.
 
 ### D5. Tychonoff’s theorem
 
 - **Chinese term:** Tychonoff’s 定理
 - **Evidence:** PDF p.190-192; confidence `medium`
 
-This last result is known as Tychonoff’s theorem .
+This last result is known as Tychonoff’s theorem.
 
 ### D6. pactification
 
 - **Chinese term:** pactification
 - **Evidence:** PDF p.190-192; confidence `medium`
 
-However, one can often recover compactness by adding a few more points to the space: this process is known as compactification .
+However, one can often recover compactness by adding a few more points to the space: this process is known as compactification.
 
 ### D7. plexity class
 
 - **Chinese term:** plexity class
 - **Evidence:** PDF p.190-192; confidence `medium`
 
-Computational Complexity Classes line by adding one point at each end: we call the added points +∞ and -∞ .
+Computational Complexity Classes line by adding one point at each end: we call the added points +∞ and -∞.
 
 ### D8. extended real line
 
 - **Chinese term:** extended real 直线
 - **Evidence:** PDF p.190-192; confidence `medium`
 
-The resulting object, known as the extended real line [ -∞ , +∞ ] , can be given a topology in a natural way, which basically defines what it means to converge to +∞ or to -∞ .
+The resulting object, known as the extended real line [-∞, +∞], can be given a topology in a natural way, which basically defines what it means to converge to +∞ or to -∞.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.191 · `high`
 
@@ -464,7 +458,7 @@ $$
 ### F10. mathematical-expression · PDF p.192 · `high`
 
 $$
-[-\infty , +\infty ]
+[-\infty, +\infty ]
 $$
 
 - **Source transcription:** `[-∞, +∞]`
@@ -474,11 +468,11 @@ $$
 ### F11. mathematical-expression · PDF p.192 · `medium`
 
 $$
-\mathbb{Z}/2\mathbb{Z},\mathbb{Z}/3\mathbb{Z},\mathbb{Z}/4\mathbb{Z}, . . .
+\mathbb{Z}/2\mathbb{Z},\mathbb{Z}/3\mathbb{Z},\mathbb{Z}/4\mathbb{Z},...
 $$
 
-- **Source transcription:** `Z/2Z, Z/3Z, Z/4Z, . . .`
-- **Context:** ble to compactify the sequence Z/2Z, Z/3Z, Z/4Z, . . . of
+- **Source transcription:** `Z/2Z, Z/3Z, Z/4Z,...`
+- **Context:** ble to compactify the sequence Z/2Z, Z/3Z, Z/4Z,... of
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F12. equation-or-identity · PDF p.192 · `high`
@@ -494,7 +488,7 @@ $$
 ### F13. mathematical-expression · PDF p.192 · `high`
 
 $$
-(x/(1 +_{2} x^{2}), x^{2}/(1 + x^{2})), then
+(x/(1 +_{2} x^{2}), x^{2}/(1 + x^{2})), \text{then}
 $$
 
 - **Source transcription:** `(x/(1 +2 x2), x2/(1 + x2)), then`
@@ -503,9 +497,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.192 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (0, 1
-$$
+```
 
 - **Source transcription:** `(0, 1`
 - **Context:** gle point removed. (For example, if one maps the real analysis, and algebra. 2), with III.10
@@ -516,11 +512,11 @@ $$
 
 ### T1. Theory statement · PDF p.190-192 · `medium`
 
-(This fact is sometimes known as the infinite pigeonhole principle .) The first statement—that all functions on a finite set are bounded—can be viewed as a very simple example of a local-to-global principle .
+(This fact is sometimes known as the infinite pigeonhole principle.) The first statement—that all functions on a finite set are bounded—can be viewed as a very simple example of a local-to-global principle.
 
 ### T2. Theory statement · PDF p.190-192 · `medium`
 
-The hypothesis is an assertion of “local” boundedness: it asserts that | f(x) | is bounded for each point x ∈ X separately, but with a bound that may depend on x .
+The hypothesis is an assertion of “local” boundedness: it asserts that | f(x) | is bounded for each point x ∈ X separately, but with a bound that may depend on x.
 
 ### T3. Theory statement · PDF p.190-192 · `medium`
 
@@ -528,15 +524,15 @@ The hypothesis is an assertion of “local” boundedness: it asserts that | f(x
 
 ### T4. Theorem · PDF p.190-192 · `high`
 
-(This statement is known as the Bolzano-Weierstrass theorem .) To these assertions we can add a fourth (which, like the others, has a rather trivial analogue for finite sets).
+(This statement is known as the Bolzano-Weierstrass theorem.) To these assertions we can add a fourth (which, like the others, has a rather trivial analogue for finite sets).
 
 ### T5. Theorem · PDF p.190-192 · `high`
 
-The Heine-Borel theorem asserts that when X is a subset of a Euclidean space R n , the above statements are all true when X is topologically closed and bounded, and all false otherwise.
+The Heine-Borel theorem asserts that when X is a subset of a Euclidean space R n, the above statements are all true when X is topologically closed and bounded, and all false otherwise.
 
 ### T6. Theorem · PDF p.190-192 · `high`
 
-This last result is known as Tychonoff’s theorem .
+This last result is known as Tychonoff’s theorem.
 
 
 ## Mathematical concept inventory
@@ -598,7 +594,7 @@ This last result is known as Tychonoff’s theorem .
 - **Graph node:** `concept-linear-operators`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 191
-> ple, in the category of groups there is a notion of a pro-finite group ; for linear operators [III.50] between normed spaces [III.62] the analogous notion is that of
+> ple, in the category of groups there is a notion of a pro-finite group; for linear operators [III.50] between normed spaces [III.62] the analogous notion is that of
 
 ### R5. Measures (III.55)
 
@@ -622,7 +618,7 @@ This last result is known as Tychonoff’s theorem .
 - **Graph node:** `concept-banach-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 191
-> pro-finite group ; for linear operators [III.50] between normed spaces [III.62] the analogous notion is that of a compact operator , which is “almost of finite rank”;
+> pro-finite group; for linear operators [III.50] between normed spaces [III.62] the analogous notion is that of a compact operator, which is “almost of finite rank”;
 
 ### R8. Topological Spaces (III.90)
 

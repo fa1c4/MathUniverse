@@ -19,8 +19,7 @@ summary_en: Within “Mathematics and Chemistry,” this section develops the to
 intuition: ''
 objects:
 - Lennard-Jones cluster
-- Lenn-
-- ard-Jones potential-energy function
+- Lennard-Jones potential-energy function
 - Lennard-Jones
 - cluster problem
 key_ideas: []
@@ -47,8 +46,7 @@ keywords:
 - 数学与化学
 - Mathematics and Chemistry
 - Lennard-Jones cluster
-- Lenn-
-- ard-Jones potential-energy function
+- Lennard-Jones potential-energy function
 - Lennard-Jones
 - cluster problem
 source_synopsis_en: ''
@@ -114,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Protein Structure：complete mathematical theory card
+# Protein Structure: complete mathematical theory card
 
 > 中文: **Protein Structure**
 

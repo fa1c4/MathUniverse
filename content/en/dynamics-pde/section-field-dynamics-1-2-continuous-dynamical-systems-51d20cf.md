@@ -127,7 +127,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Continuous Dynamical Systems：complete mathematical theory card
+# Continuous Dynamical Systems: complete mathematical theory card
 
 > 中文: **Continuous Dynamical Systems**
 
@@ -148,7 +148,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** trajectory
 - **Evidence:** PDF p.517-518; confidence `high`
 
-A solution is called an orbit or trajectory , and is parametrized by a number t , which one usually thinks of as time, that takes real values and varies continuously: hence the name “continuous” dynamical system.
+A solution is called an orbit or trajectory, and is parametrized by a number t, which one usually thinks of as time, that takes real values and varies continuously: hence the name “continuous” dynamical system.
 
 ### D2. deterministic
 
@@ -160,12 +160,12 @@ A solution is called an orbit or trajectory , and is parametrized by a number t 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.517 · `high`
 
 $$
-x^{′′} (t) = -x(t)
+x^{\\text{prime} \\text{prime} } (t) = -x(t)
 $$
 
 - **Source transcription:** `x′′(t) = -x(t)`
@@ -195,7 +195,7 @@ $$
 ### F4. equation-or-identity · PDF p.517 · `high`
 
 $$
-r_{i} = (x_{i 1} , x_{i 2} , x_{i 3} )
+r_{i} = (x_{i 1}, x_{i 2}, x_{i 3} )
 $$
 
 - **Source transcription:** `ri = (xi1, xi2, xi3)`
@@ -204,9 +204,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.517 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{i} (y_{i 1} , y_{i 2} , y_{i 3} )
-$$
+```
 
 - **Source transcription:** `i= (yi1, yi2, yi3)`
 - **Context:** i= (yi1, yi2, yi3). Thus, the N-body problem is a good
@@ -215,21 +217,23 @@ $$
 ### F6. equation-or-identity · PDF p.517 · `high`
 
 $$
-(t)_{i} = f_{i}(x_{1}(t), . . . , x_{n}(t)),
+(t)_{i} = f_{i}(x_{1}(t),..., x_{n}(t)),
 $$
 
-- **Source transcription:** `i(t) = fi(x1(t), . . . , xn(t)),`
+- **Source transcription:** `i(t) = fi(x1(t),..., xn(t)),`
 - **Context:** the form x′ or alternatively we can write all the equations at once in the form x′(t) = f(x(t)), where x(t) is the vec-
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.517 · `medium`
 
-$$
-tor (x_{1}(t), . . . , x x^{′}(t)_{n}(t)) = f and(x f(t)) = (f, where_{1}, . . . , f x_{n}(t)) is the vec-
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `tor (x1(t), . . . , x x′(t)n(t)) = f and(x f(t)) = (f, where1, . . . , f xn(t)) is the vec-`
-- **Context:** i(t) = fi(x1(t), . . . , xn(t)), or alternatively we can write all the equations at once from Rnto Rn. Note that f is assumed not to depend on t. If it does, then the system can be brought into
+```text
+tor (x_{1}(t), . . . , x x^{′}(t)_{n}(t)) = f and(x f(t)) = (f, where_{1}, . . . , f x_{n}(t)) is the vec-
+```
+
+- **Source transcription:** `tor (x1(t),..., x x′(t)n(t)) = f and(x f(t)) = (f, where1,..., f xn(t)) is the vec-`
+- **Context:** i(t) = fi(x1(t),..., xn(t)), or alternatively we can write all the equations at once from Rnto Rn. Note that f is assumed not to depend on t. If it does, then the system can be brought into
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F8. equation-or-identity · PDF p.517 · `high`
@@ -244,9 +248,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (t)_{n + 1} =
-$$
+```
 
 - **Source transcription:** `n+1(t) =`
 - **Context:** standard form by adding the variable xn+1 = t and the differential equation x′ dimension of the system from n to n + 1. The simplest systems are linear ones, where f is
@@ -274,9 +280,11 @@ $$
 
 ### F12. matrix · PDF p.517 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (t)_{1} =
-$$
+```
 
 - **Source transcription:** `1(t) =`
 - **Context:** a linear map: that is, f(x) is given by Ax for some constant n × n matrix A. The system above, x′ x2(t) and x′ 2(t) = -x1(t), is an example of a linear
@@ -285,7 +293,7 @@ $$
 ### F13. matrix · PDF p.517 · `high`
 
 $$
-x_{2}(t) and x\frac{′}{2}(t) = -x_{1}(t)
+x_{2}(t) \text{and} x\frac{\\text{prime} }{2}(t) = -x_{1}(t)
 $$
 
 - **Source transcription:** `x2(t) and x2′(t) = -x1(t)`

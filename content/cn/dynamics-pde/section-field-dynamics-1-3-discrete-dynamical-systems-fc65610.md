@@ -150,7 +150,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In this instance, the sequence of points we saw earlier, x 0 , x 1 , . . . , x k , . . . , where x k = N f (x k - 1 ) , is called the orbit of x 0 .
+> In this instance, the sequence of points we saw earlier, x 0, x 1,..., x k,..., where x k = N f (x k - 1), is called the orbit of x 0.
 
 ### D2. 迭代
 
@@ -161,31 +161,31 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that it is obtained by iteration of the function N f , i.e., by repeated application of the function.
+> We say that it is obtained by iteration of the function N f, i.e., by repeated application of the function.
 
 ### D3. periodic
 
 - **英文术语:** periodic
 - **证据位置:** PDF p.518; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“periodic”： it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k , but none of the x j for 0 ⩽ j < ℓ are periodic。
+**中文结构化表述：** 当满足以下条件时，称该对象为“periodic”： it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k, but none of the x j for 0 ⩽ j < ℓ are periodic。
 
 **原文严谨表述：**
 
-> The orbit is called preperiodic if it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k , but none of the x j for 0 ⩽ j < ℓ are periodic.
+> The orbit is called preperiodic if it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k, but none of the x j for 0 ⩽ j < ℓ are periodic.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.518 · `high`
 
 $$
-x_{0}, x_{1}, . . . , x_{k}, . . . , where x_{k} = N_{f} (x_{k - 1} )
+x_{0}, x_{1},..., x_{k},..., \text{where} x_{k} = N_{f} (x_{k - 1} )
 $$
 
-- **原始转写:** `x0, x1, . . . , xk, . . . , where xk = Nf (xk-1)`
+- **原始转写:** `x0, x1,..., xk,..., where xk = Nf (xk-1)`
 - **英文上下文:** this instance, the sequence of points we saw earlier, points sufficiently close to it stay close to it at all future times. It is called asymptotically stable if all sufficiently orbit of x0. We say that it is obtained by iteration of
 - **转写说明:** clean mathematical typography
 
@@ -221,9 +221,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.518 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G(0) =
-$$
+```
 
 - **原始转写:** `G(0) =`
 - **英文上下文:** one periodic orbit, namely 0. Since G(0) = 0, this orbit
@@ -242,10 +244,10 @@ $$
 ### F7. equation-or-identity · PDF p.518 · `high`
 
 $$
-x_{k} = F(x_{k - 1} ) . . . , x_{- 2} , x_{- 1} , x_{0}, x_{1}, x_{2}, . . . , where
+x_{k} = F(x_{k - 1} )..., x_{- 2}, x_{- 1}, x_{0}, x_{1}, x_{2},..., \text{where}
 $$
 
-- **原始转写:** `xk = F(xk-1) . . . , x-2, x-1, x0, x1, x2, . . . , where`
+- **原始转写:** `xk = F(xk-1)..., x-2, x-1, x0, x1, x2,..., where`
 - **英文上下文:** and backwards and obtain the full orbit of x0 as the from a continuous dynamical system, in dimension n, ping in dimension n -1. The idea is as follows. Supinteger values.
 - **转写说明:** clean mathematical typography
 
@@ -271,12 +273,14 @@ $$
 
 ### F10. definition · PDF p.518 · `low`
 
-$$
-j = 1, . . . , k -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `j = 1, . . . , k -`
-- **英文上下文:** xj ≠x0 for j = 1, . . . , k -1. The orbit is called pre-
+```text
+j = 1, . . . , k -
+```
+
+- **原始转写:** `j = 1,..., k -`
+- **英文上下文:** xj ≠x0 for j = 1,..., k -1. The orbit is called pre-
 - **转写说明:** expression appears truncated
 
 ### F11. definition · PDF p.518 · `high`
@@ -286,14 +290,16 @@ x_{j} \ne x_{0}
 $$
 
 - **原始转写:** `xj ≠x0`
-- **英文上下文:** xj ≠x0 for j = 1, . . . , k -1. The orbit is called pre-
+- **英文上下文:** xj ≠x0 for j = 1,..., k -1. The orbit is called pre-
 - **转写说明:** clean mathematical typography
 
 ### F12. inequality · PDF p.518 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le j < ℓ
-$$
+```
 
 - **原始转写:** `⩽j < ℓ`
 - **英文上下文:** of period k, but none of the xj for 0 ⩽j < ℓare peri-

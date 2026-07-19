@@ -92,7 +92,7 @@ relations:
   count: 1
 ---
 
-# Paley，R. E. . C.
+# Paley，R. E.. C.
 
 > English: **Paley, R. E. A. C.**
 

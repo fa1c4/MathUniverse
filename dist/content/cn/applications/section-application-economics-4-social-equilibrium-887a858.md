@@ -166,7 +166,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To save space, we shall denote this sequence, which consists of every household’s consumption vector except h ’s, by X - h .
+> To save space, we shall denote this sequence, which consists of every household’s consumption vector except h ’s, by X - h.
 
 ### D2. 社会均衡
 
@@ -177,18 +177,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call any such state of affairs a social equilibrium .
+> We call any such state of affairs a social equilibrium.
 
 ### D3. 社会均衡
 
 - **英文术语:** social equilibrium
 - **证据位置:** PDF p.922-924; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“社会均衡”：, for every h , the choice X ∗ h of household h maximizes the well-being W h ( X h ) over all choices of X h in its feasible set F h ( X ∗ - h ) 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“社会均衡”：, for every h, the choice X ∗ h of household h maximizes the well-being W h (X h) over all choices of X h in its feasible set F h (X ∗ - h) 。
 
 **原文严谨表述：**
 
-> Formally, a sequence ( X ∗ 1 , . . . , X ∗ H ) of household choices is called a social equilibrium if, for every h , the choice X ∗ h of household h maximizes the well-being W h ( X h ) over all choices of X h in its feasible set F h ( X ∗ - h ) .
+> Formally, a sequence (X ∗ 1,..., X ∗ H) of household choices is called a social equilibrium if, for every h, the choice X ∗ h of household h maximizes the well-being W h (X h) over all choices of X h in its feasible set F h (X ∗ - h).
 
 ### D4. quasi-concave
 
@@ -199,7 +199,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Assume that each well-being function W h is continuous and quasi-concave (which means that for any potentially feasible choice X ′ h in J h , the set of X h in J h for which W h ( X h ) is greater than or equal to W h ( X ′ h ) is convex).
+> Assume that each well-being function W h is continuous and quasi-concave (which means that for any potentially feasible choice X ′ h in J h, the set of X h in J h for which W h (X h) is greater than or equal to W h (X ′ h) is convex).
 
 ### D5. 社会均衡
 
@@ -210,7 +210,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In Becky’s world, a social equilibrium is called a market equilibrium .
+> In Becky’s world, a social equilibrium is called a market equilibrium.
 
 ### D6. 社会均衡
 
@@ -226,7 +226,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.922 · `high`
 
@@ -240,9 +240,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.922 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Y_{i}. (Thus, X(j) =
-$$
+```
 
 - **原始转写:** `Yi. (Thus, X(j) =`
 - **英文上下文:** tionships explain why Becky’s father’s skills as a lawyer Social Equilibrium Yi(j) is the
@@ -260,22 +262,26 @@ $$
 
 ### F4. mathematical-expression · PDF p.923 · `low`
 
-$$
-(X_{1}, . . . ,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(X1, . . . ,`
-- **英文上下文:** holds. That is, it is a function of the sequence (X1, . . . ,
+```text
+(X_{1}, . . . ,
+```
+
+- **原始转写:** `(X1,...,`
+- **英文上下文:** holds. That is, it is a function of the sequence (X1,...,
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F5. mathematical-expression · PDF p.923 · `low`
 
-$$
-X_{h - 1} ,X_{h + 1} , . . . ,X_{H} )
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `Xh-1,Xh+1, . . . ,XH)`
-- **英文上下文:** that Fh depends on the consumptions of other households. That is, it is a function of the sequence (X1, . . . , this sequence, which consists of every household’s consumption vector except h’s, by X-h. Formally, Fh
+```text
+X_{h - 1} ,X_{h + 1} , . . . ,X_{H} )
+```
+
+- **原始转写:** `Xh-1,Xh+1,...,XH)`
+- **英文上下文:** that Fh depends on the consumptions of other households. That is, it is a function of the sequence (X1,..., this sequence, which consists of every household’s consumption vector except h’s, by X-h. Formally, Fh
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. mathematical-expression · PDF p.923 · `high`
@@ -301,18 +307,20 @@ $$
 ### F8. mathematical-expression · PDF p.923 · `medium`
 
 $$
-(X\frac{\ast}{1}, . . . , X\frac{\ast}{H})
+(X\frac{\ast}{1},..., X\frac{\ast}{H})
 $$
 
-- **原始转写:** `(X1∗, . . . , XH∗)`
+- **原始转写:** `(X1∗,..., XH∗)`
 - **英文上下文:** that give rise to those very feedbacks. We call any such state of affairs a social equilibrium. Formally, a a social equilibrium if, for every h, the choice X∗ hof
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F9. mathematical-expression · PDF p.923 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F_{h}(X^{\ast}
-$$
+```
 
 - **原始转写:** `Fh(X∗`
 - **英文上下文:** choices of Xh in its feasible set Fh(X∗
@@ -320,9 +328,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.923 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{- h}.
-$$
+```
 
 - **原始转写:** `-h).`
 - **英文上下文:** household h maximizes the well-being Wh(Xh) over all choices of Xh in its feasible set Fh(X∗
@@ -330,9 +340,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.924 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 W_{h}(X^{′}
-$$
+```
 
 - **原始转写:** `Wh(X′`
 - **英文上下文:** equilibria here. of Xh in Jh for which Wh(Xh) is greater than or equal to h) is convex). Assume also that for every household h, the feasible set Fh (recall that this is a subset
@@ -340,9 +352,11 @@ $$
 
 ### F12. inequality · PDF p.924 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P^{\ast} (\ge 0
-$$
+```
 
 - **原始转写:** `P∗(⩾0`
 - **英文上下文:** tor P∗(⩾0) and a consumption vector X∗

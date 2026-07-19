@@ -165,7 +165,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Homology Groups and the Cohomology Ring：complete mathematical theory card
+# Homology Groups and the Cohomology Ring: complete mathematical theory card
 
 > 中文: **Homology Groups and the Cohomology Ring**
 
@@ -193,21 +193,21 @@ So the fact that the zeroth homology group of the torus is isomorphic to Z means
 - **Chinese term:** [f()]
 - **Evidence:** PDF p.412-415; confidence `high`
 
-Another important property of homology groups is that they are “functorial” in the sense that a continuous map f from a space X to a space Y leads in a natural way to a homomorphism f ∗ from H i (X) to H i (Y) for each i : f ∗ ([A]) is defined to be [f(A)] .
+Another important property of homology groups is that they are “functorial” in the sense that a continuous map f from a space X to a space Y leads in a natural way to a homomorphism f ∗ from H i (X) to H i (Y) for each i : f ∗ ([A]) is defined to be [f(A)].
 
 ### D3. cohomology group
 
 - **Chinese term:** 上同调群
 - **Evidence:** PDF p.412-415; confidence `medium`
 
-Then we define the i th cohomology group H i (X) to be the homology group H n - i (X) .
+Then we define the i th cohomology group H i (X) to be the homology group H n - i (X).
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.412-415; confidence `medium`
 
-(This means that the dimension of S is n - i .) We write [S] for the corresponding cohomology class.
+(This means that the dimension of S is n - i.) We write [S] for the corresponding cohomology class.
 
 ### D5. intersection
 
@@ -219,7 +219,7 @@ For complex submanifolds of a complex manifold, intersection numbers are always 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.413 · `medium`
 
@@ -424,7 +424,7 @@ $$
 ### F21. equation-or-identity · PDF p.414 · `high`
 
 $$
-Aand^{2}= B A_{2} \cdot = A B^{′} \cdot = B 0,_{′} A= 0. \cdot B = [point],
+Aand^{2}= B A_{2} \cdot = A B^{\\text{prime}} \cdot = B 0,_{\\text{prime}} A= 0. \cdot B = [point],
 $$
 
 - **Source transcription:** `Aand2= B A2 ·= A B′ ·= B 0,′ A= 0. · B = [point],`
@@ -443,9 +443,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.414 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [B] \in H^{j}(X), then [A] \cdot [B] \in H^{i + j} (X).)
-$$
+```
 
 - **Source transcription:** `[B] ∈Hj(X), then [A] · [B] ∈Hi+j(X).)`
 - **Context:** a so-called graded ring. In particular, if [A] ∈Hi(X) X to a space Y leads in a natural way to a homomorphism f∗from Hi(X) to Hi(Y) for each i: f∗([A]) is The multiplication of cohomology classes has a rich
@@ -553,9 +555,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.414 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [CP^{1}][CP^{1}] = [
-$$
+```
 
 - **Source transcription:** `[CP1][CP1] = [`
 - **Context:** ring is described by saying that [CP1][CP1] = [point],
@@ -603,9 +607,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.415 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [CP^{1}][CP^{1}] =
-$$
+```
 
 - **Source transcription:** `[CP1][CP1] =`
 - **Context:** zero, unlike what happens in CP2where [CP1][CP1] =
@@ -626,15 +632,15 @@ $$
 
 ### T1. Theory statement · PDF p.412-415 · `medium`
 
-Algebraic Topology π 2 (S 1 × S 1 ) is the trivial group: there are no interesting maps from the 2-sphere to the 2-torus, but homology shows that there are interesting maps from other closed 2-manifolds to the 2-torus.
+Algebraic Topology π 2 (S 1 × S 1) is the trivial group: there are no interesting maps from the 2-sphere to the 2-torus, but homology shows that there are interesting maps from other closed 2-manifolds to the 2-torus.
 
 ### T2. Theory statement · PDF p.412-415 · `medium`
 
-By moving S slightly (which does not change its class in H i (X) ) we can assume that S and T intersect transversely, which implies that the intersection of S and T is a smooth submanifold of codimension i + j in X .
+By moving S slightly (which does not change its class in H i (X)) we can assume that S and T intersect transversely, which implies that the intersection of S and T is a smooth submanifold of codimension i + j in X.
 
 ### T3. Formula / identity · PDF p.412-415 · `medium`
 
-For another example, it is not hard to show that the cohomology of the complex projective plane [III.72] CP 2 has a basis given by three basic submanifolds: a point, which belongs to H 4 ( CP 2 ) because it is a submanifold of codimension 4; a complex projective line CP 1 = S 2 , which belongs to H 2 ( CP 2 ) ; and the whole manifold CP 2 , which is in H 0 ( CP 2 ) and represents the identity element 1 of the cohomology ring.
+For another example, it is not hard to show that the cohomology of the complex projective plane [III.72] CP 2 has a basis given by three basic submanifolds: a point, which belongs to H 4 (CP 2) because it is a submanifold of codimension 4; a complex projective line CP 1 = S 2, which belongs to H 2 (CP 2); and the whole manifold CP 2, which is in H 0 (CP 2) and represents the identity element 1 of the cohomology ring.
 
 ### T4. Theorem · PDF p.412-415 · `high`
 
@@ -642,7 +648,7 @@ First of all, it implies Bézout’s theorem on intersections of complex algebra
 
 ### T5. Theory statement · PDF p.412-415 · `medium`
 
-A more careful version of this argument shows that π 3 (S 2 ) is isomorphic to the integers, and the Hopf map f : S 3 → S 2 is a generator of this group.
+A more careful version of this argument shows that π 3 (S 2) is isomorphic to the integers, and the Hopf map f : S 3 → S 2 is a generator of this group.
 
 
 ## Mathematical concept inventory

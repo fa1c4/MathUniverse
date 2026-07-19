@@ -115,7 +115,7 @@ relations:
 
 ### PDF p.463 / book p.440
 
-> In other words, such a group is not neces- J can be embedded in a finitely presented group Γ , sarily finitely presented, but at least the presentation of and it is a relatively straightforward exercise to show the group is “nice” in the sense that it can be generated that if one cannot decide which words in the genby some algorithm. erators of J represent the identity, then one can- Higman’s embedding theorem states that a finitely not decide for arbitrary words in the generators of Γ generated group G is…
+> In other words, such a group is not neces- J can be embedded in a finitely presented group Γ, sarily finitely presented, but at least the presentation of and it is a relatively straightforward exercise to show the group is “nice” in the sense that it can be generated that if one cannot decide which words in the genby some algorithm. erators of J represent the identity, then one can- Higman’s embedding theorem states that a finitely not decide for arbitrary words in the generators of Γ generated group G is…
 
 ## Linked knowledge cards
 

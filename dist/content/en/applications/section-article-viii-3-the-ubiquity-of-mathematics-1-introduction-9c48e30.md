@@ -19,8 +19,7 @@ summary_en: Within “The Ubiquity of Mathematics,” this section introduces th
 intuition: ''
 objects:
 - mental
-- cate-
-- nary
+- catenary
 - the Euler-Lagrange equations
 key_ideas: []
 questions:
@@ -46,8 +45,7 @@ keywords:
 - 数学的无处不在
 - The Ubiquity of Mathematics
 - mental
-- cate-
-- nary
+- catenary
 - the Euler-Lagrange equations
 source_synopsis_en: ''
 outline: []
@@ -157,7 +155,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction：complete mathematical theory card
+# Introduction: complete mathematical theory card
 
 > 中文: **Introduction**
 
@@ -178,14 +176,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** nary
 - **Evidence:** PDF p.1000; confidence `high`
 
-(It is called a catenary .
+(It is called a catenary.
 
 ### D2. the Euler-Lagrange equations
 
 - **Chinese term:** 欧拉-拉格朗日方程
 - **Evidence:** PDF p.1000; confidence `medium`
 
-In general, the differential equations that arise from this technique are called the Euler-Lagrange equations .) Even the way that wet sand behaves when you walk across it involves interesting mathematics, as Reynolds realized in 1885.
+In general, the differential equations that arise from this technique are called the Euler-Lagrange equations.) Even the way that wet sand behaves when you walk across it involves interesting mathematics, as Reynolds realized in 1885.
 
 
 ## Formulae and mathematical expressions

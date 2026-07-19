@@ -132,7 +132,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Other Families：complete mathematical theory card
+# Other Families: complete mathematical theory card
 
 > 中文: **Other Families**
 
@@ -153,39 +153,41 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.432-433; confidence `medium`
 
-This means that if L(c) is not close to the x -axis, then the function x ↦ θ(L(x)) is differentiable at x = c , and similarly for φ and the y -axis.
+This means that if L(c) is not close to the x -axis, then the function x ↦ θ(L(x)) is differentiable at x = c, and similarly for φ and the y -axis.
 
 ### D2. pullbacks
 
 - **Chinese term:** pullbacks
 - **Evidence:** PDF p.432-433; confidence `high`
 
-The functions x ↦ θ(L(x)) and ↦ φ(L(x)) are called pullbacks , because they are the result of converting, or “pulling back,” θ and φ from functions defined on RP 1 to functions defined on C .
+The functions x ↦ θ(L(x)) and ↦ φ(L(x)) are called pullbacks, because they are the result of converting, or “pulling back,” θ and φ from functions defined on RP 1 to functions defined on C.
 
 ### D3. moduli space
 
 - **Chinese term:** 模空间空间
 - **Evidence:** PDF p.432-433; confidence `medium`
 
-We say that RP 1 (with its differentiable structure) is the moduli space of (differentiably varying families of) lines in R 2 .
+We say that RP 1 (with its differentiable structure) is the moduli space of (differentiably varying families of) lines in R 2.
 
 ### D4. differentiable family of lines
 
 - **Chinese term:** 直线的differentiable family
 - **Evidence:** PDF p.432-433; confidence `medium`
 
-This means that RP 1 carries the universal differentiable family of lines .
+This means that RP 1 carries the universal differentiable family of lines.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.433 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 C \subset \mathbb{R}^{2}\
-$$
+```
 
 - **Source transcription:** `C ⊂R2\`
 - **Context:** differentiable curve C ⊂R2\0 the map c ↦L(c) comes
@@ -214,7 +216,7 @@ $$
 ### F4. definition · PDF p.433 · `medium`
 
 $$
-x \mapsto \theta (L(x)) and \mapsto \phi (L(x))
+x \mapsto \theta (L(x)) \text{and} \mapsto \phi (L(x))
 $$
 
 - **Source transcription:** `x ↦θ(L(x)) and ↦φ(L(x))`
@@ -224,7 +226,7 @@ $$
 ### F5. mathematical-expression · PDF p.433 · `medium`
 
 $$
-x \mapsto \theta (L(x)) and x \mapsto \phi (L(x))
+x \mapsto \theta (L(x)) \text{and} x \mapsto \phi (L(x))
 $$
 
 - **Source transcription:** `x ↦θ(L(x)) and x ↦φ(L(x))`

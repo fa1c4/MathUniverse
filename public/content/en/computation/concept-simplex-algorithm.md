@@ -21,8 +21,7 @@ objects:
 - basic feasible solutions
 - tableau
 - pivot
-- Hirsch con-
-- jecture
+- Hirsch conjecture
 - ellipsoid algorithm
 - Linear Programming and Extensions
 - Combinatorica
@@ -58,8 +57,7 @@ keywords:
 - basic feasible solutions
 - tableau
 - pivot
-- Hirsch con-
-- jecture
+- Hirsch conjecture
 - ellipsoid algorithm
 - Linear Programming and Extensions
 - Combinatorica
@@ -200,7 +198,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Simplex Algorithm：complete mathematical theory card
+# The Simplex Algorithm: complete mathematical theory card
 
 > 中文: **单纯形算法**
 
@@ -228,7 +226,7 @@ In these problems, which are called linear programs, we are to maximize (or mini
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.311-313; confidence `medium`
 
-The input data of a linear program (LP) consists of two vectors b ∈ R m and c ∈ R n , and an m × n matrix A = (a ij ) .
+The input data of a linear program (LP) consists of two vectors b ∈ R m and c ∈ R n, and an m × n matrix A = (a ij).
 
 ### D3. basic feasible solutions
 
@@ -256,12 +254,12 @@ The word “program” was not yet used to mean computer code, but was a militar
 - **Chinese term:** coefficient 1 3
 - **Evidence:** PDF p.311-313; confidence `high`
 
-The coefficient 1 3 is called a “shadow price,” because it is what we should be willing to pay per unit increase in b 1 .
+The coefficient 1 3 is called a “shadow price,” because it is what we should be willing to pay per unit increase in b 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.311 · `high`
 
@@ -285,9 +283,11 @@ $$
 
 ### F3. inequality · PDF p.311 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = {x : Ax \le b, x \ge 0}
-$$
+```
 
 - **Source transcription:** `= {x : Ax ⩽b, x ⩾0}`
 - **Context:** If the feasible region P = {x : Ax ⩽b, x ⩾0} is
@@ -340,7 +340,7 @@ $$
 $$
 
 - **Source transcription:** `+ x5 = 5.`
-- **Context:** = 4, 2x1 -x2 We now have three equations in five variables, so we can set any two of the variables x1, . . . , x5 equal to 0,
+- **Context:** = 4, 2x1 -x2 We now have three equations in five variables, so we can set any two of the variables x1,..., x5 equal to 0,
 - **Transcription note:** clean mathematical typography
 
 ### F9. matrix · PDF p.311 · `high`
@@ -396,11 +396,11 @@ $$
 ### F14. inequality · PDF p.311 · `high`
 
 $$
-a_{i 1} x_{1} + \cdot \cdot \cdot + a_{in} x_{n} \le b_{i}, i = 1, . . . , m
+a_{i 1} x_{1} + \cdot \cdot \cdot + a_{in} x_{n} \le b_{i}, i = 1,..., m
 $$
 
-- **Source transcription:** `ai1x1 + · · · + ainxn ⩽bi, i = 1, . . . , m`
-- **Context:** negative decision variables, x1, . . . , xn, to maximize the objective function c1x1 + · · · + cnxn, subject to m condiet problem, n = 77 and m = 9. In the following simple example (not a diet problem), n = 2 and m = 3. In
+- **Source transcription:** `ai1x1 + · · · + ainxn ⩽bi, i = 1,..., m`
+- **Context:** negative decision variables, x1,..., xn, to maximize the objective function c1x1 + · · · + cnxn, subject to m condiet problem, n = 77 and m = 9. In the following simple example (not a diet problem), n = 2 and m = 3. In
 - **Transcription note:** clean mathematical typography
 
 ### F15. equation-or-identity · PDF p.312 · `high`
@@ -545,9 +545,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.312 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{4} = 3, x_{5} =
-$$
+```
 
 - **Source transcription:** `x4 = 3, x5 =`
 - **Context:** and x4 = 3, x5 = 6. Increasing x2 as much as pos-
@@ -565,9 +567,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.313 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (m = 2n
-$$
+```
 
 - **Source transcription:** `(m = 2n`
 - **Context:** (m = 2n faces and diameter n), in which if the algo-
@@ -586,15 +590,15 @@ This shows that c T x can be increased by increasing x 1 from 0, but that x 1 ca
 
 ### T3. Theory statement · PDF p.311-313 · `medium`
 
-The algorithm now stops because, as we require x 3 , x 4 ⩾ 0, the bottom line of dictionary 3 proves that c T x ⩽ 6 for all feasible x .
+The algorithm now stops because, as we require x 3, x 4 ⩾ 0, the bottom line of dictionary 3 proves that c T x ⩽ 6 for all feasible x.
 
 ### T4. Conjecture · PDF p.311-313 · `high`
 
-The question of how many steps the simplex algorithm really needs is related to the famous Hirsch conjecture : that for any bounded n -dimensional polytope with m faces, the diameter (defined as the maximum number of edges on the shortest edge-traversing path between any two vertices) is at most m - n .
+The question of how many steps the simplex algorithm really needs is related to the famous Hirsch conjecture : that for any bounded n -dimensional polytope with m faces, the diameter (defined as the maximum number of edges on the shortest edge-traversing path between any two vertices) is at most m - n.
 
 ### T5. Theory statement · PDF p.311-313 · `medium`
 
-Moreover, Khachian (1979) proved (by analysis of the so-called ellipsoid algorithm ) that linear programs can in principle be solved by an algorithm whose running time grows only polynomially in n .
+Moreover, Khachian (1979) proved (by analysis of the so-called ellipsoid algorithm) that linear programs can in principle be solved by an algorithm whose running time grows only polynomially in n.
 
 
 ## Mathematical concept inventory

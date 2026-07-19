@@ -139,7 +139,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Singularities and Their Resolutions：complete mathematical theory card
+# Singularities and Their Resolutions: complete mathematical theory card
 
 > 中文: **Singularities and Their Resolutions**
 
@@ -160,35 +160,37 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** smooth
 - **Evidence:** PDF p.390-392; confidence `medium`
 
-Such points are called smooth .
+Such points are called smooth.
 
 ### D2. singular
 
 - **Chinese term:** singular
 - **Evidence:** PDF p.390-392; confidence `medium`
 
-Points that are not smooth are called singular .
+Points that are not smooth are called singular.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.391 · `high`
 
 $$
-f(x_{1}, . . . , x_{n})
+f(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `f(x1, . . . , xn)`
-- **Context:** is, functions f(x1, . . . , xn) that can be written as “poly-
+- **Source transcription:** `f(x1,..., xn)`
+- **Context:** is, functions f(x1,..., xn) that can be written as “poly-
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(0) =
-$$
+```
 
 - **Source transcription:** `f(0) =`
 - **Context:** we shall assume that f(0) = 0. Two functions f, g
@@ -207,11 +209,11 @@ $$
 ### F4. equation-or-identity · PDF p.391 · `high`
 
 $$
-f(\phi _{1}(x), . . . , \phi _{n}(x)) = g(x).
+f(\phi _{1}(x),..., \phi _{n}(x)) = g(x).
 $$
 
-- **Source transcription:** `f(φ1(x), . . . , φn(x)) = g(x).`
-- **Context:** are considered to be equivalent if there is a coordinate change xi ↦φi(x), where each φi is given by a power In the one-variable case, any f can be written as f = xm(am + am+1x + · · · ),
+- **Source transcription:** `f(φ1(x),..., φn(x)) = g(x).`
+- **Context:** are considered to be equivalent if there is a coordinate change xi ↦φi(x), where each φi is given by a power In the one-variable case, any f can be written as f = xm(am + am+1x + · · ·),
 - **Transcription note:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.391 · `high`
@@ -220,18 +222,20 @@ $$
 f = x^{m} (a_{m} + a_{m + 1} x + \cdot \cdot \cdot ),
 $$
 
-- **Source transcription:** `f = xm(am + am+1x + · · · ),`
-- **Context:** series, such that f(φ1(x), . . . , φn(x)) = g(x). In the one-variable case, any f can be written as where am ≠0. The (inverse of the) substitution x ↦xm√am + am+1x + · · ·
+- **Source transcription:** `f = xm(am + am+1x + · · ·),`
+- **Context:** series, such that f(φ1(x),..., φn(x)) = g(x). In the one-variable case, any f can be written as where am ≠0. The (inverse of the) substitution x ↦xm√am + am+1x + · · ·
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.391 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \mapsto x^{m}\sqrt{}a_{m} + a_{m + 1} x + \cdot \cdot \cdot
-$$
+```
 
 - **Source transcription:** `x ↦xm√am + am+1x + · · ·`
-- **Context:** f = xm(am + am+1x + · · · ), where am ≠0. The (inverse of the) substitution then shows that f is equivalent to xm. The functions xmare inequivalent for different values of m, so in this
+- **Context:** f = xm(am + am+1x + · · ·), where am ≠0. The (inverse of the) substitution then shows that f is equivalent to xm. The functions xmare inequivalent for different values of m, so in this
 - **Transcription note:** expression appears truncated
 
 ### F7. equation-or-identity · PDF p.391 · `high`
@@ -266,9 +270,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ax+by +cx^{2}+gxy +ey^{2}+\cdot \cdot \cdot =
-$$
+```
 
 - **Source transcription:** `ax+by +cx2+gxy +ey2+· · · =`
 - **Context:** dominate. If we have only linear terms ax + by = 0, we get a line through the origin, and an algebraic curve ax + by = 0, at least for very small values of x and y. The study of a curve near another point with coordin-
@@ -276,9 +282,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ax + by =
-$$
+```
 
 - **Source transcription:** `ax + by =`
 - **Context:** ax + by = 0, at least for very small values of x and y.
@@ -316,9 +324,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(f) =
-$$
+```
 
 - **Source transcription:** `L(f) =`
 - **Context:** the hyperplane L(f) = 0. This is the so-called implicit
@@ -336,19 +346,23 @@ $$
 
 ### F17. equation-or-identity · PDF p.391 · `high`
 
-$$
-= (yy + + x1 + - xx^{2}+ x^{3} + \cdot \cdot \cdot )^{2} -z^{3}.
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= (yy + + x1 + - xx2+ x3+ · · · )2-z3.`
+```text
+= (yy + + x1 + - xx^{2}+ x^{3} + \cdot \cdot \cdot )^{2} -z^{3}.
+```
+
+- **Source transcription:** `= (yy + + x1 + - xx2+ x3+ · · ·)2-z3.`
 - **Context:** -z3 g(x, y, z) = It has singular points not just at 0, but everywhere along the curve y + (x/(1 -x)) = z = 0. On the other
 - **Transcription note:** clean mathematical typography
 
 ### F18. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g(x, y, z) =
-$$
+```
 
 - **Source transcription:** `g(x, y, z) =`
 - **Context:** x -z3 y + 1 -x
@@ -356,9 +370,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.391 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y + (x/(1 -x)) = z =
-$$
+```
 
 - **Source transcription:** `y + (x/(1 -x)) = z =`
 - **Context:** along the curve y + (x/(1 -x)) = z = 0. On the other
@@ -371,7 +387,7 @@ f + ϵg
 $$
 
 - **Source transcription:** `f + ϵg`
-- **Context:** functions of the form f + ϵg as perturbations of f .
+- **Context:** functions of the form f + ϵg as perturbations of f.
 - **Transcription note:** clean mathematical typography
 
 ### F21. mathematical-expression · PDF p.392 · `high`
@@ -546,9 +562,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.392 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{2} + v^{2} =
-$$
+```
 
 - **Source transcription:** `u2+ v2=`
 - **Context:** the circle u2+ v2= 1 in the (w = 0)-plane.
@@ -566,12 +584,14 @@ $$
 
 ### F40. equation-or-identity · PDF p.392 · `low`
 
-$$
-f(x_{1}, . . . , x_{n}) =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `f(x1, . . . , xn) =`
-- **Context:** a degree-d polynomial f(x1, . . . , xn) = 0. The set of
+```text
+f(x_{1}, . . . , x_{n}) =
+```
+
+- **Source transcription:** `f(x1,..., xn) =`
+- **Context:** a degree-d polynomial f(x1,..., xn) = 0. The set of
 - **Transcription note:** expression appears truncated
 
 
@@ -579,11 +599,11 @@ $$
 
 ### T1. Theorem · PDF p.390-392 · `high`
 
-This is the so-called implicit function theorem .
+This is the so-called implicit function theorem.
 
 ### T2. Theory statement · PDF p.390-392 · `medium`
 
-The (inverse of the) substitution x ↦ x m √ a m + a m + 1 x + · · · then shows that f is equivalent to x m .
+The (inverse of the) substitution x ↦ x m √ a m + a m + 1 x + · · · then shows that f is equivalent to x m.
 
 
 ## Mathematical concept inventory

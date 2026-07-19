@@ -203,7 +203,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This product is called “ a to the m ,” and numbers of the form a m are called the powers of a .
+> This product is called “ a to the m,” and numbers of the form a m are called the powers of a.
 
 ### D2. 幂运算
 
@@ -214,7 +214,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The process of raising a number to a power is known as exponentiation .
+> The process of raising a number to a power is known as exponentiation.
 
 ### D3. 数 M
 
@@ -225,7 +225,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The number m is called the exponent .) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
+> (The number m is called the exponent.) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
 
 ### D4. 2 3 / 2 √ be 8
 
@@ -247,7 +247,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It follows that as we choose fractions p/q and r/s that are closer and closer together, so the resulting numbers 2 p/q and 2 r/s converge to some √ 2 . limit, and this limit we call 2 The Exponential Function One of the hallmarks of a truly important concept in mathematics is that it can be defined in many different but equivalent ways.
+> It follows that as we choose fractions p/q and r/s that are closer and closer together, so the resulting numbers 2 p/q and 2 r/s converge to some √ 2. limit, and this limit we call 2 The Exponential Function One of the hallmarks of a truly important concept in mathematics is that it can be defined in many different but equivalent ways.
 
 ### D6. Definition 6
 
@@ -269,7 +269,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If x is any real number, then n ) n also converges to a limit, and this we define ( 1 + x to be exp (x) .
+> If x is any real number, then n) n also converges to a limit, and this we define (1 + x to be exp (x).
 
 ### D8. then
 
@@ -280,7 +280,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y) .
+> Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y).
 
 ### D9. Definition 9
 
@@ -296,7 +296,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.222 · `high`
 
@@ -314,7 +314,7 @@ $$
 2^{7} === 2 ( 22_{3} \times \times \times 2 2 2 \times \times _{4} 2. 2 \times ) \times 2 \times (2 2 \times \times 2 2 \times \times 2 2 \times 2)
 $$
 
-- **原始转写:** `27=== 2 ( 223 × ×× 2 2 2 × ×4 2. 2 ×) × 2 × (2 2 × × 2 2 × × 2 2 × 2)`
+- **原始转写:** `27=== 2 (223 × ×× 2 2 2 × ×4 2. 2 ×) × 2 × (2 2 × × 2 2 × × 2 2 × 2)`
 - **英文上下文:** Exponentiation am+n= am· an
 - **转写说明:** clean mathematical typography
 
@@ -380,9 +380,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.223 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{0} 1.
-$$
+```
 
 - **原始转写:** `0= 1.`
 - **英文上下文:** Dividing both sides by 2 gives the answer 20= 1.
@@ -390,9 +392,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x) =
-$$
+```
 
 - **原始转写:** `(x) =`
 - **英文上下文:** not the best, is that exp(x) = ex, where e is a number
@@ -400,9 +404,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(t + u) =
-$$
+```
 
 - **原始转写:** `f(t + u) =`
 - **英文上下文:** we are given is the fundamental property f(t + u) =
@@ -410,9 +416,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(1) =
-$$
+```
 
 - **原始转写:** `f(1) =`
 - **英文上下文:** f (t)f (u) together with one value, f(1) = 2, to get us
@@ -421,7 +429,7 @@ $$
 ### F13. equation-or-identity · PDF p.223 · `high`
 
 $$
-f^{′}(x) = f(x)
+f^{\\text{prime}}(x) = f(x)
 $$
 
 - **原始转写:** `f′(x) = f(x)`
@@ -475,7 +483,7 @@ $$
 $$
 
 - **原始转写:** `+ x3`
-- **英文上下文:** chosen in textbooks, is as the limit of a power series: exp(x) = 1 + x +x2 3!+ · · · , known as the Taylor series of exp(x). It is not immedi-
+- **英文上下文:** chosen in textbooks, is as the limit of a power series: exp(x) = 1 + x +x2 3!+ · · ·, known as the Taylor series of exp(x). It is not immedi-
 - **转写说明:** clean mathematical typography
 
 ### F19. definition · PDF p.223 · `high`
@@ -485,24 +493,26 @@ $$
 $$
 
 - **原始转写:** `(x) = 1 + x +x2`
-- **英文上下文:** A third way to define exp(x), and one that is often chosen in textbooks, is as the limit of a power series: 2!+ x3 3!+ · · · ,
+- **英文上下文:** A third way to define exp(x), and one that is often chosen in textbooks, is as the limit of a power series: 2!+ x3 3!+ · · ·,
 - **转写说明:** clean mathematical typography
 
 ### F20. definition · PDF p.223 · `high`
 
 $$
-+ \cdot \cdot \cdot ,
++ \cdot \cdot \cdot,
 $$
 
-- **原始转写:** `+ · · · ,`
+- **原始转写:** `+ · · ·,`
 - **英文上下文:** exp(x) = 1 + x +x2 2!+ x3 known as the Taylor series of exp(x). It is not immediately obvious that the right-hand side of this definition
 - **转写说明:** clean mathematical typography
 
 ### F21. equation-or-identity · PDF p.223 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x+y) =
-$$
+```
 
 - **原始转写:** `(x+y) =`
 - **英文上下文:** yields the basic properties exp(x+y) = exp(x) exp(y),
@@ -511,7 +521,7 @@ $$
 ### F22. definition · PDF p.223 · `high`
 
 $$
-(0) = 1, and (d/dx) \exp(x) = \exp(x).
+(0) = 1, \text{and} (d/dx) \exp(x) = \exp(x).
 $$
 
 - **原始转写:** `(0) = 1, and (d/dx) exp(x) = exp(x).`
@@ -535,7 +545,7 @@ $$
 $$
 
 - **原始转写:** `1 + z +z2`
-- **英文上下文:** Extending the Definition to Complex Numbers 2!+ z3 3!+ · · · .
+- **英文上下文:** Extending the Definition to Complex Numbers 2!+ z3 3!+ · · ·.
 - **转写说明:** clean mathematical typography
 
 ### F25. mathematical-expression · PDF p.224 · `high`
@@ -545,24 +555,26 @@ $$
 $$
 
 - **原始转写:** `+ z3`
-- **英文上下文:** Complex Numbers 1 + z +z2 3!+ · · · . 1 -θ2
+- **英文上下文:** Complex Numbers 1 + z +z2 3!+ · · ·. 1 -θ2
 - **转写说明:** clean mathematical typography
 
 ### F26. mathematical-expression · PDF p.224 · `high`
 
 $$
-+ \cdot \cdot \cdot .
++ \cdot \cdot \cdot.
 $$
 
-- **原始转写:** `+ · · · .`
+- **原始转写:** `+ · · ·.`
 - **英文上下文:** 1 + z +z2 2!+ z3 1 -θ2 2!+ θ4
 - **转写说明:** clean mathematical typography
 
 ### F27. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{120}^{120}
-$$
+```
 
 - **原始转写:** `120)120`
 - **英文上下文:** 120)120, which is approximately 2.707. If you
@@ -570,9 +582,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 +
-$$
+```
 
 - **原始转写:** `(1 +`
 - **英文上下文:** we obtain 120)120, which is approximately 2.707. If you compounded it daily, you could increase this to approximately 2.718, which is suspiciously close to e. In fact,
@@ -585,7 +599,7 @@ $$
 $$
 
 - **原始转写:** `+ θ5`
-- **英文上下文:** 2!+ θ4 θ -θ3 4!+ · · · + i ,
+- **英文上下文:** 2!+ θ4 θ -θ3 4!+ · · · + i,
 - **转写说明:** clean mathematical typography
 
 ### F30. mathematical-expression · PDF p.224 · `high`
@@ -595,7 +609,7 @@ $$
 $$
 
 - **原始转写:** `1 -θ2`
-- **英文上下文:** 2!+ z3 3!+ · · · . 2!+ θ4 θ -θ3
+- **英文上下文:** 2!+ z3 3!+ · · ·. 2!+ θ4 θ -θ3
 - **转写说明:** clean mathematical typography
 
 ### F31. mathematical-expression · PDF p.224 · `high`
@@ -605,7 +619,7 @@ $$
 $$
 
 - **原始转写:** `+ θ4`
-- **英文上下文:** 3!+ · · · . 1 -θ2 θ -θ3 3!+ θ5
+- **英文上下文:** 3!+ · · ·. 1 -θ2 θ -θ3 3!+ θ5
 - **转写说明:** clean mathematical typography
 
 ### F32. mathematical-expression · PDF p.224 · `high`
@@ -620,12 +634,14 @@ $$
 
 ### F33. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + \cdot \cdot \cdot +
-$$
+```
 
 - **原始转写:** `+ · · · +`
-- **英文上下文:** θ -θ3 3!+ θ5 , 5!-· · ·
+- **英文上下文:** θ -θ3 3!+ θ5, 5!-· · ·
 - **转写说明:** expression appears truncated
 
 ### F34. mathematical-expression · PDF p.224 · `medium`
@@ -635,14 +651,16 @@ $$
 $$
 
 - **原始转写:** `-· · ·`
-- **英文上下文:** 4!+ · · · + i ,
+- **英文上下文:** 4!+ · · · + i,
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F35. definition · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 +^{1}
-$$
+```
 
 - **原始转写:** `(1 +1`
 - **英文上下文:** e can be defined as the limit, as n tends to infinity, of and sin(θ), tells us that exp(iθ) = cos(θ) + i sin(θ), n)n. the formula for the point with argument θ on the unit
@@ -650,9 +668,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{n}^{n}.
-$$
+```
 
 - **原始转写:** `n)n.`
 - **英文上下文:** and sin(θ), tells us that exp(iθ) = cos(θ) + i sin(θ), the number (1 +1 the formula for the point with argument θ on the unit It is not instantly obvious that this expression really
@@ -660,9 +680,11 @@ $$
 
 ### F37. limit · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\pi ) = -1 and \sin(\pi ) = 0).
-$$
+```
 
 - **原始转写:** `(π) = -1 and sin(π) = 0).`
 - **英文上下文:** n)m as n tends to infinity is 1, while for any of (1 +1 fixed n, the limit as m tends to infinity is ∞. When it This formula is so striking that one feels that it ought
@@ -670,9 +692,11 @@ $$
 
 ### F38. definition · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 +^{x}
-$$
+```
 
 - **原始转写:** `(1 +x`
 - **英文上下文:** algebraic manipulations. And indeed there is a good n)n also converges to a limit, and this we define n tends to infinity. Let us concentrate just on the case Here is a sketch of an argument that shows that if
@@ -700,9 +724,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.224 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (y) =
-$$
+```
 
 - **原始转写:** `(y) =`
 - **英文上下文:** one, namely exp(x) exp(y) = exp(x + y). Let us take
@@ -725,7 +751,7 @@ $$
 $$
 
 - **原始转写:** `1 +x`
-- **英文上下文:** n 1 +y , 1 + iπ/n? On the Argand diagram this number is very
+- **英文上下文:** n 1 +y, 1 + iπ/n? On the Argand diagram this number is very
 - **转写说明:** clean mathematical typography
 
 ### F44. mathematical-expression · PDF p.224 · `high`
@@ -735,7 +761,7 @@ $$
 $$
 
 - **原始转写:** `1 +y`
-- **英文上下文:** n 1 +x ,
+- **英文上下文:** n 1 +x,
 - **转写说明:** clean mathematical typography
 
 ### F45. mathematical-expression · PDF p.224 · `high`
@@ -745,7 +771,7 @@ n+ xy
 $$
 
 - **原始转写:** `n+ xy`
-- **英文上下文:** the number is very close indeed to a number that lies on n+ y 1 +x .
+- **英文上下文:** the number is very close indeed to a number that lies on n+ y 1 +x.
 - **转写说明:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.224 · `high`
@@ -760,9 +786,11 @@ $$
 
 ### F47. mathematical-expression · PDF p.224 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y/n is smaller than 1 + x/n + xy/n + y/n_{2}, and + xy/n (1 +^{2} xy/nto 1 +_{2} x/n)_{n} +
-$$
+```
 
 - **原始转写:** `y/n is smaller than 1 + x/n + xy/n + y/n2, and + xy/n (1 +2 xy/nto 1 +2 x/n)n +`
 - **英文上下文:** n2 of a number on the circle is the length of the circular arc is almost straight). Therefore, multiplication by 1 + be shown to converge to 1 (as here the increase in n
@@ -775,7 +803,7 @@ $$
 $$
 
 - **原始转写:** `1 +x + y`
-- **英文上下文:** argument can be used to justify the formula exp(iθ) = n cos(θ) + i sin(θ). .
+- **英文上下文:** argument can be used to justify the formula exp(iθ) = n cos(θ) + i sin(θ)..
 - **转写说明:** clean mathematical typography
 
 ### F49. mathematical-expression · PDF p.224 · `high`
@@ -785,14 +813,16 @@ $$
 $$
 
 - **原始转写:** `(θ) + i sin(θ).`
-- **英文上下文:** n 1 +x + y .
+- **英文上下文:** n 1 +x + y.
 - **转写说明:** clean mathematical typography
 
 ### F50. equation-or-identity · PDF p.225 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (z + w) =
-$$
+```
 
 - **原始转写:** `(z + w) =`
 - **英文上下文:** We know already that exp(z + w) = exp(z) exp(w), so
@@ -800,9 +830,11 @@ $$
 
 ### F51. definition · PDF p.225 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \exp(b) (s) + \log(t). Write s = \exp(a) and t =
-$$
+```
 
 - **原始转写:** `exp(b)(s) + log(t). Write s = exp(a) and t =`
 - **英文上下文:** Mathematical Concepts Let us use the first definition of log to see why log(st) The result follows. In general, the properties of log closely follow those
@@ -810,9 +842,11 @@ $$
 
 ### F52. mathematical-expression · PDF p.225 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (w) -1)/w
-$$
+```
 
 - **原始转写:** `(w) -1)/w`
 - **英文上下文:** zero of exp(z)(exp(w) -1)/w. It is therefore enough
@@ -821,10 +855,10 @@ $$
 ### F53. definition · PDF p.225 · `high`
 
 $$
-\log(st)(s) = === a \log \log a, \log +(( b.\exp\exp(t)(a)(a = + b \exp b)), and(b))
+\log(st)(s) = === a \log \log a, \log +(( b.\exp\exp(t)(a)(a = + b \exp b)), \text{and}(b))
 $$
 
-- **原始转写:** `log(st)(s) = === a log log a, log +(( b.expexp(t)(a)(a = + b exp b)), and(b))`
+- **原始转写:** `log(st)(s) = === a log log a, log +((b.expexp(t)(a)(a = + b exp b)), and(b))`
 - **英文上下文:** Mathematical Concepts Let us use the first definition of log to see why log(st) The result follows. In general, the properties of log closely follow those
 - **转写说明:** clean mathematical typography
 
@@ -860,9 +894,11 @@ $$
 
 ### F57. inequality · PDF p.225 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le \theta < 2\pi ,
-$$
+```
 
 - **原始转写:** `⩽θ < 2π,`
 - **英文上下文:** vention is to write z = reiθwith r > 0 and 0 ⩽θ < 2π,
@@ -880,32 +916,34 @@ $$
 
 ### F59. equation-or-identity · PDF p.225 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (t) =
-$$
+```
 
 - **原始转写:** `(t) =`
-- **英文上下文:** dx x . 2x2 + 1 3x3 -· · · .
+- **英文上下文:** dx x. 2x2 + 1 3x3 -· · ·.
 - **转写说明:** expression appears truncated
 
 ### F60. definition · PDF p.225 · `high`
 
 $$
-x_{2}^{2} +\frac{1}{3}x^{3} -\cdot \cdot \cdot .
+x_{2}^{2} +\frac{1}{3}x^{3} -\cdot \cdot \cdot.
 $$
 
-- **原始转写:** `2x2 + 13x3 -· · · .`
-- **英文上下文:** x . log(t) = (iii) If |x| < 1 then log(1 + x) = x -1 This defines log(t) for 0 < t < 2. If t ⩾2 then
+- **原始转写:** `2x2 + 13x3 -· · ·.`
+- **英文上下文:** x. log(t) = (iii) If |x| < 1 then log(1 + x) = x -1 This defines log(t) for 0 < t < 2. If t ⩾2 then
 - **转写说明:** clean mathematical typography
 
 ### F61. definition · PDF p.225 · `high`
 
 $$
-|x| < 1 then \log(1 + x) = x -^{1}
+|x| < 1 \text{then} \log(1 + x) = x -^{1}
 $$
 
 - **原始转写:** `|x| < 1 then log(1 + x) = x -1`
-- **英文上下文:** 2x2 + 1 3x3 -· · · . This defines log(t) for 0 < t < 2. If t ⩾2 then log(t) can be defined as -log(1/t).
+- **英文上下文:** 2x2 + 1 3x3 -· · ·. This defines log(t) for 0 < t < 2. If t ⩾2 then log(t) can be defined as -log(1/t).
 - **转写说明:** clean mathematical typography
 
 ### F62. definition · PDF p.225 · `medium`
@@ -920,9 +958,11 @@ $$
 
 ### F63. equation-or-identity · PDF p.225 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (st) =
-$$
+```
 
 - **原始转写:** `(st) =`
 - **英文上下文:** functional equation for exp, namely log(st) = log(s) +
@@ -935,19 +975,19 @@ $$
 
 **中文导读：** 这是“指数函数与对数函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The number m is called the exponent .) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
+> (The number m is called the exponent.) A fundamental fact about exponentiation is the following identity: a m + n = a m · a n This says that exponentiation “turns addition into multiplication.” It is easy to see why this identity must be true if one looks at a small example and temporarily reverts to the old, cumbersome notation.
 
 ### T2. 理论陈述 · PDF p.222-225 · `medium`
 
 **中文导读：** 这是“指数函数与对数函数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A similar argument shows that 2 0 should be defined to be 1: if we wish to keep the fundamental property, then 2 = 2 1 = 2 1 + 0 = 2 1 · 2 0 = 2 · 2 0 .
+> A similar argument shows that 2 0 should be defined to be 1: if we wish to keep the fundamental property, then 2 = 2 1 = 2 1 + 0 = 2 1 · 2 0 = 2 · 2 0.
 
 ### T3. 理论陈述 · PDF p.222-225 · `medium`
 
 **中文导读：** 这是“指数函数与对数函数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let us see how the first property can in principle be √ 2 .
+> Let us see how the first property can in principle be √ 2.
 
 ### T4. 理论陈述 · PDF p.222-225 · `medium`
 
@@ -959,19 +999,19 @@ $$
 
 **中文导读：** 这是“指数函数与对数函数”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y) .
+> Here is a sketch of an argument that shows that if we define exp (x) in this way, then we obtain the main property that we need if our definition is to be a good one, namely exp (x) exp (y) = exp (x + y).
 
 ### T6. 公式性陈述 · PDF p.222-225 · `medium`
 
 **中文导读：** 这是“指数函数与对数函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Setting z = i θ , for a real number θ , and splitting the resulting expression into its real and imaginary parts, we obtain 1 - θ 2 2! + θ 4 θ - θ 3 3! + θ 5 4! + · · · + i , 5! -· · · which, using the power-series expansions for cos (θ) and sin (θ) , tells us that exp ( i θ) = cos (θ) + i sin (θ) , the formula for the point with argument θ on the unit circle in the complex plane.
+> Setting z = i θ, for a real number θ, and splitting the resulting expression into its real and imaginary parts, we obtain 1 - θ 2 2! + θ 4 θ - θ 3 3! + θ 5 4! + · · · + i, 5! -· · · which, using the power-series expansions for cos (θ) and sin (θ), tells us that exp (i θ) = cos (θ) + i sin (θ), the formula for the point with argument θ on the unit circle in the complex plane.
 
 ### T7. 公式性陈述 · PDF p.222-225 · `medium`
 
 **中文导读：** 这是“指数函数与对数函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, if we take θ = π , we obtain the famous formula e i π = - 1 (since cos (π) = - 1 and sin (π) = 0).
+> In particular, if we take θ = π, we obtain the famous formula e i π = - 1 (since cos (π) = - 1 and sin (π) = 0).
 
 ### T8. 公式性陈述 · PDF p.222-225 · `medium`
 
@@ -983,7 +1023,7 @@ $$
 
 **中文导读：** 这是“指数函数与对数函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The same argument can be used to justify the formula exp ( i θ) = cos (θ) + i sin (θ) .
+> The same argument can be used to justify the formula exp (i θ) = cos (θ) + i sin (θ).
 
 ### T10. 定理 · PDF p.222-225 · `high`
 

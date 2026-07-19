@@ -154,7 +154,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.137 · `high`
 
@@ -188,9 +188,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 5 \times 38 -9 \times
-$$
+```
 
 - **原始转写:** `= 5 × 38 -9 ×`
 - **英文上下文:** Rearranging this, we find that 1 = 5 × 38 -9 × 21, and
@@ -208,9 +210,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (n) =
-$$
+```
 
 - **原始转写:** `f (n) =`
 - **英文上下文:** between 1030and 1031have f (n) = 0. There does not
@@ -218,9 +222,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a = 38, b =
-$$
+```
 
 - **原始转写:** `a = 38, b =`
 - **英文上下文:** set a = 38, b = 21, and find integers u and v such that
@@ -228,9 +234,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 38u + 21v =
-$$
+```
 
 - **原始转写:** `38u + 21v =`
 - **英文上下文:** 38u + 21v = 1. We begin by writing down the first step
@@ -248,9 +256,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 38 -
-$$
+```
 
 - **原始转写:** `= 38 -`
 - **英文上下文:** This tells us that 17 = 38 -21. Now we write down the
@@ -278,9 +288,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.138 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2\times 21-
-$$
+```
 
 - **原始转写:** `= 2×21-`
 - **英文上下文:** Rearranging this, we discover that 4 = 2×21-38. Now

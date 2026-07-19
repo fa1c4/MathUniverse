@@ -22,10 +22,8 @@ objects:
 - always
 - Kerr
 - Cauchy horizon
-- weak cosmic censor-
-- ship
-- strong cos-
-- mic censorship
+- weak cosmic censorship
+- strong cosmic censorship
 - naked singularities
 - positive energy theorem
 key_ideas: []
@@ -55,10 +53,8 @@ keywords:
 - always
 - Kerr
 - Cauchy horizon
-- weak cosmic censor-
-- ship
-- strong cos-
-- mic censorship
+- weak cosmic censorship
+- strong cosmic censorship
 - naked singularities
 - positive energy theorem
 source_synopsis_en: ''
@@ -124,7 +120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Space-Time Singularities：complete mathematical theory card
+# Space-Time Singularities: complete mathematical theory card
 
 > 中文: **Space-Time Singularities**
 

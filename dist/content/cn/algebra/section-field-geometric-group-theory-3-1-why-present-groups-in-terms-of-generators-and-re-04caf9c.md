@@ -161,7 +161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then any choice of path-connected open subset U ⊂ X such that the images of U cover all of X gives rise to a presentation Γ = ⟨ S | R ⟩ , where S = { γ ∈ Γ | γ(U) ∩ U ̸= ∅} and R consists of all words w ∈ F(S) of length at most 3 such that w = 1 in Γ .
+> Then any choice of path-connected open subset U ⊂ X such that the images of U cover all of X gives rise to a presentation Γ = ⟨ S | R ⟩, where S = {γ ∈ Γ | γ(U) ∩ U ̸= ∅} and R consists of all words w ∈ F(S) of length at most 3 such that w = 1 in Γ.
 
 ### D2. 词语问题
 
@@ -177,13 +177,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.458 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 U = (-^{1}
-$$
+```
 
 - **原始转写:** `U = (-1`
 - **英文上下文:** cover the whole of the real line, say U = (-1
@@ -212,7 +214,7 @@ $$
 ### F4. mathematical-expression · PDF p.458 · `high`
 
 $$
-⟨\alpha _{0}, \alpha _{1} | \alpha ^{2}
+\langle \alpha _{0}, \alpha _{1} | \alpha ^{2}
 $$
 
 - **原始转写:** `⟨α0, α1 | α2`
@@ -222,7 +224,7 @@ $$
 ### F5. equation-or-identity · PDF p.458 · `high`
 
 $$
-Γ = ⟨S | R⟩, where S = {\gamma \in Γ | \gamma (U) \cap U ̸= \varnothing }
+Γ = \langle S | R\rangle, \text{where} S = {\gamma \in Γ | \gamma (U) \cap U \ne \varnothing }
 $$
 
 - **原始转写:** `Γ = ⟨S | R⟩, where S = {γ ∈Γ | γ(U) ∩U ̸= ∅}`
@@ -242,28 +244,30 @@ $$
 ### F7. equation-or-identity · PDF p.458 · `high`
 
 $$
-a_{i i + 1} a_{i}a\frac{-}{i}\frac{2}{+}_{1}, i = 1, . . . , n⟩,
+a_{i i + 1} a_{i}a\frac{-}{i}\frac{2}{+}_{1}, i = 1,..., n\rangle,
 $$
 
-- **原始转写:** `iai+1aia-i+21, i = 1, . . . , n⟩,`
-- **英文上下文:** about finitely presented groups. For example, he gave Gn = ⟨a1, . . . , an | a-1 a simple formula for associating with a knot diagram where we interpret i+1 as 1 when i = n. One of G3 and
+- **原始转写:** `iai+1aia-i+21, i = 1,..., n⟩,`
+- **英文上下文:** about finitely presented groups. For example, he gave Gn = ⟨a1,..., an | a-1 a simple formula for associating with a knot diagram where we interpret i+1 as 1 when i = n. One of G3 and
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.458 · `high`
 
 $$
-G_{n} = ⟨a_{1}, . . . , a_{n} | a^{- 1}
+G_{n} = \langle a_{1},..., a_{n} | a^{- 1}
 $$
 
-- **原始转写:** `Gn = ⟨a1, . . . , an | a-1`
-- **英文上下文:** he was wrestling with could be “reduced” to questions about finitely presented groups. For example, he gave iai+1aia-2 i+1, i = 1, . . . , n⟩,
+- **原始转写:** `Gn = ⟨a1,..., an | a-1`
+- **英文上下文:** he was wrestling with could be “reduced” to questions about finitely presented groups. For example, he gave iai+1aia-2 i+1, i = 1,..., n⟩,
 - **转写说明:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.458 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ⟨a_{1}, a_{2}, a_{3}, a_{4}, a_{5} |
-$$
+```
 
 - **原始转写:** `⟨a1, a2, a3, a4, a5 |`
 - **英文上下文:** products (words) in the given generators. But as we begin to do so we hit a problem: we do not want to list any element more than once and in order to avoid redundancy we have to know which pairs of words
@@ -276,7 +280,7 @@ $$
 
 **中文导读：** 这是“Why Present Groups in Terms of Generators and Relations?”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Now let us record two pieces of data: the only elements of D (apart from the identity) that fail to move U completely offitself are α 0 and α 1 , and, among all products of length at most 3 in those two letters, the only nontrivial ones that act as the identity on R are α 2 0 and α 2 1 .
+> Now let us record two pieces of data: the only elements of D (apart from the identity) that fail to move U completely offitself are α 0 and α 1, and, among all products of length at most 3 in those two letters, the only nontrivial ones that act as the identity on R are α 2 0 and α 2 1.
 
 
 ## 数学概念清单

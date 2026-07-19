@@ -29,16 +29,14 @@ objects:
 - Bianchi identities
 - where the metric
 - is defined
-- anomalous precession of the perihe-
-- lion of Mercury
+- anomalous precession of the perihelion of Mercury
 - test
 - vacuum equations
 - Lorentzian manifold
 - Hilbert Lagrangian
 - volume form
 - hole argument
-- Weyl cur-
-- vature
+- Weyl curvature
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -73,16 +71,14 @@ keywords:
 - Bianchi identities
 - where the metric
 - is defined
-- anomalous precession of the perihe-
-- lion of Mercury
+- anomalous precession of the perihelion of Mercury
 - test
 - vacuum equations
 - Lorentzian manifold
 - Hilbert Lagrangian
 - volume form
 - hole argument
-- Weyl cur-
-- vature
+- Weyl curvature
 source_synopsis_en: ''
 outline: []
 parent: section-field-general-relativity-3-from-special-to-general-relativity-0eb06e3
@@ -165,7 +161,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Curvature and the Einstein Equations：complete mathematical theory card
+# Curvature and the Einstein Equations: complete mathematical theory card
 
 > 中文: **Curvature and the Einstein Equations**
 
@@ -186,25 +182,27 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** vacuum 方程
 - **Evidence:** PDF p.511-512; confidence `medium`
 
-(21) These are known as the vacuum equations .
+(21) These are known as the vacuum equations.
 
 ### D2. curvature
 
 - **Chinese term:** 曲率
 - **Evidence:** PDF p.511-512; confidence `medium`
 
-The part of the curvature tensor R μνλρ that is not forced to vanish from (21) is known as the Weyl curvature .
+The part of the curvature tensor R μνλρ that is not forced to vanish from (21) is known as the Weyl curvature.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.511 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 R_{\mu \nu \lambda \rho} = g_{\mu \sigma} (\partial _{\rho}Γ^{\sigma}
-$$
+```
 
 - **Source transcription:** `Rμνλρ = gμσ (∂ρΓσ`
 - **Context:** Rμνλρ dxμdxνdxλdxρ with components given by νρΓ σ νρ+ Γ τ
@@ -222,9 +220,11 @@ $$
 
 ### F3. definition · PDF p.511 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -_{\tau \rho}Γ \tau _{\tau \lambda} ).
-$$
+```
 
 - **Source transcription:** `τρ-Γ ττλ).`
 - **Context:** νλ-∂λΓ σ νλΓ σ One can also define the Ricci curvature Rμν dxμdxν,
@@ -233,7 +233,7 @@ $$
 ### F4. equation-or-identity · PDF p.511 · `high`
 
 $$
-R_{\mu \nu} = g^{\lambda \rho} R_{\mu \nu \lambda \rho} ,
+R_{\mu \nu} = g^{\lambda \rho} R_{\mu \nu \lambda \rho},
 $$
 
 - **Source transcription:** `Rμν = gλρRμνλρ,`
@@ -243,7 +243,7 @@ $$
 ### F5. equation-or-identity · PDF p.511 · `high`
 
 $$
-R = g^{\mu \nu} R_{\mu \nu} .
+R = g^{\mu \nu} R_{\mu \nu}.
 $$
 
 - **Source transcription:** `R = gμνRμν.`
@@ -273,7 +273,7 @@ $$
 ### F8. mathematical-expression · PDF p.511 · `high`
 
 $$
-g_{ij} ∼(1 -2\phi /c^{2})\delta _{ij} .
+g_{ij} ∼(1 -2\phi /c^{2})\delta _{ij}.
 $$
 
 - **Source transcription:** `gij ∼(1 -2φ/c2)δij.`
@@ -302,9 +302,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.512 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T_{\mu \nu} =
-$$
+```
 
 - **Source transcription:** `Tμν =`
 - **Context:** Tμν = 0. The equations then simplify to

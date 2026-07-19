@@ -186,12 +186,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, the limiting behavior of the distribution of ( 1 / √ n)S n is Gaussian with mean 0 and standard deviation 1.
+> That is, the limiting behavior of the distribution of (1 / √ n)S n is Gaussian with mean 0 and standard deviation 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. probability · PDF p.671 · `low`
 
@@ -206,7 +206,7 @@ $$
 ### F2. probability · PDF p.671 · `high`
 
 $$
-k, then S_{n} = k -(n -k) = 2k -n
+k, \text{then} S_{n} = k -(n -k) = 2k -n
 $$
 
 - **原始转写:** `k, then Sn = k -(n -k) = 2k -n`
@@ -216,7 +216,7 @@ $$
 ### F3. inequality · PDF p.671 · `high`
 
 $$
-m > 0 then S_{m + n} -S_{m} = \varepsilon _{m + 1} +\cdot \cdot \cdot +\varepsilon _{m + n} ,
+m > 0 \text{then} S_{m + n} -S_{m} = \varepsilon _{m + 1} +\cdot \cdot \cdot +\varepsilon _{m + n},
 $$
 
 - **原始转写:** `m > 0 then Sm+n -Sm = εm+1 +· · ·+εm+n,`
@@ -235,9 +235,11 @@ $$
 
 ### F5. probability · PDF p.671 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1/\sqrt{}n)S_{n}
-$$
+```
 
 - **原始转写:** `(1/√n)Sn`
 - **英文上下文:** distribution of (1/√n)Sn: the reason it is appropriate
@@ -255,9 +257,11 @@ $$
 
 ### F7. inequality · PDF p.671 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a < (1/\sqrt{}n)S_{n} < b
-$$
+```
 
 - **原始转写:** `a < (1/√n)Sn < b`
 - **英文上下文:** The precise information that the central limit theorem gives us is that for any real numbers a and b with √ 2π
@@ -285,9 +289,11 @@ $$
 
 ### F10. probability · PDF p.671 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S_{m + n} -
-$$
+```
 
 - **原始转写:** `Sm+n -`
 - **英文上下文:** standard deviation 1. Since the distribution of Sm+n -
@@ -305,9 +311,11 @@ $$
 
 ### F12. probability · PDF p.671 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1/\sqrt{}n)(S_{m + n} -S_{m} )
-$$
+```
 
 - **原始转写:** `(1/√n)(Sm+n -Sm)`
 - **英文上下文:** Sm is the same as that of Sn (as we saw earlier), this also tells us the limiting behavior of the distribution of
@@ -336,7 +344,7 @@ $$
 
 **中文导读：** 这是“Coin Tossing and Random Walks”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The precise information that the central limit theorem gives us is that for any real numbers a and b with a < b , the probability that a < ( 1 / √ n)S n < b tends to b e - x 2 / 2 d x √ 2 π a as n tends to ∞ .
+> The precise information that the central limit theorem gives us is that for any real numbers a and b with a < b, the probability that a < (1 / √ n)S n < b tends to b e - x 2 / 2 d x √ 2 π a as n tends to ∞.
 
 
 ## 数学概念清单

@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Methods：complete mathematical theory card
+# Methods: complete mathematical theory card
 
 > 中文: **Methods**
 

@@ -20,10 +20,8 @@ intuition: ''
 objects:
 - Flavors of Geometry
 - Isoperimetric Inequalities
-- Large Deviations Tech-
-- niques and Applications
-- The Concentration of Measure Phenome-
-- non
+- Large Deviations Techniques and Applications
+- The Concentration of Measure Phenomenon
 - Bulletin of
 - the American Mathematical Society
 - The Volume of Convex Bodies and Banach
@@ -55,10 +53,8 @@ keywords:
 - High-Dimensional Geometry and Its Probabilistic Analogues
 - Flavors of Geometry
 - Isoperimetric Inequalities
-- Large Deviations Tech-
-- niques and Applications
-- The Concentration of Measure Phenome-
-- non
+- Large Deviations Techniques and Applications
+- The Concentration of Measure Phenomenon
 - Bulletin of
 - the American Mathematical Society
 - The Volume of Convex Bodies and Banach
@@ -128,7 +124,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Conclusion：complete mathematical theory card
+# Conclusion: complete mathematical theory card
 
 > 中文: **Conclusion**
 

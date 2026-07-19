@@ -16,8 +16,7 @@ summary_en: Moduli Spaces is presented as a central concept associated with Geom
   role, motivating questions, representative structure, and links to neighboring topics.
 intuition: ''
 objects:
-- clas-
-- sification
+- classification
 - moduli spaces
 key_ideas: []
 questions:
@@ -42,8 +41,7 @@ keywords:
 - III.60
 - 几何
 - Geometry
-- clas-
-- sification
+- classification
 - moduli spaces
 source_synopsis_en: Moduli Spaces is presented as a central concept associated with Geometry. The knowledge card records its
   mathematical role, motivating questions, representative structure, and links to neighboring topics.
@@ -195,7 +193,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Moduli Spaces：complete mathematical theory card
+# Moduli Spaces: complete mathematical theory card
 
 > 中文: **模空间**
 
@@ -216,7 +214,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 模空间理论
 - **Evidence:** PDF p.275; confidence `medium`
 
-Such sets are called moduli spaces .
+Such sets are called moduli spaces.
 
 
 ## Formulae and mathematical expressions
@@ -273,7 +271,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `field-moduli-spaces-field`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 275
-> rical structure. Such sets are called moduli spaces . For details, see [IV.8] and also [V.23].
+> rical structure. Such sets are called moduli spaces. For details, see [IV.8] and also [V.23].
 
 ### R6. Mostow’s Strong Rigidity Theorem (V.23)
 
@@ -281,7 +279,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `result-mostow`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 275
-> rical structure. Such sets are called moduli spaces . For details, see [IV.8] and also [V.23].
+> rical structure. Such sets are called moduli spaces. For details, see [IV.8] and also [V.23].
 
 
 ## Verification boundary

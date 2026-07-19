@@ -24,10 +24,8 @@ objects:
 - Crystal structure
 - space groups
 - Bravais lattices
-- crys-
-- tallographic point groups
-- quasi-
-- crystals
+- crystallographic point groups
+- quasicrystals
 - Pisot number
 - Salem number
 - hierarchy
@@ -42,8 +40,7 @@ objects:
 - computational chemistry
 - Density functional theory
 - Hartree-Fock theory molecular orbital method
-- elec-
-- tronic density
+- electronic density
 - Isomers
 - structural isomers
 key_ideas: []
@@ -77,10 +74,8 @@ keywords:
 - Crystal structure
 - space groups
 - Bravais lattices
-- crys-
-- tallographic point groups
-- quasi-
-- crystals
+- crystallographic point groups
+- quasicrystals
 - Pisot number
 - Salem number
 - hierarchy
@@ -95,13 +90,11 @@ keywords:
 - computational chemistry
 - Density functional theory
 - Hartree-Fock theory molecular orbital method
-- elec-
-- tronic density
+- electronic density
 - Isomers
 - structural isomers
 - chain isomers
-- position iso-
-- mers
+- position isomers
 - stereoisomers
 - optical isomers
 - topological
@@ -139,8 +132,7 @@ keywords:
 - Simulated annealing
 - objective function
 - Lennard-Jones cluster
-- Lenn-
-- ard-Jones potential-energy function
+- Lennard-Jones potential-energy function
 - Lennard-Jones
 - cluster problem
 - molecular dynamics
@@ -663,7 +655,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mathematics and Chemistry：complete mathematical theory card
+# Mathematics and Chemistry: complete mathematical theory card
 
 > 中文: **数学与化学**
 
@@ -684,21 +676,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Boltzmann constant
 - **Evidence:** PDF p.850-860; confidence `medium`
 
-For example, consider Boltzmann’s fundamental equation of statistical thermodynamics, which links entropy, S , to Ω , the number of possible ways of arranging the particles: S = k log Ω , where k is known as the Boltzmann constant.
+For example, consider Boltzmann’s fundamental equation of statistical thermodynamics, which links entropy, S, to Ω, the number of possible ways of arranging the particles: S = k log Ω, where k is known as the Boltzmann constant.
 
 ### D2. the Rydberg constant
 
 - **Chinese term:** Rydberg constant
 - **Evidence:** PDF p.850-860; confidence `medium`
 
-There is also the expression derived by Balmer for the wavelength, λ , of spectral lines from hydrogen in the visible portion of the spectrum: - 1 λ = R , n 2 n 2 where n 1 and n 2 are integers, n 1 < n 2 , and R is known as the Rydberg constant.
+There is also the expression derived by Balmer for the wavelength, λ, of spectral lines from hydrogen in the visible portion of the spectrum: - 1 λ = R, n 2 n 2 where n 1 and n 2 are integers, n 1 < n 2, and R is known as the Rydberg constant.
 
 ### D3. decagonal quasicrystals
 
 - **Chinese term:** decagonal quasicrystals
 - **Evidence:** PDF p.850-860; confidence `medium`
 
-The Fourier transform of such a 3D structure with atoms placed in the rhombohedral cells explains the observed diffraction patterns of 3D quasicrystals, while Penrose’s 2D pattern corresponds to decagonal quasicrystals , which consist of stacked layers of the 2D pattern and which have been experimentally observed.
+The Fourier transform of such a 3D structure with atoms placed in the rhombohedral cells explains the observed diffraction patterns of 3D quasicrystals, while Penrose’s 2D pattern corresponds to decagonal quasicrystals, which consist of stacked layers of the 2D pattern and which have been experimentally observed.
 
 ### D4. Definition 4
 
@@ -726,7 +718,7 @@ The region surrounding a given site consists of all points that are closer to th
 - **Chinese term:** Delaunay triangulation
 - **Evidence:** PDF p.850-860; confidence `high`
 
-The geometric dual of the Voronoi diagram, a system of triangles with the sites as vertices, is called the Delaunay triangulation .
+The geometric dual of the Voronoi diagram, a system of triangles with the sites as vertices, is called the Delaunay triangulation.
 
 ### D8. computational chemistry
 
@@ -754,7 +746,7 @@ As a result, the film has the smallest area consistent with the shape of the fra
 - **Chinese term:** Enneper-Weierstrass
 - **Evidence:** PDF p.850-860; confidence `high`
 
-(An umbilic point is one where the two principal curvatures are the same.) The inverse of this composite map is called the Enneper-Weierstrass representation .
+(An umbilic point is one where the two principal curvatures are the same.) The inverse of this composite map is called the Enneper-Weierstrass representation.
 
 ### D12. uninodal
 
@@ -780,7 +772,7 @@ The problem needs to be defined very carefully, since it is far from obvious wha
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.850 · `high`
 
@@ -789,7 +781,7 @@ $$
 $$
 
 - **Source transcription:** `λ= R`
-- **Context:** Part VII -1 , n2
+- **Context:** Part VII -1, n2
 - **Transcription note:** clean mathematical typography
 
 ### F2. inequality · PDF p.850 · `high`
@@ -814,9 +806,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.850 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P + F = C +
-$$
+```
 
 - **Source transcription:** `P + F = C +`
 - **Context:** rule,” P + F = C + 2, which links the number of phases,
@@ -829,24 +823,26 @@ $$
 $$
 
 - **Source transcription:** `|θi| < 1,`
-- **Context:** that if θ2, . . . , θm are the other roots, then |θi| < 1,
+- **Context:** that if θ2,..., θm are the other roots, then |θi| < 1,
 - **Transcription note:** clean mathematical typography
 
 ### F6. equation-or-identity · PDF p.851 · `high`
 
 $$
-i = 2, . . . , m
+i = 2,..., m
 $$
 
-- **Source transcription:** `i = 2, . . . , m`
-- **Context:** i = 2, . . . , m. A real quadratic algebraic integer
+- **Source transcription:** `i = 2,..., m`
+- **Context:** i = 2,..., m. A real quadratic algebraic integer
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.855 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{n}6 -n)f_{n} =
-$$
+```
 
 - **Source transcription:** `n(6 -n)fn=`
 - **Context:** n(6 -n)fn= 12, where fnis the number of
@@ -855,7 +851,7 @@ $$
 ### F8. mathematical-expression · PDF p.856 · `high`
 
 $$
-(1 -\tau ^{2})R(\tau ) d\tau ,
+(1 -\tau ^{2})R(\tau ) d\tau,
 $$
 
 - **Source transcription:** `(1 -τ2)R(τ) dτ,`
@@ -864,9 +860,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = x_{0} +
-$$
+```
 
 - **Source transcription:** `x = x0 +`
 - **Context:** ω (1 -τ2)R(τ) dτ, ω0
@@ -875,7 +873,7 @@ $$
 ### F10. mathematical-expression · PDF p.856 · `high`
 
 $$
-(1 + \tau ^{2})R(\tau ) d\tau ,
+(1 + \tau ^{2})R(\tau ) d\tau,
 $$
 
 - **Source transcription:** `(1 + τ2)R(τ) dτ,`
@@ -884,9 +882,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y = y_{0} +
-$$
+```
 
 - **Source transcription:** `y = y0 +`
 - **Context:** ω i(1 + τ2)R(τ) dτ, ω0
@@ -895,7 +895,7 @@ $$
 ### F12. mathematical-expression · PDF p.856 · `medium`
 
 $$
-2\tau R(\tau ) d\tau .
+2\tau R(\tau ) d\tau.
 $$
 
 - **Source transcription:** `2τR(τ) dτ.`
@@ -904,9 +904,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z = z_{0} +
-$$
+```
 
 - **Source transcription:** `z = z0 +`
 - **Context:** ω0 ω 2τR(τ) dτ.
@@ -919,7 +921,7 @@ R(\tau ) = \tau ^{8} + 2\mu \tau ^{6} + \lambda \tau ^{4} + 2\mu \tau ^{2} + 1
 $$
 
 - **Source transcription:** `R(τ) =τ8+ 2μτ6+ λτ4+ 2μτ2+ 1`
-- **Context:** , Enumeration of Crystalline Structures
+- **Context:**, Enumeration of Crystalline Structures
 - **Transcription note:** clean mathematical typography
 
 ### F15. mathematical-expression · PDF p.858 · `medium`
@@ -961,7 +963,7 @@ Later, George Pólya developed his fundamental enumeration theorem, facilitating
 
 ### T2. Theory statement · PDF p.850-860 · `medium`
 
-Information can be stored in a device which has two or more clearly identifiable states that are metastable .
+Information can be stored in a device which has two or more clearly identifiable states that are metastable.
 
 ### T3. Theorem · PDF p.850-860 · `high`
 
@@ -973,7 +975,7 @@ The theorem solves the general problem of how many configurations there are with
 
 ### T5. Theorem · PDF p.850-860 · `high`
 
-Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are independent of the path of integration from ω 0 to ω .
+Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are independent of the path of integration from ω 0 to ω.
 
 
 ## Mathematical concept inventory
@@ -1086,8 +1088,8 @@ Integration is carried out within the domain where the integrands are holomorphi
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 856
-> tion of a complex variable τ , and it is holomorphic [I.3 §5.6] in a simply connected region of C , except at isolated points.
-> ω . Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are inde-
+> tion of a complex variable τ, and it is holomorphic [I.3 §5.6] in a simply connected region of C, except at isolated points.
+> ω. Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are inde-
 
 ### R2. The Geometry and Topology of Macromolecules (VII.2 §5)
 
@@ -1184,7 +1186,7 @@ Integration is carried out within the domain where the integrands are holomorphi
 - **Graph node:** `section-field-algebraic-numbers-11-algebraic-numbers-and-algebraic-integers-48954fc`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 851
-> i = 2 , . . . , m . A real quadratic algebraic integer [IV.1 §11] greater than 1 and of degree 2 or 3 is a Pisot number if its norm is equal to ± 1. The golden ratio is
+> i = 2,..., m. A real quadratic algebraic integer [IV.1 §11] greater than 1 and of degree 2 or 3 is a Pisot number if its norm is equal to ± 1. The golden ratio is
 
 ### R14. Enumerative and Algebraic Combinatorics (IV.18)
 

@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.440 / book p.417
 
-> Thus, the analogue of the represenery of category theory (the Yoneda lemma) is that for tation of elliptic curves by lattices L ≃Z⊕Z in the plane very general reasons (having nothing to do with geomis the representation of higher-genus Riemann surfaces etry), these machines (or functors) uniquely determine as H/Γ , where Γ is a Fuchsian group.
+> Thus, the analogue of the represenery of category theory (the Yoneda lemma) is that for tation of elliptic curves by lattices L ≃Z⊕Z in the plane very general reasons (having nothing to do with geomis the representation of higher-genus Riemann surfaces etry), these machines (or functors) uniquely determine as H/Γ, where Γ is a Fuchsian group.
 
 ## 关联知识卡
 

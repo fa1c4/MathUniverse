@@ -28,8 +28,7 @@ objects:
 - the number
 - thought of as a
 - -adic number, is a square
-- the num-
-- ber
+- the number
 - -adic number, is the square of
 - some
 - -adic number (which may depend on
@@ -67,8 +66,7 @@ keywords:
 - the number
 - thought of as a
 - -adic number, is a square
-- the num-
-- ber
+- the number
 - -adic number, is the square of
 - some
 - -adic number (which may depend on
@@ -171,7 +169,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Numbers Are Like Functions：complete mathematical theory card
+# Numbers Are Like Functions: complete mathematical theory card
 
 > 中文: **Numbers Are Like Functions**
 
@@ -192,7 +190,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 所有
 - **Evidence:** PDF p.264-266; confidence `medium`
 
-After all, an expression like 34 291 really means 34 291 = 1 + 9 · 10 + 2 · 10 2 + 4 · 10 3 + 3 · 10 4 .
+After all, an expression like 34 291 really means 34 291 = 1 + 9 · 10 + 2 · 10 2 + 4 · 10 3 + 3 · 10 4.
 
 ### D2. Definition 2
 
@@ -206,42 +204,46 @@ It is not clear quite what the equals sign means here, but in any case we have o
 - **Chinese term:** adic expansion
 - **Evidence:** PDF p.264-266; confidence `high`
 
-It is called the 11 -adic expansion of 1 2 .
+It is called the 11 -adic expansion of 1 2.
 
 ### D4. -adic expansions
 
 - **Chinese term:** adic expansions
 - **Evidence:** PDF p.264-266; confidence `medium`
 
-These we call their p -adic expansions .
+These we call their p -adic expansions.
 
 ### D5. Definition 5
 
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.264-266; confidence `medium`
 
-718 . . . , what we mean is that e = 2 + 7 · 10 - 1 + 1 · 10 - 2 + 8 · 10 - 3 + · · · .
+718..., what we mean is that e = 2 + 7 · 10 - 1 + 1 · 10 - 2 + 8 · 10 - 3 + · · ·.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.265 · `high`
 
-$$
-=_{2} 6+5\cdot 11+5\cdot 11^{2} +5\cdot 11^{3} +5\cdot 11^{4} +5\cdot 11^{5} +\cdot \cdot \cdot .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `2= 6+5·11+5·112 +5·113 +5·114 +5·115 +· · · .`
+```text
+=_{2} 6+5\cdot 11+5\cdot 11^{2} +5\cdot 11^{3} +5\cdot 11^{4} +5\cdot 11^{5} +\cdot \cdot \cdot .
+```
+
+- **Source transcription:** `2= 6+5·11+5·112 +5·113 +5·114 +5·115 +· · ·.`
 - **Context:** of the remaining terms will have coefficient 5. In other words, It is not clear quite what the equals sign means here, but in any case we have obtained an infinite expansion
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.265 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + 9 \cdot 10 + 2 \cdot 10^{2} + 4 \cdot 10^{3} + 3 \cdot 10^{4}.
-$$
+```
 
 - **Source transcription:** `= 1 + 9 · 10 + 2 · 102+ 4 · 103+ 3 · 104.`
 - **Context:** the right direction. After all, an expression like 34 291 really means If we allow ourselves to think of 10 as being something like the variable x, this looks exactly like a polynomial.
@@ -249,9 +251,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.265 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 6 = 12 = 1 +
-$$
+```
 
 - **Source transcription:** `× 6 = 12 = 1 +`
 - **Context:** all the rearranging (2 × 6 = 12 = 1 + 11, so carry a 1,
@@ -269,9 +273,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.265 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 4 + 4 \cdot 11 + 8 \cdot 11^{2} + 3 \cdot 11^{3} + 2 \cdot 11^{4}.
-$$
+```
 
 - **Source transcription:** `= 4 + 4 · 11 + 8 · 112+ 3 · 113+ 2 · 114.`
 - **Context:** terms of different expressions (x -a), we can write numbers in other bases. For example, It is easy to see how to find this expansion. First, divide 34 291 by 11, and look at the remainder. It is 4. That
@@ -339,19 +345,23 @@ $$
 
 ### F12. equation-or-identity · PDF p.265 · `high`
 
-$$
-= 2.718 . . . ,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= 2.718 . . . ,`
-- **Context:** their decimal expansions. When we write e = 2.718 . . . ,
+```text
+= 2.718 . . . ,
+```
+
+- **Source transcription:** `= 2.718...,`
+- **Context:** their decimal expansions. When we write e = 2.718...,
 - **Transcription note:** clean mathematical typography
 
 ### F13. equation-or-identity · PDF p.265 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r = 6.)
-$$
+```
 
 - **Source transcription:** `r = 6.)`
 - **Context:** 22, which has a factor of 11 in the denominator. It is this that is not allowed and that does not happen when Now we repeat with the quotient, which was -1 2. We
@@ -359,12 +369,14 @@ $$
 
 ### F14. equation-or-identity · PDF p.265 · `high`
 
-$$
-= 2 + 7 \cdot 10^{- 1} + 1 \cdot 10^{- 2} + 8 \cdot 10^{- 3} + \cdot \cdot \cdot .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= 2 + 7 · 10-1+ 1 · 10-2+ 8 · 10-3+ · · · .`
-- **Context:** their decimal expansions. When we write e = 2.718 . . . , what we mean is that The set of all such expansions is the set of all real numbers. It contains all the rational numbers, but is much
+```text
+= 2 + 7 \cdot 10^{- 1} + 1 \cdot 10^{- 2} + 8 \cdot 10^{- 3} + \cdot \cdot \cdot .
+```
+
+- **Source transcription:** `= 2 + 7 · 10-1+ 1 · 10-2+ 8 · 10-3+ · · ·.`
+- **Context:** their decimal expansions. When we write e = 2.718..., what we mean is that The set of all such expansions is the set of all real numbers. It contains all the rational numbers, but is much
 - **Transcription note:** clean mathematical typography
 
 ### F15. equation-or-identity · PDF p.265 · `high`
@@ -419,7 +431,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-irrational-transcendental`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 264
-> functions like sin (x) were more like transcendental numbers [III.41] such as e or π . Dedekind and Weber pushed the idea that “functions
+> functions like sin (x) were more like transcendental numbers [III.41] such as e or π. Dedekind and Weber pushed the idea that “functions
 
 ### R2. The Riemann-Roch Theorem (V.31)
 

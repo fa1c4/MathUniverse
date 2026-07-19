@@ -498,7 +498,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The information needed to do this is called the key .
+> The information needed to do this is called the key.
 
 ### D3. key management
 
@@ -509,7 +509,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Making sure that keys are known only by the right people is called key management .
+> Making sure that keys are known only by the right people is called key management.
 
 ### D4. Definition 4
 
@@ -520,7 +520,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4 .
+> The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4.
 
 ### D5. feedback positions
 
@@ -531,7 +531,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More generally, one specifies some positive integers a 1 , a 2 , . . . , a r , called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r , where again the addition is mod 2.
+> More generally, one specifies some positive integers a 1, a 2,..., a r, called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r, where again the addition is mod 2.
 
 ### D6. Definition 6
 
@@ -542,7 +542,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To see what this means, let us take the polynomial x 3 + x + 1 and calculate the remainder when, for the first few positive integers m , we divide x m by x 3 + x + 1 (with all coefficients in F 2 ).
+> To see what this means, let us take the polynomial x 3 + x + 1 and calculate the remainder when, for the first few positive integers m, we divide x m by x 3 + x + 1 (with all coefficients in F 2).
 
 ### D7. 加密
 
@@ -586,7 +586,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Simply using the algorithm to encrypt each 64-bit block of data in turn is called ECB (for electronic codebook ) mode.
+> Simply using the algorithm to encrypt each 64-bit block of data in turn is called ECB (for electronic codebook) mode.
 
 ### D11. Definition 11
 
@@ -630,7 +630,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This system is called one-time key .
+> This system is called one-time key.
 
 ### D15. parameters
 
@@ -652,7 +652,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Next, he computes H(x) , which is defined to be x e mod N , that is, the remainder when x e is divided by N .
+> Next, he computes H(x), which is defined to be x e mod N, that is, the remainder when x e is divided by N.
 
 ### D17. primitive element
 
@@ -663,7 +663,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To do this, they agree on a large prime number P and a primitive element g modulo P , which means a number g such that g P - 1 ≡ 1 mod P , but g m ̸≡ 1 mod P for any m < P - 1.
+> To do this, they agree on a large prime number P and a primitive element g modulo P, which means a number g such that g P - 1 ≡ 1 mod P, but g m ̸≡ 1 mod P for any m < P - 1.
 
 ### D18. 离散 logarithm 问题
 
@@ -674,7 +674,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One method is to solve what is called the discrete logarithm problem .
+> One method is to solve what is called the discrete logarithm problem.
 
 ### D19. Diffie-Hellman 问题
 
@@ -696,7 +696,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes ), then it can be shown that for any a , exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P , and this one is a primitive element.
+> For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes), then it can be shown that for any a, exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P, and this one is a primitive element.
 
 ### D21. any
 
@@ -718,7 +718,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, the hash function should ideally also be collision free , which means that, even though there are many pairs of messages that hash to the same value, it is not easy to find any.
+> However, the hash function should ideally also be collision free, which means that, even though there are many pairs of messages that hash to the same value, it is not easy to find any.
 
 ### D23. dard
 
@@ -734,7 +734,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.911 · `high`
 
@@ -768,9 +768,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + x +
-$$
+```
 
 - **原始转写:** `x3+ x +`
 - **英文上下文:** us take the polynomial x3+ x + 1 and calculate the
@@ -778,9 +780,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mathbb{F}_{2}).
-$$
+```
 
 - **原始转写:** `F2).`
 - **英文上下文:** we divide xmby x3+ x + 1 (with all coefficients in F2).
@@ -788,9 +792,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.911 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}, x + 1, x^{2} + x, x^{2} + x + 1, x^{2} +
-$$
+```
 
 - **原始转写:** `x2, x + 1, x2+ x, x2+ x + 1, x2+`
 - **英文上下文:** x2, x + 1, x2+ x, x2+ x + 1, x2+ 1, 1. For instance,
@@ -809,7 +815,7 @@ $$
 ### F8. recurrence · PDF p.911 · `high`
 
 $$
-x_{t} = x_{t - 3} + x_{t - 4} .
+x_{t} = x_{t - 3} + x_{t - 4}.
 $$
 
 - **原始转写:** `xt = xt-3 + xt-4.`
@@ -828,9 +834,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.911 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2^{3} -
-$$
+```
 
 - **原始转写:** `= 23-`
 - **英文上下文:** was when m = 7, and 7 = 23-1. This shows that
@@ -839,7 +847,7 @@ $$
 ### F11. mathematical-expression · PDF p.911 · `high`
 
 $$
-x_{t - 3} , x_{t - 4}
+x_{t - 3}, x_{t - 4}
 $$
 
 - **原始转写:** `xt-3, xt-4`
@@ -869,10 +877,10 @@ $$
 ### F14. recurrence · PDF p.911 · `high`
 
 $$
-x_{t} = x_{t - a 1} + x_{t - a 2} + \cdot \cdot \cdot + x_{t - a r} ,
+x_{t} = x_{t - a 1} + x_{t - a 2} + \cdot \cdot \cdot + x_{t - a r},
 $$
 
-- **原始转写:** `xt = xt-a1 + xt-a2 + · · · + xt-ar ,`
+- **原始转写:** `xt = xt-a1 + xt-a2 + · · · + xt-ar,`
 - **英文上下文:** 3 and 4 in the above example—and defines a sequence by means of the recurrence formula where again the addition is mod 2. A sequence produced in this way usually looks fairly
 - **转写说明:** clean mathematical typography
 
@@ -898,9 +906,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.912 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [R \oplus F(L), L]. (Here R \oplus F(L)
-$$
+```
 
 - **原始转写:** `[R ⊕F(L), L]. (Here R ⊕F(L)`
 - **英文上下文:** bit sequences to 32-bit sequences. You then replace the ment of F256, the field of order 256. Encryption consists of ten or more rounds (the exact number depending denotes the result of taking the mod-2 sum of R and
@@ -1019,7 +1029,7 @@ $$
 ### F29. mathematical-expression · PDF p.914 · `medium`
 
 $$
-de \equiv 1 mod (P -1)(Q -1).
+de \equiv 1 \operatorname{mod} (P -1)(Q -1).
 $$
 
 - **原始转写:** `de ≡1mod (P -1)(Q -1).`
@@ -1029,7 +1039,7 @@ $$
 ### F30. mathematical-expression · PDF p.915 · `high`
 
 $$
-g^{m} ̸\equiv
+g^{m} \not\equiv
 $$
 
 - **原始转写:** `gm̸≡`
@@ -1118,9 +1128,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.916 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 + 2\sqrt{}p.
-$$
+```
 
 - **原始转写:** `p + 1 + 2√p.`
 - **英文上下文:** over Fp will lie between p + 1 -2√p and p + 1 + 2√p.
@@ -1128,9 +1140,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.916 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 -2\sqrt{}p
-$$
+```
 
 - **原始转写:** `p + 1 -2√p`
 - **英文上下文:** over Fp will lie between p + 1 -2√p and p + 1 + 2√p.
@@ -1179,7 +1193,7 @@ $$
 ### F45. definition · PDF p.917 · `high`
 
 $$
-w(A, C)w(B, C) and w(A, B + C) = w(A, B)w(A, C),
+w(A, C)w(B, C) \text{and} w(A, B + C) = w(A, B)w(A, C),
 $$
 
 - **原始转写:** `w(A, C)w(B, C) and w(A, B + C) = w(A, B)w(A, C),`
@@ -1199,13 +1213,13 @@ $$
 
 **中文导读：** 这是“数学与密码学”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4 .
+> The first step is to generate a random-looking sequence of 0s and 1s in a deterministic way, and this is done by means of a recurrence formula, of which a simple example is x t = x t - 3 + x t - 4.
 
 ### T3. 公式性陈述 · PDF p.910-918 · `medium`
 
 **中文导读：** 这是“数学与密码学”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More generally, one specifies some positive integers a 1 , a 2 , . . . , a r , called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r , where again the addition is mod 2.
+> More generally, one specifies some positive integers a 1, a 2,..., a r, called feedback positions —the numbers 3 and 4 in the above example—and defines a sequence by means of the recurrence formula x t = x t - a 1 + x t - a 2 + · · · + x t - a r, where again the addition is mod 2.
 
 ### T4. 理论陈述 · PDF p.910-918 · `medium`
 
@@ -1217,13 +1231,13 @@ $$
 
 **中文导读：** 这是“数学与密码学”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The following remarkable, counterintuitive proposition forms the basis of public-key cryptography: it is possible for two entities to communicate information in such a way that they start with no secret shared information; an adversary has access to all communications between them; at the end the entities have shared secret knowledge that the adversary is unable to determine .
+> The following remarkable, counterintuitive proposition forms the basis of public-key cryptography: it is possible for two entities to communicate information in such a way that they start with no secret shared information; an adversary has access to all communications between them; at the end the entities have shared secret knowledge that the adversary is unable to determine.
 
 ### T6. 定理 · PDF p.910-918 · `high`
 
 **中文导读：** 这是“数学与密码学”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, the significance of the number (P - 1 )(Q - 1 ) is that it equals φ(N) , the number of integers less than N and coprime to N . euler’s theorem [III.58] states that x φ(N) ≡ 1 mod N whenever x is coprime to N .
+> Indeed, the significance of the number (P - 1)(Q - 1) is that it equals φ(N), the number of integers less than N and coprime to N. euler’s theorem [III.58] states that x φ(N) ≡ 1 mod N whenever x is coprime to N.
 
 ### T7. 定理 · PDF p.910-918 · `high`
 
@@ -1235,13 +1249,13 @@ $$
 
 **中文导读：** 这是“数学与密码学”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes ), then it can be shown that for any a , exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P , and this one is a primitive element.
+> For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes), then it can be shown that for any a, exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P, and this one is a primitive element.
 
 ### T9. 理论陈述 · PDF p.910-918 · `high`
 
 **中文导读：** 这是“数学与密码学”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is possible to define an “addition rule” (often called a group law ) on the points of this curve, as follows.
+> It is possible to define an “addition rule” (often called a group law) on the points of this curve, as follows.
 
 ### T10. 理论陈述 · PDF p.910-918 · `high`
 

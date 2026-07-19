@@ -146,7 +146,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.562 · `high`
 
@@ -171,7 +171,7 @@ $$
 ### F3. mathematical-expression · PDF p.562 · `medium`
 
 $$
-ba and a(bc)
+ba \text{and} a(bc)
 $$
 
 - **原始转写:** `ba and a(bc)`
@@ -180,9 +180,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.562 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a(bc) =
-$$
+```
 
 - **原始转写:** `a(bc) =`
 - **英文上下文:** gested that the identities ab = -ba and a(bc) =
@@ -210,9 +212,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.562 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (10^{- 35}
-$$
+```
 
 - **原始转写:** `(10-35`
 - **英文上下文:** (10-35m is extremely small: for instance, the order of
@@ -220,9 +224,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.562 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 m.)^{- 10}
-$$
+```
 
 - **原始转写:** `-10m.)`
 - **英文上下文:** magnitude of the size of an atom is 10-10m.)

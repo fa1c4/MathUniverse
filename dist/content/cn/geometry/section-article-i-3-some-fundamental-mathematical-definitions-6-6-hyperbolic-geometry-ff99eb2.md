@@ -187,7 +187,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The group of transformations that produces hyperbolic geometry is called PSL 2 ( R ) , the projective special linear group in two dimensions.
+> The group of transformations that produces hyperbolic geometry is called PSL 2 (R), the projective special linear group in two dimensions.
 
 ### D2. 一
 
@@ -236,26 +236,30 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.64 · `low`
 
-$$
-)_{- 5 2} and (\frac{-}{5}\frac{3 1}{-}_{2})
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `-5 2) and ( -53 1 -2)`
+```text
+)_{- 5 2} and (\frac{-}{5}\frac{3 1}{-}_{2})
+```
+
+- **原始转写:** `-5 2) and (-53 1 -2)`
 - **英文上下文:** c d) with determinant [III.15] odd. For example, a typical hyperbolic line takes the c d), the corresponding trans-
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F2. mathematical-expression · PDF p.64 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{c d}
-$$
+```
 
 - **原始转写:** `c d)`
-- **英文上下文:** -5 2) and ( -3 1 5 -2) are equivalent.
+- **英文上下文:** -5 2) and (-3 1 5 -2) are equivalent.
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F3. definition · PDF p.64 · `high`
@@ -270,9 +274,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.65 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z + 1)/(z +
-$$
+```
 
 - **原始转写:** `z + 1)/(z +`
 - **英文上下文:** takes z to -(iz + 1)/(z + i) maps the unit disk to the
@@ -280,9 +286,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.65 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \pi -\alpha -
-$$
+```
 
 - **原始转写:** `π -α -`
 - **英文上下文:** hyperbolic triangle with angles α, β, and γ is π -α -

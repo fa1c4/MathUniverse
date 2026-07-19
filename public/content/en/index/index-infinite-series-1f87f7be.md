@@ -120,7 +120,7 @@ relations:
 
 ### PDF p.216 / book p.193
 
-> (8) infinite series q q2 x2 xn This error estimate shows just how special the continex = 1 + x + + · · · + + · · · .
+> (8) infinite series q q2 x2 xn This error estimate shows just how special the continex = 1 + x + + · · · + + · · ·.
 
 ## Linked knowledge cards
 

@@ -175,7 +175,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Interlude: The Philosophical Lessons of “The Character Table Is Square”：complete mathematical theory card
+# Interlude: The Philosophical Lessons of “The Character Table Is Square”: complete mathematical theory card
 
 > 中文: **Interlude: The Philosophical Lessons of “The Character Table Is Square”**
 
@@ -196,26 +196,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.452-453; confidence `medium`
 
-For example, the determinant of a matrix is a polynomial in the matrix coefficients, so the group SL n , which consists of all matrices in GL n with determinant 1, is such a group.
+For example, the determinant of a matrix is a polynomial in the matrix coefficients, so the group SL n, which consists of all matrices in GL n with determinant 1, is such a group.
 
 ### D2. complex
 
 - **Chinese term:** 复
 - **Evidence:** PDF p.452-453; confidence `high`
 
-When we say that SL n ( R ) and SU n ( R ) are both “real forms” of SL n ( C ) , what is meant more precisely is that in both cases the group can be described as a subgroup of some group of real matrices that consists of all solutions to a set of polynomial equations, and that when the same set of equations is applied instead to the group of complex matrices the result is isomorphic to SL n ( C ) .
+When we say that SL n (R) and SU n (R) are both “real forms” of SL n (C), what is meant more precisely is that in both cases the group can be described as a subgroup of some group of real matrices that consists of all solutions to a set of polynomial equations, and that when the same set of equations is applied instead to the group of complex matrices the result is isomorphic to SL n (C).
 
 ### D3. reductive
 
 - **Chinese term:** reductive
 - **Evidence:** PDF p.452-453; confidence `high`
 
-An algebraic group is called reductive if G( C ) has a compact real form.
+An algebraic group is called reductive if G(C) has a compact real form.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.452 · `medium`
 
@@ -340,7 +340,7 @@ A much, much easier theorem tells us that the connected compact groups are also 
 
 ### T3. Theorem · PDF p.452-453 · `high`
 
-The “philosophy” suggested by the theorem that the character table is square suggests that the representation theory should also admit such a decoupling: it should be built out of the representation theory of k ∗ , which is the analogue of the circle, and out of the combinatorial structure of G( k) ¯ (such as the finite groups W ).
+The “philosophy” suggested by the theorem that the character table is square suggests that the representation theory should also admit such a decoupling: it should be built out of the representation theory of k ∗, which is the analogue of the circle, and out of the combinatorial structure of G(k) ¯ (such as the finite groups W).
 
 
 ## Mathematical concept inventory
@@ -364,7 +364,7 @@ The “philosophy” suggested by the theorem that the character table is square
 - **Graph node:** `concept-jordan-normal-form`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 453
-> cated. Any element g ∈ G( k) ¯ admits a jordan decomposition [III.43]: it can be written as g = su = us , where s is conjugate to an element of T( k) ¯ and u is
+> cated. Any element g ∈ G(k) ¯ admits a jordan decomposition [III.43]: it can be written as g = su = us, where s is conjugate to an element of T(k) ¯ and u is
 
 ### R2. Classification (III.48 §3)
 
@@ -372,7 +372,7 @@ The “philosophy” suggested by the theorem that the character table is square
 - **Graph node:** `section-concept-lie-theory-3-classification-818eab2`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 453
-> product of circles and non-Abelian simple compact groups. The latter are parametrized by dynkin diagrams [III.48 §3]. They are SU n , Sp 2 n , SO n , and five others, denoted E 6 , E 7 , E 8 , F 4 , and G 2 . That is it!
+> product of circles and non-Abelian simple compact groups. The latter are parametrized by dynkin diagrams [III.48 §3]. They are SU n, Sp 2 n, SO n, and five others, denoted E 6, E 7, E 8, F 4, and G 2. That is it!
 
 ### R3. The Resolution of Singularities (V.30)
 
@@ -380,7 +380,7 @@ The “philosophy” suggested by the theorem that the character table is square
 - **Graph node:** `result-resolution-singularities`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 452
-> consider G(k) for any other field k , such as the function field of an algebraic variety [V.30]. The lesson of section 4 is that we may hope for all of these
+> consider G(k) for any other field k, such as the function field of an algebraic variety [V.30]. The lesson of section 4 is that we may hope for all of these
 
 
 ## Verification boundary

@@ -56,7 +56,7 @@ relations:
   count: 1
 ---
 
-# conjugacy ( 群论)
+# conjugacy (群论)
 
 > English: **conjugacy (in group theory)**
 

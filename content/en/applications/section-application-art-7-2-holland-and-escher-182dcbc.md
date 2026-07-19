@@ -18,15 +18,11 @@ summary_en: Within “Mathematics and Art,” this section develops the topic's 
   to the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- Rel-
-- ativity
-- British Journal of Psychol-
-- ogy
+- Relativity
+- British Journal of Psychology
 - Waterfall
-- Ascending and Descend-
-- Symmetry Aspects of M. C. Escher’s Peri-
-- ing
-- odic Drawings
+- Ascending and Descending
+- Symmetry Aspects of M. C. Escher’s Periodic Drawings
 - Circle Limit
 - III
 key_ideas: []
@@ -52,15 +48,11 @@ keywords:
 - VII.14 §7.2
 - 数学与艺术
 - Mathematics and Art
-- Rel-
-- ativity
-- British Journal of Psychol-
-- ogy
+- Relativity
+- British Journal of Psychology
 - Waterfall
-- Ascending and Descend-
-- Symmetry Aspects of M. C. Escher’s Peri-
-- ing
-- odic Drawings
+- Ascending and Descending
+- Symmetry Aspects of M. C. Escher’s Periodic Drawings
 - Circle Limit
 - III
 source_synopsis_en: ''
@@ -126,7 +118,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Holland and Escher：complete mathematical theory card
+# Holland and Escher: complete mathematical theory card
 
 > 中文: **Holland and Escher**
 

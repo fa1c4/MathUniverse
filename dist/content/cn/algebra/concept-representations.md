@@ -233,7 +233,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“表示”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Of course, this association must reflect the group structure of G , so T g T h should equal T gh , and if e is the identity of G , then T e should be the identity map on V .
+> Of course, this association must reflect the group structure of G, so T g T h should equal T gh, and if e is the identity of G, then T e should be the identity map on V.
 
 
 ## 数学概念清单

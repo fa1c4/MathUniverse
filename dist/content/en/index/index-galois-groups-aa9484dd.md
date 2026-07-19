@@ -149,7 +149,7 @@ relations:
 
 ### PDF p.51 / book p.28
 
-> Suppose that V has a basis v1, . . . , vn, that field extensions are called Galois groups, and are a vital W has a basis w1, . . . , wm, and that f : V →W is the lincomponent of the proof of the insolubility of the ear map we would like to specify.
+> Suppose that V has a basis v1,..., vn, that field extensions are called Galois groups, and are a vital W has a basis w1,..., wm, and that f : V →W is the lincomponent of the proof of the insolubility of the ear map we would like to specify.
 
 ### PDF p.236 / book p.213
 

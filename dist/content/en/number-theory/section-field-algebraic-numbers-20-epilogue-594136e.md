@@ -20,24 +20,21 @@ intuition: ''
 objects:
 - Number Theory
 - Algebraic Number Theory
-- A Course in Computational Algebraic Num-
-- ber Theory
+- A Course in Computational Algebraic Number Theory
 - A Classical Introduction to
 - Modern Number Theory
 - A Course in Arithmetic
 - Technical Articles and Books
 - Annals of Mathematics (2
 - American Journal of Mathematics
-- Bulletin of the American Mathemat-
-- ical Society
+- Bulletin of the American Mathematical Society
 - American Mathematical Monthly
 - Inventiones Mathematicae
 - Mathematische Zeitschrift
 - Bulletin of the American Mathematical Society
 - Algebraic Numbers
 - Acta Arithmetica
-- Michigan Mathe-
-- matical Journal
+- Michigan Mathematical Journal
 key_ideas: []
 questions:
 - Do integer solutions exist?
@@ -63,23 +60,20 @@ keywords:
 - Algebraic Numbers
 - Number Theory
 - Algebraic Number Theory
-- A Course in Computational Algebraic Num-
-- ber Theory
+- A Course in Computational Algebraic Number Theory
 - A Classical Introduction to
 - Modern Number Theory
 - A Course in Arithmetic
 - Technical Articles and Books
 - Annals of Mathematics (2
 - American Journal of Mathematics
-- Bulletin of the American Mathemat-
-- ical Society
+- Bulletin of the American Mathematical Society
 - American Mathematical Monthly
 - Inventiones Mathematicae
 - Mathematische Zeitschrift
 - Bulletin of the American Mathematical Society
 - Acta Arithmetica
-- Michigan Mathe-
-- matical Journal
+- Michigan Mathematical Journal
 source_synopsis_en: ''
 outline: []
 parent: field-algebraic-numbers
@@ -174,7 +168,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Epilogue：complete mathematical theory card
+# Epilogue: complete mathematical theory card
 
 > 中文: **Epilogue**
 
@@ -194,12 +188,12 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.354 · `high`
 
 $$
-\alpha \mapsto \alpha ^{′}
+\alpha \mapsto \alpha ^{\\text{prime}}
 $$
 
 - **Source transcription:** `α ↦α′`

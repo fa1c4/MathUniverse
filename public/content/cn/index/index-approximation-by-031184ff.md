@@ -92,7 +92,7 @@ relations:
 
 ### PDF p.215 / book p.192
 
-> The equation (1) can be written level down we get the familiar approximation π ≈ m 1 r1 , 3 + 1/7 = 22/7; at the second level we get the approx- = q1 + = q1 + n n F imation 3 + 1/(7 + 1/15) = 333/106.
+> The equation (1) can be written level down we get the familiar approximation π ≈ m 1 r1, 3 + 1/7 = 22/7; at the second level we get the approx- = q1 + = q1 + n n F imation 3 + 1/(7 + 1/15) = 333/106.
 
 ### PDF p.245 / book p.222
 

@@ -171,7 +171,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Determinants：complete mathematical theory card
+# Determinants: complete mathematical theory card
 
 > 中文: **行列式**
 
@@ -192,14 +192,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** ad - bc
 - **Evidence:** PDF p.197-198; confidence `high`
 
-Determinants The determinant of a 2 × 2 matrix a b c d is defined to be ad - bc .
+Determinants The determinant of a 2 × 2 matrix a b c d is defined to be ad - bc.
 
 ### D2. aei + bfg + cdh - afh - bdi - ceg
 
 - **Chinese term:** aei + bfg + cdh - afh - bdi - ceg
 - **Evidence:** PDF p.197-198; confidence `high`
 
-The determinant of a 3 × 3 matrix ⎛ ⎞ a b c ⎜⎜⎝ ⎟⎟⎠ d e f g h i is defined to be aei + bfg + cdh - afh - bdi - ceg .
+The determinant of a 3 × 3 matrix ⎛ ⎞ a b c ⎜⎜⎝ ⎟⎟⎠ d e f g h i is defined to be aei + bfg + cdh - afh - bdi - ceg.
 
 ### D3. Definition 3
 
@@ -213,26 +213,26 @@ If the determinant of a matrix is - 2, to give an example, it means that the lin
 - **Chinese term:** similar
 - **Evidence:** PDF p.197-198; confidence `medium`
 
-Two matrices that represent the same linear map in the above sense are called similar .
+Two matrices that represent the same linear map in the above sense are called similar.
 
 ### D5. invertible
 
 - **Chinese term:** invertible
 - **Evidence:** PDF p.197-198; confidence `medium`
 
-It turns out that A and B are similar if and only if there is an invertible matrix P such that P - 1 AP = B .
+It turns out that A and B are similar if and only if there is an invertible matrix P such that P - 1 AP = B.
 
 ### D6. similar
 
 - **Chinese term:** similar
 - **Evidence:** PDF p.197-198; confidence `high`
 
-If this is true, then Q is called the inverse of P and is denoted P - 1 .) What we have just shown is that similar matrices have the same determinant.
+If this is true, then Q is called the inverse of P and is denoted P - 1.) What we have just shown is that similar matrices have the same determinant.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. matrix · PDF p.197 · `high`
 
@@ -251,7 +251,7 @@ A = -\sin \theta
 $$
 
 - **Source transcription:** `A =-sin θ`
-- **Context:** cos θ . sin θ
+- **Context:** cos θ. sin θ
 - **Transcription note:** clean mathematical typography
 
 ### F3. definition · PDF p.197 · `medium`
@@ -287,18 +287,20 @@ $$
 ### F6. definition · PDF p.197 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **Source transcription:** `{1, 2, . . . , n}`
-- **Context:** it to define a permutation σ of the set {1, 2, . . . , n} as
+- **Source transcription:** `{1, 2,..., n}`
+- **Context:** it to define a permutation σ of the set {1, 2,..., n} as
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F7. equation-or-identity · PDF p.197 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (A) =
-$$
+```
 
 - **Source transcription:** `(A) =`
 - **Context:** volumes. It follows that det(A) = det(B). To put this
@@ -326,9 +328,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.198 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (AB) =
-$$
+```
 
 - **Source transcription:** `(AB) =`
 - **Context:** det(AB) = det A det B. (The determinant of a product
@@ -339,11 +343,11 @@ $$
 
 ### T1. Theorem · PDF p.197-198 · `high`
 
-Since rotating a shape does not affect its volume, we should expect the determinant of A to be 1, and sure enough it is cos 2 θ + sin 2 θ , which is 1 by Pythagoras’s theorem.
+Since rotating a shape does not affect its volume, we should expect the determinant of A to be 1, and sure enough it is cos 2 θ + sin 2 θ, which is 1 by Pythagoras’s theorem.
 
 ### T2. Formula / identity · PDF p.197-198 · `medium`
 
-(An n × n matrix P is invertible if there is a matrix Q such that PQ equals the n × n identity matrix, I n , which turns out to imply that QP equals I n as well.
+(An n × n matrix P is invertible if there is a matrix Q such that PQ equals the n × n identity matrix, I n, which turns out to imply that QP equals I n as well.
 
 
 ## Mathematical concept inventory
@@ -368,7 +372,7 @@ Since rotating a shape does not affect its volume, we should expect the determin
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 197
-> somewhere.) Let us give three of these properties. (i) Let V be a vector space [I.3 §2.3] and let α : V → V be a linear map. Let v 1 , . . . , v n be a basis of V and let
+> somewhere.) Let us give three of these properties. (i) Let V be a vector space [I.3 §2.3] and let α : V → V be a linear map. Let v 1,..., v n be a basis of V and let
 
 ### R2. Products (I.3 §3.2)
 
@@ -376,7 +380,7 @@ Since rotating a shape does not affect its volume, we should expect the determin
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-3-2-products-651c7fb`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 197
-> linear map. Let A be an n × n matrix. Then, as explained in [I.3 §3.2], A specifies a linear map α from R n to R n . The determinant of A tells us what this linear map
+> linear map. Let A be an n × n matrix. Then, as explained in [I.3 §3.2], A specifies a linear map α from R n to R n. The determinant of A tells us what this linear map
 
 ### R3. Permutation Groups (III.68)
 

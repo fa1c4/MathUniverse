@@ -149,7 +149,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A solution is called an orbit or trajectory , and is parametrized by a number t , which one usually thinks of as time, that takes real values and varies continuously: hence the name “continuous” dynamical system.
+> A solution is called an orbit or trajectory, and is parametrized by a number t, which one usually thinks of as time, that takes real values and varies continuously: hence the name “continuous” dynamical system.
 
 ### D2. deterministic
 
@@ -165,12 +165,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.517 · `high`
 
 $$
-x^{′′} (t) = -x(t)
+x^{\\text{prime} \\text{prime} } (t) = -x(t)
 $$
 
 - **原始转写:** `x′′(t) = -x(t)`
@@ -200,7 +200,7 @@ $$
 ### F4. equation-or-identity · PDF p.517 · `high`
 
 $$
-r_{i} = (x_{i 1} , x_{i 2} , x_{i 3} )
+r_{i} = (x_{i 1}, x_{i 2}, x_{i 3} )
 $$
 
 - **原始转写:** `ri = (xi1, xi2, xi3)`
@@ -209,9 +209,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.517 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{i} (y_{i 1} , y_{i 2} , y_{i 3} )
-$$
+```
 
 - **原始转写:** `i= (yi1, yi2, yi3)`
 - **英文上下文:** i= (yi1, yi2, yi3). Thus, the N-body problem is a good
@@ -220,21 +222,23 @@ $$
 ### F6. equation-or-identity · PDF p.517 · `high`
 
 $$
-(t)_{i} = f_{i}(x_{1}(t), . . . , x_{n}(t)),
+(t)_{i} = f_{i}(x_{1}(t),..., x_{n}(t)),
 $$
 
-- **原始转写:** `i(t) = fi(x1(t), . . . , xn(t)),`
+- **原始转写:** `i(t) = fi(x1(t),..., xn(t)),`
 - **英文上下文:** the form x′ or alternatively we can write all the equations at once in the form x′(t) = f(x(t)), where x(t) is the vec-
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.517 · `medium`
 
-$$
-tor (x_{1}(t), . . . , x x^{′}(t)_{n}(t)) = f and(x f(t)) = (f, where_{1}, . . . , f x_{n}(t)) is the vec-
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `tor (x1(t), . . . , x x′(t)n(t)) = f and(x f(t)) = (f, where1, . . . , f xn(t)) is the vec-`
-- **英文上下文:** i(t) = fi(x1(t), . . . , xn(t)), or alternatively we can write all the equations at once from Rnto Rn. Note that f is assumed not to depend on t. If it does, then the system can be brought into
+```text
+tor (x_{1}(t), . . . , x x^{′}(t)_{n}(t)) = f and(x f(t)) = (f, where_{1}, . . . , f x_{n}(t)) is the vec-
+```
+
+- **原始转写:** `tor (x1(t),..., x x′(t)n(t)) = f and(x f(t)) = (f, where1,..., f xn(t)) is the vec-`
+- **英文上下文:** i(t) = fi(x1(t),..., xn(t)), or alternatively we can write all the equations at once from Rnto Rn. Note that f is assumed not to depend on t. If it does, then the system can be brought into
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F8. equation-or-identity · PDF p.517 · `high`
@@ -249,9 +253,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.517 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (t)_{n + 1} =
-$$
+```
 
 - **原始转写:** `n+1(t) =`
 - **英文上下文:** standard form by adding the variable xn+1 = t and the differential equation x′ dimension of the system from n to n + 1. The simplest systems are linear ones, where f is
@@ -279,9 +285,11 @@ $$
 
 ### F12. matrix · PDF p.517 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (t)_{1} =
-$$
+```
 
 - **原始转写:** `1(t) =`
 - **英文上下文:** a linear map: that is, f(x) is given by Ax for some constant n × n matrix A. The system above, x′ x2(t) and x′ 2(t) = -x1(t), is an example of a linear
@@ -290,7 +298,7 @@ $$
 ### F13. matrix · PDF p.517 · `high`
 
 $$
-x_{2}(t) and x\frac{′}{2}(t) = -x_{1}(t)
+x_{2}(t) \text{and} x\frac{\\text{prime} }{2}(t) = -x_{1}(t)
 $$
 
 - **原始转写:** `x2(t) and x2′(t) = -x1(t)`

@@ -394,7 +394,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such maps are called multipliers .
+> Such maps are called multipliers.
 
 ### D2. Definition 2
 
@@ -416,7 +416,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The product of T 1 and T 2 is defined to be the composition T 1 T 2 , and it is easily seen to satisfy the inequality ∥ T 1 T 2 ∥ ⩽ ∥ T 1 ∥∥ T 2 ∥ .
+> The product of T 1 and T 2 is defined to be the composition T 1 T 2, and it is easily seen to satisfy the inequality ∥ T 1 T 2 ∥ ⩽ ∥ T 1 ∥∥ T 2 ∥.
 
 ### D4. orthogonal
 
@@ -427,7 +427,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If H is a real Hilbert space (as opposed to a complex one), then the word “orthogonal” is used instead of “unitary” and the corresponding Lie group is called O(n) .
+> If H is a real Hilbert space (as opposed to a complex one), then the word “orthogonal” is used instead of “unitary” and the corresponding Lie group is called O(n).
 
 ### D5. adjoint
 
@@ -438,7 +438,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This operator is unique, and it is called the adjoint of T .
+> This operator is unique, and it is called the adjoint of T.
 
 ### D6. adjoint
 
@@ -449,7 +449,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A second property that T can have is that of equaling its own adjoint, which is the case if and only if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y .
+> A second property that T can have is that of equaling its own adjoint, which is the case if and only if ⟨ Tx, y ⟩= ⟨ x, Ty ⟩ for every x and y.
 
 ### D7. self-adjoint
 
@@ -460,7 +460,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such operators are called Hermitian or, when the scalars are real, self-adjoint .
+> Such operators are called Hermitian or, when the scalars are real, self-adjoint.
 
 ### D8. self-adjoint
 
@@ -471,7 +471,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗ , and self-adjoint if A = A T (in which case we say that A is symmetric ).
+> An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗, and self-adjoint if A = A T (in which case we say that A is symmetric).
 
 ### D9. Definition 9
 
@@ -493,23 +493,23 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> An operator with this property is called normal .
+> An operator with this property is called normal.
 
 ### D11. projection
 
 - **英文术语:** projection
 - **证据位置:** PDF p.262-264; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“projection”： the algebra is an algebra of operators on a space X , then T is called a projection 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“projection”： the algebra is an algebra of operators on a space X, then T is called a projection 。
 
 **原文严谨表述：**
 
-> If the algebra is an algebra of operators on a space X , then T is called a projection .
+> If the algebra is an algebra of operators on a space X, then T is called a projection.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.262 · `high`
 
@@ -523,9 +523,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.262 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (Av)_{i} =
-$$
+```
 
 - **原始转写:** `(Av)i =`
 - **英文上下文:** \sum Aijvj, j ∞
@@ -568,7 +570,7 @@ f(x)e^{- i \alpha x} dx.
 $$
 
 - **原始转写:** `f(x)e-iαxdx.`
-- **英文上下文:** j ∞ (Ff )(α) = -∞
+- **英文上下文:** j ∞ (Ff)(α) = -∞
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.262 · `high`
@@ -577,15 +579,17 @@ $$
 (Ff )(\alpha ) =_{-\infty}
 $$
 
-- **原始转写:** `(Ff )(α) =-∞`
+- **原始转写:** `(Ff)(α) =-∞`
 - **英文上下文:** ∞ f(x)e-iαxdx. Algebras of Operators
 - **转写说明:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.262 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 K(\alpha , x) =
-$$
+```
 
 - **原始转写:** `K(α, x) =`
 - **英文上下文:** The kernel in this case is the function K(α, x) = e-iαx.
@@ -604,21 +608,21 @@ $$
 ### F10. mathematical-expression · PDF p.262 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . )
+(a_{1}, a_{2}, a_{3},... )
 $$
 
-- **原始转写:** `(a1, a2, a3, . . . )`
-- **英文上下文:** to X, which takes the sequence (a1, a2, a3, . . . ) to the
+- **原始转写:** `(a1, a2, a3,...)`
+- **英文上下文:** to X, which takes the sequence (a1, a2, a3,...) to the
 - **转写说明:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.262 · `high`
 
 $$
-(0, a_{1}, a_{2}, a_{3}, . . . )
+(0, a_{1}, a_{2}, a_{3},... )
 $$
 
-- **原始转写:** `(0, a1, a2, a3, . . . )`
-- **英文上下文:** sequence (0, a1, a2, a3, . . . ). (In other words, it puts a
+- **原始转写:** `(0, a1, a2, a3,...)`
+- **英文上下文:** sequence (0, a1, a2, a3,...). (In other words, it puts a
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.262 · `medium`
@@ -663,9 +667,11 @@ $$
 
 ### F16. definition · PDF p.263 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{ij} = A_{ji}
-$$
+```
 
 - **原始转写:** `)ij = Aji`
 - **英文上下文:** ATdefined by (AT)ij = Aji, and the conjugate trans-
@@ -674,7 +680,7 @@ $$
 ### F17. definition · PDF p.263 · `high`
 
 $$
-(A^{\ast})_{ij} = A_{ji} . An n \times n
+(A^{\ast})_{ij} = A_{ji}. An n \times n
 $$
 
 - **原始转写:** `(A∗)ij = Aji. An n × n`
@@ -713,9 +719,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.263 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ⟨Tx, y⟩=
-$$
+```
 
 - **原始转写:** `⟨Tx, y⟩=`
 - **英文上下文:** tor T∗from H to H with the property that ⟨Tx, y⟩=
@@ -724,7 +732,7 @@ $$
 ### F22. mathematical-expression · PDF p.263 · `high`
 
 $$
-⟨x, T^{\ast} y⟩
+\langle x, T^{\ast} y\rangle
 $$
 
 - **原始转写:** `⟨x, T∗y⟩`
@@ -744,7 +752,7 @@ $$
 ### F24. equation-or-identity · PDF p.263 · `high`
 
 $$
-⟨Tx, y⟩= ⟨x, Ty⟩
+\langle Tx, y\rangle = \langle x, Ty\rangle
 $$
 
 - **原始转写:** `⟨Tx, y⟩= ⟨x, Ty⟩`
@@ -794,7 +802,7 @@ $$
 
 **中文导读：** 这是“线性算子及其性质”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (1) Note the formal similarity between this and the formula ∑ A ij v j , (Av) i = j which defines the product of a matrix with a column vector.
+> (1) Note the formal similarity between this and the formula ∑ A ij v j, (Av) i = j which defines the product of a matrix with a column vector.
 
 ### T3. 公式性陈述 · PDF p.262-264 · `medium`
 
@@ -806,13 +814,13 @@ $$
 
 **中文导读：** 这是“线性算子及其性质”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, this implies that ∥ Tx ∥= ∥ x ∥ for every x , and therefore that T is an isometry (that is, a map that preserves distances).
+> In particular, this implies that ∥ Tx ∥= ∥ x ∥ for every x, and therefore that T is an isometry (that is, a map that preserves distances).
 
 ### T5. 公式性陈述 · PDF p.262-264 · `medium`
 
 **中文导读：** 这是“线性算子及其性质”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗ , and self-adjoint if A = A T (in which case we say that A is symmetric ).
+> An n × n matrix A is unitary if AA ∗ is the identity, orthogonal if A is real and AA T is the identity, Hermitian if A = A ∗, and self-adjoint if A = A T (in which case we say that A is symmetric).
 
 ### T6. 定理 · PDF p.262-264 · `high`
 
@@ -830,7 +838,7 @@ $$
 
 **中文导读：** 这是“线性算子及其性质”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If T is a normal operator on a finitedimensional space H , then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T .
+> If T is a normal operator on a finitedimensional space H, then the spectral theorem asserts that H has an orthonormal basis [III.37] of eigenvectors of T.
 
 ### T9. 定理 · PDF p.262-264 · `high`
 
@@ -842,7 +850,7 @@ $$
 
 **中文导读：** 这是“线性算子及其性质”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In general, if T is a normal operator on a Hilbert space H , then the spectral theorem tells us that there is something like a “basis” for H , with respect to which T is a multiplier.
+> In general, if T is a normal operator on a Hilbert space H, then the spectral theorem tells us that there is something like a “basis” for H, with respect to which T is a multiplier.
 
 
 ## 数学概念清单

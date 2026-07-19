@@ -21,14 +21,11 @@ objects:
 - weighted AM-GM inequality
 - Cauchy-Schwarz inequality
 - Hölder’s inequality
-- con-
-- jugate index
+- conjugate index
 - Minkowski’s inequality
 - is
-- tri-
-- angle inequality
-- Hausdorff-Young in-
-- equality
+- triangle inequality
+- Hausdorff-Young inequality
 - geometric inequalities
 - Brunn-Minkowski inequality
 - isoperimetric inequality
@@ -66,14 +63,11 @@ keywords:
 - weighted AM-GM inequality
 - Cauchy-Schwarz inequality
 - Hölder’s inequality
-- con-
-- jugate index
+- conjugate index
 - Minkowski’s inequality
 - is
-- tri-
-- angle inequality
-- Hausdorff-Young in-
-- equality
+- triangle inequality
+- Hausdorff-Young inequality
 - geometric inequalities
 - Brunn-Minkowski inequality
 - isoperimetric inequality
@@ -361,7 +355,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Inequalities：complete mathematical theory card
+# Inequalities: complete mathematical theory card
 
 > 中文: **不等式**
 
@@ -382,14 +376,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** least
 - **Evidence:** PDF p.726-729; confidence `medium`
 
-That is, ber, from which it follows that 1 the arithmetic mean of x and y is at least as big as the geometric mean .
+That is, ber, from which it follows that 1 the arithmetic mean of x and y is at least as big as the geometric mean.
 
 ### D2. inequality
 
 - **Chinese term:** inequality
 - **Evidence:** PDF p.726-729; confidence `high`
 
-This conclusion is a very simple example of a mathematical inequality; its generalization to n numbers is called the AM-GM inequality .
+This conclusion is a very simple example of a mathematical inequality; its generalization to n numbers is called the AM-GM inequality.
 
 ### D3. convex
 
@@ -403,53 +397,55 @@ A function f : R → R is called convex if f(λx + μy) ⩽ λf(x) + μf(y) when
 - **Chinese term:** weighted AM-GM inequality
 - **Evidence:** PDF p.726-729; confidence `high`
 
-This is called the weighted AM-GM inequality .
+This is called the weighted AM-GM inequality.
 
 ### D5. equality
 
 - **Chinese term:** equality
 - **Evidence:** PDF p.726-729; confidence `medium`
 
-One of the properties of an inner product is that ⟨ v, v ⟩ ⩾ 0 for every v ∈ V , with equality if and only if v = 0.
+One of the properties of an inner product is that ⟨ v, v ⟩ ⩾ 0 for every v ∈ V, with equality if and only if v = 0.
 
 ### D6. inequality
 
 - **Chinese term:** inequality
 - **Evidence:** PDF p.726-729; confidence `medium`
 
-Then both sides of the inequality scale up by a factor of λμ , so we can conclude that the inequality ⟨ x, y ⟩ ⩽ ∥ x ∥∥ y ∥ holds in general, with equality if and only if x and y are proportional.
+Then both sides of the inequality scale up by a factor of λμ, so we can conclude that the inequality ⟨ x, y ⟩ ⩽ ∥ x ∥∥ y ∥ holds in general, with equality if and only if x and y are proportional.
 
 ### D7. jugate index
 
 - **Chinese term:** jugate index
 - **Evidence:** PDF p.726-729; confidence `high`
 
-Again it has several versions, but the one that corresponds to inequality (2) is n 1 /p n 1 /q n ∑ ∑ ∑ | a i | p | b i | q a i b i ⩽ , i = 1 i = 1 i = 1 where p belongs to the interval [ 1 , ∞ ] and q is the conjugate index of p , which is defined to be the number that satisfies the equation ( 1 /p) + ( 1 /q) = 1.
+Again it has several versions, but the one that corresponds to inequality (2) is n 1 /p n 1 /q n ∑ ∑ ∑ | a i | p | b i | q a i b i ⩽, i = 1 i = 1 i = 1 where p belongs to the interval [1, ∞] and q is the conjugate index of p, which is defined to be the number that satisfies the equation (1 /p) + (1 /q) = 1.
 
 ### D8. Minkowski’s inequality
 
 - **Chinese term:** Minkowski’s inequality
 - **Evidence:** PDF p.726-729; confidence `medium`
 
-If our space is R n and we define d(a, b) to be ∥ a - b ∥ p , then Minkowski’s inequality is easily seen to be equivalent to the triangle inequality for this notion of distance.
+If our space is R n and we define d(a, b) to be ∥ a - b ∥ p, then Minkowski’s inequality is easily seen to be equivalent to the triangle inequality for this notion of distance.
 
 ### D9. compactly
 
 - **Chinese term:** compactly
 - **Evidence:** PDF p.726-729; confidence `medium`
 
-Suppose also that f is compactly supported , which means that there exists an M such that f (x, y) = 0 if the distance from (x, y) to ( 0 , 0 ) is greater than M .
+Suppose also that f is compactly supported, which means that there exists an M such that f (x, y) = 0 if the distance from (x, y) to (0, 0) is greater than M.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.726 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x_{2}+y) \ge \sqrt{}xy
-$$
+```
 
 - **Source transcription:** `2(x+y) ⩾√xy`
 - **Context:** cludes probability, and parts of combinatorics, number Inequalities
@@ -458,7 +454,7 @@ $$
 ### F2. mathematical-expression · PDF p.727 · `high`
 
 $$
-⟨v, v⟩^{1 / 2}
+\langle v, v\rangle ^{1 / 2}
 $$
 
 - **Source transcription:** `⟨v, v⟩1/2`
@@ -467,9 +463,11 @@ $$
 
 ### F3. inequality · PDF p.727 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥⟨x, xx∥= ∥⟩+ ⟨yy, y∥= 1, then 0⟩-2⟨x, y \le ⟩=∥x 2 - -y2∥⟨^{2}x, y= ⟨⟩x -y, x -y⟩=
-$$
+```
 
 - **Source transcription:** `∥⟨x, xx∥= ∥⟩+ ⟨yy, y∥= 1, then 0⟩-2⟨x, y ⩽⟩=∥x 2 - -y2∥⟨2x, y= ⟨⟩x -y, x -y⟩=`
 - **Context:** Theorems and Problems ⟨v, v⟩1/2. If x and y are any two vectors in V with ⟨x, y⟩⩽1 = ∥x∥∥y∥. Moreover, equality holds only if x = y. We can obtain a general pair of vectors by mul-
@@ -478,7 +476,7 @@ $$
 ### F4. inequality · PDF p.727 · `high`
 
 $$
-⟨x, y⟩\le 1 = ∥x∥∥y∥
+\langle x, y\rangle \le 1 = ∥x∥∥y∥
 $$
 
 - **Source transcription:** `⟨x, y⟩⩽1 = ∥x∥∥y∥`
@@ -488,7 +486,7 @@ $$
 ### F5. inequality · PDF p.727 · `high`
 
 $$
-⟨x, y⟩\le ∥x∥∥y∥
+\langle x, y\rangle \le ∥x∥∥y∥
 $$
 
 - **Source transcription:** `⟨x, y⟩⩽∥x∥∥y∥`
@@ -497,9 +495,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.727 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⟨a, b⟩=
-$$
+```
 
 - **Source transcription:** `⟨a, b⟩=`
 - **Context:** we take the space Rnwith the inner product ⟨a, b⟩=
@@ -538,7 +538,7 @@ $$
 ### F10. definition · PDF p.727 · `high`
 
 $$
-f(\lambda x + \mu y) \le \lambda f(x) + \mu f(y) whenever \lambda and \mu
+f(\lambda x + \mu y) \le \lambda f(x) + \mu f(y) \text{\text{whenever}} \lambda \text{and} \mu
 $$
 
 - **Source transcription:** `f(λx + μy) ⩽λf(x) + μf(y) whenever λ and μ`
@@ -557,9 +557,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.727 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \lambda + \mu =
-$$
+```
 
 - **Source transcription:** `λ + μ =`
 - **Context:** are nonnegative real numbers with λ + μ = 1. Geo-
@@ -597,9 +599,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.727 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \lambda _{1} +\cdot \cdot \cdot +\lambda _{n} =
-$$
+```
 
 - **Source transcription:** `λ1 +· · ·+λn =`
 - **Context:** whenever all the λi are nonnegative and λ1 +· · ·+λn =
@@ -632,7 +636,7 @@ $$
 $$
 
 - **Source transcription:** `|bi|q`
-- **Context:** \sum |ai|p aibi ⩽ ,
+- **Context:** \sum |ai|p aibi ⩽,
 - **Transcription note:** clean mathematical typography
 
 ### F20. inequality · PDF p.727 · `high`
@@ -677,9 +681,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.727 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1/p)+(1/q) =
-$$
+```
 
 - **Source transcription:** `(1/p)+(1/q) =`
 - **Context:** that satisfies the equation (1/p)+(1/q) = 1. (We inter-
@@ -697,9 +703,11 @@ $$
 
 ### F26. inequality · PDF p.727 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{i = 1}a_{i}|^{p})^{1 /p}
-$$
+```
 
 - **Source transcription:** `i=1|ai|p)1/p`
 - **Context:** i=1|ai|p)1/p, then this inequality can be rewritten in
@@ -708,11 +716,11 @@ $$
 ### F27. inequality · PDF p.727 · `high`
 
 $$
-⟨a, b⟩\le ∥a∥_{p}∥b∥_{q}.
+\langle a, b\rangle \le ∥a∥_{p}∥b∥_{q}.
 $$
 
 - **Source transcription:** `⟨a, b⟩⩽∥a∥p∥b∥q.`
-- **Context:** i=1|ai|p)1/p, then this inequality can be rewritten in ( It is a straightforward exercise to find, for each sequence a, another (nonzero) sequence b such that
+- **Context:** i=1|ai|p)1/p, then this inequality can be rewritten in (It is a straightforward exercise to find, for each sequence a, another (nonzero) sequence b such that
 - **Transcription note:** clean mathematical typography
 
 ### F28. inequality · PDF p.727 · `high`
@@ -737,9 +745,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.727 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥b∥_{q} =
-$$
+```
 
 - **Source transcription:** `∥b∥q =`
 - **Context:** that ∥b∥q = 1. Using this fact, it is easy to verify that
@@ -778,17 +788,17 @@ $$
 ### F34. mathematical-expression · PDF p.727 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **Source transcription:** `⟨· , ·⟩`
-- **Context:** [III.37] ⟨· , ·⟩on it. One of the properties of an inner
+- **Source transcription:** `⟨·, ·⟩`
+- **Context:** [III.37] ⟨·, ·⟩on it. One of the properties of an inner
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F35. inequality · PDF p.727 · `high`
 
 $$
-⟨v, v⟩ \ge
+\langle v, v\rangle \ge
 $$
 
 - **Source transcription:** `⟨v, v⟩⩾`
@@ -808,7 +818,7 @@ $$
 ### F37. inequality · PDF p.728 · `high`
 
 $$
-d(x, y) + d(y, z), where d(a, b)
+d(x, y) + d(y, z), \text{where} d(a, b)
 $$
 
 - **Source transcription:** `d(x, y) + d(y, z), where d(a, b)`
@@ -872,27 +882,29 @@ f (x)g(x)_{-\infty} dx
 $$
 
 - **Source transcription:** `-∞f (x)g(x) dx`
-- **Context:** on p only (and not on f). Again, it was an open prob- ∞ ( Cp. Some idea of why it might have been difficult can
+- **Context:** on p only (and not on f). Again, it was an open prob- ∞ (Cp. Some idea of why it might have been difficult can
 - **Transcription note:** clean mathematical typography
 
 ### F44. mathematical-expression · PDF p.728 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{-\infty}f (x)|^{p})^{1 /p}
-$$
+```
 
 - **Source transcription:** `-∞|f (x)|p)1/p`
-- **Context:** on p only (and not on f). Again, it was an open prob- ∞ ( Cp. Some idea of why it might have been difficult can
+- **Context:** on p only (and not on f). Again, it was an open prob- ∞ (Cp. Some idea of why it might have been difficult can
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F45. inequality · PDF p.728 · `high`
 
 $$
-⟨f, g⟩\le ∥f∥_{p}∥g∥_{q},
+\langle f, g\rangle \le ∥f∥_{p}∥g∥_{q},
 $$
 
 - **Source transcription:** `⟨f, g⟩⩽∥f∥p∥g∥q,`
-- **Context:** on p only (and not on f). Again, it was an open prob- ∞ ( Cp. Some idea of why it might have been difficult can
+- **Context:** on p only (and not on f). Again, it was an open prob- ∞ (Cp. Some idea of why it might have been difficult can
 - **Transcription note:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.728 · `high`
@@ -907,9 +919,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.728 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** form f(x) = e-(x-μ)2/2σ 2. A sketch of a proof of the
@@ -928,18 +942,20 @@ $$
 ### F49. inequality · PDF p.728 · `high`
 
 $$
-a = (a_{1}, a_{2}, . . . , a_{n})
+a = (a_{1}, a_{2},..., a_{n})
 $$
 
-- **Source transcription:** `a = (a1, a2, . . . , an)`
+- **Source transcription:** `a = (a1, a2,..., an)`
 - **Context:** ing two quantities associated with a sequence of real is the Brunn-Minkowski inequality, which states the fol- A + B to be the set {x + y : x ∈A, y ∈B}. Then n
 - **Transcription note:** clean mathematical typography
 
 ### F50. inequality · PDF p.728 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥a∥_{2} = (_{i = 1} a^{2}
-$$
+```
 
 - **Source transcription:** `∥a∥2 = (i=1a2`
 - **Context:** ing two quantities associated with a sequence of real is the Brunn-Minkowski inequality, which states the fol- A + B to be the set {x + y : x ∈A, y ∈B}. Then n
@@ -947,9 +963,11 @@ $$
 
 ### F51. mathematical-expression · PDF p.728 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{i}^{1 / 2}
-$$
+```
 
 - **Source transcription:** `i)1/2`
 - **Context:** i)1/2. The second is the average of
@@ -962,7 +980,7 @@ $$
 $$
 
 - **Source transcription:** `{x + y : x ∈A, y ∈B}`
-- **Context:** i)1/2. The second is the average of ∥a∥2 = ( n i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2, . . . , ϵn)
+- **Context:** i)1/2. The second is the average of ∥a∥2 = (n i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2,..., ϵn)
 - **Transcription note:** clean mathematical typography
 
 ### F53. mathematical-expression · PDF p.728 · `high`
@@ -972,23 +990,23 @@ A + B
 $$
 
 - **Source transcription:** `A + B`
-- **Context:** i)1/2. The second is the average of ∥a∥2 = ( n i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2, . . . , ϵn)
+- **Context:** i)1/2. The second is the average of ∥a∥2 = (n i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2,..., ϵn)
 - **Transcription note:** clean mathematical typography
 
 ### F54. equation-or-identity · PDF p.728 · `medium`
 
 $$
-ϵ_{i = 1 i}a_{i}| over all the 2^{n} sequences (ϵ_{1}, ϵ_{2}, . . . , ϵ_{n})
+ϵ_{i = 1 i}a_{i}| over all the 2^{n} sequences (ϵ_{1}, ϵ_{2},..., ϵ_{n})
 $$
 
-- **Source transcription:** `i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2, . . . , ϵn)`
+- **Source transcription:** `i=1ϵiai| over all the 2n sequences (ϵ1, ϵ2,..., ϵn)`
 - **Context:** A + B to be the set {x + y : x ∈A, y ∈B}. Then n | such that each ϵi is 1 or -1. (In other words, for each
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F55. inequality · PDF p.728 · `medium`
 
 $$
-(vol(A + B))^{1 /n} \ge vol(A)^{1 /n} + vol(B)^{1 /n} .
+(vol(A + B))^{1 /n} \ge vol(A)^{1 /n} + vol(B)^{1 /n}.
 $$
 
 - **Source transcription:** `(vol(A + B))1/n⩾vol(A)1/n+ vol(B)1/n.`
@@ -997,9 +1015,11 @@ $$
 
 ### F56. equation-or-identity · PDF p.728 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{1} = a_{2} =
-$$
+```
 
 - **Source transcription:** `a1 = a2 =`
 - **Context:** let n = 2, and let a1 = a2 = 1. Then the first quan-
@@ -1018,11 +1038,11 @@ $$
 ### F58. equation-or-identity · PDF p.729 · `medium`
 
 $$
-f (x, y) = 0 if the distance from (x, y) to (0, 0)
+f (x, y) = 0 \text{if} the distance from (x, y) to (0, 0)
 $$
 
 - **Source transcription:** `f (x, y) = 0 if the distance from (x, y) to (0, 0)`
-- **Context:** above the xy-plane. Suppose also that f is compactly supported, which means that there exists an M such greater than M. We would now like to bound the size of f , as measured by some Lp norm, in terms of the size of
+- **Context:** above the xy-plane. Suppose also that f is compactly supported, which means that there exists an M such greater than M. We would now like to bound the size of f, as measured by some Lp norm, in terms of the size of
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F59. definition · PDF p.729 · `medium`
@@ -1032,7 +1052,7 @@ $$
 $$
 
 - **Source transcription:** `1/p`
-- **Context:** Lp norm. The Lp norm of a function f is defined here as R2 |f(x, y)|p dx dy .
+- **Context:** Lp norm. The Lp norm of a function f is defined here as R2 |f(x, y)|p dx dy.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F60. mathematical-expression · PDF p.729 · `high`
@@ -1042,17 +1062,19 @@ $$
 $$
 
 - **Source transcription:** `R2 |f(x, y)|p dx dy`
-- **Context:** as 1/p . ∥f∥p =
+- **Context:** as 1/p. ∥f∥p =
 - **Transcription note:** clean mathematical typography
 
 ### F61. equation-or-identity · PDF p.729 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∥f∥_{p} =
-$$
+```
 
 - **Source transcription:** `∥f∥p =`
-- **Context:** R2 |f(x, y)|p dx dy . In one dimension, it is clear that no such bound is possible. For instance, we could have a differen-
+- **Context:** R2 |f(x, y)|p dx dy. In one dimension, it is clear that no such bound is possible. For instance, we could have a differen-
 - **Transcription note:** expression appears truncated
 
 ### F62. mathematical-expression · PDF p.729 · `medium`
@@ -1107,9 +1129,11 @@ $$
 
 ### F67. inequality · PDF p.729 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le p < n
-$$
+```
 
 - **Source transcription:** `⩽p < n`
 - **Context:** now the condition is that 1 ⩽p < n, and r is equal to
@@ -1134,7 +1158,7 @@ For instance, one may not always need an inequality to prove a theorem about con
 
 ### T2. Theory statement · PDF p.726-729 · `medium`
 
-Minkowski’s inequality is a particular case of the triangle inequality , which states that if x , y , and z are three points in a metric space [III.56], then d(x, z) ⩽ d(x, y) + d(y, z) , where d(a, b) denotes the distance between a and b .
+Minkowski’s inequality is a particular case of the triangle inequality, which states that if x, y, and z are three points in a metric space [III.56], then d(x, z) ⩽ d(x, y) + d(y, z), where d(a, b) denotes the distance between a and b.
 
 ### T3. Theory statement · PDF p.726-729 · `medium`
 
@@ -1174,7 +1198,7 @@ Informally, this states that, of all sets with a given volume, the one with the 
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 727, 728
-> that V is a real vector space with an inner product [III.37] ⟨· , ·⟩ on it. One of the properties of an inner product is that ⟨ v, v ⟩ ⩾ 0 for every v ∈ V , with
+> that V is a real vector space with an inner product [III.37] ⟨·, ·⟩ on it. One of the properties of an inner product is that ⟨ v, v ⟩ ⩾ 0 for every v ∈ V, with
 > p = 2, we see that the entire theory of hilbert spaces [III.37] depends on the Cauchy-Schwarz inequality. Minkowski’s inequality is a particular case of the tri-
 
 ### R2. Normed Spaces and Banach Spaces (III.62)
@@ -1184,7 +1208,7 @@ Informally, this states that, of all sets with a given volume, the one with the 
 - **Occurrences:** 2
 - **Evidence PDF pages:** 727
 > ous linear operators [III.50] between banach spaces [III.62], but the statement that some specific linear operator between two specific Banach spaces is con-
-> very easy to check that ∥·∥ p is (as the notation suggests) a norm [III.62] on R n . This is an even more basic example of the phenomenon mentioned at the beginning of
+> very easy to check that ∥·∥ p is (as the notation suggests) a norm [III.62] on R n. This is an even more basic example of the phenomenon mentioned at the beginning of
 
 ### R3. Differentiation (I.3 §5.3)
 
@@ -1192,7 +1216,7 @@ Informally, this states that, of all sets with a given volume, the one with the 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-3-differentiation-fb9ce5a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 729
-> f , as measured by some L p norm, in terms of the size of its gradient [I.3 §5.3] ∇ f , as measured by some other L p norm. The L p norm of a function f is defined here
+> f, as measured by some L p norm, in terms of the size of its gradient [I.3 §5.3] ∇ f, as measured by some other L p norm. The L p norm of a function f is defined here
 
 ### R4. The Exponential and Logarithmic Functions (III.25)
 
@@ -1200,7 +1224,7 @@ Informally, this states that, of all sets with a given volume, the one with the 
 - **Graph node:** `concept-exp-log`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 727
-> The second derivative of the exponential function [III.25] is positive, from which it follows that the exponential function itself is convex. If a 1 , . . . , a n are posi-
+> The second derivative of the exponential function [III.25] is positive, from which it follows that the exponential function itself is convex. If a 1,..., a n are posi-
 
 ### R5. The Logarithm Function (III.25 §4)
 
@@ -1208,7 +1232,7 @@ Informally, this states that, of all sets with a given volume, the one with the 
 - **Graph node:** `section-concept-exp-log-4-the-logarithm-function-92e44f5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 727
-> the numbers x i = log (a i ) , then we find, using standard properties of exponentials and logarithms [III.25 §4], that
+> the numbers x i = log (a i), then we find, using standard properties of exponentials and logarithms [III.25 §4], that
 
 ### R6. The Fourier Transform (III.27)
 
@@ -1216,7 +1240,7 @@ Informally, this states that, of all sets with a given volume, the one with the 
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 728
-> equality , which relates norms of functions with norms of their fourier transforms [III.27]. Suppose that 1 ⩽ p ⩽ 2, and that f is a function from R to C with
+> equality, which relates norms of functions with norms of their fourier transforms [III.27]. Suppose that 1 ⩽ p ⩽ 2, and that f is a function from R to C with
 
 ### R7. Linear Operators and Their Properties (III.50)
 
@@ -1232,7 +1256,7 @@ Informally, this states that, of all sets with a given volume, the one with the 
 - **Graph node:** `concept-measures`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 728
-> Here, vol (X) denotes the n -dimensional volume (or, more formally, the lebesgue measure [III.55]) of the set X . The Brunn-Minkowski inequality can be used
+> Here, vol (X) denotes the n -dimensional volume (or, more formally, the lebesgue measure [III.55]) of the set X. The Brunn-Minkowski inequality can be used
 
 ### R9. Metric Spaces (III.56)
 
@@ -1240,7 +1264,7 @@ Informally, this states that, of all sets with a given volume, the one with the 
 - **Graph node:** `concept-metric-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 728
-> angle inequality , which states that if x , y , and z are three points in a metric space [III.56], then d(x, z) ⩽ d(x, y) + d(y, z) , where d(a, b) denotes the distance
+> angle inequality, which states that if x, y, and z are three points in a metric space [III.56], then d(x, z) ⩽ d(x, y) + d(y, z), where d(a, b) denotes the distance
 
 ### R10. Random Variables, Mean, and Variance (III.71 §4)
 
@@ -1248,7 +1272,7 @@ Informally, this states that, of all sets with a given volume, the one with the 
 - **Graph node:** `section-concept-probability-distributions-4-random-variables-mean-and-variance-b470cd0`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 727
-> which can be interpreted as saying that if X is a random variable [III.71 §4] on a finite sample space, then ( E X) 2 ⩽ E X 2 .
+> which can be interpreted as saying that if X is a random variable [III.71 §4] on a finite sample space, then (E X) 2 ⩽ E X 2.
 
 ### R11. Some General Themes in Harmonic Analysis: Decomposition, Oscillation, and Geometry (IV.11 §3)
 

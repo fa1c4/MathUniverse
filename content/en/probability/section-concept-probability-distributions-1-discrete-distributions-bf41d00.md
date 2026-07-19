@@ -122,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Discrete Distributions：complete mathematical theory card
+# Discrete Distributions: complete mathematical theory card
 
 > 中文: **Discrete Distributions**
 
@@ -143,19 +143,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** binomial 分布
 - **Evidence:** PDF p.286-287; confidence `high`
 
-So, the probability n p k ( 1 - p) n - k . of having exactly k successes is p k = k This is called the binomial distribution with parameters n and p .
+So, the probability n p k (1 - p) n - k. of having exactly k successes is p k = k This is called the binomial distribution with parameters n and p.
 
 ### D2. geometric distribution
 
 - **Chinese term:** 几何分布
 - **Evidence:** PDF p.286-287; confidence `high`
 
-It is called the geometric distribution of parameter p .
+It is called the geometric distribution of parameter p.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.286 · `medium`
 
@@ -170,7 +170,7 @@ $$
 ### F2. mathematical-expression · PDF p.286 · `high`
 
 $$
-2^{- n} .
+2^{- n}.
 $$
 
 - **Source transcription:** `2-n.`
@@ -190,7 +190,7 @@ $$
 ### F4. mathematical-expression · PDF p.286 · `high`
 
 $$
-p^{k}(1 -p)^{n - k} .
+p^{k}(1 -p)^{n - k}.
 $$
 
 - **Source transcription:** `pk(1 -p)n-k.`

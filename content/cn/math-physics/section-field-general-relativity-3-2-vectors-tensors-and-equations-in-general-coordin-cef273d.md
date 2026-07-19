@@ -157,7 +157,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.509 · `high`
 
@@ -181,9 +181,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.509 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 v(f) =
-$$
+```
 
 - **原始转写:** `v(f) =`
 - **英文上下文:** (using Einstein’s summation convention) by v(f) =
@@ -195,7 +197,7 @@ $$
 v(f ) = v^{\mu ¯}\partial _{\mu ¯}f
 $$
 
-- **原始转写:** `v(f ) = vμ¯∂μ¯f`
+- **原始转写:** `v(f) = vμ¯∂μ¯f`
 - **英文上下文:** tor field v as a first-order differential operator defined (using Einstein’s summation convention) by v(f) = functions f. The chain rule then gives us our answer: vμ¯=∂x¯μ¯
 - **转写说明:** clean mathematical typography
 
@@ -216,7 +218,7 @@ v^{\mu ¯} =\partial x\partial x¯\frac{\mu}{\nu}^{¯} v^{\nu}.
 $$
 
 - **原始转写:** `vμ¯=∂x∂x¯νμ¯ vν.`
-- **英文上下文:** vμ∂μf. So we seek vμ¯such that v(f ) = vμ¯∂μ¯f for all functions f. The chain rule then gives us our answer: (14) What about tensors, such as the stress-energy-mo-
+- **英文上下文:** vμ∂μf. So we seek vμ¯such that v(f) = vμ¯∂μ¯f for all functions f. The chain rule then gives us our answer: (14) What about tensors, such as the stress-energy-mo-
 - **转写说明:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.510 · `high`
@@ -236,7 +238,7 @@ $$
 $$
 
 - **原始转写:** `∂xν∂xμ`
-- **英文上下文:** qfrom R4.) Again, the chain rule gives us the answer: metric η by a general map Tμ¯ν¯ = Tμν ∂x¯μ¯ .
+- **英文上下文:** qfrom R4.) Again, the chain rule gives us the answer: metric η by a general map Tμ¯ν¯ = Tμν ∂x¯μ¯.
 - **转写说明:** clean mathematical typography
 
 ### F9. equation-or-identity · PDF p.510 · `high`
@@ -246,16 +248,16 @@ T_{\mu ¯ \nu ¯} = T_{\mu \nu}
 $$
 
 - **原始转写:** `Tμ¯ν¯ = Tμν`
-- **英文上下文:** ∂xν ∂xμ ∂x¯μ¯ . ∂x¯ν¯
+- **英文上下文:** ∂xν ∂xμ ∂x¯μ¯. ∂x¯ν¯
 - **转写说明:** clean mathematical typography
 
 ### F10. mathematical-expression · PDF p.510 · `high`
 
 $$
-\partial x¯^{\nu} \partial x¯^{\mu ¯} .
+\partial x¯^{\nu} \partial x¯^{\mu ¯}.
 $$
 
-- **原始转写:** `∂x¯ν∂x¯μ¯ .`
+- **原始转写:** `∂x¯ν∂x¯μ¯.`
 - **英文上下文:** ∂xμ Tμ¯ν¯ = Tμν Classically, we write In other words, we replace η by a symmetric covariant
 - **转写说明:** clean mathematical typography
 
@@ -272,41 +274,43 @@ $$
 ### F12. mathematical-expression · PDF p.510 · `medium`
 
 $$
-g(\cdot , \cdot )
+g(\cdot, \cdot )
 $$
 
-- **原始转写:** `g(· , ·)`
-- **英文上下文:** ear form g(· , ·) can be diagonalized to the Minkowski
+- **原始转写:** `g(·, ·)`
+- **英文上下文:** ear form g(·, ·) can be diagonalized to the Minkowski
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F13. definition · PDF p.510 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \eta _{00} = -1, \eta _{0 i} = 0, \eta _{ij} = 1 if i = j, and \eta _{ij} =
-$$
+```
 
 - **原始转写:** `η00 = -1, η0i = 0, ηij = 1 if i = j, and ηij =`
-- **英文上下文:** Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors vq at a point q as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **英文上下文:** Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors vq at a point q as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **转写说明:** expression appears truncated
 
 ### F14. mathematical-expression · PDF p.510 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **原始转写:** `⟨· , ·⟩`
-- **英文上下文:** i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **原始转写:** `⟨·, ·⟩`
+- **英文上下文:** i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F15. equation-or-identity · PDF p.510 · `high`
 
 $$
-i ̸= j
+i \ne j
 $$
 
 - **原始转写:** `i ̸= j`
-- **英文上下文:** i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **英文上下文:** i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **转写说明:** clean mathematical typography
 
 ### F16. definition · PDF p.510 · `high`
@@ -316,7 +320,7 @@ $$
 $$
 
 - **原始转写:** `γ(s) = (x0(s), x1(s), x2(s), x3(s))`
-- **英文上下文:** as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us refer to the Minkowski metric as η. Following the above, the formula (7), but with ⟨γ˙, ˙γ⟩replaced by gμν ˙xμx˙ν.
+- **英文上下文:** as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us refer to the Minkowski metric as η. Following the above, the formula (7), but with ⟨γ˙, ˙γ⟩replaced by gμν ˙xμx˙ν.
 - **转写说明:** clean mathematical typography
 
 

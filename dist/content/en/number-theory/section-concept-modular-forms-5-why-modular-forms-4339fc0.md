@@ -136,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Why Modular Forms?：complete mathematical theory card
+# Why Modular Forms?: complete mathematical theory card
 
 > 中文: **Why Modular Forms?**
 

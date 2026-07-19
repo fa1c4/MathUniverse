@@ -18,8 +18,7 @@ summary_en: Within “Linear Operators and Their Properties,” this section org
   and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- fam-
-- ilies
+- families
 - multipliers
 - Banach algebra
 key_ideas: []
@@ -45,8 +44,7 @@ keywords:
 - III.50 §1
 - 线性算子及其性质
 - Linear Operators and Their Properties
-- fam-
-- ilies
+- families
 - multipliers
 - Banach algebra
 source_synopsis_en: ''
@@ -225,7 +223,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Some Examples of Linear Operators：complete mathematical theory card
+# Some Examples of Linear Operators: complete mathematical theory card
 
 > 中文: **Some Examples of Linear Operators**
 
@@ -246,12 +244,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** multipliers
 - **Evidence:** PDF p.262; confidence `medium`
 
-Such maps are called multipliers .
+Such maps are called multipliers.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.262 · `high`
 
@@ -265,9 +263,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.262 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (Av)_{i} =
-$$
+```
 
 - **Source transcription:** `(Av)i =`
 - **Context:** \sum Aijvj, j ∞
@@ -310,7 +310,7 @@ f(x)e^{- i \alpha x} dx.
 $$
 
 - **Source transcription:** `f(x)e-iαxdx.`
-- **Context:** j ∞ (Ff )(α) = -∞
+- **Context:** j ∞ (Ff)(α) = -∞
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.262 · `high`
@@ -319,15 +319,17 @@ $$
 (Ff )(\alpha ) =_{-\infty}
 $$
 
-- **Source transcription:** `(Ff )(α) =-∞`
+- **Source transcription:** `(Ff)(α) =-∞`
 - **Context:** ∞ f(x)e-iαxdx. Algebras of Operators
 - **Transcription note:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.262 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 K(\alpha , x) =
-$$
+```
 
 - **Source transcription:** `K(α, x) =`
 - **Context:** The kernel in this case is the function K(α, x) = e-iαx.
@@ -346,21 +348,21 @@ $$
 ### F10. mathematical-expression · PDF p.262 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . )
+(a_{1}, a_{2}, a_{3},... )
 $$
 
-- **Source transcription:** `(a1, a2, a3, . . . )`
-- **Context:** to X, which takes the sequence (a1, a2, a3, . . . ) to the
+- **Source transcription:** `(a1, a2, a3,...)`
+- **Context:** to X, which takes the sequence (a1, a2, a3,...) to the
 - **Transcription note:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.262 · `high`
 
 $$
-(0, a_{1}, a_{2}, a_{3}, . . . )
+(0, a_{1}, a_{2}, a_{3},... )
 $$
 
-- **Source transcription:** `(0, a1, a2, a3, . . . )`
-- **Context:** sequence (0, a1, a2, a3, . . . ). (In other words, it puts a
+- **Source transcription:** `(0, a1, a2, a3,...)`
+- **Context:** sequence (0, a1, a2, a3,...). (In other words, it puts a
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.262 · `medium`
@@ -392,7 +394,7 @@ The following formula uses K to define a linear map T : Tf (x) = K(x, y)f(y) d y
 
 ### T2. Formula / identity · PDF p.262 · `medium`
 
-(1) Note the formal similarity between this and the formula ∑ A ij v j , (Av) i = j which defines the product of a matrix with a column vector.
+(1) Note the formal similarity between this and the formula ∑ A ij v j, (Av) i = j which defines the product of a matrix with a column vector.
 
 ### T3. Formula / identity · PDF p.262 · `medium`
 
@@ -414,7 +416,7 @@ It is defined by the formula ∞ f(x) e - i αx d x.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 262
-> A linear map [I.3 §4.2] between two vector spaces [I.3 §2.3] V and W is a function T : V → W that satisfies the condition T(λ 1 v 1 + λ 2 v 2 ) = λ 1 Tv 1 + λ 2 Tv 2 . Two
+> A linear map [I.3 §4.2] between two vector spaces [I.3 §2.3] V and W is a function T : V → W that satisfies the condition T(λ 1 v 1 + λ 2 v 2) = λ 1 Tv 1 + λ 2 Tv 2. Two
 
 ### R2. Linear Maps and Matrices (I.3 §4.2)
 
@@ -446,7 +448,7 @@ It is defined by the formula ∞ f(x) e - i αx d x.
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 262
-> A good example of a linear operator defined by a kernel is the fourier transform [III.27] F , which takes a function in L 2 ( R ) to another such function. It is defined
+> A good example of a linear operator defined by a kernel is the fourier transform [III.27] F, which takes a function in L 2 (R) to another such function. It is defined
 
 ### R6. Function Spaces (III.29)
 
@@ -454,7 +456,7 @@ It is defined by the formula ∞ f(x) e - i αx d x.
 - **Graph node:** `concept-function-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 262
-> be a continuous function from X to X . (ii) If X is a space of functions [III.29] defined on the closed interval [ 0 , 1 ] and w is some fixed function, then
+> be a continuous function from X to X. (ii) If X is a space of functions [III.29] defined on the closed interval [0, 1] and w is some fixed function, then
 
 ### R7. Normed Spaces and Banach Spaces (III.62)
 

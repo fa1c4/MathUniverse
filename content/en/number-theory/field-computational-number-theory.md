@@ -18,8 +18,7 @@ intuition: ''
 objects:
 - Carl Pomerance
 - cannot
-- strong Fer-
-- every
+- strong Fer every
 - mat congruence
 - Carmichael numbers
 - probabilistic
@@ -27,8 +26,7 @@ objects:
 - prime
 - use
 - smooth numbers
-- exponent vec-
-- tor
+- exponent vector
 - elliptic curve
 - method
 - Scientific
@@ -40,12 +38,11 @@ objects:
 - argument principle
 - exact number
 - Star Trek
-- Gaussian uni-
-- tary ensemble
+- Gaussian unitary ensemble
 - Gaudin distribution
 - infinitely many solutions
 - some
-- radi-
+- radi…
 key_ideas: []
 questions:
 - Do integer solutions exist?
@@ -71,8 +68,7 @@ keywords:
 - Number Theory
 - Carl Pomerance
 - cannot
-- strong Fer-
-- every
+- strong Fer every
 - mat congruence
 - Carmichael numbers
 - probabilistic
@@ -80,8 +76,7 @@ keywords:
 - prime
 - use
 - smooth numbers
-- exponent vec-
-- tor
+- exponent vector
 - elliptic curve
 - method
 - Scientific
@@ -93,17 +88,14 @@ keywords:
 - argument principle
 - exact number
 - Star Trek
-- Gaussian uni-
-- tary ensemble
+- Gaussian unitary ensemble
 - Gaudin distribution
 - infinitely many solutions
 - some
-- radi-
-- cal
+- radical
 - Annals of Mathematics
 - Mathematics of Computation
-- A Course in Computational Algebraic Num-
-- ber Theory
+- A Course in Computational Algebraic Number Theory
 - 'Prime Numbers: A'
 - Computational Perspective
 - Bulletin of the London
@@ -112,8 +104,7 @@ keywords:
 - Mathematics
 - Notices of the American Mathematical Society
 - Transactions of the American Mathematical Society
-- Duke Mathemat-
-- ics Journal
+- Duke Mathematics Journal
 - Illinois Journal
 - of Mathematics
 - The Algorithmic Resolution of Diophantine
@@ -641,7 +632,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Computational Number Theory：complete mathematical theory card
+# Computational Number Theory: complete mathematical theory card
 
 > 中文: **计算数论**
 
@@ -683,7 +674,7 @@ We call this the “powermod” algorithm.
 - **Chinese term:** Carmichael 数
 - **Evidence:** PDF p.371-386; confidence `medium`
 
-These numbers n are called Carmichael numbers , and unfortunately (from the point of view of testing primality) there are infinitely many of them, a result due to Alford, Granville, and me.
+These numbers n are called Carmichael numbers, and unfortunately (from the point of view of testing primality) there are infinitely many of them, a result due to Alford, Granville, and me.
 
 ### D5. Mathematics
 
@@ -697,26 +688,26 @@ The assertion that ζ(s) ̸= 0 for Re s > 2 is known as the riemann hypothesis [
 - **Chinese term:** prime
 - **Evidence:** PDF p.371-386; confidence `medium`
 
-Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js . ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s) . n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ , which correspond to the zeros (and single pole) of ζ .
+Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js. ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s). n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ, which correspond to the zeros (and single pole) of ζ.
 
 ### D7. Definition 7
 
 - **Chinese term:** Definition 7
 - **Evidence:** PDF p.371-386; confidence `medium`
 
-To locate zeros of the complex function ζ(s) , a realvalued function g(t) is constructed with the property that ζ( 1 2 + i t) = 0 if and only if g(t) = 0.
+To locate zeros of the complex function ζ(s), a realvalued function g(t) is constructed with the property that ζ(1 2 + i t) = 0 if and only if g(t) = 0.
 
 ### D8. prime
 
 - **Chinese term:** prime
 - **Evidence:** PDF p.371-386; confidence `medium`
 
-To put some meaning into a + b = c , we define the radical of a nonzero integer n as the product of the primes that divide n , denoting this as rad (n) .
+To put some meaning into a + b = c, we define the radical of a nonzero integer n as the product of the primes that divide n, denoting this as rad (n).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.372 · `high`
 
@@ -730,9 +721,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.372 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 15 \times 17 + 14.
-$$
+```
 
 - **Source transcription:** `= 15 × 17 + 14.`
 - **Context:** which case we would discover that 269 = 15 × 17 + 14.
@@ -740,9 +733,11 @@ $$
 
 ### F3. inequality · PDF p.372 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d \le \sqrt{}n
-$$
+```
 
 - **Source transcription:** `d ⩽√n`
 - **Context:** d ⩽√n, one can give up on the trial dividing once one
@@ -750,9 +745,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.373 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^{n} \equiv a (
-$$
+```
 
 - **Source transcription:** `an≡a (`
 - **Context:** an≡a (mod n). If computing a large factorial modulo
@@ -771,7 +768,7 @@ $$
 ### F6. mathematical-expression · PDF p.373 · `high`
 
 $$
-(_{1}mod 91)
+(_{1}\operatorname{mod} 91)
 $$
 
 - **Source transcription:** `1(mod 91)`
@@ -790,9 +787,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.373 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 720,
-$$
+```
 
 - **Source transcription:** `= 720,`
 - **Context:** of Wilson might just fit the bill. Note that 6! = 720,
@@ -810,9 +809,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.373 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \equiv -1 (
-$$
+```
 
 - **Source transcription:** `≡-1 (`
 - **Context:** 268! ≡-1 (mod 269), as we have already seen that
@@ -861,7 +862,7 @@ $$
 ### F15. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{2 i t} \equiv -1 (mod n)
+a^{2 i t} \equiv -1 (\operatorname{mod} n)
 $$
 
 - **Source transcription:** `a2it≡-1 (mod n)`
@@ -871,7 +872,7 @@ $$
 ### F16. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{t} \equiv 1 (mod n)
+a^{t} \equiv 1 (\operatorname{mod} n)
 $$
 
 - **Source transcription:** `at≡1 (mod n)`
@@ -890,19 +891,23 @@ $$
 
 ### F18. equation-or-identity · PDF p.374 · `low`
 
-$$
-i = 0, 1, . . . , s -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `i = 0, 1, . . . , s -`
-- **Context:** for some i = 0, 1, . . . , s -1. Call this the strong Fer-
+```text
+i = 0, 1, . . . , s -
+```
+
+- **Source transcription:** `i = 0, 1,..., s -`
+- **Context:** for some i = 0, 1,..., s -1. Call this the strong Fer-
 - **Transcription note:** expression appears truncated
 
 ### F19. inequality · PDF p.374 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a with 1 \le a \le n -1.
-$$
+```
 
 - **Source transcription:** `a with 1 ⩽a ⩽n -1.`
 - **Context:** if one were to choose randomly among all pairs a, n for which an≡a (mod n), with a < n and n bounded If you want only to be able to distinguish between by a large number x, almost certainly (as x grows) you
@@ -920,9 +925,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.374 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} \equiv 1 (
-$$
+```
 
 - **Source transcription:** `x2≡1 (`
 - **Context:** tions to the congruence x2≡1 (mod n), namely ±1.
@@ -930,9 +937,11 @@ $$
 
 ### F22. inequality · PDF p.374 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le a \le n-
-$$
+```
 
 - **Source transcription:** `⩽a ⩽n-`
 - **Context:** we pick some number a with 1 ⩽a ⩽n-1 and discover
@@ -941,7 +950,7 @@ $$
 ### F23. mathematical-expression · PDF p.374 · `high`
 
 $$
-a^{n - 1} \equiv 1 (mod n)
+a^{n - 1} \equiv 1 (\operatorname{mod} n)
 $$
 
 - **Source transcription:** `an-1≡1 (mod n)`
@@ -960,9 +969,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.374 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} = a^{n - 1} \equiv 1 (
-$$
+```
 
 - **Source transcription:** `x2= an-1≡1 (`
 - **Context:** x2= an-1≡1 (mod n); so, by the simple property
@@ -980,9 +991,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.374 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a = 2, n =
-$$
+```
 
 - **Source transcription:** `a = 2, n =`
 - **Context:** Let us try this idea with a = 2, n = 561. We
@@ -990,9 +1003,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.374 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \equiv ^{560}1 (
-$$
+```
 
 - **Source transcription:** `560≡1 (`
 - **Context:** know already that 2560≡1 (mod 561), so what is
@@ -1030,9 +1045,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x + 1)^{7} \equiv x^{7} + 1 (
-$$
+```
 
 - **Source transcription:** `(x + 1)7≡x7+ 1 (`
 - **Context:** Thus, we have (x + 1)7≡x7+ 1 (mod 7). (Two poly-
@@ -1041,7 +1058,7 @@ $$
 ### F33. mathematical-expression · PDF p.375 · `high`
 
 $$
-(x + a)^{n} \equiv x^{n} + a^{n} \equiv x^{n} + a (mod n).
+(x + a)^{n} \equiv x^{n} + a^{n} \equiv x^{n} + a (\operatorname{mod} n).
 $$
 
 - **Source transcription:** `(x + a)n≡xn+ an≡xn+ a (mod n).`
@@ -1071,7 +1088,7 @@ $$
 ### F36. mathematical-expression · PDF p.375 · `medium`
 
 $$
-g(x) \equiv h(x) (mod f(x))
+g(x) \equiv h(x) (\operatorname{mod} f(x))
 $$
 
 - **Source transcription:** `g(x) ≡h(x) (mod f(x))`
@@ -1100,9 +1117,11 @@ $$
 
 ### F39. inequality · PDF p.375 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a \le 2(
-$$
+```
 
 - **Source transcription:** `a ⩽2(`
 - **Context:** holds for every positive integer a ⩽2(log n)2, then n
@@ -1111,7 +1130,7 @@ $$
 ### F40. mathematical-expression · PDF p.375 · `high`
 
 $$
-g(x)^{n} (mod n, f (x))
+g(x)^{n} (\operatorname{mod} n, f (x))
 $$
 
 - **Source transcription:** `g(x)n(mod n, f (x))`
@@ -1121,21 +1140,21 @@ $$
 ### F41. mathematical-expression · PDF p.375 · `high`
 
 $$
-(x + a)^{n} \equiv x^{n} + a (mod n, f (x))
+(x + a)^{n} \equiv x^{n} + a (\operatorname{mod} n, f (x))
 $$
 
 - **Source transcription:** `(x + a)n≡xn+ a (mod n, f (x))`
-- **Context:** They have an auxiliary polynomial f(x) of not-too-high degree such that, if for each a = 1, 2, . . . , B, for a not-too-high bound B, then n must be in a set that contains the primes and
+- **Context:** They have an auxiliary polynomial f(x) of not-too-high degree such that, if for each a = 1, 2,..., B, for a not-too-high bound B, then n must be in a set that contains the primes and
 - **Transcription note:** clean mathematical typography
 
 ### F42. equation-or-identity · PDF p.375 · `high`
 
 $$
-a = 1, 2, . . . , B
+a = 1, 2,..., B
 $$
 
-- **Source transcription:** `a = 1, 2, . . . , B`
-- **Context:** for each a = 1, 2, . . . , B, for a not-too-high bound B,
+- **Source transcription:** `a = 1, 2,..., B`
+- **Context:** for each a = 1, 2,..., B, for a not-too-high bound B,
 - **Transcription note:** clean mathematical typography
 
 ### F43. mathematical-expression · PDF p.375 · `high`
@@ -1160,9 +1179,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n)^{10 . 5}
-$$
+```
 
 - **Source transcription:** `n)10.5`
 - **Context:** about (log n)10.5for the algorithm. Using a numeri-
@@ -1170,9 +1191,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.375 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n)^{7 . 5}
-$$
+```
 
 - **Source transcription:** `n)7.5`
 - **Context:** to (log n)7.5. Recently, Lenstra and I presented a not-so-
@@ -1181,7 +1204,7 @@ $$
 ### F47. mathematical-expression · PDF p.376 · `high`
 
 $$
-n^{1 / 2} ,
+n^{1 / 2},
 $$
 
 - **Source transcription:** `n1/2,`
@@ -1231,7 +1254,7 @@ $$
 ### F52. equation-or-identity · PDF p.376 · `high`
 
 $$
-(a_{2} + b) and v = 1
+(a_{2} + b) \text{and} v = 1
 $$
 
 - **Source transcription:** `2(a + b) and v = 1`
@@ -1281,11 +1304,11 @@ $$
 ### F57. mathematical-expression · PDF p.377 · `high`
 
 $$
-(a_{1}, a_{2}, . . . , a_{k})
+(a_{1}, a_{2},..., a_{k})
 $$
 
-- **Source transcription:** `(a1, a2, . . . , ak)`
-- **Context:** tor (a1, a2, . . . , ak). Since squares are detected by all
+- **Source transcription:** `(a1, a2,..., ak)`
+- **Context:** tor (a1, a2,..., ak). Since squares are detected by all
 - **Transcription note:** clean mathematical typography
 
 ### F58. equation-or-identity · PDF p.377 · `high`
@@ -1295,14 +1318,16 @@ $$
 $$
 
 - **Source transcription:** `414342222---164916491649 = = = 32 115 200,,,`
-- **Context:** a square, and so be able to use Fermat’s method. Let’s try it: ... Well, no squares yet, which is not surprising, since the
+- **Context:** a square, and so be able to use Fermat’s method. Let’s try it:... Well, no squares yet, which is not surprising, since the
 - **Transcription note:** clean mathematical typography
 
 ### F59. equation-or-identity · PDF p.377 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2^{5}3^{0}5^{0}
-$$
+```
 
 - **Source transcription:** `= 253050`
 - **Context:** third numbers, which are 32 = 253050and 200 =
@@ -1361,7 +1386,7 @@ $$
 ### F65. mathematical-expression · PDF p.377 · `high`
 
 $$
-(41 \cdot 43)^{2} \equiv 80^{2} (mod 1649).
+(41 \cdot 43)^{2} \equiv 80^{2} (\operatorname{mod} 1649).
 $$
 
 - **Source transcription:** `(41 · 43)2≡802(mod 1649).`
@@ -1370,9 +1395,11 @@ $$
 
 ### F66. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{2} \equiv v^{2} (
-$$
+```
 
 - **Source transcription:** `u2≡v2(`
 - **Context:** That is, we have a pair u, v with u2≡v2(mod 1649).
@@ -1380,9 +1407,11 @@ $$
 
 ### F67. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{2}-v^{2} =
-$$
+```
 
 - **Source transcription:** `u2-v2=`
 - **Context:** This is not quite the same as having u2-v2= 1649, but
@@ -1420,9 +1449,11 @@ $$
 
 ### F71. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u -v (or u + v
-$$
+```
 
 - **Source transcription:** `u -v (or u + v`
 - **Context:** computation of the GCD of u -v (or u + v) with
@@ -1430,9 +1461,11 @@ $$
 
 ### F72. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u = 41\cdot 43 \equiv 114 (
-$$
+```
 
 - **Source transcription:** `u = 41·43 ≡114 (`
 - **Context:** u = 41·43 ≡114 (mod 1649), and so we see instantly
@@ -1450,9 +1483,11 @@ $$
 
 ### F74. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u ̸\equiv \pm v (
-$$
+```
 
 - **Source transcription:** `u ̸≡±v (`
 - **Context:** that u ̸≡±v (mod 1649), so we are in business. The
@@ -1460,9 +1495,11 @@ $$
 
 ### F75. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -80 =
-$$
+```
 
 - **Source transcription:** `-80 =`
 - **Context:** GCD of 114 -80 = 34 with 1649 is 17. Dividing, we see
@@ -1470,9 +1507,11 @@ $$
 
 ### F76. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 17 \cdot
-$$
+```
 
 - **Source transcription:** `= 17 ·`
 - **Context:** that 1649 = 17 · 97, and we are done.
@@ -1500,9 +1539,11 @@ $$
 
 ### F79. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 j^{2} \equiv f(j) (
-$$
+```
 
 - **Source transcription:** `j2≡f(j) (`
 - **Context:** viewed these as congruences j2≡f(j) (mod n). Then
@@ -1521,7 +1562,7 @@ $$
 ### F81. mathematical-expression · PDF p.377 · `high`
 
 $$
-u^{2} \equiv v^{2} (mod n). Since u ̸\equiv \pm v (mod n)
+u^{2} \equiv v^{2} (\operatorname{mod} n). \text{since} u \not\equiv \pm v (\operatorname{mod} n)
 $$
 
 - **Source transcription:** `u2≡v2(mod n). Since u ̸≡±v (mod n)`
@@ -1530,9 +1571,11 @@ $$
 
 ### F82. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{k} \equiv 1 (
-$$
+```
 
 - **Source transcription:** `uk≡1 (`
 - **Context:** orem there are many numbers u with uk≡1 (mod p)
@@ -1540,9 +1583,11 @@ $$
 
 ### F83. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{k} ̸\equiv 1 (
-$$
+```
 
 - **Source transcription:** `uk̸≡1 (`
 - **Context:** and uk̸≡1 (mod q). Say you have one of these, and let
@@ -1550,9 +1595,11 @@ $$
 
 ### F84. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n)^{2 / 3} ),
-$$
+```
 
 - **Source transcription:** `n)2/3),`
 - **Context:** conjectured time complexity of the type prime p we have the multiplicative group [I.3 §2.1] of the p -1 nonzero residues mod p. Furthermore, when for a value of c slightly below 2. For composite numbers
@@ -1560,9 +1607,11 @@ $$
 
 ### F85. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (c(\log n)^{1 / 3} (
-$$
+```
 
 - **Source transcription:** `(c(log n)1/3(`
 - **Context:** conjectured time complexity of the type prime p we have the multiplicative group [I.3 §2.1] of the p -1 nonzero residues mod p. Furthermore, when for a value of c slightly below 2. For composite numbers
@@ -1570,9 +1619,11 @@ $$
 
 ### F86. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + ax + b (
-$$
+```
 
 - **Source transcription:** `x3+ ax + b (`
 - **Context:** x3+ ax + b (mod p), for given integers a, b with
@@ -1590,9 +1641,11 @@ $$
 
 ### F88. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 + 2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `p + 1 + 2√p`
 - **Context:** always lies between p + 1 -2√p and p + 1 + 2√p (see
@@ -1600,9 +1653,11 @@ $$
 
 ### F89. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 -2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `p + 1 -2√p`
 - **Context:** always lies between p + 1 -2√p and p + 1 + 2√p (see
@@ -1620,9 +1675,11 @@ $$
 
 ### F91. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x) =
-$$
+```
 
 - **Source transcription:** `(x) =`
 - **Context:** rithmically and that li(x) =
@@ -1660,9 +1717,11 @@ $$
 
 ### F95. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (s) =
-$$
+```
 
 - **Source transcription:** `ζ(s) =`
 - **Context:** assumes that the Riemann zeta function ζ(s) =
@@ -1670,9 +1729,11 @@ $$
 
 ### F96. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {_{1}x}x^{- s - 1} dx, with {x}
-$$
+```
 
 - **Source transcription:** `1{x}x-s-1 dx, with {x}`
 - **Context:** This continuation may be seen quite concretely via the ∞ identity ζ(s) = s/(s -1) -s the fractional part of x (so that {x} = x -[x]): note
@@ -1691,7 +1752,7 @@ $$
 ### F98. mathematical-expression · PDF p.379 · `high`
 
 $$
-y^{2}z \equiv x^{3} + axz^{2} + bz^{3} (mod p).
+y^{2}z \equiv x^{3} + axz^{2} + bz^{3} (\operatorname{mod} p).
 $$
 
 - **Source transcription:** `y2z ≡x3+ axz2+ bz3(mod p).`
@@ -1751,7 +1812,7 @@ $$
 ### F104. equation-or-identity · PDF p.379 · `low`
 
 $$
-\zeta (s) ̸=
+\zeta (s) \ne
 $$
 
 - **Source transcription:** `ζ(s) ̸=`
@@ -1760,9 +1821,11 @@ $$
 
 ### F105. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z_{k} \equiv 0 (
-$$
+```
 
 - **Source transcription:** `zk ≡0 (`
 - **Context:** point at infinity mod p, then zk ≡0 (mod p), and if it
@@ -1770,9 +1833,11 @@ $$
 
 ### F106. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 z_{k} ̸\equiv 0 (
-$$
+```
 
 - **Source transcription:** `zk ̸≡0 (`
 - **Context:** is not the point at infinity mod q, then zk ̸≡0 (mod q).
@@ -1790,9 +1855,11 @@ $$
 
 ### F108. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi (10^{22} ) =
-$$
+```
 
 - **Source transcription:** `π(1022) =`
 - **Context:** strength of the approximation li(x) to π(x) is uncanny. For example, take x = 1022. We have
@@ -1810,9 +1877,11 @@ $$
 
 ### F110. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n^{- s} =
-$$
+```
 
 - **Source transcription:** `n-s=`
 - **Context:** \sum p-js ζ(s) =
@@ -1841,7 +1910,7 @@ $$
 ### F113. equation-or-identity · PDF p.380 · `high`
 
 $$
-(^{j}1^{=} -^{0}p^{- s} )^{- 1} ,
+(^{j}1^{=} -^{0}p^{- s} )^{- 1},
 $$
 
 - **Source transcription:** `(j1= -0p-s)-1,`
@@ -1870,9 +1939,11 @@ $$
 
 ### F116. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta \zeta (s)^{′}(s)= -
-$$
+```
 
 - **Source transcription:** `ζζ(s)′(s)= -`
 - **Context:** \sum ps-1= - p prime
@@ -1880,12 +1951,14 @@ $$
 
 ### F117. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p^{s} -1= -
-$$
+```
 
 - **Source transcription:** `ps-1= -`
-- **Context:** pjs . ζ(s)= - p prime
+- **Context:** pjs. ζ(s)= - p prime
 - **Transcription note:** expression appears truncated
 
 ### F118. equation-or-identity · PDF p.380 · `high`
@@ -1920,9 +1993,11 @@ $$
 
 ### F121. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Lambda (n) =
-$$
+```
 
 - **Source transcription:** `Λ(n) =`
 - **Context:** prime p and an integer j ⩾1, and Λ(n) = 0 if n is not
@@ -1930,21 +2005,23 @@ $$
 
 ### F122. equation-or-identity · PDF p.380 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -\zeta ^{′}(s)
-$$
+```
 
 - **Source transcription:** `= -ζ′(s)`
-- **Context:** ∞ \sum Λ(n) ζ(s) .
+- **Context:** ∞ \sum Λ(n) ζ(s).
 - **Transcription note:** clean mathematical typography
 
 ### F123. mathematical-expression · PDF p.380 · `medium`
 
 $$
-\Lambda (n) \zeta (s) .
+\Lambda (n) \zeta (s).
 $$
 
-- **Source transcription:** `Λ(n)ζ(s) .`
+- **Source transcription:** `Λ(n)ζ(s).`
 - **Context:** \sum = -ζ′(s) ns n=1
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -1955,7 +2032,7 @@ n=1
 $$
 
 - **Source transcription:** `n=1`
-- **Context:** ζ(s) . ns \sum Λ(n)
+- **Context:** ζ(s). ns \sum Λ(n)
 - **Transcription note:** clean mathematical typography
 
 ### F125. mathematical-expression · PDF p.380 · `high`
@@ -1981,7 +2058,7 @@ $$
 ### F127. mathematical-expression · PDF p.380 · `high`
 
 $$
-\zeta ^{′}/\zeta
+\zeta ^{\\text{prime}}/\zeta
 $$
 
 - **Source transcription:** `ζ′/ζ`
@@ -2010,9 +2087,11 @@ $$
 
 ### F130. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (x) = x -
-$$
+```
 
 - **Source transcription:** `ψ(x) = x -`
 - **Context:** ρ-log(2π) -1 2log(1 -x-2) ρ √
@@ -2060,9 +2139,11 @@ $$
 
 ### F135. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (1 -s) = 2(2\pi )^{- s} \cos(^{1}
-$$
+```
 
 - **Source transcription:** `ζ(1 -s) = 2(2π)-scos(1`
 - **Context:** ρ and 1 -ρ, which follows from Riemann’s functional logarithm, absolute value, and square root, yet it is 2πs)Γ (s)ζ(s), perequivalent to the Riemann hypothesis.
@@ -2070,9 +2151,11 @@ $$
 
 ### F136. mathematical-expression · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi s)Γ (s)\zeta (s)_{2}
-$$
+```
 
 - **Source transcription:** `2πs)Γ (s)ζ(s)`
 - **Context:** logarithm, absolute value, and square root, yet it is equation ζ(1 -s) = 2(2π)-scos(1 equivalent to the Riemann hypothesis. haps provides some heuristic support for the Riemann
@@ -2140,9 +2223,11 @@ $$
 
 ### F143. mathematical-expression · PDF p.381 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (^{1}
-$$
+```
 
 - **Source transcription:** `ζ(1`
 - **Context:** To locate zeros of the complex function ζ(s), a realvalued function g(t) is constructed with the property 2+ it) = 0 if and only if g(t) = 0. By looking at sign changes for g(t) for 0 < t < T, we can get a lower
@@ -2150,9 +2235,11 @@ $$
 
 ### F144. equation-or-identity · PDF p.381 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g(t) =
-$$
+```
 
 - **Source transcription:** `g(t) =`
 - **Context:** 2+ it) = 0 if and only if g(t) = 0. By looking at
@@ -2200,9 +2287,11 @@ $$
 
 ### F149. mathematical-expression · PDF p.382 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (j/100, (j + 1)/100]
-$$
+```
 
 - **Source transcription:** `(j/100, (j + 1)/100]`
 - **Context:** interval (j/100, (j + 1)/100] we can compute the pro-
@@ -2221,7 +2310,7 @@ $$
 ### F151. mathematical-expression · PDF p.382 · `high`
 
 $$
-m^{- 3 / 4} .
+m^{- 3 / 4}.
 $$
 
 - **Source transcription:** `m-3/4.`
@@ -2241,7 +2330,7 @@ $$
 ### F153. mathematical-expression · PDF p.382 · `high`
 
 $$
-x^{1 / 4} ,
+x^{1 / 4},
 $$
 
 - **Source transcription:** `x1/4,`
@@ -2270,9 +2359,11 @@ $$
 
 ### F156. inequality · PDF p.383 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a + b with 0_{0 <a<m/} < a < b < m_{2}a_{- 3 / 4} (m - anda)_{-} a, b_{3 / 4} \in R is propor-
-$$
+```
 
 - **Source transcription:** `a + b with 00<a<m/ < a < b < m2a-3/4(m - anda)- a, b3/4 ∈R is propor-`
 - **Context:** where a, b, and c all come from R. The probability that a number m may be represented tional to less than m the probability that a and m-a both lie in
@@ -2310,9 +2401,11 @@ $$
 
 ### F160. mathematical-expression · PDF p.383 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 m)_{2}^{- 3 / 4}
-$$
+```
 
 - **Source transcription:** `2m)-3/4`
 - **Context:** when m is even, since then a = m -a when a =1 2m: to cover this, we add the single term (1 above sum. Replacing each m -a in the sum with1
@@ -2320,9 +2413,11 @@ $$
 
 ### F161. equation-or-identity · PDF p.383 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (z/d)_{n}. (x/d)^{n} + (y/d)^{n} =
-$$
+```
 
 - **Source transcription:** `(z/d)n. (x/d)n+ (y/d)n=`
 - **Context:** the Fermat case of equal exponents, since a solution to xn+yn= znwith d the greatest common divisor of x, Concerning Fermat’s last theorem, one might ask how far it had actually been verified before the final
@@ -2371,7 +2466,7 @@ $$
 ### F166. equation-or-identity · PDF p.383 · `high`
 
 $$
-x^{u} + y^{v} = z^{w} ,
+x^{u} + y^{v} = z^{w},
 $$
 
 - **Source transcription:** `xu+ yv= zw,`
@@ -2431,7 +2526,7 @@ $$
 ### F172. equation-or-identity · PDF p.383 · `high`
 
 $$
-(ac)^{u} + (bc)^{u} = c^{u + 1} .
+(ac)^{u} + (bc)^{u} = c^{u + 1}.
 $$
 
 - **Source transcription:** `(ac)u+ (bc)u= cu+1.`
@@ -2471,7 +2566,7 @@ $$
 ### F176. inequality · PDF p.384 · `high`
 
 $$
-z^{w/u} and y \le z^{w/v}
+z^{w/u} \text{and} y \le z^{w/v}
 $$
 
 - **Source transcription:** `zw/uand y ⩽zw/v`
@@ -2481,7 +2576,7 @@ $$
 ### F177. equation-or-identity · PDF p.384 · `high`
 
 $$
-9262141433_{3}\frac{8}{3}+1743++ 15 312 283\frac{7}{8} 1 549 034 2 213 459++3 76 271 96 222^{5}+ 11\frac{2}{2}\frac{4}{2}\frac{3}{3}====== 122 15 613 65 113 21 063 928 30 042 907^{7},_{7}^{2},,^{3} , \frac{2}{2},.
+9262141433_{3}\frac{8}{3}+1743++ 15 312 283\frac{7}{8} 1 549 034 2 213 459++3 76 271 96 222^{5}+ 11\frac{2}{2}\frac{4}{2}\frac{3}{3}====== 122 15 613 65 113 21 063 928 30 042 907^{7},_{7}^{2},,^{3}, \frac{2}{2},.
 $$
 
 - **Source transcription:** `9262141433383+1743++ 15 312 28378 1 549 034 2 213 459++3 76 271 96 2225+ 11224233====== 122 15 613 65 113 21 063 928 30 042 9077,27,,3,22,.`
@@ -2491,7 +2586,7 @@ $$
 ### F178. inequality · PDF p.384 · `high`
 
 $$
-(x^{u}y^{v} z^{w} ) \le xyz \le (z^{w} )^{41 / 42} .
+(x^{u}y^{v} z^{w} ) \le xyz \le (z^{w} )^{41 / 42}.
 $$
 
 - **Source transcription:** `(xuyvzw) ⩽xyz ⩽(zw)41/42.`
@@ -2510,9 +2605,11 @@ $$
 
 ### F180. inequality · PDF p.384 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (abc) > c_{1 - 1 /} \sqrt{}
-$$
+```
 
 - **Source transcription:** `(abc) > c1-1/√`
 - **Context:** lying structure. But how do we know that there is no rad(xuyvzw) ⩽xyz ⩽(zw)41/42. log c. (3)
@@ -2521,7 +2618,7 @@ $$
 ### F181. mathematical-expression · PDF p.384 · `medium`
 
 $$
-{2, 3, 7}, {2, 3, 8}, {2, 3, 9}, and {2, 4, 5}
+{2, 3, 7}, {2, 3, 8}, {2, 3, 9}, \text{and} {2, 4, 5}
 $$
 
 - **Source transcription:** `{2, 3, 7}, {2, 3, 8}, {2, 3, 9}, and {2, 4, 5}`
@@ -2570,9 +2667,11 @@ $$
 
 ### F186. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a = 7^{2} \cdot 41^{2} \cdot 311^{3} =
-$$
+```
 
 - **Source transcription:** `a = 72· 412· 3113=`
 - **Context:** champion so far being that divide n, denoting this as rad(n). So, for example, rad(10) = 10, rad(72) = 6, and rad(65 536) = 2. b = 1116· 132· 79 = 613 474 843 408 551 921 511
@@ -2580,9 +2679,11 @@ $$
 
 ### F187. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (10) =
-$$
+```
 
 - **Source transcription:** `(10) =`
 - **Context:** ple, rad(10) = 10, rad(72) = 6, and rad(65 536) = 2.
@@ -2590,9 +2691,11 @@ $$
 
 ### F188. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (72) =
-$$
+```
 
 - **Source transcription:** `(72) =`
 - **Context:** ple, rad(10) = 10, rad(72) = 6, and rad(65 536) = 2.
@@ -2600,9 +2703,11 @@ $$
 
 ### F189. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) = 2.
-$$
+```
 
 - **Source transcription:** `) = 2.`
 - **Context:** ple, rad(10) = 10, rad(72) = 6, and rad(65 536) = 2.
@@ -2610,9 +2715,11 @@ $$
 
 ### F190. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b = 11^{16} \cdot 13^{2} \cdot 79 =
-$$
+```
 
 - **Source transcription:** `b = 1116· 132· 79 =`
 - **Context:** b = 1116· 132· 79 = 613 474 843 408 551 921 511
@@ -2620,9 +2727,11 @@ $$
 
 ### F191. equation-or-identity · PDF p.384 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c = 2 \cdot 3^{3} \cdot 5^{23} \cdot 953 =
-$$
+```
 
 - **Source transcription:** `c = 2 · 33· 523· 953 =`
 - **Context:** c = 2 · 33· 523· 953 = 613 474 845 886 230 468 750
@@ -2640,9 +2749,11 @@ $$
 
 ### F193. equation-or-identity · PDF p.384 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 28 828 335 646 110,
-$$
+```
 
 - **Source transcription:** `= 28 828 335 646 110,`
 - **Context:** \int log c. T(a, b, c) =log(c/r)
@@ -2655,23 +2766,25 @@ T(a, b, c) =\log(c/r)
 $$
 
 - **Source transcription:** `T(a, b, c) =log(c/r)`
-- **Context:** log c. = 28 828 335 646 110, \int = 2.43886 . . . .
+- **Context:** log c. = 28 828 335 646 110, \int = 2.43886....
 - **Transcription note:** clean mathematical typography
 
 ### F195. equation-or-identity · PDF p.384 · `high`
 
-$$
-= 2.43886 . . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= 2.43886 . . . .`
+```text
+= 2.43886 . . . .
+```
+
+- **Source transcription:** `= 2.43886....`
 - **Context:** T(a, b, c) =log(c/r) \int log c
 - **Transcription note:** clean mathematical typography
 
 ### F196. inequality · PDF p.384 · `medium`
 
 $$
-b, c with a + b = c and rad(abc) < c^{1 - \varepsilon} .
+b, c with a + b = c \text{and} rad(abc) < c^{1 - \varepsilon}.
 $$
 
 - **Source transcription:** `b, c with a + b = c and rad(abc) < c1-ε.`
@@ -2700,9 +2813,11 @@ $$
 
 ### F199. equation-or-identity · PDF p.385 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a + b + c + d =
-$$
+```
 
 - **Source transcription:** `a + b + c + d =`
 - **Context:** with a + b + c + d = 0. The condition that the terms be
@@ -2730,9 +2845,11 @@ $$
 
 ### F202. equation-or-identity · PDF p.385 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = 11^{k} -
-$$
+```
 
 - **Source transcription:** `x = 11k-`
 - **Context:** have a common factor of 2. Let x = 11k-1, which is
@@ -2741,7 +2858,7 @@ $$
 ### F203. inequality · PDF p.385 · `high`
 
 $$
-110(11^{k} -2)((11^{k} -1)^{2} + 1) < 110 \cdot 11^{3 k} .
+110(11^{k} -2)((11^{k} -1)^{2} + 1) < 110 \cdot 11^{3 k}.
 $$
 
 - **Source transcription:** `110(11k-2)((11k-1)2+ 1) < 110 · 113k.`
@@ -2751,7 +2868,7 @@ $$
 ### F204. equation-or-identity · PDF p.385 · `high`
 
 $$
-F(x, y) and Ax^{p} + By^{q} = Cz^{r}.
+F(x, y) \text{and} Ax^{p} + By^{q} = Cz^{r}.
 $$
 
 - **Source transcription:** `F(x, y) and Axp+ Byq= Czr.`
@@ -2803,7 +2920,7 @@ An old theorem of Wilson might just fit the bill.
 
 ### T6. Theorem · PDF p.371-386 · `high`
 
-Wilson’s theorem asserts that if n is prime, then (n - 1 ) ! ≡- 1 ( mod n) .
+Wilson’s theorem asserts that if n is prime, then (n - 1)! ≡- 1 (mod n).
 
 ### T7. Theory statement · PDF p.371-386 · `medium`
 
@@ -2815,11 +2932,11 @@ However, the Wilson criterion does not meet the standard of being simply compute
 
 ### T9. Theorem · PDF p.371-386 · `high`
 
-It is hard to prove that something cannot be done, and in fact there is no theorem that says we cannot compute a ! mod b in polynomial time.
+It is hard to prove that something cannot be done, and in fact there is no theorem that says we cannot compute a! mod b in polynomial time.
 
 ### T10. Theorem · PDF p.371-386 · `high`
 
-So, Wilson’s theorem initially seems promising, but in fact it is no help at all unless we can find a fast way to compute a ! mod b .
+So, Wilson’s theorem initially seems promising, but in fact it is no help at all unless we can find a fast way to compute a! mod b.
 
 ### T11. Theorem · PDF p.371-386 · `high`
 
@@ -2839,7 +2956,7 @@ Computational Number Theory Quite remarkably, here is an example of a computatio
 
 ### T15. Theorem · PDF p.371-386 · `high`
 
-The answer you should come to is that 3 91 ≡ 3 ( mod 91 ) : that is, the congruence for Fermat’s little theorem holds.
+The answer you should come to is that 3 91 ≡ 3 (mod 91) : that is, the congruence for Fermat’s little theorem holds.
 
 ### T16. Theorem · PDF p.371-386 · `high`
 
@@ -2863,11 +2980,11 @@ Here is the general principle that we have illustrated.
 
 ### T21. Theorem · PDF p.371-386 · `high`
 
-Indeed, if n were composite, the Monier-Rabin theorem says that the chance that the strong Fermat congruence would hold for twenty random bases is at most 4 - 20 , which is less than one chance in a trillion.
+Indeed, if n were composite, the Monier-Rabin theorem says that the chance that the strong Fermat congruence would hold for twenty random bases is at most 4 - 20, which is less than one chance in a trillion.
 
 ### T22. Theorem · PDF p.371-386 · `high`
 
-Up to log n log log n there are about log n primes (via the prime number theorem [V.26] discussed later in this article); so, heuristically, the probability that n is composite, but that none of these primes help us to prove it, is about 4 - log n < n - 4 / 3 .
+Up to log n log log n there are about log n primes (via the prime number theorem [V.26] discussed later in this article); so, heuristically, the probability that n is composite, but that none of these primes help us to prove it, is about 4 - log n < n - 4 / 3.
 
 ### T23. Theorem · PDF p.371-386 · `high`
 
@@ -2875,15 +2992,15 @@ Their idea begins with a combination of the binomial theorem and Fermat’s litt
 
 ### T24. Theorem · PDF p.371-386 · `high`
 
-Given an integer a , consider the polynomial (x + a) n and expand it in the usual way through the binomial theorem.
+Given an integer a, consider the polynomial (x + a) n and expand it in the usual way through the binomial theorem.
 
 ### T25. Theorem · PDF p.371-386 · `high`
 
-(Two polynomials are congruent mod n if corresponding coefficients are congruent mod n .) In general, if n is prime and a is any integer, then via this binomial-theorem idea and Fermat’s little theorem we have (x + a) n ≡ x n + a n ≡ x n + a ( mod n).
+(Two polynomials are congruent mod n if corresponding coefficients are congruent mod n.) In general, if n is prime and a is any integer, then via this binomial-theorem idea and Fermat’s little theorem we have (x + a) n ≡ x n + a n ≡ x n + a (mod n).
 
 ### T26. Theory statement · PDF p.371-386 · `medium`
 
-It is an easy exercise to show that this congruence in the simple case a = 1 is actually equivalent to primality. n - 4 / 3 But as with the Wilson criterion we know no way of quickly verifying that all these coefficients are indeed divisible by n .
+It is an easy exercise to show that this congruence in the simple case a = 1 is actually equivalent to primality. n - 4 / 3 But as with the Wilson criterion we know no way of quickly verifying that all these coefficients are indeed divisible by n.
 
 ### T27. Theory statement · PDF p.371-386 · `high`
 
@@ -2899,11 +3016,11 @@ Unfortunately, we do not have a theorem that tells us, but we IV.3.
 
 ### T30. Theorem · PDF p.371-386 · `high`
 
-First of all, by Fermat’s little theorem there are many numbers u with u k ≡ 1 ( mod p) and u k ̸≡ 1 ( mod q) .
+First of all, by Fermat’s little theorem there are many numbers u with u k ≡ 1 (mod p) and u k ̸≡ 1 (mod q).
 
 ### T31. Formula / identity · PDF p.371-386 · `medium`
 
-We are exploiting the fact that u k is the group identity mod p , but not mod q .
+We are exploiting the fact that u k is the group identity mod p, but not mod q.
 
 ### T32. Conjecture · PDF p.371-386 · `high`
 
@@ -2911,7 +3028,7 @@ A fairly simple addition law (but not as simple as adding coordinatewise!) makes
 
 ### T33. Conjecture · PDF p.371-386 · `high`
 
-We conjecture that the expected time for the elliptic curve method to find the least prime factor p of n is about exp 2 log p log log p arithmetic operations mod n .
+We conjecture that the expected time for the elliptic curve method to find the least prime factor p of n is about exp 2 log p log log p arithmetic operations mod n.
 
 ### T34. Conjecture · PDF p.371-386 · `high`
 
@@ -2919,11 +3036,11 @@ What is holding us back from proving this conjecture is not lack of knowledge ab
 
 ### T35. Conjecture · PDF p.371-386 · `high`
 
-Sixty years later, riemann [VI.49] showed how Gauss’s conjecture can be proved if one n n - s assumes that the Riemann zeta function ζ(s) = has no zeros in the complex half-plane where the real part of s is greater than 1 2 .
+Sixty years later, riemann [VI.49] showed how Gauss’s conjecture can be proved if one n n - s assumes that the Riemann zeta function ζ(s) = has no zeros in the complex half-plane where the real part of s is greater than 1 2.
 
 ### T36. Formula / identity · PDF p.371-386 · `medium`
 
-(For a brief description of the process of analytic continuation, see some fundamental mathematical definitions [I.3 §5.6].) This continuation may be seen quite concretely via the ∞ 1 { x } x - s - 1 d x , with { x } identity ζ(s) = s/(s - 1 ) - s the fractional part of x (so that { x } = x - [x] ): note that this integral converges quite nicely in the halfplane Re s > 0.
+(For a brief description of the process of analytic continuation, see some fundamental mathematical definitions [I.3 §5.6].) This continuation may be seen quite concretely via the ∞ 1 {x} x - s - 1 d x, with {x} identity ζ(s) = s/(s - 1) - s the fractional part of x (so that {x} = x - [x]): note that this integral converges quite nicely in the halfplane Re s > 0.
 
 ### T37. Conjecture · PDF p.371-386 · `high`
 
@@ -2931,15 +3048,15 @@ Though hadamard [VI.65] and de la vallée poussin [VI.67] were able in 1896 to p
 
 ### T38. Theorem · PDF p.371-386 · `high`
 
-(The symmetry with ρ and 1 - ρ , which follows from Riemann’s functional equation ζ( 1 - s) = 2 ( 2 π) - s cos ( 1 2 πs)Γ (s)ζ(s) , perhaps provides some heuristic support for the Riemann hypothesis.) The connection to prime numbers begins with the fundamental theorem of arithmetic [V.14], which yields the identity ∞ ∞ ∑ ∑ n - s = p - js ζ(s) = n = 1 p prime j = 0 ( 1 - p - s ) - 1 , = p prime a product that converges when Re s > 1.
+(The symmetry with ρ and 1 - ρ, which follows from Riemann’s functional equation ζ(1 - s) = 2 (2 π) - s cos (1 2 πs)Γ (s)ζ(s), perhaps provides some heuristic support for the Riemann hypothesis.) The connection to prime numbers begins with the fundamental theorem of arithmetic [V.14], which yields the identity ∞ ∞ ∑ ∑ n - s = p - js ζ(s) = n = 1 p prime j = 0 (1 - p - s) - 1, = p prime a product that converges when Re s > 1.
 
 ### T39. Formula / identity · PDF p.371-386 · `medium`
 
-Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js . ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s) . n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ , which correspond to the zeros (and single pole) of ζ .
+Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js. ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s). n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ, which correspond to the zeros (and single pole) of ζ.
 
 ### T40. Formula / identity · PDF p.371-386 · `medium`
 
-In fact, as Riemann showed, we have the following beautiful formula: ∑ x ρ ρ - log ( 2 π) - 1 2 log ( 1 - x - 2 ) ψ(x) = x - ρ if x itself is not a prime or prime power, and where the sum over the nontrivial zeros ρ of ζ is to be understood in the symmetric sense where we sum over those ρ with | Im ρ | < T and let T →∞ .
+In fact, as Riemann showed, we have the following beautiful formula: ∑ x ρ ρ - log (2 π) - 1 2 log (1 - x - 2) ψ(x) = x - ρ if x itself is not a prime or prime power, and where the sum over the nontrivial zeros ρ of ζ is to be understood in the symmetric sense where we sum over those ρ with | Im ρ | < T and let T →∞.
 
 ### T41. Theorem · PDF p.371-386 · `high`
 
@@ -2947,11 +3064,11 @@ If we have a continuous real-valued function f(x) defined on the real numbers, w
 
 ### T42. Theory statement · PDF p.371-386 · `medium`
 
-In addition, we can use the so-called argument principle from complex analysis to count the exact number of zeros with 0 < Im ρ < T .
+In addition, we can use the so-called argument principle from complex analysis to count the exact number of zeros with 0 < Im ρ < T.
 
 ### T43. Theorem · PDF p.371-386 · `high`
 
-If p n is the n th prime, then the prime number theorem implies that p n ∼ n log n as n →∞ .
+If p n is the n th prime, then the prime number theorem implies that p n ∼ n log n as n →∞.
 
 ### T44. Conjecture · PDF p.371-386 · `high`
 
@@ -2983,11 +3100,11 @@ But do you know why Fermat’s last theorem is true?
 
 ### T51. Theorem · PDF p.371-386 · `high`
 
-Since Fermat’s last theorem is the special case when u = v = w , we would have at most finitely many counterexamples to that as well.
+Since Fermat’s last theorem is the special case when u = v = w, we would have at most finitely many counterexamples to that as well.
 
 ### T52. Formula / identity · PDF p.371-386 · `medium`
 
-This is the case a = 1, b = 2, u = 4 of a more general identity: if a , b are positive integers, and c = a u + b u , we have (ac) u + (bc) u = c u + 1 .
+This is the case a = 1, b = 2, u = 4 of a more general identity: if a, b are positive integers, and c = a u + b u, we have (ac) u + (bc) u = c u + 1.
 
 ### T53. Theorem · PDF p.371-386 · `high`
 
@@ -3003,11 +3120,11 @@ This conjecture has come to be known as the Fermat-Catalan conjecture, since it 
 
 ### T56. Conjecture · PDF p.371-386 · `high`
 
-(2007) for the treatment of the case { 2 , 3 , 7 } and links to other work. the abc conjecture [V.1] of Oesterlé and Masser is deceptively simple.
+(2007) for the treatment of the case {2, 3, 7} and links to other work. the abc conjecture [V.1] of Oesterlé and Masser is deceptively simple.
 
 ### T57. Conjecture · PDF p.371-386 · `high`
 
-Basically, the ABC conjecture asserts that if a + b = c , then the radical of abc cannot be too small.
+Basically, the ABC conjecture asserts that if a + b = c, then the radical of abc cannot be too small.
 
 ### T58. Conjecture · PDF p.371-386 · `high`
 
@@ -3035,7 +3152,7 @@ These ideas, which lead to a more explicit version of the ABC conjecture, are wo
 
 ### T64. Conjecture · PDF p.371-386 · `high`
 
-So, that if rad (abc) = r , then log (c/r)/ ∫ log c . let T(a, b, c) denote the test statistic log (c/r)/ There is a Web site maintained by Nitaj that contains a wealth of information about the ABC conjecture (www. math.unicaen.fr/˜nitaj/abc.html).
+So, that if rad (abc) = r, then log (c/r)/ ∫ log c. let T(a, b, c) denote the test statistic log (c/r)/ There is a Web site maintained by Nitaj that contains a wealth of information about the ABC conjecture (www. math.unicaen.fr/˜nitaj/abc.html).
 
 ### T65. Theorem · PDF p.371-386 · `high`
 
@@ -3043,7 +3160,7 @@ One can get carried away with heuristics, forgetting that one is not actually pr
 
 ### T66. Conjecture · PDF p.371-386 · `high`
 
-Consider the case of an “ abcd conjecture.” Here we consider integers a , b , c , and d with a + b + c + d = 0.
+Consider the case of an “ abcd conjecture.” Here we consider integers a, b, c, and d with a + b + c + d = 0.
 
 ### T67. Conjecture · PDF p.371-386 · `high`
 
@@ -3051,7 +3168,7 @@ The first condition seems more in the spirit of the three-term conjecture, but m
 
 ### T68. Formula / identity · PDF p.371-386 · `medium`
 
-But consider the polynomial identity (x + 1 ) 5 = (x - 1 ) 5 + 10 (x 2 + 1 ) 2 - 8 (suggested to me by Granville).
+But consider the polynomial identity (x + 1) 5 = (x - 1) 5 + 10 (x 2 + 1) 2 - 8 (suggested to me by Granville).
 
 ### T69. Formula / identity · PDF p.371-386 · `medium`
 
@@ -3153,8 +3270,8 @@ Some probabilistic remarks on Fermat’s last theorem.
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 373
-> ( mod n) . (The meaning of this and similar statements is explained in modular arithmetic [III.58].) This cannot hold when n is composite, for if p is a prime
-> compute a ! mod b . How about fermat’s little theorem [III.58]? Note that 2 7 = 128, which is 2 more than a multiple of 7. Or
+> (mod n). (The meaning of this and similar statements is explained in modular arithmetic [III.58].) This cannot hold when n is composite, for if p is a prime
+> compute a! mod b. How about fermat’s little theorem [III.58]? Note that 2 7 = 128, which is 2 more than a multiple of 7. Or
 
 ### R4. Groups (I.3 §2.1)
 
@@ -3162,7 +3279,7 @@ Some probabilistic remarks on Fermat’s last theorem.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 378
-> What is going on here is that corresponding to the prime p we have the multiplicative group [I.3 §2.1] of the p - 1 nonzero residues mod p . Furthermore, when
+> What is going on here is that corresponding to the prime p we have the multiplicative group [I.3 §2.1] of the p - 1 nonzero residues mod p. Furthermore, when
 
 ### R5. Eigenvalues and Eigenvectors (I.3 §4.3)
 
@@ -3186,7 +3303,7 @@ Some probabilistic remarks on Fermat’s last theorem.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-7-projective-geometry-137b1a2`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 379
-> (x 1 , y 1 , 1 ) . (This is the mod p version of classical projective geometry [I.3 §6.7].) Say we work mod n and compute the point kP = (x k , y k , z k ) . Then the candi-
+> (x 1, y 1, 1). (This is the mod p version of classical projective geometry [I.3 §6.7].) Say we work mod n and compute the point kP = (x k, y k, z k). Then the candi-
 
 ### R8. The Euclidean Algorithm and Continued Fractions (III.22)
 

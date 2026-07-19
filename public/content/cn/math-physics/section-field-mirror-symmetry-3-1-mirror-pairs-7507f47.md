@@ -127,7 +127,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> In this setup, we say that the Calabi-Yau manifolds M and W are “mirror pairs” if Q(M) is equivalent to Q(W) .
+> In this setup, we say that the Calabi-Yau manifolds M and W are “mirror pairs” if Q(M) is equivalent to Q(W).
 
 
 ## 完整公式与数学表达式

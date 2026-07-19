@@ -39,8 +39,7 @@ objects:
 - then
 - not
 - universal affirmative
-- univer-
-- sal negative
+- universal negative
 - particular affirmative
 - particular negative
 - Barbara
@@ -92,8 +91,7 @@ keywords:
 - then
 - not
 - universal affirmative
-- univer-
-- sal negative
+- universal negative
 - particular affirmative
 - particular negative
 - Barbara
@@ -103,27 +101,23 @@ keywords:
 - mathematical
 - numbers
 - because he
-- follows the mathematical analysts who allowed func-
-- tions of two or more arguments
+- follows the mathematical analysts who allowed functions of two or more arguments
 - that
 - Philosophical Analysis in
 - the Twentieth Century
-- The Dawn of Analy-
-- sis
+- The Dawn of Analysis
 - the
 - exists
 - that word or phrase taken
 - by itself
-- whole sentences con-
-- taining the word or phrase
+- whole sentences containing the word or phrase
 - contextual
 - as a whole
 - kind
 - informed by knowledge of
 - mathematics
 - how
-- Philosophical Analysis in the Twenti-
-- eth Century
+- Philosophical Analysis in the Twentieth Century
 - both
 - and
 - quadrivium
@@ -256,7 +250,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Analysis, Mathematical and Philosophical：complete mathematical theory card
+# Analysis, Mathematical and Philosophical: complete mathematical theory card
 
 > 中文: **数学分析与哲学**
 
@@ -284,7 +278,7 @@ Besides addition, multiplication, exponentiation, and their converses, the vario
 - **Chinese term:** then
 - **Evidence:** PDF p.951-958; confidence `medium`
 
-(Thus “ → ” means “if . . . , then . . . ,” “ ∀ ” means “for every,” and “ ∃ ” means “there is.”) This style of logical analysis is the invention of Frege.
+(Thus “ → ” means “if..., then...,” “ ∀ ” means “for every,” and “ ∃ ” means “there is.”) This style of logical analysis is the invention of Frege.
 
 ### D3. only
 
@@ -298,14 +292,14 @@ Aristotle analyzed the concept Human Being in terms of the concepts Animal and R
 - **Chinese term:** only
 - **Evidence:** PDF p.951-958; confidence `medium`
 
-(Here “ ∼ ” represents “it is not the case that.”) This is logically equivalent to saying there is something such that a thing is both golden and a mountain if and only if it is identical with that thing: ∃ x ∀ y( Golden (y) & Mountain (y) ↔ y = x).
+(Here “ ∼ ” represents “it is not the case that.”) This is logically equivalent to saying there is something such that a thing is both golden and a mountain if and only if it is identical with that thing: ∃ x ∀ y(Golden (y) & Mountain (y) ↔ y = x).
 
 ### D5. only
 
 - **Chinese term:** only
 - **Evidence:** PDF p.951-958; confidence `medium`
 
-To say that the king of France is bald is, similarly, to say that there is something such that a thing is king of France if and only if it is identical with that thing, and that thing is bald: ∃ x( ∀ y( King-of-France (y) ↔ y = x) & Bald (x)).
+To say that the king of France is bald is, similarly, to say that there is something such that a thing is king of France if and only if it is identical with that thing, and that thing is bald: ∃ x(∀ y(King-of-France (y) ↔ y = x) & Bald (x)).
 
 ### D6. taining the word or phrase
 
@@ -317,12 +311,12 @@ The examples illustrate in miniature two lessons: first, that the logical form o
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.953 · `high`
 
 $$
-f(x) = \sin x + \cos x or f(x, y) = x^{2} + y^{2}
+f(x) = \sin x + \cos x \text{or} f(x, y) = x^{2} + y^{2}
 $$
 
 - **Source transcription:** `f(x) = sin x + cos x or f(x, y) = x2+ y2`
@@ -331,9 +325,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.955 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \forall \exists \forall x(y(x(RectangleSquare\exists x(Square(x)(x) \to (x) & DrawsRectangle & Draws(y, x))).(x))(y, x)) \to
-$$
+```
 
 - **Source transcription:** `∀∃∀x(y(x(RectangleSquare∃x(Square(x)(x) →(x) & DrawsRectangle & Draws(y, x))).(x))(y, x)) →`
 - **Context:** ing relations. The example just given would appear textbook-style as follows: In words this would amount to the following. For every x, if x is a square, then x is a rectangle. Therefore,
@@ -341,9 +337,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.955 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x) ↔Animal(x) & Rational(x).
-$$
+```
 
 - **Source transcription:** `(x) ↔Animal(x) & Rational(x).`
 - **Context:** of “language-using.” In present-day textbook notation (writing “↔” for “if and only if”), this would be But Aristotle, with no theory of relations, was unable to analyze the notion of Mother (respectively, Father)
@@ -351,9 +349,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.956 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x) ↔Female(x) & \exists y Parent(x, y).
-$$
+```
 
 - **Source transcription:** `(x) ↔Female(x) & ∃y Parent(x, y).`
 - **Context:** to whom or which the property of nonexistence may be ascribed. Russell cites Alexius Meinong (a student of Husserl’s teacher Franz Brentano) as a philosopher A mother is a female who is someone’s parent, and
@@ -361,9 +361,11 @@ $$
 
 ### F5. definition · PDF p.956 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \exists x(Golden(x) & Mountain(x)
-$$
+```
 
 - **Source transcription:** `∃x(Golden(x) & Mountain(x)`
 - **Context:** and no other such thing: the philosophy of mathematics, he created an instrument, his theory of descriptions, and a more general method, that of contextual definition, which his suc-
@@ -371,9 +373,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.956 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∼\exists y(Golden(y) & Mountain(y) & y \ne x)).
-$$
+```
 
 - **Source transcription:** `∼∃y(Golden(y) & Mountain(y) & y ≠x)).`
 - **Context:** exists. The examples illustrate in miniature two lessons: someone or something does not exist, one must assume ∃x∀y(Golden(y) & Mountain(y) ↔y = x). ∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -381,9 +385,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.956 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \exists x\forall y(Golden(y) & Mountain(y) ↔y = x).
-$$
+```
 
 - **Source transcription:** `∃x∀y(Golden(y) & Mountain(y) ↔y = x).`
 - **Context:** someone or something does not exist, one must assume & ∼∃y(Golden(y) & Mountain(y) & y ≠x)). ∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -391,9 +397,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.956 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ∼\exists x\forall y(Golden(y) & Mountain(y) ↔y = x).
-$$
+```
 
 - **Source transcription:** `∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).`
 - **Context:** & ∼∃y(Golden(y) & Mountain(y) & y ≠x)). ∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -402,7 +410,7 @@ $$
 ### F9. equation-or-identity · PDF p.956 · `medium`
 
 $$
-\exists x(\forall y(King-of-France(y) ↔y = x) & Bald(x)).
+\exists x(\forall y(King-of-France(y) \leftrightarrow y = x) \land Bald(x)).
 $$
 
 - **Source transcription:** `∃x(∀y(King-of-France(y) ↔y = x) & Bald(x)).`
@@ -431,9 +439,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.957 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x) -f(x)
-$$
+```
 
 - **Source transcription:** `x) -f(x)`
 - **Context:** change f(x + dx) -f(x) in the value when the argu-
@@ -451,9 +461,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.957 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =(x + dx)^{2} -x^{2}
-$$
+```
 
 - **Source transcription:** `=(x + dx)2 -x2`
 - **Context:** in other circumstances. Thus the derivative of the function f(x) = x2was computed as follows: df(x) =f(x + dx) -f(x)
@@ -471,9 +483,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.957 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 2x + dx = 2x.
-$$
+```
 
 - **Source transcription:** `= 2x + dx = 2x.`
 - **Context:** dx =2x dx + (dx)2 Here dx is treated as nonzero at the next-to-last step,
@@ -484,7 +498,7 @@ $$
 
 ### T1. Formula / identity · PDF p.951-958 · `medium`
 
-The eighteenth-century notion of “function” had been that of an operation applying to one or more real numbers as inputs or “arguments” and yielding a real number as output or “value,” according to a certain formula , such as f(x) = sin x + cos x or f(x, y) = x 2 + y 2 .
+The eighteenth-century notion of “function” had been that of an operation applying to one or more real numbers as inputs or “arguments” and yielding a real number as output or “value,” according to a certain formula, such as f(x) = sin x + cos x or f(x, y) = x 2 + y 2.
 
 ### T2. Formula / identity · PDF p.951-958 · `medium`
 

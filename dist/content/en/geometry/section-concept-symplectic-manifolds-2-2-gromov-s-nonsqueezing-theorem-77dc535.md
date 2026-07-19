@@ -105,7 +105,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Gromov’s Nonsqueezing Theorem：complete mathematical theory card
+# Gromov’s Nonsqueezing Theorem: complete mathematical theory card
 
 > 中文: **Gromov’s Nonsqueezing Theorem**
 
@@ -131,13 +131,15 @@ This means that we are looking for a symplectic map φ : U → V such that φ is
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.322 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +_{1} q\frac{2}{2}< r 2},
-$$
+```
 
 - **Source transcription:** `1+ q22< r 2},`
 - **Context:** Gromov’s Nonsqueezing Theorem C(r) = {(q, p) ∈R2n: q2 Z(r) = {(q, p) ∈R2n: q2 1+ p2
@@ -145,9 +147,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.322 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 C(r) = {(q, p) \in \mathbb{R}^{2 n} : q^{2}
-$$
+```
 
 - **Source transcription:** `C(r) = {(q, p) ∈R2n: q2`
 - **Context:** are volume preserving. The preservation of volume by Gromov’s Nonsqueezing Theorem 1+ q2 2< r 2},
@@ -155,9 +159,11 @@ $$
 
 ### F3. inequality · PDF p.322 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +_{1} p\frac{2}{1}< r 2}.
-$$
+```
 
 - **Source transcription:** `1+ p12< r 2}.`
 - **Context:** 2< r 2}, Z(r) = {(q, p) ∈R2n: q2
@@ -165,9 +171,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.322 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Z(r) = {(q, p) \in \mathbb{R}^{2 n} : q^{2}
-$$
+```
 
 - **Source transcription:** `Z(r) = {(q, p) ∈R2n: q2`
 - **Context:** 1+ q2 2< r 2}, 1+ p2 1< r 2}.
@@ -178,7 +186,7 @@ $$
 
 ### T1. Theorem · PDF p.322-323 · `high`
 
-One is tempted to think that if R > r , then there should still be a nonlinear symplectic embedding squeezing B(R) into Z(r) , but a remarkable theorem of Gromov from 1985 asserts that it is not possible to find such a map.
+One is tempted to think that if R > r, then there should still be a nonlinear symplectic embedding squeezing B(R) into Z(r), but a remarkable theorem of Gromov from 1985 asserts that it is not possible to find such a map.
 
 
 ## Mathematical concept inventory

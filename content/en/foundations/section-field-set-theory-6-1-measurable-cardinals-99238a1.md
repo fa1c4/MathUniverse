@@ -25,8 +25,7 @@ objects:
 - countably additive
 - projective sets
 - analytic sets
-- coan-
-- alytic
+- coanalytic
 - the measure problem
 - any
 - measurable
@@ -34,8 +33,7 @@ objects:
 - consistency strength
 - lower bound
 - upper bound
-- descrip-
-- tive set theory
+- descriptive set theory
 - determinacy
 - regular
 key_ideas: []
@@ -68,8 +66,7 @@ keywords:
 - countably additive
 - projective sets
 - analytic sets
-- coan-
-- alytic
+- coanalytic
 - the measure problem
 - any
 - measurable
@@ -77,8 +74,7 @@ keywords:
 - consistency strength
 - lower bound
 - upper bound
-- descrip-
-- tive set theory
+- descriptive set theory
 - determinacy
 - regular
 source_synopsis_en: ''
@@ -163,7 +159,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Measurable Cardinals：complete mathematical theory card
+# Measurable Cardinals: complete mathematical theory card
 
 > 中文: **Measurable Cardinals**
 
@@ -184,19 +180,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** measurable
 - **Evidence:** PDF p.651-652; confidence `high`
 
-Such a cardinal is called measurable .
+Such a cardinal is called measurable.
 
 ### D2. inner model program
 
 - **Chinese term:** inner 模型纲领
 - **Evidence:** PDF p.651-652; confidence `medium`
 
-This work is known as the inner model program .
+This work is known as the inner model program.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.651 · `medium`
 
@@ -309,11 +305,11 @@ So, while the axiom that asserts the existence of a measurable cardinal cannot s
 
 ### T5. Axiom · PDF p.651-652 · `medium`
 
-That is, there are largecardinal axioms A 1 and A 2 such that the consistency of ZFC plus ϕ implies that of ZFC plus A 1 and is implied by the consistency of ZFC plus A 2 .
+That is, there are largecardinal axioms A 1 and A 2 such that the consistency of ZFC plus ϕ implies that of ZFC plus A 1 and is implied by the consistency of ZFC plus A 2.
 
 ### T6. Theorem · PDF p.651-652 · `high`
 
-Indeed, if the lower bound for a sentence ϕ is greater than the upper bound for another sentence ψ , then we can conclude, via Gödel’s incompleteness theorem, that ψ does not imply ϕ .
+Indeed, if the lower bound for a sentence ϕ is greater than the upper bound for another sentence ψ, then we can conclude, via Gödel’s incompleteness theorem, that ψ does not imply ϕ.
 
 
 ## Mathematical concept inventory

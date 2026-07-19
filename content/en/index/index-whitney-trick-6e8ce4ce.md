@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.428 / book p.405
 
-> To make this more concrete, view Sn as (the Whitney trick) can be performed in any manifold the set of points (x1, . . . , xn+1) in the Euclidean space of any dimension if you can find the required disk.
+> To make this more concrete, view Sn as (the Whitney trick) can be performed in any manifold the set of points (x1,..., xn+1) in the Euclidean space of any dimension if you can find the required disk.
 
 ## Linked knowledge cards
 

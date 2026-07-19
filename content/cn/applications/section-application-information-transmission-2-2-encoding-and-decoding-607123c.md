@@ -147,12 +147,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> However, this is by no means the only way of doing it, so to discuss encoding we use the following general framework: if the sender has a message consisting of a sequence of k elements of Σ , then by some means or another it expands the message into a new sequence, now consisting of n elements of Σ , for some n > k .
+> However, this is by no means the only way of doing it, so to discuss encoding we use the following general framework: if the sender has a message consisting of a sequence of k elements of Σ, then by some means or another it expands the message into a new sequence, now consisting of n elements of Σ, for some n > k.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.903 · `high`
 
@@ -167,21 +167,21 @@ $$
 ### F2. equation-or-identity · PDF p.903 · `high`
 
 $$
-m = (m_{1}, m_{2}, . . . , m_{k})
+m = (m_{1}, m_{2},..., m_{k})
 $$
 
-- **原始转写:** `m = (m1, m2, . . . , mk)`
+- **原始转写:** `m = (m1, m2,..., mk)`
 - **英文上下文:** the set of sequences of length k with letters in Σ, and Σn for the set of sequences of length n.) Thus, to convey sender transmits over the channel not the k symbols of m but the n symbols of E(m).
 - **转写说明:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.903 · `high`
 
 $$
-r = (r_{1}, r_{2}, . . . , r_{n})
+r = (r_{1}, r_{2},..., r_{n})
 $$
 
-- **原始转写:** `r = (r1, r2, . . . , rn)`
-- **英文上下文:** receiver receives a sequence r = (r1, r2, . . . , rn); its goal
+- **原始转写:** `r = (r1, r2,..., rn)`
+- **英文上下文:** receiver receives a sequence r = (r1, r2,..., rn); its goal
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.903 · `high`

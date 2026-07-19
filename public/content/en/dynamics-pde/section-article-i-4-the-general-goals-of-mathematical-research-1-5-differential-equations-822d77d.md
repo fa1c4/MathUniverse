@@ -251,7 +251,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Differential Equations：complete mathematical theory card
+# Differential Equations: complete mathematical theory card
 
 > 中文: **Differential Equations**
 
@@ -272,7 +272,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 能够
 - **Evidence:** PDF p.74-75; confidence `medium`
 
-A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f , are the exception rather than the rule, even when the equations are natural and important.
+A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f, are the exception rather than the rule, even when the equations are natural and important.
 
 ### D2. can
 
@@ -286,26 +286,26 @@ This means that the differential equation can be regarded as something like a ma
 - **Chinese term:** ψ(T
 - **Evidence:** PDF p.74-75; confidence `medium`
 
-The heat equation has the same property: if we define ψ(T) to be ∂ 2 T ∂x 2 + ∂ 2 T ∂y 2 + ∂ 2 T ∂T ∂t - κ , ∂z 2 then ψ is another linear map.
+The heat equation has the same property: if we define ψ(T) to be ∂ 2 T ∂x 2 + ∂ 2 T ∂y 2 + ∂ 2 T ∂T ∂t - κ, ∂z 2 then ψ is another linear map.
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.74-75; confidence `medium`
 
-Such differential equations are called linear , and the link with linear algebra makes them markedly easier to solve.
+Such differential equations are called linear, and the link with linear algebra makes them markedly easier to solve.
 
 ### D5. asymptotic behavior
 
 - **Chinese term:** asymptotic 行为
 - **Evidence:** PDF p.74-75; confidence `medium`
 
-These more qualitative questions concern what is known as asymptotic behavior , and there are techniques for answering some of them even when a solution is not given by a tidy formula.
+These more qualitative questions concern what is known as asymptotic behavior, and there are techniques for answering some of them even when a solution is not given by a tidy formula.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.74 · `high`
 
@@ -334,7 +334,7 @@ $$
 $$
 
 - **Source transcription:** `∂T∂t-κ`
-- **Context:** ∂x2 + ∂2T ∂y2 + ∂2T , ∂z2
+- **Context:** ∂x2 + ∂2T ∂y2 + ∂2T, ∂z2
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F4. mathematical-expression · PDF p.74 · `high`
@@ -344,7 +344,7 @@ $$
 $$
 
 - **Source transcription:** `∂z2`
-- **Context:** ∂t-κ , √ 2π) is the nor-
+- **Context:** ∂t-κ, √ 2π) is the nor-
 - **Transcription note:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.74 · `high`
@@ -364,14 +364,16 @@ $$
 $$
 
 - **Source transcription:** `∂T∂t= κ`
-- **Context:** ∂y2 + ∂2T ever, in another sense the equation is easy to solve— . all you have to do is integrate the function e-x2. The
+- **Context:** ∂y2 + ∂2T ever, in another sense the equation is easy to solve—. all you have to do is integrate the function e-x2. The
 - **Transcription note:** clean mathematical typography
 
 ### F7. probability · PDF p.74 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A \sin kt +
-$$
+```
 
 - **Source transcription:** `A sin kt +`
 - **Context:** mal distribution [III.71 §5] function. The normal diswhich has the general solution x(t) = tribution is of fundamental importance in probability,
@@ -379,22 +381,24 @@ $$
 
 ### F8. mathematical-expression · PDF p.74 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t^{2}) + k^{2}f
-$$
+```
 
 - **Source transcription:** `t2) + k2f`
-- **Context:** (d2f /dt2) + k2f . Then φ is a linear map, in the sense
+- **Context:** (d2f /dt2) + k2f. Then φ is a linear map, in the sense
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F9. equation-or-identity · PDF p.74 · `high`
 
 $$
-\phi (f + g) = \phi (f) + \phi (g) and \phi (af) = a\phi (f)
+\phi (f + g) = \phi (f) + \phi (g) \text{and} \phi (af) = a\phi (f)
 $$
 
 - **Source transcription:** `φ(f + g) = φ(f) + φ(g) and φ(af) = aφ(f)`
-- **Context:** (d2f /dt2) + k2f . Then φ is a linear map, in the sense Sometimes there are ways of proving that solutions exist even if they cannot be easily specified. Then ∂2T
+- **Context:** (d2f /dt2) + k2f. Then φ is a linear map, in the sense Sometimes there are ways of proving that solutions exist even if they cannot be easily specified. Then ∂2T
 - **Transcription note:** clean mathematical typography
 
 
@@ -402,11 +406,11 @@ $$
 
 ### T1. Formula / identity · PDF p.74-75 · `medium`
 
-A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f , are the exception rather than the rule, even when the equations are natural and important.
+A third is that differential equations that can be solved in “closed form,” that is, by means of a formula for the unknown function f, are the exception rather than the rule, even when the equations are natural and important.
 
 ### T2. Theory statement · PDF p.74-75 · `medium`
 
-In a certain sense, this cannot be solved: it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2 .
+In a certain sense, this cannot be solved: it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2.
 
 ### T3. Formula / identity · PDF p.74-75 · `medium`
 
@@ -414,7 +418,7 @@ In most situations, there is no hope of writing down a formula for a solution, e
 
 ### T4. Formula / identity · PDF p.74-75 · `medium`
 
-These more qualitative questions concern what is known as asymptotic behavior , and there are techniques for answering some of them even when a solution is not given by a tidy formula.
+These more qualitative questions concern what is known as asymptotic behavior, and there are techniques for answering some of them even when a solution is not given by a tidy formula.
 
 
 ## Mathematical concept inventory
@@ -442,7 +446,7 @@ These more qualitative questions concern what is known as asymptotic behavior , 
 - **Graph node:** `concept-exp-log`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 74
-> it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2 . How-
+> it can be shown that there is no function built out of polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2. How-
 
 ### R3. The Fourier Transform (III.27)
 
@@ -474,7 +478,7 @@ These more qualitative questions concern what is known as asymptotic behavior , 
 - **Graph node:** `concept-trigonometric-functions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 74
-> polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2 . However, in another sense the equation is easy to solve—
+> polynomials, exponentials [III.25], and trigonometric functions [III.92] that differentiates to e - x 2. However, in another sense the equation is easy to solve—
 
 ### R7. Dynamics (IV.14)
 

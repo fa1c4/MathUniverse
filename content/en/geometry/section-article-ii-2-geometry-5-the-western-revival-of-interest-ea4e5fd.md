@@ -19,8 +19,7 @@ summary_en: Within “Geometry,” this section develops the topic's definitions
 intuition: ''
 objects:
 - Elements
-- Principia Mathemat-
-- ica
+- Principia Mathematica
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -45,8 +44,7 @@ keywords:
 - 几何学的发展
 - Geometry
 - Elements
-- Principia Mathemat-
-- ica
+- Principia Mathematica
 source_synopsis_en: ''
 outline: []
 parent: article-ii-2-geometry
@@ -110,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Western Revival of Interest：complete mathematical theory card
+# The Western Revival of Interest: complete mathematical theory card
 
 > 中文: **The Western Revival of Interest**
 

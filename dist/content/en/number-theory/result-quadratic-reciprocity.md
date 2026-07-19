@@ -28,8 +28,7 @@ objects:
 - real
 - Abelian
 - class field theory
-- complex multi-
-- plication
+- complex multiplication
 - Shimura reciprocity law
 - A Classical Introduction to
 - Modern Number Theory
@@ -70,8 +69,7 @@ keywords:
 - real
 - Abelian
 - class field theory
-- complex multi-
-- plication
+- complex multiplication
 - Shimura reciprocity law
 - A Classical Introduction to
 - Modern Number Theory
@@ -349,7 +347,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# From Quadratic Reciprocity to Class Field Theory：complete mathematical theory card
+# From Quadratic Reciprocity to Class Field Theory: complete mathematical theory card
 
 > 中文: **从二次互反律到类域论**
 
@@ -377,18 +375,20 @@ Here we say that two integers are congruent mod a + b i if their difference is a
 - **Chinese term:** real
 - **Evidence:** PDF p.741-743; confidence `medium`
 
-The latter requires some explanation: we write ( m,n ∞ ) = 1 if and only if m and n are not both negative, i.e., if the equation mx 2 + ny 2 = z 2 has a solution in the real numbers.
+The latter requires some explanation: we write (m,n ∞) = 1 if and only if m and n are not both negative, i.e., if the equation mx 2 + ny 2 = z 2 has a solution in the real numbers.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.741 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{p} = 1 if n
-$$
+```
 
 - **Source transcription:** `p) = 1 if n`
 - **Context:** due to legendre [VI.24]. For n an integer not divisible by the prime p, write (n quadratic reciprocity states the following. (The prime 2 must be treated separately.)
@@ -396,9 +396,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.741 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{p} = -
-$$
+```
 
 - **Source transcription:** `p) = -`
 - **Context:** due to legendre [VI.24]. For n an integer not divisible by the prime p, write (n quadratic reciprocity states the following. (The prime 2 must be treated separately.)
@@ -406,39 +408,47 @@ $$
 
 ### F3. mathematical-expression · PDF p.741 · `low`
 
-$$
-(modulo\frac{p}{q})(^{q} 4, and (^{p}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(modulopq)( q 4, and (p`
-- **Context:** Theorem (quadratic reciprocity). Suppose that p and q are two different primes, neither equal to 2. Then q)( q p) = 1 otherwise.
+```text
+(modulo\frac{p}{q})(^{q} 4, and (^{p}
+```
+
+- **Source transcription:** `(modulopq)(q 4, and (p`
+- **Context:** Theorem (quadratic reciprocity). Suppose that p and q are two different primes, neither equal to 2. Then q)(q p) = 1 otherwise.
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F4. equation-or-identity · PDF p.741 · `low`
 
-$$
-)(_{q}\frac{q}{p}) = 1
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `q)( qp) = 1`
-- **Context:** p) = -1 if p and q are both congruent to 3 modulo 4, and (p For instance, if p = 13 and q = 29, then (p q)( q
+```text
+)(_{q}\frac{q}{p}) = 1
+```
+
+- **Source transcription:** `q)(qp) = 1`
+- **Context:** p) = -1 if p and q are both congruent to 3 modulo 4, and (p For instance, if p = 13 and q = 29, then (p q)(q
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F5. equation-or-identity · PDF p.741 · `low`
 
-$$
-)(_{q}\frac{q}{p}) = 1.
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `q)( qp) = 1.`
+```text
+)(_{q}\frac{q}{p}) = 1.
+```
+
+- **Source transcription:** `q)(qp) = 1.`
 - **Context:** p) = 1 otherwise. For instance, if p = 13 and q = 29, then (p Since 29 is congruent modulo 13 to the perfect square 16, it must be that 13 is congruent to some perfect
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. equation-or-identity · PDF p.741 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 3 \cdot 29 + 13.
-$$
+```
 
 - **Source transcription:** `= 3 · 29 + 13.`
 - **Context:** square modulo 29, and in fact 100 = 3 · 29 + 13.
@@ -446,9 +456,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )^{p - 1} \equiv 1.
-$$
+```
 
 - **Source transcription:** `)p-1≡1.`
 - **Context:** is congruent to 1 mod 4; it follows that (c +di)p-1≡1.
@@ -456,9 +468,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (c +d
-$$
+```
 
 - **Source transcription:** `(c +d`
 - **Context:** is congruent to 1 mod 4; it follows that (c +di)p-1≡1.
@@ -476,9 +490,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a+b-
-$$
+```
 
 - **Source transcription:** `a+b-`
 - **Context:** that a and c must be odd, and that a+b-1 and c+d-1
@@ -486,9 +502,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b and d.)
-$$
+```
 
 - **Source transcription:** `b and d.)`
 - **Context:** must be divisible by 4. (Note that we can still flip the the theory of Gauss sums and its surprisingly diverse range of applications, such as Kolyvagin’s work on the birch-swinnerton-dyer conjecture [V.4], and the
@@ -506,9 +524,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.742 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -1
-$$
+```
 
 - **Source transcription:** `= -1`
 - **Context:** c + di a + bi
@@ -546,9 +566,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.742 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 q = c^{2} +
-$$
+```
 
 - **Source transcription:** `q = c2+`
 - **Context:** fermat [VI.12]: we can write p = a2+ b2and q = c2+
@@ -557,7 +579,7 @@ $$
 ### F18. definition · PDF p.742 · `high`
 
 $$
-p = (a + bi)(a -bi) and q = (c + di)(c -di).
+p = (a + bi)(a -bi) \text{and} q = (c + di)(c -di).
 $$
 
 - **Source transcription:** `p = (a + bi)(a -bi) and q = (c + di)(c -di).`
@@ -567,7 +589,7 @@ $$
 ### F19. mathematical-expression · PDF p.742 · `high`
 
 $$
-\equiv n^{(p - 1 )/ 2} (mod p);
+\equiv n^{(p - 1 )/ 2} (\operatorname{mod} p);
 $$
 
 - **Source transcription:** `≡n(p-1)/2(mod p);`
@@ -597,7 +619,7 @@ $$
 ### F22. mathematical-expression · PDF p.742 · `high`
 
 $$
-(mod a+bi).
+(\operatorname{mod} a+bi).
 $$
 
 - **Source transcription:** `(mod a+bi).`
@@ -606,9 +628,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (^{m,n}
-$$
+```
 
 - **Source transcription:** `(m,n`
 - **Context:** p, and any nonzero integers m and n, the norm residue Here we say that two integers are congruent mod a+bi if their difference is a multiple of a + bi by a Gaussian equations mx2+ ny2≡z2(mod pk) have solutions
@@ -616,9 +640,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 mx^{2} + ny^{2} \equiv z^{2} (
-$$
+```
 
 - **Source transcription:** `mx2+ ny2≡z2(`
 - **Context:** equations mx2+ ny2≡z2(mod pk) have solutions
@@ -636,9 +662,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c^{p} +(d
-$$
+```
 
 - **Source transcription:** `cp+(d`
 - **Context:** first and the last, so you obtain cp+(di)p, which equals
@@ -646,9 +674,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.743 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1,
-$$
+```
 
 - **Source transcription:** `= 1,`
 - **Context:** m, n p
@@ -656,9 +686,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.743 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n, (^{m,n}
-$$
+```
 
 - **Source transcription:** `n, (m,n`
 - **Context:** It should also be clarified that Hilbert’s product only makes sense by virtue of the fact that, for fixed m p) = 1 for all but finitely many p. This is because in general, since approximately half the inte-
@@ -666,11 +698,13 @@ $$
 
 ### F29. mathematical-expression · PDF p.743 · `low`
 
-$$
-(\frac{m}{n}) and ( n
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(mn) and ( n`
+```text
+(\frac{m}{n}) and ( n
+```
+
+- **Source transcription:** `(mn) and (n`
 - **Context:** tive) prime numbers, then only those two primes contribute to the product; the two resulting factors can be m), which leads back to quadratic reciprocity.
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -683,7 +717,7 @@ Kedlaya The law of quadratic reciprocity, discovered by euler [VI.19] and first 
 
 ### T2. Theorem · PDF p.741-743 · `high`
 
-Theorems and Problems it his theorema aureum , or golden theorem), is considered a crown jewel of number theory, and with good cause.
+Theorems and Problems it his theorema aureum, or golden theorem), is considered a crown jewel of number theory, and with good cause.
 
 ### T3. Formula / identity · PDF p.741-743 · `high`
 
@@ -707,19 +741,19 @@ Among the many fascinating sidelights that this will force us to omit is the the
 
 ### T8. Theorem · PDF p.741-743 · `high`
 
-It was already known to Euler that n ≡ n (p - 1 )/ 2 ( mod p) ; p to see that the right-hand side is either 1 or - 1, note that it squares to 1 by fermat’s little theorem [III.58], and the equation x 2 = 1 has just these two roots.
+It was already known to Euler that n ≡ n (p - 1)/ 2 (mod p); p to see that the right-hand side is either 1 or - 1, note that it squares to 1 by fermat’s little theorem [III.58], and the equation x 2 = 1 has just these two roots.
 
 ### T9. Theorem · PDF p.741-743 · `high`
 
-The existence of such k again follows from Fermat’s little theorem: if you expand (c + d i ) p , then all the binomial coefficients are multiples of p apart from the first and the last, so you obtain c p + (d i ) p , which equals c + d i by Fermat’s theorem and the assumption that p is congruent to 1 mod 4; it follows that (c + d i ) p - 1 ≡ 1.
+The existence of such k again follows from Fermat’s little theorem: if you expand (c + d i) p, then all the binomial coefficients are multiples of p apart from the first and the last, so you obtain c p + (d i) p, which equals c + d i by Fermat’s theorem and the assumption that p is congruent to 1 mod 4; it follows that (c + d i) p - 1 ≡ 1.
 
 ### T10. Theorem · PDF p.741-743 · `high`
 
-(Alternatively, one can prove this by showing that the Gaussian integers mod a + b i form a group of order p - 1 and applying Lagrange’s theorem.) Before stating the reciprocity law, we must stamp out the ambiguity in the choice of a , b , c , and d .
+(Alternatively, one can prove this by showing that the Gaussian integers mod a + b i form a group of order p - 1 and applying Lagrange’s theorem.) Before stating the reciprocity law, we must stamp out the ambiguity in the choice of a, b, c, and d.
 
 ### T11. Theorem · PDF p.741-743 · `high`
 
-(Note that we can still flip the signs of b and d .) Theorem (quartic reciprocity).
+(Note that we can still flip the signs of b and d.) Theorem (quartic reciprocity).
 
 ### T12. Theory statement · PDF p.741-743 · `high`
 
@@ -731,7 +765,7 @@ For instance, both 2 and - 2 generate the ideal of all even numbers.) Using Kumm
 
 ### T14. Formula / identity · PDF p.741-743 · `high`
 
-He also gave a candidate for this law, inspired by a reformulation of quadratic reciprocity itself in terms of the norm residue symbol .
+He also gave a candidate for this law, inspired by a reformulation of quadratic reciprocity itself in terms of the norm residue symbol.
 
 ### T15. Conjecture · PDF p.741-743 · `high`
 
@@ -743,7 +777,7 @@ That conjecture was tackled by Hasse, Takagi, and finally artin [VI.86], who sta
 
 ### T17. Theory statement · PDF p.741-743 · `high`
 
-Its statement is a bit too technical to include here; we limit ourselves to observing that Artin’s reciprocity law, when applied to a number field K , describes certain norm residue symbols in terms of Abelian extensions of K , i.e., number fields containing K whose groups of symmetries ( galois groups [V.21]) are commutative.
+Its statement is a bit too technical to include here; we limit ourselves to observing that Artin’s reciprocity law, when applied to a number field K, describes certain norm residue symbols in terms of Abelian extensions of K, i.e., number fields containing K whose groups of symmetries (galois groups [V.21]) are commutative.
 
 ### T18. Theorem · PDF p.741-743 · `high`
 
@@ -751,7 +785,7 @@ The Abelian extensions of Q are easy to describe: the Kronecker-Weber theorem as
 
 ### T19. Theory statement · PDF p.741-743 · `high`
 
-Some additional examples emerged from the work of Shimura on modular forms [III.59], leading to the Shimura reciprocity law .
+Some additional examples emerged from the work of Shimura on modular forms [III.59], leading to the Shimura reciprocity law.
 
 ### T20. Theory statement · PDF p.741-743 · `medium`
 
@@ -809,7 +843,7 @@ Any new instance of explicit class field theory would reveal another reciprocity
 - **Graph node:** `concept-modular-forms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 743
-> plication . Some additional examples emerged from the work of Shimura on modular forms [III.59], leading to the Shimura reciprocity law .
+> plication. Some additional examples emerged from the work of Shimura on modular forms [III.59], leading to the Shimura reciprocity law.
 
 ### R4. Number Fields (III.63)
 
@@ -841,7 +875,7 @@ Any new instance of explicit class field theory would reveal another reciprocity
 - **Graph node:** `result-quintic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 743
-> Abelian extensions of K , i.e., number fields containing K whose groups of symmetries ( galois groups [V.21]) are commutative.
+> Abelian extensions of K, i.e., number fields containing K whose groups of symmetries (galois groups [V.21]) are commutative.
 
 ### R8. The Riemann-Roch Theorem (V.31)
 

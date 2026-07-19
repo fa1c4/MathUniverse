@@ -19,14 +19,12 @@ summary_en: Within “The Development of the Idea of Proof,” this section deve
 intuition: ''
 objects:
 - Elements
-- Ele-
-- ments
+- Elements
 - arithmetic
 - ekthesis
 - apodeixis
 - exhaustion method
-- double contradic-
-- tion
+- double contradiction
 - “equal”
 key_ideas: []
 questions:
@@ -52,14 +50,12 @@ keywords:
 - 证明观念的发展
 - The Development of the Idea of Proof
 - Elements
-- Ele-
-- ments
+- Elements
 - arithmetic
 - ekthesis
 - apodeixis
 - exhaustion method
-- double contradic-
-- tion
+- double contradiction
 - “equal”
 source_synopsis_en: ''
 outline: []
@@ -140,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Greek Mathematics：complete mathematical theory card
+# Greek Mathematics: complete mathematical theory card
 
 > 中文: **Greek Mathematics**
 
@@ -173,16 +169,16 @@ The reasoning in the apodeixis part could be either a direct deduction or an arg
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.154 · `high`
 
 $$
-a_{1}, a_{2}, . . . , a_{n + 1}
+a_{1}, a_{2},..., a_{n + 1}
 $$
 
-- **Source transcription:** `a1, a2, . . . , an+1`
-- **Context:** geometric progression a1, a2, . . . , an+1, we have
+- **Source transcription:** `a1, a2,..., an+1`
+- **Context:** geometric progression a1, a2,..., an+1, we have
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.154 · `high`
@@ -208,11 +204,11 @@ This is an example of a proposition that states a property of geometric figures.
 
 ### T3. Theory statement · PDF p.154-156 · `medium`
 
-An D A E F B C Figure 1 Proposition I.37 of Euclid’s Elements .
+An D A E F B C Figure 1 Proposition I.37 of Euclid’s Elements.
 
 ### T4. Theory statement · PDF p.154-156 · `medium`
 
-A B C G D E F L K H Figure 2 Proposition IX.35 of Euclid’s Elements . example is proposition I.1: “On a given finite straight line to construct an equilateral triangle.” The same six parts of the proof and the diagram invariably appear in propositions of this kind as well.
+A B C G D E F L K H Figure 2 Proposition IX.35 of Euclid’s Elements. example is proposition I.1: “On a given finite straight line to construct an equilateral triangle.” The same six parts of the proof and the diagram invariably appear in propositions of this kind as well.
 
 ### T5. Theory statement · PDF p.154-156 · `medium`
 
@@ -220,7 +216,7 @@ Thus, for instance, consider proposition IX.35, which in its original version re
 
 ### T6. Theorem · PDF p.154-156 · `high`
 
-In more modern terms, an equivalent to this theorem would state that, given a geometric progression a 1 , a 2 , . . . , a n + 1 , we have (a n + 1 - a 1 ) : (a 1 + a 2 + · · · + a n ) = (a 2 - a 1 ) : a 1 .
+In more modern terms, an equivalent to this theorem would state that, given a geometric progression a 1, a 2,..., a n + 1, we have (a n + 1 - a 1) : (a 1 + a 2 + · · · + a n) = (a 2 - a 1) : a 1.
 
 ### T7. Theory statement · PDF p.154-156 · `medium`
 
@@ -244,7 +240,7 @@ This implicit passage to the infinite was based on the application of a continui
 
 ### T12. Theory statement · PDF p.154-156 · `medium`
 
-The Origins of Modern Mathematics A O R E K S H D B F L M G Q P C Figure 3 Proposition XII.2 of Euclid’s Elements . ple states that, given two unequal magnitudes of the same kind, A , B (be they two lengths, two areas, or two volumes), with A greater than B , and if we subtract from A a magnitude which is greater than A/ 2, and from the remainder we subtract a magnitude that is greater than its half, and if this process is iterated a sufficient number of times, then we will eventually remain with a magnitude that is smaller than B .
+The Origins of Modern Mathematics A O R E K S H D B F L M G Q P C Figure 3 Proposition XII.2 of Euclid’s Elements. ple states that, given two unequal magnitudes of the same kind, A, B (be they two lengths, two areas, or two volumes), with A greater than B, and if we subtract from A a magnitude which is greater than A/ 2, and from the remainder we subtract a magnitude that is greater than its half, and if this process is iterated a sufficient number of times, then we will eventually remain with a magnitude that is smaller than B.
 
 ### T13. Theory statement · PDF p.154-156 · `medium`
 

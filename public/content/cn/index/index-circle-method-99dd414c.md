@@ -99,7 +99,7 @@ relations:
 
 ### PDF p.827 / book p.804
 
-> The origins of absolutely convergent series this “circle method” of Hardy and Littlewood go back to 1 1 1 the work of Hardy and ramanujan [VI.82] on the par- ζ(s) = ζ(σ + it) = + + + · · · , 1s 2s 3s tition function, but the technical difficulties that Hardy and in the whole complex plane by analytic continuaand Littlewood had to overcome were much greater tion.
+> The origins of absolutely convergent series this “circle method” of Hardy and Littlewood go back to 1 1 1 the work of Hardy and ramanujan [VI.82] on the par- ζ(s) = ζ(σ + it) = + + + · · ·, 1s 2s 3s tition function, but the technical difficulties that Hardy and in the whole complex plane by analytic continuaand Littlewood had to overcome were much greater tion.
 
 ### PDF p.830 / book p.807
 

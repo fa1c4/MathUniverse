@@ -32,8 +32,7 @@ objects:
 - search
 - problems
 - decision problems
-- is a valid solu-
-- tion of problem instance
+- is a valid solution of problem instance
 - solves the search problem
 - encode
 - finite
@@ -43,8 +42,7 @@ objects:
 - solves the problem
 - complexity
 - complexity function
-- worst-
-- case complexity
+- worstcase complexity
 - time complexity
 key_ideas: []
 questions:
@@ -85,8 +83,7 @@ keywords:
 - search
 - problems
 - decision problems
-- is a valid solu-
-- tion of problem instance
+- is a valid solution of problem instance
 - solves the search problem
 - encode
 - finite
@@ -96,11 +93,9 @@ keywords:
 - solves the problem
 - complexity
 - complexity function
-- worst-
-- case complexity
+- worstcase complexity
 - time complexity
-- computational complex-
-- ity
+- computational complexity
 - complexity theory
 - intrinsic complexity
 - intrinsically
@@ -125,12 +120,10 @@ keywords:
 - short proof
 - mere fact
 - proof
-- wit-
-- ness
+- witness
 - verification procedure
 - every
-- whether the existence of an efficient ver-
-- ification procedure for some set implies the existence of
+- whether the existence of an efficient verification procedure for some set implies the existence of
 - an efficient decision procedure for it
 - nondeterministic machine
 - fictitious
@@ -140,12 +133,10 @@ keywords:
 - inconsistent
 - 'no'
 - empty
-- polynomial-
-- time reducibility
+- polynomialtime reducibility
 - propositions
 - satisfying assignment
-- satisfi-
-- able
+- satisfiable
 - given a propositional formula, is it satisfiable?
 - clauses
 - literals
@@ -194,8 +185,7 @@ keywords:
 - acyclic
 - inputs
 - outputs
-- prede-
-- cessor
+- predecessor
 - bits
 - AND gate
 - OR gate
@@ -216,8 +206,7 @@ keywords:
 - destroy
 - monotone
 - super-polynomial
-- mono-
-- tone circuit
+- monotone circuit
 - approximation method
 - depth
 - parallel time
@@ -881,7 +870,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Computational Complexity：complete mathematical theory card
+# Computational Complexity: complete mathematical theory card
 
 > 中文: **计算复杂性**
 
@@ -902,14 +891,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 问题
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-If N is composite, then it has a factor between √ 2 and N , so it is prime if and only if the answer to all these questions is no.
+If N is composite, then it has a factor between √ 2 and N, so it is prime if and only if the answer to all these questions is no.
 
 ### D2. simple steps
 
 - **Chinese term:** simple steps
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-There is also a third, more subtle, condition, which goes to the heart of what is meant by the word “algorithm.” It is that it should consist of simple steps .
+There is also a third, more subtle, condition, which goes to the heart of what is meant by the word “algorithm.” It is that it should consist of simple steps.
 
 ### D3. nontrivial
 
@@ -937,42 +926,42 @@ For this reason we can define a very simple “environment” for a Turing machi
 - **Chinese term:** 有限
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-To be precise, we consider the set of all finite sequences of 0s and 1s, and we call this set I .
+To be precise, we consider the set of all finite sequences of 0s and 1s, and we call this set I.
 
 ### D7. computes
 
 - **Chinese term:** computes
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-If M is the Turing machine and f M is the corresponding function, then we say that M computes f M .
+If M is the Turing machine and f M is the corresponding function, then we say that M computes f M.
 
 ### D8. computable
 
 - **Chinese term:** computable
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-We say that f is computable if this is possible: that is, if there exists a Turing machine M such that the corresponding function f M is equal to f .
+We say that f is computable if this is possible: that is, if there exists a Turing machine M such that the corresponding function f M is equal to f.
 
 ### D9. tion of problem instance
 
 - **Chinese term:** 问题 instance的tion
 - **Evidence:** PDF p.598-627; confidence `high`
 
-We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I , we say that y is a valid solution of problem instance x if xRy .
+We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I, we say that y is a valid solution of problem instance x if xRy.
 
 ### D10. nontrivial
 
 - **Chinese term:** nontrivial
 - **Evidence:** PDF p.598-627; confidence `high`
 
-(This notation means that x is related to y in the way specified by R ; another common notation for the same thing is (x, y) ∈ R .) For example, we might let x and y be binary expansions of positive integers N and K , respectively, and say that xRy if and only if N is a composite number and K is a nontrivial factor of N .
+(This notation means that x is related to y in the way specified by R; another common notation for the same thing is (x, y) ∈ R.) For example, we might let x and y be binary expansions of positive integers N and K, respectively, and say that xRy if and only if N is a composite number and K is a nontrivial factor of N.
 
 ### D11. solves the search problem
 
 - **Chinese term:** solves 搜索问题
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-Informally, this search problem would be, “Find a nontrivial factor of N .” If M is an algorithm that computes a certain function f M : I → I , then we say that M solves the search problem R if f M (x) is a valid solution of x for every problem instance x that has a solution.
+Informally, this search problem would be, “Find a nontrivial factor of N.” If M is an algorithm that computes a certain function f M : I → I, then we say that M solves the search problem R if f M (x) is a valid solution of x for every problem instance x that has a solution.
 
 ### D12. question
 
@@ -1000,14 +989,14 @@ So if the problem is to determine primality, then S would consist of all binary 
 - **Chinese term:** decision
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-When do we say that a machine M solves the decision problem S ?
+When do we say that a machine M solves the decision problem S?
 
 ### D16. solves the problem
 
 - **Chinese term:** solves 问题
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-That is, we say that M solves the problem S if the associated function f M is a function from I to the set { 0 , 1 } such that f M (x) = 1 whenever x ∈ S and f M (x) = 0 otherwise.
+That is, we say that M solves the problem S if the associated function f M is a function from I to the set {0, 1} such that f M (x) = 1 whenever x ∈ S and f M (x) = 0 otherwise.
 
 ### D17. complexity
 
@@ -1042,28 +1031,28 @@ But does that mean that the task of primality testing is intrinsically hard?
 - **Chinese term:** 复杂性在多数
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-If T : N → N is some integer function, we say that the task has complexity at most T if there is an algorithm M that solves the task such that T M ⩽ T (i.e., T M (n) ⩽ T(n) for every n ).
+If T : N → N is some integer function, we say that the task has complexity at most T if there is an algorithm M that solves the task such that T M ⩽ T (i.e., T M (n) ⩽ T(n) for every n).
 
 ### D22. terminates in polynomial time
 
 - **Chinese term:** 多项式 time中的terminates
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-If M is an algorithm, then we regard it as efficient if and only if it terminates in polynomial time .
+If M is an algorithm, then we regard it as efficient if and only if it terminates in polynomial time.
 
 ### D23. case complexity
 
 - **Chinese term:** case 复杂性
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-This means that there are constants c and k such that the worst-case complexity T M always satisfies the inequality T M (n) ⩽ cn k .
+This means that there are constants c and k such that the worst-case complexity T M always satisfies the inequality T M (n) ⩽ cn k.
 
 ### D24. polynomial time
 
 - **Chinese term:** 多项式 time
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-A decision problem S ⊆ I is solvable in polynomial time if there is a Turing machine M , terminating in polynomial time, such that M(x) = 1 if and only if x ∈ S .
+A decision problem S ⊆ I is solvable in polynomial time if there is a Turing machine M, terminating in polynomial time, such that M(x) = 1 if and only if x ∈ S.
 
 ### D25. exponential
 
@@ -1077,35 +1066,35 @@ A decision problem S ⊆ I is solvable in polynomial time if there is a Turing m
 - **Chinese term:** 证明
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-Such a proof consists of a factor of N , and is easy to check that this proof is correct.
+Such a proof consists of a factor of N, and is easy to check that this proof is correct.
 
 ### D27. such that
 
 - **Chinese term:** such 该
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-(ii) x belongs to S if and only if there is some y such that (x, y) belongs to R .
+(ii) x belongs to S if and only if there is some y such that (x, y) belongs to R.
 
 ### D28. proof
 
 - **Chinese term:** 证明
 - **Evidence:** PDF p.598-627; confidence `high`
 
-When such a y exists, it is called a proof (or witness ) of the fact that x belongs to S .
+When such a y exists, it is called a proof (or witness) of the fact that x belongs to S.
 
 ### D29. verification procedure
 
 - **Chinese term:** verification procedure
 - **Evidence:** PDF p.598-627; confidence `high`
 
-The polynomialtime algorithm for determining whether a pair (x, y) belongs to R is called a verification procedure for determining whether x belongs to S .
+The polynomialtime algorithm for determining whether a pair (x, y) belongs to R is called a verification procedure for determining whether x belongs to S.
 
 ### D30. such that
 
 - **Chinese term:** such 该
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-To prove this, one uses the following fact from elementary number theory: p is prime if and only if there is an integer a < p such that a p - 1 ≡ 1 (mod p ) and a r ̸≡ 1 whenever r is a factor of p - 1.
+To prove this, one uses the following fact from elementary number theory: p is prime if and only if there is an integer a < p such that a p - 1 ≡ 1 (mod p) and a r ̸≡ 1 whenever r is a factor of p - 1.
 
 ### D31. spective
 
@@ -1126,21 +1115,21 @@ Similarly, one can check that all the other subformulas are true, which means th
 - **Chinese term:** satisfying assignment
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-We call our choice of truth values for p , q , and r a satisfying assignment for the formula, and we say that the formula is satisfiable .
+We call our choice of truth values for p, q, and r a satisfying assignment for the formula, and we say that the formula is satisfiable.
 
 ### D34. propositions
 
 - **Chinese term:** propositions
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-In their turn, these subformulas were disjunctions of propositions or their negations, which are called literals .
+In their turn, these subformulas were disjunctions of propositions or their negations, which are called literals.
 
 ### D35. conjunction of clauses that contain at most three literals
 
 - **Chinese term:** clauses 该 contain 在多数三 literals的conjunction
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-(The conjunction of some formulas φ 1 , . . . , φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k .) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
+(The conjunction of some formulas φ 1,..., φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k.) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
 
 ### D36. conjunction
 
@@ -1154,28 +1143,28 @@ Alternatively, we can allow multiple colors and finish by picking one of the ass
 - **Chinese term:** polynomial-time
 - **Evidence:** PDF p.598-627; confidence `high`
 
-We say that S is polynomial-time reducible to T if there exists a polynomial-time computable function h : I → I such that x ∈ S if and only if h(x) ∈ T .
+We say that S is polynomial-time reducible to T if there exists a polynomial-time computable function h : I → I such that x ∈ S if and only if h(x) ∈ T.
 
 ### D38. directed cycle
 
 - **Chinese term:** directed cycle
 - **Evidence:** PDF p.598-627; confidence `high`
 
-If a directed graph G has no directed cycle, then it is called acyclic .
+If a directed graph G has no directed cycle, then it is called acyclic.
 
 ### D39. spective
 
 - **Chinese term:** spective
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-These are called inputs and outputs , respectively.
+These are called inputs and outputs, respectively.
 
 ### D40. cessor
 
 - **Chinese term:** cessor
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-If u and v are vertices of a DAG and there is an edge from u to v , then we say that u is a predecessor of v .
+If u and v are vertices of a DAG and there is an edge from u to v, then we say that u is a predecessor of v.
 
 ### D41. AND gate
 
@@ -1196,14 +1185,14 @@ At an OR gate we have a similar rule: the value at v is 1 if and only if at leas
 - **Chinese term:** cessor
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-Finally, v is a NOT gate if it has exactly one predecessor u , and v takes the value 1 if and only if u takes the value 0.
+Finally, v is a NOT gate if it has exactly one predecessor u, and v takes the value 1 if and only if u takes the value 0.
 
 ### D44. complete basis
 
 - **Chinese term:** complete basis
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-Thus, we say that AND, OR, and NOT gates, or more briefly “ ∧ ”, “ ∨ ”, and “ ¬ ”, form a complete basis .
+Thus, we say that AND, OR, and NOT gates, or more briefly “ ∧ ”, “ ∨ ”, and “ ¬ ”, form a complete basis.
 
 ### D45. question
 
@@ -1217,7 +1206,7 @@ It may be easy to show that every Boolean function f can be computed by means of
 - **Chinese term:** able
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-This can be coded as a function f from I to { 0 , 1 } , with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
+This can be coded as a function f from I to {0, 1}, with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
 
 ### D47. circuits
 
@@ -1231,7 +1220,7 @@ However, by no means all families of circuits are uniform.
 - **Chinese term:** nonuniform
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-Such families are called nonuniform .
+Such families are called nonuniform.
 
 ### D49. polynomial-time
 
@@ -1245,7 +1234,7 @@ We do not quite know that, but we do know that if it is false then “the polyno
 - **Chinese term:** 算法
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-That is, we cannot prove such hardness for any explicit function f , where “explicit” means that we place some algorithmic restriction on f , such as belonging to NP or EXP .
+That is, we cannot prove such hardness for any explicit function f, where “explicit” means that we place some algorithmic restriction on f, such as belonging to NP or EXP.
 
 ### D51. such that
 
@@ -1259,21 +1248,21 @@ If G is a graph with n vertices, then a clique in G is defined to be a set of ve
 - **Chinese term:** 函数
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-Boolean functions with this property are called monotone .
+Boolean functions with this property are called monotone.
 
 ### D53. tone circuit
 
 - **Chinese term:** tone circuit
 - **Evidence:** PDF p.598-627; confidence `high`
 
-A circuit that uses just “ ∧ ” and “ ∨ ” is called a monotone circuit .
+A circuit that uses just “ ∧ ” and “ ∨ ” is called a monotone circuit.
 
 ### D54. number
 
 - **Chinese term:** 数
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-For example, let PAR (x) (for “parity”) equal 1 if and only if the binary string has an odd number of 1s, and let MAJ (x) (for “majority”) equal 1 if and only if there are more 1s than 0s in x .
+For example, let PAR (x) (for “parity”) equal 1 if and only if the binary string has an odd number of 1s, and let MAJ (x) (for “majority”) equal 1 if and only if there are more 1s than 0s in x.
 
 ### D55. computation
 
@@ -1294,7 +1283,7 @@ The smallest number of bits needed (in the worst case) is called the monotone co
 - **Chinese term:** monotone 通信复杂性
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′ .
+It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′.
 
 ### D58. functions
 
@@ -1308,7 +1297,7 @@ We shall now leave Boolean functions and operations and look instead at arithmet
 - **Chinese term:** projection
 - **Evidence:** PDF p.598-627; confidence `high`
 
-One restricted type of reduction that makes sense in this algebraic context is called projection .
+One restricted type of reduction that makes sense in this algebraic context is called projection.
 
 ### D60. the
 
@@ -1322,14 +1311,14 @@ This can be used to describe a hypothetical mapping if we interpret x ij = 1 to 
 - **Chinese term:** polynomial-time
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-A ( propositional ) proof system is a polynomial-time Turing machine M with the property that T is a tautology if and only if there exists a (“ proof ”) π such that M(π, T) = 1.
+A (propositional) proof system is a polynomial-time Turing machine M with the property that T is a tautology if and only if there exists a (“ proof ”) π such that M(π, T) = 1.
 
 ### D62. able
 
 - **Chinese term:** able
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n , and for each such string σ we have T(σ) = 1.
+A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n, and for each such string σ we have T(σ) = 1.
 
 ### D63. complexity
 
@@ -1343,14 +1332,14 @@ That is, if T is a tautology, we define its complexity L M (T) to be the length 
 - **Chinese term:** propositional 公式
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-It follows quite easily from the NP-completeness of SAT , the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
+It follows quite easily from the NP-completeness of SAT, the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
 
 ### D65. proof system
 
 - **Chinese term:** 证明系统
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-There exists a proof system M such that L M is polynomial if and only if NP = co NP .
+There exists a proof system M such that L M is polynomial if and only if NP = co NP.
 
 ### D66. proof
 
@@ -1378,7 +1367,7 @@ The major open n problem in proof complexity is to find any tautology (as usual 
 - **Chinese term:** resolution
 - **Evidence:** PDF p.598-627; confidence `high`
 
-The most widely studied system is called resolution .
+The most widely studied system is called resolution.
 
 ### D70. proof system
 
@@ -1413,21 +1402,21 @@ Here we take advantage of the fact that PCP systems are defined to be error free
 - **Chinese term:** randomness extractors
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-Algorithms that convert imperfect randomness into a stream of almost completely independent and unbiased bits are called randomness extractors , and near optimal ones have been constructed.
+Algorithms that convert imperfect randomness into a stream of almost completely independent and unbiased bits are called randomness extractors, and near optimal ones have been constructed.
 
 ### D75. the
 
 - **Chinese term:** the
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-A simple solution consists of tossing the coin twice, outputting 1 if the result is Heads followed by Tails and 0 if the result is Tails followed by Heads , and otherwise continuing to the next attempt.
+A simple solution consists of tossing the coin twice, outputting 1 if the result is Heads followed by Tails and 0 if the result is Tails followed by Heads, and otherwise continuing to the next attempt.
 
 ### D76. number
 
 - **Chinese term:** 数
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-Here a good solution consists of tossing all coins and outputting the parity of the number of Heads .
+Here a good solution consists of tossing all coins and outputting the parity of the number of Heads.
 
 ### D77. random
 
@@ -1441,21 +1430,21 @@ When should we say that a mathematical or physical object behaves randomly?
 - **Chinese term:** pseudorandom
 - **Evidence:** PDF p.598-627; confidence `medium`
 
-In that case, we say that P n is pseudorandom .
+In that case, we say that P n is pseudorandom.
 
 ### D79. pseudorandom generator
 
 - **Chinese term:** pseudorandom generator
 - **Evidence:** PDF p.598-627; confidence `high`
 
-If this distribution is pseudorandom, then φ is called a pseudorandom generator .
+If this distribution is pseudorandom, then φ is called a pseudorandom generator.
 
 ### D80. stretch measure
 
 - **Chinese term:** stretch measure
 - **Evidence:** PDF p.598-627; confidence `high`
 
-The random string x is called the seed , and if the generator stretches m -bit long seeds into strings of length n = ℓ(m) , then we call the function ℓ the stretch measure of the generator.
+The random string x is called the seed, and if the generator stretches m -bit long seeds into strings of length n = ℓ(m), then we call the function ℓ the stretch measure of the generator.
 
 ### D81. pseudorandom generator
 
@@ -1488,7 +1477,7 @@ This can mean many things, and the best notion of approximation varies from cont
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.600 · `high`
 
@@ -1593,7 +1582,7 @@ $$
 ### F11. equation-or-identity · PDF p.601 · `high`
 
 $$
-f_{M} (x) = 1 whenever x \in S and f_{M} (x) = 0
+f_{M} (x) = 1 \text{\text{whenever}} x \in S \text{and} f_{M} (x) = 0
 $$
 
 - **Source transcription:** `fM(x) = 1 whenever x ∈S and fM(x) = 0`
@@ -1642,9 +1631,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.602 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n).
-$$
+```
 
 - **Source transcription:** `n).`
 - **Context:** an algorithm M that solves the task such that TM ⩽T efficient algorithms. Understanding it is the major goal of computational complexity theory. Here is a formal If you want to show that a computational task is not
@@ -1682,9 +1673,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.602 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M(x) =
-$$
+```
 
 - **Source transcription:** `M(x) =`
 - **Context:** nating in polynomial time, such that M(x) = 1 if and
@@ -1722,9 +1715,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.603 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M(N, K) =
-$$
+```
 
 - **Source transcription:** `M(N, K) =`
 - **Context:** wise. If N is prime, then M(N, K) = 0 for every K, while
@@ -1732,9 +1727,11 @@ $$
 
 ### F25. definition · PDF p.604 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 NP^{1}).
-$$
+```
 
 - **Source transcription:** `NP1).`
 - **Context:** Definition (the complexity class NP1). A decision
@@ -1753,7 +1750,7 @@ $$
 ### F27. mathematical-expression · PDF p.604 · `high`
 
 $$
-p(|x|) whenever (x, y) \in R.
+p(|x|) \text{\text{whenever}} (x, y) \in R.
 $$
 
 - **Source transcription:** `p(|x|) whenever (x, y) ∈R.`
@@ -1783,18 +1780,20 @@ $$
 ### F30. mathematical-expression · PDF p.605 · `medium`
 
 $$
-(p ∨q ∨r)¯ ∧( ¯p ∨q) ∧(p ∨q¯ ∨r) ∧( ¯p ∨r).
+(p \lor q \lor r)¯ \land ( ¯p \lor q) \land (p \lor q¯ \lor r) \land ( ¯p \lor r).
 $$
 
-- **Source transcription:** `(p ∨q ∨r)¯ ∧( ¯p ∨q) ∧(p ∨q¯ ∨r) ∧( ¯p ∨r).`
+- **Source transcription:** `(p ∨q ∨r)¯ ∧(¯p ∨q) ∧(p ∨q¯ ∨r) ∧(¯p ∨r).`
 - **Context:** First, here is a famous problem in NP, called SAT. Consider the logical formula Here, p, q, and r are propositions, each of which can be true or false. The symbols “∨” and “∧” stand for OR
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F31. mathematical-expression · PDF p.605 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 their disjunction is \phi _{1} ∨\cdot \cdot \cdot ∨\phi _{k}.) \phi ^{1} ∧\cdot \cdot \cdot ∧\phi ^{k} and
-$$
+```
 
 - **Source transcription:** `their disjunction is φ1 ∨· · · ∨φk.) φ1 ∧· · · ∧φk and`
 - **Context:** mulas were disjunctions of propositions or their negations, which are called literals. (The conjunction of some 3SAT: given a propositional formula that consists of a conjunction of clauses that contain at most three literals
@@ -1803,7 +1802,7 @@ $$
 ### F32. mathematical-expression · PDF p.605 · `high`
 
 $$
-a^{r} ̸\equiv
+a^{r} \not\equiv
 $$
 
 - **Source transcription:** `ar̸≡`
@@ -1883,10 +1882,10 @@ $$
 ### F40. equation-or-identity · PDF p.608 · `high`
 
 $$
-{0, 1}-string x = (x_{1}, . . . , x_{n})
+{0, 1}-string x = (x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `{0, 1}-string x = (x1, . . . , xn)`
+- **Source transcription:** `{0, 1}-string x = (x1,..., xn)`
 - **Context:** it a function f from In to Im as follows. Given a different from the time taken by the Turing machine. This provides us with a potential method of proving take the value xi. Then use the gates of the circuit to
 - **Transcription note:** clean mathematical typography
 
@@ -1903,11 +1902,11 @@ $$
 ### F42. equation-or-identity · PDF p.608 · `high`
 
 $$
-y_{1}, . . . , y_{m} , then f(x_{1}, . . . , x_{n}) = (y_{1}, . . . , y_{m} ).
+y_{1},..., y_{m}, \text{then} f(x_{1},..., x_{n}) = (y_{1},..., y_{m} ).
 $$
 
-- **Source transcription:** `y1, . . . , ym, then f(x1, . . . , xn) = (y1, . . . , ym).`
-- **Context:** find the values at the outputs v1, . . . , vm. If these are can prove that S(fn) grows very rapidly with n, then we have proved that the Turing complexity of f is very It is not hard to prove that any function from In to
+- **Source transcription:** `y1,..., ym, then f(x1,..., xn) = (y1,..., ym).`
+- **Context:** find the values at the outputs v1,..., vm. If these are can prove that S(fn) grows very rapidly with n, then we have proved that the Turing complexity of f is very It is not hard to prove that any function from In to
 - **Transcription note:** clean mathematical typography
 
 ### F43. mathematical-expression · PDF p.608 · `medium`
@@ -1932,9 +1931,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.608 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \to {_{n}0, 1}
-$$
+```
 
 - **Source transcription:** `n →{0, 1}`
 - **Context:** then we obtain a function fn : In →{0, 1}, and we can
@@ -1963,11 +1964,11 @@ $$
 ### F48. definition · PDF p.608 · `high`
 
 $$
-(f_{1}, f_{2}, . . . )
+(f_{1}, f_{2},... )
 $$
 
-- **Source transcription:** `(f1, f2, . . . )`
-- **Context:** (f1, f2, . . . ), let us define S(f) to be the function that
+- **Source transcription:** `(f1, f2,...)`
+- **Context:** (f1, f2,...), let us define S(f) to be the function that
 - **Transcription note:** clean mathematical typography
 
 ### F49. definition · PDF p.608 · `high`
@@ -1977,7 +1978,7 @@ n to S(f_{n}).
 $$
 
 - **Source transcription:** `n to S(fn).`
-- **Context:** (f1, f2, . . . ), let us define S(f) to be the function that is false then “the polynomial-time hierarchy collapses.” Roughly speaking, this means that a whole system of This is an important definition because of the fol-
+- **Context:** (f1, f2,...), let us define S(f) to be the function that is false then “the polynomial-time hierarchy collapses.” Roughly speaking, this means that a whole system of This is an important definition because of the fol-
 - **Transcription note:** clean mathematical typography
 
 ### F50. inequality · PDF p.609 · `high`
@@ -2023,7 +2024,7 @@ $$
 ### F54. mathematical-expression · PDF p.611 · `high`
 
 $$
-(\neg x_{1} ∧x_{2}) ∨(x_{1} ∧\neg x_{2}).
+(\neg x_{1} \land x_{2}) \lor (x_{1} \land \neg x_{2}).
 $$
 
 - **Source transcription:** `(¬x1 ∧x2) ∨(x1 ∧¬x2).`
@@ -2033,21 +2034,21 @@ $$
 ### F55. mathematical-expression · PDF p.611 · `high`
 
 $$
-(x_{1}, . . . , x_{2 n} )
+(x_{1},..., x_{2 n} )
 $$
 
-- **Source transcription:** `(x1, . . . , x2n)`
-- **Context:** is, by using the fact that PAR(x1, . . . , x2n) is equal to
+- **Source transcription:** `(x1,..., x2n)`
+- **Context:** is, by using the fact that PAR(x1,..., x2n) is equal to
 - **Transcription note:** clean mathematical typography
 
 ### F56. mathematical-expression · PDF p.611 · `high`
 
 $$
-(PAR(x_{1}, . . . , x_{n}), PAR(x_{n + 1} , . . . , x_{2 n} ))
+(PAR(x_{1},..., x_{n}), PAR(x_{n + 1},..., x_{2 n} ))
 $$
 
-- **Source transcription:** `(PAR(x1, . . . , xn), PAR(xn+1, . . . , x2n))`
-- **Context:** By recursively using the above formula for PAR, that is, by using the fact that PAR(x1, . . . , x2n) is equal to formula for the parity of n variables that has size n2. Given the fact that PAR has a simple circuit of linear
+- **Source transcription:** `(PAR(x1,..., xn), PAR(xn+1,..., x2n))`
+- **Context:** By recursively using the above formula for PAR, that is, by using the fact that PAR(x1,..., x2n) is equal to formula for the parity of n variables that has size n2. Given the fact that PAR has a simple circuit of linear
 - **Transcription note:** clean mathematical typography
 
 ### F57. mathematical-expression · PDF p.611 · `high`
@@ -2072,9 +2073,11 @@ $$
 
 ### F59. mathematical-expression · PDF p.611 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b^{2} -4ac)/2a
-$$
+```
 
 - **Source transcription:** `b2-4ac)/2a`
 - **Context:** b2-4ac)/2a. This is an arithmetic formula. In
@@ -2082,9 +2085,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.611 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-b +
-$$
+```
 
 - **Source transcription:** `(-b +`
 - **Context:** √ b2-4ac)/2a. This is an arithmetic formula. In Boolean formulas the logical operations “¬”, “∧”, “∨” IV.
@@ -2102,9 +2107,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.612 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (y) =
-$$
+```
 
 - **Source transcription:** `f (y) =`
 - **Context:** f (x) = 0 and f (y) = 1. If f is not monotone, then one
@@ -2112,9 +2119,11 @@ $$
 
 ### F63. equation-or-identity · PDF p.612 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) =
-$$
+```
 
 - **Source transcription:** `f (x) =`
 - **Context:** f (x) = 0 and f (y) = 1. If f is not monotone, then one
@@ -2172,9 +2181,11 @@ $$
 
 ### F69. equation-or-identity · PDF p.613 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{d}(x) =
-$$
+```
 
 - **Source transcription:** `pd(x) =`
 - **Context:** Two concrete examples are illuminating. Let pd(x) =
@@ -2183,7 +2194,7 @@ $$
 ### F70. equation-or-identity · PDF p.613 · `high`
 
 $$
-x^{d}, and q_{d}(x) = (x + 1)(x + 2) \cdot \cdot \cdot (x + d)
+x^{d}, \text{and} q_{d}(x) = (x + 1)(x + 2) \cdot \cdot \cdot (x + d)
 $$
 
 - **Source transcription:** `xd, and qd(x) = (x + 1)(x + 2) · · · (x + d)`
@@ -2263,7 +2274,7 @@ $$
 ### F78. equation-or-identity · PDF p.614 · `high`
 
 $$
-M = 3^{m} ,
+M = 3^{m},
 $$
 
 - **Source transcription:** `M = 3m,`
@@ -2323,7 +2334,7 @@ $$
 ### F84. inequality · PDF p.614 · `high`
 
 $$
-S_{F}(MM) \le cn^{1 . 19} .
+S_{F}(MM) \le cn^{1. 19}.
 $$
 
 - **Source transcription:** `SF(MM) ⩽cn1.19.`
@@ -2332,9 +2343,11 @@ $$
 
 ### F85. equation-or-identity · PDF p.615 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{ij} =
-$$
+```
 
 - **Source transcription:** `xij =`
 - **Context:** pret xij = 1 to mean that the ith pigeon is placed
@@ -2343,7 +2356,7 @@ $$
 ### F86. mathematical-expression · PDF p.615 · `high`
 
 $$
-i \ne i^{′}
+i \ne i^{\\text{prime}}
 $$
 
 - **Source transcription:** `i ≠i′`
@@ -2353,7 +2366,7 @@ $$
 ### F87. equation-or-identity · PDF p.615 · `high`
 
 $$
-x_{ij} = x_{i ′ j} = 1.^{5}
+x_{ij} = x_{i \\text{prime} j} = 1.^{5}
 $$
 
 - **Source transcription:** `xij = xi′j = 1.5`
@@ -2373,7 +2386,7 @@ $$
 ### F89. equation-or-identity · PDF p.615 · `high`
 
 $$
-M(\pi , T) = 1.^{7}
+M(\pi, T) = 1.^{7}
 $$
 
 - **Source transcription:** `M(π, T) = 1.7`
@@ -2382,9 +2395,11 @@ $$
 
 ### F90. equation-or-identity · PDF p.615 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\pi , T) =
-$$
+```
 
 - **Source transcription:** `(π, T) =`
 - **Context:** MTT(π, T) = 1 if and only if π is a list of all binary
@@ -2412,9 +2427,11 @@ $$
 
 ### F93. equation-or-identity · PDF p.616 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M(\pi , T) =
-$$
+```
 
 - **Source transcription:** `M(π, T) =`
 - **Context:** that M(π, T) = 1. We then measure the efficiency of the
@@ -2443,7 +2460,7 @@ $$
 ### F96. mathematical-expression · PDF p.616 · `medium`
 
 $$
-(A ∨C), (B ∨\neg C)
+(A \lor C), (B \lor \neg C)
 $$
 
 - **Source transcription:** `(A ∨C), (B ∨¬C)`
@@ -2452,12 +2469,14 @@ $$
 
 ### F97. mathematical-expression · PDF p.617 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L_{Frege} (PHP^{n + 1}
-$$
+```
 
 - **Source transcription:** `LFrege(PHPn+1`
-- **Context:** ciple can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that ) is polynomial in n. The major open n
+- **Context:** ciple can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that) is polynomial in n. The major open n
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F98. mathematical-expression · PDF p.617 · `high`
@@ -2467,13 +2486,13 @@ g_{i i}f_{i}\equiv
 $$
 
 - **Source transcription:** `igifi≡`
-- **Context:** variables) that have no common root, then there exist polynomials g1, . . . , gn such that cient are such proofs? Can we always have proofs (i.e., gis) of length polynomial in the description of the fis?
+- **Context:** variables) that have no common root, then there exist polynomials g1,..., gn such that cient are such proofs? Can we always have proofs (i.e., gis) of length polynomial in the description of the fis?
 - **Transcription note:** clean mathematical typography
 
 ### F99. definition · PDF p.617 · `medium`
 
 $$
-(A ∨x), (B ∨\neg x)
+(A \lor x), (B \lor \neg x)
 $$
 
 - **Source transcription:** `(A ∨x), (B ∨¬x)`
@@ -2482,9 +2501,11 @@ $$
 
 ### F100. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) = 2^{\Omega (n)}
-$$
+```
 
 - **Source transcription:** `) = 2Ω(n)`
 - **Context:** pigeonhole principle is hard in the resolution system. Theorem. Lresolution(PHPn+1 n The proof of this result is related in an interest-
@@ -2492,9 +2513,11 @@ $$
 
 ### F101. inequality · PDF p.617 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{n} \ge
-$$
+```
 
 - **Source transcription:** `n) ⩾`
 - **Context:** we have the following theorem. Theorem. For every n and every m > n, LPC(PHPm 2n/2, over every field. 5.3.3
@@ -2522,9 +2545,11 @@ $$
 
 ### F104. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {f_{1} = xy +
-$$
+```
 
 - **Source transcription:** `{f1 = xy +`
 - **Context:** How would you prove that the system {f1 = xy +
@@ -2532,9 +2557,11 @@ $$
 
 ### F105. equation-or-identity · PDF p.617 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1, f_{2} = 2yz -1, f_{3} = xz + 1, f_{4} = x + y + z -1}
-$$
+```
 
 - **Source transcription:** `1, f2 = 2yz -1, f3 = xz + 1, f4 = x + y + z -1}`
 - **Context:** polynomials without a common root.10 How would you prove that the system {f1 = xy + has no common root (over any field)? A quick way is to observe that zf1 -xf2 + yf3 -f4 ≡1. Clearly, a com-
@@ -2602,9 +2629,11 @@ $$
 
 ### F112. mathematical-expression · PDF p.618 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{4}^{k},
-$$
+```
 
 - **Source transcription:** `4)k,`
 - **Context:** As we mentioned earlier, a deterministic polynomialto detect it for any of the k numbers is at most (1 time algorithm was recently discovered for primality which is very small indeed for even modestly large val-
@@ -2622,9 +2651,11 @@ $$
 
 ### F114. probability · PDF p.618 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M(x) =
-$$
+```
 
 - **Source transcription:** `M(x) =`
 - **Context:** “The probability that M(x) = 1 is p.” The actual value
@@ -2662,9 +2693,11 @@ $$
 
 ### F118. equation-or-identity · PDF p.619 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M(x, y) =
-$$
+```
 
 - **Source transcription:** `M(x, y) =`
 - **Context:** nomial in x with M(x, y) = 1. In other words, we can
@@ -2693,7 +2726,7 @@ $$
 ### F121. mathematical-expression · PDF p.620 · `high`
 
 $$
-x ̸\in S
+x \notin S
 $$
 
 - **Source transcription:** `x ̸∈S`
@@ -2702,9 +2735,11 @@ $$
 
 ### F122. mathematical-expression · PDF p.621 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P \ne NP).
-$$
+```
 
 - **Source transcription:** `P ≠NP).`
 - **Context:** plexity theory: it allows us to prove that several natural approximation problems are hard (assuming that For example, suppose we are given n linear equations over the two-element field F2. If we choose random val-
@@ -2752,9 +2787,11 @@ $$
 
 ### F127. probability · PDF p.623 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) =
-$$
+```
 
 - **Source transcription:** `f(x) =`
 - **Context:** one of the probability that f(x) = 1 when x is chosen
@@ -2783,7 +2820,7 @@ $$
 ### F130. equation-or-identity · PDF p.623 · `high`
 
 $$
-f (x^{′}) = y.
+f (x^{\\text{prime}}) = y.
 $$
 
 - **Source transcription:** `f (x′) = y.`
@@ -2822,9 +2859,11 @@ $$
 
 ### F134. mathematical-expression · PDF p.623 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \to {_{n}0, 1}
-$$
+```
 
 - **Source transcription:** `n →{0, 1}`
 - **Context:** function f : In →{0, 1} and consider two experiments:
@@ -2862,9 +2901,11 @@ $$
 
 ### F138. inequality · PDF p.624 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ) > 2^{ϵn} ,
-$$
+```
 
 - **Source transcription:** `) > 2ϵn,`
 - **Context:** Theorem. If, for some constant ϵ > 0, S(SAT) > 2ϵn,
@@ -2872,9 +2913,11 @@ $$
 
 ### F139. inequality · PDF p.624 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ϵ > 0, S(
-$$
+```
 
 - **Source transcription:** `ϵ > 0, S(`
 - **Context:** Theorem. If, for some constant ϵ > 0, S(SAT) > 2ϵn,
@@ -2882,9 +2925,11 @@ $$
 
 ### F140. equation-or-identity · PDF p.624 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ℓ(m) =
-$$
+```
 
 - **Source transcription:** `ℓ(m) =`
 - **Context:** 15. In other words, if you can achieve a stretch measure ℓ(m) =
@@ -2923,11 +2968,11 @@ Other familiar examples of tasks with efficient algorithms are putting a set of 
 
 ### T3. Conjecture · PDF p.598-627 · `high`
 
-3.3 The Big Conjecture The P versus NP problem asks whether or not P equals NP .
+3.3 The Big Conjecture The P versus NP problem asks whether or not P equals NP.
 
 ### T4. Conjecture · PDF p.598-627 · `high`
 
-So the big conjecture is that P does not equal NP .
+So the big conjecture is that P does not equal NP.
 
 ### T5. Conjecture · PDF p.598-627 · `high`
 
@@ -2943,7 +2988,7 @@ The P ≠ NP conjecture is certainly the most important open problem in computer
 
 ### T8. Conjecture · PDF p.598-627 · `high`
 
-So another big conjecture is that NP is not equal to co NP .
+So another big conjecture is that NP is not equal to co NP.
 
 ### T9. Conjecture · PDF p.598-627 · `high`
 
@@ -2951,7 +2996,7 @@ The section on proof complexity (section 5.3) looks further at this conjecture a
 
 ### T10. Formula / identity · PDF p.598-627 · `medium`
 
-Consider the logical formula (p ∨ q ∨ r) ¯ ∧ ( ¯ p ∨ q) ∧ (p ∨ q ¯ ∨ r) ∧ ( ¯ p ∨ r). ¯ Here, p , q , and r are propositions , each of which can be true or false.
+Consider the logical formula (p ∨ q ∨ r) ¯ ∧ (¯ p ∨ q) ∧ (p ∨ q ¯ ∨ r) ∧ (¯ p ∨ r). ¯ Here, p, q, and r are propositions, each of which can be true or false.
 
 ### T11. Theory statement · PDF p.598-627 · `medium`
 
@@ -2963,7 +3008,7 @@ Similarly, one can check that all the other subformulas are true, which means th
 
 ### T13. Formula / identity · PDF p.598-627 · `medium`
 
-We call our choice of truth values for p , q , and r a satisfying assignment for the formula, and we say that the formula is satisfiable .
+We call our choice of truth values for p, q, and r a satisfying assignment for the formula, and we say that the formula is satisfiable.
 
 ### T14. Formula / identity · PDF p.598-627 · `medium`
 
@@ -2971,35 +3016,35 @@ SAT : given a propositional formula, is it satisfiable?
 
 ### T15. Formula / identity · PDF p.598-627 · `medium`
 
-In the example above, the formula was a conjunction of subformulas, called clauses .
+In the example above, the formula was a conjunction of subformulas, called clauses.
 
 ### T16. Formula / identity · PDF p.598-627 · `medium`
 
-(The conjunction of some formulas φ 1 , . . . , φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k .) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
+(The conjunction of some formulas φ 1,..., φ k is the formula φ 1 ∧· · · ∧ φ k and their disjunction is φ 1 ∨· · · ∨ φ k.) 3SAT : given a propositional formula that consists of a conjunction of clauses that contain at most three literals each, is the formula satisfiable?
 
 ### T17. Formula / identity · PDF p.598-627 · `medium`
 
-Notice that SAT and 3SAT are in NP , since it is an easy matter to check whether a given truth assignment to the variables is a satisfying assignment for the formula.
+Notice that SAT and 3SAT are in NP, since it is an easy matter to check whether a given truth assignment to the variables is a satisfying assignment for the formula.
 
 ### T18. Formula / identity · PDF p.598-627 · `medium`
 
-We shall need 3 n propositions, which we shall call R 1 , . . . , R n , B 1 , . . . , B n , and G 1 , . . . , G n , and we would like to define a logical formula in such a way that a satisfying assignment of the formula will correspond to a 3-coloring of the graph.
+We shall need 3 n propositions, which we shall call R 1,..., R n, B 1,..., B n, and G 1,..., G n, and we would like to define a logical formula in such a way that a satisfying assignment of the formula will correspond to a 3-coloring of the graph.
 
 ### T19. Theorem · PDF p.598-627 · `high`
 
-Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors. this is that if membership of S cannot be decided in polynomial time, then neither can membership of T .
+Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors. this is that if membership of S cannot be decided in polynomial time, then neither can membership of T.
 
 ### T20. Theorem · PDF p.598-627 · `high`
 
-Famous examples include the existence of “zero-knowledge proofs,” established first for 3-coloring (see section 6.3.2), and the so-called PCP theorem , established first for 3SAT (see section 6.3.3).
+Famous examples include the existence of “zero-knowledge proofs,” established first for 3-coloring (see section 6.3.2), and the so-called PCP theorem, established first for 3SAT (see section 6.3.3).
 
 ### T21. Formula / identity · PDF p.598-627 · `medium`
 
-This can be coded as a function f from I to { 0 , 1 } , with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
+This can be coded as a function f from I to {0, 1}, with f (x) taking the value 1 if and only if the formula corresponding to x is satisfiable.
 
 ### T22. Theory statement · PDF p.598-627 · `medium`
 
-If f is a problem in NP , then this proves that P ≠ NP .
+If f is a problem in NP, then this proves that P ≠ NP.
 
 ### T23. Conjecture · PDF p.598-627 · `high`
 
@@ -3015,7 +3060,7 @@ But then, in 1985, a new technique called the approximation method was invented 
 
 ### T26. Conjecture · PDF p.598-627 · `high`
 
-CLIQUE is a well-known NP-complete problem, so the above theorem provides us with an explicit monotone function, conjectured not to be in P , that cannot be computed by small monotone circuits.
+CLIQUE is a well-known NP-complete problem, so the above theorem provides us with an explicit monotone function, conjectured not to be in P, that cannot be computed by small monotone circuits.
 
 ### T27. Formula / identity · PDF p.598-627 · `medium`
 
@@ -3023,7 +3068,7 @@ CLIQUE is a well-known NP-complete problem, so the above theorem provides us wit
 
 ### T28. Formula / identity · PDF p.598-627 · `medium`
 
-For example, given a quadratic polynomial at 2 + bt + c with b 2 > 4 ac , the larger of its two roots is represented in terms of its (input) coefficients a , b , and c by the formula √ b 2 - 4 ac)/ 2 a .
+For example, given a quadratic polynomial at 2 + bt + c with b 2 > 4 ac, the larger of its two roots is represented in terms of its (input) coefficients a, b, and c by the formula √ b 2 - 4 ac)/ 2 a.
 
 ### T29. Formula / identity · PDF p.598-627 · `medium`
 
@@ -3031,15 +3076,15 @@ This is an arithmetic formula.
 
 ### T30. Formula / identity · PDF p.598-627 · `medium`
 
-For example, if x = (x 1 , x 2 ) is a Boolean string of length 2, then PAR (x) is given by the formula ( ¬ x 1 ∧ x 2 ) ∨ (x 1 ∧¬ x 2 ) .
+For example, if x = (x 1, x 2) is a Boolean string of length 2, then PAR (x) is given by the formula (¬ x 1 ∧ x 2) ∨ (x 1 ∧¬ x 2).
 
 ### T31. Formula / identity · PDF p.598-627 · `medium`
 
-Any formula can be represented by a circuit, but this circuit has the additional property that its underlying DAG is a tree .
+Any formula can be represented by a circuit, but this circuit has the additional property that its underlying DAG is a tree.
 
 ### T32. Formula / identity · PDF p.598-627 · `medium`
 
-By recursively using the above formula for PAR , that is, by using the fact that PAR (x 1 , . . . , x 2 n ) is equal to PAR ( PAR (x 1 , . . . , x n ), PAR (x n + 1 , . . . , x 2 n )) , we obtain a formula for the parity of n variables that has size n 2 .
+By recursively using the above formula for PAR, that is, by using the fact that PAR (x 1,..., x 2 n) is equal to PAR (PAR (x 1,..., x n), PAR (x n + 1,..., x 2 n)), we obtain a formula for the parity of n variables that has size n 2.
 
 ### T33. Formula / identity · PDF p.598-627 · `medium`
 
@@ -3047,7 +3092,7 @@ Can we give super-polynomial lower bounds on formula size?
 
 ### T34. Formula / identity · PDF p.598-627 · `medium`
 
-It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′ .
+It can be shown that the monotone formula size of f is at least exp (cm) for a positive constant c if and only if the monotone communication complexity of f is at least c ′ m for a positive constant c ′.
 
 ### T35. Formula / identity · PDF p.598-627 · `medium`
 
@@ -3063,11 +3108,11 @@ One interpretation of this result is that it shows that general circuit lower bo
 
 ### T38. Theory statement · PDF p.598-627 · `medium`
 
-A simple dimension argument shows that for most degreed polynomials p , S (p) is proportional to d .
+A simple dimension argument shows that for most degreed polynomials p, S (p) is proportional to d.
 
 ### T39. Conjecture · PDF p.598-627 · `high`
 
-On the other hand, it is a major open problem to determine S (q d ) , and the conjecture is that S (q d ) grows more quickly than any power of log d .
+On the other hand, it is a major open problem to determine S (q d), and the conjecture is that S (q d) grows more quickly than any power of log d.
 
 ### T40. Theorem · PDF p.598-627 · `high`
 
@@ -3075,11 +3120,11 @@ The following theorem is proved using elementary tools from algebraic geometry.
 
 ### T41. Formula / identity · PDF p.598-627 · `medium`
 
-We have already mentioned the determinant, but we shall also look at the permanent , which is defined by the determinant formula, except that now all the signs are positive.
+We have already mentioned the determinant, but we shall also look at the permanent, which is defined by the determinant formula, except that now all the signs are positive.
 
 ### T42. Conjecture · PDF p.598-627 · `high`
 
-Thus, it is natural to conjecture that PER is not polynomial-time reducible to DET .
+Thus, it is natural to conjecture that PER is not polynomial-time reducible to DET.
 
 ### T43. Theorem · PDF p.598-627 · `high`
 
@@ -3087,7 +3132,7 @@ We warn the reader in advance that the theorem we are about to discuss may seem 
 
 ### T44. Theorem · PDF p.598-627 · `high`
 
-The theorem in question is the well-known pigeonhole principle , which states that if you have more pigeons than holes then at least two pigeons will have to share a hole.
+The theorem in question is the well-known pigeonhole principle, which states that if you have more pigeons than holes then at least two pigeons will have to share a hole.
 
 ### T45. Theorem · PDF p.598-627 · `high`
 
@@ -3107,7 +3152,7 @@ Our proof system must be strong enough to capture this symmetry (which amounts t
 
 ### T49. Formula / identity · PDF p.598-627 · `medium`
 
-As there are mn variables, the proof length is 2 mn , which is exponential in the size of the formula describing the assertion PHP m n . • A more sophisticated (“mechanical”) proof uses counting.
+As there are mn variables, the proof length is 2 mn, which is exponential in the size of the formula describing the assertion PHP m n. • A more sophisticated (“mechanical”) proof uses counting.
 
 ### T50. Theory statement · PDF p.598-627 · `medium`
 
@@ -3127,11 +3172,11 @@ Basically, this machine will declare a formula T to be a theorem if evaluating T
 
 ### T54. Formula / identity · PDF p.598-627 · `medium`
 
-A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n , and for each such string σ we have T(σ) = 1.
+A bit more formally, for any formula T in n variables, M TT (π, T) = 1 if and only if π is a list of all binary strings of length n, and for each such string σ we have T(σ) = 1.
 
 ### T55. Theorem · PDF p.598-627 · `high`
 
-Here, efficiency of the verification procedure refers to its running time measured in terms of the total length of the alleged theorem and proof .
+Here, efficiency of the verification procedure refers to its running time measured in terms of the total length of the alleged theorem and proof.
 
 ### T56. Theorem · PDF p.598-627 · `high`
 
@@ -3151,7 +3196,7 @@ The following theorem provides a basic connection between this question and comp
 
 ### T60. Formula / identity · PDF p.598-627 · `medium`
 
-It follows quite easily from the NP-completeness of SAT , the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
+It follows quite easily from the NP-completeness of SAT, the problem of satisfying propositional formulas (and the fact that a formula is satisfiable if and only if its negation is not a tautology).
 
 ### T61. Formula / identity · PDF p.598-627 · `medium`
 
@@ -3159,11 +3204,11 @@ Each line of the proof consists of a mathematical statement, or formula, which f
 
 ### T62. Theory statement · PDF p.598-627 · `medium`
 
-The counting-based proof of the pigeonhole principle can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that L Frege ( PHP n + 1 ) is polynomial in n .
+The counting-based proof of the pigeonhole principle can be carried out efficiently in the Frege system (but this is not a trivial fact), which tells us that L Frege (PHP n + 1) is polynomial in n.
 
 ### T63. Theorem · PDF p.598-627 · `high`
 
-Its importance stems from its use by most propositional (as well as first-order) automated theorem provers .
+Its importance stems from its use by most propositional (as well as first-order) automated theorem provers.
 
 ### T64. Theory statement · PDF p.598-627 · `medium`
 
@@ -3171,7 +3216,7 @@ A major result of proof complexity is that proving the pigeonhole principle is h
 
 ### T65. Formula / identity · PDF p.598-627 · `medium`
 
-First, one puts such a formula into conjunctive normal form , or CNF: that is, one expresses it as the conjunction of a collection of clauses.
+First, one puts such a formula into conjunctive normal form, or CNF: that is, one expresses it as the conjunction of a collection of clauses.
 
 ### T66. Theorem · PDF p.598-627 · `high`
 
@@ -3179,7 +3224,7 @@ Branches of Mathematics A famous theorem known as hilbert’s nullstellensatz [V
 
 ### T67. Theory statement · PDF p.598-627 · `medium`
 
-It states that if f 1 , f 2 , . . . , f n are polynomials (with any number of variables) that have no common root, then there exist polynomials g 1 , . . . , g n such that i g i f i ≡ 1.
+It states that if f 1, f 2,..., f n are polynomials (with any number of variables) that have no common root, then there exist polynomials g 1,..., g n such that i g i f i ≡ 1.
 
 ### T68. Theorem · PDF p.598-627 · `high`
 
@@ -3187,7 +3232,7 @@ For example, encoding the pigeonhole principle as a contradicting set of constan
 
 ### T69. Formula / identity · PDF p.598-627 · `medium`
 
-A central example is Identity Testing : given an arithmetic circuit over Q , decide if it computes the identically zero polynomial. determine whether a solution exists at all.
+A central example is Identity Testing : given an arithmetic circuit over Q, decide if it computes the identically zero polynomial. determine whether a solution exists at all.
 
 ### T70. Formula / identity · PDF p.598-627 · `medium`
 
@@ -3195,7 +3240,7 @@ For example, if one knows the approximate number of satisfying assignments for a
 
 ### T71. Formula / identity · PDF p.598-627 · `medium`
 
-This tells us whether the formula is satisfiable and solves an instance of SAT .
+This tells us whether the formula is satisfiable and solves an instance of SAT.
 
 ### T72. Theorem · PDF p.598-627 · `medium`
 
@@ -3219,7 +3264,7 @@ This theorem has a dramatic effect on the design of cryptographic protocols (see
 
 ### T77. Theorem · PDF p.598-627 · `high`
 
-13 On top of its direct conceptual appeal, the PCP theorem (and its variants) has a major application to complexity theory: it allows us to prove that several natural approximation problems are hard (assuming that P ≠ NP ).
+13 On top of its direct conceptual appeal, the PCP theorem (and its variants) has a major application to complexity theory: it allows us to prove that several natural approximation problems are hard (assuming that P ≠ NP).
 
 ### T78. Theorem · PDF p.598-627 · `high`
 
@@ -3227,11 +3272,11 @@ Here we take advantage of the fact that PCP systems are defined to be error free
 
 ### T79. Theorem · PDF p.598-627 · `high`
 
-Hence, if S is an NP-complete decision problem, the PCP theorem implies that this optimization problem is NP-hard (that is, at least as hard as any problem in NP ).
+Hence, if S is an NP-complete decision problem, the PCP theorem implies that this optimization problem is NP-hard (that is, at least as hard as any problem in NP).
 
 ### T80. Theory statement · PDF p.598-627 · `medium`
 
-It can be shown that the outcome will be 1 with a probability that is exponentially (in n ) close to 1 2 .
+It can be shown that the outcome will be 1 with a probability that is exponentially (in n) close to 1 2.
 
 ### T81. Theory statement · PDF p.598-627 · `medium`
 
@@ -3243,7 +3288,7 @@ Computational Complexity Theorem.
 
 ### T83. Theorem · PDF p.598-627 · `high`
 
-15 This theorem converts computational difficulty, or hardness , into pseudorandomness, and vice versa.
+15 This theorem converts computational difficulty, or hardness, into pseudorandomness, and vice versa.
 
 ### T84. Theorem · PDF p.598-627 · `high`
 
@@ -3353,7 +3398,7 @@ This is a (mathematically boring) theorem and the standard proof is obvious (i.e
 - **reducible — reducible** · PDF p.606
 - **given a finite — given 有限** · PDF p.606
 - **does there exist a — 会存在 exist** · PDF p.606
-- **? That is — ? 该是** · PDF p.606
+- **? That is —? 该是** · PDF p.606
 - **can one find a cycle of edges that visits each vertex of — edges 该 visits each vertex的能够一 find cycle** · PDF p.606
 - **the graph exactly once? — 图 exactly once?** · PDF p.606
 - **given — given** · PDF p.607
@@ -3613,7 +3658,7 @@ This is a (mathematically boring) theorem and the standard proof is obvious (i.e
 - **Occurrences:** 2
 - **Evidence PDF pages:** 604, 618
 > (Further details can be found in computational number theory [IV.3 §2].) However, we would like to know whether for every problem in NP one can do much
-> ues of k . Details of how the test works can be found in computational number theory [IV.3 §2]. It is not hard to give a rigorous definition of a ran-
+> ues of k. Details of how the test works can be found in computational number theory [IV.3 §2]. It is not hard to give a rigorous definition of a ran-
 
 ### R3. Functions (I.2 §2.2)
 
@@ -3621,7 +3666,7 @@ This is a (mathematically boring) theorem and the standard proof is obvious (i.e
 - **Graph node:** `section-core-axiom-2-2-functions-2e3888a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 615
-> [I.2 §2.2] f from a finite set X to a smaller finite set Y . Let us reformulate this theorem and then discuss
+> [I.2 §2.2] f from a finite set X to a smaller finite set Y. Let us reformulate this theorem and then discuss
 
 ### R4. Relations (I.2 §2.3)
 
@@ -3629,7 +3674,7 @@ This is a (mathematically boring) theorem and the standard proof is obvious (i.e
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 600
-> this solution might not be unique. We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I , we say that y is a valid solu-
+> this solution might not be unique. We can model this by means of a binary relation [I.2 §2.3] R on the set I : for a pair (x, y) of strings in I, we say that y is a valid solu-
 
 ### R5. Fields (I.3 §2.2)
 
@@ -3645,7 +3690,7 @@ This is a (mathematically boring) theorem and the standard proof is obvious (i.e
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-2-linear-maps-and-matrices-10518ab`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 614
-> date for the last open problem is matrix multiplication [I.3 §4.2]: given two m × m matrices A , B , how many operations are needed to compute their product?
+> date for the last open problem is matrix multiplication [I.3 §4.2]: given two m × m matrices A, B, how many operations are needed to compute their product?
 
 ### R7. Finding Explicit Proofs and Algorithms (I.4 §9)
 
@@ -3669,7 +3714,7 @@ This is a (mathematically boring) theorem and the standard proof is obvious (i.e
 - **Graph node:** `concept-fft`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 609
-> ber of steps is proportional to n 2 . This can be greatly improved (via fast fourier transforms [III.26]) to an algorithm that yields S ( MULT ) < n( log n) 2 . Since
+> ber of steps is proportional to n 2. This can be greatly improved (via fast fourier transforms [III.26]) to an algorithm that yields S (MULT) < n(log n) 2. Since
 
 ### R10. Graphs (III.34)
 
@@ -3677,7 +3722,7 @@ This is a (mathematically boring) theorem and the standard proof is obvious (i.e
 - **Graph node:** `concept-graphs`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 606
-> Traveling salesman problem : given a finite graph [III.34] G , does there exist a Hamilton cycle ? That is, can one find a cycle of edges that visits each vertex of
+> Traveling salesman problem : given a finite graph [III.34] G, does there exist a Hamilton cycle? That is, can one find a cycle of edges that visits each vertex of
 
 ### R11. Metric Spaces (III.56)
 
@@ -3733,7 +3778,7 @@ This is a (mathematically boring) theorem and the standard proof is obvious (i.e
 - **Graph node:** `result-four-color`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 606
-> ship of S . An equivalent, and important, way of saying 3. Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors.
+> ship of S. An equivalent, and important, way of saying 3. Recall that the celebrated four-color theorem [V.12] asserts that this can always be done with four colors.
 
 ### R18. Gödel’s Theorem (V.15)
 
@@ -3749,7 +3794,7 @@ This is a (mathematically boring) theorem and the standard proof is obvious (i.e
 - **Graph node:** `result-nullstellensatz`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 617
-> A famous theorem known as hilbert’s nullstellensatz [V.17] tells us that the answer is yes. It states that if f 1 , f 2 , . . . , f n are polynomials (with any number of
+> A famous theorem known as hilbert’s nullstellensatz [V.17] tells us that the answer is yes. It states that if f 1, f 2,..., f n are polynomials (with any number of
 
 ### R20. The Insolubility of the Halting Problem (V.20)
 

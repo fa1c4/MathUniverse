@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.134 / book p.111
 
-> Given an Then, during the nineteenth century, logicians such m-ary function φ and m n-ary functions ψ1, . . . , ψm, as Charles Babbage, boole [VI.43], frege [VI.56], and one defines an n-ary function by peano [VI.62] tried to formalize mathematical reason- (x1, . . . , xn) →φ(ψ1(x1, . . . , xn), . . . , ψm(x1, . . . , xn)).ing by an “algebraization” of logic.
+> Given an Then, during the nineteenth century, logicians such m-ary function φ and m n-ary functions ψ1,..., ψm, as Charles Babbage, boole [VI.43], frege [VI.56], and one defines an n-ary function by peano [VI.62] tried to formalize mathematical reason- (x1,..., xn) →φ(ψ1(x1,..., xn),..., ψm(x1,..., xn)).ing by an “algebraization” of logic.
 
 ## 关联知识卡
 

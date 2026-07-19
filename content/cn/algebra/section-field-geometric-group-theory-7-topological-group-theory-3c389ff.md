@@ -268,7 +268,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such spaces consist of points, called vertices , some of which are linked by directed paths, called edges , or 1 -cells .
+> Such spaces consist of points, called vertices, some of which are linked by directed paths, called edges, or 1 -cells.
 
 ### D2. Definition 2
 
@@ -286,32 +286,32 @@ formula_confidence:
 - **英文术语:** classifying space
 - **证据位置:** PDF p.464-466; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“分类空间”： the fundamental group is Γ , then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ )。
+**中文结构化表述：** 当满足以下条件时，称该对象为“分类空间”： the fundamental group is Γ, then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ)。
 
 **原文严谨表述：**
 
-> If the fundamental group is Γ , then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ ).
+> If the fundamental group is Γ, then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ).
 
 ### D4. stabilizer
 
 - **英文术语:** stabilizer
 - **证据位置:** PDF p.464-466; confidence `medium`
 
-**中文结构化表述：** stabilizer 的充要条件为：it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A , B , C (where A and B are the stabilizers of adjacent vertices and intersect in C , which is the edge stabilizer)。
+**中文结构化表述：** stabilizer 的充要条件为：it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A, B, C (where A and B are the stabilizers of adjacent vertices and intersect in C, which is the edge stabilizer)。
 
 **原文严谨表述：**
 
-> A group Γ can be expressed as an amalgamated free product A ∗ C B if and only if it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A , B , C (where A and B are the stabilizers of adjacent vertices and intersect in C , which is the edge stabilizer).
+> A group Γ can be expressed as an amalgamated free product A ∗ C B if and only if it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A, B, C (where A and B are the stabilizers of adjacent vertices and intersect in C, which is the edge stabilizer).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b | a^{2}, b^{3}, (ab)^{3}⟩
+\langle a, b | a^{2}, b^{3}, (ab)^{3}\rangle
 $$
 
 - **原始转写:** `⟨a, b | a2, b3, (ab)3⟩`
@@ -321,17 +321,17 @@ $$
 ### F2. mathematical-expression · PDF p.464 · `high`
 
 $$
-P \equiv ⟨a_{1}, . . . , a_{2} | r_{1}, . . . , r_{m} ⟩
+P \equiv \langle a_{1},..., a_{2} | r_{1},..., r_{m} \rangle
 $$
 
-- **原始转写:** `P ≡⟨a1, . . . , a2 | r1, . . . , rm⟩`
+- **原始转写:** `P ≡⟨a1,..., a2 | r1,..., rm⟩`
 - **英文上下文:** Let us change perspective now and look at the symdifficult. The construction of K(P) is the beginning of topoa topologist. Instead of interpreting P as a recipe for
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.464 · `high`
 
 $$
-P \equiv ⟨a, b | aba^{- 1} b^{- 1} ⟩of\mathbb{Z}^{2}.
+P \equiv \langle a, b | aba^{- 1} b^{- 1} \rangle of\mathbb{Z}^{2}.
 $$
 
 - **原始转写:** `P ≡⟨a, b | aba-1b-1⟩of Z2.`
@@ -361,7 +361,7 @@ $$
 ### F6. mathematical-expression · PDF p.464 · `high`
 
 $$
-a, b, a^{- 1} , b^{- 1}
+a, b, a^{- 1}, b^{- 1}
 $$
 
 - **原始转写:** `a, b, a-1, b-1`
@@ -370,18 +370,20 @@ $$
 
 ### F7. mathematical-expression · PDF p.464 · `high`
 
-$$
-P \equiv ⟨a_{1}, . . . , a_{n} |
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `P ≡⟨a1, . . . , an |`
-- **英文上下文:** presentations: given a presentation P ≡⟨a1, . . . , an |
+```text
+P \equiv ⟨a_{1}, . . . , a_{n} |
+```
+
+- **原始转写:** `P ≡⟨a1,..., an |`
+- **英文上下文:** presentations: given a presentation P ≡⟨a1,..., an |
 - **转写说明:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b | aba^{- 1} b^{- 1} ⟩
+\langle a, b | aba^{- 1} b^{- 1} \rangle
 $$
 
 - **原始转写:** `⟨a, b | aba-1b-1⟩`
@@ -391,7 +393,7 @@ $$
 ### F9. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a | a^{2}⟩
+\langle a | a^{2}\rangle
 $$
 
 - **原始转写:** `⟨a | a2⟩`
@@ -401,7 +403,7 @@ $$
 ### F10. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b, c, d | aba^{- 1} b^{- 1} , cdc^{- 1} d⟩
+\langle a, b, c, d | aba^{- 1} b^{- 1}, cdc^{- 1} d\rangle
 $$
 
 - **原始转写:** `⟨a, b, c, d | aba-1b-1, cdc-1d⟩`
@@ -431,7 +433,7 @@ $$
 ### F13. mathematical-expression · PDF p.465 · `medium`
 
 $$
-⟨A | r⟩
+\langle A | r\rangle
 $$
 
 - **原始转写:** `⟨A | r⟩`
@@ -475,7 +477,7 @@ $$
 $$
 
 - **原始转写:** `γ-1`
-- **英文上下文:** provide the appropriate higher-dimensional analogue shortest word in the free group on S that is equal to for graphs of groups. 1γ2 in Γ .
+- **英文上下文:** provide the appropriate higher-dimensional analogue shortest word in the free group on S that is equal to for graphs of groups. 1γ2 in Γ.
 - **转写说明:** clean mathematical typography
 
 
@@ -485,7 +487,7 @@ $$
 
 **中文导读：** 这是“Topological Group Theory”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Seifert-van Kampen theorem (mentioned earlier) implies that the fundamental group of K(P) is the group presented by P .
+> The Seifert-van Kampen theorem (mentioned earlier) implies that the fundamental group of K(P) is the group presented by P.
 
 ### T2. 定理 · PDF p.464-466 · `high`
 

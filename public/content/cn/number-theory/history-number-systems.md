@@ -310,7 +310,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> So something like 1 , 20 means one sixty and twenty units, that is, 1 × 60 + 20 = 80.
+> So something like 1, 20 means one sixty and twenty units, that is, 1 × 60 + 20 = 80.
 
 ### D2. Definition 2
 
@@ -321,7 +321,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then, for example, 1;24,36 means 1 + 24 60 + 36 60 2 , which we would more usually write as 141 100 , or 1 .
+> Then, for example, 1;24,36 means 1 + 24 60 + 36 60 2, which we would more usually write as 141 100, or 1.
 
 ### D3. 值系统
 
@@ -354,7 +354,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> From the beginning, “irrational” ( alogos in Greek) could mean both “without a ratio” and “unreasonable.” Inevitably, this austere theoretical system was somewhat disconnected from the everyday needs of people who needed to measure things such as lengths and angles.
+> From the beginning, “irrational” (alogos in Greek) could mean both “without a ratio” and “unreasonable.” Inevitably, this austere theoretical system was somewhat disconnected from the everyday needs of people who needed to measure things such as lengths and angles.
 
 ### D6. Definition 6
 
@@ -392,13 +392,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.100 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 60+20 =
-$$
+```
 
 - **原始转写:** `×60+20 =`
 - **英文上下文:** twenty units, that is, 1×60+20 = 80. The same system
@@ -416,9 +418,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.103 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (20- 200)+(
-$$
+```
 
 - **原始转写:** `(20-200)+(`
 - **英文上下文:** √ 200-10) = 10. In the second part of the book, which deals with geometry and measurement,
@@ -426,9 +430,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.103 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 200-10) =
-$$
+```
 
 - **原始转写:** `200-10) =`
 - **英文上下文:** 200-10) = 10. In the second part of
@@ -436,9 +442,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.104 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + x -
-$$
+```
 
 - **原始转写:** `x2+ x -`
 - **英文上下文:** -3 is a root of x2+ x -6 really means that 3 is a root
@@ -446,9 +454,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.104 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -x -
-$$
+```
 
 - **原始转写:** `x2-x -`
 - **英文上下文:** of the associated polynomial x2-x -6, obtained by
@@ -466,9 +476,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.104 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} = 15x +
-$$
+```
 
 - **原始转写:** `x3= 15x +`
 - **英文上下文:** solution. But the equation x3= 15x + 4 clearly did

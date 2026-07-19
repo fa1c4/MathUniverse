@@ -24,20 +24,17 @@ objects:
 - classes
 - proof
 - explains why
-- auto-
-- matically
+- automatically
 - partition
 - manipulations
-- real enumerators do not manip-
-- ulate
+- real enumerators do not manipulate
 - odd
 - distinct
 - manipulates
 - generating
 - functions
 - nice
-- bijec-
-- tion
+- bijection
 - aesthetically
 - philosophically
 - number
@@ -77,20 +74,17 @@ keywords:
 - classes
 - proof
 - explains why
-- auto-
-- matically
+- automatically
 - partition
 - manipulations
-- real enumerators do not manip-
-- ulate
+- real enumerators do not manipulate
 - odd
 - distinct
 - manipulates
 - generating
 - functions
 - nice
-- bijec-
-- tion
+- bijection
 - aesthetically
 - philosophically
 - number
@@ -101,8 +95,7 @@ keywords:
 - power series
 - everything is combinatorics
 - specific
-- let-
-- ter
+- letter
 - spirit
 - really
 - cycles
@@ -208,7 +201,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Bijective Methods：complete mathematical theory card
+# Bijective Methods: complete mathematical theory card
 
 > 中文: **Bijective Methods**
 
@@ -229,7 +222,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.578-580; confidence `medium`
 
-The “ugly way” is to get, by some means or other, algebraic or analytic expressions for a n = | A n | and b n = | B n | .
+The “ugly way” is to get, by some means or other, algebraic or analytic expressions for a n = | A n | and b n = | B n |.
 
 ### D2. partition
 
@@ -243,28 +236,28 @@ It is convenient to write the partitions with their numbers in decreasing order,
 - **Chinese term:** leaves
 - **Evidence:** PDF p.578-580; confidence `medium`
 
-Every tree has at least two vertices with only one neighbor (these are called leaves ).
+Every tree has at least two vertices with only one neighbor (these are called leaves).
 
 ### D4. Prüfer code
 
 - **Chinese term:** Prüfer 码
 - **Evidence:** PDF p.578-580; confidence `high`
 
-This vector is called its Prüfer code .
+This vector is called its Prüfer code.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.578 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **Source transcription:** `{1, . . . , n}`
-- **Context:** The number of involutions of {1, . . . , n} with exactly
+- **Source transcription:** `{1,..., n}`
+- **Context:** The number of involutions of {1,..., n} with exactly
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.578 · `medium`
@@ -289,12 +282,14 @@ $$
 
 ### F4. definition · PDF p.578 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w_{n} =
-$$
+```
 
 - **Source transcription:** `wn =`
-- **Context:** the set M of males and the set F of females: the funck!2k . 2k tion w : M →F defined by w(x) = WifeOf(x) is a
+- **Context:** the set M of males and the set F of females: the funck!2k. 2k tion w : M →F defined by w(x) = WifeOf(x) is a
 - **Transcription note:** expression appears truncated
 
 ### F5. definition · PDF p.578 · `high`
@@ -319,9 +314,11 @@ $$
 
 ### F7. definition · PDF p.578 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h(y) =
-$$
+```
 
 - **Source transcription:** `h(y) =`
 - **Context:** bijection, with inverse h : F →M defined by h(y) =
@@ -359,9 +356,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.578 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + 1 + 1 +
-$$
+```
 
 - **Source transcription:** `+ 1 + 1 +`
 - **Context:** 3111 is shorthand for the sum 3 + 1 + 1 + 1, and so on.
@@ -369,9 +368,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A_{n}| = |B_{n}|
-$$
+```
 
 - **Source transcription:** `|An| = |Bn|`
 - **Context:** Suppose one has to prove that |An| = |Bn| for every
@@ -379,9 +380,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.578 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (6) =
-$$
+```
 
 - **Source transcription:** `(6) =`
 - **Context:** partitions of n, respectively. For example, Odd(6) =
@@ -389,9 +392,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{n} = |A_{n}|
-$$
+```
 
 - **Source transcription:** `an = |An|`
 - **Context:** or analytic expressions for an = |An| and bn = |Bn|.
@@ -399,9 +404,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b_{n} = |B_{n}|.
-$$
+```
 
 - **Source transcription:** `bn = |Bn|.`
 - **Context:** or analytic expressions for an = |An| and bn = |Bn|.
@@ -429,9 +436,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n)| = |
-$$
+```
 
 - **Source transcription:** `(n)| = |`
 - **Context:** Euler proved that |Odd(n)| = |Dis(n)| for all n. His
@@ -489,9 +498,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A_{n}| = |B_{n}|.
-$$
+```
 
 - **Source transcription:** `|An| = |Bn|.`
 - **Context:** |An| = |Bn| is by constructing a (preferably nice) bijection Tn : An →Bn, which immediately implies, as a With the help of the “multiplication principle” for In addition to being more aesthetically pleasing, a
@@ -549,9 +560,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.579 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1 + q^{i}) =
-$$
+```
 
 - **Source transcription:** `(1 + qi) =`
 - **Context:** 1 -q2i 1 -qi i=0
@@ -590,10 +603,10 @@ $$
 ### F34. equation-or-identity · PDF p.579 · `high`
 
 $$
-Hence g(q) = f(q)^{i = 0}1 -q^{2 i + 1} .
+Hence g(q) = f(q)^{i = 0}1 -q^{2 i + 1}.
 $$
 
-- **Source transcription:** `Hence g(q) = f(q)i=01 -q2i+1 .`
+- **Source transcription:** `Hence g(q) = f(q)i=01 -q2i+1.`
 - **Context:** ∞ follows by extracting the coefficient of qn. For a very long time, these kinds of manipulation
 - **Transcription note:** clean mathematical typography
 
@@ -639,9 +652,11 @@ $$
 
 ### F39. definition · PDF p.579 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A| = |B|, and |C| = |D|,
-$$
+```
 
 - **Source transcription:** `|A| = |B|, and |C| = |D|,`
 - **Context:** into a bijective argument, in the sense that if C ⊂A and D ⊂B, and there are natural bijections f : A →B and then it is possible to construct an explicit bijection between A\C and B\D. Let us define it in terms of peo-
@@ -679,9 +694,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.579 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 3 + 3 + 3 +
-$$
+```
 
 - **Source transcription:** `3 + 3 + 3 +`
 - **Context:** 3 + 3 + 3 + 3.) The output is obviously a partition of the
@@ -759,11 +776,13 @@ $$
 
 ### F51. definition · PDF p.580 · `high`
 
-$$
-(a_{1}, . . . , a_{n - 2} ), with 1 \le a_{i} \le n
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(a1, . . . , an-2), with 1 ⩽ai ⩽n`
+```text
+(a_{1}, . . . , a_{n - 2} ), with 1 \le a_{i} \le n
+```
+
+- **Source transcription:** `(a1,..., an-2), with 1 ⩽ai ⩽n`
 - **Context:** (iii) pick the objects for each component from the A associates with every labeled tree T a vector of integers tor is called its Prüfer code. Since there are nn-2such vectors, Cayley’s formula follows once we have defined
 - **Transcription note:** clean mathematical typography
 
@@ -789,9 +808,11 @@ $$
 
 ### F54. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (C) =
-$$
+```
 
 - **Source transcription:** `(C) =`
 - **Context:** Hence EGF(C) = EGF(A) EGF(B). Iterating, we get
@@ -800,11 +821,11 @@ $$
 ### F55. mathematical-expression · PDF p.580 · `high`
 
 $$
-(a_{2}, . . . , a_{n - 2} )
+(a_{2},..., a_{n - 2} )
 $$
 
-- **Source transcription:** `(a2, . . . , an-2)`
-- **Context:** the smallest leaf and let (a2, . . . , an-2) be the code of
+- **Source transcription:** `(a2,..., an-2)`
+- **Context:** the smallest leaf and let (a2,..., an-2) be the code of
 - **Transcription note:** clean mathematical typography
 
 ### F56. equation-or-identity · PDF p.580 · `high`
@@ -814,7 +835,7 @@ $$
 $$
 
 - **Source transcription:** `(A1 × A2 × · · · × Ak) = EGF(A1) · · · EGF(Ak).`
-- **Context:** sequence. Otherwise, let a1 be the (sole) neighbor of the smallest leaf and let (a2, . . . , an-2) be the code of the smaller tree obtained by deleting that leaf. In particular, if all the Ai are the same, we have that
+- **Context:** sequence. Otherwise, let a1 be the (sole) neighbor of the smallest leaf and let (a2,..., an-2) be the code of the smaller tree obtained by deleting that leaf. In particular, if all the Ai are the same, we have that
 - **Transcription note:** clean mathematical typography
 
 
@@ -822,7 +843,7 @@ $$
 
 ### T1. Corollary · PDF p.578-580 · `medium`
 
-On the other hand, the nice way of proving that | A n | = | B n | is by constructing a (preferably nice) bijection T n : A n → B n , which immediately implies, as a corollary, that | A n | = | B n | .
+On the other hand, the nice way of proving that | A n | = | B n | is by constructing a (preferably nice) bijection T n : A n → B n, which immediately implies, as a corollary, that | A n | = | B n |.
 
 ### T2. Theorem · PDF p.578-580 · `high`
 
@@ -830,15 +851,15 @@ A classic example of a bijective proof is Glaisher’s proof of euler ’s [VI.1
 
 ### T3. Formula / identity · PDF p.578-580 · `medium`
 
-Let o(n) and d(n) be the number of odd and distinct partitions of n , respectively, and let us define the generating functions ∞ ∞ ∑ ∑ o(n)q n d(n)q n . and g(q) = f(q) = n = 0 n = 0 With the help of the “multiplication principle” for weighted counting, Euler showed that ∞ ∞ ( 1 + q i ). and g(q) = f(q) = 1 - q 2 i + 1 i = 0 i = 0 Using the algebraic identity 1 + y = ( 1 - y 2 )/( 1 - y) , we have ∞ ∞ 1 - q 2 i ( 1 + q i ) = 1 - q i i = 0 i = 0 ∞ i = 0 ( 1 - q 2 i ) ∞ ∞ = i = 0 ( 1 - q 2 i ) i = 0 ( 1 - q 2 i + 1 ) ∞ 1 - q 2 i + 1 . = i = 0 Hence g(q) = f(q) , and the identity o(n) = d(n) follows by extracting the coefficient of q n .
+Let o(n) and d(n) be the number of odd and distinct partitions of n, respectively, and let us define the generating functions ∞ ∞ ∑ ∑ o(n)q n d(n)q n. and g(q) = f(q) = n = 0 n = 0 With the help of the “multiplication principle” for weighted counting, Euler showed that ∞ ∞ (1 + q i). and g(q) = f(q) = 1 - q 2 i + 1 i = 0 i = 0 Using the algebraic identity 1 + y = (1 - y 2)/(1 - y), we have ∞ ∞ 1 - q 2 i (1 + q i) = 1 - q i i = 0 i = 0 ∞ i = 0 (1 - q 2 i) ∞ ∞ = i = 0 (1 - q 2 i) i = 0 (1 - q 2 i + 1) ∞ 1 - q 2 i + 1. = i = 0 Hence g(q) = f(q), and the identity o(n) = d(n) follows by extracting the coefficient of q n.
 
 ### T4. Theorem · PDF p.578-580 · `high`
 
-For a very long time, these kinds of manipulation were considered to belong to the realm of analysis , and in order to justify the manipulations of the infinite series and products, one talked about the “region of convergence,” usually | q | < 1, and every step had to be justified by the appropriate analytical theorem.
+For a very long time, these kinds of manipulation were considered to belong to the realm of analysis, and in order to justify the manipulations of the infinite series and products, one talked about the “region of convergence,” usually | q | < 1, and every step had to be justified by the appropriate analytical theorem.
 
 ### T5. Theory statement · PDF p.578-580 · `medium`
 
-In 1982, Garsia and Steven Milne filled this gap by producing an ingenious “involution principle” that enables one to translate the implication a = b and c = d a - c = b - d ⇒ into a bijective argument, in the sense that if C ⊂ A and D ⊂ B , and there are natural bijections f : A → B and g : C → D establishing that | A | = | B | , and | C | = | D | , then it is possible to construct an explicit bijection between A \ C and B \ D .
+In 1982, Garsia and Steven Milne filled this gap by producing an ingenious “involution principle” that enables one to translate the implication a = b and c = d a - c = b - d ⇒ into a bijective argument, in the sense that if C ⊂ A and D ⊂ B, and there are natural bijections f : A → B and g : C → D establishing that | A | = | B |, and | C | = | D |, then it is possible to construct an explicit bijection between A \ C and B \ D.
 
 ### T6. Theory statement · PDF p.578-580 · `medium`
 
@@ -866,7 +887,7 @@ Since there are n n - 2 such vectors, Cayley’s formula follows once we have de
 
 ### T12. Formula / identity · PDF p.578-580 · `medium`
 
-This really needs four steps: defining f , defining its alleged inverse map g , and proving that g ◦ f and f ◦ g are the identity maps on their respective domains.
+This really needs four steps: defining f, defining its alleged inverse map g, and proving that g ◦ f and f ◦ g are the identity maps on their respective domains.
 
 
 ## Mathematical concept inventory
@@ -921,7 +942,7 @@ This really needs four steps: defining f , defining its alleged inverse map g , 
 - **Graph node:** `section-core-axiom-2-2-functions-2e3888a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 578
-> ulate , or at least try to avoid it whenever possible. The preferred method of proof is by bijection [I.2 §2.2]. Suppose one has to prove that | A n | = | B n | for every
+> ulate, or at least try to avoid it whenever possible. The preferred method of proof is by bijection [I.2 §2.2]. Suppose one has to prove that | A n | = | B n | for every
 
 ### R2. Relations (I.2 §2.3)
 
@@ -929,7 +950,7 @@ This really needs four steps: defining f , defining its alleged inverse map g , 
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 578
-> to frege [VI.56], the cardinal numbers are equivalence classes , where the equivalence relation [I.2 §2.3] is “is in bijective correspondence with.” Saharon Shelah
+> to frege [VI.56], the cardinal numbers are equivalence classes, where the equivalence relation [I.2 §2.3] is “is in bijective correspondence with.” Saharon Shelah
 
 
 ## Verification boundary

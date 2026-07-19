@@ -24,8 +24,7 @@ objects:
 - index
 - ordinals
 - ordering
-- cardi-
-- nal
+- cardinal
 - well-ordered set
 - limit ordinal
 - order isomorphic
@@ -44,8 +43,7 @@ objects:
 - of pairwise-disjoint
 - nonempty sets there is a set that contains exactly one
 - element from each set in
-- function-
-- class
+- functionclass
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -77,8 +75,7 @@ keywords:
 - index
 - ordinals
 - ordering
-- cardi-
-- nal
+- cardinal
 - well-ordered set
 - limit ordinal
 - order isomorphic
@@ -97,8 +94,7 @@ keywords:
 - of pairwise-disjoint
 - nonempty sets there is a set that contains exactly one
 - element from each set in
-- function-
-- class
+- functionclass
 - pairing axiom
 - axiom of separation
 - definable property
@@ -108,8 +104,7 @@ keywords:
 - first-order logic for sets
 - variables
 - quantifiers
-- logical connec-
-- tives
+- logical connectives
 - for sets
 - formula
 - atomic formulas
@@ -122,20 +117,17 @@ keywords:
 - in
 - metamathematics
 - undecidable
-- completeness the-
-- orem
+- completeness theorem
 - relative consistency
 - constructible universe
 - all
 - definable
 - real
-- gener-
-- alized continuum hypothesis
+- generalized continuum hypothesis
 - inner model theory
 - constructible
 - closure
-- transitive clo-
-- sure
+- transitive closure
 - inner models
 - forcing
 - forcing extension
@@ -148,16 +140,14 @@ keywords:
 - of
 - cofinality
 - regular
-- large-
-- cardinal axioms
+- largecardinal axioms
 - inaccessible
 - proper forcing
 - forcing axioms
 - cardinal invariants
 - class forcing
 - partition calculus
-- weakly com-
-- pact
+- weakly compact
 - measurable
 - cardinals
 - 'null'
@@ -167,23 +157,20 @@ keywords:
 - countably additive
 - projective sets
 - analytic sets
-- coan-
-- alytic
+- coanalytic
 - the measure problem
 - any
 - inner model program
 - consistency strength
 - lower bound
 - upper bound
-- descrip-
-- tive set theory
+- descriptive set theory
 - determinacy
 - singular
 - supercompact cardinal
 - uncountable
 - countable
-- singular cardinal hypoth-
-- esis
+- singular cardinal hypothesis
 - If
 - for all
 - then
@@ -195,8 +182,7 @@ keywords:
 - projective
 - covering game
 - Polish space
-- projec-
-- tive determinacy
+- projective determinacy
 - Woodin cardinals
 - Suslin’s hypothesis
 - countable chain
@@ -674,7 +660,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Set Theory：complete mathematical theory card
+# Set Theory: complete mathematical theory card
 
 > 中文: **集合论**
 
@@ -695,7 +681,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 代数
 - **Evidence:** PDF p.638-658; confidence `high`
 
-Recall that a real number is called algebraic if it is the solution of some polynomial equation a n X n + a n - 1 X n - 1 + · · · + a 1 X + a 0 = 0 , where the coefficients a i are integers (and a n √ 2, 4 , and the golden ratio, 0).
+Recall that a real number is called algebraic if it is the solution of some polynomial equation a n X n + a n - 1 X n - 1 + · · · + a 1 X + a 0 = 0, where the coefficients a i are integers (and a n √ 2, 4, and the golden ratio, 0).
 
 ### D2. algebraic
 
@@ -709,119 +695,119 @@ What does it mean to say that there are “more” real numbers than algebraic o
 - **Chinese term:** cardinality
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-For instance, if we define a one-to-one correspondence between N and Z by taking 0 , 1 , 2 , 3 , 4 , 5 , 6 , 7 , . . . to 0 , 1 , - 1 , 2 , - 2 , 3 , - 3 , . . . , then we have not only shown that N and Z have the same cardinality, but also used the obvious ordering on N to define an ordering on Z .
+For instance, if we define a one-to-one correspondence between N and Z by taking 0, 1, 2, 3, 4, 5, 6, 7,... to 0, 1, - 1, 2, - 2, 3, - 3,..., then we have not only shown that N and Z have the same cardinality, but also used the obvious ordering on N to define an ordering on Z.
 
 ### D4. finite
 
 - **Chinese term:** 有限
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-This is the first infinite ordinal number, which Cantor denoted by ω .
+This is the first infinite ordinal number, which Cantor denoted by ω.
 
 ### D5. limit ordinal
 
 - **Chinese term:** limit ordinal
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-We say that ω is a limit ordinal .
+We say that ω is a limit ordinal.
 
 ### D6. limit ordinal
 
 - **Chinese term:** limit ordinal
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-What we mean by “passing to the limit” is “assigning a new ordinal number to the position in the ordinal sequence that comes straight after all the ordinals obtained so far.” For example, after all the ordinals ω · n + m comes the next limit ordinal, which we write as ω · ω , or ω 2 , and we obtain ω 2 , ω 2 + 1 , . . . , ω 2 + ω, . . . , ω 2 + ω · n, . . . , ω 2 · n, . . . .
+What we mean by “passing to the limit” is “assigning a new ordinal number to the position in the ordinal sequence that comes straight after all the ordinals obtained so far.” For example, after all the ordinals ω · n + m comes the next limit ordinal, which we write as ω · ω, or ω 2, and we obtain ω 2, ω 2 + 1,..., ω 2 + ω,..., ω 2 + ω · n,..., ω 2 · n,....
 
 ### D7. limit ordinal
 
 - **Chinese term:** limit ordinal
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-0,1,2,3,4,5,6,. . ., n ,. . . . . . . . . . + 1 Figure 1 ω and ω + 1 have the same cardinality. ω ω ωω , . . . comes the limit ordinal denoted by ε 0 .
+0,1,2,3,4,5,6,..., n,.......... + 1 Figure 1 ω and ω + 1 have the same cardinality. ω ω ωω,... comes the limit ordinal denoted by ε 0.
 
 ### D8. well-ordered set
 
 - **Chinese term:** well-ordered 集合
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-A critically important property of this ordering is that each ordinal is a well-ordered set , which means that every nonempty subset of it has a least element.
+A critically important property of this ordering is that each ordinal is a well-ordered set, which means that every nonempty subset of it has a least element.
 
 ### D9. countable
 
 - **Chinese term:** countable
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-Two important examples of such ordinals are ω , the first infinite ordinal, and the set of all countable ordinals, which Cantor denoted by ω 1 .
+Two important examples of such ordinals are ω, the first infinite ordinal, and the set of all countable ordinals, which Cantor denoted by ω 1.
 
 ### D10. finite
 
 - **Chinese term:** 有限
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-(If this seems paradoxical, consider the ordinal ω : it is infinite, but all its elements are finite.) Therefore, it is also a cardinal number, and when we consider this aspect of it rather than its order structure we call it ℵ 1 , again following Cantor.
+(If this seems paradoxical, consider the ordinal ω : it is infinite, but all its elements are finite.) Therefore, it is also a cardinal number, and when we consider this aspect of it rather than its order structure we call it ℵ 1, again following Cantor.
 
 ### D11. nal
 
 - **Chinese term:** nal
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-Similarly, when we think of ω as a cardinal, we call it ℵ 0 .
+Similarly, when we think of ω as a cardinal, we call it ℵ 0.
 
 ### D12. nal
 
 - **Chinese term:** nal
 - **Evidence:** PDF p.638-658; confidence `high`
 
-As an ordinal it is called ω 2 and as a cardinal it is called ℵ 2 .
+As an ordinal it is called ω 2 and as a cardinal it is called ℵ 2.
 
 ### D13. Cartesian product
 
 - **Chinese term:** Cartesian product
 - **Evidence:** PDF p.638-658; confidence `high`
 
-(For this set, which is called the Cartesian product , we do not need A and B to be disjoint.) The point of these definitions is that they apply just as well to infinite cardinal numbers: just replace m and n in the above definitions by two infinite cardinals κ and λ .
+(For this set, which is called the Cartesian product, we do not need A and B to be disjoint.) The point of these definitions is that they apply just as well to infinite cardinal numbers: just replace m and n in the above definitions by two infinite cardinals κ and λ.
 
 ### D14. Cartesian product
 
 - **Chinese term:** Cartesian product
 - **Evidence:** PDF p.638-658; confidence `high`
 
-If κ and λ are two cardinals, then κ λ is defined as the cardinality of the Cartesian product of λ copies of any set of cardinality κ .
+If κ and λ are two cardinals, then κ λ is defined as the cardinality of the Cartesian product of λ copies of any set of cardinality κ.
 
 ### D15. uncountable
 
 - **Chinese term:** uncountable
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-Thus, 2 ℵ 0 is uncountable, which means that it is greater than or equal to ℵ 1 .
+Thus, 2 ℵ 0 is uncountable, which means that it is greater than or equal to ℵ 1.
 
 ### D16. perfect sets
 
 - **Chinese term:** perfect 集合
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-Such sets are called perfect sets and it is not too hard to show that they are either empty or have cardinality 2 ℵ 0 .
+Such sets are called perfect sets and it is not too hard to show that they are either empty or have cardinality 2 ℵ 0.
 
 ### D17. if and only if
 
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-If κ is such a cardinal and f : X → κ is a bijection (recall that we identify κ with the set of all its predecessors), then we can define an ordering on X by taking x < y if and only if f (x) < f(y) .
+If κ is such a cardinal and f : X → κ is a bijection (recall that we identify κ with the set of all its predecessors), then we can define an ordering on X by taking x < y if and only if f (x) < f(y).
 
 ### D18. being a set that is not an element of itself
 
 - **Chinese term:** itself的being 集合该是非 element
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-Similarly, the property of being a set that is not an element of itself cannot determine a set, for otherwise we fall into Russell’s paradox, that if A is such a set, then A is an element of A if and only if A is not an element of A , which is absurd.
+Similarly, the property of being a set that is not an element of itself cannot determine a set, for otherwise we fall into Russell’s paradox, that if A is such a set, then A is an element of A if and only if A is not an element of A, which is absurd.
 
 ### D19. models of ZFC
 
 - **Chinese term:** ZFC的模型
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-These are called models of ZFC .
+These are called models of ZFC.
 
 ### D20. models of ZFC
 
@@ -835,35 +821,35 @@ Since, for reasons to be explained below, models of ZFC are x whose not easy to 
 - **Chinese term:** in
 - **Evidence:** PDF p.638-658; confidence `high`
 
-A model of a fragment A of ZFC is defined to be a pair ⟨ M, E ⟩ , where M is a nonempty set and E is a binary relation on M , IV.22.
+A model of a fragment A of ZFC is defined to be a pair ⟨ M, E ⟩, where M is a nonempty set and E is a binary relation on M, IV.22.
 
 ### D22. if and only if
 
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx .
+For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx.
 
 ### D23. if and only if
 
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-For example, take the pair ⟨ N , E ⟩ , where mEn if and only if the m th digit (counting from right to left) in the binary expansion of n is 1.
+For example, take the pair ⟨ N, E ⟩, where mEn if and only if the m th digit (counting from right to left) in the binary expansion of n is 1.
 
 ### D24. is an ordinal and
 
 - **Chinese term:** 是 ordinal与
 - **Evidence:** PDF p.638-658; confidence `high`
 
-To see this, consider the function defined by F(x) = y if and only if x is an ordinal and y = V x .
+To see this, consider the function defined by F(x) = y if and only if x is an ordinal and y = V x.
 
 ### D25. then
 
 - **Chinese term:** then
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-The range of F restricted to λ then consists of all V β with β < λ .
+The range of F restricted to λ then consists of all V β with β < λ.
 
 ### D26. rank
 
@@ -877,28 +863,28 @@ This α is called the rank of X and it marks the stage of the cumulative hierarc
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-The symbols of first-order logic are variables such as x, y, z, . . . ; the quantifiers “ ∀ ” (for all) and “ ∃ ” (there exists); the logical connectives “ ¬ ” (not), “ ∧ ” (and), “ ∨ ” (or), “ → ” (if …, then …), and “ ↔ ” (if and only if); the equality symbol “ = ”; and parentheses.
+The symbols of first-order logic are variables such as x, y, z,...; the quantifiers “ ∀ ” (for all) and “ ∃ ” (there exists); the logical connectives “ ¬ ” (not), “ ∧ ” (and), “ ∨ ” (or), “ → ” (if …, then …), and “ ↔ ” (if and only if); the equality symbol “ = ”; and parentheses.
 
 ### D28. if and only if
 
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-This reads as: for every set x and every set y , if every set z belongs to x if and only if it belongs to y (i.e., if x and y have the same elements), then x and y are equal.
+This reads as: for every set x and every set y, if every set z belongs to x if and only if it belongs to y (i.e., if x and y have the same elements), then x and y are equal.
 
 ### D29. formula
 
 - **Chinese term:** 公式
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩ , where E is a binary relation on M .
+Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩, where E is a binary relation on M.
 
 ### D30. definable with parameters
 
 - **Chinese term:** definable parameters
 - **Evidence:** PDF p.638-658; confidence `high`
 
-For example, the function-class that, for a fixed set b , takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b) , which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters .
+For example, the function-class that, for a fixed set b, takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b), which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters.
 
 ### D31. undecidable
 
@@ -926,42 +912,42 @@ This is because another theorem of Gödel, called the completeness theorem for f
 - **Chinese term:** constructible 宇宙
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-Gödel’s model is known as the constructible universe and is represented by the letter L .
+Gödel’s model is known as the constructible universe and is represented by the letter L.
 
 ### D35. Set Theory
 
 - **Chinese term:** 集合论
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-That is, L α + 1 consists of all sets of the form { a : a ∈ L α and ϕ(a) holds in L α } , where ϕ(x) is a formula of the language of set theory that may mention elements of L α .
+That is, L α + 1 consists of all sets of the form {a : a ∈ L α and ϕ(a) holds in L α}, where ϕ(x) is a formula of the language of set theory that may mention elements of L α.
 
 ### D36. closure
 
 - **Chinese term:** closure
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-This model, called L(A) , is built in the same way as L , but instead of beginning with the empty set one begins with the transitive closure of A , which consists of A , the elements of A , the elements of the elements of A , and so on.
+This model, called L(A), is built in the same way as L, but instead of beginning with the empty set one begins with the transitive closure of A, which consists of A, the elements of A, the elements of the elements of A, and so on.
 
 ### D37. if and only if
 
 - **Chinese term:** if与only if
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-Now choose a bijection g from N to N 2 and let c(n) = 1 if and only if g(n) ∈ A .
+Now choose a bijection g from N to N 2 and let c(n) = 1 if and only if g(n) ∈ A.
 
 ### D38. avoidable
 
 - **Chinese term:** avoidable
 - **Evidence:** PDF p.638-658; confidence `high`
 
-A real number c is called generic , or Cohen , over M if it avoids all avoidable properties that can be defined in M , that is, properties that can be defined by means of formulas that may mention sets in M .
+A real number c is called generic, or Cohen, over M if it avoids all avoidable properties that can be defined in M, that is, properties that can be defined by means of formulas that may mention sets in M.
 
 ### D39. Cohen-generic extension
 
 - **Chinese term:** Cohen-generic extension
 - **Evidence:** PDF p.638-658; confidence `high`
 
-The model M[c] is called a Cohen-generic extension of M .
+The model M[c] is called a Cohen-generic extension of M.
 
 ### D40. if and only if
 
@@ -975,42 +961,42 @@ These statements are by no means easy to prove, but very roughly what Cohen show
 - **Chinese term:** inaccessible
 - **Evidence:** PDF p.638-658; confidence `high`
 
-A cardinal κ with those properties is called inaccessible .
+A cardinal κ with those properties is called inaccessible.
 
 ### D42. uncountable
 
 - **Chinese term:** uncountable
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact .
+The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact.
 
 ### D43. measurable
 
 - **Chinese term:** measurable
 - **Evidence:** PDF p.638-658; confidence `high`
 
-Such a cardinal is called measurable .
+Such a cardinal is called measurable.
 
 ### D44. inner model program
 
 - **Chinese term:** inner 模型纲领
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-This work is known as the inner model program .
+This work is known as the inner model program.
 
 ### D45. constructible universe
 
 - **Chinese term:** constructible 宇宙
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-The GCH, which, as we saw, holds in the constructible universe L , states precisely that 2 κ has the least possible value, namely, the least cardinal greater than κ , usually denoted by κ + .
+The GCH, which, as we saw, holds in the constructible universe L, states precisely that 2 κ has the least possible value, namely, the least cardinal greater than κ, usually denoted by κ +.
 
 ### D46. cardinals
 
 - **Chinese term:** 基数
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-Nonregular cardinals are called singular .
+Nonregular cardinals are called singular.
 
 ### D47. determined
 
@@ -1024,7 +1010,7 @@ We say that the set A is determined if the game associated with A is determined.
 - **Chinese term:** alytic
 - **Evidence:** PDF p.638-658; confidence `medium`
 
-For example, in the space C[ 0 , 1 ] of continuous real-valued functions on [ 0 , 1 ] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2 .
+For example, in the space C[0, 1] of continuous real-valued functions on [0, 1] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2.
 
 ### D49. tive determinacy
 
@@ -1057,16 +1043,18 @@ The analogous principle of generic absoluteness, but for proper partial ordering
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.639 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = r_{0}.
-$$
+```
 
 - **Source transcription:** `= r0.`
-- **Context:** inal proof. Suppose, aiming for a contradiction, that r0, r1, r2, . . . is an enumeration of R. Let a0 Choose the least k such that a0 < rk and put b0 = rk. Given an and bn, choose the least l such that an <
+- **Context:** inal proof. Suppose, aiming for a contradiction, that r0, r1, r2,... is an enumeration of R. Let a0 Choose the least k such that a0 < rk and put b0 = rk. Given an and bn, choose the least l such that an <
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.639 · `high`
@@ -1151,9 +1139,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.639 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 +
-$$
+```
 
 - **Source transcription:** `2(1 +`
 - **Context:** 0). Thus, numbers like √ 5), are algebraic. A transcendental number is one that is not algebraic.
@@ -1172,11 +1162,11 @@ $$
 ### F12. mathematical-expression · PDF p.639 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **Source transcription:** `{1, 2, . . . , n}`
-- **Context:** about the set {1, 2, . . . , n}. Sometimes all we care about
+- **Source transcription:** `{1, 2,..., n}`
+- **Context:** about the set {1, 2,..., n}. Sometimes all we care about
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F13. mathematical-expression · PDF p.639 · `high`
@@ -1201,9 +1191,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.639 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X +1 =
-$$
+```
 
 - **Source transcription:** `X +1 =`
 - **Context:** X +1 = 0, and X -1 = 0, which have as solutions 0, -1,
@@ -1211,9 +1203,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.639 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X -1 =
-$$
+```
 
 - **Source transcription:** `X -1 =`
 - **Context:** X +1 = 0, and X -1 = 0, which have as solutions 0, -1,
@@ -1222,11 +1216,11 @@ $$
 ### F17. mathematical-expression · PDF p.640 · `medium`
 
 $$
-0, 1, -1, 2, -2, 3, -3, . . .
+0, 1, -1, 2, -2, 3, -3,...
 $$
 
-- **Source transcription:** `0, 1, -1, 2, -2, 3, -3, . . .`
-- **Context:** 0, 1, -1, 2, -2, 3, -3, . . . , then we have not only shown
+- **Source transcription:** `0, 1, -1, 2, -2, 3, -3,...`
+- **Context:** 0, 1, -1, 2, -2, 3, -3,..., then we have not only shown
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F18. mathematical-expression · PDF p.640 · `medium`
@@ -1242,41 +1236,41 @@ $$
 ### F19. mathematical-expression · PDF p.640 · `medium`
 
 $$
-{0, 1, . . . , n -1}
+{0, 1,..., n -1}
 $$
 
-- **Source transcription:** `{0, 1, . . . , n -1}`
-- **Context:** ber n is identified with the set {0, 1, . . . , n -1} (which
+- **Source transcription:** `{0, 1,..., n -1}`
+- **Context:** ber n is identified with the set {0, 1,..., n -1} (which
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F20. mathematical-expression · PDF p.640 · `high`
 
 $$
-{0, 1, 2, 3, . . . , \omega , \omega + 1, \omega + 2}
+{0, 1, 2, 3,..., \omega, \omega + 1, \omega + 2}
 $$
 
-- **Source transcription:** `{0, 1, 2, 3, . . . , ω, ω + 1, ω + 2}`
-- **Context:** has cardinality n) and the ordinal ω + 3 is identified finite ordinals come in: they are a continuation of the sequence 0, 1, 2, 3, . . . “beyond infinity,” and they can of ordinals in this way, then the ordering on the set of
+- **Source transcription:** `{0, 1, 2, 3,..., ω, ω + 1, ω + 2}`
+- **Context:** has cardinality n) and the ordinal ω + 3 is identified finite ordinals come in: they are a continuation of the sequence 0, 1, 2, 3,... “beyond infinity,” and they can of ordinals in this way, then the ordering on the set of
 - **Transcription note:** clean mathematical typography
 
 ### F21. mathematical-expression · PDF p.640 · `medium`
 
 $$
-{0, 1, 2, . . . } and {0, 1, 2, . . . , \omega }
+{0, 1, 2,... } \text{and} {0, 1, 2,..., \omega }
 $$
 
-- **Source transcription:** `{0, 1, 2, . . . } and {0, 1, 2, . . . , ω}`
-- **Context:** sequence of ordinal numbers begins as follows: ordinals ω and ω + 1 are different but the correspond- 0, 1, 2, 3, 4, 5, 6, 7, . . . , ω, ω + 1, ω + 2, ω + 3, . . . . cardinality, as figure 1 shows. In fact, all sets that can be
+- **Source transcription:** `{0, 1, 2,...} and {0, 1, 2,..., ω}`
+- **Context:** sequence of ordinal numbers begins as follows: ordinals ω and ω + 1 are different but the correspond- 0, 1, 2, 3, 4, 5, 6, 7,..., ω, ω + 1, ω + 2, ω + 3,.... cardinality, as figure 1 shows. In fact, all sets that can be
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F22. limit · PDF p.640 · `high`
 
 $$
-0, 1, 2, 3, 4, 5, 6, 7, . . . , \omega , \omega + 1, \omega + 2, \omega + 3, . . . .
+0, 1, 2, 3, 4, 5, 6, 7,..., \omega, \omega + 1, \omega + 2, \omega + 3,....
 $$
 
-- **Source transcription:** `0, 1, 2, 3, 4, 5, 6, 7, . . . , ω, ω + 1, ω + 2, ω + 3, . . . .`
-- **Context:** ordinals ω and ω + 1 are different but the corresponding sets {0, 1, 2, . . . } and {0, 1, 2, . . . , ω} have the same cardinality, as figure 1 shows. In fact, all sets that can be After this comes the next limit ordinal, which it seems
+- **Source transcription:** `0, 1, 2, 3, 4, 5, 6, 7,..., ω, ω + 1, ω + 2, ω + 3,....`
+- **Context:** ordinals ω and ω + 1 are different but the corresponding sets {0, 1, 2,...} and {0, 1, 2,..., ω} have the same cardinality, as figure 1 shows. In fact, all sets that can be After this comes the next limit ordinal, which it seems
 - **Transcription note:** clean mathematical typography
 
 ### F23. mathematical-expression · PDF p.640 · `medium`
@@ -1292,11 +1286,11 @@ $$
 ### F24. mathematical-expression · PDF p.640 · `high`
 
 $$
-\omega \cdot 2, \omega \cdot 2 + 1, \omega \cdot 2 + 2, . . . , \omega \cdot n, . . . , \omega \cdot n + m, . . . .
+\omega \cdot 2, \omega \cdot 2 + 1, \omega \cdot 2 + 2,..., \omega \cdot n,..., \omega \cdot n + m,....
 $$
 
-- **Source transcription:** `ω · 2, ω · 2 + 1, ω · 2 + 2, . . . , ω · n, . . . , ω · n + m, . . . .`
-- **Context:** The sequence continues as nals different? The point is that although two sets such as {0, 1, 2, . . . } and {0, 1, 2, . . . , ω} have the same cardi- As this discussion indicates, there are two basic rules
+- **Source transcription:** `ω · 2, ω · 2 + 1, ω · 2 + 2,..., ω · n,..., ω · n + m,....`
+- **Context:** The sequence continues as nals different? The point is that although two sets such as {0, 1, 2,...} and {0, 1, 2,..., ω} have the same cardi- As this discussion indicates, there are two basic rules
 - **Transcription note:** clean mathematical typography
 
 ### F25. inequality · PDF p.640 · `high`
@@ -1322,7 +1316,7 @@ $$
 ### F27. limit · PDF p.640 · `high`
 
 $$
-\omega \cdot \omega , or \omega ^{2}
+\omega \cdot \omega, \text{or} \omega ^{2}
 $$
 
 - **Source transcription:** `ω · ω, or ω2`
@@ -1332,20 +1326,20 @@ $$
 ### F28. limit · PDF p.640 · `high`
 
 $$
-\omega ^{2}, \omega ^{2} + 1, . . . , \omega ^{2} + \omega , . . . , \omega ^{2} + \omega \cdot n, . . . , \omega ^{2} \cdot n, . . . .
+\omega ^{2}, \omega ^{2} + 1,..., \omega ^{2} + \omega,..., \omega ^{2} + \omega \cdot n,..., \omega ^{2} \cdot n,....
 $$
 
-- **Source transcription:** `ω2, ω2+ 1, . . . , ω2+ ω, . . . , ω2+ ω · n, . . . , ω2· n, . . . .`
+- **Source transcription:** `ω2, ω2+ 1,..., ω2+ ω,..., ω2+ ω · n,..., ω2· n,....`
 - **Context:** ω · n + m comes the next limit ordinal, which we write nal number is that it is an ordinal number that is bigof such ordinals are ω, the first infinite ordinal, and the set of all countable ordinals, which Cantor denoted
 - **Transcription note:** clean mathematical typography
 
 ### F29. limit · PDF p.640 · `high`
 
 $$
-\omega ^{3}, \omega ^{3} + 1, . . . , \omega ^{3} + \omega , . . . , \omega ^{3} + \omega ^{2}, . . . , \omega ^{3} \cdot n, . . . .
+\omega ^{3}, \omega ^{3} + 1,..., \omega ^{3} + \omega,..., \omega ^{3} + \omega ^{2},..., \omega ^{3} \cdot n,....
 $$
 
-- **Source transcription:** `ω3, ω3+ 1, . . . , ω3+ ω, . . . , ω3+ ω2, . . . , ω3· n, . . . .`
+- **Source transcription:** `ω3, ω3+ 1,..., ω3+ ω,..., ω3+ ω2,..., ω3· n,....`
 - **Context:** Eventually, we reach ω3and the sequence continues as by ω1. The second of these is the first uncountable ordinal: uncountable since it cannot include itself as The next limit ordinal is ω4, and so on. The first limit
 - **Transcription note:** clean mathematical typography
 
@@ -1362,7 +1356,7 @@ $$
 ### F31. equation-or-identity · PDF p.641 · `high`
 
 $$
-x =_{n \in \mathbb{N}} f (n)2^{- (n + 1 )} ,
+x =_{n \in \mathbb{N}} f (n)2^{- (n + 1 )},
 $$
 
 - **Source transcription:** `x =n∈Nf (n)2-(n+1),`
@@ -1382,31 +1376,35 @@ $$
 ### F33. mathematical-expression · PDF p.641 · `high`
 
 $$
-\aleph _{0}, \aleph _{1}, . . . , \aleph _{\omega} , \aleph _{\omega + 1} , . . . , \aleph _{\omega \omega} , . . . ,
+\aleph _{0}, \aleph _{1},..., \aleph _{\omega}, \aleph _{\omega + 1},..., \aleph _{\omega \omega},...,
 $$
 
-- **Source transcription:** `ℵ0, ℵ1, . . . , ℵω, ℵω+1, . . . , ℵωω, . . . ,`
-- **Context:** also produce the sequence of infinite, or transfinite, cardinals: ℵω1, . . . , ℵω2, . . . , ℵωω, . . . . Given two natural numbers, we can calculate their
+- **Source transcription:** `ℵ0, ℵ1,..., ℵω, ℵω+1,..., ℵωω,...,`
+- **Context:** also produce the sequence of infinite, or transfinite, cardinals: ℵω1,..., ℵω2,..., ℵωω,.... Given two natural numbers, we can calculate their
 - **Transcription note:** clean mathematical typography
 
 ### F34. mathematical-expression · PDF p.641 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {0} \cup {1,^{1}
-$$
+```
 
 - **Source transcription:** `{0} ∪{1,1`
-- **Context:** can find a small neighborhood around x that contains no other points in X. For example, if X is the 2, 1 3, . . . }, then all points in X are isolated
+- **Context:** can find a small neighborhood around x that contains no other points in X. For example, if X is the 2, 1 3,...}, then all points in X are isolated
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F35. mathematical-expression · PDF p.641 · `low`
 
-$$
-, . . ._{3} }
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `3, . . . }`
-- **Context:** 3, . . . }, then all points in X are isolated
+```text
+, . . ._{3} }
+```
+
+- **Source transcription:** `3,...}`
+- **Context:** 3,...}, then all points in X are isolated
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F36. mathematical-expression · PDF p.641 · `medium`
@@ -1436,7 +1434,7 @@ X^{n + 1}
 $$
 
 - **Source transcription:** `Xn+1`
-- **Context:** X0⊇X1⊇X2⊇· · · , where Xn+1is the derivative
+- **Context:** X0⊇X1⊇X2⊇· · ·, where Xn+1is the derivative
 - **Transcription note:** clean mathematical typography
 
 ### F39. mathematical-expression · PDF p.641 · `low`
@@ -1446,7 +1444,7 @@ X^{0} \supseteq X^{1} \supseteq X^{2} \supseteq \cdot \cdot \cdot
 $$
 
 - **Source transcription:** `X0⊇X1⊇X2⊇· · ·`
-- **Context:** X0⊇X1⊇X2⊇· · · , where Xn+1is the derivative
+- **Context:** X0⊇X1⊇X2⊇· · ·, where Xn+1is the derivative
 - **Transcription note:** expression appears truncated
 
 ### F40. definition · PDF p.641 · `high`
@@ -1462,7 +1460,7 @@ $$
 ### F41. definition · PDF p.641 · `high`
 
 $$
-\aleph _{\alpha} + \aleph _{\beta} = \aleph _{\alpha}\aleph _{\beta} = \max(\aleph _{\alpha}, \aleph _{\beta}) = \aleph _{\max (\alpha ,\beta )} .
+\aleph _{\alpha} + \aleph _{\beta} = \aleph _{\alpha}\aleph _{\beta} = \max(\aleph _{\alpha}, \aleph _{\beta}) = \aleph _{\max (\alpha,\beta )}.
 $$
 
 - **Source transcription:** `ℵα + ℵβ = ℵαℵβ = max(ℵα, ℵβ) = ℵmax(α,β).`
@@ -1502,7 +1500,7 @@ $$
 ### F45. mathematical-expression · PDF p.642 · `medium`
 
 $$
-{\varnothing , {\varnothing , {\varnothing }}}
+{\varnothing, {\varnothing, {\varnothing }}}
 $$
 
 - **Source transcription:** `{∅, {∅, {∅}}}`
@@ -1512,7 +1510,7 @@ $$
 ### F46. mathematical-expression · PDF p.642 · `medium`
 
 $$
-{\varnothing , {\varnothing }}
+{\varnothing, {\varnothing }}
 $$
 
 - **Source transcription:** `{∅, {∅}}`
@@ -1542,7 +1540,7 @@ $$
 ### F49. inequality · PDF p.643 · `high`
 
 $$
-V_{\beta}, \beta < \lambda ,
+V_{\beta}, \beta < \lambda,
 $$
 
 - **Source transcription:** `Vβ, β < λ,`
@@ -1551,9 +1549,11 @@ $$
 
 ### F50. equation-or-identity · PDF p.643 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y = {\phi (u) :
-$$
+```
 
 - **Source transcription:** `y = {φ(u) :`
 - **Context:** class1restricted to x, then there is a set y = {φ(u) :
@@ -1561,9 +1561,11 @@ $$
 
 ### F51. mathematical-expression · PDF p.643 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u \in x}.
-$$
+```
 
 - **Source transcription:** `u ∈x}.`
 - **Context:** (iv) Replacement. If x is a set and φ is a functionclass1restricted to x, then there is a set y = {φ(u) : " (v) Union. For every set x, there is a set
@@ -1572,7 +1574,7 @@ $$
 ### F52. mathematical-expression · PDF p.644 · `high`
 
 $$
-⟨V_{\omega} , \in ⟩
+\langle V_{\omega}, \in \rangle
 $$
 
 - **Source transcription:** `⟨Vω, ∈⟩`
@@ -1582,7 +1584,7 @@ $$
 ### F53. mathematical-expression · PDF p.644 · `high`
 
 $$
-⟨V_{\omega + \omega} , \in ⟩
+\langle V_{\omega + \omega}, \in \rangle
 $$
 
 - **Source transcription:** `⟨Vω+ω, ∈⟩`
@@ -1602,7 +1604,7 @@ $$
 ### F55. equation-or-identity · PDF p.644 · `high`
 
 $$
-\forall x\forall y(\forall z(z \in x ↔z \in y) \to x = y).
+\forall x\forall y(\forall z(z \in x \leftrightarrow z \in y) \to x = y).
 $$
 
 - **Source transcription:** `∀x∀y(∀z(z ∈x ↔z ∈y) →x = y).`
@@ -1621,9 +1623,11 @@ $$
 
 ### F57. mathematical-expression · PDF p.644 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 V_{\omega + n} .)
-$$
+```
 
 - **Source transcription:** `Vω+n.)`
 - **Context:** any set Vω+n and Vω+ω is the union of the sets Vω+n.)
@@ -1642,7 +1646,7 @@ $$
 ### F59. mathematical-expression · PDF p.644 · `medium`
 
 $$
-\neg \varphi , (\varphi ∧\psi ), (\varphi ∨\psi ),
+\neg \varphi, (\varphi \land \psi ), (\varphi \lor \psi ),
 $$
 
 - **Source transcription:** `¬ϕ, (ϕ ∧ψ), (ϕ ∨ψ),`
@@ -1652,7 +1656,7 @@ $$
 ### F60. mathematical-expression · PDF p.644 · `high`
 
 $$
-(\varphi \to \psi ), (\varphi ↔\psi ), \forall x\varphi , and \exists x\varphi
+(\varphi \to \psi ), (\varphi \leftrightarrow \psi ), \forall x\varphi, \text{and} \exists x\varphi
 $$
 
 - **Source transcription:** `(ϕ →ψ), (ϕ ↔ψ), ∀xϕ, and ∃xϕ`
@@ -1732,7 +1736,7 @@ $$
 ### F68. equation-or-identity · PDF p.644 · `high`
 
 $$
-\forall z(z \in y ↔z = x)
+\forall z(z \in y \leftrightarrow z = x)
 $$
 
 - **Source transcription:** `∀z(z ∈y ↔z = x)`
@@ -1742,7 +1746,7 @@ $$
 ### F69. definition · PDF p.645 · `high`
 
 $$
-\forall z(z \in y ↔z \in x ∧z \in b)
+\forall z(z \in y \leftrightarrow z \in x \land z \in b)
 $$
 
 - **Source transcription:** `∀z(z ∈y ↔z ∈x ∧z ∈b)`
@@ -1762,7 +1766,7 @@ $$
 ### F71. equation-or-identity · PDF p.645 · `high`
 
 $$
-M = ⟨M, E⟩
+M = \langle M, E\rangle
 $$
 
 - **Source transcription:** `M = ⟨M, E⟩`
@@ -1771,9 +1775,11 @@ $$
 
 ### F72. equation-or-identity · PDF p.646 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 0 = 1 is not provable in ZFC.
-$$
+```
 
 - **Source transcription:** `0 = 1 is not provable in ZFC.`
 - **Context:** translation into the language of set theory of: so is ZFC plus the negation of ϕ. That is, one assumes that there is a model M of ZFC and proves the existence of two models of ZFC: one where ϕ holds, and
@@ -1781,9 +1787,11 @@ $$
 
 ### F73. equation-or-identity · PDF p.646 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \aleph _{1}^{\aleph 0}
-$$
+```
 
 - **Source transcription:** `ℵ0= ℵ1`
 - **Context:** lently, that 2ℵ0= ℵ1, the version of the statement that
@@ -1792,7 +1800,7 @@ $$
 ### F74. mathematical-expression · PDF p.647 · `high`
 
 $$
-\aleph _{\alpha + 1} .
+\aleph _{\alpha + 1}.
 $$
 
 - **Source transcription:** `ℵα+1.`
@@ -1821,9 +1829,11 @@ $$
 
 ### F77. mathematical-expression · PDF p.647 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {a : a \in
-$$
+```
 
 - **Source transcription:** `{a : a ∈`
 - **Context:** That is, Lα+1 consists of all sets of the form {a : a ∈
@@ -1872,7 +1882,7 @@ $$
 ### F82. definition · PDF p.648 · `high`
 
 $$
-c(n) = 1 if and only if g(n) \in A.
+c(n) = 1 \text{\text{if} \text{and} only \text{if}} g(n) \in A.
 $$
 
 - **Source transcription:** `c(n) = 1 if and only if g(n) ∈A.`
@@ -1942,7 +1952,7 @@ $$
 ### F89. inequality · PDF p.649 · `high`
 
 $$
-⟨c_{\alpha} : \alpha < \aleph ^{M}
+\langle c_{\alpha} : \alpha < \aleph ^{M}
 $$
 
 - **Source transcription:** `⟨cα : α < ℵM`
@@ -1952,7 +1962,7 @@ $$
 ### F90. inequality · PDF p.649 · `high`
 
 $$
-M[⟨c_{\alpha} : \alpha < \aleph \frac{M}{2}⟩].
+M[\langle c_{\alpha} : \alpha < \aleph \frac{M}{2}\rangle ].
 $$
 
 - **Source transcription:** `M[⟨cα : α < ℵM2⟩].`
@@ -1972,7 +1982,7 @@ $$
 ### F92. mathematical-expression · PDF p.649 · `high`
 
 $$
-⟨c_{n} : n \in \mathbb{N}⟩
+\langle c_{n} : n \in \mathbb{N}\rangle
 $$
 
 - **Source transcription:** `⟨cn : n ∈N⟩`
@@ -1982,7 +1992,7 @@ $$
 ### F93. mathematical-expression · PDF p.649 · `high`
 
 $$
-M[⟨c_{n} : n \in \mathbb{N}⟩]
+M[\langle c_{n} : n \in \mathbb{N}\rangle ]
 $$
 
 - **Source transcription:** `M[⟨cn : n ∈N⟩]`
@@ -2111,9 +2121,11 @@ $$
 
 ### F106. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{\kappa} F(\kappa )
-$$
+```
 
 - **Source transcription:** `κ= F(κ)`
 - **Context:** ing extension of L in which 2κ= F(κ), for all regu-
@@ -2131,9 +2143,11 @@ $$
 
 ### F108. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \aleph _{7}^{\aleph 0}
-$$
+```
 
 - **Source transcription:** `ℵ0= ℵ7`
 - **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -2141,9 +2155,11 @@ $$
 
 ### F109. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \aleph _{20}^{\aleph 2}
-$$
+```
 
 - **Source transcription:** `ℵ2= ℵ20`
 - **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -2151,9 +2167,11 @@ $$
 
 ### F110. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \aleph _{101}^{\aleph 3} ,
-$$
+```
 
 - **Source transcription:** `ℵ3= ℵ101,`
 - **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -2161,9 +2179,11 @@ $$
 
 ### F111. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \aleph _{20}^{\aleph 1}
-$$
+```
 
 - **Source transcription:** `ℵ1= ℵ20`
 - **Context:** where 2ℵ0= ℵ7, 2ℵ1= ℵ20, 2ℵ2= ℵ20, 2ℵ3= ℵ101,
@@ -2221,9 +2241,11 @@ $$
 
 ### F117. equation-or-identity · PDF p.653 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =^{\kappa} \kappa ^{+}
-$$
+```
 
 - **Source transcription:** `κ= κ+`
 - **Context:** 2α= α+for all α < κ, then 2κ= κ+. That is, if the
@@ -2231,9 +2253,11 @@ $$
 
 ### F118. mathematical-expression · PDF p.653 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0,^{1}
-$$
+```
 
 - **Source transcription:** `[0,1`
 - **Context:** For example, if A is the interval [0,1
@@ -2241,9 +2265,11 @@ $$
 
 ### F119. equation-or-identity · PDF p.653 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A = [0,^{1}
-$$
+```
 
 - **Source transcription:** `A = [0,1`
 - **Context:** 2], then a winning strategy for player I is simply to start by play- 4), then player II wins the game by playing 1 in her first move. But for most
@@ -2302,21 +2328,21 @@ $$
 ### F125. mathematical-expression · PDF p.653 · `high`
 
 $$
-f(n_{0}, n_{1}, . . . , n_{2 k} )
+f(n_{0}, n_{1},..., n_{2 k} )
 $$
 
-- **Source transcription:** `f(n0, n1, . . . , n2k)`
-- **Context:** f(n0, n1, . . . , n2k) in her kth turn, whatever moves are
+- **Source transcription:** `f(n0, n1,..., n2k)`
+- **Context:** f(n0, n1,..., n2k) in her kth turn, whatever moves are
 - **Transcription note:** clean mathematical typography
 
 ### F126. equation-or-identity · PDF p.654 · `high`
 
 $$
-a = ⟨n_{0}, n_{2}, n_{4}, . . . ⟩
+a = \langle n_{0}, n_{2}, n_{4},... \rangle
 $$
 
-- **Source transcription:** `a = ⟨n0, n2, n4, . . . ⟩`
-- **Context:** so that the sequence a = ⟨n0, n2, n4, . . . ⟩represents
+- **Source transcription:** `a = ⟨n0, n2, n4,... ⟩`
+- **Context:** so that the sequence a = ⟨n0, n2, n4,... ⟩represents
 - **Transcription note:** clean mathematical typography
 
 ### F127. mathematical-expression · PDF p.654 · `high`
@@ -2400,7 +2426,7 @@ Four years later, Ernst Zermelo gave a proof of the well-ordering principle that
 
 ### T5. Theory statement · PDF p.638-658 · `medium`
 
-AC states that for every set X of pairwise-disjoint nonempty sets there is a set that contains exactly one element from each set in X .
+AC states that for every set X of pairwise-disjoint nonempty sets there is a set that contains exactly one element from each set in X.
 
 ### T6. Axiom · PDF p.638-658 · `medium`
 
@@ -2412,27 +2438,27 @@ But a moment of reflection shows that there cannot be such a set, since it would
 
 ### T8. Axiom · PDF p.638-658 · `high`
 
-It was later improved through contributions from skolem [VI.81], Abraham Fraenkel, and von neumann [VI.91], becoming what is now known as Zermelo-Fraenkel set theory with the axiom of choice , or ZFC.
+It was later improved through contributions from skolem [VI.81], Abraham Fraenkel, and von neumann [VI.91], becoming what is now known as Zermelo-Fraenkel set theory with the axiom of choice, or ZFC.
 
 ### T9. Axiom · PDF p.638-658 · `high`
 
-Usually a further axiom appears on this list, called the pairing axiom .
+Usually a further axiom appears on this list, called the pairing axiom.
 
 ### T10. Theory statement · PDF p.638-658 · `medium`
 
-It asserts that for any two sets A and B the set { A, B } exists.
+It asserts that for any two sets A and B the set {A, B} exists.
 
 ### T11. Axiom · PDF p.638-658 · `high`
 
-Applying the union axiom to the set { A, B } one then gets the union A ∪ B of A and B .
+Applying the union axiom to the set {A, B} one then gets the union A ∪ B of A and B.
 
 ### T12. Axiom · PDF p.638-658 · `high`
 
-Another important axiom that appeared in Zermelo’s original list, one that is both natural and very useful, is the axiom of separation .
+Another important axiom that appeared in Zermelo’s original list, one that is both natural and very useful, is the axiom of separation.
 
 ### T13. Theory statement · PDF p.638-658 · `medium`
 
-It states that for every set A and every definable property P , the set of elements of A that have the property P is also a set.
+It states that for every set A and every definable property P, the set of elements of A that have the property P is also a set.
 
 ### T14. Axiom · PDF p.638-658 · `high`
 
@@ -2440,7 +2466,7 @@ But this axiom is a consequence of the axiom of replacement, so there is no need
 
 ### T15. Axiom · PDF p.638-658 · `high`
 
-Using the axiom of separation one can easily prove the existence of the empty set ∅ , as well as the intersection A ∩ B and difference A - B of any two sets A and B .
+Using the axiom of separation one can easily prove the existence of the empty set ∅, as well as the intersection A ∩ B and difference A - B of any two sets A and B.
 
 ### T16. Axiom · PDF p.638-658 · `high`
 
@@ -2456,11 +2482,11 @@ Since, for reasons to be explained below, models of ZFC are x whose not easy to 
 
 ### T19. Axiom · PDF p.638-658 · `high`
 
-For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx .
+For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx.
 
 ### T20. Axiom · PDF p.638-658 · `high`
 
-(If we replaced E by ∈ and “element of M ” by “set” in the last sentence, then we would recover the usual union axiom.) The set ⟨ V ω , ∈⟩ is a model of all the axioms of ZFC except infinity, and ⟨ V ω + ω , ∈⟩ is a model of ZFC except replacement.
+(If we replaced E by ∈ and “element of M ” by “set” in the last sentence, then we would recover the usual union axiom.) The set ⟨ V ω, ∈⟩ is a model of all the axioms of ZFC except infinity, and ⟨ V ω + ω, ∈⟩ is a model of ZFC except replacement.
 
 ### T21. Axiom · PDF p.638-658 · `high`
 
@@ -2472,7 +2498,7 @@ Axiom (i), the axiom of extensionality, states that a set is something entirely 
 
 ### T23. Axiom · PDF p.638-658 · `high`
 
-The powerset axiom is what we use to get from V α to V α + 1 .
+The powerset axiom is what we use to get from V α to V α + 1.
 
 ### T24. Axiom · PDF p.638-658 · `high`
 
@@ -2484,7 +2510,7 @@ Indeed, in the context of the other ZFC axioms, this axiom is equivalent to the 
 
 ### T26. Axiom · PDF p.638-658 · `high`
 
-The axiom of replacement is used to continue the construction of V at limit stages λ .
+The axiom of replacement is used to continue the construction of V at limit stages λ.
 
 ### T27. Axiom · PDF p.638-658 · `high`
 
@@ -2492,11 +2518,11 @@ By the axiom of replacement these sets form a set.
 
 ### T28. Axiom · PDF p.638-658 · `high`
 
-Now, by an application of the union axiom to this set one obtains V λ .
+Now, by an application of the union axiom to this set one obtains V λ.
 
 ### T29. Axiom · PDF p.638-658 · `high`
 
-Finally, the axiom of regularity states that all sets are obtained in this way: that is, the universe of all sets is precisely V .
+Finally, the axiom of regularity states that all sets are obtained in this way: that is, the universe of all sets is precisely V.
 
 ### T30. Axiom · PDF p.638-658 · `high`
 
@@ -2504,7 +2530,7 @@ The axiom of choice is equivalent, in the context of the other ZFC axioms, to th
 
 ### T31. Axiom · PDF p.638-658 · `high`
 
-Here is how the axiom of extensionality is expressed in this language: ∀ x ∀ y( ∀ z(z ∈ x ↔ z ∈ y) → x = y).
+Here is how the axiom of extensionality is expressed in this language: ∀ x ∀ y(∀ z(z ∈ x ↔ z ∈ y) → x = y).
 
 ### T32. Formula / identity · PDF p.638-658 · `medium`
 
@@ -2516,7 +2542,7 @@ It is an example of a formula in our language.
 
 ### T34. Formula / identity · PDF p.638-658 · `medium`
 
-Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩ , where E is a binary relation on M .
+Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩, where E is a binary relation on M.
 
 ### T35. Axiom · PDF p.638-658 · `high`
 
@@ -2532,15 +2558,15 @@ Once we have defined what a formula is, we are in a position to make many statem
 
 ### T38. Axiom · PDF p.638-658 · `high`
 
-For example, the axiom of replacement involves the notion of a function-class .
+For example, the axiom of replacement involves the notion of a function-class.
 
 ### T39. Formula / identity · PDF p.638-658 · `medium`
 
-For example, the operation that takes each set a to the singleton { a } is definable, and this depends on the fact that the statement y = { x } can be expressed by the formula ∀ z(z ∈ y ↔ z = x) .
+For example, the operation that takes each set a to the singleton {a} is definable, and this depends on the fact that the statement y = {x} can be expressed by the formula ∀ z(z ∈ y ↔ z = x).
 
 ### T40. Formula / identity · PDF p.638-658 · `medium`
 
-For example, the function-class that, for a fixed set b , takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b) , which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters .
+For example, the function-class that, for a fixed set b, takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b), which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters.
 
 ### T41. Formula / identity · PDF p.638-658 · `medium`
 
@@ -2564,7 +2590,7 @@ Does the theorem not lead to a contradiction and therefore imply that there are 
 
 ### T46. Theorem · PDF p.638-658 · `high`
 
-Branches of Mathematics or even some set M , and therefore by the Löwenheim- Skolem theorem also some countable set M , which is a model of ZFC.
+Branches of Mathematics or even some set M, and therefore by the Löwenheim- Skolem theorem also some countable set M, which is a model of ZFC.
 
 ### T47. Theory statement · PDF p.638-658 · `medium`
 
@@ -2592,19 +2618,19 @@ This is because another theorem of Gödel, called the completeness theorem for f
 
 ### T53. Formula / identity · PDF p.638-658 · `medium`
 
-The Continuum Hypothesis Cantor’s continuum hypothesis (CH), first formulated in 1878, states that every infinite set of real numbers is either countable or has the same cardinality as R .
+The Continuum Hypothesis Cantor’s continuum hypothesis (CH), first formulated in 1878, states that every infinite set of real numbers is either countable or has the same cardinality as R.
 
 ### T54. Theory statement · PDF p.638-658 · `medium`
 
-In ZFC, since AC implies that every set, and in particular every infinite set of real numbers, can be put into one-to-one and onto correspondence with a cardinal number, one can easily see that CH is equivalent to the assertion that the cardinality of R is ℵ 1 , or equivalently, that 2 ℵ 0 = ℵ 1 , the version of the statement that we mentioned earlier.
+In ZFC, since AC implies that every set, and in particular every infinite set of real numbers, can be put into one-to-one and onto correspondence with a cardinal number, one can easily see that CH is equivalent to the assertion that the cardinality of R is ℵ 1, or equivalently, that 2 ℵ 0 = ℵ 1, the version of the statement that we mentioned earlier.
 
 ### T55. Formula / identity · PDF p.638-658 · `medium`
 
-That is, L α + 1 consists of all sets of the form { a : a ∈ L α and ϕ(a) holds in L α } , where ϕ(x) is a formula of the language of set theory that may mention elements of L α .
+That is, L α + 1 consists of all sets of the form {a : a ∈ L α and ϕ(a) holds in L α}, where ϕ(x) is a formula of the language of set theory that may mention elements of L α.
 
 ### T56. Formula / identity · PDF p.638-658 · `medium`
 
-The verification of AC is based on the fact that every element of L is defined at some stage α , and so it is uniquely determined by a formula and some ordinals.
+The verification of AC is based on the fact that every element of L is defined at some stage α, and so it is uniquely determined by a formula and some ordinals.
 
 ### T57. Theory statement · PDF p.638-658 · `medium`
 
@@ -2612,23 +2638,23 @@ This shows that if ZF (i.e., ZFC minus AC) is consistent, then so is ZFC.
 
 ### T58. Theorem · PDF p.638-658 · `high`
 
-Then, with the help of the Löwenheim-Skolem theorem, one can show that there is a countable subset X of L β that contains r and satisfies the same axioms as L β .
+Then, with the help of the Löwenheim-Skolem theorem, one can show that there is a countable subset X of L β that contains r and satisfies the same axioms as L β.
 
 ### T59. Formula / identity · PDF p.638-658 · `medium`
 
-And then one shows that X must be isomorphic to L α for some countable ordinal α , via an isomorphism that is the identity on r ; this finishes the proof that r appears at a countable stage.
+And then one shows that X must be isomorphic to L α for some countable ordinal α, via an isomorphism that is the identity on r; this finishes the proof that r appears at a countable stage.
 
 ### T60. Conjecture · PDF p.638-658 · `high`
 
-He showed that in L a well-known conjecture called Suslin’s hypothesis was false (see section 10 below) and isolated two important combinatorial principles, known as ♦ (diamond) and □ (square), that hold in L .
+He showed that in L a well-known conjecture called Suslin’s hypothesis was false (see section 10 below) and isolated two important combinatorial principles, known as ♦ (diamond) and □ (square), that hold in L.
 
 ### T61. Theorem · PDF p.638-658 · `high`
 
-However, by the Löwenheim-Skolem theorem, every model M of ZFC has a countable submodel N that satisfies exactly the same sentences of the language of set theory as M .
+However, by the Löwenheim-Skolem theorem, every model M of ZFC has a countable submodel N that satisfies exactly the same sentences of the language of set theory as M.
 
 ### T62. Axiom · PDF p.638-658 · `high`
 
-The reason for this is that if, as before, M = L α , and we want to ensure that M[c] = L α (c) is still a model of ZFC, then we do not want c to have any special property that would interfere in the construction of M[c] and cause some ZFC axiom not to hold any more.
+The reason for this is that if, as before, M = L α, and we want to ensure that M[c] = L α (c) is still a model of ZFC, then we do not want c to have any special property that would interfere in the construction of M[c] and cause some ZFC axiom not to hold any more.
 
 ### T63. Formula / identity · PDF p.638-658 · `medium`
 
@@ -2636,7 +2662,7 @@ These statements are by no means easy to prove, but very roughly what Cohen show
 
 ### T64. Formula / identity · PDF p.638-658 · `medium`
 
-But since the whole sequence of c n s is generic over L , no formula can distinguish one of the c n s from another unless they appear as parameters in the formula.
+But since the whole sequence of c n s is generic over L, no formula can distinguish one of the c n s from another unless they appear as parameters in the formula.
 
 ### T65. Conjecture · PDF p.638-658 · `high`
 
@@ -2644,7 +2670,7 @@ He also constructed a model of ZFC where every definable set of real numbers is 
 
 ### T66. Theory statement · PDF p.638-658 · `medium`
 
-Another important development has been the use of class forcing by Anthony Dodd and Ronald Jensen for coding the universe into a single real number, which shows that, amazingly, one can always use forcing to turn any model M into a model of the form L(r) for some real number r .
+Another important development has been the use of class forcing by Anthony Dodd and Ronald Jensen for coding the universe into a single real number, which shows that, amazingly, one can always use forcing to turn any model M into a model of the form L(r) for some real number r.
 
 ### T67. Theorem · PDF p.638-658 · `high`
 
@@ -2656,7 +2682,7 @@ So, why do we not add to ZFC the axiom that says that there is a cardinal κ suc
 
 ### T69. Axiom · PDF p.638-658 · `high`
 
-This axiom, with the further requirement that κ be regular , that is, not the limit of fewer than κ smaller cardinals, was proposed in 1930 by sierpi´nski [VI.77] and tarski [VI.87], and it is the first of the largecardinal axioms .
+This axiom, with the further requirement that κ be regular, that is, not the limit of fewer than κ smaller cardinals, was proposed in 1930 by sierpi´nski [VI.77] and tarski [VI.87], and it is the first of the largecardinal axioms.
 
 ### T70. Theorem · PDF p.638-658 · `high`
 
@@ -2668,7 +2694,7 @@ The natural generalization of the theorem to ω 1 turns out to be false.
 
 ### T72. Theorem · PDF p.638-658 · `high`
 
-The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact .
+The problem of whether Ramsey’s theorem can be generalized to some uncountable cardinal leads naturally to cardinals that are called weakly compact.
 
 ### T73. Theorem · PDF p.638-658 · `high`
 
@@ -2692,11 +2718,11 @@ So, while the axiom that asserts the existence of a measurable cardinal cannot s
 
 ### T78. Axiom · PDF p.638-658 · `medium`
 
-That is, there are largecardinal axioms A 1 and A 2 such that the consistency of ZFC plus ϕ implies that of ZFC plus A 1 and is implied by the consistency of ZFC plus A 2 .
+That is, there are largecardinal axioms A 1 and A 2 such that the consistency of ZFC plus ϕ implies that of ZFC plus A 1 and is implied by the consistency of ZFC plus A 2.
 
 ### T79. Theorem · PDF p.638-658 · `high`
 
-Indeed, if the lower bound for a sentence ϕ is greater than the upper bound for another sentence ψ , then we can conclude, via Gödel’s incompleteness theorem, that ψ does not imply ϕ .
+Indeed, if the lower bound for a sentence ϕ is greater than the upper bound for another sentence ψ, then we can conclude, via Gödel’s incompleteness theorem, that ψ does not imply ϕ.
 
 ### T80. Theory statement · PDF p.638-658 · `medium`
 
@@ -2728,7 +2754,7 @@ The intimate connection between large cardinals and the determinacy of simple se
 
 ### T87. Theorem · PDF p.638-658 · `high`
 
-For example, in the space C[ 0 , 1 ] of continuous real-valued functions on [ 0 , 1 ] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2 .
+For example, in the space C[0, 1] of continuous real-valued functions on [0, 1] with the sup norm, the set of everywhere differentiable functions is coanalytic, and the set of functions that satisfy the mean value theorem is Π 1 2.
 
 ### T88. Axiom · PDF p.638-658 · `high`
 
@@ -2740,11 +2766,11 @@ This axiom is known as projective determinacy (PD).
 
 ### T90. Theory statement · PDF p.638-658 · `medium`
 
-In particular, since every uncountable perfect set has the same cardinality as R , it implies that there is no projective counterexample to CH.
+In particular, since every uncountable perfect set has the same cardinality as R, it implies that there is no projective counterexample to CH.
 
 ### T91. Theorem · PDF p.638-658 · `high`
 
-From the construction of Solovay and Tennenbaum, Martin isolated a new principle now known as Martin’s axiom (MA), which generalizes the well-known Baire category theorem .
+From the construction of Solovay and Tennenbaum, Martin isolated a new principle now known as Martin’s axiom (MA), which generalizes the well-known Baire category theorem.
 
 ### T92. Theory statement · PDF p.638-658 · `medium`
 
@@ -2752,7 +2778,7 @@ The latter states that in every compact Hausdorfftopological space, the intersec
 
 ### T93. Axiom · PDF p.638-658 · `high`
 
-The original formulation of Martin was more closely connected with forcing—hence the term forcing axiom .
+The original formulation of Martin was more closely connected with forcing—hence the term forcing axiom.
 
 ### T94. Axiom · PDF p.638-658 · `high`
 
@@ -2760,7 +2786,7 @@ Stronger forcing axioms can be obtained by expanding the class of partial orderi
 
 ### T95. Axiom · PDF p.638-658 · `high`
 
-An important such strengthening is the proper forcing axiom (PFA), which is formulated for partial orderings that are proper .
+An important such strengthening is the proper forcing axiom (PFA), which is formulated for partial orderings that are proper.
 
 ### T96. Axiom · PDF p.638-658 · `high`
 
@@ -2768,11 +2794,11 @@ The strongest possible forcing axiom of this type was discovered by Foreman, Mag
 
 ### T97. Axiom · PDF p.638-658 · `high`
 
-For example, PFA, and therefore also MM, implies the axiom of projective determinacy (PD), the singular cardinal hypothesis (SCH), and that the cardinality of R is ℵ 2 .
+For example, PFA, and therefore also MM, implies the axiom of projective determinacy (PD), the singular cardinal hypothesis (SCH), and that the cardinality of R is ℵ 2.
 
 ### T98. Axiom · PDF p.638-658 · `high`
 
-A very good example of this is PFA and some combinatorial principles derived from it, like the so-called open coloring axiom , which have been used with great success by Stevo Todorcevic to solve many outstanding problems in general topology and infinite combinatorics.
+A very good example of this is PFA and some combinatorial principles derived from it, like the so-called open coloring axiom, which have been used with great success by Stevo Todorcevic to solve many outstanding problems in general topology and infinite combinatorics.
 
 ### T99. Axiom · PDF p.638-658 · `high`
 
@@ -2784,23 +2810,23 @@ The analogous principle of generic absoluteness, but for proper partial ordering
 
 ### T101. Theory statement · PDF p.638-658 · `medium`
 
-Most notably, Justin Moore has recently proved, following a series of results by Woodin, David Asperó, and Todorcevic, that BPFA implies that the cardinality of R is ℵ 2 .
+Most notably, Justin Moore has recently proved, following a series of results by Woodin, David Asperó, and Todorcevic, that BPFA implies that the cardinality of R is ℵ 2.
 
 ### T102. Theory statement · PDF p.638-658 · `medium`
 
-This kind of generic absoluteness implies that all sets of reals in L( R ) , and in particular the projective sets, are Lebesgue measurable, have the Baire property, etc.
+This kind of generic absoluteness implies that all sets of reals in L(R), and in particular the projective sets, are Lebesgue measurable, have the Baire property, etc.
 
 ### T103. Axiom · PDF p.638-658 · `high`
 
-Another result of Woodin is that there is an axiom, which he calls ( ∗ ) , that is intended to play the role for subsets of ω 1 that PD plays for sets of natural numbers, in the sense that it decides “practically all” questions about those sets.
+Another result of Woodin is that there is an axiom, which he calls (∗), that is intended to play the role for subsets of ω 1 that PD plays for sets of natural numbers, in the sense that it decides “practically all” questions about those sets.
 
 ### T104. Theorem · PDF p.638-658 · `high`
 
-Of course, no consistent axiom can really decide all questions that refer only to subsets of ω 1 , since by Gödel’s incompleteness theorem there will always be undecidable arithmetical statements.
+Of course, no consistent axiom can really decide all questions that refer only to subsets of ω 1, since by Gödel’s incompleteness theorem there will always be undecidable arithmetical statements.
 
 ### T105. Conjecture · PDF p.638-658 · `high`
 
-The main open problem is the Ω -conjecture , whose formulation is quite technical and beyond the scope of this article.
+The main open problem is the Ω -conjecture, whose formulation is quite technical and beyond the scope of this article.
 
 ### T106. Conjecture · PDF p.638-658 · `high`
 
@@ -2812,7 +2838,7 @@ The fact that it has been possible to unify all of classical mathematics into on
 
 ### T108. Axiom · PDF p.638-658 · `high`
 
-The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal .
+The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal.
 
 
 ## Mathematical concept inventory
@@ -3055,7 +3081,7 @@ The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal .
 - **Graph node:** `concept-banach-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 654
-> metrizable space). These include basic examples such as R n , C , separable banach spaces [III.62], etc., where projective sets arise in a very natural way. For example,
+> metrizable space). These include basic examples such as R n, C, separable banach spaces [III.62], etc., where projective sets arise in a very natural way. For example,
 
 ### R10. Topological Spaces (III.90)
 

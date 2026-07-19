@@ -161,7 +161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The attracting basin of ∞ , denoted by A P ( ∞ ) , consists of all initial points z such that P k (z) →∞ as k →∞ .
+> The attracting basin of ∞, denoted by A P (∞), consists of all initial points z such that P k (z) →∞ as k →∞.
 
 ### D2. filled Julia 集合
 
@@ -172,7 +172,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Here, P k (z) stands for the result of applying P to z k times.) The complement of A P ( ∞ ) is called the filled Julia set , and is denoted by K P .
+> (Here, P k (z) stands for the result of applying P to z k times.) The complement of A P (∞) is called the filled Julia set, and is denoted by K P.
 
 ### D3. Julia 集合
 
@@ -183,7 +183,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The common boundary is called the Julia set of P and is denoted by J P .
+> The common boundary is called the Julia set of P and is denoted by J P.
 
 ### D4. Julia 集合
 
@@ -194,12 +194,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The complement of the Julia set is called the Fatou set and any connected component of it is called a Fatou component .
+> The complement of the Julia set is called the Fatou set and any connected component of it is called a Fatou component.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.524 · `high`
 
@@ -233,9 +233,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.524 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P^{k}(z) \to \infty as k \to \infty . (Here, P^{k}(z)
-$$
+```
 
 - **原始转写:** `Pk(z) →∞as k →∞. (Here, Pk(z)`
 - **英文上下文:** denoted by AP(∞), consists of all initial points z such repeated applications of Q1/4) to the rationally indifferent fixed point1 result of applying P to z k times.) The complement of
@@ -244,7 +246,7 @@ $$
 ### F5. mathematical-expression · PDF p.524 · `high`
 
 $$
-J_{1 / 4} .
+J_{1 / 4}.
 $$
 
 - **原始转写:** `J1/4.`
@@ -254,10 +256,10 @@ $$
 ### F6. definition · PDF p.524 · `high`
 
 $$
-z, P(z), P^{2}(z), P^{3}(z), . . .
+z, P(z), P^{2}(z), P^{3}(z),...
 $$
 
-- **原始转写:** `z, P(z), P2(z), P3(z), . . .`
+- **原始转写:** `z, P(z), P2(z), P3(z),...`
 - **英文上下文:** AP(∞) is called the filled Julia set, and is denoted by KP. It can be defined as the set of all points z such that the hard to show that sequences of this kind either tend to ∞or are bounded.)
 - **转写说明:** clean mathematical typography
 
@@ -283,9 +285,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.524 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 5-1)/2
-$$
+```
 
 - **原始转写:** `5-1)/2`
 - **英文上下文:** 5-1)/2. The corresponding c-value is equal to
@@ -293,9 +297,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.524 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \rho _{2} =\rho - e_{1}^{2 \pi i (}
-$$
+```
 
 - **原始转写:** `ρ2 =ρ - e12πi(`
 - **英文上下文:** around an irrationally indifferent fixed point of multiplier those of P. filled Julia set is the closed unit disk, {z : |z| ⩽1}; the ing the fixed point, the action of Qc can, after a suitable
@@ -344,7 +350,7 @@ $$
 ### F15. equation-or-identity · PDF p.524 · `high`
 
 $$
-K_{Q c} = K_{c}, A_{Q c} (\infty ) = A_{c}(\infty ), and J_{Q c} = J_{c}
+K_{Q c} = K_{c}, A_{Q c} (\infty ) = A_{c}(\infty ), \text{and} J_{Q c} = J_{c}
 $$
 
 - **原始转写:** `KQc = Kc, AQc (∞) = Ac(∞), and JQc = Jc`
@@ -374,7 +380,7 @@ $$
 
 **中文导读：** 这是“Julia Sets of Polynomials”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Note that all Julia sets J c are symmetric around 0, owing to the symmetry in the formula: Q c ( - z) = Q c (z) , which implies that if a point z belongs to J c , then so does - z .
+> Note that all Julia sets J c are symmetric around 0, owing to the symmetry in the formula: Q c (- z) = Q c (z), which implies that if a point z belongs to J c, then so does - z.
 
 
 ## 数学概念清单

@@ -18,8 +18,7 @@ summary_en: Within “Partial Differential Equations,” this section develops t
   the source hierarchy and every explicit cross-reference detected in the book.
 intuition: ''
 objects:
-- fundamen-
-- tal solution
+- fundamental solution
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -43,8 +42,7 @@ keywords:
 - IV.12 §3
 - 偏微分方程
 - Partial Differential Equations
-- fundamen-
-- tal solution
+- fundamental solution
 source_synopsis_en: ''
 outline: []
 parent: field-partial-differential-equations
@@ -110,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# General Ideas：complete mathematical theory card
+# General Ideas: complete mathematical theory card
 
 > 中文: **General Ideas**
 
@@ -130,7 +128,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.496 · `high`
 
@@ -144,9 +142,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.496 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E_{d}(t, x) =
-$$
+```
 
 - **Source transcription:** `Ed(t, x) =`
 - **Context:** and when t > 0 it is given by the formula Ed(t, x) =
@@ -175,7 +175,7 @@ $$
 ### F5. inequality · PDF p.496 · `high`
 
 $$
-(-\partial _{t} + \Delta )E = 0 in both regions t < 0 and t > 0,
+(-\partial _{t} + \Delta )E = 0 in both regions t < 0 \text{and} t > 0,
 $$
 
 - **Source transcription:** `(-∂t + Δ)E = 0 in both regions t < 0 and t > 0,`

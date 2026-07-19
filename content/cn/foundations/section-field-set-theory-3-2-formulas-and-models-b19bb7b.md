@@ -148,7 +148,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The symbols of first-order logic are variables such as x, y, z, . . . ; the quantifiers “ ∀ ” (for all) and “ ∃ ” (there exists); the logical connectives “ ¬ ” (not), “ ∧ ” (and), “ ∨ ” (or), “ → ” (if …, then …), and “ ↔ ” (if and only if); the equality symbol “ = ”; and parentheses.
+> The symbols of first-order logic are variables such as x, y, z,...; the quantifiers “ ∀ ” (for all) and “ ∃ ” (there exists); the logical connectives “ ¬ ” (not), “ ∧ ” (and), “ ∨ ” (or), “ → ” (if …, then …), and “ ↔ ” (if and only if); the equality symbol “ = ”; and parentheses.
 
 ### D2. Definition 2
 
@@ -159,7 +159,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This reads as: for every set x and every set y , if every set z belongs to x if and only if it belongs to y (i.e., if x and y have the same elements), then x and y are equal.
+> This reads as: for every set x and every set y, if every set z belongs to x if and only if it belongs to y (i.e., if x and y have the same elements), then x and y are equal.
 
 ### D3. in
 
@@ -170,7 +170,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩ , where E is a binary relation on M .
+> Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩, where E is a binary relation on M.
 
 ### D4. definable parameters
 
@@ -181,17 +181,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, the function-class that, for a fixed set b , takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b) , which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters .
+> For example, the function-class that, for a fixed set b, takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b), which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.644 · `high`
 
 $$
-\forall x\forall y(\forall z(z \in x ↔z \in y) \to x = y).
+\forall x\forall y(\forall z(z \in x \leftrightarrow z \in y) \to x = y).
 $$
 
 - **原始转写:** `∀x∀y(∀z(z ∈x ↔z ∈y) →x = y).`
@@ -201,7 +201,7 @@ $$
 ### F2. definition · PDF p.645 · `high`
 
 $$
-\forall z(z \in y ↔z \in x ∧z \in b)
+\forall z(z \in y \leftrightarrow z \in x \land z \in b)
 $$
 
 - **原始转写:** `∀z(z ∈y ↔z ∈x ∧z ∈b)`
@@ -211,7 +211,7 @@ $$
 ### F3. equation-or-identity · PDF p.645 · `high`
 
 $$
-M = ⟨M, E⟩
+M = \langle M, E\rangle
 $$
 
 - **原始转写:** `M = ⟨M, E⟩`
@@ -225,7 +225,7 @@ $$
 
 **中文导读：** 这是“Formulas and Models”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here is how the axiom of extensionality is expressed in this language: ∀ x ∀ y( ∀ z(z ∈ x ↔ z ∈ y) → x = y).
+> Here is how the axiom of extensionality is expressed in this language: ∀ x ∀ y(∀ z(z ∈ x ↔ z ∈ y) → x = y).
 
 ### T2. 公式性陈述 · PDF p.644-645 · `medium`
 
@@ -243,7 +243,7 @@ $$
 
 **中文导读：** 这是“Formulas and Models”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩ , where E is a binary relation on M .
+> Usually, by “true” we mean “true in the universe V of all sets,” but it also makes sense to ask about the truth or falsity of a formula in any structure of the form ⟨ M, E ⟩, where E is a binary relation on M.
 
 ### T5. 公理 · PDF p.644-645 · `high`
 
@@ -267,19 +267,19 @@ $$
 
 **中文导读：** 这是“Formulas and Models”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the axiom of replacement involves the notion of a function-class .
+> For example, the axiom of replacement involves the notion of a function-class.
 
 ### T9. 公式性陈述 · PDF p.644-645 · `medium`
 
 **中文导读：** 这是“Formulas and Models”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the operation that takes each set a to the singleton { a } is definable, and this depends on the fact that the statement y = { x } can be expressed by the formula ∀ z(z ∈ y ↔ z = x) .
+> For example, the operation that takes each set a to the singleton {a} is definable, and this depends on the fact that the statement y = {x} can be expressed by the formula ∀ z(z ∈ y ↔ z = x).
 
 ### T10. 公式性陈述 · PDF p.644-645 · `medium`
 
 **中文导读：** 这是“Formulas and Models”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, the function-class that, for a fixed set b , takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b) , which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters .
+> For example, the function-class that, for a fixed set b, takes each set a to the set a ∩ b is defined by the formula ∀ z(z ∈ y ↔ z ∈ x ∧ z ∈ b), which depends on the set b : we call b a parameter and we say that the function-class is definable with parameters.
 
 ### T11. 公式性陈述 · PDF p.644-645 · `medium`
 
@@ -315,7 +315,7 @@ $$
 
 **中文导读：** 这是“Formulas and Models”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics or even some set M , and therefore by the Löwenheim- Skolem theorem also some countable set M , which is a model of ZFC.
+> Branches of Mathematics or even some set M, and therefore by the Löwenheim- Skolem theorem also some countable set M, which is a model of ZFC.
 
 
 ## 数学概念清单

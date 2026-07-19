@@ -216,7 +216,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Diophantine Equations：complete mathematical theory card
+# Diophantine Equations: complete mathematical theory card
 
 > 中文: **Diophantine Equations**
 
@@ -236,13 +236,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.73 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + 3 =
-$$
+```
 
 - **Source transcription:** `x2+ 3 =`
 - **Context:** equation x2+ 3 = 0 has no solution if x is required
@@ -250,9 +252,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.73 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** to be real, but in the complex numbers it has the two √ solutions x = ±i infinitely many solutions if we are looking for x and y
@@ -317,7 +321,7 @@ $$
 
 ### T2. Theorem · PDF p.73-74 · `high`
 
-The General Goals of Mathematical Research example, equations of the form y 2 = f(x) , where f (x) is a cubic polynomial in x , may look rather special, but in fact the elliptic curves [III.21] that they define are central to modern number theory, including the proof of Fermat’s last theorem.
+The General Goals of Mathematical Research example, equations of the form y 2 = f(x), where f (x) is a cubic polynomial in x, may look rather special, but in fact the elliptic curves [III.21] that they define are central to modern number theory, including the proof of Fermat’s last theorem.
 
 ### T3. Theorem · PDF p.73-74 · `high`
 
@@ -345,7 +349,7 @@ Of course, Fermat’s last theorem is itself a Diophantine equation, but its stu
 - **Graph node:** `concept-elliptic-curves`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 74
-> is a cubic polynomial in x , may look rather special, but in fact the elliptic curves [III.21] that they define are central to modern number theory, including the proof
+> is a cubic polynomial in x, may look rather special, but in fact the elliptic curves [III.21] that they define are central to modern number theory, including the proof
 
 ### R3. Algebraic Numbers (IV.1)
 

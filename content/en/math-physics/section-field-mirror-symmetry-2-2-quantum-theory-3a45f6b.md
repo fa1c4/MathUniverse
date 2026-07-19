@@ -21,8 +21,7 @@ objects:
 - Hamiltonian Formulation
 - replace the Poisson bracket
 - by
-- commu-
-- tator bracket
+- commutator bracket
 - Schrödinger equation
 - all
 - Symmetry
@@ -35,8 +34,7 @@ objects:
 - higher
 - Feynman diagrams
 - String Theory
-- string coupling con-
-- stant
+- string coupling constant
 - auxiliary
 - this
 - sigma
@@ -67,8 +65,7 @@ keywords:
 - Hamiltonian Formulation
 - replace the Poisson bracket
 - by
-- commu-
-- tator bracket
+- commutator bracket
 - Schrödinger equation
 - all
 - Symmetry
@@ -81,8 +78,7 @@ keywords:
 - higher
 - Feynman diagrams
 - String Theory
-- string coupling con-
-- stant
+- string coupling constant
 - auxiliary
 - this
 - sigma
@@ -244,7 +240,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Quantum Theory：complete mathematical theory card
+# Quantum Theory: complete mathematical theory card
 
 > 中文: **Quantum Theory**
 
@@ -265,21 +261,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 薛定谔方程
 - **Evidence:** PDF p.549-552; confidence `high`
 
-(5) This is called the Schrödinger equation .
+(5) This is called the Schrödinger equation.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.549-552; confidence `medium`
 
-Now the relation [x, p] = i ℏ means that we should represent p as the operator - i ℏ ( d / d x) .
+Now the relation [x, p] = i ℏ means that we should represent p as the operator - i ℏ (d / d x).
 
 ### D3. occupation
 
 - **Chinese term:** occupation
 - **Evidence:** PDF p.549-552; confidence `high`
 
-6 The basis { Ψ n } is called the occupation has energy 1 number basis, since the interpretation is that Ψ n has n energy “quanta” above the ground state.
+6 The basis {Ψ n} is called the occupation has energy 1 number basis, since the interpretation is that Ψ n has n energy “quanta” above the ground state.
 
 ### D4. model
 
@@ -300,7 +296,7 @@ Since the Hamiltonian governs time evolution according to equation (5), this mea
 - **Chinese term:** 所有
 - **Evidence:** PDF p.549-552; confidence `medium`
 
-We call such a term a “correlation function.” If Φ = φ 1 (x 1 ) · · · φ n (x n ) , the answer will depend on the action of the theory, the fields φ i , and the space-time points x i .
+We call such a term a “correlation function.” If Φ = φ 1 (x 1) · · · φ n (x n), the answer will depend on the action of the theory, the fields φ i, and the space-time points x i.
 
 ### D7. Symmetry
 
@@ -319,23 +315,25 @@ The surfaces are called worldsheets.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.549 · `high`
 
 $$
-{\cdot , \cdot } by i/ℏ[\cdot , \cdot ], where [A, B] = AB-BA
+{\cdot, \cdot } by i/ℏ[\cdot, \cdot ], \text{where} [A, B] = AB-BA
 $$
 
-- **Source transcription:** `{· , ·} by i/ℏ[· , ·], where [A, B] = AB-BA`
+- **Source transcription:** `{·, ·} by i/ℏ[·, ·], where [A, B] = AB-BA`
 - **Context:** tors [III.50] acting on a hilbert space [III.37] according to the following rule: replace the Poisson bracket tator bracket and ℏis Planck’s constant. Thus, for example, we get from equation (1) the relation [x, p] = iℏ.
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.549 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [x, p] =
-$$
+```
 
 - **Source transcription:** `[x, p] =`
 - **Context:** ple, we get from equation (1) the relation [x, p] = iℏ.
@@ -363,9 +361,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.549 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 px/ℏ)
-$$
+```
 
 - **Source transcription:** `px/ℏ)`
 - **Context:** ∼exp(ipx/ℏ). Unfortunately, this is not square-
@@ -423,9 +423,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S(x)/ℏ),
-$$
+```
 
 - **Source transcription:** `S(x)/ℏ),`
 - **Context:** Each path x(t) is weighted by the factor exp(iS(x)/ℏ),
@@ -433,9 +435,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.550 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (iS/ℏ) = \cos(S/ℏ) + i \sin(S/ℏ)
-$$
+```
 
 - **Source transcription:** `(iS/ℏ) = cos(S/ℏ) + i sin(S/ℏ)`
 - **Context:** square of its absolute value. principle (see operator algebras [IV.15 §1.3]). changes appreciably when we vary x(t), then the real 2.2.2
@@ -443,9 +447,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [H, A] =
-$$
+```
 
 - **Source transcription:** `[H, A] =`
 - **Context:** [H, A] = 0. That is, A commutes with the Hamiltonian,
@@ -483,9 +489,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a\Psi _{0} =
-$$
+```
 
 - **Source transcription:** `aΨ0 =`
 - **Context:** lowest energy, this state must obey aΨ0 = 0. One then
@@ -533,9 +541,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [a, a^{†}] =
-$$
+```
 
 - **Source transcription:** `[a, a†] =`
 - **Context:** 5. Here is the calculation: [a, a†] = 1 and H = a†a +1
@@ -544,7 +554,7 @@ $$
 ### F23. equation-or-identity · PDF p.550 · `high`
 
 $$
-[H, a^{†}] = a^{†} and [H, a] = -a
+[H, a^{†}] = a^{†} \text{and} [H, a] = -a
 $$
 
 - **Source transcription:** `[H, a†] = a†and [H, a] = -a`
@@ -573,9 +583,11 @@ $$
 
 ### F26. definition · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2 k}x\exp^{2} + \lambda x(-\frac{1}{2}^{3}x. The^{2} +
-$$
+```
 
 - **Source transcription:** `x2kxexp2 + λx(-123x. The2 +`
 - **Context:** defined by x and p. Path-Integral Formulation
@@ -593,9 +605,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.550 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \lambda x^{3})
-$$
+```
 
 - **Source transcription:** `λx3)`
 - **Context:** λx3) dx, which we denote by ⟨xk⟩. The value at λ = 0
@@ -608,7 +622,7 @@ $$
 $$
 
 - **Source transcription:** `λx3+λ2x6/2+· · ·`
-- **Context:** λx3+λ2x6/2+· · · , and evaluate each term by the same
+- **Context:** λx3+λ2x6/2+· · ·, and evaluate each term by the same
 - **Transcription note:** expression appears truncated
 
 ### F30. equation-or-identity · PDF p.551 · `high`
@@ -643,12 +657,14 @@ $$
 
 ### F33. transform · PDF p.551 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \exp(-\frac{1}{2}x^{2} + Jx) dx =
-$$
+```
 
 - **Source transcription:** `exp(-12x2 + Jx) dx =`
-- **Context:** we quantize the real field φ, the Fourier components 7. Consider exp(-1 2(x + J)2) exp( 1
+- **Context:** we quantize the real field φ, the Fourier components 7. Consider exp(-1 2(x + J)2) exp(1
 - **Transcription note:** expression appears truncated
 
 ### F34. mathematical-expression · PDF p.551 · `high`
@@ -657,7 +673,7 @@ $$
 (-\frac{1}{2}(x + J)^{2}) \exp(\frac{1}{2}J^{2}) dx
 $$
 
-- **Source transcription:** `(-12(x + J)2) exp( 12J2) dx`
+- **Source transcription:** `(-12(x + J)2) exp(12J2) dx`
 - **Context:** 2x2 + Jx) dx = exp(-1 √ 2π exp(1
 - **Transcription note:** clean mathematical typography
 
@@ -761,7 +777,7 @@ This is a form of Heisenberg’s uncertainty principle (see operator algebras [I
 - **Graph node:** `concept-compactness`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 549
-> we identified x and x + 2 πR , for some number (radius) R > 0. Topologically, this compactifies [III.9] R to a circle, but note that Ψ will be single-valued only if
+> we identified x and x + 2 πR, for some number (radius) R > 0. Topologically, this compactifies [III.9] R to a circle, but note that Ψ will be single-valued only if
 
 ### R5. Operators and Quantum Theory (IV.15 §1.3)
 

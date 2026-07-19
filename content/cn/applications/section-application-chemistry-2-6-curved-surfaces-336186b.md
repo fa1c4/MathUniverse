@@ -174,17 +174,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (An umbilic point is one where the two principal curvatures are the same.) The inverse of this composite map is called the Enneper-Weierstrass representation .
+> (An umbilic point is one where the two principal curvatures are the same.) The inverse of this composite map is called the Enneper-Weierstrass representation.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.856 · `high`
 
 $$
-(1 -\tau ^{2})R(\tau ) d\tau ,
+(1 -\tau ^{2})R(\tau ) d\tau,
 $$
 
 - **原始转写:** `(1 -τ2)R(τ) dτ,`
@@ -193,9 +193,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = x_{0} +
-$$
+```
 
 - **原始转写:** `x = x0 +`
 - **英文上下文:** ω (1 -τ2)R(τ) dτ, ω0
@@ -204,7 +206,7 @@ $$
 ### F3. mathematical-expression · PDF p.856 · `high`
 
 $$
-(1 + \tau ^{2})R(\tau ) d\tau ,
+(1 + \tau ^{2})R(\tau ) d\tau,
 $$
 
 - **原始转写:** `(1 + τ2)R(τ) dτ,`
@@ -213,9 +215,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y = y_{0} +
-$$
+```
 
 - **原始转写:** `y = y0 +`
 - **英文上下文:** ω i(1 + τ2)R(τ) dτ, ω0
@@ -224,7 +228,7 @@ $$
 ### F5. mathematical-expression · PDF p.856 · `medium`
 
 $$
-2\tau R(\tau ) d\tau .
+2\tau R(\tau ) d\tau.
 $$
 
 - **原始转写:** `2τR(τ) dτ.`
@@ -233,9 +237,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.856 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z = z_{0} +
-$$
+```
 
 - **原始转写:** `z = z0 +`
 - **英文上下文:** ω0 ω 2τR(τ) dτ.
@@ -248,7 +254,7 @@ R(\tau ) = \tau ^{8} + 2\mu \tau ^{6} + \lambda \tau ^{4} + 2\mu \tau ^{2} + 1
 $$
 
 - **原始转写:** `R(τ) =τ8+ 2μτ6+ λτ4+ 2μτ2+ 1`
-- **英文上下文:** , Enumeration of Crystalline Structures
+- **英文上下文:**, Enumeration of Crystalline Structures
 - **转写说明:** clean mathematical typography
 
 
@@ -258,7 +264,7 @@ $$
 
 **中文导读：** 这是“Curved Surfaces”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are independent of the path of integration from ω 0 to ω .
+> Integration is carried out within the domain where the integrands are holomorphic [I.3 §5.6], and thus by Cauchy’s theorem the values of the integrals are independent of the path of integration from ω 0 to ω.
 
 
 ## 数学概念清单

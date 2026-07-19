@@ -27,8 +27,7 @@ objects:
 - limiting
 - distribution
 - subcritical phase
-- supercriti-
-- cal phase
+- supercritical phase
 key_ideas: []
 questions:
 - Which mathematical structures encode physical laws?
@@ -61,8 +60,7 @@ keywords:
 - limiting
 - distribution
 - subcritical phase
-- supercriti-
-- cal phase
+- supercritical phase
 source_synopsis_en: ''
 outline: []
 parent: section-field-critical-phenomena-3-random-graphs-2984feb
@@ -128,7 +126,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Phase Transition：complete mathematical theory card
+# The Phase Transition: complete mathematical theory card
 
 > 中文: **The Phase Transition**
 
@@ -149,33 +147,33 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** connected
 - **Evidence:** PDF p.683-684; confidence `medium`
 
-(If the vertices are represented by points and the edges by lines, then a path is a way of getting from x to y by traveling along the lines.) If x and y are joined by a path, then they are said to be connected .
+(If the vertices are represented by points and the edges by lines, then a path is a way of getting from x to y by traveling along the lines.) If x and y are joined by a path, then they are said to be connected.
 
 ### D2. connected
 
 - **Chinese term:** connected
 - **Evidence:** PDF p.683-684; confidence `medium`
 
-Branches of Mathematics from 1, the value it takes when no edges are present and every cluster consists of a single vertex, to n , when there is just one connected cluster consisting of all the vertices.
+Branches of Mathematics from 1, the value it takes when no edges are present and every cluster consists of a single vertex, to n, when there is just one connected cluster consisting of all the vertices.
 
 ### D3. neighbors
 
 - **Chinese term:** neighbors
 - **Evidence:** PDF p.683-684; confidence `medium`
 
-This means the number of neighbors of x , that is, other vertices that are directly linked to x by a single edge.
+This means the number of neighbors of x, that is, other vertices that are directly linked to x by a single edge.
 
 ### D4. subcritical phase
 
 - **Chinese term:** subcritical 相
 - **Evidence:** PDF p.683-684; confidence `high`
 
-The small clusters present for p < p c correspond to what is called a subcritical phase , whereas in the so-called supercritical phase , where p > p c , there is a “giant cluster” whose size is of the same order of magnitude as the entire graph (see figure 4).
+The small clusters present for p < p c correspond to what is called a subcritical phase, whereas in the so-called supercritical phase, where p > p c, there is a “giant cluster” whose size is of the same order of magnitude as the entire graph (see figure 4).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.683 · `medium`
 
@@ -209,9 +207,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.683 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1/(n-1)
-$$
+```
 
 - **Source transcription:** `= 1/(n-1)`
 - **Context:** suggests that pc = 1/(n-1) will be a critical value, with
@@ -230,7 +230,7 @@ $$
 ### F6. equation-or-identity · PDF p.683 · `high`
 
 $$
--1 and +1, then \varepsilon = p(n -1) -1. Since p(n -1)
+-1 \text{and} +1, \text{then} \varepsilon = p(n -1) -1. \text{since} p(n -1)
 $$
 
 - **Source transcription:** `-1 and +1, then ε = p(n -1) -1. Since p(n -1)`
@@ -329,9 +329,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.684 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , P_{k}(p)
-$$
+```
 
 - **Source transcription:** `, Pk(p)`
 - **Context:** ever, at the critical point p = pc, Pk(p) decays like
@@ -339,9 +341,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.684 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = (1/n)
-$$
+```
 
 - **Source transcription:** `= (1/n)`
 - **Context:** has a sharp threshold, at pconn = (1/n) log n, in the
@@ -356,7 +360,7 @@ The A in the above formula is not a constant but a certain random variable that 
 
 ### T2. Formula / identity · PDF p.683-684 · `medium`
 
-When ε = 0 and n is large, the formula will tell us, for any a < b , the approximate probability that N lies between an 2 / 3 and bn 2 / 3 .
+When ε = 0 and n is large, the formula will tell us, for any a < b, the approximate probability that N lies between an 2 / 3 and bn 2 / 3.
 
 
 ## Mathematical concept inventory

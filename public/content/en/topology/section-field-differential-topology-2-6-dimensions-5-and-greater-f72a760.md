@@ -109,7 +109,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Dimensions 5 and Greater：complete mathematical theory card
+# Dimensions 5 and Greater: complete mathematical theory card
 
 > 中文: **Dimensions 5 and Greater**
 
@@ -129,23 +129,25 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.428 · `high`
 
 $$
-(x_{1}, . . . , x_{n + 1} )
+(x_{1},..., x_{n + 1} )
 $$
 
-- **Source transcription:** `(x1, . . . , xn+1)`
-- **Context:** the set of points (x1, . . . , xn+1) in the Euclidean space
+- **Source transcription:** `(x1,..., xn+1)`
+- **Context:** the set of points (x1,..., xn+1) in the Euclidean space
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.428 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + \cdot \cdot \cdot +_{1} x\frac{2}{n}_{+ 1} =
-$$
+```
 
 - **Source transcription:** `1+ · · · + xn2+1=`
 - **Context:** of any dimension if you can find the required disk. The Rnsuch that x2 problem is to find the disk. Figure 13 is a drawing of a product manifold, Sn× Sn. This is the set of pairs of
@@ -164,30 +166,30 @@ $$
 ### F4. equation-or-identity · PDF p.428 · `high`
 
 $$
-y = (1, 0, . . . )
+y = (1, 0,... )
 $$
 
-- **Source transcription:** `y = (1, 0, . . . )`
-- **Context:** the form (x, y) with y = (1, 0, . . . ) and the other con-
+- **Source transcription:** `y = (1, 0,...)`
+- **Context:** the form (x, y) with y = (1, 0,...) and the other con-
 - **Transcription note:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.428 · `high`
 
 $$
-x = (1, 0, . . . )
+x = (1, 0,... )
 $$
 
-- **Source transcription:** `x = (1, 0, . . . )`
-- **Context:** sisting of all points (x, y) with x = (1, 0, . . . ). Let us
+- **Source transcription:** `x = (1, 0,...)`
+- **Context:** sisting of all points (x, y) with x = (1, 0,...). Let us
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.428 · `medium`
 
 $$
-((1, 0, . . . ), (1, 0, . . . )).
+((1, 0,... ), (1, 0,... )).
 $$
 
-- **Source transcription:** `((1, 0, . . . ), (1, 0, . . . )).`
+- **Source transcription:** `((1, 0,...), (1, 0,...)).`
 - **Context:** ular interest here is the fact that SR and SL intersect in direction that is parallel to the disk itself will help, for any such wiggle only changes the position of the inter- By the way, in the n = 1 case, the space S1× S1is
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -203,9 +205,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.428 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n-(n+2) = n-
-$$
+```
 
 - **Source transcription:** `n-(n+2) = n-`
 - **Context:** there are 2n-(n+2) = n-2 remaining dimensions to
@@ -214,7 +218,7 @@ $$
 ### F9. mathematical-expression · PDF p.428 · `high`
 
 $$
-S^{n} \times S^{n} ,
+S^{n} \times S^{n},
 $$
 
 - **Source transcription:** `Sn×Sn,`

@@ -201,17 +201,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here is an √ example: in the ring Z [ - 3 ] , which consists of all com- √ - 3, where a and b are integers, plex numbers a + b the number 4 may be factorized as 2 × 2 and also as √ √ - 3 ) × ( 1 - - 3 ) .
+> Here is an √ example: in the ring Z [- 3], which consists of all com- √ - 3, where a and b are integers, plex numbers a + b the number 4 may be factorized as 2 × 2 and also as √ √ - 3) × (1 - - 3).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.307 · `high`
 
 $$
-\phi : R \to R^{′}
+\phi : R \to R^{\\text{prime}}
 $$
 
 - **原始转写:** `φ : R →R′`
@@ -221,7 +221,7 @@ $$
 ### F2. equation-or-identity · PDF p.307 · `high`
 
 $$
-r \phi (a) = \phi (b) = 0, then \phi (a + b) = 0. Also, if
+r \phi (a) = \phi (b) = 0, \text{then} \phi (a + b) = 0. Also, \text{if}
 $$
 
 - **原始转写:** `r φ(a) = φ(b) = 0, then φ(a + b) = 0. Also, if`
@@ -231,7 +231,7 @@ $$
 ### F3. equation-or-identity · PDF p.307 · `high`
 
 $$
-R, then \phi (ra) = \phi (r)\phi (a) = 0.
+R, \text{then} \phi (ra) = \phi (r)\phi (a) = 0.
 $$
 
 - **原始转写:** `R, then φ(ra) = φ(r)φ(a) = 0.`
@@ -250,9 +250,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.308 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -3) \times (1 - -3).
-$$
+```
 
 - **原始转写:** `-3) × (1 --3).`
 - **英文上下文:** √ algebraic equations. In a similar way, algebraic geom- (1 + etry, which was once understood as the study of alge-
@@ -260,9 +262,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.308 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 +
-$$
+```
 
 - **原始转写:** `(1 +`
 - **英文上下文:** -3) × (1 - -3). etry, which was once understood as the study of algebraic varieties, or solution sets of algebraic equations

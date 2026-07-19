@@ -24,8 +24,7 @@ objects:
 - ought not
 - general concepts
 - conceptual approach
-- indepen-
-- dent
+- independent
 - nonconstructive
 - basis theorem
 - Burali-Forti paradox
@@ -65,8 +64,7 @@ keywords:
 - ought not
 - general concepts
 - conceptual approach
-- indepen-
-- dent
+- independent
 - nonconstructive
 - basis theorem
 - Burali-Forti paradox
@@ -251,7 +249,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Early Foundational Questions：complete mathematical theory card
+# Early Foundational Questions: complete mathematical theory card
 
 > 中文: **Early Foundational Questions**
 
@@ -291,7 +289,7 @@ It is worth mentioning that, in preferring infinite series as the key means for 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.167 · `high`
 
@@ -364,7 +362,7 @@ To put it another way: Kronecker was drawing attention to the problem that, very
 
 ### T10. Theorem · PDF p.166-168 · `high`
 
-Later on, in around 1890, Hilbert’s work on invariant theory led to a debate about his purely existential proof of another basic result, the basis theorem , which states (in modern terminology) that every ideal in a polynomial ring is finitely generated.
+Later on, in around 1890, Hilbert’s work on invariant theory led to a debate about his purely existential proof of another basic result, the basis theorem, which states (in modern terminology) that every ideal in a polynomial ring is finitely generated.
 
 
 ## Mathematical concept inventory

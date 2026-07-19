@@ -119,7 +119,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Linear Equations：complete mathematical theory card
+# Linear Equations: complete mathematical theory card
 
 > 中文: **Linear Equations**
 
@@ -145,13 +145,15 @@ The equation 2 x + 3 = 17 is called “linear” because the function f we have 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x+3 =
-$$
+```
 
 - **Source transcription:** `x+3 =`
 - **Context:** cally be ones like 2x+3 = 17. To solve simple equations
@@ -169,9 +171,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 7 + 3 =
-$$
+```
 
 - **Source transcription:** `× 7 + 3 =`
 - **Context:** that 2 × 7 + 3 = 17. This will obviously be true here,
@@ -179,9 +183,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x + 2y =
-$$
+```
 
 - **Source transcription:** `x + 2y =`
 - **Context:** unknowns, the equation 3x + 2y = 14. This equation
@@ -199,9 +205,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.71 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x + 3y =
-$$
+```
 
 - **Source transcription:** `x + 3y =`
 - **Context:** second equation as well, 5x + 3y = 22, say, and try to
@@ -240,11 +248,11 @@ $$
 ### F10. equation-or-identity · PDF p.72 · `high`
 
 $$
-x = 1.4142135 . . .
+x = 1.4142135...
 $$
 
-- **Source transcription:** `x = 1.4142135 . . .`
-- **Context:** satisfactory to say that x = 1.4142135 . . . , since this is
+- **Source transcription:** `x = 1.4142135...`
+- **Context:** satisfactory to say that x = 1.4142135..., since this is
 - **Transcription note:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.72 · `high`
@@ -259,9 +267,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(c) =
-$$
+```
 
 - **Source transcription:** `f(c) =`
 - **Context:** be a c such that f(c) = 0. This result can be applied
@@ -269,9 +279,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = x^{2} -
-$$
+```
 
 - **Source transcription:** `f(x) = x2-`
 - **Context:** to the function f(x) = x2-2, since f(1) = -1 and
@@ -279,9 +291,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(1) = -
-$$
+```
 
 - **Source transcription:** `f(1) = -`
 - **Context:** to the function f(x) = x2-2, since f(1) = -1 and
@@ -289,9 +303,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(2) =
-$$
+```
 
 - **Source transcription:** `f(2) =`
 - **Context:** f(2) = 2. Therefore, there is some x between 1 and 2
@@ -299,9 +315,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}-2 =
-$$
+```
 
 - **Source transcription:** `x2-2 =`
 - **Context:** such that x2-2 = 0, that is, x2= 2. For many purposes,
@@ -309,9 +327,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -6x + 7 =
-$$
+```
 
 - **Source transcription:** `x2-6x + 7 =`
 - **Context:** ple, the equation x2-6x + 7 = 0. We could note that
@@ -319,9 +339,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.72 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} -6x +
-$$
+```
 
 - **Source transcription:** `x2-6x +`
 - **Context:** x2-6x + 7 is -1 when x = 4 and 2 when x = 5 and

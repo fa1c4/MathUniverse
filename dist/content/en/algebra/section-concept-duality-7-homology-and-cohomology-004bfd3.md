@@ -143,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Homology and Cohomology：complete mathematical theory card
+# Homology and Cohomology: complete mathematical theory card
 
 > 中文: **同调与上同调**
 
@@ -189,7 +189,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `section-field-algebraic-topology-4-homology-groups-and-the-cohomology-ring-66693a7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 212
-> M and M ′ . This number turns out to depend only on the homology classes [IV.6 §4] of M and M ′ . Thus, it defines a map from H i (X) × H n - i (X) to Z , where we
+> M and M ′. This number turns out to depend only on the homology classes [IV.6 §4] of M and M ′. Thus, it defines a map from H i (X) × H n - i (X) to Z, where we
 
 
 ## Verification boundary

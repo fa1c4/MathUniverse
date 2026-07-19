@@ -221,7 +221,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A proof of φ from T is a finite sequence of L -formulas ψ 1 , . . . , ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T , or a formula that follows from the previous formulas ψ 1 , . . . , ψ i - 1 by means of simple logical rules; (ii) ψ m = φ .
+> A proof of φ from T is a finite sequence of L -formulas ψ 1,..., ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T, or a formula that follows from the previous formulas ψ 1,..., ψ i - 1 by means of simple logical rules; (ii) ψ m = φ.
 
 ### D3. Definition 3
 
@@ -243,7 +243,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then T 2 φ if and only if T ⊢ φ .
+> Then T 2 φ if and only if T ⊢ φ.
 
 ### D5. recursively enumerable
 
@@ -254,7 +254,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that { φ : T 2 φ } is recursively enumerable .
+> We say that {φ : T 2 φ} is recursively enumerable.
 
 ### D6. decidable
 
@@ -265,7 +265,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that an L -theory T is decidable if there is a computer program which, when given an L -sentence φ as input, will always halt and tell us, one way or another, whether T 2 φ .
+> We say that an L -theory T is decidable if there is a computer program which, when given an L -sentence φ as input, will always halt and tell us, one way or another, whether T 2 φ.
 
 ### D7. 自然数的理论
 
@@ -276,7 +276,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure ( N , + , · , 0 , 1 ) .
+> Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure (N, +, ·, 0, 1).
 
 ### D8. Definition 8
 
@@ -298,7 +298,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The theory of N then determines whether a program P halts on input x , thus solving what is known as the halting problem .
+> The theory of N then determines whether a program P halts on input x, thus solving what is known as the halting problem.
 
 ### D10. Definition 10
 
@@ -309,7 +309,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Recall that the notation N 2 ψ means simply that ψ is true in N .
+> Recall that the notation N 2 ψ means simply that ψ is true in N.
 
 ### D11. Definition 11
 
@@ -320,7 +320,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> But this means that we can decide which by simply going through all possible proofs in PA until we find a proof of ψ or a proof of ¬ ψ .
+> But this means that we can decide which by simply going through all possible proofs in PA until we find a proof of ψ or a proof of ¬ ψ.
 
 ### D12. Definition 12
 
@@ -338,31 +338,31 @@ formula_confidence:
 - **英文术语:** recursively enumerable
 - **证据位置:** PDF p.660-662; confidence `medium`
 
-**中文结构化表述：** recursively enumerable 的充要条件为：p(m, Y 1 , . . . , Y n ) has an integer zero。
+**中文结构化表述：** recursively enumerable 的充要条件为：p(m, Y 1,..., Y n) has an integer zero。
 
 **原文严谨表述：**
 
-> For any recursively enumerable S ⊆ N there is n > 0 and p(X, Y 1 , . . . , Y n ) ∈ Z [X, Y 1 , . . . , Y n ] such that m ∈ S if and only if p(m, Y 1 , . . . , Y n ) has an integer zero.
+> For any recursively enumerable S ⊆ N there is n > 0 and p(X, Y 1,..., Y n) ∈ Z [X, Y 1,..., Y n] such that m ∈ S if and only if p(m, Y 1,..., Y n) has an integer zero.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.660 · `high`
 
 $$
-\psi _{1}, . . . , \psi _{i - 1}
+\psi _{1},..., \psi _{i - 1}
 $$
 
-- **原始转写:** `ψ1, . . . , ψi-1`
-- **英文上下文:** formulas ψ1, . . . , ψi-1 by means of simple logical
+- **原始转写:** `ψ1,..., ψi-1`
+- **英文上下文:** formulas ψ1,..., ψi-1 by means of simple logical
 - **转写说明:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.661 · `high`
 
 $$
-L(+, \cdot , 0, 1)
+L(+, \cdot, 0, 1)
 $$
 
 - **原始转写:** `L(+, ·, 0, 1)`
@@ -392,7 +392,7 @@ $$
 ### F5. mathematical-expression · PDF p.661 · `high`
 
 $$
-\forall A (0 \in A ∧\forall x x \in A \to x + 1 \in A) \to \forall x x \in A,
+\forall A (0 \in A \land \forall x x \in A \to x + 1 \in A) \to \forall x x \in A,
 $$
 
 - **原始转写:** `∀A (0 ∈A ∧∀x x ∈A →x + 1 ∈A) →∀x x ∈A,`
@@ -402,7 +402,7 @@ $$
 ### F6. mathematical-expression · PDF p.661 · `high`
 
 $$
-[\phi (0) ∧\forall x (\phi (x) \to \phi (x + 1))] \to \forall x \phi (x).
+[\phi (0) \land \forall x (\phi (x) \to \phi (x + 1))] \to \forall x \phi (x).
 $$
 
 - **原始转写:** `[φ(0) ∧∀x (φ(x) →φ(x + 1))] →∀x φ(x).`
@@ -432,7 +432,7 @@ $$
 ### F9. mathematical-expression · PDF p.661 · `high`
 
 $$
-(\mathbb{N}, +, \cdot , 0, 1).
+(\mathbb{N}, +, \cdot, 0, 1).
 $$
 
 - **原始转写:** `(N, +, ·, 0, 1).`
@@ -442,30 +442,30 @@ $$
 ### F10. mathematical-expression · PDF p.662 · `high`
 
 $$
-p(X_{1}, . . . , X_{n})
+p(X_{1},..., X_{n})
 $$
 
-- **原始转写:** `p(X1, . . . , Xn)`
-- **英文上下文:** p(X1, . . . , Xn) with integer coefficients has an integer
+- **原始转写:** `p(X1,..., Xn)`
+- **英文上下文:** p(X1,..., Xn) with integer coefficients has an integer
 - **转写说明:** clean mathematical typography
 
 ### F11. inequality · PDF p.662 · `medium`
 
 $$
-that n > m 0 \in andS p(X, Y_{1}, . . . , Y_{n}) \in \mathbb{Z}[X, Y_{1}, . . . , Y_{n}] such
+that n > m 0 \in andS p(X, Y_{1},..., Y_{n}) \in \mathbb{Z}[X, Y_{1},..., Y_{n}] such
 $$
 
-- **原始转写:** `that n > m 0 ∈ andS p(X, Y1, . . . , Yn) ∈Z[X, Y1, . . . , Yn] such`
+- **原始转写:** `that n > m 0 ∈ andS p(X, Y1,..., Yn) ∈Z[X, Y1,..., Yn] such`
 - **英文上下文:** Theorem. For any recursively enumerable S ⊆N there that is, for the set of all L-sentences that are true in M. gle formulas to collections of formulas, so if M is an zero.
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F12. mathematical-expression · PDF p.662 · `high`
 
 $$
-p(m, Y_{1}, . . . , Y_{n})
+p(m, Y_{1},..., Y_{n})
 $$
 
-- **原始转写:** `p(m, Y1, . . . , Yn)`
+- **原始转写:** `p(m, Y1,..., Yn)`
 - **英文上下文:** Theorem. For any recursively enumerable S ⊆N there that is, for the set of all L-sentences that are true in M. gle formulas to collections of formulas, so if M is an zero.
 - **转写说明:** clean mathematical typography
 
@@ -496,13 +496,13 @@ $$
 
 **中文导读：** 这是“Completeness and Incompleteness”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Suppose also that φ is a formula of L .
+> Suppose also that φ is a formula of L.
 
 ### T2. 公理 · PDF p.660-662 · `high`
 
 **中文导读：** 这是“Completeness and Incompleteness”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A proof of φ from T is a finite sequence of L -formulas ψ 1 , . . . , ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T , or a formula that follows from the previous formulas ψ 1 , . . . , ψ i - 1 by means of simple logical rules; (ii) ψ m = φ .
+> A proof of φ from T is a finite sequence of L -formulas ψ 1,..., ψ m (which one can think of as the lines of the proof) with the following properties: (i) each ψ i is either a logical axiom, or a sentence of T, or a formula that follows from the previous formulas ψ 1,..., ψ i - 1 by means of simple logical rules; (ii) ψ m = φ.
 
 ### T3. 定理 · PDF p.660-662 · `high`
 
@@ -514,19 +514,19 @@ $$
 
 **中文导读：** 这是“Completeness and Incompleteness”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (In the case of T grp this algorithm is particularly simple, but some theories might have infinitely many sentences.) We could write a computer program which, given a formula φ as its input, would systematically generate all possible proofs σ from T and check to see whether σ was a proof of φ .
+> (In the case of T grp this algorithm is particularly simple, but some theories might have infinitely many sentences.) We could write a computer program which, given a formula φ as its input, would systematically generate all possible proofs σ from T and check to see whether σ was a proof of φ.
 
 ### T5. 定理 · PDF p.660-662 · `high`
 
 **中文导读：** 这是“Completeness and Incompleteness”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Such a program would have to be cleverer than the one that just checks all possible proofs σ , and unfortunately such a program does not have to exist: as gödel [VI.92] proved in his famous incompleteness theorem [V.15], many important theories are undecidable.
+> Such a program would have to be cleverer than the one that just checks all possible proofs σ, and unfortunately such a program does not have to exist: as gödel [VI.92] proved in his famous incompleteness theorem [V.15], many important theories are undecidable.
 
 ### T6. 定理 · PDF p.660-662 · `high`
 
 **中文导读：** 这是“Completeness and Incompleteness”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure ( N , + , · , 0 , 1 ) .
+> Here is a first version of his theorem, concerning the theory of the natural numbers (or theory of N for short), which means the set of all sentences in the language L rng that are true of the structure (N, +, ·, 0, 1).
 
 ### T7. 定理 · PDF p.660-662 · `high`
 
@@ -544,13 +544,13 @@ $$
 
 **中文导读：** 这是“Completeness and Incompleteness”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The reason is that the obvious statement that expresses the principle of mathematical induction, namely ∀ A ( 0 ∈ A ∧∀ x x ∈ A → x + 1 ∈ A) →∀ x x ∈ A, is not a first-order sentence, because the quantifier is applied to all subsets A of N .
+> The reason is that the obvious statement that expresses the principle of mathematical induction, namely ∀ A (0 ∈ A ∧∀ x x ∈ A → x + 1 ∈ A) →∀ x x ∈ A, is not a first-order sentence, because the quantifier is applied to all subsets A of N.
 
 ### T10. 公理 · PDF p.660-662 · `high`
 
 **中文导读：** 这是“Completeness and Incompleteness”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (It is also not a sentence in L rng since it uses the symbol “ ∈ ”, but this is a less fundamental problem.) To get around this difficulty, one has a separate axiom of induction for each formula φ .
+> (It is also not a sentence in L rng since it uses the symbol “ ∈ ”, but this is a less fundamental problem.) To get around this difficulty, one has a separate axiom of induction for each formula φ.
 
 ### T11. 定理 · PDF p.660-662 · `high`
 
@@ -562,7 +562,7 @@ $$
 
 **中文导读：** 这是“Completeness and Incompleteness”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Therefore, if the theorem is false, then PA must prove either ψ or ¬ ψ .
+> Therefore, if the theorem is false, then PA must prove either ψ or ¬ ψ.
 
 ### T13. 定理 · PDF p.660-662 · `high`
 

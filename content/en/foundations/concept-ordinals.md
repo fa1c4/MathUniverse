@@ -127,7 +127,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Ordinals：complete mathematical theory card
+# Ordinals: complete mathematical theory card
 
 > 中文: **序数**
 
@@ -148,14 +148,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** those
 - **Evidence:** PDF p.281; confidence `high`
 
-After all of those, we could take their “limit” (i.e., the limit of 0 , 1 , 2 , 3 , . . . ), which is called ω .
+After all of those, we could take their “limit” (i.e., the limit of 0, 1, 2, 3,...), which is called ω.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.281; confidence `medium`
 
-For example, the ordinals do not just consist of finite sums of ω s and natural numbers, since we can take the limit of ω, ω + ω, ω + ω + ω, . . . , which we might call ω 2 .
+For example, the ordinals do not just consist of finite sums of ω s and natural numbers, since we can take the limit of ω, ω + ω, ω + ω + ω,..., which we might call ω 2.
 
 ### D3. order
 
@@ -167,12 +167,12 @@ Here “transfinite” means “going beyond finite.” As an example, suppose t
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.281 · `high`
 
 $$
-\omega + \omega .
+\omega + \omega.
 $$
 
 - **Source transcription:** `ω + ω.`
@@ -182,41 +182,47 @@ $$
 ### F2. limit · PDF p.281 · `high`
 
 $$
-\omega , \omega + \omega , \omega + \omega + \omega , . . .
+\omega, \omega + \omega, \omega + \omega + \omega,...
 $$
 
-- **Source transcription:** `ω, ω + ω, ω + ω + ω, . . .`
+- **Source transcription:** `ω, ω + ω, ω + ω + ω,...`
 - **Context:** example, the ordinals do not just consist of finite sums of ωs and natural numbers, since we can take the limit Ordinals arise in two ways (which turn out to be closely related). First, they give a measure of the “size”
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.281 · `high`
 
-$$
-, . . ._{4} } \cup { 3
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `4, . . . } ∪{ 3`
+```text
+, . . ._{4} } \cup { 3
+```
+
+- **Source transcription:** `4,...} ∪{3`
 - **Context:** 2, 2 3, 3 2, 5 3, 7
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.281 · `low`
 
-$$
-, . . ._{4} }
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `4, . . . }`
-- **Context:** 2, 5 3, 7 in the reals is well-ordered, while the set {. . . ,1 4, 1
+```text
+, . . ._{4} }
+```
+
+- **Source transcription:** `4,...}`
+- **Context:** 2, 5 3, 7 in the reals is well-ordered, while the set {...,1 4, 1
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F5. mathematical-expression · PDF p.281 · `low`
 
-$$
-{. . . ,^{1}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `{. . . ,1`
-- **Context:** in the reals is well-ordered, while the set {. . . ,1
+```text
+{. . . ,^{1}
+```
+
+- **Source transcription:** `{...,1`
+- **Context:** in the reals is well-ordered, while the set {...,1
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 

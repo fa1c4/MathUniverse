@@ -773,7 +773,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, the derivative of a function f at a point x is the limit of the gradients of a sequence of chords of the graph of f , and the area of a shape with a curved boundary is defined to be the limit of the areas of rectilinear regions that fill up more and more of the shape.
+> For example, the derivative of a function f at a point x is the limit of the gradients of a sequence of chords of the graph of f, and the area of a shape with a curved boundary is defined to be the limit of the areas of rectilinear regions that fill up more and more of the shape.
 
 ### D4. 是
 
@@ -784,7 +784,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> As h “tends to zero,” this gradient “tends to 3 x 2 ,” so we say that the gradient at x is 3 x 2 .
+> As h “tends to zero,” this gradient “tends to 3 x 2,” so we say that the gradient at x is 3 x 2.
 
 ### D5. ing
 
@@ -802,11 +802,11 @@ formula_confidence:
 - **英文术语:** integer
 - **证据位置:** PDF p.24-31; confidence `medium`
 
-**中文结构化表述：** 整数 的充要条件为：λ has the form 13 m + 11 for some integer m .) However, this description does not do full justice to modern number theory, which has developed into a highly sophisticated subject。
+**中文结构化表述：** 整数 的充要条件为：λ has the form 13 m + 11 for some integer m.) However, this description does not do full justice to modern number theory, which has developed into a highly sophisticated subject。
 
 **原文严谨表述：**
 
-> (The answer is that 1 + 7 λ is a multiple of 13 if and only if λ has the form 13 m + 11 for some integer m .) However, this description does not do full justice to modern number theory, which has developed into a highly sophisticated subject.
+> (The answer is that 1 + 7 λ is a multiple of 13 if and only if λ has the form 13 m + 11 for some integer m.) However, this description does not do full justice to modern number theory, which has developed into a highly sophisticated subject.
 
 ### D7. 是
 
@@ -905,18 +905,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A dramatic difference in behavior like this is called a phase transition .
+> A dramatic difference in behavior like this is called a phase transition.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.24 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x + y =
-$$
+```
 
 - **原始转写:** `x + y =`
 - **英文上下文:** question, “If x + y = 10 and xy = 21, then what is the
@@ -945,7 +947,7 @@ $$
 ### F4. equation-or-identity · PDF p.25 · `high`
 
 $$
-a(b + c) = ab + ac and a(bc) = (ab)c.
+a(b + c) = ab + ac \text{and} a(bc) = (ab)c.
 $$
 
 - **原始转写:** `a(b + c) = ab + ac and a(bc) = (ab)c.`
@@ -964,9 +966,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.26 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{4} -x^{2} -6x +
-$$
+```
 
 - **原始转写:** `x4-x2-6x +`
 - **英文上下文:** simply points out that x4-x2-6x + 10 is equal to
@@ -1034,9 +1038,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.26 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |3xh|
-$$
+```
 
 - **原始转写:** `|3xh|`
 - **英文上下文:** |h| ⩽ϵ/6x, we know that |3xh| is at most ϵ/2. If in
@@ -1054,9 +1060,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.26 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3}-2x -
-$$
+```
 
 - **原始转写:** `x3-2x -`
 - **英文上下文:** culate the derivative 4x3-2x -6 (an algebraic process,
@@ -1094,9 +1102,11 @@ $$
 
 ### F19. inequality · PDF p.26 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |3xh + h^{2}| \le ϵ)
-$$
+```
 
 - **原始转写:** `|3xh + h2| ⩽ϵ)`
 - **英文上下文:** fairly simple inequality (the inequality |3xh + h2| ⩽ϵ)
@@ -1124,9 +1134,11 @@ $$
 
 ### F22. mathematical-expression · PDF p.26 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |x^{4} -x^{2} -6x|
-$$
+```
 
 - **原始转写:** `|x4-x2-6x|`
 - **英文上下文:** -1 ⩽x ⩽1, then |x4-x2-6x| cannot be greater than
@@ -1144,9 +1156,11 @@ $$
 
 ### F24. inequality · PDF p.26 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{4}+x^{2}+6|x|, which is at most 8, so x^{4}-x^{2}-6x \ge -8,
-$$
+```
 
 - **原始转写:** `x4+x2+6|x|, which is at most 8, so x4-x2-6x ⩾-8,`
 - **英文上下文:** 10-6x ⩾0, so the result is certainly true in this case. If -1 ⩽x ⩽1, then |x4-x2-6x| cannot be greater than Now that we have discussed the differences between which implies that x4-x2-6x + 10 ⩾2. If 1 ⩽x ⩽3
@@ -1154,9 +1168,11 @@ $$
 
 ### F25. inequality · PDF p.26 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le x \le ^{3}
-$$
+```
 
 - **原始转写:** `⩽x ⩽3`
 - **英文上下文:** which implies that x4-x2-6x + 10 ⩾2. If 1 ⩽x ⩽3
@@ -1175,7 +1191,7 @@ $$
 ### F27. inequality · PDF p.26 · `high`
 
 $$
-x^{4} \ge x^{2} and 6x \le _{4}9, so, so x x_{4}^{4} --xx_{2}^{2} =- x6x_{2}(x +_{2} 10 - \ge 1) \ge 1.
+x^{4} \ge x^{2} \text{and} 6x \le _{4}9, so, so x x_{4}^{4} --xx_{2}^{2} =- x6x_{2}(x +_{2} 10 - \ge 1) \ge 1.
 $$
 
 - **原始转写:** `x4⩾x2and 6x ⩽49, so, so x x44 --xx22 =- x6x2(x +2 10 - ⩾1) ⩾1.`
@@ -1184,9 +1200,11 @@ $$
 
 ### F28. inequality · PDF p.26 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le _{2}x \le 2, then x^{2} \ge ^{9}
-$$
+```
 
 - **原始转写:** `2⩽x ⩽2, then x2 ⩾9`
 - **英文上下文:** ready for a crude classification of the subject matter of 4, so x4 -x2 = x2(x2 -1) ⩾ If3 mathematics. We face a potential confusion, because
@@ -1194,9 +1212,11 @@ $$
 
 ### F29. inequality · PDF p.26 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -6x \ge -
-$$
+```
 
 - **原始转写:** `-6x ⩾-`
 - **英文上下文:** 4> 2. Also, 6x ⩽12, so 10 -6x ⩾-2. There-
@@ -1234,9 +1254,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.27 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x -7y =
-$$
+```
 
 - **原始转写:** `x -7y =`
 - **英文上下文:** vided by the equation 13x -7y = 1. An algebraist
@@ -1274,9 +1296,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.27 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 13m +
-$$
+```
 
 - **原始转写:** `13m +`
 - **英文上下文:** 13m + 11 for some integer m.)
@@ -1294,9 +1318,11 @@ $$
 
 ### F39. equation-or-identity · PDF p.28 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}+y^{2}+z^{2} =
-$$
+```
 
 - **原始转写:** `x2+y2+z2=`
 - **英文上下文:** x2+y2+z2= 1.) This means that algebraic geometry is
@@ -1369,7 +1395,7 @@ $$
 
 **中文导读：** 这是“What Is Mathematics About?”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If - 1 ⩽ x ⩽ 1, then | x 4 - x 2 - 6 x | cannot be greater than x 4 + x 2 + 6 | x | , which is at most 8, so x 4 - x 2 - 6 x ⩾ - 8, which implies that x 4 - x 2 - 6 x + 10 ⩾ 2.
+> If - 1 ⩽ x ⩽ 1, then | x 4 - x 2 - 6 x | cannot be greater than x 4 + x 2 + 6 | x |, which is at most 8, so x 4 - x 2 - 6 x ⩾ - 8, which implies that x 4 - x 2 - 6 x + 10 ⩾ 2.
 
 ### T2. 定理 · PDF p.24-31 · `high`
 

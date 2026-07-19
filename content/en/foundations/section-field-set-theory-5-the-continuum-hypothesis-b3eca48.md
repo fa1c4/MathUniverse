@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Continuum Hypothesis：complete mathematical theory card
+# The Continuum Hypothesis: complete mathematical theory card
 
 > 中文: **The Continuum Hypothesis**
 
@@ -130,11 +130,11 @@ No formula candidate was detected in this source interval.
 
 ### T1. Formula / identity · PDF p.646 · `medium`
 
-Cantor’s continuum hypothesis (CH), first formulated in 1878, states that every infinite set of real numbers is either countable or has the same cardinality as R .
+Cantor’s continuum hypothesis (CH), first formulated in 1878, states that every infinite set of real numbers is either countable or has the same cardinality as R.
 
 ### T2. Theory statement · PDF p.646 · `medium`
 
-In ZFC, since AC implies that every set, and in particular every infinite set of real numbers, can be put into one-to-one and onto correspondence with a cardinal number, one can easily see that CH is equivalent to the assertion that the cardinality of R is ℵ 1 , or equivalently, that 2 ℵ 0 = ℵ 1 , the version of the statement that we mentioned earlier.
+In ZFC, since AC implies that every set, and in particular every infinite set of real numbers, can be put into one-to-one and onto correspondence with a cardinal number, one can easily see that CH is equivalent to the assertion that the cardinality of R is ℵ 1, or equivalently, that 2 ℵ 0 = ℵ 1, the version of the statement that we mentioned earlier.
 
 
 ## Mathematical concept inventory

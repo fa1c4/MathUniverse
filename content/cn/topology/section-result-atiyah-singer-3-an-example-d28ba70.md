@@ -149,7 +149,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Let us also agree to consider only solutions f of the equation or its adjoint that are square-integrable , which means that | f(x) | 2 d x < ∞ .
+> Let us also agree to consider only solutions f of the equation or its adjoint that are square-integrable, which means that | f(x) | 2 d x < ∞.
 
 ### D2. Bott invariant
 
@@ -160,12 +160,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Furthermore, Bott’s theorem asserts that, provided that k ⩾ n , one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
+> Furthermore, Bott’s theorem asserts that, provided that k ⩾ n, one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.705 · `high`
 
@@ -190,7 +190,7 @@ $$
 ### F3. inequality · PDF p.705 · `high`
 
 $$
-|f(x)|^{2}dx < \infty .
+|f(x)|^{2}dx < \infty.
 $$
 
 - **原始转写:** `|f(x)|2dx < ∞.`
@@ -269,9 +269,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.706 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S^{2 n - 1} \to
-$$
+```
 
 - **原始转写:** `S2n-1→`
 - **英文上下文:** S2n-1→GLk(C). Furthermore, Bott’s theorem asserts
@@ -279,9 +281,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.706 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n = k =
-$$
+```
 
 - **原始转写:** `n = k =`
 - **英文上下文:** n = k = 1, where we are dealing with maps from the
@@ -306,19 +310,19 @@ $$
 
 **中文导读：** 这是“An Example”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Bott periodicity theorem associates an integer, which we shall call the Bott invariant , with each map V.2.
+> The Bott periodicity theorem associates an integer, which we shall call the Bott invariant, with each map V.2.
 
 ### T4. 定理 · PDF p.705-706 · `high`
 
 **中文导读：** 这是“An Example”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Atiyah-Singer Index Theorem S 2 n - 1 → GL k ( C ) .
+> The Atiyah-Singer Index Theorem S 2 n - 1 → GL k (C).
 
 ### T5. 定理 · PDF p.705-706 · `high`
 
 **中文导读：** 这是“An Example”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Furthermore, Bott’s theorem asserts that, provided that k ⩾ n , one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
+> Furthermore, Bott’s theorem asserts that, provided that k ⩾ n, one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
 
 ### T6. 定理 · PDF p.705-706 · `high`
 
@@ -330,7 +334,7 @@ $$
 
 **中文导读：** 这是“An Example”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, in the case of the simple example (1) considered above, the symbol i ξ + x corresponds to the identity map from the unit circle in (x, ξ) -space to the unit circle in C .
+> For instance, in the case of the simple example (1) considered above, the symbol i ξ + x corresponds to the identity map from the unit circle in (x, ξ) -space to the unit circle in C.
 
 ### T8. 定理 · PDF p.705-706 · `high`
 

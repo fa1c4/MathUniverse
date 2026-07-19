@@ -29,8 +29,7 @@ objects:
 - the number
 - thought of as a
 - -adic number, is a square
-- the num-
-- ber
+- the number
 - -adic number, is the square of
 - some
 - -adic number (which may depend on
@@ -40,11 +39,8 @@ objects:
 - Journal für die
 - reine und angewandte Mathematik
 - Zahlentheorie
-- Valua-
-- tion Theory and Its Applications
-- Proceed-
-- 'ings of the 2nd Gauss Symposium. Conference A: Mathe-'
-- matics and Theoretical Physics, Munich, 1993
+- Valuation Theory and Its Applications
+- 'Proceedings of the 2nd Gauss Symposium. Conference A: Mathematics and Theoretical Physics, Munich, 1993'
 - Charlemagne and His Heritage. 1200 Years of Civilization
 key_ideas: []
 questions:
@@ -82,8 +78,7 @@ keywords:
 - the number
 - thought of as a
 - -adic number, is a square
-- the num-
-- ber
+- the number
 - -adic number, is the square of
 - some
 - -adic number (which may depend on
@@ -93,11 +88,8 @@ keywords:
 - Journal für die
 - reine und angewandte Mathematik
 - Zahlentheorie
-- Valua-
-- tion Theory and Its Applications
-- Proceed-
-- 'ings of the 2nd Gauss Symposium. Conference A: Mathe-'
-- matics and Theoretical Physics, Munich, 1993
+- Valuation Theory and Its Applications
+- 'Proceedings of the 2nd Gauss Symposium. Conference A: Mathematics and Theoretical Physics, Munich, 1993'
 - Charlemagne and His Heritage. 1200 Years of Civilization
 - and Science in Europe
 - See
@@ -267,7 +259,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Local and Global in Number Theory：complete mathematical theory card
+# Local and Global in Number Theory: complete mathematical theory card
 
 > 中文: **数论中的局部与整体**
 
@@ -288,7 +280,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 所有
 - **Evidence:** PDF p.264-267; confidence `medium`
 
-After all, an expression like 34 291 really means 34 291 = 1 + 9 · 10 + 2 · 10 2 + 4 · 10 3 + 3 · 10 4 .
+After all, an expression like 34 291 really means 34 291 = 1 + 9 · 10 + 2 · 10 2 + 4 · 10 3 + 3 · 10 4.
 
 ### D2. Definition 2
 
@@ -302,33 +294,33 @@ It is not clear quite what the equals sign means here, but in any case we have o
 - **Chinese term:** adic expansion
 - **Evidence:** PDF p.264-267; confidence `high`
 
-It is called the 11 -adic expansion of 1 2 .
+It is called the 11 -adic expansion of 1 2.
 
 ### D4. -adic expansions
 
 - **Chinese term:** adic expansions
 - **Evidence:** PDF p.264-267; confidence `medium`
 
-These we call their p -adic expansions .
+These we call their p -adic expansions.
 
 ### D5. Definition 5
 
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.264-267; confidence `medium`
 
-718 . . . , what we mean is that e = 2 + 7 · 10 - 1 + 1 · 10 - 2 + 8 · 10 - 3 + · · · .
+718..., what we mean is that e = 2 + 7 · 10 - 1 + 1 · 10 - 2 + 8 · 10 - 3 + · · ·.
 
 ### D6. local-global principle
 
 - **Chinese term:** 局部—整体原则
 - **Evidence:** PDF p.264-267; confidence `medium`
 
-This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle .
+This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.264 · `high`
 
@@ -343,10 +335,10 @@ $$
 ### F2. mathematical-expression · PDF p.264 · `high`
 
 $$
-x_{32}^{5} + \cdot \cdot \cdot .
+x_{32}^{5} + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `32x5 + · · · .`
+- **Source transcription:** `32x5 + · · ·.`
 - **Context:** 8x3 - 16x4 + 2+ x + 1 3(x -2)-1 +
 - **Transcription note:** clean mathematical typography
 
@@ -362,22 +354,26 @@ $$
 
 ### F4. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{8}^{3} -
-$$
+```
 
 - **Source transcription:** `8x3 -`
-- **Context:** x3-2x2+ 2x -4. 2x2 -3 16x4 + 32x5 + · · · .
+- **Context:** x3-2x2+ 2x -4. 2x2 -3 16x4 + 32x5 + · · ·.
 - **Transcription note:** expression appears truncated
 
 ### F5. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{16}^{4} +
-$$
+```
 
 - **Source transcription:** `16x4 +`
-- **Context:** 2x2 -3 8x3 - 32x5 + · · · . 2+ x + 1
+- **Context:** 2x2 -3 8x3 - 32x5 + · · ·. 2+ x + 1
 - **Transcription note:** expression appears truncated
 
 ### F6. equation-or-identity · PDF p.264 · `high`
@@ -397,17 +393,19 @@ $$
 $$
 
 - **Source transcription:** `2+ x + 1`
-- **Context:** 16x4 + 32x5 + · · · . 3(x -2)-1 + 54(x -2)
+- **Context:** 16x4 + 32x5 + · · ·. 3(x -2)-1 + 54(x -2)
 - **Transcription note:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x_{3} -2)^{- 1} +
-$$
+```
 
 - **Source transcription:** `3(x -2)-1 +`
-- **Context:** 32x5 + · · · . 2+ x + 1 54(x -2) 18+
+- **Context:** 32x5 + · · ·. 2+ x + 1 54(x -2) 18+
 - **Transcription note:** expression appears truncated
 
 ### F9. equation-or-identity · PDF p.264 · `high`
@@ -432,9 +430,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x_{324} -2)^{2} +
-$$
+```
 
 - **Source transcription:** `324(x -2)2 +`
 - **Context:** 54(x -2) 18+ 972(x -2)3 -
@@ -447,16 +447,16 @@ $$
 $$
 
 - **Source transcription:** `5832(x -2)4 +972(x -2)3`
-- **Context:** 18+ 324(x -2)2 + 17496(x -2)5 + · · · . -
+- **Context:** 18+ 324(x -2)2 + 17496(x -2)5 + · · ·. -
 - **Transcription note:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.264 · `high`
 
 $$
-(x_{17496} -2)^{5} + \cdot \cdot \cdot .
+(x_{17496} -2)^{5} + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `17496(x -2)5 + · · · .`
+- **Source transcription:** `17496(x -2)5 + · · ·.`
 - **Context:** - 5832(x -2)4 + 3.
 - **Transcription note:** clean mathematical typography
 
@@ -512,9 +512,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(0) =
-$$
+```
 
 - **Source transcription:** `f(0) =`
 - **Context:** see at once that if we plug in x = 0, we get f(0) =
@@ -552,9 +554,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.264 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(2) =
-$$
+```
 
 - **Source transcription:** `f(2) =`
 - **Context:** we could see at once that f(2) = 0. (Of course, one
@@ -592,19 +596,23 @@ $$
 
 ### F27. equation-or-identity · PDF p.265 · `high`
 
-$$
-=_{2} 6+5\cdot 11+5\cdot 11^{2} +5\cdot 11^{3} +5\cdot 11^{4} +5\cdot 11^{5} +\cdot \cdot \cdot .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `2= 6+5·11+5·112 +5·113 +5·114 +5·115 +· · · .`
+```text
+=_{2} 6+5\cdot 11+5\cdot 11^{2} +5\cdot 11^{3} +5\cdot 11^{4} +5\cdot 11^{5} +\cdot \cdot \cdot .
+```
+
+- **Source transcription:** `2= 6+5·11+5·112 +5·113 +5·114 +5·115 +· · ·.`
 - **Context:** of the remaining terms will have coefficient 5. In other words, It is not clear quite what the equals sign means here, but in any case we have obtained an infinite expansion
 - **Transcription note:** clean mathematical typography
 
 ### F28. equation-or-identity · PDF p.265 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 + 9 \cdot 10 + 2 \cdot 10^{2} + 4 \cdot 10^{3} + 3 \cdot 10^{4}.
-$$
+```
 
 - **Source transcription:** `= 1 + 9 · 10 + 2 · 102+ 4 · 103+ 3 · 104.`
 - **Context:** the right direction. After all, an expression like 34 291 really means If we allow ourselves to think of 10 as being something like the variable x, this looks exactly like a polynomial.
@@ -612,9 +620,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.265 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \times 6 = 12 = 1 +
-$$
+```
 
 - **Source transcription:** `× 6 = 12 = 1 +`
 - **Context:** all the rearranging (2 × 6 = 12 = 1 + 11, so carry a 1,
@@ -632,9 +642,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.265 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 4 + 4 \cdot 11 + 8 \cdot 11^{2} + 3 \cdot 11^{3} + 2 \cdot 11^{4}.
-$$
+```
 
 - **Source transcription:** `= 4 + 4 · 11 + 8 · 112+ 3 · 113+ 2 · 114.`
 - **Context:** terms of different expressions (x -a), we can write numbers in other bases. For example, It is easy to see how to find this expansion. First, divide 34 291 by 11, and look at the remainder. It is 4. That
@@ -702,19 +714,23 @@ $$
 
 ### F38. equation-or-identity · PDF p.265 · `high`
 
-$$
-= 2.718 . . . ,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= 2.718 . . . ,`
-- **Context:** their decimal expansions. When we write e = 2.718 . . . ,
+```text
+= 2.718 . . . ,
+```
+
+- **Source transcription:** `= 2.718...,`
+- **Context:** their decimal expansions. When we write e = 2.718...,
 - **Transcription note:** clean mathematical typography
 
 ### F39. equation-or-identity · PDF p.265 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 r = 6.)
-$$
+```
 
 - **Source transcription:** `r = 6.)`
 - **Context:** 22, which has a factor of 11 in the denominator. It is this that is not allowed and that does not happen when Now we repeat with the quotient, which was -1 2. We
@@ -722,12 +738,14 @@ $$
 
 ### F40. equation-or-identity · PDF p.265 · `high`
 
-$$
-= 2 + 7 \cdot 10^{- 1} + 1 \cdot 10^{- 2} + 8 \cdot 10^{- 3} + \cdot \cdot \cdot .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `= 2 + 7 · 10-1+ 1 · 10-2+ 8 · 10-3+ · · · .`
-- **Context:** their decimal expansions. When we write e = 2.718 . . . , what we mean is that The set of all such expansions is the set of all real numbers. It contains all the rational numbers, but is much
+```text
+= 2 + 7 \cdot 10^{- 1} + 1 \cdot 10^{- 2} + 8 \cdot 10^{- 3} + \cdot \cdot \cdot .
+```
+
+- **Source transcription:** `= 2 + 7 · 10-1+ 1 · 10-2+ 8 · 10-3+ · · ·.`
+- **Context:** their decimal expansions. When we write e = 2.718..., what we mean is that The set of all such expansions is the set of all real numbers. It contains all the rational numbers, but is much
 - **Transcription note:** clean mathematical typography
 
 ### F41. equation-or-identity · PDF p.265 · `high`
@@ -755,11 +773,11 @@ $$
 
 ### T1. Theory statement · PDF p.264-267 · `medium`
 
-Imported into number theory by way of an analogy between functions and numbers, it leads us to a whole new kind of number, the p -adic numbers, and to the local-global principle , which has become one of the guiding ideas of modern number theory.
+Imported into number theory by way of an analogy between functions and numbers, it leads us to a whole new kind of number, the p -adic numbers, and to the local-global principle, which has become one of the guiding ideas of modern number theory.
 
 ### T2. Formula / identity · PDF p.264-267 · `medium`
 
-On the other hand, a formula like f (x) = (x - 2 )(x - 3 ) 2 (x 2 + 1 ) (which is also correct) is clearly more “global.” It tells √ - 1, with the us where all the roots are: at 2, 3, and ± 3 being a double root.
+On the other hand, a formula like f (x) = (x - 2)(x - 3) 2 (x 2 + 1) (which is also correct) is clearly more “global.” It tells √ - 1, with the us where all the roots are: at 2, 3, and ± 3 being a double root.
 
 ### T3. Theory statement · PDF p.264-267 · `medium`
 
@@ -767,7 +785,7 @@ The Local-Global Principle At first, most mathematicians seem to have found Hens
 
 ### T4. Theory statement · PDF p.264-267 · `medium`
 
-This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle .
+This leads us to think of the rational numbers as “global” and of the various Q p and of R as “local.” Then the previous paragraph claims that the property of “being a square” is true globally if and only if it is true “everywhere locally.” This turns out to be a powerful and illuminating idea, and it has become known as the Hasse principle or the local-global principle.
 
 ### T5. Theory statement · PDF p.264-267 · `medium`
 
@@ -829,7 +847,7 @@ It has been used to simplify older proofs, as in class field theory [V.28], and 
 - **Graph node:** `concept-irrational-transcendental`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 264
-> functions like sin (x) were more like transcendental numbers [III.41] such as e or π . Dedekind and Weber pushed the idea that “functions
+> functions like sin (x) were more like transcendental numbers [III.41] such as e or π. Dedekind and Weber pushed the idea that “functions
 
 ### R3. Fermat’s Last Theorem (V.10)
 

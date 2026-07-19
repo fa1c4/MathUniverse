@@ -19,8 +19,7 @@ objects:
 - bilinear map
 - tensor product
 - See
-- linear combina-
-- tion
+- linear combination
 - universal property
 - linear
 - continuous at
@@ -51,8 +50,7 @@ keywords:
 - bilinear map
 - tensor product
 - See
-- linear combina-
-- tion
+- linear combination
 - universal property
 - linear
 - continuous at
@@ -246,7 +244,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Tensor Products：complete mathematical theory card
+# Tensor Products: complete mathematical theory card
 
 > 中文: **张量积**
 
@@ -267,17 +265,17 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** bilinear 映射
 - **Evidence:** PDF p.324; confidence `medium`
 
-To get an idea of what this might mean, let us try to imagine a “completely arbitrary” bilinear map from U × V to a “completely arbitrary” vector space W , and let us use the notation u ⊗ v instead of φ(u, v) .
+To get an idea of what this might mean, let us try to imagine a “completely arbitrary” bilinear map from U × V to a “completely arbitrary” vector space W, and let us use the notation u ⊗ v instead of φ(u, v).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.324 · `high`
 
 $$
-\phi (\lambda u + \mu u^{′}, v) = \lambda \phi (u, v) + \mu \phi (u^{′}, v)
+\phi (\lambda u + \mu u^{\\text{prime}}, v) = \lambda \phi (u, v) + \mu \phi (u^{\\text{prime}}, v)
 $$
 
 - **Source transcription:** `φ(λu + μu′, v) = λφ(u, v) + μφ(u′, v)`
@@ -307,7 +305,7 @@ $$
 ### F4. definition · PDF p.324 · `high`
 
 $$
-\phi (u, \lambda v + \mu v^{′}) = \lambda \phi (u, v) + \mu \phi (u, v^{′}).
+\phi (u, \lambda v + \mu v^{\\text{prime}}) = \lambda \phi (u, v) + \mu \phi (u, v^{\\text{prime}}).
 $$
 
 - **Source transcription:** `φ(u, λv + μv′) = λφ(u, v) + μφ(u, v′).`
@@ -387,7 +385,7 @@ $$
 ### F12. mathematical-expression · PDF p.324 · `high`
 
 $$
-f(x^{′})
+f(x^{\\text{prime}})
 $$
 
 - **Source transcription:** `f(x′)`
@@ -397,7 +395,7 @@ $$
 ### F13. inequality · PDF p.324 · `high`
 
 $$
-y if |f(x^{′})-f(x)| < \varepsilon ,
+y \text{if} |f(x^{\\text{prime}})-f(x)| < \varepsilon,
 $$
 
 - **Source transcription:** `y if |f(x′)-f(x)| < ε,`
@@ -407,7 +405,7 @@ $$
 ### F14. inequality · PDF p.324 · `high`
 
 $$
-|x -x^{′}| < \delta ,
+|x -x^{\\text{prime}}| < \delta,
 $$
 
 - **Source transcription:** `|x -x′| < δ,`
@@ -449,7 +447,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 324
-> If U , V , and W are vector spaces [I.3 §2.3] over some field, then a bilinear map from U × V to W is a map φ
+> If U, V, and W are vector spaces [I.3 §2.3] over some field, then a bilinear map from U × V to W is a map φ
 
 ### R2. Hilbert Spaces (III.37)
 
@@ -497,7 +495,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `field-geometric-group-theory`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 324
-> to say that U ⊗ V has a universal property . (See geometric and combinatorial group theory [IV.10] for some other examples of universal properties. See also
+> to say that U ⊗ V has a universal property. (See geometric and combinatorial group theory [IV.10] for some other examples of universal properties. See also
 
 
 ## Verification boundary

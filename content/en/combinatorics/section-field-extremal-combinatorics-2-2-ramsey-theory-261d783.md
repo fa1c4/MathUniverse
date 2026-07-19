@@ -139,7 +139,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Ramsey Theory：complete mathematical theory card
+# Ramsey Theory: complete mathematical theory card
 
 > 中文: **Ramsey Theory**
 
@@ -160,7 +160,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** subset
 - **Evidence:** PDF p.590-591; confidence `high`
 
-Such a subset is called monochromatic .
+Such a subset is called monochromatic.
 
 ### D2. Definition 2
 
@@ -174,12 +174,12 @@ Ramsey theory consists of problems and theorems of this general kind.
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.590-591; confidence `medium`
 
-The minimum W for which this is true is denoted by W(k, r) .
+The minimum W for which this is true is denoted by W(k, r).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.590 · `medium`
 
@@ -204,10 +204,10 @@ $$
 ### F3. mathematical-expression · PDF p.591 · `medium`
 
 $$
-r-coloring of {1, . . . , S(r)}
+r-coloring of {1,..., S(r)}
 $$
 
-- **Source transcription:** `r-coloring of {1, . . . , S(r)}`
+- **Source transcription:** `r-coloring of {1,..., S(r)}`
 - **Context:** that for any positive integer r there exists an inte- ⩽ one of the colors contains a solution of the equation x + y = z. The proof can be derived rather easily from
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -303,9 +303,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.591 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H = {x^{k} : x \in \mathbb{Z}^{\ast}
-$$
+```
 
 - **Source transcription:** `H = {xk: x ∈Z∗`
 - **Context:** group [I.3 §2.1] under multiplication. Let H be the subgroup of this group consisting of all kth powers: that is, p}. It is not hard to show that the index r of H is the highest common factor of k and p -1, and
@@ -314,17 +316,17 @@ $$
 ### F14. mathematical-expression · PDF p.591 · `high`
 
 $$
-x, y, z \in {1, . . . , p -1}
+x, y, z \in {1,..., p -1}
 $$
 
-- **Source transcription:** `x, y, z ∈{1, . . . , p -1}`
-- **Context:** Schur’s theorem there exist x, y, z ∈{1, . . . , p -1} that
+- **Source transcription:** `x, y, z ∈{1,..., p -1}`
+- **Context:** Schur’s theorem there exist x, y, z ∈{1,..., p -1} that
 - **Transcription note:** clean mathematical typography
 
 ### F15. equation-or-identity · PDF p.591 · `high`
 
 $$
-d \in \mathbb{Z}^{\ast} x = da^{k}, y = db^{k}, z = dc^{k}, and
+d \in \mathbb{Z}^{\ast} x = da^{k}, y = db^{k}, z = dc^{k}, \text{and}
 $$
 
 - **Source transcription:** `d ∈Z∗ x = dak, y = dbk, z = dck, and`
@@ -343,9 +345,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.591 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n-gon is 2^{n - 2} + 1.
-$$
+```
 
 - **Source transcription:** `n-gon is 2n-2+ 1.`
 - **Context:** the general Ramsey theorem. It is conjectured that the smallest value of N that will do in order to ensure a The classic Erd˝os-Szekeres paper also contains the following Ramsey-type result: any sequence of n2+ 1
@@ -354,7 +358,7 @@ $$
 ### F18. mathematical-expression · PDF p.591 · `high`
 
 $$
-d^{- 1} .
+d^{- 1}.
 $$
 
 - **Source transcription:** `d-1.`
@@ -384,11 +388,11 @@ $$
 ### F21. mathematical-expression · PDF p.591 · `medium`
 
 $$
-{1, 2, . . . , W}
+{1, 2,..., W}
 $$
 
-- **Source transcription:** `{1, 2, . . . , W}`
-- **Context:** coloring of the set of integers {1, 2, . . . , W} using r col-
+- **Source transcription:** `{1, 2,..., W}`
+- **Context:** coloring of the set of integers {1, 2,..., W} using r col-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 
@@ -396,7 +400,7 @@ $$
 
 ### T1. Theory statement · PDF p.590-591 · `medium`
 
-(One should, however, bear in mind that some natural statements of this kind are false for nonobvious reasons.) A very simple statement, which can be regarded as a basic prototype for what follows, is the pigeonhole principle .
+(One should, however, bear in mind that some natural statements of this kind are false for nonobvious reasons.) A very simple statement, which can be regarded as a basic prototype for what follows, is the pigeonhole principle.
 
 ### T2. Theory statement · PDF p.590-591 · `medium`
 
@@ -404,7 +408,7 @@ This states that if a set X of n objects is colored with s colors, then there mu
 
 ### T3. Theorem · PDF p.590-591 · `high`
 
-Although several Ramsey-type theorems had appeared before, Ramsey theory is traditionally regarded as having started with Ramsey’s theorem , proved in 1930.
+Although several Ramsey-type theorems had appeared before, Ramsey theory is traditionally regarded as having started with Ramsey’s theorem, proved in 1930.
 
 ### T4. Theorem · PDF p.590-591 · `high`
 
@@ -420,7 +424,7 @@ Actually, Ramsey’s theorem was more general, in that he allowed any number of 
 
 ### T7. Theorem · PDF p.590-591 · `high`
 
-In 1927 van der Waerden proved what became known as van der Waerden’s theorem: for all positive integers k and r there exists an integer W such that for every coloring of the set of integers { 1 , 2 , . . . , W } using r colors, one of the colors contains an arithmetic progression of length k .
+In 1927 van der Waerden proved what became known as van der Waerden’s theorem: for all positive integers k and r there exists an integer W such that for every coloring of the set of integers {1, 2,..., W} using r colors, one of the colors contains an arithmetic progression of length k.
 
 ### T8. Theorem · PDF p.590-591 · `high`
 
@@ -432,7 +436,7 @@ The proof can be derived rather easily from the general Ramsey theorem.
 
 ### T10. Theorem · PDF p.590-591 · `high`
 
-By Schur’s theorem there exist x, y, z ∈{ 1 , . . . , p - 1 } that all have the same color—that is, they all belong to the same coset of H .
+By Schur’s theorem there exist x, y, z ∈{1,..., p - 1} that all have the same color—that is, they all belong to the same coset of H.
 
 
 ## Mathematical concept inventory
@@ -447,7 +451,7 @@ By Schur’s theorem there exist x, y, z ∈{ 1 , . . . , p - 1 } that all have 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 591
-> integers mod p . The nonzero elements of Z p form a group [I.3 §2.1] under multiplication. Let H be the subgroup of this group consisting of all k th powers: that is,
+> integers mod p. The nonzero elements of Z p form a group [I.3 §2.1] under multiplication. Let H be the subgroup of this group consisting of all k th powers: that is,
 
 ### R2. Fields (I.3 §2.2)
 
@@ -455,7 +459,7 @@ By Schur’s theorem there exist x, y, z ∈{ 1 , . . . , p - 1 } that all have 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-2-fields-ac3af6f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 591
-> in the integers modulo p . To prove this result, assume that p ⩾ S(k) and consider the field [I.3 §2.2] Z p of integers mod p . The nonzero elements of Z p form a
+> in the integers modulo p. To prove this result, assume that p ⩾ S(k) and consider the field [I.3 §2.2] Z p of integers mod p. The nonzero elements of Z p form a
 
 
 ## Verification boundary

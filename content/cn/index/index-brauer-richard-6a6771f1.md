@@ -96,7 +96,7 @@ relations:
 
 - **The Rings R d of Quadratic Integers** (IV.1 §5) → `section-field-algebraic-numbers-5-the-rings-r-d-of-quadratic-integers-1a14318` · PDF p.343
 - **Binary Quadratic Forms and the Unique Factorization Property** (IV.1 §6) → `section-field-algebraic-numbers-6-binary-quadratic-forms-and-the-unique-factorizat-1dac0a6` · PDF p.343
-- **Noncompact Groups, Groups in Characteristic p , and Lie Algebras** (IV.9 §4) → `section-field-representation-theory-4-noncompact-groups-groups-in-characteristic-p-and-9d85cef` · PDF p.451
+- **Noncompact Groups, Groups in Characteristic p, and Lie Algebras** (IV.9 §4) → `section-field-representation-theory-4-noncompact-groups-groups-in-characteristic-p-and-9d85cef` · PDF p.451
 
 ## 说明
 

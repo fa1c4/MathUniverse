@@ -21,8 +21,7 @@ objects:
 - computational chemistry
 - Density functional theory
 - Hartree-Fock theory molecular orbital method
-- elec-
-- tronic density
+- electronic density
 key_ideas: []
 questions:
 - How should a real system be modeled?
@@ -49,8 +48,7 @@ keywords:
 - computational chemistry
 - Density functional theory
 - Hartree-Fock theory molecular orbital method
-- elec-
-- tronic density
+- electronic density
 source_synopsis_en: ''
 outline: []
 parent: section-application-chemistry-2-structure-64cb47c
@@ -144,7 +142,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Computational Chemistry：complete mathematical theory card
+# Computational Chemistry: complete mathematical theory card
 
 > 中文: **Computational Chemistry**
 

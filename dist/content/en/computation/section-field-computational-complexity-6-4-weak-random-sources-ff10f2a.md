@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - randomness extractors
 - one-way functions
-- on aver-
-- age
+- on average
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -47,8 +46,7 @@ keywords:
 - Computational Complexity
 - randomness extractors
 - one-way functions
-- on aver-
-- age
+- on average
 source_synopsis_en: ''
 outline: []
 parent: section-field-computational-complexity-6-randomized-computation-e94e90f
@@ -114,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Weak Random Sources：complete mathematical theory card
+# Weak Random Sources: complete mathematical theory card
 
 > 中文: **Weak Random Sources**
 
@@ -135,26 +133,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** randomness extractors
 - **Evidence:** PDF p.622; confidence `medium`
 
-Algorithms that convert imperfect randomness into a stream of almost completely independent and unbiased bits are called randomness extractors , and near optimal ones have been constructed.
+Algorithms that convert imperfect randomness into a stream of almost completely independent and unbiased bits are called randomness extractors, and near optimal ones have been constructed.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.622; confidence `medium`
 
-A simple solution consists of tossing the coin twice, outputting 1 if the result is Heads followed by Tails and 0 if the result is Tails followed by Heads , and otherwise continuing to the next attempt.
+A simple solution consists of tossing the coin twice, outputting 1 if the result is Heads followed by Tails and 0 if the result is Tails followed by Heads, and otherwise continuing to the next attempt.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.622; confidence `medium`
 
-Here a good solution consists of tossing all coins and outputting the parity of the number of Heads .
+Here a good solution consists of tossing all coins and outputting the parity of the number of Heads.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.622 · `high`
 
@@ -181,7 +179,7 @@ $$
 
 ### T1. Theory statement · PDF p.622 · `medium`
 
-It can be shown that the outcome will be 1 with a probability that is exponentially (in n ) close to 1 2 .
+It can be shown that the outcome will be 1 with a probability that is exponentially (in n) close to 1 2.
 
 ### T2. Theory statement · PDF p.622 · `medium`
 

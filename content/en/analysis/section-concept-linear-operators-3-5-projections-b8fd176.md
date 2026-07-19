@@ -113,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Projections：complete mathematical theory card
+# Projections: complete mathematical theory card
 
 > 中文: **Projections**
 
@@ -134,12 +134,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** projection
 - **Evidence:** PDF p.263-264; confidence `high`
 
-If the algebra is an algebra of operators on a space X , then T is called a projection .
+If the algebra is an algebra of operators on a space X, then T is called a projection.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.263 · `high`
 

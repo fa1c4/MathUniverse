@@ -150,7 +150,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Proving a More Abstract Result：complete mathematical theory card
+# Proving a More Abstract Result: complete mathematical theory card
 
 > 中文: **Proving a More Abstract Result**
 
@@ -171,7 +171,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.78-79; confidence `medium`
 
-(This means multiplication followed by taking the remainder on division by p .
+(This means multiplication followed by taking the remainder on division by p.
 
 
 ## Formulae and mathematical expressions
@@ -182,11 +182,11 @@ No formula candidate was detected in this source interval.
 
 ### T1. Theorem · PDF p.78-79 · `high`
 
-3.2 Proving a More Abstract Result A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p , then a p - 1 leaves a remainder of 1 when you divide by p .
+3.2 Proving a More Abstract Result A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p, then a p - 1 leaves a remainder of 1 when you divide by p.
 
 ### T2. Theorem · PDF p.78-79 · `high`
 
-One then applies Lagrange’s theorem , which states that the size of a group is always divisible by the size of any of its subgroups.
+One then applies Lagrange’s theorem, which states that the size of a group is always divisible by the size of any of its subgroups.
 
 ### T3. Theorem · PDF p.78-79 · `high`
 
@@ -217,7 +217,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-1-groups-0aca589`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 78
-> Here is the argument in outline. The first step is to show that the numbers 1 , 2 , . . . , p - 1 form a group [I.3 §2.1] under multiplication mod p . (This means multiplica-
+> Here is the argument in outline. The first step is to show that the numbers 1, 2,..., p - 1 form a group [I.3 §2.1] under multiplication mod p. (This means multiplica-
 
 ### R2. The Euclidean Algorithm and Continued Fractions (III.22)
 
@@ -233,7 +233,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 78
-> A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p , then a p - 1 leaves
+> A famous result in modular arithmetic, known as fermat’s little theorem [III.58], states that if p is a prime and a is not a multiple of p, then a p - 1 leaves
 
 
 ## Verification boundary

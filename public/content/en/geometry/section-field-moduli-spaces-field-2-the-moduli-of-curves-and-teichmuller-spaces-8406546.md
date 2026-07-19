@@ -229,7 +229,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Moduli of Curves and Teichmüller Spaces：complete mathematical theory card
+# The Moduli of Curves and Teichmüller Spaces: complete mathematical theory card
 
 > 中文: **The Moduli of Curves and Teichmüller Spaces**
 
@@ -262,7 +262,7 @@ To this end, we say that two Riemann surfaces X and Y are (conformally, or holom
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.434 · `high`
 
@@ -283,7 +283,7 @@ An important step toward this classification is the uniformization theorem [V.34
 
 ### T2. Theory statement · PDF p.434-435 · `medium`
 
-This states that any simply connected Riemann surface is holomorphically isomorphic to one of the following three: the Riemann sphere CP 1 , the complex plane C , or the upper half-plane H (equivalently, the unit disk D ).
+This states that any simply connected Riemann surface is holomorphically isomorphic to one of the following three: the Riemann sphere CP 1, the complex plane C, or the upper half-plane H (equivalently, the unit disk D).
 
 ### T3. Theorem · PDF p.434-435 · `high`
 
@@ -319,7 +319,7 @@ For instance, any compact [III.9] Riemann surface of genus zero is simply connec
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 434
-> and algebra on the surface X . In particular, they enable us to define holomorphic [I.3 §5.6] (complex-analytic) and meromorphic functions [V.31] on open subsets
+> and algebra on the surface X. In particular, they enable us to define holomorphic [I.3 §5.6] (complex-analytic) and meromorphic functions [V.31] on open subsets
 
 ### R2. Projective Space (III.72)
 
@@ -327,7 +327,7 @@ For instance, any compact [III.9] Riemann surface of genus zero is simply connec
 - **Graph node:** `concept-projective-space`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 434
-> izing X as the set of solutions to polynomial equations in complex projective space [III.72] CP 2 (or CP n ). In order to speak of a classification problem, let alone
+> izing X as the set of solutions to polynomial equations in complex projective space [III.72] CP 2 (or CP n). In order to speak of a classification problem, let alone
 
 ### R3. Compactness and Compactification (III.9)
 
@@ -343,7 +343,7 @@ For instance, any compact [III.9] Riemann surface of genus zero is simply connec
 - **Graph node:** `concept-universal-covers`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 435
-> half-plane H (equivalently, the unit disk D ). Since the universal covering space [III.93] of any Riemann surface is a simply connected Riemann surface, the
+> half-plane H (equivalently, the unit disk D). Since the universal covering space [III.93] of any Riemann surface is a simply connected Riemann surface, the
 
 ### R5. The Riemann-Roch Theorem (V.31)
 
@@ -351,7 +351,7 @@ For instance, any compact [III.9] Riemann surface of genus zero is simply connec
 - **Graph node:** `result-riemann-roch`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 434
-> us to define holomorphic [I.3 §5.6] (complex-analytic) and meromorphic functions [V.31] on open subsets of X . To be precise, X is a two-dimensional manifold,
+> us to define holomorphic [I.3 §5.6] (complex-analytic) and meromorphic functions [V.31] on open subsets of X. To be precise, X is a two-dimensional manifold,
 
 ### R6. The Uniformization Theorem (V.34)
 

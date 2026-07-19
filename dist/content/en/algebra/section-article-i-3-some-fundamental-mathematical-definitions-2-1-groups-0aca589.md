@@ -19,8 +19,7 @@ summary_en: Within “Some Fundamental Mathematical Definitions,” this section
 intuition: ''
 objects:
 - rigid motion
-- sym-
-- metry
+- symmetry
 - composed
 - not
 - Abelian
@@ -50,8 +49,7 @@ keywords:
 - 若干基础数学定义
 - Some Fundamental Mathematical Definitions
 - rigid motion
-- sym-
-- metry
+- symmetry
 - composed
 - not
 - Abelian
@@ -153,7 +151,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Groups：complete mathematical theory card
+# Groups: complete mathematical theory card
 
 > 中文: **Groups**
 
@@ -181,18 +179,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Abelian
 - **Evidence:** PDF p.42-43; confidence `high`
 
-However, if it is commutative then the group is called Abelian , after the Norwegian mathematician niels henrik abel [VI.33].
+However, if it is commutative then the group is called Abelian, after the Norwegian mathematician niels henrik abel [VI.33].
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.42 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 from_{2} f(A) and f(C).)
-$$
+```
 
 - **Source transcription:** `2from f(A) and f(C).)`
 - **Context:** as zero is useful for the algebra of integer addition.) opposite side.
@@ -203,7 +203,7 @@ $$
 
 ### T1. Formula / identity · PDF p.42-43 · `medium`
 
-The operation has the following useful properties: it is associative , the trivial symmetry is an identity element , and every symmetry has an inverse [I.2 §2.4].
+The operation has the following useful properties: it is associative, the trivial symmetry is an identity element, and every symmetry has an inverse [I.2 §2.4].
 
 
 ## Mathematical concept inventory
@@ -225,7 +225,7 @@ The operation has the following useful properties: it is associative , the trivi
 - **Graph node:** `section-core-axiom-2-4-binary-operations-6c87fa7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 43
-> tity element , and every symmetry has an inverse [I.2 §2.4]. (For example, the inverse of a reflection is itself, since doing the same reflection twice leaves the
+> tity element, and every symmetry has an inverse [I.2 §2.4]. (For example, the inverse of a reflection is itself, since doing the same reflection twice leaves the
 
 
 ## Verification boundary

@@ -163,7 +163,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Deviation in Probability：complete mathematical theory card
+# Deviation in Probability: complete mathematical theory card
 
 > 中文: **Deviation in Probability**
 
@@ -191,21 +191,21 @@ The number 2 is called the closer and closer to expected number of heads per tos
 - **Chinese term:** 所有
 - **Evidence:** PDF p.700-703; confidence `high`
 
-(Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers .
+(Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers.
 
 ### D3. all
 
 - **Chinese term:** 所有
 - **Evidence:** PDF p.700-703; confidence `medium`
 
-Instead of thinking of them as independent random choices, we can consider the point (x 1 , . . . , x n ) as a randomly chosen point inside the cube that consists of all points whose coordinates lie between - 1 and 1.
+Instead of thinking of them as independent random choices, we can consider the point (x 1,..., x n) as a randomly chosen point inside the cube that consists of all points whose coordinates lie between - 1 and 1.
 
 ### D4. all
 
 - **Chinese term:** 所有
 - **Evidence:** PDF p.700-703; confidence `medium`
 
-The expresn sion ( 1 / √ n) i = 1 x i measures the distance of the random point from a certain (n - 1 ) -dimensional “plane,” which consists of all points whose coordinates add up to zero (the two-dimensional case is shown in fign ure 11).
+The expresn sion (1 / √ n) i = 1 x i measures the distance of the random point from a certain (n - 1) -dimensional “plane,” which consists of all points whose coordinates add up to zero (the two-dimensional case is shown in fign ure 11).
 
 ### D5. all
 
@@ -219,12 +219,12 @@ The present situation is really the same, because each part of the shaded set co
 - **Chinese term:** rapid mixing
 - **Evidence:** PDF p.700-703; confidence `high`
 
-In order to guarantee this rapid mixing , as it is called, we need an isoperimetric principle or deviation principle.
+In order to guarantee this rapid mixing, as it is called, we need an isoperimetric principle or deviation principle.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.701 · `medium`
 
@@ -248,9 +248,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.701 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2\pi \exp(-^{1}
-$$
+```
 
 - **Source transcription:** `2πexp(-1`
 - **Context:** the so-called standard normal curve, whose equation is 2x2). √
@@ -258,9 +260,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.701 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x_{2}^{2}).
-$$
+```
 
 - **Source transcription:** `2x2).`
 - **Context:** is 2πexp(-1 √ y =
@@ -279,18 +283,20 @@ $$
 ### F6. mathematical-expression · PDF p.701 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn)`
-- **Context:** can consider the point (x1, . . . , xn) as a randomly cho-
+- **Source transcription:** `(x1,..., xn)`
+- **Context:** can consider the point (x1,..., xn) as a randomly cho-
 - **Transcription note:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.701 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}n.
-$$
+```
 
 - **Source transcription:** `√n.`
 - **Context:** and the ball contain essentially the same information; what is different is that the cube is bigger than the ball In the case of the ball we were able to prove a deviation estimate for any set occupying half the ball, not
@@ -298,9 +304,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.701 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1/\sqrt{}n)
-$$
+```
 
 - **Source transcription:** `(1/√n)`
 - **Context:** whose coordinates lie between -1 and 1. The expresn i=1ximeasures the distance of the random point from a certain (n -1)-dimensional “plane,”
@@ -341,7 +349,7 @@ $$
 
 ### T1. Theory statement · PDF p.700-703 · `high`
 
-(Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers .
+(Independence and other basic probabilistic concepts are discussed in probability distributions [III.71].) The coin-tossing principle, or its generalization to other random experiments, is called the strong law of large numbers.
 
 ### T2. Theory statement · PDF p.700-703 · `high`
 
@@ -353,7 +361,7 @@ As we would expect from the strong law of large numbers, the taller bars are con
 
 ### T4. Theorem · PDF p.700-703 · `high`
 
-It is a shifted and rescaled copy of 0.15 Probability 0.10 0.05 Number of heads Figure 10 Twenty tosses of a fair coin. the so-called standard normal curve , whose equation is 2 π exp ( - 1 2 x 2 ). √ y = The fact that the curve approximates coin-tossing probabilities is an example of the most important principle in probability theory: the central limit theorem .
+It is a shifted and rescaled copy of 0.15 Probability 0.10 0.05 Number of heads Figure 10 Twenty tosses of a fair coin. the so-called standard normal curve, whose equation is 2 π exp (- 1 2 x 2). √ y = The fact that the curve approximates coin-tossing probabilities is an example of the most important principle in probability theory: the central limit theorem.
 
 ### T5. Theory statement · PDF p.700-703 · `medium`
 
@@ -369,7 +377,7 @@ When we discussed the geometric deviation principle, we estimated the volume of 
 
 ### T8. Theorem · PDF p.700-703 · `high`
 
-Arguments akin to the central limit theorem show that if we cut the cube in half with a plane, then the set of points which lie more than a distance ε from one of the halves has volume no more than e - ε 2 .
+Arguments akin to the central limit theorem show that if we cut the cube in half with a plane, then the set of points which lie more than a distance ε from one of the halves has volume no more than e - ε 2.
 
 ### T9. Theory statement · PDF p.700-703 · `medium`
 
@@ -389,7 +397,7 @@ In principle, one can calculate the volume of a set by laying over it a very fin
 
 ### T13. Theory statement · PDF p.700-703 · `medium`
 
-In order to guarantee this rapid mixing , as it is called, we need an isoperimetric principle or deviation principle.
+In order to guarantee this rapid mixing, as it is called, we need an isoperimetric principle or deviation principle.
 
 ### T14. Theory statement · PDF p.700-703 · `medium`
 

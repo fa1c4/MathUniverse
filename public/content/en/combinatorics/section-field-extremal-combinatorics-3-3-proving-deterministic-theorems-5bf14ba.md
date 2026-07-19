@@ -115,7 +115,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Proving Deterministic Theorems：complete mathematical theory card
+# Proving Deterministic Theorems: complete mathematical theory card
 
 > 中文: **Proving Deterministic Theorems**
 
@@ -136,7 +136,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** choice 数
 - **Evidence:** PDF p.597; confidence `high`
 
-If you can always do so, no matter what the lists are, then G is called k - choosable , and the smallest k for which G is k -choosable is called the choice number ch (G) .
+If you can always do so, no matter what the lists are, then G is called k - choosable, and the smallest k for which G is k -choosable is called the choice number ch (G).
 
 ### D2. Definition 2
 
@@ -148,7 +148,7 @@ Its vertices are all the points in the plane, with two vertices joined by an edg
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.597 · `high`
 
@@ -169,7 +169,7 @@ This conjecture was proved by Erd˝os and Lovász.
 
 ### T2. Lemma · PDF p.597 · `medium`
 
-The proof is probabilistic, and applies a tool called the Lovász local lemma , which, unlike many probabilistic techniques, allows one to show that certain events hold with nonzero probability even when this probability is extremely small.
+The proof is probabilistic, and applies a tool called the Lovász local lemma, which, unlike many probabilistic techniques, allows one to show that certain events hold with nonzero probability even when this probability is extremely small.
 
 ### T3. Lemma · PDF p.597 · `medium`
 

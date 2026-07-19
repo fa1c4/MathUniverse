@@ -165,7 +165,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that if household wealth at time t is K(t) , then the income it earns from that wealth at t is rK(t) .
+> This means that if household wealth at time t is K(t), then the income it earns from that wealth at t is rK(t).
 
 ### D3. 该
 
@@ -187,12 +187,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that W has the form B - AX - (α - 1 ) , where A (which is a positive number) and B (which can be of either sign) are the two arbitrary constants that arise when we integrate the curvature of W to arrive at W itself.
+> This means that W has the form B - AX - (α - 1), where A (which is a positive number) and B (which can be of either sign) are the two arbitrary constants that arise when we integrate the curvature of W to arrive at W itself.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.930 · `high`
 
@@ -227,7 +227,7 @@ $$
 ### F4. inequality · PDF p.930 · `high`
 
 $$
-W^{′}(X) > 0 and W^{′′} (X) < 0. The parameter \delta
+W^{\\text{prime}}(X) > 0 \text{and} W^{\\text{prime} \\text{prime} } (X) < 0. The parameter \delta
 $$
 
 - **原始转写:** `W′(X) > 0 and W′′(X) < 0. The parameter δ`
@@ -237,7 +237,7 @@ $$
 ### F5. mathematical-expression · PDF p.930 · `high`
 
 $$
--XW^{′′} (X)/W^{′}(X)
+-XW^{\\text{prime} \\text{prime} } (X)/W^{\\text{prime}}(X)
 $$
 
 - **原始转写:** `-XW′′(X)/W′(X)`
@@ -297,7 +297,7 @@ $$
 ### F11. equation-or-identity · PDF p.931 · `high`
 
 $$
-X(t) = X(0)e^{(r - \delta )t/\alpha} .
+X(t) = X(0)e^{(r - \delta )t/\alpha}.
 $$
 
 - **原始转写:** `X(t) = X(0)e(r-δ)t/α.`
@@ -317,7 +317,7 @@ $$
 ### F13. mathematical-expression · PDF p.931 · `high`
 
 $$
-W^{′}(X(t))K(t)e^{- \delta t} \to 0 as t \to \infty
+W^{\\text{prime}}(X(t))K(t)e^{- \delta t} \to 0 as t \to \infty
 $$
 
 - **原始转写:** `W′(X(t))K(t)e-δt→0 as t →∞`
@@ -421,13 +421,13 @@ $$
 
 **中文导读：** 这是“Borrowing, Saving, and Reproducing”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This implies that X ∗ ( 0 ) e (r - δ)t/α is the unique optimum.
+> This implies that X ∗ (0) e (r - δ)t/α is the unique optimum.
 
 ### T2. 理论陈述 · PDF p.930-932 · `medium`
 
 **中文导读：** 这是“Borrowing, Saving, and Reproducing”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that the optimum maize consumption declines over time at the rate γ/α .
+> It can be shown that the optimum maize consumption declines over time at the rate γ/α.
 
 
 ## 数学概念清单

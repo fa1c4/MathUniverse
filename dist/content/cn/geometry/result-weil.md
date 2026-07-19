@@ -546,7 +546,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Here, “plane” means F 2 q , that is, the set of all pairs (x, y) with x and y in F q .
+> Here, “plane” means F 2 q, that is, the set of all pairs (x, y) with x and y in F q.
 
 ### D2. Definition 2
 
@@ -557,7 +557,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It immediately follows that a point (x, y) ∈ F 2 is a fixed point of Φ q m if and only if (x, y) ∈ F 2 q m .
+> It immediately follows that a point (x, y) ∈ F 2 is a fixed point of Φ q m if and only if (x, y) ∈ F 2 q m.
 
 ### D3. (ii的last part
 
@@ -568,21 +568,23 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The last part of (ii) is known as the Riemann hypothesis, while (iii) constitutes a functional equation for the substitution t ↦ 1 /q n t .
+> The last part of (ii) is known as the Riemann hypothesis, while (iii) constitutes a functional equation for the substitution t ↦ 1 /q n t.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.752 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \zeta (s) =
-$$
+```
 
 - **原始转写:** `ζ(s) =`
-- **英文上下文:** \sum ns . n 2. Most famously (or
+- **英文上下文:** \sum ns. n 2. Most famously (or
 - **转写说明:** expression appears truncated
 
 ### F2. mathematical-expression · PDF p.752 · `medium`
@@ -597,9 +599,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.752 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (s) =
-$$
+```
 
 - **原始转写:** `(s) =`
 - **英文上下文:** metry around the line Re(s) =
@@ -617,9 +621,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.752 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 -q^{n})^{24} =
-$$
+```
 
 - **原始转写:** `(1 -qn)24=`
 - **英文上下文:** \sum τ(n)qn. Δ(q) = q
@@ -677,9 +683,11 @@ $$
 
 ### F11. definition · PDF p.753 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x, y) =
-$$
+```
 
 - **原始转写:** `f(x, y) =`
 - **英文上下文:** “plane” F2defined by the same equation f(x, y) = 0. If
@@ -708,10 +716,10 @@ $$
 ### F14. definition · PDF p.753 · `high`
 
 $$
-N_{1}(C), N_{2}(C), N_{3}(C), . . .
+N_{1}(C), N_{2}(C), N_{3}(C),...
 $$
 
-- **原始转写:** `N1(C), N2(C), N3(C), . . .`
+- **原始转写:** `N1(C), N2(C), N3(C),...`
 - **英文上下文:** Fqm for m ⩾1. For each m ⩾1 let us define Nm(C) to be the number of points belonging to the curve C(Fqm). try to understand. Given our plane curve C, we can define the ring
 - **转写说明:** clean mathematical typography
 
@@ -742,17 +750,19 @@ N_{m} (C)t^{m}
 $$
 
 - **原始转写:** `Nm(C)tm`
-- **英文上下文:** ∞ \sum . (1)
+- **英文上下文:** ∞ \sum. (1)
 - **转写说明:** clean mathematical typography
 
 ### F18. equation-or-identity · PDF p.753 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Z_{C}(t) =
-$$
+```
 
 - **原始转写:** `ZC(t) =`
-- **英文上下文:** . (1) m m=1
+- **英文上下文:**. (1) m m=1
 - **转写说明:** expression appears truncated
 
 ### F19. definition · PDF p.753 · `high`
@@ -847,9 +857,11 @@ $$
 
 ### F28. inequality · PDF p.754 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |N_{m} (C) -q^{m} + 1| \le 2g\intq^{m}
-$$
+```
 
 - **原始转写:** `|Nm(C) -qm+ 1| ⩽2g\intqm`
 - **英文上下文:** affine or projective space. Weil realized that it would is an elementary observation that this is equivalent to which are obtained by gluing together affine algebraic The next step in exploiting the geometric nature of
@@ -868,7 +880,7 @@ $$
 ### F30. mathematical-expression · PDF p.754 · `high`
 
 $$
-(x^{q m} , y^{q m} )
+(x^{q m}, y^{q m} )
 $$
 
 - **原始转写:** `(xqm, yqm)`
@@ -948,7 +960,7 @@ $$
 ### F38. equation-or-identity · PDF p.754 · `high`
 
 $$
-(s + t)^{q m} = s^{q m} + t^{q m} , if s, t
+(s + t)^{q m} = s^{q m} + t^{q m}, \text{if} s, t
 $$
 
 - **原始转写:** `(s + t)qm= sqm+ tqm, if s, t`
@@ -968,7 +980,7 @@ $$
 ### F40. equation-or-identity · PDF p.754 · `high`
 
 $$
-f (\Phi _{q m} (x, y)) = f(x^{q m} , y^{q m} ) = (f(x, y)) f(x, y) =^{q m} 0, then= 0,
+f (\Phi _{q m} (x, y)) = f(x^{q m}, y^{q m} ) = (f(x, y)) f(x, y) =^{q m} 0, \text{then}= 0,
 $$
 
 - **原始转写:** `f (Φqm(x, y)) = f(xqm, yqm) = (f(x, y)) f(x, y) =qm 0, then= 0,`
@@ -1018,11 +1030,11 @@ $$
 ### F45. definition · PDF p.754 · `high`
 
 $$
-q^{- i/ 2} ;
+q^{- i/ 2};
 $$
 
 - **原始转写:** `q-i/2;`
-- **英文上下文:** P0(t)P2(t) · · · P2n(t) , where each root of each Pi(t) is a complex number of P2n-i(t) under the substitution t ↦1/qnt; defined over a subfield of C, then bi = deg Pi(t) is
+- **英文上下文:** P0(t)P2(t) · · · P2n(t), where each root of each Pi(t) is a complex number of P2n-i(t) under the substitution t ↦1/qnt; defined over a subfield of C, then bi = deg Pi(t) is
 - **转写说明:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.754 · `high`
@@ -1108,13 +1120,13 @@ $$
 
 **中文导读：** 这是“Weil 猜想”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The most famous of these is the Ramanujan conjecture , which concerns the coefficients of Δ (q) , one of the most fundamental examples of a modular form [III.59].
+> The most famous of these is the Ramanujan conjecture, which concerns the coefficients of Δ (q), one of the most fundamental examples of a modular form [III.59].
 
 ### T3. 猜想 · PDF p.752-756 · `medium`
 
 **中文导读：** 这是“Weil 猜想”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We obtain the function τ(n) from the formula for Δ (q) as follows: ∞ ∞ ∑ ( 1 - q n ) 24 = τ(n)q n . Δ (q) = q n = 1 n = 1 ramanujan [VI.82] conjectured that | τ(p) | ⩽ 2 p 11 / 2 for any prime number p .
+> We obtain the function τ(n) from the formula for Δ (q) as follows: ∞ ∞ ∑ (1 - q n) 24 = τ(n)q n. Δ (q) = q n = 1 n = 1 ramanujan [VI.82] conjectured that | τ(p) | ⩽ 2 p 11 / 2 for any prime number p.
 
 ### T4. 猜想 · PDF p.752-756 · `high`
 
@@ -1138,7 +1150,7 @@ $$
 
 **中文导读：** 这是“Weil 猜想”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, in our geometric context we have the following equivalent and more elementary formula, which explicitly relates Z C (t) to the number of points over finite fields: ∞ ∑ N m (C) t m .
+> However, in our geometric context we have the following equivalent and more elementary formula, which explicitly relates Z C (t) to the number of points over finite fields: ∞ ∑ N m (C) t m.
 
 ### T8. 定理 · PDF p.752-756 · `high`
 
@@ -1150,19 +1162,19 @@ $$
 
 **中文导读：** 这是“Weil 猜想”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m , then t q m = t .
+> It is a simple extension of fermat’s little theorem [III.58] that if t ∈ F q m, then t q m = t.
 
 ### T10. 公式性陈述 · PDF p.752-756 · `medium`
 
 **中文导读：** 这是“Weil 猜想”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The following year, in a remarkable paper in the Bulletin of the American Mathematical Society , Weil went further, studying zeta functions Z V (t) associated with higher-dimensional varieties V over finite fields, and taking as his definition the formula (1).
+> The following year, in a remarkable paper in the Bulletin of the American Mathematical Society, Weil went further, studying zeta functions Z V (t) associated with higher-dimensional varieties V over finite fields, and taking as his definition the formula (1).
 
 ### T11. 定理 · PDF p.752-756 · `high`
 
 **中文导读：** 这是“Weil 猜想”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Betti numbers are a wellknown invariant from algebraic topology [IV.6]: if we return to Schmidt’s theorem (2) in the case of curves, the degrees 1, 2 g , 1 of 1 - t , P(t) , 1 - qt are precisely the Betti numbers of a complex curve of genus g .
+> Betti numbers are a wellknown invariant from algebraic topology [IV.6]: if we return to Schmidt’s theorem (2) in the case of curves, the degrees 1, 2 g, 1 of 1 - t, P(t), 1 - qt are precisely the Betti numbers of a complex curve of genus g.
 
 ### T12. 定理 · PDF p.752-756 · `high`
 

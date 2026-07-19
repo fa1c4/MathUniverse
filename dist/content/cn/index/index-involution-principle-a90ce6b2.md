@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.579 / book p.556
 
-> In 1982, Garsia and Steven Milne filled this = ∞ ∞ i=0(1 -q2i) i=0(1 -q2i+1) gap by producing an ingenious “involution principle” ∞ 1 that enables one to translate the implication = .
+> In 1982, Garsia and Steven Milne filled this = ∞ ∞ i=0(1 -q2i) i=0(1 -q2i+1) gap by producing an ingenious “involution principle” ∞ 1 that enables one to translate the implication =.
 
 ## 关联知识卡
 

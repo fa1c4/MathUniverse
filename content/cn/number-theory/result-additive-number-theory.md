@@ -253,7 +253,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These three questions are all famous unsolved problems in number theory: the first is called the Goldbach conjecture , the second is the twin prime conjecture (discussed in some detail in analytic number theory [IV.2]), and the third is a special case of Waring’s problem , which we shall discuss later.
+> These three questions are all famous unsolved problems in number theory: the first is called the Goldbach conjecture, the second is the twin prime conjecture (discussed in some detail in analytic number theory [IV.2]), and the third is a special case of Waring’s problem, which we shall discuss later.
 
 ### D2. estimate
 
@@ -264,7 +264,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> What vation to help us estimate the sum we need to do is express the sum over P as a combination of sums over arithmetic progressions, and this is a very natural thing to do, since P consists of all those integers up to n that do not lie in certain arithmetic progressions (such as 14 , 21 , 28 , 35 , 42 , . . . ).
+> What vation to help us estimate the sum we need to do is express the sum over P as a combination of sums over arithmetic progressions, and this is a very natural thing to do, since P consists of all those integers up to n that do not lie in certain arithmetic progressions (such as 14, 21, 28, 35, 42,...).
 
 ### D3. 是
 
@@ -280,7 +280,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.739 · `high`
 
@@ -304,9 +304,11 @@ $$
 
 ### F3. definition · PDF p.739 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{p \le n}
-$$
+```
 
 - **原始转写:** `p⩽n,`
 - **英文上下文:** 0e(nx) dx = 1 if n = 0, and 0 if n is any other integer. Let us also adopt the convention that if we write then we are summing over all odd primes less than or equal to n. Now define a function F(x) by the formula
@@ -394,9 +396,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.739 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p_{1} + p_{2} + p_{3} =
-$$
+```
 
 - **原始转写:** `p1 + p2 + p3 =`
 - **英文上下文:** ond one then tells us that it is 1 if p1 + p2 + p3 =
@@ -424,9 +428,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.739 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p_{1} + p_{2} +
-$$
+```
 
 - **原始转写:** `p1 + p2 +`
 - **英文上下文:** of triples p1, p2, p3 of odd primes such that p1 + p2 +
@@ -454,19 +460,23 @@ $$
 
 ### F18. mathematical-expression · PDF p.739 · `low`
 
-$$
-{s, s + d, s + 2d, . . . ,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `{s, s + d, s + 2d, . . . ,`
+```text
+{s, s + d, s + 2d, . . . ,
+```
+
+- **原始转写:** `{s, s + d, s + 2d,...,`
 - **英文上下文:** of the form a∈Ae(ax)? Yes there are: arithmetic pros + (m -1)d}: that is, the arithmetic progression of length m and common difference d that starts at s.
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F19. mathematical-expression · PDF p.739 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 s + (m -1)d}
-$$
+```
 
 - **原始转写:** `s + (m -1)d}`
 - **英文上下文:** s + (m -1)d}: that is, the arithmetic progression of
@@ -484,11 +494,13 @@ $$
 
 ### F21. equation-or-identity · PDF p.740 · `high`
 
-$$
-e(sx)^{a \in}==^{A} e(sx) e(sx)( +e(ax) e((s + is +1 e(dx)e(sx) + d)x) e(dx) + \cdot \cdot \cdot + + e(dx) + \cdot \cdot \cdot + e((s_{2}+ \cdot \cdot \cdot + + e((m (m - - e(dx)11)d)x)) dx)e(sx)_{m - 1}).
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `e(sx)a∈==A e(sx) e(sx)( +e(ax) e((s + is +1 e(dx)e(sx) + d)x) e(dx) + · · · + + e(dx) + · · · + e((s2+ · · · + + e((m (m - - e(dx)11)d)x)) dx)e(sx)m-1).`
+```text
+e(sx)^{a \in}==^{A} e(sx) e(sx)( +e(ax) e((s + is +1 e(dx)e(sx) + d)x) e(dx) + \cdot \cdot \cdot + + e(dx) + \cdot \cdot \cdot + e((s_{2}+ \cdot \cdot \cdot + + e((m (m - - e(dx)11)d)x)) dx)e(sx)_{m - 1}).
+```
+
+- **原始转写:** `e(sx)a∈==A e(sx) e(sx)(+e(ax) e((s + is +1 e(dx)e(sx) + d)x) e(dx) + · · · + + e(dx) + · · · + e((s2+ · · · + + e((m (m - - e(dx)11)d)x)) dx)e(sx)m-1).`
 - **英文上下文:** Problems and Results in Additive Number Theory this sum is roughly (|P|/2)(e(p/3) + e(2p/3)), where such as G(x) = estimate these by reducing them to sums of geomet-
 - **转写说明:** clean mathematical typography
 
@@ -504,9 +516,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.740 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G(x) =
-$$
+```
 
 - **原始转写:** `G(x) =`
 - **英文上下文:** finds oneself wanting to know about exponential sums = e(sx)(1 + e(dx) + e(dx)2+ · · · + e(dx)m-1). estimate these by reducing them to sums of geomet- This last expression is the sum of a geometric progres-
@@ -524,9 +538,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.740 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 e((t_{t = 0 u = 0}^{2} -u^{2})x). Now t^{2} -u^{2} = (t + u)(t -
-$$
+```
 
 - **原始转写:** `t=0u=0e((t2 -u2)x). Now t2 -u2 = (t + u)(t -`
 - **英文上下文:** t=0e(tkx). Again, one can sometimes m (v,w)∈Ve(vwx),
@@ -604,9 +620,11 @@ $$
 
 ### F33. mathematical-expression · PDF p.740 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |1 -e(dx)|
-$$
+```
 
 - **原始转写:** `|1 -e(dx)|`
 - **英文上下文:** |1 -e(dx)| is at least as big as some constant c. We
@@ -684,9 +702,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.740 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 100n -
-$$
+```
 
 - **原始转写:** `100n -`
 - **英文上下文:** 100n -1. So if A is two percent of an arithmetic pro-
@@ -704,9 +724,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.741 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \times 100 =
-$$
+```
 
 - **原始转写:** `× 100 =`
 - **英文上下文:** or 99 000 90. There are 100 × 100 = 10 000 of these. If
@@ -745,7 +767,7 @@ $$
 ### F47. definition · PDF p.741 · `high`
 
 $$
-d_{1} = 1, d_{2} = 100 000, and m_{1} = m_{2} = 100.
+d_{1} = 1, d_{2} = 100 000, \text{and} m_{1} = m_{2} = 100.
 $$
 
 - **原始转写:** `d1 = 1, d2 = 100 000, and m1 = m2 = 100.`
@@ -759,13 +781,13 @@ $$
 
 **中文导读：** 这是“加法数论中的问题与结果”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> These three questions are all famous unsolved problems in number theory: the first is called the Goldbach conjecture , the second is the twin prime conjecture (discussed in some detail in analytic number theory [IV.2]), and the third is a special case of Waring’s problem , which we shall discuss later.
+> These three questions are all famous unsolved problems in number theory: the first is called the Goldbach conjecture, the second is the twin prime conjecture (discussed in some detail in analytic number theory [IV.2]), and the third is a special case of Waring’s problem, which we shall discuss later.
 
 ### T2. 猜想 · PDF p.738-741 · `high`
 
 **中文导读：** 这是“加法数论中的问题与结果”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Then Goldbach’s conjecture is the statement that P + P is the set { 6 , 8 , 10 , 12 , . . . } , and the special case of Waring’s problem asks whether every sufficiently large integer belongs to C + C + C + C .
+> Then Goldbach’s conjecture is the statement that P + P is the set {6, 8, 10, 12,...}, and the special case of Waring’s problem asks whether every sufficiently large integer belongs to C + C + C + C.
 
 ### T3. 猜想 · PDF p.738-741 · `high`
 
@@ -789,25 +811,25 @@ $$
 
 **中文导读：** 这是“加法数论中的问题与结果”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Now define a function F(x) by the formula p ⩽ N e(px) .
+> Now define a function F(x) by the formula p ⩽ N e(px).
 
 ### T7. 公式性陈述 · PDF p.738-741 · `medium`
 
 **中文导读：** 这是“加法数论中的问题与结果”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Using the standard formula and the basic properties of e(x) , we deduce that ∑ e(ax) = e(sx) - e((s + dm)x) .
+> Using the standard formula and the basic properties of e(x), we deduce that ∑ e(ax) = e(sx) - e((s + dm)x).
 
 ### T8. 理论陈述 · PDF p.738-741 · `medium`
 
 **中文导读：** 这是“加法数论中的问题与结果”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If c is not too small, then this shows that there is a huge amount of a ∈ A e(ax) : we added together cancellation in the sum m numbers of modulus 1 and obtained a number of modulus no bigger than 2 /c .
+> If c is not too small, then this shows that there is a huge amount of a ∈ A e(ax) : we added together cancellation in the sum m numbers of modulus 1 and obtained a number of modulus no bigger than 2 /c.
 
 ### T9. 定理 · PDF p.738-741 · `high`
 
 **中文导读：** 这是“加法数论中的问题与结果”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We end by describing one of the highlights of this kind of additive number theory, called Freiman’s theorem .
+> We end by describing one of the highlights of this kind of additive number theory, called Freiman’s theorem.
 
 ### T10. 定理 · PDF p.738-741 · `high`
 

@@ -108,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# An Answer to Hopf’s Question：complete mathematical theory card
+# An Answer to Hopf’s Question: complete mathematical theory card
 
 > 中文: **An Answer to Hopf’s Question**
 
@@ -134,7 +134,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.461 · `high`
 
@@ -149,21 +149,21 @@ $$
 ### F2. mathematical-expression · PDF p.461 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . ) to (a_{2}, a_{3}, a_{4}, . . . )
+(a_{1}, a_{2}, a_{3},... ) to (a_{2}, a_{3}, a_{4},... )
 $$
 
-- **Source transcription:** `(a1, a2, a3, . . . ) to (a2, a3, a4, . . . )`
-- **Context:** the group consisting of all infinite sequences of integers (under pointwise addition), since the function that homomorphism that contains (1, 0, 0, . . . ) in its kernel. But is there a finitely presented example? The answer
+- **Source transcription:** `(a1, a2, a3,...) to (a2, a3, a4,...)`
+- **Context:** the group consisting of all infinite sequences of integers (under pointwise addition), since the function that homomorphism that contains (1, 0, 0,...) in its kernel. But is there a finitely presented example? The answer
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.461 · `medium`
 
 $$
-(1, 0, 0, . . . )
+(1, 0, 0,... )
 $$
 
-- **Source transcription:** `(1, 0, 0, . . . )`
-- **Context:** homomorphism that contains (1, 0, 0, . . . ) in its kernel.
+- **Source transcription:** `(1, 0, 0,...)`
+- **Context:** homomorphism that contains (1, 0, 0,...) in its kernel.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F4. mathematical-expression · PDF p.461 · `high`
@@ -189,7 +189,7 @@ $$
 ### F6. equation-or-identity · PDF p.462 · `high`
 
 $$
-homomorphism \psi : B \to BB = ⟨a, t | ta^{- p} t^{- 1} a^{p + 1} ⟩. The
+homomorphism \psi : B \to BB = \langle a, t | ta^{- p} t^{- 1} a^{p + 1} \rangle. The
 $$
 
 - **Source transcription:** `homomorphism ψ : B → BB = ⟨a, t | ta-pt-1ap+1⟩. The`
@@ -251,7 +251,7 @@ $$
 
 ### T1. Lemma · PDF p.461-462 · `medium`
 
-The homomorphism ψ : B → B defined by t ↦ t , a ↦ a p is clearly a surjection but its kernel contains, for example, the element c = ata - 1 t - 1 a - 2 tat - 1 a , which does not contain a pinch and is therefore not equal to the identity, by Britton’s lemma.
+The homomorphism ψ : B → B defined by t ↦ t, a ↦ a p is clearly a surjection but its kernel contains, for example, the element c = ata - 1 t - 1 a - 2 tat - 1 a, which does not contain a pinch and is therefore not equal to the identity, by Britton’s lemma.
 
 ### T2. Lemma · PDF p.461-462 · `medium`
 

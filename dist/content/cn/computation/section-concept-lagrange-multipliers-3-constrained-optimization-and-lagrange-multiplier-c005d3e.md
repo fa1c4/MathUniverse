@@ -146,12 +146,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Taking λ = - 1 yields the minimum.) The number λ that we introduced to solve the problem is called a Lagrange multiplier .
+> (Taking λ = - 1 yields the minimum.) The number λ that we introduced to solve the problem is called a Lagrange multiplier.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.279 · `high`
 
@@ -175,9 +175,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.279 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 G(x, y) =
-$$
+```
 
 - **原始转写:** `G(x, y) =`
 - **英文上下文:** G(x, y) = 0 (an ellipse), and also a number of contour
@@ -205,9 +207,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.280 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y -x =
-$$
+```
 
 - **原始转写:** `y -x =`
 - **英文上下文:** touches the curve is the one labeled 4y -x = 7. So the
@@ -226,31 +230,33 @@ $$
 ### F8. definition · PDF p.280 · `high`
 
 $$
-G_{m} (x_{1}, . . . , x G_{1}(x_{n 1}), . . . , x_{n}) = 0, G_{2}(x_{1}, . . . , x_{n}) = 0, . . . ,
+G_{m} (x_{1},..., x G_{1}(x_{n 1}),..., x_{n}) = 0, G_{2}(x_{1},..., x_{n}) = 0,...,
 $$
 
-- **原始转写:** `Gm(x1, . . . , x G1(xn1), . . . , xn) = 0, G2(x1, . . . , xn) = 0, . . . ,`
-- **英文上下文:** tion F of many variables x1, . . . , xn under many conthe optimizing line is tangent to the curve: the line and was chosen to be a contour of the function F. The curve Lagrange multiplier for each constraint and define the
+- **原始转写:** `Gm(x1,..., x G1(xn1),..., xn) = 0, G2(x1,..., xn) = 0,...,`
+- **英文上下文:** tion F of many variables x1,..., xn under many conthe optimizing line is tangent to the curve: the line and was chosen to be a contour of the function F. The curve Lagrange multiplier for each constraint and define the
 - **转写说明:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.280 · `high`
 
 $$
-L(x_{1}, . . . , x_{n}, \lambda _{1}, . . . , \lambda _{m} )
+L(x_{1},..., x_{n}, \lambda _{1},..., \lambda _{m} )
 $$
 
-- **原始转写:** `L(x1, . . . , xn, λ1, . . . , λm)`
+- **原始转写:** `L(x1,..., xn, λ1,..., λm)`
 - **英文上下文:** sion in the previous section we know that these contours are perpendicular to the gradients of F and G, respectively (at the point in question). So the two gradient vectors are parallel to one another and are therefore
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.280 · `low`
 
-$$
-G_{i}(x_{1}, . . . , x_{n}) =
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `Gi(x1, . . . , xn) =`
-- **英文上下文:** and only if Gi(x1, . . . , xn) = 0. And the partial deriva-
+```text
+G_{i}(x_{1}, . . . , x_{n}) =
+```
+
+- **原始转写:** `Gi(x1,..., xn) =`
+- **英文上下文:** and only if Gi(x1,..., xn) = 0. And the partial deriva-
 - **转写说明:** expression appears truncated
 
 ### F11. equation-or-identity · PDF p.280 · `high`
@@ -275,9 +281,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.280 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \nabla F =
-$$
+```
 
 - **原始转写:** `∇F =`
 - **英文上下文:** maximize F(x, y) subject to G(x, y) = 0. We look for a point (x, y) and a number λ such that perpendicular to all the gradients ∇Gi (and therefore
@@ -320,7 +328,7 @@ y =7 -\lambda
 $$
 
 - **原始转写:** `y =7 -λ`
-- **英文上下文:** from which we conclude that probably trying to minimize), and the constraints force x =2 + λ 3λ ,
+- **英文上下文:** from which we conclude that probably trying to minimize), and the constraints force x =2 + λ 3λ,
 - **转写说明:** clean mathematical typography
 
 ### F18. equation-or-identity · PDF p.280 · `high`
@@ -330,7 +338,7 @@ x =2 + \lambda
 $$
 
 - **原始转写:** `x =2 + λ`
-- **英文上下文:** probably trying to minimize), and the constraints force y =7 -λ 3λ , 3λ .
+- **英文上下文:** probably trying to minimize), and the constraints force y =7 -λ 3λ, 3λ.
 - **转写说明:** clean mathematical typography
 
 ### F19. equation-or-identity · PDF p.280 · `high`

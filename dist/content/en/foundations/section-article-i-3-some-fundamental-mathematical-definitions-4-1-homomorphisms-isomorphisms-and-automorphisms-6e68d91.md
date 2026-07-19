@@ -20,12 +20,10 @@ intuition: ''
 objects:
 - isomorphic
 - not
-- ho-
-- automorphism
+- hoautomorphism
 - momorphism
 - Galois groups
-- ker-
-- nel
+- kernel
 - quotient map
 key_ideas: []
 questions:
@@ -52,12 +50,10 @@ keywords:
 - Some Fundamental Mathematical Definitions
 - isomorphic
 - not
-- ho-
-- automorphism
+- hoautomorphism
 - momorphism
 - Galois groups
-- ker-
-- nel
+- kernel
 - quotient map
 source_synopsis_en: ''
 outline: []
@@ -207,7 +203,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Homomorphisms, Isomorphisms, and Automorphisms：complete mathematical theory card
+# Homomorphisms, Isomorphisms, and Automorphisms: complete mathematical theory card
 
 > 中文: **Homomorphisms, Isomorphisms, and Automorphisms**
 
@@ -228,14 +224,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** momorphism
 - **Evidence:** PDF p.50-51; confidence `high`
 
-A function that preserves structure is called a homomorphism , though homomorphisms of particular mathematical structures often have their own names: for example, a homomorphism of vector spaces is called a linear map.
+A function that preserves structure is called a homomorphism, though homomorphisms of particular mathematical structures often have their own names: for example, a homomorphism of vector spaces is called a linear map.
 
 ### D2. isomorphic
 
 - **Chinese term:** isomorphic
 - **Evidence:** PDF p.50-51; confidence `medium`
 
-(The proof depends on the fact that the zero in Y has no multiplicative inverse.) In general, if there is an isomorphism between two algebraic structures X and Y , then X and Y are said to be isomorphic (coming from the Greek words for “same” and “shape”).
+(The proof depends on the fact that the zero in Y has no multiplicative inverse.) In general, if there is an isomorphism between two algebraic structures X and Y, then X and Y are said to be isomorphic (coming from the Greek words for “same” and “shape”).
 
 ### D3. isomorphic
 
@@ -249,14 +245,14 @@ Loosely, the word “isomorphic” means “the same in all essential respects,�
 - **Chinese term:** isomorphic
 - **Evidence:** PDF p.50-51; confidence `medium`
 
-What is absolutely not essential is the nature of the objects that have the structure: for example, one group might consist of certain complex numbers, another of integers modulo a prime p , and a third of rotations of a geometrical figure, and they could all turn out to be isomorphic.
+What is absolutely not essential is the nature of the objects that have the structure: for example, one group might consist of certain complex numbers, another of integers modulo a prime p, and a third of rotations of a geometrical figure, and they could all turn out to be isomorphic.
 
 ### D5. Galois groups
 
 - **Chinese term:** 伽罗瓦群
 - **Evidence:** PDF p.50-51; confidence `medium`
 
-The automorphism groups associated with certain field extensions are called Galois groups , and are a vital component of the proof of the insolubility of the quintic [V.21], as well as large parts of algebraic number theory [IV.1].
+The automorphism groups associated with certain field extensions are called Galois groups, and are a vital component of the proof of the insolubility of the quintic [V.21], as well as large parts of algebraic number theory [IV.1].
 
 ### D6. Definition 6
 
@@ -268,7 +264,7 @@ This is defined to be the set of all elements x of X such that φ(x) is the iden
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.50 · `high`
 
@@ -303,7 +299,7 @@ $$
 ### F4. equation-or-identity · PDF p.50 · `high`
 
 $$
-and f(a)f(b) f(a) = + f(c) f(b) whenever = f(c) whenever ab = c a + b = c
+\text{and} f(a)f(b) f(a) = + f(c) f(b) \text{\text{whenever}} = f(c) \text{\text{whenever}} ab = c a + b = c
 $$
 
 - **Source transcription:** `and f(a)f(b) f(a) = + f(c) f(b) whenever = f(c) whenever ab = c a + b = c`
@@ -353,7 +349,7 @@ $$
 ### F9. equation-or-identity · PDF p.50 · `high`
 
 $$
-Since f and g a = g(u), b = g(v), and d = g(w).
+\text{since} f \text{and} g a = g(u), b = g(v), \text{and} d = g(w).
 $$
 
 - **Source transcription:** `Since f and g a = g(u), b = g(v), and d = g(w).`
@@ -372,9 +368,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.50 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 w f(a) = u, f(b) = v, and f(d) =
-$$
+```
 
 - **Source transcription:** `w f(a) = u, f(b) = v, and f(d) =`
 - **Context:** u, v, and w are elements of Y with uv = w, then we must show that example. Let X and Y be groups and let f : X →Y be the homomorphism. But then f(c) = f(d), which implies that c = d (just f preserves the structure of X, since whenever ab = c,
@@ -383,7 +381,7 @@ $$
 ### F12. equation-or-identity · PDF p.50 · `high`
 
 $$
-c = ab. Then w = uv = f(a)f(b) = f(c), since f
+c = ab. \text{then} w = uv = f(a)f(b) = f(c), \text{since} f
 $$
 
 - **Source transcription:** `c = ab. Then w = uv = f(a)f(b) = f(c), since f`
@@ -432,9 +430,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2). If f :
-$$
+```
 
 - **Source transcription:** `2). If f :`
 - **Context:** √ To illustrate, let us take the example of Q(
@@ -462,9 +462,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(2) = f(1 + 1) =
-$$
+```
 
 - **Source transcription:** `f(2) = f(1 + 1) =`
 - **Context:** tiplicative identity.) It follows that f(2) = f(1 + 1) =
@@ -472,9 +474,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (1) + f(1) = 1 + 1 =
-$$
+```
 
 - **Source transcription:** `f (1) + f(1) = 1 + 1 =`
 - **Context:** f (1) + f(1) = 1 + 1 = 2. Continuing like this, we
@@ -492,22 +496,26 @@ $$
 
 ### F23. equation-or-identity · PDF p.51 · `low`
 
-$$
-f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =`
+```text
+f (-n) f(n) = - +f(n) f( = --n) =n. Finally, f(n + f(p/q) (-n)) = = f( f (p)/f (q)0) = 0, so =
+```
+
+- **Source transcription:** `f (-n) f(n) = - +f(n) f(= --n) =n. Finally, f(n + f(p/q) (-n)) = = f(f (p)/f (q)0) = 0, so =`
 - **Context:** f (1) + f(1) = 1 + 1 = 2. Continuing like this, we can show that f(n) = n for every positive integer n. p/q when p and q are integers with q ̸= 0. So f takes every rational number to itself. What can we say about
 - **Transcription note:** expression appears truncated
 
 ### F24. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2) = f(2) = 2,
-$$
+```
 
 - **Source transcription:** `2) = f(2) = 2,`
-- **Context:** 2) = f( 2 · f ( √
+- **Context:** 2) = f(2 · f (√
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F25. equation-or-identity · PDF p.51 · `high`
@@ -522,9 +530,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(a+b
-$$
+```
 
 - **Source transcription:** `f(a+b`
 - **Context:** is the “trivial” one, f(a+b
@@ -532,9 +542,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.51 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2) = a+b 2) = a -b
-$$
+```
 
 - **Source transcription:** `2) = a+b2) = a -b`
 - **Context:** √ is the more interesting one, f(a + b This observation demonstrates that there is no alge-
@@ -545,15 +557,15 @@ $$
 
 ### T1. Formula / identity · PDF p.50-51 · `medium`
 
-Let X and Y be groups and let f : X → Y be the function that takes every element of X to the identity element e of Y .
+Let X and Y be groups and let f : X → Y be the function that takes every element of X to the identity element e of Y.
 
 ### T2. Theory statement · PDF p.50-51 · `medium`
 
-But then f(c) = f(d) , which implies that c = d (just apply the function g to f(c) and f(d) ).
+But then f(c) = f(d), which implies that c = d (just apply the function g to f(c) and f(d)).
 
 ### T3. Formula / identity · PDF p.50-51 · `medium`
 
-(This follows easily from the fact that 1 is the only multiplicative identity.) It follows that f( 2 ) = f( 1 + 1 ) = f ( 1 ) + f( 1 ) = 1 + 1 = 2.
+(This follows easily from the fact that 1 is the only multiplicative identity.) It follows that f(2) = f(1 + 1) = f (1) + f(1) = 1 + 1 = 2.
 
 ### T4. Formula / identity · PDF p.50-51 · `medium`
 
@@ -580,8 +592,8 @@ This is defined to be the set of all elements x of X such that φ(x) is the iden
 - **Graph node:** `concept-rings-ideals-modules`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 51
-> tient group G/H with kernel H . Similarly, the kernel of any ring homomorphism is an ideal [III.81], and every ideal I in a ring R is the kernel of a “quotient map”
-> from R to R/I . (This quotient construction is discussed in more detail in rings, ideals, and modules [III.81].) 4.2
+> tient group G/H with kernel H. Similarly, the kernel of any ring homomorphism is an ideal [III.81], and every ideal I in a ring R is the kernel of a “quotient map”
+> from R to R/I. (This quotient construction is discussed in more detail in rings, ideals, and modules [III.81].) 4.2
 
 ### R2. Functions (I.2 §2.2)
 

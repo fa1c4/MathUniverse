@@ -155,7 +155,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> These may include • estimating unknown parameters, such as the mean reduction in blood pressure when giving a certain dose of a certain drug to a defined population; • predicting future quantities, such as the number of people with AIDS in a country in ten years’ time; • testing a hypothesis , such as whether a particular drug improves survival for a particular class of patents, or equivalently assessing the “null hypothesis” that it has no effect; • making decisions , such as whether to provide a particular treatment in a health care system.
+> These may include • estimating unknown parameters, such as the mean reduction in blood pressure when giving a certain dose of a certain drug to a defined population; • predicting future quantities, such as the number of people with AIDS in a country in ten years’ time; • testing a hypothesis, such as whether a particular drug improves survival for a particular class of patents, or equivalently assessing the “null hypothesis” that it has no effect; • making decisions, such as whether to provide a particular treatment in a health care system.
 
 
 ## 完整公式与数学表达式

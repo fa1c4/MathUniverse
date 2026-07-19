@@ -112,7 +112,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Primes in Short Intervals：complete mathematical theory card
+# Primes in Short Intervals: complete mathematical theory card
 
 > 中文: **Primes in Short Intervals**
 
@@ -140,12 +140,12 @@ Once again, “almost all” means with density tending to 1, rather than “all
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.364-365; confidence `medium`
 
-Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z ), and let x be the integer between X and 2 X such that x ≡- a p ( mod p) for every p ⩽ z .
+Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z), and let x be the integer between X and 2 X such that x ≡- a p (mod p) for every p ⩽ z.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.364 · `high`
 
@@ -179,9 +179,11 @@ $$
 
 ### F4. inequality · PDF p.364 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le y(x^{x + y} +t y)^{Re}t_{Re (\rho )}^{\rho (\rho ) - 1 -} d^{1}td_{-}t_{1}.
-$$
+```
 
 - **Source transcription:** `⩽y(x x+y +t y)Retρ(ρ)-Re1-(ρ)d1td-t1.`
 - **Context:** x+y (x + y)ρ-xρ 2, it has been shown that (14) holds for y
@@ -229,9 +231,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [x, x + \lambda
-$$
+```
 
 - **Source transcription:** `[x, x + λ`
 - **Context:** intervals [x, x + λ log x] containing exactly k primes
@@ -249,9 +253,11 @@ $$
 
 ### F11. probability · PDF p.365 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (p_{n \to \infty n + 1} -p_{n})/(\log p_{n})^{2} =
-$$
+```
 
 - **Source transcription:** `n→∞(pn+1 -pn)/(log pn)2=`
 - **Context:** shall see, is supported by other considerations. By looking at the tail of this distribution, Cramér conjecthe evidence we have seems to support this (see table 2). The Gauss-Cramér model does have a big drawback:
@@ -259,9 +265,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n \equiv a_{p} (
-$$
+```
 
 - **Source transcription:** `n ≡ap (`
 - **Context:** least one of the congruences n ≡ap (mod p). Now let
@@ -269,9 +277,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \equiv -a_{p} (
-$$
+```
 
 - **Source transcription:** `x ≡-ap (`
 - **Context:** x ≡-ap (mod p) for every p ⩽z. (This integer exists,
@@ -279,9 +289,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.365 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 m -x \equiv a_{p} (
-$$
+```
 
 - **Source transcription:** `m -x ≡ap (`
 - **Context:** integer less than y, so m -x ≡ap (mod p) for some
@@ -309,9 +321,11 @@ $$
 
 ### F17. inequality · PDF p.365 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le j \le n
-$$
+```
 
 - **Source transcription:** `⩽j ⩽n`
 - **Context:** that n! + j is composite for 2 ⩽j ⩽n, as it is divisi-
@@ -322,7 +336,7 @@ $$
 
 ### T1. Theorem · PDF p.364-365 · `high`
 
-If we attempt to prove (14) using the same methods we used in the proof of the prime number theorem, we find ourselves bounding differences between ρ th powers as follows: = x + y (x + y) ρ - x ρ t ρ - 1 d t ρ x x + y t Re (ρ) - 1 d t ⩽ x ⩽ y(x + y) Re (ρ) - 1 .
+If we attempt to prove (14) using the same methods we used in the proof of the prime number theorem, we find ourselves bounding differences between ρ th powers as follows: = x + y (x + y) ρ - x ρ t ρ - 1 d t ρ x x + y t Re (ρ) - 1 d t ⩽ x ⩽ y(x + y) Re (ρ) - 1.
 
 ### T2. Conjecture · PDF p.364-365 · `high`
 
@@ -330,19 +344,19 @@ Since there are these glaring errors in the simpler model, Cramér’s conjectur
 
 ### T3. Conjecture · PDF p.364-365 · `high`
 
-And in fact, if one corrects the model to account for divisibility by small primes, one is led to conjecture that lim sup n →∞ (p n + 1 - p n )/( log p n ) 2 is greater than 9 Finding large gaps between primes is equivalent to finding long sequences of composite numbers.
+And in fact, if one corrects the model to account for divisibility by small primes, one is led to conjecture that lim sup n →∞ (p n + 1 - p n)/(log p n) 2 is greater than 9 Finding large gaps between primes is equivalent to finding long sequences of composite numbers.
 
 ### T4. Theorem · PDF p.364-365 · `high`
 
-Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z ), and let x be the integer between X and 2 X such that x ≡- a p ( mod p) for every p ⩽ z .
+Now let X be the product of all the primes up to z (which means, by the prime number theorem, that log X is about z), and let x be the integer between X and 2 X such that x ≡- a p (mod p) for every p ⩽ z.
 
 ### T5. Theorem · PDF p.364-365 · `high`
 
-(This integer exists, by the Chinese remainder theorem .) If m is an integer between x + 1 and x + y , then m - x is a positive integer less than y , so m - x ≡ a p ( mod p) for some prime p ⩽ z .
+(This integer exists, by the Chinese remainder theorem.) If m is an integer between x + 1 and x + y, then m - x is a positive integer less than y, so m - x ≡ a p (mod p) for some prime p ⩽ z.
 
 ### T6. Conjecture · PDF p.364-365 · `high`
 
-Using this basic idea, it can be shown that there are infinitely many primes p n for which p n + 1 - p n is about ( log p n )( log log p n ) , which is significantly larger than the average but nowhere close to Cramér’s conjecture.
+Using this basic idea, it can be shown that there are infinitely many primes p n for which p n + 1 - p n is about (log p n)(log log p n), which is significantly larger than the average but nowhere close to Cramér’s conjecture.
 
 
 ## Mathematical concept inventory

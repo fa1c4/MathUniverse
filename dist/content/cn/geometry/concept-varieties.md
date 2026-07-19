@@ -193,18 +193,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> So the solution set to a system of polynomial equations is called an algebraic set , and it is called a variety if it cannot be written as a union of smaller algebraic sets.
+> So the solution set to a system of polynomial equations is called an algebraic set, and it is called a variety if it cannot be written as a union of smaller algebraic sets.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.336 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** equations x2+ y2= 1 and y = x2, respectively.
@@ -222,9 +224,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.336 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} -y^{2} =
-$$
+```
 
 - **原始转写:** `x2-y2=`
 - **英文上下文:** tion x2-y2= 0 is the union of the two lines x = y

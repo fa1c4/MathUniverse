@@ -81,11 +81,11 @@ relations:
 
 ### PDF p.460 / book p.437
 
-> These noncancellation results do far more than show A related construction of Higman, Neumann, and that the natural homomorphisms we have been con- Neumann in 1949 answers the following question: sidering are injective: they also demonstrate further given a group Γ and an isomorphism ψ : B1 →B2 aspects of freeness in amalgamated free products and between subgroups of Γ , can one always embed Γ in HNN extensions.
+> These noncancellation results do far more than show A related construction of Higman, Neumann, and that the natural homomorphisms we have been con- Neumann in 1949 answers the following question: sidering are injective: they also demonstrate further given a group Γ and an isomorphism ψ : B1 →B2 aspects of freeness in amalgamated free products and between subgroups of Γ, can one always embed Γ in HNN extensions.
 
 ### PDF p.465 / book p.442
 
-> If the fundamental group is Γ , theory of groups acting on trees, which subsumes the then such a space is called a classifying space for Γ and theory of amalgamated free products and HNN extenits homotopy-invariant properties provide a rich array sions, whose potency we saw earlier.
+> If the fundamental group is Γ, theory of groups acting on trees, which subsumes the then such a space is called a classifying space for Γ and theory of amalgamated free products and HNN extenits homotopy-invariant properties provide a rich array sions, whose potency we saw earlier.
 
 ## Linked knowledge cards
 

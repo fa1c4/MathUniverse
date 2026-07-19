@@ -171,7 +171,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, consider Boltzmann’s fundamental equation of statistical thermodynamics, which links entropy, S , to Ω , the number of possible ways of arranging the particles: S = k log Ω , where k is known as the Boltzmann constant.
+> For example, consider Boltzmann’s fundamental equation of statistical thermodynamics, which links entropy, S, to Ω, the number of possible ways of arranging the particles: S = k log Ω, where k is known as the Boltzmann constant.
 
 ### D2. Rydberg constant
 
@@ -182,12 +182,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> There is also the expression derived by Balmer for the wavelength, λ , of spectral lines from hydrogen in the visible portion of the spectrum: - 1 λ = R , n 2 n 2 where n 1 and n 2 are integers, n 1 < n 2 , and R is known as the Rydberg constant.
+> There is also the expression derived by Balmer for the wavelength, λ, of spectral lines from hydrogen in the visible portion of the spectrum: - 1 λ = R, n 2 n 2 where n 1 and n 2 are integers, n 1 < n 2, and R is known as the Rydberg constant.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.850 · `high`
 
@@ -196,7 +196,7 @@ $$
 $$
 
 - **原始转写:** `λ= R`
-- **英文上下文:** Part VII -1 , n2
+- **英文上下文:** Part VII -1, n2
 - **转写说明:** clean mathematical typography
 
 ### F2. inequality · PDF p.850 · `high`
@@ -221,9 +221,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.850 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 P + F = C +
-$$
+```
 
 - **原始转写:** `P + F = C +`
 - **英文上下文:** rule,” P + F = C + 2, which links the number of phases,

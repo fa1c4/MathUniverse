@@ -577,7 +577,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> First, a function is said to be uniformly bounded if there is some real number M such that | f (x) | ⩽ M for every x .
+> First, a function is said to be uniformly bounded if there is some real number M such that | f (x) | ⩽ M for every x.
 
 ### D2. uniformly bounded
 
@@ -588,7 +588,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It can often be useful to know that two functions f and g are “uniformly close,” which means that their difference f - g is uniformly bounded with a small bound M .
+> It can often be useful to know that two functions f and g are “uniformly close,” which means that their difference f - g is uniformly bounded with a small bound M.
 
 ### D3. 平方 integrable
 
@@ -610,7 +610,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, what is the smallest M ⩾ 0 such that | f(x) | ⩽ M for all (or almost all) x ∈ R ; this number is known as the sup norm or L ∞ -norm of f , and is denoted ∥ f ∥ L ∞ .
+> That is, what is the smallest M ⩾ 0 such that | f(x) | ⩽ M for all (or almost all) x ∈ R; this number is known as the sup norm or L ∞ -norm of f, and is denoted ∥ f ∥ L ∞.
 
 ### D5. convolution
 
@@ -621,7 +621,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The convolution, denoted f ∗ g , is defined as follows: ∞ f(y)g(x - y) d y. f ∗ g(x) = -∞ This is just a very small sample of interesting operators that one might look at.
+> The convolution, denoted f ∗ g, is defined as follows: ∞ f(y)g(x - y) d y. f ∗ g(x) = -∞ This is just a very small sample of interesting operators that one might look at.
 
 ### D6. where
 
@@ -632,7 +632,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The second condition means that f ˜ takes the value zero everywhere outside some interval [ - M, M] .) Given any two functions f and g in L 2 , let f ˜ and ˜ g be approximations of this kind.
+> (The second condition means that f ˜ takes the value zero everywhere outside some interval [- M, M].) Given any two functions f and g in L 2, let f ˜ and ˜ g be approximations of this kind.
 
 ### D7. trigonometric 多项式
 
@@ -643,7 +643,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A function like this, which can be written as a finite linear combination of functions of the form sin (nx) and cos (nx) , is called a trigonometric polynomial .
+> A function like this, which can be written as a finite linear combination of functions of the form sin (nx) and cos (nx), is called a trigonometric polynomial.
 
 ### D8. trigonometric 多项式
 
@@ -654,7 +654,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We can then define the Fourier coefficients f (n) ˆ of f , using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx , f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
+> We can then define the Fourier coefficients f (n) ˆ of f, using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx, f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
 
 ### D9. orthogonal
 
@@ -670,7 +670,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.472 · `high`
 
@@ -705,7 +705,7 @@ $$
 ### F4. equation-or-identity · PDF p.472 · `high`
 
 $$
-Ai(x) =_{-\infty}^{(x\xi + \xi 3 )} d\xi .
+Ai(x) =_{-\infty}^{(x\xi + \xi 3 )} d\xi.
 $$
 
 - **原始转写:** `Ai(x) =-∞(xξ+ξ3)dξ.`
@@ -745,7 +745,7 @@ $$
 ### F8. mathematical-expression · PDF p.472 · `high`
 
 $$
-x \to +\infty ,
+x \to +\infty,
 $$
 
 - **原始转写:** `x →+∞,`
@@ -755,7 +755,7 @@ $$
 ### F9. mathematical-expression · PDF p.472 · `high`
 
 $$
-x \to -\infty .
+x \to -\infty.
 $$
 
 - **原始转写:** `x →-∞.`
@@ -774,9 +774,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.472 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|^{2}dx)^{1 / 2}
-$$
+```
 
 - **原始转写:** `|f(x)|2dx)1/2`
 - **英文上下文:** Ai(x) = -∞ |f(x)|pdx)1/p. Similarly,
@@ -784,9 +786,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.472 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L^{2}-norm ∥f∥_{L 2} = (
-$$
+```
 
 - **原始转写:** `L2-norm ∥f∥L2 = (`
 - **英文上下文:** square integrable one can quantify this by introducing able harmonic analysis. There is another field called abstract harmonic analysis, which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using
@@ -804,9 +808,11 @@ $$
 
 ### F14. transform · PDF p.472 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 L^{p}-norm ∥f∥_{L p} = (
-$$
+```
 
 - **原始转写:** `Lp-norm ∥f∥Lp = (`
 - **英文上下文:** one can quantify pth-power integrability for 0 < p < ∞ symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to rep-
@@ -814,9 +820,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.472 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|^{p} dx)^{1 /p}
-$$
+```
 
 - **原始转写:** `|f(x)|pdx)1/p`
 - **英文上下文:** -∞ |f(x)|2dx)1/2; more generally
@@ -834,9 +842,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.473 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(x)|
-$$
+```
 
 - **原始转写:** `|f(x)|`
 - **英文上下文:** |f(x)| dx, its L1-norm, may well be quite small.
@@ -894,9 +904,11 @@ $$
 
 ### F23. inequality · PDF p.473 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f (x)| \le M, then |f(x)|^{2} \le M|f(x)|
-$$
+```
 
 - **原始转写:** `|f (x)| ⩽M, then |f(x)|2⩽M|f(x)|`
 - **英文上下文:** L∞, which follows easily from the trivial algebraic fact that is a special case of hölder’s inequality [V.19], which is one of the fundamental inequalities in harmonic
@@ -905,7 +917,7 @@ $$
 ### F24. inequality · PDF p.474 · `high`
 
 $$
-∥f \ast g∥_{L \infty} \le ∥f∥_{L 2} ∥g∥_{L 2} ,
+∥f \ast g∥_{L \infty} \le ∥f∥_{L 2} ∥g∥_{L 2},
 $$
 
 - **原始转写:** `∥f ∗g∥L∞⩽∥f∥L2∥g∥L2,`
@@ -934,9 +946,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.474 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) = 3 +
-$$
+```
 
 - **原始转写:** `f(x) = 3 +`
 - **英文上下文:** tion is f(x) = 3 + sin(x) -2 cos(3x). A function like
@@ -1014,9 +1028,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.474 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (n)^ =
-$$
+```
 
 - **原始转写:** `f (n)^ =`
 - **英文上下文:** 2π f(x)e-inxdx. ∞
@@ -1034,9 +1050,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.474 · `high`
 
-$$
-f(x) =_{n =-\infty} f (n)^ e^{i nx} ,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+f(x) =_{n =-\infty} f (n)^ e^{i nx},
+```
 
 - **原始转写:** `f(x) =n=-∞f (n)^einx,`
 - **英文上下文:** ∞ \sum N
@@ -1044,9 +1062,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.474 · `high`
 
-$$
-f (n)^ e^{i nx} .
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
+f (n)^ e^{i nx}.
+```
 
 - **原始转写:** `f (n)^einx.`
 - **英文上下文:** N \sum SNf(x) = n=-N
@@ -1064,9 +1084,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.475 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Ny)_{2}
-$$
+```
 
 - **原始转写:** `2Ny)`
 - **英文上下文:** π sin2(1 FNf(x) = f(x -y) dy.
@@ -1074,9 +1096,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F_{N} f(x) =
-$$
+```
 
 - **原始转写:** `FNf(x) =`
 - **英文上下文:** sin2(1 2Ny) f(x -y) dy. N sin2(1
@@ -1094,9 +1118,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(y) =N \sin\frac{2}{2}(Ny)\frac{1}{2}y)
-$$
+```
 
 - **原始转写:** `u(y) =N sin22(Ny)12y)`
 - **英文上下文:** than two properties of the function sin2(1 that we shall use. One is that u(y) is always nonneg- π
@@ -1114,9 +1140,11 @@ $$
 
 ### F45. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u(y)_{- \pi} dy =
-$$
+```
 
 - **原始转写:** `-πu(y) dy =`
 - **英文上下文:** π ative and the other is that facts allow us to say that
@@ -1134,9 +1162,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F_{N} h(x) =
-$$
+```
 
 - **原始转写:** `FNh(x) =`
 - **英文上下文:** facts allow us to say that π u(y)h(x -y) dy -π
@@ -1144,9 +1174,11 @@ $$
 
 ### F48. inequality · PDF p.475 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le ∥^{-}h^{\pi}∥_{L}u(y)h(x_{\infty - \pi}u(y) - dy)y d = ∥yh∥_{L \infty} .
-$$
+```
 
 - **原始转写:** `⩽∥-hπ∥Lu(y)h(x∞-πu(y) - dy)y d = ∥yh∥L∞.`
 - **英文上下文:** π FNh(x) = That is, ∥FNh∥L∞⩽∥h∥L∞for any bounded function h. To apply this result, we choose a trigonometric poly-
@@ -1204,9 +1236,11 @@ $$
 
 ### F54. inequality · PDF p.475 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{N> 0}S_{N} f(x)|.
-$$
+```
 
 - **原始转写:** `N>0 |SNf(x)|.`
 - **英文上下文:** sum SNf(x), as well as estimates connected with the closely related maximal operator, which takes f to the As these results are a little tricky to prove, let us first discuss a simpler result, in which the Dirichlet summa-
@@ -1225,7 +1259,7 @@ $$
 ### F56. inequality · PDF p.475 · `high`
 
 $$
-∥F^{N} f -\le f∥∥^{L}F_{N}^{\infty} f -F_{N} g∥_{L \infty} + ∥F_{N} g -g∥_{L \infty} + ∥g -f ∥_{L \infty} .
+∥F^{N} f -\le f∥∥^{L}F_{N}^{\infty} f -F_{N} g∥_{L \infty} + ∥F_{N} g -g∥_{L \infty} + ∥g -f ∥_{L \infty}.
 $$
 
 - **原始转写:** `∥FNf -⩽f∥∥LF∞Nf -FNg∥L∞+ ∥FNg -g∥L∞+ ∥g -f ∥L∞.`
@@ -1264,9 +1298,11 @@ $$
 
 ### F60. inequality · PDF p.475 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le p \le \infty ,
-$$
+```
 
 - **原始转写:** `⩽p⩽∞,`
 - **英文上下文:** inequality [V.19] instead of the triangle inequality) shows that ∥FNf∥Lp ⩽∥f∥Lp for all 1 f ∈Lp, and N ⩾1. As a consequence, one can modify the above argument to show that FNf converges
@@ -1304,9 +1340,11 @@ $$
 
 ### F64. inequality · PDF p.475 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \in L^{p} and 1 < p \le \infty
-$$
+```
 
 - **原始转写:** `∈Lpand 1 < p ⩽∞`
 - **英文上下文:** ∥supN |FNf|∥Lp ⩽Cp∥f∥Lp for all f ∈Lp; as a consequence, one can show that FNf converges to f almost everywhere for every f slight modification of this argument also allows one
@@ -1335,7 +1373,7 @@ $$
 ### F67. equation-or-identity · PDF p.476 · `low`
 
 $$
-f_{i}(x) ̸=
+f_{i}(x) \ne
 $$
 
 - **原始转写:** `fi(x) ̸=`
@@ -1344,9 +1382,11 @@ $$
 
 ### F68. transform · PDF p.476 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 and p = \infty ,
-$$
+```
 
 - **原始转写:** `= 1 and p= ∞,`
 - **英文上下文:** the process to the Fourier transform f^ of f. Having on SN fails at the endpoints p split f up like this, one can carry out estimates for and from this one can also show that the convergence
@@ -1384,9 +1424,11 @@ $$
 
 ### F72. mathematical-expression · PDF p.476 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |f(\xi )^ |
-$$
+```
 
 - **原始转写:** `|f(ξ)^|`
 - **英文上下文:** equal to 1, it follows that |f(ξ)^| is at most
@@ -1474,9 +1516,11 @@ $$
 
 ### F81. transform · PDF p.477 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (n)^ =
-$$
+```
 
 - **原始转写:** `f (n)^ =`
 - **英文上下文:** Fourier coefficient π f(x)e-inx 2π
@@ -1605,7 +1649,7 @@ $$
 ### F94. inequality · PDF p.477 · `high`
 
 $$
-L^{2} and ∥f_{1}∥_{L 2} \le \lambda ^{2 - p} ∥f_{1}∥_{L p} .
+L^{2} \text{and} ∥f_{1}∥_{L 2} \le \lambda ^{2 - p} ∥f_{1}∥_{L p}.
 $$
 
 - **原始转写:** `L2and ∥f1∥L2 ⩽λ2-p∥f1∥Lp.`
@@ -1625,7 +1669,7 @@ $$
 ### F96. equation-or-identity · PDF p.477 · `low`
 
 $$
-f_{2}(x) ̸=
+f_{2}(x) \ne
 $$
 
 - **原始转写:** `f2(x) ̸=`
@@ -1669,7 +1713,7 @@ $$
 $$
 
 - **原始转写:** `|cn|2`
-- **英文上下文:** \sum cneinx . =
+- **英文上下文:** \sum cneinx. =
 - **转写说明:** clean mathematical typography
 
 ### F101. inequality · PDF p.477 · `high`
@@ -1685,7 +1729,7 @@ $$
 ### F102. inequality · PDF p.477 · `high`
 
 $$
-∥f_{2}∥_{L p} /\lambda ^{p - 1} .
+∥f_{2}∥_{L p} /\lambda ^{p - 1}.
 $$
 
 - **原始转写:** `∥f2∥Lp/λp-1.`
@@ -1704,9 +1748,11 @@ $$
 
 ### F104. inequality · PDF p.477 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{n =- N}c_{n}|
-$$
+```
 
 - **原始转写:** `n=-N|cn|`
 - **英文上下文:** N lation) is smaller than the upper bound of that would be obtained if we simply applied the triangle inequality to the functions cneinx. This identity can
@@ -1734,9 +1780,11 @@ $$
 
 ### F107. equation-or-identity · PDF p.477 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ⟨f, g⟩=
-$$
+```
 
 - **原始转写:** `⟨f, g⟩=`
 - **英文上下文:** 2π f(x)g(x) dx. This concept of orthogonality has been generalized in
@@ -1745,7 +1793,7 @@ $$
 ### F108. inequality · PDF p.477 · `high`
 
 $$
-∥f^∥_{L p} ′\le C_{p}∥f∥_{L p} .
+∥f^∥_{L p} \\text{prime} \le C_{p}∥f∥_{L p}.
 $$
 
 - **原始转写:** `∥f^∥Lp′⩽Cp∥f∥Lp.`
@@ -1755,7 +1803,7 @@ $$
 ### F109. mathematical-expression · PDF p.477 · `high`
 
 $$
-p^{1 / 2 p} /(p^{′})^{1 / 2 p ′}
+p^{1 / 2 p} /(p^{\\text{prime}})^{1 / 2 p \\text{prime} }
 $$
 
 - **原始转写:** `p1/2p/(p′)1/2p′`
@@ -1764,12 +1812,14 @@ $$
 
 ### F110. inequality · PDF p.478 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \ge _{j = 1}5^{- n} vol
-$$
+```
 
 - **原始转写:** `j=1⩾5-nvol`
-- **英文上下文:** . ume 29. Providence, RI: American Mathematical Society. j=1 (The constant 5-ncan be improved, but this will not
+- **英文上下文:**. ume 29. Providence, RI: American Mathematical Society. j=1 (The constant 5-ncan be improved, but this will not
 - **转写说明:** clean mathematical typography
 
 ### F111. equation-or-identity · PDF p.478 · `high`
@@ -1804,9 +1854,11 @@ $$
 
 ### F114. equation-or-identity · PDF p.478 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** tions (such as x2+ y2= 1, for example) are to num-
@@ -1825,7 +1877,7 @@ $$
 ### F116. inequality · PDF p.478 · `high`
 
 $$
-5^{n}∥f ∥_{L 1} /\lambda .^{2}
+5^{n}∥f ∥_{L 1} /\lambda.^{2}
 $$
 
 - **原始转写:** `5n∥f ∥L1/λ.2`
@@ -1859,7 +1911,7 @@ $$
 
 **中文导读：** 这是“调和分析”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (The answer is yes when n = 1, and no, but only just, when n = 2; this is a special case of the Sobolev embedding theorem , which is of fundamental importance in the analysis of partial differential equations [IV.12].) If so, what are the precise bounds one can obtain?
+> (The answer is yes when n = 1, and no, but only just, when n = 2; this is a special case of the Sobolev embedding theorem, which is of fundamental importance in the analysis of partial differential equations [IV.12].) If so, what are the precise bounds one can obtain?
 
 ### T2. 公式性陈述 · PDF p.471-478 · `medium`
 
@@ -1871,7 +1923,7 @@ $$
 
 **中文导读：** 这是“调和分析”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> There is another field called abstract harmonic analysis , which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to representation theory and functional analysis, and will not be discussed here. answer is to focus on its properties and see what can be deduced from them: even if the solution of a differential equation cannot be described by a useful formula, one may well be able to establish certain basic facts about it and be able to derive…
+> There is another field called abstract harmonic analysis, which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to representation theory and functional analysis, and will not be discussed here. answer is to focus on its properties and see what can be deduced from them: even if the solution of a differential equation cannot be described by a useful formula, one may well be able to establish certain basic facts about it and be able to derive…
 
 ### T4. 公式性陈述 · PDF p.471-478 · `medium`
 
@@ -1889,19 +1941,19 @@ $$
 
 **中文导读：** 这是“调和分析”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In this case, one can use a technique known as the principle of stationary phase to answer both these questions affirmatively, although there is the rather surprising fact that the Airy function decays almost exponentially fast as x →+∞ , but only polynomially fast as x →-∞ .
+> In this case, one can use a technique known as the principle of stationary phase to answer both these questions affirmatively, although there is the rather surprising fact that the Airy function decays almost exponentially fast as x →+∞, but only polynomially fast as x →-∞.
 
 ### T7. 公式性陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This operator has a well-known (partial) inverse, integration , which takes f to the function F that is defined by the formula x f(y) d y.
+> This operator has a well-known (partial) inverse, integration, which takes f to the function F that is defined by the formula x f(y) d y.
 
 ### T8. 公式性陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This takes f to a function f ˆ , given by the formula ∞ f(x) ˆ = e - 2 π i xy f(y) d y. -∞ It is also of interest to consider operators that take two or more inputs.
+> This takes f to a function f ˆ, given by the formula ∞ f(x) ˆ = e - 2 π i xy f(y) d y. -∞ It is also of interest to consider operators that take two or more inputs.
 
 ### T9. 理论陈述 · PDF p.471-478 · `medium`
 
@@ -1919,61 +1971,61 @@ $$
 
 **中文导读：** 这是“调和分析”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We can then define the Fourier coefficients f (n) ˆ of f , using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx , f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
+> We can then define the Fourier coefficients f (n) ˆ of f, using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx, f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
 
 ### T12. 公式性陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This takes a function f to the function S N f that is defined by the formula N ∑ f (n) ˆ e i nx .
+> This takes a function f to the function S N f that is defined by the formula N ∑ f (n) ˆ e i nx.
 
 ### T13. 公式性陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For each N , the operator F N is the average of the first N Dirichlet operators: that is, it is given by the formula F N = 1 N (S 0 + · · · + S N - 1 ).
+> For each N, the operator F N is the average of the first N Dirichlet operators: that is, it is given by the formula F N = 1 N (S 0 + · · · + S N - 1).
 
 ### T14. 定理 · PDF p.471-478 · `high`
 
 **中文导读：** 这是“调和分析”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Now the Weierstrass approximation theorem says that every continuous periodic function f can be uniformly approximated by trigonometric polynomials: that is, for every ε > 0 there is a trigonometric polynomial such that ∥ f - g ∥ L ∞ ⩽ ε .
+> Now the Weierstrass approximation theorem says that every continuous periodic function f can be uniformly approximated by trigonometric polynomials: that is, for every ε > 0 there is a trigonometric polynomial such that ∥ f - g ∥ L ∞ ⩽ ε.
 
 ### T15. 公式性陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics The first step is to use some routine trigonometric manipulation to prove the identity π sin 2 ( 1 2 Ny) F N f(x) = f(x - y) d y.
+> Branches of Mathematics The first step is to use some routine trigonometric manipulation to prove the identity π sin 2 (1 2 Ny) F N f(x) = f(x - y) d y.
 
 ### T16. 理论陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since each term on the right-hand side is at most ε , this shows that ∥ F N f - f ∥ L ∞ is at most 3 ε .
+> Since each term on the right-hand side is at most ε, this shows that ∥ F N f - f ∥ L ∞ is at most 3 ε.
 
 ### T17. 理论陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> And since ε can be made arbitrarily small, this shows that F N f converges to f .
+> And since ε can be made arbitrarily small, this shows that F N f converges to f.
 
 ### T18. 理论陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A similar argument (using minkowski’s integral inequality [V.19] instead of the triangle inequality) shows that ∥ F N f ∥ L p ⩽ ∥ f ∥ L p for all 1 ⩽ p ⩽ ∞ , f ∈ L p , and N ⩾ 1.
+> A similar argument (using minkowski’s integral inequality [V.19] instead of the triangle inequality) shows that ∥ F N f ∥ L p ⩽ ∥ f ∥ L p for all 1 ⩽ p ⩽ ∞, f ∈ L p, and N ⩾ 1.
 
 ### T19. 理论陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A slightly more difficult result (relying on a basic result in harmonic analysis known as the Hardy-Littlewood maximal inequality ) asserts that, for every 1 < p ⩽ ∞ , there exists a constant C p such that one has the inequality ∥ sup N | F N f |∥ L p ⩽ C p ∥ f ∥ L p for all f ∈ L p ; as a consequence, one can show that F N f converges to f almost ∈ L p and 1 < p ⩽ ∞ .
+> A slightly more difficult result (relying on a basic result in harmonic analysis known as the Hardy-Littlewood maximal inequality) asserts that, for every 1 < p ⩽ ∞, there exists a constant C p such that one has the inequality ∥ sup N | F N f |∥ L p ⩽ C p ∥ f ∥ L p for all f ∈ L p; as a consequence, one can show that F N f converges to f almost ∈ L p and 1 < p ⩽ ∞.
 
 ### T20. 理论陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, the quantitative estimate on S N fails at the endpoints p = 1 and p = ∞ , and from this one can also show that the convergence result also fails at these endpoints (either by explicitly constructing a counterexample or by using general results such as the so-called uniform boundedness principle ).
+> However, the quantitative estimate on S N fails at the endpoints p = 1 and p = ∞, and from this one can also show that the convergence result also fails at these endpoints (either by explicitly constructing a counterexample or by using general results such as the so-called uniform boundedness principle).
 
 ### T21. 定理 · PDF p.471-478 · `high`
 
@@ -1985,7 +2037,7 @@ $$
 
 **中文导读：** 这是“调和分析”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This result implies that the Dirichlet sums of an L p function do indeed converge almost everywhere when 1 < p ⩽ ∞ .
+> This result implies that the Dirichlet sums of an L p function do indeed converge almost everywhere when 1 < p ⩽ ∞.
 
 ### T23. 理论陈述 · PDF p.471-478 · `medium`
 
@@ -1997,25 +2049,25 @@ $$
 
 **中文导读：** 这是“调和分析”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact there are a number of principles (notably the uniform boundedness principle and a result known as Stein’s maximal principle ) which assert that in certain circumstances this is the only route, in the sense that a quantitative estimate must exist in order for the qualitative result to be true.
+> In fact there are a number of principles (notably the uniform boundedness principle and a result known as Stein’s maximal principle) which assert that in certain circumstances this is the only route, in the sense that a quantitative estimate must exist in order for the qualitative result to be true.
 
 ### T25. 公式性陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> To give a simple example of the method of decomposition, let us consider the Fourier transform f(ξ) ˆ of a function f : R → C , defined (for suitably nice functions f ) by the formula f(x) e - 2 π i xξ d x. f(ξ) ˆ = R What we can say about the size of f ˆ , as measured by suitable norms, if we are given information about the size of f , as measured by other norms?
+> To give a simple example of the method of decomposition, let us consider the Fourier transform f(ξ) ˆ of a function f : R → C, defined (for suitably nice functions f) by the formula f(x) e - 2 π i xξ d x. f(ξ) ˆ = R What we can say about the size of f ˆ, as measured by suitable norms, if we are given information about the size of f, as measured by other norms?
 
 ### T26. 定理 · PDF p.471-478 · `high`
 
 **中文导读：** 这是“调和分析”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Secondly, the Plancherel theorem, a very basic fact of Fourier analysis, tells us that ∥ f ˆ ∥ L 2 is equal to ∥ f ∥ L 2 if f ∈ L 2 .
+> Secondly, the Plancherel theorem, a very basic fact of Fourier analysis, tells us that ∥ f ˆ ∥ L 2 is equal to ∥ f ∥ L 2 if f ∈ L 2.
 
 ### T27. 理论陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Generalizations of this phenomenon include the so-called principle of stationary phase , which among other things allows one to obtain precise control on the Airy function Ai (x) discussed earlier.
+> Generalizations of this phenomenon include the so-called principle of stationary phase, which among other things allows one to obtain precise control on the Airy function Ai (x) discussed earlier.
 
 ### T28. 理论陈述 · PDF p.471-478 · `medium`
 
@@ -2033,7 +2085,7 @@ $$
 
 **中文导读：** 这是“调和分析”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, the Plancherel theorem in Fourier analysis implies, among other things, N n =- N c n e i nx has an that a trigonometric polynomial L 2 -norm of 2 π 2 1 / 2 1 / 2 N N ∑ ∑ c n e i nx | c n | 2 . = 2 π n =- N n =- N This bound (which can also be proved by direct calcu- N lation) is smaller than the upper bound of n =- N | c n | that would be obtained if we simply applied the triangle inequality to the functions c n e i nx .
+> For instance, the Plancherel theorem in Fourier analysis implies, among other things, N n =- N c n e i nx has an that a trigonometric polynomial L 2 -norm of 2 π 2 1 / 2 1 / 2 N N ∑ ∑ c n e i nx | c n | 2. = 2 π n =- N n =- N This bound (which can also be proved by direct calcu- N lation) is smaller than the upper bound of n =- N | c n | that would be obtained if we simply applied the triangle inequality to the functions c n e i nx.
 
 ### T31. 定理 · PDF p.471-478 · `high`
 
@@ -2045,19 +2097,19 @@ $$
 
 **中文导读：** 这是“调和分析”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, one useful such statement is the Vitali covering lemma , which asserts that, given any collection B 1 , . . . , B k of balls in Euclidean space R n , there will be a subcollection B i 1 , . . . , B i m of balls that are disjoint, but that nevertheless contain a significant fraction of the volume covered by the original balls.
+> For instance, one useful such statement is the Vitali covering lemma, which asserts that, given any collection B 1,..., B k of balls in Euclidean space R n, there will be a subcollection B i 1,..., B i m of balls that are disjoint, but that nevertheless contain a significant fraction of the volume covered by the original balls.
 
 ### T33. 引理 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One consequence of the Vitali covering lemma is the Hardy-Littlewood maximal inequality , which we will briefly describe.
+> One consequence of the Vitali covering lemma is the Hardy-Littlewood maximal inequality, which we will briefly describe.
 
 ### T34. 理论陈述 · PDF p.471-478 · `medium`
 
 **中文导读：** 这是“调和分析”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Hardy-Littlewood maximal inequality asserts that the volume of X λ is at most 5 n ∥ f ∥ L 1 /λ .
+> The Hardy-Littlewood maximal inequality asserts that the volume of X λ is at most 5 n ∥ f ∥ L 1 /λ.
 
 ### T35. 引理 · PDF p.471-478 · `medium`
 
@@ -2069,7 +2121,7 @@ $$
 
 **中文导读：** 这是“调和分析”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Hardy-Littlewood maximal inequality is a quantitative result, but it has as a qualitative consequence the Lebesgue differentiation theorem , which asserts the following.
+> The Hardy-Littlewood maximal inequality is a quantitative result, but it has as a qualitative consequence the Lebesgue differentiation theorem, which asserts the following.
 
 
 ## 数学概念清单

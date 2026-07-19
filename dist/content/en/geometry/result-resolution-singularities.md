@@ -268,7 +268,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Resolution of Singularities：complete mathematical theory card
+# The Resolution of Singularities: complete mathematical theory card
 
 > 中文: **奇点消解**
 
@@ -289,7 +289,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** homeomorphic
 - **Evidence:** PDF p.745-746; confidence `medium`
 
-For instance, we regard two groups [I.3 §2.1] as equivalent if they are isomorphic [I.3 §4.1], and we regard two topological spaces [III.90] as equivalent if there is a continuous map from one to the other with a continuous inverse (in which case we say that they are homeomorphic ).
+For instance, we regard two groups [I.3 §2.1] as equivalent if they are isomorphic [I.3 §4.1], and we regard two topological spaces [III.90] as equivalent if there is a continuous map from one to the other with a continuous inverse (in which case we say that they are homeomorphic).
 
 ### D2. birational
 
@@ -303,19 +303,19 @@ Roughly speaking, two varieties V and W are said to be birationally equivalent i
 - **Chinese term:** 函数域
 - **Evidence:** PDF p.745-746; confidence `high`
 
-The main property of a variety V that is preserved by birational equivalence is the so-called function field of V , which consists of all rational functions defined on V .
+The main property of a variety V that is preserved by birational equivalence is the so-called function field of V, which consists of all rational functions defined on V.
 
 ### D4. Definition 4
 
 - **Chinese term:** Definition 4
 - **Evidence:** PDF p.745-746; confidence `medium`
 
-(What precisely this means is not completely obvious: in some contexts, V is a subset of a larger space such as C n in which one can talk about ratios of polynomials, and then one possible definition of a rational function on V is that it is an equivalence class of such ratios, where two of them are counted as equivalent if they take the same values on V .
+(What precisely this means is not completely obvious: in some contexts, V is a subset of a larger space such as C n in which one can talk about ratios of polynomials, and then one possible definition of a rational function on V is that it is an equivalence class of such ratios, where two of them are counted as equivalent if they take the same values on V.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.745 · `high`
 
@@ -329,9 +329,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.745 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {(x, y, z) :
-$$
+```
 
 - **Source transcription:** `{(x, y, z) :`
 - **Context:** of V. Consider, for example, how we might map the infinite
@@ -339,9 +341,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.746 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} = z^{2}}
-$$
+```
 
 - **Source transcription:** `x2+ y2= z2}`
 - **Context:** x2+ y2= z2}. An obvious map would be the function
@@ -410,7 +414,7 @@ $$
 ### F10. limit · PDF p.746 · `high`
 
 $$
-f at \infty .
+f at \infty.
 $$
 
 - **Source transcription:** `f at ∞.`
@@ -429,9 +433,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.746 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(z)|
-$$
+```
 
 - **Source transcription:** `|f(z)|`
 - **Context:** can make |f(z)| arbitrarily large by making |z| large
@@ -442,7 +448,7 @@ $$
 
 ### T1. Theorem · PDF p.745-746 · `high`
 
-The Riemann-Roch Theorem x 2 + y 2 = z 2 } .
+The Riemann-Roch Theorem x 2 + y 2 = z 2}.
 
 ### T2. Theorem · PDF p.745-746 · `high`
 
@@ -486,7 +492,7 @@ The Riemann Hypothesis See the prime number theorem and the riemann hypothesis [
 - **Graph node:** `section-concept-quantum-groups-1-quantum-geometry-2c53957`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 746
-> take the same values on V . See arithmetic geometry [IV.5 §3.2] and quantum groups [III.75 §1] for further discussion of this equivalence relation.)
+> take the same values on V. See arithmetic geometry [IV.5 §3.2] and quantum groups [III.75 §1] for further discussion of this equivalence relation.)
 
 ### R4. Topological Spaces (III.90)
 
@@ -518,7 +524,7 @@ The Riemann Hypothesis See the prime number theorem and the riemann hypothesis [
 - **Graph node:** `section-field-arithmetic-geometry-3-2-coordinate-rings-8d197d3`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 746
-> take the same values on V . See arithmetic geometry [IV.5 §3.2] and quantum groups [III.75 §1] for further discussion of this equivalence relation.)
+> take the same values on V. See arithmetic geometry [IV.5 §3.2] and quantum groups [III.75 §1] for further discussion of this equivalence relation.)
 
 ### R8. The Prime Number Theorem and the Riemann Hypothesis (V.26)
 

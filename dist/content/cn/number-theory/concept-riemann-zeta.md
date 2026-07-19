@@ -219,7 +219,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.306 · `high`
 
@@ -244,7 +244,7 @@ $$
 ### F3. equation-or-identity · PDF p.306 · `high`
 
 $$
-\zeta (s) = (1 -p^{- s} )^{- 1} .
+\zeta (s) = (1 -p^{- s} )^{- 1}.
 $$
 
 - **原始转写:** `ζ(s) =(1 -p-s)-1.`
@@ -258,13 +258,13 @@ $$
 
 **中文导读：** 这是“黎曼 ζ 函数”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A first clue to why this function is related to the distribution of primes is Euler’s product formula : ( 1 - p - s ) - 1 . ζ(s) = p Here, the product on the right-hand side is over all primes.
+> A first clue to why this function is related to the distribution of primes is Euler’s product formula : (1 - p - s) - 1. ζ(s) = p Here, the product on the right-hand side is over all primes.
 
 ### T2. 定理 · PDF p.306-307 · `high`
 
 **中文导读：** 这是“黎曼 ζ 函数”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The formula can be proved by writing ( 1 - p - s ) - 1 as 1 + p - s + p - 2 s +· · · , expanding out the product, and using the fundamental theorem of arithmetic [V.14].
+> The formula can be proved by writing (1 - p - s) - 1 as 1 + p - s + p - 2 s +· · ·, expanding out the product, and using the fundamental theorem of arithmetic [V.14].
 
 
 ## 数学概念清单

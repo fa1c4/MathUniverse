@@ -197,7 +197,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Computational Efficiency”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is a major open problem to decide whether or not these problems have efficient algorithms; the deeply held sense that they do not has become the P versus NP conjecture , which has begun to appear on lists of the most prominent problems in mathematics.
+> It is a major open problem to decide whether or not these problems have efficient algorithms; the deeply held sense that they do not has become the P versus NP conjecture, which has begun to appear on lists of the most prominent problems in mathematics.
 
 
 ## 数学概念清单

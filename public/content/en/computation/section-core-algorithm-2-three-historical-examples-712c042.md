@@ -109,7 +109,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Three Historical Examples：complete mathematical theory card
+# Three Historical Examples: complete mathematical theory card
 
 > 中文: **Three Historical Examples**
 
@@ -129,12 +129,12 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.130 · `medium`
 
 $$
-b (or a);
+b (\text{or} a);
 $$
 
 - **Source transcription:** `b (or a);`
@@ -143,9 +143,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.130 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{1} = b_{1} = b),
-$$
+```
 
 - **Source transcription:** `a1 = b1 = b),`
 - **Context:** course, if they are equal then we just set a1 = b1 = b),

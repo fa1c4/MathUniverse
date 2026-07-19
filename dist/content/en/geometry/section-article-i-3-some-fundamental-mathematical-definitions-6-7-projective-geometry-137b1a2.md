@@ -140,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Projective Geometry：complete mathematical theory card
+# Projective Geometry: complete mathematical theory card
 
 > 中文: **Projective Geometry**
 
@@ -161,19 +161,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 投影
 - **Evidence:** PDF p.66; confidence `medium`
 
-The first is that the set of points is the ordinary plane, together with a “line at infinity.” The group of transformations consists of functions known as projections .
+The first is that the set of points is the ordinary plane, together with a “line at infinity.” The group of transformations consists of functions known as projections.
 
 ### D2. projective special linear group
 
 - **Chinese term:** 射影特殊线性群
 - **Evidence:** PDF p.66; confidence `high`
 
-This group is called the projective special linear group PSL 3 ( R ) , and it is the three-dimensional equivalent of PSL 2 ( R ) , which we have already met.
+This group is called the projective special linear group PSL 3 (R), and it is the three-dimensional equivalent of PSL 2 (R), which we have already met.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.66 · `high`
 
@@ -208,7 +208,7 @@ $$
 ### F4. mathematical-expression · PDF p.66 · `high`
 
 $$
-(t, x, y, z) and (t^{′}, x^{′}, y^{′}, z^{′})
+(t, x, y, z) \text{and} (t^{\\text{prime}}, x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **Source transcription:** `(t, x, y, z) and (t′, x′, y′, z′)`
@@ -218,7 +218,7 @@ $$
 ### F5. mathematical-expression · PDF p.66 · `high`
 
 $$
-(t -t^{′})^{2}
+(t -t^{\\text{prime}})^{2}
 $$
 
 - **Source transcription:** `(t -t′)2`
@@ -257,9 +257,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.66 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 B_{ij} = A_{ji} .)
-$$
+```
 
 - **Source transcription:** `Bij = Aji.)`
 - **Context:** A second view of the projective plane is that it is the set of all lines in R3that go through the origin. Since a A point (t, x, y, z) is said to be spacelike if -t2+ line is determined by the two points where it intersects
@@ -267,9 +269,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.66 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -t^{2} +
-$$
+```
 
 - **Source transcription:** `-t2+`
 - **Context:** A point (t, x, y, z) is said to be spacelike if -t2+
@@ -277,9 +281,11 @@ $$
 
 ### F11. inequality · PDF p.66 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} + z^{2} > 0, and timelike if -t^{2} + x^{2} + y^{2} +
-$$
+```
 
 - **Source transcription:** `x2+ y2+ z2> 0, and timelike if -t2+ x2+ y2+`
 - **Context:** A point (t, x, y, z) is said to be spacelike if -t2+ line is determined by the two points where it intersects the unit sphere, one can regard this set as a sphere, but z2< 0. If -t2+ x2+ y2+ z2= 0, then the point
@@ -287,9 +293,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.66 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -t^{2} + x^{2} + y^{2} + z^{2} =
-$$
+```
 
 - **Source transcription:** `-t2+ x2+ y2+ z2=`
 - **Context:** z2< 0. If -t2+ x2+ y2+ z2= 0, then the point

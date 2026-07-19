@@ -176,18 +176,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d .
+> The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.343 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aX^{2} + bXY +
-$$
+```
 
 - **原始转写:** `aX2+ bXY +`
 - **英文上下文:** tially different” binary quadratic forms aX2+ bXY +
@@ -195,9 +197,11 @@ $$
 
 ### F2. definition · PDF p.343 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aX^{2} + bXY + cY^{2} is b^{2} -4ac
-$$
+```
 
 - **原始转写:** `aX2+ bXY + cY2is b2-4ac`
 - **英文上下文:** cY2there are with discriminant equal to the fundamental discriminant D of Rd. (Recall that the discriminant unless d ≡1 mod 4, in which case it equals d.) In order to define a binary quadratic form aX2+
@@ -205,9 +209,11 @@ $$
 
 ### F3. definition · PDF p.343 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 aX^{2} +
-$$
+```
 
 - **原始转写:** `aX2+`
 - **英文上下文:** In order to define a binary quadratic form aX2+
@@ -276,7 +282,7 @@ $$
 ### F10. equation-or-identity · PDF p.343 · `high`
 
 $$
-rX + sY, Y^{′} = uX + vY
+rX + sY, Y^{\\text{prime}} = uX + vY
 $$
 
 - **原始转写:** `rX + sY, Y′= uX + vY`
@@ -336,7 +342,7 @@ $$
 ### F16. equation-or-identity · PDF p.344 · `high`
 
 $$
-\tau _{- 23} \cdot \tau \frac{′}{-}_{23} = 2 \cdot 3,
+\tau _{- 23} \cdot \tau \frac{\\text{prime} }{-}_{23} = 2 \cdot 3,
 $$
 
 - **原始转写:** `τ-23 · τ-′23= 2 · 3,`
@@ -345,9 +351,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 D = b^{2} -4ac =
-$$
+```
 
 - **原始转写:** `D = b2-4ac =`
 - **英文上下文:** of your choice with discriminant D = b2-4ac =
@@ -356,7 +364,7 @@ $$
 ### F18. mathematical-expression · PDF p.344 · `high`
 
 $$
-\tau _{- 23} \cdot \tau ^{′}
+\tau _{- 23} \cdot \tau ^{\\text{prime}}
 $$
 
 - **原始转写:** `τ-23 · τ′`
@@ -365,9 +373,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{- 23} 2 \cdot
-$$
+```
 
 - **原始转写:** `-23= 2 ·`
 - **英文上下文:** τ-23 · τ′ -23= 2 · 3, α · τ-23 + β · 2 -23u + 2v)
@@ -406,7 +416,7 @@ $$
 ### F23. mathematical-expression · PDF p.344 · `high`
 
 $$
-R_{- 23} ,
+R_{- 23},
 $$
 
 - **原始转写:** `R-23,`
@@ -435,9 +445,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 N(2) =
-$$
+```
 
 - **原始转写:** `N(2) =`
 - **英文上下文:** and N(2) = 4, and therefore be equal to 2, which can
@@ -485,9 +497,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 N(u \cdot \tau _{- 23} + v \cdot 2) = (\tau _{- 23} u + 2v)(\tau ^{′}
-$$
+```
 
 - **原始转写:** `N(u · τ-23 + v · 2) = (τ-23u + 2v)(τ′`
 - **英文上下文:** coefficients u, v: keep a and c within bounds as well). A big clue, and aid, here is that for any pair of relatively prime integers x, y if you evaluate your quadratic form aX2+bXY +cY2at
@@ -495,9 +509,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.344 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u_{- 23} + 2v)
-$$
+```
 
 - **原始转写:** `-23u + 2v)`
 - **英文上下文:** -23= 2 · 3 is that all the α · τ-23 + β · 2 = 6u2+ 2uv + 4v2. 6U2+ 2UV + 4V2= 2 · (3U2+ UV + 2V2).
@@ -505,9 +521,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.344 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 6u^{2} + 2uv + 4v^{2}.
-$$
+```
 
 - **原始转写:** `= 6u2+ 2uv + 4v2.`
 - **英文上下文:** α · τ-23 + β · 2 -23u + 2v) 6U2+ 2UV + 4V2= 2 · (3U2+ UV + 2V2).
@@ -516,7 +534,7 @@ $$
 ### F34. equation-or-identity · PDF p.344 · `high`
 
 $$
-a^{′}= ax^{2}+bxy+cy^{2},
+a^{\\text{prime}}= ax^{2}+bxy+cy^{2},
 $$
 
 - **原始转写:** `a′= ax2+bxy+cy2,`
@@ -536,7 +554,7 @@ $$
 ### F36. mathematical-expression · PDF p.344 · `high`
 
 $$
-a^{′}X^{2} +b^{′}XY +c^{′}Y^{2}
+a^{\\text{prime}}X^{2} +b^{\\text{prime}}XY +c^{\\text{prime}}Y^{2}
 $$
 
 - **原始转写:** `a′X2+b′XY +c′Y2`
@@ -566,7 +584,7 @@ $$
 ### F39. equation-or-identity · PDF p.345 · `high`
 
 $$
-u \cdot \tau _{- 23} + v \cdot 2 = \gamma \cdot (r\tau _{- 23} + s) = r\gamma \tau _{- 23} + s\gamma .
+u \cdot \tau _{- 23} + v \cdot 2 = \gamma \cdot (r\tau _{- 23} + s) = r\gamma \tau _{- 23} + s\gamma.
 $$
 
 - **原始转写:** `u · τ-23 + v · 2 = γ · (rτ-23 + s) = rγτ-23 + sγ.`
@@ -596,7 +614,7 @@ $$
 ### F42. mathematical-expression · PDF p.345 · `high`
 
 $$
-\cdot (3U^{2} +UV +2V^{2}) and 2\cdot (6R^{2}+RS +S^{2})
+\cdot (3U^{2} +UV +2V^{2}) \text{and} 2\cdot (6R^{2}+RS +S^{2})
 $$
 
 - **原始转写:** `·(3U2+UV +2V2) and 2·(6R2+RS +S2)`
@@ -610,7 +628,7 @@ $$
 
 **中文导读：** 这是“Binary Quadratic Forms and the Unique Factorization Property”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Binary Quadratic Forms and the Unique Factorization Property The principle of unique factorization is an all-important fact for the ring of ordinary integers Z .
+> Binary Quadratic Forms and the Unique Factorization Property The principle of unique factorization is an all-important fact for the ring of ordinary integers Z.
 
 ### T2. 理论陈述 · PDF p.343-345 · `medium`
 
@@ -628,7 +646,7 @@ $$
 
 **中文导读：** 这是“Binary Quadratic Forms and the Unique Factorization Property”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d .
+> The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d.
 
 ### T5. 理论陈述 · PDF p.343-345 · `medium`
 

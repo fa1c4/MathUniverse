@@ -209,7 +209,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The function ψ - 2 , which we used to change variables, maps circles of radius greater than 1 onto ellipses, and takes radial lines R 0 (θ) that consists of all complex numbers of some given argument θ and modulus greater than 1 to half-branches of hyperbolas.
+> The function ψ - 2, which we used to change variables, maps circles of radius greater than 1 onto ellipses, and takes radial lines R 0 (θ) that consists of all complex numbers of some given argument θ and modulus greater than 1 to half-branches of hyperbolas.
 
 ### D2. Böttcher coordinates
 
@@ -220,7 +220,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The map ψ - 2 described above is the inverse of the Böttcher map in the case c = - 2, rather than the map itself.) After the change of variables, the new coordinates are called Böttcher coordinates .
+> (The map ψ - 2 described above is the inverse of the Böttcher map in the case c = - 2, rather than the map itself.) After the change of variables, the new coordinates are called Böttcher coordinates.
 
 ### D3. potential
 
@@ -231,7 +231,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This function is called the potential , or Green’s function .
+> This function is called the potential, or Green’s function.
 
 ### D4. equipotentials
 
@@ -242,7 +242,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The level sets of g P are called equipotentials .
+> The level sets of g P are called equipotentials.
 
 ### D5. totally disconnected
 
@@ -253,7 +253,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics out to be totally disconnected , which means that the connected components of K c are points.
+> Branches of Mathematics out to be totally disconnected, which means that the connected components of K c are points.
 
 ### D6. totally disconnected
 
@@ -286,7 +286,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This curve is denoted by R P (θ) , and is known as the external ray of argument θ of P .
+> This curve is denoted by R P (θ), and is known as the external ray of argument θ of P.
 
 ### D9. external
 
@@ -297,7 +297,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that an external ray lands if ψ P (r e 2 π i θ ) converges to a limit as r ↘ 1.
+> We say that an external ray lands if ψ P (r e 2 π i θ) converges to a limit as r ↘ 1.
 
 ### D10. landing 点
 
@@ -308,7 +308,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If this happens, then the limit is called the landing point .
+> If this happens, then the limit is called the landing point.
 
 ### D11. Böttcher 映射
 
@@ -319,7 +319,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For an arbitrary connected filled Julia set K P , we have the following result of Carathéodory: the inverse ψ P of the Böttcher map has a continuous extension from { w : | w | > 1 } to { w : | w | ⩾ 1 } if and only if K P is locally connected .
+> For an arbitrary connected filled Julia set K P, we have the following result of Carathéodory: the inverse ψ P of the Böttcher map has a continuous extension from {w : | w | > 1} to {w : | w | ⩾ 1} if and only if K P is locally connected.
 
 ### D12. Definition 12
 
@@ -346,7 +346,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.525 · `medium`
 
@@ -411,10 +411,10 @@ $$
 ### F7. equation-or-identity · PDF p.525 · `high`
 
 $$
-p_{12}, where p = 0, 1, . . . , 11.
+p_{12}, \text{where} p = 0, 1,..., 11.
 $$
 
-- **原始转写:** `12p, where p = 0, 1, . . . , 11.`
+- **原始转写:** `12p, where p = 0, 1,..., 11.`
 - **英文上下文:** numbers not in K-2 = J-2 = [-2, 2]. The external rays that are drawn have arguments θ = The polynomial Q-2(z) is not topologically equivalent to Q0(w) = w2, but when z is big enough, it
 - **转写说明:** clean mathematical typography
 
@@ -471,7 +471,7 @@ $$
 ### F13. mathematical-expression · PDF p.525 · `high`
 
 $$
-K_{- 2} .
+K_{- 2}.
 $$
 
 - **原始转写:** `K-2.`
@@ -520,9 +520,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w^{2} -wz + 1 =
-$$
+```
 
 - **原始转写:** `w2-wz + 1 =`
 - **英文上下文:** w + 1/w, then w2-wz + 1 = 0. Solving this quad-
@@ -571,11 +573,11 @@ $$
 ### F23. mathematical-expression · PDF p.526 · `high`
 
 $$
-z, P(z), P^{2}(z), . . .
+z, P(z), P^{2}(z),...
 $$
 
-- **原始转写:** `z, P(z), P2(z), . . .`
-- **英文上下文:** that the iterates z, P(z), P2(z), . . . tend to infinity. It
+- **原始转写:** `z, P(z), P2(z),...`
+- **英文上下文:** that the iterates z, P(z), P2(z),... tend to infinity. It
 - **转写说明:** clean mathematical typography
 
 ### F24. equation-or-identity · PDF p.526 · `high`
@@ -585,7 +587,7 @@ $$
 $$
 
 - **原始转写:** `ϕP(Pk(z)) = ϕP(z)dk ϕP(P(z)) = ϕP(z)dthat`
-- **英文上下文:** that the iterates z, P(z), P2(z), . . . tend to infinity. It interval [-2, 2]. If we always choose the square root function of z is a continuous function (in fact, holomorthe iterates tend to infinity depends not on |z| but
+- **英文上下文:** that the iterates z, P(z), P2(z),... tend to infinity. It interval [-2, 2]. If we always choose the square root function of z is a continuous function (in fact, holomorthe iterates tend to infinity depends not on |z| but
 - **转写说明:** clean mathematical typography
 
 ### F25. mathematical-expression · PDF p.526 · `medium`
@@ -600,9 +602,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\varphi _{P}(z)|
-$$
+```
 
 - **原始转写:** `|ϕP(z)|`
 - **英文上下文:** on |ϕP(z)|: the larger the value of |ϕP(z)|, the faster
@@ -620,9 +624,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\varphi _{P}|,
-$$
+```
 
 - **原始转写:** `|ϕP|,`
 - **英文上下文:** the convergence. For this reason, the level sets of |ϕP|,
@@ -640,9 +646,11 @@ $$
 
 ### F30. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g_{P}(z) =
-$$
+```
 
 - **原始转写:** `gP(z) =`
 - **英文上下文:** tion ϕP itself but at the function gP(z) = log |ϕP(z)|.
@@ -650,9 +658,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\varphi _{P}(z)|.
-$$
+```
 
 - **原始转写:** `|ϕP(z)|.`
 - **英文上下文:** tion ϕP itself but at the function gP(z) = log |ϕP(z)|.
@@ -671,7 +681,7 @@ $$
 ### F33. mathematical-expression · PDF p.526 · `high`
 
 $$
-\psi _{- 2} ,
+\psi _{- 2},
 $$
 
 - **原始转写:** `ψ-2,`
@@ -730,9 +740,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.526 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d^{- k} \log |\varphi _{P}(P^{k}(z))|
-$$
+```
 
 - **原始转写:** `d-klog |ϕP(Pk(z))|`
 - **英文上下文:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -740,9 +752,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varphi _{P}(P_{k}(z))_{d} \varphi _{P}(P^{k + 1} (z)) =
-$$
+```
 
 - **原始转写:** `ϕP(Pk(z))d ϕP(Pk+1(z)) =`
 - **英文上下文:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -750,9 +764,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.526 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\varphi _{P}(P^{k + 1} (z))| = d \log |\varphi _{P}(P^{k}(z))|,
-$$
+```
 
 - **原始转写:** `|ϕP(Pk+1(z))| = d log |ϕP(Pk(z))|,`
 - **英文上下文:** the iterates Pk(z) tend to infinity, one chooses some radius greater than 1 onto ellipses, and takes radial half-branches of hyperbolas. Since the ratio of ψ-2(w) from which it is easy to deduce that the value of
@@ -760,9 +776,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 g_{P}(P(z)) =
-$$
+```
 
 - **原始转写:** `gP(P(z)) =`
 - **英文上下文:** by P onto the equipotential of potential gP(P(z)) =
@@ -780,9 +798,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varphi _{c}(Q_{c}(z)) =
-$$
+```
 
 - **原始转写:** `ϕc(Qc(z)) =`
 - **英文上下文:** that Qc turns into Q0, in the sense that ϕc(Qc(z)) =
@@ -800,9 +820,11 @@ $$
 
 ### F46. inequality · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 > 1, then it maps it to {z :
-$$
+```
 
 - **原始转写:** `> 1, then it maps it to {z :`
 - **英文上下文:** of P. Therefore, if all the critical points of P belong to Potentials
@@ -810,9 +832,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.526 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\varphi _{P}(z)| = r}
-$$
+```
 
 - **原始转写:** `|ϕP(z)| = r}`
 - **英文上下文:** |ϕP(z)| = r}, which is the equipotential of poten-
@@ -900,9 +924,11 @@ $$
 
 ### F56. mathematical-expression · PDF p.527 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi _{P}(r
-$$
+```
 
 - **原始转写:** `ψP(r`
 - **英文上下文:** We say that an external ray lands if ψP(re2πiθ) con-
@@ -930,9 +956,11 @@ $$
 
 ### F59. definition · PDF p.528 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |w| \ge 1}
-$$
+```
 
 - **原始转写:** `|w| ⩾1}`
 - **英文上下文:** extended to a function defined on the larger set {w : M consists of the c-values for which Jc is connected. That is, then we have ψ-2(e2πiθ) = 2 cos(2πθ), which is the
@@ -950,9 +978,11 @@ $$
 
 ### F61. mathematical-expression · PDF p.528 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \psi _{- 2} (
-$$
+```
 
 - **原始转写:** `ψ-2(`
 - **英文上下文:** then we have ψ-2(e2πiθ) = 2 cos(2πθ), which is the
@@ -960,9 +990,11 @@ $$
 
 ### F62. inequality · PDF p.528 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |w| > 1} to {w : |w| \ge 1}
-$$
+```
 
 - **原始转写:** `|w| > 1} to {w : |w| ⩾1}`
 - **英文上下文:** Böttcher map has a continuous extension from {w : to M or not. We have therefore made a start toward our goal, but the division of the plane into M and C \ M connected. To understand what this means, imagine a
@@ -975,13 +1007,13 @@ $$
 
 **中文导读：** 这是“Böttcher Maps and Potentials”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that for one choice | w | < 1 and for the other choice | w | > 1, as long as z does not lie in the interval [ - 2 , 2 ] .
+> It can be shown that for one choice | w | < 1 and for the other choice | w | > 1, as long as z does not lie in the interval [- 2, 2].
 
 ### T2. 公式性陈述 · PDF p.525-528 · `medium`
 
 **中文导读：** 这是“Böttcher Maps and Potentials”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It follows from the formula ϕ P (P(z)) = ϕ P (z) d that ϕ P (P k (z)) = ϕ P (z) d k .
+> It follows from the formula ϕ P (P(z)) = ϕ P (z) d that ϕ P (P k (z)) = ϕ P (z) d k.
 
 ### T3. 理论陈述 · PDF p.525-528 · `medium`
 
@@ -993,7 +1025,7 @@ $$
 
 **中文导读：** 这是“Böttcher Maps and Potentials”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we use the formula ψ - 2 (w) = w + 1 /w , then we have ψ - 2 ( e 2 π i θ ) = 2 cos ( 2 πθ) , which is the landing point of the external ray R - 2 (θ) .
+> If we use the formula ψ - 2 (w) = w + 1 /w, then we have ψ - 2 (e 2 π i θ) = 2 cos (2 πθ), which is the landing point of the external ray R - 2 (θ).
 
 
 ## 数学概念清单

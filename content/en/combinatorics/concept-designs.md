@@ -17,8 +17,7 @@ summary_en: Designs is presented as a central concept associated with Combinator
 intuition: ''
 objects:
 - Peter J. Cameron
-- balanced incomplete-
-- block design
+- balanced incomplete block design
 - orthogonal array
 - projective plane
 - Steiner triple systems
@@ -46,8 +45,7 @@ keywords:
 - 组合数学
 - Combinatorics
 - Peter J. Cameron
-- balanced incomplete-
-- block design
+- balanced incomplete block design
 - orthogonal array
 - projective plane
 - Steiner triple systems
@@ -115,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Designs：complete mathematical theory card
+# Designs: complete mathematical theory card
 
 > 中文: **组合设计**
 
@@ -136,19 +134,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** block 设计
 - **Evidence:** PDF p.195-197; confidence `high`
 
-This arrangement is called a balanced incompleteblock design , or BIBD for short.
+This arrangement is called a balanced incompleteblock design, or BIBD for short.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.195-197; confidence `medium`
 
-Kirkman showed that a (v, 3 , 1 ) design exists if and only if v is congruent to 1 or 3 mod 6.
+Kirkman showed that a (v, 3, 1) design exists if and only if v is congruent to 1 or 3 mod 6.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.196 · `medium`
 
@@ -205,7 +203,7 @@ $$
 
 ### T1. Theory statement · PDF p.195-197 · `medium`
 
-(We noted above that (v, 3 , 1 ) designs exist only if v is congruent to 1 or 3 mod 6.) An asymptotic existence theory developed by Richard Wilson shows that this necessary condition is sufficient for the existence of a design, apart from finitely many exceptions, for each value of k and λ .
+(We noted above that (v, 3, 1) designs exist only if v is congruent to 1 or 3 mod 6.) An asymptotic existence theory developed by Richard Wilson shows that this necessary condition is sufficient for the existence of a design, apart from finitely many exceptions, for each value of k and λ.
 
 
 ## Mathematical concept inventory

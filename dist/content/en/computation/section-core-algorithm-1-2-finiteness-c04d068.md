@@ -118,7 +118,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Finiteness：complete mathematical theory card
+# Finiteness: complete mathematical theory card
 
 > 中文: **Finiteness**
 
@@ -139,7 +139,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Encyclopédie
 - **Evidence:** PDF p.129-130; confidence `medium`
 
-Algorithms the seventeenth century, according to d’alembert ’s [VI.20] Encyclopédie , the word was used in a more general sense, referring not just to arithmetic but also to methods in algebra and to other calculational procedures such as “the algorithm of the integral calculus” or “the algorithm of sines.” Gradually, the term came to mean any process of systematic calculation that could be carried out by means of very precise rules.
+Algorithms the seventeenth century, according to d’alembert ’s [VI.20] Encyclopédie, the word was used in a more general sense, referring not just to arithmetic but also to methods in algebra and to other calculational procedures such as “the algorithm of the integral calculus” or “the algorithm of sines.” Gradually, the term came to mean any process of systematic calculation that could be carried out by means of very precise rules.
 
 
 ## Formulae and mathematical expressions

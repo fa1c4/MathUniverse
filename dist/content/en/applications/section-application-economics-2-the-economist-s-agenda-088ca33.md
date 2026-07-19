@@ -110,7 +110,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Economist’s Agenda：complete mathematical theory card
+# The Economist’s Agenda: complete mathematical theory card
 
 > 中文: **The Economist’s Agenda**
 

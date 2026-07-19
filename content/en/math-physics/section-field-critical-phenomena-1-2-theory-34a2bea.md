@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Theory：complete mathematical theory card
+# Theory: complete mathematical theory card
 
 > 中文: **Theory**
 
@@ -130,7 +130,7 @@ No formula candidate was detected in this source interval.
 
 ### T1. Theorem · PDF p.680-681 · `high`
 
-The theory of critical phenomena is now guided to a large degree by a profound insight from physics known as universality , which, at present, is more of a philosophy than a mathematical theorem.
+The theory of critical phenomena is now guided to a large degree by a profound insight from physics known as universality, which, at present, is more of a philosophy than a mathematical theorem.
 
 
 ## Mathematical concept inventory

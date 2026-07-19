@@ -34,15 +34,13 @@ objects:
 - Itô term
 - martingale
 - independent
-- quadratic varia-
-- tion
+- quadratic variation
 - gradient
 - martingale problem
 - well-posed
 - harmonic
 - last
-- Dirichlet prob-
-- lem
+- Dirichlet problem
 - stopping
 - time
 - strong Markov property
@@ -87,15 +85,13 @@ keywords:
 - Itô term
 - martingale
 - independent
-- quadratic varia-
-- tion
+- quadratic variation
 - gradient
 - martingale problem
 - well-posed
 - harmonic
 - last
-- Dirichlet prob-
-- lem
+- Dirichlet problem
 - stopping
 - time
 - strong Markov property
@@ -113,18 +109,14 @@ keywords:
 - be
 - Brownian excursion
 - rescaled height
-- critical phenom-
-- ena
+- critical phenomena
 - Annals of
 - Probability
-- Annales Scien-
-- tifiques de l’École Normale Supérieure (3
+- Annales Scientifiques de l’École Normale Supérieure (3
 - Convergence of Probability Measures
-- Brownian Motion and Martingales in Analy-
-- sis
-- Investigations on the Theory of the Brown-
+- Brownian Motion and Martingales in Analysis
+- Investigations on the Theory of the Brownian Movement
 - phase transitions
-- ian Movement
 - Continuous Martingales and
 - Brownian Motion
 - Multidimensional
@@ -518,7 +510,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Stochastic Processes：complete mathematical theory card
+# Stochastic Processes: complete mathematical theory card
 
 > 中文: **随机过程**
 
@@ -539,21 +531,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** diffusion constant
 - **Evidence:** PDF p.670-680; confidence `medium`
 
-He worked out that if a Brownian particle starts at the origin, then after a fixed time t its position should be randomly distributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t , where σ 2 is a constant, called the diffusion constant , that measures how quickly the distribution spreads out with time.
+He worked out that if a Brownian particle starts at the origin, then after a fixed time t its position should be randomly distributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t, where σ 2 is a constant, called the diffusion constant, that measures how quickly the distribution spreads out with time.
 
 ### D2. Brownian Motion
 
 - **Chinese term:** 布朗运动
 - **Evidence:** PDF p.670-680; confidence `medium`
 
-Bachelier pointed out what we call today the Markov property of Brownian motion: if we wish to predict the displacement after time t of a Brownian particle, then knowledge of the path followed by the particle before time t does not help us any more than just knowing the position at time t .
+Bachelier pointed out what we call today the Markov property of Brownian motion: if we wish to predict the displacement after time t of a Brownian particle, then knowledge of the path followed by the particle before time t does not help us any more than just knowing the position at time t.
 
 ### D3. sample path
 
 - **Chinese term:** sample path
 - **Evidence:** PDF p.670-680; confidence `high`
 
-For fixed ω , the function that takes t to B t (ω) is called a sample path .
+For fixed ω, the function that takes t to B t (ω) is called a sample path.
 
 ### D4. tion
 
@@ -567,14 +559,14 @@ To see what “correspondingly” means here, we appeal to the central limit the
 - **Chinese term:** tion
 - **Evidence:** PDF p.670-680; confidence `medium`
 
-That is, the limiting behavior of the distribution of ( 1 / √ n)S n is Gaussian with mean 0 and standard deviation 1.
+That is, the limiting behavior of the distribution of (1 / √ n)S n is Gaussian with mean 0 and standard deviation 1.
 
 ### D6. sample path
 
 - **Chinese term:** sample path
 - **Evidence:** PDF p.670-680; confidence `medium`
 
-(In other words, B 0 (ω) = x for every ω in the underlying probability space.) • The sample paths are continuous. • Given any s < t the distribution of B t - B s is Gaussian with mean 0 and variance t - s . • Moreover, B t - B s is independent of the process up to time s .
+(In other words, B 0 (ω) = x for every ω in the underlying probability space.) • The sample paths are continuous. • Given any s < t the distribution of B t - B s is Gaussian with mean 0 and variance t - s. • Moreover, B t - B s is independent of the process up to time s.
 
 ### D7. Brownian Motion
 
@@ -588,28 +580,28 @@ We have not yet said what it means for the rescaled random walks S (n) to “con
 - **Chinese term:** Paul Lévy’s arcsine law
 - **Evidence:** PDF p.670-680; confidence `high`
 
-The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x( 1 - x) . π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2 .
+The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x(1 - x). π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2.
 
 ### D9. Brownian Motion
 
 - **Chinese term:** 布朗运动
 - **Evidence:** PDF p.670-680; confidence `medium`
 
-A typical result is that if each individual step has mean 0 (as is the case when we have + 1 or - 1 with probability 1 2 ) and finite variance, then the limiting process will always be a simple rescaling of Brownian motion.
+A typical result is that if each individual step has mean 0 (as is the case when we have + 1 or - 1 with probability 1 2) and finite variance, then the limiting process will always be a simple rescaling of Brownian motion.
 
 ### D10. stochastic integral
 
 - **Chinese term:** stochastic integral
 - **Evidence:** PDF p.670-680; confidence `high`
 
-This suggests that the first sum should also converge to a limit, which indeed it does: the limit is called the stochastic integral and is t 0 f ′ (B s ) d B s .
+This suggests that the first sum should also converge to a limit, which indeed it does: the limit is called the stochastic integral and is t 0 f ′ (B s) d B s.
 
 ### D11. Itô’s formula
 
 - **Chinese term:** Itô’S 公式
 - **Evidence:** PDF p.670-680; confidence `medium`
 
-More precisely, one ends up with written the formula t t f ′ (B s ) d B s + 1 f ′′ (B s ) d s, f(B t ) = f(B 0 ) + (1) which is known as Itô’s formula .
+More precisely, one ends up with written the formula t t f ′ (B s) d B s + 1 f ′′ (B s) d s, f(B t) = f(B 0) + (1) which is known as Itô’s formula.
 
 ### D12. gradient
 
@@ -623,7 +615,7 @@ It is called the gradient of f at y (or “grad f ” for short).
 - **Chinese term:** martingale 问题
 - **Evidence:** PDF p.670-680; confidence `high`
 
-To state a martingale problem for a stochastic process (X t ) t ⩾ 0 is to give a collection of martingales defined as functionals of this stochastic process—just as M f above is defined as a certain function of (B s ) s ⩾ 0 .
+To state a martingale problem for a stochastic process (X t) t ⩾ 0 is to give a collection of martingales defined as functionals of this stochastic process—just as M f above is defined as a certain function of (B s) s ⩾ 0.
 
 ### D14. martingale problem
 
@@ -637,7 +629,7 @@ The martingale problem is said to be well-posed if it characterizes the distribu
 - **Chinese term:** 布朗运动
 - **Evidence:** PDF p.670-680; confidence `high`
 
-Brownian Motion and Analysis 5.1 Harmonic Functions A continuous function h defined on an open subset U of R d is called harmonic if the average value of h over any closed ball contained in U , or equivalently the average value over the boundary of any such ball, is equal to its value at the center of the ball.
+Brownian Motion and Analysis 5.1 Harmonic Functions A continuous function h defined on an open subset U of R d is called harmonic if the average value of h over any closed ball contained in U, or equivalently the average value over the boundary of any such ball, is equal to its value at the center of the ball.
 
 ### D16. harmonic
 
@@ -651,21 +643,21 @@ A basic result of analysis is that h is harmonic if and only if it is twice cont
 - **Chinese term:** 布朗运动
 - **Evidence:** PDF p.670-680; confidence `medium`
 
-Informally, this means that T does not depend on what the Brownian motion does after T .
+Informally, this means that T does not depend on what the Brownian motion does after T.
 
 ### D18. tion
 
 - **Chinese term:** tion
 - **Evidence:** PDF p.670-680; confidence `high`
 
-To find a solution to this equation with initial value f means to find a continuous function u(t, x) , defined for every t ⩾ 0 and x ∈ R d , that solves the partial differential equation ∂u ∂t = 1 2 Δ u whenever t > 0, and that satisfies the condition u( 0 , x) = f(x) for every x .
+To find a solution to this equation with initial value f means to find a continuous function u(t, x), defined for every t ⩾ 0 and x ∈ R d, that solves the partial differential equation ∂u ∂t = 1 2 Δ u whenever t > 0, and that satisfies the condition u(0, x) = f(x) for every x.
 
 ### D19. Brownian Motion
 
 - **Chinese term:** 布朗运动
 - **Evidence:** PDF p.670-680; confidence `high`
 
-(The factor 1 2 in this equation is not important but it makes the probabilistic interpretation easier to express.) The heat equation also has a simple solution in terms of Brownian motion: u(t, x) is defined to be the expected value of f(B t ) when B t is a Brownian motion that starts at x .
+(The factor 1 2 in this equation is not important but it makes the probabilistic interpretation easier to express.) The heat equation also has a simple solution in terms of Brownian motion: u(t, x) is defined to be the expected value of f(B t) when B t is a Brownian motion that starts at x.
 
 ### D20. Definition 20
 
@@ -679,7 +671,7 @@ This means that we specify an initial value f(x) for the temperature of each poi
 - **Chinese term:** 过程
 - **Evidence:** PDF p.670-680; confidence `high`
 
-More precisely, a solution to the above equation is defined to be a continuous stochastic process (X t ) that satisfies, for every t ⩾ 0, the integral equation t t X t = X 0 + σ(X s ) d B s + b(X s ) d s.
+More precisely, a solution to the above equation is defined to be a continuous stochastic process (X t) that satisfies, for every t ⩾ 0, the integral equation t t X t = X 0 + σ(X s) d B s + b(X s) d s.
 
 ### D22. volatility
 
@@ -693,19 +685,19 @@ In this context, the number σ is called the volatility of the share.
 - **Chinese term:** offspring 分布
 - **Evidence:** PDF p.670-680; confidence `high`
 
-It is called the Galton-Watson tree with offspring distribution μ .
+It is called the Galton-Watson tree with offspring distribution μ.
 
 ### D24. tion
 
 - **Chinese term:** tion
 - **Evidence:** PDF p.670-680; confidence `high`
 
-The conditioned tree is called θ n .
+The conditioned tree is called θ n.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.670 · `high`
 
@@ -730,7 +722,7 @@ $$
 ### F3. probability · PDF p.671 · `high`
 
 $$
-k, then S_{n} = k -(n -k) = 2k -n
+k, \text{then} S_{n} = k -(n -k) = 2k -n
 $$
 
 - **Source transcription:** `k, then Sn = k -(n -k) = 2k -n`
@@ -740,7 +732,7 @@ $$
 ### F4. inequality · PDF p.671 · `high`
 
 $$
-m > 0 then S_{m + n} -S_{m} = \varepsilon _{m + 1} +\cdot \cdot \cdot +\varepsilon _{m + n} ,
+m > 0 \text{then} S_{m + n} -S_{m} = \varepsilon _{m + 1} +\cdot \cdot \cdot +\varepsilon _{m + n},
 $$
 
 - **Source transcription:** `m > 0 then Sm+n -Sm = εm+1 +· · ·+εm+n,`
@@ -759,9 +751,11 @@ $$
 
 ### F6. probability · PDF p.671 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1/\sqrt{}n)S_{n}
-$$
+```
 
 - **Source transcription:** `(1/√n)Sn`
 - **Context:** distribution of (1/√n)Sn: the reason it is appropriate
@@ -779,9 +773,11 @@ $$
 
 ### F8. inequality · PDF p.671 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a < (1/\sqrt{}n)S_{n} < b
-$$
+```
 
 - **Source transcription:** `a < (1/√n)Sn < b`
 - **Context:** The precise information that the central limit theorem gives us is that for any real numbers a and b with √ 2π
@@ -809,9 +805,11 @@ $$
 
 ### F11. probability · PDF p.671 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S_{m + n} -
-$$
+```
 
 - **Source transcription:** `Sm+n -`
 - **Context:** standard deviation 1. Since the distribution of Sm+n -
@@ -829,9 +827,11 @@ $$
 
 ### F13. probability · PDF p.671 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (1/\sqrt{}n)(S_{m + n} -S_{m} )
-$$
+```
 
 - **Source transcription:** `(1/√n)(Sm+n -Sm)`
 - **Context:** Sm is the same as that of Sn (as we saw earlier), this also tells us the limiting behavior of the distribution of
@@ -859,9 +859,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.672 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 • B_{0} = x
-$$
+```
 
 - **Source transcription:** `• B0 = x`
 - **Context:** • B0 = x. (In other words, B0(ω) = x for every ω in
@@ -949,9 +951,11 @@ $$
 
 ### F25. inequality · PDF p.673 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P[a \le X \le b] =
-$$
+```
 
 - **Source transcription:** `P[a ⩽X ⩽b] =`
 - **Context:** dx \int x(1 -x). π
@@ -959,9 +963,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.673 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \frac{2}{d}^{1 +\cdot \cdot \cdot + x )/ 2} .
-$$
+```
 
 - **Source transcription:** `1+···+xd2)/2.`
 - **Context:** one-dimensional Gaussian random variables is (2π)d/2 e-(x2 Since the quantity x2 1+ · · · + x2
@@ -969,9 +975,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.673 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (2\pi )^{d/ 2} e^{- (x 2}
-$$
+```
 
 - **Source transcription:** `(2π)d/2 e-(x2`
 - **Context:** tion [III.71 §3] of a vector made up of d independent one-dimensional Gaussian random variables is 1+···+x2 d)/2.
@@ -984,17 +992,17 @@ $$
 $$
 
 - **Source transcription:** `1+ · · · + x2`
-- **Context:** d)/2. Since the quantity x2 dis just the square of the distance from 0 to (x1, . . . , xd), the density does
+- **Context:** d)/2. Since the quantity x2 dis just the square of the distance from 0 to (x1,..., xd), the density does
 - **Transcription note:** clean mathematical typography
 
 ### F29. mathematical-expression · PDF p.673 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **Source transcription:** `(x1, . . . , xd)`
-- **Context:** the distance from 0 to (x1, . . . , xd), the density does
+- **Source transcription:** `(x1,..., xd)`
+- **Context:** the distance from 0 to (x1,..., xd), the density does
 - **Transcription note:** clean mathematical typography
 
 ### F30. mathematical-expression · PDF p.674 · `high`
@@ -1020,21 +1028,23 @@ $$
 ### F32. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(x)
+f^{\\text{prime}}(x)
 $$
 
 - **Source transcription:** `f′(x)`
-- **Context:** that we are told the values of f′(x) at 0, 1/n, 2/n, . . . ,
+- **Context:** that we are told the values of f′(x) at 0, 1/n, 2/n,...,
 - **Transcription note:** clean mathematical typography
 
 ### F33. mathematical-expression · PDF p.674 · `medium`
 
-$$
-, 1/n, 2/n, . . . ,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, 1/n, 2/n, . . . ,`
-- **Context:** that we are told the values of f′(x) at 0, 1/n, 2/n, . . . ,
+```text
+, 1/n, 2/n, . . . ,
+```
+
+- **Source transcription:** `, 1/n, 2/n,...,`
+- **Context:** that we are told the values of f′(x) at 0, 1/n, 2/n,...,
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F34. mathematical-expression · PDF p.674 · `medium`
@@ -1060,7 +1070,7 @@ $$
 ### F36. equation-or-identity · PDF p.674 · `high`
 
 $$
-f(x_{j + 1} ) -f(x_{j}) = (x_{j + 1} -x_{j})f^{′}(x_{j})
+f(x_{j + 1} ) -f(x_{j}) = (x_{j + 1} -x_{j})f^{\\text{prime}}(x_{j})
 $$
 
 - **Source transcription:** `f(xj+1) -f(xj) = (xj+1 -xj)f′(xj)`
@@ -1070,7 +1080,7 @@ $$
 ### F37. mathematical-expression · PDF p.674 · `high`
 
 $$
-(x_{2 j + 1} -x_{j})^{2}f ′′(x_{j}).
+(x_{2 j + 1} -x_{j})^{2}f \\text{prime} \\text{prime} (x_{j}).
 $$
 
 - **Source transcription:** `2(xj+1 -xj)2f ′′(xj).`
@@ -1090,7 +1100,7 @@ $$
 ### F39. mathematical-expression · PDF p.674 · `high`
 
 $$
-(1/n)f^{′}(j/n)
+(1/n)f^{\\text{prime}}(j/n)
 $$
 
 - **Source transcription:** `(1/n)f′(j/n)`
@@ -1110,17 +1120,17 @@ $$
 ### F41. mathematical-expression · PDF p.674 · `high`
 
 $$
-+ f^{′} + \cdot \cdot \cdot + f^{′}
++ f^{\\text{prime}} + \cdot \cdot \cdot + f^{\\text{prime}}
 $$
 
 - **Source transcription:** `+ f′+ · · · + f′`
-- **Context:** tive f′′exists and is continuous.) Notice that in the f′(0) + f′ . example f(x) = x2just considered, f′′(x) = 2 for
+- **Context:** tive f′′exists and is continuous.) Notice that in the f′(0) + f′. example f(x) = x2just considered, f′′(x) = 2 for
 - **Transcription note:** clean mathematical typography
 
 ### F42. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(0) + f^{′}
+f^{\\text{prime}}(0) + f^{\\text{prime}}
 $$
 
 - **Source transcription:** `f′(0) + f′`
@@ -1139,9 +1149,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.674 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f^{′′} (x) =
-$$
+```
 
 - **Source transcription:** `f′′(x) =`
 - **Context:** example f(x) = x2just considered, f′′(x) = 2 for
@@ -1160,7 +1172,7 @@ $$
 ### F46. mathematical-expression · PDF p.674 · `high`
 
 $$
-(x_{j + 1} -x_{j})f^{′}(x_{j}) +1
+(x_{j + 1} -x_{j})f^{\\text{prime}}(x_{j}) +1
 $$
 
 - **Source transcription:** `(xj+1 -xj)f′(xj) +1`
@@ -1170,7 +1182,7 @@ $$
 ### F47. equation-or-identity · PDF p.674 · `high`
 
 $$
-(x_{j = 0 j + 1} -x_{j})^{2}f^{′′} (x_{j}).
+(x_{j = 0 j + 1} -x_{j})^{2}f^{\\text{prime} \\text{prime} } (x_{j}).
 $$
 
 - **Source transcription:** `j=0(xj+1 -xj)2f′′(xj).`
@@ -1184,16 +1196,16 @@ j=0
 $$
 
 - **Source transcription:** `j=0`
-- **Context:** x0, x1, x2, . . . , xn are the positions of a random walk with step size 1/√n. Suppose that f is a function with a well-behaved derivative, and that we know the val- Now let us think about what happens to these two
+- **Context:** x0, x1, x2,..., xn are the positions of a random walk with step size 1/√n. Suppose that f is a function with a well-behaved derivative, and that we know the val- Now let us think about what happens to these two
 - **Transcription note:** clean mathematical typography
 
 ### F49. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(x) at x_{0}, x_{1}, . . . , x_{n - 1}
+f^{\\text{prime}}(x) at x_{0}, x_{1},..., x_{n - 1}
 $$
 
-- **Source transcription:** `f′(x) at x0, x1, . . . , xn-1`
+- **Source transcription:** `f′(x) at x0, x1,..., xn-1`
 - **Context:** a well-behaved derivative, and that we know the val- Now let us think about what happens to these two Brownian motion Bt. A relatively straightforward argument, based on the fact that (xj+1 -xj)2is just the
 - **Transcription note:** clean mathematical typography
 
@@ -1230,7 +1242,7 @@ $$
 ### F53. probability · PDF p.674 · `high`
 
 $$
-(x_{j + 1} -x_{j})f^{′}(x_{j})
+(x_{j + 1} -x_{j})f^{\\text{prime}}(x_{j})
 $$
 
 - **Source transcription:** `(xj+1 -xj)f′(xj)`
@@ -1240,7 +1252,7 @@ $$
 ### F54. mathematical-expression · PDF p.674 · `high`
 
 $$
-f_{0} ′′(B_{s})
+f_{0} \\text{prime} \\text{prime} (B_{s})
 $$
 
 - **Source transcription:** `0f ′′(Bs)`
@@ -1250,7 +1262,7 @@ $$
 ### F55. limit · PDF p.674 · `high`
 
 $$
-(x_{1} -x_{0})f^{′}(x_{0}) + (x+ \cdot \cdot \cdot +_{2} -x_{1})f (x^{′}(x_{n} -_{1})x_{n - 1} )f_{′}(x_{n - 1} ).
+(x_{1} -x_{0})f^{\\text{prime}}(x_{0}) + (x+ \cdot \cdot \cdot +_{2} -x_{1})f (x^{\\text{prime}}(x_{n} -_{1})x_{n - 1} )f_{\\text{prime}}(x_{n - 1} ).
 $$
 
 - **Source transcription:** `(x1 -x0)f′(x0) + (x+ · · · +2 -x1)f (x′(xn -1)xn-1)f′(xn-1).`
@@ -1260,7 +1272,7 @@ $$
 ### F56. mathematical-expression · PDF p.674 · `high`
 
 $$
-f_{0} ′(B_{s})
+f_{0} \\text{prime} (B_{s})
 $$
 
 - **Source transcription:** `0f ′(Bs)`
@@ -1270,7 +1282,7 @@ $$
 ### F57. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′}(B_{s}) dB_{s} +1
+f^{\\text{prime}}(B_{s}) dB_{s} +1
 $$
 
 - **Source transcription:** `f′(Bs) dBs +1`
@@ -1280,7 +1292,7 @@ $$
 ### F58. mathematical-expression · PDF p.674 · `high`
 
 $$
-f^{′′} (B_{s}) ds,
+f^{\\text{prime} \\text{prime} } (B_{s}) ds,
 $$
 
 - **Source transcription:** `f′′(Bs) ds,`
@@ -1289,9 +1301,11 @@ $$
 
 ### F59. equation-or-identity · PDF p.674 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(B_{t}) = f(B_{0}) +
-$$
+```
 
 - **Source transcription:** `f(Bt) = f(B0) +`
 - **Context:** Now it is not obvious that this will still be a good estimate. The reason is that, typically, the random walk will have gone backwards and forwards, covering the same ground several times before reaching its eventual des-
@@ -1379,9 +1393,11 @@ $$
 
 ### F68. equation-or-identity · PDF p.675 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \nabla f(B_{s}) \cdot dB_{s} =
-$$
+```
 
 - **Source transcription:** `∇f(Bs) · dBs =`
 - **Context:** ∂f (Bs) dBj s. ∂xj
@@ -1419,9 +1435,11 @@ $$
 
 ### F72. equation-or-identity · PDF p.675 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{t} f(B_{t}) -1
-$$
+```
 
 - **Source transcription:** `t= f(Bt) -1`
 - **Context:** chastic process t Mf Δf(Bs) ds
@@ -1490,7 +1508,7 @@ $$
 ### F79. equation-or-identity · PDF p.675 · `high`
 
 $$
-f^{′}(B_{s}) dB_{s} = \beta _{t}
+f^{\\text{prime}}(B_{s}) dB_{s} = \beta _{t}
 $$
 
 - **Source transcription:** `f′(Bs) dBs = βt`
@@ -1500,7 +1518,7 @@ $$
 ### F80. mathematical-expression · PDF p.675 · `high`
 
 $$
-._{0 f ′ (B s ) 2 d s}
+._{0 f \\text{prime} (B s ) 2 d s}
 $$
 
 - **Source transcription:** `0f ′(Bs)2 ds.`
@@ -1510,10 +1528,10 @@ $$
 ### F81. equation-or-identity · PDF p.675 · `high`
 
 $$
-x = (x_{1}, . . . , x_{d}) and y = (y_{1}, . . . , y_{d})
+x = (x_{1},..., x_{d}) \text{and} y = (y_{1},..., y_{d})
 $$
 
-- **Source transcription:** `x = (x1, . . . , xd) and y = (y1, . . . , yd)`
+- **Source transcription:** `x = (x1,..., xd) and y = (y1,..., yd)`
 - **Context:** It is straightforward to generalize the previous derivation of Itô’s formula to multidimensional Brownian to Rdand are close together, then the first approximation to f(x) -f(y) is now
 - **Transcription note:** clean mathematical typography
 
@@ -1524,7 +1542,7 @@ f(x) -f(y)
 $$
 
 - **Source transcription:** `f(x) -f(y)`
-- **Context:** motion. If x = (x1, . . . , xd) and y = (y1, . . . , yd) belong to Rdand are close together, then the first approximad \sum
+- **Context:** motion. If x = (x1,..., xd) and y = (y1,..., yd) belong to Rdand are close together, then the first approximad \sum
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F83. equation-or-identity · PDF p.675 · `high`
@@ -1589,9 +1607,11 @@ $$
 
 ### F89. equation-or-identity · PDF p.677 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f = f_{1} +
-$$
+```
 
 - **Source transcription:** `f = f1 +`
 - **Context:** identify R2with the complex plane C. Let f = f1 + if2
@@ -1669,9 +1689,11 @@ $$
 
 ### F97. equation-or-identity · PDF p.677 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f_{j}(B_{t}) = f_{j}(x) +
-$$
+```
 
 - **Source transcription:** `fj(Bt) = fj(x) +`
 - **Context:** (Bs) dB1 (Bs) dB2 s, s+
@@ -1679,9 +1701,11 @@ $$
 
 ### F98. mathematical-expression · PDF p.677 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial x_{1} s+
-$$
+```
 
 - **Source transcription:** `∂x1s+`
 - **Context:** fj(Bt) = fj(x) + s, ∂x2 (2)
@@ -1829,9 +1853,11 @@ $$
 
 ### F113. equation-or-identity · PDF p.678 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{t} = X_{0} + \sigma (X_{s}) dB_{s} +
-$$
+```
 
 - **Source transcription:** `Xt = X0 +σ(Xs) dBs +`
 - **Context:** t large number of two-dimensional models, and their defb(Xs) ds. inition involves both linear Brownian motion and the
@@ -1849,9 +1875,11 @@ $$
 
 ### F115. equation-or-identity · PDF p.678 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sigma (x) =
-$$
+```
 
 - **Source transcription:** `σ(x) =`
 - **Context:** Notice that if σ(x) = 0 for every x, this boils down to
@@ -1860,7 +1888,7 @@ $$
 ### F116. equation-or-identity · PDF p.678 · `high`
 
 $$
-x^{′}(t) = b(x(t))
+x^{\\text{prime}}(t) = b(x(t))
 $$
 
 - **Source transcription:** `x′(t) = b(x(t))`
@@ -1880,31 +1908,31 @@ $$
 ### F118. equation-or-identity · PDF p.678 · `high`
 
 $$
-\sigma (x) = \sigma x and b(x) = bx, where \sigma and b
+\sigma (x) = \sigma x \text{and} b(x) = bx, \text{where} \sigma \text{and} b
 $$
 
 - **Source transcription:** `σ(x) = σx and b(x) = bx, where σ and b`
-- **Context:** stochastic differential equation of the type above with the population to its children. As for the labels, the children of the original ancestor are labeled 1, 2, . . . , left to constants. This is motivated by the simple idea that the
+- **Context:** stochastic differential equation of the type above with the population to its children. As for the labels, the children of the original ancestor are labeled 1, 2,..., left to constants. This is motivated by the simple idea that the
 - **Transcription note:** clean mathematical typography
 
 ### F119. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(1, 1), (1, 2), . . .
+(1, 1), (1, 2),...
 $$
 
-- **Source transcription:** `(1, 1), (1, 2), . . .`
-- **Context:** right, the children of 1 are labeled (1, 1), (1, 2), . . . , the
+- **Source transcription:** `(1, 1), (1, 2),...`
+- **Context:** right, the children of 1 are labeled (1, 1), (1, 2),..., the
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F120. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(2, 1), (2, 2), . . .
+(2, 1), (2, 2),...
 $$
 
-- **Source transcription:** `(2, 1), (2, 2), . . .`
-- **Context:** children of 2 are labeled (2, 1), (2, 2), . . . , and so on. (For
+- **Source transcription:** `(2, 1), (2, 2),...`
+- **Context:** children of 2 are labeled (2, 1), (2, 2),..., and so on. (For
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F121. mathematical-expression · PDF p.678 · `medium`
@@ -1920,11 +1948,11 @@ $$
 ### F122. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(3, 4, 2, 1), (3, 4, 2, 2), . . .
+(3, 4, 2, 1), (3, 4, 2, 2),...
 $$
 
-- **Source transcription:** `(3, 4, 2, 1), (3, 4, 2, 2), . . .`
-- **Context:** labeled (3, 4, 2, 1), (3, 4, 2, 2), . . . .) See the left-hand side
+- **Source transcription:** `(3, 4, 2, 1), (3, 4, 2, 2),...`
+- **Context:** labeled (3, 4, 2, 1), (3, 4, 2, 2),....) See the left-hand side
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F123. mathematical-expression · PDF p.679 · `high`
@@ -1959,9 +1987,11 @@ $$
 
 ### F126. mathematical-expression · PDF p.679 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 /\sqrt{}x_{2} -x_{1}
-$$
+```
 
 - **Source transcription:** `/√x2 -x1`
 - **Context:** priately, by dividing by 1/√x2 -x1. Also, if the path
@@ -1979,9 +2009,11 @@ $$
 
 ### F128. mathematical-expression · PDF p.680 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sigma /2\sqrt{}n
-$$
+```
 
 - **Source transcription:** `σ/2√n`
 - **Context:** tree to be its original height multiplied by σ/2√n. The
@@ -2006,11 +2038,11 @@ To see what “correspondingly” means here, we appeal to the central limit the
 
 ### T2. Theorem · PDF p.670-680 · `high`
 
-The precise information that the central limit theorem gives us is that for any real numbers a and b with a < b , the probability that a < ( 1 / √ n)S n < b tends to b e - x 2 / 2 d x √ 2 π a as n tends to ∞ .
+The precise information that the central limit theorem gives us is that for any real numbers a and b with a < b, the probability that a < (1 / √ n)S n < b tends to b e - x 2 / 2 d x √ 2 π a as n tends to ∞.
 
 ### T3. Theory statement · PDF p.670-680 · `high`
 
-The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x( 1 - x) . π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2 .
+The probability distribution for X is known explicitly, and is called Paul Lévy’s arcsine law : b d x ∫ P[a ⩽ X ⩽ b] = x(1 - x). π a Perhaps surprisingly, X is more likely to be close to 0 or 1 than to 1 2.
 
 ### T4. Formula / identity · PDF p.670-680 · `medium`
 
@@ -2018,19 +2050,19 @@ Itô’s Formula and Martingales Let f be a real-valued differentiable function.
 
 ### T5. Theorem · PDF p.670-680 · `high`
 
-If the derivative f ′ did not vary too rapidly, then we would expect the difference f((j + 1 )/n) - f(j/n) to be approximately ( 1 /n)f ′ (j/n) , so a good approximation ought to be n - 1 f ′ ( 0 ) + f ′ + f ′ + · · · + f ′ . n n n n the fundamental theorem of calculus [I.3 §5.5] implies that this argument is indeed correct if the derivative f ′ is continuous.
+If the derivative f ′ did not vary too rapidly, then we would expect the difference f((j + 1)/n) - f(j/n) to be approximately (1 /n)f ′ (j/n), so a good approximation ought to be n - 1 f ′ (0) + f ′ + f ′ + · · · + f ′. n n n n the fundamental theorem of calculus [I.3 §5.5] implies that this argument is indeed correct if the derivative f ′ is continuous.
 
 ### T6. Theory statement · PDF p.670-680 · `medium`
 
-In this case, f (x j + 1 ) - f(x j ) = x 2 j + 1 - x 2 j and a simple calculation shows that this is equal to (x j + 1 - x j ) 2 x j + (x j + 1 - x j ) 2 .
+In this case, f (x j + 1) - f(x j) = x 2 j + 1 - x 2 j and a simple calculation shows that this is equal to (x j + 1 - x j) 2 x j + (x j + 1 - x j) 2.
 
 ### T7. Theory statement · PDF p.670-680 · `medium`
 
-A relatively straightforward argument, based on the fact that (x j + 1 - x j ) 2 is just the reciprocal of the number of steps, shows that the limiting distribution of the second sum exists and is given t by the integral 1 0 f ′′ (B s ) d s .
+A relatively straightforward argument, based on the fact that (x j + 1 - x j) 2 is just the reciprocal of the number of steps, shows that the limiting distribution of the second sum exists and is given t by the integral 1 0 f ′′ (B s) d s.
 
 ### T8. Formula / identity · PDF p.670-680 · `medium`
 
-More precisely, one ends up with written the formula t t f ′ (B s ) d B s + 1 f ′′ (B s ) d s, f(B t ) = f(B 0 ) + (1) which is known as Itô’s formula .
+More precisely, one ends up with written the formula t t f ′ (B s) d B s + 1 f ′′ (B s) d s, f(B t) = f(B 0) + (1) which is known as Itô’s formula.
 
 ### T9. Theorem · PDF p.670-680 · `high`
 
@@ -2054,11 +2086,11 @@ It is straightforward to generalize the previous derivation of Itô’s formula 
 
 ### T14. Formula / identity · PDF p.670-680 · `medium`
 
-Branches of Mathematics derivative of f , it naturally generalizes to the Laplacian Δ f (for reasons that are explained in some fundamental mathematical definitions [I.3 §5.4]), and we therefore arrive at the formula t t ∇ f(B s ) · d B s + 1 f(B t ) = f(B 0 ) + Δ f (B s ) d s.
+Branches of Mathematics derivative of f, it naturally generalizes to the Laplacian Δ f (for reasons that are explained in some fundamental mathematical definitions [I.3 §5.4]), and we therefore arrive at the formula t t ∇ f(B s) · d B s + 1 f(B t) = f(B 0) + Δ f (B s) d s.
 
 ### T15. Theory statement · PDF p.670-680 · `medium`
 
-Recall that the Markov property of a Brownian motion states that, given a fixed time T and another time t with T < t , the value of B t - B T is independent of B s for s ⩽ T .
+Recall that the Markov property of a Brownian motion states that, given a fixed time T and another time t with T < t, the value of B t - B T is independent of B s for s ⩽ T.
 
 ### T16. Theory statement · PDF p.670-680 · `medium`
 
@@ -2066,7 +2098,7 @@ It may seem that we are applying this principle in the argument above, taking T 
 
 ### T17. Formula / identity · PDF p.670-680 · `medium`
 
-The preceding probabilistic representation is quite easy to derive since one can write down an explicit formula for the expectation of f(B t ) in terms of the Gaussian density function.
+The preceding probabilistic representation is quite easy to derive since one can write down an explicit formula for the expectation of f(B t) in terms of the Gaussian density function.
 
 ### T18. Formula / identity · PDF p.670-680 · `medium`
 
@@ -2078,7 +2110,7 @@ However, the connection between Brownian motion and the heat equation is much de
 
 ### T20. Formula / identity · PDF p.670-680 · `medium`
 
-More precisely, Itô’s formula tells us that, for j = 1 , 2, t t ∂f j ∂f j (B s ) d B 1 (B s ) d B 2 f j (B t ) = f j (x) + s , s + ∂x 1 ∂x 2 (2) since the Itô term vanishes.
+More precisely, Itô’s formula tells us that, for j = 1, 2, t t ∂f j ∂f j (B s) d B 1 (B s) d B 2 f j (B t) = f j (x) + s, s + ∂x 1 ∂x 2 (2) since the Itô term vanishes.
 
 ### T21. Theory statement · PDF p.670-680 · `medium`
 
@@ -2090,7 +2122,7 @@ A famous theorem of Aldous gives the asymptotic behavior of the contour function
 
 ### T23. Theorem · PDF p.670-680 · `high`
 
-Aldous’s theorem states that the limiting distribution of the contour function C θ n (rescaled in time by √ 2 n , the factor 1 / 2 n and in space by the factor 1 / like the rescaling in section 3) is a Brownian excursion.
+Aldous’s theorem states that the limiting distribution of the contour function C θ n (rescaled in time by √ 2 n, the factor 1 / 2 n and in space by the factor 1 / like the rescaling in section 3) is a Brownian excursion.
 
 ### T24. Theorem · PDF p.670-680 · `high`
 
@@ -2179,8 +2211,8 @@ Many interesting functions of the tree can be rewritten in terms of the contour 
 - **Graph node:** `section-concept-probability-distributions-4-random-variables-mean-and-variance-b470cd0`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 670, 671
-> tion of the particle at time t will be a random variable [III.71 §4] B t . But these random variables will depend on each other: if you know where the particle is at time t ,
-> to divide by √ n is that √ n is the standard deviation [III.71 §4] of S n . This one can think of as its “typical size”: thus, when we divide by it, the “renormalized”
+> tion of the particle at time t will be a random variable [III.71 §4] B t. But these random variables will depend on each other: if you know where the particle is at time t,
+> to divide by √ n is that √ n is the standard deviation [III.71 §4] of S n. This one can think of as its “typical size”: thus, when we divide by it, the “renormalized”
 
 ### R3. The Normal Distribution and the Central Limit Theorem (III.71 §5)
 
@@ -2188,7 +2220,7 @@ Many interesting functions of the tree can be rewritten in terms of the contour 
 - **Graph node:** `section-concept-probability-distributions-5-the-normal-distribution-and-the-central-limit-th-f28336a`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 670, 671
-> tributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t , where σ 2 is a constant, called the diffusion constant ,
+> tributed according to the (three-dimensional) gaussian distribution [III.71 §5] with mean 0 and variance σ 2 t, where σ 2 is a constant, called the diffusion constant,
 > To see what “correspondingly” means here, we appeal to the central limit theorem [III.71 §5], which tells us about the limiting behavior of the distribution
 
 ### R4. Integration (I.3 §5.5)
@@ -2205,7 +2237,7 @@ Many interesting functions of the tree can be rewritten in terms of the contour 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 677
-> identify R 2 with the complex plane C . Let f = f 1 + i f 2 be a holomorphic function [I.3 §5.6] defined on C . Then the real part f 1 and the imaginary part f 2 of f
+> identify R 2 with the complex plane C. Let f = f 1 + i f 2 be a holomorphic function [I.3 §5.6] defined on C. Then the real part f 1 and the imaginary part f 2 of f
 
 ### R6. The Heat Equation (III.36)
 
@@ -2253,7 +2285,7 @@ Many interesting functions of the tree can be rewritten in terms of the contour 
 - **Graph node:** `section-field-critical-phenomena-2-branching-processes-7211a94`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 678
-> than 1. A particular case of this process is discussed in [IV.25 §2].) The genealogical tree, which we shall denote by θ , is
+> than 1. A particular case of this process is discussed in [IV.25 §2].) The genealogical tree, which we shall denote by θ, is
 
 ### R12. The Ising Model (IV.25 §5)
 

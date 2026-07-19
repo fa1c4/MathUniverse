@@ -136,7 +136,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To do this, they agree on a large prime number P and a primitive element g modulo P , which means a number g such that g P - 1 ≡ 1 mod P , but g m ̸≡ 1 mod P for any m < P - 1.
+> To do this, they agree on a large prime number P and a primitive element g modulo P, which means a number g such that g P - 1 ≡ 1 mod P, but g m ̸≡ 1 mod P for any m < P - 1.
 
 ### D2. 离散 logarithm 问题
 
@@ -147,7 +147,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One method is to solve what is called the discrete logarithm problem .
+> One method is to solve what is called the discrete logarithm problem.
 
 ### D3. Diffie-Hellman 问题
 
@@ -169,17 +169,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes ), then it can be shown that for any a , exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P , and this one is a primitive element.
+> For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes), then it can be shown that for any a, exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P, and this one is a primitive element.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.915 · `high`
 
 $$
-g^{m} ̸\equiv
+g^{m} \not\equiv
 $$
 
 - **原始转写:** `gm̸≡`
@@ -233,7 +233,7 @@ $$
 
 **中文导读：** 这是“Diffie-Hellman”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes ), then it can be shown that for any a , exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P , and this one is a primitive element.
+> For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes), then it can be shown that for any a, exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P, and this one is a primitive element.
 
 
 ## 数学概念清单

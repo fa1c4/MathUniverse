@@ -29,8 +29,7 @@ objects:
 - cofinality
 - definable
 - regular
-- large-
-- cardinal axioms
+- largecardinal axioms
 - inaccessible
 - proper forcing
 - forcing axioms
@@ -71,8 +70,7 @@ keywords:
 - cofinality
 - definable
 - regular
-- large-
-- cardinal axioms
+- largecardinal axioms
 - inaccessible
 - proper forcing
 - forcing axioms
@@ -174,7 +172,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Forcing：complete mathematical theory card
+# Forcing: complete mathematical theory card
 
 > 中文: **Forcing**
 
@@ -195,21 +193,21 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.647-650; confidence `medium`
 
-Now choose a bijection g from N to N 2 and let c(n) = 1 if and only if g(n) ∈ A .
+Now choose a bijection g from N to N 2 and let c(n) = 1 if and only if g(n) ∈ A.
 
 ### D2. avoidable
 
 - **Chinese term:** avoidable
 - **Evidence:** PDF p.647-650; confidence `high`
 
-A real number c is called generic , or Cohen , over M if it avoids all avoidable properties that can be defined in M , that is, properties that can be defined by means of formulas that may mention sets in M .
+A real number c is called generic, or Cohen, over M if it avoids all avoidable properties that can be defined in M, that is, properties that can be defined by means of formulas that may mention sets in M.
 
 ### D3. Cohen-generic extension
 
 - **Chinese term:** Cohen-generic extension
 - **Evidence:** PDF p.647-650; confidence `high`
 
-The model M[c] is called a Cohen-generic extension of M .
+The model M[c] is called a Cohen-generic extension of M.
 
 ### D4. Cohen
 
@@ -221,7 +219,7 @@ These statements are by no means easy to prove, but very roughly what Cohen show
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.648 · `high`
 
@@ -246,7 +244,7 @@ $$
 ### F3. definition · PDF p.648 · `high`
 
 $$
-c(n) = 1 if and only if g(n) \in A.
+c(n) = 1 \text{\text{if} \text{and} only \text{if}} g(n) \in A.
 $$
 
 - **Source transcription:** `c(n) = 1 if and only if g(n) ∈A.`
@@ -316,7 +314,7 @@ $$
 ### F10. inequality · PDF p.649 · `high`
 
 $$
-⟨c_{\alpha} : \alpha < \aleph ^{M}
+\langle c_{\alpha} : \alpha < \aleph ^{M}
 $$
 
 - **Source transcription:** `⟨cα : α < ℵM`
@@ -326,7 +324,7 @@ $$
 ### F11. inequality · PDF p.649 · `high`
 
 $$
-M[⟨c_{\alpha} : \alpha < \aleph \frac{M}{2}⟩].
+M[\langle c_{\alpha} : \alpha < \aleph \frac{M}{2}\rangle ].
 $$
 
 - **Source transcription:** `M[⟨cα : α < ℵM2⟩].`
@@ -346,7 +344,7 @@ $$
 ### F13. mathematical-expression · PDF p.649 · `high`
 
 $$
-⟨c_{n} : n \in \mathbb{N}⟩
+\langle c_{n} : n \in \mathbb{N}\rangle
 $$
 
 - **Source transcription:** `⟨cn : n ∈N⟩`
@@ -356,7 +354,7 @@ $$
 ### F14. mathematical-expression · PDF p.649 · `high`
 
 $$
-M[⟨c_{n} : n \in \mathbb{N}⟩]
+M[\langle c_{n} : n \in \mathbb{N}\rangle ]
 $$
 
 - **Source transcription:** `M[⟨cn : n ∈N⟩]`
@@ -398,11 +396,11 @@ $$
 
 ### T1. Theorem · PDF p.647-650 · `high`
 
-However, by the Löwenheim-Skolem theorem, every model M of ZFC has a countable submodel N that satisfies exactly the same sentences of the language of set theory as M .
+However, by the Löwenheim-Skolem theorem, every model M of ZFC has a countable submodel N that satisfies exactly the same sentences of the language of set theory as M.
 
 ### T2. Axiom · PDF p.647-650 · `high`
 
-The reason for this is that if, as before, M = L α , and we want to ensure that M[c] = L α (c) is still a model of ZFC, then we do not want c to have any special property that would interfere in the construction of M[c] and cause some ZFC axiom not to hold any more.
+The reason for this is that if, as before, M = L α, and we want to ensure that M[c] = L α (c) is still a model of ZFC, then we do not want c to have any special property that would interfere in the construction of M[c] and cause some ZFC axiom not to hold any more.
 
 ### T3. Formula / identity · PDF p.647-650 · `medium`
 
@@ -410,7 +408,7 @@ These statements are by no means easy to prove, but very roughly what Cohen show
 
 ### T4. Formula / identity · PDF p.647-650 · `medium`
 
-But since the whole sequence of c n s is generic over L , no formula can distinguish one of the c n s from another unless they appear as parameters in the formula.
+But since the whole sequence of c n s is generic over L, no formula can distinguish one of the c n s from another unless they appear as parameters in the formula.
 
 ### T5. Conjecture · PDF p.647-650 · `high`
 
@@ -418,7 +416,7 @@ He also constructed a model of ZFC where every definable set of real numbers is 
 
 ### T6. Theory statement · PDF p.647-650 · `medium`
 
-Another important development has been the use of class forcing by Anthony Dodd and Ronald Jensen for coding the universe into a single real number, which shows that, amazingly, one can always use forcing to turn any model M into a model of the form L(r) for some real number r .
+Another important development has been the use of class forcing by Anthony Dodd and Ronald Jensen for coding the universe into a single real number, which shows that, amazingly, one can always use forcing to turn any model M into a model of the form L(r) for some real number r.
 
 
 ## Mathematical concept inventory

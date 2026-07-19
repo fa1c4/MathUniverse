@@ -207,7 +207,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This action linearizes to an action on L 2 (S 1 ) : if f is a squareintegrable function defined on S 1 and w belongs to the circle, then (w · f )(z) is defined to be f(w - 1 z) .
+> This action linearizes to an action on L 2 (S 1) : if f is a squareintegrable function defined on S 1 and w belongs to the circle, then (w · f)(z) is defined to be f(w - 1 z).
 
 ### D3. Laplacian
 
@@ -218,12 +218,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In particular, if f is an eigenfunction for the Laplacian (which means that Δ f = λf for some λ ∈ C ), then for each g ∈ SO ( 3 ) we have Δ gf = g Δ f = gλf = λgf , so gf is also an eigenfunction for Δ .
+> In particular, if f is an eigenfunction for the Laplacian (which means that Δ f = λf for some λ ∈ C), then for each g ∈ SO (3) we have Δ gf = g Δ f = gλf = λgf, so gf is also an eigenfunction for Δ.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.448 · `high`
 
@@ -292,7 +292,7 @@ $$
 $$
 
 - **原始转写:** `∂y2 + ∂2`
-- **英文上下文:** ∂x2 + ∂2 ∂2 ∂z2 . Δ =
+- **英文上下文:** ∂x2 + ∂2 ∂2 ∂z2. Δ =
 - **转写说明:** clean mathematical typography
 
 ### F8. definition · PDF p.449 · `high`
@@ -308,10 +308,10 @@ $$
 ### F9. mathematical-expression · PDF p.449 · `high`
 
 $$
-\partial z_{2} .
+\partial z_{2}.
 $$
 
-- **原始转写:** `∂z2 .`
+- **原始转写:** `∂z2.`
 - **英文上下文:** ∂2 ∂y2 + ∂2 Δ = That is, g(Δf) = Δ(gf) for any g ∈G and any
 - **转写说明:** clean mathematical typography
 
@@ -322,7 +322,7 @@ g \in G
 $$
 
 - **原始转写:** `g ∈G`
-- **英文上下文:** ∂z2 . Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
+- **英文上下文:** ∂z2. Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
 - **转写说明:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.449 · `high`
@@ -332,7 +332,7 @@ g(\Delta f) = \Delta (gf)
 $$
 
 - **原始转写:** `g(Δf) = Δ(gf)`
-- **英文上下文:** ∂z2 . Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
+- **英文上下文:** ∂z2. Δ = (sufficiently smooth) function f. In particular, if f is an eigenfunction for the Laplacian (which means that
 - **转写说明:** clean mathematical typography
 
 ### F12. equation-or-identity · PDF p.449 · `high`
@@ -348,17 +348,17 @@ $$
 ### F13. equation-or-identity · PDF p.449 · `high`
 
 $$
-\Delta gf = g\Delta f = g\lambda f = \lambda gf ,
+\Delta gf = g\Delta f = g\lambda f = \lambda gf,
 $$
 
-- **原始转写:** `Δgf = gΔf = gλf = λgf ,`
+- **原始转写:** `Δgf = gΔf = gλf = λgf,`
 - **英文上下文:** Δf = λf for some λ ∈C), then for each g ∈SO(3) we have so gf is also an eigenfunction for Δ. Therefore, the space Vλ of all eigenvectors for the Laplacian with
 - **转写说明:** clean mathematical typography
 
 ### F14. inequality · PDF p.449 · `high`
 
 $$
-L^{2}(S^{2}) =_{n \ge 0} V_{2 n( 2 n + 2 )} ,
+L^{2}(S^{2}) =_{n \ge 0} V_{2 n( 2 n + 2 )},
 $$
 
 - **原始转写:** `L2(S2) =n⩾0V2n(2n+2),`
@@ -412,7 +412,7 @@ $$
 
 **中文导读：** 这是“Fourier Analysis”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It can be shown that the action of G on L 2 (S 2 ) commutes with the Laplacian , the differential operator Δ on L 2 (S 2 ) defined by ∂x 2 + ∂ 2 ∂ 2 ∂y 2 + ∂ 2 ∂z 2 . Δ = That is, g( Δ f) = Δ (gf) for any g ∈ G and any (sufficiently smooth) function f .
+> It can be shown that the action of G on L 2 (S 2) commutes with the Laplacian, the differential operator Δ on L 2 (S 2) defined by ∂x 2 + ∂ 2 ∂ 2 ∂y 2 + ∂ 2 ∂z 2. Δ = That is, g(Δ f) = Δ (gf) for any g ∈ G and any (sufficiently smooth) function f.
 
 ### T2. 定理 · PDF p.448-449 · `high`
 

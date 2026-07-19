@@ -115,7 +115,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Riemann Sphere：complete mathematical theory card
+# The Riemann Sphere: complete mathematical theory card
 
 > 中文: **The Riemann Sphere**
 
@@ -136,19 +136,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.523-524; confidence `medium`
 
-3 = 1 } The connection between C ˆ and rational functions is expressed by the following fact: a function F : C ˆ → C ˆ is holomorphic everywhere (with suitable definitions at ∞ ) if and only if it is a rational function.
+3 = 1} The connection between C ˆ and rational functions is expressed by the following fact: a function F : C ˆ → C ˆ is holomorphic everywhere (with suitable definitions at ∞) if and only if it is a rational function.
 
 ### D2. the maximal degree of the polynomials P and Q
 
 - **Chinese term:** 多项式 P与Q的maximal degree
 - **Evidence:** PDF p.523-524; confidence `high`
 
-The degree of a rational function P/Q (where P and Q have no common roots) is defined to be the maximal degree of the polynomials P and Q .
+The degree of a rational function P/Q (where P and Q have no common roots) is defined to be the maximal degree of the polynomials P and Q.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.523 · `high`
 
@@ -162,9 +162,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 0 \mapsto c \mapsto c^{2} + c \mapsto (c^{2} + c)^{2} + c =
-$$
+```
 
 - **Source transcription:** `0 ↦c ↦c2+ c ↦(c2+ c)2+ c =`
 - **Context:** that has positive imaginary part. This corresponds to one of the three possible c values for which the critical orbit The critical orbit is marked with three white dots inside the filled Julia set: 0 in the black, c0 in the light gray, and c2
@@ -213,7 +215,7 @@ $$
 ### F7. definition · PDF p.523 · `high`
 
 $$
-P(z) = z^{2} + 1, then 1/P(1/z) = z^{2}/(z^{2} + 1). If P
+P(z) = z^{2} + 1, \text{then} 1/P(1/z) = z^{2}/(z^{2} + 1). \text{if} P
 $$
 
 - **Source transcription:** `P(z) = z2+ 1, then 1/P(1/z) = z2/(z2+ 1). If P`
@@ -222,9 +224,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +_{1} x\frac{2}{2}+ x\frac{2}{3}= 1}
-$$
+```
 
 - **Source transcription:** `1+ x22+ x32= 1}`
 - **Context:** complex plane with the Riemann sphere. This is simply the unit sphere {(x1, x2, x3) : x2 in three-dimensional space. Given a number z in the complex plane, the straight line joining z to the north
@@ -232,9 +236,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {(x_{1}, x_{2}, x_{3}) : x^{2}
-$$
+```
 
 - **Source transcription:** `{(x1, x2, x3) : x2`
 - **Context:** ply the unit sphere {(x1, x2, x3) : x2
@@ -242,9 +248,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.523 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F : \mathbb{C}^ \to \mathbb{C}^
-$$
+```
 
 - **Source transcription:** `F : C^ →C^`
 - **Context:** expressed by the following fact: a function F : C^ →C^
@@ -262,9 +270,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(\infty ) = \infty =
-$$
+```
 
 - **Source transcription:** `F(∞) = ∞=`
 - **Context:** polynomials are the ones for which F(∞) = ∞=
@@ -312,9 +322,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 /f(1/0) = 1/f (\infty ) =
-$$
+```
 
 - **Source transcription:** `/f(1/0) = 1/f (∞) =`
 - **Context:** has a fixed point at 0 (since 1/f(1/0) = 1/f (∞) =
@@ -322,9 +334,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.523 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1/\infty = 0). When f(z) = z^{2}, g(z)
-$$
+```
 
 - **Source transcription:** `1/∞= 0). When f(z) = z2, g(z)`
 - **Context:** look instead at the function g(z) = 1/f (1/z), which has a fixed point at 0 (since 1/f(1/0) = 1/f (∞) = also a super-attracting fixed point of Q0. IV.

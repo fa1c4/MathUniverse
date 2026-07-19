@@ -143,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Wardrop Equilibria：complete mathematical theory card
+# Wardrop Equilibria: complete mathematical theory card
 
 > 中文: **Wardrop Equilibria**
 
@@ -176,7 +176,7 @@ The result does not mean that average delays in the network will be minimal: a s
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.888 · `high`
 
@@ -201,10 +201,10 @@ $$
 ### F3. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j \in J j}(y_{j})A_{jr} .
+D_{j \in J j}(y_{j})A_{jr}.
 $$
 
-- **Source transcription:** `j∈JDj(yj)Ajr .`
+- **Source transcription:** `j∈JDj(yj)Ajr.`
 - **Context:** This much is fairly natural, but the function to be \sum rests on the fact that the rate of change of the integral Now the driver using route r could have used any
 - **Transcription note:** clean mathematical typography
 
@@ -241,7 +241,7 @@ $$
 ### F7. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j}(y_{j})A_{jr ′}
+D_{j}(y_{j})A_{jr \\text{prime} }
 $$
 
 - **Source transcription:** `Dj(yj)Ajr ′`
@@ -271,17 +271,17 @@ $$
 ### F10. equation-or-identity · PDF p.888 · `high`
 
 $$
-x = (x_{r} , r \in R)
+x = (x_{r}, r \in R)
 $$
 
-- **Source transcription:** `x = (xr , r ∈R)`
-- **Context:** a vector x = (xr , r ∈R) of nonnegative numbers
+- **Source transcription:** `x = (xr, r ∈R)`
+- **Context:** a vector x = (xr, r ∈R) of nonnegative numbers
 - **Transcription note:** clean mathematical typography
 
 ### F11. definition · PDF p.888 · `medium`
 
 $$
-L(x, y; \lambda , \mu )
+L(x, y; \lambda, \mu )
 $$
 
 - **Source transcription:** `L(x, y; λ, μ)`
@@ -291,7 +291,7 @@ $$
 ### F12. mathematical-expression · PDF p.888 · `high`
 
 $$
-D_{j}(y_{j})A_{jr ′} ,
+D_{j}(y_{j})A_{jr \\text{prime} },
 $$
 
 - **Source transcription:** `Dj(yj)Ajr ′,`
@@ -370,9 +370,11 @@ $$
 
 ### F20. matrix · PDF p.889 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial x\partial L_{r} = -\lambda _{s(r)} +
-$$
+```
 
 - **Source transcription:** `∂x∂Lr= -λs(r) +`
 - **Context:** Second, \sum j∈J Note that the form of the matrix H causes the derivative
@@ -390,9 +392,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.889 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \lambda _{s(r)} =
-$$
+```
 
 - **Source transcription:** `λs(r) =`
 - **Context:** and \sum μjAjr if xr > 0
@@ -411,7 +415,7 @@ $$
 ### F24. inequality · PDF p.889 · `high`
 
 $$
-\lambda _{s(r)} .
+\lambda _{s(r)}.
 $$
 
 - **Source transcription:** `λs(r).`
@@ -443,11 +447,11 @@ $$
 
 ### T1. Theorem · PDF p.888-889 · `high`
 
-Its importance rests on the fact that the rate of change of the integral y j D j (u) d u with respect to y j is D j (y j ) , by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
+Its importance rests on the fact that the rate of change of the integral y j D j (u) d u with respect to y j is D j (y j), by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
 
 ### T2. Theory statement · PDF p.888-889 · `medium`
 
-Our solution for the Lagrange multipliers shows that they have a simple interpretation: μ j is the delay on link j and λ s is the minimum delay over all routes serving the node pair s .
+Our solution for the Lagrange multipliers shows that they have a simple interpretation: μ j is the delay on link j and λ s is the minimum delay over all routes serving the node pair s.
 
 
 ## Mathematical concept inventory
@@ -464,7 +468,7 @@ Our solution for the Lagrange multipliers shows that they have a simple interpre
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-5-integration-9b3e904`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 888
-> with respect to y j is D j (y j ) , by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
+> with respect to y j is D j (y j), by the fundamental theorem of calculus [I.3 §5.5], and the function to be minimized is the sum of these integrals over all links.
 
 ### R2. Optimization and Lagrange Multipliers (III.64)
 

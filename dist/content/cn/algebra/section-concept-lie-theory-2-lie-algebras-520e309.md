@@ -161,7 +161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This quantity [X, Y] is called the Lie bracket of X and Y .
+> This quantity [X, Y] is called the Lie bracket of X and Y.
 
 ### D2. Lie bracket
 
@@ -177,7 +177,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.254 · `high`
 
@@ -282,7 +282,7 @@ $$
 ### F11. definition · PDF p.254 · `high`
 
 $$
-I + ϵ^{2}[X, Y], where [X, Y] = XY -YX
+I + ϵ^{2}[X, Y], \text{where} [X, Y] = XY -YX
 $$
 
 - **原始转写:** `I + ϵ2[X, Y], where [X, Y] = XY -YX`
@@ -322,18 +322,20 @@ $$
 ### F15. mathematical-expression · PDF p.255 · `medium`
 
 $$
-[\cdot , \cdot ]
+[\cdot, \cdot ]
 $$
 
-- **原始转写:** `[· , ·]`
-- **英文上下文:** erates the bracket operation [· , ·] on its Lie algebra
+- **原始转写:** `[·, ·]`
+- **英文上下文:** erates the bracket operation [·, ·] on its Lie algebra
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F16. mathematical-expression · PDF p.255 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\theta +2\pi )).
-$$
+```
 
 - **原始转写:** `(θ+2π)).`
 - **英文上下文:** sentation is not unique, since exp(iθ) = exp(i(θ+2π)).
@@ -346,7 +348,7 @@ I +1
 $$
 
 - **原始转写:** `I +1`
-- **英文上下文:** be described by the familiar formula n nX .
+- **英文上下文:** be described by the familiar formula n nX.
 - **转写说明:** clean mathematical typography
 
 ### F18. limit · PDF p.255 · `high`
@@ -356,7 +358,7 @@ $$
 $$
 
 - **原始转写:** `(X) = limn→∞`
-- **英文上下文:** nX . For more abstract Lie groups, the exponential is best described in the language of ordinary differential equa-
+- **英文上下文:** nX. For more abstract Lie groups, the exponential is best described in the language of ordinary differential equa-
 - **转写说明:** clean mathematical typography
 
 ### F19. equation-or-identity · PDF p.255 · `high`
@@ -381,21 +383,25 @@ $$
 
 ### F21. equation-or-identity · PDF p.255 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (X) \exp(Y) = \exp(X + Y +^{1}
-$$
+```
 
 - **原始转写:** `(X) exp(Y) = exp(X + Y +1`
-- **英文上下文:** the correct identity is the Baker-Campbell-Hausdorff formula 2[X, Y] + · · · ), 1. Indeed, Lie groups and Lie algebras are an excellent tool for
+- **英文上下文:** the correct identity is the Baker-Campbell-Hausdorff formula 2[X, Y] + · · ·), 1. Indeed, Lie groups and Lie algebras are an excellent tool for
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F22. mathematical-expression · PDF p.255 · `low`
 
-$$
-[X, Y]_{2} + \cdot \cdot \cdot ),
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `2[X, Y] + · · · ),`
+```text
+[X, Y]_{2} + \cdot \cdot \cdot ),
+```
+
+- **原始转写:** `2[X, Y] + · · ·),`
 - **英文上下文:** formula exp(X) exp(Y) = exp(X + Y +1 1. Indeed, Lie groups and Lie algebras are an excellent tool for describing the algebraic aspects of ordinary and partial differential
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -412,13 +418,13 @@ $$
 
 **中文导读：** 这是“Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In general, two matrices A and B do not commute (that is, AB does not have to equal BA ), but the situation becomes simpler if one looks at matrices that are very close to the identity matrix I .
+> In general, two matrices A and B do not commute (that is, AB does not have to equal BA), but the situation becomes simpler if one looks at matrices that are very close to the identity matrix I.
 
 ### T3. 公式性陈述 · PDF p.254-255 · `medium`
 
 **中文导读：** 这是“Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One can view the Lie algebra as describing all possible instantaneous directions and speeds within the group G , and a more precise definition is the collection of all derivatives R ′ 0 of smooth curves ϵ ↦ R ϵ in G that pass through the identity element R 0 .
+> One can view the Lie algebra as describing all possible instantaneous directions and speeds within the group G, and a more precise definition is the collection of all derivatives R ′ 0 of smooth curves ϵ ↦ R ϵ in G that pass through the identity element R 0.
 
 ### T4. 公式性陈述 · PDF p.254-255 · `medium`
 
@@ -430,13 +436,13 @@ $$
 
 **中文导读：** 这是“Lie Algebras”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A little matrix algebra shows that the commutator ABA - 1 B - 1 of A and B , which is the element of G that measures the extent to which A and B fail to commute, can be approximated by I + ϵ 2 [X, Y] , where [X, Y] = XY - YX .
+> A little matrix algebra shows that the commutator ABA - 1 B - 1 of A and B, which is the element of G that measures the extent to which A and B fail to commute, can be approximated by I + ϵ 2 [X, Y], where [X, Y] = XY - YX.
 
 ### T6. 公式性陈述 · PDF p.254-255 · `medium`
 
 **中文导读：** 这是“Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Lie bracket obeys a number of nice identities, such as the antisymmetric identity [X, Y] = - [Y, X] and the Jacobi identity [[X, Y], Z] + [[Y, Z], X] + [[Z, X], Y] = 0 .
+> The Lie bracket obeys a number of nice identities, such as the antisymmetric identity [X, Y] = - [Y, X] and the Jacobi identity [[X, Y], Z] + [[Y, Z], X] + [[Z, X], Y] = 0.
 
 ### T7. 理论陈述 · PDF p.254-255 · `high`
 
@@ -448,13 +454,13 @@ $$
 
 **中文导读：** 这是“Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the case of linear Lie groups, the exponential can be described by the familiar formula n I + 1 n X . exp (X) = lim n →∞ For more abstract Lie groups, the exponential is best described in the language of ordinary differential equations, 1 using a suitable generalization of the identity d d t e tX = X e tX from single-variable calculus.
+> In the case of linear Lie groups, the exponential can be described by the familiar formula n I + 1 n X. exp (X) = lim n →∞ For more abstract Lie groups, the exponential is best described in the language of ordinary differential equations, 1 using a suitable generalization of the identity d d t e tX = X e tX from single-variable calculus.
 
 ### T9. 公式性陈述 · PDF p.254-255 · `medium`
 
 **中文导读：** 这是“Lie Algebras”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, owing to the noncommutativity of the Lie group, it is not quite true that exp (X + Y) equals exp (X) exp (Y) ; instead, the correct identity is the Baker-Campbell-Hausdorff formula exp (X) exp (Y) = exp (X + Y + 1 2 [X, Y] + · · · ), 1.
+> However, owing to the noncommutativity of the Lie group, it is not quite true that exp (X + Y) equals exp (X) exp (Y); instead, the correct identity is the Baker-Campbell-Hausdorff formula exp (X) exp (Y) = exp (X + Y + 1 2 [X, Y] + · · ·), 1.
 
 
 ## 数学概念清单

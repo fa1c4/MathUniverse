@@ -669,7 +669,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The abstraction trend consists of the categorization , conceptualization , structuralization , and fancification (in short, “bourbakization” [VI.96]) of mathematics.
+> The abstraction trend consists of the categorization, conceptualization, structuralization, and fancification (in short, “bourbakization” [VI.96]) of mathematics.
 
 ### D3. 无限
 
@@ -680,7 +680,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To be precise, given an infinite sequence of sets { A n } ∞ n = 0 , where each set A n consists of objects satisfying some combinatorial specifications that depend on the parameter n , answer the question: How many elements does A n have?
+> To be precise, given an infinite sequence of sets {A n} ∞ n = 0, where each set A n consists of objects satisfying some combinatorial specifications that depend on the parameter n, answer the question: How many elements does A n have?
 
 ### D4. 集合
 
@@ -691,7 +691,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This can be split into a disjoint union of subsets B nk , where each B nk consists of the sequences in A n that have exactly k 2s.
+> This can be split into a disjoint union of subsets B nk, where each B nk consists of the sequences in A n that have exactly k 2s.
 
 ### D5. power series
 
@@ -702,18 +702,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In other ing function f(x) is defined to be words, the terms of the sequence are regarded as the coefficients of a power series in x .
+> In other ing function f(x) is defined to be words, the terms of the sequence are regarded as the coefficients of a power series in x.
 
 ### D6. power series
 
 - **英文术语:** power series
 - **证据位置:** PDF p.573-585; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“power series”： one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n ! n ! x n is perconvergence。
+**中文结构化表述：** 当满足以下条件时，称该对象为“power series”： one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n! n! x n is perconvergence。
 
 **原文严谨表述：**
 
-> (Usually, but not always, these sets are infinite: for a finite set the corresponding “power series” has only finitely many nonzero terms and is therefore a polynomial.) ∞ n = 0 a n x n is called formal when one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n ! n ! x n is perconvergence.
+> (Usually, but not always, these sets are infinite: for a finite set the corresponding “power series” has only finitely many nonzero terms and is therefore a polynomial.) ∞ n = 0 a n x n is called formal when one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n! n! x n is perconvergence.
 
 ### D7. tion
 
@@ -724,18 +724,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> But since “paradigm” is such a pretentious word, let us use the much humbler German word “ansatz,” which roughly means “form of solution.” Let (a n ) ∞ n = 0 be a sequence, and let ∞ ∑ a n x n f(x) = n = 0 IV.
+> But since “paradigm” is such a pretentious word, let us use the much humbler German word “ansatz,” which roughly means “form of solution.” Let (a n) ∞ n = 0 be a sequence, and let ∞ ∑ a n x n f(x) = n = 0 IV.
 
 ### D8. P-recursive
 
 - **英文术语:** P-recursive
 - **证据位置:** PDF p.573-585; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“P-recursive”： a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d , where the coefficients c i (n) are polynomial in n , then it is said to be P-recursive 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“P-recursive”： a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d, where the coefficients c i (n) are polynomial in n, then it is said to be P-recursive 。
 
 **原文严谨表述：**
 
-> (iv) If a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d , where the coefficients c i (n) are polynomial in n , then it is said to be P-recursive .
+> (iv) If a n satisfies a linear recurrence equation of the form c 0 (n)a n = c 1 (n)a n - 1 + c 2 (n)a n - 2 + · · · + c d (n)a n - d, where the coefficients c i (n) are polynomial in n, then it is said to be P-recursive.
 
 ### D9. P-recursive
 
@@ -746,7 +746,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (For example, a n = n ! is P-recursive since we have the recurrence a n = na n - 1 .) If this is the case, then f(x) is D-finite , which means that it satisfies a linear differential equation with polynomial coefficients (in x ).
+> (For example, a n = n! is P-recursive since we have the recurrence a n = na n - 1.) If this is the case, then f(x) is D-finite, which means that it satisfies a linear differential equation with polynomial coefficients (in x).
 
 ### D10. Definition 10
 
@@ -757,7 +757,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The “ugly way” is to get, by some means or other, algebraic or analytic expressions for a n = | A n | and b n = | B n | .
+> The “ugly way” is to get, by some means or other, algebraic or analytic expressions for a n = | A n | and b n = | B n |.
 
 ### D11. partition
 
@@ -779,7 +779,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Every tree has at least two vertices with only one neighbor (these are called leaves ).
+> Every tree has at least two vertices with only one neighbor (these are called leaves).
 
 ### D13. Prüfer 码
 
@@ -790,7 +790,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This vector is called its Prüfer code .
+> This vector is called its Prüfer code.
 
 ### D14. irreducible
 
@@ -801,7 +801,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The EGF of a sequence { a(n) } ∞ n = 0 is defined to be ∞ ∑ a(n) x n . n ! n = 0 Labeled objects can be often viewed as sets of smaller irreducible objects.
+> The EGF of a sequence {a(n)} ∞ n = 0 is defined to be ∞ ∑ a(n) x n. n! n = 0 Labeled objects can be often viewed as sets of smaller irreducible objects.
 
 ### D15. 枚举
 
@@ -812,7 +812,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It was fully “categorized” by means of Joyal’s theory of species, which grew to be a beautiful theory of enumeration in the hands of the école Québecoise (the Labelle and Bergeron frères , Leroux, and others).
+> It was fully “categorized” by means of Joyal’s theory of species, which grew to be a beautiful theory of enumeration in the hands of the école Québecoise (the Labelle and Bergeron frères, Leroux, and others).
 
 ### D16. ter
 
@@ -823,7 +823,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics same as (a 2 , a 3 , . . . , a n , a 1 ) , which is the same as (a 3 , . . . , a n , a 1 , a 2 ) , etc., which means that we can pick the first entry arbitrarily, after which we have (n - 1 ) ! choices for placing the remaining entries.
+> Branches of Mathematics same as (a 2, a 3,..., a n, a 1), which is the same as (a 3,..., a n, a 1, a 2), etc., which means that we can pick the first entry arbitrarily, after which we have (n - 1)! choices for placing the remaining entries.
 
 ### D17. zigzag
 
@@ -834,7 +834,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A permutation of a 1 · · · a n is called up-down (or sometimes zigzag ) if a 1 < a 2 > a 3 < a 4 > a 5 < · · · .
+> A permutation of a 1 · · · a n is called up-down (or sometimes zigzag) if a 1 < a 2 > a 3 < a 4 > a 5 < · · ·.
 
 ### D18. transform
 
@@ -845,7 +845,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that there is some symmetry g in the group G that transforms a to b .
+> This means that there is some symmetry g in the group G that transforms a to b.
 
 ### D19. 等价性
 
@@ -856,7 +856,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is easily seen to be an equivalence relation and the equivalence classes are the sets Orbit (a) = { g(a) | g ∈ G } , a ∈ A, which are known as orbits .
+> This is easily seen to be an equivalence relation and the equivalence classes are the sets Orbit (a) = {g(a) | g ∈ G}, a ∈ A, which are known as orbits.
 
 ### D20. then
 
@@ -867,7 +867,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> But then f(u) = f(gu) = f(g 2 u) = · · · , which means that, given any cycle of g , f must assign the same color to all members of that cycle.
+> But then f(u) = f(gu) = f(g 2 u) = · · ·, which means that, given any cycle of g, f must assign the same color to all members of that cycle.
 
 ### D21. colors
 
@@ -883,7 +883,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.573 · `high`
 
@@ -897,9 +897,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.573 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A_{n}|
-$$
+```
 
 - **原始转写:** `|An|`
 - **英文上下文:** instead of |An|. That is, an will stand for the number
@@ -908,11 +910,11 @@ $$
 ### F3. mathematical-expression · PDF p.573 · `medium`
 
 $$
-{1, . . . , n},
+{1,..., n},
 $$
 
-- **原始转写:** `{1, . . . , n},`
-- **英文上下文:** (i) I Ching. If An is the set of all subsets of {1, . . . , n},
+- **原始转写:** `{1,..., n},`
+- **英文上下文:** (i) I Ching. If An is the set of all subsets of {1,..., n},
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F4. equation-or-identity · PDF p.573 · `high`
@@ -922,16 +924,16 @@ a_{n} = 2^{n}.
 $$
 
 - **原始转写:** `an = 2n.`
-- **英文上下文:** of elements of An. (i) I Ching. If An is the set of all subsets of {1, . . . , n}, (ii) Rabbi Levi Ben Gerson. If An is the set of permutations [III.68] on {1, . . . , n}, then an = n!.
+- **英文上下文:** of elements of An. (i) I Ching. If An is the set of all subsets of {1,..., n}, (ii) Rabbi Levi Ben Gerson. If An is the set of permutations [III.68] on {1,..., n}, then an = n!.
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.573 · `high`
 
 $$
-{1, . . . , n}, then a_{n} = n
+{1,..., n}, \text{then} a_{n} = n
 $$
 
-- **原始转写:** `{1, . . . , n}, then an = n`
+- **原始转写:** `{1,..., n}, then an = n`
 - **英文上下文:** then an = 2n. (ii) Rabbi Levi Ben Gerson. If An is the set of permu- (iii) Catalan. If An is the set of legal bracketings with n opening brackets and n closing brackets, then an =
 - **转写说明:** clean mathematical typography
 
@@ -947,11 +949,13 @@ $$
 
 ### F7. mathematical-expression · PDF p.573 · `low`
 
-$$
-[ ][ ] and [ [ ] ].)
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `[ ][ ] and [ [ ] ].)`
+```text
+[ ][ ] and [ [ ] ].)
+```
+
+- **原始转写:** `[][] and [[]].)`
 - **英文上下文:** brackets exceeded the number of opening brackets. For instance, when n = 2 the legal bracketings are (iv) leonardo of pisa [VI.6]. Let An be the set of finite sequences that consist only of 1s and 2s and
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -972,7 +976,7 @@ a_{n} =1
 $$
 
 - **原始转写:** `an =1`
-- **英文上下文:** 1+ 1- √ .
+- **英文上下文:** 1+ 1- √.
 - **转写说明:** clean mathematical typography
 
 ### F10. recurrence · PDF p.573 · `high`
@@ -1057,9 +1061,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.574 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n (n \times n
-$$
+```
 
 - **原始转写:** `n (n × n`
 - **英文上下文:** (viii) If An is the set of Latin squares of size n (n × n
@@ -1068,17 +1074,17 @@ $$
 ### F19. mathematical-expression · PDF p.574 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **原始转写:** `{1, . . . , n}`
-- **英文上下文:** mutation of {1, . . . , n}), then not even a good approx-
+- **原始转写:** `{1,..., n}`
+- **英文上下文:** mutation of {1,..., n}), then not even a good approx-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F20. equation-or-identity · PDF p.574 · `high`
 
 $$
-(if A \cap B = \varnothing ).
+(\text{if} A \cap B = \varnothing ).
 $$
 
 - **原始转写:** `(if A ∩B = ∅).`
@@ -1087,9 +1093,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.574 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A \cap B = \varnothing ).
-$$
+```
 
 - **原始转写:** `A ∩B = ∅).`
 - **英文上下文:** Decomposition |A ∪B| = |A| + |B| |A × B| = |A| · |B|. |AB| = |A||B|.
@@ -1097,9 +1105,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.574 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A \cup B| = |A| + |B|
-$$
+```
 
 - **原始转写:** `|A ∪B| = |A| + |B|`
 - **英文上下文:** Methods Decomposition (if A ∩B = ∅). |A × B| = |A| · |B|.
@@ -1107,9 +1117,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.574 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A \times B| = |A| \cdot |B|.
-$$
+```
 
 - **原始转写:** `|A × B| = |A| · |B|.`
 - **英文上下文:** |A ∪B| = |A| + |B| (if A ∩B = ∅). |AB| = |A||B|. Refinement
@@ -1118,11 +1130,11 @@ $$
 ### F24. equation-or-identity · PDF p.574 · `high`
 
 $$
-|A^{B}| = |A|^{| B |} .
+|A^{B}| = |A|^{| B |}.
 $$
 
 - **原始转写:** `|AB| = |A||B|.`
-- **英文上下文:** (if A ∩B = ∅). |A × B| = |A| · |B|. Refinement .
+- **英文上下文:** (if A ∩B = ∅). |A × B| = |A| · |B|. Refinement.
 - **转写说明:** clean mathematical typography
 
 ### F25. equation-or-identity · PDF p.574 · `high`
@@ -1138,7 +1150,7 @@ $$
 ### F26. equation-or-identity · PDF p.574 · `high`
 
 $$
-else n = a_{n} 0 = then 2 \cdot a a\frac{n}{n}_{-} =_{1}, 1,
+else n = a_{n} 0 = \text{then} 2 \cdot a a\frac{n}{n}_{-} =_{1}, 1,
 $$
 
 - **原始转写:** `else n = an 0 = then 2 · a ann- =1, 1,`
@@ -1148,11 +1160,11 @@ $$
 ### F27. mathematical-expression · PDF p.574 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **原始转写:** `{1, 2, . . . , n}`
-- **英文上下文:** which can be viewed as functions from {1, 2, . . . , n} to
+- **原始转写:** `{1, 2,..., n}`
+- **英文上下文:** which can be viewed as functions from {1, 2,..., n} to
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F28. mathematical-expression · PDF p.574 · `high`
@@ -1162,13 +1174,13 @@ $$
 $$
 
 - **原始转写:** `{0, 1}, equals 2n.`
-- **英文上下文:** which can be viewed as functions from {1, 2, . . . , n} to else an = 2 · an-1, which takes O(n) steps. However, using the algorithm 2.2
+- **英文上下文:** which can be viewed as functions from {1, 2,..., n} to else an = 2 · an-1, which takes O(n) steps. However, using the algorithm 2.2
 - **转写说明:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.574 · `high`
 
 $$
-n = 0 then a_{n} = 1,
+n = 0 \text{then} a_{n} = 1,
 $$
 
 - **原始转写:** `n = 0 then an = 1,`
@@ -1178,7 +1190,7 @@ $$
 ### F30. equation-or-identity · PDF p.574 · `high`
 
 $$
-a_{n} = 2a_{n - 1} ,
+a_{n} = 2a_{n - 1},
 $$
 
 - **原始转写:** `an = 2an-1,`
@@ -1197,12 +1209,14 @@ $$
 
 ### F32. equation-or-identity · PDF p.574 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A_{n} =
-$$
+```
 
 - **原始转写:** `An =`
-- **英文上下文:** Refinement . Bnk (disjoint union),
+- **英文上下文:** Refinement. Bnk (disjoint union),
 - **转写说明:** expression appears truncated
 
 ### F33. mathematical-expression · PDF p.574 · `high`
@@ -1232,7 +1246,7 @@ n-k
 $$
 
 - **原始转写:** `n-k`
-- **英文上下文:** . This 2s, then there must be n -2k 1s, so bnk =
+- **英文上下文:**. This 2s, then there must be n -2k 1s, so bnk =
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F36. mathematical-expression · PDF p.575 · `medium`
@@ -1247,9 +1261,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b_{nk} =
-$$
+```
 
 - **原始转写:** `bnk =`
 - **英文上下文:** 2s, then there must be n -2k 1s, so bnk =
@@ -1287,9 +1303,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.575 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x):
-$$
+```
 
 - **原始转写:** `f(x):`
 - **英文上下文:** mation about the sequence. For example, if a0 = a1 = 1 and an = an-1 + an-2 when n ⩾2, then we can do the ∞
@@ -1298,18 +1316,20 @@ $$
 ### F42. mathematical-expression · PDF p.575 · `high`
 
 $$
-A_{n - 1} , A_{n - 2} , . . . , A_{0}
+A_{n - 1}, A_{n - 2},..., A_{0}
 $$
 
-- **原始转写:** `An-1, An-2, . . . , A0`
-- **英文上下文:** applied to the sets An-1, An-2, . . . , A0. Then an satisfies
+- **原始转写:** `An-1, An-2,..., A0`
+- **英文上下文:** applied to the sets An-1, An-2,..., A0. Then an satisfies
 - **转写说明:** clean mathematical typography
 
 ### F43. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =_{n = 0} a_{n}x^{n} = a_{0} + a_{1}x +
-$$
+```
 
 - **原始转写:** `f(x) =n=0anxn= a0 + a1x +`
 - **英文上下文:** \sum n=2 ∞
@@ -1318,18 +1338,20 @@ $$
 ### F44. recurrence · PDF p.575 · `high`
 
 $$
-a_{n} = P(a_{n - 1} , a_{n - 2} , . . . , a_{0}).
+a_{n} = P(a_{n - 1}, a_{n - 2},..., a_{0}).
 $$
 
-- **原始转写:** `an = P(an-1, an-2, . . . , a0).`
-- **英文上下文:** applied to the sets An-1, An-2, . . . , A0. Then an satisfies a recurrence relation of the form For example, let An be the set of example (iv). If a sequence in An starts with a 1, then the rest of the
+- **原始转写:** `an = P(an-1, an-2,..., a0).`
+- **英文上下文:** applied to the sets An-1, An-2,..., A0. Then an satisfies a recurrence relation of the form For example, let An be the set of example (iv). If a sequence in An starts with a 1, then the rest of the
 - **转写说明:** clean mathematical typography
 
 ### F45. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + x +_{n = 2} (aa_{n n - - 1 1} x +_{n} a+_{n - 2}^{n} )x^{= 2 n}
-$$
+```
 
 - **原始转写:** `= 1 + x +n=2(aann--11x +n a+n-2n)x=2n`
 - **英文上下文:** f(x) = n=0 an-2xn = 1 + x +
@@ -1347,9 +1369,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + x +_{n = 2}
-$$
+```
 
 - **原始转写:** `= 1 + x +n=2`
 - **英文上下文:** an-1xn+ an-2xn n=2 ∞
@@ -1378,7 +1402,7 @@ $$
 ### F50. mathematical-expression · PDF p.575 · `high`
 
 $$
-A_{n - 2} ,
+A_{n - 2},
 $$
 
 - **原始转写:** `An-2,`
@@ -1397,9 +1421,11 @@ $$
 
 ### F52. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + x + x_{n = 2}
-$$
+```
 
 - **原始转写:** `= 1 + x + xn=2`
 - **英文上下文:** an-1xn-1+ x2 an-2xn-2 n=2 = 1 + x + x(f (x) -1) + x2f(x)
@@ -1407,12 +1433,14 @@ $$
 
 ### F53. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 == 1 1 + + x (x + + x(f (x) x_{2})f (x). -1) + x^{2}f(x)^{n = 2}
-$$
+```
 
 - **原始转写:** `== 1 1 + + x (x + + x(f (x) x2)f (x). -1) + x2f(x)n=2`
-- **英文上下文:** = 1 + x + x n=2 It follows that 1 -x -x2 .
+- **英文上下文:** = 1 + x + x n=2 It follows that 1 -x -x2.
 - **转写说明:** clean mathematical typography
 
 ### F54. definition · PDF p.575 · `high`
@@ -1448,21 +1476,23 @@ $$
 ### F57. mathematical-expression · PDF p.575 · `high`
 
 $$
-1 -x -x^{2} .
+1 -x -x^{2}.
 $$
 
-- **原始转写:** `1 -x -x2 .`
+- **原始转写:** `1 -x -x2.`
 - **英文上下文:** = 1 + (x + x2)f (x). It follows that f(x) = If one performs a partial-fraction decomposition, and
 - **转写说明:** clean mathematical typography
 
 ### F58. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
-- **英文上下文:** It follows that 1 -x -x2 . If one performs a partial-fraction decomposition, and expands the two resulting terms in a Taylor series, then
+- **英文上下文:** It follows that 1 -x -x2. If one performs a partial-fraction decomposition, and expands the two resulting terms in a Taylor series, then
 - **转写说明:** expression appears truncated
 
 ### F59. mathematical-expression · PDF p.575 · `high`
@@ -1478,10 +1508,10 @@ $$
 ### F60. equation-or-identity · PDF p.575 · `medium`
 
 $$
-L_{1} = [ ] [ ] and L_{2} = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"\frac{n}{k}\frac{-}{=}\frac{1}{0}A_{k}\times A. If_{n -} L_{1 - 1 k} has k pairs, then
+L_{1} = [ ] [ ] \text{and} L_{2} = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"\frac{n}{k}\frac{-}{=}\frac{1}{0}A_{k}\times A. If_{n -} L_{1 - 1 k} has k pairs, \text{then}
 $$
 
-- **原始转写:** `L1 = [ ] [ ] and L2 = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"nk=-01Ak×A. Ifn- L1-1k has k pairs, then`
+- **原始转写:** `L1 = [] [] and L2 = [[]] [[] [[]]] [[] []] [[]] [[] [[]]]"nk=-01Ak×A. Ifn- L1-1k has k pairs, then`
 - **英文上下文:** written recursively as [L1]L2, where L1 and L2 are smaller (possibly empty) legal bracketings. For examk=0akan-1-k. This is a nonlinear cardinalities, an =
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -1497,9 +1527,11 @@ $$
 
 ### F62. recurrence · PDF p.575 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{n} =
-$$
+```
 
 - **原始转写:** `an =`
 - **英文上下文:** n-1 k=0akan-1-k. This is a nonlinear (in fact, quadratic) and nonlocal recurrence, but it is nevertheless one that satisfies Wilf’s dictum.
@@ -1628,7 +1660,7 @@ $$
 ### F75. mathematical-expression · PDF p.576 · `high`
 
 $$
-x^{age ( person )} ,
+x^{age ( person )},
 $$
 
 - **原始转写:** `xage(person),`
@@ -1637,9 +1669,11 @@ $$
 
 ### F76. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) =
-$$
+```
 
 - **原始转写:** `f (x) =`
 - **英文上下文:** \sum xage(person), persons which is a natural extension of the caveman’s formula
@@ -1667,9 +1701,11 @@ $$
 
 ### F79. equation-or-identity · PDF p.576 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = |A|_{x} \cdot |B|_{x}.
-$$
+```
 
 - **原始转写:** `= |A|x · |B|x.`
 - **英文上下文:** a∈A b∈B A = {φ} ∪1A ∪2A, |A|x = 1 + x|A|x + x2|A|x,
@@ -1678,7 +1714,7 @@ $$
 ### F80. equation-or-identity · PDF p.576 · `high`
 
 $$
-f^{′}(1)/f(1) and \sigma ^{2} = f^{′′} (1)/f(1)+\mu -\mu ^{2}
+f^{\\text{prime}}(1)/f(1) \text{and} \sigma ^{2} = f^{\\text{prime} \\text{prime} } (1)/f(1)+\mu -\mu ^{2}
 $$
 
 - **原始转写:** `f′(1)/f(1) and σ2= f′′(1)/f(1)+μ-μ2`
@@ -1687,19 +1723,23 @@ $$
 
 ### F81. mathematical-expression · PDF p.576 · `high`
 
-$$
-(a_{1} \cdot \cdot \cdot a_{r} ) is x^{a 1 +\cdot \cdot \cdot + a k}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(a1 · · · ar ) is xa1+···+ak`
+```text
+(a_{1} \cdot \cdot \cdot a_{r} ) is x^{a 1 +\cdot \cdot \cdot + a k}
+```
+
+- **原始转写:** `(a1 · · · ar) is xa1+···+ak`
 - **英文上下文:** the weight of 1221 is x6, and, in general, the weight of The general scenario is that we have an interesting (finite or infinite) combinatorial set, let us call it A, and a certain numerical attribute, α : A →N, which assigns
 - **转写说明:** clean mathematical typography
 
 ### F82. mathematical-expression · PDF p.576 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , \alpha : A \to \mathbb{N}
-$$
+```
 
 - **原始转写:** `, α : A →N`
 - **英文上下文:** a certain numerical attribute, α : A →N, which assigns
@@ -1712,13 +1752,13 @@ A = {\phi } \cup 1A \cup 2A,
 $$
 
 - **原始转写:** `A = {φ} ∪1A ∪2A,`
-- **英文上下文:** b∈B = |A|x · |B|x. |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2 .
+- **英文上下文:** b∈B = |A|x · |B|x. |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2.
 - **转写说明:** clean mathematical typography
 
 ### F84. equation-or-identity · PDF p.576 · `high`
 
 $$
-f(x) =_{a \in A} x^{\alpha (a)} .
+f(x) =_{a \in A} x^{\alpha (a)}.
 $$
 
 - **原始转写:** `f(x) =a∈Axα(a).`
@@ -1742,7 +1782,7 @@ $$
 $$
 
 - **原始转写:** `|A|x = 1 + x|A|x + x2|A|x,`
-- **英文上下文:** = |A|x · |B|x. A = {φ} ∪1A ∪2A, 1 -x -x2 . |A|x =
+- **英文上下文:** = |A|x · |B|x. A = {φ} ∪1A ∪2A, 1 -x -x2. |A|x =
 - **转写说明:** clean mathematical typography
 
 ### F87. equation-or-identity · PDF p.576 · `high`
@@ -1757,21 +1797,23 @@ $$
 
 ### F88. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A|_{x} =
-$$
+```
 
 - **原始转写:** `|A|x =`
-- **英文上下文:** |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2 . L = {φ} ∪([L] × L), |L|x = 1 + x|L|2
+- **英文上下文:** |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2. L = {φ} ∪([L] × L), |L|x = 1 + x|L|2
 - **转写说明:** expression appears truncated
 
 ### F89. mathematical-expression · PDF p.576 · `high`
 
 $$
-1 -x -x^{2} .
+1 -x -x^{2}.
 $$
 
-- **原始转写:** `1 -x -x2 .`
+- **原始转写:** `1 -x -x2.`
 - **英文上下文:** A = {φ} ∪1A ∪2A, |A|x = 1 + x|A|x + x2|A|x, |A|x = L = {φ} ∪([L] × L),
 - **转写说明:** clean mathematical typography
 
@@ -1807,22 +1849,26 @@ $$
 
 ### F93. mathematical-expression · PDF p.576 · `high`
 
-$$
-[ [ ] [ [ ] [ ] ] ] is x^{5}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `[ [ ] [ [ ] [ ] ] ] is x5`
-- **英文上下文:** number of bracket pairs [ ]. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
+```text
+[ [ ] [ [ ] [ ] ] ] is x^{5}
+```
+
+- **原始转写:** `[[] [[] []]] is x5`
+- **英文上下文:** number of bracket pairs []. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
 - **转写说明:** clean mathematical typography
 
 ### F94. mathematical-expression · PDF p.576 · `medium`
 
-$$
-[ ] is x
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `[ ] is x`
-- **英文上下文:** number of bracket pairs [ ]. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
+```text
+[ ] is x
+```
+
+- **原始转写:** `[] is x`
+- **英文上下文:** number of bracket pairs []. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F95. equation-or-identity · PDF p.576 · `high`
@@ -1842,14 +1888,16 @@ L = {\phi } \cup ([L] \times L),
 $$
 
 - **原始转写:** `L = {φ} ∪([L] × L),`
-- **英文上下文:** 1 -x -x2 . |A|x = |L|x = 1 + x|L|2 x,
+- **英文上下文:** 1 -x -x2. |A|x = |L|x = 1 + x|L|2 x,
 - **转写说明:** clean mathematical typography
 
 ### F97. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (if A \cap B = \varnothing
-$$
+```
 
 - **原始转写:** `(if A ∩B = ∅`
 - **英文上下文:** (if A ∩B = ∅) and
@@ -1902,37 +1950,41 @@ $$
 $$
 
 - **原始转写:** `|L|x =1 -1 -4x`
-- **英文上下文:** expression √ . 2x
+- **英文上下文:** expression √. 2x
 - **转写说明:** clean mathematical typography
 
 ### F103. mathematical-expression · PDF p.577 · `high`
 
 $$
-(1 -P(x)x)^{d + 1} ,
+(1 -P(x)x)^{d + 1},
 $$
 
-- **原始转写:** `(1 -P(x)x)d+1 ,`
+- **原始转写:** `(1 -P(x)x)d+1,`
 - **英文上下文:** we can often deduce the form of f(x) (and vice versa). (i) If an is a polynomial in n, then f(x) has the form f(x) = where P is a polynomial function and d is the
 - **转写说明:** clean mathematical typography
 
 ### F104. equation-or-identity · PDF p.577 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
-- **英文上下文:** P(x) (1 -x)d+1 , where P is a polynomial function and d is the degree of the polynomial that describes an.
+- **英文上下文:** P(x) (1 -x)d+1, where P is a polynomial function and d is the degree of the polynomial that describes an.
 - **转写说明:** expression appears truncated
 
 ### F105. equation-or-identity · PDF p.577 · `low`
 
-$$
-r = 0, . . . , N -
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `r = 0, . . . , N -`
-- **英文上下文:** integer N such that for each r = 0, . . . , N -1, the
+```text
+r = 0, . . . , N -
+```
+
+- **原始转写:** `r = 0,..., N -`
+- **英文上下文:** integer N such that for each r = 0,..., N -1, the
 - **转写说明:** expression appears truncated
 
 ### F106. mathematical-expression · PDF p.577 · `medium`
@@ -1941,8 +1993,8 @@ $$
 [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]
 $$
 
-- **原始转写:** `[ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]`
-- **英文上下文:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [ ], while L2’s are [ ] and [ [ ] [ [ ] ] ]. This process continues until we have reached φ down every
+- **原始转写:** `[[] []] [[]] [[] [[]]]`
+- **英文上下文:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [], while L2’s are [] and [[] [[]]]. This process continues until we have reached φ down every
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F107. mathematical-expression · PDF p.577 · `high`
@@ -1958,21 +2010,21 @@ $$
 ### F108. equation-or-identity · PDF p.577 · `high`
 
 $$
-L_{1} = [ ] [ ] and L_{2} = [ [ ] ] [ [ ] [ [ ] ] ]. Then L_{1}
+L_{1} = [ ] [ ] \text{and} L_{2} = [ [ ] ] [ [ ] [ [ ] ] ]. \text{then} L_{1}
 $$
 
-- **原始转写:** `L1 = [ ] [ ] and L2 = [ [ ] ] [ [ ] [ [ ] ] ]. Then L1`
-- **英文上下文:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [ ], while L2’s are [ ] and [ [ ] [ [ ] ] ]. This process continues until we have reached φ down every
+- **原始转写:** `L1 = [] [] and L2 = [[]] [[] [[]]]. Then L1`
+- **英文上下文:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [], while L2’s are [] and [[] [[]]]. This process continues until we have reached φ down every
 - **转写说明:** clean mathematical typography
 
 ### F109. mathematical-expression · PDF p.577 · `high`
 
 $$
-(1 -x)^{d 1} (1 -xP(x)^{2})^{d 2} (1 -x^{3})^{d 3} \cdot \cdot \cdot .
+(1 -x)^{d 1} (1 -xP(x)^{2})^{d 2} (1 -x^{3})^{d 3} \cdot \cdot \cdot.
 $$
 
 - **原始转写:** `(1 -x)d1(1 -xP(x)2)d2(1 -x3)d3· · ·.`
-- **英文上下文:** for some (finite) sequence of integers d1, d2, . . . and some polynomial function P, f(x) = (iii) If an is C-recursive, that is, if it satisfies a linear
+- **英文上下文:** for some (finite) sequence of integers d1, d2,... and some polynomial function P, f(x) = (iii) If an is C-recursive, that is, if it satisfies a linear
 - **转写说明:** clean mathematical typography
 
 ### F110. recurrence · PDF p.577 · `high`
@@ -2008,7 +2060,7 @@ $$
 ### F113. recurrence · PDF p.577 · `high`
 
 $$
-c_{0}(n)a_{n} = c_{1}(n)a_{n - 1} + c_{2}(n)a+ \cdot \cdot \cdot +_{n - 2} c_{d}(n)a_{n - d} ,
+c_{0}(n)a_{n} = c_{1}(n)a_{n - 1} + c_{2}(n)a+ \cdot \cdot \cdot +_{n - 2} c_{d}(n)a_{n - d},
 $$
 
 - **原始转写:** `c0(n)an = c1(n)an-1 + c2(n)a+ · · · +n-2 cd(n)an-d,`
@@ -2027,9 +2079,11 @@ $$
 
 ### F115. mathematical-expression · PDF p.577 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (k-1)m+
-$$
+```
 
 - **原始转写:** `(k-1)m+`
 - **英文上下文:** number of complete k-ary trees with (k-1)m+1 leaves
@@ -2078,11 +2132,11 @@ $$
 ### F120. mathematical-expression · PDF p.577 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **原始转写:** `{1, . . . , n}`
-- **英文上下文:** ber of involutions on {1, . . . , n}. (An involution is a
+- **原始转写:** `{1,..., n}`
+- **英文上下文:** ber of involutions on {1,..., n}. (An involution is a
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F121. recurrence · PDF p.577 · `high`
@@ -2098,7 +2152,7 @@ $$
 ### F122. recurrence · PDF p.577 · `high`
 
 $$
-w_{n} = w_{n - 1} + (n -1)w_{n - 2} .
+w_{n} = w_{n - 1} + (n -1)w_{n - 2}.
 $$
 
 - **原始转写:** `wn = wn-1 + (n -1)wn-2.`
@@ -2147,22 +2201,24 @@ $$
 
 ### F127. mathematical-expression · PDF p.577 · `low`
 
-$$
-{1, . . . , i -1, i + 1, . . . , n -1}.)
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `{1, . . . , i -1, i + 1, . . . , n -1}.)`
+```text
+{1, . . . , i -1, i + 1, . . . , n -1}.)
+```
+
+- **原始转写:** `{1,..., i -1, i + 1,..., n -1}.)`
 - **英文上下文:** ways of choosing the cycle-mate, i, say, of n, and deleting the resulting cycle leaves an involution of the n -2
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F128. mathematical-expression · PDF p.578 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **原始转写:** `{1, . . . , n}`
-- **英文上下文:** The number of involutions of {1, . . . , n} with exactly
+- **原始转写:** `{1,..., n}`
+- **英文上下文:** The number of involutions of {1,..., n} with exactly
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F129. mathematical-expression · PDF p.578 · `medium`
@@ -2187,12 +2243,14 @@ $$
 
 ### F131. definition · PDF p.578 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 w_{n} =
-$$
+```
 
 - **原始转写:** `wn =`
-- **英文上下文:** the set M of males and the set F of females: the funck!2k . 2k tion w : M →F defined by w(x) = WifeOf(x) is a
+- **英文上下文:** the set M of males and the set F of females: the funck!2k. 2k tion w : M →F defined by w(x) = WifeOf(x) is a
 - **转写说明:** expression appears truncated
 
 ### F132. definition · PDF p.578 · `high`
@@ -2217,9 +2275,11 @@ $$
 
 ### F134. definition · PDF p.578 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 h(y) =
-$$
+```
 
 - **原始转写:** `h(y) =`
 - **英文上下文:** bijection, with inverse h : F →M defined by h(y) =
@@ -2257,9 +2317,11 @@ $$
 
 ### F138. mathematical-expression · PDF p.578 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + 1 + 1 +
-$$
+```
 
 - **原始转写:** `+ 1 + 1 +`
 - **英文上下文:** 3111 is shorthand for the sum 3 + 1 + 1 + 1, and so on.
@@ -2267,9 +2329,11 @@ $$
 
 ### F139. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A_{n}| = |B_{n}|
-$$
+```
 
 - **原始转写:** `|An| = |Bn|`
 - **英文上下文:** Suppose one has to prove that |An| = |Bn| for every
@@ -2277,9 +2341,11 @@ $$
 
 ### F140. equation-or-identity · PDF p.578 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (6) =
-$$
+```
 
 - **原始转写:** `(6) =`
 - **英文上下文:** partitions of n, respectively. For example, Odd(6) =
@@ -2287,9 +2353,11 @@ $$
 
 ### F141. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{n} = |A_{n}|
-$$
+```
 
 - **原始转写:** `an = |An|`
 - **英文上下文:** or analytic expressions for an = |An| and bn = |Bn|.
@@ -2297,9 +2365,11 @@ $$
 
 ### F142. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b_{n} = |B_{n}|.
-$$
+```
 
 - **原始转写:** `bn = |Bn|.`
 - **英文上下文:** or analytic expressions for an = |An| and bn = |Bn|.
@@ -2327,9 +2397,11 @@ $$
 
 ### F145. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n)| = |
-$$
+```
 
 - **原始转写:** `(n)| = |`
 - **英文上下文:** Euler proved that |Odd(n)| = |Dis(n)| for all n. His
@@ -2387,9 +2459,11 @@ $$
 
 ### F151. equation-or-identity · PDF p.578 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A_{n}| = |B_{n}|.
-$$
+```
 
 - **原始转写:** `|An| = |Bn|.`
 - **英文上下文:** |An| = |Bn| is by constructing a (preferably nice) bijection Tn : An →Bn, which immediately implies, as a With the help of the “multiplication principle” for In addition to being more aesthetically pleasing, a
@@ -2447,9 +2521,11 @@ $$
 
 ### F157. equation-or-identity · PDF p.579 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 + q^{i}) =
-$$
+```
 
 - **原始转写:** `(1 + qi) =`
 - **英文上下文:** 1 -q2i 1 -qi i=0
@@ -2488,10 +2564,10 @@ $$
 ### F161. equation-or-identity · PDF p.579 · `high`
 
 $$
-Hence g(q) = f(q)^{i = 0}1 -q^{2 i + 1} .
+Hence g(q) = f(q)^{i = 0}1 -q^{2 i + 1}.
 $$
 
-- **原始转写:** `Hence g(q) = f(q)i=01 -q2i+1 .`
+- **原始转写:** `Hence g(q) = f(q)i=01 -q2i+1.`
 - **英文上下文:** ∞ follows by extracting the coefficient of qn. For a very long time, these kinds of manipulation
 - **转写说明:** clean mathematical typography
 
@@ -2537,9 +2613,11 @@ $$
 
 ### F166. definition · PDF p.579 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A| = |B|, and |C| = |D|,
-$$
+```
 
 - **原始转写:** `|A| = |B|, and |C| = |D|,`
 - **英文上下文:** into a bijective argument, in the sense that if C ⊂A and D ⊂B, and there are natural bijections f : A →B and then it is possible to construct an explicit bijection between A\C and B\D. Let us define it in terms of peo-
@@ -2577,9 +2655,11 @@ $$
 
 ### F170. mathematical-expression · PDF p.579 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 3 + 3 + 3 +
-$$
+```
 
 - **原始转写:** `3 + 3 + 3 +`
 - **英文上下文:** 3 + 3 + 3 + 3.) The output is obviously a partition of the
@@ -2657,9 +2737,11 @@ $$
 
 ### F178. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c(n) =
-$$
+```
 
 - **原始转写:** `c(n) =`
 - **英文上下文:** \sum n a(k)b(n -k), k
@@ -2687,11 +2769,13 @@ $$
 
 ### F181. definition · PDF p.580 · `high`
 
-$$
-(a_{1}, . . . , a_{n - 2} ), with 1 \le a_{i} \le n
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(a1, . . . , an-2), with 1 ⩽ai ⩽n`
+```text
+(a_{1}, . . . , a_{n - 2} ), with 1 \le a_{i} \le n
+```
+
+- **原始转写:** `(a1,..., an-2), with 1 ⩽ai ⩽n`
 - **英文上下文:** (iii) pick the objects for each component from the A associates with every labeled tree T a vector of integers tor is called its Prüfer code. Since there are nn-2such vectors, Cayley’s formula follows once we have defined
 - **转写说明:** clean mathematical typography
 
@@ -2747,9 +2831,11 @@ $$
 
 ### F187. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n! x^{n} =
-$$
+```
 
 - **原始转写:** `n!xn =`
 - **英文上下文:** a(k) xk b(n -k) (n -k)!xn-k k!
@@ -2782,7 +2868,7 @@ b(n(n - -k)k)!x^{n - k}
 $$
 
 - **原始转写:** `b(n(n - -k)k)!xn-k`
-- **英文上下文:** \sum a(k) . =
+- **英文上下文:** \sum a(k). =
 - **转写说明:** clean mathematical typography
 
 ### F191. equation-or-identity · PDF p.580 · `high`
@@ -2807,9 +2893,11 @@ $$
 
 ### F193. equation-or-identity · PDF p.580 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (C) =
-$$
+```
 
 - **原始转写:** `(C) =`
 - **英文上下文:** Hence EGF(C) = EGF(A) EGF(B). Iterating, we get
@@ -2818,11 +2906,11 @@ $$
 ### F194. mathematical-expression · PDF p.580 · `high`
 
 $$
-(a_{2}, . . . , a_{n - 2} )
+(a_{2},..., a_{n - 2} )
 $$
 
-- **原始转写:** `(a2, . . . , an-2)`
-- **英文上下文:** the smallest leaf and let (a2, . . . , an-2) be the code of
+- **原始转写:** `(a2,..., an-2)`
+- **英文上下文:** the smallest leaf and let (a2,..., an-2) be the code of
 - **转写说明:** clean mathematical typography
 
 ### F195. equation-or-identity · PDF p.580 · `high`
@@ -2832,14 +2920,16 @@ $$
 $$
 
 - **原始转写:** `(A1 × A2 × · · · × Ak) = EGF(A1) · · · EGF(Ak).`
-- **英文上下文:** sequence. Otherwise, let a1 be the (sole) neighbor of the smallest leaf and let (a2, . . . , an-2) be the code of the smaller tree obtained by deleting that leaf. In particular, if all the Ai are the same, we have that
+- **英文上下文:** sequence. Otherwise, let a1 be the (sole) neighbor of the smallest leaf and let (a2,..., an-2) be the code of the smaller tree obtained by deleting that leaf. In particular, if all the Ai are the same, we have that
 - **转写说明:** clean mathematical typography
 
 ### F196. mathematical-expression · PDF p.580 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (A)]^{k}/k
-$$
+```
 
 - **原始转写:** `(A)]k/k`
 - **英文上下文:** objects is [EGF(A)]k/k!, since there are exactly k! ways
@@ -2888,21 +2978,21 @@ $$
 ### F201. mathematical-expression · PDF p.581 · `high`
 
 $$
-(a_{2}, a_{3}, . . . , a_{n}, a_{1})
+(a_{2}, a_{3},..., a_{n}, a_{1})
 $$
 
-- **原始转写:** `(a2, a3, . . . , an, a1)`
-- **英文上下文:** IV. Branches of Mathematics (a3, . . . , an, a1, a2), etc., which means that we can pick the first entry arbitrarily, after which we have (n -1)!
+- **原始转写:** `(a2, a3,..., an, a1)`
+- **英文上下文:** IV. Branches of Mathematics (a3,..., an, a1, a2), etc., which means that we can pick the first entry arbitrarily, after which we have (n -1)!
 - **转写说明:** clean mathematical typography
 
 ### F202. mathematical-expression · PDF p.581 · `high`
 
 $$
-(a_{3}, . . . , a_{n}, a_{1}, a_{2})
+(a_{3},..., a_{n}, a_{1}, a_{2})
 $$
 
-- **原始转写:** `(a3, . . . , an, a1, a2)`
-- **英文上下文:** (a3, . . . , an, a1, a2), etc., which means that we can pick
+- **原始转写:** `(a3,..., an, a1, a2)`
+- **英文上下文:** (a3,..., an, a1, a2), etc., which means that we can pick
 - **转写说明:** clean mathematical typography
 
 ### F203. mathematical-expression · PDF p.581 · `medium`
@@ -2917,9 +3007,11 @@ $$
 
 ### F204. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n_{n = 1} -1)!x_{n} =
-$$
+```
 
 - **原始转写:** `n=1(n -1)!xn=`
 - **英文上下文:** \sum n=1 = -log(1 -x) = log(1 -x)-1.
@@ -2927,9 +3019,11 @@ $$
 
 ### F205. equation-or-identity · PDF p.581 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -^{n =}\log^{1}(1 -x) = \log(1 -x)^{- 1} .
-$$
+```
 
 - **原始转写:** `= -n=log1(1 -x) = log(1 -x)-1.`
 - **英文上下文:** n! n=1 Using the fundamental theorem, we get that the EGF of permutations is
@@ -2947,9 +3041,11 @@ $$
 
 ### F207. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\log(1 -x)^{- 1} ) = (1 -x)^{- 1} =
-$$
+```
 
 - **原始转写:** `(log(1 -x)-1) = (1 -x)-1=`
 - **英文上下文:** \sum n! xn= n!xn,
@@ -2968,11 +3064,11 @@ $$
 ### F209. mathematical-expression · PDF p.581 · `high`
 
 $$
-A, {A_{1}, . . . , A_{r} }
+A, {A_{1},..., A_{r} }
 $$
 
-- **原始转写:** `A, {A1, . . . , Ar }`
-- **英文上下文:** disjoint nonempty subsets of A, {A1, . . . , Ar }, such that
+- **原始转写:** `A, {A1,..., Ar}`
+- **英文上下文:** disjoint nonempty subsets of A, {A1,..., Ar}, such that
 - **转写说明:** clean mathematical typography
 
 ### F210. mathematical-expression · PDF p.581 · `medium`
@@ -3008,11 +3104,11 @@ $$
 ### F213. mathematical-expression · PDF p.581 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **原始转写:** `{1, . . . , n}`
-- **英文上下文:** {1, . . . , n} with exactly k cycles, which we shall denote
+- **原始转写:** `{1,..., n}`
+- **英文上下文:** {1,..., n} with exactly k cycles, which we shall denote
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F214. equation-or-identity · PDF p.581 · `high`
@@ -3027,9 +3123,11 @@ $$
 
 ### F215. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 C_{n}(\alpha ) =
-$$
+```
 
 - **原始转写:** `Cn(α) =`
 - **英文上下文:** the generating function is Cn(α) =
@@ -3078,7 +3176,7 @@ $$
 ### F220. equation-or-identity · PDF p.581 · `high`
 
 $$
-b(n)_{n = 0}x^{n} = e^{e x - 1} ,
+b(n)_{n = 0}x^{n} = e^{e x - 1},
 $$
 
 - **原始转写:** `n=0b(n)xn= eex-1,`
@@ -3097,9 +3195,11 @@ $$
 
 ### F222. equation-or-identity · PDF p.581 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\alpha \cdot \log(1 -x)^{- 1} ) = (1 -x)^{- \alpha} =
-$$
+```
 
 - **原始转写:** `(α · log(1 -x)-1) = (1 -x)-α=`
 - **英文上下文:** (α)n (1) n!xn, n=0
@@ -3137,9 +3237,11 @@ $$
 
 ### F226. mathematical-expression · PDF p.581 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-1)^{[}
-$$
+```
 
 - **原始转写:** `(-1)[`
 - **英文上下文:** tively, with weight (-1)[length/2]. Hence the left-hand
@@ -3152,47 +3254,47 @@ a_{1} < \cdot \cdot \cdot < a_{k},
 $$
 
 - **原始转写:** `a1 < · · · < ak,`
-- **英文上下文:** side is the weighted EGF for ordered pairs of increasing sequences b1 < · · · < br ,
+- **英文上下文:** side is the weighted EGF for ordered pairs of increasing sequences b1 < · · · < br,
 - **转写说明:** clean mathematical typography
 
 ### F228. inequality · PDF p.581 · `high`
 
 $$
-b_{1} < \cdot \cdot \cdot < b_{r} ,
+b_{1} < \cdot \cdot \cdot < b_{r},
 $$
 
-- **原始转写:** `b1 < · · · < br ,`
+- **原始转写:** `b1 < · · · < br,`
 - **英文上下文:** sequences a1 < · · · < ak,
 - **转写说明:** clean mathematical typography
 
 ### F229. mathematical-expression · PDF p.581 · `high`
 
 $$
-(n -1)!, since (a_{1}, a_{2}, . . . , a_{n})
+(n -1)!, \text{since} (a_{1}, a_{2},..., a_{n})
 $$
 
-- **原始转写:** `(n -1)!, since (a1, a2, . . . , an)`
+- **原始转写:** `(n -1)!, since (a1, a2,..., an)`
 - **英文上下文:** disjoint union of cycles, so the atomic objects are now cycles. How many n-cycles are there? The answer IV. Branches of Mathematics
 - **转写说明:** clean mathematical typography
 
 ### F230. mathematical-expression · PDF p.582 · `high`
 
 $$
-{a_{1}, . . . , a_{k}} and {b_{1}, . . . , b_{r} }
+{a_{1},..., a_{k}} \text{and} {b_{1},..., b_{r} }
 $$
 
-- **原始转写:** `{a1, . . . , ak} and {b1, . . . , br }`
-- **英文上下文:** such that k and r have the same parity, the sets mers was Pólya’s initial motivation (see mathematics and chemistry [VII.1 §2.3]). of the two sets is {1, 2, . . . , k + r}. There is a killer
+- **原始转写:** `{a1,..., ak} and {b1,..., br}`
+- **英文上下文:** such that k and r have the same parity, the sets mers was Pólya’s initial motivation (see mathematics and chemistry [VII.1 §2.3]). of the two sets is {1, 2,..., k + r}. There is a killer
 - **转写说明:** clean mathematical typography
 
 ### F231. mathematical-expression · PDF p.582 · `high`
 
 $$
-{1, 2, . . . , k + r}
+{1, 2,..., k + r}
 $$
 
-- **原始转写:** `{1, 2, . . . , k + r}`
-- **英文上下文:** of the two sets is {1, 2, . . . , k + r}. There is a killer
+- **原始转写:** `{1, 2,..., k + r}`
+- **英文上下文:** of the two sets is {1, 2,..., k + r}. There is a killer
 - **转写说明:** clean mathematical typography
 
 ### F232. inequality · PDF p.582 · `high`
@@ -3208,20 +3310,20 @@ $$
 ### F233. inequality · PDF p.582 · `high`
 
 $$
-b_{1} < \cdot \cdot \cdot < b_{r - 1} .
+b_{1} < \cdot \cdot \cdot < b_{r - 1}.
 $$
 
 - **原始转写:** `b1 < · · · < br-1.`
-- **英文上下文:** count these equivalence classes. But what is the equiva1 < · · · < ak < br , alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural
+- **英文上下文:** count these equivalence classes. But what is the equiva1 < · · · < ak < br, alence? The answer is that there is always a symmetry group [I.3 §2.1] involved, and it leads to a natural
 - **转写说明:** clean mathematical typography
 
 ### F234. inequality · PDF p.582 · `high`
 
 $$
-a_{1} < \cdot \cdot \cdot < a_{k} < b_{r} ,
+a_{1} < \cdot \cdot \cdot < a_{k} < b_{r},
 $$
 
-- **原始转写:** `a1 < · · · < ak < br ,`
+- **原始转写:** `a1 < · · · < ak < br,`
 - **英文上下文:** If ak < br then map the pair to count these equivalence classes. But what is the equivb1 < · · · < br-1. alence? The answer is that there is always a symme-
 - **转写说明:** clean mathematical typography
 
@@ -3238,7 +3340,7 @@ $$
 ### F236. inequality · PDF p.582 · `high`
 
 $$
-a_{1} < \cdot \cdot \cdot < a_{k - 1} ,
+a_{1} < \cdot \cdot \cdot < a_{k - 1},
 $$
 
 - **原始转写:** `a1 < · · · < ak-1,`
@@ -3257,9 +3359,11 @@ $$
 
 ### F238. equation-or-identity · PDF p.582 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-1)^{2} \cdot (-1)^{4} =
-$$
+```
 
 - **原始转写:** `(-1)2· (-1)4=`
 - **英文上下文:** whose sign is (-1)2· (-1)4= 1, goes to the pair
@@ -3287,9 +3391,11 @@ $$
 
 ### F241. equation-or-identity · PDF p.582 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-1)^{2} \cdot (-1)^{3} = -
-$$
+```
 
 - **原始转写:** `(-1)2· (-1)3= -`
 - **英文上下文:** whose sign is (-1)2· (-1)3= -1 (and vice versa).
@@ -3322,7 +3428,7 @@ a_{3} < a_{4} > a_{5} < \cdot \cdot \cdot
 $$
 
 - **原始转写:** `a3 < a4 > a5 < · · ·`
-- **英文上下文:** a3 < a4 > a5 < · · · . Let an be the number of up-down
+- **英文上下文:** a3 < a4 > a5 < · · ·. Let an be the number of up-down
 - **转写说明:** expression appears truncated
 
 ### F245. equation-or-identity · PDF p.582 · `high`
@@ -3357,9 +3463,11 @@ $$
 
 ### F248. mathematical-expression · PDF p.582 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |_{a \in A}Orbit(a)|.
-$$
+```
 
 - **原始转写:** `a∈A|Orbit(a)|.`
 - **英文上下文:** a ∈A, \sum Fix(a) = {g ∈G | g(a) = a}.
@@ -3397,9 +3505,11 @@ $$
 
 ### F252. mathematical-expression · PDF p.583 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a)|/|G|
-$$
+```
 
 - **原始转写:** `(a)|/|G|`
 - **英文上下文:** is |G/ Fix(a)|. We can therefore substitute |Fix(a)|/|G|
@@ -3408,18 +3518,20 @@ $$
 ### F253. mathematical-expression · PDF p.583 · `medium`
 
 $$
-{0, . . . , p -1}
+{0,..., p -1}
 $$
 
-- **原始转写:** `{0, . . . , p -1}`
-- **英文上下文:** The underlying set is {0, . . . , p -1}, and the symme-
+- **原始转写:** `{0,..., p -1}`
+- **英文上下文:** The underlying set is {0,..., p -1}, and the symme-
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F254. mathematical-expression · PDF p.583 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |G|_{a \in A} |Fix(a)|.
-$$
+```
 
 - **原始转写:** `|G|a∈A|Fix(a)|.`
 - **英文上下文:** that the number of orbits is \sum Let us use the notation χ(statement) to stand for 1 if the statement is true and 0 if it is false. Then
@@ -3427,9 +3539,11 @@ $$
 
 ### F255. equation-or-identity · PDF p.583 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |Fix(a)| =
-$$
+```
 
 - **原始转写:** `|Fix(a)| =`
 - **英文上下文:** \sum χ(g(a) = a) |G|
@@ -3447,9 +3561,11 @@ $$
 
 ### F257. mathematical-expression · PDF p.583 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |G|
-$$
+```
 
 - **原始转写:** `|G|`
 - **英文上下文:** |Fix(a)| = χ(g(a) = a) |G| a∈A
@@ -3468,7 +3584,7 @@ $$
 ### F259. equation-or-identity · PDF p.583 · `high`
 
 $$
-||GG||_{g g \in \in G G a}^{a \in A g} ﬁx_{\in A}^{\in G}(g),\chi (g(a) = a)
+||GG||_{g g \in \in G G a}^{a \in A g} fix_{\in A}^{\in G}(g),\chi (g(a) = a)
 $$
 
 - **原始转写:** `||GG||agg∈∈∈AGGgafix∈∈GA(g),χ(g(a) = a)`
@@ -3482,7 +3598,7 @@ p ((p -1) \cdot a + 1 \cdot a^{p}) = a + a^{p} -a
 $$
 
 - **原始转写:** `p ((p -1) · a + 1 · ap) = a + ap -a`
-- **英文上下文:** (all of length 1). It follows that the number of necklaces is . p
+- **英文上下文:** (all of length 1). It follows that the number of necklaces is. p
 - **转写说明:** clean mathematical typography
 
 ### F261. mathematical-expression · PDF p.583 · `high`
@@ -3497,9 +3613,11 @@ $$
 
 ### F262. mathematical-expression · PDF p.583 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + \cdot \cdot \cdot +_{1} x\frac{2}{c})^{\alpha 2} \cdot \cdot \cdot
-$$
+```
 
 - **原始转写:** `1+ · · · + xc2)α2 · · ·`
 - **英文上下文:** by weighted counting, and c#cycles(g)is replaced by (x1 + · · · + xc)α1· (x2 (assuming that g has α1 1-cycles, α2 2-cycles, etc.). The resulting expression is the celebrated cycle-index
@@ -3507,9 +3625,11 @@ $$
 
 ### F263. mathematical-expression · PDF p.583 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x_{1} + \cdot \cdot \cdot + x_{c})^{\alpha 1} \cdot (x^{2}
-$$
+```
 
 - **原始转写:** `(x1 + · · · + xc)α1· (x2`
 - **英文上下文:** are of each color, one simply replaces straight counting by weighted counting, and c#cycles(g)is replaced by c)α2 · · · 1+ · · · + x2
@@ -3557,9 +3677,11 @@ $$
 
 ### F268. mathematical-expression · PDF p.583 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (-1)^{| S |} |A_{S}|.
-$$
+```
 
 - **原始转写:** `(-1)|S||AS|.`
 - **英文上下文:** Then the number of good people (without sins) is \sum S For example, if the set A is the set of all permutations
@@ -3567,9 +3689,11 @@ $$
 
 ### F269. equation-or-identity · PDF p.583 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c = |C|
-$$
+```
 
 - **原始转写:** `c = |C|`
 - **英文上下文:** c = |C| is the number of colors.
@@ -3578,10 +3702,10 @@ $$
 ### F270. mathematical-expression · PDF p.583 · `medium`
 
 $$
-\pi of {1, . . . , n}
+\pi of {1,..., n}
 $$
 
-- **原始转写:** `π of {1, . . . , n}`
+- **原始转写:** `π of {1,..., n}`
 - **英文上下文:** S For example, if the set A is the set of all permutations then |AS| = (n -|S|)!, and we get that the number of derangements (permutations without fixed points) is
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -3608,7 +3732,7 @@ $$
 ### F273. mathematical-expression · PDF p.583 · `high`
 
 $$
-|G|_{g \in G} c^{#cycles (g)} ,
+|G|_{g \in G} c^{\#cycles (g)},
 $$
 
 - **原始转写:** `|G|g∈Gc#cycles(g),`
@@ -3648,18 +3772,20 @@ $$
 ### F277. mathematical-expression · PDF p.584 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **原始转写:** `{1, 2, . . . , n}`
-- **英文上下文:** set of entries is {1, 2, . . . , n}. For example, there are two
+- **原始转写:** `{1, 2,..., n}`
+- **英文上下文:** set of entries is {1, 2,..., n}. For example, there are two
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F278. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n = 4: f_{4} = 1, f_{31} = 3, f_{22} =
-$$
+```
 
 - **原始转写:** `n = 4: f4 = 1, f31 = 3, f22 =`
 - **英文上下文:** shape λ. For example, for n = 4: f4 = 1, f31 = 3, f22 =
@@ -3667,9 +3793,11 @@ $$
 
 ### F279. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2, f_{211} =
-$$
+```
 
 - **原始转写:** `2, f211 =`
 - **英文上下文:** 2, f211 = 3, and f1111 = 1. The sum of the squares of
@@ -3677,9 +3805,11 @@ $$
 
 ### F280. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f_{1111} =
-$$
+```
 
 - **原始转写:** `f1111 =`
 - **英文上下文:** 2, f211 = 3, and f1111 = 1. The sum of the squares of
@@ -3687,9 +3817,11 @@ $$
 
 ### F281. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +^{2} 3^{2} + 2^{2} + 3^{2} + 1^{2} = 24 =
-$$
+```
 
 - **原始转写:** `2+ 32+ 22+ 32+ 12= 24 =`
 - **英文上下文:** these numbers is 12+ 32+ 22+ 32+ 12= 24 = 4!.
@@ -3697,9 +3829,11 @@ $$
 
 ### F282. equation-or-identity · PDF p.584 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{\lambda} n!,
-$$
+```
 
 - **原始转写:** `λ= n!,`
 - **英文上下文:** \sum f2 λ⊢n
@@ -3748,7 +3882,7 @@ $$
 
 **中文导读：** 这是“枚举与代数组合”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 1.1 Enumeration The fundamental theorem of enumeration, independently discovered by several anonymous cave dwellers, states that ∑ 1 . | A | = a ∈ A In words: the number of elements in A is the sum over all elements of A of the constant function 1.
+> 1.1 Enumeration The fundamental theorem of enumeration, independently discovered by several anonymous cave dwellers, states that ∑ 1. | A | = a ∈ A In words: the number of elements in A is the sum over all elements of A of the constant function 1.
 
 ### T3. 公式性陈述 · PDF p.573-585 · `medium`
 
@@ -3766,19 +3900,19 @@ $$
 
 **中文导读：** 这是“枚举与代数组合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, ∑ x age ( person ) , f (x) = persons which is a natural extension of the caveman’s formula of naive counting.
+> That is, ∑ x age (person), f (x) = persons which is a natural extension of the caveman’s formula of naive counting.
 
 ### T6. 公式性陈述 · PDF p.573-585 · `medium`
 
 **中文导读：** 这是“枚举与代数组合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Here we allow 0 as a natural number.) Then the weight enumerator of A with respect to α is defined by the formula ∑ x α(a) . f(x) = a ∈ A We shall also use the notation | A | x for f(x) .
+> (Here we allow 0 as a natural number.) Then the weight enumerator of A with respect to α is defined by the formula ∑ x α(a). f(x) = a ∈ A We shall also use the notation | A | x for f(x).
 
 ### T7. 公式性陈述 · PDF p.573-585 · `medium`
 
 **中文导读：** 这是“枚举与代数组合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Even if one does not, then it is still often possible to get a “nice” formula for a n , or, failing this, to extract the asymptotics.
+> Even if one does not, then it is still often possible to get a “nice” formula for a n, or, failing this, to extract the asymptotics.
 
 ### T8. 定理 · PDF p.573-585 · `high`
 
@@ -3790,7 +3924,7 @@ $$
 
 **中文导读：** 这是“枚举与代数组合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More than 200 years ago, lagrange [VI.22] devised a beautiful and extremely useful formula for extracting the coefficients of the generating function from the equation it satisfies, now called the Lagrange inversion formula .
+> More than 200 years ago, lagrange [VI.22] devised a beautiful and extremely useful formula for extracting the coefficients of the generating function from the equation it satisfies, now called the Lagrange inversion formula.
 
 ### T10. 公式性陈述 · PDF p.573-585 · `medium`
 
@@ -3802,7 +3936,7 @@ $$
 
 **中文导读：** 这是“枚举与代数组合”条目中的推论。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> On the other hand, the nice way of proving that | A n | = | B n | is by constructing a (preferably nice) bijection T n : A n → B n , which immediately implies, as a corollary, that | A n | = | B n | .
+> On the other hand, the nice way of proving that | A n | = | B n | is by constructing a (preferably nice) bijection T n : A n → B n, which immediately implies, as a corollary, that | A n | = | B n |.
 
 ### T12. 定理 · PDF p.573-585 · `high`
 
@@ -3814,19 +3948,19 @@ $$
 
 **中文导读：** 这是“枚举与代数组合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let o(n) and d(n) be the number of odd and distinct partitions of n , respectively, and let us define the generating functions ∞ ∞ ∑ ∑ o(n)q n d(n)q n . and g(q) = f(q) = n = 0 n = 0 With the help of the “multiplication principle” for weighted counting, Euler showed that ∞ ∞ ( 1 + q i ). and g(q) = f(q) = 1 - q 2 i + 1 i = 0 i = 0 Using the algebraic identity 1 + y = ( 1 - y 2 )/( 1 - y) , we have ∞ ∞ 1 - q 2 i ( 1 + q i ) = 1 - q i i = 0 i = 0 ∞ i = 0 ( 1 - q 2 i ) ∞ ∞ = i = 0 ( 1 - q 2 i ) i = 0 ( 1 - q 2 i + 1 ) ∞ 1 - q 2 i + 1 . = i = 0 Hence g(q) = f(q) , and the identity o(n) = d(n) follows by extracting the coefficient of q n .
+> Let o(n) and d(n) be the number of odd and distinct partitions of n, respectively, and let us define the generating functions ∞ ∞ ∑ ∑ o(n)q n d(n)q n. and g(q) = f(q) = n = 0 n = 0 With the help of the “multiplication principle” for weighted counting, Euler showed that ∞ ∞ (1 + q i). and g(q) = f(q) = 1 - q 2 i + 1 i = 0 i = 0 Using the algebraic identity 1 + y = (1 - y 2)/(1 - y), we have ∞ ∞ 1 - q 2 i (1 + q i) = 1 - q i i = 0 i = 0 ∞ i = 0 (1 - q 2 i) ∞ ∞ = i = 0 (1 - q 2 i) i = 0 (1 - q 2 i + 1) ∞ 1 - q 2 i + 1. = i = 0 Hence g(q) = f(q), and the identity o(n) = d(n) follows by extracting the coefficient of q n.
 
 ### T14. 定理 · PDF p.573-585 · `high`
 
 **中文导读：** 这是“枚举与代数组合”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For a very long time, these kinds of manipulation were considered to belong to the realm of analysis , and in order to justify the manipulations of the infinite series and products, one talked about the “region of convergence,” usually | q | < 1, and every step had to be justified by the appropriate analytical theorem.
+> For a very long time, these kinds of manipulation were considered to belong to the realm of analysis, and in order to justify the manipulations of the infinite series and products, one talked about the “region of convergence,” usually | q | < 1, and every step had to be justified by the appropriate analytical theorem.
 
 ### T15. 理论陈述 · PDF p.573-585 · `medium`
 
 **中文导读：** 这是“枚举与代数组合”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In 1982, Garsia and Steven Milne filled this gap by producing an ingenious “involution principle” that enables one to translate the implication a = b and c = d a - c = b - d ⇒ into a bijective argument, in the sense that if C ⊂ A and D ⊂ B , and there are natural bijections f : A → B and g : C → D establishing that | A | = | B | , and | C | = | D | , then it is possible to construct an explicit bijection between A \ C and B \ D .
+> In 1982, Garsia and Steven Milne filled this gap by producing an ingenious “involution principle” that enables one to translate the implication a = b and c = d a - c = b - d ⇒ into a bijective argument, in the sense that if C ⊂ A and D ⊂ B, and there are natural bijections f : A → B and g : C → D establishing that | A | = | B |, and | C | = | D |, then it is possible to construct an explicit bijection between A \ C and B \ D.
 
 ### T16. 理论陈述 · PDF p.573-585 · `medium`
 
@@ -3868,13 +4002,13 @@ $$
 
 **中文导读：** 这是“枚举与代数组合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This really needs four steps: defining f , defining its alleged inverse map g , and proving that g ◦ f and f ◦ g are the identity maps on their respective domains.
+> This really needs four steps: defining f, defining its alleged inverse map g, and proving that g ◦ f and f ◦ g are the identity maps on their respective domains.
 
 ### T23. 定理 · PDF p.573-585 · `high`
 
 **中文导读：** 这是“枚举与代数组合”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Summing from k = 0 to k = ∞ we get the “fundamental theorem of exponential generating functions.” If B is a labeled combinatorial family that can be viewed as sets of “connected components” that belong to a combinatorial family A , then EGF (B) = exp [ EGF (A)].
+> Summing from k = 0 to k = ∞ we get the “fundamental theorem of exponential generating functions.” If B is a labeled combinatorial family that can be viewed as sets of “connected components” that belong to a combinatorial family A, then EGF (B) = exp [EGF (A)].
 
 ### T24. 定理 · PDF p.573-585 · `high`
 
@@ -3886,19 +4020,19 @@ $$
 
 **中文导读：** 这是“枚举与代数组合”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A(x) = 0 + n = 1 It follows immediately from the fundamental theorem that ∞ ∑ b(n) x n = e e x - 1 , n ! n = 0 an identity of Bell.
+> A(x) = 0 + n = 1 It follows immediately from the fundamental theorem that ∞ ∑ b(n) x n = e e x - 1, n! n = 0 an identity of Bell.
 
 ### T26. 公式性陈述 · PDF p.573-585 · `medium`
 
 **中文导读：** 这是“枚举与代数组合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> How about an EGF-style proof of Levi Ben Gerson’s celebrated formula for the number of permutations on n objects, n !
+> How about an EGF-style proof of Levi Ben Gerson’s celebrated formula for the number of permutations on n objects, n!
 
 ### T27. 定理 · PDF p.573-585 · `high`
 
 **中文导读：** 这是“枚举与代数组合”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Using the fundamental theorem, we get that the EGF of permutations is ∞ ∞ ∑ ∑ n ! exp ( log ( 1 - x) - 1 ) = ( 1 - x) - 1 = x n = n ! x n , n = 0 n = 0 and voilà we have a beautiful new proof that the number of permutations on n objects is n !.
+> Using the fundamental theorem, we get that the EGF of permutations is ∞ ∞ ∑ ∑ n! exp (log (1 - x) - 1) = (1 - x) - 1 = x n = n! x n, n = 0 n = 0 and voilà we have a beautiful new proof that the number of permutations on n objects is n!.
 
 ### T28. 定理 · PDF p.573-585 · `high`
 
@@ -3910,43 +4044,43 @@ $$
 
 **中文导读：** 这是“枚举与代数组合”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> About ten years ago (Ehrenpreis and Zeilberger 1994) I used this technique to give a combinatorial proof of the Pythagorean theorem in the form sin 2 z + cos 2 z = 1 .
+> About ten years ago (Ehrenpreis and Zeilberger 1994) I used this technique to give a combinatorial proof of the Pythagorean theorem in the form sin 2 z + cos 2 z = 1.
 
 ### T30. 公式性陈述 · PDF p.573-585 · `medium`
 
 **中文导读：** 这是“枚举与代数组合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We can therefore substitute | Fix (a) | / | G | for 1 / | Orbit (a) | in the previous formula, which implies that the number of orbits is ∑ | Fix (a) | . | G | a ∈ A Let us use the notation χ( statement ) to stand for 1 if the statement is true and 0 if it is false.
+> We can therefore substitute | Fix (a) | / | G | for 1 / | Orbit (a) | in the previous formula, which implies that the number of orbits is ∑ | Fix (a) |. | G | a ∈ A Let us use the notation χ(statement) to stand for 1 if the statement is true and 0 if it is false.
 
 ### T31. 引理 · PDF p.573-585 · `medium`
 
 **中文导读：** 这是“枚举与代数组合”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We have just proved what used to be called Burnside’s lemma , but it goes back to cauchy [VI.29] and frobenius [VI.58].
+> We have just proved what used to be called Burnside’s lemma, but it goes back to cauchy [VI.29] and frobenius [VI.58].
 
 ### T32. 理论陈述 · PDF p.573-585 · `medium`
 
 **中文导读：** 这是“枚举与代数组合”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It states that the total number of orbits equals the average number of fixed points of g , over all transformations g in G .
+> It states that the total number of orbits equals the average number of fixed points of g, over all transformations g in G.
 
 ### T33. 引理 · PDF p.573-585 · `medium`
 
 **中文导读：** 这是“枚举与代数组合”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Applying Burnside’s lemma, we may deduce that the number of different colorings of U (up to G -equivalence) is ∑ c #cycles (g) , | G | g ∈ G since an equivalence class of colorings is simply an orbit of one of the colorings in that class.
+> Applying Burnside’s lemma, we may deduce that the number of different colorings of U (up to G -equivalence) is ∑ c #cycles (g), | G | g ∈ G since an equivalence class of colorings is simply an orbit of one of the colorings in that class.
 
 ### T34. 公式性陈述 · PDF p.573-585 · `medium`
 
 **中文导读：** 这是“枚举与代数组合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since p is a prime, there are p - 1 elements of Z p with one cycle (of length p ), and one element (the identity permutation) with p cycles (all of length 1).
+> Since p is a prime, there are p - 1 elements of Z p with one cycle (of length p), and one element (the identity permutation) with p cycles (all of length 1).
 
 ### T35. 定理 · PDF p.573-585 · `high`
 
 **中文导读：** 这是“枚举与代数组合”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It follows that the number of necklaces is p ((p - 1 ) · a + 1 · a p ) = a + a p - a . p In particular, since this number is necessarily an integer, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p .
+> It follows that the number of necklaces is p ((p - 1) · a + 1 · a p) = a + a p - a. p In particular, since this number is necessarily an integer, we get as a bonus a combinatorial proof of fermat’s little theorem [III.58]: that a p - a is always a multiple of p.
 
 ### T36. 定理 · PDF p.573-585 · `high`
 
@@ -3970,7 +4104,7 @@ $$
 
 **中文导读：** 这是“枚举与代数组合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In other words, ∑ f 2 λ = n ! , λ ⊢ n a result known as the Young-Frobenius identity .
+> In other words, ∑ f 2 λ = n!, λ ⊢ n a result known as the Young-Frobenius identity.
 
 ### T40. 公式性陈述 · PDF p.573-585 · `medium`
 
@@ -3982,7 +4116,7 @@ $$
 
 **中文导读：** 这是“枚举与代数组合”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It inputs a permutation π = π 1 π 2 · · · π n , and outputs a pair of Young tableaux of the same shape, thereby proving the identity.
+> It inputs a permutation π = π 1 π 2 · · · π n, and outputs a pair of Young tableaux of the same shape, thereby proving the identity.
 
 
 ## 数学概念清单

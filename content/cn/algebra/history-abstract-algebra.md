@@ -587,7 +587,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call y a radical .
+> We call y a radical.
 
 ### D2. 二次 residue
 
@@ -598,12 +598,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If a and m are integers with m ⩾ 2, then we say that a is a quadratic residue mod m if the equation x 2 = a has a solution mod m ; that is, if there is an integer x such that x 2 is congruent to a mod m .
+> If a and m are integers with m ⩾ 2, then we say that a is a quadratic residue mod m if the equation x 2 = a has a solution mod m; that is, if there is an integer x such that x 2 is congruent to a mod m.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.119 · `high`
 
@@ -617,9 +617,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.119 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{60} 3
-$$
+```
 
 - **原始转写:** `60= 3`
 - **英文上下文:** 60= 3
@@ -627,9 +629,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.119 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (2a + b)b + a^{2} =
-$$
+```
 
 - **原始转写:** `(2a + b)b + a2=`
 - **英文上下文:** square” and to the algebraic equation (2a + b)b + a2=
@@ -658,7 +662,7 @@ $$
 ### F6. equation-or-identity · PDF p.120 · `high`
 
 $$
-(x+1)^{2}-(2x+1) = x^{2} and (2x+1)^{2}-(4x+1) = 4x^{2}
+(x+1)^{2}-(2x+1) = x^{2} \text{and} (2x+1)^{2}-(4x+1) = 4x^{2}
 $$
 
 - **原始转写:** `(x+1)2-(2x+1) = x2and (2x+1)2-(4x+1) = 4x2`
@@ -677,9 +681,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.120 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + 7x =
-$$
+```
 
 - **原始转写:** `x2+ 7x =`
 - **英文上下文:** to be a square as well. Arbitrarily setting 16x2+ 7x =
@@ -707,9 +713,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.122 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3}),
-$$
+```
 
 - **原始转写:** `x3),`
 - **英文上下文:** modern notation), (A square) (or x2), (A cube) (or x3),
@@ -747,9 +755,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.123 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 6x^{2} + 13x -10 =
-$$
+```
 
 - **原始转写:** `6x2+ 13x -10 =`
 - **英文上下文:** 6x2+ 13x -10 = 0 has three roots: the real root 2 and
@@ -767,9 +777,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{4} -1 =
-$$
+```
 
 - **原始转写:** `x4-1 =`
 - **英文上下文:** and x4-1 = 0, respectively. It was thus natural to
@@ -777,9 +789,11 @@ $$
 
 ### F18. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{n} -1 =
-$$
+```
 
 - **原始转写:** `xn-1 =`
 - **英文上下文:** equation xn-1 = 0 and ask for what values n the
@@ -787,9 +801,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + ax^{2} + bx + c =
-$$
+```
 
 - **原始转写:** `x3+ ax2+ bx + c =`
 - **英文上下文:** cubic of the form x3+ ax2+ bx + c = 0 could always
@@ -797,9 +813,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.124 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + px + q =
-$$
+```
 
 - **原始转写:** `x3+ px + q =`
 - **英文上下文:** x3+ px + q = 0 and that the roots of this could be
@@ -867,9 +885,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.125 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f (x) =
-$$
+```
 
 - **原始转写:** `f (x) =`
 - **英文上下文:** tion f (x) = 0 of degree n was reducible over its domain
@@ -887,9 +907,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.125 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + 1 = (x +
-$$
+```
 
 - **原始转写:** `x2+ 1 = (x +`
 - **英文上下文:** √ -1)(x - -1). Thus, if we take all
@@ -897,9 +919,11 @@ $$
 
 ### F30. mathematical-expression · PDF p.125 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -1)(x -
-$$
+```
 
 - **原始转写:** `-1)(x -`
 - **英文上下文:** √ x2+ 1 = (x + -1). Thus, if we take all
@@ -918,7 +942,7 @@ $$
 ### F32. transform · PDF p.126 · `high`
 
 $$
-x = \alpha x^{′}+ \beta y^{′}, y = \gamma x^{′}+ \delta y^{′}
+x = \alpha x^{\\text{prime}}+ \beta y^{\\text{prime}}, y = \gamma x^{\\text{prime}}+ \delta y^{\\text{prime}}
 $$
 
 - **原始转写:** `x = αx′+ βy′, y = γx′+ δy′`
@@ -927,9 +951,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.126 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{1} a_{1}^{1}\alpha (x^{2} +^{′})^{2} 2 +a 2_{3 2}a=\alpha \gamma \frac{′}{2} ax +_{1}^{′}y\beta a_{2}^{′} + +_{3}\gamma 2 a^{2}a\frac{′}{3}, a(y_{2}\beta \delta ^{′ ′}) +^{2},
-$$
+```
 
 - **原始转写:** `1= a11α(x2 +′)2 2 +a 232a=αγ′2 ax +1′yβ a2′ + +3γ 2 a2a′3, a(y2βδ′′) +2,`
 - **英文上下文:** algebra. the theory of invariants, and this too has its origins in 3= (a2 2-a′
@@ -938,7 +964,7 @@ $$
 ### F34. mathematical-expression · PDF p.126 · `high`
 
 $$
-a_{1}\alpha \beta + a_{2}(\alpha \delta + \beta \gamma ) + a_{3}\gamma \delta , and a^{′}
+a_{1}\alpha \beta + a_{2}(\alpha \delta + \beta \gamma ) + a_{3}\gamma \delta, \text{and} a^{\\text{prime}}
 $$
 
 - **原始转写:** `a1αβ + a2(αδ + βγ) + a3γδ, and a′`
@@ -947,9 +973,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.126 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -_{2}a_{3}^{′} = (a^{2}
-$$
+```
 
 - **原始转写:** `2-a′3= (a2`
 - **英文上下文:** 2= 3= a1β2 + 2a2βδ + 1a′ 2-a1a3)(αδ -βγ)2. To
@@ -957,9 +985,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.126 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -_{2}a_{1}a_{3})(\alpha \delta -\beta \gamma )^{2}
-$$
+```
 
 - **原始转写:** `2-a1a3)(αδ -βγ)2`
 - **英文上下文:** 2-a′ 1a′ 2-a1a3 in
@@ -977,9 +1007,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.126 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{3}z_{2} + 2 aa_{4 1}xyx^{2} ++ 2 2aa_{2 5}xyxz + + a 2_{3}ay_{6}^{2}yzand a_{1}x^{2} + a_{2}y^{2} +
-$$
+```
 
 - **原始转写:** `a3z2+ 2 aa41xyx2 ++ 2 2aa25xyxz + + a 23ay62yzand a1x2+ a2y2+`
 - **英文上下文:** ants proper, which aimed to determine all invariants for ratic forms with integer coefficients—expressions of as well as simultaneous invariants for systems of such polynomials.
@@ -988,7 +1020,7 @@ $$
 ### F39. transform · PDF p.126 · `high`
 
 $$
-z = \alpha x_{′′} =x \alpha x_{′}+ \beta ^{′}+_{′′}y \beta y_{′}+^{′} \gamma +_{′′} \gamma zz_{′}^{′} , y = \alpha ^{′}x^{′}+ \beta ^{′}y^{′}+ \gamma ^{′}z^{′}, and
+z = \alpha x_{\\text{prime} \\text{prime} } =x \alpha x_{\\text{prime}}+ \beta ^{\\text{prime}}+_{\\text{prime} \\text{prime} }y \beta y_{\\text{prime}}+^{\\text{prime}} \gamma +_{\\text{prime} \\text{prime} } \gamma zz_{\\text{prime}}^{\\text{prime}}, y = \alpha ^{\\text{prime}}x^{\\text{prime}}+ \beta ^{\\text{prime}}y^{\\text{prime}}+ \gamma ^{\\text{prime}}z^{\\text{prime}}, \text{and}
 $$
 
 - **原始转写:** `z = α x′′ =x αx′+ β′+′′y βy′+′ γ+′′ γzz′′, y = α′x′+ β′y′+ γ′z′, and`
@@ -1007,9 +1039,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.127 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + 2 + 3
-$$
+```
 
 - **原始转写:** `= 1 + 2 + 3`
 - **英文上下文:** ber, which is a positive integer, such as 6 = 1 + 2 + 3
@@ -1017,9 +1051,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.127 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + 2 + 4 + 7 +
-$$
+```
 
 - **原始转写:** `= 1 + 2 + 4 + 7 +`
 - **英文上下文:** and 28 = 1 + 2 + 4 + 7 + 14, which is the sum of its
@@ -1078,7 +1114,7 @@ $$
 ### F48. equation-or-identity · PDF p.128 · `high`
 
 $$
-(a, b, c, d) = a+bi+cj+dk, where a, b, c, and d
+(a, b, c, d) = a+bi+cj+dk, \text{where} a, b, c, \text{and} d
 $$
 
 - **原始转写:** `(a, b, c, d) = a+bi+cj+dk, where a, b, c, and d`
@@ -1087,29 +1123,35 @@ $$
 
 ### F49. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (- -1, 0, 1, 0) = -
-$$
+```
 
 - **原始转写:** `(--1, 0, 1, 0) = -`
-- **英文上下文:** √ out in 1930 in van der Waerden’s classic textbook Mod- -1+j and ( -1, 0, 1, 0) =
+- **英文上下文:** √ out in 1930 in van der Waerden’s classic textbook Mod- -1+j and (-1, 0, 1, 0) =
 - **转写说明:** expression appears truncated
 
 ### F50. mathematical-expression · PDF p.128 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -1+
-$$
+```
 
 - **原始转写:** `-1+`
-- **英文上下文:** -1+j and ( -1, 0, 1, 0) = is 1 + j2= 1 + (-1) = 0. In other words, the complex erne Algebra, codified the structurally oriented “mod-
+- **英文上下文:** -1+j and (-1, 0, 1, 0) = is 1 + j2= 1 + (-1) = 0. In other words, the complex erne Algebra, codified the structurally oriented “mod-
 - **转写说明:** expression appears truncated
 
 ### F51. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -1+j and ( -1, 0, 1, 0) =
-$$
+```
 
 - **原始转写:** `-1+j and (-1, 0, 1, 0) =`
 - **英文上下文:** (- -1, 0, 1, 0) = - -1+j is 1 + j2= 1 + (-1) = 0. In other words, the complex
@@ -1117,9 +1159,11 @@ $$
 
 ### F52. equation-or-identity · PDF p.128 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =^{2} 1 + (-1) =
-$$
+```
 
 - **原始转写:** `2= 1 + (-1) =`
 - **英文上下文:** is 1 + j2= 1 + (-1) = 0. In other words, the complex
@@ -1162,7 +1206,7 @@ $$
 
 **中文导读：** 这是“The Development of Abstract Algebra”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the light of his law of homogeneity, then, Viète could legitimately perform the operation (A cube ) + (B plane )(A side ) (or x 3 + bx in our notation), since the dimension of ( A cube) is three, as is that of the product of the two-dimensional coefficient ( B plane) and the one-dimensional variable ( A side), but he could not legally add the threedimensional variable ( A cube) to the two-dimensional product of the one-dimensional coefficient ( B length) and the one-dimensional variable ( A side) (or, again, x 3 + bx in our notation).
+> In the light of his law of homogeneity, then, Viète could legitimately perform the operation (A cube) + (B plane)(A side) (or x 3 + bx in our notation), since the dimension of (A cube) is three, as is that of the product of the two-dimensional coefficient (B plane) and the one-dimensional variable (A side), but he could not legally add the threedimensional variable (A cube) to the two-dimensional product of the one-dimensional coefficient (B length) and the one-dimensional variable (A side) (or, again, x 3 + bx in our notation).
 
 ### T7. 理论陈述 · PDF p.118-129 · `high`
 
@@ -1210,7 +1254,7 @@ $$
 
 **中文导读：** 这是“The Development of Abstract Algebra”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> When there is such a formula, one says that the equation is solvable by radicals .
+> When there is such a formula, one says that the equation is solvable by radicals.
 
 ### T15. 公式性陈述 · PDF p.118-129 · `medium`
 
@@ -1246,7 +1290,7 @@ $$
 
 **中文导读：** 这是“The Development of Abstract Algebra”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By 1796, Gauss had come up with the first rigorous proof of the theorem (he would ultimately give eight different proofs of it), and by the 1820s he was asking the analogous question for the case of two biquadratic equivalences x 4 ≡ p (mod q ) and y 4 ≡ q (mod p ).
+> By 1796, Gauss had come up with the first rigorous proof of the theorem (he would ultimately give eight different proofs of it), and by the 1820s he was asking the analogous question for the case of two biquadratic equivalences x 4 ≡ p (mod q) and y 4 ≡ q (mod p).
 
 
 ## 数学概念清单

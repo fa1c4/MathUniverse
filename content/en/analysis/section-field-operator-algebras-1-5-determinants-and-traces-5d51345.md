@@ -134,7 +134,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Determinants and Traces：complete mathematical theory card
+# Determinants and Traces: complete mathematical theory card
 
 > 中文: **Determinants and Traces**
 
@@ -155,12 +155,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** trace class
 - **Evidence:** PDF p.537-538; confidence `medium`
 
-An operator T is said to be of trace class if, for every two sequences { u j } and { v j } of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j , v j ⟩ is absolutely convergent.
+An operator T is said to be of trace class if, for every two sequences {u j} and {v j} of pairwise orthogonal vectors of length 1, the sum ∞ j = 1 ⟨ Tu j, v j ⟩ is absolutely convergent.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. matrix · PDF p.538 · `high`
 
@@ -174,9 +174,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.538 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (A)) =
-$$
+```
 
 - **Source transcription:** `(A)) =`
 - **Context:** nant by the formula det(exp(A)) = exp(tr(A)) (because
@@ -215,7 +217,7 @@ $$
 ### F6. equation-or-identity · PDF p.538 · `high`
 
 $$
-⟨_{j = 1}Tu_{j}, v_{j}⟩
+\langle _{j = 1}Tu_{j}, v_{j}\rangle
 $$
 
 - **Source transcription:** `j=1⟨Tuj, vj⟩`
@@ -225,7 +227,7 @@ $$
 ### F7. equation-or-identity · PDF p.538 · `high`
 
 $$
-⟨_{j = 1}Tu_{j}, u_{j}⟩
+\langle _{j = 1}Tu_{j}, u_{j}\rangle
 $$
 
 - **Source transcription:** `j=1⟨Tuj, uj⟩`
@@ -244,9 +246,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.538 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {u_{j}}).
-$$
+```
 
 - **Source transcription:** `{uj}).`
 - **Context:** choice of orthonormal basis {uj}).
@@ -264,9 +268,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.538 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Tu(y) =
-$$
+```
 
 - **Source transcription:** `Tu(y) =`
 - **Context:** class operators. If k(y, x) is a smooth function, then theory can be thought of as the study of the ways in k(y, x)u(x) dx is of trace which unitary representations can be decomposed into
@@ -287,7 +293,7 @@ $$
 
 ### T1. Formula / identity · PDF p.537-538 · `medium`
 
-In fact, the trace is related to the determinant by the formula det ( exp (A)) = exp ( tr (A)) (because of the invariance properties of trace and determinant, it is enough to check this for diagonal matrices, where it is easy).
+In fact, the trace is related to the determinant by the formula det (exp (A)) = exp (tr (A)) (because of the invariance properties of trace and determinant, it is enough to check this for diagonal matrices, where it is easy).
 
 ### T2. Formula / identity · PDF p.537-538 · `medium`
 

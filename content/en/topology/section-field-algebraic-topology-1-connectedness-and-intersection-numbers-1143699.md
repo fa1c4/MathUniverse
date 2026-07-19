@@ -226,7 +226,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Connectedness and Intersection Numbers：complete mathematical theory card
+# Connectedness and Intersection Numbers: complete mathematical theory card
 
 > 中文: **Connectedness and Intersection Numbers**
 
@@ -247,40 +247,40 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.406-408; confidence `high`
 
-This can be defined in various ways, as we shall see in a moment, but once we have a notion of what it means for a space to be connected we can then divide a topological space up into connected pieces, called components .
+This can be defined in various ways, as we shall see in a moment, but once we have a notion of what it means for a space to be connected we can then divide a topological space up into connected pieces, called components.
 
-### D2. a continuous mapping f from the unit interval [ 0
+### D2. a continuous mapping f from the unit interval [0
 
-- **Chinese term:** 连续 mapping f从unit interval [ 0
+- **Chinese term:** 连续 mapping f从unit interval [0
 - **Evidence:** PDF p.406-408; confidence `high`
 
-The first interpretation of connectedness uses the notion of a path , which is defined to be a continuous mapping f from the unit interval [ 0 , 1 ] to a given space X .
+The first interpretation of connectedness uses the notion of a path, which is defined to be a continuous mapping f from the unit interval [0, 1] to a given space X.
 
 ### D3. classes
 
 - **Chinese term:** classes
 - **Evidence:** PDF p.406-408; confidence `high`
 
-The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X) .
+The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X).
 
 ### D4. H 0 (X
 
 - **Chinese term:** H 0 (X
 - **Evidence:** PDF p.406-408; confidence `medium`
 
-Consider all the realvalued functions on X whose derivative is everywhere equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R ) (the “zeroth cohomology group of X with real coefficients”).
+Consider all the realvalued functions on X whose derivative is everywhere equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R) (the “zeroth cohomology group of X with real coefficients”).
 
 ### D5. linking number of K with L
 
 - **Chinese term:** K L的linking 数
 - **Evidence:** PDF p.406-408; confidence `high`
 
-The linking number of K with L is defined to be the intersection number of L with the surface S .
+The linking number of K with L is defined to be the intersection number of L with the surface S.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.407 · `high`
 
@@ -294,9 +294,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.407 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a) A \cdot B =
-$$
+```
 
 - **Source transcription:** `(a) A · B =`
 - **Context:** (a) A · B = 1; (b) A · C = -1.
@@ -314,9 +316,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.407 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} + 3x -4 =
-$$
+```
 
 - **Source transcription:** `x3+ 3x -4 =`
 - **Context:** real number x such that x3+ 3x -4 = 0. The basic
@@ -344,9 +348,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.407 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 N).
-$$
+```
 
 - **Source transcription:** `N).`
 - **Context:** In particular, this will happen if M is compact [III.9] (that is, we can think of it as a closed bounded subset The important point about the intersection number is that it is an invariant, in the following sense: if you
@@ -355,7 +361,7 @@ $$
 ### F8. mathematical-expression · PDF p.407 · `high`
 
 $$
-A^{′}\cdot B^{′}
+A^{\\text{prime}}\cdot B^{\\text{prime}}
 $$
 
 - **Source transcription:** `A′· B′`
@@ -409,7 +415,7 @@ An equivalent reformulation of this theorem states that a continuous curve that 
 - **classes — classes** · PDF p.408
 - **knot — knot** · PDF p.408
 - **base point — base 点** · PDF p.408
-- **a continuous mapping f from the unit interval [ 0 — 连续 mapping f从unit interval [ 0** · PDF p.406
+- **a continuous mapping f from the unit interval [0 — 连续 mapping f从unit interval [0** · PDF p.406
 - **H 0 (X — H 0 (X** · PDF p.406
 - **linking number of K with L — K L的linking 数** · PDF p.406
 
@@ -421,7 +427,7 @@ An equivalent reformulation of this theorem states that a continuous curve that 
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 406
-> path from one to the other. The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X) . This is a very natural way of
+> path from one to the other. The set of equivalence classes [I.2 §2.3] is called the set of path components of X and is written π 0 (X). This is a very natural way of
 
 ### R2. Vector Spaces (I.3 §2.3)
 
@@ -429,7 +435,7 @@ An equivalent reformulation of this theorem states that a continuous curve that 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 406
-> equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R ) (the “zeroth cohomology group of X with real coefficients”). Calculus tells
+> equal to zero: these functions form a real vector space [I.3 §2.3], which we call H 0 (X, R) (the “zeroth cohomology group of X with real coefficients”). Calculus tells
 
 ### R3. Manifolds and Differential Geometry (I.3 §6.9)
 
@@ -445,7 +451,7 @@ An equivalent reformulation of this theorem states that a continuous curve that 
 - **Graph node:** `section-article-i-4-the-general-goals-of-mathematical-research-2-2-equivalence-nonequivalence-and-invariants-eb8f0ae`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 406
-> called components . The number of these pieces is a simple but useful invariant [I.4 §2.2]: if two spaces have different numbers of connected components, then they
+> called components. The number of these pieces is a simple but useful invariant [I.4 §2.2]: if two spaces have different numbers of connected components, then they
 
 ### R5. Knot Polynomials (III.44)
 
@@ -453,7 +459,7 @@ An equivalent reformulation of this theorem states that a continuous curve that 
 - **Graph node:** `concept-knot-polynomials`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 408
-> topology is the idea of linking numbers , which comes from knot theory [III.44]. A knot is a path in space that begins and ends at the same point, or, more formally, a
+> topology is the idea of linking numbers, which comes from knot theory [III.44]. A knot is a path in space that begins and ends at the same point, or, more formally, a
 
 ### R6. Compactness and Compactification (III.9)
 
@@ -461,7 +467,7 @@ An equivalent reformulation of this theorem states that a continuous curve that 
 - **Graph node:** `concept-compactness`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 407
-> of the weights ( + 1 or - 1) at all the intersection points. In particular, this will happen if M is compact [III.9] (that is, we can think of it as a closed bounded subset
+> of the weights (+ 1 or - 1) at all the intersection points. In particular, this will happen if M is compact [III.9] (that is, we can think of it as a closed bounded subset
 
 
 ## Verification boundary

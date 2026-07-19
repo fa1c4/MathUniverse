@@ -18,8 +18,7 @@ summary_en: Within “Geometry,” this section develops the topic's definitions
   cross-reference detected in the book.
 intuition: ''
 objects:
-- angle of par-
-- allelism
+- angle of parallelism
 - curve
 - horocycle
 - -surface
@@ -50,8 +49,7 @@ keywords:
 - II.2 §7
 - 几何学的发展
 - Geometry
-- angle of par-
-- allelism
+- angle of parallelism
 - curve
 - horocycle
 - -surface
@@ -122,7 +120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Bolyai and Lobachevskii：complete mathematical theory card
+# Bolyai and Lobachevskii: complete mathematical theory card
 
 > 中文: **Bolyai and Lobachevskii**
 

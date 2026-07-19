@@ -26,9 +26,7 @@ objects:
 - known
 - robust technique
 - their own
-- a seri-
-- ous mathematical challenge on at least Connes’s sec-
-- ond level
+- a serious mathematical challenge on at least Connes’s second level
 - in the spirit of Connes’s first
 - level
 - not
@@ -43,8 +41,7 @@ objects:
 - to someone
 - simultaneously
 - double entendres
-- anal-
-- ogy
+- analogy
 - at the expense
 key_ideas: []
 questions:
@@ -79,9 +76,7 @@ keywords:
 - known
 - robust technique
 - their own
-- a seri-
-- ous mathematical challenge on at least Connes’s sec-
-- ond level
+- a serious mathematical challenge on at least Connes’s second level
 - in the spirit of Connes’s first
 - level
 - not
@@ -96,8 +91,7 @@ keywords:
 - to someone
 - simultaneously
 - double entendres
-- anal-
-- ogy
+- analogy
 - at the expense
 - of
 - The Act of
@@ -114,8 +108,7 @@ keywords:
 - reduced
 - believing
 - ignoramus et ignorabimus
-- mathemat-
-- ics is different
+- mathematics is different
 - research
 - too
 - It is nevertheless an invaluable working
@@ -148,22 +141,19 @@ keywords:
 - Conversations on
 - Mind, Matter, and Mathematics
 - Problems in Group Theory
-- 'Carl Friedrich Gauss: Titan of Sci-'
-- ence
+- 'Carl Friedrich Gauss: Titan of Science'
 - never
 - Mathematische Werke
 - Problem-Solving Strategies
 - 'Discovering Mathematics: The Art of'
 - Investigation
 - Introduction to Problem Solving
-- The Psychology of Invention in the Math-
-- ematical Field
+- The Psychology of Invention in the Mathematical Field
 - Bulletin of the
 - American Mathematical Society
 - 'Enigmas of Chance: An Autobiography'
 - Discrete
-- 'Thoughts: Essays on Mathematics, Science, and Philoso-'
-- phy
+- 'Thoughts: Essays on Mathematics, Science, and Philosophy'
 - verification
 - The Act of Creation
 - A Mathematician’s Miscellany
@@ -185,8 +175,7 @@ keywords:
 - 'Elementary Number Theory: A Problem'
 - Oriented Approach
 - Adventures of a Mathematician
-- Challenging Mathe-
-- matical Problems with Elementary Solutions
+- Challenging Mathematical Problems with Elementary Solutions
 - The Art and Craft of Problem Solving
 - The Radiant Future
 source_synopsis_en: This perspective article reflects on The Art of Problem Solving. It is included as a guide to mathematical
@@ -296,7 +285,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Art of Problem Solving：complete mathematical theory card
+# The Art of Problem Solving: complete mathematical theory card
 
 > 中文: **解题艺术**
 
@@ -364,12 +353,12 @@ What we call genius is much less the work of the first one than the readiness of
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.980 · `high`
 
 $$
-(mod 2^{n})
+(\operatorname{mod} 2^{n})
 $$
 
 - **Source transcription:** `(mod 2n)`
@@ -389,7 +378,7 @@ $$
 ### F3. mathematical-expression · PDF p.980 · `high`
 
 $$
-k (mod 2^{n}), or m(m -1) \equiv 2k (mod 2^{n + 1} )
+k (\operatorname{mod} 2^{n}), \text{or} m(m -1) \equiv 2k (\operatorname{mod} 2^{n + 1} )
 $$
 
 - **Source transcription:** `k (mod 2n), or m(m -1) ≡2k (mod 2n+1)`
@@ -427,7 +416,7 @@ Hilbert was talking about mathematical research : but his principle applies even
 ## Mathematical concept inventory
 
 - **Method — 方法** · PDF p.978
-- **A. Gardiner — . Gardiner** · PDF p.978
+- **A. Gardiner —. Gardiner** · PDF p.978
 - **release — release** · PDF p.978
 - **how — 如何** · PDF p.978
 - **through practicing the craft itself — 通过 practicing craft itself** · PDF p.979

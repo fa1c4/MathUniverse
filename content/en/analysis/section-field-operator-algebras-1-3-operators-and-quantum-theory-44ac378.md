@@ -134,7 +134,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Operators and Quantum Theory：complete mathematical theory card
+# Operators and Quantum Theory: complete mathematical theory card
 
 > 中文: **Operators and Quantum Theory**
 
@@ -167,7 +167,7 @@ A measurement of an observable quantity will produce a determinate outcome if an
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.536 · `high`
 
@@ -212,31 +212,35 @@ $$
 ### F5. equation-or-identity · PDF p.536 · `high`
 
 $$
-{(n +\frac{1}{2})ℏ(k/m)^{1 / 2} : n = 0, 1, 2, . . . }.
+{(n +\frac{1}{2})ℏ(k/m)^{1 / 2} : n = 0, 1, 2,... }.
 $$
 
-- **Source transcription:** `{(n +12)ℏ(k/m)1/2 : n = 0, 1, 2, . . . }.`
+- **Source transcription:** `{(n +12)ℏ(k/m)1/2 : n = 0, 1, 2,...}.`
 - **Context:** 2x2, 2m
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.537 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {-1, -\frac{1}{4}, -^{1}
-$$
+```
 
 - **Source transcription:** `{-1, -14, -1`
-- **Context:** ferential operator. It can be shown that the eigenvalues of this operator form a sequence proportional 9, . . . }. A hydrogen atom, when disturbed, may release a photon, resulting in a drop in its total
+- **Context:** ferential operator. It can be shown that the eigenvalues of this operator form a sequence proportional 9,...}. A hydrogen atom, when disturbed, may release a photon, resulting in a drop in its total
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F7. mathematical-expression · PDF p.537 · `low`
 
-$$
-, . . ._{9} }
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `9, . . . }`
-- **Context:** 9, . . . }. A hydrogen atom, when disturbed,
+```text
+, . . ._{9} }
+```
+
+- **Source transcription:** `9,...}`
+- **Context:** 9,...}. A hydrogen atom, when disturbed,
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F8. mathematical-expression · PDF p.537 · `high`
@@ -262,7 +266,7 @@ $$
 ### F10. equation-or-identity · PDF p.537 · `high`
 
 $$
-U_{s}U_{t} = U_{s + t} .
+U_{s}U_{t} = U_{s + t}.
 $$
 
 - **Source transcription:** `UsUt = Us+t.`
@@ -298,7 +302,7 @@ $$
 
 ### T2. Theory statement · PDF p.536-537 · `medium`
 
-This is the uncertainty principle .
+This is the uncertainty principle.
 
 ### T3. Theorem · PDF p.536-537 · `high`
 
@@ -306,7 +310,7 @@ This theorem allows one to determine explicitly the observable operators for sim
 
 ### T4. Theory statement · PDF p.536-537 · `medium`
 
-It can be shown that the eigenvalues of this operator form a sequence proportional to {- 1 , - 1 4 , - 1 9 , . . . } .
+It can be shown that the eigenvalues of this operator form a sequence proportional to {- 1, - 1 4, - 1 9,...}.
 
 ### T5. Theory statement · PDF p.536-537 · `high`
 
@@ -314,11 +318,11 @@ However, quantum systems evolve in time, just as classical systems do: to descri
 
 ### T6. Theory statement · PDF p.536-537 · `high`
 
-Because the passage of s units of time followed by t further units is the same as the passage of s + t units, the unitary operators U t satisfy the group law U s U t = U s + t .
+Because the passage of s units of time followed by t further units is the same as the passage of s + t units, the unitary operators U t satisfy the group law U s U t = U s + t.
 
 ### T7. Theorem · PDF p.536-537 · `high`
 
-An important theorem of Marshall Stone asserts that there is a one-to-one correspondence between unitary groups { U t } and self-adjoint operators E given by the formula d U t i E = t (U t - I). = lim d t t → 0 t = 0 The quantum law of motion is that the generator E corresponding in this way to time evolution is the operator associated with the observable “total energy.” When E is realized as a differential operator on a Hilbert space of functions (as in the examples above), this statement becomes a differential equation, the Schrödinger equation .
+An important theorem of Marshall Stone asserts that there is a one-to-one correspondence between unitary groups {U t} and self-adjoint operators E given by the formula d U t i E = t (U t - I). = lim d t t → 0 t = 0 The quantum law of motion is that the generator E corresponding in this way to time evolution is the operator associated with the observable “total energy.” When E is realized as a differential operator on a Hilbert space of functions (as in the examples above), this statement becomes a differential equation, the Schrödinger equation.
 
 
 ## Mathematical concept inventory

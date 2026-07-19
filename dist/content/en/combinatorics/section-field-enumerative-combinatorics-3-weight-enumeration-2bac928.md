@@ -19,8 +19,7 @@ summary_en: Within “Enumerative and Algebraic Combinatorics,” this section d
 intuition: ''
 objects:
 - formal power series
-- weight enumer-
-- ators
+- weight enumerators
 - formal
 - weight
 - average
@@ -64,8 +63,7 @@ keywords:
 - 枚举与代数组合
 - Enumerative and Algebraic Combinatorics
 - formal power series
-- weight enumer-
-- ators
+- weight enumerators
 - formal
 - weight
 - average
@@ -167,7 +165,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Weight Enumeration：complete mathematical theory card
+# Weight Enumeration: complete mathematical theory card
 
 > 中文: **Weight Enumeration**
 
@@ -188,12 +186,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 无限
 - **Evidence:** PDF p.575-577; confidence `high`
 
-(Usually, but not always, these sets are infinite: for a finite set the corresponding “power series” has only finitely many nonzero terms and is therefore a polynomial.) ∞ n = 0 a n x n is called formal when one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n ! n ! x n is perconvergence.
+(Usually, but not always, these sets are infinite: for a finite set the corresponding “power series” has only finitely many nonzero terms and is therefore a polynomial.) ∞ n = 0 a n x n is called formal when one A power series sheds its analytical connotation as a Taylor series of a function, and thereby obviates the need to worry about n = 0 n! n! x n is perconvergence.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.575 · `high`
 
@@ -288,7 +286,7 @@ $$
 ### F10. mathematical-expression · PDF p.576 · `high`
 
 $$
-x^{age ( person )} ,
+x^{age ( person )},
 $$
 
 - **Source transcription:** `xage(person),`
@@ -297,9 +295,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) =
-$$
+```
 
 - **Source transcription:** `f (x) =`
 - **Context:** \sum xage(person), persons which is a natural extension of the caveman’s formula
@@ -327,9 +327,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.576 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = |A|_{x} \cdot |B|_{x}.
-$$
+```
 
 - **Source transcription:** `= |A|x · |B|x.`
 - **Context:** a∈A b∈B A = {φ} ∪1A ∪2A, |A|x = 1 + x|A|x + x2|A|x,
@@ -338,7 +340,7 @@ $$
 ### F15. equation-or-identity · PDF p.576 · `high`
 
 $$
-f^{′}(1)/f(1) and \sigma ^{2} = f^{′′} (1)/f(1)+\mu -\mu ^{2}
+f^{\\text{prime}}(1)/f(1) \text{and} \sigma ^{2} = f^{\\text{prime} \\text{prime} } (1)/f(1)+\mu -\mu ^{2}
 $$
 
 - **Source transcription:** `f′(1)/f(1) and σ2= f′′(1)/f(1)+μ-μ2`
@@ -347,19 +349,23 @@ $$
 
 ### F16. mathematical-expression · PDF p.576 · `high`
 
-$$
-(a_{1} \cdot \cdot \cdot a_{r} ) is x^{a 1 +\cdot \cdot \cdot + a k}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `(a1 · · · ar ) is xa1+···+ak`
+```text
+(a_{1} \cdot \cdot \cdot a_{r} ) is x^{a 1 +\cdot \cdot \cdot + a k}
+```
+
+- **Source transcription:** `(a1 · · · ar) is xa1+···+ak`
 - **Context:** the weight of 1221 is x6, and, in general, the weight of The general scenario is that we have an interesting (finite or infinite) combinatorial set, let us call it A, and a certain numerical attribute, α : A →N, which assigns
 - **Transcription note:** clean mathematical typography
 
 ### F17. mathematical-expression · PDF p.576 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , \alpha : A \to \mathbb{N}
-$$
+```
 
 - **Source transcription:** `, α : A →N`
 - **Context:** a certain numerical attribute, α : A →N, which assigns
@@ -372,13 +378,13 @@ A = {\phi } \cup 1A \cup 2A,
 $$
 
 - **Source transcription:** `A = {φ} ∪1A ∪2A,`
-- **Context:** b∈B = |A|x · |B|x. |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2 .
+- **Context:** b∈B = |A|x · |B|x. |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2.
 - **Transcription note:** clean mathematical typography
 
 ### F19. equation-or-identity · PDF p.576 · `high`
 
 $$
-f(x) =_{a \in A} x^{\alpha (a)} .
+f(x) =_{a \in A} x^{\alpha (a)}.
 $$
 
 - **Source transcription:** `f(x) =a∈Axα(a).`
@@ -402,7 +408,7 @@ $$
 $$
 
 - **Source transcription:** `|A|x = 1 + x|A|x + x2|A|x,`
-- **Context:** = |A|x · |B|x. A = {φ} ∪1A ∪2A, 1 -x -x2 . |A|x =
+- **Context:** = |A|x · |B|x. A = {φ} ∪1A ∪2A, 1 -x -x2. |A|x =
 - **Transcription note:** clean mathematical typography
 
 ### F22. equation-or-identity · PDF p.576 · `high`
@@ -417,21 +423,23 @@ $$
 
 ### F23. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |A|_{x} =
-$$
+```
 
 - **Source transcription:** `|A|x =`
-- **Context:** |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2 . L = {φ} ∪([L] × L), |L|x = 1 + x|L|2
+- **Context:** |A|x = 1 + x|A|x + x2|A|x, 1 -x -x2. L = {φ} ∪([L] × L), |L|x = 1 + x|L|2
 - **Transcription note:** expression appears truncated
 
 ### F24. mathematical-expression · PDF p.576 · `high`
 
 $$
-1 -x -x^{2} .
+1 -x -x^{2}.
 $$
 
-- **Source transcription:** `1 -x -x2 .`
+- **Source transcription:** `1 -x -x2.`
 - **Context:** A = {φ} ∪1A ∪2A, |A|x = 1 + x|A|x + x2|A|x, |A|x = L = {φ} ∪([L] × L),
 - **Transcription note:** clean mathematical typography
 
@@ -467,22 +475,26 @@ $$
 
 ### F28. mathematical-expression · PDF p.576 · `high`
 
-$$
-[ [ ] [ [ ] [ ] ] ] is x^{5}
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `[ [ ] [ [ ] [ ] ] ] is x5`
-- **Context:** number of bracket pairs [ ]. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
+```text
+[ [ ] [ [ ] [ ] ] ] is x^{5}
+```
+
+- **Source transcription:** `[[] [[] []]] is x5`
+- **Context:** number of bracket pairs []. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
 - **Transcription note:** clean mathematical typography
 
 ### F29. mathematical-expression · PDF p.576 · `medium`
 
-$$
-[ ] is x
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `[ ] is x`
-- **Context:** number of bracket pairs [ ]. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
+```text
+[ ] is x
+```
+
+- **Source transcription:** `[] is x`
+- **Context:** number of bracket pairs []. For example, the weight of hold for weighted counting: just replace | · | by | · |x. For example, decomposes naturally as follows:
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F30. equation-or-identity · PDF p.576 · `high`
@@ -502,14 +514,16 @@ L = {\phi } \cup ([L] \times L),
 $$
 
 - **Source transcription:** `L = {φ} ∪([L] × L),`
-- **Context:** 1 -x -x2 . |A|x = |L|x = 1 + x|L|2 x,
+- **Context:** 1 -x -x2. |A|x = |L|x = 1 + x|L|2 x,
 - **Transcription note:** clean mathematical typography
 
 ### F32. equation-or-identity · PDF p.576 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (if A \cap B = \varnothing
-$$
+```
 
 - **Source transcription:** `(if A ∩B = ∅`
 - **Context:** (if A ∩B = ∅) and
@@ -562,7 +576,7 @@ $$
 $$
 
 - **Source transcription:** `|L|x =1 -1 -4x`
-- **Context:** expression √ . 2x
+- **Context:** expression √. 2x
 - **Transcription note:** clean mathematical typography
 
 ### F38. mathematical-expression · PDF p.577 · `medium`
@@ -571,18 +585,18 @@ $$
 [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]
 $$
 
-- **Source transcription:** `[ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]`
-- **Context:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [ ], while L2’s are [ ] and [ [ ] [ [ ] ] ]. This process continues until we have reached φ down every
+- **Source transcription:** `[[] []] [[]] [[] [[]]]`
+- **Context:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [], while L2’s are [] and [[] [[]]]. This process continues until we have reached φ down every
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F39. equation-or-identity · PDF p.577 · `high`
 
 $$
-L_{1} = [ ] [ ] and L_{2} = [ [ ] ] [ [ ] [ [ ] ] ]. Then L_{1}
+L_{1} = [ ] [ ] \text{and} L_{2} = [ [ ] ] [ [ ] [ [ ] ] ]. \text{then} L_{1}
 $$
 
-- **Source transcription:** `L1 = [ ] [ ] and L2 = [ [ ] ] [ [ ] [ [ ] ] ]. Then L1`
-- **Context:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [ ], while L2’s are [ ] and [ [ ] [ [ ] ] ]. This process continues until we have reached φ down every
+- **Source transcription:** `L1 = [] [] and L2 = [[]] [[] [[]]]. Then L1`
+- **Context:** vertex has either no children or exactly two children. For instance, when we write the legal bracketing dren are φ and [], while L2’s are [] and [[] [[]]]. This process continues until we have reached φ down every
 - **Transcription note:** clean mathematical typography
 
 ### F40. equation-or-identity · PDF p.577 · `high`
@@ -597,9 +611,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.577 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (k-1)m+
-$$
+```
 
 - **Source transcription:** `(k-1)m+`
 - **Context:** number of complete k-ary trees with (k-1)m+1 leaves
@@ -620,15 +636,15 @@ $$
 
 ### T1. Formula / identity · PDF p.575-577 · `medium`
 
-That is, ∑ x age ( person ) , f (x) = persons which is a natural extension of the caveman’s formula of naive counting.
+That is, ∑ x age (person), f (x) = persons which is a natural extension of the caveman’s formula of naive counting.
 
 ### T2. Formula / identity · PDF p.575-577 · `medium`
 
-(Here we allow 0 as a natural number.) Then the weight enumerator of A with respect to α is defined by the formula ∑ x α(a) . f(x) = a ∈ A We shall also use the notation | A | x for f(x) .
+(Here we allow 0 as a natural number.) Then the weight enumerator of A with respect to α is defined by the formula ∑ x α(a). f(x) = a ∈ A We shall also use the notation | A | x for f(x).
 
 ### T3. Formula / identity · PDF p.575-577 · `medium`
 
-Even if one does not, then it is still often possible to get a “nice” formula for a n , or, failing this, to extract the asymptotics.
+Even if one does not, then it is still often possible to get a “nice” formula for a n, or, failing this, to extract the asymptotics.
 
 ### T4. Theorem · PDF p.575-577 · `high`
 
@@ -636,7 +652,7 @@ Even if one does not, then it is still often possible to get a “nice” formul
 
 ### T5. Formula / identity · PDF p.575-577 · `medium`
 
-More than 200 years ago, lagrange [VI.22] devised a beautiful and extremely useful formula for extracting the coefficients of the generating function from the equation it satisfies, now called the Lagrange inversion formula .
+More than 200 years ago, lagrange [VI.22] devised a beautiful and extremely useful formula for extracting the coefficients of the generating function from the equation it satisfies, now called the Lagrange inversion formula.
 
 ### T6. Formula / identity · PDF p.575-577 · `medium`
 

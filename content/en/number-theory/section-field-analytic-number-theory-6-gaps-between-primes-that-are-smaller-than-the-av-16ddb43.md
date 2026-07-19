@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Gaps between Primes That Are Smaller Than the Average：complete mathematical theory card
+# Gaps between Primes That Are Smaller Than the Average: complete mathematical theory card
 
 > 中文: **Gaps between Primes That Are Smaller Than the Average**
 
@@ -126,7 +126,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.365 · `high`
 
@@ -140,9 +140,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.366 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (p_{n \to \infty n + 1} -p_{n})/(\log p_{n}) =
-$$
+```
 
 - **Source transcription:** `n→∞(pn+1 -pn)/(log pn) =`
 - **Context:** secutive primes whose difference is much smaller than four primes). We actually believe that every odd integer greater than 5 is the sum of three primes but the 0. Of course, it is believed that there are infinitely many
@@ -150,9 +152,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.366 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 q, q +
-$$
+```
 
 - **Source transcription:** `q, q +`
 - **Context:** q, q + 2 with q ⩽x we proceed as follows. If we do
@@ -170,9 +174,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.366 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}x (as
-$$
+```
 
 - **Source transcription:** `√x (as`
 - **Context:** ticular, that (11) holds for almost all q up to√x (as
@@ -184,7 +190,7 @@ $$
 )/(_{2} 1
 $$
 
-- **Source transcription:** `2)/( 1`
+- **Source transcription:** `2)/(1`
 - **Context:** Thus we should adjust our guess x/(log x)2by a factor (1 that there exists an integer B such that pn+1 -pn ⩽B of integers that are both not divisible by 3 (or indeed by
 - **Transcription note:** clean mathematical typography
 
@@ -203,7 +209,7 @@ $$
 
 ### T1. Theory statement · PDF p.365-366 · `medium`
 
-However, a recent method of Goldston, Pintz, and Yıldırım, which counts primes in short intervals with simple weighting functions, proves that lim inf n →∞ (p n + 1 - p n )/( log p n ) = 0, and even that there are infinitely many pairs of consecutive primes with difference no larger than about ∫ log p n .
+However, a recent method of Goldston, Pintz, and Yıldırım, which counts primes in short intervals with simple weighting functions, proves that lim inf n →∞ (p n + 1 - p n)/(log p n) = 0, and even that there are infinitely many pairs of consecutive primes with difference no larger than about ∫ log p n.
 
 
 ## Mathematical concept inventory

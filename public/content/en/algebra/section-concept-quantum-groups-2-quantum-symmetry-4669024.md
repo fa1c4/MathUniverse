@@ -137,7 +137,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Quantum Symmetry：complete mathematical theory card
+# Quantum Symmetry: complete mathematical theory card
 
 > 中文: **Quantum Symmetry**
 
@@ -158,19 +158,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.296-297; confidence `medium`
 
-Extrapolating from these two examples, a general “quantum symmetry” means an algebra H equipped with further structure Δ that allows one to form a tensor product V ⊗ W of any two representations V , W of the algebra in an associative manner.
+Extrapolating from these two examples, a general “quantum symmetry” means an algebra H equipped with further structure Δ that allows one to form a tensor product V ⊗ W of any two representations V, W of the algebra in an associative manner.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.296-297; confidence `medium`
 
-This happens for a large class of examples, denoted by U q ( g ) and associated with all complex simple Lie algebras.
+This happens for a large class of examples, denoted by U q (g) and associated with all complex simple Lie algebras.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.297 · `high`
 
@@ -237,7 +237,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `concept-knot-polynomials`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 297
-> III. Mathematical Concepts [III.44] (the Jones knot invariant comes from the example U q ( sl 2 ) , where sl 2 is the Lie algebra of the group
+> III. Mathematical Concepts [III.44] (the Jones knot invariant comes from the example U q (sl 2), where sl 2 is the Lie algebra of the group
 
 
 ## Verification boundary

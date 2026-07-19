@@ -264,7 +264,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Carleson’s Theorem：complete mathematical theory card
+# Carleson’s Theorem: complete mathematical theory card
 
 > 中文: **卡尔松定理**
 
@@ -285,19 +285,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** N ∑ N e i Nθ
 - **Evidence:** PDF p.709-710; confidence `high`
 
-The next major advance, due to dirichlet [VI.36], was a formula for the N th partial sum S N f(θ) , which is defined to be N ∑ a n e i nθ .
+The next major advance, due to dirichlet [VI.36], was a formula for the N th partial sum S N f(θ), which is defined to be N ∑ a n e i nθ.
 
 ### D2. Lebesgue
 
 - **Chinese term:** Lebesgue
 - **Evidence:** PDF p.709-710; confidence `medium`
 
-Finally, given any real number p ⩾ 1, the Lebesgue space L p [ 0 , 2 π] consists of all measurable functions f on [ 0 , 2 π] that are not too big, in the sense that 2 π | f(θ) | p d θ is finite.
+Finally, given any real number p ⩾ 1, the Lebesgue space L p [0, 2 π] consists of all measurable functions f on [0, 2 π] that are not too big, in the sense that 2 π | f(θ) | p d θ is finite.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.709 · `medium`
 
@@ -351,9 +351,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.709 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta \in (0, 2\pi ]
-$$
+```
 
 - **Source transcription:** `θ ∈(0, 2π]`
 - **Context:** θ ∈(0, 2π], then the integral of F is infinite.
@@ -402,7 +404,7 @@ $$
 ### F11. inequality · PDF p.709 · `high`
 
 $$
-|_{n =-\infty}a_{n}|^{2} < \infty .
+|_{n =-\infty}a_{n}|^{2} < \infty.
 $$
 
 - **Source transcription:** `n=-∞|an|2< ∞.`
@@ -421,9 +423,11 @@ $$
 
 ### F13. inequality · PDF p.709 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-\infty < n < \infty
-$$
+```
 
 - **Source transcription:** `(-∞< n < ∞`
 - **Context:** (-∞< n < ∞) satisfying (4) arises as the sequence of
@@ -451,9 +455,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.709 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(\theta )|^{2}d\theta =
-$$
+```
 
 - **Source transcription:** `|f(θ)|2dθ =`
 - **Context:** ∞ \sum |an|2. 2π
@@ -511,9 +517,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.710 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Y_{n} = (X_{1} + \cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `Yn = (X1 + · · · +`
 - **Context:** the Xi are independent.) Therefore, Yn = (X1 + · · · +
@@ -521,9 +529,11 @@ $$
 
 ### F23. limit · PDF p.710 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X_{n})/\sqrt{}n
-$$
+```
 
 - **Source transcription:** `Xn)/√n`
 - **Context:** Xn)/√n has mean 0 and variance 1. The central limit
@@ -541,9 +551,11 @@ $$
 
 ### F25. probability · PDF p.710 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (S_{N \to \infty N} f (\theta )/
-$$
+```
 
 - **Source transcription:** `N→∞(SNf (θ)/`
 - **Context:** \int distributions [III.71 §5]. log N) = 0 almost everywhere when f is in L2[0, 2π], withstood all attempts at improve-
@@ -551,9 +563,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.710 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |S_{N} f(\theta )|
-$$
+```
 
 - **Source transcription:** `|SNf(θ)|`
 - **Context:** A finite group G is said to be simple if its only normal subgroups are the identity subgroup and G itself. To C(f)(θ) = sup N⩾1
@@ -601,9 +615,11 @@ $$
 
 ### F31. inequality · PDF p.710 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = H_{r} <
-$$
+```
 
 - **Source transcription:** `= Hr <`
 - **Context:** and so on. This gives a sequence of subgroups 1 = Hr <
@@ -632,11 +648,11 @@ $$
 ### F34. mathematical-expression · PDF p.710 · `high`
 
 $$
-G_{0}, G_{1}, . . . , G_{r - 1}
+G_{0}, G_{1},..., G_{r - 1}
 $$
 
-- **Source transcription:** `G0, G1, . . . , Gr-1`
-- **Context:** collection G0, G1, . . . , Gr-1 of simple groups (although
+- **Source transcription:** `G0, G1,..., Gr-1`
+- **Context:** collection G0, G1,..., Gr-1 of simple groups (although
 - **Transcription note:** clean mathematical typography
 
 
@@ -644,15 +660,15 @@ $$
 
 ### T1. Theorem · PDF p.709-710 · `high`
 
-Carleson’s Theorem Charles Fefferman Carleson’s theorem asserts that the fourier series [III.27] of a function f in L 2 [ 0 , 2 π] converges almost everywhere.
+Carleson’s Theorem Charles Fefferman Carleson’s theorem asserts that the fourier series [III.27] of a function f in L 2 [0, 2 π] converges almost everywhere.
 
 ### T2. Formula / identity · PDF p.709-710 · `medium`
 
-Fourier obtained the formula for the coefficients a n , and proved that (1) holds in interesting special cases.
+Fourier obtained the formula for the coefficients a n, and proved that (1) holds in interesting special cases.
 
 ### T3. Formula / identity · PDF p.709-710 · `medium`
 
-The next major advance, due to dirichlet [VI.36], was a formula for the N th partial sum S N f(θ) , which is defined to be N ∑ a n e i nθ .
+The next major advance, due to dirichlet [VI.36], was a formula for the N th partial sum S N f(θ), which is defined to be N ∑ a n e i nθ.
 
 ### T4. Formula / identity · PDF p.709-710 · `medium`
 
@@ -660,7 +676,7 @@ S N f(θ) = n =- N Dirichlet realized that the precise meaning of (1) is that N 
 
 ### T5. Formula / identity · PDF p.709-710 · `medium`
 
-More- (3) over, the size of a function f and its Fourier coefficients a n are related by the Plancherel formula : 2 π ∞ ∑ | f(θ) | 2 d θ = | a n | 2 .
+More- (3) over, the size of a function f and its Fourier coefficients a n are related by the Plancherel formula : 2 π ∞ ∑ | f(θ) | 2 d θ = | a n | 2.
 
 ### T6. Formula / identity · PDF p.709-710 · `medium`
 
@@ -672,11 +688,11 @@ If Luzin’s conjecture were true, it would validate Fourier’s vision from the
 
 ### T8. Conjecture · PDF p.709-710 · `high`
 
-For several decades it looked as though Luzin’s conjecture might well be false. kolmogorov [VI.88] constructed a function f in L 1 [ 0 , 2 π] whose Fourier series converges nowhere.
+For several decades it looked as though Luzin’s conjecture might well be false. kolmogorov [VI.88] constructed a function f in L 1 [0, 2 π] whose Fourier series converges nowhere.
 
 ### T9. Theorem · PDF p.709-710 · `high`
 
-Also, a theorem of Kolmogorov, Seliverstov, and Plessner, which asserted that ∫ lim N →∞ (S N f (θ)/ log N) = 0 almost everywhere when f is in L 2 [ 0 , 2 π] , withstood all attempts at improvement for over thirty years.
+Also, a theorem of Kolmogorov, Seliverstov, and Plessner, which asserted that ∫ lim N →∞ (S N f (θ)/ log N) = 0 almost everywhere when f is in L 2 [0, 2 π], withstood all attempts at improvement for over thirty years.
 
 ### T10. Conjecture · PDF p.709-710 · `high`
 
@@ -719,7 +735,7 @@ Cauchy’s Theorem See some fundamental mathematical definitions [I.3 §5.6]
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 709, 710
-> Carleson’s theorem asserts that the fourier series [III.27] of a function f in L 2 [ 0 , 2 π] converges almost everywhere. To understand this statement and appre-
+> Carleson’s theorem asserts that the fourier series [III.27] of a function f in L 2 [0, 2 π] converges almost everywhere. To understand this statement and appre-
 > ematics and its applications. (For a fuller discussion of this, see the fourier transform [III.27] and harmonic analysis [IV.11].) The theorems of Carleson and
 
 ### R2. Holomorphic Functions (I.3 §5.6)
@@ -736,7 +752,7 @@ Cauchy’s Theorem See some fundamental mathematical definitions [I.3 §5.6]
 - **Graph node:** `concept-dimension`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 709
-> b - a . Certain sets E have measure zero, e.g., countable sets, or the cantor set [III.17]; sets of measure zero are regarded as negligibly small.
+> b - a. Certain sets E have measure zero, e.g., countable sets, or the cantor set [III.17]; sets of measure zero are regarded as negligibly small.
 
 ### R4. Function Spaces (III.29)
 
@@ -752,7 +768,7 @@ Cauchy’s Theorem See some fundamental mathematical definitions [I.3 §5.6]
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 709
-> Fourier analysis. The Lebesgue space L 2 [ 0 , 2 π] , which is also a hilbert space [III.37], plays a fundamental role. If f belongs to L 2 [ 0 , 2 π] , then its Fourier
+> Fourier analysis. The Lebesgue space L 2 [0, 2 π], which is also a hilbert space [III.37], plays a fundamental role. If f belongs to L 2 [0, 2 π], then its Fourier
 
 ### R6. Measures (III.55)
 
@@ -760,7 +776,7 @@ Cauchy’s Theorem See some fundamental mathematical definitions [I.3 §5.6]
 - **Graph node:** `concept-measures`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 709
-> nonnegative functions F on [ 0 , 2 π] . He began by defining the measure [III.55] of a set E ⊂ [ 0 , 2 π] . Loosely speaking, the measure of E , written μ(E) , is “what the
+> nonnegative functions F on [0, 2 π]. He began by defining the measure [III.55] of a set E ⊂ [0, 2 π]. Loosely speaking, the measure of E, written μ(E), is “what the
 
 ### R7. Harmonic Analysis (IV.11)
 

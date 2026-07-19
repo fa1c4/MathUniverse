@@ -211,12 +211,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The largest of all the sporadic finite simple groups is called the Monster group .
+> The largest of all the sporadic finite simple groups is called the Monster group.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.83 · `low`
 
@@ -245,34 +245,38 @@ j(z) = e^{- 2 \pi i z} + 744 + 196 884e^{2 \pi i z}
 $$
 
 - **原始转写:** `j(z) = e-2πiz+ 744 + 196 884e2πiz`
-- **英文上下文:** tance in algebraic number theory. It is given as the sum of a series that starts + 21 493 760e4πiz+ 864 299 970e6πiz+ · · · . Rather intriguingly, the coefficient of e2πizin this series
+- **英文上下文:** tance in algebraic number theory. It is given as the sum of a series that starts + 21 493 760e4πiz+ 864 299 970e6πiz+ · · ·. Rather intriguingly, the coefficient of e2πizin this series
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.83 · `high`
 
 $$
-+ \cdot \cdot \cdot ^{z} .
++ \cdot \cdot \cdot ^{z}.
 $$
 
-- **原始转写:** `z+ · · · .`
-- **英文上下文:** + 21 493 760e4πiz+ 864 299 970e6πiz+ · · · .
+- **原始转写:** `z+ · · ·.`
+- **英文上下文:** + 21 493 760e4πiz+ 864 299 970e6πiz+ · · ·.
 - **转写说明:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.83 · `high`
 
-$$
-= 262 537 412 640 768 743.99999999999925 . . . ,
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `= 262 537 412 640 768 743.99999999999925 . . . ,`
+```text
+= 262 537 412 640 768 743.99999999999925 . . . ,
+```
+
+- **原始转写:** `= 262 537 412 640 768 743.99999999999925...,`
 - **英文上下文:** √ eπ
 - **转写说明:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.84 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 , 1, 2, 1, 2, 1, 0, -
-$$
+```
 
 - **原始转写:** `, 1, 2, 1, 2, 1, 0, -`
 - **英文上下文:** at 0: for example, the walk 0, 1, 2, 1, 2, 1, 0, -1 would be
@@ -285,7 +289,7 @@ $$
 
 **中文导读：** 这是“Explaining Apparent Coincidences”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> After studying the coefficients in the series for j(z) , McKay and John Thompson were led to a conjecture that related them all (and not just 196 884) to the Monster group.
+> After studying the coefficients in the series for j(z), McKay and John Thompson were led to a conjecture that related them all (and not just 196 884) to the Monster group.
 
 ### T2. 猜想 · PDF p.83-84 · `high`
 

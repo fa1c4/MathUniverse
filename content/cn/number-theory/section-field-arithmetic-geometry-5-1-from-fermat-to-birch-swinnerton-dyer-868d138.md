@@ -252,18 +252,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> L(E, s) = (13) ′ means that this product is evaluated The notation over all primes apart from a finite set, which is easy to determine from the polynomial f .
+> L(E, s) = (13) ′ means that this product is evaluated The notation over all primes apart from a finite set, which is easy to determine from the polynomial f.
 
 ### D4. 有限
 
 - **英文术语:** finite
 - **证据位置:** PDF p.403-405; confidence `medium`
 
-**中文结构化表述：** 有限 的充要条件为：L(E, 1 ) = 0。
+**中文结构化表述：** 有限 的充要条件为：L(E, 1) = 0。
 
 **原文严谨表述：**
 
-> The elliptic curve E has infinitely many points over Q if and only if L(E, 1 ) = 0.
+> The elliptic curve E has infinitely many points over Q if and only if L(E, 1) = 0.
 
 ### D5. 代数
 
@@ -274,7 +274,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then the complex points of X define a certain subset of C 2 , which we call an algebraic curve .
+> Then the complex points of X define a certain subset of C 2, which we call an algebraic curve.
 
 ### D6. genus的曲线
 
@@ -285,7 +285,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In this case we say that X is a curve of genus g .
+> In this case we say that X is a curve of genus g.
 
 ### D7. étale 上同调
 
@@ -296,12 +296,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In modern language, we say that there is a theory applying to general schemes, called étale cohomology , which mimics the theory of cohomology applying to the topology of varieties over C .
+> In modern language, we say that there is a theory applying to general schemes, called étale cohomology, which mimics the theory of cohomology applying to the topology of varieties over C.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.403 · `high`
 
@@ -325,9 +325,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.403 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** attached to x2+ y2= 1, the behavior of p -Np(X)
@@ -356,7 +358,7 @@ $$
 ### F6. mathematical-expression · PDF p.403 · `high`
 
 $$
-(mod b).^{5}
+(\operatorname{mod} b).^{5}
 $$
 
 - **原始转写:** `(mod b).5`
@@ -445,9 +447,11 @@ $$
 
 ### F15. inequality · PDF p.403 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{p}(E) \le 2\sqrt{}p
-$$
+```
 
 - **原始转写:** `ap(E) ⩽2√p`
 - **英文上下文:** shows that ap(E) ⩽2√p for all but finitely many p.
@@ -486,7 +490,7 @@ $$
 ### F19. equation-or-identity · PDF p.404 · `high`
 
 $$
-L(E, s) =_{p} (1 -a_{p}p^{- s} + p^{1 - 2 s} )^{- 1} .
+L(E, s) =_{p} (1 -a_{p}p^{- s} + p^{1 - 2 s} )^{- 1}.
 $$
 
 - **原始转写:** `L(E, s) =p(1 -app-s + p1-2s)-1.`
@@ -495,9 +499,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.404 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(x, y) =
-$$
+```
 
 - **原始转写:** `F(x, y) =`
 - **英文上下文:** solutions of F(x, y) = 0. Then the complex points of X
@@ -535,9 +541,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.404 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 + 2g\sqrt{}p
-$$
+```
 
 - **原始转写:** `p + 1 + 2g√p`
 - **英文上下文:** primes p, the number of points of X over Fp is at most is widely believed, and supported by many partial results and numerical experiments. We do not have the space here to state the conjecture in full generality.
@@ -545,9 +553,11 @@ $$
 
 ### F25. mathematical-expression · PDF p.404 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 -2g\sqrt{}p -d.
-$$
+```
 
 - **原始转写:** `p + 1 -2g√p -d.`
 - **英文上下文:** primes p, the number of points of X over Fp is at most is widely believed, and supported by many partial results and numerical experiments. We do not have the space here to state the conjecture in full generality.
@@ -565,9 +575,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.405 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(x, y) = x^{2} + y^{2} -
-$$
+```
 
 - **原始转写:** `F(x, y) = x2+ y2-`
 - **英文上下文:** taking the polynomial F(x, y) = x2+ y2-1. In this
@@ -575,9 +587,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.405 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d = 2:
-$$
+```
 
 - **原始转写:** `d = 2:`
 - **英文上下文:** case, it turns out that X(C) has g = 0 and d = 2:
@@ -606,19 +620,19 @@ $$
 
 **中文导读：** 这是“From Fermat to Birch-Swinnerton-Dyer”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Fermat’s last theorem (rightly called “Fermat’s conjecture,” since it is almost impossible to imagine that fermat [VI.12] proved it) asserts that the equation A ℓ + B ℓ = C ℓ , where ℓ is an odd prime, has no solutions in positive integers A , B , C .
+> Fermat’s last theorem (rightly called “Fermat’s conjecture,” since it is almost impossible to imagine that fermat [VI.12] proved it) asserts that the equation A ℓ + B ℓ = C ℓ, where ℓ is an odd prime, has no solutions in positive integers A, B, C.
 
 ### T3. 定理 · PDF p.403-405 · `high`
 
 **中文导读：** 这是“From Fermat to Birch-Swinnerton-Dyer”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, the behavior of the a p is very irregular , as a famous theorem of Mazur shows; not only do the a p fail to vary periodically, even their reductions modulo various primes are irregular!
+> In fact, the behavior of the a p is very irregular, as a famous theorem of Mazur shows; not only do the a p fail to vary periodically, even their reductions modulo various primes are irregular!
 
 ### T4. 定理 · PDF p.403-405 · `high`
 
 **中文导读：** 这是“From Fermat to Birch-Swinnerton-Dyer”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 5 On the other hand—if I may compress a 200-page paper into a slogan—Wiles proved that, when A , B , C is a solution to (11), the reductions mod ℓ of the a p necessarily behaved periodically, contradicting Mazur’s theorem when ℓ> 3.
+> 5 On the other hand—if I may compress a 200-page paper into a slogan—Wiles proved that, when A, B, C is a solution to (11), the reductions mod ℓ of the a p necessarily behaved periodically, contradicting Mazur’s theorem when ℓ> 3.
 
 ### T5. 定理 · PDF p.403-405 · `high`
 
@@ -630,13 +644,13 @@ $$
 
 **中文导读：** 这是“From Fermat to Birch-Swinnerton-Dyer”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This completes the proof of Fermat’s conjecture, and, I hope, bolsters our assertion that the careful study of the values N p (X) is an interesting way to study a variety X !
+> This completes the proof of Fermat’s conjecture, and, I hope, bolsters our assertion that the careful study of the values N p (X) is an interesting way to study a variety X!
 
 ### T7. 定理 · PDF p.403-405 · `high`
 
 **中文导读：** 这是“From Fermat to Birch-Swinnerton-Dyer”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> First of all, if our heuristic N p (E) ∼ p is a good estimate, we might expect that a p (E) is small compared with p ; and, in fact, a theorem of Hasse from the 1930s shows that a p (E) ⩽ 2 √ p for all but finitely many p .
+> First of all, if our heuristic N p (E) ∼ p is a good estimate, we might expect that a p (E) is small compared with p; and, in fact, a theorem of Hasse from the 1930s shows that a p (E) ⩽ 2 √ p for all but finitely many p.
 
 ### T8. 定理 · PDF p.403-405 · `high`
 
@@ -648,13 +662,13 @@ $$
 
 **中文导读：** 这是“From Fermat to Birch-Swinnerton-Dyer”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This implies that a version of the fact above is true, not only for X A,B , but for any equation of the form y 2 = f(x) , where f is a cubic polynomial without repeated roots.
+> This implies that a version of the fact above is true, not only for X A,B, but for any equation of the form y 2 = f(x), where f is a cubic polynomial without repeated roots.
 
 ### T10. 定理 · PDF p.403-405 · `high`
 
 **中文导读：** 这是“From Fermat to Birch-Swinnerton-Dyer”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> What is much deeper—following from the theorem of Wiles, together with later theorems of Breuil, Conrad, Diamond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s .
+> What is much deeper—following from the theorem of Wiles, together with later theorems of Breuil, Conrad, Diamond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s.
 
 ### T11. 猜想 · PDF p.403-405 · `high`
 
@@ -678,7 +692,7 @@ $$
 
 **中文导读：** 这是“From Fermat to Birch-Swinnerton-Dyer”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Kolyvagin proved one direction of this conjecture in 1988: that E has finitely many rational points if L(E, 1 ) ≠ 0.
+> Kolyvagin proved one direction of this conjecture in 1988: that E has finitely many rational points if L(E, 1) ≠ 0.
 
 ### T15. 定理 · PDF p.403-405 · `high`
 
@@ -720,7 +734,7 @@ $$
 
 **中文导读：** 这是“From Fermat to Birch-Swinnerton-Dyer”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It was this parametrization that enabled us to determine a simple formula for the size of X( F p ) in this case.
+> It was this parametrization that enabled us to determine a simple formula for the size of X(F p) in this case.
 
 
 ## 数学概念清单

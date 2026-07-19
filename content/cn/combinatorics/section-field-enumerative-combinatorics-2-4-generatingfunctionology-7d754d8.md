@@ -147,12 +147,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In other ing function f(x) is defined to be words, the terms of the sequence are regarded as the coefficients of a power series in x .
+> In other ing function f(x) is defined to be words, the terms of the sequence are regarded as the coefficients of a power series in x.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.575 · `high`
 
@@ -186,9 +186,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.575 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x):
-$$
+```
 
 - **原始转写:** `f(x):`
 - **英文上下文:** mation about the sequence. For example, if a0 = a1 = 1 and an = an-1 + an-2 when n ⩾2, then we can do the ∞
@@ -196,9 +198,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =_{n = 0} a_{n}x^{n} = a_{0} + a_{1}x +
-$$
+```
 
 - **原始转写:** `f(x) =n=0anxn= a0 + a1x +`
 - **英文上下文:** \sum n=2 ∞
@@ -206,9 +210,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + x +_{n = 2} (aa_{n n - - 1 1} x +_{n} a+_{n - 2}^{n} )x^{= 2 n}
-$$
+```
 
 - **原始转写:** `= 1 + x +n=2(aann--11x +n a+n-2n)x=2n`
 - **英文上下文:** f(x) = n=0 an-2xn = 1 + x +
@@ -226,9 +232,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + x +_{n = 2}
-$$
+```
 
 - **原始转写:** `= 1 + x +n=2`
 - **英文上下文:** an-1xn+ an-2xn n=2 ∞
@@ -256,9 +264,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1 + x + x_{n = 2}
-$$
+```
 
 - **原始转写:** `= 1 + x + xn=2`
 - **英文上下文:** an-1xn-1+ x2 an-2xn-2 n=2 = 1 + x + x(f (x) -1) + x2f(x)
@@ -266,32 +276,36 @@ $$
 
 ### F12. equation-or-identity · PDF p.575 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 == 1 1 + + x (x + + x(f (x) x_{2})f (x). -1) + x^{2}f(x)^{n = 2}
-$$
+```
 
 - **原始转写:** `== 1 1 + + x (x + + x(f (x) x2)f (x). -1) + x2f(x)n=2`
-- **英文上下文:** = 1 + x + x n=2 It follows that 1 -x -x2 .
+- **英文上下文:** = 1 + x + x n=2 It follows that 1 -x -x2.
 - **转写说明:** clean mathematical typography
 
 ### F13. mathematical-expression · PDF p.575 · `high`
 
 $$
-1 -x -x^{2} .
+1 -x -x^{2}.
 $$
 
-- **原始转写:** `1 -x -x2 .`
+- **原始转写:** `1 -x -x2.`
 - **英文上下文:** = 1 + (x + x2)f (x). It follows that f(x) = If one performs a partial-fraction decomposition, and
 - **转写说明:** clean mathematical typography
 
 ### F14. equation-or-identity · PDF p.575 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
-- **英文上下文:** It follows that 1 -x -x2 . If one performs a partial-fraction decomposition, and expands the two resulting terms in a Taylor series, then
+- **英文上下文:** It follows that 1 -x -x2. If one performs a partial-fraction decomposition, and expands the two resulting terms in a Taylor series, then
 - **转写说明:** expression appears truncated
 
 ### F15. mathematical-expression · PDF p.575 · `high`

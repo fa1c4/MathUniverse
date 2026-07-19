@@ -20,8 +20,7 @@ summary_en: Within “Mathematics and Economic Reasoning,” this section develo
   book.
 intuition: ''
 objects:
-- An Inquiry into Well-Being and Destitu-
-- tion
+- An Inquiry into Well-Being and Destitution
 - World Bank Conference on Development Economics 2003
 - Accelerating Development
 - Theory of Value
@@ -29,15 +28,13 @@ objects:
 - of Everybody for the Last 13,000 Years
 - Social
 - Dynamics
-- Learning and Expecta-
-- tions in Macroeconomics
+- Learning and Expectations in Macroeconomics
 - The Escape from Hunger and Premature
 - 'Death, 1700-2100: Europe, America, and the Third World'
 - problems
 - Econometrica
 - The Wealth and Poverty of Nations
-- Eco-
-- nomic Journal
+- Economic Journal
 - Foundations of Economic Analysis
 - Journal of Political
 - Economy
@@ -65,8 +62,7 @@ keywords:
 - VII.8 §10
 - 数学与经济推理
 - Mathematics and Economic Reasoning
-- An Inquiry into Well-Being and Destitu-
-- tion
+- An Inquiry into Well-Being and Destitution
 - World Bank Conference on Development Economics 2003
 - Accelerating Development
 - Theory of Value
@@ -74,15 +70,13 @@ keywords:
 - of Everybody for the Last 13,000 Years
 - Social
 - Dynamics
-- Learning and Expecta-
-- tions in Macroeconomics
+- Learning and Expectations in Macroeconomics
 - The Escape from Hunger and Premature
 - 'Death, 1700-2100: Europe, America, and the Third World'
 - problems
 - Econometrica
 - The Wealth and Poverty of Nations
-- Eco-
-- nomic Journal
+- Economic Journal
 - Foundations of Economic Analysis
 - Journal of Political
 - Economy
@@ -151,7 +145,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Differences in Economic Life among Similar People：complete mathematical theory card
+# Differences in Economic Life among Similar People: complete mathematical theory card
 
 > 中文: **Differences in Economic Life among Similar People**
 
@@ -171,7 +165,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.932 · `high`
 

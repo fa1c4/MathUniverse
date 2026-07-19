@@ -246,7 +246,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.376 · `high`
 
@@ -281,7 +281,7 @@ $$
 ### F4. equation-or-identity · PDF p.376 · `high`
 
 $$
-(a_{2} + b) and v = 1
+(a_{2} + b) \text{and} v = 1
 $$
 
 - **原始转写:** `2(a + b) and v = 1`
@@ -331,11 +331,11 @@ $$
 ### F9. mathematical-expression · PDF p.377 · `high`
 
 $$
-(a_{1}, a_{2}, . . . , a_{k})
+(a_{1}, a_{2},..., a_{k})
 $$
 
-- **原始转写:** `(a1, a2, . . . , ak)`
-- **英文上下文:** tor (a1, a2, . . . , ak). Since squares are detected by all
+- **原始转写:** `(a1, a2,..., ak)`
+- **英文上下文:** tor (a1, a2,..., ak). Since squares are detected by all
 - **转写说明:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.377 · `high`
@@ -345,14 +345,16 @@ $$
 $$
 
 - **原始转写:** `414342222---164916491649 = = = 32 115 200,,,`
-- **英文上下文:** a square, and so be able to use Fermat’s method. Let’s try it: ... Well, no squares yet, which is not surprising, since the
+- **英文上下文:** a square, and so be able to use Fermat’s method. Let’s try it:... Well, no squares yet, which is not surprising, since the
 - **转写说明:** clean mathematical typography
 
 ### F11. equation-or-identity · PDF p.377 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2^{5}3^{0}5^{0}
-$$
+```
 
 - **原始转写:** `= 253050`
 - **英文上下文:** third numbers, which are 32 = 253050and 200 =
@@ -411,7 +413,7 @@ $$
 ### F17. mathematical-expression · PDF p.377 · `high`
 
 $$
-(41 \cdot 43)^{2} \equiv 80^{2} (mod 1649).
+(41 \cdot 43)^{2} \equiv 80^{2} (\operatorname{mod} 1649).
 $$
 
 - **原始转写:** `(41 · 43)2≡802(mod 1649).`
@@ -420,9 +422,11 @@ $$
 
 ### F18. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{2} \equiv v^{2} (
-$$
+```
 
 - **原始转写:** `u2≡v2(`
 - **英文上下文:** That is, we have a pair u, v with u2≡v2(mod 1649).
@@ -430,9 +434,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{2}-v^{2} =
-$$
+```
 
 - **原始转写:** `u2-v2=`
 - **英文上下文:** This is not quite the same as having u2-v2= 1649, but
@@ -470,9 +476,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u -v (or u + v
-$$
+```
 
 - **原始转写:** `u -v (or u + v`
 - **英文上下文:** computation of the GCD of u -v (or u + v) with
@@ -480,9 +488,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u = 41\cdot 43 \equiv 114 (
-$$
+```
 
 - **原始转写:** `u = 41·43 ≡114 (`
 - **英文上下文:** u = 41·43 ≡114 (mod 1649), and so we see instantly
@@ -500,9 +510,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u ̸\equiv \pm v (
-$$
+```
 
 - **原始转写:** `u ̸≡±v (`
 - **英文上下文:** that u ̸≡±v (mod 1649), so we are in business. The
@@ -510,9 +522,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -80 =
-$$
+```
 
 - **原始转写:** `-80 =`
 - **英文上下文:** GCD of 114 -80 = 34 with 1649 is 17. Dividing, we see
@@ -520,9 +534,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 17 \cdot
-$$
+```
 
 - **原始转写:** `= 17 ·`
 - **英文上下文:** that 1649 = 17 · 97, and we are done.
@@ -550,9 +566,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.377 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 j^{2} \equiv f(j) (
-$$
+```
 
 - **原始转写:** `j2≡f(j) (`
 - **英文上下文:** viewed these as congruences j2≡f(j) (mod n). Then
@@ -571,7 +589,7 @@ $$
 ### F33. mathematical-expression · PDF p.377 · `high`
 
 $$
-u^{2} \equiv v^{2} (mod n). Since u ̸\equiv \pm v (mod n)
+u^{2} \equiv v^{2} (\operatorname{mod} n). \text{since} u \not\equiv \pm v (\operatorname{mod} n)
 $$
 
 - **原始转写:** `u2≡v2(mod n). Since u ̸≡±v (mod n)`
@@ -580,9 +598,11 @@ $$
 
 ### F34. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{k} \equiv 1 (
-$$
+```
 
 - **原始转写:** `uk≡1 (`
 - **英文上下文:** orem there are many numbers u with uk≡1 (mod p)
@@ -590,9 +610,11 @@ $$
 
 ### F35. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{k} ̸\equiv 1 (
-$$
+```
 
 - **原始转写:** `uk̸≡1 (`
 - **英文上下文:** and uk̸≡1 (mod q). Say you have one of these, and let
@@ -600,9 +622,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n)^{2 / 3} ),
-$$
+```
 
 - **原始转写:** `n)2/3),`
 - **英文上下文:** conjectured time complexity of the type prime p we have the multiplicative group [I.3 §2.1] of the p -1 nonzero residues mod p. Furthermore, when for a value of c slightly below 2. For composite numbers
@@ -610,9 +634,11 @@ $$
 
 ### F37. mathematical-expression · PDF p.378 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (c(\log n)^{1 / 3} (
-$$
+```
 
 - **原始转写:** `(c(log n)1/3(`
 - **英文上下文:** conjectured time complexity of the type prime p we have the multiplicative group [I.3 §2.1] of the p -1 nonzero residues mod p. Furthermore, when for a value of c slightly below 2. For composite numbers
@@ -620,9 +646,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{3} + ax + b (
-$$
+```
 
 - **原始转写:** `x3+ ax + b (`
 - **英文上下文:** x3+ ax + b (mod p), for given integers a, b with
@@ -640,9 +668,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 + 2\sqrt{}p
-$$
+```
 
 - **原始转写:** `p + 1 + 2√p`
 - **英文上下文:** always lies between p + 1 -2√p and p + 1 + 2√p (see
@@ -650,9 +680,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 -2\sqrt{}p
-$$
+```
 
 - **原始转写:** `p + 1 -2√p`
 - **英文上下文:** always lies between p + 1 -2√p and p + 1 + 2√p (see
@@ -681,7 +713,7 @@ $$
 ### F44. mathematical-expression · PDF p.379 · `high`
 
 $$
-y^{2}z \equiv x^{3} + axz^{2} + bz^{3} (mod p).
+y^{2}z \equiv x^{3} + axz^{2} + bz^{3} (\operatorname{mod} p).
 $$
 
 - **原始转写:** `y2z ≡x3+ axz2+ bz3(mod p).`
@@ -720,9 +752,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z_{k} \equiv 0 (
-$$
+```
 
 - **原始转写:** `zk ≡0 (`
 - **英文上下文:** point at infinity mod p, then zk ≡0 (mod p), and if it
@@ -730,9 +764,11 @@ $$
 
 ### F49. mathematical-expression · PDF p.379 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z_{k} ̸\equiv 0 (
-$$
+```
 
 - **原始转写:** `zk ̸≡0 (`
 - **英文上下文:** is not the point at infinity mod q, then zk ̸≡0 (mod q).
@@ -763,13 +799,13 @@ $$
 
 **中文导读：** 这是“Factoring Composite Numbers”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> First of all, by Fermat’s little theorem there are many numbers u with u k ≡ 1 ( mod p) and u k ̸≡ 1 ( mod q) .
+> First of all, by Fermat’s little theorem there are many numbers u with u k ≡ 1 (mod p) and u k ̸≡ 1 (mod q).
 
 ### T5. 公式性陈述 · PDF p.376-379 · `medium`
 
 **中文导读：** 这是“Factoring Composite Numbers”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We are exploiting the fact that u k is the group identity mod p , but not mod q .
+> We are exploiting the fact that u k is the group identity mod p, but not mod q.
 
 ### T6. 猜想 · PDF p.376-379 · `high`
 
@@ -781,7 +817,7 @@ $$
 
 **中文导读：** 这是“Factoring Composite Numbers”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> We conjecture that the expected time for the elliptic curve method to find the least prime factor p of n is about exp 2 log p log log p arithmetic operations mod n .
+> We conjecture that the expected time for the elliptic curve method to find the least prime factor p of n is about exp 2 log p log log p arithmetic operations mod n.
 
 ### T8. 猜想 · PDF p.376-379 · `high`
 

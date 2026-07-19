@@ -189,7 +189,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We say that p is a fiber bundle , with fiber F , if every fiber of p is homeomorphic to the same space F .
+> We say that p is a fiber bundle, with fiber F, if every fiber of p is homeomorphic to the same space F.
 
 ### D2. total 空间
 
@@ -200,7 +200,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We call B the base space and E the total space .
+> We call B the base space and E the total space.
 
 ### D3. vector
 
@@ -222,7 +222,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A line bundle means a vector bundle of rank 1; for example, we can view the Möbius strip (not including its boundary) as a line bundle over the circle S 1 .
+> A line bundle means a vector bundle of rank 1; for example, we can view the Möbius strip (not including its boundary) as a line bundle over the circle S 1.
 
 ### D5. fiber bundle
 
@@ -233,7 +233,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For any fiber bundle, a section means a continuous map from the base space B to the total space E that maps each point x in B to some point in the fiber over x .
+> For any fiber bundle, a section means a continuous map from the base space B to the total space E that maps each point x in B to some point in the fiber over x.
 
 ### D6. vector 域
 
@@ -244,7 +244,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A section of the tangent bundle of a manifold is called a vector field .
+> A section of the tangent bundle of a manifold is called a vector field.
 
 ### D7. vector 域
 
@@ -255,7 +255,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The tangent bundle of an n -manifold M is trivial if and only if we can find n vector fields that are linearly independent at every point of M .
+> The tangent bundle of an n -manifold M is trivial if and only if we can find n vector fields that are linearly independent at every point of M.
 
 ### D8. Euler characteristic
 
@@ -266,7 +266,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since the dimension of TM is precisely double that of M , the discussion of intersection numbers in section 1 gives a well-defined integer M 2 = M · M , the self-intersection number of M inside TM ; this is called the Euler characteristic χ(M) .
+> Since the dimension of TM is precisely double that of M, the discussion of intersection numbers in section 1 gives a well-defined integer M 2 = M · M, the self-intersection number of M inside TM; this is called the Euler characteristic χ(M).
 
 ### D9. Chern classes
 
@@ -282,7 +282,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.415 · `high`
 
@@ -316,9 +316,11 @@ $$
 
 ### F4. inequality · PDF p.416 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le x \le 1}
-$$
+```
 
 - **原始转写:** `⩽x ⩽1}`
 - **英文上下文:** structing it: one is to take the strip {(x, y) : 0 ⩽x ⩽1}
@@ -427,11 +429,11 @@ $$
 ### F15. mathematical-expression · PDF p.417 · `high`
 
 $$
-c_{1}(E), . . . , c_{n}(E)
+c_{1}(E),..., c_{n}(E)
 $$
 
-- **原始转写:** `c1(E), . . . , cn(E)`
-- **英文上下文:** the Chern classes of E are a sequence c1(E), . . . , cn(E)
+- **原始转写:** `c1(E),..., cn(E)`
+- **英文上下文:** the Chern classes of E are a sequence c1(E),..., cn(E)
 - **转写说明:** clean mathematical typography
 
 ### F16. mathematical-expression · PDF p.417 · `high`
@@ -466,9 +468,11 @@ $$
 
 ### F19. inequality · PDF p.417 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le j \le n,
-$$
+```
 
 - **原始转写:** `⩽j ⩽n,`
 - **英文上下文:** classes have a similar interpretation. For any 1 ⩽j ⩽n,

@@ -80,7 +80,7 @@ relations:
 
 ### PDF p.518 / book p.495
 
-> If the function F One of the methods introduced by Poincaré during has an inverse F-1, then we can iterate both forwards his study of the three-body problem was a reduction and backwards and obtain the full orbit of x0 as the from a continuous dynamical system, in dimension n, bi-infinite sequence . . . , x-2, x-1, x0, x1, x2, . . . , where say, to an associated discrete dynamical system, a mapxk = F(xk-1) and, equivalently, xk-1 = F-1(xk), for all ping in dimension n -1.
+> If the function F One of the methods introduced by Poincaré during has an inverse F-1, then we can iterate both forwards his study of the three-body problem was a reduction and backwards and obtain the full orbit of x0 as the from a continuous dynamical system, in dimension n, bi-infinite sequence..., x-2, x-1, x0, x1, x2,..., where say, to an associated discrete dynamical system, a mapxk = F(xk-1) and, equivalently, xk-1 = F-1(xk), for all ping in dimension n -1.
 
 ## Linked knowledge cards
 

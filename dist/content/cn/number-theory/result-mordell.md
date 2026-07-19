@@ -296,7 +296,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A curve of this kind, defined by one or more polynomial equations, is called an algebraic curve .
+> A curve of this kind, defined by one or more polynomial equations, is called an algebraic curve.
 
 ### D2. 复
 
@@ -340,12 +340,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If we think of it as a curve in R 2 , then we can define a binary R ' Q E P L R Figure 1 The group law for an elliptic curve. operation on it as follows: given any two points P and Q on E , let L be the line through P and Q (where we define this to be the tangent to the curve at P if P = Q).
+> If we think of it as a curve in R 2, then we can define a binary R ' Q E P L R Figure 1 The group law for an elliptic curve. operation on it as follows: given any two points P and Q on E, let L be the line through P and Q (where we define this to be the tangent to the curve at P if P = Q).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.743 · `high`
 
@@ -359,9 +359,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.743 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a^{3} + b^{3} =
-$$
+```
 
 - **原始转写:** `a3+ b3=`
 - **英文上下文:** to the equation a3+ b3= 1: indeed, if we had integers
@@ -419,9 +421,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.744 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{3} + v^{3} =
-$$
+```
 
 - **原始转写:** `u3+ v3=`
 - **英文上下文:** the plane curve u3+ v3= 1, which is a simpler object
@@ -429,9 +433,11 @@ $$
 
 ### F9. definition · PDF p.744 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = Q).
-$$
+```
 
 - **原始转写:** `= Q).`
 - **英文上下文:** define this to be the tangent to the curve at P if P = Q).
@@ -449,9 +455,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.744 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u^{2} + v^{2} =
-$$
+```
 
 - **原始转写:** `u2+ v2=`
 - **英文上下文:** u2+ v2= 1, which corresponds to the Diophantine
@@ -469,9 +477,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.744 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (u, v) \mapsto u+
-$$
+```
 
 - **原始转写:** `(u, v) ↦u+`
 - **英文上下文:** shows that the function (u, v) ↦u+iv is a homeomor-
@@ -564,25 +574,25 @@ $$
 
 **中文导读：** 这是“曲线上的有理点与 Mordell 猜想”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Rational Points on Curves and the Mordell Conjecture Suppose that we wish to study a Diophantine equation such as x 3 + y 3 = z 3 .
+> Rational Points on Curves and the Mordell Conjecture Suppose that we wish to study a Diophantine equation such as x 3 + y 3 = z 3.
 
 ### T2. 猜想 · PDF p.743-745 · `high`
 
 **中文导读：** 这是“曲线上的有理点与 Mordell 猜想”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Rational Points on Curves and the Mordell Conjecture The advantage of doing this is that it reduces the number of variables by 1 and focuses our attention on the plane curve u 3 + v 3 = 1, which is a simpler object than the surface x 3 + y 3 = z 3 .
+> Rational Points on Curves and the Mordell Conjecture The advantage of doing this is that it reduces the number of variables by 1 and focuses our attention on the plane curve u 3 + v 3 = 1, which is a simpler object than the surface x 3 + y 3 = z 3.
 
 ### T3. 理论陈述 · PDF p.743-745 · `medium`
 
 **中文导读：** 这是“曲线上的有理点与 Mordell 猜想”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This shows that the function (u, v) ↦ u + i v is a homeomorphism from the curve to the set C \ { 0 } of all nonzero complex numbers, which itself is homeomorphic to a sphere with two points removed.
+> This shows that the function (u, v) ↦ u + i v is a homeomorphism from the curve to the set C \ {0} of all nonzero complex numbers, which itself is homeomorphic to a sphere with two points removed.
 
 ### T4. 理论陈述 · PDF p.743-745 · `high`
 
 **中文导读：** 这是“曲线上的有理点与 Mordell 猜想”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If we think of it as a curve in R 2 , then we can define a binary R ' Q E P L R Figure 1 The group law for an elliptic curve. operation on it as follows: given any two points P and Q on E , let L be the line through P and Q (where we define this to be the tangent to the curve at P if P = Q).
+> If we think of it as a curve in R 2, then we can define a binary R ' Q E P L R Figure 1 The group law for an elliptic curve. operation on it as follows: given any two points P and Q on E, let L be the line through P and Q (where we define this to be the tangent to the curve at P if P = Q).
 
 ### T5. 公式性陈述 · PDF p.743-745 · `medium`
 
@@ -606,7 +616,7 @@ $$
 
 **中文导读：** 这是“曲线上的有理点与 Mordell 猜想”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If you calculate 5P using the group law, then you obtain the point ( - 5 248 681 / 4 020 025, 16 718 705 378 / 8 060 150 125 ) .
+> If you calculate 5P using the group law, then you obtain the point (- 5 248 681 / 4 020 025, 16 718 705 378 / 8 060 150 125).
 
 ### T9. 猜想 · PDF p.743-745 · `high`
 
@@ -666,7 +676,7 @@ $$
 
 **中文导读：** 这是“曲线上的有理点与 Mordell 猜想”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> One cannot expect such a variety to contain only finitely many rational points, but a higher-dimensional analogue of the Mordell conjecture, due to Serge Lang, asserts that the rational points on a variety X of general type must all be contained in a union of finitely many lower-dimensional subvarieties of X .
+> One cannot expect such a variety to contain only finitely many rational points, but a higher-dimensional analogue of the Mordell conjecture, due to Serge Lang, asserts that the rational points on a variety X of general type must all be contained in a union of finitely many lower-dimensional subvarieties of X.
 
 ### T19. 猜想 · PDF p.743-745 · `high`
 

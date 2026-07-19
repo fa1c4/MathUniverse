@@ -184,7 +184,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Braid Groups：complete mathematical theory card
+# Braid Groups: complete mathematical theory card
 
 > 中文: **辫群**
 
@@ -210,12 +210,12 @@ These relations have subsequently acquired importance in statistical physics, wh
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.183 · `high`
 
 $$
-(\sigma _{i})_{1 \le i \le n - 1} ,
+(\sigma _{i})_{1 \le i \le n - 1},
 $$
 
 - **Source transcription:** `(σi)1⩽i⩽n-1,`
@@ -245,18 +245,20 @@ $$
 ### F4. mathematical-expression · PDF p.184 · `medium`
 
 $$
-{1, . . . , n}
+{1,..., n}
 $$
 
-- **Source transcription:** `{1, . . . , n}`
-- **Context:** permutations [III.68] of {1, . . . , n}. Indeed, any braid
+- **Source transcription:** `{1,..., n}`
+- **Context:** permutations [III.68] of {1,..., n}. Indeed, any braid
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F5. matrix · PDF p.184 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \to S_{n}
-$$
+```
 
 - **Source transcription:** `→Sn`
 - **Context:** can be written as an n × n matrix whose determinant gives a surjective homomorphism Bn [III.15] is nonzero. This group and its subgroups are of maps σi to the transposition (i, i+1). This is not an iso-
@@ -294,9 +296,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.184 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⟨\alpha v, \alpha w⟩=
-$$
+```
 
 - **Source transcription:** `⟨αv, αw⟩=`
 - **Context:** sional real inner-product space such that ⟨αv, αw⟩=
@@ -307,11 +311,11 @@ $$
 
 ### T1. Formula / identity · PDF p.183-184 · `medium`
 
-In our example, Y = X - 1 , since “pulling all the strings tight” shows that XY is isotopic to the trivial braid (figure 3), which acts as the identity.
+In our example, Y = X - 1, since “pulling all the strings tight” shows that XY is isotopic to the trivial braid (figure 3), which acts as the identity.
 
 ### T2. Formula / identity · PDF p.183-184 · `medium`
 
-In fact, σ i has infinite order, whereas the transposition (i, i + 1 ) squares to the identity.
+In fact, σ i has infinite order, whereas the transposition (i, i + 1) squares to the identity.
 
 ### T3. Formula / identity · PDF p.183-184 · `medium`
 
@@ -320,7 +324,7 @@ In groups defined by generators and relations it is usually difficult (there bei
 
 ## Mathematical concept inventory
 
-- **F. E. A. Johnson — F. E. . Johnson** · PDF p.183
+- **F. E. A. Johnson — F. E.. Johnson** · PDF p.183
 - **braid — braid** · PDF p.183
 - **braid isotopy — braid isotopy** · PDF p.183
 - **trivial — trivial** · PDF p.183
@@ -338,7 +342,7 @@ In groups defined by generators and relations it is usually difficult (there bei
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 183
-> the “same” braid. This notion of “sameness” is an equivalence relation [I.2 §2.3] called braid isotopy . Braids may be composed as follows: arrange a pair of
+> the “same” braid. This notion of “sameness” is an equivalence relation [I.2 §2.3] called braid isotopy. Braids may be composed as follows: arrange a pair of
 
 ### R2. Knot Polynomials (III.44)
 
@@ -354,7 +358,7 @@ In groups defined by generators and relations it is usually difficult (there bei
 - **Graph node:** `concept-permutation-groups`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 184
-> Figure 4 The generator σ i . permutations [III.68] of { 1 , . . . , n } . Indeed, any braid determines a permutation by the rule
+> Figure 4 The generator σ i. permutations [III.68] of {1,..., n}. Indeed, any braid determines a permutation by the rule
 
 ### R4. Geometric and Combinatorial Group Theory (IV.10)
 
@@ -362,7 +366,7 @@ In groups defined by generators and relations it is usually difficult (there bei
 - **Graph node:** `field-geometric-group-theory`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 184
-> (see geometric and combinatorial group theory [IV.10]). For B n , Artin solved this problem geometrically, by “combing the braid.” An alternative algebraic
+> (see geometric and combinatorial group theory [IV.10]). For B n, Artin solved this problem geometrically, by “combing the braid.” An alternative algebraic
 
 
 ## Verification boundary

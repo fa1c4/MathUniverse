@@ -103,7 +103,7 @@ relations:
 
 ### PDF p.267 / book p.244
 
-> For examan abstract notion that would capture the main ingreple, if we take C = 2 and start with z0 = 1, then dients of the structure of a set of vectors in a vector the sequence goes 1, 3, 11, 123, 15 131, . . . and clearly space [I.3 §2.3], while avoiding any explicit mention of tends to infinity, whereas if we start with z0 equal to 1 √ linear independence.
+> For examan abstract notion that would capture the main ingreple, if we take C = 2 and start with z0 = 1, then dients of the structure of a set of vectors in a vector the sequence goes 1, 3, 11, 123, 15 131,... and clearly space [I.3 §2.3], while avoiding any explicit mention of tends to infinity, whereas if we start with z0 equal to 1 √ linear independence.
 
 ## 关联知识卡
 

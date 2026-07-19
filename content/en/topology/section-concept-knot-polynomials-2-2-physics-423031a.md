@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Physics：complete mathematical theory card
+# Physics: complete mathematical theory card
 
 > 中文: **Physics**
 

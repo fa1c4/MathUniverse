@@ -103,8 +103,7 @@ keywords:
 - presented
 - recursively enumerable
 - not
-- recur-
-- sive set
+- recursive set
 - both
 - recursively
 - presentable
@@ -113,8 +112,7 @@ keywords:
 - is recursively presentable if and only
 - if it is isomorphic to a subgroup of a finitely presented
 - group
-- topo-
-- logical group theory
+- topological group theory
 - two-dimensional complex
 - vertices
 - edges
@@ -142,8 +140,7 @@ keywords:
 - Milnor-Švarc lemma
 - length space
 - classify finitely generated groups up to
-- Gromov’s polynomial-
-- growth theorem
+- Gromov’s polynomial-growth theorem
 - commutator
 - -step nilpotent
 - nilpotent
@@ -186,8 +183,7 @@ keywords:
 - commutative transitive
 - Metric Spaces of
 - Non-Positive Curvature
-- Proceedings of the International Congress of Mathemati-
-- cians, Warszawa, Poland, 1983
+- Proceedings of the International Congress of Mathematicians, Warszawa, Poland, 1983
 - Geometric Group Theory
 - Combinatorial Group
 - Theory
@@ -861,7 +857,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Geometric and Combinatorial Group Theory：complete mathematical theory card
+# Geometric and Combinatorial Group Theory: complete mathematical theory card
 
 > 中文: **几何与组合群论**
 
@@ -882,7 +878,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 组合群
 - **Evidence:** PDF p.454-471; confidence `high`
 
-Roughly speaking, combinatorial group theory is the study of groups defined in terms of presentations , that is, by means of generators and relations.
+Roughly speaking, combinatorial group theory is the study of groups defined in terms of presentations, that is, by means of generators and relations.
 
 ### D2. and
 
@@ -917,7 +913,7 @@ We define a set of generators for a group Γ to be a subset S ⊂ Γ such that e
 - **Chinese term:** symbols的string
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-When we talk about “the product” of some elements of Γ , it sounds as though we are referring to another element of Γ , but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a , b , and c as generators in the set S .
+When we talk about “the product” of some elements of Γ, it sounds as though we are referring to another element of Γ, but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a, b, and c as generators in the set S.
 
 ### D7. free group
 
@@ -931,14 +927,14 @@ More formally, we define two such words to be equivalent and say that the elemen
 - **Chinese term:** 自由群
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-One is to imitate the above discussion of the free group itself, except that now we say that two words are equivalent if you can get from one to the other by inserting or deleting not just inverse pairs but also one of the words a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , or (bc) 3 .
+One is to imitate the above discussion of the free group itself, except that now we say that two words are equivalent if you can get from one to the other by inserting or deleting not just inverse pairs but also one of the words a 2, b 2, c 2, (ab) 6, (ac) 6, or (bc) 3.
 
 ### D9. presentation
 
 - **Chinese term:** presentation
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-Then any choice of path-connected open subset U ⊂ X such that the images of U cover all of X gives rise to a presentation Γ = ⟨ S | R ⟩ , where S = { γ ∈ Γ | γ(U) ∩ U ̸= ∅} and R consists of all words w ∈ F(S) of length at most 3 such that w = 1 in Γ .
+Then any choice of path-connected open subset U ⊂ X such that the images of U cover all of X gives rise to a presentation Γ = ⟨ S | R ⟩, where S = {γ ∈ Γ | γ(U) ∩ U ̸= ∅} and R consists of all words w ∈ F(S) of length at most 3 such that w = 1 in Γ.
 
 ### D10. word problem
 
@@ -966,14 +962,14 @@ There was one relation for each crossing in the diagram and he argued that the r
 - **Chinese term:** 群论
 - **Evidence:** PDF p.454-471; confidence `high`
 
-The first method that is taught in a typical course on group theory is to take the Cartesian product G 1 × G 2 : a typical element has the form (g, h) with g ∈ G 1 and h ∈ G 2 , and the product of (g, h) with (g ′ , h ′ ) is defined to be (gg ′ , hh ′ ) .
+The first method that is taught in a typical course on group theory is to take the Cartesian product G 1 × G 2 : a typical element has the form (g, h) with g ∈ G 1 and h ∈ G 2, and the product of (g, h) with (g ′, h ′) is defined to be (gg ′, hh ′).
 
 ### D14. presentation
 
 - **Chinese term:** presentation
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-(These are the standard pros and cons of defining an object by means of a universal property.) In the present setting, existence is easily established using presentations: let ⟨ A 1 | R 1 ⟩ be a presentation of Γ 1 and let ⟨ A 2 | R 2 ⟩ be a presentation of Γ 2 , with A 1 and A 2 disjoint, and then define Γ 1 ∗ Γ 2 to be ⟨ A 1 ⊔ A 2 | R 1 ⊔ R 2 ⟩ (where ⊔ denotes a union of disjoint sets).
+(These are the standard pros and cons of defining an object by means of a universal property.) In the present setting, existence is easily established using presentations: let ⟨ A 1 | R 1 ⟩ be a presentation of Γ 1 and let ⟨ A 2 | R 2 ⟩ be a presentation of Γ 2, with A 1 and A 2 disjoint, and then define Γ 1 ∗ Γ 2 to be ⟨ A 1 ⊔ A 2 | R 1 ⊔ R 2 ⟩ (where ⊔ denotes a union of disjoint sets).
 
 ### D15. free product
 
@@ -987,14 +983,14 @@ As in the example of the free product, one can define the “freest product that
 - **Chinese term:** amalgamated 自由 product
 - **Evidence:** PDF p.454-471; confidence `high`
 
-This group is called the amalgamated free product of Γ 1 and Γ 2 along A 1 and A 2 .
+This group is called the amalgamated free product of Γ 1 and Γ 2 along A 1 and A 2.
 
 ### D17. stable letter
 
 - **Chinese term:** stable letter
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-Thus, given Γ = ⟨ A | R ⟩ , we introduce a symbol t ∉ A (usually called the stable letter ), we choose for each b ∈ B 1 words b, ˆ b ˜ ∈ F(A) with b ˆ = b and b ˜ = ψ(b) in Γ , and we define Γ ∗ ψ = ⟨ A, t | R, t bt ˆ - 1 b ˜ - 1 (b ∈ B 1 ) ⟩ .
+Thus, given Γ = ⟨ A | R ⟩, we introduce a symbol t ∉ A (usually called the stable letter), we choose for each b ∈ B 1 words b, ˆ b ˜ ∈ F(A) with b ˆ = b and b ˜ = ψ(b) in Γ, and we define Γ ∗ ψ = ⟨ A, t | R, t bt ˆ - 1 b ˜ - 1 (b ∈ B 1) ⟩.
 
 ### D18. HNN extension
 
@@ -1008,14 +1004,14 @@ This group is called an HNN extension of Γ (after Higman, Neumann, and Neumann)
 - **Chinese term:** 自由 Burnside 群
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-5.1 The Burnside Problem Given an exponent m , one clarifies the problem at hand by considering the free Burnside group B n,m given by the presentation ⟨ a 1 , . . . , a n | R m ⟩ , where R m consists of all m th powers in the free group F(a 1 , . . . , a n ) .
+5.1 The Burnside Problem Given an exponent m, one clarifies the problem at hand by considering the free Burnside group B n,m given by the presentation ⟨ a 1,..., a n | R m ⟩, where R m consists of all m th powers in the free group F(a 1,..., a n).
 
 ### D20. a finitely
 
 - **Chinese term:** 有限生成地
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-Therefore, there exists a finitely generated infinite group with all elements of the same finite order if and only if, for suitable values of n and m , the group B n,m is infinite.
+Therefore, there exists a finitely generated infinite group with all elements of the same finite order if and only if, for suitable values of n and m, the group B n,m is infinite.
 
 ### D21. Hopfian
 
@@ -1029,21 +1025,21 @@ Therefore, there exists a finitely generated infinite group with all elements of
 - **Chinese term:** residually 有限
 - **Evidence:** PDF p.454-471; confidence `high`
 
-(If you want to convince yourself how useful this lemma is, set p = 3 and try to prove directly that c is not equal to the identity in the group B just defined.) 5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite , which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
+(If you want to convince yourself how useful this lemma is, set p = 3 and try to prove directly that c is not equal to the identity in the group B just defined.) 5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite, which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
 
 ### D23. recursively enumerable
 
 - **Chinese term:** recursively enumerable
 - **Evidence:** PDF p.454-471; confidence `high`
 
-(If you have no idea what this means, even roughly, then you might like to read the insolubility of the halting problem [V.20] before continuing with this section.) A set S of words over a finite alphabet A is called recursively enumerable if there is some algorithm (or more formally, Turing machine) that can produce a complete list of the elements of S .
+(If you have no idea what this means, even roughly, then you might like to read the insolubility of the halting problem [V.20] before continuing with this section.) A set S of words over a finite alphabet A is called recursively enumerable if there is some algorithm (or more formally, Turing machine) that can produce a complete list of the elements of S.
 
 ### D24. given
 
 - **Chinese term:** given
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-The elements of S need not be listed in a sensible order, so having an algorithm that produces an exhaustive list of S does not mean that one can use the algorithm to determine that some given word w does not belong to S : if you imagine standing by your computer as it enumerates S , there will not in general come a time when you can say to yourself, “If it was going to appear, then it would have done so by now,” and therefore be certain that it is not in S .
+The elements of S need not be listed in a sensible order, so having an algorithm that produces an exhaustive list of S does not mean that one can use the algorithm to determine that some given word w does not belong to S : if you imagine standing by your computer as it enumerates S, there will not in general come a time when you can say to yourself, “If it was going to appear, then it would have done so by now,” and therefore be certain that it is not in S.
 
 ### D25. recursively enumerable
 
@@ -1057,28 +1053,28 @@ A finitely generated group is said to be recursively presentable if it has a pre
 - **Chinese term:** 有限生成地表述的if it 是 isomorphic subgroup
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group .
+Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group.
 
 ### D27. Britton’s lemma
 
 - **Chinese term:** Britton’s lemma
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-Britton’s lemma tells us that the word w m = t(b m ab - m )t - 1 (b m a - 1 b - m ) equals 1 ∈ J if and only if m ∈ S , and by definition there is no algorithm to decide if m ∈ S , so we cannot decide which of the w m are relations.
+Britton’s lemma tells us that the word w m = t(b m ab - m)t - 1 (b m a - 1 b - m) equals 1 ∈ J if and only if m ∈ S, and by definition there is no algorithm to decide if m ∈ S, so we cannot decide which of the w m are relations.
 
 ### D28. word problem
 
 - **Chinese term:** 词语问题
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-In particular, it contains a copy of Γ , and hence has an unsolvable word problem, which means that it cannot be a free group.
+In particular, it contains a copy of Γ, and hence has an unsolvable word problem, which means that it cannot be a free group.
 
 ### D29. vertices
 
 - **Chinese term:** vertices
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-Such spaces consist of points, called vertices , some of which are linked by directed paths, called edges , or 1 -cells .
+Such spaces consist of points, called vertices, some of which are linked by directed paths, called edges, or 1 -cells.
 
 ### D30. finitely presented
 
@@ -1092,14 +1088,14 @@ The constructions of K(P) and M establish the more difficult implication of the 
 - **Chinese term:** 分类空间
 - **Evidence:** PDF p.454-471; confidence `high`
 
-If the fundamental group is Γ , then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ ).
+If the fundamental group is Γ, then such a space is called a classifying space for Γ and its homotopy-invariant properties provide a rich array of invariants for the group Γ (getting away from the gross dependence that K(P) has on P rather than Γ).
 
 ### D32. amalgamated free product
 
 - **Chinese term:** amalgamated 自由 product
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-A group Γ can be expressed as an amalgamated free product A ∗ C B if and only if it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A , B , C (where A and B are the stabilizers of adjacent vertices and intersect in C , which is the edge stabilizer).
+A group Γ can be expressed as an amalgamated free product A ∗ C B if and only if it acts on a tree in such a way that there are two orbits of vertices, one orbit of edges, and stabilizers A, B, C (where A and B are the stabilizers of adjacent vertices and intersect in C, which is the edge stabilizer).
 
 ### D33. and
 
@@ -1113,14 +1109,14 @@ The action of Z 2 on R 2 consists of isometries on a space with a fine geometric
 - **Chinese term:** 生成群
 - **Evidence:** PDF p.454-471; confidence `high`
 
-In the second strand, one regards finitely generated groups as geometric objects in their own right equipped with word metrics , which are defined as follows.
+In the second strand, one regards finitely generated groups as geometric objects in their own right equipped with word metrics, which are defined as follows.
 
 ### D35. free group
 
 - **Chinese term:** 自由群
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-At the other extreme, if Γ is a free group with two generators a and b , say, then f(r) is exponentially large, since all sequences of length r that consist of a s and b s (and not their inverses) give different elements of Γ .
+At the other extreme, if Γ is a free group with two generators a and b, say, then f(r) is exponentially large, since all sequences of length r that consist of a s and b s (and not their inverses) give different elements of Γ.
 
 ### D36. nilpotent
 
@@ -1134,28 +1130,28 @@ Gromov’s theorem states that a group has polynomial growth if and only if it h
 - **Chinese term:** area
 - **Evidence:** PDF p.454-471; confidence `high`
 
-The largest such area, over all closed paths of length l , is defined to be Fill M (l) .
+The largest such area, over all closed paths of length l, is defined to be Fill M (l).
 
 ### D38. relation
 
 - **Chinese term:** 关系
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b , a , b , a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a , a - 1 .
+The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b, a, b, a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a, a - 1.
 
 ### D39. isoperimetric inequalities
 
 - **Chinese term:** isoperimetric inequalities
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-Results bounding the Dehn function are called isoperimetric inequalities .
+Results bounding the Dehn function are called isoperimetric inequalities.
 
 ### D40. isoperimetric spectrum
 
 - **Chinese term:** isoperimetric 谱
 - **Evidence:** PDF p.454-471; confidence `medium`
 
-The set of all such numbers, which can be shown to be countable, is known as the isoperimetric spectrum , denoted IP, and it is now largely understood.
+The set of all such numbers, which can be shown to be countable, is known as the isoperimetric spectrum, denoted IP, and it is now largely understood.
 
 ### D41. finitely presented
 
@@ -1174,15 +1170,15 @@ It is not quite the case that a finitely presented group is amenable if and only
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.455 · `high`
 
 $$
-Γ = ⟨a_{1}, . . . , a_{n} | r_{1}, . . . , r_{m} ⟩
+Γ = \langle a_{1},..., a_{n} | r_{1},..., r_{m} \rangle
 $$
 
-- **Source transcription:** `Γ = ⟨a1, . . . , an | r1, . . . , rm⟩`
+- **Source transcription:** `Γ = ⟨a1,..., an | r1,..., rm⟩`
 - **Context:** sion, I will postpone them to the next section, but I strongly advise the reader who is unfamiliar with the to pause and read that section before continuing with this one.
 - **Transcription note:** clean mathematical typography
 
@@ -1198,9 +1194,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.455 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi (\gamma ) =
-$$
+```
 
 - **Source transcription:** `φ(γ) =`
 - **Context:** tive homomorphism φ : Γ →Γ such that φ(γ) = 1 for
@@ -1239,7 +1237,7 @@ $$
 ### F7. mathematical-expression · PDF p.456 · `high`
 
 $$
-abcc^{- 1} ac and abab^{- 1} bc
+abcc^{- 1} ac \text{and} abab^{- 1} bc
 $$
 
 - **Source transcription:** `abcc-1ac and abab-1bc`
@@ -1269,7 +1267,7 @@ $$
 ### F10. mathematical-expression · PDF p.456 · `medium`
 
 $$
-{\alpha , \beta , \gamma }
+{\alpha, \beta, \gamma }
 $$
 
 - **Source transcription:** `{α, β, γ}`
@@ -1298,9 +1296,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \beta ^{2} = \gamma ^{2} =
-$$
+```
 
 - **Source transcription:** `β2= γ2=`
 - **Context:** nal position: that is, α2= 1. Likewise, β2= γ2= 1. One
@@ -1329,7 +1329,7 @@ $$
 ### F16. equation-or-identity · PDF p.456 · `high`
 
 $$
-Γ_{\Delta} = ⟨\alpha , \beta , \gamma | \alpha ^{2}, \beta ^{2}, \gamma ^{2}, (\alpha \beta )^{6}, (\alpha \gamma )^{6}, (\beta \gamma )^{3}⟩.
+Γ_{\Delta} = \langle \alpha, \beta, \gamma | \alpha ^{2}, \beta ^{2}, \gamma ^{2}, (\alpha \beta )^{6}, (\alpha \gamma )^{6}, (\beta \gamma )^{3}\rangle.
 $$
 
 - **Source transcription:** `ΓΔ = ⟨α, β, γ | α2, β2, γ2, (αβ)6, (αγ)6, (βγ)3⟩.`
@@ -1368,9 +1368,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \beta ^{2} = \gamma ^{2} = (\beta \gamma )^{3} =
-$$
+```
 
 - **Source transcription:** `β2= γ2= (βγ)3=`
 - **Context:** β2= γ2= (βγ)3= 1, we can show that
@@ -1418,9 +1420,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.456 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha ^{2} = \beta ^{2} = \gamma ^{2} = (\alpha \beta )^{6} = (\alpha \gamma )^{6} = (\beta \gamma )^{3} =
-$$
+```
 
 - **Source transcription:** `α2= β2= γ2= (αβ)6= (αγ)6= (βγ)3=`
 - **Context:** can be written in the form sε1 1sε2 n, where each si is an element of S and each εi is 1 or -1. We then call
@@ -1429,7 +1433,7 @@ $$
 ### F26. mathematical-expression · PDF p.457 · `medium`
 
 $$
-⟨S | R⟩
+\langle S | R\rangle
 $$
 
 - **Source transcription:** `⟨S | R⟩`
@@ -1438,9 +1442,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.457 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a^{2} = b^{2} = c^{2} = (ab)^{6} =
-$$
+```
 
 - **Source transcription:** `a2= b2= c2= (ab)6=`
 - **Context:** that satisfies the relations a2= b2= c2= (ab)6=
@@ -1448,9 +1454,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.457 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (ac)a_{2}, b\frac{6}{2}, c= (bc)_{2}, (ab)_{6}^{3}=, (ac) 1, which we denote by_{6}, (bc)_{3}⟩. G = ⟨a, b, c |
-$$
+```
 
 - **Source transcription:** `(ac)a2, b62, c= (bc)2, (ab)36=, (ac) 1, which we denote by6, (bc)3⟩. G = ⟨a, b, c |`
 - **Context:** build the “freest” group with generators a, b, and c that satisfies the relations a2= b2= c2= (ab)6= There are two ways of going about this task. One is to imitate the above discussion of the free group itself,
@@ -1459,7 +1467,7 @@ $$
 ### F29. definition · PDF p.457 · `high`
 
 $$
-a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, or (bc)^{3}
+a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, \text{or} (bc)^{3}
 $$
 
 - **Source transcription:** `a2, b2, c2, (ab)6, (ac)6, or (bc)3`
@@ -1469,7 +1477,7 @@ $$
 ### F30. equation-or-identity · PDF p.457 · `high`
 
 $$
-\Phi (a) = a, \Phi (b) = b, and \Phi (c) = c
+\Phi (a) = a, \Phi (b) = b, \text{and} \Phi (c) = c
 $$
 
 - **Source transcription:** `Φ(a) = a, Φ(b) = b, and Φ(c) = c`
@@ -1499,7 +1507,7 @@ $$
 ### F33. mathematical-expression · PDF p.457 · `medium`
 
 $$
-F(S)/⟨⟨R⟩⟩
+F(S)/\langle \langle R\rangle \rangle
 $$
 
 - **Source transcription:** `F(S)/⟨⟨R⟩⟩`
@@ -1508,9 +1516,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.457 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (ac)^{6} = (bc)^{3} =
-$$
+```
 
 - **Source transcription:** `(ac)6= (bc)3=`
 - **Context:** (ac)6= (bc)3= 1. This quotient itself is the group we
@@ -1519,7 +1529,7 @@ $$
 ### F35. equation-or-identity · PDF p.457 · `high`
 
 $$
-G = ⟨a, b, c | a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, (bc)^{3}⟩
+G = \langle a, b, c | a^{2}, b^{2}, c^{2}, (ab)^{6}, (ac)^{6}, (bc)^{3}\rangle
 $$
 
 - **Source transcription:** `G = ⟨a, b, c | a2, b2, c2, (ab)6, (ac)6, (bc)3⟩`
@@ -1529,7 +1539,7 @@ $$
 ### F36. mathematical-expression · PDF p.457 · `high`
 
 $$
-F(S)/⟨⟨R⟩⟩to Γ_{\Delta}
+F(S)/\langle \langle R\rangle \rangle to Γ_{\Delta}
 $$
 
 - **Source transcription:** `F(S)/⟨⟨R⟩⟩to ΓΔ`
@@ -1543,14 +1553,16 @@ R \subset F(S)
 $$
 
 - **Source transcription:** `R ⊂F(S)`
-- **Context:** ates Γ , together with a set R ⊂F(S) of relations, such
+- **Context:** ates Γ, together with a set R ⊂F(S) of relations, such
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F38. equation-or-identity · PDF p.458 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 U = (-^{1}
-$$
+```
 
 - **Source transcription:** `U = (-1`
 - **Context:** cover the whole of the real line, say U = (-1
@@ -1579,7 +1591,7 @@ $$
 ### F41. mathematical-expression · PDF p.458 · `high`
 
 $$
-⟨\alpha _{0}, \alpha _{1} | \alpha ^{2}
+\langle \alpha _{0}, \alpha _{1} | \alpha ^{2}
 $$
 
 - **Source transcription:** `⟨α0, α1 | α2`
@@ -1589,7 +1601,7 @@ $$
 ### F42. equation-or-identity · PDF p.458 · `high`
 
 $$
-Γ = ⟨S | R⟩, where S = {\gamma \in Γ | \gamma (U) \cap U ̸= \varnothing }
+Γ = \langle S | R\rangle, \text{where} S = {\gamma \in Γ | \gamma (U) \cap U \ne \varnothing }
 $$
 
 - **Source transcription:** `Γ = ⟨S | R⟩, where S = {γ ∈Γ | γ(U) ∩U ̸= ∅}`
@@ -1609,28 +1621,30 @@ $$
 ### F44. equation-or-identity · PDF p.458 · `high`
 
 $$
-a_{i i + 1} a_{i}a\frac{-}{i}\frac{2}{+}_{1}, i = 1, . . . , n⟩,
+a_{i i + 1} a_{i}a\frac{-}{i}\frac{2}{+}_{1}, i = 1,..., n\rangle,
 $$
 
-- **Source transcription:** `iai+1aia-i+21, i = 1, . . . , n⟩,`
-- **Context:** about finitely presented groups. For example, he gave Gn = ⟨a1, . . . , an | a-1 a simple formula for associating with a knot diagram where we interpret i+1 as 1 when i = n. One of G3 and
+- **Source transcription:** `iai+1aia-i+21, i = 1,..., n⟩,`
+- **Context:** about finitely presented groups. For example, he gave Gn = ⟨a1,..., an | a-1 a simple formula for associating with a knot diagram where we interpret i+1 as 1 when i = n. One of G3 and
 - **Transcription note:** clean mathematical typography
 
 ### F45. equation-or-identity · PDF p.458 · `high`
 
 $$
-G_{n} = ⟨a_{1}, . . . , a_{n} | a^{- 1}
+G_{n} = \langle a_{1},..., a_{n} | a^{- 1}
 $$
 
-- **Source transcription:** `Gn = ⟨a1, . . . , an | a-1`
-- **Context:** he was wrestling with could be “reduced” to questions about finitely presented groups. For example, he gave iai+1aia-2 i+1, i = 1, . . . , n⟩,
+- **Source transcription:** `Gn = ⟨a1,..., an | a-1`
+- **Context:** he was wrestling with could be “reduced” to questions about finitely presented groups. For example, he gave iai+1aia-2 i+1, i = 1,..., n⟩,
 - **Transcription note:** clean mathematical typography
 
 ### F46. mathematical-expression · PDF p.458 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⟨a_{1}, a_{2}, a_{3}, a_{4}, a_{5} |
-$$
+```
 
 - **Source transcription:** `⟨a1, a2, a3, a4, a5 |`
 - **Context:** products (words) in the given generators. But as we begin to do so we hit a problem: we do not want to list any element more than once and in order to avoid redundancy we have to know which pairs of words
@@ -1679,7 +1693,7 @@ $$
 ### F51. definition · PDF p.459 · `high`
 
 $$
-(g^{′}, h^{′})
+(g^{\\text{prime}}, h^{\\text{prime}})
 $$
 
 - **Source transcription:** `(g′, h′)`
@@ -1689,7 +1703,7 @@ $$
 ### F52. mathematical-expression · PDF p.459 · `high`
 
 $$
-(gg^{′}, hh^{′})
+(gg^{\\text{prime}}, hh^{\\text{prime}})
 $$
 
 - **Source transcription:** `(gg′, hh′)`
@@ -1759,7 +1773,7 @@ $$
 ### F59. equation-or-identity · PDF p.459 · `high`
 
 $$
-S = UTU^{- 1} .
+S = UTU^{- 1}.
 $$
 
 - **Source transcription:** `S = UTU-1.`
@@ -1789,7 +1803,7 @@ $$
 ### F62. equation-or-identity · PDF p.459 · `high`
 
 $$
-\Phi ◦i_{j} = \phi _{j} for j = 1, 2.
+\Phi ◦i_{j} = \phi _{j} \text{for} j = 1, 2.
 $$
 
 - **Source transcription:** `Φ ◦ij = φj for j = 1, 2.`
@@ -1808,9 +1822,11 @@ $$
 
 ### F64. mathematical-expression · PDF p.459 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Γ_{2}.)
-$$
+```
 
 - **Source transcription:** `Γ2.)`
 - **Context:** behaves like φ2 on the copy of Γ2.)
@@ -1819,7 +1835,7 @@ $$
 ### F65. mathematical-expression · PDF p.459 · `high`
 
 $$
-⟨A_{1} | R_{1}⟩
+\langle A_{1} | R_{1}\rangle
 $$
 
 - **Source transcription:** `⟨A1 | R1⟩`
@@ -1829,7 +1845,7 @@ $$
 ### F66. mathematical-expression · PDF p.459 · `high`
 
 $$
-⟨A_{2} | R_{2}⟩
+\langle A_{2} | R_{2}\rangle
 $$
 
 - **Source transcription:** `⟨A2 | R2⟩`
@@ -1839,7 +1855,7 @@ $$
 ### F67. definition · PDF p.459 · `high`
 
 $$
-⟨A_{1}⊔A_{2} | R_{1}⊔R_{2}⟩
+\langle A_{1}⊔A_{2} | R_{1}⊔R_{2}\rangle
 $$
 
 - **Source transcription:** `⟨A1⊔A2 | R1⊔R2⟩`
@@ -1858,9 +1874,11 @@ $$
 
 ### F69. equation-or-identity · PDF p.459 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{1} = a_{1}b_{1}a^{′}
-$$
+```
 
 - **Source transcription:** `1) = a1b1a′`
 - **Context:** way: for example, (a1b1a2)(a′ 1b′ 2b′ 1, where
@@ -1868,9 +1886,11 @@ $$
 
 ### F70. mathematical-expression · PDF p.459 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a_{1}b_{1}a_{2})(a^{′}
-$$
+```
 
 - **Source transcription:** `(a1b1a2)(a′`
 - **Context:** way: for example, (a1b1a2)(a′
@@ -1878,9 +1898,11 @@ $$
 
 ### F71. equation-or-identity · PDF p.459 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{2} a_{2}a^{′}
-$$
+```
 
 - **Source transcription:** `2= a2a′`
 - **Context:** 1, where a′ 1, except that if a2a′ 1= 1 then the product
@@ -1888,9 +1910,11 @@ $$
 
 ### F72. equation-or-identity · PDF p.459 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{2} b_{1}b^{′}
-$$
+```
 
 - **Source transcription:** `2= b1b′`
 - **Context:** cancels down to a1b′ 2, where b′ 1. Free products occur naturally in topology: if one has
@@ -1919,7 +1943,7 @@ $$
 ### F75. equation-or-identity · PDF p.460 · `high`
 
 $$
-Γ = ⟨A | R⟩
+Γ = \langle A | R\rangle
 $$
 
 - **Source transcription:** `Γ = ⟨A | R⟩`
@@ -1958,28 +1982,32 @@ $$
 
 ### F79. definition · PDF p.460 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 b \in B_{1} words b,^b˜ \in F(A) with b^ = b
-$$
+```
 
 - **Source transcription:** `b ∈B1 words b,^b˜ ∈F(A) with b^ = b`
-- **Context:** and π1(X2, p2). The Seifert-van Kampen theorem tells duce a symbol t ∉A (usually called the stable letter), we one how to present the fundamental group of a space and b˜ = ψ(b) in Γ , and we define
+- **Context:** and π1(X2, p2). The Seifert-van Kampen theorem tells duce a symbol t ∉A (usually called the stable letter), we one how to present the fundamental group of a space and b˜ = ψ(b) in Γ, and we define
 - **Transcription note:** clean mathematical typography
 
 ### F80. definition · PDF p.460 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = \psi (b)
-$$
+```
 
 - **Source transcription:** `= ψ(b)`
-- **Context:** and b˜ = ψ(b) in Γ , and we define
+- **Context:** and b˜ = ψ(b) in Γ, and we define
 - **Transcription note:** clean mathematical typography
 
 ### F81. equation-or-identity · PDF p.460 · `high`
 
 $$
-Γ \ast _{\psi} = ⟨A, t | R, tbt^^{- 1} b˜^{- 1} (b \in B_{1})⟩.
+Γ \ast _{\psi} = \langle A, t | R, tbt^{- 1} \widetilde b^{- 1} (b \in B_{1})\rangle.
 $$
 
 - **Source transcription:** `Γ ∗ψ = ⟨A, t | R, tbt^-1b˜-1(b ∈B1)⟩.`
@@ -1989,7 +2017,7 @@ $$
 ### F82. equation-or-identity · PDF p.460 · `high`
 
 $$
-tbt^^{- 1} =b
+tbt^{- 1} =b
 $$
 
 - **Source transcription:** `tbt^-1=b`
@@ -1998,9 +2026,11 @@ $$
 
 ### F83. equation-or-identity · PDF p.460 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 tbt^{- 1} =
-$$
+```
 
 - **Source transcription:** `tbt-1=`
 - **Context:** b ∈B1 (which we can think of as saying that tbt-1=
@@ -2019,7 +2049,7 @@ $$
 ### F85. mathematical-expression · PDF p.460 · `high`
 
 $$
-tbt^{- 1} ,
+tbt^{- 1},
 $$
 
 - **Source transcription:** `tbt-1,`
@@ -2029,7 +2059,7 @@ $$
 ### F86. equation-or-identity · PDF p.460 · `high`
 
 $$
-Γ_{2} = ⟨S_{2} | R_{2}⟩
+Γ_{2} = \langle S_{2} | R_{2}\rangle
 $$
 
 - **Source transcription:** `Γ2 = ⟨S2 | R2⟩`
@@ -2039,7 +2069,7 @@ $$
 ### F87. mathematical-expression · PDF p.460 · `high`
 
 $$
-⟨S_{1} | R_{1}⟩
+\langle S_{1} | R_{1}\rangle
 $$
 
 - **Source transcription:** `⟨S1 | R1⟩`
@@ -2049,7 +2079,7 @@ $$
 ### F88. mathematical-expression · PDF p.460 · `high`
 
 $$
-⟨S_{1} ⊔S_{2} | R_{1} ⊔R_{2} ⊔T⟩.
+\langle S_{1} ⊔S_{2} | R_{1} ⊔R_{2} ⊔T\rangle.
 $$
 
 - **Source transcription:** `⟨S1 ⊔S2 | R1 ⊔R2 ⊔T⟩.`
@@ -2059,7 +2089,7 @@ $$
 ### F89. mathematical-expression · PDF p.460 · `high`
 
 $$
-t^{- 1} b^{′}t
+t^{- 1} b^{\\text{prime}}t
 $$
 
 - **Source transcription:** `t-1b′t`
@@ -2068,9 +2098,11 @@ $$
 
 ### F90. equation-or-identity · PDF p.460 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T = {u_{a}v^{- 1}
-$$
+```
 
 - **Source transcription:** `T = {uav-1`
 - **Context:** of B1 (in which case we can replace it by ψ(b)), or one of the form t-1b′t, where b′represents an element of | a ∈A1}, where ua is some word a
@@ -2078,9 +2110,11 @@ $$
 
 ### F91. mathematical-expression · PDF p.460 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 | a \in A_{1}}, where u_{a}
-$$
+```
 
 - **Source transcription:** `| a ∈A1}, where ua`
 - **Context:** of the form t-1b′t, where b′represents an element of Here, T = {uav-1 a B2 (in which case we can replace it by ψ-1(b′)). Thus,
@@ -2089,7 +2123,7 @@ $$
 ### F92. mathematical-expression · PDF p.460 · `high`
 
 $$
-\psi ^{- 1} (b^{′})
+\psi ^{- 1} (b^{\\text{prime}})
 $$
 
 - **Source transcription:** `ψ-1(b′)`
@@ -2179,11 +2213,11 @@ $$
 ### F101. equation-or-identity · PDF p.461 · `high`
 
 $$
-\Sigma _{2} = {s_{2}, s_{3}, . . . }
+\Sigma _{2} = {s_{2}, s_{3},... }
 $$
 
-- **Source transcription:** `Σ2 = {s2, s3, . . . }`
-- **Context:** Similarly, if we let Σ2 = {s2, s3, . . . } (so it is Σ1 with the
+- **Source transcription:** `Σ2 = {s2, s3,...}`
+- **Context:** Similarly, if we let Σ2 = {s2, s3,...} (so it is Σ1 with the
 - **Transcription note:** clean mathematical typography
 
 ### F102. equation-or-identity · PDF p.461 · `high`
@@ -2239,7 +2273,7 @@ $$
 ### F107. mathematical-expression · PDF p.461 · `high`
 
 $$
-\mathbb{Z}_{p \in P p}, where P
+\mathbb{Z}_{p \in P p}, \text{where} P
 $$
 
 - **Source transcription:** `p∈PZp, where P`
@@ -2249,21 +2283,21 @@ $$
 ### F108. mathematical-expression · PDF p.461 · `high`
 
 $$
-⟨a_{1}, . . . , a_{n} | R_{m} ⟩
+\langle a_{1},..., a_{n} | R_{m} \rangle
 $$
 
-- **Source transcription:** `⟨a1, . . . , an | Rm⟩`
-- **Context:** the presentation ⟨a1, . . . , an | Rm⟩, where Rm consists
+- **Source transcription:** `⟨a1,..., an | Rm⟩`
+- **Context:** the presentation ⟨a1,..., an | Rm⟩, where Rm consists
 - **Transcription note:** clean mathematical typography
 
 ### F109. mathematical-expression · PDF p.461 · `high`
 
 $$
-F(a_{1}, . . . , a_{n})
+F(a_{1},..., a_{n})
 $$
 
-- **Source transcription:** `F(a1, . . . , an)`
-- **Context:** of all mth powers in the free group F(a1, . . . , an). It is
+- **Source transcription:** `F(a1,..., an)`
+- **Context:** of all mth powers in the free group F(a1,..., an). It is
 - **Transcription note:** clean mathematical typography
 
 ### F110. mathematical-expression · PDF p.461 · `high`
@@ -2279,21 +2313,21 @@ $$
 ### F111. mathematical-expression · PDF p.461 · `high`
 
 $$
-(a_{1}, a_{2}, a_{3}, . . . ) to (a_{2}, a_{3}, a_{4}, . . . )
+(a_{1}, a_{2}, a_{3},... ) to (a_{2}, a_{3}, a_{4},... )
 $$
 
-- **Source transcription:** `(a1, a2, a3, . . . ) to (a2, a3, a4, . . . )`
-- **Context:** the group consisting of all infinite sequences of integers (under pointwise addition), since the function that homomorphism that contains (1, 0, 0, . . . ) in its kernel. But is there a finitely presented example? The answer
+- **Source transcription:** `(a1, a2, a3,...) to (a2, a3, a4,...)`
+- **Context:** the group consisting of all infinite sequences of integers (under pointwise addition), since the function that homomorphism that contains (1, 0, 0,...) in its kernel. But is there a finitely presented example? The answer
 - **Transcription note:** clean mathematical typography
 
 ### F112. mathematical-expression · PDF p.461 · `medium`
 
 $$
-(1, 0, 0, . . . )
+(1, 0, 0,... )
 $$
 
-- **Source transcription:** `(1, 0, 0, . . . )`
-- **Context:** homomorphism that contains (1, 0, 0, . . . ) in its kernel.
+- **Source transcription:** `(1, 0, 0,...)`
+- **Context:** homomorphism that contains (1, 0, 0,...) in its kernel.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F113. mathematical-expression · PDF p.461 · `high`
@@ -2319,7 +2353,7 @@ $$
 ### F115. equation-or-identity · PDF p.462 · `high`
 
 $$
-homomorphism \psi : B \to BB = ⟨a, t | ta^{- p} t^{- 1} a^{p + 1} ⟩. The
+homomorphism \psi : B \to BB = \langle a, t | ta^{- p} t^{- 1} a^{p + 1} \rangle. The
 $$
 
 - **Source transcription:** `homomorphism ψ : B → BB = ⟨a, t | ta-pt-1ap+1⟩. The`
@@ -2449,7 +2483,7 @@ $$
 ### F128. equation-or-identity · PDF p.462 · `low`
 
 $$
-\pi (c) ̸=
+\pi (c) \ne
 $$
 
 - **Source transcription:** `π(c) ̸=`
@@ -2469,7 +2503,7 @@ $$
 ### F130. inequality · PDF p.462 · `low`
 
 $$
-m > n and \pi ◦\psi ^{n}(c_{n}) = \pi (c) ̸=
+m > n \text{and} \pi ◦\psi ^{n}(c_{n}) = \pi (c) \ne
 $$
 
 - **Source transcription:** `m > n and π ◦ψn(cn) = π(c) ̸=`
@@ -2478,9 +2512,11 @@ $$
 
 ### F131. mathematical-expression · PDF p.462 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 c \ne 1:
-$$
+```
 
 - **Source transcription:** `c ≠1:`
 - **Context:** Britton’s lemma actually tells us more than that c ≠1:
@@ -2499,7 +2535,7 @@ $$
 ### F133. equation-or-identity · PDF p.463 · `high`
 
 $$
-Γ = ⟨A | R⟩
+Γ = \langle A | R\rangle
 $$
 
 - **Source transcription:** `Γ = ⟨A | R⟩`
@@ -2509,17 +2545,17 @@ $$
 ### F134. mathematical-expression · PDF p.463 · `high`
 
 $$
-{a_{1}, . . . , a_{n}}
+{a_{1},..., a_{n}}
 $$
 
-- **Source transcription:** `{a1, . . . , an}`
-- **Context:** {a1, . . . , an} and no ai equals the identity in Γ . For each
+- **Source transcription:** `{a1,..., an}`
+- **Context:** {a1,..., an} and no ai equals the identity in Γ. For each
 - **Transcription note:** clean mathematical typography
 
 ### F135. equation-or-identity · PDF p.463 · `high`
 
 $$
-Q = ⟨a_{1}, a_{2}, \cdot \cdot \cdot | a^{n}
+Q = \langle a_{1}, a_{2}, \cdot \cdot \cdot | a^{n}
 $$
 
 - **Source transcription:** `Q = ⟨a1, a2, · · · | an`
@@ -2528,9 +2564,11 @@ $$
 
 ### F136. inequality · PDF p.463 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{n} a_{n - 1} \forall n \ge 2⟩.
-$$
+```
 
 - **Source transcription:** `n= an-1 ∀n ⩾2⟩.`
 - **Context:** corresponds to the fraction 1/n!: Q = ⟨a1, a2, · · · | an Higman’s theorem tells us that Q can be embedded in a finitely presented group, but no truly explicit
@@ -2539,17 +2577,17 @@ $$
 ### F137. definition · PDF p.463 · `high`
 
 $$
-⟨A, s, t | R, t^{- 1} (s^{i}a_{i}s^{- i} )t(s^{i}ws^{- i} ), i = 1, . . . , n⟩.
+\langle A, s, t | R, t^{- 1} (s^{i}a_{i}s^{- i} )t(s^{i}ws^{- i} ), i = 1,..., n\rangle.
 $$
 
-- **Source transcription:** `⟨A, s, t | R, t-1(siais-i)t(siws-i), i = 1, . . . , n⟩.`
+- **Source transcription:** `⟨A, s, t | R, t-1(siais-i)t(siws-i), i = 1,..., n⟩.`
 - **Context:** word w made out of the letters in A and their inverses, define a group Γw to have presentation It is not hard to show that if w = 1 in Γ then Γw is the free group generated by s and t. If w ̸= 1, then Γw is
 - **Transcription note:** clean mathematical typography
 
 ### F138. equation-or-identity · PDF p.463 · `high`
 
 $$
-J = ⟨a, b, t | t(b^{n}ab^{- n} )t^{- 1} = b^{n}ab^{- n} \forall n \in S⟩.
+J = \langle a, b, t | t(b^{n}ab^{- n} )t^{- 1} = b^{n}ab^{- n} \forall n \in S\rangle.
 $$
 
 - **Source transcription:** `J = ⟨a, b, t | t(bnab-n)t-1= bnab-n∀n ∈S⟩.`
@@ -2579,7 +2617,7 @@ $$
 ### F141. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b | a^{2}, b^{3}, (ab)^{3}⟩
+\langle a, b | a^{2}, b^{3}, (ab)^{3}\rangle
 $$
 
 - **Source transcription:** `⟨a, b | a2, b3, (ab)3⟩`
@@ -2589,17 +2627,17 @@ $$
 ### F142. mathematical-expression · PDF p.464 · `high`
 
 $$
-P \equiv ⟨a_{1}, . . . , a_{2} | r_{1}, . . . , r_{m} ⟩
+P \equiv \langle a_{1},..., a_{2} | r_{1},..., r_{m} \rangle
 $$
 
-- **Source transcription:** `P ≡⟨a1, . . . , a2 | r1, . . . , rm⟩`
+- **Source transcription:** `P ≡⟨a1,..., a2 | r1,..., rm⟩`
 - **Context:** Let us change perspective now and look at the symdifficult. The construction of K(P) is the beginning of topoa topologist. Instead of interpreting P as a recipe for
 - **Transcription note:** clean mathematical typography
 
 ### F143. mathematical-expression · PDF p.464 · `high`
 
 $$
-P \equiv ⟨a, b | aba^{- 1} b^{- 1} ⟩of\mathbb{Z}^{2}.
+P \equiv \langle a, b | aba^{- 1} b^{- 1} \rangle of\mathbb{Z}^{2}.
 $$
 
 - **Source transcription:** `P ≡⟨a, b | aba-1b-1⟩of Z2.`
@@ -2629,7 +2667,7 @@ $$
 ### F146. mathematical-expression · PDF p.464 · `high`
 
 $$
-a, b, a^{- 1} , b^{- 1}
+a, b, a^{- 1}, b^{- 1}
 $$
 
 - **Source transcription:** `a, b, a-1, b-1`
@@ -2638,18 +2676,20 @@ $$
 
 ### F147. mathematical-expression · PDF p.464 · `high`
 
-$$
-P \equiv ⟨a_{1}, . . . , a_{n} |
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `P ≡⟨a1, . . . , an |`
-- **Context:** presentations: given a presentation P ≡⟨a1, . . . , an |
+```text
+P \equiv ⟨a_{1}, . . . , a_{n} |
+```
+
+- **Source transcription:** `P ≡⟨a1,..., an |`
+- **Context:** presentations: given a presentation P ≡⟨a1,..., an |
 - **Transcription note:** clean mathematical typography
 
 ### F148. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b | aba^{- 1} b^{- 1} ⟩
+\langle a, b | aba^{- 1} b^{- 1} \rangle
 $$
 
 - **Source transcription:** `⟨a, b | aba-1b-1⟩`
@@ -2659,7 +2699,7 @@ $$
 ### F149. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a | a^{2}⟩
+\langle a | a^{2}\rangle
 $$
 
 - **Source transcription:** `⟨a | a2⟩`
@@ -2669,7 +2709,7 @@ $$
 ### F150. mathematical-expression · PDF p.464 · `high`
 
 $$
-⟨a, b, c, d | aba^{- 1} b^{- 1} , cdc^{- 1} d⟩
+\langle a, b, c, d | aba^{- 1} b^{- 1}, cdc^{- 1} d\rangle
 $$
 
 - **Source transcription:** `⟨a, b, c, d | aba-1b-1, cdc-1d⟩`
@@ -2699,7 +2739,7 @@ $$
 ### F153. mathematical-expression · PDF p.465 · `medium`
 
 $$
-⟨A | r⟩
+\langle A | r\rangle
 $$
 
 - **Source transcription:** `⟨A | r⟩`
@@ -2743,14 +2783,16 @@ $$
 $$
 
 - **Source transcription:** `γ-1`
-- **Context:** provide the appropriate higher-dimensional analogue shortest word in the free group on S that is equal to for graphs of groups. 1γ2 in Γ .
+- **Context:** provide the appropriate higher-dimensional analogue shortest word in the free group on S that is equal to for graphs of groups. 1γ2 in Γ.
 - **Transcription note:** clean mathematical typography
 
 ### F158. mathematical-expression · PDF p.466 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P \equiv ⟨a, b |
-$$
+```
 
 - **Source transcription:** `P ≡⟨a, b |`
 - **Context:** by thinking again about the presentation P ≡⟨a, b |
@@ -2759,7 +2801,7 @@ $$
 ### F159. mathematical-expression · PDF p.466 · `high`
 
 $$
-aba^{- 1} b^{- 1} ⟩
+aba^{- 1} b^{- 1} \rangle
 $$
 
 - **Source transcription:** `aba-1b-1⟩`
@@ -2789,7 +2831,7 @@ $$
 ### F162. inequality · PDF p.466 · `high`
 
 $$
-cd(x, x^{′}) -ϵ \le
+cd(x, x^{\\text{prime}}) -ϵ \le
 $$
 
 - **Source transcription:** `cd(x, x′) -ϵ ⩽`
@@ -2809,7 +2851,7 @@ $$
 ### F164. inequality · PDF p.466 · `high`
 
 $$
-d(\phi (x), \phi (x^{′})) \le Cd(x, x^{′}) + ϵ
+d(\phi (x), \phi (x^{\\text{prime}})) \le Cd(x, x^{\\text{prime}}) + ϵ
 $$
 
 - **Source transcription:** `d(φ(x), φ(x′)) ⩽Cd(x, x′) + ϵ`
@@ -2818,9 +2860,11 @@ $$
 
 ### F165. inequality · PDF p.466 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d(\phi (x), y) \le C^{′}:
-$$
+```
 
 - **Source transcription:** `d(φ(x), y) ⩽C′:`
 - **Context:** factor. Second, there is a constant C′such that for every it forms a copy of Z2, and one can thereby see the large-scale geometry of Z2laid out for us. We can make this says that φ is a “quasi-surjection” in the sense that
@@ -2858,9 +2902,11 @@ $$
 
 ### F169. definition · PDF p.466 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x, y) to (⌊x⌋, ⌊y⌋) (where ⌊x⌋
-$$
+```
 
 - **Source transcription:** `(x, y) to (⌊x⌋, ⌊y⌋) (where ⌊x⌋`
 - **Context:** defined earlier. In this case the map φ : R2→Z2 involves the two main (intertwined) strands of geometric group theory. In the first and more classical strand, largest integer less than or equal to x) is easily seen to
@@ -2869,7 +2915,7 @@ $$
 ### F170. mathematical-expression · PDF p.466 · `high`
 
 $$
-(x^{′}, y^{′})
+(x^{\\text{prime}}, y^{\\text{prime}})
 $$
 
 - **Source transcription:** `(x′, y′)`
@@ -2879,7 +2925,7 @@ $$
 ### F171. mathematical-expression · PDF p.466 · `high`
 
 $$
-(⌊x⌋, ⌊y⌋) and (⌊x^{′}⌋, ⌊y^{′}⌋)
+(⌊x⌋, ⌊y⌋) \text{and} (⌊x^{\\text{prime}}⌋, ⌊y^{\\text{prime}}⌋)
 $$
 
 - **Source transcription:** `(⌊x⌋, ⌊y⌋) and (⌊x′⌋, ⌊y′⌋)`
@@ -2908,9 +2954,11 @@ $$
 
 ### F174. mathematical-expression · PDF p.467 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha (0).)
-$$
+```
 
 - **Source transcription:** `α(0).)`
 - **Context:** element α of ΓΔ to the point of Z2nearest α(0).)
@@ -2929,7 +2977,7 @@ $$
 ### F176. equation-or-identity · PDF p.467 · `high`
 
 $$
-G_{0} = G and G_{i + 1} = [G, G_{i}]
+G_{0} = G \text{and} G_{i + 1} = [G, G_{i}]
 $$
 
 - **Source transcription:** `G0 = G and Gi+1 = [G, Gi]`
@@ -2939,7 +2987,7 @@ $$
 ### F177. equation-or-identity · PDF p.468 · `high`
 
 $$
-Γ = ⟨a, b | b^{2}a, baba⟩.
+Γ = \langle a, b | b^{2}a, baba\rangle.
 $$
 
 - **Source transcription:** `Γ = ⟨a, b | b2a, baba⟩.`
@@ -2958,19 +3006,23 @@ $$
 
 ### F179. equation-or-identity · PDF p.468 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aba^{2}b =
-$$
+```
 
 - **Source transcription:** `aba2b =`
-- **Context:** Cayley graph. Since aba2b = 1 in the group Γ , we
+- **Context:** Cayley graph. Since aba2b = 1 in the group Γ, we
 - **Transcription note:** expression appears truncated
 
 ### F180. equation-or-identity · PDF p.468 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aba^{2}b =
-$$
+```
 
 - **Source transcription:** `aba2b =`
 - **Context:** aba2b = 1). The equalities in the proof can be thought
@@ -3029,7 +3081,7 @@ $$
 ### F186. equation-or-identity · PDF p.468 · `high`
 
 $$
-Γ = ⟨A | R⟩
+Γ = \langle A | R\rangle
 $$
 
 - **Source transcription:** `Γ = ⟨A | R⟩`
@@ -3038,9 +3090,11 @@ $$
 
 ### F187. mathematical-expression · PDF p.468 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f, g : [0, \infty ) \to [0, \infty )
-$$
+```
 
 - **Source transcription:** `f, g : [0, ∞) →[0, ∞)`
 - **Context:** geometric group theory: given two monotone functions can do other than repeatedly insert or remove the given relations r ∈R. aba2b = a(b2a)ba2b = ab(baba)ab
@@ -3049,7 +3103,7 @@ $$
 ### F188. inequality · PDF p.468 · `high`
 
 $$
-C > 0 such that f (l) \le Cg(Cl+C)+Cl+C
+C > 0 \text{such that} f (l) \le Cg(Cl+C)+Cl+C
 $$
 
 - **Source transcription:** `C > 0 such that f (l) ⩽Cg(Cl+C)+Cl+C`
@@ -3068,9 +3122,11 @@ $$
 
 ### F190. mathematical-expression · PDF p.469 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, \infty ).
-$$
+```
 
 - **Source transcription:** `[0, ∞).`
 - **Context:** this relation to include functions from N to [0, ∞).
@@ -3079,7 +3135,7 @@ $$
 ### F191. mathematical-expression · PDF p.469 · `high`
 
 $$
-⟨a, b | aba^{- 1} bab^{- 1} a^{- 1} b^{- 2} ⟩.
+\langle a, b | aba^{- 1} bab^{- 1} a^{- 1} b^{- 2} \rangle.
 $$
 
 - **Source transcription:** `⟨a, b | aba-1bab-1a-1b-2⟩.`
@@ -3138,9 +3194,11 @@ $$
 
 ### F197. mathematical-expression · PDF p.469 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {1} \cup [2, \infty )
-$$
+```
 
 - **Source transcription:** `{1} ∪[2, ∞)`
 - **Context:** son proved that the closure of IP is {1} ∪[2, ∞). The
@@ -3148,9 +3206,11 @@ $$
 
 ### F198. mathematical-expression · PDF p.470 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \delta (n) \to
-$$
+```
 
 - **Source transcription:** `δ(n) →`
 - **Context:** δ(n) →0 as n →∞, such that any side of a triangle in
@@ -3179,7 +3239,7 @@ $$
 ### F201. definition · PDF p.470 · `high`
 
 $$
-G^{(n)} = [G^{(n - 1 )} , G^{(n - 1 )} ]
+G^{(n)} = [G^{(n - 1 )}, G^{(n - 1 )} ]
 $$
 
 - **Source transcription:** `G(n)= [G(n-1), G(n-1)]`
@@ -3239,7 +3299,7 @@ $$
 ### F207. equation-or-identity · PDF p.471 · `high`
 
 $$
-(xy \ne yx) ∨(yz \ne zy) ∨(xz = zx) ∨(y = 1).
+(xy \ne yx) \lor (yz \ne zy) \lor (xz = zx) \lor (y = 1).
 $$
 
 - **Source transcription:** `(xy ≠yx) ∨(yz ≠zy) ∨(xz = zx) ∨(y = 1).`
@@ -3263,23 +3323,23 @@ This shows that certain kinds of classification results that have been obtained 
 
 ### T4. Formula / identity · PDF p.454-471 · `medium`
 
-We then call a product of this kind a relation if it is equal to the identity in Γ .
+We then call a product of this kind a relation if it is equal to the identity in Γ.
 
 ### T5. Formula / identity · PDF p.454-471 · `medium`
 
-When we talk about “the product” of some elements of Γ , it sounds as though we are referring to another element of Γ , but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a , b , and c as generators in the set S .
+When we talk about “the product” of some elements of Γ, it sounds as though we are referring to another element of Γ, but we certainly did not mean this at the end of the last paragraph: a relation is not the identity element of Γ but rather a string of symbols such as ab - 1 a - 1 bc that yields the identity in Γ when you interpret a, b, and c as generators in the set S.
 
 ### T6. Formula / identity · PDF p.454-471 · `medium`
 
-The identity is the “empty word.” This is the free group on three generators a , b , and c .
+The identity is the “empty word.” This is the free group on three generators a, b, and c.
 
 ### T7. Formula / identity · PDF p.454-471 · `medium`
 
-Moreover, we require that all of a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , and (bc) 3 must map to the identity element in G .
+Moreover, we require that all of a 2, b 2, c 2, (ab) 6, (ac) 6, and (bc) 3 must map to the identity element in G.
 
 ### T8. Formula / identity · PDF p.454-471 · `medium`
 
-Now let us record two pieces of data: the only elements of D (apart from the identity) that fail to move U completely offitself are α 0 and α 1 , and, among all products of length at most 3 in those two letters, the only nontrivial ones that act as the identity on R are α 2 0 and α 2 1 .
+Now let us record two pieces of data: the only elements of D (apart from the identity) that fail to move U completely offitself are α 0 and α 1, and, among all products of length at most 3 in those two letters, the only nontrivial ones that act as the identity on R are α 2 0 and α 2 1.
 
 ### T9. Theorem · PDF p.454-471 · `high`
 
@@ -3299,11 +3359,11 @@ One is required to give a method whereby it may be decided in a finite number of
 
 ### T13. Formula / identity · PDF p.454-471 · `medium`
 
-The set of elements of the form (g, e) (where e is the identity of G 2 ) is a copy of G 1 inside G 1 × G 2 , and similarly the set of elements of the form (e, h) is a copy of G 2 .
+The set of elements of the form (g, e) (where e is the identity of G 2) is a copy of G 1 inside G 1 × G 2, and similarly the set of elements of the form (e, h) is a copy of G 2.
 
 ### T14. Formula / identity · PDF p.454-471 · `medium`
 
-More intuitively, one can define Γ 1 ∗ Γ 2 to be the set of alternating sequences a 1 b 1 · · · a n b n with each a i belonging to Γ 1 and each b j belonging to Γ 2 , with the extra condition that none of the a i and b j equals the identity, except possibly a 1 or b n .
+More intuitively, one can define Γ 1 ∗ Γ 2 to be the set of alternating sequences a 1 b 1 · · · a n b n with each a i belonging to Γ 1 and each b j belonging to Γ 2, with the extra condition that none of the a i and b j equals the identity, except possibly a 1 or b n.
 
 ### T15. Theorem · PDF p.454-471 · `high`
 
@@ -3311,19 +3371,19 @@ The Seifert-van Kampen theorem tells one how to present the fundamental group of
 
 ### T16. Formula / identity · PDF p.454-471 · `medium`
 
-If some other group contains copies of Γ 1 and Γ 2 , then the intersection of those copies must contain the identity element.
+If some other group contains copies of Γ 1 and Γ 2, then the intersection of those copies must contain the identity element.
 
 ### T17. Formula / identity · PDF p.454-471 · `medium`
 
-That is, if you take an element γ of Γ and regard it as an element of Γ ∗ ψ , you should not be able to use t and the relations in Γ ∗ ψ to cancel γ down to the identity.
+That is, if you take an element γ of Γ and regard it as an element of Γ ∗ ψ, you should not be able to use t and the relations in Γ ∗ ψ to cancel γ down to the identity.
 
 ### T18. Lemma · PDF p.454-471 · `medium`
 
-This is proved with the help of the following more general result known as Britton’s lemma .
+This is proved with the help of the following more general result known as Britton’s lemma.
 
 ### T19. Formula / identity · PDF p.454-471 · `medium`
 
-Then the only circumstances under which it can give rise to the identity in the group Γ ∗ ψ are if either it does not involve t and represents the identity in Γ or it involves t but can be simplified in an obvious way by containing a “pinch.” A pinch is a subword of the form tbt - 1 , where b is a word in F(A) that represents an element of B 1 (in which case we can replace it by ψ(b) ), or one of the form t - 1 b ′ t , where b ′ represents an element of B 2 (in which case we can replace it by ψ - 1 (b ′ ) ).
+Then the only circumstances under which it can give rise to the identity in the group Γ ∗ ψ are if either it does not involve t and represents the identity in Γ or it involves t but can be simplified in an obvious way by containing a “pinch.” A pinch is a subword of the form tbt - 1, where b is a word in F(A) that represents an element of B 1 (in which case we can replace it by ψ(b)), or one of the form t - 1 b ′ t, where b ′ represents an element of B 2 (in which case we can replace it by ψ - 1 (b ′)).
 
 ### T20. Formula / identity · PDF p.454-471 · `medium`
 
@@ -3331,23 +3391,23 @@ Thus, if you are given a word that involves t and contains no pinches, then you 
 
 ### T21. Formula / identity · PDF p.454-471 · `medium`
 
-If g 1 , . . . , g n belong to Γ 1 but not to A 1 and h 1 , . . . , h n belong to Γ 2 but not to A 2 , then the word g 1 h 1 g 2 h 2 · · · g n h n cannot equal the identity in Γ 1 ∗ A 1 = A 2 Γ 2 .
+If g 1,..., g n belong to Γ 1 but not to A 1 and h 1,..., h n belong to Γ 2 but not to A 2, then the word g 1 h 1 g 2 h 2 · · · g n h n cannot equal the identity in Γ 1 ∗ A 1 = A 2 Γ 2.
 
 ### T22. Formula / identity · PDF p.454-471 · `medium`
 
-For example, suppose that in the amalgamated free product Γ 1 ∗ A 1 = A 2 Γ 2 we can find an element g of Γ 1 that generates an infinite group that intersects A 1 in the identity and an element h of Γ 2 that does the same for A 2 .
+For example, suppose that in the amalgamated free product Γ 1 ∗ A 1 = A 2 Γ 2 we can find an element g of Γ 1 that generates an infinite group that intersects A 1 in the identity and an element h of Γ 2 that does the same for A 2.
 
 ### T23. Formula / identity · PDF p.454-471 · `medium`
 
-5.2 Every Countable Group Can Be Embedded in a Finitely Generated Group Given a countable group G we can list its elements, g 0 , g 1 , g 2 , . . . , taking g 0 to be the identity.
+5.2 Every Countable Group Can Be Embedded in a Finitely Generated Group Given a countable group G we can list its elements, g 0, g 1, g 2,..., taking g 0 to be the identity.
 
 ### T24. Lemma · PDF p.454-471 · `medium`
 
-The homomorphism ψ : B → B defined by t ↦ t , a ↦ a p is clearly a surjection but its kernel contains, for example, the element c = ata - 1 t - 1 a - 2 tat - 1 a , which does not contain a pinch and is therefore not equal to the identity, by Britton’s lemma.
+The homomorphism ψ : B → B defined by t ↦ t, a ↦ a p is clearly a surjection but its kernel contains, for example, the element c = ata - 1 t - 1 a - 2 tat - 1 a, which does not contain a pinch and is therefore not equal to the identity, by Britton’s lemma.
 
 ### T25. Lemma · PDF p.454-471 · `medium`
 
-(If you want to convince yourself how useful this lemma is, set p = 3 and try to prove directly that c is not equal to the identity in the group B just defined.) 5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite , which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
+(If you want to convince yourself how useful this lemma is, set p = 3 and try to prove directly that c is not equal to the identity in the group B just defined.) 5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite, which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
 
 ### T26. Lemma · PDF p.454-471 · `medium`
 
@@ -3363,7 +3423,7 @@ A complete answer to this question is provided by a beautiful and deep theorem p
 
 ### T29. Theorem · PDF p.454-471 · `high`
 
-Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group .
+Higman’s embedding theorem states that a finitely generated group G is recursively presentable if and only if it is isomorphic to a subgroup of a finitely presented group.
 
 ### T30. Theorem · PDF p.454-471 · `high`
 
@@ -3375,11 +3435,11 @@ The power of Higman’s theorem is illustrated by the ease with which it implies
 
 ### T32. Formula / identity · PDF p.454-471 · `medium`
 
-This is the HNN extension of the free group F(a, b) associated with the identity map L → L , where L is the subgroup generated by { b n ab - n : n ∈ S } .
+This is the HNN extension of the free group F(a, b) associated with the identity map L → L, where L is the subgroup generated by {b n ab - n : n ∈ S}.
 
 ### T33. Lemma · PDF p.454-471 · `medium`
 
-Britton’s lemma tells us that the word w m = t(b m ab - m )t - 1 (b m a - 1 b - m ) equals 1 ∈ J if and only if m ∈ S , and by definition there is no algorithm to decide if m ∈ S , so we cannot decide which of the w m are relations.
+Britton’s lemma tells us that the word w m = t(b m ab - m)t - 1 (b m a - 1 b - m) equals 1 ∈ J if and only if m ∈ S, and by definition there is no algorithm to decide if m ∈ S, so we cannot decide which of the w m are relations.
 
 ### T34. Theorem · PDF p.454-471 · `high`
 
@@ -3387,11 +3447,11 @@ That there exist finitely presented groups for which the word problem is unsolva
 
 ### T35. Formula / identity · PDF p.454-471 · `medium`
 
-Branches of Mathematics proof becomes almost trivial: Higman tells us that J can be embedded in a finitely presented group Γ , and it is a relatively straightforward exercise to show that if one cannot decide which words in the generators of J represent the identity, then one cannot decide for arbitrary words in the generators of Γ either.
+Branches of Mathematics proof becomes almost trivial: Higman tells us that J can be embedded in a finitely presented group Γ, and it is a relatively straightforward exercise to show that if one cannot decide which words in the generators of J represent the identity, then one cannot decide for arbitrary words in the generators of Γ either.
 
 ### T36. Formula / identity · PDF p.454-471 · `medium`
 
-For example, suppose that Γ = ⟨ A | R ⟩ is a finitely presented group with an unsolvable word problem, where A = { a 1 , . . . , a n } and no a i equals the identity in Γ .
+For example, suppose that Γ = ⟨ A | R ⟩ is a finitely presented group with an unsolvable word problem, where A = {a 1,..., a n} and no a i equals the identity in Γ.
 
 ### T37. Theory statement · PDF p.454-471 · `medium`
 
@@ -3407,7 +3467,7 @@ This is an extremely deep theorem that relies in particular on Perelman’s solu
 
 ### T40. Theorem · PDF p.454-471 · `high`
 
-The Seifert-van Kampen theorem (mentioned earlier) implies that the fundamental group of K(P) is the group presented by P .
+The Seifert-van Kampen theorem (mentioned earlier) implies that the fundamental group of K(P) is the group presented by P.
 
 ### T41. Theorem · PDF p.454-471 · `high`
 
@@ -3419,19 +3479,19 @@ The constructions of K(P) and M establish the more difficult implication of the 
 
 ### T43. Lemma · PDF p.454-471 · `medium`
 
-A fundamental fact, discovered independently by many people and often called the Milnor-Švarc lemma , provides a crucial link between the two main strands of geometric group theory.
+A fundamental fact, discovered independently by many people and often called the Milnor-Švarc lemma, provides a crucial link between the two main strands of geometric group theory.
 
 ### T44. Lemma · PDF p.454-471 · `medium`
 
-The Milnor-Švarc lemma states that if a group Γ acts “properly discontinuously” as a set of isometries of a length space X , and if the quotient is compact, then Γ is finitely generated and quasi-isometric to X (for any choice of word metric).
+The Milnor-Švarc lemma states that if a group Γ acts “properly discontinuously” as a set of isometries of a length space X, and if the quotient is compact, then Γ is finitely generated and quasi-isometric to X (for any choice of word metric).
 
 ### T45. Theorem · PDF p.454-471 · `high`
 
-At the heart of this result is Gromov’s polynomialgrowth theorem , a landmark theorem published in IV.
+At the heart of this result is Gromov’s polynomialgrowth theorem, a landmark theorem published in IV.
 
 ### T46. Theorem · PDF p.454-471 · `high`
 
-This theorem concerns the number of points within a distance r of the identity in a finitely generated group Γ .
+This theorem concerns the number of points within a distance r of the identity in a finitely generated group Γ.
 
 ### T47. Formula / identity · PDF p.454-471 · `medium`
 
@@ -3439,7 +3499,7 @@ If G is Abelian, then [G, H] contains just the identity.
 
 ### T48. Formula / identity · PDF p.454-471 · `medium`
 
-If G is not Abelian, then [G, G] forms a group G 1 that contains other elements besides the identity, but it may be that [G, G 1 ] is trivial.
+If G is not Abelian, then [G, G] forms a group G 1 that contains other elements besides the identity, but it may be that [G, G 1] is trivial.
 
 ### T49. Theorem · PDF p.454-471 · `high`
 
@@ -3455,7 +3515,7 @@ To state the filling theorem we need to think about the algebraic side as well.
 
 ### T52. Formula / identity · PDF p.454-471 · `medium`
 
-If we wish to know whether a word w equals the identity in Γ and do not have any further insight into the nature of Γ , then there is not much we can do other than repeatedly insert or remove the given relations r ∈ R .
+If we wish to know whether a word w equals the identity in Γ and do not have any further insight into the nature of Γ, then there is not much we can do other than repeatedly insert or remove the given relations r ∈ R.
 
 ### T53. Formula / identity · PDF p.454-471 · `medium`
 
@@ -3463,15 +3523,15 @@ In this group aba 2 b represents the identity.
 
 ### T54. Formula / identity · PDF p.454-471 · `medium`
 
-Since aba 2 b = 1 in the group Γ , we obtain a cycle in this graph if we start at the identity and go along edges labeled a , b , a , a , b , in that order (in which case we visit the vertices 1, a , ab , aba , aba 2 , aba 2 b = 1).
+Since aba 2 b = 1 in the group Γ, we obtain a cycle in this graph if we start at the identity and go along edges labeled a, b, a, a, b, in that order (in which case we visit the vertices 1, a, ab, aba, aba 2, aba 2 b = 1).
 
 ### T55. Formula / identity · PDF p.454-471 · `medium`
 
-The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b , a , b , a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a , a - 1 .
+The equalities in the proof can be thought of as a way of “contracting” this cycle down to the identity by means of inserting or deleting small loops: for instance, we could insert b, a, b, a into the list of edge directions, since baba is a relation, or we could delete a trivial loop of the form a, a - 1.
 
 ### T56. Formula / identity · PDF p.454-471 · `medium`
 
-Thus, the difficulty of demonstrating that a word w equals the identity is intimately connected with the area of w , denoted Area (w) , which can be thought of algebraically as the smallest sequence of relations you need to insert and delete to turn w into the identity, or geometrically as the smallest number of faces you need to make a disk that fills the cycle represented by w .
+Thus, the difficulty of demonstrating that a word w equals the identity is intimately connected with the area of w, denoted Area (w), which can be thought of algebraically as the smallest sequence of relations you need to insert and delete to turn w into the identity, or geometrically as the smallest number of faces you need to make a disk that fills the cycle represented by w.
 
 ### T57. Formula / identity · PDF p.454-471 · `medium`
 
@@ -3479,7 +3539,7 @@ If the Dehn function grows rapidly, then the word problem is hard, since there a
 
 ### T58. Theorem · PDF p.454-471 · `high`
 
-The filling theorem relates them precisely: it states that if M is a smooth compact manifold, then Fill M (l) ≃ δ Γ (l) , where Γ is the fundamental group π 1 M of M .
+The filling theorem relates them precisely: it states that if M is a smooth compact manifold, then Fill M (l) ≃ δ Γ (l), where Γ is the fundamental group π 1 M of M.
 
 ### T59. Theorem · PDF p.454-471 · `high`
 
@@ -3624,7 +3684,7 @@ But so it must be, for as Higman’s theorem assures us, the challenges, joys, a
 - **Occurrences:** 4
 - **Evidence PDF pages:** 455, 459, 465
 > tries and, most particularly, the discovery of the fundamental group [IV.6 §2] of a manifold [I.3 §6.9] by poincaré [VI.61] in 1895. The group-theoretic issues
-> topological spaces X 1 , X 2 with marked points p 1 ∈ X 1 , p 2 ∈ X 2 , then the fundamental group [IV.6 §2] of the space X 1 ∨ X 2 obtained from X 1 ⊔ X 2 by making the
+> topological spaces X 1, X 2 with marked points p 1 ∈ X 1, p 2 ∈ X 2, then the fundamental group [IV.6 §2] of the space X 1 ∨ X 2 obtained from X 1 ⊔ X 2 by making the
 > of a compact space (a complex or manifold, perhaps) whose universal cover is contractible [IV.6 §2]? This is a natural question from the point of view of topology
 
 ### R2. Quotients (I.3 §3.3)
@@ -3634,8 +3694,8 @@ But so it must be, for as Higman’s theorem assures us, the challenges, joys, a
 - **Occurrences:** 3
 - **Evidence PDF pages:** 455, 457
 > some γ ≠ 1? (iii) Does there exist a finitely presented, infinite, simple group [I.3 §3.3]? (iv) Is every countable group isomorphic to a subgroup of a finitely generated
-> follows that the kernel [I.3 §4.1] of Φ is a normal subgroup [I.3 §3.3] of F(S) that contains the set R = { a 2 , b 2 , c 2 , (ab) 6 , (ac) 6 , (bc) 3 } . Let us write ⟨⟨ R ⟩⟩ for
-> groups of F(S) that contain R ). Then there is a surjective homomorphism from the quotient [I.3 §3.3] F(S)/ ⟨⟨ R ⟩⟩ to any group that is generated by a , b , and
+> follows that the kernel [I.3 §4.1] of Φ is a normal subgroup [I.3 §3.3] of F(S) that contains the set R = {a 2, b 2, c 2, (ab) 6, (ac) 6, (bc) 3}. Let us write ⟨⟨ R ⟩⟩ for
+> groups of F(S) that contain R). Then there is a surjective homomorphism from the quotient [I.3 §3.3] F(S)/ ⟨⟨ R ⟩⟩ to any group that is generated by a, b, and
 
 ### R3. Homomorphisms, Isomorphisms, and Automorphisms (I.3 §4.1)
 
@@ -3644,7 +3704,7 @@ But so it must be, for as Higman’s theorem assures us, the challenges, joys, a
 - **Occurrences:** 2
 - **Evidence PDF pages:** 454, 457
 > groups because the symmetries (or automorphisms [I.3 §4.1]) of any mathematical object in any context form a group and geometry because it allows one to
-> and (bc) 3 must map to the identity element in G . It follows that the kernel [I.3 §4.1] of Φ is a normal subgroup [I.3 §3.3] of F(S) that contains the set R =
+> and (bc) 3 must map to the identity element in G. It follows that the kernel [I.3 §4.1] of Φ is a normal subgroup [I.3 §3.3] of F(S) that contains the set R =
 
 ### R4. Riemannian Metrics (I.3 §6.10)
 
@@ -3662,7 +3722,7 @@ But so it must be, for as Higman’s theorem assures us, the challenges, joys, a
 - **Occurrences:** 2
 - **Evidence PDF pages:** 457, 464
 > itself, and the homeomorphisms from a topological space [III.90] to itself. Groups encapsulate the essence of symmetry and for this reason demand our atten-
-> constructing a group, we regard it as a recipe for constructing a topological space [III.90], or more specifically a two-dimensional complex . Such spaces consist
+> constructing a group, we regard it as a recipe for constructing a topological space [III.90], or more specifically a two-dimensional complex. Such spaces consist
 
 ### R6. Universal Covers (III.93)
 
@@ -3703,7 +3763,7 @@ But so it must be, for as Higman’s theorem assures us, the challenges, joys, a
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-6-hyperbolic-geometry-ff99eb2`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 468
-> most l 2 / 4 π , whereas if one performs the same experiment in hyperbolic space [I.3 §6.6], the area of the film is bounded by a linear function of l . Correspondingly,
+> most l 2 / 4 π, whereas if one performs the same experiment in hyperbolic space [I.3 §6.6], the area of the film is bounded by a linear function of l. Correspondingly,
 
 ### R11. Manifolds and Differential Geometry (I.3 §6.9)
 
@@ -3727,7 +3787,7 @@ But so it must be, for as Higman’s theorem assures us, the challenges, joys, a
 - **Graph node:** `concept-graphs`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 464
-> group, we can embed K(P) in R 5 (just as one can embed a finite graph [III.34] in R 3 ) and consider the compact four-dimensional manifold M obtained by taking all
+> group, we can embed K(P) in R 5 (just as one can embed a finite graph [III.34] in R 3) and consider the compact four-dimensional manifold M obtained by taking all
 
 ### R14. Braid Groups (III.4)
 

@@ -24,8 +24,7 @@ objects:
 - argument principle
 - exact number
 - Star Trek
-- Gaussian uni-
-- tary ensemble
+- Gaussian unitary ensemble
 - Gaudin distribution
 - the riemann hypothesis [IV
 - Λ(n
@@ -58,8 +57,7 @@ keywords:
 - argument principle
 - exact number
 - Star Trek
-- Gaussian uni-
-- tary ensemble
+- Gaussian unitary ensemble
 - Gaudin distribution
 - the riemann hypothesis [IV
 - Λ(n
@@ -240,7 +238,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Riemann Hypothesis and the Distribution of the Primes：complete mathematical theory card
+# The Riemann Hypothesis and the Distribution of the Primes: complete mathematical theory card
 
 > 中文: **The Riemann Hypothesis and the Distribution of the Primes**
 
@@ -268,25 +266,27 @@ The assertion that ζ(s) ̸= 0 for Re s > 2 is known as the riemann hypothesis [
 - **Chinese term:** Λ(N
 - **Evidence:** PDF p.379-382; confidence `medium`
 
-Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js . ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s) . n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ , which correspond to the zeros (and single pole) of ζ .
+Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js. ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s). n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ, which correspond to the zeros (and single pole) of ζ.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.379-382; confidence `medium`
 
-To locate zeros of the complex function ζ(s) , a realvalued function g(t) is constructed with the property that ζ( 1 2 + i t) = 0 if and only if g(t) = 0.
+To locate zeros of the complex function ζ(s), a realvalued function g(t) is constructed with the property that ζ(1 2 + i t) = 0 if and only if g(t) = 0.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x) =
-$$
+```
 
 - **Source transcription:** `(x) =`
 - **Context:** rithmically and that li(x) =
@@ -314,9 +314,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (s) =
-$$
+```
 
 - **Source transcription:** `ζ(s) =`
 - **Context:** assumes that the Riemann zeta function ζ(s) =
@@ -324,9 +326,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.379 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {_{1}x}x^{- s - 1} dx, with {x}
-$$
+```
 
 - **Source transcription:** `1{x}x-s-1 dx, with {x}`
 - **Context:** This continuation may be seen quite concretely via the ∞ identity ζ(s) = s/(s -1) -s the fractional part of x (so that {x} = x -[x]): note
@@ -365,7 +369,7 @@ $$
 ### F9. equation-or-identity · PDF p.379 · `low`
 
 $$
-\zeta (s) ̸=
+\zeta (s) \ne
 $$
 
 - **Source transcription:** `ζ(s) ̸=`
@@ -384,9 +388,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.379 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi (10^{22} ) =
-$$
+```
 
 - **Source transcription:** `π(1022) =`
 - **Context:** strength of the approximation li(x) to π(x) is uncanny. For example, take x = 1022. We have
@@ -404,9 +410,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n^{- s} =
-$$
+```
 
 - **Source transcription:** `n-s=`
 - **Context:** \sum p-js ζ(s) =
@@ -435,7 +443,7 @@ $$
 ### F16. equation-or-identity · PDF p.380 · `high`
 
 $$
-(^{j}1^{=} -^{0}p^{- s} )^{- 1} ,
+(^{j}1^{=} -^{0}p^{- s} )^{- 1},
 $$
 
 - **Source transcription:** `(j1= -0p-s)-1,`
@@ -464,9 +472,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta \zeta (s)^{′}(s)= -
-$$
+```
 
 - **Source transcription:** `ζζ(s)′(s)= -`
 - **Context:** \sum ps-1= - p prime
@@ -474,12 +484,14 @@ $$
 
 ### F20. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p^{s} -1= -
-$$
+```
 
 - **Source transcription:** `ps-1= -`
-- **Context:** pjs . ζ(s)= - p prime
+- **Context:** pjs. ζ(s)= - p prime
 - **Transcription note:** expression appears truncated
 
 ### F21. equation-or-identity · PDF p.380 · `high`
@@ -514,9 +526,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Lambda (n) =
-$$
+```
 
 - **Source transcription:** `Λ(n) =`
 - **Context:** prime p and an integer j ⩾1, and Λ(n) = 0 if n is not
@@ -524,21 +538,23 @@ $$
 
 ### F25. equation-or-identity · PDF p.380 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = -\zeta ^{′}(s)
-$$
+```
 
 - **Source transcription:** `= -ζ′(s)`
-- **Context:** ∞ \sum Λ(n) ζ(s) .
+- **Context:** ∞ \sum Λ(n) ζ(s).
 - **Transcription note:** clean mathematical typography
 
 ### F26. mathematical-expression · PDF p.380 · `medium`
 
 $$
-\Lambda (n) \zeta (s) .
+\Lambda (n) \zeta (s).
 $$
 
-- **Source transcription:** `Λ(n)ζ(s) .`
+- **Source transcription:** `Λ(n)ζ(s).`
 - **Context:** \sum = -ζ′(s) ns n=1
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -549,7 +565,7 @@ n=1
 $$
 
 - **Source transcription:** `n=1`
-- **Context:** ζ(s) . ns \sum Λ(n)
+- **Context:** ζ(s). ns \sum Λ(n)
 - **Transcription note:** clean mathematical typography
 
 ### F28. mathematical-expression · PDF p.380 · `high`
@@ -575,7 +591,7 @@ $$
 ### F30. mathematical-expression · PDF p.380 · `high`
 
 $$
-\zeta ^{′}/\zeta
+\zeta ^{\\text{prime}}/\zeta
 $$
 
 - **Source transcription:** `ζ′/ζ`
@@ -604,9 +620,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \psi (x) = x -
-$$
+```
 
 - **Source transcription:** `ψ(x) = x -`
 - **Context:** ρ-log(2π) -1 2log(1 -x-2) ρ √
@@ -654,9 +672,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (1 -s) = 2(2\pi )^{- s} \cos(^{1}
-$$
+```
 
 - **Source transcription:** `ζ(1 -s) = 2(2π)-scos(1`
 - **Context:** ρ and 1 -ρ, which follows from Riemann’s functional logarithm, absolute value, and square root, yet it is 2πs)Γ (s)ζ(s), perequivalent to the Riemann hypothesis.
@@ -664,9 +684,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.380 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi s)Γ (s)\zeta (s)_{2}
-$$
+```
 
 - **Source transcription:** `2πs)Γ (s)ζ(s)`
 - **Context:** logarithm, absolute value, and square root, yet it is equation ζ(1 -s) = 2(2π)-scos(1 equivalent to the Riemann hypothesis. haps provides some heuristic support for the Riemann
@@ -734,9 +756,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.381 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \zeta (^{1}
-$$
+```
 
 - **Source transcription:** `ζ(1`
 - **Context:** To locate zeros of the complex function ζ(s), a realvalued function g(t) is constructed with the property 2+ it) = 0 if and only if g(t) = 0. By looking at sign changes for g(t) for 0 < t < T, we can get a lower
@@ -744,9 +768,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.381 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g(t) =
-$$
+```
 
 - **Source transcription:** `g(t) =`
 - **Context:** 2+ it) = 0 if and only if g(t) = 0. By looking at
@@ -794,9 +820,11 @@ $$
 
 ### F52. mathematical-expression · PDF p.382 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (j/100, (j + 1)/100]
-$$
+```
 
 - **Source transcription:** `(j/100, (j + 1)/100]`
 - **Context:** interval (j/100, (j + 1)/100] we can compute the pro-
@@ -815,7 +843,7 @@ $$
 ### F54. mathematical-expression · PDF p.382 · `high`
 
 $$
-m^{- 3 / 4} .
+m^{- 3 / 4}.
 $$
 
 - **Source transcription:** `m-3/4.`
@@ -835,7 +863,7 @@ $$
 ### F56. mathematical-expression · PDF p.382 · `high`
 
 $$
-x^{1 / 4} ,
+x^{1 / 4},
 $$
 
 - **Source transcription:** `x1/4,`
@@ -857,11 +885,11 @@ $$
 
 ### T1. Conjecture · PDF p.379-382 · `high`
 
-Sixty years later, riemann [VI.49] showed how Gauss’s conjecture can be proved if one n n - s assumes that the Riemann zeta function ζ(s) = has no zeros in the complex half-plane where the real part of s is greater than 1 2 .
+Sixty years later, riemann [VI.49] showed how Gauss’s conjecture can be proved if one n n - s assumes that the Riemann zeta function ζ(s) = has no zeros in the complex half-plane where the real part of s is greater than 1 2.
 
 ### T2. Formula / identity · PDF p.379-382 · `medium`
 
-(For a brief description of the process of analytic continuation, see some fundamental mathematical definitions [I.3 §5.6].) This continuation may be seen quite concretely via the ∞ 1 { x } x - s - 1 d x , with { x } identity ζ(s) = s/(s - 1 ) - s the fractional part of x (so that { x } = x - [x] ): note that this integral converges quite nicely in the halfplane Re s > 0.
+(For a brief description of the process of analytic continuation, see some fundamental mathematical definitions [I.3 §5.6].) This continuation may be seen quite concretely via the ∞ 1 {x} x - s - 1 d x, with {x} identity ζ(s) = s/(s - 1) - s the fractional part of x (so that {x} = x - [x]): note that this integral converges quite nicely in the halfplane Re s > 0.
 
 ### T3. Conjecture · PDF p.379-382 · `high`
 
@@ -869,15 +897,15 @@ Though hadamard [VI.65] and de la vallée poussin [VI.67] were able in 1896 to p
 
 ### T4. Theorem · PDF p.379-382 · `high`
 
-(The symmetry with ρ and 1 - ρ , which follows from Riemann’s functional equation ζ( 1 - s) = 2 ( 2 π) - s cos ( 1 2 πs)Γ (s)ζ(s) , perhaps provides some heuristic support for the Riemann hypothesis.) The connection to prime numbers begins with the fundamental theorem of arithmetic [V.14], which yields the identity ∞ ∞ ∑ ∑ n - s = p - js ζ(s) = n = 1 p prime j = 0 ( 1 - p - s ) - 1 , = p prime a product that converges when Re s > 1.
+(The symmetry with ρ and 1 - ρ, which follows from Riemann’s functional equation ζ(1 - s) = 2 (2 π) - s cos (1 2 πs)Γ (s)ζ(s), perhaps provides some heuristic support for the Riemann hypothesis.) The connection to prime numbers begins with the fundamental theorem of arithmetic [V.14], which yields the identity ∞ ∞ ∑ ∑ n - s = p - js ζ(s) = n = 1 p prime j = 0 (1 - p - s) - 1, = p prime a product that converges when Re s > 1.
 
 ### T5. Formula / identity · PDF p.379-382 · `medium`
 
-Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js . ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s) . n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ , which correspond to the zeros (and single pole) of ζ .
+Thus, taking the logarithmic derivative (that is, taking the logarithm of both sides and then differentiating), we have ∞ ∑ ∑ ∑ ζ ′ (s) log p log p p js. ζ(s) = - p s - 1 = - p prime p prime j = 1 That is, if we define Λ(n) to be log p if n = p j for a prime p and an integer j ⩾ 1, and Λ(n) = 0 if n is not of this form, then we have the identity ∞ ∑ = - ζ ′ (s) Λ(n) ζ(s). n s n = 1 Through various relatively routine calculations, one can then relate the function ∑ Λ(n) ψ(x) = n ⩽ x to the residues at the poles of ζ ′ /ζ, which correspond to the zeros (and single pole) of ζ.
 
 ### T6. Formula / identity · PDF p.379-382 · `medium`
 
-In fact, as Riemann showed, we have the following beautiful formula: ∑ x ρ ρ - log ( 2 π) - 1 2 log ( 1 - x - 2 ) ψ(x) = x - ρ if x itself is not a prime or prime power, and where the sum over the nontrivial zeros ρ of ζ is to be understood in the symmetric sense where we sum over those ρ with | Im ρ | < T and let T →∞ .
+In fact, as Riemann showed, we have the following beautiful formula: ∑ x ρ ρ - log (2 π) - 1 2 log (1 - x - 2) ψ(x) = x - ρ if x itself is not a prime or prime power, and where the sum over the nontrivial zeros ρ of ζ is to be understood in the symmetric sense where we sum over those ρ with | Im ρ | < T and let T →∞.
 
 ### T7. Theorem · PDF p.379-382 · `high`
 
@@ -885,11 +913,11 @@ If we have a continuous real-valued function f(x) defined on the real numbers, w
 
 ### T8. Theory statement · PDF p.379-382 · `medium`
 
-In addition, we can use the so-called argument principle from complex analysis to count the exact number of zeros with 0 < Im ρ < T .
+In addition, we can use the so-called argument principle from complex analysis to count the exact number of zeros with 0 < Im ρ < T.
 
 ### T9. Theorem · PDF p.379-382 · `high`
 
-If p n is the n th prime, then the prime number theorem implies that p n ∼ n log n as n →∞ .
+If p n is the n th prime, then the prime number theorem implies that p n ∼ n log n as n →∞.
 
 ### T10. Conjecture · PDF p.379-382 · `high`
 

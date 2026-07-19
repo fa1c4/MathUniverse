@@ -22,8 +22,7 @@ objects:
 - discontinuous
 - counterexamples
 - A Treatise of Fluxions
-- Institutiones Calculi Differen-
-- tialis
+- Institutiones Calculi Differentialis
 key_ideas: []
 questions:
 - Does a limit exist?
@@ -51,8 +50,7 @@ keywords:
 - discontinuous
 - counterexamples
 - A Treatise of Fluxions
-- Institutiones Calculi Differen-
-- tialis
+- Institutiones Calculi Differentialis
 source_synopsis_en: ''
 outline: []
 parent: section-article-ii-5-the-development-of-rigor-in-mathematical-analysi-2-eighteenth-century-approaches-and-critiques-a508ec0
@@ -134,7 +132,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Euler：complete mathematical theory card
+# Euler: complete mathematical theory card
 
 > 中文: **Euler**
 
@@ -154,7 +152,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.143 · `high`
 
@@ -168,9 +166,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.143 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}x 3!+ x^{2}
-$$
+```
 
 - **Source transcription:** `√x3!+ x2`
 - **Context:** His method is as follows. Using the known series expansion for sin x he considered the zeros of 5!-x3 = 1 -x
@@ -183,44 +183,48 @@ $$
 $$
 
 - **Source transcription:** `-x3`
-- **Context:** sin√x 3!+ x2 = 1 -x 7!+ · · · .
+- **Context:** sin√x 3!+ x2 = 1 -x 7!+ · · ·.
 - **Transcription note:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.143 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 -x
-$$
+```
 
 - **Source transcription:** `= 1 -x`
-- **Context:** 3!+ x2 5!-x3 7!+ · · · . √x
+- **Context:** 3!+ x2 5!-x3 7!+ · · ·. √x
 - **Transcription note:** clean mathematical typography
 
 ### F5. mathematical-expression · PDF p.143 · `high`
 
 $$
-+ \cdot \cdot \cdot .
++ \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `+ · · · .`
+- **Source transcription:** `+ · · ·.`
 - **Context:** 5!-x3 = 1 -x √x
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.144 · `high`
 
 $$
-\pi ^{2}, (2\pi )^{2}, (3\pi )^{2}, . . .
+\pi ^{2}, (2\pi )^{2}, (3\pi )^{2},...
 $$
 
-- **Source transcription:** `π2, (2π)2, (3π)2, . . .`
-- **Context:** These lie at π2, (2π)2, (3π)2, . . . . Applying (with-
+- **Source transcription:** `π2, (2π)2, (3π)2,...`
+- **Context:** These lie at π2, (2π)2, (3π)2,.... Applying (with-
 - **Transcription note:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.144 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}x 1 -x
-$$
+```
 
 - **Source transcription:** `√x1 -x`
 - **Context:** equations he expressed this equation as Controversial matters did arise, however, and dex
@@ -229,10 +233,10 @@ $$
 ### F8. mathematical-expression · PDF p.144 · `medium`
 
 $$
-\cdot \cdot \cdot .
+\cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `· · · .`
+- **Source transcription:** `· · ·.`
 - **Context:** 1 - √x =
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -248,9 +252,11 @@ $$
 
 ### F10. transform · PDF p.144 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \pi 2 +
-$$
+```
 
 - **Source transcription:** `π2 +`
 - **Context:** a vibrating string extended the idea of function, and 6, 4π2 + the work of fourier [VI.25] in the early nineteenth
@@ -258,9 +264,11 @@ $$
 
 ### F11. transform · PDF p.144 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 4\pi ^{2} +
-$$
+```
 
 - **Source transcription:** `4π2 +`
 - **Context:** 6, π2 + the work of fourier [VI.25] in the early nineteenth and multiplying both sides by π2gives the required
@@ -271,7 +279,7 @@ $$
 
 ### T1. Theorem · PDF p.143-144 · `high`
 
-Applying (without argument) the factor theorem for finite algebraic equations he expressed this equation as sin √ x 1 - x x x 1 - 1 - · · · . √ x = π 2 4 π 2 9 π 2 Now, it can be seen that the coefficient of x in the infinite sum, - 1 6 , should equal the negative of the sum of the coefficients of x in the product.
+Applying (without argument) the factor theorem for finite algebraic equations he expressed this equation as sin √ x 1 - x x x 1 - 1 - · · ·. √ x = π 2 4 π 2 9 π 2 Now, it can be seen that the coefficient of x in the infinite sum, - 1 6, should equal the negative of the sum of the coefficients of x in the product.
 
 
 ## Mathematical concept inventory

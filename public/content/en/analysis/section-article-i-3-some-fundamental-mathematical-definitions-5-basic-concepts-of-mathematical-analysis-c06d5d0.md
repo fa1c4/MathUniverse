@@ -105,7 +105,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Basic Concepts of Mathematical Analysis：complete mathematical theory card
+# Basic Concepts of Mathematical Analysis: complete mathematical theory card
 
 > 中文: **Basic Concepts of Mathematical Analysis**
 

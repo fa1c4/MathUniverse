@@ -121,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Lorentz Geometry：complete mathematical theory card
+# Lorentz Geometry: complete mathematical theory card
 
 > 中文: **Lorentz Geometry**
 
@@ -142,17 +142,17 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** spacelike
 - **Evidence:** PDF p.66-67; confidence `high`
 
-(The transpose of a matrix A is the matrix B defined by B ij = A ji .) A point (t, x, y, z) is said to be spacelike if - t 2 + x 2 + y 2 + z 2 > 0, and timelike if - t 2 + x 2 + y 2 + z 2 < 0.
+(The transpose of a matrix A is the matrix B defined by B ij = A ji.) A point (t, x, y, z) is said to be spacelike if - t 2 + x 2 + y 2 + z 2 > 0, and timelike if - t 2 + x 2 + y 2 + z 2 < 0.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.66 · `high`
 
 $$
--(t -t^{′})^{2} + (x -x^{′})^{2} + (y -y^{′})^{2} + (z -z^{′})^{2},
+-(t -t^{\\text{prime}})^{2} + (x -x^{\\text{prime}})^{2} + (y -y^{\\text{prime}})^{2} + (z -z^{\\text{prime}})^{2},
 $$
 
 - **Source transcription:** `-(t -t′)2+ (x -x′)2+ (y -y′)2+ (z -z′)2,`
@@ -164,7 +164,7 @@ $$
 
 ### T1. Formula / identity · PDF p.66-67 · `medium`
 
-A Lorentz transformation is a linear map from R 4 to R 4 that preserves these “generalized distances.” Letting g be the linear map that sends (t, x, y, z) to ( - t, x, y, z) and letting G be the corresponding matrix (which has - 1 , 1 , 1 , 1 down the diagonal and 0 everywhere else), we can define a Lorentz transformation abstractly as one whose matrix Λ satisfies Λ T GΛ = G , where I is the 4 × 4 identity matrix and Λ T is the transpose of Λ .
+A Lorentz transformation is a linear map from R 4 to R 4 that preserves these “generalized distances.” Letting g be the linear map that sends (t, x, y, z) to (- t, x, y, z) and letting G be the corresponding matrix (which has - 1, 1, 1, 1 down the diagonal and 0 everywhere else), we can define a Lorentz transformation abstractly as one whose matrix Λ satisfies Λ T GΛ = G, where I is the 4 × 4 identity matrix and Λ T is the transpose of Λ.
 
 
 ## Mathematical concept inventory

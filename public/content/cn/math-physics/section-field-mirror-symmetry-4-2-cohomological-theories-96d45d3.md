@@ -144,7 +144,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> The cohomology group H(δ) is formed as the quotient H(δ) = ker (δ)/ image (δ) , which means that we identify any two vectors u and v satisfying δu = δv = 0, so long as the difference u - v can be written as δw for some w .
+> The cohomology group H(δ) is formed as the quotient H(δ) = ker (δ)/ image (δ), which means that we identify any two vectors u and v satisfying δu = δv = 0, so long as the difference u - v can be written as δw for some w.
 
 ### D2. Definition 2
 
@@ -155,7 +155,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> This means that the value of a field operator φ(z) at one point is identified with its value φ(z ′ ) at another.
+> This means that the value of a field operator φ(z) at one point is identified with its value φ(z ′) at another.
 
 ### D3. Definition 3
 

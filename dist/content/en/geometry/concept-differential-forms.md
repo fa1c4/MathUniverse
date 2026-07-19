@@ -21,10 +21,8 @@ objects:
 - three
 - indefinite integral
 - antiderivative
-- unsigned definite inte-
-- gral
-- signed definite inte-
-- not
+- unsigned definite integral
+- signed definite intenot
 - closed
 - orientation
 - two
@@ -32,10 +30,8 @@ objects:
 - parametrized
 - vector
 - tangent vector
-- lin-
-- ear transformation
-- linear func-
-- tional
+- linear transformation
+- linear functional
 - cotangent vector
 - -form
 - exact
@@ -74,10 +70,8 @@ keywords:
 - three
 - indefinite integral
 - antiderivative
-- unsigned definite inte-
-- gral
-- signed definite inte-
-- not
+- unsigned definite integral
+- signed definite intenot
 - closed
 - orientation
 - two
@@ -85,10 +79,8 @@ keywords:
 - parametrized
 - vector
 - tangent vector
-- lin-
-- ear transformation
-- linear func-
-- tional
+- linear transformation
+- linear functional
 - cotangent vector
 - -form
 - exact
@@ -100,8 +92,7 @@ keywords:
 - section
 - cotangent
 - bundle
-- con-
-- formal sums or differences
+- conformal sums or differences
 - tractible
 - dimensions
 - base point
@@ -115,15 +106,13 @@ keywords:
 - Stokes’s theorem
 - adjoint
 - also
-- right-
-- hand rule
+- righthand rule
 - Hodge duality
 - gradient
 - curl
 - divergence
 - pushes forward
-- deriva-
-- tive
+- derivative
 - pull
 - back
 - pullback
@@ -296,7 +285,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Differential Forms and Integration：complete mathematical theory card
+# Differential Forms and Integration: complete mathematical theory card
 
 > 中文: **微分形式与积分**
 
@@ -317,40 +306,40 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** cotangent vector
 - **Evidence:** PDF p.198-203; confidence `high`
 
-The existence of this limit uses the continuity of ω .) The object ω , which continuously assigns 2 a cotangent vector to each point in R n , is called a 1 -form , and (7) leads to a recipe for integrating any 1-form ω on a path γ .
+The existence of this limit uses the continuity of ω.) The object ω, which continuously assigns 2 a cotangent vector to each point in R n, is called a 1 -form, and (7) leads to a recipe for integrating any 1-form ω on a path γ.
 
 ### D2. closed
 
 - **Chinese term:** closed
 - **Evidence:** PDF p.198-203; confidence `high`
 
-A 1-form whose integral against every sufficiently small 4 closed curve vanishes is called closed , while a 1-form that can be written as d f for some continuously differentiable function is called exact .
+A 1-form whose integral against every sufficiently small 4 closed curve vanishes is called closed, while a 1-form that can be written as d f for some continuously differentiable function is called exact.
 
 ### D3. tractible
 
 - **Chinese term:** tractible
 - **Evidence:** PDF p.198-203; confidence `medium`
 
-The precise condition needed is that the curve should be contractible , which means that it can be continuously shrunk down to a point. Δ x i and Δ t are related by the approximation Δ x i ≈ γ ′ (t i ) Δ t i .
+The precise condition needed is that the curve should be contractible, which means that it can be continuously shrunk down to a point. Δ x i and Δ t are related by the approximation Δ x i ≈ γ ′ (t i) Δ t i.
 
 ### D4. -form
 
 - **Chinese term:** form
 - **Evidence:** PDF p.198-203; confidence `high`
 
-Adding a pair of forms is easy: if ω and η are two k -forms and φ : [ 0 , 1 ] k → R n is a continuously differentiable function, then φ (ω + η) is defined to be φ ω + φ η .
+Adding a pair of forms is easy: if ω and η are two k -forms and φ : [0, 1] k → R n is a continuously differentiable function, then φ (ω + η) is defined to be φ ω + φ η.
 
 ### D5. -form
 
 - **Chinese term:** form
 - **Evidence:** PDF p.198-203; confidence `medium`
 
-To see what this might mean, and in particular to see why d ω is a (k + 1 ) -form, let us think how we might answer a question of the following kind.
+To see what this might mean, and in particular to see why d ω is a (k + 1) -form, let us think how we might answer a question of the following kind.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.198 · `high`
 
@@ -424,9 +413,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.198 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta x_{i} (or
-$$
+```
 
 - **Source transcription:** `Δxi (or`
 - **Context:** xi+1 to be to the right of xi, so the displacement Δxi (or
@@ -435,10 +426,10 @@ $$
 ### F9. equation-or-identity · PDF p.198 · `high`
 
 $$
-x_{0} = a, x_{1}, x_{2}, . . . , x_{n} = b
+x_{0} = a, x_{1}, x_{2},..., x_{n} = b
 $$
 
-- **Source transcription:** `x0 = a, x1, x2, . . . , xn = b`
+- **Source transcription:** `x0 = a, x1, x2,..., xn = b`
 - **Context:** ing the work required to move from a to b, we arbiclosely related to each other in single-variable calculus; indeed, the fundamental theorem of calculus b
 - **Transcription note:** clean mathematical typography
 
@@ -494,9 +485,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.198 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) dx =
-$$
+```
 
 - **Source transcription:** `f(x) dx =`
 - **Context:** backtracking eventually cancels itself out; regardless f (x) dx = - f(x) dx, (2)
@@ -514,9 +507,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.198 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) dx = -
-$$
+```
 
 - **Source transcription:** `f (x) dx = -`
 - **Context:** b backtracking eventually cancels itself out; regardless f(x) dx = f(x) dx,
@@ -534,9 +529,11 @@ $$
 
 ### F19. integral · PDF p.199 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) dx, \int\frac{n}{i}_{=}-_{0}1|\Delta x_{i}|
-$$
+```
 
 - **Source transcription:** `f(x) dx,ni=-01|Δxi|`
 - **Context:** limit is the signed definite integral b path (which controls the amount of backtracking involved) stays bounded. In particular, in the case when
@@ -564,9 +561,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.199 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \gamma (0) =
-$$
+```
 
 - **Source transcription:** `γ(0) =`
 - **Context:** γ from the unit interval [0, 1] to Rnsuch that γ(0) =
@@ -649,16 +648,16 @@ x_{0} = \gamma (t_{0}), x_{1} = \gamma (t_{1}), x_{2} = \gamma (t_{2}),
 $$
 
 - **Source transcription:** `x0 = γ(t0), x1 = γ(t1), x2 = γ(t2),`
-- **Context:** As in the one-dimensional case, we will need to approximate the continuous path γ by a discrete path . . . , xn = γ(tn), where γ(t0) = a and γ(tn) = b. Again, we allow some
+- **Context:** As in the one-dimensional case, we will need to approximate the continuous path γ by a discrete path..., xn = γ(tn), where γ(t0) = a and γ(tn) = b. Again, we allow some
 - **Transcription note:** clean mathematical typography
 
 ### F31. equation-or-identity · PDF p.199 · `high`
 
 $$
-. . . , x_{n} = \gamma (t_{n}),
+..., x_{n} = \gamma (t_{n}),
 $$
 
-- **Source transcription:** `. . . , xn = γ(tn),`
+- **Source transcription:** `..., xn = γ(tn),`
 - **Context:** approximate the continuous path γ by a discrete path x0 = γ(t0), x1 = γ(t1), x2 = γ(t2), where γ(t0) = a and γ(tn) = b. Again, we allow some backtracking: ti+1 is not necessarily larger than ti. The
 - **Transcription note:** clean mathematical typography
 
@@ -754,9 +753,11 @@ $$
 
 ### F41. inequality · PDF p.199 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{0 \le i \le n - 1}\Delta x_{i}|
-$$
+```
 
 - **Source transcription:** `0⩽i⩽n-1 |Δxi|`
 - **Context:** step size sup0⩽i⩽n-1 |Δxi| of the path converges to
@@ -764,9 +765,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.199 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \frac{n}{i}_{= 0}^{- 1} |\Delta x_{i}|
-$$
+```
 
 - **Source transcription:** `in=-01|Δxi|`
 - **Context:** the right-hand side of (7) converges if the maximum step size sup0⩽i⩽n-1 |Δxi| of the path converges to
@@ -774,9 +777,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.200 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\omega _{1} + \omega _{2}) =
-$$
+```
 
 - **Source transcription:** `(ω1 + ω2) =`
 - **Context:** for instance, the identity it is not true for general domains. In modern terminol- ω1 + ω2,
@@ -784,9 +789,11 @@ $$
 
 ### F44. mathematical-expression · PDF p.200 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega _{1} +
-$$
+```
 
 - **Source transcription:** `ω1 +`
 - **Context:** it is not true for general domains. In modern terminol- (ω1 + ω2) = ω2, ogy, this demonstrates that the de Rham cohomology
@@ -794,9 +801,11 @@ $$
 
 ### F45. equation-or-identity · PDF p.200 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \omega _{\gamma 1 + \gamma 2} = \omega +
-$$
+```
 
 - **Source transcription:** `γ1+γ2ω =ω +`
 - **Context:** identity which we denote by γ1 γ2
@@ -824,9 +833,11 @@ $$
 
 ### F48. mathematical-expression · PDF p.200 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f (x + v) -f(v) -df_{x}(v)|/|v| \to 0 as v \to 0.)
-$$
+```
 
 - **Source transcription:** `|f (x + v) -f(v) -dfx(v)|/|v| →0 as v →0.)`
 - **Context:** for all infinitesimal v. (More rigorously, the condition ented curves as continuously differentiable functions γ from the interval [0, 1] to Rn. It is thus natural to The fundamental theorem of calculus (1) now gener-
@@ -854,9 +865,11 @@ $$
 
 ### F51. equation-or-identity · PDF p.200 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d_{\gamma}f =
-$$
+```
 
 - **Source transcription:** `γdf =`
 - **Context:** that one can cut up more general surfaces into pieces point b. In particular, if γ is closed, then that can be parametrized using “nice” domains such that in order to interpret the left-hand side of the above
@@ -905,7 +918,7 @@ $$
 ### F56. mathematical-expression · PDF p.201 · `high`
 
 $$
-\gamma ^{′}(t_{i})\Delta t_{i}
+\gamma ^{\\text{prime}}(t_{i})\Delta t_{i}
 $$
 
 - **Source transcription:** `γ′(ti)Δti`
@@ -965,7 +978,7 @@ $$
 ### F62. mathematical-expression · PDF p.201 · `high`
 
 $$
-\omega \approx \omega _{x i} (\Delta x_{1 ,i} ∧\Delta x_{2 ,i} ),
+\omega \approx \omega _{x i} (\Delta x_{1,i} \land \Delta x_{2,i} ),
 $$
 
 - **Source transcription:** `ω ≈ωxi(Δx1,i ∧Δx2,i),`
@@ -974,9 +987,11 @@ $$
 
 ### F63. equation-or-identity · PDF p.201 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Delta _{2}x, where x = \phi (t x_{1}, x, t_{2} +) and \Delta _{1}x \Delta , x_{1} +x and \Delta _{2}x \Delta , x_{2}x + \Delta _{1}x +
-$$
+```
 
 - **Source transcription:** `Δ2x, where x = φ(t x1, x, t2 +) and Δ1x Δ, x1 +x and Δ2x Δ, x2x + Δ1x +`
 - **Context:** it is approximately linear at small distance scales, so this region is approximately an oriented parallelogram infinitesimal vectors Δ1x =∂φ
@@ -1044,9 +1059,11 @@ $$
 
 ### F70. inequality · PDF p.201 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le k \le n
-$$
+```
 
 - **Source transcription:** `⩽k ⩽n`
 - **Context:** manifold (such as Rn) for any 0 ⩽k ⩽n and inte-
@@ -1055,7 +1072,7 @@ $$
 ### F71. mathematical-expression · PDF p.201 · `high`
 
 $$
-\omega _{x}(\Delta _{1}x ∧\Delta _{2}x)
+\omega _{x}(\Delta _{1}x \land \Delta _{2}x)
 $$
 
 - **Source transcription:** `ωx(Δ1x ∧Δ2x)`
@@ -1075,7 +1092,7 @@ $$
 ### F73. mathematical-expression · PDF p.201 · `high`
 
 $$
-\Delta x_{1}∧\cdot \cdot \cdot ∧\Delta x_{k}
+\Delta x_{1}\land \cdot \cdot \cdot \land \Delta x_{k}
 $$
 
 - **Source transcription:** `Δx1∧· · ·∧Δxk`
@@ -1085,7 +1102,7 @@ $$
 ### F74. mathematical-expression · PDF p.201 · `high`
 
 $$
-k \ne k^{′}
+k \ne k^{\\text{prime}}
 $$
 
 - **Source transcription:** `k ≠k′`
@@ -1095,7 +1112,7 @@ $$
 ### F75. equation-or-identity · PDF p.201 · `high`
 
 $$
-\omega _{x}(\Delta _{2}x ∧\Delta _{1}x) = -\omega _{x}(\Delta _{1}x ∧\Delta _{2}x).
+\omega _{x}(\Delta _{2}x \land \Delta _{1}x) = -\omega _{x}(\Delta _{1}x \land \Delta _{2}x).
 $$
 
 - **Source transcription:** `ωx(Δ2x ∧Δ1x) = -ωx(Δ1x ∧Δ2x).`
@@ -1105,21 +1122,21 @@ $$
 ### F76. mathematical-expression · PDF p.201 · `high`
 
 $$
-(f , g) \mapsto f + g,
+(f, g) \mapsto f + g,
 $$
 
-- **Source transcription:** `(f , g) ↦f + g,`
-- **Context:** perform on scalar functions: addition (f , g) ↦f + g,
+- **Source transcription:** `(f, g) ↦f + g,`
+- **Context:** perform on scalar functions: addition (f, g) ↦f + g,
 - **Transcription note:** clean mathematical typography
 
 ### F77. mathematical-expression · PDF p.201 · `medium`
 
 $$
-(f , g) \mapsto fg
+(f, g) \mapsto fg
 $$
 
-- **Source transcription:** `(f , g) ↦fg`
-- **Context:** pointwise product (f , g) ↦fg, and differentiation
+- **Source transcription:** `(f, g) ↦fg`
+- **Context:** pointwise product (f, g) ↦fg, and differentiation
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F78. equation-or-identity · PDF p.201 · `high`
@@ -1165,7 +1182,7 @@ $$
 ### F82. equation-or-identity · PDF p.202 · `high`
 
 $$
-(\omega ∧\eta ) = (d\omega ) ∧\eta + (-1)^{k}\omega ∧(d\eta ).
+(\omega \land \eta ) = (d\omega ) \land \eta + (-1)^{k}\omega \land (d\eta ).
 $$
 
 - **Source transcription:** `(ω ∧η) = (dω) ∧η + (-1)kω ∧(dη).`
@@ -1215,7 +1232,7 @@ $$
 ### F87. mathematical-expression · PDF p.202 · `high`
 
 $$
-\Delta x_{1} ∧\cdot \cdot \cdot ∧\Delta x_{k + l}
+\Delta x_{1} \land \cdot \cdot \cdot \land \Delta x_{k + l}
 $$
 
 - **Source transcription:** `Δx1 ∧· · · ∧Δxk+l`
@@ -1225,7 +1242,7 @@ $$
 ### F88. mathematical-expression · PDF p.202 · `high`
 
 $$
-\cdot \cdot \cdot ∧\Delta x_{k} and \Delta x_{k + 1} ∧\cdot \cdot \cdot ∧\Delta x_{k + l}
+\cdot \cdot \cdot \land \Delta x_{k} \text{and} \Delta x_{k + 1} \land \cdot \cdot \cdot \land \Delta x_{k + l}
 $$
 
 - **Source transcription:** `· · · ∧Δxk and Δxk+1 ∧· · · ∧Δxk+l`
@@ -1265,7 +1282,7 @@ $$
 ### F92. equation-or-identity · PDF p.202 · `high`
 
 $$
-d_{S}\omega = 0 whenever S
+d_{S}\omega = 0 \text{\text{whenever}} S
 $$
 
 - **Source transcription:** `Sdω = 0 whenever S`
@@ -1275,7 +1292,7 @@ $$
 ### F93. equation-or-identity · PDF p.202 · `high`
 
 $$
-\omega ∧\eta = (-1)^{kl} \eta ∧\omega ,
+\omega \land \eta = (-1)^{kl} \eta \land \omega,
 $$
 
 - **Source transcription:** `ω ∧η = (-1)klη ∧ω,`
@@ -1324,9 +1341,11 @@ $$
 
 ### F98. definition · PDF p.203 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 D\Phi (x)(v), where D\Phi : T_{x}X \to T_{\Phi (x)} Y \Phi ^{\ast}v =
-$$
+```
 
 - **Source transcription:** `DΦ(x)(v), where DΦ : TxX →TΦ(x)Y Φ∗v =`
 - **Context:** Φ∗v ∈TΦ(x)Y based at Φ(x); informally speaking, Φ∗v can be defined by requiring the infinitesimal approxitive of the several-variable map Φ at x. Finally, any k-dimensional oriented manifold S in X also pushes
@@ -1384,9 +1403,11 @@ $$
 
 ### F104. equation-or-identity · PDF p.203 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \nabla \times \nabla f =
-$$
+```
 
 - **Source transcription:** `∇× ∇f =`
 - **Context:** implies that ∇× ∇f = 0 and ∇· (∇× X) for any suit-
@@ -1435,11 +1456,11 @@ $$
 ### F109. mathematical-expression · PDF p.203 · `high`
 
 $$
-x_{1}, x_{2}, . . . , x_{n} :\mathbb{R}^{n} \to \mathbb{R}.
+x_{1}, x_{2},..., x_{n} :\mathbb{R}^{n} \to \mathbb{R}.
 $$
 
-- **Source transcription:** `x1, x2, . . . , xn : Rn→R.`
-- **Context:** ferential forms and the Lebesgue (or Riemann) integral. On the Euclidean space Rnone has the n stan- Their derivatives dx1, . . . , dxn are then 1-forms on Rn. Taking their wedge product, one obtains an n-form
+- **Source transcription:** `x1, x2,..., xn : Rn→R.`
+- **Context:** ferential forms and the Lebesgue (or Riemann) integral. On the Euclidean space Rnone has the n stan- Their derivatives dx1,..., dxn are then 1-forms on Rn. Taking their wedge product, one obtains an n-form
 - **Transcription note:** clean mathematical typography
 
 ### F110. definition · PDF p.203 · `high`
@@ -1455,7 +1476,7 @@ $$
 ### F111. mathematical-expression · PDF p.203 · `high`
 
 $$
-x_{1} ∧\cdot \cdot \cdot ∧
+x_{1} \land \cdot \cdot \cdot \land
 $$
 
 - **Source transcription:** `x1 ∧· · · ∧`
@@ -1475,7 +1496,7 @@ $$
 ### F113. equation-or-identity · PDF p.203 · `high`
 
 $$
-\Phi ^{\ast}(\omega ∧\eta ) = (\Phi ^{\ast}\omega ) ∧(\Phi ^{\ast}\eta ),
+\Phi ^{\ast}(\omega \land \eta ) = (\Phi ^{\ast}\omega ) \land (\Phi ^{\ast}\eta ),
 $$
 
 - **Source transcription:** `Φ∗(ω ∧η) = (Φ∗ω) ∧(Φ∗η),`
@@ -1484,9 +1505,11 @@ $$
 
 ### F114. equation-or-identity · PDF p.203 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) dx_{1} ∧\cdot \cdot \cdot ∧dx_{n} =
-$$
+```
 
 - **Source transcription:** `f(x) dx1 ∧· · · ∧dxn =`
 - **Context:** form f(x) dx1 ∧· · · ∧dxn. If Ω is any open bounded domain in Rn, we then have the identity f (x) dx, Ω
@@ -1527,23 +1550,23 @@ $$
 
 ### T1. Theorem · PDF p.198-203 · `high`
 
-These three concepts of integration are of course closely related to each other in single-variable calculus; indeed, the fundamental theorem of calculus b [I.3 §5.5] relates the signed definite integral a f(x) d x to any one of the indefinite integrals F = f by the formula b f(x) d x = F(b) - F(a), (1) a while the signed and unsigned integrals are related by the simple identity a b f (x) d x = - f(x) d x = f(x) d x, (2) a b [a,b] which is valid whenever a ⩽ b .
+These three concepts of integration are of course closely related to each other in single-variable calculus; indeed, the fundamental theorem of calculus b [I.3 §5.5] relates the signed definite integral a f(x) d x to any one of the indefinite integrals F = f by the formula b f(x) d x = F(b) - F(a), (1) a while the signed and unsigned integrals are related by the simple identity a b f (x) d x = - f(x) d x = f(x) d x, (2) a b [a,b] which is valid whenever a ⩽ b.
 
 ### T2. Theorem · PDF p.198-203 · `high`
 
-The integration-offorms concept is of fundamental importance in differential topology, geometry, and physics, and also yields one of the most important examples of cohomology [IV.6 §4], namely de Rham cohomology , which (roughly speaking) measures the extent to which the fundamental theorem of calculus fails in higher dimensions and on general manifolds.
+The integration-offorms concept is of fundamental importance in differential topology, geometry, and physics, and also yields one of the most important examples of cohomology [IV.6 §4], namely de Rham cohomology, which (roughly speaking) measures the extent to which the fundamental theorem of calculus fails in higher dimensions and on general manifolds.
 
 ### T3. Formula / identity · PDF p.198-203 · `medium`
 
-In particular, in the case when a = b , so that all paths are closed (i.e., x 0 = x n ), we see that the signed definite integral is zero: a f(x) d x = 0 . a From this informal definition of the signed definite integral it is obvious that we have the concatenation formula b c c f(x) d x = f(x) d x + f(x) d x a a b regardless of the relative position of the real numbers a , b , and c .
+In particular, in the case when a = b, so that all paths are closed (i.e., x 0 = x n), we see that the signed definite integral is zero: a f(x) d x = 0. a From this informal definition of the signed definite integral it is obvious that we have the concatenation formula b c c f(x) d x = f(x) d x + f(x) d x a a b regardless of the relative position of the real numbers a, b, and c.
 
 ### T4. Formula / identity · PDF p.198-203 · `medium`
 
-There is inputs, and returns a scalar in fact a “duality” between curves and forms; compare, for instance, the identity (ω 1 + ω 2 ) = ω 1 + ω 2 , γ γ γ which expresses (part of) the fundamental fact that integration of forms is a linear operation, with the identity ω = ω + ω, γ 1 + γ 2 γ 1 γ 2 which generalizes (6) whenever the initial point of γ 2 is the final point of γ 1 , where γ 1 + γ 2 is the concatenation of γ 1 and γ 2 .
+There is inputs, and returns a scalar in fact a “duality” between curves and forms; compare, for instance, the identity (ω 1 + ω 2) = ω 1 + ω 2, γ γ γ which expresses (part of) the fundamental fact that integration of forms is a linear operation, with the identity ω = ω + ω, γ 1 + γ 2 γ 1 γ 2 which generalizes (6) whenever the initial point of γ 2 is the final point of γ 1, where γ 1 + γ 2 is the concatenation of γ 1 and γ 2.
 
 ### T5. Theorem · PDF p.198-203 · `high`
 
-(More rigorously, the condition is that | f (x + v) - f(v) - d f x (v) | / | v | → 0 as v → 0.) The fundamental theorem of calculus (1) now generalizes to d f = f(b) - f(a) (8) γ whenever γ is any oriented curve from a point a to a point b .
+(More rigorously, the condition is that | f (x + v) - f(v) - d f x (v) | / | v | → 0 as v → 0.) The fundamental theorem of calculus (1) now generalizes to d f = f(b) - f(a) (8) γ whenever γ is any oriented curve from a point a to a point b.
 
 ### T6. Theorem · PDF p.198-203 · `high`
 
@@ -1551,35 +1574,35 @@ Thus, the fundamental theorem implies that every exact form is closed.
 
 ### T7. Lemma · PDF p.198-203 · `medium`
 
-If the domain is a Euclidean space, or indeed any other simply connected manifold, then the answer is yes (this is a special case of the Poincaré lemma ), but it is not true for general domains.
+If the domain is a Euclidean space, or indeed any other simply connected manifold, then the answer is yes (this is a special case of the Poincaré lemma), but it is not true for general domains.
 
 ### T8. Theory statement · PDF p.198-203 · `high`
 
-For instance, if ω is a k -form and η is an l -form, the commutative law for multiplication becomes ω ∧ η = ( - 1 ) kl η ∧ ω, basically because kl swaps are needed to interchange k dimensions with l dimensions; and the derivation rule for differentiation becomes d (ω ∧ η) = ( d ω) ∧ η + ( - 1 ) k ω ∧ ( d η).
+For instance, if ω is a k -form and η is an l -form, the commutative law for multiplication becomes ω ∧ η = (- 1) kl η ∧ ω, basically because kl swaps are needed to interchange k dimensions with l dimensions; and the derivation rule for differentiation becomes d (ω ∧ η) = (d ω) ∧ η + (- 1) k ω ∧ (d η).
 
 ### T9. Theorem · PDF p.198-203 · `high`
 
-The description given earlier of the relationship between integrating a 2-form over the surface of a sphere and integrating its derivative over the solid sphere can be thought of as a generalization of the fundamental theorem of calculus, and can itself be generalized considerably: Stokes’s theorem is the assertion that d ω = ω (12) S ∂S for any oriented manifold S and form ω , where ∂S is the oriented boundary of S (which we will not define here).
+The description given earlier of the relationship between integrating a 2-form over the surface of a sphere and integrating its derivative over the solid sphere can be thought of as a generalization of the fundamental theorem of calculus, and can itself be generalized considerably: Stokes’s theorem is the assertion that d ω = ω (12) S ∂S for any oriented manifold S and form ω, where ∂S is the oriented boundary of S (which we will not define here).
 
 ### T10. Theorem · PDF p.198-203 · `high`
 
-Indeed one can view this theorem as a definition of the derivative operation ω ↦ d ω ; thus, differentiation is the adjoint of the boundary operation.
+Indeed one can view this theorem as a definition of the derivative operation ω ↦ d ω; thus, differentiation is the adjoint of the boundary operation.
 
 ### T11. Theorem · PDF p.198-203 · `high`
 
-(For instance, the identity (11) is dual to the geometric observation that the boundary ∂S of an oriented manifold itself has no boundary: ∂(∂S) = ∅ .) As a particular case of Stokes’s S d ω = 0 whenever S is a closed theorem, we see that manifold, i.e., one with no boundary.
+(For instance, the identity (11) is dual to the geometric observation that the boundary ∂S of an oriented manifold itself has no boundary: ∂(∂S) = ∅.) As a particular case of Stokes’s S d ω = 0 whenever S is a closed theorem, we see that manifold, i.e., one with no boundary.
 
 ### T12. Theorem · PDF p.198-203 · `high`
 
-Thus, for instance, the rule (11) implies that ∇× ∇ f = 0 and ∇· ( ∇× X) for any suitably smooth scalar function f and vector field X , while various cases of Stokes’s theorem (12), with this interpretation, become the various theorems about integrals of curves and surfaces in three dimensions that you may have seen referred to as “the divergence theorem,” “Green’s theorem,” and “Stokes’s theorem” in a course on several-variable calculus.
+Thus, for instance, the rule (11) implies that ∇× ∇ f = 0 and ∇· (∇× X) for any suitably smooth scalar function f and vector field X, while various cases of Stokes’s theorem (12), with this interpretation, become the various theorems about integrals of curves and surfaces in three dimensions that you may have seen referred to as “the divergence theorem,” “Green’s theorem,” and “Stokes’s theorem” in a course on several-variable calculus.
 
 ### T13. Formula / identity · PDF p.198-203 · `medium`
 
-If Ω is any open bounded domain in R n , we then have the identity f(x) d x 1 ∧· · · ∧ d x n = f (x) d x, Ω Ω where on the left-hand side we have an integral of a differential form (with Ω viewed as a positively oriented n -dimensional manifold) and on the right-hand side we have the Riemann or Lebesgue integral of f on Ω .
+If Ω is any open bounded domain in R n, we then have the identity f(x) d x 1 ∧· · · ∧ d x n = f (x) d x, Ω Ω where on the left-hand side we have an integral of a differential form (with Ω viewed as a positively oriented n -dimensional manifold) and on the right-hand side we have the Riemann or Lebesgue integral of f on Ω.
 
 ### T14. Formula / identity · PDF p.198-203 · `medium`
 
-Indeed, given any k -form ω on Y , we can define the pullback Φ ∗ ω as the unique k -form on X such that we have the change-of-variables formula Φ ∗ (ω). ω = Φ(S) S In the case of 0-forms (i.e., scalar functions), the pullback Φ ∗ f : X → R of a scalar function f : Y → R is given explicitly by Φ ∗ f(x) = f(Φ(x)) , while the pullback of a 1-form ω is given explicitly by the formula (Φ ∗ ω) x (v) = ω Φ(x) (Φ ∗ v).
+Indeed, given any k -form ω on Y, we can define the pullback Φ ∗ ω as the unique k -form on X such that we have the change-of-variables formula Φ ∗ (ω). ω = Φ(S) S In the case of 0-forms (i.e., scalar functions), the pullback Φ ∗ f : X → R of a scalar function f : Y → R is given explicitly by Φ ∗ f(x) = f(Φ(x)), while the pullback of a 1-form ω is given explicitly by the formula (Φ ∗ ω) x (v) = ω Φ(x) (Φ ∗ v).
 
 
 ## Mathematical concept inventory
@@ -1652,7 +1675,7 @@ Indeed, given any k -form ω on Y , we can define the pullback Φ ∗ ω as the 
 - **Graph node:** `section-field-algebraic-topology-5-vector-bundles-and-characteristic-classes-fb52129`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 198
-> to a differential equation , or to an integral of a connection, vector field [IV.6 §5], or bundle [IV.6 §5]. The unsigned definite integral generalizes to the lebesgue
+> to a differential equation, or to an integral of a connection, vector field [IV.6 §5], or bundle [IV.6 §5]. The unsigned definite integral generalizes to the lebesgue
 
 ### R2. Differentiation (I.3 §5.3)
 
@@ -1660,7 +1683,7 @@ Indeed, given any k -form ω on Y , we can define the pullback Φ ∗ ω as the 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-3-differentiation-fb9ce5a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 200
-> to R , then its derivative at a point x is a linear map from R n to R (see [I.3 §5.3]). If f is continuously differentiable, then this linear map depends continuously on
+> to R, then its derivative at a point x is a linear map from R n to R (see [I.3 §5.3]). If f is continuously differentiable, then this linear map depends continuously on
 
 ### R3. Integration (I.3 §5.5)
 
@@ -1676,7 +1699,7 @@ Indeed, given any k -form ω on Y , we can define the pullback Φ ∗ ω as the 
 - **Graph node:** `concept-measures`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 198
-> unsigned definite integral generalizes to the lebesgue integral [III.55], or more generally to integration on a measure space . Finally, the signed definite integral gen-
+> unsigned definite integral generalizes to the lebesgue integral [III.55], or more generally to integration on a measure space. Finally, the signed definite integral gen-
 
 ### R5. Homology Groups and the Cohomology Ring (IV.6 §4)
 
@@ -1684,7 +1707,7 @@ Indeed, given any k -form ω on Y , we can define the pullback Φ ∗ ω as the 
 - **Graph node:** `section-field-algebraic-topology-4-homology-groups-and-the-cohomology-ring-66693a7`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 198
-> one of the most important examples of cohomology [IV.6 §4], namely de Rham cohomology , which (roughly speaking) measures the extent to which the fundamen-
+> one of the most important examples of cohomology [IV.6 §4], namely de Rham cohomology, which (roughly speaking) measures the extent to which the fundamen-
 
 ### R6. Differential Topology (IV.7)
 

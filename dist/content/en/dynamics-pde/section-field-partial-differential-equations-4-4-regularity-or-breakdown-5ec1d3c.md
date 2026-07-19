@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Regularity or Breakdown：complete mathematical theory card
+# Regularity or Breakdown: complete mathematical theory card
 
 > 中文: **Regularity or Breakdown**
 

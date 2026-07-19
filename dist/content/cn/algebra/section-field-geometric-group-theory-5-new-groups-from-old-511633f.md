@@ -161,7 +161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The first method that is taught in a typical course on group theory is to take the Cartesian product G 1 × G 2 : a typical element has the form (g, h) with g ∈ G 1 and h ∈ G 2 , and the product of (g, h) with (g ′ , h ′ ) is defined to be (gg ′ , hh ′ ) .
+> The first method that is taught in a typical course on group theory is to take the Cartesian product G 1 × G 2 : a typical element has the form (g, h) with g ∈ G 1 and h ∈ G 2, and the product of (g, h) with (g ′, h ′) is defined to be (gg ′, hh ′).
 
 ### D2. 与
 
@@ -172,7 +172,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (These are the standard pros and cons of defining an object by means of a universal property.) In the present setting, existence is easily established using presentations: let ⟨ A 1 | R 1 ⟩ be a presentation of Γ 1 and let ⟨ A 2 | R 2 ⟩ be a presentation of Γ 2 , with A 1 and A 2 disjoint, and then define Γ 1 ∗ Γ 2 to be ⟨ A 1 ⊔ A 2 | R 1 ⊔ R 2 ⟩ (where ⊔ denotes a union of disjoint sets).
+> (These are the standard pros and cons of defining an object by means of a universal property.) In the present setting, existence is easily established using presentations: let ⟨ A 1 | R 1 ⟩ be a presentation of Γ 1 and let ⟨ A 2 | R 2 ⟩ be a presentation of Γ 2, with A 1 and A 2 disjoint, and then define Γ 1 ∗ Γ 2 to be ⟨ A 1 ⊔ A 2 | R 1 ⊔ R 2 ⟩ (where ⊔ denotes a union of disjoint sets).
 
 ### D3. 自由 product
 
@@ -194,7 +194,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This group is called the amalgamated free product of Γ 1 and Γ 2 along A 1 and A 2 .
+> This group is called the amalgamated free product of Γ 1 and Γ 2 along A 1 and A 2.
 
 ### D5. stable letter
 
@@ -205,7 +205,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Thus, given Γ = ⟨ A | R ⟩ , we introduce a symbol t ∉ A (usually called the stable letter ), we choose for each b ∈ B 1 words b, ˆ b ˜ ∈ F(A) with b ˆ = b and b ˜ = ψ(b) in Γ , and we define Γ ∗ ψ = ⟨ A, t | R, t bt ˆ - 1 b ˜ - 1 (b ∈ B 1 ) ⟩ .
+> Thus, given Γ = ⟨ A | R ⟩, we introduce a symbol t ∉ A (usually called the stable letter), we choose for each b ∈ B 1 words b, ˆ b ˜ ∈ F(A) with b ˆ = b and b ˜ = ψ(b) in Γ, and we define Γ ∗ ψ = ⟨ A, t | R, t bt ˆ - 1 b ˜ - 1 (b ∈ B 1) ⟩.
 
 ### D6. HNN extension
 
@@ -221,7 +221,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.459 · `high`
 
@@ -256,7 +256,7 @@ $$
 ### F4. definition · PDF p.459 · `high`
 
 $$
-(g^{′}, h^{′})
+(g^{\\text{prime}}, h^{\\text{prime}})
 $$
 
 - **原始转写:** `(g′, h′)`
@@ -266,7 +266,7 @@ $$
 ### F5. mathematical-expression · PDF p.459 · `high`
 
 $$
-(gg^{′}, hh^{′})
+(gg^{\\text{prime}}, hh^{\\text{prime}})
 $$
 
 - **原始转写:** `(gg′, hh′)`
@@ -356,7 +356,7 @@ $$
 ### F14. equation-or-identity · PDF p.459 · `high`
 
 $$
-\Phi ◦i_{j} = \phi _{j} for j = 1, 2.
+\Phi ◦i_{j} = \phi _{j} \text{for} j = 1, 2.
 $$
 
 - **原始转写:** `Φ ◦ij = φj for j = 1, 2.`
@@ -375,9 +375,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.459 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 Γ_{2}.)
-$$
+```
 
 - **原始转写:** `Γ2.)`
 - **英文上下文:** behaves like φ2 on the copy of Γ2.)
@@ -386,7 +388,7 @@ $$
 ### F17. mathematical-expression · PDF p.459 · `high`
 
 $$
-⟨A_{1} | R_{1}⟩
+\langle A_{1} | R_{1}\rangle
 $$
 
 - **原始转写:** `⟨A1 | R1⟩`
@@ -396,7 +398,7 @@ $$
 ### F18. mathematical-expression · PDF p.459 · `high`
 
 $$
-⟨A_{2} | R_{2}⟩
+\langle A_{2} | R_{2}\rangle
 $$
 
 - **原始转写:** `⟨A2 | R2⟩`
@@ -406,7 +408,7 @@ $$
 ### F19. definition · PDF p.459 · `high`
 
 $$
-⟨A_{1}⊔A_{2} | R_{1}⊔R_{2}⟩
+\langle A_{1}⊔A_{2} | R_{1}⊔R_{2}\rangle
 $$
 
 - **原始转写:** `⟨A1⊔A2 | R1⊔R2⟩`
@@ -425,9 +427,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.459 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{1} = a_{1}b_{1}a^{′}
-$$
+```
 
 - **原始转写:** `1) = a1b1a′`
 - **英文上下文:** way: for example, (a1b1a2)(a′ 1b′ 2b′ 1, where
@@ -435,9 +439,11 @@ $$
 
 ### F22. mathematical-expression · PDF p.459 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (a_{1}b_{1}a_{2})(a^{′}
-$$
+```
 
 - **原始转写:** `(a1b1a2)(a′`
 - **英文上下文:** way: for example, (a1b1a2)(a′
@@ -445,9 +451,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.459 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{2} a_{2}a^{′}
-$$
+```
 
 - **原始转写:** `2= a2a′`
 - **英文上下文:** 1, where a′ 1, except that if a2a′ 1= 1 then the product
@@ -455,9 +463,11 @@ $$
 
 ### F24. equation-or-identity · PDF p.459 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{2} b_{1}b^{′}
-$$
+```
 
 - **原始转写:** `2= b1b′`
 - **英文上下文:** cancels down to a1b′ 2, where b′ 1. Free products occur naturally in topology: if one has
@@ -486,7 +496,7 @@ $$
 ### F27. equation-or-identity · PDF p.460 · `high`
 
 $$
-Γ = ⟨A | R⟩
+Γ = \langle A | R\rangle
 $$
 
 - **原始转写:** `Γ = ⟨A | R⟩`
@@ -525,28 +535,32 @@ $$
 
 ### F31. definition · PDF p.460 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b \in B_{1} words b,^b˜ \in F(A) with b^ = b
-$$
+```
 
 - **原始转写:** `b ∈B1 words b,^b˜ ∈F(A) with b^ = b`
-- **英文上下文:** and π1(X2, p2). The Seifert-van Kampen theorem tells duce a symbol t ∉A (usually called the stable letter), we one how to present the fundamental group of a space and b˜ = ψ(b) in Γ , and we define
+- **英文上下文:** and π1(X2, p2). The Seifert-van Kampen theorem tells duce a symbol t ∉A (usually called the stable letter), we one how to present the fundamental group of a space and b˜ = ψ(b) in Γ, and we define
 - **转写说明:** clean mathematical typography
 
 ### F32. definition · PDF p.460 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = \psi (b)
-$$
+```
 
 - **原始转写:** `= ψ(b)`
-- **英文上下文:** and b˜ = ψ(b) in Γ , and we define
+- **英文上下文:** and b˜ = ψ(b) in Γ, and we define
 - **转写说明:** clean mathematical typography
 
 ### F33. equation-or-identity · PDF p.460 · `high`
 
 $$
-Γ \ast _{\psi} = ⟨A, t | R, tbt^^{- 1} b˜^{- 1} (b \in B_{1})⟩.
+Γ \ast _{\psi} = \langle A, t | R, tbt^{- 1} \widetilde b^{- 1} (b \in B_{1})\rangle.
 $$
 
 - **原始转写:** `Γ ∗ψ = ⟨A, t | R, tbt^-1b˜-1(b ∈B1)⟩.`
@@ -556,7 +570,7 @@ $$
 ### F34. equation-or-identity · PDF p.460 · `high`
 
 $$
-tbt^^{- 1} =b
+tbt^{- 1} =b
 $$
 
 - **原始转写:** `tbt^-1=b`
@@ -565,9 +579,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.460 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 tbt^{- 1} =
-$$
+```
 
 - **原始转写:** `tbt-1=`
 - **英文上下文:** b ∈B1 (which we can think of as saying that tbt-1=
@@ -586,7 +602,7 @@ $$
 ### F37. mathematical-expression · PDF p.460 · `high`
 
 $$
-tbt^{- 1} ,
+tbt^{- 1},
 $$
 
 - **原始转写:** `tbt-1,`
@@ -596,7 +612,7 @@ $$
 ### F38. equation-or-identity · PDF p.460 · `high`
 
 $$
-Γ_{2} = ⟨S_{2} | R_{2}⟩
+Γ_{2} = \langle S_{2} | R_{2}\rangle
 $$
 
 - **原始转写:** `Γ2 = ⟨S2 | R2⟩`
@@ -606,7 +622,7 @@ $$
 ### F39. mathematical-expression · PDF p.460 · `high`
 
 $$
-⟨S_{1} | R_{1}⟩
+\langle S_{1} | R_{1}\rangle
 $$
 
 - **原始转写:** `⟨S1 | R1⟩`
@@ -616,7 +632,7 @@ $$
 ### F40. mathematical-expression · PDF p.460 · `high`
 
 $$
-⟨S_{1} ⊔S_{2} | R_{1} ⊔R_{2} ⊔T⟩.
+\langle S_{1} ⊔S_{2} | R_{1} ⊔R_{2} ⊔T\rangle.
 $$
 
 - **原始转写:** `⟨S1 ⊔S2 | R1 ⊔R2 ⊔T⟩.`
@@ -626,7 +642,7 @@ $$
 ### F41. mathematical-expression · PDF p.460 · `high`
 
 $$
-t^{- 1} b^{′}t
+t^{- 1} b^{\\text{prime}}t
 $$
 
 - **原始转写:** `t-1b′t`
@@ -635,9 +651,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.460 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T = {u_{a}v^{- 1}
-$$
+```
 
 - **原始转写:** `T = {uav-1`
 - **英文上下文:** of B1 (in which case we can replace it by ψ(b)), or one of the form t-1b′t, where b′represents an element of | a ∈A1}, where ua is some word a
@@ -645,9 +663,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.460 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 | a \in A_{1}}, where u_{a}
-$$
+```
 
 - **原始转写:** `| a ∈A1}, where ua`
 - **英文上下文:** of the form t-1b′t, where b′represents an element of Here, T = {uav-1 a B2 (in which case we can replace it by ψ-1(b′)). Thus,
@@ -656,7 +676,7 @@ $$
 ### F44. mathematical-expression · PDF p.460 · `high`
 
 $$
-\psi ^{- 1} (b^{′})
+\psi ^{- 1} (b^{\\text{prime}})
 $$
 
 - **原始转写:** `ψ-1(b′)`
@@ -730,13 +750,13 @@ $$
 
 **中文导读：** 这是“New Groups from Old”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The set of elements of the form (g, e) (where e is the identity of G 2 ) is a copy of G 1 inside G 1 × G 2 , and similarly the set of elements of the form (e, h) is a copy of G 2 .
+> The set of elements of the form (g, e) (where e is the identity of G 2) is a copy of G 1 inside G 1 × G 2, and similarly the set of elements of the form (e, h) is a copy of G 2.
 
 ### T2. 公式性陈述 · PDF p.459-461 · `medium`
 
 **中文导读：** 这是“New Groups from Old”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> More intuitively, one can define Γ 1 ∗ Γ 2 to be the set of alternating sequences a 1 b 1 · · · a n b n with each a i belonging to Γ 1 and each b j belonging to Γ 2 , with the extra condition that none of the a i and b j equals the identity, except possibly a 1 or b n .
+> More intuitively, one can define Γ 1 ∗ Γ 2 to be the set of alternating sequences a 1 b 1 · · · a n b n with each a i belonging to Γ 1 and each b j belonging to Γ 2, with the extra condition that none of the a i and b j equals the identity, except possibly a 1 or b n.
 
 ### T3. 定理 · PDF p.459-461 · `high`
 
@@ -748,25 +768,25 @@ $$
 
 **中文导读：** 这是“New Groups from Old”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If some other group contains copies of Γ 1 and Γ 2 , then the intersection of those copies must contain the identity element.
+> If some other group contains copies of Γ 1 and Γ 2, then the intersection of those copies must contain the identity element.
 
 ### T5. 公式性陈述 · PDF p.459-461 · `medium`
 
 **中文导读：** 这是“New Groups from Old”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> That is, if you take an element γ of Γ and regard it as an element of Γ ∗ ψ , you should not be able to use t and the relations in Γ ∗ ψ to cancel γ down to the identity.
+> That is, if you take an element γ of Γ and regard it as an element of Γ ∗ ψ, you should not be able to use t and the relations in Γ ∗ ψ to cancel γ down to the identity.
 
 ### T6. 引理 · PDF p.459-461 · `medium`
 
 **中文导读：** 这是“New Groups from Old”条目中的引理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This is proved with the help of the following more general result known as Britton’s lemma .
+> This is proved with the help of the following more general result known as Britton’s lemma.
 
 ### T7. 公式性陈述 · PDF p.459-461 · `medium`
 
 **中文导读：** 这是“New Groups from Old”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Then the only circumstances under which it can give rise to the identity in the group Γ ∗ ψ are if either it does not involve t and represents the identity in Γ or it involves t but can be simplified in an obvious way by containing a “pinch.” A pinch is a subword of the form tbt - 1 , where b is a word in F(A) that represents an element of B 1 (in which case we can replace it by ψ(b) ), or one of the form t - 1 b ′ t , where b ′ represents an element of B 2 (in which case we can replace it by ψ - 1 (b ′ ) ).
+> Then the only circumstances under which it can give rise to the identity in the group Γ ∗ ψ are if either it does not involve t and represents the identity in Γ or it involves t but can be simplified in an obvious way by containing a “pinch.” A pinch is a subword of the form tbt - 1, where b is a word in F(A) that represents an element of B 1 (in which case we can replace it by ψ(b)), or one of the form t - 1 b ′ t, where b ′ represents an element of B 2 (in which case we can replace it by ψ - 1 (b ′)).
 
 ### T8. 公式性陈述 · PDF p.459-461 · `medium`
 
@@ -778,13 +798,13 @@ $$
 
 **中文导读：** 这是“New Groups from Old”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If g 1 , . . . , g n belong to Γ 1 but not to A 1 and h 1 , . . . , h n belong to Γ 2 but not to A 2 , then the word g 1 h 1 g 2 h 2 · · · g n h n cannot equal the identity in Γ 1 ∗ A 1 = A 2 Γ 2 .
+> If g 1,..., g n belong to Γ 1 but not to A 1 and h 1,..., h n belong to Γ 2 but not to A 2, then the word g 1 h 1 g 2 h 2 · · · g n h n cannot equal the identity in Γ 1 ∗ A 1 = A 2 Γ 2.
 
 ### T10. 公式性陈述 · PDF p.459-461 · `medium`
 
 **中文导读：** 这是“New Groups from Old”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, suppose that in the amalgamated free product Γ 1 ∗ A 1 = A 2 Γ 2 we can find an element g of Γ 1 that generates an infinite group that intersects A 1 in the identity and an element h of Γ 2 that does the same for A 2 .
+> For example, suppose that in the amalgamated free product Γ 1 ∗ A 1 = A 2 Γ 2 we can find an element g of Γ 1 that generates an infinite group that intersects A 1 in the identity and an element h of Γ 2 that does the same for A 2.
 
 
 ## 数学概念清单

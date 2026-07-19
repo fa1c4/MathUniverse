@@ -22,8 +22,7 @@ objects:
 - standard deviation
 - numbers
 - sample average
-- weak law of large num-
-- bers
+- weak law of large numbers
 - strong law of large numbers
 - a random variable
 key_ideas: []
@@ -53,8 +52,7 @@ keywords:
 - standard deviation
 - numbers
 - sample average
-- weak law of large num-
-- bers
+- weak law of large numbers
 - strong law of large numbers
 - a random variable
 source_synopsis_en: ''
@@ -123,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Random Variables, Mean, and Variance：complete mathematical theory card
+# Random Variables, Mean, and Variance: complete mathematical theory card
 
 > 中文: **Random Variables, Mean, and Variance**
 
@@ -151,14 +149,14 @@ Given a probability space, an event is defined to be a (sufficiently nice) subse
 - **Chinese term:** 随机变量
 - **Evidence:** PDF p.288-289; confidence `high`
 
-P (X = k) = p k = k A function like this is called a random variable .
+P (X = k) = p k = k A function like this is called a random variable.
 
 ### D3. numbers
 
 - **Chinese term:** 数
 - **Evidence:** PDF p.288-289; confidence `medium`
 
-Associated with a random variable X are two important numbers that begin to characterize it, called the mean or expectation E (X) and the variance var (X) .
+Associated with a random variable X are two important numbers that begin to characterize it, called the mean or expectation E (X) and the variance var (X).
 
 ### D4. Definition 4
 
@@ -172,7 +170,7 @@ The mean tells us how big X is on average.
 - **Chinese term:** 标准偏差
 - **Evidence:** PDF p.288-289; confidence `medium`
 
-The variance, or more precisely its square root, ∫ var (X) , tells us how far the standard deviation σ = away X lies, typically, from its mean.
+The variance, or more precisely its square root, ∫ var (X), tells us how far the standard deviation σ = away X lies, typically, from its mean.
 
 ### D6. Definition 6
 
@@ -200,31 +198,31 @@ Then in the first situation, the variance will be small, since almost everybody�
 - **Chinese term:** sample average
 - **Evidence:** PDF p.288-289; confidence `medium`
 
-It follows that if all the X i have the same distribution with mean μ and variance σ 2 , then the variance of the sample average ¯ X = n - 1 (X 1 + · · · + X n ) is n - 2 (nσ 2 ) = σ 2 /n , which tends to zero as n tends to infinity.
+It follows that if all the X i have the same distribution with mean μ and variance σ 2, then the variance of the sample average ¯ X = n - 1 (X 1 + · · · + X n) is n - 2 (nσ 2) = σ 2 /n, which tends to zero as n tends to infinity.
 
 ### D10. sample average
 
 - **Chinese term:** sample average
 - **Evidence:** PDF p.288-289; confidence `medium`
 
-Thus, the sample average “converges in probability” to the mean μ .
+Thus, the sample average “converges in probability” to the mean μ.
 
 ### D11. numbers
 
 - **Chinese term:** 数
 - **Evidence:** PDF p.288-289; confidence `high`
 
-This result is called the weak law of large numbers .
+This result is called the weak law of large numbers.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.288 · `high`
 
 $$
-p^{k}(1 -p)^{n - k} .
+p^{k}(1 -p)^{n - k}.
 $$
 
 - **Source transcription:** `pk(1 -p)n-k.`
@@ -233,9 +231,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(X = k) = p_{k} =
-$$
+```
 
 - **Source transcription:** `P(X = k) = pk =`
 - **Context:** n pk(1 -p)n-k. k P(A) = P(X ∈A) = P({ω ∈Ω : X(ω) ∈A}).
@@ -273,9 +273,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E(X) =
-$$
+```
 
 - **Source transcription:** `E(X) =`
 - **Context:** \sum (k -μ)2pk, kpk, var(X) =
@@ -283,9 +285,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (X) =
-$$
+```
 
 - **Source transcription:** `(X) =`
 - **Context:** E(X) = kpk, k
@@ -303,9 +307,11 @@ $$
 
 ### F9. probability · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{2} 1]
-$$
+```
 
 - **Source transcription:** `2, 1]`
 - **Context:** the probability space is the interval [0, 1] with the uniform distribution, then the interval [1 where μ = E(X). The mean tells us how big X is on represents a randomly chosen number between 0 and
@@ -343,9 +349,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.288 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{k} =
-$$
+```
 
 - **Source transcription:** `pk =`
 - **Context:** n pk(1 -p)n-k, and we described that ple take an exam and you are told that their average k
@@ -354,18 +362,20 @@ $$
 ### F14. probability · PDF p.288 · `medium`
 
 $$
-{0, 1, 2, . . . , n}.
+{0, 1, 2,..., n}.
 $$
 
-- **Source transcription:** `{0, 1, 2, . . . , n}.`
-- **Context:** as a distribution on the sample space {0, 1, 2, . . . , n}.
+- **Source transcription:** `{0, 1, 2,..., n}.`
+- **Context:** as a distribution on the sample space {0, 1, 2,..., n}.
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F15. equation-or-identity · PDF p.289 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , then_{2} E(X) =
-$$
+```
 
 - **Source transcription:** `2, then E(X) =`
 - **Context:** ber of heads in n tosses, that is, if X is binomially distributed with parameters n and1 2n. The variance of X is1
@@ -383,12 +393,14 @@ $$
 
 ### F17. probability · PDF p.289 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (X_{1}+\cdot \cdot \cdot +X_{n}) = var(X_{1})+\cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `(X1+· · ·+Xn) = var(X1)+· · ·+`
-- **Context:** with experience. More generally, if X1, X2, . . . , Xn are independent ranvar(Xn). It follows that if all the Xi have the same distribution with mean μ and variance σ2, then the vari-
+- **Context:** with experience. More generally, if X1, X2,..., Xn are independent ranvar(Xn). It follows that if all the Xi have the same distribution with mean μ and variance σ2, then the vari-
 - **Transcription note:** expression appears truncated
 
 ### F18. mathematical-expression · PDF p.289 · `high`
@@ -423,9 +435,11 @@ $$
 
 ### F21. probability · PDF p.289 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 X -\mu |
-$$
+```
 
 - **Source transcription:** `X -μ|`
 - **Context:** infinity. This observation can be used to prove that, for any ϵ > 0, the probability that |¯ tends to zero as n tends to infinity. Thus, the sample average “converges in probability” to the mean μ.
@@ -436,19 +450,19 @@ $$
 
 ### T1. Formula / identity · PDF p.288-289 · `medium`
 
-If X is a random variable and it takes values in a set Y , then the distribution of X is the function P defined on subsets of Y by the formula P(A) = P (X ∈ A) = P ( { ω ∈ Ω : X(ω) ∈ A } ).
+If X is a random variable and it takes values in a set Y, then the distribution of X is the function P defined on subsets of Y by the formula P(A) = P (X ∈ A) = P ({ω ∈ Ω : X(ω) ∈ A}).
 
 ### T2. Formula / identity · PDF p.288-289 · `medium`
 
-It is not hard to derive the following useful alternative formula for the variance: var (X) = E (X 2 ) - E (X) 2 .
+It is not hard to derive the following useful alternative formula for the variance: var (X) = E (X 2) - E (X) 2.
 
 ### T3. Theory statement · PDF p.288-289 · `high`
 
-This result is called the weak law of large numbers .
+This result is called the weak law of large numbers.
 
 ### T4. Theory statement · PDF p.288-289 · `high`
 
-There is also a strong law of large numbers , which states that, with probability 1, the sample average of the first n variables converges to μ as n tends to infinity.
+There is also a strong law of large numbers, which states that, with probability 1, the sample average of the first n variables converges to μ as n tends to infinity.
 
 ### T5. Theory statement · PDF p.288-289 · `high`
 

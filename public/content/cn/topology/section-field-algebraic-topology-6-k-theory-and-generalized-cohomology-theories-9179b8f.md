@@ -217,7 +217,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For a topological space X , we define an Abelian group K 0 (X) , the K -theory of X , whose elements can be written as formal differences [E] - [F] , where E and F are any two complex vector bundles over X .
+> For a topological space X, we define an Abelian group K 0 (X), the K -theory of X, whose elements can be written as formal differences [E] - [F], where E and F are any two complex vector bundles over X.
 
 ### D2. “product
 
@@ -228,12 +228,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In fact, let us merely assume that we have a finite-dimensional real vector space V with a bilinear map V × V → V , which we call the “product,” such that if x and y are vectors in V with xy = 0, then either x = 0 or y = 0.
+> In fact, let us merely assume that we have a finite-dimensional real vector space V with a bilinear map V × V → V, which we call the “product,” such that if x and y are vectors in V with xy = 0, then either x = 0 or y = 0.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.417 · `high`
 
@@ -328,7 +328,7 @@ $$
 ### F10. mathematical-expression · PDF p.418 · `high`
 
 $$
-\pi _{n + 3} (S^{n} ) ≊\mathbb{Z}/
+\pi _{n + 3} (S^{n} ) \cong \mathbb{Z}/
 $$
 
 - **原始转写:** `πn+3(Sn) ≊Z/`
@@ -428,19 +428,19 @@ $$
 
 **中文导读：** 这是“K -Theory and Generalized Cohomology Theories”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let us see why the existence of a real division algebra of dimension n implies that the (n - 1 ) -sphere has trivial tangent bundle.
+> Let us see why the existence of a real division algebra of dimension n implies that the (n - 1) -sphere has trivial tangent bundle.
 
 ### T3. 公式性陈述 · PDF p.417-418 · `medium`
 
 **中文导读：** 这是“K -Theory and Generalized Cohomology Theories”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For convenience, let us also assume that there is an identity element 1 in V , so 1 · x = x · 1 = x for all x ∈ V ; one can, however, do without this assumption.
+> For convenience, let us also assume that there is an identity element 1 in V, so 1 · x = x · 1 = x for all x ∈ V; one can, however, do without this assumption.
 
 ### T4. 定理 · PDF p.417-418 · `high`
 
 **中文导读：** 这是“K -Theory and Generalized Cohomology Theories”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Notably, denominators of Bernoulli numbers appear among those groups (such as π n + 3 (S n ) ≊ Z / 24 for n at least 5), and this pattern was explained using K -theory by Milnor, Kervaire, and Adams. the atiyah-singer index theorem [V.2] provides a deep analysis of linear differential equations on closed manifolds using K -theory.
+> Notably, denominators of Bernoulli numbers appear among those groups (such as π n + 3 (S n) ≊ Z / 24 for n at least 5), and this pattern was explained using K -theory by Milnor, Kervaire, and Adams. the atiyah-singer index theorem [V.2] provides a deep analysis of linear differential equations on closed manifolds using K -theory.
 
 ### T5. 定理 · PDF p.417-418 · `high`
 

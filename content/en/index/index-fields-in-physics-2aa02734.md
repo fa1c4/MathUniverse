@@ -94,7 +94,7 @@ relations:
 
 # fields (in physics)
 
-> 中文: **域 ( 物理)**
+> 中文: **域 (物理)**
 
 ## Index location
 

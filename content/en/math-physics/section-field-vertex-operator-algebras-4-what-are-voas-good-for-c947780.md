@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# What Are VOAs Good For?：complete mathematical theory card
+# What Are VOAs Good For?: complete mathematical theory card
 
 > 中文: **What Are VOAs Good For?**
 

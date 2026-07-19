@@ -166,7 +166,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> The abstraction trend consists of the categorization , conceptualization , structuralization , and fancification (in short, “bourbakization” [VI.96]) of mathematics.
+> The abstraction trend consists of the categorization, conceptualization, structuralization, and fancification (in short, “bourbakization” [VI.96]) of mathematics.
 
 
 ## 完整公式与数学表达式

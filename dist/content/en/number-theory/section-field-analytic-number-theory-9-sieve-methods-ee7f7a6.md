@@ -109,7 +109,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Sieve Methods：complete mathematical theory card
+# Sieve Methods: complete mathematical theory card
 
 > 中文: **Sieve Methods**
 
@@ -129,7 +129,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.368 · `high`
 
@@ -143,9 +143,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \chi _{m} (n) =
-$$
+```
 
 - **Source transcription:** `χm(n) =`
 - **Context:** × 1 \sum μ(d), d|(m,n)
@@ -173,11 +175,13 @@ $$
 
 ### F5. mathematical-expression · PDF p.368 · `low`
 
-$$
-k-tuples of primes n + a_{1}, n + a_{2}, . . . , n + a_{k}).
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `k-tuples of primes n + a1, n + a2, . . . , n + ak).`
+```text
+k-tuples of primes n + a_{1}, n + a_{2}, . . . , n + a_{k}).
+```
+
+- **Source transcription:** `k-tuples of primes n + a1, n + a2,..., n + ak).`
 - **Context:** may be obtained from as one might wish to many natural questions (such as However, one can go back to sieve methods, which are modifications of the sieve of Eratosthenes, and at least
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -233,9 +237,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n, n +
-$$
+```
 
 - **Source transcription:** `n, n +`
 - **Context:** n, n + 2 with N < n ⩽2N. One possibility would be
@@ -253,9 +259,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.368 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p, p +
-$$
+```
 
 - **Source transcription:** `p, p +`
 - **Context:** twin primes p, p + 2; indeed, the sum of 1/p, over all
@@ -286,11 +294,11 @@ $$
 
 ### T1. Theory statement · PDF p.368-369 · `medium`
 
-(However, the bounds given by these methods become less accurate as the power gets closer to 1 2 .) In the 1920s Brun showed how to make the principle of inclusion-exclusion into a useful tool in this type of question.
+(However, the bounds given by these methods become less accurate as the power gets closer to 1 2.) In the 1920s Brun showed how to make the principle of inclusion-exclusion into a useful tool in this type of question.
 
 ### T2. Theory statement · PDF p.368-369 · `medium`
 
-This principle is best exhibited when counting the number of integers n in a set S that are coprime to given integer m .
+This principle is best exhibited when counting the number of integers n in a set S that are coprime to given integer m.
 
 ### T3. Theorem · PDF p.368-369 · `high`
 

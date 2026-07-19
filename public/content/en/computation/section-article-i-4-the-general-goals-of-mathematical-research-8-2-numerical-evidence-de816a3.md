@@ -121,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Numerical Evidence：complete mathematical theory card
+# Numerical Evidence: complete mathematical theory card
 
 > 中文: **Numerical Evidence**
 

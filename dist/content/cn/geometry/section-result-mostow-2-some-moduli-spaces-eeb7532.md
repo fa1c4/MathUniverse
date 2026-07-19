@@ -283,38 +283,40 @@ formula_confidence:
 
 ## 严谨定义与定义性陈述
 
-### D1. SL 2 ( R
+### D1. SL 2 (R
 
-- **英文术语:** SL 2 ( R
+- **英文术语:** SL 2 (R
 - **证据位置:** PDF p.734-735; confidence `high`
 
-**中文结构化表述：** 原文将该对象命名为“SL 2 ( R”；严格条件见英文陈述。
+**中文结构化表述：** 原文将该对象命名为“SL 2 (R”；严格条件见英文陈述。
 
 **原文严谨表述：**
 
-> The group of all such linear maps is called SL 2 ( R ) .
+> The group of all such linear maps is called SL 2 (R).
 
-### D2. SL 2 ( Z
+### D2. SL 2 (Z
 
-- **英文术语:** SL 2 ( Z
+- **英文术语:** SL 2 (Z
 - **证据位置:** PDF p.734-735; confidence `high`
 
-**中文结构化表述：** 原文将该对象命名为“SL 2 ( Z”；严格条件见英文陈述。
+**中文结构化表述：** 原文将该对象命名为“SL 2 (Z”；严格条件见英文陈述。
 
 **原文严谨表述：**
 
-> The group of all these maps is called SL 2 ( Z ) .
+> The group of all these maps is called SL 2 (Z).
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.735 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}\mathbb{Z})\
-$$
+```
 
 - **原始转写:** `2(Z)\`
 - **英文上下文:** SL2(Z)\ SL2(R)/ SO(2). (This is notation for the set
@@ -367,7 +369,7 @@ H^{2}/Γ
 $$
 
 - **原始转写:** `H2/Γ`
-- **英文上下文:** the quotient H2/Γ , which is analogous to the quotient
+- **英文上下文:** the quotient H2/Γ, which is analogous to the quotient
 - **转写说明:** clean mathematical typography
 
 ### F7. mathematical-expression · PDF p.735 · `high`
@@ -382,9 +384,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.735 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{n}\mathbb{R}))
-$$
+```
 
 - **原始转写:** `n(R))`
 - **英文上下文:** simple way from a lie group [III.48 §1] (such as SLn(R))
@@ -397,7 +401,7 @@ $$
 
 **中文导读：** 这是“Some Moduli Spaces”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (This is notation for the set SL 2 ( R ) , with two maps A and B considered equivalent if B can be expressed as A multiplied by a product of matrices from SO ( 2 ) and SL 2 ( Z ) .) In higher dimensions, a similar discussion shows that one can identify the space of flat metrics on the n -dimensional torus T n with SL n ( Z ) \ SL n ( R )/ SO (n) .
+> (This is notation for the set SL 2 (R), with two maps A and B considered equivalent if B can be expressed as A multiplied by a product of matrices from SO (2) and SL 2 (Z).) In higher dimensions, a similar discussion shows that one can identify the space of flat metrics on the n -dimensional torus T n with SL n (Z) \ SL n (R)/ SO (n).
 
 ### T2. 定理 · PDF p.734-735 · `high`
 
@@ -412,8 +416,8 @@ $$
 - **orbit — orbit** · PDF p.735
 - **基本 — fundamental** · PDF p.735
 - **domain — domain** · PDF p.735
-- **SL 2 ( R — SL 2 ( R** · PDF p.734
-- **SL 2 ( Z — SL 2 ( Z** · PDF p.734
+- **SL 2 (R — SL 2 (R** · PDF p.734
+- **SL 2 (Z — SL 2 (Z** · PDF p.734
 
 ## 展开的原书交叉引用
 

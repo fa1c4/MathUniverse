@@ -152,7 +152,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Countable and Uncountable Sets：complete mathematical theory card
+# Countable and Uncountable Sets: complete mathematical theory card
 
 > 中文: **可数集与不可数集**
 
@@ -194,7 +194,7 @@ We have each r i written as an infinite decimal, say, and now we define a new nu
 - **Chinese term:** 是
 - **Evidence:** PDF p.193-195; confidence `medium`
 
-So we include the point 1 in B if and only if 1 does not belong to A 1 (this guarantees that B is not equal to A 1 ), and we include 2 in B if and only if 2 does not belong to A 2 , and so on.
+So we include the point 1 in B if and only if 1 does not belong to A 1 (this guarantees that B is not equal to A 1), and we include 2 in B if and only if 2 does not belong to A 2, and so on.
 
 ### D5. is
 
@@ -206,7 +206,7 @@ However, the set of real numbers is by no means the “largest” infinite set.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.193 · `high`
 
@@ -220,28 +220,30 @@ $$
 
 ### F2. mathematical-expression · PDF p.193 · `medium`
 
-$$
-, 1, -1, 2, -2, 3, -3, . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, 1, -1, 2, -2, 3, -3, . . .`
-- **Context:** the order 0, 1, -1, 2, -2, 3, -3, . . . and then match the
+```text
+, 1, -1, 2, -2, 3, -3, . . .
+```
+
+- **Source transcription:** `, 1, -1, 2, -2, 3, -3,...`
+- **Context:** the order 0, 1, -1, 2, -2, 3, -3,... and then match the
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F3. mathematical-expression · PDF p.194 · `medium`
 
 $$
--3, -2, -1, 0, 1, 2, 3, 4, . . .
+-3, -2, -1, 0, 1, 2, 3, 4,...
 $$
 
-- **Source transcription:** `-3, -2, -1, 0, 1, 2, 3, 4, . . .`
-- **Context:** for Z we might have tried -3, -2, -1, 0, 1, 2, 3, 4, . . . . So
+- **Source transcription:** `-3, -2, -1, 0, 1, 2, 3, 4,...`
+- **Context:** for Z we might have tried -3, -2, -1, 0, 1, 2, 3, 4,.... So
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F4. mathematical-expression · PDF p.194 · `high`
 
 $$
-{n \in \mathbb{N} : n ̸\in A_{n}}
+{n \in \mathbb{N} : n \notin A_{n}}
 $$
 
 - **Source transcription:** `{n ∈N : n ̸∈An}`
@@ -250,9 +252,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.194 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , 1, -1, 2, -2,^{1}
-$$
+```
 
 - **Source transcription:** `, 1, -1, 2, -2,1`
 - **Context:** This leads to an ordering such as 0, 1, -1, 2, -2,1
@@ -260,9 +264,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.194 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ,_{2} -^{1}
-$$
+```
 
 - **Source transcription:** `2, -1`
 - **Context:** that no set X can be put into one-to-one correspon- This leads to an ordering such as 0, 1, -1, 2, -2,1 2, dence with the set of all its subsets. So the set of all
@@ -271,10 +277,10 @@ $$
 ### F7. mathematical-expression · PDF p.194 · `high`
 
 $$
-3, -3,\frac{1}{3}, -_{3}^{1} , -_{2}^{2} , -\frac{3}{2}, 4, -4, . . . .
+3, -3,\frac{1}{3}, -_{3}^{1}, -_{2}^{2}, -\frac{3}{2}, 4, -4,....
 $$
 
-- **Source transcription:** `3, -3,13, -13, -22, -32, 4, -4, . . . .`
+- **Source transcription:** `3, -3,13, -13, -22, -32, 4, -4,....`
 - **Context:** 2, dence with the set of all its subsets. So the set of all subsets of the real numbers is “strictly larger” than the We could use the same idea to list sets that look even
 - **Transcription note:** clean mathematical typography
 
@@ -287,15 +293,15 @@ But a beautiful argument of cantor [VI.54], called his “diagonal” argument, 
 
 ### T2. Theory statement · PDF p.193-195 · `medium`
 
-Note that this already guarantees that s cannot equal r 1 .
+Note that this already guarantees that s cannot equal r 1.
 
 ### T3. Theory statement · PDF p.193-195 · `medium`
 
-(To avoid coincidences with recurring 9s and the like, it is best to choose this first digit of s not to be 0 or 9 either.) Then, for the second digit of s , we choose a digit that is not the second digit of r 2 ; this guarantees that s cannot be equal to r 2 .
+(To avoid coincidences with recurring 9s and the like, it is best to choose this first digit of s not to be 0 or 9 either.) Then, for the second digit of s, we choose a digit that is not the second digit of r 2; this guarantees that s cannot be equal to r 2.
 
 ### T4. Theory statement · PDF p.193-195 · `medium`
 
-So we include the point 1 in B if and only if 1 does not belong to A 1 (this guarantees that B is not equal to A 1 ), and we include 2 in B if and only if 2 does not belong to A 2 , and so on.
+So we include the point 1 in B if and only if 1 does not belong to A 1 (this guarantees that B is not equal to A 1), and we include 2 in B if and only if 2 does not belong to A 2, and so on.
 
 ### T5. Theory statement · PDF p.193-195 · `medium`
 

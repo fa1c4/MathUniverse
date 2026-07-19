@@ -22,8 +22,7 @@ objects:
 - transition matrix
 - powers
 - exponentiation
-- expo-
-- nent
+- exponent
 - nothing
 key_ideas: []
 questions:
@@ -52,8 +51,7 @@ keywords:
 - transition matrix
 - powers
 - exponentiation
-- expo-
-- nent
+- exponent
 - nothing
 source_synopsis_en: ''
 outline: []
@@ -166,7 +164,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Applications of Expanders：complete mathematical theory card
+# Applications of Expanders: complete mathematical theory card
 
 > 中文: **Applications of Expanders**
 
@@ -194,7 +192,7 @@ The fact that expanders are highly connected means that such a network is highly
 - **Chinese term:** nothing
 - **Evidence:** PDF p.221-222; confidence `medium`
 
-However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k .
+However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k.
 
 ### D3. Definition 3
 
@@ -206,7 +204,7 @@ However, it can be shown that nothing is lost in accuracy: again, the probabilit
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.221 · `high`
 
@@ -281,7 +279,7 @@ $$
 ### F8. probability · PDF p.222 · `high`
 
 $$
-(d_{i}^{- 1} \lambda _{i})^{k}u_{i}. If \lambda (G)
+(d_{i}^{- 1} \lambda _{i})^{k}u_{i}. \text{if} \lambda (G)
 $$
 
 - **Source transcription:** `i(d-1λi)kui. If λ(G)`
@@ -325,7 +323,7 @@ k^{-}1 \int^{k}
 $$
 
 - **Source transcription:** `k-1 k`
-- **Context:** v1, v2, . . . , vk of points in V and calculate the average cations of this kind occur throughout mathematics, it i=1f (vi). If k is large and the viare chosen indeis useful to have a less cumbersome notation for them,
+- **Context:** v1, v2,..., vk of points in V and calculate the average cations of this kind occur throughout mathematics, it i=1f (vi). If k is large and the viare chosen indeis useful to have a less cumbersome notation for them,
 - **Transcription note:** clean mathematical typography
 
 ### F13. equation-or-identity · PDF p.222 · `high`
@@ -393,7 +391,7 @@ $$
 
 ### T1. Theory statement · PDF p.221-222 · `medium`
 
-However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k .
+However, it can be shown that nothing is lost in accuracy: again, the probability that the estimate differs from the true mean by more than ϵ is at most e - ϵ 2 k.
 
 ### T2. Conjecture · PDF p.221-222 · `high`
 
@@ -418,7 +416,7 @@ For instance, they were used by Gromov to give counterexamples to certain varian
 - **Graph node:** `concept-probability-distributions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 222
-> Suppose that this is the case, and let p be any probability distribution [III.71] on the vertices of G . Then we can write p as a linear combination
+> Suppose that this is the case, and let p be any probability distribution [III.71] on the vertices of G. Then we can write p as a linear combination
 
 ### R2. K -Theory (IV.15 §4.4)
 

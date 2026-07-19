@@ -123,7 +123,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.461 · `high`
 
@@ -148,11 +148,11 @@ $$
 ### F3. equation-or-identity · PDF p.461 · `high`
 
 $$
-\Sigma _{2} = {s_{2}, s_{3}, . . . }
+\Sigma _{2} = {s_{2}, s_{3},... }
 $$
 
-- **原始转写:** `Σ2 = {s2, s3, . . . }`
-- **英文上下文:** Similarly, if we let Σ2 = {s2, s3, . . . } (so it is Σ1 with the
+- **原始转写:** `Σ2 = {s2, s3,...}`
+- **英文上下文:** Similarly, if we let Σ2 = {s2, s3,...} (so it is Σ1 with the
 - **转写说明:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.461 · `high`
@@ -212,7 +212,7 @@ $$
 
 **中文导读：** 这是“Every Countable Group Can Be Embedded in a Finitely Generated Group”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 5.2 Every Countable Group Can Be Embedded in a Finitely Generated Group Given a countable group G we can list its elements, g 0 , g 1 , g 2 , . . . , taking g 0 to be the identity.
+> 5.2 Every Countable Group Can Be Embedded in a Finitely Generated Group Given a countable group G we can list its elements, g 0, g 1, g 2,..., taking g 0 to be the identity.
 
 
 ## 数学概念清单

@@ -111,7 +111,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Basic Example: T-Duality：complete mathematical theory card
+# Basic Example: T-Duality: complete mathematical theory card
 
 > 中文: **Basic Example: T-Duality**
 
@@ -132,12 +132,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.555; confidence `medium`
 
-The requirement that these eigenfunctions are invariant under the translation x → x + 2 πR means that the eigenvalues of momentum are “quantized,” and have the form p = n/R .
+The requirement that these eigenfunctions are invariant under the translation x → x + 2 πR means that the eigenvalues of momentum are “quantized,” and have the form p = n/R.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.555 · `high`
 
@@ -191,9 +191,11 @@ $$
 
 ### F6. transform · PDF p.555 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \varphi (\theta ) = mR\theta + x +
-$$
+```
 
 - **Source transcription:** `ϕ(θ) = mRθ + x +`
 - **Context:** winding piece, mRθ, plus an honest Fourier series (no n≠0cnexp(inθ). Here we have singled out the constant mode x = c0 of the Fourier series. We have expanded just the θ depend-
@@ -202,7 +204,7 @@ $$
 ### F7. mathematical-expression · PDF p.555 · `medium`
 
 $$
-(m, n) ↔(n, m)
+(m, n) \leftrightarrow (n, m)
 $$
 
 - **Source transcription:** `(m, n) ↔(n, m)`
@@ -222,7 +224,7 @@ $$
 ### F9. mathematical-expression · PDF p.555 · `medium`
 
 $$
-R ↔ 1/R
+R \leftrightarrow 1/R
 $$
 
 - **Source transcription:** `R ↔1/R`
@@ -241,9 +243,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.555 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H = (mR)^{2} + ˙x^{2} +
-$$
+```
 
 - **Source transcription:** `H = (mR)2+ ˙x2+`
 - **Context:** puted as in section 2.1.3: \sum |c˙n|2+ n2|cn|2. n
@@ -271,9 +275,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.555 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{n} [Re(c˙_{n}) -in Re(c_{n})]/
-$$
+```
 
 - **Source transcription:** `n= [Re(c˙n) -in Re(cn)]/`
 - **Context:** √ 9. Each a† 2n is a raising operator, and similarly for the imaginary parts of the cn.

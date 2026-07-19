@@ -81,7 +81,7 @@ relations:
 
 ### PDF p.229 / book p.206
 
-> To be explicit about it, of f , and the second formula is known as the Fourier Δf(x) = Δ ˆf(ξ)e2πix·ξ dξ inversion formula.
+> To be explicit about it, of f, and the second formula is known as the Fourier Δf(x) = Δ ˆf(ξ)e2πix·ξ dξ inversion formula.
 
 ### PDF p.329 / book p.306
 

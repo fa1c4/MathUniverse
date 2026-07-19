@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Other Countries, Other Times, Other Artists：complete mathematical theory card
+# Other Countries, Other Times, Other Artists: complete mathematical theory card
 
 > 中文: **Other Countries, Other Times, Other Artists**
 

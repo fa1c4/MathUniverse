@@ -202,7 +202,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These are called models of ZFC .
+> These are called models of ZFC.
 
 ### D2. ZFC的模型
 
@@ -224,7 +224,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A model of a fragment A of ZFC is defined to be a pair ⟨ M, E ⟩ , where M is a nonempty set and E is a binary relation on M , IV.22.
+> A model of a fragment A of ZFC is defined to be a pair ⟨ M, E ⟩, where M is a nonempty set and E is a binary relation on M, IV.22.
 
 ### D4. if与only if
 
@@ -235,7 +235,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx .
+> For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx.
 
 ### D5. if与only if
 
@@ -246,7 +246,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, take the pair ⟨ N , E ⟩ , where mEn if and only if the m th digit (counting from right to left) in the binary expansion of n is 1.
+> For example, take the pair ⟨ N, E ⟩, where mEn if and only if the m th digit (counting from right to left) in the binary expansion of n is 1.
 
 ### D6. 是 ordinal与
 
@@ -257,7 +257,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To see this, consider the function defined by F(x) = y if and only if x is an ordinal and y = V x .
+> To see this, consider the function defined by F(x) = y if and only if x is an ordinal and y = V x.
 
 ### D7. Definition 7
 
@@ -268,7 +268,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The range of F restricted to λ then consists of all V β with β < λ .
+> The range of F restricted to λ then consists of all V β with β < λ.
 
 ### D8. rank
 
@@ -284,7 +284,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.643 · `medium`
 
@@ -298,9 +298,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.643 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y = {\phi (u) :
-$$
+```
 
 - **原始转写:** `y = {φ(u) :`
 - **英文上下文:** class1restricted to x, then there is a set y = {φ(u) :
@@ -308,9 +310,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.643 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 u \in x}.
-$$
+```
 
 - **原始转写:** `u ∈x}.`
 - **英文上下文:** (iv) Replacement. If x is a set and φ is a functionclass1restricted to x, then there is a set y = {φ(u) : " (v) Union. For every set x, there is a set
@@ -319,7 +323,7 @@ $$
 ### F4. mathematical-expression · PDF p.644 · `high`
 
 $$
-⟨V_{\omega} , \in ⟩
+\langle V_{\omega}, \in \rangle
 $$
 
 - **原始转写:** `⟨Vω, ∈⟩`
@@ -329,7 +333,7 @@ $$
 ### F5. mathematical-expression · PDF p.644 · `high`
 
 $$
-⟨V_{\omega + \omega} , \in ⟩
+\langle V_{\omega + \omega}, \in \rangle
 $$
 
 - **原始转写:** `⟨Vω+ω, ∈⟩`
@@ -358,9 +362,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.644 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 V_{\omega + n} .)
-$$
+```
 
 - **原始转写:** `Vω+n.)`
 - **英文上下文:** any set Vω+n and Vω+ω is the union of the sets Vω+n.)
@@ -379,7 +385,7 @@ $$
 ### F10. mathematical-expression · PDF p.644 · `medium`
 
 $$
-\neg \varphi , (\varphi ∧\psi ), (\varphi ∨\psi ),
+\neg \varphi, (\varphi \land \psi ), (\varphi \lor \psi ),
 $$
 
 - **原始转写:** `¬ϕ, (ϕ ∧ψ), (ϕ ∨ψ),`
@@ -389,7 +395,7 @@ $$
 ### F11. mathematical-expression · PDF p.644 · `high`
 
 $$
-(\varphi \to \psi ), (\varphi ↔\psi ), \forall x\varphi , and \exists x\varphi
+(\varphi \to \psi ), (\varphi \leftrightarrow \psi ), \forall x\varphi, \text{and} \exists x\varphi
 $$
 
 - **原始转写:** `(ϕ →ψ), (ϕ ↔ψ), ∀xϕ, and ∃xϕ`
@@ -469,7 +475,7 @@ $$
 ### F19. equation-or-identity · PDF p.644 · `high`
 
 $$
-\forall z(z \in y ↔z = x)
+\forall z(z \in y \leftrightarrow z = x)
 $$
 
 - **原始转写:** `∀z(z ∈y ↔z = x)`
@@ -483,31 +489,31 @@ $$
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Usually a further axiom appears on this list, called the pairing axiom .
+> Usually a further axiom appears on this list, called the pairing axiom.
 
 ### T2. 理论陈述 · PDF p.643-644 · `medium`
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It asserts that for any two sets A and B the set { A, B } exists.
+> It asserts that for any two sets A and B the set {A, B} exists.
 
 ### T3. 公理 · PDF p.643-644 · `high`
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Applying the union axiom to the set { A, B } one then gets the union A ∪ B of A and B .
+> Applying the union axiom to the set {A, B} one then gets the union A ∪ B of A and B.
 
 ### T4. 公理 · PDF p.643-644 · `high`
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Another important axiom that appeared in Zermelo’s original list, one that is both natural and very useful, is the axiom of separation .
+> Another important axiom that appeared in Zermelo’s original list, one that is both natural and very useful, is the axiom of separation.
 
 ### T5. 理论陈述 · PDF p.643-644 · `medium`
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It states that for every set A and every definable property P , the set of elements of A that have the property P is also a set.
+> It states that for every set A and every definable property P, the set of elements of A that have the property P is also a set.
 
 ### T6. 公理 · PDF p.643-644 · `high`
 
@@ -519,7 +525,7 @@ $$
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Using the axiom of separation one can easily prove the existence of the empty set ∅ , as well as the intersection A ∩ B and difference A - B of any two sets A and B .
+> Using the axiom of separation one can easily prove the existence of the empty set ∅, as well as the intersection A ∩ B and difference A - B of any two sets A and B.
 
 ### T8. 公理 · PDF p.643-644 · `high`
 
@@ -543,13 +549,13 @@ $$
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx .
+> For example, if A includes the union axiom, then for every element x of M there must be an element y of M such that zEy if and only if there exists w such that zEw and wEx.
 
 ### T12. 公理 · PDF p.643-644 · `high`
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (If we replaced E by ∈ and “element of M ” by “set” in the last sentence, then we would recover the usual union axiom.) The set ⟨ V ω , ∈⟩ is a model of all the axioms of ZFC except infinity, and ⟨ V ω + ω , ∈⟩ is a model of ZFC except replacement.
+> (If we replaced E by ∈ and “element of M ” by “set” in the last sentence, then we would recover the usual union axiom.) The set ⟨ V ω, ∈⟩ is a model of all the axioms of ZFC except infinity, and ⟨ V ω + ω, ∈⟩ is a model of ZFC except replacement.
 
 ### T13. 公理 · PDF p.643-644 · `high`
 
@@ -567,7 +573,7 @@ $$
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The powerset axiom is what we use to get from V α to V α + 1 .
+> The powerset axiom is what we use to get from V α to V α + 1.
 
 ### T16. 公理 · PDF p.643-644 · `high`
 
@@ -585,7 +591,7 @@ $$
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The axiom of replacement is used to continue the construction of V at limit stages λ .
+> The axiom of replacement is used to continue the construction of V at limit stages λ.
 
 ### T19. 公理 · PDF p.643-644 · `high`
 
@@ -597,13 +603,13 @@ $$
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Now, by an application of the union axiom to this set one obtains V λ .
+> Now, by an application of the union axiom to this set one obtains V λ.
 
 ### T21. 公理 · PDF p.643-644 · `high`
 
 **中文导读：** 这是“The Axioms of ZFC”条目中的公理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Finally, the axiom of regularity states that all sets are obtained in this way: that is, the universe of all sets is precisely V .
+> Finally, the axiom of regularity states that all sets are obtained in this way: that is, the universe of all sets is precisely V.
 
 ### T22. 公理 · PDF p.643-644 · `high`
 

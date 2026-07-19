@@ -154,7 +154,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Wavelets：complete mathematical theory card
+# Wavelets: complete mathematical theory card
 
 > 中文: **小波**
 
@@ -198,7 +198,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-3-vector-spaces-106b051`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 337
-> a rectangle to R . The set of all such functions forms a vector space [I.3 §2.3], and a natural way to try to come up with a good encoding is to find a good basis
+> a rectangle to R. The set of all such functions forms a vector space [I.3 §2.3], and a natural way to try to come up with a good encoding is to find a good basis
 
 ### R2. The Fourier Transform (III.27)
 

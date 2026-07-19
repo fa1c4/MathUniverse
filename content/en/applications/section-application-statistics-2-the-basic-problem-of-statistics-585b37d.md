@@ -116,7 +116,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Basic Problem of Statistics：complete mathematical theory card
+# The Basic Problem of Statistics: complete mathematical theory card
 
 > 中文: **The Basic Problem of Statistics**
 
@@ -137,7 +137,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** estimators
 - **Evidence:** PDF p.941; confidence `medium`
 
-Such functions are called estimators .
+Such functions are called estimators.
 
 ### D2. estimators
 
@@ -149,12 +149,12 @@ To evaluate and compare estimators, one more ingredient is needed: you have to k
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.941 · `medium`
 
 $$
-|\theta -\theta (x)^ | or |\theta -\theta (x)^ |/\theta
+|\theta -\theta (x)^ | \text{or} |\theta -\theta (x)^ |/\theta
 $$
 
 - **Source transcription:** `|θ -θ(x)^| or |θ -θ(x)^|/θ`
@@ -163,9 +163,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.941 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 R(\theta ,\theta )^
-$$
+```
 
 - **Source transcription:** `R(θ,θ)^`
 - **Context:** ants are also used. The risk function R(θ,θ)^ measures
@@ -173,9 +175,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.941 · `high`
 
-$$
-R(\theta ,\theta )^ = L(\theta ,\theta (x))P^_{\theta} (dx).
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+R(\theta,\theta )^ = L(\theta,\theta (x))P^_{\theta} (dx).
+```
 
 - **Source transcription:** `R(θ,θ)^ =L(θ,θ(x))P^θ(dx).`
 - **Context:** the expected loss if θ is the true parameter and the estimator θ^ is used. That is, Here, the right-hand side is notation for the average value of L(θ,θ(x))^ if x is chosen randomly accord-
@@ -183,9 +187,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.941 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(\theta ,\theta (x))^
-$$
+```
 
 - **Source transcription:** `L(θ,θ(x))^`
 - **Context:** value of L(θ,θ(x))^ if x is chosen randomly accord-
@@ -203,9 +209,11 @@ $$
 
 ### F6. inequality · PDF p.941 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le \theta \le 1,
-$$
+```
 
 - **Source transcription:** `⩽θ ⩽1,`
 - **Context:** in the sequence chosen independently. Here 0 ⩽θ ⩽1,
@@ -234,7 +242,7 @@ $$
 ### F9. mathematical-expression · PDF p.941 · `high`
 
 $$
-(\theta -\theta (x))^^{2} ,
+(\theta -\theta (x))^{2},
 $$
 
 - **Source transcription:** `(θ -θ(x))^2,`

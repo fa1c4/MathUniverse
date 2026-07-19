@@ -108,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Identification of Numbers：complete mathematical theory card
+# Identification of Numbers: complete mathematical theory card
 
 > 中文: **Identification of Numbers**
 
@@ -128,12 +128,12 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.1016 · `medium`
 
 $$
-{\log \pi , 1, \log 2, \log 3}
+{\log \pi, 1, \log 2, \log 3}
 $$
 
 - **Source transcription:** `{log π, 1, log 2, log 3}`
@@ -143,7 +143,7 @@ $$
 ### F2. equation-or-identity · PDF p.1016 · `high`
 
 $$
-\beta = \pi ^{- m 1 /m} e^{- m 2 /m} 2^{- m 3 /m} 3^{- m 4 /m} .
+\beta = \pi ^{- m 1 /m} e^{- m 2 /m} 2^{- m 3 /m} 3^{- m 4 /m}.
 $$
 
 - **Source transcription:** `β = π-m1/me-m2/m2-m3/m3-m4/m.`
@@ -172,9 +172,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.1016 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \beta = \pi ^{3}\sqrt{}
-$$
+```
 
 - **Source transcription:** `β = π3√`
 - **Context:** which tells us that β = π3√

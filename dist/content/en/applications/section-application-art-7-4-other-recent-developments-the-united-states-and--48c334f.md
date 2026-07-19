@@ -107,7 +107,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Other Recent Developments: The United States and Helaman Ferguson：complete mathematical theory card
+# Other Recent Developments: The United States and Helaman Ferguson: complete mathematical theory card
 
 > 中文: **Other Recent Developments: The United States and Helaman Ferguson**
 

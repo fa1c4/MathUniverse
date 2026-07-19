@@ -156,7 +156,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Algorithms and Chance：complete mathematical theory card
+# Algorithms and Chance: complete mathematical theory card
 
 > 中文: **Algorithms and Chance**
 
@@ -184,12 +184,12 @@ If one is trying to decide whether a sequence of zeros and ones is actually rand
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.138-139; confidence `medium`
 
-The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2 , but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
+The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2, but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.139 · `high`
 
@@ -206,7 +206,7 @@ $$
 
 ### T1. Theory statement · PDF p.138-139 · `high`
 
-The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2 , but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
+The Origins of Modern Mathematics it is not only the case that the limit of the frequency of ones is 1 2, but also that the same is true for any subsequence that can be extracted “by means of a reasonable procedure.” In 1940 Church made this more precise by translating “by means of a reasonable procedure” into “by means of a recursive function.” However, even this condition is too weak: there are such sequences that do not satisfy the “law of the iterated logarithm” (something that a random sequence would satisfy).
 
 
 ## Mathematical concept inventory

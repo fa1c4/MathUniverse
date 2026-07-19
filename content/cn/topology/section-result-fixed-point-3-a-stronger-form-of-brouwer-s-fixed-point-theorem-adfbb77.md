@@ -180,12 +180,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We define the index of the fixed point x to be the number of turns made by the vector from y(t) to f(y(t)) , counting this negatively if these turns are in the opposite direction to the way that y(t) goes around x .
+> We define the index of the fixed point x to be the number of turns made by the vector from y(t) to f(y(t)), counting this negatively if these turns are in the opposite direction to the way that y(t) goes around x.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.718 · `medium`
 
@@ -259,9 +259,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.718 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{5} + 3x +
-$$
+```
 
 - **原始转写:** `x5+ 3x +`
 - **英文上下文:** ing that the polynomial x5+ 3x + 8 has a root. This is
@@ -269,9 +271,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.718 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{5} + 4x +
-$$
+```
 
 - **原始转写:** `x5+ 4x +`
 - **英文上下文:** x5+ 4x + 8, since if this equals x then x5+ 3x + 8 = 0.
@@ -342,7 +346,7 @@ $$
 
 **中文导读：** 这是“A Stronger Form of Brouwer’s Fixed Point Theorem”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The resulting theorem is (a slight generalization of) the Lefschetz fixed point theorem .
+> The resulting theorem is (a slight generalization of) the Lefschetz fixed point theorem.
 
 ### T5. 定理 · PDF p.718-719 · `high`
 

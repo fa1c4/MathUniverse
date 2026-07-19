@@ -143,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Generating Functions：complete mathematical theory card
+# Generating Functions: complete mathematical theory card
 
 > 中文: **生成函数**
 
@@ -163,33 +163,37 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.237 · `high`
 
 $$
-f(x) = a_{0} + a_{1}x + a_{2}x^{2} + a_{3}x^{3} + \cdot \cdot \cdot .
+f(x) = a_{0} + a_{1}x + a_{2}x^{2} + a_{3}x^{3} + \cdot \cdot \cdot.
 $$
 
-- **Source transcription:** `f(x) = a0 + a1x + a2x2+ a3x3+ · · · .`
+- **Source transcription:** `f(x) = a0 + a1x + a2x2+ a3x3+ · · ·.`
 - **Context:** series. That is, the generating function f of the sequence is given by the formula The reason this can be useful is that one can some- (3)
 - **Transcription note:** clean mathematical typography
 
 ### F2. mathematical-expression · PDF p.238 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1 -4x)/2x
-$$
+```
 
 - **Source transcription:** `1 -4x)/2x`
-- **Context:** example is provided by the Internet: the vertices are all formula f (x) = (1 - the world’s computers, and two are adjacent if there is can deduce properties of the sequence a0, a1, a2, . . .
+- **Context:** example is provided by the Internet: the vertices are all formula f (x) = (1 - the world’s computers, and two are adjacent if there is can deduce properties of the sequence a0, a1, a2,...
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F3. equation-or-identity · PDF p.238 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) = (1 -
-$$
+```
 
 - **Source transcription:** `f (x) = (1 -`
 - **Context:** √ example is provided by the Internet: the vertices are all 1 -4x)/2x. In such cases, one the world’s computers, and two are adjacent if there is
@@ -200,11 +204,11 @@ $$
 
 ### T1. Formula / identity · PDF p.237-238 · `medium`
 
-That is, the generating function f of the sequence is given by the formula f(x) = a 0 + a 1 x + a 2 x 2 + a 3 x 3 + · · · .
+That is, the generating function f of the sequence is given by the formula f(x) = a 0 + a 1 x + a 2 x 2 + a 3 x 3 + · · ·.
 
 ### T2. Formula / identity · PDF p.237-238 · `medium`
 
-For example, one important generating function has the √ formula f (x) = ( 1 - 1 - 4 x)/ 2 x .
+For example, one important generating function has the √ formula f (x) = (1 - 1 - 4 x)/ 2 x.
 
 
 ## Mathematical concept inventory

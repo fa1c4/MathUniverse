@@ -139,7 +139,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Linear Programming：complete mathematical theory card
+# Linear Programming: complete mathematical theory card
 
 > 中文: **Linear Programming**
 
@@ -167,7 +167,7 @@ In these problems, which are called linear programs, we are to maximize (or mini
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.311-312; confidence `medium`
 
-The input data of a linear program (LP) consists of two vectors b ∈ R m and c ∈ R n , and an m × n matrix A = (a ij ) .
+The input data of a linear program (LP) consists of two vectors b ∈ R m and c ∈ R n, and an m × n matrix A = (a ij).
 
 ### D3. basic feasible solutions
 
@@ -179,7 +179,7 @@ These are called basic feasible solutions (BFSs), and correspond to the vertices
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.311 · `high`
 
@@ -203,9 +203,11 @@ $$
 
 ### F3. inequality · PDF p.311 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = {x : Ax \le b, x \ge 0}
-$$
+```
 
 - **Source transcription:** `= {x : Ax ⩽b, x ⩾0}`
 - **Context:** If the feasible region P = {x : Ax ⩽b, x ⩾0} is
@@ -258,7 +260,7 @@ $$
 $$
 
 - **Source transcription:** `+ x5 = 5.`
-- **Context:** = 4, 2x1 -x2 We now have three equations in five variables, so we can set any two of the variables x1, . . . , x5 equal to 0,
+- **Context:** = 4, 2x1 -x2 We now have three equations in five variables, so we can set any two of the variables x1,..., x5 equal to 0,
 - **Transcription note:** clean mathematical typography
 
 ### F9. matrix · PDF p.311 · `high`
@@ -314,11 +316,11 @@ $$
 ### F14. inequality · PDF p.311 · `high`
 
 $$
-a_{i 1} x_{1} + \cdot \cdot \cdot + a_{in} x_{n} \le b_{i}, i = 1, . . . , m
+a_{i 1} x_{1} + \cdot \cdot \cdot + a_{in} x_{n} \le b_{i}, i = 1,..., m
 $$
 
-- **Source transcription:** `ai1x1 + · · · + ainxn ⩽bi, i = 1, . . . , m`
-- **Context:** negative decision variables, x1, . . . , xn, to maximize the objective function c1x1 + · · · + cnxn, subject to m condiet problem, n = 77 and m = 9. In the following simple example (not a diet problem), n = 2 and m = 3. In
+- **Source transcription:** `ai1x1 + · · · + ainxn ⩽bi, i = 1,..., m`
+- **Context:** negative decision variables, x1,..., xn, to maximize the objective function c1x1 + · · · + cnxn, subject to m condiet problem, n = 77 and m = 9. In the following simple example (not a diet problem), n = 2 and m = 3. In
 - **Transcription note:** clean mathematical typography
 
 

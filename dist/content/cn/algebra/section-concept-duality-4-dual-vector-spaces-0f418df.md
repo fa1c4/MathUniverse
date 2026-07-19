@@ -203,7 +203,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The dual space V ∗ is defined to be the set of all linear functionals on V : that is, linear maps from V to R .
+> The dual space V ∗ is defined to be the set of all linear functionals on V : that is, linear maps from V to R.
 
 ### D2. Definition 2
 
@@ -214,7 +214,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This map, which is denoted by T ∗ w ∗ , is easily checked to be linear.
+> This map, which is denoted by T ∗ w ∗, is easily checked to be linear.
 
 ### D3. Definition 3
 
@@ -225,7 +225,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If V and W are finite dimensional, then (T ∗ ) ∗ = T , so in this case we find that T is an injection if and only if T ∗ is a surjection, and vice versa.
+> If V and W are finite dimensional, then (T ∗) ∗ = T, so in this case we find that T is an injection if and only if T ∗ is a surjection, and vice versa.
 
 ### D4. 线性 functionals
 
@@ -236,7 +236,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, if X is a real banach space [III.62], then X ∗ is defined to be the space of all continuous linear functionals from X to R , rather than the space of all linear functionals.
+> For instance, if X is a real banach space [III.62], then X ∗ is defined to be the space of all continuous linear functionals from X to R, rather than the space of all linear functionals.
 
 ### D5. 连续
 
@@ -247,7 +247,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This space is also a Banach space: the norm of a continuous linear functional f is defined to be sup {| f(x) | : x ∈ X, ∥ x ∥ ⩽ 1 } .
+> This space is also a Banach space: the norm of a continuous linear functional f is defined to be sup {| f(x) | : x ∈ X, ∥ x ∥ ⩽ 1}.
 
 ### D6. pairings
 
@@ -258,17 +258,17 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Functions like β are called pairings .
+> Functions like β are called pairings.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.211 · `high`
 
 $$
-v ̸= v^{′},
+v \ne v^{\\text{prime}},
 $$
 
 - **原始转写:** `v ̸= v′,`
@@ -278,7 +278,7 @@ $$
 ### F2. equation-or-identity · PDF p.211 · `high`
 
 $$
-v^{\ast} (v) ̸= v^{\ast} (v^{′})
+v^{\ast} (v) \ne v^{\ast} (v^{\\text{prime}})
 $$
 
 - **原始转写:** `v∗(v) ̸= v∗(v′)`
@@ -308,7 +308,7 @@ $$
 ### F5. equation-or-identity · PDF p.211 · `low`
 
 $$
-T_{\ast} w_{\ast} (v_{′}) T^{\ast} w^{\ast} (v) ̸=
+T_{\ast} w_{\ast} (v_{\\text{prime}}) T^{\ast} w^{\ast} (v) \ne
 $$
 
 - **原始转写:** `T∗w∗(v′) T∗w∗(v) ̸=`
@@ -318,7 +318,7 @@ $$
 ### F6. equation-or-identity · PDF p.211 · `high`
 
 $$
-w^{\ast} (Tv) ̸= w^{\ast} (Tv^{′})
+w^{\ast} (Tv) \ne w^{\ast} (Tv^{\\text{prime}})
 $$
 
 - **原始转写:** `w∗(Tv) ̸= w∗(Tv′)`
@@ -328,7 +328,7 @@ $$
 ### F7. equation-or-identity · PDF p.211 · `high`
 
 $$
-Tv ̸= Tv^{′}
+Tv \ne Tv^{\\text{prime}}
 $$
 
 - **原始转写:** `Tv ̸= Tv′`
@@ -347,9 +347,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.211 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T^{\ast} w^{\ast} =
-$$
+```
 
 - **原始转写:** `T∗w∗=`
 - **英文上下文:** for every v ∈V, and hence such that T∗w∗= 0, which
@@ -368,7 +370,7 @@ $$
 ### F11. definition · PDF p.211 · `high`
 
 $$
-{|f(x)| : x \in X, ∥x∥\le 1}. If X
+{|f(x)| : x \in X, ∥x∥\le 1}. \text{if} X
 $$
 
 - **原始转写:** `{|f(x)| : x ∈X, ∥x∥⩽1}. If X`
@@ -398,11 +400,11 @@ $$
 ### F14. mathematical-expression · PDF p.211 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **原始转写:** `⟨· , ·⟩`
-- **英文上下文:** the map ⟨· , ·⟩, which takes the pair (x, y) to the real
+- **原始转写:** `⟨·, ·⟩`
+- **英文上下文:** the map ⟨·, ·⟩, which takes the pair (x, y) to the real
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F15. mathematical-expression · PDF p.211 · `high`
@@ -438,7 +440,7 @@ $$
 ### F18. mathematical-expression · PDF p.211 · `high`
 
 $$
-V^{\ast} .
+V^{\ast}.
 $$
 
 - **原始转写:** `V∗.`
@@ -452,7 +454,7 @@ $$
 
 **中文导读：** 这是“Dual Vector Spaces”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This implies that Tv ̸= Tv ′ , which proves that T is an injection.
+> This implies that Tv ̸= Tv ′, which proves that T is an injection.
 
 
 ## 数学概念清单

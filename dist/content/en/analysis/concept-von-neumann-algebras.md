@@ -239,7 +239,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Von Neumann Algebras：complete mathematical theory card
+# Von Neumann Algebras: complete mathematical theory card
 
 > 中文: **冯·诺伊曼代数**
 
@@ -293,7 +293,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `concept-c-star-algebras`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 336
-> some hilbert space [III.37] H . A von Neumann algebra is a special kind of C ∗ -algebra [III.12], intimately connected with the theory of unitary representations.
+> some hilbert space [III.37] H. A von Neumann algebra is a special kind of C ∗ -algebra [III.12], intimately connected with the theory of unitary representations.
 
 ### R4. Dual Vector Spaces (III.19 §4)
 
@@ -309,7 +309,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 336
-> ment g of G a unitary map [III.50 §3.1] U g defined on some hilbert space [III.37] H . A von Neumann algebra is a special kind of C ∗ -algebra [III.12], intimately
+> ment g of G a unitary map [III.50 §3.1] U g defined on some hilbert space [III.37] H. A von Neumann algebra is a special kind of C ∗ -algebra [III.12], intimately
 
 ### R6. Linear Operators and Their Properties (III.50)
 
@@ -317,7 +317,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `concept-linear-operators`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 336
-> that, given any unitary representation, its commutant , defined to be the set of all operators [III.50] in B(H) that commute with every single unitary map U g in the
+> that, given any unitary representation, its commutant, defined to be the set of all operators [III.50] in B(H) that commute with every single unitary map U g in the
 
 ### R7. Unitary and Orthogonal Maps (III.50 §3.1)
 
@@ -325,7 +325,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `section-concept-linear-operators-3-1-unitary-and-orthogonal-maps-aa387a3`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 336
-> homomorphism [I.3 §4.1] that associates with each element g of G a unitary map [III.50 §3.1] U g defined on some hilbert space [III.37] H . A von Neumann alge-
+> homomorphism [I.3 §4.1] that associates with each element g of G a unitary map [III.50 §3.1] U g defined on some hilbert space [III.37] H. A von Neumann alge-
 
 ### R8. Normed Spaces and Banach Spaces (III.62)
 

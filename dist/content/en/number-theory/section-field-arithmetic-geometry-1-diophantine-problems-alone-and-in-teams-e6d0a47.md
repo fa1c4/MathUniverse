@@ -171,7 +171,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Diophantine Problems, Alone and in Teams：complete mathematical theory card
+# Diophantine Problems, Alone and in Teams: complete mathematical theory card
 
 > 中文: **Diophantine Problems, Alone and in Teams**
 
@@ -192,26 +192,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Diophantine 问题
 - **Evidence:** PDF p.395-396; confidence `high`
 
-1 In general, the determination of rational solutions to a polynomial equation like (2) is called a Diophantine problem .
+1 In general, the determination of rational solutions to a polynomial equation like (2) is called a Diophantine problem.
 
 ### D2. Diophantine problem
 
 - **Chinese term:** Diophantine 问题
 - **Evidence:** PDF p.395-396; confidence `medium`
 
-Exercise: why does our argument not obtain a contradiction from the solution x = y = z = 0? to find some solutions.) We call the problem of solving a polynomial equation over R a Diophantine problem over R .
+Exercise: why does our argument not obtain a contradiction from the solution x = y = z = 0? to find some solutions.) We call the problem of solving a polynomial equation over R a Diophantine problem over R.
 
 ### D3. Diophantine problem
 
 - **Chinese term:** Diophantine 问题
 - **Evidence:** PDF p.395-396; confidence `high`
 
-The aggregate we make of all these Diophantine problems is called a scheme .
+The aggregate we make of all these Diophantine problems is called a scheme.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.395 · `high`
 
@@ -295,9 +295,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.396 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = y = z =
-$$
+```
 
 - **Source transcription:** `x = y = z =`
 - **Context:** Suppose we consider the equation 1. Exercise: why does our argument not obtain a contradiction from Geometry without Geometry x2+ y2= 1.
@@ -346,7 +348,7 @@ Therefore, c 2 is a multiple of 7, and this implies that c itself is a multiple 
 - **Graph node:** `concept-rings-ideals-modules`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 396
-> More generally, one can take an arbitrary commutative ring [III.81] R , and ask whether a certain polynomial equation has solutions in R . For instance, does
+> More generally, one can take an arbitrary commutative ring [III.81] R, and ask whether a certain polynomial equation has solutions in R. For instance, does
 
 
 ## Verification boundary

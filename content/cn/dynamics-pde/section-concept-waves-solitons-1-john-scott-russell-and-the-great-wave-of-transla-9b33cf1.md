@@ -147,12 +147,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> John Scott Russell and the Great Wave of Translation To the world at large, John Scott Russell is known as the naval architect who designed The Great Eastern , a steamship larger than any built before.
+> John Scott Russell and the Great Wave of Translation To the world at large, John Scott Russell is known as the naval architect who designed The Great Eastern, a steamship larger than any built before.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.258 · `high`
 
@@ -167,7 +167,7 @@ $$
 ### F2. mathematical-expression · PDF p.258 · `high`
 
 $$
-\partial u/\partial x and u_{xxx}
+\partial u/\partial x \text{and} u_{xxx}
 $$
 
 - **原始转写:** `∂u/∂x and uxxx`

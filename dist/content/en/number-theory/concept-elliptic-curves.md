@@ -23,8 +23,7 @@ objects:
 - group
 - algebraic stack
 - modular curve
-- Galois repre-
-- sentations
+- Galois representations
 - Langlands
 - program
 - automorphic
@@ -32,8 +31,7 @@ objects:
 - periods
 - Hodge
 - theory
-- Hodge conjec-
-- ture
+- Hodge conjecture
 key_ideas: []
 questions:
 - Do integer solutions exist?
@@ -64,8 +62,7 @@ keywords:
 - group
 - algebraic stack
 - modular curve
-- Galois repre-
-- sentations
+- Galois representations
 - Langlands
 - program
 - automorphic
@@ -73,8 +70,7 @@ keywords:
 - periods
 - Hodge
 - theory
-- Hodge conjec-
-- ture
+- Hodge conjecture
 source_synopsis_en: Elliptic Curves is presented as a central concept associated with Number Theory. The knowledge card records
   its mathematical role, motivating questions, representative structure, and links to neighboring topics.
 outline: []
@@ -363,7 +359,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Elliptic Curves：complete mathematical theory card
+# Elliptic Curves: complete mathematical theory card
 
 > 中文: **椭圆曲线**
 
@@ -384,33 +380,33 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 群
 - **Evidence:** PDF p.213-214; confidence `medium`
 
-This is in part because there are many values of “ X ” for which it is the case that “the simplest interesting example of X is an elliptic curve.” For instance, the points of an elliptic curve E with coordinates in K naturally form an Abelian group, which we call E(K) .
+This is in part because there are many values of “ X ” for which it is the case that “the simplest interesting example of X is an elliptic curve.” For instance, the points of an elliptic curve E with coordinates in K naturally form an Abelian group, which we call E(K).
 
 ### D2. Abelian varieties
 
 - **Chinese term:** Abelian 簇
 - **Evidence:** PDF p.213-214; confidence `medium`
 
-The connected projective varieties [III.95] that admit a group law of this kind are called Abelian varieties ; and elliptic curves are just the Abelian varieties that are one dimensional.
+The connected projective varieties [III.95] that admit a group law of this kind are called Abelian varieties; and elliptic curves are just the Abelian varieties that are one dimensional.
 
 ### D3. group
 
 - **Chinese term:** 群
 - **Evidence:** PDF p.213-214; confidence `high`
 
-This subgroup is called E(K)[p] .
+This subgroup is called E(K)[p].
 
 ### D4. periods
 
 - **Chinese term:** periods
 - **Evidence:** PDF p.213-214; confidence `medium`
 
-(This expression of E( C ) as a quotient is carried out with the help of elliptic functions [V.31].) Each elliptic curve gives rise in this way to a subset—indeed, a subgroup—of the complex numbers; the elements of this subgroup are called periods of the elliptic curve.
+(This expression of E(C) as a quotient is carried out with the help of elliptic functions [V.31].) Each elliptic curve gives rise in this way to a subset—indeed, a subgroup—of the complex numbers; the elements of this subgroup are called periods of the elliptic curve.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.213 · `high`
 
@@ -454,9 +450,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.214 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 5 \times 17 -12 \times 7.
-$$
+```
 
 - **Source transcription:** `= 5 × 17 -12 × 7.`
 - **Context:** 17 and 7 is 1, and sure enough we can express 1 as the analytic functions called modular forms [III.59]. In another direction, if E is an elliptic curve over The algorithm works as follows. Assume that m is
@@ -487,11 +485,11 @@ $$
 
 ### T1. Theory statement · PDF p.213-214 · `high`
 
-The connected projective varieties [III.95] that admit a group law of this kind are called Abelian varieties ; and elliptic curves are just the Abelian varieties that are one dimensional.
+The connected projective varieties [III.95] that admit a group law of this kind are called Abelian varieties; and elliptic curves are just the Abelian varieties that are one dimensional.
 
 ### T2. Conjecture · PDF p.213-214 · `high`
 
-The Mordell-Weil theorem tells us that, when K is a number field and A is an Abelian variety, A(K) is actually a finitely generated Abelian group, called a Mordell-Weil group ; these Abelian groups are much studied but have retained much of their mystery (see rational points on curves and the mordell conjecture [V.29]).
+The Mordell-Weil theorem tells us that, when K is a number field and A is an Abelian variety, A(K) is actually a finitely generated Abelian group, called a Mordell-Weil group; these Abelian groups are much studied but have retained much of their mystery (see rational points on curves and the mordell conjecture [V.29]).
 
 ### T3. Conjecture · PDF p.213-214 · `high`
 
@@ -503,7 +501,7 @@ Indeed, the proof of fermat’s last theorem [V.10] by Andrew Wiles is in the en
 
 ### T5. Conjecture · PDF p.213-214 · `high`
 
-(The Hodge conjecture , a central question in the theory, is one of the Clay Institute’s million-dollar-prize problems.) Yet another point of view is presented by the moduli space [IV.8] of elliptic curves, denoted M 1 , 1 .
+(The Hodge conjecture, a central question in the theory, is one of the Clay Institute’s million-dollar-prize problems.) Yet another point of view is presented by the moduli space [IV.8] of elliptic curves, denoted M 1, 1.
 
 
 ## Mathematical concept inventory
@@ -535,7 +533,7 @@ Indeed, the proof of fermat’s last theorem [V.10] by Andrew Wiles is in the en
 - **Graph node:** `concept-modular-forms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 214
-> forms , which are generalized versions of the classical analytic functions called modular forms [III.59]. In another direction, if E is an elliptic curve over
+> forms, which are generalized versions of the classical analytic functions called modular forms [III.59]. In another direction, if E is an elliptic curve over
 
 ### R2. Number Fields (III.63)
 
@@ -543,7 +541,7 @@ Indeed, the proof of fermat’s last theorem [V.10] by Andrew Wiles is in the en
 - **Graph node:** `concept-number-fields`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 214
-> look at E( K)[p] ¯ . It turns out that, when K is a number field [III.63] (or, for that matter, any field of characteristic not equal to p ), this group is isomorphic to
+> look at E(K)[p] ¯. It turns out that, when K is a number field [III.63] (or, for that matter, any field of characteristic not equal to p), this group is isomorphic to
 
 ### R3. Representations (III.77)
 
@@ -551,7 +549,7 @@ Indeed, the proof of fermat’s last theorem [V.10] by Andrew Wiles is in the en
 - **Graph node:** `concept-representations`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 214
-> action of Gal ( K/K) ¯ on the group ( Z /p Z ) 2 gives rise to a representation [III.77] of the Galois group. This is a foundational example in the theory of Galois repre-
+> action of Gal (K/K) ¯ on the group (Z /p Z) 2 gives rise to a representation [III.77] of the Galois group. This is a foundational example in the theory of Galois repre-
 
 ### R4. Symplectic Manifolds (III.88 §3)
 
@@ -559,7 +557,7 @@ Indeed, the proof of fermat’s last theorem [V.10] by Andrew Wiles is in the en
 - **Graph node:** `section-concept-symplectic-manifolds-3-symplectic-manifolds-895a6bf`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 214
-> ates, which we denote E( C ) , is a complex manifold [III.88 §3]. It turns out that this manifold can always be expressed as the quotient of the complex plane by a cer-
+> ates, which we denote E(C), is a complex manifold [III.88 §3]. It turns out that this manifold can always be expressed as the quotient of the complex plane by a cer-
 
 ### R5. Varieties (III.95)
 
@@ -567,7 +565,7 @@ Indeed, the proof of fermat’s last theorem [V.10] by Andrew Wiles is in the en
 - **Graph node:** `concept-varieties`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 213
-> which we call E(K) . The connected projective varieties [III.95] that admit a group law of this kind are called Abelian varieties ; and elliptic curves are just
+> which we call E(K). The connected projective varieties [III.95] that admit a group law of this kind are called Abelian varieties; and elliptic curves are just
 
 ### R6. Varieties, Schemes, Orbifolds, and Stacks (IV.4 §7)
 
@@ -591,7 +589,7 @@ Indeed, the proof of fermat’s last theorem [V.10] by Andrew Wiles is in the en
 - **Graph node:** `field-moduli-spaces-field`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 214
-> Yet another point of view is presented by the moduli space [IV.8] of elliptic curves, denoted M 1 , 1 . This is itself a curve, but not an elliptic one. (In fact, if I am
+> Yet another point of view is presented by the moduli space [IV.8] of elliptic curves, denoted M 1, 1. This is itself a curve, but not an elliptic one. (In fact, if I am
 
 ### R9. Fermat’s Last Theorem (V.10)
 
@@ -607,7 +605,7 @@ Indeed, the proof of fermat’s last theorem [V.10] by Andrew Wiles is in the en
 - **Graph node:** `result-quintic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 214
-> interesting? Because it turns out that the galois group [V.21] Gal ( K/K) ¯ permutes the set E( K)[p] ¯ . In fact, the action of Gal ( K/K) ¯ on the group ( Z /p Z ) 2 gives rise to
+> interesting? Because it turns out that the galois group [V.21] Gal (K/K) ¯ permutes the set E(K)[p] ¯. In fact, the action of Gal (K/K) ¯ on the group (Z /p Z) 2 gives rise to
 
 ### R11. Rational Points on Curves and the Mordell Conjecture (V.29)
 
@@ -623,7 +621,7 @@ Indeed, the proof of fermat’s last theorem [V.10] by Andrew Wiles is in the en
 - **Graph node:** `result-riemann-roch`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 214
-> sion of E( C ) as a quotient is carried out with the help of elliptic functions [V.31].) Each elliptic curve gives rise in this way to a subset—indeed, a subgroup—of
+> sion of E(C) as a quotient is carried out with the help of elliptic functions [V.31].) Each elliptic curve gives rise in this way to a subset—indeed, a subgroup—of
 
 ### R13. The Birch-Swinnerton-Dyer Conjecture (V.4)
 

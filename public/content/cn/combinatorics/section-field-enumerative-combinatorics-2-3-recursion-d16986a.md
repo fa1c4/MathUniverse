@@ -129,26 +129,26 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.575 · `high`
 
 $$
-A_{n - 1} , A_{n - 2} , . . . , A_{0}
+A_{n - 1}, A_{n - 2},..., A_{0}
 $$
 
-- **原始转写:** `An-1, An-2, . . . , A0`
-- **英文上下文:** applied to the sets An-1, An-2, . . . , A0. Then an satisfies
+- **原始转写:** `An-1, An-2,..., A0`
+- **英文上下文:** applied to the sets An-1, An-2,..., A0. Then an satisfies
 - **转写说明:** clean mathematical typography
 
 ### F2. recurrence · PDF p.575 · `high`
 
 $$
-a_{n} = P(a_{n - 1} , a_{n - 2} , . . . , a_{0}).
+a_{n} = P(a_{n - 1}, a_{n - 2},..., a_{0}).
 $$
 
-- **原始转写:** `an = P(an-1, an-2, . . . , a0).`
-- **英文上下文:** applied to the sets An-1, An-2, . . . , A0. Then an satisfies a recurrence relation of the form For example, let An be the set of example (iv). If a sequence in An starts with a 1, then the rest of the
+- **原始转写:** `an = P(an-1, an-2,..., a0).`
+- **英文上下文:** applied to the sets An-1, An-2,..., A0. Then an satisfies a recurrence relation of the form For example, let An be the set of example (iv). If a sequence in An starts with a 1, then the rest of the
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.575 · `high`
@@ -164,7 +164,7 @@ $$
 ### F4. mathematical-expression · PDF p.575 · `high`
 
 $$
-A_{n - 2} ,
+A_{n - 2},
 $$
 
 - **原始转写:** `An-2,`
@@ -214,10 +214,10 @@ $$
 ### F9. equation-or-identity · PDF p.575 · `medium`
 
 $$
-L_{1} = [ ] [ ] and L_{2} = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"\frac{n}{k}\frac{-}{=}\frac{1}{0}A_{k}\times A. If_{n -} L_{1 - 1 k} has k pairs, then
+L_{1} = [ ] [ ] \text{and} L_{2} = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"\frac{n}{k}\frac{-}{=}\frac{1}{0}A_{k}\times A. If_{n -} L_{1 - 1 k} has k pairs, \text{then}
 $$
 
-- **原始转写:** `L1 = [ ] [ ] and L2 = [ [ ] ] [ [ ] [ [ ] ] ] [ [ ] [ ] ] [ [ ] ] [ [ ] [ [ ] ] ]"nk=-01Ak×A. Ifn- L1-1k has k pairs, then`
+- **原始转写:** `L1 = [] [] and L2 = [[]] [[] [[]]] [[] []] [[]] [[] [[]]]"nk=-01Ak×A. Ifn- L1-1k has k pairs, then`
 - **英文上下文:** written recursively as [L1]L2, where L1 and L2 are smaller (possibly empty) legal bracketings. For examk=0akan-1-k. This is a nonlinear cardinalities, an =
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
@@ -233,9 +233,11 @@ $$
 
 ### F11. recurrence · PDF p.575 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{n} =
-$$
+```
 
 - **原始转写:** `an =`
 - **英文上下文:** n-1 k=0akan-1-k. This is a nonlinear (in fact, quadratic) and nonlocal recurrence, but it is nevertheless one that satisfies Wilf’s dictum.

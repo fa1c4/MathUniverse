@@ -19,10 +19,8 @@ summary_en: Within “Numerical Analysis,” this section focuses on computation
 intuition: ''
 objects:
 - algorithms
-- Math-
-- ematics of Computation
-- Numerische Mathe-
-- matik
+- Mathematics of Computation
+- Numerische Mathematik
 - approximation theory
 key_ideas: []
 questions:
@@ -48,10 +46,8 @@ keywords:
 - 数值分析
 - Numerical Analysis
 - algorithms
-- Math-
-- ematics of Computation
-- Numerische Mathe-
-- matik
+- Mathematics of Computation
+- Numerische Mathematik
 - approximation theory
 source_synopsis_en: ''
 outline: []
@@ -149,7 +145,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Need for Numerical Computation：complete mathematical theory card
+# The Need for Numerical Computation: complete mathematical theory card
 
 > 中文: **The Need for Numerical Computation**
 
@@ -175,7 +171,7 @@ Numerical analysis is the study of algorithms for solving the problems of contin
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.627 · `high`
 
@@ -218,7 +214,7 @@ Did the computer use an explicit formula?
 
 ### T5. Theory statement · PDF p.627-628 · `medium`
 
-Here are three more examples of problems that can be solved in principle by a finite sequence of elementary operations, like finding the roots of p .
+Here are three more examples of problems that can be solved in principle by a finite sequence of elementary operations, like finding the roots of p.
 
 
 ## Mathematical concept inventory

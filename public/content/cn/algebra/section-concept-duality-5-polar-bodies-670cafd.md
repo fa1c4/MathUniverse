@@ -142,16 +142,16 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.212 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **原始转写:** `⟨· , ·⟩`
-- **英文上下文:** Let X be a subset of Rnand let ⟨· , ·⟩be the standard
+- **原始转写:** `⟨·, ·⟩`
+- **英文上下文:** Let X be a subset of Rnand let ⟨·, ·⟩be the standard
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F2. mathematical-expression · PDF p.212 · `high`
@@ -167,7 +167,7 @@ $$
 ### F3. inequality · PDF p.212 · `high`
 
 $$
-⟨x, y⟩\le
+\langle x, y\rangle \le
 $$
 
 - **原始转写:** `⟨x, y⟩⩽`

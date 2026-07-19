@@ -427,7 +427,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A brief example of this phenomenon, which is known as homeostasis , will illustrate the problem of “context.” Let us suppose that the chemical reaction above is one step in the pathway for making the thymines necessary for cell division.
+> A brief example of this phenomenon, which is known as homeostasis, will illustrate the problem of “context.” Let us suppose that the chemical reaction above is one step in the pathway for making the thymines necessary for cell division.
 
 ### D2. double digest 问题
 
@@ -438,7 +438,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This is called the double digest problem .
+> This is called the double digest problem.
 
 ### D3. Definition 3
 
@@ -471,7 +471,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Finding this configuration would mean finding the roots of ∇ E( x ) , by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy.
+> Finding this configuration would mean finding the roots of ∇ E(x), by newton’s method [II.4 §2.3] say, and then checking to see which root gives the lowest energy.
 
 ### D6. Definition 6
 
@@ -493,7 +493,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The union of the boundaries, x ∂(R x ) , called a Voronoi surface , consists of triangles and pieces of planes and has the property that each point on the surface is equidistant from at least two atom positions.
+> The union of the boundaries, x ∂(R x), called a Voronoi surface, consists of triangles and pieces of planes and has the property that each point on the surface is equidistant from at least two atom positions.
 
 ### D8. tones
 
@@ -504,7 +504,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The DNA double helix is wound around proteins called histones , which consist of about two hundred base pairs each, yielding chromatin, which is a sequence of such DNA-wrapped histones connected by short segments of DNA.
+> The DNA double helix is wound around proteins called histones, which consist of about two hundred base pairs each, yielding chromatin, which is a sequence of such DNA-wrapped histones connected by short segments of DNA.
 
 ### D9. Definition 9
 
@@ -548,18 +548,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> A connected graph with no cycles is called a tree .
+> A connected graph with no cycles is called a tree.
 
 ### D13. rooted
 
 - **英文术语:** rooted
 - **证据位置:** PDF p.860-871; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“rooted”： we distinguish a particular vertex, ρ , and call it the root , then the tree is called rooted 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“rooted”： we distinguish a particular vertex, ρ, and call it the root, then the tree is called rooted 。
 
 **原文严谨表述：**
 
-> If we distinguish a particular vertex, ρ , and call it the root , then the tree is called rooted .
+> If we distinguish a particular vertex, ρ, and call it the root, then the tree is called rooted.
 
 ### D14. leaves
 
@@ -570,7 +570,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The vertices of the tree that have degree one (i.e., have only one attached edge) are called leaves .
+> The vertices of the tree that have degree one (i.e., have only one attached edge) are called leaves.
 
 ### D15. Definition 15
 
@@ -592,18 +592,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such a tree is called a rooted phylogenetic X -tree .
+> Such a tree is called a rooted phylogenetic X -tree.
 
 ### D17. character
 
 - **英文术语:** character
 - **证据位置:** PDF p.860-871; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“character”： f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C , the subset f ¯ - 1 (c) of V is a connected subgraph of the tree。
+**中文结构化表述：** 当满足以下条件时，称该对象为“character”： f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C, the subset f ¯ - 1 (c) of V is a connected subgraph of the tree。
 
 **原文严谨表述：**
 
-> A character is called convex if f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C , the subset f ¯ - 1 (c) of V is a connected subgraph of the tree.
+> A character is called convex if f can be extended to a function f ¯ from V to C in such a way that for every c ∈ C, the subset f ¯ - 1 (c) of V is a connected subgraph of the tree.
 
 ### D18. 相容
 
@@ -625,20 +625,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Determining when this is the case and finding an algorithm for constructing such a tree (or a minimal such tree) is called the perfect phylogeny problem .
+> Determining when this is the case and finding an algorithm for constructing such a tree (or a minimal such tree) is called the perfect phylogeny problem.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.860 · `high`
 
 $$
-b^{′}(t) = f (a, b, E) + \cdot \cdot \cdot -\cdot \cdot \cdot .
+b^{\\text{prime}}(t) = f (a, b, E) + \cdot \cdot \cdot -\cdot \cdot \cdot.
 $$
 
-- **原始转写:** `b′(t) = f (a, b, E) + · · · -· · · .`
+- **原始转写:** `b′(t) = f (a, b, E) + · · · -· · ·.`
 - **英文上下文:** Introduction How Do Cells Work? is the rate of production, which typically
 - **转写说明:** clean mathematical typography
 
@@ -655,7 +655,7 @@ $$
 ### F3. equation-or-identity · PDF p.862 · `high`
 
 $$
-B_{j} if A_{i} \cap B_{j} ̸= \varnothing .
+B_{j} \text{if} A_{i} \cap B_{j} \ne \varnothing.
 $$
 
 - **原始转写:** `Bj if Ai ∩Bj ̸= ∅.`
@@ -714,9 +714,11 @@ $$
 
 ### F9. definition · PDF p.863 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d({a_{i}}, {b_{i}}) =
-$$
+```
 
 - **原始转写:** `d({ai}, {bi}) =`
 - **英文上下文:** i=1. Naively, one could just compare ai with bi and define δ(ai, bi). However, DNA sequences have evolved typically by inser-

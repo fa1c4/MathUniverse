@@ -27,8 +27,7 @@ objects:
 - acyclic
 - inputs
 - outputs
-- prede-
-- cessor
+- predecessor
 key_ideas: []
 questions:
 - Is the problem computable?
@@ -61,8 +60,7 @@ keywords:
 - acyclic
 - inputs
 - outputs
-- prede-
-- cessor
+- predecessor
 source_synopsis_en: ''
 outline: []
 parent: field-computational-complexity
@@ -128,7 +126,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Lower Bounds：complete mathematical theory card
+# Lower Bounds: complete mathematical theory card
 
 > 中文: **Lower Bounds**
 
@@ -149,26 +147,26 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** directed cycle
 - **Evidence:** PDF p.607; confidence `high`
 
-If a directed graph G has no directed cycle, then it is called acyclic .
+If a directed graph G has no directed cycle, then it is called acyclic.
 
 ### D2. outputs
 
 - **Chinese term:** outputs
 - **Evidence:** PDF p.607; confidence `medium`
 
-These are called inputs and outputs , respectively.
+These are called inputs and outputs, respectively.
 
 ### D3. cessor
 
 - **Chinese term:** cessor
 - **Evidence:** PDF p.607; confidence `medium`
 
-If u and v are vertices of a DAG and there is an edge from u to v , then we say that u is a predecessor of v .
+If u and v are vertices of a DAG and there is an edge from u to v, then we say that u is a predecessor of v.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.607 · `medium`
 

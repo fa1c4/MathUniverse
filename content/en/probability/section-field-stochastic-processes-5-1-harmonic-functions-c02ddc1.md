@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - harmonic
 - last
-- Dirichlet prob-
-- lem
+- Dirichlet problem
 - stopping
 - time
 - strong Markov property
@@ -50,8 +49,7 @@ keywords:
 - Stochastic Processes
 - harmonic
 - last
-- Dirichlet prob-
-- lem
+- Dirichlet problem
 - stopping
 - time
 - strong Markov property
@@ -119,7 +117,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Harmonic Functions：complete mathematical theory card
+# Harmonic Functions: complete mathematical theory card
 
 > 中文: **Harmonic Functions**
 
@@ -140,7 +138,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** harmonic
 - **Evidence:** PDF p.675-677; confidence `high`
 
-A continuous function h defined on an open subset U of R d is called harmonic if the average value of h over any closed ball contained in U , or equivalently the average value over the boundary of any such ball, is equal to its value at the center of the ball.
+A continuous function h defined on an open subset U of R d is called harmonic if the average value of h over any closed ball contained in U, or equivalently the average value over the boundary of any such ball, is equal to its value at the center of the ball.
 
 ### D2. harmonic
 
@@ -154,12 +152,12 @@ A basic result of analysis is that h is harmonic if and only if it is twice cont
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.675-677; confidence `medium`
 
-Informally, this means that T does not depend on what the Brownian motion does after T .
+Informally, this means that T does not depend on what the Brownian motion does after T.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.675 · `high`
 
@@ -206,7 +204,7 @@ $$
 
 ### T1. Theory statement · PDF p.675-677 · `medium`
 
-Recall that the Markov property of a Brownian motion states that, given a fixed time T and another time t with T < t , the value of B t - B T is independent of B s for s ⩽ T .
+Recall that the Markov property of a Brownian motion states that, given a fixed time T and another time t with T < t, the value of B t - B T is independent of B s for s ⩽ T.
 
 ### T2. Theory statement · PDF p.675-677 · `medium`
 

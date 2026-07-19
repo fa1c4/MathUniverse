@@ -196,7 +196,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Primes in Arithmetic Progressions：complete mathematical theory card
+# Primes in Arithmetic Progressions: complete mathematical theory card
 
 > 中文: **Primes in Arithmetic Progressions**
 
@@ -217,47 +217,47 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.361-364; confidence `medium`
 
-(If you do not know what this means, see modular arithmetic [III.58].) Let us write π(x ; q, a) for this quantity.
+(If you do not know what this means, see modular arithmetic [III.58].) Let us write π(x; q, a) for this quantity.
 
 ### D2. quadratic residue
 
 - **Chinese term:** 二次 residue
 - **Evidence:** PDF p.361-364; confidence `high`
 
-(An integer n is called a quadratic residue mod q if n is congruent mod q to a perfect square.) If q is composite, then a function known as the Legendre-Jacobi symbol ( · q ) , which generalizes the Legendre symbol, is also a character.
+(An integer n is called a quadratic residue mod q if n is congruent mod q to a perfect square.) If q is composite, then a function known as the Legendre-Jacobi symbol (· q), which generalizes the Legendre symbol, is also a character.
 
 ### D3. Definition 3
 
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.361-364; confidence `medium`
 
-Another immediately implies that L( 1 , ( · consequence is that h - q is small if and only if L( 1 , ( · q )) is small.
+Another immediately implies that L(1, (· consequence is that h - q is small if and only if L(1, (· q)) is small.
 
 ### D4. Siegel
 
 - **Chinese term:** Siegel
 - **Evidence:** PDF p.361-364; confidence `medium`
 
-This implies that L( 1 , ( · q )) is small if and only if L(s, ( · q )) has a real zero close to 1, that is, a Siegel zero β .
+This implies that L(1, (· q)) is small if and only if L(s, (· q)) has a real zero close to 1, that is, a Siegel zero β.
 
 ### D5. Definition 5
 
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.361-364; confidence `medium`
 
-If we ask the more restricted question of when the polynomial x 2 + x + p is prime for x = 0 , 1 , 2 , . . . , p - 2, then the answer, given by Rabinowitch, is rather surprising: it happens if and only if h - q = 1, where q = 4 p - 1.
+If we ask the more restricted question of when the polynomial x 2 + x + p is prime for x = 0, 1, 2,..., p - 2, then the answer, given by Rabinowitch, is rather surprising: it happens if and only if h - q = 1, where q = 4 p - 1.
 
 ### D6. Definition 6
 
 - **Chinese term:** Definition 6
 - **Evidence:** PDF p.361-364; confidence `medium`
 
-“Almost all” means that, out of all q less than √ x/( log x) 2 , the proportion for which (11) does not hold for every a with (a, q) = 1 tends to 0 as x →∞ .
+“Almost all” means that, out of all q less than √ x/(log x) 2, the proportion for which (11) does not hold for every a with (a, q) = 1 tends to 0 as x →∞.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.361 · `medium`
 
@@ -272,7 +272,7 @@ $$
 ### F2. mathematical-expression · PDF p.362 · `medium`
 
 $$
-2, -1 if n \equiv 4, -i if n \equiv 3, and 1 if n \equiv
+2, -1 \text{if} n \equiv 4, -i \text{if} n \equiv 3, \text{and} 1 \text{if} n \equiv
 $$
 
 - **Source transcription:** `2, -1 if n ≡4, -i if n ≡3, and 1 if n ≡`
@@ -282,28 +282,32 @@ $$
 ### F3. mathematical-expression · PDF p.362 · `high`
 
 $$
-a, a + q, a + 2q, . . . if a and q
+a, a + q, a + 2q,... \text{if} a \text{and} q
 $$
 
-- **Source transcription:** `a, a + q, a + 2q, . . . if a and q`
-- **Context:** indeed there can be no more than one prime in any see that this is a character, note that the powers of 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1, . . . , while the powers of have a common factor greater than 1. Let φ(q) denote
+- **Source transcription:** `a, a + q, a + 2q,... if a and q`
+- **Context:** indeed there can be no more than one prime in any see that this is a character, note that the powers of 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1,..., while the powers of have a common factor greater than 1. Let φ(q) denote
 - **Transcription note:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.362 · `medium`
 
-$$
-, -1, -i, 1, i, -1, -i, 1, . . . .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `, -1, -i, 1, i, -1, -i, 1, . . . .`
-- **Context:** 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1, . . . , while the powers of have a common factor greater than 1. Let φ(q) denote the number of integers a, 1 ⩽a ⩽q, such that (a, q) = It can be shown that there are precisely φ(q) distinct
+```text
+, -1, -i, 1, i, -1, -i, 1, . . . .
+```
+
+- **Source transcription:** `, -1, -i, 1, i, -1, -i, 1,....`
+- **Context:** 2 mod 5 are 2, 4, 3, 1, 2, 4, 3, 1,..., while the powers of have a common factor greater than 1. Let φ(q) denote the number of integers a, 1 ⩽a ⩽q, such that (a, q) = It can be shown that there are precisely φ(q) distinct
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F5. inequality · PDF p.362 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le a \le q
-$$
+```
 
 - **Source transcription:** `⩽a ⩽q`
 - **Context:** the number of integers a, 1 ⩽a ⩽q, such that (a, q) =
@@ -311,9 +315,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (a, q) =
-$$
+```
 
 - **Source transcription:** `(a, q) =`
 - **Context:** the number of integers a, 1 ⩽a ⩽q, such that (a, q) =
@@ -321,18 +327,20 @@ $$
 
 ### F7. inequality · PDF p.362 · `high`
 
-$$
-a, a + q, a + 2q, . . . with 1 \le a < q
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `a, a + q, a + 2q, . . . with 1 ⩽a < q`
+```text
+a, a + q, a + 2q, . . . with 1 \le a < q
+```
+
+- **Source transcription:** `a, a + q, a + 2q,... with 1 ⩽a < q`
 - **Context:** of the infinitely many primes belong to the φ(q) arithmula, in which the sum is over all characters mod q and ¯χ(a) denotes the complex conjugate of χ(a): and (a, q) = 1. Calculation reveals that the primes seem
 - **Transcription note:** clean mathematical typography
 
 ### F8. mathematical-expression · PDF p.362 · `medium`
 
 $$
-n \equiv a (mod q),
+n \equiv a (\operatorname{mod} q),
 $$
 
 - **Source transcription:** `n ≡a (mod q),`
@@ -341,9 +349,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \phi (q) \chi (a)\chi (n)¯ =
-$$
+```
 
 - **Source transcription:** `φ(q)χ(a)χ(n)¯ =`
 - **Context:** \sum if n ≡a (mod q), otherwise. χ
@@ -352,7 +362,7 @@ $$
 ### F10. mathematical-expression · PDF p.362 · `high`
 
 $$
-x \to \infty ,
+x \to \infty,
 $$
 
 - **Source transcription:** `x →∞,`
@@ -362,18 +372,20 @@ $$
 ### F11. mathematical-expression · PDF p.362 · `medium`
 
 $$
-\pi (x; q, a) ∼\pi (x)\phi (q) .
+\pi (x; q, a) ∼\pi (x)\phi (q).
 $$
 
-- **Source transcription:** `π(x; q, a) ∼π(x)φ(q) .`
+- **Source transcription:** `π(x; q, a) ∼π(x)φ(q).`
 - **Context:** x →∞, lent to understanding the function that takes the value (11) 1 if n ≡a (mod q) and 0 otherwise. This function
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F12. mathematical-expression · PDF p.362 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n \equiv a (
-$$
+```
 
 - **Source transcription:** `n ≡a (`
 - **Context:** 1 if n ≡a (mod q) and 0 otherwise. This function
@@ -382,7 +394,7 @@ $$
 ### F13. inequality · PDF p.362 · `high`
 
 $$
-pp prime_{m}\equiv a (mod, m\ge q)1
+pp prime_{m}\equiv a (\operatorname{mod}, m\ge q)1
 $$
 
 - **Source transcription:** `pp primem≡a (mod, m⩾ q)1`
@@ -401,9 +413,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (i) \chi (n) =
-$$
+```
 
 - **Source transcription:** `(i) χ(n) =`
 - **Context:** (i) χ(n) = 0 whenever n and q have a common factor
@@ -442,7 +456,7 @@ $$
 ### F19. inequality · PDF p.362 · `high`
 
 $$
-\chi (mod q) p prime, m\ge 1
+\chi (\operatorname{mod} q) p \text{prime}, m\ge 1
 $$
 
 - **Source transcription:** `χ (mod q)p prime, m⩾1`
@@ -462,7 +476,7 @@ $$
 ### F21. inequality · PDF p.362 · `high`
 
 $$
-\frac{prime}{p}_{p m \le}\frac{, m}{x}_{\ge 1} \chi (p^{m} ) \log p.
+\frac{\text{prime}}{p}_{p m \le}\frac{, m}{x}_{\ge 1} \chi (p^{m} ) \log p.
 $$
 
 - **Source transcription:** `p primepm⩽, mx⩾1χ(pm) log p.`
@@ -471,9 +485,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.362 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n, q) =
-$$
+```
 
 - **Source transcription:** `(n, q) =`
 - **Context:** (n, q) = 1 and 0 otherwise. If q is prime, then another
@@ -496,7 +512,7 @@ $$
 $$
 
 - **Source transcription:** `1 -χ(p)`
-- **Context:** χ(n) . (12)
+- **Context:** χ(n). (12)
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F25. mathematical-expression · PDF p.362 · `medium`
@@ -506,13 +522,13 @@ $$
 $$
 
 - **Source transcription:** `χ(n)`
-- **Context:** \sum 1 -χ(p) .
+- **Context:** \sum 1 -χ(p).
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F26. equation-or-identity · PDF p.362 · `high`
 
 $$
-q = 5. Set \chi (n) to be 0 if n \equiv 0 (mod 5), i if n \equiv
+q = 5. Set \chi (n) to be 0 \text{if} n \equiv 0 (\operatorname{mod} 5), i \text{if} n \equiv
 $$
 
 - **Source transcription:** `q = 5. Set χ(n) to be 0 if n ≡0 (mod 5), i if n ≡`
@@ -531,9 +547,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(\rho , \chi ) =
-$$
+```
 
 - **Source transcription:** `L(ρ, χ) =`
 - **Context:** of L(ρ, χ) = 0 in the critical strip satisfy Re(ρ) =
@@ -541,9 +559,11 @@ $$
 
 ### F29. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\rho ) =
-$$
+```
 
 - **Source transcription:** `(ρ) =`
 - **Context:** of L(ρ, χ) = 0 in the critical strip satisfy Re(ρ) =
@@ -571,9 +591,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )x_{q}^{\beta}/\beta \phi (q).
-$$
+```
 
 - **Source transcription:** `q)xβ/βφ(q).`
 - **Context:** it turns out that in the explicit formula there are now two obviously large terms: x/φ(q) and -(a When (a q) = 1 it appears that they might almost cancel
@@ -601,9 +623,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{q} = -
-$$
+```
 
 - **Source transcription:** `q) = -`
 - **Context:** q) = -1, the same two terms tell us that
@@ -621,9 +645,11 @@ $$
 
 ### F37. definition · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ))_{q} = \pi h_{- q} /\sqrt{}q for q > 6,
-$$
+```
 
 - **Source transcription:** `q)) = πh-q/√q for q > 6,`
 - **Context:** and class numbers, which are defined and discussed in algebraic numbers [IV.1 §7]. Dirichlet’s class number formula states that L(1, (· where h-q is the class number of the field Q(√-q). A
@@ -631,9 +657,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(1, (^{\cdot}
-$$
+```
 
 - **Source transcription:** `L(1, (·`
 - **Context:** formula states that L(1, (·
@@ -641,9 +669,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.363 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{Q}(\sqrt{}-q)
-$$
+```
 
 - **Source transcription:** `Q(√-q)`
 - **Context:** where h-q is the class number of the field Q(√-q). A
@@ -651,9 +681,11 @@ $$
 
 ### F40. inequality · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ))_{q} \ge \pi /\sqrt{}q. Another_{q}))
-$$
+```
 
 - **Source transcription:** `q)) ⩾π/√q. Anotherq))`
 - **Context:** where h-q is the class number of the field Q(√-q). A class number is always a positive integer, so this result is small. The reason this gives us information about Siegel zeros is that one can show that the derivative
@@ -661,9 +693,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L^{′}(\sigma , (^{\cdot}
-$$
+```
 
 - **Source transcription:** `L′(σ, (·`
 - **Context:** is small. The reason this gives us information about Siegel zeros is that one can show that the derivative q)) is positive (and not too small) for real numbers σ close to 1. This implies that L(1, (·
@@ -671,9 +705,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ))_{q}
-$$
+```
 
 - **Source transcription:** `q))`
 - **Context:** q)) is positive (and not too small) for real numbers σ close to 1. This implies that L(1, (· if and only if L(s, (· q)) has a real zero close to 1, that
@@ -681,9 +717,11 @@ $$
 
 ### F43. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L(s, (^{\cdot}
-$$
+```
 
 - **Source transcription:** `L(s, (·`
 - **Context:** bers σ close to 1. This implies that L(1, (· q)) is small q)) has a real zero close to 1, that is, a Siegel zero β. When h-q = 1, the link is more
@@ -691,9 +729,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h_{- q} =
-$$
+```
 
 - **Source transcription:** `h-q =`
 - **Context:** is, a Siegel zero β. When h-q = 1, the link is more
@@ -701,9 +741,11 @@ $$
 
 ### F45. mathematical-expression · PDF p.363 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -6/(\pi \sqrt{}q)
-$$
+```
 
 - **Source transcription:** `-6/(π√q)`
 - **Context:** imately 1-6/(π√q). (There are also more complicated
@@ -711,9 +753,11 @@ $$
 
 ### F46. mathematical-expression · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h_{- q} .)
-$$
+```
 
 - **Source transcription:** `h-q.)`
 - **Context:** formulas for larger values of h-q.)
@@ -721,9 +765,11 @@ $$
 
 ### F47. inequality · PDF p.363 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \beta > 1 -c/\sqrt{}q
-$$
+```
 
 - **Source transcription:** `β > 1 -c/√q`
 - **Context:** numbers with β > 1 -c/√q; they can be shown to be
@@ -741,9 +787,11 @@ $$
 
 ### F49. inequality · PDF p.363 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ))_{q} \ge c_{\varepsilon}q^{- \varepsilon}
-$$
+```
 
 - **Source transcription:** `q)) ⩾cεq-ε`
 - **Context:** q)) ⩾cεq-ε. His proof was unsatis-
@@ -752,7 +800,7 @@ $$
 ### F50. mathematical-expression · PDF p.364 · `high`
 
 $$
-x \to \infty .
+x \to \infty.
 $$
 
 - **Source transcription:** `x →∞.`
@@ -761,9 +809,11 @@ $$
 
 ### F51. inequality · PDF p.364 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 q \le x/(
-$$
+```
 
 - **Source transcription:** `q ⩽x/(`
 - **Context:** for “almost all” pairs q and a such that q ⩽x/(log x)2
@@ -776,24 +826,26 @@ $$
 $$
 
 - **Source transcription:** `(a, q) = 1.`
-- **Context:** for “almost all” pairs q and a such that q ⩽x/(log x)2 take on prime values when we substitute in an integer. To see this, note that if p divides f(m) then p also divides f (m + p), f(m + 2p), . . . . However, there
+- **Context:** for “almost all” pairs q and a such that q ⩽x/(log x)2 take on prime values when we substitute in an integer. To see this, note that if p divides f(m) then p also divides f (m + p), f(m + 2p),.... However, there
 - **Transcription note:** clean mathematical typography
 
 ### F53. mathematical-expression · PDF p.364 · `high`
 
 $$
-f (m + p), f(m + 2p), . . .
+f (m + p), f(m + 2p),...
 $$
 
-- **Source transcription:** `f (m + p), f(m + 2p), . . .`
+- **Source transcription:** `f (m + p), f(m + 2p),...`
 - **Context:** and (a, q) = 1. ger. To see this, note that if p divides f(m) then p are some prime-rich polynomials, a famous example being the polynomial x2+ x + 41, which is prime for
 - **Transcription note:** clean mathematical typography
 
 ### F54. mathematical-expression · PDF p.364 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + x +
-$$
+```
 
 - **Source transcription:** `x2+ x +`
 - **Context:** being the polynomial x2+ x + 41, which is prime for
@@ -802,11 +854,11 @@ $$
 ### F55. equation-or-identity · PDF p.364 · `high`
 
 $$
-x = 0, 1, 2, . . . ,
+x = 0, 1, 2,...,
 $$
 
-- **Source transcription:** `x = 0, 1, 2, . . . ,`
-- **Context:** x = 0, 1, 2, . . . , 39. There are almost certainly quadratic
+- **Source transcription:** `x = 0, 1, 2,...,`
+- **Context:** x = 0, 1, 2,..., 39. There are almost certainly quadratic
 - **Transcription note:** clean mathematical typography
 
 ### F56. mathematical-expression · PDF p.364 · `high`
@@ -822,10 +874,10 @@ $$
 ### F57. equation-or-identity · PDF p.364 · `high`
 
 $$
-x = 0, 1, 2, . . . , p -2,
+x = 0, 1, 2,..., p -2,
 $$
 
-- **Source transcription:** `x = 0, 1, 2, . . . , p -2,`
+- **Source transcription:** `x = 0, 1, 2,..., p -2,`
 - **Context:** might expect the number of primes between x and large. If we ask the more restricted question of when the x + y to be about y/ log x. That is, in terms of the prime-counting function π, we might expect that
 - **Transcription note:** clean mathematical typography
 
@@ -841,9 +893,11 @@ $$
 
 ### F59. equation-or-identity · PDF p.364 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 4 \times 41 -1.
-$$
+```
 
 - **Source transcription:** `= 4 × 41 -1.`
 - **Context:** with h-q = 1, the largest of which is 163 = 4 × 41 -1.
@@ -851,9 +905,11 @@ $$
 
 ### F60. mathematical-expression · PDF p.364 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x)^{2}.
-$$
+```
 
 - **Source transcription:** `x)2.`
 - **Context:** (14) should hold when |y| is a little bigger than (log x)2.
@@ -894,7 +950,7 @@ $$
 
 ### T1. Conjecture · PDF p.361-364 · `high`
 
-That is, whenever (a, q) = 1, we might conjecture that, as x →∞ , π(x ; q, a) ∼ π(x) φ(q) .
+That is, whenever (a, q) = 1, we might conjecture that, as x →∞, π(x; q, a) ∼ π(x) φ(q).
 
 ### T2. Theorem · PDF p.361-364 · `high`
 
@@ -902,11 +958,11 @@ This is a famous theorem of dirichlet [VI.36].
 
 ### T3. Theory statement · PDF p.361-364 · `medium`
 
-It can be shown that there are precisely φ(q) distinct characters mod q .
+It can be shown that there are precisely φ(q) distinct characters mod q.
 
 ### T4. Formula / identity · PDF p.361-364 · `medium`
 
-Their usefulness to us comes from the properties above, together with the following formula, in which the sum is over all characters mod q and ¯ χ(a) denotes the complex conjugate of χ(a) : ⎧ ⎨ ∑ if n ≡ a ( mod q), χ(a)χ(n) ¯ = ⎩ φ(q) otherwise . χ What is this formula doing for us?
+Their usefulness to us comes from the properties above, together with the following formula, in which the sum is over all characters mod q and ¯ χ(a) denotes the complex conjugate of χ(a) : ⎧ ⎨ ∑ if n ≡ a (mod q), χ(a)χ(n) ¯ = ⎩ φ(q) otherwise. χ What is this formula doing for us?
 
 ### T5. Formula / identity · PDF p.361-364 · `medium`
 
@@ -914,19 +970,19 @@ This function appears on the right-hand side of the formula.
 
 ### T6. Formula / identity · PDF p.361-364 · `medium`
 
-From the formula, it follows that ∑ log p p prime , m ⩾ 1 p m ⩽ x p m ≡ a ( mod q) ∑ ∑ χ(p m ) log p. χ(a) ¯ = φ(q) p prime , m ⩾ 1 χ ( mod q) p m ⩽ x The sum on the left-hand side is a natural adaptation of the sum we considered earlier when we were counting all primes.
+From the formula, it follows that ∑ log p p prime, m ⩾ 1 p m ⩽ x p m ≡ a (mod q) ∑ ∑ χ(p m) log p. χ(a) ¯ = φ(q) p prime, m ⩾ 1 χ (mod q) p m ⩽ x The sum on the left-hand side is a natural adaptation of the sum we considered earlier when we were counting all primes.
 
 ### T7. Formula / identity · PDF p.361-364 · `medium`
 
-And we can estimate it if we can get good estimates for each of the sums ∑ χ(p m ) log p. p prime , m ⩾ 1 p m ⩽ x We approach these sums much as we did before, obtaining an explicit formula, analogous to (7), (10), now in terms of the zeros of the Dirichlet L -function : ∑ χ(n) .
+And we can estimate it if we can get good estimates for each of the sums ∑ χ(p m) log p. p prime, m ⩾ 1 p m ⩽ x We approach these sums much as we did before, obtaining an explicit formula, analogous to (7), (10), now in terms of the zeros of the Dirichlet L -function : ∑ χ(n).
 
 ### T8. Formula / identity · PDF p.361-364 · `medium`
 
-In particular, it is here that the multiplicativity of χ is all-important, since it gives us a formula similar to (1): - 1 ∑ χ(n) 1 - χ(p) .
+In particular, it is here that the multiplicativity of χ is all-important, since it gives us a formula similar to (1): - 1 ∑ χ(n) 1 - χ(p).
 
 ### T9. Formula / identity · PDF p.361-364 · `medium`
 
-We also believe the “generalized Riemann hypothesis” that all zeros ρ of L(ρ, χ) = 0 in the critical strip satisfy Re (ρ) = This would imply that the number of primes up to x that are congruent to a mod q can be estimated as √ π(x ; q, a) = π(x) x log 2 (qx)). φ(q) + O( Therefore, the generalized Riemann hypothesis implies the estimate we were hoping for (formula (11)), provided that x is a little bigger than q 2 .
+We also believe the “generalized Riemann hypothesis” that all zeros ρ of L(ρ, χ) = 0 in the critical strip satisfy Re (ρ) = This would imply that the number of primes up to x that are congruent to a mod q can be estimated as √ π(x; q, a) = π(x) x log 2 (qx)). φ(q) + O(Therefore, the generalized Riemann hypothesis implies the estimate we were hoping for (formula (11)), provided that x is a little bigger than q 2.
 
 ### T10. Theorem · PDF p.361-364 · `high`
 
@@ -934,39 +990,39 @@ Although we can more or less translate the proof of the prime number theorem ove
 
 ### T11. Theorem · PDF p.361-364 · `high`
 
-We see a new type of problem emerging here, in which we are asking for a good starting point for the range of x for which we obtain good estimates, as a function of the modulus q ; this does not have an analogy in our exploration of the prime number theorem.
+We see a new type of problem emerging here, in which we are asking for a good starting point for the range of x for which we obtain good estimates, as a function of the modulus q; this does not have an analogy in our exploration of the prime number theorem.
 
 ### T12. Formula / identity · PDF p.361-364 · `medium`
 
-If there are Siegel zeros, then we go 2 . back to the explicit formula, which is similar to (7) but now concerns zeros of L(s, χ) .
+If there are Siegel zeros, then we go 2. back to the explicit formula, which is similar to (7) but now concerns zeros of L(s, χ).
 
 ### T13. Formula / identity · PDF p.361-364 · `medium`
 
-If β is a Siegel zero, then it turns out that in the explicit formula there are now (13) two obviously large terms: x/φ(q) and - ( a q )x β /βφ(q) .
+If β is a Siegel zero, then it turns out that in the explicit formula there are now (13) two obviously large terms: x/φ(q) and - (a q)x β /βφ(q).
 
 ### T14. Theory statement · PDF p.361-364 · `medium`
 
-When ( a q ) = 1 it appears that they might almost cancel (since β is close to 1), but with more care we obtain x β 1 - 1 x - a β = (x - x β ) + x β ∼ x( 1 - β) log x. q β This is a smaller main term than before, but it is not too hard to show that it is bigger than the contributions of all of the other zeros combined, because the Deuring-Heilbronn phenomenon implies that the Siegel zero repels those zeros, forcing them to be far to the left.
+When (a q) = 1 it appears that they might almost cancel (since β is close to 1), but with more care we obtain x β 1 - 1 x - a β = (x - x β) + x β ∼ x(1 - β) log x. q β This is a smaller main term than before, but it is not too hard to show that it is bigger than the contributions of all of the other zeros combined, because the Deuring-Heilbronn phenomenon implies that the Siegel zero repels those zeros, forcing them to be far to the left.
 
 ### T15. Formula / identity · PDF p.361-364 · `medium`
 
-Dirichlet’s class number q )) = πh - q / √ q for q > 6, formula states that L( 1 , ( · where h - q is the class number of the field Q ( √ - q) .
+Dirichlet’s class number q)) = πh - q / √ q for q > 6, formula states that L(1, (· where h - q is the class number of the field Q (√ - q).
 
 ### T16. Theory statement · PDF p.361-364 · `medium`
 
-Another immediately implies that L( 1 , ( · consequence is that h - q is small if and only if L( 1 , ( · q )) is small.
+Another immediately implies that L(1, (· consequence is that h - q is small if and only if L(1, (· q)) is small.
 
 ### T17. Theory statement · PDF p.361-364 · `medium`
 
-This implies that L( 1 , ( · q )) is small if and only if L(s, ( · q )) has a real zero close to 1, that is, a Siegel zero β .
+This implies that L(1, (· q)) is small if and only if L(s, (· q)) has a real zero close to 1, that is, a Siegel zero β.
 
 ### T18. Theory statement · PDF p.361-364 · `medium`
 
-When h - q = 1, the link is more direct: it can be shown that the Siegel zero β is approximately 1 - 6 /(π √ q) .
+When h - q = 1, the link is more direct: it can be shown that the Siegel zero β is approximately 1 - 6 /(π √ q).
 
 ### T19. Theorem · PDF p.361-364 · `high`
 
-The Barban-Davenport-Halberstam theorem gives a weaker result, but it is valid for the whole feasible range: for any given large x , the estimate (11) holds for “almost all” pairs q and a such that q ⩽ x/( log x) 2 and (a, q) = 1.
+The Barban-Davenport-Halberstam theorem gives a weaker result, but it is valid for the whole feasible range: for any given large x, the estimate (11) holds for “almost all” pairs q and a such that q ⩽ x/(log x) 2 and (a, q) = 1.
 
 
 ## Mathematical concept inventory
@@ -1009,7 +1065,7 @@ The Barban-Davenport-Halberstam theorem gives a weaker result, but it is valid f
 - **Graph node:** `concept-modular-arithmetic`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 361
-> congruent to a mod q . (If you do not know what this means, see modular arithmetic [III.58].) Let us write π(x ; q, a) for this quantity. To start with, note that
+> congruent to a mod q. (If you do not know what this means, see modular arithmetic [III.58].) Let us write π(x; q, a) for this quantity. To start with, note that
 
 ### R3. Class Numbers and the Unique Factorization Property (IV.1 §7)
 
@@ -1017,7 +1073,7 @@ The Barban-Davenport-Halberstam theorem gives a weaker result, but it is valid f
 - **Graph node:** `section-field-algebraic-numbers-7-class-numbers-and-the-unique-factorization-prope-7135c62`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 363
-> and class numbers , which are defined and discussed in algebraic numbers [IV.1 §7]. Dirichlet’s class number q )) = πh - q / √ q for q > 6,
+> and class numbers, which are defined and discussed in algebraic numbers [IV.1 §7]. Dirichlet’s class number q)) = πh - q / √ q for q > 6,
 
 
 ## Verification boundary

@@ -224,7 +224,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that in some appropriate coordinate, F ∼- x , so V(x) = kx 2 / 2, for some k .
+> This means that in some appropriate coordinate, F ∼- x, so V(x) = kx 2 / 2, for some k.
 
 ### D2. simple harmonic oscillator
 
@@ -235,7 +235,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This model is called the simple harmonic oscillator .
+> This model is called the simple harmonic oscillator.
 
 ### D3. Least Action 原理
 
@@ -246,7 +246,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle .
+> 2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle.
 
 ### D4. Definition 4
 
@@ -257,7 +257,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We denote position by x , which is shorthand for a three-component position vector, and we denote time derivatives by dots, so acceleration is denoted by ¨ x.
+> We denote position by x, which is shorthand for a three-component position vector, and we denote time derivatives by dots, so acceleration is denoted by ¨ x.
 
 ### D5. action
 
@@ -268,7 +268,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The quantity S(x) , which is known as the action , equals the kinetic energy minus the potential energy.
+> The quantity S(x), which is known as the action, equals the kinetic energy minus the potential energy.
 
 ### D6. hamiltonian [III
 
@@ -279,7 +279,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (In the example L = 1 already considered, we find that p = m x ˙ , or ˙ x = p/m .) Now let us consider the function H = p x ˙ - L , which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x .
+> (In the example L = 1 already considered, we find that p = m x ˙, or ˙ x = p/m.) Now let us consider the function H = p x ˙ - L, which is called the hamiltonian [III.35], and change variables from (x, ˙ x) to (x, p) so as to remove all mention of ˙ x.
 
 ### D7. Poisson bracket
 
@@ -290,7 +290,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More generally, one can consider the time derivative of some quantity f(x, p) constructed from p and x and prove—using the chain rule and the equations of motion—that ∂H ∂p - ∂f ∂H f ˙ = ∂f ∂x = { H, f } . ∂x ∂p The term in the middle is called the Poisson bracket of H and f , denoted { H, f } .
+> More generally, one can consider the time derivative of some quantity f(x, p) constructed from p and x and prove—using the chain rule and the equations of motion—that ∂H ∂p - ∂f ∂H f ˙ = ∂f ∂x = {H, f}. ∂x ∂p The term in the middle is called the Poisson bracket of H and f, denoted {H, f}.
 
 ### D8. Definition 8
 
@@ -306,13 +306,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S(x) =_{2} mx˙^{2} -V(x)] dt.
-$$
+```
 
 - **原始转写:** `S(x) =2mx˙2 -V(x)] dt.`
 - **英文上下文:** Branches of Mathematics form the quantity Here and below, the notation x may represent more than one coordinate. If x is used as a point in space-
@@ -370,9 +372,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + \nabla V(x) =
-$$
+```
 
 - **原始转写:** `+ ∇V(x) =`
 - **英文上下文:** equation can be written mx¨ + ∇V(x) = 0. Stationary
@@ -430,9 +434,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.547 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = p/m.)
-$$
+```
 
 - **原始转写:** `x = p/m.)`
 - **英文上下文:** already considered, we find that p = mx˙, or ˙x = p/m.)
@@ -511,7 +517,7 @@ $$
 ### F21. equation-or-identity · PDF p.548 · `high`
 
 $$
-x = \partial H/\partial p and ˙p = -\partial H/\partial x
+x = \partial H/\partial p \text{and} ˙p = -\partial H/\partial x
 $$
 
 - **原始转写:** `x = ∂H/∂p and ˙p = -∂H/∂x`
@@ -530,9 +536,11 @@ $$
 
 ### F23. equation-or-identity · PDF p.548 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -\nabla V
-$$
+```
 
 - **原始转写:** `= -∇V`
 - **英文上下文:** p˙ = -∇V. Using the first equation to replace p by mx˙
@@ -581,17 +589,17 @@ $$
 ### F28. definition · PDF p.548 · `medium`
 
 $$
-H and f , denoted {H, f}.
+H \text{and} f, denoted {H, f}.
 $$
 
-- **原始转写:** `H and f , denoted {H, f}.`
+- **原始转写:** `H and f, denoted {H, f}.`
 - **英文上下文:** The term in the middle is called the Poisson bracket of B are not fundamental as they are derived from the electromagnetic potential A = (φ, A) by the equations E = ∇φ -˙
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F29. equation-or-identity · PDF p.548 · `high`
 
 $$
-A = (\phi , A)
+A = (\phi, A)
 $$
 
 - **原始转写:** `A = (φ, A)`
@@ -610,12 +618,14 @@ $$
 
 ### F31. equation-or-identity · PDF p.548 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 E = \nabla \phi -
-$$
+```
 
 - **原始转写:** `E = ∇φ -`
-- **英文上下文:** H and f , denoted {H, f}. electromagnetic potential A = (φ, A) by the equations Lesson. The Hamiltonian controls time dependence of A, vary A by δA, and set δS = 0, then you recover
+- **英文上下文:** H and f, denoted {H, f}. electromagnetic potential A = (φ, A) by the equations Lesson. The Hamiltonian controls time dependence of A, vary A by δA, and set δS = 0, then you recover
 - **转写说明:** expression appears truncated
 
 ### F32. mathematical-expression · PDF p.548 · `high`
@@ -640,9 +650,11 @@ $$
 
 ### F34. equation-or-identity · PDF p.548 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {x, p} =
-$$
+```
 
 - **原始转写:** `{x, p} =`
 - **英文上下文:** functions (not uniquely determined) obeying {x, p} =
@@ -660,9 +672,11 @@ $$
 
 ### F36. mathematical-expression · PDF p.548 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (m|x|^{2}
-$$
+```
 
 - **原始转写:** `(m|x|2`
 - **英文上下文:** varying θ is d(m|x|2 ˙θ)/dt = 0, so in this case it is
@@ -701,28 +715,30 @@ $$
 ### F40. mathematical-expression · PDF p.549 · `high`
 
 $$
-(c_{0}, c_{1}, . . . )
+(c_{0}, c_{1},... )
 $$
 
-- **原始转写:** `(c0, c1, . . . )`
-- **英文上下文:** dimensional vector (c0, c1, . . . ). The spatial dependence
+- **原始转写:** `(c0, c1,...)`
+- **英文上下文:** dimensional vector (c0, c1,...). The spatial dependence
 - **转写说明:** clean mathematical typography
 
 ### F41. mathematical-expression · PDF p.549 · `high`
 
 $$
-(c_{0}(t), c_{1}(t), . . . )
+(c_{0}(t), c_{1}(t),... )
 $$
 
-- **原始转写:** `(c0(t), c1(t), . . . )`
-- **英文上下文:** (c0(t), c1(t), . . . ), which looks a lot like an infinite set of
+- **原始转写:** `(c0(t), c1(t),...)`
+- **英文上下文:** (c0(t), c1(t),...), which looks a lot like an infinite set of
 - **转写说明:** clean mathematical typography
 
 ### F42. transform · PDF p.549 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \phi (\theta , t) =
-$$
+```
 
 - **原始转写:** `φ(θ, t) =`
 - **英文上下文:** has the Fourier expansion φ(θ, t) =
@@ -741,7 +757,7 @@ $$
 ### F44. transform · PDF p.549 · `high`
 
 $$
-2\pi [(\phi )^{2} -(\phi ^{′})^{2}] d\theta dt,
+2\pi [(\phi )^{2} -(\phi ^{\\text{prime}})^{2}] d\theta dt,
 $$
 
 - **原始转写:** `2π [(φ)2-(φ′)2] dθ dt,`
@@ -751,7 +767,7 @@ $$
 ### F45. transform · PDF p.549 · `high`
 
 $$
-\phi ^{′} = \partial \phi /\partial \theta
+\phi ^{\\text{prime}} = \partial \phi /\partial \theta
 $$
 
 - **原始转写:** `φ′= ∂φ/∂θ`
@@ -775,13 +791,13 @@ $$
 
 **中文导读：** 这是“Formulations of Mechanics and Action Principles”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Action Principles 2.1.1 Newtonian Physics Newton’s second law states that a particle moving through space accelerates 1 in proportion to the force it experiences: F = m x ¨ .
+> Action Principles 2.1.1 Newtonian Physics Newton’s second law states that a particle moving through space accelerates 1 in proportion to the force it experiences: F = m x ¨.
 
 ### T2. 公式性陈述 · PDF p.547-549 · `medium`
 
 **中文导读：** 这是“Formulations of Mechanics and Action Principles”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle .
+> 2.1.2 The Least Action Principle Every major theory can also be formulated by means of an idea known as the least action principle.
 
 ### T3. 理论陈述 · PDF p.547-549 · `medium`
 
@@ -799,13 +815,13 @@ $$
 
 **中文导读：** 这是“Formulations of Mechanics and Action Principles”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Notice that when we plug the coordinates x and p themselves into the bracket, we derive the identity { x, p } = - 1 .
+> Notice that when we plug the coordinates x and p themselves into the bracket, we derive the identity {x, p} = - 1.
 
 ### T6. 理论陈述 · PDF p.547-549 · `medium`
 
 **中文导读：** 这是“Formulations of Mechanics and Action Principles”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> If you rewrite S in terms of A , vary A by δ A , and set δS = 0, then you recover Maxwell’s equations from the least action principle.
+> If you rewrite S in terms of A, vary A by δ A, and set δS = 0, then you recover Maxwell’s equations from the least action principle.
 
 
 ## 数学概念清单

@@ -153,7 +153,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Hilbert’s Nullstellensatz：complete mathematical theory card
+# Hilbert’s Nullstellensatz: complete mathematical theory card
 
 > 中文: **希尔伯特零点定理**
 
@@ -174,12 +174,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** weak Nullstellensatz
 - **Evidence:** PDF p.726; confidence `medium`
 
-This result is known as the weak Nullstellensatz .
+This result is known as the weak Nullstellensatz.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.726 · `high`
 
@@ -188,17 +188,17 @@ f_{1}(z)g_{1}(z) + f_{2}(z)g_{2}(z) + \cdot \cdot \cdot + f_{n}(z)g_{n}(z) = 1
 $$
 
 - **Source transcription:** `f1(z)g1(z) + f2(z)g2(z) + · · · + fn(z)gn(z) = 1`
-- **Context:** that model is called the “constructible universe.” Roughly speaking, it consists just of those sets that “have to for every complex d-tuple z = (z1, . . . , zd). Then it fol-
+- **Context:** that model is called the “constructible universe.” Roughly speaking, it consists just of those sets that “have to for every complex d-tuple z = (z1,..., zd). Then it fol-
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.726 · `high`
 
 $$
-z = (z_{1}, . . . , z_{d})
+z = (z_{1},..., z_{d})
 $$
 
-- **Source transcription:** `z = (z1, . . . , zd)`
-- **Context:** for every complex d-tuple z = (z1, . . . , zd). Then it fol-
+- **Source transcription:** `z = (z1,..., zd)`
+- **Context:** for every complex d-tuple z = (z1,..., zd). Then it fol-
 - **Transcription note:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.726 · `high`
@@ -208,14 +208,16 @@ f_{1}g_{1} + f_{2}g_{2} + \cdot \cdot \cdot + f_{n}g_{n}
 $$
 
 - **Source transcription:** `f1g1 + f2g2 + · · · + fngn`
-- **Context:** is a positive integer, and that the polynomial hrcan be we “add” a real? We need to ensure that what we end up with is still a model of set theory, which is hard enough, collection of polynomials g1, . . . , gn. It follows imme-
+- **Context:** is a positive integer, and that the polynomial hrcan be we “add” a real? We need to ensure that what we end up with is still a model of set theory, which is hard enough, collection of polynomials g1,..., gn. It follows imme-
 - **Transcription note:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.726 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f_{i}(z) =
-$$
+```
 
 - **Source transcription:** `fi(z) =`
 - **Context:** diately that h(z) = 0 whenever fi(z) = 0 for every i.
@@ -223,9 +225,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.726 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 h(z) =
-$$
+```
 
 - **Source transcription:** `h(z) =`
 - **Context:** diately that h(z) = 0 whenever fi(z) = 0 for every i.
@@ -250,7 +254,7 @@ Remarkably, the converse also holds: that is, if there is no d -tuple for which 
 
 ### T2. Theory statement · PDF p.726 · `medium`
 
-Hilbert’s Nullstellensatz states that if h(z) = 0 whenever f i (z) = 0 for every i , then there must be some positive integer r and some collection of polynomials g 1 , . . . , g n such that h r = f 1 g 1 + f 2 g 2 + · · · + f n g n .
+Hilbert’s Nullstellensatz states that if h(z) = 0 whenever f i (z) = 0 for every i, then there must be some positive integer r and some collection of polynomials g 1,..., g n such that h r = f 1 g 1 + f 2 g 2 + · · · + f n g n.
 
 
 ## Mathematical concept inventory

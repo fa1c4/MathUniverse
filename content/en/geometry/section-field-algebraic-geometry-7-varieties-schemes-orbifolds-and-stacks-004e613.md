@@ -20,8 +20,7 @@ intuition: ''
 objects:
 - irreducible
 - algebraic varieties
-- com-
-- plex
+- complex
 - scheme
 - dimension
 - algebraic
@@ -55,8 +54,7 @@ keywords:
 - Algebraic Geometry
 - irreducible
 - algebraic varieties
-- com-
-- plex
+- complex
 - scheme
 - dimension
 - algebraic
@@ -131,7 +129,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Varieties, Schemes, Orbifolds, and Stacks：complete mathematical theory card
+# Varieties, Schemes, Orbifolds, and Stacks: complete mathematical theory card
 
 > 中文: **Varieties, Schemes, Orbifolds, and Stacks**
 
@@ -159,7 +157,7 @@ It consists of two pieces, the z = 0 plane and the x = y = 0 line.
 - **Chinese term:** 代数簇
 - **Evidence:** PDF p.389-390; confidence `medium`
 
-These basic building blocks are called irreducible algebraic sets or algebraic varieties .
+These basic building blocks are called irreducible algebraic sets or algebraic varieties.
 
 ### D3. irreducible
 
@@ -173,12 +171,12 @@ In general, the zero set f = 0 is irreducible as an algebraic set if and only if
 - **Chinese term:** orbifold
 - **Evidence:** PDF p.389-390; confidence `high`
 
-A variety made up of pieces like these is called an orbifold .
+A variety made up of pieces like these is called an orbifold.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.389 · `high`
 
@@ -222,9 +220,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) + ϵ =
-$$
+```
 
 - **Source transcription:** `f(x) + ϵ =`
 - **Context:** f(x) + ϵ = 0 has two (complex) solutions near 0, one
@@ -232,9 +232,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 xz = yz =
-$$
+```
 
 - **Source transcription:** `xz = yz =`
 - **Context:** Consider the system xz = yz = 0 in 3-space. It consists
@@ -242,9 +244,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2}y =
-$$
+```
 
 - **Source transcription:** `x2y =`
 - **Context:** Similarly, it is natural to say that while x2y = 0 and
@@ -262,9 +266,11 @@ $$
 
 ### F9. definition · PDF p.389 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 xy^{3} =
-$$
+```
 
 - **Source transcription:** `xy3=`
 - **Context:** xy3= 0 define the same algebraic set (consisting of the
@@ -272,9 +278,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.389 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x = y^{2} =
-$$
+```
 
 - **Source transcription:** `x = y2=`
 - **Context:** equations. Consider the systems x = y2= 0 and
@@ -282,9 +290,11 @@ $$
 
 ### F11. definition · PDF p.389 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} = y =
-$$
+```
 
 - **Source transcription:** `x3= y =`
 - **Context:** x3= y = 0 in 3-space. Both define the z-axis and it is
@@ -292,9 +302,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.390 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x -cy = y^{3} =
-$$
+```
 
 - **Source transcription:** `x -cy = y3=`
 - **Context:** other systems, like x -cy = y3= 0, if we want to see

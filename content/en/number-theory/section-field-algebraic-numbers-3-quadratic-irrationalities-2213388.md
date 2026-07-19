@@ -143,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Quadratic Irrationalities：complete mathematical theory card
+# Quadratic Irrationalities: complete mathematical theory card
 
 > 中文: **Quadratic Irrationalities**
 
@@ -163,13 +163,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.340 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (_{2}1 +
-$$
+```
 
 - **Source transcription:** `2(1 +`
 - **Context:** 2 and expres- √ 5)). For complex irrational-
@@ -207,9 +209,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.340 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aX^{2}+bX+c =
-$$
+```
 
 - **Source transcription:** `aX2+bX+c =`
 - **Context:** ratic polynomial equation aX2+bX+c = 0 as a rational
@@ -228,7 +232,7 @@ $$
 ### F7. equation-or-identity · PDF p.340 · `high`
 
 $$
-D, where D = b^{2} -4ac
+D, \text{where} D = b^{2} -4ac
 $$
 
 - **Source transcription:** `D, where D = b2-4ac`
@@ -257,9 +261,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.340 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aX^{2}+bX+
-$$
+```
 
 - **Source transcription:** `aX2+bX+`
 - **Context:** known as the discriminant of the polynomial aX2+bX+
@@ -280,7 +286,7 @@ $$
 
 ### T1. Formula / identity · PDF p.340 · `medium`
 
-Quadratic Irrationalities The quadratic formula √ b 2 - 4 ac X = - b ± 2 a gives the solutions (usually two) to the general quadratic polynomial equation aX 2 + bX + c = 0 as a rational √ D , where D = b 2 - 4 ac is expression of the number known as the discriminant of the polynomial aX 2 + bX + c , or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2 .
+Quadratic Irrationalities The quadratic formula √ b 2 - 4 ac X = - b ± 2 a gives the solutions (usually two) to the general quadratic polynomial equation aX 2 + bX + c = 0 as a rational √ D, where D = b 2 - 4 ac is expression of the number known as the discriminant of the polynomial aX 2 + bX + c, or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2.
 
 ### T2. Formula / identity · PDF p.340 · `medium`
 
@@ -288,7 +294,7 @@ This formula introduces many irrational numbers: Plato’s dialogue “Theaetetu
 
 ### T3. Formula / identity · PDF p.340 · `medium`
 
-Nicholas Chuquet, for example, in his 1484 manuscript, Le Triparty , raised the question of whether or not there is a number whose triple is four plus its square and he comes to the conclusion that there is no such number because the quadratic formula applied to this problem yields “impossible” numbers, i.e., complex quadratic irrationalities in our terminology.
+Nicholas Chuquet, for example, in his 1484 manuscript, Le Triparty, raised the question of whether or not there is a number whose triple is four plus its square and he comes to the conclusion that there is no such number because the quadratic formula applied to this problem yields “impossible” numbers, i.e., complex quadratic irrationalities in our terminology.
 
 ### T4. Formula / identity · PDF p.340 · `medium`
 
@@ -317,7 +323,7 @@ As a consolation, however, the appropriate “analytic formula” has a simpler 
 - **Graph node:** `concept-quadratic-forms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 340
-> c , or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2 . This formula introduces many irrational numbers: Plato’s dia-
+> c, or, equivalently, of the corresponding homogeneous quadratic form [III.73] aX 2 + bXY + cY 2. This formula introduces many irrational numbers: Plato’s dia-
 
 
 ## Verification boundary

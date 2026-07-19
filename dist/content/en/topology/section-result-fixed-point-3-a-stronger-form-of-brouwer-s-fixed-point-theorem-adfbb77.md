@@ -160,7 +160,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# A Stronger Form of Brouwer’s Fixed Point Theorem：complete mathematical theory card
+# A Stronger Form of Brouwer’s Fixed Point Theorem: complete mathematical theory card
 
 > 中文: **A Stronger Form of Brouwer’s Fixed Point Theorem**
 
@@ -181,12 +181,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** index
 - **Evidence:** PDF p.718-719; confidence `medium`
 
-We define the index of the fixed point x to be the number of turns made by the vector from y(t) to f(y(t)) , counting this negatively if these turns are in the opposite direction to the way that y(t) goes around x .
+We define the index of the fixed point x to be the number of turns made by the vector from y(t) to f(y(t)), counting this negatively if these turns are in the opposite direction to the way that y(t) goes around x.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.718 · `medium`
 
@@ -260,9 +260,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.718 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{5} + 3x +
-$$
+```
 
 - **Source transcription:** `x5+ 3x +`
 - **Context:** ing that the polynomial x5+ 3x + 8 has a root. This is
@@ -270,9 +272,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.718 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{5} + 4x +
-$$
+```
 
 - **Source transcription:** `x5+ 4x +`
 - **Context:** x5+ 4x + 8, since if this equals x then x5+ 3x + 8 = 0.
@@ -335,7 +339,7 @@ This implies Brouwer’s fixed point theorem as follows.
 
 ### T4. Theorem · PDF p.718-719 · `high`
 
-The resulting theorem is (a slight generalization of) the Lefschetz fixed point theorem .
+The resulting theorem is (a slight generalization of) the Lefschetz fixed point theorem.
 
 ### T5. Theorem · PDF p.718-719 · `high`
 
@@ -356,7 +360,7 @@ The fact that the index of a continuous map is an invariant of continuous deform
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-6-9-manifolds-and-differential-geometry-43c7fd5`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 718
-> ical space X (such as a smooth compact manifold [I.3 §6.9]) can be calculated in terms of the effect of f on the homology groups of X . The resulting theorem
+> ical space X (such as a smooth compact manifold [I.3 §6.9]) can be calculated in terms of the effect of f on the homology groups of X. The resulting theorem
 
 ### R2. The Riemann Sphere (IV.14 §2.4)
 
@@ -364,7 +368,7 @@ The fact that the index of a continuous map is an invariant of continuous deform
 - **Graph node:** `section-field-dynamics-2-4-the-riemann-sphere-7aac01c`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 718
-> Now if we regard the polynomial x 5 as being defined on the riemann sphere [IV.14 §2.4] C ∪{∞} , then it has two fixed points, at 0 and ∞ . Moreover, their indices are
+> Now if we regard the polynomial x 5 as being defined on the riemann sphere [IV.14 §2.4] C ∪{∞}, then it has two fixed points, at 0 and ∞. Moreover, their indices are
 
 ### R3. The Fundamental Theorem of Algebra (V.13)
 

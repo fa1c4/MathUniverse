@@ -23,13 +23,11 @@ objects:
 - binary symmetric channel
 - channel
 - input
-- out-
-- put
+- output
 - letters
 - alphabet
 - encoding
-- encod-
-- ing function
+- encoding function
 - decoding function
 - decoding
 - error
@@ -40,8 +38,7 @@ objects:
 - Hamming distance
 - codewords
 - Shannon capacity
-- Ham-
-- ming ball of radius
+- Hamming ball of radius
 - about
 - entropy function
 - Reed-Solomon codes
@@ -76,13 +73,11 @@ keywords:
 - binary symmetric channel
 - channel
 - input
-- out-
-- put
+- output
 - letters
 - alphabet
 - encoding
-- encod-
-- ing function
+- encoding function
 - decoding function
 - decoding
 - error
@@ -93,8 +88,7 @@ keywords:
 - Hamming distance
 - codewords
 - Shannon capacity
-- Ham-
-- ming ball of radius
+- Hamming ball of radius
 - about
 - entropy function
 - Reed-Solomon codes
@@ -371,7 +365,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Reliable Transmission of Information：complete mathematical theory card
+# Reliable Transmission of Information: complete mathematical theory card
 
 > 中文: **可靠信息传输**
 
@@ -399,14 +393,14 @@ If it is not possible for five successive symbols to be in error (or even if it 
 - **Chinese term:** alphabet
 - **Evidence:** PDF p.901-910; confidence `high`
 
-The input consists of a sequence of elements from some finite set: by analogy with the English-language example, these elements are called letters and the finite set, which is typically denoted Σ , is called an alphabet .
+The input consists of a sequence of elements from some finite set: by analogy with the English-language example, these elements are called letters and the finite set, which is typically denoted Σ, is called an alphabet.
 
 ### D3. alphabet
 
 - **Chinese term:** alphabet
 - **Evidence:** PDF p.901-910; confidence `medium`
 
-In most communication scenarios, the alphabet is the “binary alphabet” that consists just of the “letters” 0 and 1, which are known as bits .
+In most communication scenarios, the alphabet is the “binary alphabet” that consists just of the “letters” 0 and 1, which are known as bits.
 
 ### D4. encoding
 
@@ -420,21 +414,21 @@ The process of modification that we choose is called the encoding of the message
 - **Chinese term:** 编码
 - **Evidence:** PDF p.901-910; confidence `medium`
 
-However, this is by no means the only way of doing it, so to discuss encoding we use the following general framework: if the sender has a message consisting of a sequence of k elements of Σ , then by some means or another it expands the message into a new sequence, now consisting of n elements of Σ , for some n > k .
+However, this is by no means the only way of doing it, so to discuss encoding we use the following general framework: if the sender has a message consisting of a sequence of k elements of Σ, then by some means or another it expands the message into a new sequence, now consisting of n elements of Σ, for some n > k.
 
 ### D6. codewords
 
 - **Chinese term:** codewords
 - **Evidence:** PDF p.901-910; confidence `medium`
 
-The possible encoded messages are called codewords : that is, a codeword is a string of length n that arises as E(m) for some message m ∈ Σ k .
+The possible encoded messages are called codewords : that is, a codeword is a string of length n that arises as E(m) for some message m ∈ Σ k.
 
 ### D7. Hamming distance
 
 - **Chinese term:** Hamming distance
 - **Evidence:** PDF p.901-910; confidence `high`
 
-Given an alphabet Σ and two strings x = (x 1 , x 2 , . . . , x n ) and y = (y 1 , y 2 , . . . , y n ) belonging to Σ n , the Hamming distance between x and y is defined to be the number of coordinates i for which x i ̸= y i .
+Given an alphabet Σ and two strings x = (x 1, x 2,..., x n) and y = (y 1, y 2,..., y n) belonging to Σ n, the Hamming distance between x and y is defined to be the number of coordinates i for which x i ̸= y i.
 
 ### D8. Shannon capacity
 
@@ -448,7 +442,7 @@ Because of this result, the constant C is known as the Shannon capacity of the c
 - **Chinese term:** entropy 函数
 - **Evidence:** PDF p.901-910; confidence `high`
 
-(Note that H(α) is positive, because α and 1 - α are less than 1 and therefore have negative logarithms.) The function H is called the entropy function .
+(Note that H(α) is positive, because α and 1 - α are less than 1 and therefore have negative logarithms.) The function H is called the entropy function.
 
 ### D10. channel
 
@@ -462,7 +456,7 @@ For a wide variety of channels, and for a wide variety of models of (probabilist
 - **Chinese term:** 是
 - **Evidence:** PDF p.901-910; confidence `medium`
 
-Then the polynomial B(x) = (x - α i 1 ) · · · (x - α i s ) has degree at most 1 2 (n - k) and is zero if and only if x is equal to α i j for some j .
+Then the polynomial B(x) = (x - α i 1) · · · (x - α i s) has degree at most 1 2 (n - k) and is zero if and only if x is equal to α i j for some j.
 
 ### D12. is
 
@@ -474,12 +468,12 @@ The Influence of Mathematics Finally, it must be stressed that while many of the
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.902 · `medium`
 
 $$
-p (or \Sigma -SC(p))
+p (\text{or} \Sigma -SC(p))
 $$
 
 - **Source transcription:** `p (or Σ-SC(p))`
@@ -509,21 +503,21 @@ $$
 ### F4. equation-or-identity · PDF p.903 · `high`
 
 $$
-m = (m_{1}, m_{2}, . . . , m_{k})
+m = (m_{1}, m_{2},..., m_{k})
 $$
 
-- **Source transcription:** `m = (m1, m2, . . . , mk)`
+- **Source transcription:** `m = (m1, m2,..., mk)`
 - **Context:** the set of sequences of length k with letters in Σ, and Σn for the set of sequences of length n.) Thus, to convey sender transmits over the channel not the k symbols of m but the n symbols of E(m).
 - **Transcription note:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.903 · `high`
 
 $$
-r = (r_{1}, r_{2}, . . . , r_{n})
+r = (r_{1}, r_{2},..., r_{n})
 $$
 
-- **Source transcription:** `r = (r1, r2, . . . , rn)`
-- **Context:** receiver receives a sequence r = (r1, r2, . . . , rn); its goal
+- **Source transcription:** `r = (r1, r2,..., rn)`
+- **Context:** receiver receives a sequence r = (r1, r2,..., rn); its goal
 - **Transcription note:** clean mathematical typography
 
 ### F6. probability · PDF p.903 · `medium`
@@ -548,9 +542,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.903 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p^{′}= p^{3}(1 -p)^{2} +
-$$
+```
 
 - **Source transcription:** `p′=p3(1 -p)2+`
 - **Context:** p4(1 -p) + p5.
@@ -558,9 +554,11 @@ $$
 
 ### F9. probability · PDF p.903 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p^{4}(1 -p) +
-$$
+```
 
 - **Source transcription:** `p4(1 -p) +`
 - **Context:** p′= p3(1 -p)2+ p5. The probability that that block does not give rise to a
@@ -569,7 +567,7 @@ $$
 ### F10. probability · PDF p.903 · `high`
 
 $$
-(1 -p^{′})^{k}
+(1 -p^{\\text{prime}})^{k}
 $$
 
 - **Source transcription:** `(1 -p′)k`
@@ -579,7 +577,7 @@ $$
 ### F11. mathematical-expression · PDF p.903 · `high`
 
 $$
--(1 -p^{′})^{k}
+-(1 -p^{\\text{prime}})^{k}
 $$
 
 - **Source transcription:** `-(1 -p′)k`
@@ -599,10 +597,10 @@ $$
 ### F13. equation-or-identity · PDF p.904 · `high`
 
 $$
-x = (x_{1}, x_{2}, . . . , x_{n}) and y = (y_{1}, y_{2}, . . . , y_{n})
+x = (x_{1}, x_{2},..., x_{n}) \text{and} y = (y_{1}, y_{2},..., y_{n})
 $$
 
-- **Source transcription:** `x = (x1, x2, . . . , xn) and y = (y1, y2, . . . , yn)`
+- **Source transcription:** `x = (x1, x2,..., xn) and y = (y1, y2,..., yn)`
 - **Context:** the alphabet is {0, 1} and the code contains two strings therefore not practical, but we can now see, with the benefit of hindsight, that ignoring the goal of efficient fer in precisely d places. If errors are introduced with
 - **Transcription note:** clean mathematical typography
 
@@ -618,9 +616,11 @@ $$
 
 ### F15. probability · PDF p.904 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y is p^{d}(1-p)^{n - d}
-$$
+```
 
 - **Source transcription:** `y is pd(1-p)n-d`
 - **Context:** probability p, then the probability that x is converted into the channels was extraordinarily fruitful. A general rule of thumb seems to operate: that the perforability gets smaller as d increases, so the smaller d is,
@@ -629,17 +629,17 @@ $$
 ### F16. equation-or-identity · PDF p.904 · `high`
 
 $$
-x = (x_{1}, x_{2}, . . . , x_{n}) and y = (y_{1}, y_{2}, . . . , y_{n})
+x = (x_{1}, x_{2},..., x_{n}) \text{and} y = (y_{1}, y_{2},..., y_{n})
 $$
 
-- **Source transcription:** `x = (x1, x2, . . . , xn) and y = (y1, y2, . . . , yn)`
+- **Source transcription:** `x = (x1, x2,..., xn) and y = (y1, y2,..., yn)`
 - **Context:** natural in this context. Given an alphabet Σ and two and Decoding Functions belonging to Σn, the Hamming distance between x and In this section we will describe results that demonstrate
 - **Transcription note:** clean mathematical typography
 
 ### F17. definition · PDF p.904 · `high`
 
 $$
-x_{i} ̸= y_{i}
+x_{i} \ne y_{i}
 $$
 
 - **Source transcription:** `xi ̸= yi`
@@ -649,10 +649,10 @@ $$
 ### F18. definition · PDF p.904 · `medium`
 
 $$
-let n = 6. The strings abccad and \Sigma = { abdcaba, b, c, d} and
+let n = 6. The strings abccad \text{and} \Sigma = { abdcaba, b, c, d} \text{and}
 $$
 
-- **Source transcription:** `let n = 6. The strings abccad and Σ = { abdcaba, b, c, d} and`
+- **Source transcription:** `let n = 6. The strings abccad and Σ = {abdcaba, b, c, d} and`
 - **Context:** y is defined to be the number of coordinates i for the existence of encoding and decoding functions that describe these results, first proved by Shannon, it will the third and sixth places and are identical otherwise,
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -738,9 +738,11 @@ $$
 
 ### F27. inequality · PDF p.905 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p < 1 -1/|\Sigma |
-$$
+```
 
 - **Source transcription:** `p < 1 -1/|Σ|`
 - **Context:** with p < 1 -1/|Σ|, it is easily verified that this will be
@@ -749,7 +751,7 @@ $$
 ### F28. mathematical-expression · PDF p.905 · `high`
 
 $$
-E(m^{′})
+E(m^{\\text{prime}})
 $$
 
 - **Source transcription:** `E(m′)`
@@ -769,7 +771,7 @@ $$
 ### F30. mathematical-expression · PDF p.905 · `high`
 
 $$
-E(m^{′}),
+E(m^{\\text{prime}}),
 $$
 
 - **Source transcription:** `E(m′),`
@@ -788,9 +790,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.905 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + \cdot \cdot \cdot +
-$$
+```
 
 - **Source transcription:** `+ · · · +`
 - **Context:** + r If r = αn and α <1
@@ -799,7 +803,7 @@ $$
 ### F33. inequality · PDF p.905 · `high`
 
 $$
-r = \alpha n and \alpha <^{1}
+r = \alpha n \text{and} \alpha <^{1}
 $$
 
 - **Source transcription:** `r = αn and α <1`
@@ -808,12 +812,14 @@ $$
 
 ### F34. equation-or-identity · PDF p.905 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =1 -\alpha
-$$
+```
 
 - **Source transcription:** `=1 -α`
-- **Context:** , because each term is at least r n -r
+- **Context:**, because each term is at least r n -r
 - **Transcription note:** clean mathematical typography
 
 ### F35. mathematical-expression · PDF p.905 · `medium`
@@ -868,9 +874,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.905 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = (n/
-$$
+```
 
 - **Source transcription:** `= (n/`
 - **Context:** approximation n! = (n/e)n, then we find that this is
@@ -878,9 +886,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.905 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (H(\alpha )1/\alpha (1 = - -\alpha ))\alpha \log^{n}, which is 2_{2} \alpha -(1 -^{H(\alpha )n}\alpha ) \log, where_{2}(1 -\alpha ).
-$$
+```
 
 - **Source transcription:** `(H(α)1/α(1 = - -α))α logn, which is 22 α -(1 -H(α)nα) log, where2(1 -α).`
 - **Context:** If we now use stirling’s formula [III.31] or the looser approximation n! = (n/e)n, then we find that this is (Note that H(α) is positive, because α and 1-α are less than 1 and therefore have negative logarithms.) The
@@ -888,9 +898,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.905 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0,^{1}
-$$
+```
 
 - **Source transcription:** `[0,1`
 - **Context:** uous and strictly increasing on the interval [0,1
@@ -898,9 +910,11 @@ $$
 
 ### F43. inequality · PDF p.905 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 )_{2} = 1. So, if \alpha < 1
-$$
+```
 
 - **Source transcription:** `2) = 1. So, if α < 1`
 - **Context:** 2] with H(0) = 0 and H(1 2, then H(α) < 1, and therefore 2H(α)nis exponentially smaller than 2n:
@@ -908,9 +922,11 @@ $$
 
 ### F44. equation-or-identity · PDF p.905 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 H(0) = 0 and H(^{1}
-$$
+```
 
 - **Source transcription:** `H(0) = 0 and H(1`
 - **Context:** uous and strictly increasing on the interval [0,1 2] with 2) = 1. So, if α < 1 2, then H(α) < 1,
@@ -918,9 +934,11 @@ $$
 
 ### F45. inequality · PDF p.905 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , then_{2} H(\alpha ) < 1,
-$$
+```
 
 - **Source transcription:** `2, then H(α) < 1,`
 - **Context:** H(0) = 0 and H(1 2) = 1. So, if α < 1 and therefore 2H(α)nis exponentially smaller than 2n: this is what is meant by saying that the Hamming ball
@@ -999,18 +1017,20 @@ $$
 ### F53. equation-or-identity · PDF p.906 · `high`
 
 $$
-m = (m_{0}, m_{1}, . . . , m_{k - 1} ) \in \Sigma ^{k}
+m = (m_{0}, m_{1},..., m_{k - 1} ) \in \Sigma ^{k}
 $$
 
-- **Source transcription:** `m = (m0, m1, . . . , mk-1) ∈Σk`
-- **Context:** of n distinct field elements α1, . . . , αn wide variety of channels, and for a wide variety of models of (probabilistic) error, his theory pins down the ciate with the message the polynomial M(x) = m0 +
+- **Source transcription:** `m = (m0, m1,..., mk-1) ∈Σk`
+- **Context:** of n distinct field elements α1,..., αn wide variety of channels, and for a wide variety of models of (probabilistic) error, his theory pins down the ciate with the message the polynomial M(x) = m0 +
 - **Transcription note:** clean mathematical typography
 
 ### F54. equation-or-identity · PDF p.906 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M(x) = m_{0} +
-$$
+```
 
 - **Source transcription:** `M(x) = m0 +`
 - **Context:** ciate with the message the polynomial M(x) = m0 +
@@ -1029,18 +1049,20 @@ $$
 ### F56. equation-or-identity · PDF p.906 · `high`
 
 $$
-E(m) = M(\alpha _{1}), M(\alpha _{2}), . . . , M(\alpha _{n})
+E(m) = M(\alpha _{1}), M(\alpha _{2}),..., M(\alpha _{n})
 $$
 
-- **Source transcription:** `E(m) = M(α1), M(α2), . . . , M(αn)`
+- **Source transcription:** `E(m) = M(α1), M(α2),..., M(αn)`
 - **Context:** ciate with the message the polynomial M(x) = m0 + capacity of the channel and shows that reliable comchannel is less than its capacity. Shannon’s proof is other words, to encode a sequence m, you treat the
 - **Transcription note:** clean mathematical typography
 
 ### F57. mathematical-expression · PDF p.906 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E : {0, 1}^{k} \to
-$$
+```
 
 - **Source transcription:** `E : {0, 1}k→`
 - **Context:** can consider every encoding function E : {0, 1}k→
@@ -1048,9 +1070,11 @@ $$
 
 ### F58. mathematical-expression · PDF p.906 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \alpha ^{3} -\alpha ^{2} + 5\alpha +
-$$
+```
 
 - **Source transcription:** `α3-α2+ 5α +`
 - **Context:** out 3α3-α2+ 5α + 4, you start with 3, multiply by
@@ -1099,7 +1123,7 @@ $$
 ### F63. mathematical-expression · PDF p.907 · `high`
 
 $$
-(n_{2} + k -2), and B(x),
+(n_{2} + k -2), \text{and} B(x),
 $$
 
 - **Source transcription:** `2(n + k -2), and B(x),`
@@ -1109,7 +1133,7 @@ $$
 ### F64. equation-or-identity · PDF p.907 · `medium`
 
 $$
-every i. Then R(x) k = - A(x)1, such that-M(x)B(x) A(\alpha _{i}) = z_{i}B(\alpha _{i}) for
+\text{every} i. \text{then} R(x) k = - A(x)1, \text{such that}-M(x)B(x) A(\alpha _{i}) = z_{i}B(\alpha _{i}) \text{for}
 $$
 
 - **Source transcription:** `every i. Then R(x) k = - A(x)1, such that-M(x)B(x) A(αi) = ziB(αi) for`
@@ -1129,7 +1153,7 @@ $$
 ### F66. equation-or-identity · PDF p.907 · `high`
 
 $$
-(n^{2}+k-2), and_{2}(n - R(\alpha k) =\frac{i}{2})(n =\frac{1}{2} - 0 whenever(nk) + errors, k)
+(n^{2}+k-2), and_{2}(n - R(\alpha k) =\frac{i}{2})(n =\frac{1}{2} - 0 \text{\text{whenever}}(nk) + errors, k)
 $$
 
 - **Source transcription:** `2(n+k-2), and2(n - R(αk) =2i)(n = 12 - 0 whenever(nk) + errors, k)`
@@ -1149,21 +1173,21 @@ $$
 ### F68. equation-or-identity · PDF p.907 · `high`
 
 $$
-E(m_{1}) = (M_{1}(\alpha _{1}), M_{1}(\alpha _{2}), . . . , M_{1}(\alpha _{n}))
+E(m_{1}) = (M_{1}(\alpha _{1}), M_{1}(\alpha _{2}),..., M_{1}(\alpha _{n}))
 $$
 
-- **Source transcription:** `E(m1) = (M1(α1), M1(α2), . . . , M1(αn))`
-- **Context:** values of α for which M1(α) = M2(α). It follows that the Hamming distance between the sequences and E(m2) = (M2(α1), M2(α2), . . . , M2(αn))
+- **Source transcription:** `E(m1) = (M1(α1), M1(α2),..., M1(αn))`
+- **Context:** values of α for which M1(α) = M2(α). It follows that the Hamming distance between the sequences and E(m2) = (M2(α1), M2(α2),..., M2(αn))
 - **Transcription note:** clean mathematical typography
 
 ### F69. equation-or-identity · PDF p.907 · `high`
 
 $$
-E(m_{2}) = (M_{2}(\alpha _{1}), M_{2}(\alpha _{2}), . . . , M_{2}(\alpha _{n}))
+E(m_{2}) = (M_{2}(\alpha _{1}), M_{2}(\alpha _{2}),..., M_{2}(\alpha _{n}))
 $$
 
-- **Source transcription:** `E(m2) = (M2(α1), M2(α2), . . . , M2(αn))`
-- **Context:** E(m1) = (M1(α1), M1(α2), . . . , M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
+- **Source transcription:** `E(m2) = (M2(α1), M2(α2),..., M2(αn))`
+- **Context:** E(m1) = (M1(α1), M1(α2),..., M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
 - **Transcription note:** clean mathematical typography
 
 ### F70. equation-or-identity · PDF p.907 · `high`
@@ -1183,7 +1207,7 @@ n -k + 1.
 $$
 
 - **Source transcription:** `n -k + 1.`
-- **Context:** E(m1) = (M1(α1), M1(α2), . . . , M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
+- **Context:** E(m1) = (M1(α1), M1(α2),..., M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
 - **Transcription note:** clean mathematical typography
 
 ### F72. equation-or-identity · PDF p.907 · `high`
@@ -1239,7 +1263,7 @@ $$
 ### F77. mathematical-expression · PDF p.907 · `high`
 
 $$
-(n_{2} -k) + 1 coeﬃcients and A
+(n_{2} -k) + 1 coefficients \text{and} A
 $$
 
 - **Source transcription:** `2(n -k) + 1 coefficients and A`
@@ -1258,9 +1282,11 @@ $$
 
 ### F79. mathematical-expression · PDF p.907 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n_{2} -k)).
-$$
+```
 
 - **Source transcription:** `2(n -k)).`
 - **Context:** cients will give the original message m (if the number of errors is at most1 If there were no errors, then our task would be much easier: one can determine the coefficients of a polyno-
@@ -1269,21 +1295,21 @@ $$
 ### F80. mathematical-expression · PDF p.907 · `high`
 
 $$
-M(\alpha _{1}), . . . , M(\alpha _{n})
+M(\alpha _{1}),..., M(\alpha _{n})
 $$
 
-- **Source transcription:** `M(α1), . . . , M(αn)`
-- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **Source transcription:** `M(α1),..., M(αn)`
+- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **Transcription note:** clean mathematical typography
 
 ### F81. inequality · PDF p.907 · `high`
 
 $$
-s \le \frac{1}{2}(n -k) i^{1}, . . . , i^{s}, where
+s \le \frac{1}{2}(n -k) i^{1},..., i^{s}, \text{where}
 $$
 
-- **Source transcription:** `s ⩽12(n -k) i1, . . . , is, where`
-- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **Source transcription:** `s ⩽12(n -k) i1,..., is, where`
+- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **Transcription note:** clean mathematical typography
 
 ### F82. equation-or-identity · PDF p.907 · `low`
@@ -1293,7 +1319,7 @@ B(x) = (x-\alpha _{i 1} ) \cdot \cdot \cdot
 $$
 
 - **Source transcription:** `B(x) = (x-αi1) · · ·`
-- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **Transcription note:** expression appears truncated
 
 ### F83. mathematical-expression · PDF p.907 · `high`
@@ -1302,8 +1328,8 @@ $$
 (x -\alpha _{i s} )
 $$
 
-- **Source transcription:** `(x -αis )`
-- **Context:** (x -αis ) has degree at most1
+- **Source transcription:** `(x -αis)`
+- **Context:** (x -αis) has degree at most1
 - **Transcription note:** clean mathematical typography
 
 ### F84. mathematical-expression · PDF p.907 · `medium`
@@ -1378,9 +1404,11 @@ $$
 
 ### F91. mathematical-expression · PDF p.908 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n -k +
-$$
+```
 
 - **Source transcription:** `n -k +`
 - **Context:** tinct messages differ for at least n -k + 1 elements of
@@ -1425,7 +1453,7 @@ The first idea is a precise form of the law of large numbers [III.71 §4].
 
 ### T2. Formula / identity · PDF p.901-910 · `medium`
 
-(n - r) ! . = r If we now use stirling’s formula [III.31] or the looser approximation n ! = (n/ e ) n , then we find that this is about ( 1 /α( 1 - α)) n , which is 2 H(α)n , where H(α) = - α log 2 α - ( 1 - α) log 2 ( 1 - α).
+(n - r)!. = r If we now use stirling’s formula [III.31] or the looser approximation n! = (n/ e) n, then we find that this is about (1 /α(1 - α)) n, which is 2 H(α)n, where H(α) = - α log 2 α - (1 - α) log 2 (1 - α).
 
 ### T3. Theorem · PDF p.901-910 · `high`
 
@@ -1498,7 +1526,7 @@ This is a useful principle: one can afford procedures of exponential complexity 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-2-fields-ac3af6f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 906
-> ing function E : Σ k → Σ n , where Σ is a finite field [I.3 §2.2] with at least n elements. (Recall that there are finite fields with q elements whenever q is of the form
+> ing function E : Σ k → Σ n, where Σ is a finite field [I.3 §2.2] with at least n elements. (Recall that there are finite fields with q elements whenever q is of the form
 
 ### R2. Expanders (III.24)
 
@@ -1514,7 +1542,7 @@ This is a useful principle: one can afford procedures of exponential complexity 
 - **Graph node:** `concept-gamma-function`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 905
-> r If we now use stirling’s formula [III.31] or the looser approximation n ! = (n/ e ) n , then we find that this is
+> r If we now use stirling’s formula [III.31] or the looser approximation n! = (n/ e) n, then we find that this is
 
 ### R4. Graphs (III.34)
 
@@ -1530,7 +1558,7 @@ This is a useful principle: one can afford procedures of exponential complexity 
 - **Graph node:** `section-concept-probability-distributions-4-random-variables-mean-and-variance-b470cd0`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 905
-> The first idea is a precise form of the law of large numbers [III.71 §4]. If the error probability is p , then the expected number of errors introduced into a code-
+> The first idea is a precise form of the law of large numbers [III.71 §4]. If the error probability is p, then the expected number of errors introduced into a code-
 
 ### R6. Probabilistic Combinatorics (IV.19 §3)
 

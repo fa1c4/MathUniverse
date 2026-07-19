@@ -164,7 +164,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This has recently been extended to support the prediction that, as we vary x from X to 2 X , the number of primes in the interval [x, x + y] is normally distributed with x + y mean ( 1 / log t) d t and variance ( 1 - δ)y/ log x , x where δ is some constant strictly between 0 and 1 and we take y to be x δ .
+> This has recently been extended to support the prediction that, as we vary x from X to 2 X, the number of primes in the interval [x, x + y] is normally distributed with x + y mean (1 / log t) d t and variance (1 - δ)y/ log x, x where δ is some constant strictly between 0 and 1 and we take y to be x δ.
 
 ### D2. repel
 
@@ -180,13 +180,15 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.367 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [x, x+\lambda
-$$
+```
 
 - **原始转写:** `[x, x+λ`
 - **英文上下文:** tion of intervals [x, x+λ log x] which contain exactly k
@@ -234,9 +236,11 @@ $$
 
 ### F6. inequality · PDF p.367 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y >\sqrt{}x
-$$
+```
 
 - **原始转写:** `y >√x`
 - **英文上下文:** When y >√x the Riemann zeta function supplies
@@ -244,9 +248,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.367 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 [x, x + y)
-$$
+```
 
 - **原始转写:** `[x, x + y)`
 - **英文上下文:** [x, x + y) via the explicit formula (7). Indeed, when we
@@ -279,14 +285,16 @@ $$
 $$
 
 - **原始转写:** `< γ1 < γ2 < · · ·`
-- **英文上下文:** 2± iγn with 0 < γ1 < γ2 < · · · . This sum is domi-
+- **英文上下文:** 2± iγn with 0 < γ1 < γ2 < · · ·. This sum is domi-
 - **转写说明:** expression appears truncated
 
 ### F11. mathematical-expression · PDF p.367 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\gamma _{j} -\gamma _{k}|
-$$
+```
 
 - **原始转写:** `|γj -γk|`
 - **英文上下文:** for which |γj -γk| is small (in which case there is lit-
@@ -314,9 +322,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.368 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 + r \times (-1) +
-$$
+```
 
 - **原始转写:** `+ r × (-1) +`
 - **英文上下文:** divide m. We have now counted 1 + r × (-1) +
@@ -334,9 +344,11 @@ $$
 
 ### F16. mathematical-expression · PDF p.368 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\zeta (^{1}
-$$
+```
 
 - **原始转写:** `|ζ(1`
 - **英文上下文:** big does ζ(s) get on the \int of (m, n). Expanding this sum with the binomial the- 2+ it)| gets larger than
@@ -344,9 +356,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.368 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \chi _{m} (n) = 1 if (n, m) =
-$$
+```
 
 - **原始转写:** `χm(n) = 1 if (n, m) =`
 - **英文上下文:** orem we may reexpress this identity as follows. Let close to T, and that it gets no larger than log T. However, it is unclear, even if we do not insist on a rigorous proof, whether the true maximal order is nearer the
@@ -375,7 +389,7 @@ $$
 
 **中文导读：** 这是“Gaps between Primes Revisited”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Indeed, when we compute the “variance” 2 X (15) ∑ log p - y d x X X p prime , x < p ⩽ x + y using the explicit formula we obtain a sum of terms 2 X x i (γ j - γ k ) d x .
+> Indeed, when we compute the “variance” 2 X (15) ∑ log p - y d x X X p prime, x < p ⩽ x + y using the explicit formula we obtain a sum of terms 2 X x i (γ j - γ k) d x.
 
 
 ## 数学概念清单

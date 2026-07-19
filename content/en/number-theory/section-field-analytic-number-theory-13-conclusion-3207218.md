@@ -23,15 +23,12 @@ objects:
 - Annals of Mathematics
 - An Introduction to the
 - Theory of Numbers
-- Mathe-
-- matical Reviews
+- Mathematical Reviews
 - Analytic Number Theory
-- Multiplica-
-- 'tive Number Theory I: Classical Theory'
+- 'Multiplicative Number Theory I: Classical Theory'
 - Bulletin of the
 - American Mathematical Society
-- The Theory of the Riemann Zeta-
-- Function
+- The Theory of the Riemann Zeta Function
 key_ideas: []
 questions:
 - Do integer solutions exist?
@@ -60,14 +57,11 @@ keywords:
 - Annals of Mathematics
 - An Introduction to the
 - Theory of Numbers
-- Mathe-
-- matical Reviews
-- Multiplica-
-- 'tive Number Theory I: Classical Theory'
+- Mathematical Reviews
+- 'Multiplicative Number Theory I: Classical Theory'
 - Bulletin of the
 - American Mathematical Society
-- The Theory of the Riemann Zeta-
-- Function
+- The Theory of the Riemann Zeta Function
 source_synopsis_en: ''
 outline: []
 parent: field-analytic-number-theory
@@ -131,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Conclusion：complete mathematical theory card
+# Conclusion: complete mathematical theory card
 
 > 中文: **Conclusion**
 

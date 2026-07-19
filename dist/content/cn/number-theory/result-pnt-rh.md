@@ -278,7 +278,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Riemann proved that the prime number theorem was equivalent to the assertion that the only “nontrivial zeros” were inside the critical strip , which consists of those complex numbers with real part strictly between 0 and 1.
+> Riemann proved that the prime number theorem was equivalent to the assertion that the only “nontrivial zeros” were inside the critical strip, which consists of those complex numbers with real part strictly between 0 and 1.
 
 ### D5. rem
 
@@ -289,12 +289,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Since li (n) is around n/ log n , which is much bigger than √ n log n , this would mean that the error | π(n) - li (n) | was extremely small compared with π(n) or li (n) themselves.
+> Since li (n) is around n/ log n, which is much bigger than √ n log n, this would mean that the error | π(n) - li (n) | was extremely small compared with π(n) or li (n) themselves.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. definition · PDF p.737 · `medium`
 
@@ -303,7 +303,7 @@ $$
 $$
 
 - **原始转写:** `π(n) ≃`
-- **英文上下文:** n dx log x . The function defined by the integral on the right-hand
+- **英文上下文:** n dx log x. The function defined by the integral on the right-hand
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F2. definition · PDF p.738 · `low`
@@ -338,9 +338,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.738 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 {2, 6,
-$$
+```
 
 - **原始转写:** `{2, 6,`
 - **英文上下文:** A is the set {1, 5, 9, 10, 13}, then A + A is the set {2, 6,
@@ -348,9 +350,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.738 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 10, 11, 14, 15, 18, 19, 20, 22, 23, 26}
-$$
+```
 
 - **原始转写:** `10, 11, 14, 15, 18, 19, 20, 22, 23, 26}`
 - **英文上下文:** 10, 11, 14, 15, 18, 19, 20, 22, 23, 26}. Similarly, the dif-
@@ -358,9 +362,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.738 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 A-A =
-$$
+```
 
 - **原始转写:** `A-A =`
 - **英文上下文:** x and y both belong to A. In the above example, A-A =
@@ -379,18 +385,20 @@ $$
 ### F9. mathematical-expression · PDF p.738 · `medium`
 
 $$
-{6, 8, 10, 12, . . . }
+{6, 8, 10, 12,... }
 $$
 
-- **原始转写:** `{6, 8, 10, 12, . . . }`
-- **英文上下文:** set {6, 8, 10, 12, . . . }, and the special case of Waring’s
+- **原始转写:** `{6, 8, 10, 12,...}`
+- **英文上下文:** set {6, 8, 10, 12,...}, and the special case of Waring’s
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F10. inequality · PDF p.738 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n)| \le \sqrt{}n
-$$
+```
 
 - **原始转写:** `(n)| ⩽√n`
 - **英文上下文:** tends to 1, but even that |π(n) -li(n)| ⩽√n log n for
@@ -398,9 +406,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.738 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |\pi (n) -
-$$
+```
 
 - **原始转写:** `|π(n) -`
 - **英文上下文:** tends to 1, but even that |π(n) -li(n)| ⩽√n log n for
@@ -443,13 +453,13 @@ $$
 
 **中文导读：** 这是“素数定理与黎曼猜想”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A natural first reaction to this question is to define π(n) to be the number of prime numbers between 1 and n and to search for a formula for π(n) .
+> A natural first reaction to this question is to define π(n) to be the number of prime numbers between 1 and n and to search for a formula for π(n).
 
 ### T2. 公式性陈述 · PDF p.737-738 · `medium`
 
 **中文导读：** 这是“素数定理与黎曼猜想”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> However, the primes do not have any obvious pattern to them and it has become clear that no such formula exists (unless one counts highly artificial formulas that do not actually help one to calculate π(n) ).
+> However, the primes do not have any obvious pattern to them and it has become clear that no such formula exists (unless one counts highly artificial formulas that do not actually help one to calculate π(n)).
 
 ### T3. 猜想 · PDF p.737-738 · `high`
 
@@ -461,13 +471,13 @@ $$
 
 **中文导读：** 这是“素数定理与黎曼猜想”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The prime number theorem, proved independently by hadamard [VI.65] and de la vallée poussin [VI.67] in 1896, states that li (n) is indeed a good approximation to π(n) , in the sense that the ratio of the two functions tends to 1 as n tends to infinity.
+> The prime number theorem, proved independently by hadamard [VI.65] and de la vallée poussin [VI.67] in 1896, states that li (n) is indeed a good approximation to π(n), in the sense that the ratio of the two functions tends to 1 as n tends to infinity.
 
 ### T5. 定理 · PDF p.737-738 · `high`
 
 **中文导读：** 这是“素数定理与黎曼猜想”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Riemann proved that the prime number theorem was equivalent to the assertion that the only “nontrivial zeros” were inside the critical strip , which consists of those complex numbers with real part strictly between 0 and 1.
+> Riemann proved that the prime number theorem was equivalent to the assertion that the only “nontrivial zeros” were inside the critical strip, which consists of those complex numbers with real part strictly between 0 and 1.
 
 ### T6. 定理 · PDF p.737-738 · `high`
 

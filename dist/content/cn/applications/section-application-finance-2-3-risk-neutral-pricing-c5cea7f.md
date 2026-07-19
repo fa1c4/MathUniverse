@@ -182,7 +182,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Two measures with the same sets of measure zero are said to be equivalent .
+> Two measures with the same sets of measure zero are said to be equivalent.
 
 ### D3. Definition 3
 
@@ -193,7 +193,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that we can change the term μ .
+> This means that we can change the term μ.
 
 ### D4. Definition 4
 
@@ -215,12 +215,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (An investor who does not demand such compensation is said to be risk neutral .) However, now that we are measuring expectations differently, we have managed to build an equivalent model in which this is no longer the case.
+> (An investor who does not demand such compensation is said to be risk neutral.) However, now that we are measuring expectations differently, we have managed to build an equivalent model in which this is no longer the case.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.935 · `high`
 

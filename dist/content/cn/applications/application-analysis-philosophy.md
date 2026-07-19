@@ -288,7 +288,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Thus “ → ” means “if . . . , then . . . ,” “ ∀ ” means “for every,” and “ ∃ ” means “there is.”) This style of logical analysis is the invention of Frege.
+> (Thus “ → ” means “if..., then...,” “ ∀ ” means “for every,” and “ ∃ ” means “there is.”) This style of logical analysis is the invention of Frege.
 
 ### D3. only
 
@@ -306,22 +306,22 @@ formula_confidence:
 - **英文术语:** only
 - **证据位置:** PDF p.951-958; confidence `medium`
 
-**中文结构化表述：** only 的充要条件为：it is identical with that thing: ∃ x ∀ y( Golden (y) & Mountain (y) ↔ y = x)。
+**中文结构化表述：** only 的充要条件为：it is identical with that thing: ∃ x ∀ y(Golden (y) & Mountain (y) ↔ y = x)。
 
 **原文严谨表述：**
 
-> (Here “ ∼ ” represents “it is not the case that.”) This is logically equivalent to saying there is something such that a thing is both golden and a mountain if and only if it is identical with that thing: ∃ x ∀ y( Golden (y) & Mountain (y) ↔ y = x).
+> (Here “ ∼ ” represents “it is not the case that.”) This is logically equivalent to saying there is something such that a thing is both golden and a mountain if and only if it is identical with that thing: ∃ x ∀ y(Golden (y) & Mountain (y) ↔ y = x).
 
 ### D5. only
 
 - **英文术语:** only
 - **证据位置:** PDF p.951-958; confidence `medium`
 
-**中文结构化表述：** only 的充要条件为：it is identical with that thing, and that thing is bald: ∃ x( ∀ y( King-of-France (y) ↔ y = x) & Bald (x))。
+**中文结构化表述：** only 的充要条件为：it is identical with that thing, and that thing is bald: ∃ x(∀ y(King-of-France (y) ↔ y = x) & Bald (x))。
 
 **原文严谨表述：**
 
-> To say that the king of France is bald is, similarly, to say that there is something such that a thing is king of France if and only if it is identical with that thing, and that thing is bald: ∃ x( ∀ y( King-of-France (y) ↔ y = x) & Bald (x)).
+> To say that the king of France is bald is, similarly, to say that there is something such that a thing is king of France if and only if it is identical with that thing, and that thing is bald: ∃ x(∀ y(King-of-France (y) ↔ y = x) & Bald (x)).
 
 ### D6. taining 词语或 phrase
 
@@ -337,12 +337,12 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.953 · `high`
 
 $$
-f(x) = \sin x + \cos x or f(x, y) = x^{2} + y^{2}
+f(x) = \sin x + \cos x \text{or} f(x, y) = x^{2} + y^{2}
 $$
 
 - **原始转写:** `f(x) = sin x + cos x or f(x, y) = x2+ y2`
@@ -351,9 +351,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.955 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \forall \exists \forall x(y(x(RectangleSquare\exists x(Square(x)(x) \to (x) & DrawsRectangle & Draws(y, x))).(x))(y, x)) \to
-$$
+```
 
 - **原始转写:** `∀∃∀x(y(x(RectangleSquare∃x(Square(x)(x) →(x) & DrawsRectangle & Draws(y, x))).(x))(y, x)) →`
 - **英文上下文:** ing relations. The example just given would appear textbook-style as follows: In words this would amount to the following. For every x, if x is a square, then x is a rectangle. Therefore,
@@ -361,9 +363,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.955 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x) ↔Animal(x) & Rational(x).
-$$
+```
 
 - **原始转写:** `(x) ↔Animal(x) & Rational(x).`
 - **英文上下文:** of “language-using.” In present-day textbook notation (writing “↔” for “if and only if”), this would be But Aristotle, with no theory of relations, was unable to analyze the notion of Mother (respectively, Father)
@@ -371,9 +375,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.956 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x) ↔Female(x) & \exists y Parent(x, y).
-$$
+```
 
 - **原始转写:** `(x) ↔Female(x) & ∃y Parent(x, y).`
 - **英文上下文:** to whom or which the property of nonexistence may be ascribed. Russell cites Alexius Meinong (a student of Husserl’s teacher Franz Brentano) as a philosopher A mother is a female who is someone’s parent, and
@@ -381,9 +387,11 @@ $$
 
 ### F5. definition · PDF p.956 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \exists x(Golden(x) & Mountain(x)
-$$
+```
 
 - **原始转写:** `∃x(Golden(x) & Mountain(x)`
 - **英文上下文:** and no other such thing: the philosophy of mathematics, he created an instrument, his theory of descriptions, and a more general method, that of contextual definition, which his suc-
@@ -391,9 +399,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.956 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∼\exists y(Golden(y) & Mountain(y) & y \ne x)).
-$$
+```
 
 - **原始转写:** `∼∃y(Golden(y) & Mountain(y) & y ≠x)).`
 - **英文上下文:** exists. The examples illustrate in miniature two lessons: someone or something does not exist, one must assume ∃x∀y(Golden(y) & Mountain(y) ↔y = x). ∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -401,9 +411,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.956 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \exists x\forall y(Golden(y) & Mountain(y) ↔y = x).
-$$
+```
 
 - **原始转写:** `∃x∀y(Golden(y) & Mountain(y) ↔y = x).`
 - **英文上下文:** someone or something does not exist, one must assume & ∼∃y(Golden(y) & Mountain(y) & y ≠x)). ∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -411,9 +423,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.956 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ∼\exists x\forall y(Golden(y) & Mountain(y) ↔y = x).
-$$
+```
 
 - **原始转写:** `∼∃x∀y(Golden(y) & Mountain(y) ↔y = x).`
 - **英文上下文:** & ∼∃y(Golden(y) & Mountain(y) & y ≠x)). ∃x∀y(Golden(y) & Mountain(y) ↔y = x).
@@ -422,7 +436,7 @@ $$
 ### F9. equation-or-identity · PDF p.956 · `medium`
 
 $$
-\exists x(\forall y(King-of-France(y) ↔y = x) & Bald(x)).
+\exists x(\forall y(King-of-France(y) \leftrightarrow y = x) \land Bald(x)).
 $$
 
 - **原始转写:** `∃x(∀y(King-of-France(y) ↔y = x) & Bald(x)).`
@@ -451,9 +465,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.957 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x) -f(x)
-$$
+```
 
 - **原始转写:** `x) -f(x)`
 - **英文上下文:** change f(x + dx) -f(x) in the value when the argu-
@@ -471,9 +487,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.957 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =(x + dx)^{2} -x^{2}
-$$
+```
 
 - **原始转写:** `=(x + dx)2 -x2`
 - **英文上下文:** in other circumstances. Thus the derivative of the function f(x) = x2was computed as follows: df(x) =f(x + dx) -f(x)
@@ -491,9 +509,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.957 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 2x + dx = 2x.
-$$
+```
 
 - **原始转写:** `= 2x + dx = 2x.`
 - **英文上下文:** dx =2x dx + (dx)2 Here dx is treated as nonzero at the next-to-last step,
@@ -506,7 +526,7 @@ $$
 
 **中文导读：** 这是“数学分析与哲学”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The eighteenth-century notion of “function” had been that of an operation applying to one or more real numbers as inputs or “arguments” and yielding a real number as output or “value,” according to a certain formula , such as f(x) = sin x + cos x or f(x, y) = x 2 + y 2 .
+> The eighteenth-century notion of “function” had been that of an operation applying to one or more real numbers as inputs or “arguments” and yielding a real number as output or “value,” according to a certain formula, such as f(x) = sin x + cos x or f(x, y) = x 2 + y 2.
 
 ### T2. 公式性陈述 · PDF p.951-958 · `medium`
 

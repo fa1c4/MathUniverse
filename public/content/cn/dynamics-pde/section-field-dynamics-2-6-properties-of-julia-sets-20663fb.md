@@ -131,12 +131,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Compare also with figure 2, where the attracting basins of Q 3 c 0 and A c 0 ( ∞ ) are examples of such completely invariant sets. • The Julia set is either connected or consists of uncountably many connected components.
+> Compare also with figure 2, where the attracting basins of Q 3 c 0 and A c 0 (∞) are examples of such completely invariant sets. • The Julia set is either connected or consists of uncountably many connected components.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.525 · `high`
 
@@ -160,9 +160,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.525 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(\Omega ) = \Omega = F^{- 1} (\Omega )),
-$$
+```
 
 - **原始转写:** `F(Ω) = Ω = F-1(Ω)),`
 - **英文上下文:** pletely invariant (that is, F(Ω) = Ω = F-1(Ω)),

@@ -109,7 +109,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Digital Signatures：complete mathematical theory card
+# Digital Signatures: complete mathematical theory card
 
 > 中文: **Digital Signatures**
 
@@ -130,7 +130,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.916-917; confidence `medium`
 
-However, the hash function should ideally also be collision free , which means that, even though there are many pairs of messages that hash to the same value, it is not easy to find any.
+However, the hash function should ideally also be collision free, which means that, even though there are many pairs of messages that hash to the same value, it is not easy to find any.
 
 ### D2. Definition 2
 
@@ -142,7 +142,7 @@ Such hash functions need to be carefully designed, but there are some recognized
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.916 · `high`
 

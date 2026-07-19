@@ -180,7 +180,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Axiom of Determinacy：complete mathematical theory card
+# The Axiom of Determinacy: complete mathematical theory card
 
 > 中文: **决定性公理**
 
@@ -206,12 +206,12 @@ The resulting game is called determined if one of the two players has a winning 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.182 · `high`
 
 $$
-P[A ∧B] P[A ∧B] = P[A|B] P[B]. Now
+P[A \land B] P[A \land B] = P[A|B] P[B]. Now
 $$
 
 - **Source transcription:** `P[A ∧B] P[A ∧B] = P[A|B] P[B]. Now`
@@ -221,7 +221,7 @@ $$
 ### F2. mathematical-expression · PDF p.182 · `medium`
 
 $$
-P[B ∧A]
+P[B \land A]
 $$
 
 - **Source transcription:** `P[B ∧A]`
@@ -231,7 +231,7 @@ $$
 ### F3. mathematical-expression · PDF p.182 · `medium`
 
 $$
-P[A ∧B]
+P[A \land B]
 $$
 
 - **Source transcription:** `P[A ∧B]`

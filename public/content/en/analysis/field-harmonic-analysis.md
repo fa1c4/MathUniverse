@@ -24,15 +24,13 @@ objects:
 - square integrable
 - Sobolev embedding theorem
 - Airy function
-- principle of station-
-- ary phase
+- principle of stationary phase
 - quantitative bounds
 - how
 - smallest
 - sup norm
 - -norm
-- real-vari-
-- able harmonic analysis
+- real-variable harmonic analysis
 - abstract harmonic
 - analysis
 - both
@@ -41,8 +39,7 @@ objects:
 - maps
 - operator
 - differentiation
-- inte-
-- gration
+- integration
 - pointwise product
 - convolution
 - periodic
@@ -77,15 +74,13 @@ keywords:
 - square integrable
 - Sobolev embedding theorem
 - Airy function
-- principle of station-
-- ary phase
+- principle of stationary phase
 - quantitative bounds
 - how
 - smallest
 - sup norm
 - -norm
-- real-vari-
-- able harmonic analysis
+- real-variable harmonic analysis
 - abstract harmonic
 - analysis
 - both
@@ -94,8 +89,7 @@ keywords:
 - maps
 - operator
 - differentiation
-- inte-
-- gration
+- integration
 - pointwise product
 - convolution
 - periodic
@@ -105,18 +99,14 @@ keywords:
 - infinite
 - absolutely
 - integrable
-- Fourier coef-
-- ficients
+- Fourier coefficients
 - Dirichlet summation
-- almost every-
-- where
+- almost everywhere
 - maximal operator
 - Fejér summation
 - operators
-- Weierstrass approximation the-
-- orem
-- Hardy-Littlewood maxi-
-- mal inequality
+- Weierstrass approximation theorem
+- Hardy-Littlewood maximal inequality
 - local
 - global
 - spatial variable
@@ -128,8 +118,7 @@ keywords:
 - Hausdorff-Young inequality
 - dual exponent
 - real interpolation
-- oscilla-
-- tion
+- oscillation
 - principle of stationary phase
 - orthogonal
 - Vitali covering lemma
@@ -562,7 +551,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Harmonic Analysis：complete mathematical theory card
+# Harmonic Analysis: complete mathematical theory card
 
 > 中文: **调和分析**
 
@@ -583,14 +572,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** uniformly bounded
 - **Evidence:** PDF p.471-478; confidence `medium`
 
-First, a function is said to be uniformly bounded if there is some real number M such that | f (x) | ⩽ M for every x .
+First, a function is said to be uniformly bounded if there is some real number M such that | f (x) | ⩽ M for every x.
 
 ### D2. uniformly bounded
 
 - **Chinese term:** uniformly bounded
 - **Evidence:** PDF p.471-478; confidence `medium`
 
-It can often be useful to know that two functions f and g are “uniformly close,” which means that their difference f - g is uniformly bounded with a small bound M .
+It can often be useful to know that two functions f and g are “uniformly close,” which means that their difference f - g is uniformly bounded with a small bound M.
 
 ### D3. square integrable
 
@@ -604,35 +593,35 @@ Second, a function is called square integrable if the integral | f (x) | 2 d x i
 - **Chinese term:** smallest
 - **Evidence:** PDF p.471-478; confidence `medium`
 
-That is, what is the smallest M ⩾ 0 such that | f(x) | ⩽ M for all (or almost all) x ∈ R ; this number is known as the sup norm or L ∞ -norm of f , and is denoted ∥ f ∥ L ∞ .
+That is, what is the smallest M ⩾ 0 such that | f(x) | ⩽ M for all (or almost all) x ∈ R; this number is known as the sup norm or L ∞ -norm of f, and is denoted ∥ f ∥ L ∞.
 
 ### D5. convolution
 
 - **Chinese term:** convolution
 - **Evidence:** PDF p.471-478; confidence `high`
 
-The convolution, denoted f ∗ g , is defined as follows: ∞ f(y)g(x - y) d y. f ∗ g(x) = -∞ This is just a very small sample of interesting operators that one might look at.
+The convolution, denoted f ∗ g, is defined as follows: ∞ f(y)g(x - y) d y. f ∗ g(x) = -∞ This is just a very small sample of interesting operators that one might look at.
 
 ### D6. where
 
 - **Chinese term:** where
 - **Evidence:** PDF p.471-478; confidence `medium`
 
-(The second condition means that f ˜ takes the value zero everywhere outside some interval [ - M, M] .) Given any two functions f and g in L 2 , let f ˜ and ˜ g be approximations of this kind.
+(The second condition means that f ˜ takes the value zero everywhere outside some interval [- M, M].) Given any two functions f and g in L 2, let f ˜ and ˜ g be approximations of this kind.
 
 ### D7. trigonometric polynomial
 
 - **Chinese term:** trigonometric 多项式
 - **Evidence:** PDF p.471-478; confidence `high`
 
-A function like this, which can be written as a finite linear combination of functions of the form sin (nx) and cos (nx) , is called a trigonometric polynomial .
+A function like this, which can be written as a finite linear combination of functions of the form sin (nx) and cos (nx), is called a trigonometric polynomial.
 
 ### D8. trigonometric polynomial
 
 - **Chinese term:** trigonometric 多项式
 - **Evidence:** PDF p.471-478; confidence `medium`
 
-We can then define the Fourier coefficients f (n) ˆ of f , using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx , f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
+We can then define the Fourier coefficients f (n) ˆ of f, using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx, f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
 
 ### D9. orthogonal
 
@@ -644,7 +633,7 @@ For instance, there is a more general and robust concept of “almost orthogonal
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.472 · `high`
 
@@ -679,7 +668,7 @@ $$
 ### F4. equation-or-identity · PDF p.472 · `high`
 
 $$
-Ai(x) =_{-\infty}^{(x\xi + \xi 3 )} d\xi .
+Ai(x) =_{-\infty}^{(x\xi + \xi 3 )} d\xi.
 $$
 
 - **Source transcription:** `Ai(x) =-∞(xξ+ξ3)dξ.`
@@ -719,7 +708,7 @@ $$
 ### F8. mathematical-expression · PDF p.472 · `high`
 
 $$
-x \to +\infty ,
+x \to +\infty,
 $$
 
 - **Source transcription:** `x →+∞,`
@@ -729,7 +718,7 @@ $$
 ### F9. mathematical-expression · PDF p.472 · `high`
 
 $$
-x \to -\infty .
+x \to -\infty.
 $$
 
 - **Source transcription:** `x →-∞.`
@@ -748,9 +737,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.472 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)|^{2}dx)^{1 / 2}
-$$
+```
 
 - **Source transcription:** `|f(x)|2dx)1/2`
 - **Context:** Ai(x) = -∞ |f(x)|pdx)1/p. Similarly,
@@ -758,9 +749,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.472 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L^{2}-norm ∥f∥_{L 2} = (
-$$
+```
 
 - **Source transcription:** `L2-norm ∥f∥L2 = (`
 - **Context:** square integrable one can quantify this by introducing able harmonic analysis. There is another field called abstract harmonic analysis, which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using
@@ -778,9 +771,11 @@ $$
 
 ### F14. transform · PDF p.472 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 L^{p}-norm ∥f∥_{L p} = (
-$$
+```
 
 - **Source transcription:** `Lp-norm ∥f∥Lp = (`
 - **Context:** one can quantify pth-power integrability for 0 < p < ∞ symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to rep-
@@ -788,9 +783,11 @@ $$
 
 ### F15. mathematical-expression · PDF p.472 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)|^{p} dx)^{1 /p}
-$$
+```
 
 - **Source transcription:** `|f(x)|pdx)1/p`
 - **Context:** -∞ |f(x)|2dx)1/2; more generally
@@ -808,9 +805,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.473 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(x)|
-$$
+```
 
 - **Source transcription:** `|f(x)|`
 - **Context:** |f(x)| dx, its L1-norm, may well be quite small.
@@ -868,9 +867,11 @@ $$
 
 ### F23. inequality · PDF p.473 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f (x)| \le M, then |f(x)|^{2} \le M|f(x)|
-$$
+```
 
 - **Source transcription:** `|f (x)| ⩽M, then |f(x)|2⩽M|f(x)|`
 - **Context:** L∞, which follows easily from the trivial algebraic fact that is a special case of hölder’s inequality [V.19], which is one of the fundamental inequalities in harmonic
@@ -879,7 +880,7 @@ $$
 ### F24. inequality · PDF p.474 · `high`
 
 $$
-∥f \ast g∥_{L \infty} \le ∥f∥_{L 2} ∥g∥_{L 2} ,
+∥f \ast g∥_{L \infty} \le ∥f∥_{L 2} ∥g∥_{L 2},
 $$
 
 - **Source transcription:** `∥f ∗g∥L∞⩽∥f∥L2∥g∥L2,`
@@ -908,9 +909,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.474 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(x) = 3 +
-$$
+```
 
 - **Source transcription:** `f(x) = 3 +`
 - **Context:** tion is f(x) = 3 + sin(x) -2 cos(3x). A function like
@@ -988,9 +991,11 @@ $$
 
 ### F35. equation-or-identity · PDF p.474 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (n)^ =
-$$
+```
 
 - **Source transcription:** `f (n)^ =`
 - **Context:** 2π f(x)e-inxdx. ∞
@@ -1008,9 +1013,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.474 · `high`
 
-$$
-f(x) =_{n =-\infty} f (n)^ e^{i nx} ,
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+f(x) =_{n =-\infty} f (n)^ e^{i nx},
+```
 
 - **Source transcription:** `f(x) =n=-∞f (n)^einx,`
 - **Context:** ∞ \sum N
@@ -1018,9 +1025,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.474 · `high`
 
-$$
-f (n)^ e^{i nx} .
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
+f (n)^ e^{i nx}.
+```
 
 - **Source transcription:** `f (n)^einx.`
 - **Context:** N \sum SNf(x) = n=-N
@@ -1038,9 +1047,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.475 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 Ny)_{2}
-$$
+```
 
 - **Source transcription:** `2Ny)`
 - **Context:** π sin2(1 FNf(x) = f(x -y) dy.
@@ -1048,9 +1059,11 @@ $$
 
 ### F41. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F_{N} f(x) =
-$$
+```
 
 - **Source transcription:** `FNf(x) =`
 - **Context:** sin2(1 2Ny) f(x -y) dy. N sin2(1
@@ -1068,9 +1081,11 @@ $$
 
 ### F43. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(y) =N \sin\frac{2}{2}(Ny)\frac{1}{2}y)
-$$
+```
 
 - **Source transcription:** `u(y) =N sin22(Ny)12y)`
 - **Context:** than two properties of the function sin2(1 that we shall use. One is that u(y) is always nonneg- π
@@ -1088,9 +1103,11 @@ $$
 
 ### F45. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(y)_{- \pi} dy =
-$$
+```
 
 - **Source transcription:** `-πu(y) dy =`
 - **Context:** π ative and the other is that facts allow us to say that
@@ -1108,9 +1125,11 @@ $$
 
 ### F47. equation-or-identity · PDF p.475 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F_{N} h(x) =
-$$
+```
 
 - **Source transcription:** `FNh(x) =`
 - **Context:** facts allow us to say that π u(y)h(x -y) dy -π
@@ -1118,9 +1137,11 @@ $$
 
 ### F48. inequality · PDF p.475 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le ∥^{-}h^{\pi}∥_{L}u(y)h(x_{\infty - \pi}u(y) - dy)y d = ∥yh∥_{L \infty} .
-$$
+```
 
 - **Source transcription:** `⩽∥-hπ∥Lu(y)h(x∞-πu(y) - dy)y d = ∥yh∥L∞.`
 - **Context:** π FNh(x) = That is, ∥FNh∥L∞⩽∥h∥L∞for any bounded function h. To apply this result, we choose a trigonometric poly-
@@ -1178,9 +1199,11 @@ $$
 
 ### F54. inequality · PDF p.475 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{N> 0}S_{N} f(x)|.
-$$
+```
 
 - **Source transcription:** `N>0 |SNf(x)|.`
 - **Context:** sum SNf(x), as well as estimates connected with the closely related maximal operator, which takes f to the As these results are a little tricky to prove, let us first discuss a simpler result, in which the Dirichlet summa-
@@ -1199,7 +1222,7 @@ $$
 ### F56. inequality · PDF p.475 · `high`
 
 $$
-∥F^{N} f -\le f∥∥^{L}F_{N}^{\infty} f -F_{N} g∥_{L \infty} + ∥F_{N} g -g∥_{L \infty} + ∥g -f ∥_{L \infty} .
+∥F^{N} f -\le f∥∥^{L}F_{N}^{\infty} f -F_{N} g∥_{L \infty} + ∥F_{N} g -g∥_{L \infty} + ∥g -f ∥_{L \infty}.
 $$
 
 - **Source transcription:** `∥FNf -⩽f∥∥LF∞Nf -FNg∥L∞+ ∥FNg -g∥L∞+ ∥g -f ∥L∞.`
@@ -1238,9 +1261,11 @@ $$
 
 ### F60. inequality · PDF p.475 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le p \le \infty ,
-$$
+```
 
 - **Source transcription:** `⩽p⩽∞,`
 - **Context:** inequality [V.19] instead of the triangle inequality) shows that ∥FNf∥Lp ⩽∥f∥Lp for all 1 f ∈Lp, and N ⩾1. As a consequence, one can modify the above argument to show that FNf converges
@@ -1278,9 +1303,11 @@ $$
 
 ### F64. inequality · PDF p.475 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \in L^{p} and 1 < p \le \infty
-$$
+```
 
 - **Source transcription:** `∈Lpand 1 < p ⩽∞`
 - **Context:** ∥supN |FNf|∥Lp ⩽Cp∥f∥Lp for all f ∈Lp; as a consequence, one can show that FNf converges to f almost everywhere for every f slight modification of this argument also allows one
@@ -1309,7 +1336,7 @@ $$
 ### F67. equation-or-identity · PDF p.476 · `low`
 
 $$
-f_{i}(x) ̸=
+f_{i}(x) \ne
 $$
 
 - **Source transcription:** `fi(x) ̸=`
@@ -1318,9 +1345,11 @@ $$
 
 ### F68. transform · PDF p.476 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1 and p = \infty ,
-$$
+```
 
 - **Source transcription:** `= 1 and p= ∞,`
 - **Context:** the process to the Fourier transform f^ of f. Having on SN fails at the endpoints p split f up like this, one can carry out estimates for and from this one can also show that the convergence
@@ -1358,9 +1387,11 @@ $$
 
 ### F72. mathematical-expression · PDF p.476 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |f(\xi )^ |
-$$
+```
 
 - **Source transcription:** `|f(ξ)^|`
 - **Context:** equal to 1, it follows that |f(ξ)^| is at most
@@ -1448,9 +1479,11 @@ $$
 
 ### F81. transform · PDF p.477 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (n)^ =
-$$
+```
 
 - **Source transcription:** `f (n)^ =`
 - **Context:** Fourier coefficient π f(x)e-inx 2π
@@ -1579,7 +1612,7 @@ $$
 ### F94. inequality · PDF p.477 · `high`
 
 $$
-L^{2} and ∥f_{1}∥_{L 2} \le \lambda ^{2 - p} ∥f_{1}∥_{L p} .
+L^{2} \text{and} ∥f_{1}∥_{L 2} \le \lambda ^{2 - p} ∥f_{1}∥_{L p}.
 $$
 
 - **Source transcription:** `L2and ∥f1∥L2 ⩽λ2-p∥f1∥Lp.`
@@ -1599,7 +1632,7 @@ $$
 ### F96. equation-or-identity · PDF p.477 · `low`
 
 $$
-f_{2}(x) ̸=
+f_{2}(x) \ne
 $$
 
 - **Source transcription:** `f2(x) ̸=`
@@ -1643,7 +1676,7 @@ $$
 $$
 
 - **Source transcription:** `|cn|2`
-- **Context:** \sum cneinx . =
+- **Context:** \sum cneinx. =
 - **Transcription note:** clean mathematical typography
 
 ### F101. inequality · PDF p.477 · `high`
@@ -1659,7 +1692,7 @@ $$
 ### F102. inequality · PDF p.477 · `high`
 
 $$
-∥f_{2}∥_{L p} /\lambda ^{p - 1} .
+∥f_{2}∥_{L p} /\lambda ^{p - 1}.
 $$
 
 - **Source transcription:** `∥f2∥Lp/λp-1.`
@@ -1678,9 +1711,11 @@ $$
 
 ### F104. inequality · PDF p.477 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{n =- N}c_{n}|
-$$
+```
 
 - **Source transcription:** `n=-N|cn|`
 - **Context:** N lation) is smaller than the upper bound of that would be obtained if we simply applied the triangle inequality to the functions cneinx. This identity can
@@ -1708,9 +1743,11 @@ $$
 
 ### F107. equation-or-identity · PDF p.477 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ⟨f, g⟩=
-$$
+```
 
 - **Source transcription:** `⟨f, g⟩=`
 - **Context:** 2π f(x)g(x) dx. This concept of orthogonality has been generalized in
@@ -1719,7 +1756,7 @@ $$
 ### F108. inequality · PDF p.477 · `high`
 
 $$
-∥f^∥_{L p} ′\le C_{p}∥f∥_{L p} .
+∥f^∥_{L p} \\text{prime} \le C_{p}∥f∥_{L p}.
 $$
 
 - **Source transcription:** `∥f^∥Lp′⩽Cp∥f∥Lp.`
@@ -1729,7 +1766,7 @@ $$
 ### F109. mathematical-expression · PDF p.477 · `high`
 
 $$
-p^{1 / 2 p} /(p^{′})^{1 / 2 p ′}
+p^{1 / 2 p} /(p^{\\text{prime}})^{1 / 2 p \\text{prime} }
 $$
 
 - **Source transcription:** `p1/2p/(p′)1/2p′`
@@ -1738,12 +1775,14 @@ $$
 
 ### F110. inequality · PDF p.478 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \ge _{j = 1}5^{- n} vol
-$$
+```
 
 - **Source transcription:** `j=1⩾5-nvol`
-- **Context:** . ume 29. Providence, RI: American Mathematical Society. j=1 (The constant 5-ncan be improved, but this will not
+- **Context:**. ume 29. Providence, RI: American Mathematical Society. j=1 (The constant 5-ncan be improved, but this will not
 - **Transcription note:** clean mathematical typography
 
 ### F111. equation-or-identity · PDF p.478 · `high`
@@ -1778,9 +1817,11 @@ $$
 
 ### F114. equation-or-identity · PDF p.478 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** tions (such as x2+ y2= 1, for example) are to num-
@@ -1799,7 +1840,7 @@ $$
 ### F116. inequality · PDF p.478 · `high`
 
 $$
-5^{n}∥f ∥_{L 1} /\lambda .^{2}
+5^{n}∥f ∥_{L 1} /\lambda.^{2}
 $$
 
 - **Source transcription:** `5n∥f ∥L1/λ.2`
@@ -1831,7 +1872,7 @@ $$
 
 ### T1. Theorem · PDF p.471-478 · `high`
 
-(The answer is yes when n = 1, and no, but only just, when n = 2; this is a special case of the Sobolev embedding theorem , which is of fundamental importance in the analysis of partial differential equations [IV.12].) If so, what are the precise bounds one can obtain?
+(The answer is yes when n = 1, and no, but only just, when n = 2; this is a special case of the Sobolev embedding theorem, which is of fundamental importance in the analysis of partial differential equations [IV.12].) If so, what are the precise bounds one can obtain?
 
 ### T2. Formula / identity · PDF p.471-478 · `medium`
 
@@ -1839,7 +1880,7 @@ However, in many mathematical contexts one has to deal with functions that are n
 
 ### T3. Formula / identity · PDF p.471-478 · `medium`
 
-There is another field called abstract harmonic analysis , which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to representation theory and functional analysis, and will not be discussed here. answer is to focus on its properties and see what can be deduced from them: even if the solution of a differential equation cannot be described by a useful formula, one may well be able to establish certain basic facts about it and be able to derive…
+There is another field called abstract harmonic analysis, which is primarily concerned with how realor complexvalued functions (often on very general domains) can be studied using symmetries such as translations or rotations (for instance, via the Fourier transform and its relatives); this field is of course related to real-variable harmonic analysis, but is perhaps closer in spirit to representation theory and functional analysis, and will not be discussed here. answer is to focus on its properties and see what can be deduced from them: even if the solution of a differential equation cannot be described by a useful formula, one may well be able to establish certain basic facts about it and be able to derive…
 
 ### T4. Formula / identity · PDF p.471-478 · `medium`
 
@@ -1851,15 +1892,15 @@ It is not always easy, or even possible, to exploit this structure and formula i
 
 ### T6. Theory statement · PDF p.471-478 · `medium`
 
-In this case, one can use a technique known as the principle of stationary phase to answer both these questions affirmatively, although there is the rather surprising fact that the Airy function decays almost exponentially fast as x →+∞ , but only polynomially fast as x →-∞ .
+In this case, one can use a technique known as the principle of stationary phase to answer both these questions affirmatively, although there is the rather surprising fact that the Airy function decays almost exponentially fast as x →+∞, but only polynomially fast as x →-∞.
 
 ### T7. Formula / identity · PDF p.471-478 · `medium`
 
-This operator has a well-known (partial) inverse, integration , which takes f to the function F that is defined by the formula x f(y) d y.
+This operator has a well-known (partial) inverse, integration, which takes f to the function F that is defined by the formula x f(y) d y.
 
 ### T8. Formula / identity · PDF p.471-478 · `medium`
 
-This takes f to a function f ˆ , given by the formula ∞ f(x) ˆ = e - 2 π i xy f(y) d y. -∞ It is also of interest to consider operators that take two or more inputs.
+This takes f to a function f ˆ, given by the formula ∞ f(x) ˆ = e - 2 π i xy f(y) d y. -∞ It is also of interest to consider operators that take two or more inputs.
 
 ### T9. Theory statement · PDF p.471-478 · `medium`
 
@@ -1871,43 +1912,43 @@ If we know that f can be expressed in this form, then we can work out the coeffi
 
 ### T11. Formula / identity · PDF p.471-478 · `medium`
 
-We can then define the Fourier coefficients f (n) ˆ of f , using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx , f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
+We can then define the Fourier coefficients f (n) ˆ of f, using exactly the formula we had above for c n : 2 π f(x) e - i nx d x. f (n) ˆ = 2 π The example of trigonometric polynomials now suggests that one should have the identity ∞ ∑ f (n) ˆ e i nx, f(x) = n =-∞ expressing f as a sort of “infinite trigonometric polynomial,” but this is not always true, and even when it is true it takes some effort to justify it rigorously, or even to say precisely what the infinite sum means.
 
 ### T12. Formula / identity · PDF p.471-478 · `medium`
 
-This takes a function f to the function S N f that is defined by the formula N ∑ f (n) ˆ e i nx .
+This takes a function f to the function S N f that is defined by the formula N ∑ f (n) ˆ e i nx.
 
 ### T13. Formula / identity · PDF p.471-478 · `medium`
 
-For each N , the operator F N is the average of the first N Dirichlet operators: that is, it is given by the formula F N = 1 N (S 0 + · · · + S N - 1 ).
+For each N, the operator F N is the average of the first N Dirichlet operators: that is, it is given by the formula F N = 1 N (S 0 + · · · + S N - 1).
 
 ### T14. Theorem · PDF p.471-478 · `high`
 
-Now the Weierstrass approximation theorem says that every continuous periodic function f can be uniformly approximated by trigonometric polynomials: that is, for every ε > 0 there is a trigonometric polynomial such that ∥ f - g ∥ L ∞ ⩽ ε .
+Now the Weierstrass approximation theorem says that every continuous periodic function f can be uniformly approximated by trigonometric polynomials: that is, for every ε > 0 there is a trigonometric polynomial such that ∥ f - g ∥ L ∞ ⩽ ε.
 
 ### T15. Formula / identity · PDF p.471-478 · `medium`
 
-Branches of Mathematics The first step is to use some routine trigonometric manipulation to prove the identity π sin 2 ( 1 2 Ny) F N f(x) = f(x - y) d y.
+Branches of Mathematics The first step is to use some routine trigonometric manipulation to prove the identity π sin 2 (1 2 Ny) F N f(x) = f(x - y) d y.
 
 ### T16. Theory statement · PDF p.471-478 · `medium`
 
-Since each term on the right-hand side is at most ε , this shows that ∥ F N f - f ∥ L ∞ is at most 3 ε .
+Since each term on the right-hand side is at most ε, this shows that ∥ F N f - f ∥ L ∞ is at most 3 ε.
 
 ### T17. Theory statement · PDF p.471-478 · `medium`
 
-And since ε can be made arbitrarily small, this shows that F N f converges to f .
+And since ε can be made arbitrarily small, this shows that F N f converges to f.
 
 ### T18. Theory statement · PDF p.471-478 · `medium`
 
-A similar argument (using minkowski’s integral inequality [V.19] instead of the triangle inequality) shows that ∥ F N f ∥ L p ⩽ ∥ f ∥ L p for all 1 ⩽ p ⩽ ∞ , f ∈ L p , and N ⩾ 1.
+A similar argument (using minkowski’s integral inequality [V.19] instead of the triangle inequality) shows that ∥ F N f ∥ L p ⩽ ∥ f ∥ L p for all 1 ⩽ p ⩽ ∞, f ∈ L p, and N ⩾ 1.
 
 ### T19. Theory statement · PDF p.471-478 · `medium`
 
-A slightly more difficult result (relying on a basic result in harmonic analysis known as the Hardy-Littlewood maximal inequality ) asserts that, for every 1 < p ⩽ ∞ , there exists a constant C p such that one has the inequality ∥ sup N | F N f |∥ L p ⩽ C p ∥ f ∥ L p for all f ∈ L p ; as a consequence, one can show that F N f converges to f almost ∈ L p and 1 < p ⩽ ∞ .
+A slightly more difficult result (relying on a basic result in harmonic analysis known as the Hardy-Littlewood maximal inequality) asserts that, for every 1 < p ⩽ ∞, there exists a constant C p such that one has the inequality ∥ sup N | F N f |∥ L p ⩽ C p ∥ f ∥ L p for all f ∈ L p; as a consequence, one can show that F N f converges to f almost ∈ L p and 1 < p ⩽ ∞.
 
 ### T20. Theory statement · PDF p.471-478 · `medium`
 
-However, the quantitative estimate on S N fails at the endpoints p = 1 and p = ∞ , and from this one can also show that the convergence result also fails at these endpoints (either by explicitly constructing a counterexample or by using general results such as the so-called uniform boundedness principle ).
+However, the quantitative estimate on S N fails at the endpoints p = 1 and p = ∞, and from this one can also show that the convergence result also fails at these endpoints (either by explicitly constructing a counterexample or by using general results such as the so-called uniform boundedness principle).
 
 ### T21. Theorem · PDF p.471-478 · `high`
 
@@ -1915,7 +1956,7 @@ It turns out to be a much harder question, and was a famous open problem, eventu
 
 ### T22. Theory statement · PDF p.471-478 · `medium`
 
-This result implies that the Dirichlet sums of an L p function do indeed converge almost everywhere when 1 < p ⩽ ∞ .
+This result implies that the Dirichlet sums of an L p function do indeed converge almost everywhere when 1 < p ⩽ ∞.
 
 ### T23. Theory statement · PDF p.471-478 · `medium`
 
@@ -1923,19 +1964,19 @@ In particular they use many decompositions of both the spatial variable and the 
 
 ### T24. Theory statement · PDF p.471-478 · `medium`
 
-In fact there are a number of principles (notably the uniform boundedness principle and a result known as Stein’s maximal principle ) which assert that in certain circumstances this is the only route, in the sense that a quantitative estimate must exist in order for the qualitative result to be true.
+In fact there are a number of principles (notably the uniform boundedness principle and a result known as Stein’s maximal principle) which assert that in certain circumstances this is the only route, in the sense that a quantitative estimate must exist in order for the qualitative result to be true.
 
 ### T25. Formula / identity · PDF p.471-478 · `medium`
 
-To give a simple example of the method of decomposition, let us consider the Fourier transform f(ξ) ˆ of a function f : R → C , defined (for suitably nice functions f ) by the formula f(x) e - 2 π i xξ d x. f(ξ) ˆ = R What we can say about the size of f ˆ , as measured by suitable norms, if we are given information about the size of f , as measured by other norms?
+To give a simple example of the method of decomposition, let us consider the Fourier transform f(ξ) ˆ of a function f : R → C, defined (for suitably nice functions f) by the formula f(x) e - 2 π i xξ d x. f(ξ) ˆ = R What we can say about the size of f ˆ, as measured by suitable norms, if we are given information about the size of f, as measured by other norms?
 
 ### T26. Theorem · PDF p.471-478 · `high`
 
-Secondly, the Plancherel theorem, a very basic fact of Fourier analysis, tells us that ∥ f ˆ ∥ L 2 is equal to ∥ f ∥ L 2 if f ∈ L 2 .
+Secondly, the Plancherel theorem, a very basic fact of Fourier analysis, tells us that ∥ f ˆ ∥ L 2 is equal to ∥ f ∥ L 2 if f ∈ L 2.
 
 ### T27. Theory statement · PDF p.471-478 · `medium`
 
-Generalizations of this phenomenon include the so-called principle of stationary phase , which among other things allows one to obtain precise control on the Airy function Ai (x) discussed earlier.
+Generalizations of this phenomenon include the so-called principle of stationary phase, which among other things allows one to obtain precise control on the Airy function Ai (x) discussed earlier.
 
 ### T28. Theory statement · PDF p.471-478 · `medium`
 
@@ -1947,7 +1988,7 @@ A somewhat different manifestation of oscillation lies in the principle that if 
 
 ### T30. Theorem · PDF p.471-478 · `high`
 
-For instance, the Plancherel theorem in Fourier analysis implies, among other things, N n =- N c n e i nx has an that a trigonometric polynomial L 2 -norm of 2 π 2 1 / 2 1 / 2 N N ∑ ∑ c n e i nx | c n | 2 . = 2 π n =- N n =- N This bound (which can also be proved by direct calcu- N lation) is smaller than the upper bound of n =- N | c n | that would be obtained if we simply applied the triangle inequality to the functions c n e i nx .
+For instance, the Plancherel theorem in Fourier analysis implies, among other things, N n =- N c n e i nx has an that a trigonometric polynomial L 2 -norm of 2 π 2 1 / 2 1 / 2 N N ∑ ∑ c n e i nx | c n | 2. = 2 π n =- N n =- N This bound (which can also be proved by direct calcu- N lation) is smaller than the upper bound of n =- N | c n | that would be obtained if we simply applied the triangle inequality to the functions c n e i nx.
 
 ### T31. Theorem · PDF p.471-478 · `high`
 
@@ -1955,15 +1996,15 @@ This identity can be viewed as a special case of the Pythagorean theorem, togeth
 
 ### T32. Lemma · PDF p.471-478 · `medium`
 
-For instance, one useful such statement is the Vitali covering lemma , which asserts that, given any collection B 1 , . . . , B k of balls in Euclidean space R n , there will be a subcollection B i 1 , . . . , B i m of balls that are disjoint, but that nevertheless contain a significant fraction of the volume covered by the original balls.
+For instance, one useful such statement is the Vitali covering lemma, which asserts that, given any collection B 1,..., B k of balls in Euclidean space R n, there will be a subcollection B i 1,..., B i m of balls that are disjoint, but that nevertheless contain a significant fraction of the volume covered by the original balls.
 
 ### T33. Lemma · PDF p.471-478 · `medium`
 
-One consequence of the Vitali covering lemma is the Hardy-Littlewood maximal inequality , which we will briefly describe.
+One consequence of the Vitali covering lemma is the Hardy-Littlewood maximal inequality, which we will briefly describe.
 
 ### T34. Theory statement · PDF p.471-478 · `medium`
 
-The Hardy-Littlewood maximal inequality asserts that the volume of X λ is at most 5 n ∥ f ∥ L 1 /λ .
+The Hardy-Littlewood maximal inequality asserts that the volume of X λ is at most 5 n ∥ f ∥ L 1 /λ.
 
 ### T35. Lemma · PDF p.471-478 · `medium`
 
@@ -1971,7 +2012,7 @@ To this collection of balls one can then apply the Vitali covering lemma, and th
 
 ### T36. Theorem · PDF p.471-478 · `high`
 
-The Hardy-Littlewood maximal inequality is a quantitative result, but it has as a qualitative consequence the Lebesgue differentiation theorem , which asserts the following.
+The Hardy-Littlewood maximal inequality is a quantitative result, but it has as a qualitative consequence the Lebesgue differentiation theorem, which asserts the following.
 
 
 ## Mathematical concept inventory
@@ -2061,9 +2102,9 @@ The Hardy-Littlewood maximal inequality is a quantitative result, but it has as 
 - **Graph node:** `result-inequalities`
 - **Occurrences:** 4
 - **Evidence PDF pages:** 473, 474, 475
-> if | f (x) | ⩽ M , then | f(x) | 2 ⩽ M | f(x) | . This inequality is a special case of hölder’s inequality [V.19], which is one of the fundamental inequalities in harmonic
+> if | f (x) | ⩽ M, then | f(x) | 2 ⩽ M | f(x) |. This inequality is a special case of hölder’s inequality [V.19], which is one of the fundamental inequalities in harmonic
 > just writes out the definition of f ∗ g(x) and applies the cauchy-schwarz inequality [V.19]. As a consequence, one can draw the qualitative conclusion that
-> then ∥ F N g - g ∥ L ∞ ⩽ ε , and then we use the triangle inequality [V.19] to say that ∥ F N f - f ∥ L ∞
+> then ∥ F N g - g ∥ L ∞ ⩽ ε, and then we use the triangle inequality [V.19] to say that ∥ F N f - f ∥ L ∞
 
 ### R2. Hilbert Spaces (III.37)
 
@@ -2112,7 +2153,7 @@ The Hardy-Littlewood maximal inequality is a quantitative result, but it has as 
 - **Graph node:** `concept-fourier-transform`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 473
-> A less intuitive, but particularly important, example is the fourier transform [III.27]. This takes f to a function f ˆ , given by the formula
+> A less intuitive, but particularly important, example is the fourier transform [III.27]. This takes f to a function f ˆ, given by the formula
 
 ### R8. Function Spaces (III.29)
 
@@ -2136,7 +2177,7 @@ The Hardy-Littlewood maximal inequality is a quantitative result, but it has as 
 - **Graph node:** `concept-measures`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 475
-> where , meaning that the set of x for which S N f(x) does not converge to x has measure [III.55] zero. If instead one assumes only that f is absolutely integrable, then
+> where, meaning that the set of x for which S N f(x) does not converge to x has measure [III.55] zero. If instead one assumes only that f is absolutely integrable, then
 
 ### R11. Normed Spaces and Banach Spaces (III.62)
 
@@ -2160,7 +2201,7 @@ The Hardy-Littlewood maximal inequality is a quantitative result, but it has as 
 - **Graph node:** `concept-transforms`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 473
-> referred to as an operator . (In some contexts it is also called a transform [III.91].) Operators may seem like fairly complicated mathematical objects—their inputs
+> referred to as an operator. (In some contexts it is also called a transform [III.91].) Operators may seem like fairly complicated mathematical objects—their inputs
 
 ### R14. Trigonometric Functions (III.92)
 

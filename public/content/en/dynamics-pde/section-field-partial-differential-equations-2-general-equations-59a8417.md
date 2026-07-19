@@ -163,7 +163,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# General Equations：complete mathematical theory card
+# General Equations: complete mathematical theory card
 
 > 中文: **General Equations**
 
@@ -196,7 +196,7 @@ Another simple but important concept is that of the order of a PDE, which is def
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.485 · `high`
 
@@ -290,7 +290,7 @@ No explicit theorem-like statement was detected in this source interval.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-3-differentiation-fb9ce5a`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 485
-> where u : R n → R is the unknown function, D u is the gradient [I.3 §5.3] of u , D 2 u = (∂ i ∂ j u) 1 ⩽ i,j ⩽ n is the Hessian matrix of u , and F : R n × R × R n → R is a
+> where u : R n → R is the unknown function, D u is the gradient [I.3 §5.3] of u, D 2 u = (∂ i ∂ j u) 1 ⩽ i,j ⩽ n is the Hessian matrix of u, and F : R n × R × R n → R is a
 
 ### R2. Calabi-Yau Manifolds (III.6)
 

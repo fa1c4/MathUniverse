@@ -123,7 +123,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Codes for Large Alphabets Using Algebra：complete mathematical theory card
+# Codes for Large Alphabets Using Algebra: complete mathematical theory card
 
 > 中文: **Codes for Large Alphabets Using Algebra**
 
@@ -144,17 +144,17 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.906-907; confidence `medium`
 
-Then the polynomial B(x) = (x - α i 1 ) · · · (x - α i s ) has degree at most 1 2 (n - k) and is zero if and only if x is equal to α i j for some j .
+Then the polynomial B(x) = (x - α i 1) · · · (x - α i s) has degree at most 1 2 (n - k) and is zero if and only if x is equal to α i j for some j.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.907 · `high`
 
 $$
-(n_{2} + k -2), and B(x),
+(n_{2} + k -2), \text{and} B(x),
 $$
 
 - **Source transcription:** `2(n + k -2), and B(x),`
@@ -164,7 +164,7 @@ $$
 ### F2. equation-or-identity · PDF p.907 · `medium`
 
 $$
-every i. Then R(x) k = - A(x)1, such that-M(x)B(x) A(\alpha _{i}) = z_{i}B(\alpha _{i}) for
+\text{every} i. \text{then} R(x) k = - A(x)1, \text{such that}-M(x)B(x) A(\alpha _{i}) = z_{i}B(\alpha _{i}) \text{for}
 $$
 
 - **Source transcription:** `every i. Then R(x) k = - A(x)1, such that-M(x)B(x) A(αi) = ziB(αi) for`
@@ -184,7 +184,7 @@ $$
 ### F4. equation-or-identity · PDF p.907 · `high`
 
 $$
-(n^{2}+k-2), and_{2}(n - R(\alpha k) =\frac{i}{2})(n =\frac{1}{2} - 0 whenever(nk) + errors, k)
+(n^{2}+k-2), and_{2}(n - R(\alpha k) =\frac{i}{2})(n =\frac{1}{2} - 0 \text{\text{whenever}}(nk) + errors, k)
 $$
 
 - **Source transcription:** `2(n+k-2), and2(n - R(αk) =2i)(n = 12 - 0 whenever(nk) + errors, k)`
@@ -204,21 +204,21 @@ $$
 ### F6. equation-or-identity · PDF p.907 · `high`
 
 $$
-E(m_{1}) = (M_{1}(\alpha _{1}), M_{1}(\alpha _{2}), . . . , M_{1}(\alpha _{n}))
+E(m_{1}) = (M_{1}(\alpha _{1}), M_{1}(\alpha _{2}),..., M_{1}(\alpha _{n}))
 $$
 
-- **Source transcription:** `E(m1) = (M1(α1), M1(α2), . . . , M1(αn))`
-- **Context:** values of α for which M1(α) = M2(α). It follows that the Hamming distance between the sequences and E(m2) = (M2(α1), M2(α2), . . . , M2(αn))
+- **Source transcription:** `E(m1) = (M1(α1), M1(α2),..., M1(αn))`
+- **Context:** values of α for which M1(α) = M2(α). It follows that the Hamming distance between the sequences and E(m2) = (M2(α1), M2(α2),..., M2(αn))
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.907 · `high`
 
 $$
-E(m_{2}) = (M_{2}(\alpha _{1}), M_{2}(\alpha _{2}), . . . , M_{2}(\alpha _{n}))
+E(m_{2}) = (M_{2}(\alpha _{1}), M_{2}(\alpha _{2}),..., M_{2}(\alpha _{n}))
 $$
 
-- **Source transcription:** `E(m2) = (M2(α1), M2(α2), . . . , M2(αn))`
-- **Context:** E(m1) = (M1(α1), M1(α2), . . . , M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
+- **Source transcription:** `E(m2) = (M2(α1), M2(α2),..., M2(αn))`
+- **Context:** E(m1) = (M1(α1), M1(α2),..., M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
 - **Transcription note:** clean mathematical typography
 
 ### F8. equation-or-identity · PDF p.907 · `high`
@@ -238,7 +238,7 @@ n -k + 1.
 $$
 
 - **Source transcription:** `n -k + 1.`
-- **Context:** E(m1) = (M1(α1), M1(α2), . . . , M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
+- **Context:** E(m1) = (M1(α1), M1(α2),..., M1(αn)) and It follows that if z is any sequence, then its Hamming distance from at least one of E(m1) and E(m2)
 - **Transcription note:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.907 · `high`
@@ -294,7 +294,7 @@ $$
 ### F15. mathematical-expression · PDF p.907 · `high`
 
 $$
-(n_{2} -k) + 1 coeﬃcients and A
+(n_{2} -k) + 1 coefficients \text{and} A
 $$
 
 - **Source transcription:** `2(n -k) + 1 coefficients and A`
@@ -313,9 +313,11 @@ $$
 
 ### F17. mathematical-expression · PDF p.907 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (n_{2} -k)).
-$$
+```
 
 - **Source transcription:** `2(n -k)).`
 - **Context:** cients will give the original message m (if the number of errors is at most1 If there were no errors, then our task would be much easier: one can determine the coefficients of a polyno-
@@ -324,21 +326,21 @@ $$
 ### F18. mathematical-expression · PDF p.907 · `high`
 
 $$
-M(\alpha _{1}), . . . , M(\alpha _{n})
+M(\alpha _{1}),..., M(\alpha _{n})
 $$
 
-- **Source transcription:** `M(α1), . . . , M(αn)`
-- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **Source transcription:** `M(α1),..., M(αn)`
+- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **Transcription note:** clean mathematical typography
 
 ### F19. inequality · PDF p.907 · `high`
 
 $$
-s \le \frac{1}{2}(n -k) i^{1}, . . . , i^{s}, where
+s \le \frac{1}{2}(n -k) i^{1},..., i^{s}, \text{where}
 $$
 
-- **Source transcription:** `s ⩽12(n -k) i1, . . . , is, where`
-- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **Source transcription:** `s ⩽12(n -k) i1,..., is, where`
+- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **Transcription note:** clean mathematical typography
 
 ### F20. equation-or-identity · PDF p.907 · `low`
@@ -348,7 +350,7 @@ B(x) = (x-\alpha _{i 1} ) \cdot \cdot \cdot
 $$
 
 - **Source transcription:** `B(x) = (x-αi1) · · ·`
-- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis ) has degree at most1 2(n-k) and is zero if and
+- **Context:** To overcome this difficulty, let us imagine that M exists and that the errors introduced into the (x -αis) has degree at most1 2(n-k) and is zero if and
 - **Transcription note:** expression appears truncated
 
 ### F21. mathematical-expression · PDF p.907 · `high`
@@ -357,8 +359,8 @@ $$
 (x -\alpha _{i s} )
 $$
 
-- **Source transcription:** `(x -αis )`
-- **Context:** (x -αis ) has degree at most1
+- **Source transcription:** `(x -αis)`
+- **Context:** (x -αis) has degree at most1
 - **Transcription note:** clean mathematical typography
 
 ### F22. mathematical-expression · PDF p.907 · `high`
@@ -418,7 +420,7 @@ No distinct italic definition marker was detected.
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-2-2-fields-ac3af6f`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 906
-> ing function E : Σ k → Σ n , where Σ is a finite field [I.3 §2.2] with at least n elements. (Recall that there are finite fields with q elements whenever q is of the form
+> ing function E : Σ k → Σ n, where Σ is a finite field [I.3 §2.2] with at least n elements. (Recall that there are finite fields with q elements whenever q is of the form
 
 
 ## Verification boundary

@@ -27,8 +27,7 @@ objects:
 - fixed point
 - full orbit
 - periodic
-- pre-
-- Poincaré map
+- pre-Poincaré map
 key_ideas: []
 questions:
 - Do solutions exist and are they unique?
@@ -61,8 +60,7 @@ keywords:
 - fixed point
 - full orbit
 - periodic
-- pre-
-- Poincaré map
+- pre-Poincaré map
 source_synopsis_en: ''
 outline: []
 parent: section-field-dynamics-1-introduction-ad94eaa
@@ -128,7 +126,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Discrete Dynamical Systems：complete mathematical theory card
+# Discrete Dynamical Systems: complete mathematical theory card
 
 > 中文: **Discrete Dynamical Systems**
 
@@ -149,34 +147,34 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** orbit
 - **Evidence:** PDF p.518; confidence `high`
 
-In this instance, the sequence of points we saw earlier, x 0 , x 1 , . . . , x k , . . . , where x k = N f (x k - 1 ) , is called the orbit of x 0 .
+In this instance, the sequence of points we saw earlier, x 0, x 1,..., x k,..., where x k = N f (x k - 1), is called the orbit of x 0.
 
 ### D2. iteration
 
 - **Chinese term:** 迭代
 - **Evidence:** PDF p.518; confidence `medium`
 
-We say that it is obtained by iteration of the function N f , i.e., by repeated application of the function.
+We say that it is obtained by iteration of the function N f, i.e., by repeated application of the function.
 
 ### D3. periodic
 
 - **Chinese term:** periodic
 - **Evidence:** PDF p.518; confidence `high`
 
-The orbit is called preperiodic if it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k , but none of the x j for 0 ⩽ j < ℓ are periodic.
+The orbit is called preperiodic if it is eventually periodic, in other words if there exist ℓ ⩾ 1 and k ⩾ 1 such that x ℓ is periodic of period k, but none of the x j for 0 ⩽ j < ℓ are periodic.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.518 · `high`
 
 $$
-x_{0}, x_{1}, . . . , x_{k}, . . . , where x_{k} = N_{f} (x_{k - 1} )
+x_{0}, x_{1},..., x_{k},..., \text{where} x_{k} = N_{f} (x_{k - 1} )
 $$
 
-- **Source transcription:** `x0, x1, . . . , xk, . . . , where xk = Nf (xk-1)`
+- **Source transcription:** `x0, x1,..., xk,..., where xk = Nf (xk-1)`
 - **Context:** this instance, the sequence of points we saw earlier, points sufficiently close to it stay close to it at all future times. It is called asymptotically stable if all sufficiently orbit of x0. We say that it is obtained by iteration of
 - **Transcription note:** clean mathematical typography
 
@@ -212,9 +210,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.518 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G(0) =
-$$
+```
 
 - **Source transcription:** `G(0) =`
 - **Context:** one periodic orbit, namely 0. Since G(0) = 0, this orbit
@@ -233,10 +233,10 @@ $$
 ### F7. equation-or-identity · PDF p.518 · `high`
 
 $$
-x_{k} = F(x_{k - 1} ) . . . , x_{- 2} , x_{- 1} , x_{0}, x_{1}, x_{2}, . . . , where
+x_{k} = F(x_{k - 1} )..., x_{- 2}, x_{- 1}, x_{0}, x_{1}, x_{2},..., \text{where}
 $$
 
-- **Source transcription:** `xk = F(xk-1) . . . , x-2, x-1, x0, x1, x2, . . . , where`
+- **Source transcription:** `xk = F(xk-1)..., x-2, x-1, x0, x1, x2,..., where`
 - **Context:** and backwards and obtain the full orbit of x0 as the from a continuous dynamical system, in dimension n, ping in dimension n -1. The idea is as follows. Supinteger values.
 - **Transcription note:** clean mathematical typography
 
@@ -262,12 +262,14 @@ $$
 
 ### F10. definition · PDF p.518 · `low`
 
-$$
-j = 1, . . . , k -
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
 
-- **Source transcription:** `j = 1, . . . , k -`
-- **Context:** xj ≠x0 for j = 1, . . . , k -1. The orbit is called pre-
+```text
+j = 1, . . . , k -
+```
+
+- **Source transcription:** `j = 1,..., k -`
+- **Context:** xj ≠x0 for j = 1,..., k -1. The orbit is called pre-
 - **Transcription note:** expression appears truncated
 
 ### F11. definition · PDF p.518 · `high`
@@ -277,14 +279,16 @@ x_{j} \ne x_{0}
 $$
 
 - **Source transcription:** `xj ≠x0`
-- **Context:** xj ≠x0 for j = 1, . . . , k -1. The orbit is called pre-
+- **Context:** xj ≠x0 for j = 1,..., k -1. The orbit is called pre-
 - **Transcription note:** clean mathematical typography
 
 ### F12. inequality · PDF p.518 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \le j < ℓ
-$$
+```
 
 - **Source transcription:** `⩽j < ℓ`
 - **Context:** of period k, but none of the xj for 0 ⩽j < ℓare peri-

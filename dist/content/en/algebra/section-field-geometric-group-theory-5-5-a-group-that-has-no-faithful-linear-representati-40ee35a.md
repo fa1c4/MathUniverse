@@ -115,7 +115,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# A Group That Has No Faithful Linear Representation：complete mathematical theory card
+# A Group That Has No Faithful Linear Representation: complete mathematical theory card
 
 > 中文: **A Group That Has No Faithful Linear Representation**
 
@@ -136,12 +136,12 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** residually 有限
 - **Evidence:** PDF p.462; confidence `medium`
 
-5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite , which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
+5.5 A Group That Has No Faithful Linear Representation One can show that a finitely generated group G of matrices over any field is residually finite, which means that for each nontrivial element g ∈ G there exists a finite group Q and a homomorphism π : G → Q with π(g) ≠ 1.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.462 · `high`
 
@@ -216,7 +216,7 @@ $$
 ### F8. equation-or-identity · PDF p.462 · `low`
 
 $$
-\pi (c) ̸=
+\pi (c) \ne
 $$
 
 - **Source transcription:** `π(c) ̸=`
@@ -236,7 +236,7 @@ $$
 ### F10. inequality · PDF p.462 · `low`
 
 $$
-m > n and \pi ◦\psi ^{n}(c_{n}) = \pi (c) ̸=
+m > n \text{and} \pi ◦\psi ^{n}(c_{n}) = \pi (c) \ne
 $$
 
 - **Source transcription:** `m > n and π ◦ψn(cn) = π(c) ̸=`

@@ -206,7 +206,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If such a ring R has the further property that it is closed under division by nonzero elements (i.e., if a/b is again in R whenever a and b are, and b ̸= 0), then we say that R is a field .
+> If such a ring R has the further property that it is closed under division by nonzero elements (i.e., if a/b is again in R whenever a and b are, and b ̸= 0), then we say that R is a field.
 
 ### D2. Gaussian 整数
 
@@ -217,18 +217,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For example, when d = - 1 the corresponding ring R - 1 , usually referred to as the ring of Gaussian integers , consists of the set of complex numbers whose real and imaginary parts are ordinary integers.
+> For example, when d = - 1 the corresponding ring R - 1, usually referred to as the ring of Gaussian integers, consists of the set of complex numbers whose real and imaginary parts are ordinary integers.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.341 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -2 + i -1 +
-$$
+```
 
 - **原始转写:** `-2 + i-1 +`
 - **英文上下文:** IV. Branches of Mathematics + i 1 + i
@@ -236,9 +238,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.341 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1 + i 2 +
-$$
+```
 
 - **原始转写:** `1 + i2 +`
 - **英文上下文:** -1 + i + i -2 -1
@@ -256,9 +260,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.341 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 -2 - i -1 -
-$$
+```
 
 - **原始转写:** `-2 - i-1 -`
 - **英文上下文:** -2 -1 - i 1 - i
@@ -266,9 +272,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.341 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 1 - i 2 -
-$$
+```
 
 - **原始转写:** `1 - i2 -`
 - **英文上下文:** -1 - i - i Figure 2 The Gaussian integers are the vertices of this lattice of squares tiling the complex plane.
@@ -277,11 +285,11 @@ $$
 ### F6. mathematical-expression · PDF p.341 · `medium`
 
 $$
-{0, \pm 1, \pm 2, . . . }
+{0, \pm 1, \pm 2,... }
 $$
 
-- **原始转写:** `{0, ±1, ±2, . . . }`
-- **英文上下文:** integers, {0, ±1, ±2, . . . } is our “founding example” of a
+- **原始转写:** `{0, ±1, ±2,...}`
+- **英文上下文:** integers, {0, ±1, ±2,...} is our “founding example” of a
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F7. mathematical-expression · PDF p.341 · `high`
@@ -326,9 +334,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \alpha ^{′} = u -
-$$
+```
 
 - **原始转写:** `α′= u -`
 - **英文上下文:** to what we may call its algebraic conjugate α′= u -
@@ -346,9 +356,11 @@ $$
 
 ### F13. mathematical-expression · PDF p.342 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}1 -
-$$
+```
 
 - **原始转写:** `2(1 -`
 - **英文上下文:** √ and ±1 -3); multiplication by any of these units v
@@ -356,9 +368,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.342 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \tau _{d} =
-$$
+```
 
 - **原始转写:** `τd =`
 - **英文上下文:** quadratic irrationalities τd: if d is not congruent to 1 factorize as products of irreducible elements in Rd? We if d is congruent to 1 modulo 4, then τd =1 will see shortly that if a prime number does factorize
@@ -390,14 +404,14 @@ $$
 13172952 = = = = = ( ( ( ( (11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),
 $$
 
-- **原始转写:** `13172952 = = = = = ( ( ( ( (11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),`
-- **英文上下文:** out the algebraic conjugate of a polynomial expression like αβ + 2γ2, where α, β, and γ are numbers in Rd, ... τd =
+- **原始转写:** `13172952 = = = = = (((((11221 + + + + + i 2i 3i 4i 5i)()()()()(1 -1212 - - - -i),2i3i4i5i),),),),`
+- **英文上下文:** out the algebraic conjugate of a polynomial expression like αβ + 2γ2, where α, β, and γ are numbers in Rd,... τd =
 - **转写说明:** clean mathematical typography
 
 ### F18. mathematical-expression · PDF p.342 · `high`
 
 $$
-\alpha ^{′}\beta ^{′}+ 2\gamma ^{′ 2} .
+\alpha ^{\\text{prime}}\beta ^{\\text{prime}}+ 2\gamma ^{\\text{prime} 2}.
 $$
 
 - **原始转写:** `α′β′+ 2γ′2.`
@@ -447,7 +461,7 @@ $$
 ### F23. equation-or-identity · PDF p.342 · `high`
 
 $$
-N(\alpha ) = \alpha \alpha ^{′} = \pm
+N(\alpha ) = \alpha \alpha ^{\\text{prime}} = \pm
 $$
 
 - **原始转写:** `N(α) = αα′= ±`
@@ -457,7 +471,7 @@ $$
 ### F24. equation-or-identity · PDF p.342 · `high`
 
 $$
-\beta = 1/\alpha ,
+\beta = 1/\alpha,
 $$
 
 - **原始转写:** `β = 1/α,`

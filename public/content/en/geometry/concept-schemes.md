@@ -148,7 +148,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Schemes：complete mathematical theory card
+# Schemes: complete mathematical theory card
 
 > 中文: **概形**
 

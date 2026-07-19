@@ -24,8 +24,7 @@ objects:
 - norm
 - trace
 - Cayley-Hamilton theorem
-- num-
-- ber field
+- number field
 - degree
 - any
 key_ideas: []
@@ -57,8 +56,7 @@ keywords:
 - norm
 - trace
 - Cayley-Hamilton theorem
-- num-
-- ber field
+- number field
 - degree
 - any
 source_synopsis_en: ''
@@ -142,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# A Few Remarks about the Theory of Polynomials：complete mathematical theory card
+# A Few Remarks about the Theory of Polynomials: complete mathematical theory card
 
 > 中文: **A Few Remarks about the Theory of Polynomials**
 
@@ -163,19 +161,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** coefficients
 - **Evidence:** PDF p.352; confidence `medium`
 
-A Few Remarks about the Theory of Polynomials Central to the theory of polynomials in one variable— and, therefore, particularly to the theory of algebraic numbers—is the general relationship that roots have to coefficients : n n ∑ (X - T i ) = X n + ( - 1 ) j A j (T 1 , T 2 , . . . , T n )X n - j . i = 1 j = 1 The polynomial A j (T 1 , T 2 , . . . , T n ) is homogeneous of degree j (this means that every monomial in it has total degree j ), has integer coefficients, and is symmetric in (i.e., unchanged by any permutation of) the variables T 1 , T 2 , . . . , T n .
+A Few Remarks about the Theory of Polynomials Central to the theory of polynomials in one variable— and, therefore, particularly to the theory of algebraic numbers—is the general relationship that roots have to coefficients : n n ∑ (X - T i) = X n + (- 1) j A j (T 1, T 2,..., T n)X n - j. i = 1 j = 1 The polynomial A j (T 1, T 2,..., T n) is homogeneous of degree j (this means that every monomial in it has total degree j), has integer coefficients, and is symmetric in (i.e., unchanged by any permutation of) the variables T 1, T 2,..., T n.
 
 ### D2. roots
 
 - **Chinese term:** 根
 - **Evidence:** PDF p.352; confidence `medium`
 
-The constant term is given by the product of the roots: A n (T 1 , T 2 , . . . , T n ) = T 1 · T 2 · · · · · T n , which is known as the norm form.
+The constant term is given by the product of the roots: A n (T 1, T 2,..., T n) = T 1 · T 2 · · · · · T n, which is known as the norm form.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.352 · `high`
 
@@ -190,21 +188,23 @@ $$
 ### F2. mathematical-expression · PDF p.352 · `high`
 
 $$
-(-1)^{j}A_{j}(T_{1}, T_{2}, . . . , T_{n})X^{n - j} .
+(-1)^{j}A_{j}(T_{1}, T_{2},..., T_{n})X^{n - j}.
 $$
 
-- **Source transcription:** `(-1)jAj(T1, T2, . . . , Tn)Xn-j.`
+- **Source transcription:** `(-1)jAj(T1, T2,..., Tn)Xn-j.`
 - **Context:** (X -Ti) = Xn+ tor space that preserves an integer lattice) satisfies a monic polynomial identity with integer coefficients. i=1
 - **Transcription note:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (X -T_{i}) = X^{n} +
-$$
+```
 
 - **Source transcription:** `(X -Ti) = Xn+`
-- **Context:** \sum tor space that preserves an integer lattice) satisfies a (-1)jAj(T1, T2, . . . , Tn)Xn-j.
+- **Context:** \sum tor space that preserves an integer lattice) satisfies a (-1)jAj(T1, T2,..., Tn)Xn-j.
 - **Transcription note:** expression appears truncated
 
 ### F4. equation-or-identity · PDF p.352 · `high`
@@ -214,7 +214,7 @@ j=1
 $$
 
 - **Source transcription:** `j=1`
-- **Context:** monic polynomial identity with integer coefficients. i=1 To see just how useful this remark is for finding poly- The polynomial Aj(T1, T2, . . . , Tn) is homogeneous of
+- **Context:** monic polynomial identity with integer coefficients. i=1 To see just how useful this remark is for finding poly- The polynomial Aj(T1, T2,..., Tn) is homogeneous of
 - **Transcription note:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.352 · `high`
@@ -224,26 +224,26 @@ i=1
 $$
 
 - **Source transcription:** `i=1`
-- **Context:** (-1)jAj(T1, T2, . . . , Tn)Xn-j. monic polynomial identity with integer coefficients. j=1 To see just how useful this remark is for finding poly-
+- **Context:** (-1)jAj(T1, T2,..., Tn)Xn-j. monic polynomial identity with integer coefficients. j=1 To see just how useful this remark is for finding poly-
 - **Transcription note:** clean mathematical typography
 
 ### F6. mathematical-expression · PDF p.352 · `high`
 
 $$
-A_{j}(T_{1}, T_{2}, . . . , T_{n})
+A_{j}(T_{1}, T_{2},..., T_{n})
 $$
 
-- **Source transcription:** `Aj(T1, T2, . . . , Tn)`
-- **Context:** The polynomial Aj(T1, T2, . . . , Tn) is homogeneous of
+- **Source transcription:** `Aj(T1, T2,..., Tn)`
+- **Context:** The polynomial Aj(T1, T2,..., Tn) is homogeneous of
 - **Transcription note:** clean mathematical typography
 
 ### F7. equation-or-identity · PDF p.352 · `high`
 
 $$
-A_{n}(T_{1}, T_{2}, . . . , T_{n}) = T_{1} \cdot T_{2} \cdot \cdot \cdot \cdot \cdot T_{n},
+A_{n}(T_{1}, T_{2},..., T_{n}) = T_{1} \cdot T_{2} \cdot \cdot \cdot \cdot \cdot T_{n},
 $$
 
-- **Source transcription:** `An(T1, T2, . . . , Tn) = T1 · T2 · · · · · Tn,`
+- **Source transcription:** `An(T1, T2,..., Tn) = T1 · T2 · · · · · Tn,`
 - **Context:** roots: beautiful calculation! If, however, you are familiar with linear algebra, then a less painful route is to form the four-dimensional vector space over the rational num-
 - **Transcription note:** clean mathematical typography
 
@@ -260,18 +260,20 @@ $$
 ### F9. equation-or-identity · PDF p.352 · `high`
 
 $$
-A_{1}(T_{1}, T_{2}, . . . , T_{n}) = T_{1} + T_{2} + \cdot \cdot \cdot + T_{n},
+A_{1}(T_{1}, T_{2},..., T_{n}) = T_{1} + T_{2} + \cdot \cdot \cdot + T_{n},
 $$
 
-- **Source transcription:** `A1(T1, T2, . . . , Tn) = T1 + T2 + · · · + Tn,`
+- **Source transcription:** `A1(T1, T2,..., Tn) = T1 + T2 + · · · + Tn,`
 - **Context:** Xn-1is given by the sum of the roots: independent when the scalars are rational). Multiplication by this vector space, and one can compute its character-
 - **Transcription note:** clean mathematical typography
 
 ### F10. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P(T) =
-$$
+```
 
 - **Source transcription:** `P(T) =`
 - **Context:** that P(T) = 0, and this translates into the statement
@@ -279,9 +281,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.352 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 A_{2}(T_{1}, T_{2}, T_{3}) = T_{2 1}{T(T_{2} +_{1} + T T_{2}T_{2} +_{3} + T T_{3})_{3 2}T -_{1}(T_{2}
-$$
+```
 
 - **Source transcription:** `A2(T1, T2, T3) = T21{T(T2 +1 + T T2T2 +3 + T T3)32T -1(T 2`
 - **Context:** lead us to study, in complete generality, fields of algebraic numbers and rings of algebraic integers. A num- =1 1+ T 2
@@ -289,9 +293,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.352 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +_{1} T\frac{2}{2}+ T\frac{2}{3})}.
-$$
+```
 
 - **Source transcription:** `1+ T 22+ T 23)}.`
 - **Context:** 2{(T1 + T2 + T3)2 -(T 2 =1 many algebraic numbers. A standard result tells us that It is of major importance to this theory, and more
@@ -302,7 +308,7 @@ $$
 
 ### T1. Theory statement · PDF p.352 · `medium`
 
-For example, the equation above shows that T 2 1 + T 2 2 + T 2 3 can be expressed as A 1 (T 1 , T 2 , T 3 ) 2 - 2 A 2 (T 1 , T 2 , T 3 ).
+For example, the equation above shows that T 2 1 + T 2 2 + T 2 3 can be expressed as A 1 (T 1, T 2, T 3) 2 - 2 A 2 (T 1, T 2, T 3).
 
 
 ## Mathematical concept inventory

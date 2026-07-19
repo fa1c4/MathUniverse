@@ -143,7 +143,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> What this means is that only a small fraction of the ball lies in the residual set D .
+> What this means is that only a small fraction of the ball lies in the residual set D.
 
 ### D2. Definition 2
 
@@ -165,7 +165,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It could mean many things but if we want to specify one particular meaning, then our job is to decide what the chance is that the random number will fall into each possible range a ⩽ x ⩽ b : what is the chance that it lies between 0 .
+> It could mean many things but if we want to specify one particular meaning, then our job is to decide what the chance is that the random number will fall into each possible range a ⩽ x ⩽ b : what is the chance that it lies between 0.
 
 ### D4. uniform
 
@@ -176,7 +176,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This way of choosing a random number is called uniform .
+> This way of choosing a random number is called uniform.
 
 ### D5. Definition 5
 
@@ -192,7 +192,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.696 · `high`
 
@@ -206,9 +206,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.696 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (1 -^{1}
-$$
+```
 
 - **原始转写:** `(1 -1`
 - **英文上下文:** 2(C + D) lies inside the ball of 8ε2)n times the
@@ -216,9 +218,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.696 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{8}^{2})^{n}
-$$
+```
 
 - **原始转写:** `8ε2)n`
 - **英文上下文:** 8ε2. So the set 1 2(C + D) lies inside the ball of 8ε2, whose volume is (1 -1
@@ -236,9 +240,11 @@ $$
 
 ### F5. inequality · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 vol(C)(C) vol vol(D)(D). Therefore, \le (1 -^{1}
-$$
+```
 
 - **原始转写:** `vol(C)(C) vol vol(D)(D). Therefore, ⩽(1 -1`
 - **英文上下文:** \int is at least 8ε2)nvn or, equivalently,
@@ -246,9 +252,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{8}^{2})^{n}v_{n}
-$$
+```
 
 - **原始转写:** `8ε2)nvn`
 - **英文上下文:** vol(C) vol(D) ⩽(1 -1 or, equivalently,
@@ -256,9 +264,11 @@ $$
 
 ### F7. inequality · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (C) vol(D) \le (1 -^{1}
-$$
+```
 
 - **原始转写:** `(C) vol(D) ⩽(1 -1`
 - **英文上下文:** 8ε2)nvn or, equivalently, 8ε2)2nv2 n.
@@ -266,9 +276,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{8}^{2})^{2 n} v^{2}
-$$
+```
 
 - **原始转写:** `8ε2)2nv2`
 - **英文上下文:** or, equivalently, vol(C) vol(D) ⩽(1 -1 n. Since the volume of C is1
@@ -276,9 +288,11 @@ $$
 
 ### F9. inequality · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (D) \le 2(1 -^{1}
-$$
+```
 
 - **原始转写:** `(D) ⩽2(1 -1`
 - **英文上下文:** Since the volume of C is1 2vn, we deduce that 8ε2)2nvn. 8ε2)2n by
@@ -286,9 +300,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{8}^{2})^{2 n} v_{n}.
-$$
+```
 
 - **原始转写:** `8ε2)2nvn.`
 - **英文上下文:** 2vn, we deduce that vol(D) ⩽2(1 -1 8ε2)2n by It is convenient to replace the factor (1 -1
@@ -296,9 +312,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.697 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \varepsilon _{8}^{2})^{2 n}
-$$
+```
 
 - **原始转写:** `8ε2)2n`
 - **英文上下文:** vol(D) ⩽2(1 -1 8ε2)2nvn. It is convenient to replace the factor (1 -1 a (pretty accurate) approximation e-nε2/4, which is
@@ -353,7 +371,7 @@ $$
 
 **中文导读：** 这是“Deviation in Geometry”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In order to make use of this we apply inequality (2), which states that the volume of 1 ∫ is at least vol (C) vol (D) .
+> In order to make use of this we apply inequality (2), which states that the volume of 1 ∫ is at least vol (C) vol (D).
 
 ### T4. 理论陈述 · PDF p.696-698 · `medium`
 

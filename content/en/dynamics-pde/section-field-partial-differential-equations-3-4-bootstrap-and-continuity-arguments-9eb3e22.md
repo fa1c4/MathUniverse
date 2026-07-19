@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Bootstrap and Continuity Arguments：complete mathematical theory card
+# Bootstrap and Continuity Arguments: complete mathematical theory card
 
 > 中文: **Bootstrap and Continuity Arguments**
 

@@ -240,7 +240,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The second defines what is called spherical geometry because the distance between any two points is the angle between certain corresponding points in the sphere of radius 1 in (n + 1 ) -dimensional Euclidean space.
+> The second defines what is called spherical geometry because the distance between any two points is the angle between certain corresponding points in the sphere of radius 1 in (n + 1) -dimensional Euclidean space.
 
 ### D4. bolic 几何
 
@@ -262,7 +262,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To be more precise, suppose that I am defining a coordinate system in a small neighborhood N of x by means of a function φ : N → R d .
+> To be more precise, suppose that I am defining a coordinate system in a small neighborhood N of x by means of a function φ : N → R d.
 
 ### D6. 几何结构
 
@@ -273,7 +273,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In particular, a geometric structure is said to be Euclidean , spherical , or hyperbolic when the structure on the ball is Euclidean, spherical, or hyperbolic, respectively.
+> In particular, a geometric structure is said to be Euclidean, spherical, or hyperbolic when the structure on the ball is Euclidean, spherical, or hyperbolic, respectively.
 
 ### D7. 几何结构
 
@@ -300,7 +300,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.424 · `high`
 
@@ -314,9 +314,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.424 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (n + 1)-
-$$
+```
 
 - **原始转写:** `(n + 1)-`
 - **英文上下文:** ean space. The correspondence comes from an (n + 1)-
@@ -394,9 +396,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.425 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (x, y) = (
-$$
+```
 
 - **原始转写:** `(x, y) = (`
 - **英文上下文:** this equivalence class the point (x, y) = (cos t, sin t)
@@ -429,7 +433,7 @@ $$
 
 **中文导读：** 这是“Dimension 3”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In particular, he made what was known as the geometrization conjecture , which says, roughly speaking, that every three-dimensional manifold is made up of “nice” pieces: Every smooth three-dimensional manifold can be cut in a canonical fashion along a predetermined set of twodimensional spheres and one-holed tori so that each of the resulting parts has precisely one of a list of eight possible geometric structures.
+> In particular, he made what was known as the geometrization conjecture, which says, roughly speaking, that every three-dimensional manifold is made up of “nice” pieces: Every smooth three-dimensional manifold can be cut in a canonical fashion along a predetermined set of twodimensional spheres and one-holed tori so that each of the resulting parts has precisely one of a list of eight possible geometric structures.
 
 ### T2. 猜想 · PDF p.424-426 · `high`
 
@@ -465,7 +469,7 @@ $$
 
 **中文导读：** 这是“Dimension 3”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> By the way, Perelman’s proof of the geometrization theorem gives as a special case a proof of the Poincaré conjecture , proposed by Poincaré in 1904.
+> By the way, Perelman’s proof of the geometrization theorem gives as a special case a proof of the Poincaré conjecture, proposed by Poincaré in 1904.
 
 
 ## 数学概念清单

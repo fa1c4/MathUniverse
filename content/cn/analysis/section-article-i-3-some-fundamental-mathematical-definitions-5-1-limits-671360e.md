@@ -221,7 +221,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Moreover, it gives us a way to define what we mean by the “exact length”: suppose that, as we take more and more points, we find that the approximate lengths, in the sense just defined, approach some number l .
+> Moreover, it gives us a way to define what we mean by the “exact length”: suppose that, as we take more and more points, we find that the approximate lengths, in the sense just defined, approach some number l.
 
 ### D2. Definition 2
 
@@ -254,7 +254,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> What does it mean to say that these numbers approach a specified real number l ?
+> What does it mean to say that these numbers approach a specified real number l?
 
 ### D5. close
 
@@ -287,7 +287,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It means that from some point onwards, all the a n are δ -close to l .
+> It means that from some point onwards, all the a n are δ -close to l.
 
 ### D8. close
 
@@ -320,12 +320,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Any sequence that has a limit is called convergent .
+> Any sequence that has a limit is called convergent.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.54 · `high`
 
@@ -339,9 +339,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.54 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |a_{n} -l|
-$$
+```
 
 - **原始转写:** `|an -l|`
 - **英文上下文:** |an -l|, the difference between an and l, is less than δ.
@@ -349,9 +351,11 @@ $$
 
 ### F3. inequality · PDF p.54 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \forall n \ge N a_{n} is \delta -close to l.
-$$
+```
 
 - **原始转写:** `∀n ⩾Nan is δ-close to l.`
 - **英文上下文:** to l.” One sometimes says that this happens as n tends demanded by mathematics, we need to know how to ∃N ∀n ⩾N
@@ -370,7 +374,7 @@ $$
 ### F5. inequality · PDF p.54 · `high`
 
 $$
-\forall n \ge N |a_{n} -l| < \delta .
+\forall n \ge N |a_{n} -l| < \delta.
 $$
 
 - **原始转写:** `∀n ⩾N|an -l| < δ.`

@@ -133,11 +133,11 @@ formula_confidence: {}
 - **英文术语:** an invariant subspace for the representation
 - **证据位置:** PDF p.538-539; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“表示的invariant subspace”： a closed subspace H 0 of H is mapped into itself by all the operators U g , then it is said to be an invariant subspace for the representation。
+**中文结构化表述：** 当满足以下条件时，称该对象为“表示的invariant subspace”： a closed subspace H 0 of H is mapped into itself by all the operators U g, then it is said to be an invariant subspace for the representation。
 
 **原文严谨表述：**
 
-> If a closed subspace H 0 of H is mapped into itself by all the operators U g , then it is said to be an invariant subspace for the representation.
+> If a closed subspace H 0 of H is mapped into itself by all the operators U g, then it is said to be an invariant subspace for the representation.
 
 ### D2. Definition 2
 

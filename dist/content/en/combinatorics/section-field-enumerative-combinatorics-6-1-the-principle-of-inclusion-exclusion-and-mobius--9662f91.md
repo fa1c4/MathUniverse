@@ -117,7 +117,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Principle of Inclusion-Exclusion and Möbius Inversion：complete mathematical theory card
+# The Principle of Inclusion-Exclusion and Möbius Inversion: complete mathematical theory card
 
 > 中文: **The Principle of Inclusion-Exclusion and Möbius Inversion**
 
@@ -137,13 +137,15 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.583 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (-1)^{| S |} |A_{S}|.
-$$
+```
 
 - **Source transcription:** `(-1)|S||AS|.`
 - **Context:** Then the number of good people (without sins) is \sum S For example, if the set A is the set of all permutations
@@ -152,10 +154,10 @@ $$
 ### F2. mathematical-expression · PDF p.583 · `medium`
 
 $$
-\pi of {1, . . . , n}
+\pi of {1,..., n}
 $$
 
-- **Source transcription:** `π of {1, . . . , n}`
+- **Source transcription:** `π of {1,..., n}`
 - **Context:** S For example, if the set A is the set of all permutations then |AS| = (n -|S|)!, and we get that the number of derangements (permutations without fixed points) is
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
@@ -212,18 +214,20 @@ $$
 ### F8. mathematical-expression · PDF p.584 · `medium`
 
 $$
-{1, 2, . . . , n}
+{1, 2,..., n}
 $$
 
-- **Source transcription:** `{1, 2, . . . , n}`
-- **Context:** set of entries is {1, 2, . . . , n}. For example, there are two
+- **Source transcription:** `{1, 2,..., n}`
+- **Context:** set of entries is {1, 2,..., n}. For example, there are two
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F9. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 n = 4: f_{4} = 1, f_{31} = 3, f_{22} =
-$$
+```
 
 - **Source transcription:** `n = 4: f4 = 1, f31 = 3, f22 =`
 - **Context:** shape λ. For example, for n = 4: f4 = 1, f31 = 3, f22 =
@@ -231,9 +235,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2, f_{211} =
-$$
+```
 
 - **Source transcription:** `2, f211 =`
 - **Context:** 2, f211 = 3, and f1111 = 1. The sum of the squares of
@@ -241,9 +247,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f_{1111} =
-$$
+```
 
 - **Source transcription:** `f1111 =`
 - **Context:** 2, f211 = 3, and f1111 = 1. The sum of the squares of
@@ -251,9 +259,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.584 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 +^{2} 3^{2} + 2^{2} + 3^{2} + 1^{2} = 24 =
-$$
+```
 
 - **Source transcription:** `2+ 32+ 22+ 32+ 12= 24 =`
 - **Context:** these numbers is 12+ 32+ 22+ 32+ 12= 24 = 4!.

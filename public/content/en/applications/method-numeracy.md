@@ -109,15 +109,12 @@ keywords:
 - 'Situated Learning: Legitimate'
 - Peripheral Participation
 - History of Science
-- Street Mathe-
-- matics and School Mathematics
-- 'Trust in Numbers: The Pursuit of Objec-'
-- tivity in Science and Public Life
+- Street Mathematics and School Mathematics
+- 'Trust in Numbers: The Pursuit of Objectivity in Science and Public Life'
 - 'Mathematics in Ancient Iraq: A Social'
 - History
 - From Counting to Cuneiform
-- 'The Social Life of Numbers: A Quechua On-'
-- tology of Numbers and Philosophy of Arithmetic
+- 'The Social Life of Numbers: A Quechua Ontology of Numbers and Philosophy of Arithmetic'
 - 'Mathematics Elsewhere: An Exploration of'
 - Ideas Across Cultures
 - Knowledge and Social Imagery
@@ -129,8 +126,7 @@ keywords:
 - Mathematics
 - Women, Art and Geometry in Southern
 - Africa
-- The Arts of Cal-
-- 'culation: Quantifying Thought in Early Modern Europe'
+- 'The Arts of Calculation: Quantifying Thought in Early Modern Europe'
 - Gender and Mathematics
 - 'Education: An ICMI Study in Stiftsgården Åkersberg, Höör'
 - Sweden, 1993
@@ -245,7 +241,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Numeracy：complete mathematical theory card
+# Numeracy: complete mathematical theory card
 
 > 中文: **Numeracy**
 
@@ -313,13 +309,15 @@ When Ubiratan D’Ambrosio coined the term “ethnomathematics” in the mid 197
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.1008 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 + 1 = 3).
-$$
+```
 
 - **Source transcription:** `+ 1 = 3).`
 - **Context:** • uj yunta ch’ullayuq, “one pair, possessor of one is regarded as lucky? In ancient Babylonia (modernday southern Iraq) in the second and first millennia Family relations are most clearly visible in ordinal
@@ -334,7 +332,7 @@ The principle and motivational force obtain … regardless of whether the unit t
 
 ### T2. Theory statement · PDF p.1006-1014 · `medium`
 
-And more generally, Urton shows that in Quechua, odd numbers ( ch’ulla ) are incomplete while even numbers ( ch’ullantin , “the part together with its pair”) represent the normal state of being.
+And more generally, Urton shows that in Quechua, odd numbers (ch’ulla) are incomplete while even numbers (ch’ullantin, “the part together with its pair”) represent the normal state of being.
 
 ### T3. Theory statement · PDF p.1006-1014 · `high`
 

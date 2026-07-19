@@ -156,7 +156,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Metric Spaces：complete mathematical theory card
+# Metric Spaces: complete mathematical theory card
 
 > 中文: **度量空间**
 
@@ -184,14 +184,14 @@ There are many contexts in mathematics, especially in analysis, where one would 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.270-271; confidence `medium`
 
-(P1) d(x, y) ⩾ 0 with equality if and only if x = y .
+(P1) d(x, y) ⩾ 0 with equality if and only if x = y.
 
 ### D3. triangle inequality
 
 - **Chinese term:** triangle inequality
 - **Evidence:** PDF p.270-271; confidence `high`
 
-The third is called the triangle inequality : if you imagine x , y , and z as the vertices of a triangle, it says that the length of any side never exceeds the sum of the lengths of the other two sides.
+The third is called the triangle inequality : if you imagine x, y, and z as the vertices of a triangle, it says that the length of any side never exceeds the sum of the lengths of the other two sides.
 
 ### D4. metric
 
@@ -205,7 +205,7 @@ A function d defined on pairs of points (x, y) from a set X is called a metric i
 - **Chinese term:** Euclidean distance
 - **Evidence:** PDF p.270-271; confidence `high`
 
-This metric is called the Euclidean distance and the resulting metric space is called Euclidean space .
+This metric is called the Euclidean distance and the resulting metric space is called Euclidean space.
 
 ### D6. Hamming distance
 
@@ -217,7 +217,7 @@ The Hamming distance between two such strings is defined to be the number of pla
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.271 · `high`
 
@@ -252,10 +252,10 @@ $$
 ### F4. definition · PDF p.271 · `high`
 
 $$
-(x_{1}, . . . , x_{n}) and (y_{1}, . . . , y_{n})
+(x_{1},..., x_{n}) \text{and} (y_{1},..., y_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn) and (y1, . . . , yn)`
+- **Source transcription:** `(x1,..., xn) and (y1,..., yn)`
 - **Context:** that the points are close if this distance is small. Now suppose that we have two points in n-dimenple matter to generalize the formula just given when n = 2 and define the distance between them to be
 - **Transcription note:** clean mathematical typography
 
@@ -292,7 +292,7 @@ $$
 ### F8. inequality · PDF p.271 · `high`
 
 $$
-(P3) d(x, y)+d(y, z) \ge d(x, z) x and y.
+(P3) d(x, y)+d(y, z) \ge d(x, z) x \text{and} y.
 $$
 
 - **Source transcription:** `(P3) d(x, y)+d(y, z) ⩾d(x, z) x and y.`
@@ -312,11 +312,11 @@ $$
 ### F10. mathematical-expression · PDF p.271 · `high`
 
 $$
-(x_{1}, . . . , x_{n})
+(x_{1},..., x_{n})
 $$
 
-- **Source transcription:** `(x1, . . . , xn)`
-- **Context:** of all sequences (x1, . . . , xn) of n real numbers. It
+- **Source transcription:** `(x1,..., xn)`
+- **Context:** of all sequences (x1,..., xn) of n real numbers. It
 - **Transcription note:** clean mathematical typography
 
 
@@ -324,11 +324,11 @@ $$
 
 ### T1. Theorem · PDF p.270-271 · `high`
 
-If the two objects are the points (x 1 , x 2 ) and (y 1 , y 2 ) in a plane, then the task is straightforward: the distance between them is (y 1 - x 1 ) 2 + (y 2 - x 2 ) 2 , by the Pythagorean theorem, and it makes sense to say that the points are close if this distance is small.
+If the two objects are the points (x 1, x 2) and (y 1, y 2) in a plane, then the task is straightforward: the distance between them is (y 1 - x 1) 2 + (y 2 - x 2) 2, by the Pythagorean theorem, and it makes sense to say that the points are close if this distance is small.
 
 ### T2. Formula / identity · PDF p.270-271 · `medium`
 
-It is a simple matter to generalize the formula just given when n = 2 and define the distance between them to be (y 1 - x 1 ) 2 + (y 2 - x 2 ) 2 + · · · + (y n - x n ) 2 .
+It is a simple matter to generalize the formula just given when n = 2 and define the distance between them to be (y 1 - x 1) 2 + (y 2 - x 2) 2 + · · · + (y n - x n) 2.
 
 ### T3. Formula / identity · PDF p.270-271 · `medium`
 

@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.589 / book p.566
 
-> Moreover, the only Kr -free some vertices in B unmatched). graph with n vertices and ex(n, Kr ) edges is the Turán There is a useful reformulation of Hall’s theorem graph Tr-1(n).
+> Moreover, the only Kr -free some vertices in B unmatched). graph with n vertices and ex(n, Kr) edges is the Turán There is a useful reformulation of Hall’s theorem graph Tr-1(n).
 
 ## Linked knowledge cards
 

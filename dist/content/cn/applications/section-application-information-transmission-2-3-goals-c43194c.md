@@ -137,7 +137,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. probability · PDF p.903 · `medium`
 
@@ -151,9 +151,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.903 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p^{′}= p^{3}(1 -p)^{2} +
-$$
+```
 
 - **原始转写:** `p′=p3(1 -p)2+`
 - **英文上下文:** p4(1 -p) + p5.
@@ -161,9 +163,11 @@ $$
 
 ### F3. probability · PDF p.903 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p^{4}(1 -p) +
-$$
+```
 
 - **原始转写:** `p4(1 -p) +`
 - **英文上下文:** p′= p3(1 -p)2+ p5. The probability that that block does not give rise to a
@@ -172,7 +176,7 @@ $$
 ### F4. probability · PDF p.903 · `high`
 
 $$
-(1 -p^{′})^{k}
+(1 -p^{\\text{prime}})^{k}
 $$
 
 - **原始转写:** `(1 -p′)k`
@@ -182,7 +186,7 @@ $$
 ### F5. mathematical-expression · PDF p.903 · `high`
 
 $$
--(1 -p^{′})^{k}
+-(1 -p^{\\text{prime}})^{k}
 $$
 
 - **原始转写:** `-(1 -p′)k`
@@ -202,10 +206,10 @@ $$
 ### F7. equation-or-identity · PDF p.904 · `high`
 
 $$
-x = (x_{1}, x_{2}, . . . , x_{n}) and y = (y_{1}, y_{2}, . . . , y_{n})
+x = (x_{1}, x_{2},..., x_{n}) \text{and} y = (y_{1}, y_{2},..., y_{n})
 $$
 
-- **原始转写:** `x = (x1, x2, . . . , xn) and y = (y1, y2, . . . , yn)`
+- **原始转写:** `x = (x1, x2,..., xn) and y = (y1, y2,..., yn)`
 - **英文上下文:** the alphabet is {0, 1} and the code contains two strings therefore not practical, but we can now see, with the benefit of hindsight, that ignoring the goal of efficient fer in precisely d places. If errors are introduced with
 - **转写说明:** clean mathematical typography
 
@@ -221,9 +225,11 @@ $$
 
 ### F9. probability · PDF p.904 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 y is p^{d}(1-p)^{n - d}
-$$
+```
 
 - **原始转写:** `y is pd(1-p)n-d`
 - **英文上下文:** probability p, then the probability that x is converted into the channels was extraordinarily fruitful. A general rule of thumb seems to operate: that the perforability gets smaller as d increases, so the smaller d is,

@@ -157,7 +157,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Percolation in Dimension 2：complete mathematical theory card
+# Percolation in Dimension 2: complete mathematical theory card
 
 > 中文: **Percolation in Dimension 2**
 
@@ -178,18 +178,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** conformally invariant
 - **Evidence:** PDF p.687-689; confidence `medium`
 
-The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s . conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
+The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s. conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.687 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \gamma =^{43} \delta =^{91} \nu =^{4} \eta =
-$$
+```
 
 - **Source transcription:** `γ =43δ =91ν =4η =`
 - **Context:** ment, that the critical exponents exist and take the remarkable values 24. β =
@@ -204,7 +206,7 @@ The remarkable riemann mapping theorem [V.34] states that any two simply connect
 
 ### T2. Formula / identity · PDF p.687-689 · `medium`
 
-The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s . conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
+The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s. conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
 
 ### T3. Formula / identity · PDF p.687-689 · `medium`
 

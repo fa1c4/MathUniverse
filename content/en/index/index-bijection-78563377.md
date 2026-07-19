@@ -85,7 +85,7 @@ relations:
 
 ### PDF p.639 / book p.616
 
-> Cantor also showed that there are bijections one that is not algebraic. between any two of the sets Rn, n ⩾1, and even RN, What does it mean to say that there are “more” real the set of all infinite sequences r0, r1, r2, . . . of real numbers than algebraic ones, when there are infinitely numbers, so all these sets have the same (uncountable) many of both?
+> Cantor also showed that there are bijections one that is not algebraic. between any two of the sets Rn, n ⩾1, and even RN, What does it mean to say that there are “more” real the set of all infinite sequences r0, r1, r2,... of real numbers than algebraic ones, when there are infinitely numbers, so all these sets have the same (uncountable) many of both?
 
 ## Linked knowledge cards
 

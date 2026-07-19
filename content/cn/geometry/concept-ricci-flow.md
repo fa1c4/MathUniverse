@@ -252,7 +252,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If a fact regarding a surface does not depend on which atlas one uses, we say that it is intrinsic or coordinate-independent .
+> If a fact regarding a surface does not depend on which atlas one uses, we say that it is intrinsic or coordinate-independent.
 
 ### D2. the
 
@@ -263,7 +263,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> To give an example of what the above statement means, take any point x in the surface M , and pick any positive radius r .
+> To give an example of what the above statement means, take any point x in the surface M, and pick any positive radius r.
 
 ### D3. positive scalar 曲率
 
@@ -274,7 +274,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In some cases, such as on the sphere, the area | B(x, r) | of a small disk B(x, r) is actually a little bit smaller than πr 2 ; when this is the case, we say that the surface has positive scalar curvature at x .
+> In some cases, such as on the sphere, the area | B(x, r) | of a small disk B(x, r) is actually a little bit smaller than πr 2; when this is the case, we say that the surface has positive scalar curvature at x.
 
 ### D4. negative scalar 曲率
 
@@ -285,7 +285,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In some other cases, such as on a saddle, the area | B(x, r) | of a small disk B(x, r) is a bit larger than πr 2 ; then we say that the surface has negative scalar curvature at x .
+> In some other cases, such as on a saddle, the area | B(x, r) | of a small disk B(x, r) is a bit larger than πr 2; then we say that the surface has negative scalar curvature at x.
 
 ### D5. vature
 
@@ -296,7 +296,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In these cases we say that the surface has positive (respectively, negative) Ricci curvature at x in the direction v .
+> In these cases we say that the surface has positive (respectively, negative) Ricci curvature at x in the direction v.
 
 ### D6. contracting
 
@@ -318,7 +318,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By changing the notion of distance, one also affects the notions of angle and volume (though it turns out that Ricci flow in two dimensions is conformal , which means that the notion of angle remains unaffected by the flow; this fact is closely related to the previously mentioned fact that in two dimensions the Ricci curvature is the same in all directions).
+> By changing the notion of distance, one also affects the notions of angle and volume (though it turns out that Ricci flow in two dimensions is conformal, which means that the notion of angle remains unaffected by the flow; this fact is closely related to the previously mentioned fact that in two dimensions the Ricci curvature is the same in all directions).
 
 ### D8. 里奇流
 
@@ -329,7 +329,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Ricci flow can be described succinctly and precisely by the equation d d t g = - 2 Ric , although we will not define here exactly what it means to differentiate the metric g with respect to the time variable t , or what it means for that derivative to equal the Ricci curvature multiplied by - 2.
+> Ricci flow can be described succinctly and precisely by the equation d d t g = - 2 Ric, although we will not define here exactly what it means to differentiate the metric g with respect to the time variable t, or what it means for that derivative to equal the Ricci curvature multiplied by - 2.
 
 ### D9. hyperbolic 空间
 
@@ -340,18 +340,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For instance, in two dimensions the Ricci flow always ends up endowing the manifold with a metric of constant curvature, which could be positive (as in the sphere), zero (as in the cylinder), or negative (as in hyperbolic space ); the fact that such a constantcurvature metric can always be found is known as the uniformization theorem [V.34] and is of fundamental importance in the theory of surfaces.
+> For instance, in two dimensions the Ricci flow always ends up endowing the manifold with a metric of constant curvature, which could be positive (as in the sphere), zero (as in the cylinder), or negative (as in hyperbolic space); the fact that such a constantcurvature metric can always be found is known as the uniformization theorem [V.34] and is of fundamental importance in the theory of surfaces.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.303 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |B(x, r)|
-$$
+```
 
 - **原始转写:** `|B(x, r)|`
 - **英文上下文:** In some cases, such as on the sphere, the area |B(x, r)|
@@ -359,12 +361,14 @@ $$
 
 ### F2. definition · PDF p.303 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 R(x) = \pi r^{2} -|B(x, r)|
-$$
+```
 
 - **原始转写:** `R(x) =πr2-|B(x, r)|`
-- **英文上下文:** ture R(x) at any given point x can be defined more precisely by the formula . πr4/24
+- **英文上下文:** ture R(x) at any given point x can be defined more precisely by the formula. πr4/24
 - **转写说明:** clean mathematical typography
 
 ### F3. mathematical-expression · PDF p.303 · `high`
@@ -374,7 +378,7 @@ r\to 0 \pi r^{4}/24
 $$
 
 - **原始转写:** `r→0πr4/24`
-- **英文上下文:** R(x) = lim . (For surfaces in an external space, this intrinsic concept of scalar curvature is almost identical to the extrinsic
+- **英文上下文:** R(x) = lim. (For surfaces in an external space, this intrinsic concept of scalar curvature is almost identical to the extrinsic
 - **转写说明:** clean mathematical typography
 
 ### F4. mathematical-expression · PDF p.303 · `medium`
@@ -390,7 +394,7 @@ $$
 ### F5. mathematical-expression · PDF p.303 · `medium`
 
 $$
-A(x, r, \theta , v)
+A(x, r, \theta, v)
 $$
 
 - **原始转写:** `A(x, r, θ, v)`
@@ -399,9 +403,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.303 · `medium`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |A(x, r, \theta , v)|
-$$
+```
 
 - **原始转写:** `|A(x, r, θ, v)|`
 - **英文上下文:** In Euclidean space, the area |A(x, r, θ, v)| of this sec-
@@ -409,12 +415,14 @@ $$
 
 ### F7. mathematical-expression · PDF p.303 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \theta r_{2} 2 -|A(x, r, \theta , v)|
-$$
+```
 
 - **原始转写:** `2θr 2 -|A(x, r, θ, v)|`
-- **英文上下文:** tive (respectively, negative) Ricci curvature at x in the direction v. More precisely, we have . Ric(x)(v, v) = lim
+- **英文上下文:** tive (respectively, negative) Ricci curvature at x in the direction v. More precisely, we have. Ric(x)(v, v) = lim
 - **转写说明:** clean mathematical typography
 
 ### F8. limit · PDF p.303 · `high`
@@ -424,7 +432,7 @@ $$
 $$
 
 - **原始转写:** `(x)(v, v) = limr→0`
-- **英文上下文:** 2θr 2 -|A(x, r, θ, v)| . θr4/24 θ→0
+- **英文上下文:** 2θr 2 -|A(x, r, θ, v)|. θr4/24 θ→0
 - **转写说明:** clean mathematical typography
 
 ### F9. mathematical-expression · PDF p.303 · `high`
@@ -474,7 +482,7 @@ $$
 
 **中文导读：** 这是“里奇流”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The scalar curvature R(x) at any given point x can be defined more precisely by the formula πr 2 -| B(x, r) | R(x) = lim . πr 4 / 24 r → 0 (For surfaces in an external space, this intrinsic concept of scalar curvature is almost identical to the extrinsic concept of Gauss curvature , which we will not discuss here.) One can refine this notion to that of Ricci curvature Ric (x)(v, v) .
+> The scalar curvature R(x) at any given point x can be defined more precisely by the formula πr 2 -| B(x, r) | R(x) = lim. πr 4 / 24 r → 0 (For surfaces in an external space, this intrinsic concept of scalar curvature is almost identical to the extrinsic concept of Gauss curvature, which we will not discuss here.) One can refine this notion to that of Ricci curvature Ric (x)(v, v).
 
 ### T2. 理论陈述 · PDF p.302-305 · `medium`
 
@@ -486,7 +494,7 @@ $$
 
 **中文导读：** 这是“里奇流”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, in two dimensions the Ricci flow always ends up endowing the manifold with a metric of constant curvature, which could be positive (as in the sphere), zero (as in the cylinder), or negative (as in hyperbolic space ); the fact that such a constantcurvature metric can always be found is known as the uniformization theorem [V.34] and is of fundamental importance in the theory of surfaces.
+> For instance, in two dimensions the Ricci flow always ends up endowing the manifold with a metric of constant curvature, which could be positive (as in the sphere), zero (as in the cylinder), or negative (as in hyperbolic space); the fact that such a constantcurvature metric can always be found is known as the uniformization theorem [V.34] and is of fundamental importance in the theory of surfaces.
 
 ### T4. 猜想 · PDF p.302-305 · `high`
 

@@ -371,18 +371,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The latter requires some explanation: we write ( m,n ∞ ) = 1 if and only if m and n are not both negative, i.e., if the equation mx 2 + ny 2 = z 2 has a solution in the real numbers.
+> The latter requires some explanation: we write (m,n ∞) = 1 if and only if m and n are not both negative, i.e., if the equation mx 2 + ny 2 = z 2 has a solution in the real numbers.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.741 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{p} = 1 if n
-$$
+```
 
 - **原始转写:** `p) = 1 if n`
 - **英文上下文:** due to legendre [VI.24]. For n an integer not divisible by the prime p, write (n quadratic reciprocity states the following. (The prime 2 must be treated separately.)
@@ -390,9 +392,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.741 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )_{p} = -
-$$
+```
 
 - **原始转写:** `p) = -`
 - **英文上下文:** due to legendre [VI.24]. For n an integer not divisible by the prime p, write (n quadratic reciprocity states the following. (The prime 2 must be treated separately.)
@@ -400,39 +404,47 @@ $$
 
 ### F3. mathematical-expression · PDF p.741 · `low`
 
-$$
-(modulo\frac{p}{q})(^{q} 4, and (^{p}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(modulopq)( q 4, and (p`
-- **英文上下文:** Theorem (quadratic reciprocity). Suppose that p and q are two different primes, neither equal to 2. Then q)( q p) = 1 otherwise.
+```text
+(modulo\frac{p}{q})(^{q} 4, and (^{p}
+```
+
+- **原始转写:** `(modulopq)(q 4, and (p`
+- **英文上下文:** Theorem (quadratic reciprocity). Suppose that p and q are two different primes, neither equal to 2. Then q)(q p) = 1 otherwise.
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F4. equation-or-identity · PDF p.741 · `low`
 
-$$
-)(_{q}\frac{q}{p}) = 1
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `q)( qp) = 1`
-- **英文上下文:** p) = -1 if p and q are both congruent to 3 modulo 4, and (p For instance, if p = 13 and q = 29, then (p q)( q
+```text
+)(_{q}\frac{q}{p}) = 1
+```
+
+- **原始转写:** `q)(qp) = 1`
+- **英文上下文:** p) = -1 if p and q are both congruent to 3 modulo 4, and (p For instance, if p = 13 and q = 29, then (p q)(q
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F5. equation-or-identity · PDF p.741 · `low`
 
-$$
-)(_{q}\frac{q}{p}) = 1.
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `q)( qp) = 1.`
+```text
+)(_{q}\frac{q}{p}) = 1.
+```
+
+- **原始转写:** `q)(qp) = 1.`
 - **英文上下文:** p) = 1 otherwise. For instance, if p = 13 and q = 29, then (p Since 29 is congruent modulo 13 to the perfect square 16, it must be that 13 is congruent to some perfect
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F6. equation-or-identity · PDF p.741 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 3 \cdot 29 + 13.
-$$
+```
 
 - **原始转写:** `= 3 · 29 + 13.`
 - **英文上下文:** square modulo 29, and in fact 100 = 3 · 29 + 13.
@@ -440,9 +452,11 @@ $$
 
 ### F7. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 )^{p - 1} \equiv 1.
-$$
+```
 
 - **原始转写:** `)p-1≡1.`
 - **英文上下文:** is congruent to 1 mod 4; it follows that (c +di)p-1≡1.
@@ -450,9 +464,11 @@ $$
 
 ### F8. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (c +d
-$$
+```
 
 - **原始转写:** `(c +d`
 - **英文上下文:** is congruent to 1 mod 4; it follows that (c +di)p-1≡1.
@@ -470,9 +486,11 @@ $$
 
 ### F10. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a+b-
-$$
+```
 
 - **原始转写:** `a+b-`
 - **英文上下文:** that a and c must be odd, and that a+b-1 and c+d-1
@@ -480,9 +498,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 b and d.)
-$$
+```
 
 - **原始转写:** `b and d.)`
 - **英文上下文:** must be divisible by 4. (Note that we can still flip the the theory of Gauss sums and its surprisingly diverse range of applications, such as Kolyvagin’s work on the birch-swinnerton-dyer conjecture [V.4], and the
@@ -500,9 +520,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.742 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = -1
-$$
+```
 
 - **原始转写:** `= -1`
 - **英文上下文:** c + di a + bi
@@ -540,9 +562,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.742 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 q = c^{2} +
-$$
+```
 
 - **原始转写:** `q = c2+`
 - **英文上下文:** fermat [VI.12]: we can write p = a2+ b2and q = c2+
@@ -551,7 +575,7 @@ $$
 ### F18. definition · PDF p.742 · `high`
 
 $$
-p = (a + bi)(a -bi) and q = (c + di)(c -di).
+p = (a + bi)(a -bi) \text{and} q = (c + di)(c -di).
 $$
 
 - **原始转写:** `p = (a + bi)(a -bi) and q = (c + di)(c -di).`
@@ -561,7 +585,7 @@ $$
 ### F19. mathematical-expression · PDF p.742 · `high`
 
 $$
-\equiv n^{(p - 1 )/ 2} (mod p);
+\equiv n^{(p - 1 )/ 2} (\operatorname{mod} p);
 $$
 
 - **原始转写:** `≡n(p-1)/2(mod p);`
@@ -591,7 +615,7 @@ $$
 ### F22. mathematical-expression · PDF p.742 · `high`
 
 $$
-(mod a+bi).
+(\operatorname{mod} a+bi).
 $$
 
 - **原始转写:** `(mod a+bi).`
@@ -600,9 +624,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (^{m,n}
-$$
+```
 
 - **原始转写:** `(m,n`
 - **英文上下文:** p, and any nonzero integers m and n, the norm residue Here we say that two integers are congruent mod a+bi if their difference is a multiple of a + bi by a Gaussian equations mx2+ ny2≡z2(mod pk) have solutions
@@ -610,9 +636,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 mx^{2} + ny^{2} \equiv z^{2} (
-$$
+```
 
 - **原始转写:** `mx2+ ny2≡z2(`
 - **英文上下文:** equations mx2+ ny2≡z2(mod pk) have solutions
@@ -630,9 +658,11 @@ $$
 
 ### F26. mathematical-expression · PDF p.742 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 c^{p} +(d
-$$
+```
 
 - **原始转写:** `cp+(d`
 - **英文上下文:** first and the last, so you obtain cp+(di)p, which equals
@@ -640,9 +670,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.743 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 = 1,
-$$
+```
 
 - **原始转写:** `= 1,`
 - **英文上下文:** m, n p
@@ -650,9 +682,11 @@ $$
 
 ### F28. mathematical-expression · PDF p.743 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n, (^{m,n}
-$$
+```
 
 - **原始转写:** `n, (m,n`
 - **英文上下文:** It should also be clarified that Hilbert’s product only makes sense by virtue of the fact that, for fixed m p) = 1 for all but finitely many p. This is because in general, since approximately half the inte-
@@ -660,11 +694,13 @@ $$
 
 ### F29. mathematical-expression · PDF p.743 · `low`
 
-$$
-(\frac{m}{n}) and ( n
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `(mn) and ( n`
+```text
+(\frac{m}{n}) and ( n
+```
+
+- **原始转写:** `(mn) and (n`
 - **英文上下文:** tive) prime numbers, then only those two primes contribute to the product; the two resulting factors can be m), which leads back to quadratic reciprocity.
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
@@ -681,7 +717,7 @@ $$
 
 **中文导读：** 这是“从二次互反律到类域论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Theorems and Problems it his theorema aureum , or golden theorem), is considered a crown jewel of number theory, and with good cause.
+> Theorems and Problems it his theorema aureum, or golden theorem), is considered a crown jewel of number theory, and with good cause.
 
 ### T3. 公式性陈述 · PDF p.741-743 · `high`
 
@@ -717,25 +753,25 @@ $$
 
 **中文导读：** 这是“从二次互反律到类域论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It was already known to Euler that n ≡ n (p - 1 )/ 2 ( mod p) ; p to see that the right-hand side is either 1 or - 1, note that it squares to 1 by fermat’s little theorem [III.58], and the equation x 2 = 1 has just these two roots.
+> It was already known to Euler that n ≡ n (p - 1)/ 2 (mod p); p to see that the right-hand side is either 1 or - 1, note that it squares to 1 by fermat’s little theorem [III.58], and the equation x 2 = 1 has just these two roots.
 
 ### T9. 定理 · PDF p.741-743 · `high`
 
 **中文导读：** 这是“从二次互反律到类域论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The existence of such k again follows from Fermat’s little theorem: if you expand (c + d i ) p , then all the binomial coefficients are multiples of p apart from the first and the last, so you obtain c p + (d i ) p , which equals c + d i by Fermat’s theorem and the assumption that p is congruent to 1 mod 4; it follows that (c + d i ) p - 1 ≡ 1.
+> The existence of such k again follows from Fermat’s little theorem: if you expand (c + d i) p, then all the binomial coefficients are multiples of p apart from the first and the last, so you obtain c p + (d i) p, which equals c + d i by Fermat’s theorem and the assumption that p is congruent to 1 mod 4; it follows that (c + d i) p - 1 ≡ 1.
 
 ### T10. 定理 · PDF p.741-743 · `high`
 
 **中文导读：** 这是“从二次互反律到类域论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Alternatively, one can prove this by showing that the Gaussian integers mod a + b i form a group of order p - 1 and applying Lagrange’s theorem.) Before stating the reciprocity law, we must stamp out the ambiguity in the choice of a , b , c , and d .
+> (Alternatively, one can prove this by showing that the Gaussian integers mod a + b i form a group of order p - 1 and applying Lagrange’s theorem.) Before stating the reciprocity law, we must stamp out the ambiguity in the choice of a, b, c, and d.
 
 ### T11. 定理 · PDF p.741-743 · `high`
 
 **中文导读：** 这是“从二次互反律到类域论”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> (Note that we can still flip the signs of b and d .) Theorem (quartic reciprocity).
+> (Note that we can still flip the signs of b and d.) Theorem (quartic reciprocity).
 
 ### T12. 理论陈述 · PDF p.741-743 · `high`
 
@@ -753,7 +789,7 @@ $$
 
 **中文导读：** 这是“从二次互反律到类域论”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> He also gave a candidate for this law, inspired by a reformulation of quadratic reciprocity itself in terms of the norm residue symbol .
+> He also gave a candidate for this law, inspired by a reformulation of quadratic reciprocity itself in terms of the norm residue symbol.
 
 ### T15. 猜想 · PDF p.741-743 · `high`
 
@@ -771,7 +807,7 @@ $$
 
 **中文导读：** 这是“从二次互反律到类域论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Its statement is a bit too technical to include here; we limit ourselves to observing that Artin’s reciprocity law, when applied to a number field K , describes certain norm residue symbols in terms of Abelian extensions of K , i.e., number fields containing K whose groups of symmetries ( galois groups [V.21]) are commutative.
+> Its statement is a bit too technical to include here; we limit ourselves to observing that Artin’s reciprocity law, when applied to a number field K, describes certain norm residue symbols in terms of Abelian extensions of K, i.e., number fields containing K whose groups of symmetries (galois groups [V.21]) are commutative.
 
 ### T18. 定理 · PDF p.741-743 · `high`
 
@@ -783,7 +819,7 @@ $$
 
 **中文导读：** 这是“从二次互反律到类域论”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Some additional examples emerged from the work of Shimura on modular forms [III.59], leading to the Shimura reciprocity law .
+> Some additional examples emerged from the work of Shimura on modular forms [III.59], leading to the Shimura reciprocity law.
 
 ### T20. 理论陈述 · PDF p.741-743 · `medium`
 

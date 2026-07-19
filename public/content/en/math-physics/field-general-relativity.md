@@ -42,8 +42,7 @@ objects:
 - Lorentz boost
 - Maxwell
 - Galilean relativity
-- strong Huygens princi-
-- ple
+- strong Huygens principle
 - metric
 - element
 - Minkowski space-time
@@ -95,16 +94,14 @@ keywords:
 - Lorentz boost
 - Maxwell
 - Galilean relativity
-- strong Huygens princi-
-- ple
+- strong Huygens principle
 - metric
 - element
 - Minkowski space-time
 - events
 - inner product
 - symmetry group
-- time-
-- like
+- timelike
 - 'null'
 - spacelike
 - world lines
@@ -129,11 +126,9 @@ keywords:
 - pressure
 - energy
 - momentum
-- Ein-
-- stein summation convention
+- Einstein summation convention
 - conservation of
-- con-
-- servation of total energy
+- conservation of total energy
 - conservation of total momentum
 - relativistic Euler equations
 - the
@@ -149,8 +144,7 @@ keywords:
 - refer to the space-time coordinates only via geometric
 - quantities naturally associated with
 - unknown
-- Christoffel sym-
-- bols
+- Christoffel symbols
 - connection
 - geodesic
 - does not
@@ -164,15 +158,13 @@ keywords:
 - Bianchi identities
 - where the metric
 - is defined
-- anomalous precession of the perihe-
-- lion of Mercury
+- anomalous precession of the perihelion of Mercury
 - test
 - vacuum equations
 - Hilbert Lagrangian
 - volume form
 - hole argument
-- Weyl cur-
-- vature
+- Weyl curvature
 - gauge
 - d’Alembertian
 - harmonic coordinates
@@ -185,12 +177,10 @@ keywords:
 - Yang-Mills equations
 - standard model
 - gravitational waves
-- global hyper-
-- bolicity
+- global hyper bolicity
 - Einstein constraint equations
 - all
-- laws of gravitational radi-
-- ation
+- laws of gravitational radiation
 - cannot
 - black hole
 - null infinity
@@ -203,21 +193,17 @@ keywords:
 - always
 - Kerr
 - Cauchy horizon
-- weak cosmic censor-
-- ship
-- strong cos-
-- mic censorship
+- weak cosmic censorship
+- strong cosmic censorship
 - naked singularities
 - positive energy theorem
 - cosmology
 - Copernican principle
-- cos-
-- mological constant
+- cosmological constant
 - holomorphic dynamics
 - -body problem
 - Classical Quantum Gravity
-- The Large Scale Struc-
-- ture of Space-Time
+- The Large Scale Structure of Space-Time
 - universal law
 - of gravitation
 - inverse square law
@@ -573,7 +559,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# General Relativity and the Einstein Equations：complete mathematical theory card
+# General Relativity and the Einstein Equations: complete mathematical theory card
 
 > 中文: **广义相对论与爱因斯坦方程**
 
@@ -608,7 +594,7 @@ Thus, Einstein’s stipulation was that if one changes coordinates by means of a
 - **Chinese term:** 闵可夫斯基 space-time
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-We call R 4 endowed with the metric (5) Minkowski space-time and denote it R 3 + 1 .
+We call R 4 endowed with the metric (5) Minkowski space-time and denote it R 3 + 1.
 
 ### D4. world lines
 
@@ -622,28 +608,28 @@ Idealized point particles traverse curves γ through space-time; these are calle
 - **Chinese term:** stress-energy-momentum tensor
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-Now, instead of particles we consider matter fields ; the unification of dynamical concepts encompasses what is known as stress , and its complete expression is embodied by the so-called stress-energy-momentum tensor T .
+Now, instead of particles we consider matter fields; the unification of dynamical concepts encompasses what is known as stress, and its complete expression is embodied by the so-called stress-energy-momentum tensor T.
 
 ### D6. the
 
 - **Chinese term:** the
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-By R 4 q we mean the space of vectors at q .
+By R 4 q we mean the space of vectors at q.
 
 ### D7. covariant
 
 - **Chinese term:** covariant
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-(In Minkowski coordinates, we often identify R 4 with R 4 q , but it will be important to distinguish between the two when considering arbitrary coordinates in section 3.2.) Bilinear maps of the form (9) are known as covariant 2 -tensors .
+(In Minkowski coordinates, we often identify R 4 with R 4 q, but it will be important to distinguish between the two when considering arbitrary coordinates in section 3.2.) Bilinear maps of the form (9) are known as covariant 2 -tensors.
 
 ### D8. perfect fluid
 
 - **Chinese term:** perfect fluid
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-If the only matter present is described by what is known as a perfect fluid , then the components of T are given by T 00 = (ρ + p)u 0 u 0 - p, T 0 i = (ρ + p)u i u 0 , T ij = (ρ + p)u i u j + pδ ij , where u is the 4-velocity, a timelike vector normalized such that ⟨ u , u ⟩= - c 2 , ρ is the mass-energy , p is the pressure , and where δ ij = 1 if i = j , 0 if i ̸= j , and i and j range over 1, 2, 3.
+If the only matter present is described by what is known as a perfect fluid, then the components of T are given by T 00 = (ρ + p)u 0 u 0 - p, T 0 i = (ρ + p)u i u 0, T ij = (ρ + p)u i u j + pδ ij, where u is the 4-velocity, a timelike vector normalized such that ⟨ u, u ⟩= - c 2, ρ is the mass-energy, p is the pressure, and where δ ij = 1 if i = j, 0 if i ̸= j, and i and j range over 1, 2, 3.
 
 ### D9. equivalence principle
 
@@ -657,35 +643,35 @@ If the only matter present is described by what is known as a perfect fluid , th
 - **Chinese term:** vacuum 方程
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-(21) These are known as the vacuum equations .
+(21) These are known as the vacuum equations.
 
 ### D11. curvature
 
 - **Chinese term:** 曲率
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-The part of the curvature tensor R μνλρ that is not forced to vanish from (21) is known as the Weyl curvature .
+The part of the curvature tensor R μνλρ that is not forced to vanish from (21) is known as the Weyl curvature.
 
 ### D12. Lorentzian manifold
 
 - **Chinese term:** Lorentzian 流形
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-We call the pair ( M , g ) a Lorentzian manifold .
+We call the pair (M, g) a Lorentzian manifold.
 
 ### D13. a second-order nonlinear (but quasilinear) hyperbolic
 
 - **Chinese term:** second-order 非线性 (but quasilinear) hyperbolic
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-In view of the Lorentzian signature of the metric, the above system constitutes what is known as a second-order nonlinear (but quasilinear) hyperbolic system .
+In view of the Lorentzian signature of the metric, the above system constitutes what is known as a second-order nonlinear (but quasilinear) hyperbolic system.
 
 ### D14. the
 
 - **Chinese term:** the
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-Well-posedness means that one could associate a unique solution (in the vacuum case, a Lorentzian 4-manifold ( M , g) satisfying (21)) with a suitable notion of initial data.
+Well-posedness means that one could associate a unique solution (in the vacuum case, a Lorentzian 4-manifold (M, g) satisfying (21)) with a suitable notion of initial data.
 
 ### D15. does not
 
@@ -706,7 +692,7 @@ In general, the set of points that cannot send signals to null infinity I + is k
 - **Chinese term:** event horizon
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-Thus, the region 0 < r < 2 m is the black hole region of M , and H + is known as the event horizon .
+Thus, the region 0 < r < 2 m is the black hole region of M, and H + is known as the event horizon.
 
 ### D18. equations
 
@@ -720,19 +706,19 @@ This states that solutions to the initial value problem for the Einstein equatio
 - **Chinese term:** 宇宙学
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-The study of this latter problem is known as cosmology .
+The study of this latter problem is known as cosmology.
 
 ### D20. mological constant
 
 - **Chinese term:** mological constant
 - **Evidence:** PDF p.506-516; confidence `medium`
 
-The constant Λ is known as the cosmological constant .
+The constant Λ is known as the cosmological constant.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.506 · `medium`
 
@@ -747,7 +733,7 @@ $$
 ### F2. equation-or-identity · PDF p.506 · `high`
 
 $$
-R_{\mu \nu} -\frac{1}{2}Rg_{\mu \nu} = 8\pi T_{\mu \nu} ,
+R_{\mu \nu} -\frac{1}{2}Rg_{\mu \nu} = 8\pi T_{\mu \nu},
 $$
 
 - **Source transcription:** `Rμν -12Rgμν = 8πTμν,`
@@ -807,10 +793,10 @@ $$
 ### F8. equation-or-identity · PDF p.507 · `high`
 
 $$
-x˜t˜ = = t1 - -vx/cv^{2}/c_{2}^{2} ,
+x˜t˜ = = t1 - -vx/cv^{2}/c_{2}^{2},
 $$
 
-- **Source transcription:** `x˜t˜ = =t1 - -vx/cv2/c22 ,`
+- **Source transcription:** `x˜t˜ = =t1 - -vx/cv2/c22,`
 - **Context:** \int y˜ = y, z˜ = z,
 - **Transcription note:** clean mathematical typography
 
@@ -821,7 +807,7 @@ y˜ = y,
 $$
 
 - **Source transcription:** `y˜ = y,`
-- **Context:** ⎪⎪⎪⎬ \int x˜ = 1 -v2/c2 ,
+- **Context:** ⎪⎪⎪⎬ \int x˜ = 1 -v2/c2,
 - **Transcription note:** clean mathematical typography
 
 ### F10. mathematical-expression · PDF p.507 · `high`
@@ -841,16 +827,16 @@ z˜ = z,
 $$
 
 - **Source transcription:** `z˜ = z,`
-- **Context:** t˜ =t -vx/c2 \int 1 -v2/c2 , where c is a certain constant and |v| < c. Thus, Ein-
+- **Context:** t˜ =t -vx/c2 \int 1 -v2/c2, where c is a certain constant and |v| < c. Thus, Ein-
 - **Transcription note:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.507 · `high`
 
 $$
-1 -v^{2}/c^{2} ,
+1 -v^{2}/c^{2},
 $$
 
-- **Source transcription:** `1 -v2/c2 ,`
+- **Source transcription:** `1 -v2/c2,`
 - **Context:** \int z˜ = z, where c is a certain constant and |v| < c. Thus, Einstein’s stipulation was that if one changes coordinates
 - **Transcription note:** clean mathematical typography
 
@@ -877,7 +863,7 @@ $$
 ### F15. transform · PDF p.507 · `high`
 
 $$
-⟨v, w⟩= -v^{0}w^{0} + v^{1}w^{1} + v^{2}w^{2} + v^{3}w^{3}.
+\langle v, w\rangle = -v^{0}w^{0} + v^{1}w^{1} + v^{2}w^{2} + v^{3}w^{3}.
 $$
 
 - **Source transcription:** `⟨v, w⟩= -v0w0+ v1w1+ v2w2+ v3w3.`
@@ -927,7 +913,7 @@ $$
 ### F20. mathematical-expression · PDF p.507 · `high`
 
 $$
-\mathbb{R}^{3 + 1} .
+\mathbb{R}^{3 + 1}.
 $$
 
 - **Source transcription:** `R3+1.`
@@ -937,7 +923,7 @@ $$
 ### F21. transform · PDF p.507 · `high`
 
 $$
-(t, x, y, z) and (t, x^{′}, y^{′}, z^{′})
+(t, x, y, z) \text{and} (t, x^{\\text{prime}}, y^{\\text{prime}}, z^{\\text{prime}})
 $$
 
 - **Source transcription:** `(t, x, y, z) and (t, x′, y′, z′)`
@@ -947,17 +933,17 @@ $$
 ### F22. mathematical-expression · PDF p.507 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **Source transcription:** `⟨· , ·⟩`
-- **Context:** the inner product ⟨· , ·⟩into three types, called time-
+- **Source transcription:** `⟨·, ·⟩`
+- **Context:** the inner product ⟨·, ·⟩into three types, called time-
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F23. inequality · PDF p.507 · `high`
 
 $$
-⟨v, v⟩<
+\langle v, v\rangle <
 $$
 
 - **Source transcription:** `⟨v, v⟩<`
@@ -967,7 +953,7 @@ $$
 ### F24. inequality · PDF p.507 · `high`
 
 $$
-⟨v, v⟩>
+\langle v, v\rangle >
 $$
 
 - **Source transcription:** `⟨v, v⟩>`
@@ -976,9 +962,11 @@ $$
 
 ### F25. equation-or-identity · PDF p.507 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 0, ⟨v, v⟩=
-$$
+```
 
 - **Source transcription:** `0, ⟨v, v⟩=`
 - **Context:** 0, ⟨v, v⟩= 0, or ⟨v, v⟩> 0, respectively. Idealized
@@ -987,7 +975,7 @@ $$
 ### F26. inequality · PDF p.507 · `high`
 
 $$
-s, (c^{- 1} , 0, 0, 0)⟩<
+s, (c^{- 1}, 0, 0, 0)\rangle <
 $$
 
 - **Source transcription:** `s, (c-1, 0, 0, 0)⟩<`
@@ -996,9 +984,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t) = f
-$$
+```
 
 - **Source transcription:** `t) = f`
 - **Context:** to generalize Newton’s second law m(dv/dt) = f to a
@@ -1007,7 +997,7 @@ $$
 ### F28. equation-or-identity · PDF p.508 · `high`
 
 $$
-L(\gamma ) = -⟨\gamma ˙, ˙\gamma ⟩ds
+L(\gamma ) = -\langle \gamma ˙, ˙\gamma \rangle ds
 $$
 
 - **Source transcription:** `L(γ) =-⟨γ˙, ˙γ⟩ds`
@@ -1067,7 +1057,7 @@ $$
 ### F34. equation-or-identity · PDF p.508 · `high`
 
 $$
-T(w, ˜w) =_{\alpha ,\beta = 0}
+T(w, ˜w) =_{\alpha,\beta = 0}
 $$
 
 - **Source transcription:** `T(w, ˜w) =α,β=0`
@@ -1106,9 +1096,11 @@ $$
 
 ### F38. mathematical-expression · PDF p.508 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 1 -x dx^{2} +
-$$
+```
 
 - **Source transcription:** `1 -xdx2+`
 - **Context:** 1 -y 1 -z dy2+ dz2
@@ -1116,9 +1108,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.508 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y^{2} +
-$$
+```
 
 - **Source transcription:** `y2+`
 - **Context:** 1 -x dx2+ dz2 often identify R4with R4
@@ -1126,9 +1120,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t = c^{- 1} r =
-$$
+```
 
 - **Source transcription:** `t = c-1r =`
 - **Context:** when it is restricted to the hypersurface t = c-1r =
@@ -1177,7 +1173,7 @@ $$
 ### F45. equation-or-identity · PDF p.508 · `high`
 
 $$
-⟨u, u⟩= -c^{2}, \rho
+\langle u, u\rangle = -c^{2}, \rho
 $$
 
 - **Source transcription:** `⟨u, u⟩= -c2, ρ`
@@ -1186,9 +1182,11 @@ $$
 
 ### F46. equation-or-identity · PDF p.508 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \delta _{ij} =
-$$
+```
 
 - **Source transcription:** `δij =`
 - **Context:** pressure, and where δij = 1 if i = j, 0 if i ̸= j, and i and
@@ -1197,7 +1195,7 @@ $$
 ### F47. equation-or-identity · PDF p.508 · `high`
 
 $$
-i ̸= j
+i \ne j
 $$
 
 - **Source transcription:** `i ̸= j`
@@ -1296,9 +1294,11 @@ $$
 
 ### F57. equation-or-identity · PDF p.509 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T_{t = t 2 0 \alpha} dx^{1} dx^{2} dx^{3} =
-$$
+```
 
 - **Source transcription:** `t=t2T0α dx1dx2dx3=`
 - **Context:** one assumes that Tαβ is compactly supported, then, integrating between t = t1 and t = t2, one obtains t=t1 With respect to the chosen Lorentz frame, the zeroth
@@ -1346,9 +1346,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.509 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 v(f) =
-$$
+```
 
 - **Source transcription:** `v(f) =`
 - **Context:** (using Einstein’s summation convention) by v(f) =
@@ -1360,7 +1362,7 @@ $$
 v(f ) = v^{\mu ¯}\partial _{\mu ¯}f
 $$
 
-- **Source transcription:** `v(f ) = vμ¯∂μ¯f`
+- **Source transcription:** `v(f) = vμ¯∂μ¯f`
 - **Context:** tor field v as a first-order differential operator defined (using Einstein’s summation convention) by v(f) = functions f. The chain rule then gives us our answer: vμ¯=∂x¯μ¯
 - **Transcription note:** clean mathematical typography
 
@@ -1377,7 +1379,7 @@ $$
 ### F65. equation-or-identity · PDF p.509 · `high`
 
 $$
-f = -m\nabla \phi ,
+f = -m\nabla \phi,
 $$
 
 - **Source transcription:** `f = -m∇φ,`
@@ -1391,13 +1393,13 @@ v^{\mu ¯} =\partial x\partial x¯\frac{\mu}{\nu}^{¯} v^{\nu}.
 $$
 
 - **Source transcription:** `vμ¯=∂x∂x¯νμ¯ vν.`
-- **Context:** vμ∂μf. So we seek vμ¯such that v(f ) = vμ¯∂μ¯f for all functions f. The chain rule then gives us our answer: (14) What about tensors, such as the stress-energy-mo-
+- **Context:** vμ∂μf. So we seek vμ¯such that v(f) = vμ¯∂μ¯f for all functions f. The chain rule then gives us our answer: (14) What about tensors, such as the stress-energy-mo-
 - **Transcription note:** clean mathematical typography
 
 ### F67. equation-or-identity · PDF p.509 · `high`
 
 $$
-t= -\nabla \phi .
+t= -\nabla \phi.
 $$
 
 - **Source transcription:** `t= -∇φ.`
@@ -1421,7 +1423,7 @@ $$
 $$
 
 - **Source transcription:** `∂xν∂xμ`
-- **Context:** qfrom R4.) Again, the chain rule gives us the answer: metric η by a general map Tμ¯ν¯ = Tμν ∂x¯μ¯ .
+- **Context:** qfrom R4.) Again, the chain rule gives us the answer: metric η by a general map Tμ¯ν¯ = Tμν ∂x¯μ¯.
 - **Transcription note:** clean mathematical typography
 
 ### F70. mathematical-expression · PDF p.510 · `high`
@@ -1441,16 +1443,16 @@ T_{\mu ¯ \nu ¯} = T_{\mu \nu}
 $$
 
 - **Source transcription:** `Tμ¯ν¯ = Tμν`
-- **Context:** ∂xν ∂xμ ∂x¯μ¯ . ∂x¯ν¯
+- **Context:** ∂xν ∂xμ ∂x¯μ¯. ∂x¯ν¯
 - **Transcription note:** clean mathematical typography
 
 ### F72. mathematical-expression · PDF p.510 · `high`
 
 $$
-\partial x¯^{\nu} \partial x¯^{\mu ¯} .
+\partial x¯^{\nu} \partial x¯^{\mu ¯}.
 $$
 
-- **Source transcription:** `∂x¯ν∂x¯μ¯ .`
+- **Source transcription:** `∂x¯ν∂x¯μ¯.`
 - **Context:** ∂xμ Tμ¯ν¯ = Tμν Classically, we write In other words, we replace η by a symmetric covariant
 - **Transcription note:** clean mathematical typography
 
@@ -1467,41 +1469,43 @@ $$
 ### F74. mathematical-expression · PDF p.510 · `medium`
 
 $$
-g(\cdot , \cdot )
+g(\cdot, \cdot )
 $$
 
-- **Source transcription:** `g(· , ·)`
-- **Context:** ear form g(· , ·) can be diagonalized to the Minkowski
+- **Source transcription:** `g(·, ·)`
+- **Context:** ear form g(·, ·) can be diagonalized to the Minkowski
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F75. definition · PDF p.510 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \eta _{00} = -1, \eta _{0 i} = 0, \eta _{ij} = 1 if i = j, and \eta _{ij} =
-$$
+```
 
 - **Source transcription:** `η00 = -1, η0i = 0, ηij = 1 if i = j, and ηij =`
-- **Context:** Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors vq at a point q as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **Context:** Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors vq at a point q as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **Transcription note:** expression appears truncated
 
 ### F76. mathematical-expression · PDF p.510 · `medium`
 
 $$
-⟨\cdot , \cdot ⟩
+\langle \cdot, \cdot \rangle
 $$
 
-- **Source transcription:** `⟨· , ·⟩`
-- **Context:** i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **Source transcription:** `⟨·, ·⟩`
+- **Context:** i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F77. equation-or-identity · PDF p.510 · `high`
 
 $$
-i ̸= j
+i \ne j
 $$
 
 - **Source transcription:** `i ̸= j`
-- **Context:** i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us
+- **Context:** i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us
 - **Transcription note:** clean mathematical typography
 
 ### F78. definition · PDF p.510 · `high`
@@ -1511,14 +1515,16 @@ $$
 $$
 
 - **Source transcription:** `γ(s) = (x0(s), x1(s), x2(s), x3(s))`
-- **Context:** as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨· , ·⟩, let us refer to the Minkowski metric as η. Following the above, the formula (7), but with ⟨γ˙, ˙γ⟩replaced by gμν ˙xμx˙ν.
+- **Context:** as timelike, null, or spacelike and to define proper times i ̸= j. To avoid the cumbersome notation ⟨·, ·⟩, let us refer to the Minkowski metric as η. Following the above, the formula (7), but with ⟨γ˙, ˙γ⟩replaced by gμν ˙xμx˙ν.
 - **Transcription note:** clean mathematical typography
 
 ### F79. equation-or-identity · PDF p.511 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{\mu \nu}\frac{1}{2}g^{\lambda \rho} (\partial _{\mu}g_{\rho \nu} + \partial _{\nu}g_{\mu \rho} -\partial _{\rho}g_{\mu \nu} ).
-$$
+```
 
 - **Source transcription:** `μν= 12gλρ(∂μgρν + ∂νgμρ -∂ρgμν).`
 - **Context:** bols Γλ μνby Here, the numbers gμνare the components of the “inverse metric” of g: that is, they are the unique solu-
@@ -1536,9 +1542,11 @@ $$
 
 ### F81. equation-or-identity · PDF p.511 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 R_{\mu \nu \lambda \rho} = g_{\mu \sigma} (\partial _{\rho}Γ^{\sigma}
-$$
+```
 
 - **Source transcription:** `Rμνλρ = gμσ (∂ρΓσ`
 - **Context:** Rμνλρ dxμdxνdxλdxρ with components given by νρΓ σ νρ+ Γ τ
@@ -1556,9 +1564,11 @@ $$
 
 ### F83. definition · PDF p.511 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 -_{\tau \rho}Γ \tau _{\tau \lambda} ).
-$$
+```
 
 - **Source transcription:** `τρ-Γ ττλ).`
 - **Context:** νλ-∂λΓ σ νλΓ σ One can also define the Ricci curvature Rμν dxμdxν,
@@ -1581,7 +1591,7 @@ $$
 $$
 
 - **Source transcription:** `∇λTμν = ∂λTμν -Γσ`
-- **Context:** (16) and on covariant 2-tensors by λμTσν -Γ σ λνTμσ .
+- **Context:** (16) and on covariant 2-tensors by λμTσν -Γ σ λνTμσ.
 - **Transcription note:** clean mathematical typography
 
 ### F86. mathematical-expression · PDF p.511 · `high`
@@ -1591,13 +1601,13 @@ T_{\lambda \mu \sigma \nu} -Γ \sigma
 $$
 
 - **Source transcription:** `λμTσν -Γ σ`
-- **Context:** and on covariant 2-tensors by ∇λTμν = ∂λTμν -Γσ λνTμσ . (17)
+- **Context:** and on covariant 2-tensors by ∇λTμν = ∂λTμν -Γσ λνTμσ. (17)
 - **Transcription note:** clean mathematical typography
 
 ### F87. equation-or-identity · PDF p.511 · `high`
 
 $$
-R_{\mu \nu} = g^{\lambda \rho} R_{\mu \nu \lambda \rho} ,
+R_{\mu \nu} = g^{\lambda \rho} R_{\mu \nu \lambda \rho},
 $$
 
 - **Source transcription:** `Rμν = gλρRμνλρ,`
@@ -1607,7 +1617,7 @@ $$
 ### F88. equation-or-identity · PDF p.511 · `high`
 
 $$
-R = g^{\mu \nu} R_{\mu \nu} .
+R = g^{\mu \nu} R_{\mu \nu}.
 $$
 
 - **Source transcription:** `R = gμνRμν.`
@@ -1657,7 +1667,7 @@ $$
 ### F93. mathematical-expression · PDF p.511 · `high`
 
 $$
-g_{ij} ∼(1 -2\phi /c^{2})\delta _{ij} .
+g_{ij} ∼(1 -2\phi /c^{2})\delta _{ij}.
 $$
 
 - **Source transcription:** `gij ∼(1 -2φ/c2)δij.`
@@ -1686,9 +1696,11 @@ $$
 
 ### F96. equation-or-identity · PDF p.512 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 T_{\mu \nu} =
-$$
+```
 
 - **Source transcription:** `Tμν =`
 - **Context:** Tμν = 0. The equations then simplify to
@@ -1766,9 +1778,11 @@ $$
 
 ### F104. definition · PDF p.513 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \sqrt{}-g \partial _{\mu}(\int-gg^{\mu \nu} \partial _{\nu}).
-$$
+```
 
 - **Source transcription:** `√-g ∂μ(\int-ggμν∂ν).`
 - **Context:** where the d’Alembertian operator is defined by the formula □g = Such coordinates always exist locally and they are tradi-
@@ -1776,9 +1790,11 @@ $$
 
 ### F105. equation-or-identity · PDF p.513 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 □_{g} =
-$$
+```
 
 - **Source transcription:** `□g =`
 - **Context:** formula √-g ∂μ(\int-ggμν∂ν). Such coordinates always exist locally and they are traditionally called harmonic coordinates, although the term
@@ -1806,9 +1822,11 @@ $$
 
 ### F108. definition · PDF p.513 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E_{i} = -\partial _{i}A_{0} -c^{- 1} \partial _{t}A_{i}, and B_{i} =
-$$
+```
 
 - **Source transcription:** `Ei = -∂iA0 -c-1∂tAi, and Bi =`
 - **Context:** an electric field E and a magnetic field B defined on Minkowski space. A 4-potential is a vector field A such j,k=1ϵijk∂jAk. (Here ϵ123 = 1, and ϵijk is totally antisymmetric, i.e., it
@@ -1826,9 +1844,11 @@ $$
 
 ### F110. equation-or-identity · PDF p.513 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 ϵ_{123} =
-$$
+```
 
 - **Source transcription:** `ϵ123 =`
 - **Context:** (Here ϵ123 = 1, and ϵijk is totally antisymmetric, i.e., it
@@ -1837,7 +1857,7 @@ $$
 ### F111. definition · PDF p.513 · `high`
 
 $$
-A = A + (-c^{- 1} \partial _{t}\psi , \partial _{1}\psi , \partial _{2}\psi , \partial _{3}\psi ),
+A = A + (-c^{- 1} \partial _{t}\psi, \partial _{1}\psi, \partial _{2}\psi, \partial _{3}\psi ),
 $$
 
 - **Source transcription:** `A = A + (-c-1∂tψ, ∂1ψ, ∂2ψ, ∂3ψ),`
@@ -2006,9 +2026,11 @@ $$
 
 ### F128. mathematical-expression · PDF p.514 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 m \to 0 as r \to 0.)
-$$
+```
 
 - **Source transcription:** `m →0 as r →0.)`
 - **Context:** is again of the form (22), but with m = m(r) such that not be continued indefinitely. They thus “observe” the breakdown of the geometry of the space-time metric. From the theoretical point of view, a natural problem
@@ -2049,23 +2071,23 @@ $$
 
 ### T1. Theory statement · PDF p.506-516 · `medium`
 
-The definitive form of the equations, R μν - 1 2 Rg μν = 8 πT μν , (1) was attained in November 1915; this was the final act of Einstein’s eight-year struggle to generalize his principle of relativity so as to encompass gravitation, which had been described in the earlier “Newtonian” theory by the Poisson equation ∂ 2 φ ∂x 2 + ∂ 2 φ ∂y 2 + ∂ 2 φ ∂z 2 = 4 πμ (2) for the potential φ and mass density μ .
+The definitive form of the equations, R μν - 1 2 Rg μν = 8 πT μν, (1) was attained in November 1915; this was the final act of Einstein’s eight-year struggle to generalize his principle of relativity so as to encompass gravitation, which had been described in the earlier “Newtonian” theory by the Poisson equation ∂ 2 φ ∂x 2 + ∂ 2 φ ∂y 2 + ∂ 2 φ ∂z 2 = 4 πμ (2) for the potential φ and mass density μ.
 
 ### T2. Theory statement · PDF p.506-516 · `medium`
 
-However, it was Einstein’s profound insight to elevate this invariance to the status of fundamental physical principle, despite its incompatibility with what we now usually call Galilean relativity , which corresponds to taking c →∞ in (3).
+However, it was Einstein’s profound insight to elevate this invariance to the status of fundamental physical principle, despite its incompatibility with what we now usually call Galilean relativity, which corresponds to taking c →∞ in (3).
 
 ### T3. Theory statement · PDF p.506-516 · `medium`
 
-It follows from a celebrated result in partial differential equations known as the strong Huygens principle , applied to (4), that electromagnetic disturbances in vacuum propagate with speed c , which we thus identify as the speed of light.
+It follows from a celebrated result in partial differential equations known as the strong Huygens principle, applied to (4), that electromagnetic disturbances in vacuum propagate with speed c, which we thus identify as the speed of light.
 
 ### T4. Theory statement · PDF p.506-516 · `medium`
 
-A further postulate of the principle of relativity is that physical theories should not allow massive particles to move at speeds (as measured in any frame) greater than or equal to c .
+A further postulate of the principle of relativity is that physical theories should not allow massive particles to move at speeds (as measured in any frame) greater than or equal to c.
 
 ### T5. Theory statement · PDF p.506-516 · `medium`
 
-Branches of Mathematics its underlying geometric structure, namely, that the content of the principle was contained in the metric element - c 2 d t 2 + d x 2 + d y 2 + d z 2 (5) defined on R 4 with coordinates (t, x, y, z) .
+Branches of Mathematics its underlying geometric structure, namely, that the content of the principle was contained in the metric element - c 2 d t 2 + d x 2 + d y 2 + d z 2 (5) defined on R 4 with coordinates (t, x, y, z).
 
 ### T6. Theory statement · PDF p.506-516 · `medium`
 
@@ -2077,11 +2099,11 @@ Relativistic Dynamics and the Unification of Energy, Momentum, and Stress Beside
 
 ### T8. Theory statement · PDF p.506-516 · `high`
 
-This relation arises naturally when one attempts to generalize Newton’s second law m( d v / d t) = f to a relation between 4-vectors in Minkowski space.
+This relation arises naturally when one attempts to generalize Newton’s second law m(d v / d t) = f to a relation between 4-vectors in Minkowski space.
 
 ### T9. Formula / identity · PDF p.506-516 · `medium`
 
-For each point q ∈ R 3 + 1 , the stress-energy-momentum tensor field T gives us a map T : R 4 q × R 4 (9) q → R defined by the formula ∑ T αβ w α ˜ w β .
+For each point q ∈ R 3 + 1, the stress-energy-momentum tensor field T gives us a map T : R 4 q × R 4 (9) q → R defined by the formula ∑ T αβ w α ˜ w β.
 
 ### T10. Theorem · PDF p.506-516 · `high`
 
@@ -2089,7 +2111,7 @@ Integrating (10) between homologous hypersurfaces and applying the Minkowski-spa
 
 ### T11. Theory statement · PDF p.506-516 · `high`
 
-In the case of a perfect fluid, if we close the system (10) by adjoining a conservation law for particle number ∇ α (n u α ) = 0 and postulate constitutive relations between ρ , p , particle number density n , and entropy per particle s , compatible with the laws of thermodynamics, then we arrive at the so-called relativistic Euler equations .
+In the case of a perfect fluid, if we close the system (10) by adjoining a conservation law for particle number ∇ α (n u α) = 0 and postulate constitutive relations between ρ, p, particle number density n, and entropy per particle s, compatible with the laws of thermodynamics, then we arrive at the so-called relativistic Euler equations.
 
 ### T12. Formula / identity · PDF p.506-516 · `medium`
 
@@ -2097,15 +2119,15 @@ In the case of a perfect fluid, if we close the system (10) by adjoining a conse
 
 ### T13. Theory statement · PDF p.506-516 · `medium`
 
-This aspect is what he called the equivalence principle .
+This aspect is what he called the equivalence principle.
 
 ### T14. Theory statement · PDF p.506-516 · `medium`
 
-The easiest setting in which to understand this principle is that of the “test particle” with velocity v (t) in a fixed gravitational field φ .
+The easiest setting in which to understand this principle is that of the “test particle” with velocity v (t) in a fixed gravitational field φ.
 
 ### T15. Theory statement · PDF p.506-516 · `high`
 
-In this case, we have that the classical gravitational force is given by f = - m ∇ φ , and we may rewrite Newton’s second law m( d v / d t) = f as d v d t = -∇ φ.
+In this case, we have that the classical gravitational force is given by f = - m ∇ φ, and we may rewrite Newton’s second law m(d v / d t) = f as d v d t = -∇ φ.
 
 ### T16. Theory statement · PDF p.506-516 · `medium`
 
@@ -2117,7 +2139,7 @@ As he understood it, this meant that all objects that appear should transform as
 
 ### T18. Formula / identity · PDF p.506-516 · `medium`
 
-Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors v q at a point q as timelike , null , or spacelike and to define proper times of world lines γ(s) = (x 0 (s), x 1 (s), x 2 (s), x 3 (s)) by the formula (7), but with ⟨ γ ˙ , ˙ γ ⟩ replaced by g μν ˙ x μ x ˙ ν .
+Just as with the Minkowski metric, the bilinear form g permits us to classify nonzero vectors v q at a point q as timelike, null, or spacelike and to define proper times of world lines γ(s) = (x 0 (s), x 1 (s), x 2 (s), x 3 (s)) by the formula (7), but with ⟨ γ ˙, ˙ γ ⟩ replaced by g μν ˙ x μ x ˙ ν.
 
 ### T19. Formula / identity · PDF p.506-516 · `medium`
 
@@ -2125,7 +2147,7 @@ In view of Minkowski’s formulation of the special relativity principle as the 
 
 ### T20. Theory statement · PDF p.506-516 · `medium`
 
-It is the principle that the equations of physics refer to the space-time coordinates only via geometric quantities naturally associated with g .
+It is the principle that the equations of physics refer to the space-time coordinates only via geometric quantities naturally associated with g.
 
 ### T21. Theory statement · PDF p.506-516 · `medium`
 
@@ -2133,7 +2155,7 @@ These considerations give a concrete realization to the equivalence principle in
 
 ### T22. Formula / identity · PDF p.506-516 · `medium`
 
-Finally, it is important to remark that for a general metric g , the identity (18) does not imply global conservation laws (11) for “total energy” and “total momentum.” Such laws hold only if g has symmetries.
+Finally, it is important to remark that for a general metric g, the identity (18) does not imply global conservation laws (11) for “total energy” and “total momentum.” Such laws hold only if g has symmetries.
 
 ### T23. Formula / identity · PDF p.506-516 · `medium`
 
@@ -2141,11 +2163,11 @@ We can do this for new coordinate systems whose coordinate transformations diffe
 
 ### T24. Formula / identity · PDF p.506-516 · `medium`
 
-Specifically, one requires the coordinate functions x α to satisfy the wave equation □ g x α = 0, where the d’Alembertian operator is defined by the formula √- g ∂ μ ( ∫ - gg μν ∂ ν ). □ g = Such coordinates always exist locally and they are traditionally called harmonic coordinates , although the term wave coordinates would perhaps be more appropriate.
+Specifically, one requires the coordinate functions x α to satisfy the wave equation □ g x α = 0, where the d’Alembertian operator is defined by the formula √- g ∂ μ (∫ - gg μν ∂ ν). □ g = Such coordinates always exist locally and they are traditionally called harmonic coordinates, although the term wave coordinates would perhaps be more appropriate.
 
 ### T25. Formula / identity · PDF p.506-516 · `medium`
 
-(Here ϵ 123 = 1, and ϵ ijk is totally antisymmetric, i.e., it transforms to its negative under permutation of any two indices.) If one wishes to view A as the fundamental physical object, then one notices that if A is replaced by the field ˜ A , defined by the formula ˜ A = A + ( - c - 1 ∂ t ψ, ∂ 1 ψ, ∂ 2 ψ, ∂ 3 ψ), where ψ is an arbitrary function, then ˜ A is also a 4- potential for E and B .
+(Here ϵ 123 = 1, and ϵ ijk is totally antisymmetric, i.e., it transforms to its negative under permutation of any two indices.) If one wishes to view A as the fundamental physical object, then one notices that if A is replaced by the field ˜ A, defined by the formula ˜ A = A + (- c - 1 ∂ t ψ, ∂ 1 ψ, ∂ 2 ψ, ∂ 3 ψ), where ψ is an arbitrary function, then ˜ A is also a 4- potential for E and B.
 
 ### T26. Theorem · PDF p.506-516 · `high`
 
@@ -2169,7 +2191,7 @@ Branches of Mathematics fact is related to the celebrated positive energy theore
 
 ### T31. Theory statement · PDF p.506-516 · `medium`
 
-This is sometimes known as the Copernican principle .
+This is sometimes known as the Copernican principle.
 
 
 ## Mathematical concept inventory
@@ -2347,7 +2369,7 @@ This is sometimes known as the Copernican principle .
 - **Graph node:** `section-core-axiom-2-3-relations-a58f68b`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 513
-> ern language, a solution to the Einstein vacuum equations (say) is an equivalence class [I.2 §2.3] of spacetimes ( M , g) , where two space-times are equivalent if
+> ern language, a solution to the Einstein vacuum equations (say) is an equivalence class [I.2 §2.3] of spacetimes (M, g), where two space-times are equivalent if
 
 ### R3. Riemannian Metrics (I.3 §6.10)
 

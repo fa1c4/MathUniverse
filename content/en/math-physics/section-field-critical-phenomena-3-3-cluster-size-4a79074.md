@@ -106,7 +106,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Cluster Size：complete mathematical theory card
+# Cluster Size: complete mathematical theory card
 
 > 中文: **Cluster Size**
 
@@ -132,12 +132,12 @@ To continue the analogy with branching processes, let P k (p) denote the probabi
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. inequality · PDF p.684 · `high`
 
 $$
-\chi (p) ∼ 1cn/|_{1}\varepsilon _{/}|_{3} if \varepsilon < 0,
+\chi (p) ∼ 1cn/|_{1}\varepsilon _{/}|_{3} \text{if} \varepsilon < 0,
 $$
 
 - **Source transcription:** `χ(p) ∼1cn/|1ε/|3if ε < 0,`
@@ -147,7 +147,7 @@ $$
 ### F2. inequality · PDF p.684 · `high`
 
 $$
-if \varepsilon > \varepsilon = 0 0,,
+\text{if} \varepsilon > \varepsilon = 0 0,,
 $$
 
 - **Source transcription:** `if ε > ε = 0 0,,`
@@ -156,9 +156,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.684 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k).
-$$
+```
 
 - **Source transcription:** `k).`
 - **Context:** if ε > 0, √ Other Thresholds
@@ -169,7 +171,7 @@ $$
 
 ### T1. Formula / identity · PDF p.684 · `medium`
 
-If we fix a value of ε , set p = p c ( 1 + ε) , and let n tend to infinity, it turns out that the behavior of χ(p) is described by the formula ⎧ ⎪⎪⎪⎨ 1 / | ε | if ε < 0 , cn 1 / 3 χ(p) ∼ if ε = 0 , ⎪⎪⎪⎩ 4 ε 2 n if ε > 0 , where c is a constant.
+If we fix a value of ε, set p = p c (1 + ε), and let n tend to infinity, it turns out that the behavior of χ(p) is described by the formula ⎧ ⎪⎪⎪⎨ 1 / | ε | if ε < 0, cn 1 / 3 χ(p) ∼ if ε = 0, ⎪⎪⎪⎩ 4 ε 2 n if ε > 0, where c is a constant.
 
 
 ## Mathematical concept inventory

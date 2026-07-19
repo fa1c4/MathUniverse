@@ -26,8 +26,7 @@ objects:
 - critical exponents
 - universal
 - graph
-- ver-
-- tices
+- vertices
 - edges
 - networks
 - nodes
@@ -43,8 +42,7 @@ objects:
 - limiting
 - distribution
 - subcritical phase
-- supercriti-
-- cal phase
+- supercritical phase
 - porosity parameter
 - any
 - correlation length
@@ -79,8 +77,7 @@ keywords:
 - critical exponents
 - universal
 - graph
-- ver-
-- tices
+- vertices
 - edges
 - networks
 - nodes
@@ -96,8 +93,7 @@ keywords:
 - limiting
 - distribution
 - subcritical phase
-- supercriti-
-- cal phase
+- supercritical phase
 - porosity parameter
 - any
 - correlation length
@@ -117,18 +113,14 @@ keywords:
 - crossing
 - probability
 - not
-- configu-
-- ration
-- magnetiza-
-- thermodynamic
+- configuration
+- magnetizathermodynamic
 - tion
 - limit
-- Boltzmann fac-
-- tor
+- Boltzmann factor
 - partition function
 - spontaneous magnetization
-- magnetic susceptibil-
-- ity
+- magnetic susceptibility
 - every
 - Curie-Weiss model
 - mean field
@@ -141,8 +133,7 @@ keywords:
 - Discrete Structures
 - Random
 - Graphs
-- Classical Equilibrium Statistical Me-
-- chanics
+- Classical Equilibrium Statistical Mechanics
 - Lectures on Probability Theory and
 - Statistics. École d’Eté de Probabilités de Saint-Flour XXXII—
 - follows
@@ -453,7 +444,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Probabilistic Models of Critical Phenomena：complete mathematical theory card
+# Probabilistic Models of Critical Phenomena: complete mathematical theory card
 
 > 中文: **临界现象的概率模型**
 
@@ -488,42 +479,42 @@ If p = 0, then no offspring are born, and the family tree always consists of the
 - **Chinese term:** 非
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-P k (p c ) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c ) behaves essentially like 2 / πk when k is large.
+P k (p c) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c) behaves essentially like 2 / πk when k is large.
 
 ### D4. critical exponents
 
 - **Chinese term:** 临界指数
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-They are called critical exponents , and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
+They are called critical exponents, and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
 
 ### D5. connected
 
 - **Chinese term:** connected
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-(If the vertices are represented by points and the edges by lines, then a path is a way of getting from x to y by traveling along the lines.) If x and y are joined by a path, then they are said to be connected .
+(If the vertices are represented by points and the edges by lines, then a path is a way of getting from x to y by traveling along the lines.) If x and y are joined by a path, then they are said to be connected.
 
 ### D6. connected
 
 - **Chinese term:** connected
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-Branches of Mathematics from 1, the value it takes when no edges are present and every cluster consists of a single vertex, to n , when there is just one connected cluster consisting of all the vertices.
+Branches of Mathematics from 1, the value it takes when no edges are present and every cluster consists of a single vertex, to n, when there is just one connected cluster consisting of all the vertices.
 
 ### D7. neighbors
 
 - **Chinese term:** neighbors
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-This means the number of neighbors of x , that is, other vertices that are directly linked to x by a single edge.
+This means the number of neighbors of x, that is, other vertices that are directly linked to x by a single edge.
 
 ### D8. subcritical phase
 
 - **Chinese term:** subcritical 相
 - **Evidence:** PDF p.680-693; confidence `high`
 
-The small clusters present for p < p c correspond to what is called a subcritical phase , whereas in the so-called supercritical phase , where p > p c , there is a “giant cluster” whose size is of the same order of magnitude as the entire graph (see figure 4).
+The small clusters present for p < p c correspond to what is called a subcritical phase, whereas in the so-called supercritical phase, where p > p c, there is a “giant cluster” whose size is of the same order of magnitude as the entire graph (see figure 4).
 
 ### D9. probability
 
@@ -537,63 +528,63 @@ To continue the analogy with branching processes, let P k (p) denote the probabi
 - **Chinese term:** Definition 10
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-A d -dimensional medium can be modeled with the help of the infinite d -dimensional lattice Z d , which consists of all points x of the form (x 1 , . . . , x d ) , where each x i is an integer.
+A d -dimensional medium can be modeled with the help of the infinite d -dimensional lattice Z d, which consists of all points x of the form (x 1,..., x d), where each x i is an integer.
 
 ### D11. correlation length
 
 - **Chinese term:** correlation length
 - **Evidence:** PDF p.680-693; confidence `high`
 
-The number ξ(p) is called the correlation length .
+The number ξ(p) is called the correlation length.
 
 ### D12. scaling relations
 
 - **Chinese term:** 标度关系
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-In view of this, it is important to be aware of a prediction from theoretical physics that the exponents are not independent, but are related to each other by what are called scaling relations .
+In view of this, it is important to be aware of a prediction from theoretical physics that the exponents are not independent, but are related to each other by what are called scaling relations.
 
 ### D13. connected
 
 - **Chinese term:** connected
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-The connected cluster of a vertex x consists of the vertex x itself together with those occupied vertices that can be reached by a path that starts at x , travels along edges in the graph, and visits only occupied vertices.
+The connected cluster of a vertex x consists of the vertex x itself together with those occupied vertices that can be reached by a path that starts at x, travels along edges in the graph, and visits only occupied vertices.
 
 ### D14. conformally invariant
 
 - **Chinese term:** conformally invariant
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s . conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
+The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s. conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
 
 ### D15. ration
 
 - **Chinese term:** ration
 - **Evidence:** PDF p.680-693; confidence `high`
 
-The particular number chosen at x is denoted σ x , and a collection of choices, one for each x in the lattice, is called a configuration of the Ising model.
+The particular number chosen at x is denoted σ x, and a collection of choices, one for each x in the lattice, is called a configuration of the Ising model.
 
 ### D16. tices
 
 - **Chinese term:** tices
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-If there is no external field, the energy of σ consists of the sum, taken over all pairs of neighboring vertices ⟨ x, y ⟩ , of the quantity - σ x σ y .
+If there is no external field, the energy of σ consists of the sum, taken over all pairs of neighboring vertices ⟨ x, y ⟩, of the quantity - σ x σ y.
 
 ### D17. tion
 
 - **Chinese term:** tion
 - **Evidence:** PDF p.680-693; confidence `high`
 
-The magnetization M(h, T) is defined to be the expected value of the spin σ x at a given vertex x .
+The magnetization M(h, T) is defined to be the expected value of the spin σ x at a given vertex x.
 
 ### D18. magnetic susceptibil-
 
 - **Chinese term:** magnetic susceptibil
 - **Evidence:** PDF p.680-693; confidence `high`
 
-For T > T c , the magnetic susceptibil- T < T c ity , denoted χ(T) , is defined to be the rate of change of T = T c M(h, T) with respect to h , at h = 0.
+For T > T c, the magnetic susceptibil- T < T c ity, denoted χ(T), is defined to be the rate of change of T = T c M(h, T) with respect to h, at h = 0.
 
 ### D19. tion
 
@@ -607,21 +598,21 @@ Mean-Field Theory for d ⩾ 4 5.5 Two modifications of the Ising model are relat
 - **Chinese term:** Curie-Weiss 模型
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-In the latter, known as the Curie-Weiss model , each spin interacts equally with all the other spins, or, put another way, each spin feels the mean field of all the other spins.
+In the latter, known as the Curie-Weiss model, each spin interacts equally with all the other spins, or, put another way, each spin feels the mean field of all the other spins.
 
 ### D21. critical exponents
 
 - **Chinese term:** 临界指数
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-In each of these modifications, the critical exponents take on the so-called mean-field values β = 1 2 , γ = 1 , δ = 3 .
+In each of these modifications, the critical exponents take on the so-called mean-field values β = 1 2, γ = 1, δ = 3.
 
 ### D22. probability
 
 - **Chinese term:** 概率论
 - **Evidence:** PDF p.680-693; confidence `medium`
 
-A percolation configuration consists of a random subgraph of a given graph (usually a lattice as in the examples earlier), with edges included independently with probability p .
+A percolation configuration consists of a random subgraph of a given graph (usually a lattice as in the examples earlier), with edges included independently with probability p.
 
 ### D23. ration
 
@@ -633,12 +624,12 @@ A configuration of the Ising model consists of an assignment of values ± 1 to s
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. probability · PDF p.681 · `high`
 
 $$
-p^{10} (1 -p)^{12} .
+p^{10} (1 -p)^{12}.
 $$
 
 - **Source transcription:** `p10(1 -p)12.`
@@ -647,9 +638,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.681 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta (0) =
-$$
+```
 
 - **Source transcription:** `θ(0) =`
 - **Context:** between the two extremes θ(0) = 0 and θ(1) = 1?
@@ -657,9 +650,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.681 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta (1) =
-$$
+```
 
 - **Source transcription:** `θ(1) =`
 - **Context:** between the two extremes θ(0) = 0 and θ(1) = 1?
@@ -677,9 +672,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.681 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta (p) =
-$$
+```
 
 - **Source transcription:** `θ(p) =`
 - **Context:** ⎪⎪⎨ 2, ⎪⎪⎩ if p ⩾1
@@ -717,9 +714,11 @@ $$
 
 ### F9. limit · PDF p.681 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , P_{k}(p)
-$$
+```
 
 - **Source transcription:** `, Pk(p)`
 - **Context:** ticular, when p > pc, Pk(p) approaches a positive limit
@@ -737,9 +736,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.682 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 P_{k}(p
-$$
+```
 
 - **Source transcription:** `Pk(p`
 - **Context:** In other words, Pk(pc) behaves essentially like 2/
@@ -788,7 +789,7 @@ $$
 ### F16. mathematical-expression · PDF p.682 · `high`
 
 $$
-P_{k}(p_{c}) ∼C_{2}k^{- 1 /\delta} ,
+P_{k}(p_{c}) ∼C_{2}k^{- 1 /\delta},
 $$
 
 - **Source transcription:** `Pk(pc) ∼C2k-1/δ,`
@@ -798,7 +799,7 @@ $$
 ### F17. mathematical-expression · PDF p.682 · `high`
 
 $$
-k \to \infty ,
+k \to \infty,
 $$
 
 - **Source transcription:** `k →∞,`
@@ -818,7 +819,7 @@ $$
 ### F19. mathematical-expression · PDF p.682 · `high`
 
 $$
-\chi (p) ∼C_{3}(p_{c} -p)^{- \gamma} ,
+\chi (p) ∼C_{3}(p_{c} -p)^{- \gamma},
 $$
 
 - **Source transcription:** `χ(p) ∼C3(pc -p)-γ,`
@@ -837,9 +838,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.682 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \beta = 1, \delta =
-$$
+```
 
 - **Source transcription:** `β = 1, δ =`
 - **Context:** values are β = 1, δ = 2, and γ = 1. They are called
@@ -887,9 +890,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.683 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 1/(n-1)
-$$
+```
 
 - **Source transcription:** `= 1/(n-1)`
 - **Context:** suggests that pc = 1/(n-1) will be a critical value, with
@@ -908,7 +913,7 @@ $$
 ### F28. equation-or-identity · PDF p.683 · `high`
 
 $$
--1 and +1, then \varepsilon = p(n -1) -1. Since p(n -1)
+-1 \text{and} +1, \text{then} \varepsilon = p(n -1) -1. \text{since} p(n -1)
 $$
 
 - **Source transcription:** `-1 and +1, then ε = p(n -1) -1. Since p(n -1)`
@@ -978,7 +983,7 @@ $$
 ### F35. inequality · PDF p.684 · `high`
 
 $$
-\chi (p) ∼ 1cn/|_{1}\varepsilon _{/}|_{3} if \varepsilon < 0,
+\chi (p) ∼ 1cn/|_{1}\varepsilon _{/}|_{3} \text{if} \varepsilon < 0,
 $$
 
 - **Source transcription:** `χ(p) ∼1cn/|1ε/|3if ε < 0,`
@@ -988,7 +993,7 @@ $$
 ### F36. inequality · PDF p.684 · `high`
 
 $$
-if \varepsilon > \varepsilon = 0 0,,
+\text{if} \varepsilon > \varepsilon = 0 0,,
 $$
 
 - **Source transcription:** `if ε > ε = 0 0,,`
@@ -1027,9 +1032,11 @@ $$
 
 ### F40. mathematical-expression · PDF p.684 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , P_{k}(p)
-$$
+```
 
 - **Source transcription:** `, Pk(p)`
 - **Context:** ever, at the critical point p = pc, Pk(p) decays like
@@ -1037,9 +1044,11 @@ $$
 
 ### F41. mathematical-expression · PDF p.684 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 k).
-$$
+```
 
 - **Source transcription:** `k).`
 - **Context:** if ε > 0, √ Other Thresholds
@@ -1047,9 +1056,11 @@ $$
 
 ### F42. equation-or-identity · PDF p.684 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = (1/n)
-$$
+```
 
 - **Source transcription:** `= (1/n)`
 - **Context:** has a sharp threshold, at pconn = (1/n) log n, in the
@@ -1088,11 +1099,11 @@ $$
 ### F46. mathematical-expression · PDF p.685 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **Source transcription:** `(x1, . . . , xd)`
-- **Context:** (x1, . . . , xd), where each xi is an integer. This set can
+- **Source transcription:** `(x1,..., xd)`
+- **Context:** (x1,..., xd), where each xi is an integer. This set can
 - **Transcription note:** clean mathematical typography
 
 ### F47. mathematical-expression · PDF p.685 · `medium`
@@ -1147,9 +1158,11 @@ $$
 
 ### F52. equation-or-identity · PDF p.685 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \theta (p) =
-$$
+```
 
 - **Source transcription:** `θ(p) =`
 - **Context:** connected cluster somewhere in Zd, while when θ(p) =
@@ -1168,7 +1181,7 @@ $$
 ### F54. mathematical-expression · PDF p.686 · `high`
 
 $$
-k \to \infty .
+k \to \infty.
 $$
 
 - **Source transcription:** `k →∞.`
@@ -1218,20 +1231,20 @@ $$
 ### F59. mathematical-expression · PDF p.686 · `high`
 
 $$
-|x -y| \to \infty ,
+|x -y| \to \infty,
 $$
 
 - **Source transcription:** `|x -y| →∞,`
-- **Context:** τpc(x, y) ∼C |x -y|d-2+η , γ + 2β = β(δ + 1), dν = γ + 2β.
+- **Context:** τpc(x, y) ∼C |x -y|d-2+η, γ + 2β = β(δ + 1), dν = γ + 2β.
 - **Transcription note:** clean mathematical typography
 
 ### F60. mathematical-expression · PDF p.686 · `high`
 
 $$
-|x -y|^{d - 2 + \eta} ,
+|x -y|^{d - 2 + \eta},
 $$
 
-- **Source transcription:** `|x -y|d-2+η ,`
+- **Source transcription:** `|x -y|d-2+η,`
 - **Context:** c, τpc(x, y) ∼C as |x -y| →∞, γ + 2β = β(δ + 1),
 - **Transcription note:** clean mathematical typography
 
@@ -1242,13 +1255,13 @@ $$
 $$
 
 - **Source transcription:** `τpc(x, y) ∼C`
-- **Context:** as p →pc, |x -y|d-2+η , as |x -y| →∞,
+- **Context:** as p →pc, |x -y|d-2+η, as |x -y| →∞,
 - **Transcription note:** clean mathematical typography
 
 ### F62. equation-or-identity · PDF p.686 · `high`
 
 $$
-d\nu = \gamma + 2\beta .
+d\nu = \gamma + 2\beta.
 $$
 
 - **Source transcription:** `dν = γ + 2β.`
@@ -1258,7 +1271,7 @@ $$
 ### F63. equation-or-identity · PDF p.686 · `high`
 
 $$
-\gamma = (2 -\eta )\nu ,
+\gamma = (2 -\eta )\nu,
 $$
 
 - **Source transcription:** `γ = (2 -η)ν,`
@@ -1272,7 +1285,7 @@ $$
 $$
 
 - **Source transcription:** `γ + 2β = β(δ + 1),`
-- **Context:** |x -y|d-2+η , as |x -y| →∞, dν = γ + 2β. Universality
+- **Context:** |x -y|d-2+η, as |x -y| →∞, dν = γ + 2β. Universality
 - **Transcription note:** clean mathematical typography
 
 ### F65. mathematical-expression · PDF p.686 · `high`
@@ -1298,7 +1311,7 @@ $$
 ### F67. mathematical-expression · PDF p.686 · `high`
 
 $$
-\chi (p) ∼C(p_{c} -p)^{- \gamma} ,
+\chi (p) ∼C(p_{c} -p)^{- \gamma},
 $$
 
 - **Source transcription:** `χ(p) ∼C(pc -p)-γ,`
@@ -1347,9 +1360,11 @@ $$
 
 ### F72. equation-or-identity · PDF p.687 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \gamma =^{43} \delta =^{91} \nu =^{4} \eta =
-$$
+```
 
 - **Source transcription:** `γ =43δ =91ν =4η =`
 - **Context:** ment, that the critical exponents exist and take the remarkable values 24. β =
@@ -1407,9 +1422,11 @@ $$
 
 ### F78. mathematical-expression · PDF p.689 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {-1, 1}.)
-$$
+```
 
 - **Source transcription:** `{-1, 1}.)`
 - **Context:** a function from the lattice to the set {-1, 1}.)
@@ -1447,9 +1464,11 @@ $$
 
 ### F82. equation-or-identity · PDF p.690 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E(\sigma ) = -
-$$
+```
 
 - **Source transcription:** `E(σ) = -`
 - **Context:** σxσy -h σx, which of these two competing considerations will prex
@@ -1478,10 +1497,10 @@ $$
 ### F85. probability · PDF p.690 · `high`
 
 $$
-P(\sigma ) =Z1e^{- E(\sigma )/T} ,
+P(\sigma ) =Z1e^{- E(\sigma )/T},
 $$
 
-- **Source transcription:** `P(σ) =Z1e-E(σ)/T ,`
+- **Source transcription:** `P(σ) =Z1e-E(σ)/T,`
 - **Context:** represents the temperature. Thus, the probability is are overwhelmingly more likely (because their energy is lower), and the magnetization satisfies where the normalization constant, or partition function,
 - **Transcription note:** clean mathematical typography
 
@@ -1508,7 +1527,7 @@ $$
 ### F88. inequality · PDF p.690 · `high`
 
 $$
-if h h > = 0 0,.
+\text{if} h h > = 0 0,.
 $$
 
 - **Source transcription:** `if h h > = 0 0,.`
@@ -1518,7 +1537,7 @@ $$
 ### F89. definition · PDF p.690 · `high`
 
 $$
-Z =^{- E(\sigma )/T} ,
+Z =^{- E(\sigma )/T},
 $$
 
 - **Source transcription:** `Z =-E(σ)/T,`
@@ -1557,9 +1576,11 @@ $$
 
 ### F93. equation-or-identity · PDF p.690 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M_{+}(0) =
-$$
+```
 
 - **Source transcription:** `M+(0) =`
 - **Context:** how small the external field becomes, so M+(0) = 1. On
@@ -1568,7 +1589,7 @@ $$
 ### F94. definition · PDF p.691 · `high`
 
 $$
-\chi (T) ∼C(T -T_{c})^{- \gamma} ,
+\chi (T) ∼C(T -T_{c})^{- \gamma},
 $$
 
 - **Source transcription:** `χ(T) ∼C(T -Tc)-γ,`
@@ -1588,7 +1609,7 @@ $$
 ### F96. mathematical-expression · PDF p.691 · `high`
 
 $$
-M(h, T_{c}) ∼Ch^{1 /\delta} ,
+M(h, T_{c}) ∼Ch^{1 /\delta},
 $$
 
 - **Source transcription:** `M(h, Tc) ∼Ch1/δ,`
@@ -1647,9 +1668,11 @@ $$
 
 ### F102. mathematical-expression · PDF p.691 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M_{+}(T
-$$
+```
 
 - **Source transcription:** `M+(T`
 - **Context:** ature, which is to say that M+(Tc) = 0. It is believed that
@@ -1708,17 +1731,17 @@ $$
 ### F108. equation-or-identity · PDF p.692 · `high`
 
 $$
-P(\sigma ) =Z1e^{- E(\sigma )/T} ,
+P(\sigma ) =Z1e^{- E(\sigma )/T},
 $$
 
-- **Source transcription:** `P(σ) =Z1e-E(σ)/T ,`
+- **Source transcription:** `P(σ) =Z1e-E(σ)/T,`
 - **Context:** to a Boltzmann factor, namely the random-cluster model. The latter provides a unified for the Ising and Potts models. where the partition function Z is once again there to
 - **Transcription note:** clean mathematical typography
 
 ### F109. mathematical-expression · PDF p.692 · `high`
 
 $$
-p_{S \subset G}^{| S |} (1 -p)^{| G \ S |} q^{n(S)} .
+p_{S \subset G}^{| S |} (1 -p)^{| G \ S |} q^{n(S)}.
 $$
 
 - **Source transcription:** `S⊂Gp|S|(1 -p)|G\S|qn(S).`
@@ -1727,9 +1750,11 @@ $$
 
 ### F110. mathematical-expression · PDF p.692 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 G, |S|
-$$
+```
 
 - **Source transcription:** `G, |S|`
 - **Context:** be obtained by deleting edges from G, |S| is the number
@@ -1737,9 +1762,11 @@ $$
 
 ### F111. mathematical-expression · PDF p.692 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 S, |G\S|
-$$
+```
 
 - **Source transcription:** `S, |G\S|`
 - **Context:** of edges in S, |G\S| is the number of edges deleted from
@@ -1758,7 +1785,7 @@ $$
 ### F113. equation-or-identity · PDF p.692 · `high`
 
 $$
-p = 1 -e^{- 1 /T} .
+p = 1 -e^{- 1 /T}.
 $$
 
 - **Source transcription:** `p = 1 -e-1/T.`
@@ -1770,19 +1797,19 @@ $$
 
 ### T1. Theorem · PDF p.680-693 · `high`
 
-The theory of critical phenomena is now guided to a large degree by a profound insight from physics known as universality , which, at present, is more of a philosophy than a mathematical theorem.
+The theory of critical phenomena is now guided to a large degree by a profound insight from physics known as universality, which, at present, is more of a philosophy than a mathematical theorem.
 
 ### T2. Formula / identity · PDF p.680-693 · `medium`
 
-P k (p c ) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c ) behaves essentially like 2 / πk when k is large.
+P k (p c) ∼ The symbol “ ∼ ” denotes asymptotic behavior, and means that the ratio of the leftand right-hand sides in the above formula goes to 1 as k goes to infinity. √ In other words, P k (p c) behaves essentially like 2 / πk when k is large.
 
 ### T3. Theory statement · PDF p.680-693 · `medium`
 
-A calculation shows that ⎧ ⎪⎨ if p < 1 2 , 1 - 2 p χ(p) = ⎪⎩ if p ⩾ 1 2 . ∞ In particular, the average family size becomes infinite at the same critical value p c = 1 2 above which the probability of an infinite family ceases to be zero.
+A calculation shows that ⎧ ⎪⎨ if p < 1 2, 1 - 2 p χ(p) = ⎪⎩ if p ⩾ 1 2. ∞ In particular, the average family size becomes infinite at the same critical value p c = 1 2 above which the probability of an infinite family ceases to be zero.
 
 ### T4. Theory statement · PDF p.680-693 · `high`
 
-They are called critical exponents , and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
+They are called critical exponents, and they are universal in the sense that they do not depend on the precise form of the law that governs how the individual organisms reproduce.
 
 ### T5. Formula / identity · PDF p.680-693 · `medium`
 
@@ -1790,23 +1817,23 @@ The A in the above formula is not a constant but a certain random variable that 
 
 ### T6. Formula / identity · PDF p.680-693 · `medium`
 
-When ε = 0 and n is large, the formula will tell us, for any a < b , the approximate probability that N lies between an 2 / 3 and bn 2 / 3 .
+When ε = 0 and n is large, the formula will tell us, for any a < b, the approximate probability that N lies between an 2 / 3 and bn 2 / 3.
 
 ### T7. Formula / identity · PDF p.680-693 · `medium`
 
-If we fix a value of ε , set p = p c ( 1 + ε) , and let n tend to infinity, it turns out that the behavior of χ(p) is described by the formula ⎧ ⎪⎪⎪⎨ 1 / | ε | if ε < 0 , cn 1 / 3 χ(p) ∼ if ε = 0 , ⎪⎪⎪⎩ 4 ε 2 n if ε > 0 , where c is a constant.
+If we fix a value of ε, set p = p c (1 + ε), and let n tend to infinity, it turns out that the behavior of χ(p) is described by the formula ⎧ ⎪⎪⎪⎨ 1 / | ε | if ε < 0, cn 1 / 3 χ(p) ∼ if ε = 0, ⎪⎪⎪⎩ 4 ε 2 n if ε > 0, where c is a constant.
 
 ### T8. Theory statement · PDF p.680-693 · `medium`
 
-Using the fact that θ(p) is the probability that any particular vertex lies in an infinite cluster, it can be shown that when θ(p) > 0 there must be an infinite connected cluster somewhere in Z d , while when θ(p) = 0 there will not be one.
+Using the fact that θ(p) is the probability that any particular vertex lies in an infinite cluster, it can be shown that when θ(p) > 0 there must be an infinite connected cluster somewhere in Z d, while when θ(p) = 0 there will not be one.
 
 ### T9. Theory statement · PDF p.680-693 · `medium`
 
-A deeper argument shows that when p > p c there must be exactly one infinite cluster; infinite clusters cannot coexist on Z d .
+A deeper argument shows that when p > p c there must be exactly one infinite cluster; infinite clusters cannot coexist on Z d.
 
 ### T10. Theory statement · PDF p.680-693 · `medium`
 
-It is conceivable that χ(p) could be infinite also for some values of p less than p c , since infinite expectation is in principle compatible with θ(p) = 0.
+It is conceivable that χ(p) could be infinite also for some values of p less than p c, since infinite expectation is in principle compatible with θ(p) = 0.
 
 ### T11. Theorem · PDF p.680-693 · `high`
 
@@ -1814,11 +1841,11 @@ However, it is a nontrivial and important theorem of the subject that this is no
 
 ### T12. Theory statement · PDF p.680-693 · `high`
 
-At the critical point, this exponential decay is predicted to be replaced by a power-law decay involving a number δ , which is another critical exponent: P k (p c ) ∼ Ck - 1 /δ as k →∞ .
+At the critical point, this exponential decay is predicted to be replaced by a power-law decay involving a number δ, which is another critical exponent: P k (p c) ∼ Ck - 1 /δ as k →∞.
 
 ### T13. Theory statement · PDF p.680-693 · `high`
 
-It is predicted that τ p c (x, y) decays instead via a power law, traditionally written in the form τ p c (x, y) ∼ C | x - y | d - 2 + η , as | x - y | →∞ , for yet another critical exponent η .
+It is predicted that τ p c (x, y) decays instead via a power law, traditionally written in the form τ p c (x, y) ∼ C | x - y | d - 2 + η, as | x - y | →∞, for yet another critical exponent η.
 
 ### T14. Theorem · PDF p.680-693 · `high`
 
@@ -1826,7 +1853,7 @@ The remarkable riemann mapping theorem [V.34] states that any two simply connect
 
 ### T15. Formula / identity · PDF p.680-693 · `medium`
 
-The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s . conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
+The statement that the critical crossing probability is s Side = 1 Figure 8 For the equilateral triangle of unit side length, Cardy’s formula asserts that the limiting critical crossing probability shown is simply the length s. conformally invariant means that if one region with two specified boundary arcs is mapped to another region by a conformal transformation, then the critical crossing probability between the images of the arcs in the new region is identical to the crossing probability of the original region.
 
 ### T16. Formula / identity · PDF p.680-693 · `medium`
 
@@ -1846,11 +1873,11 @@ Using the special symmetries of this particular model, Smirnov proved that the l
 
 ### T20. Theory statement · PDF p.680-693 · `medium`
 
-The symmetry between up and down implies that M( - h, T) = - M(h, T) (i.e., reversing the external field reverses the magnetization) for all h and T .
+The symmetry between up and down implies that M(- h, T) = - M(h, T) (i.e., reversing the external field reverses the magnetization) for all h and T.
 
 ### T21. Formula / identity · PDF p.680-693 · `medium`
 
-S ⊂ G In this formula, the sum is over all subgraphs S that can be obtained by deleting edges from G , | S | is the number of edges in S , | G \ S | is the number of edges deleted from G to obtain S , n(S) is the number of distinct connected clusters of S , and p is related to the temperature by p = 1 - e - 1 /T .
+S ⊂ G In this formula, the sum is over all subgraphs S that can be obtained by deleting edges from G, | S | is the number of edges in S, | G \ S | is the number of edges deleted from G to obtain S, n(S) is the number of distinct connected clusters of S, and p is related to the temperature by p = 1 - e - 1 /T.
 
 ### T22. Theorem · PDF p.680-693 · `high`
 

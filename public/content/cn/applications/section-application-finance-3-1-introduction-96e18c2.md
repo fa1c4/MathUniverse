@@ -131,7 +131,7 @@ formula_confidence: {}
 
 **原文严谨表述：**
 
-> (A risk that can be canceled out by other risks that have a tendency to move in the opposite direction is called diversifiable .) The control of risk becomes particularly important when dealing with portfolios of derivatives, which are often of zero value initially but which can very quickly change value.
+> (A risk that can be canceled out by other risks that have a tendency to move in the opposite direction is called diversifiable.) The control of risk becomes particularly important when dealing with portfolios of derivatives, which are often of zero value initially but which can very quickly change value.
 
 
 ## 完整公式与数学表达式

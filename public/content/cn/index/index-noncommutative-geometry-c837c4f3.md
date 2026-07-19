@@ -96,7 +96,7 @@ relations:
 
 ### PDF p.295 / book p.272
 
-> One a b a b a b Δ = ⊗ . approach to noncommutative geometry is discussed c d c d c d in operator algebras [IV.15 §5].
+> One a b a b a b Δ = ⊗. approach to noncommutative geometry is discussed c d c d c d in operator algebras [IV.15 §5].
 
 ## 关联知识卡
 

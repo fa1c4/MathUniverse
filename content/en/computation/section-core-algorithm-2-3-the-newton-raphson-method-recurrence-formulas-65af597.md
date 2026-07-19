@@ -23,8 +23,7 @@ objects:
 - method
 - quadratic
 - complex
-- domain of attrac-
-- tion
+- domain of attraction
 - fractal sets
 - Recurrence Formulas
 - Newton-Raphson method
@@ -56,8 +55,7 @@ keywords:
 - method
 - quadratic
 - complex
-- domain of attrac-
-- tion
+- domain of attraction
 - fractal sets
 - Recurrence Formulas
 - Newton-Raphson method
@@ -142,7 +140,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Newton-Raphson Method: Recurrence Formulas：complete mathematical theory card
+# The Newton-Raphson Method: Recurrence Formulas: complete mathematical theory card
 
 > 中文: **The Newton-Raphson Method: Recurrence Formulas**
 
@@ -163,19 +161,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 复
 - **Evidence:** PDF p.132-133; confidence `medium`
 
-We define the domain of attraction , denoted A(z) , to be the set of all complex numbers z 0 such that the resulting sequence does indeed converge to z .
+We define the domain of attraction, denoted A(z), to be the set of all complex numbers z 0 such that the resulting sequence does indeed converge to z.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.132-133; confidence `medium`
 
-Note that if a 0 is close to √ c , then c/a 0 is also close, √ c lies between them, and a 1 = 1 2 (a 0 + c/a 0 ) is their arithmetic mean.
+Note that if a 0 is close to √ c, then c/a 0 is also close, √ c lies between them, and a 1 = 1 2 (a 0 + c/a 0) is their arithmetic mean.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.132 · `high`
 
@@ -209,9 +207,11 @@ $$
 
 ### F4. equation-or-identity · PDF p.132 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{3} -2x -5 =
-$$
+```
 
 - **Source transcription:** `x3-2x -5 =`
 - **Context:** erence to the example x3-2x -5 = 0. His explanation
@@ -239,9 +239,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.132 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p^{3} + 6p^{2} + 10p -1 =
-$$
+```
 
 - **Source transcription:** `p3+ 6p2+ 10p -1 =`
 - **Context:** be p3+ 6p2+ 10p -1 = 0. Because x is close to 2, p is
@@ -269,9 +271,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.133 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 y -f(a) =
-$$
+```
 
 - **Source transcription:** `y -f(a) =`
 - **Context:** point of x-coordinate a has the equation y -f(a) =
@@ -280,7 +284,7 @@ $$
 ### F11. mathematical-expression · PDF p.133 · `high`
 
 $$
-f^{′}(a)(x -a)
+f^{\\text{prime}}(a)(x -a)
 $$
 
 - **Source transcription:** `f′(a)(x -a)`
@@ -290,7 +294,7 @@ $$
 ### F12. mathematical-expression · PDF p.133 · `high`
 
 $$
-a -f (a)/f^{′}(a)
+a -f (a)/f^{\\text{prime}}(a)
 $$
 
 - **Source transcription:** `a -f (a)/f′(a)`
@@ -310,7 +314,7 @@ $$
 ### F14. recurrence · PDF p.133 · `high`
 
 $$
-a_{n + 1} = a_{n} -ff(a_{′}(a\frac{n}{n})).
+a_{n + 1} = a_{n} -ff(a_{\\text{prime}}(a\frac{n}{n})).
 $$
 
 - **Source transcription:** `an+1 = an -ff(a′(ann)).`
@@ -319,9 +323,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.133 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f (x) =
-$$
+```
 
 - **Source transcription:** `f (x) =`
 - **Context:** As an example, let us consider the function f (x) =
@@ -339,9 +345,11 @@ $$
 
 ### F17. recurrence · PDF p.133 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{n + 1} =
-$$
+```
 
 - **Source transcription:** `an+1 =`
 - **Context:** the recurrence formula an+1 =
@@ -400,11 +408,11 @@ What we now call the Newton-Raphson method springs from this simple formula.
 
 ### T3. Formula / identity · PDF p.132-133 · `medium`
 
-One starts with an initial approximation a 0 = a and then defines successive approximations using the recurrence formula a n + 1 = a n - f(a n ) f ′ (a n ) .
+One starts with an initial approximation a 0 = a and then defines successive approximations using the recurrence formula a n + 1 = a n - f(a n) f ′ (a n).
 
 ### T4. Formula / identity · PDF p.132-133 · `medium`
 
-Here, Newton’s method provides a sequence of approximations of the square root √ c of c , given by 2 (a n + c/a n ) (which the recurrence formula a n + 1 = we obtain by substituting x 2 + c for f in the general formula above).
+Here, Newton’s method provides a sequence of approximations of the square root √ c of c, given by 2 (a n + c/a n) (which the recurrence formula a n + 1 = we obtain by substituting x 2 + c for f in the general formula above).
 
 
 ## Mathematical concept inventory
@@ -428,7 +436,7 @@ Here, Newton’s method provides a sequence of approximations of the square root
 - **Graph node:** `field-dynamics`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 133
-> called fractal sets . Newton’s method and fractal sets are discussed further in dynamics [IV.14]. 2.3.2
+> called fractal sets. Newton’s method and fractal sets are discussed further in dynamics [IV.14]. 2.3.2
 
 
 ## Verification boundary

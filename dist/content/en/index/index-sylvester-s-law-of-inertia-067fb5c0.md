@@ -66,7 +66,7 @@ relations:
 
 ### PDF p.791 / book p.768
 
-> In the Algebra latter, he proved, among other results, Sylvester’s law As a Jew, Sylvester could neither take the degree he of inertia: if Q(x1, . . . , xn) is a real quadratic form earned at St John’s College, Cambridge, in 1837 nor [III.73] of rank r, then there exists a (real) nonsingular
+> In the Algebra latter, he proved, among other results, Sylvester’s law As a Jew, Sylvester could neither take the degree he of inertia: if Q(x1,..., xn) is a real quadratic form earned at St John’s College, Cambridge, in 1837 nor [III.73] of rank r, then there exists a (real) nonsingular
 
 ## Linked knowledge cards
 

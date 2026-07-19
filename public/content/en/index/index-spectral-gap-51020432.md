@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.221 / book p.198
 
-> From this it follows that follow from an analysis of random walks on expanders. an infinite family of d-regular graphs is a family of A random walk of length m on a d-regular graph G is expanders if and only if there is some constant a > 0 a path v0, v1, . . . , vm, where each vi is a randomly chosuch that the spectral gaps d -λ2 are at least a for sen neighbor of vi-1.
+> From this it follows that follow from an analysis of random walks on expanders. an infinite family of d-regular graphs is a family of A random walk of length m on a d-regular graph G is expanders if and only if there is some constant a > 0 a path v0, v1,..., vm, where each vi is a randomly chosuch that the spectral gaps d -λ2 are at least a for sen neighbor of vi-1.
 
 ## Linked knowledge cards
 

@@ -16,12 +16,9 @@ summary_en: Quantum Computation is presented as a central concept associated wit
   knowledge card records its mathematical role, motivating questions, representative structure, and links to neighboring topics.
 intuition: ''
 objects:
-- probabilistic com-
-- putation
-- prob-
-- ability amplitudes
-- quan-
-- tum
+- probabilistic computation
+- probability amplitudes
+- quantum
 - knowledge
 - really is
 - cancelation
@@ -48,12 +45,9 @@ keywords:
 - III.74
 - 计算、算法与数值
 - Computation, Algorithms & Numerics
-- probabilistic com-
-- putation
-- prob-
-- ability amplitudes
-- quan-
-- tum
+- probabilistic computation
+- probability amplitudes
+- quantum
 - knowledge
 - really is
 - cancelation
@@ -284,7 +278,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Quantum Computation：complete mathematical theory card
+# Quantum Computation: complete mathematical theory card
 
 > 中文: **量子计算**
 
@@ -319,14 +313,14 @@ Fortunately, however, one can understand quantum computation without solving the
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.292-295; confidence `medium`
 
-The “state space” of a probabilistic computer consists of all possible probability distributions on Q n , or equivalently all possible functions p : Q n → [ 0 , 1 ] σ ∈ Q n p σ = 1.
+The “state space” of a probabilistic computer consists of all possible probability distributions on Q n, or equivalently all possible functions p : Q n → [0, 1] σ ∈ Q n p σ = 1.
 
 ### D4. tum
 
 - **Chinese term:** tum
 - **Evidence:** PDF p.292-295; confidence `high`
 
-The state space of a quansuch that tum computer also consists of functions defined on Q n , but there are two differences.
+The state space of a quansuch that tum computer also consists of functions defined on Q n, but there are two differences.
 
 ### D5. Definition 5
 
@@ -373,13 +367,15 @@ However, the very vastness of this space means that most states are completely i
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.293 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\psi ⟩= (1/
-$$
+```
 
 - **Source transcription:** `|ψ⟩= (1/`
 - **Context:** 2)|01101⟩+ (i/ 2)|11001⟩. To get from one state to another, we again apply “local” operations, but adapted to the new, Hilbert
@@ -388,7 +384,7 @@ $$
 ### F2. mathematical-expression · PDF p.293 · `high`
 
 $$
-2)|01101⟩+ (i/
+2)|01101\rangle + (i/
 $$
 
 - **Source transcription:** `2)|01101⟩+ (i/`
@@ -397,9 +393,11 @@ $$
 
 ### F3. mathematical-expression · PDF p.293 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 2)|11001⟩.
-$$
+```
 
 - **Source transcription:** `2)|11001⟩.`
 - **Context:** √ 2)|01101⟩+ (i/ in is |ψ⟩= (1/ To get from one state to another, we again apply
@@ -417,9 +415,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.293 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mu : Q_{3} \to
-$$
+```
 
 - **Source transcription:** `μ : Q3 →`
 - **Context:** smaller state space: the space of all functions μ : Q3 →
@@ -427,9 +427,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.293 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{\tau \in Q 3}\mu _{\tau}|^{2} =
-$$
+```
 
 - **Source transcription:** `τ∈Q3|μτ|2 =`
 - **Context:** which we could think of as the basis states in a much smaller state space: the space of all functions μ : Q3 → C such that that take unit vectors to unit vectors in a complex
@@ -438,7 +440,7 @@ $$
 ### F7. mathematical-expression · PDF p.293 · `medium`
 
 $$
-|000⟩
+|000\rangle
 $$
 
 - **Source transcription:** `|000⟩`
@@ -448,7 +450,7 @@ $$
 ### F8. mathematical-expression · PDF p.293 · `high`
 
 $$
-|111⟩to (i|000⟩+ |111⟩)/
+|111\rangle to (i|000\rangle + |111\rangle )/
 $$
 
 - **Source transcription:** `|111⟩to (i|000⟩+ |111⟩)/`
@@ -458,7 +460,7 @@ $$
 ### F9. mathematical-expression · PDF p.293 · `high`
 
 $$
-(|000⟩+ i|111⟩)/
+(|000\rangle + i|111\rangle )/
 $$
 
 - **Source transcription:** `(|000⟩+ i|111⟩)/`
@@ -468,7 +470,7 @@ $$
 ### F10. mathematical-expression · PDF p.293 · `medium`
 
 $$
-|01000⟩
+|01000\rangle
 $$
 
 - **Source transcription:** `|01000⟩`
@@ -478,7 +480,7 @@ $$
 ### F11. mathematical-expression · PDF p.293 · `high`
 
 $$
-(|01000⟩+ i|11110⟩)/
+(|01000\rangle + i|11110\rangle )/
 $$
 
 - **Source transcription:** `(|01000⟩+ i|11110⟩)/`
@@ -497,9 +499,11 @@ $$
 
 ### F13. equation-or-identity · PDF p.293 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p_{\sigma \in Q n \sigma} =
-$$
+```
 
 - **Source transcription:** `σ∈Qnpσ=`
 - **Context:** σ∈Qnpσ= 1. The state space of a quan-
@@ -527,9 +531,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.293 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{\sigma \in Q n}\lambda |^{2} =
-$$
+```
 
 - **Source transcription:** `σ∈Qn|λ|2 =`
 - **Context:** σ∈Qn|λ|2 = 1. In other words, λ is a unit vec-
@@ -558,7 +564,7 @@ $$
 ### F19. probability · PDF p.293 · `high`
 
 $$
-\lambda _{\sigma \in Q n \sigma} |\sigma ⟩
+\lambda _{\sigma \in Q n \sigma} |\sigma \rangle
 $$
 
 - **Source transcription:** `σ∈Qnλσ|σ⟩`
@@ -625,7 +631,7 @@ This probability distribution will depend on the initial string, and therefore i
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 293
-> that tor in the hilbert space [III.37] ℓ 2 (Q n , C ) rather than a nonnegative unit vector in the banach space [III.62]
+> that tor in the hilbert space [III.37] ℓ 2 (Q n, C) rather than a nonnegative unit vector in the banach space [III.62]
 
 ### R3. Unitary and Orthogonal Maps (III.50 §3.1)
 
@@ -641,7 +647,7 @@ This probability distribution will depend on the initial string, and therefore i
 - **Graph node:** `concept-banach-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 293
-> tor in the hilbert space [III.37] ℓ 2 (Q n , C ) rather than a nonnegative unit vector in the banach space [III.62] ℓ 1 (Q n , R ) . The scalars λ σ are the probability ampli-
+> tor in the hilbert space [III.37] ℓ 2 (Q n, C) rather than a nonnegative unit vector in the banach space [III.62] ℓ 1 (Q n, R). The scalars λ σ are the probability ampli-
 
 ### R5. Probability Distributions (III.71)
 
@@ -649,7 +655,7 @@ This probability distribution will depend on the initial string, and therefore i
 - **Graph node:** `concept-probability-distributions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 293
-> think of the state of the computer as a probability distribution [III.71] on Q n . This probability distribution will depend on the initial string, and therefore it can in
+> think of the state of the computer as a probability distribution [III.71] on Q n. This probability distribution will depend on the initial string, and therefore it can in
 
 ### R6. Computational Complexity (IV.20)
 

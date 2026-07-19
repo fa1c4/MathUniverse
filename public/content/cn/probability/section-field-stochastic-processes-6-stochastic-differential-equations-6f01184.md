@@ -165,7 +165,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> More precisely, a solution to the above equation is defined to be a continuous stochastic process (X t ) that satisfies, for every t ⩾ 0, the integral equation t t X t = X 0 + σ(X s ) d B s + b(X s ) d s.
+> More precisely, a solution to the above equation is defined to be a continuous stochastic process (X t) that satisfies, for every t ⩾ 0, the integral equation t t X t = X 0 + σ(X s) d B s + b(X s) d s.
 
 ### D2. volatility
 
@@ -181,7 +181,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.677 · `high`
 
@@ -235,9 +235,11 @@ $$
 
 ### F6. equation-or-identity · PDF p.678 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 X_{t} = X_{0} + \sigma (X_{s}) dB_{s} +
-$$
+```
 
 - **原始转写:** `Xt = X0 +σ(Xs) dBs +`
 - **英文上下文:** t large number of two-dimensional models, and their defb(Xs) ds. inition involves both linear Brownian motion and the
@@ -255,9 +257,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.678 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \sigma (x) =
-$$
+```
 
 - **原始转写:** `σ(x) =`
 - **英文上下文:** Notice that if σ(x) = 0 for every x, this boils down to
@@ -266,7 +270,7 @@ $$
 ### F9. equation-or-identity · PDF p.678 · `high`
 
 $$
-x^{′}(t) = b(x(t))
+x^{\\text{prime}}(t) = b(x(t))
 $$
 
 - **原始转写:** `x′(t) = b(x(t))`
@@ -286,31 +290,31 @@ $$
 ### F11. equation-or-identity · PDF p.678 · `high`
 
 $$
-\sigma (x) = \sigma x and b(x) = bx, where \sigma and b
+\sigma (x) = \sigma x \text{and} b(x) = bx, \text{where} \sigma \text{and} b
 $$
 
 - **原始转写:** `σ(x) = σx and b(x) = bx, where σ and b`
-- **英文上下文:** stochastic differential equation of the type above with the population to its children. As for the labels, the children of the original ancestor are labeled 1, 2, . . . , left to constants. This is motivated by the simple idea that the
+- **英文上下文:** stochastic differential equation of the type above with the population to its children. As for the labels, the children of the original ancestor are labeled 1, 2,..., left to constants. This is motivated by the simple idea that the
 - **转写说明:** clean mathematical typography
 
 ### F12. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(1, 1), (1, 2), . . .
+(1, 1), (1, 2),...
 $$
 
-- **原始转写:** `(1, 1), (1, 2), . . .`
-- **英文上下文:** right, the children of 1 are labeled (1, 1), (1, 2), . . . , the
+- **原始转写:** `(1, 1), (1, 2),...`
+- **英文上下文:** right, the children of 1 are labeled (1, 1), (1, 2),..., the
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F13. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(2, 1), (2, 2), . . .
+(2, 1), (2, 2),...
 $$
 
-- **原始转写:** `(2, 1), (2, 2), . . .`
-- **英文上下文:** children of 2 are labeled (2, 1), (2, 2), . . . , and so on. (For
+- **原始转写:** `(2, 1), (2, 2),...`
+- **英文上下文:** children of 2 are labeled (2, 1), (2, 2),..., and so on. (For
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 ### F14. mathematical-expression · PDF p.678 · `medium`
@@ -326,11 +330,11 @@ $$
 ### F15. mathematical-expression · PDF p.678 · `medium`
 
 $$
-(3, 4, 2, 1), (3, 4, 2, 2), . . .
+(3, 4, 2, 1), (3, 4, 2, 2),...
 $$
 
-- **原始转写:** `(3, 4, 2, 1), (3, 4, 2, 2), . . .`
-- **英文上下文:** labeled (3, 4, 2, 1), (3, 4, 2, 2), . . . .) See the left-hand side
+- **原始转写:** `(3, 4, 2, 1), (3, 4, 2, 2),...`
+- **英文上下文:** labeled (3, 4, 2, 1), (3, 4, 2, 2),....) See the left-hand side
 - **转写说明:** fragment, residual prose, or long multi-line expression
 
 

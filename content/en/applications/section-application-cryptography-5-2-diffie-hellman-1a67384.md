@@ -113,7 +113,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Diffie-Hellman：complete mathematical theory card
+# Diffie-Hellman: complete mathematical theory card
 
 > 中文: **Diffie-Hellman**
 
@@ -134,14 +134,14 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** primitive element
 - **Evidence:** PDF p.914-915; confidence `medium`
 
-To do this, they agree on a large prime number P and a primitive element g modulo P , which means a number g such that g P - 1 ≡ 1 mod P , but g m ̸≡ 1 mod P for any m < P - 1.
+To do this, they agree on a large prime number P and a primitive element g modulo P, which means a number g such that g P - 1 ≡ 1 mod P, but g m ̸≡ 1 mod P for any m < P - 1.
 
 ### D2. discrete logarithm problem
 
 - **Chinese term:** 离散 logarithm 问题
 - **Evidence:** PDF p.914-915; confidence `high`
 
-One method is to solve what is called the discrete logarithm problem .
+One method is to solve what is called the discrete logarithm problem.
 
 ### D3. Diffie-Hellman problem
 
@@ -155,17 +155,17 @@ It is not known for certain whether there is a faster way for the adversary to c
 - **Chinese term:** Sophie Germain 素数
 - **Evidence:** PDF p.914-915; confidence `medium`
 
-For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes ), then it can be shown that for any a , exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P , and this one is a primitive element.
+For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes), then it can be shown that for any a, exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P, and this one is a primitive element.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.915 · `high`
 
 $$
-g^{m} ̸\equiv
+g^{m} \not\equiv
 $$
 
 - **Source transcription:** `gm̸≡`
@@ -217,7 +217,7 @@ $$
 
 ### T1. Theory statement · PDF p.914-915 · `medium`
 
-For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes ), then it can be shown that for any a , exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P , and this one is a primitive element.
+For instance, if P is of the form 2 Q + 1, where Q is also a prime (such numbers are called Sophie Germain primes), then it can be shown that for any a, exactly one of a and - a has the property that its Q th power is congruent to - 1 mod P, and this one is a primitive element.
 
 
 ## Mathematical concept inventory

@@ -255,7 +255,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> These are called extremal problems .
+> These are called extremal problems.
 
 ### D2. variations的calculus
 
@@ -266,7 +266,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This problem can be solved by means of a technique known as the calculus of variations .
+> This problem can be solved by means of a technique known as the calculus of variations.
 
 ### D3. 线性
 
@@ -288,7 +288,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (It is called a catenary , after the Latin word for chain.) Thus, this is another minimization problem that has been answered exactly.
+> (It is called a catenary, after the Latin word for chain.) Thus, this is another minimization problem that has been answered exactly.
 
 ### D5. Euler-Lagrange
 
@@ -299,7 +299,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If a minimum or maximum exists (which is by no means automatic when one is working with an infinite-dimensional set, so this can be an interesting and important question), the object that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations .
+> If a minimum or maximum exists (which is by no means automatic when one is working with an infinite-dimensional set, so this can be an interesting and important question), the object that achieves it satisfies a system of partial differential equations [I.3 §5.4] known as the Euler-Lagrange equations.
 
 ### D6. 线性
 
@@ -310,12 +310,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Bounds of this form are called linear , and for a problem like this are clearly the best one can hope for, since it takes 2 n steps even to read the digits of the two numbers.
+> Bounds of this form are called linear, and for a problem like this are clearly the best one can hope for, since it takes 2 n steps even to read the digits of the two numbers.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.87 · `medium`
 
@@ -369,9 +369,11 @@ $$
 
 ### F6. definition · PDF p.88 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n/e^{c}\sqrt{}
-$$
+```
 
 - **原始转写:** `n/ec√`
 - **英文上下文:** date are very far apart. In 1947, Behrend found a set ing for the stationary points of a function defined on R, since C is an infinite-dimensional set and is therefore much more complicated than R. However, the approach
@@ -436,7 +438,7 @@ $$
 
 **中文导读：** 这是“Extremal Problems”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As was mentioned earlier in this section, the prime number theorem states that the density of primes near n is about 1 / log n , so an average gap between two primes near n will be about log n .
+> As was mentioned earlier in this section, the prime number theorem states that the density of primes near n is about 1 / log n, so an average gap between two primes near n will be about log n.
 
 ### T4. 猜想 · PDF p.87-89 · `high`
 

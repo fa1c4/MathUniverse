@@ -131,7 +131,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Euler and Navier-Stokes Equations：complete mathematical theory card
+# The Euler and Navier-Stokes Equations: complete mathematical theory card
 
 > 中文: **欧拉方程与纳维-斯托克斯方程**
 
@@ -152,7 +152,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.216-219; confidence `medium`
 
-In this article we restrict our attention to incompressible fluids, which means that, in addition to requiring that they satisfy (1) or (2), we also demand that d ∑ ∂u j div u ≡ = 0 ∂x j j = 1 for all (x, t) .
+In this article we restrict our attention to incompressible fluids, which means that, in addition to requiring that they satisfy (1) or (2), we also demand that d ∑ ∂u j div u ≡ = 0 ∂x j j = 1 for all (x, t).
 
 ### D2. pair u and p with these properties
 
@@ -166,7 +166,7 @@ A pair u and p with these properties is called a “smooth” solution for the E
 - **Chinese term:** Definition 3
 - **Evidence:** PDF p.216-219; confidence `medium`
 
-(We say that the 3D Navier-Stokes or Euler solution “breaks down” at time T .) Perhaps this can actually happen for 3D Euler and/or Navier-Stokes.
+(We say that the 3D Navier-Stokes or Euler solution “breaks down” at time T.) Perhaps this can actually happen for 3D Euler and/or Navier-Stokes.
 
 ### D4. Definition 4
 
@@ -180,21 +180,21 @@ Navier- Stokes simulations exhibit no evidence of breakdown, but this may mean o
 - **Chinese term:** Definition 5
 - **Evidence:** PDF p.216-219; confidence `medium`
 
-The starting point is the observation that a function F on R n is equal to zero if and only if R n Fθ d x = 0 for every smooth function θ .
+The starting point is the observation that a function F on R n is equal to zero if and only if R n Fθ d x = 0 for every smooth function θ.
 
 ### D6. Definition 6
 
 - **Chinese term:** Definition 6
 - **Evidence:** PDF p.216-219; confidence `medium`
 
-Applying this remark to the 3D Navier-Stokes equations (2) and (3) and performing a simple formal computation (an integration by parts), we find that (2) and (3) are equivalent to the following equations: ∂θ i ∑ ∑ ∂θ i d x d t u i u i u j ∂t - - ∂x j R 3 × ( 0 , ∞ ) i = 1 i,j = 1 ∂ 2 ∑ ∑ ∂θ i ν u i + p d x d t θ i = ∂x 2 ∂x i R 3 × ( 0 , ∞ ) j i,j = 1 i = 1 (2 ′ ) and ∑ ∂ϕ (3 ′ ) d x d t = 0 . u i ∂x i R 3 × ( 0 , ∞ ) i = 1 More precisely, given any smooth functions u(x, t) and p(x, t) , equations (2) and (3) hold if and only if (2 ′ ) and (3 ′ ) are satisfied for arbitrary smooth functions θ 1 (x, t) , θ 2 (x, t) , θ 3 (x, t) , and ϕ(x, t) that vanish outside a compact subset of R 3 × ( 0 , ∞ ) .
+Applying this remark to the 3D Navier-Stokes equations (2) and (3) and performing a simple formal computation (an integration by parts), we find that (2) and (3) are equivalent to the following equations: ∂θ i ∑ ∑ ∂θ i d x d t u i u i u j ∂t - - ∂x j R 3 × (0, ∞) i = 1 i,j = 1 ∂ 2 ∑ ∑ ∂θ i ν u i + p d x d t θ i = ∂x 2 ∂x i R 3 × (0, ∞) j i,j = 1 i = 1 (2 ′) and ∑ ∂ϕ (3 ′) d x d t = 0. u i ∂x i R 3 × (0, ∞) i = 1 More precisely, given any smooth functions u(x, t) and p(x, t), equations (2) and (3) hold if and only if (2 ′) and (3 ′) are satisfied for arbitrary smooth functions θ 1 (x, t), θ 2 (x, t), θ 3 (x, t), and ϕ(x, t) that vanish outside a compact subset of R 3 × (0, ∞).
 
 ### D7. test functions
 
 - **Chinese term:** test 函数
 - **Evidence:** PDF p.216-219; confidence `medium`
 
-We call θ 1 , θ 2 , θ 3 , and φ test functions , and we say that u and p form a weak solution of 3D Navier- Stokes.
+We call θ 1, θ 2, θ 3, and φ test functions, and we say that u and p form a weak solution of 3D Navier- Stokes.
 
 ### D8. weak solution
 
@@ -213,23 +213,25 @@ Here, “suitable” means “not too big”; we omit the precise definition.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.217 · `high`
 
 $$
-(x_{1}, . . . , x_{d})
+(x_{1},..., x_{d})
 $$
 
-- **Source transcription:** `(x1, . . . , xd)`
+- **Source transcription:** `(x1,..., xd)`
 - **Context:** Rdand at time t tion x = ∈
 - **Transcription note:** clean mathematical typography
 
 ### F2. equation-or-identity · PDF p.217 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u(x, t) =
-$$
+```
 
 - **Source transcription:** `u(x, t) =`
 - **Context:** the fluid is moving with a velocity vector u(x, t) =
@@ -258,10 +260,10 @@ $$
 ### F5. mathematical-expression · PDF p.217 · `high`
 
 $$
-(u_{1}(x, t), . . . , u_{d}(x, t)) \in \mathbb{R}^{d}
+(u_{1}(x, t),..., u_{d}(x, t)) \in \mathbb{R}^{d}
 $$
 
-- **Source transcription:** `(u1(x, t), . . . , ud(x, t)) ∈Rd`
+- **Source transcription:** `(u1(x, t),..., ud(x, t)) ∈Rd`
 - **Context:** ∈ the fluid is moving with a velocity vector u(x, t) = fluid is p(x, t) ∈R. The Euler equation is ∂
 - **Transcription note:** clean mathematical typography
 
@@ -298,10 +300,10 @@ $$
 ### F9. equation-or-identity · PDF p.217 · `high`
 
 $$
-(x, t) (i = 1, . . . , d)
+(x, t) (i = 1,..., d)
 $$
 
-- **Source transcription:** `(x, t)(i = 1, . . . , d)`
+- **Source transcription:** `(x, t)(i = 1,..., d)`
 - **Context:** ui(x, t) = -∂p uj ∂t+ ∂xj
 - **Transcription note:** clean mathematical typography
 
@@ -312,7 +314,7 @@ $$
 $$
 
 - **Source transcription:** `∂t+∂xj`
-- **Context:** (x, t) (i = 1, . . . , d) ∂xi j=1
+- **Context:** (x, t) (i = 1,..., d) ∂xi j=1
 - **Transcription note:** clean mathematical typography
 
 ### F11. mathematical-expression · PDF p.217 · `high`
@@ -392,7 +394,7 @@ $$
 $$
 
 - **Source transcription:** `∂x2`
-- **Context:** (x, t) (i = 1, . . . , d) ∂xi j
+- **Context:** (x, t) (i = 1,..., d) ∂xi j
 - **Transcription note:** clean mathematical typography
 
 ### F19. equation-or-identity · PDF p.217 · `high`
@@ -427,9 +429,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.217 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u^{0}(x) in (4) has derivatives\partial ^{\alpha}u^{0}(x) =
-$$
+```
 
 - **Source transcription:** `u0(x) in (4) has derivatives∂αu0(x) =`
 - **Context:** tions (1)-(3) refer to the first and second derivatives of u(x, t). It is natural to suppose that the initial velocity u0(x) · · ·
@@ -487,9 +491,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.217 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial \frac{\alpha}{x,t}u(x, t) =
-$$
+```
 
 - **Source transcription:** `∂x,tαu(x, t) =`
 - **Context:** α1 αd u(x, t) · · ·
@@ -527,9 +533,11 @@ $$
 
 ### F32. definition · PDF p.217 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x \in \mathbb{R}^{d}, t \in
-$$
+```
 
 - **Source transcription:** `x ∈Rd, t ∈`
 - **Context:** ∂x1 ∂xd [0, ∞) (and tend to zero “fast enough” as |x| →∞). A pair u and p with these properties is called a “smooth”
@@ -537,9 +545,11 @@ $$
 
 ### F33. mathematical-expression · PDF p.217 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 [0, \infty )
-$$
+```
 
 - **Source transcription:** `[0, ∞)`
 - **Context:** [0, ∞) (and tend to zero “fast enough” as |x| →∞). A
@@ -557,9 +567,11 @@ $$
 
 ### F35. definition · PDF p.218 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \mathbb{R}^{d} and t \in [0, T).
-$$
+```
 
 - **Source transcription:** `Rdand t ∈[0, T).`
 - **Context:** to the Euler or Navier-Stokes equations, defined for x ∈ V. Sverak shows that if there is a breakdown, then the pressure p(x, t) is unbounded, both above and below. In two space dimensions (one speaks of “2D Euler”
@@ -587,9 +599,11 @@ $$
 
 ### F38. equation-or-identity · PDF p.218 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \Omega = {(x, t) : x \in \mathbb{R}_{x,t}^{3}, tu(x, t) \in [0|, T) or |},\partial _{\alpha}
-$$
+```
 
 - **Source transcription:** `Ω = {(x, t) : x ∈Rx,t3, tu(x, t) ∈[0|, T) or |},∂α`
 - **Context:** to the xj to exist. However, a formal calculation shows that (2) and (3) are apparently equivalent to conditions x,tp(x, t)| when u(x, t) and p(x, t) are very rough. Let us first
@@ -597,9 +611,11 @@ $$
 
 ### F39. mathematical-expression · PDF p.218 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p(x, t)_{x,t}|
-$$
+```
 
 - **Source transcription:** `x,tp(x, t)|`
 - **Context:** such that some derivative |∂α x,tu(x, t)| or |∂α when u(x, t) and p(x, t) are very rough. Let us first is unbounded on Ω. This would imply that there is
@@ -607,9 +623,11 @@ $$
 
 ### F40. equation-or-identity · PDF p.218 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F\theta _{\mathbb{R} n} dx =
-$$
+```
 
 - **Source transcription:** `RnFθ dx =`
 - **Context:** following plan. velocity |ω(x, t)|. ∂θi
@@ -627,9 +645,11 @@ $$
 
 ### F42. mathematical-expression · PDF p.218 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \partial \theta \partial t^{i}-
-$$
+```
 
 - **Source transcription:** `∂θ∂ti-`
 - **Context:** \sum - ∂xj
@@ -698,7 +718,7 @@ $$
 ### F49. mathematical-expression · PDF p.218 · `high`
 
 $$
-(2^{′})
+(2^{\\text{prime}})
 $$
 
 - **Source transcription:** `(2′)`
@@ -718,7 +738,7 @@ $$
 ### F51. mathematical-expression · PDF p.218 · `high`
 
 $$
-(3^{′})
+(3^{\\text{prime}})
 $$
 
 - **Source transcription:** `(3′)`
@@ -742,7 +762,7 @@ $$
 $$
 
 - **Source transcription:** `ω(x, t) = curl∂u(u(x, t))2-∂u3`
-- **Context:** T < ∞for the 3D Euler equation, then a theorem of Beale, Kato, and Majda asserts that the “vorticity” , ∂u3 -∂u1
+- **Context:** T < ∞for the 3D Euler equation, then a theorem of Beale, Kato, and Majda asserts that the “vorticity”, ∂u3 -∂u1
 - **Transcription note:** clean mathematical typography
 
 ### F54. mathematical-expression · PDF p.218 · `medium`
@@ -752,7 +772,7 @@ $$
 $$
 
 - **Source transcription:** `-∂u1`
-- **Context:** -∂u3 , ∂u3 , ∂u1 -∂u2
+- **Context:** -∂u3, ∂u3, ∂u1 -∂u2
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F55. mathematical-expression · PDF p.218 · `medium`
@@ -762,27 +782,31 @@ $$
 $$
 
 - **Source transcription:** `-∂u2`
-- **Context:** -∂u1 , ∂u1 p(x, t), equations (2) and (3) hold if and only if (2′) (5)
+- **Context:** -∂u1, ∂u1 p(x, t), equations (2) and (3) hold if and only if (2′) (5)
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F56. mathematical-expression · PDF p.218 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , \partial u_{3}
-$$
+```
 
 - **Source transcription:** `, ∂u3`
-- **Context:** ∂u2 -∂u3 -∂u1 , ∂u1
+- **Context:** ∂u2 -∂u3 -∂u1, ∂u1
 - **Transcription note:** clean mathematical typography
 
 ### F57. mathematical-expression · PDF p.218 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , \partial u_{1}
-$$
+```
 
 - **Source transcription:** `, ∂u1`
-- **Context:** , ∂u3 -∂u1 -∂u2 p(x, t), equations (2) and (3) hold if and only if (2′)
+- **Context:**, ∂u3 -∂u1 -∂u2 p(x, t), equations (2) and (3) hold if and only if (2′)
 - **Transcription note:** clean mathematical typography
 
 ### F58. mathematical-expression · PDF p.218 · `high`
@@ -798,7 +822,7 @@ $$
 ### F59. mathematical-expression · PDF p.218 · `high`
 
 $$
-\theta _{1}(x, t), \theta _{2}(x, t), \theta _{3}(x, t), and \varphi (x, t)
+\theta _{1}(x, t), \theta _{2}(x, t), \theta _{3}(x, t), \text{and} \varphi (x, t)
 $$
 
 - **Source transcription:** `θ1(x, t), θ2(x, t), θ3(x, t), and ϕ(x, t)`
@@ -817,9 +841,11 @@ $$
 
 ### F61. mathematical-expression · PDF p.218 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |_{x \in \mathbb{R} 3}\omega (x, t)|
-$$
+```
 
 - **Source transcription:** `x∈R3 |ω(x, t)|`
 - **Context:** dt max
@@ -827,9 +853,11 @@ $$
 
 ### F62. mathematical-expression · PDF p.218 · `medium`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |\omega (x, t)|.
-$$
+```
 
 - **Source transcription:** `|ω(x, t)|.`
 - **Context:** to ω(x, t) would be turned by the fluid at an angular following plan. RnFθ dx = 0 for ∂θi
@@ -867,9 +895,11 @@ $$
 
 ### F66. mathematical-expression · PDF p.219 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 t)E^{(\nu )} (t)|
-$$
+```
 
 - **Source transcription:** `t)E(ν)(t)|`
 - **Context:** is natural to guess that |(d/dt)E(ν)(t)| is small when ν
@@ -877,9 +907,11 @@ $$
 
 ### F67. inequality · PDF p.219 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \nu > 0).
-$$
+```
 
 - **Source transcription:** `ν > 0).`
 - **Context:** independent of ν, such that the fluid loses at least half of its initial energy by time T0, regardless of how small It would be very important if one could prove (or disprove) this assertion. We need to understand why a tiny
@@ -897,22 +929,26 @@ $$
 
 ### F69. inequality · PDF p.219 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 For \nu \ge 0, let uE\frac{0}{(\nu )} =(x, t)1_{\mathbb{R}} =_{3} | (uu(x,_{(\nu )} 0)|^{2} dx.
-$$
+```
 
 - **Source transcription:** `For ν ⩾0, let uE(ν)0 =(x, t)1R =3 | (uu(x,(ν) 0)|2 dx.`
-- **Context:** initial velocity u0(x) for the 3D Navier-Stokes or Euler equation. The energy E0 at time t = 0 is given by , u(ν)
+- **Context:** initial velocity u0(x) for the 3D Navier-Stokes or Euler equation. The energy E0 at time t = 0 is given by, u(ν)
 - **Transcription note:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F70. mathematical-expression · PDF p.219 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 , u^{(\nu )} , u^{(\nu )}
-$$
+```
 
 - **Source transcription:** `, u(ν), u(ν)`
-- **Context:** R3 |u(x, 0)|2 dx. For ν ⩾0, let u(ν)(x, t) = (u(ν) ) denote the Navier-Stokes solution with initial velocity u0and with
+- **Context:** R3 |u(x, 0)|2 dx. For ν ⩾0, let u(ν)(x, t) = (u(ν)) denote the Navier-Stokes solution with initial velocity u0and with
 - **Transcription note:** clean mathematical typography
 
 ### F71. mathematical-expression · PDF p.219 · `high`
@@ -974,7 +1010,7 @@ The Euler and Navier-Stokes equations are nothing but Newton’s law F = ma appl
 
 ### T2. Theorem · PDF p.216-219 · `high`
 
-For instance, if there is a breakdown at time T < ∞ for the 3D Euler equation, then a theorem of Beale, Kato, and Majda asserts that the “vorticity” ω(x, t) = curl (u(x, t)) ∂u 2 - ∂u 3 , ∂u 3 - ∂u 1 , ∂u 1 - ∂u 2 (5) = ∂x 3 ∂x 2 ∂x 1 ∂x 3 ∂x 2 ∂x 1 grows so large as t → T that the integral T x ∈ R 3 | ω(x, t) | d t max diverges.
+For instance, if there is a breakdown at time T < ∞ for the 3D Euler equation, then a theorem of Beale, Kato, and Majda asserts that the “vorticity” ω(x, t) = curl (u(x, t)) ∂u 2 - ∂u 3, ∂u 3 - ∂u 1, ∂u 1 - ∂u 2 (5) = ∂x 3 ∂x 2 ∂x 1 ∂x 3 ∂x 2 ∂x 1 grows so large as t → T that the integral T x ∈ R 3 | ω(x, t) | d t max diverges.
 
 ### T3. Theory statement · PDF p.216-219 · `medium`
 
@@ -982,7 +1018,7 @@ Sverak shows that if there is a breakdown, then the pressure p(x, t) is unbounde
 
 ### T4. Theory statement · PDF p.216-219 · `medium`
 
-However, a formal calculation shows that (2) and (3) are apparently equivalent to conditions that we shall call (2 ′ ) and (3 ′ ), which make sense even when u(x, t) and p(x, t) are very rough.
+However, a formal calculation shows that (2) and (3) are apparently equivalent to conditions that we shall call (2 ′) and (3 ′), which make sense even when u(x, t) and p(x, t) are very rough.
 
 ### T5. Theory statement · PDF p.216-219 · `medium`
 
@@ -990,7 +1026,7 @@ Mathematical Concepts and integrate by parts) shows that ∂u (ν) ∑ d d t E (
 
 ### T6. Theory statement · PDF p.216-219 · `medium`
 
-(6) ∂x j R 3 ij = 1 In particular, for the Euler equation we have ν = 0, and (6) shows that the energy is equal to E 0 , independently of time, as long as the solution exists.
+(6) ∂x j R 3 ij = 1 In particular, for the Euler equation we have ν = 0, and (6) shows that the energy is equal to E 0, independently of time, as long as the solution exists.
 
 
 ## Mathematical concept inventory
@@ -1008,7 +1044,7 @@ Mathematical Concepts and integrate by parts) shows that ∂u (ν) ∑ d d t E (
 - **Graph node:** `concept-dimension`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 219
-> must possess derivatives of all orders), outside a set E ⊂ R 3 × ( 0 , ∞ ) of small fractal dimension [III.17]. In particular, E cannot contain a curve. To rule out
+> must possess derivatives of all orders), outside a set E ⊂ R 3 × (0, ∞) of small fractal dimension [III.17]. In particular, E cannot contain a curve. To rule out
 
 
 ## Verification boundary

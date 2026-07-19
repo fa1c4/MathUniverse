@@ -436,7 +436,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Let us also agree to consider only solutions f of the equation or its adjoint that are square-integrable , which means that | f(x) | 2 d x < ∞ .
+> Let us also agree to consider only solutions f of the equation or its adjoint that are square-integrable, which means that | f(x) | 2 d x < ∞.
 
 ### D4. Bott invariant
 
@@ -447,7 +447,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Furthermore, Bott’s theorem asserts that, provided that k ⩾ n , one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
+> Furthermore, Bott’s theorem asserts that, provided that k ⩾ n, one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
 
 ### D5. index
 
@@ -463,7 +463,7 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.704 · `high`
 
@@ -528,7 +528,7 @@ $$
 ### F7. mathematical-expression · PDF p.705 · `medium`
 
 $$
-\xi -\eta ,
+\xi -\eta,
 $$
 
 - **原始转写:** `ξ -η,`
@@ -547,9 +547,11 @@ $$
 
 ### F9. equation-or-identity · PDF p.705 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \xi = \eta =
-$$
+```
 
 - **原始转写:** `ξ = η =`
 - **英文上下文:** bol is zero only when ξ = η = 0; thus, the second
@@ -558,7 +560,7 @@ $$
 ### F10. inequality · PDF p.705 · `high`
 
 $$
-|f(x)|^{2}dx < \infty .
+|f(x)|^{2}dx < \infty.
 $$
 
 - **原始转写:** `|f(x)|2dx < ∞.`
@@ -622,7 +624,7 @@ $$
 $$
 
 - **原始转写:** `ξ1a1(x) + · · · + iξnan(x)`
-- **英文上下文:** cients aj and b are complex matrix-valued functions. It is elliptic if its symbol is an invertible matrix for every nonzero vector ξ = (ξ1, . . . , ξn) and every x. The regularity theorem applies
+- **英文上下文:** cients aj and b are complex matrix-valued functions. It is elliptic if its symbol is an invertible matrix for every nonzero vector ξ = (ξ1,..., ξn) and every x. The regularity theorem applies
 - **转写说明:** clean mathematical typography
 
 ### F17. mathematical-expression · PDF p.705 · `high`
@@ -638,11 +640,11 @@ $$
 ### F18. mathematical-expression · PDF p.705 · `high`
 
 $$
-(\xi _{1}, . . . , \xi _{n})
+(\xi _{1},..., \xi _{n})
 $$
 
-- **原始转写:** `(ξ1, . . . , ξn)`
-- **英文上下文:** (ξ1, . . . , ξn) and every x. The regularity theorem applies
+- **原始转写:** `(ξ1,..., ξn)`
+- **英文上下文:** (ξ1,..., ξn) and every x. The regularity theorem applies
 - **转写说明:** clean mathematical typography
 
 ### F19. equation-or-identity · PDF p.705 · `high`
@@ -667,9 +669,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.705 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 - \partial (a^{\ast}
-$$
+```
 
 - **原始转写:** `-∂(a∗`
 - **英文上下文:** dent solutions of the equation minus the number of linearly independent solutions of the adjoint equation (a∗ nf) + b∗f = 0.
@@ -687,9 +691,11 @@ $$
 
 ### F23. mathematical-expression · PDF p.705 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \partial x_{1 1} f) -\cdot \cdot \cdot -
-$$
+```
 
 - **原始转写:** `∂x11f) -· · · -`
 - **英文上下文:** (a∗ nf) + b∗f = 0. ∂xn The reason for introducing the Fredholm index is
@@ -727,9 +733,11 @@ $$
 
 ### F27. mathematical-expression · PDF p.706 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S^{2 n - 1} \to
-$$
+```
 
 - **原始转写:** `S2n-1→`
 - **英文上下文:** S2n-1→GLk(C). Furthermore, Bott’s theorem asserts
@@ -737,9 +745,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.706 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 n = k =
-$$
+```
 
 - **原始转写:** `n = k =`
 - **英文上下文:** n = k = 1, where we are dealing with maps from the
@@ -777,9 +787,11 @@ $$
 
 ### F32. equation-or-identity · PDF p.706 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 z = x +
-$$
+```
 
 - **原始转写:** `z = x +`
 - **英文上下文:** able z = x + iy. There is a counterpart to this equation
@@ -802,7 +814,7 @@ $$
 
 **中文导读：** 这是“阿蒂亚-辛格指标定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Atiyah-Singer Index Theorem Nigel Higson and John Roe Elliptic Equations The Atiyah-Singer index theorem is concerned with the existence and uniqueness of solutions to linear partial differential equations of elliptic type .
+> The Atiyah-Singer Index Theorem Nigel Higson and John Roe Elliptic Equations The Atiyah-Singer index theorem is concerned with the existence and uniqueness of solutions to linear partial differential equations of elliptic type.
 
 ### T2. 定理 · PDF p.704-707 · `high`
 
@@ -814,13 +826,13 @@ $$
 
 **中文导读：** 这是“阿蒂亚-辛格指标定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The fundamental regularity theorem , which is proved using fourier analysis [III.27], states that an elliptic partial differential equation (subject to suitable boundary conditions, if needed) has a finite-dimensional solution space.
+> The fundamental regularity theorem, which is proved using fourier analysis [III.27], states that an elliptic partial differential equation (subject to suitable boundary conditions, if needed) has a finite-dimensional solution space.
 
 ### T4. 定理 · PDF p.704-707 · `high`
 
 **中文导读：** 这是“阿蒂亚-辛格指标定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The regularity theorem applies in this generality, and it allows us to form the Fredholm index of an elliptic equation (with suitable boundary conditions), which is the number of linearly independent solutions of the equation minus the number of linearly independent solutions of the adjoint equation - ∂ ∂ (a ∗ (a ∗ n f) + b ∗ f = 0 .
+> The regularity theorem applies in this generality, and it allows us to form the Fredholm index of an elliptic equation (with suitable boundary conditions), which is the number of linearly independent solutions of the equation minus the number of linearly independent solutions of the adjoint equation - ∂ ∂ (a ∗ (a ∗ n f) + b ∗ f = 0.
 
 ### T5. 定理 · PDF p.704-707 · `high`
 
@@ -844,19 +856,19 @@ $$
 
 **中文导读：** 这是“阿蒂亚-辛格指标定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Bott periodicity theorem associates an integer, which we shall call the Bott invariant , with each map V.2.
+> The Bott periodicity theorem associates an integer, which we shall call the Bott invariant, with each map V.2.
 
 ### T9. 定理 · PDF p.704-707 · `high`
 
 **中文导读：** 这是“阿蒂亚-辛格指标定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Atiyah-Singer Index Theorem S 2 n - 1 → GL k ( C ) .
+> The Atiyah-Singer Index Theorem S 2 n - 1 → GL k (C).
 
 ### T10. 定理 · PDF p.704-707 · `high`
 
 **中文导读：** 这是“阿蒂亚-辛格指标定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Furthermore, Bott’s theorem asserts that, provided that k ⩾ n , one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
+> Furthermore, Bott’s theorem asserts that, provided that k ⩾ n, one such map can be continuously deformed into another if and only if the Bott invariants of the two maps agree.
 
 ### T11. 定理 · PDF p.704-707 · `high`
 
@@ -868,7 +880,7 @@ $$
 
 **中文导读：** 这是“阿蒂亚-辛格指标定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For instance, in the case of the simple example (1) considered above, the symbol i ξ + x corresponds to the identity map from the unit circle in (x, ξ) -space to the unit circle in C .
+> For instance, in the case of the simple example (1) considered above, the symbol i ξ + x corresponds to the identity map from the unit circle in (x, ξ) -space to the unit circle in C.
 
 ### T13. 定理 · PDF p.704-707 · `high`
 

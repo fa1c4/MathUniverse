@@ -146,18 +146,20 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Shapes described by polynomial inequalities are called semialgebraic , and every polyhedron is semialgebraic.
+> Shapes described by polynomial inequalities are called semialgebraic, and every polyhedron is semialgebraic.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. inequality · PDF p.387 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le x \le a
-$$
+```
 
 - **原始转写:** `⩽x ⩽a`
 - **英文上下文:** inequalities. For instance, the inequalities 0 ⩽x ⩽a
@@ -165,9 +167,11 @@ $$
 
 ### F2. inequality · PDF p.387 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \le y \le b
-$$
+```
 
 - **原始转写:** `⩽y ⩽b`
 - **英文上下文:** and 0 ⩽y ⩽b together describe a rectangle with side
@@ -195,9 +199,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.387 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x -_{120}^{1} x^{5} -
-$$
+```
 
 - **原始转写:** `x -1120x5 -`
 - **英文上下文:** large. For instance, the degree-7 Taylor polynomial 6x3 + 5040x7 differs from sin x by an error of at most 0.1 for -π <
@@ -205,9 +211,11 @@ $$
 
 ### F6. mathematical-expression · PDF p.387 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{6}^{3} +
-$$
+```
 
 - **原始转写:** `6x3 +`
 - **英文上下文:** nomial if we concentrate on values of x that are not too large. For instance, the degree-7 Taylor polynomial 120x5 - x -1

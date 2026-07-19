@@ -132,7 +132,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Analytic Tradition in Philosophy：complete mathematical theory card
+# The Analytic Tradition in Philosophy: complete mathematical theory card
 
 > 中文: **The Analytic Tradition in Philosophy**
 

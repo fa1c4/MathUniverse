@@ -114,7 +114,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Dimension 2：complete mathematical theory card
+# Dimension 2: complete mathematical theory card
 
 > 中文: **Dimension 2**
 
@@ -149,21 +149,21 @@ To say that this classifies them is to say that two such manifolds are the same 
 - **Chinese term:** surgery
 - **Evidence:** PDF p.422-424; confidence `high`
 
-This sort of cutting and gluing operation is an example of what is called a surgery .
+This sort of cutting and gluing operation is an example of what is called a surgery.
 
 ### D4. projective plane
 
 - **Chinese term:** 射影 plane
 - **Evidence:** PDF p.422-424; confidence `high`
 
-The manifold obtained from the surgery of a Möbius strip with a sphere is called the projective plane .
+The manifold obtained from the surgery of a Möbius strip with a sphere is called the projective plane.
 
 ### D5. Klein bottle
 
 - **Chinese term:** Klein bottle
 - **Evidence:** PDF p.422-424; confidence `high`
 
-The one that uses the Möbius strip and the torus is called the Klein bottle .
+The one that uses the Möbius strip and the torus is called the Klein bottle.
 
 
 ## Formulae and mathematical expressions

@@ -120,7 +120,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Measurement and Control：complete mathematical theory card
+# Measurement and Control: complete mathematical theory card
 
 > 中文: **Measurement and Control**
 

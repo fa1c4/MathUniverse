@@ -509,7 +509,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> 1 In general, the determination of rational solutions to a polynomial equation like (2) is called a Diophantine problem .
+> 1 In general, the determination of rational solutions to a polynomial equation like (2) is called a Diophantine problem.
 
 ### D2. Diophantine 问题
 
@@ -520,7 +520,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Exercise: why does our argument not obtain a contradiction from the solution x = y = z = 0? to find some solutions.) We call the problem of solving a polynomial equation over R a Diophantine problem over R .
+> Exercise: why does our argument not obtain a contradiction from the solution x = y = z = 0? to find some solutions.) We call the problem of solving a polynomial equation over R a Diophantine problem over R.
 
 ### D3. Diophantine 问题
 
@@ -531,7 +531,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> The aggregate we make of all these Diophantine problems is called a scheme .
+> The aggregate we make of all these Diophantine problems is called a scheme.
 
 ### D4. 方程
 
@@ -542,7 +542,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (The four solutions ( ± 1 , 0 ) and ( 0 , ± 1 ) are the ones that would be said, in the usual mathematical parlance, to be “staring you in the face.”) Equation (5) is, of course, immediately recognizable as “the equation of a circle.” What, precisely, do we mean by that assertion?
+> (The four solutions (± 1, 0) and (0, ± 1) are the ones that would be said, in the usual mathematical parlance, to be “staring you in the face.”) Equation (5) is, of course, immediately recognizable as “the equation of a circle.” What, precisely, do we mean by that assertion?
 
 ### D5. 是
 
@@ -575,7 +575,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We conclude that the intersection between the unit circle and L m consists of ( 1 , 0 ) and the point P m with coordinates m 2 - 1 m 2 + 1 , - 2 m .
+> We conclude that the intersection between the unit circle and L m consists of (1, 0) and the point P m with coordinates m 2 - 1 m 2 + 1, - 2 m.
 
 ### D8. rational 簇
 
@@ -652,7 +652,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This ring is called the coordinate ring of X , and is denoted Γ (X) .
+> This ring is called the coordinate ring of X, and is denoted Γ (X).
 
 ### D15. 非
 
@@ -663,7 +663,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This ring is denoted by C [x, y]/(x 2 + y 2 - 1 ) .
+> This ring is denoted by C [x, y]/(x 2 + y 2 - 1).
 
 ### D16. irreducible
 
@@ -681,11 +681,11 @@ formula_confidence:
 - **英文术语:** integral domain
 - **证据位置:** PDF p.395-406; confidence `high`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“integral domain”：, whenever f , g are nonzero elements of R , their product fg is also nonzero; the ring C [x, y] is a good example。
+**中文结构化表述：** 当满足以下条件时，称该对象为“integral domain”：, whenever f, g are nonzero elements of R, their product fg is also nonzero; the ring C [x, y] is a good example。
 
 **原文严谨表述：**
 
-> Moving from geometry to algebra, we recall that a ring R is called an integral domain if, whenever f , g are nonzero elements of R , their product fg is also nonzero; the ring C [x, y] is a good example.
+> Moving from geometry to algebra, we recall that a ring R is called an integral domain if, whenever f, g are nonzero elements of R, their product fg is also nonzero; the ring C [x, y] is a good example.
 
 ### D18. integral domain
 
@@ -707,7 +707,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This function on V 1 is denoted by G ∗ (f) .
+> This function on V 1 is denoted by G ∗ (f).
 
 ### D20. 函数
 
@@ -718,7 +718,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Clearly we cannot mean by this the elements of the ring; for in the case R = Γ (X) , the elements of R are functions on X , not points on X .
+> Clearly we cannot mean by this the elements of the ring; for in the case R = Γ (X), the elements of R are functions on X, not points on X.
 
 ### D21. ated
 
@@ -729,7 +729,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Branches of Mathematics Spec R , and it is Spec R that we call the scheme associated with R .
+> Branches of Mathematics Spec R, and it is Spec R that we call the scheme associated with R.
 
 ### D22. Diophantine 问题
 
@@ -740,7 +740,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (More precisely, Spec R is defined to be a “locally ringed topological space” whose points are the prime ideals of R , but we will not need the full power of this definition for our discussion here.) We are now in a position to elucidate our claim, made in the first section, that a scheme incorporates into one package Diophantine problems over many different rings.
+> (More precisely, Spec R is defined to be a “locally ringed topological space” whose points are the prime ideals of R, but we will not need the full power of this definition for our discussion here.) We are now in a position to elucidate our claim, made in the first section, that a scheme incorporates into one package Diophantine problems over many different rings.
 
 ### D23. Diophantine
 
@@ -795,7 +795,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> So we might be inclined to think that V( F p ) consists of p + 1 points: namely, the points P m for each m ∈ F p , together with ( 1 , 0 ) .
+> So we might be inclined to think that V(F p) consists of p + 1 points: namely, the points P m for each m ∈ F p, together with (1, 0).
 
 ### D28. 是
 
@@ -806,18 +806,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> We might declare that L 2 is tangent to V ; but this means that V would have multiple tangents at ( 1 , 0 ) , since the vertical line x = 1 should surely still be considered a tangent.
+> We might declare that L 2 is tangent to V; but this means that V would have multiple tangents at (1, 0), since the vertical line x = 1 should surely still be considered a tangent.
 
 ### D29. 方程
 
 - **英文术语:** equation
 - **证据位置:** PDF p.395-406; confidence `medium`
 
-**中文结构化表述：** 方程 的充要条件为：p ≡ 1 ( mod 4 ) , in which case there are exactly two such m 。
+**中文结构化表述：** 方程 的充要条件为：p ≡ 1 (mod 4), in which case there are exactly two such m 。
 
 **原文严谨表述：**
 
-> It follows from basic number theory that the equation m 2 + 1 = 0 has a solution in F p if and only if p ≡ 1 ( mod 4 ) , in which case there are exactly two such m .
+> It follows from basic number theory that the equation m 2 + 1 = 0 has a solution in F p if and only if p ≡ 1 (mod 4), in which case there are exactly two such m.
 
 ### D30. 几何
 
@@ -850,18 +850,18 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> L(E, s) = (13) ′ means that this product is evaluated The notation over all primes apart from a finite set, which is easy to determine from the polynomial f .
+> L(E, s) = (13) ′ means that this product is evaluated The notation over all primes apart from a finite set, which is easy to determine from the polynomial f.
 
 ### D33. infinitely 许多
 
 - **英文术语:** infinitely many
 - **证据位置:** PDF p.395-406; confidence `medium`
 
-**中文结构化表述：** infinitely 许多 的充要条件为：L(E, 1 ) = 0。
+**中文结构化表述：** infinitely 许多 的充要条件为：L(E, 1) = 0。
 
 **原文严谨表述：**
 
-> The elliptic curve E has infinitely many points over Q if and only if L(E, 1 ) = 0.
+> The elliptic curve E has infinitely many points over Q if and only if L(E, 1) = 0.
 
 ### D34. 代数
 
@@ -872,7 +872,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Then the complex points of X define a certain subset of C 2 , which we call an algebraic curve .
+> Then the complex points of X define a certain subset of C 2, which we call an algebraic curve.
 
 ### D35. genus的曲线
 
@@ -883,7 +883,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In this case we say that X is a curve of genus g .
+> In this case we say that X is a curve of genus g.
 
 ### D36. étale 上同调
 
@@ -894,12 +894,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> In modern language, we say that there is a theory applying to general schemes, called étale cohomology , which mimics the theory of cohomology applying to the topology of varieties over C .
+> In modern language, we say that there is a theory applying to general schemes, called étale cohomology, which mimics the theory of cohomology applying to the topology of varieties over C.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.395 · `high`
 
@@ -993,9 +993,11 @@ $$
 
 ### F10. equation-or-identity · PDF p.396 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = y = z =
-$$
+```
 
 - **原始转写:** `x = y = z =`
 - **英文上下文:** Suppose we consider the equation 1. Exercise: why does our argument not obtain a contradiction from Geometry without Geometry x2+ y2= 1.
@@ -1013,9 +1015,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.397 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{5} y = -^{4}
-$$
+```
 
 - **原始转写:** `5, y = -4`
 - **英文上下文:** by contrast, has infinitely many rational solutions. The solutions x = 0, y = 1 and x =3 5are representative examples. (The four solutions (±1, 0) and
@@ -1024,7 +1028,7 @@ $$
 ### F13. equation-or-identity · PDF p.397 · `high`
 
 $$
-x = 0, y = 1 and x =^{3}
+x = 0, y = 1 \text{and} x =^{3}
 $$
 
 - **原始转写:** `x = 0, y = 1 and x =3`
@@ -1033,9 +1037,11 @@ $$
 
 ### F14. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x = (m^{2} -1)/(m^{2} +
-$$
+```
 
 - **原始转写:** `x = (m2-1)/(m2+`
 - **英文上下文:** solutions of (6) are x = 1 and x = (m2-1)/(m2+
@@ -1074,7 +1080,7 @@ $$
 ### F18. mathematical-expression · PDF p.397 · `medium`
 
 $$
-Equation (7) establishes a correspondencemm\frac{2}{2} -+ 11, -m^{2}2+m 1 m \mapsto P_{m} ,
+Equation (7) establishes a correspondencemm\frac{2}{2} -+ 11, -m^{2}2+m 1 m \mapsto P_{m},
 $$
 
 - **原始转写:** `Equation (7) establishes a correspondencemm22 -+ 11, -m22+m 1 m ↦Pm,`
@@ -1083,9 +1089,11 @@ $$
 
 ### F19. mathematical-expression · PDF p.397 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ,_{5} -^{4}
-$$
+```
 
 - **原始转写:** `5, -4`
 - **英文上下文:** yielded by (7). For example, taking m = 2 yields the solution (3 5). In fact, not only does (7) show us that (5) admits infinitely many solutions over Q, it also gives
@@ -1103,9 +1111,11 @@ $$
 
 ### F21. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** tions y = m(x -1) and x2+ y2= 1; that is, we need
@@ -1113,9 +1123,11 @@ $$
 
 ### F22. equation-or-identity · PDF p.397 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + m^{2}(x -1)^{2} =
-$$
+```
 
 - **原始转写:** `x2+ m2(x -1)2=`
 - **英文上下文:** to solve x2+ m2(x -1)2= 1 or, equivalently,
@@ -1163,39 +1175,43 @@ $$
 
 ### F27. mathematical-expression · PDF p.398 · `low`
 
-$$
-, . . . }.^{3}
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `, . . . }.3`
-- **英文上下文:** banana, sun, . . . }.3And anyone would agree that Γ (A)
+```text
+, . . . }.^{3}
+```
+
+- **原始转写:** `,...}.3`
+- **英文上下文:** banana, sun,...}.3And anyone would agree that Γ (A)
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F28. equation-or-identity · PDF p.399 · `high`
 
 $$
-f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/ 2) = 7, f(i, 2) = 7, . . . ,
+f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/ 2) = 7, f(i, 2) = 7,...,
 $$
 
-- **原始转写:** `f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/2) = 7, f(i,2) = 7, . . . ,`
+- **原始转写:** `f(0, 1) = 7, f(f(1,1 0/) =2 7, 1,/2) = 7, f(i,2) = 7,...,`
 - **英文上下文:** Branches of Mathematics at various points on V, we notice that f keeps taking the same value; indeed, since x2+ y2= 1 for all (x, y) ∈V, we see that f =
 - **转写说明:** clean mathematical typography
 
 ### F29. equation-or-identity · PDF p.399 · `high`
 
 $$
-x^{2} + y^{2} = 1 for all (x, y) \in V
+x^{2} + y^{2} = 1 \text{for} all (x, y) \in V
 $$
 
 - **原始转写:** `x2+ y2= 1 for all (x, y) ∈V`
-- **英文上下文:** 2) = 7, . . . , we notice that f keeps taking the same value; indeed, 2(x2+ y2) + 5 takes the value 7 at every point on V. So 2x2+ 2y2+ 5 and 7 are just different names for the
+- **英文上下文:** 2) = 7,..., we notice that f keeps taking the same value; indeed, 2(x2+ y2) + 5 takes the value 7 at every point on V. So 2x2+ 2y2+ 5 and 7 are just different names for the
 - **转写说明:** clean mathematical typography
 
 ### F30. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 2(x^{2} + y^{2}) +
-$$
+```
 
 - **原始转写:** `2(x2+ y2) +`
 - **英文上下文:** 2(x2+ y2) + 5 takes the value 7 at every point on V.
@@ -1203,9 +1219,11 @@ $$
 
 ### F31. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + 2y^{2} +
-$$
+```
 
 - **原始转写:** `x2+ 2y2+`
 - **英文上下文:** So 2x2+ 2y2+ 5 and 7 are just different names for the
@@ -1213,9 +1231,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.399 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}+y^{2} -
-$$
+```
 
 - **原始转写:** `x2+y2-`
 - **英文上下文:** ence is a multiple of x2+y2-1. Thus, the ring of poly-
@@ -1263,9 +1283,11 @@ $$
 
 ### F37. equation-or-identity · PDF p.399 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f = 2x^{2}+2y^{2} +
-$$
+```
 
 - **原始转写:** `f = 2x2+2y2+`
 - **英文上下文:** function f = 2x2+2y2+5. If we evaluate this function
@@ -1333,9 +1355,11 @@ $$
 
 ### F44. definition · PDF p.400 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 xyz =
-$$
+```
 
 - **原始转写:** `xyz =`
 - **英文上下文:** equation xyz = 1. Then the map F : C3→C2defined
@@ -1353,9 +1377,11 @@ $$
 
 ### F46. equation-or-identity · PDF p.400 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(x, y, z) =
-$$
+```
 
 - **原始转写:** `F(x, y, z) =`
 - **英文上下文:** 2(x + yz), 1 2i(x -yz) We have seen that each variety X gives rise to a ring Γ (X), and furthermore that the algebraic study of these
@@ -1473,9 +1499,11 @@ $$
 
 ### F58. equation-or-identity · PDF p.401 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x)^{2}+f(y)^{2}-1 =
-$$
+```
 
 - **原始转写:** `f(x)2+f(y)2-1 =`
 - **英文上下文:** in R, it must be the case that f(x)2+f(y)2-1 = 0 in Z.
@@ -1513,9 +1541,11 @@ $$
 
 ### F62. equation-or-identity · PDF p.401 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** over S to x2+ y2= 1, and vice versa. In summary,
@@ -1543,9 +1573,11 @@ $$
 
 ### F65. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** x2+ y2= 1 is considered over a finite field Fp.
@@ -1603,9 +1635,11 @@ $$
 
 ### F71. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 m^{2} + 1 =
-$$
+```
 
 - **原始转写:** `m2+ 1 =`
 - **英文上下文:** equation m2+ 1 = 0 has a solution in Fp if and only
@@ -1613,9 +1647,11 @@ $$
 
 ### F72. mathematical-expression · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p \equiv 1 (
-$$
+```
 
 - **原始转写:** `p ≡1 (`
 - **英文上下文:** if p ≡1 (mod 4), in which case there are exactly two
@@ -1633,9 +1669,11 @@ $$
 
 ### F74. mathematical-expression · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p \equiv 3 (
-$$
+```
 
 - **原始转写:** `p ≡3 (`
 - **英文上下文:** such m. So, if p ≡3 (mod 4), then every line Lm inter-
@@ -1683,9 +1721,11 @@ $$
 
 ### F79. mathematical-expression · PDF p.402 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 |V(\mathbb{F}_{p})|
-$$
+```
 
 - **原始转写:** `|V(Fp)|`
 - **英文上下文:** We conclude that |V(Fp)| is equal to 2 when p = 2,
@@ -1723,9 +1763,11 @@ $$
 
 ### F83. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 3y^{2} =
-$$
+```
 
 - **原始转写:** `3y2=`
 - **英文上下文:** 3y2= 1 over Fp? What about x2+ y2= 0?
@@ -1754,21 +1796,21 @@ $$
 ### F86. equation-or-identity · PDF p.402 · `high`
 
 $$
-F_{1}(x_{1}, . . . , x_{n}) = 0, F_{2}(x_{1}, . . . , x_{n}) = 0, . . . ,
+F_{1}(x_{1},..., x_{n}) = 0, F_{2}(x_{1},..., x_{n}) = 0,...,
 $$
 
-- **原始转写:** `F1(x1, . . . , xn) = 0, F2(x1, . . . , xn) = 0, . . . ,`
+- **原始转写:** `F1(x1,..., xn) = 0, F2(x1,..., xn) = 0,...,`
 - **英文上下文:** gent to V; but this means that V would have multiple at a single point. (10)
 - **转写说明:** clean mathematical typography
 
 ### F87. mathematical-expression · PDF p.402 · `high`
 
 $$
-N_{2}(X), N_{3}(X), N_{5}(X), . . . , where N_{p}(X)
+N_{2}(X), N_{3}(X), N_{5}(X),..., \text{where} N_{p}(X)
 $$
 
-- **原始转写:** `N2(X), N3(X), N5(X), . . . , where Np(X)`
-- **英文上下文:** cients. Then one can associate with F a list of integers What is the geometric story here? Consider the intersection of the line L2, that is, the line y = 2(x -1), of solutions to (10) with x1, . . . , xn ∈Fp. This list of
+- **原始转写:** `N2(X), N3(X), N5(X),..., where Np(X)`
+- **英文上下文:** cients. Then one can associate with F a list of integers What is the geometric story here? Consider the intersection of the line L2, that is, the line y = 2(x -1), of solutions to (10) with x1,..., xn ∈Fp. This list of
 - **转写说明:** clean mathematical typography
 
 ### F88. equation-or-identity · PDF p.402 · `high`
@@ -1784,21 +1826,23 @@ $$
 ### F89. mathematical-expression · PDF p.402 · `high`
 
 $$
-x_{1}, . . . , x_{n} \in \mathbb{F}_{p}
+x_{1},..., x_{n} \in \mathbb{F}_{p}
 $$
 
-- **原始转写:** `x1, . . . , xn ∈Fp`
-- **英文上下文:** of solutions to (10) with x1, . . . , xn ∈Fp. This list of
+- **原始转写:** `x1,..., xn ∈Fp`
+- **英文上下文:** of solutions to (10) with x1,..., xn ∈Fp. This list of
 - **转写说明:** clean mathematical typography
 
 ### F90. equation-or-identity · PDF p.402 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}+(2(x-1))^{2} = 1, so 5x^{2}-8x+3 = 0. Since 5 =
-$$
+```
 
 - **原始转写:** `x2+(2(x-1))2= 1, so 5x2-8x+3 = 0. Since 5 =`
-- **英文上下文:** of solutions to (10) with x1, . . . , xn ∈Fp. This list of with V. If (x, y) belongs to this intersection, then integers turns out to contain a surprising amount of geometric information about the scheme X; even for
+- **英文上下文:** of solutions to (10) with x1,..., xn ∈Fp. This list of with V. If (x, y) belongs to this intersection, then integers turns out to contain a surprising amount of geometric information about the scheme X; even for
 - **转写说明:** expression appears truncated
 
 ### F91. equation-or-identity · PDF p.402 · `high`
@@ -1843,9 +1887,11 @@ $$
 
 ### F95. equation-or-identity · PDF p.403 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** attached to x2+ y2= 1, the behavior of p -Np(X)
@@ -1874,7 +1920,7 @@ $$
 ### F98. mathematical-expression · PDF p.403 · `high`
 
 $$
-(mod b).^{5}
+(\operatorname{mod} b).^{5}
 $$
 
 - **原始转写:** `(mod b).5`
@@ -1963,9 +2009,11 @@ $$
 
 ### F107. inequality · PDF p.403 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 a_{p}(E) \le 2\sqrt{}p
-$$
+```
 
 - **原始转写:** `ap(E) ⩽2√p`
 - **英文上下文:** shows that ap(E) ⩽2√p for all but finitely many p.
@@ -2004,7 +2052,7 @@ $$
 ### F111. equation-or-identity · PDF p.404 · `high`
 
 $$
-L(E, s) =_{p} (1 -a_{p}p^{- s} + p^{1 - 2 s} )^{- 1} .
+L(E, s) =_{p} (1 -a_{p}p^{- s} + p^{1 - 2 s} )^{- 1}.
 $$
 
 - **原始转写:** `L(E, s) =p(1 -app-s + p1-2s)-1.`
@@ -2013,9 +2061,11 @@ $$
 
 ### F112. equation-or-identity · PDF p.404 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(x, y) =
-$$
+```
 
 - **原始转写:** `F(x, y) =`
 - **英文上下文:** solutions of F(x, y) = 0. Then the complex points of X
@@ -2053,9 +2103,11 @@ $$
 
 ### F116. mathematical-expression · PDF p.404 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 + 2g\sqrt{}p
-$$
+```
 
 - **原始转写:** `p + 1 + 2g√p`
 - **英文上下文:** primes p, the number of points of X over Fp is at most is widely believed, and supported by many partial results and numerical experiments. We do not have the space here to state the conjecture in full generality.
@@ -2063,9 +2115,11 @@ $$
 
 ### F117. mathematical-expression · PDF p.404 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 p + 1 -2g\sqrt{}p -d.
-$$
+```
 
 - **原始转写:** `p + 1 -2g√p -d.`
 - **英文上下文:** primes p, the number of points of X over Fp is at most is widely believed, and supported by many partial results and numerical experiments. We do not have the space here to state the conjecture in full generality.
@@ -2083,9 +2137,11 @@ $$
 
 ### F119. equation-or-identity · PDF p.405 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 F(x, y) = x^{2} + y^{2} -
-$$
+```
 
 - **原始转写:** `F(x, y) = x2+ y2-`
 - **英文上下文:** taking the polynomial F(x, y) = x2+ y2-1. In this
@@ -2093,9 +2149,11 @@ $$
 
 ### F120. equation-or-identity · PDF p.405 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d = 2:
-$$
+```
 
 - **原始转写:** `d = 2:`
 - **英文上下文:** case, it turns out that X(C) has g = 0 and d = 2:
@@ -2133,9 +2191,11 @@ $$
 
 ### F124. mathematical-expression · PDF p.405 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2}(x^{2} -9)^{2} -
-$$
+```
 
 - **原始转写:** `x2(x2-9)2-`
 - **英文上下文:** y2= 378 371 081x2(x2-9)2-229 833 600(x2-1)2,
@@ -2163,9 +2223,11 @@ $$
 
 ### F127. equation-or-identity · PDF p.405 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **原始转写:** `x2+ y2=`
 - **英文上下文:** On the other hand, the curve x2+ y2= 7 also has
@@ -2204,13 +2266,13 @@ $$
 
 **中文导读：** 这是“算术几何”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Branches of Mathematics Of course, the conclusion of statement (A) holds for any nontrivial quadratic equation in x , not just (6); it is a consequence of the factor theorem.
+> Branches of Mathematics Of course, the conclusion of statement (A) holds for any nontrivial quadratic equation in x, not just (6); it is a consequence of the factor theorem.
 
 ### T3. 定理 · PDF p.395-406 · `high`
 
 **中文导读：** 这是“算术几何”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In this case, it is not really necessary to appeal to any theorem; one can find by direct computation that the solutions of (6) are x = 1 and x = (m 2 - 1 )/(m 2 + 1 ) .
+> In this case, it is not really necessary to appeal to any theorem; one can find by direct computation that the solutions of (6) are x = 1 and x = (m 2 - 1)/(m 2 + 1).
 
 ### T4. 定理 · PDF p.395-406 · `high`
 
@@ -2222,25 +2284,25 @@ $$
 
 **中文导读：** 这是“算术几何”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> What is more, the same argument shows that, for any ring S , a homomorphism f : R → S yields a solution over S to x 2 + y 2 = 1, and vice versa.
+> What is more, the same argument shows that, for any ring S, a homomorphism f : R → S yields a solution over S to x 2 + y 2 = 1, and vice versa.
 
 ### T6. 公式性陈述 · PDF p.395-406 · `medium`
 
 **中文导读：** 这是“算术几何”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> At the point ( 0 ) , the evaluation homomorphism is the identity map Z → Z ; so the value of n at ( 0 ) is just n .
+> At the point (0), the evaluation homomorphism is the identity map Z → Z; so the value of n at (0) is just n.
 
 ### T7. 公式性陈述 · PDF p.395-406 · `medium`
 
 **中文导读：** 这是“算术几何”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Computing P m for various m , we quickly discover the problem; when m is 2 or 3, the formula for P m does not make sense, because the denominator m 2 + 1 is zero!
+> Computing P m for various m, we quickly discover the problem; when m is 2 or 3, the formula for P m does not make sense, because the denominator m 2 + 1 is zero!
 
 ### T8. 理论陈述 · PDF p.395-406 · `medium`
 
 **中文导读：** 这是“算术几何”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Since 5 = 0 and 8 = 3 in F 5 , this equation can be written as 3 - 3 x = 0; in other words, x = 1, which in turn implies that y = 0.
+> Since 5 = 0 and 8 = 3 in F 5, this equation can be written as 3 - 3 x = 0; in other words, x = 1, which in turn implies that y = 0.
 
 ### T9. 定理 · PDF p.395-406 · `high`
 
@@ -2252,19 +2314,19 @@ $$
 
 **中文导读：** 这是“算术几何”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Fermat’s last theorem (rightly called “Fermat’s conjecture,” since it is almost impossible to imagine that fermat [VI.12] proved it) asserts that the equation A ℓ + B ℓ = C ℓ , where ℓ is an odd prime, has no solutions in positive integers A , B , C .
+> Fermat’s last theorem (rightly called “Fermat’s conjecture,” since it is almost impossible to imagine that fermat [VI.12] proved it) asserts that the equation A ℓ + B ℓ = C ℓ, where ℓ is an odd prime, has no solutions in positive integers A, B, C.
 
 ### T11. 定理 · PDF p.395-406 · `high`
 
 **中文导读：** 这是“算术几何”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In fact, the behavior of the a p is very irregular , as a famous theorem of Mazur shows; not only do the a p fail to vary periodically, even their reductions modulo various primes are irregular!
+> In fact, the behavior of the a p is very irregular, as a famous theorem of Mazur shows; not only do the a p fail to vary periodically, even their reductions modulo various primes are irregular!
 
 ### T12. 定理 · PDF p.395-406 · `high`
 
 **中文导读：** 这是“算术几何”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> 5 On the other hand—if I may compress a 200-page paper into a slogan—Wiles proved that, when A , B , C is a solution to (11), the reductions mod ℓ of the a p necessarily behaved periodically, contradicting Mazur’s theorem when ℓ> 3.
+> 5 On the other hand—if I may compress a 200-page paper into a slogan—Wiles proved that, when A, B, C is a solution to (11), the reductions mod ℓ of the a p necessarily behaved periodically, contradicting Mazur’s theorem when ℓ> 3.
 
 ### T13. 定理 · PDF p.395-406 · `high`
 
@@ -2276,13 +2338,13 @@ $$
 
 **中文导读：** 这是“算术几何”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This completes the proof of Fermat’s conjecture, and, I hope, bolsters our assertion that the careful study of the values N p (X) is an interesting way to study a variety X !
+> This completes the proof of Fermat’s conjecture, and, I hope, bolsters our assertion that the careful study of the values N p (X) is an interesting way to study a variety X!
 
 ### T15. 定理 · PDF p.395-406 · `high`
 
 **中文导读：** 这是“算术几何”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> First of all, if our heuristic N p (E) ∼ p is a good estimate, we might expect that a p (E) is small compared with p ; and, in fact, a theorem of Hasse from the 1930s shows that a p (E) ⩽ 2 √ p for all but finitely many p .
+> First of all, if our heuristic N p (E) ∼ p is a good estimate, we might expect that a p (E) is small compared with p; and, in fact, a theorem of Hasse from the 1930s shows that a p (E) ⩽ 2 √ p for all but finitely many p.
 
 ### T16. 定理 · PDF p.395-406 · `high`
 
@@ -2294,13 +2356,13 @@ $$
 
 **中文导读：** 这是“算术几何”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This implies that a version of the fact above is true, not only for X A,B , but for any equation of the form y 2 = f(x) , where f is a cubic polynomial without repeated roots.
+> This implies that a version of the fact above is true, not only for X A,B, but for any equation of the form y 2 = f(x), where f is a cubic polynomial without repeated roots.
 
 ### T18. 定理 · PDF p.395-406 · `high`
 
 **中文导读：** 这是“算术几何”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> What is much deeper—following from the theorem of Wiles, together with later theorems of Breuil, Conrad, Diamond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s .
+> What is much deeper—following from the theorem of Wiles, together with later theorems of Breuil, Conrad, Diamond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s.
 
 ### T19. 猜想 · PDF p.395-406 · `high`
 
@@ -2324,7 +2386,7 @@ $$
 
 **中文导读：** 这是“算术几何”条目中的猜想。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Kolyvagin proved one direction of this conjecture in 1988: that E has finitely many rational points if L(E, 1 ) ≠ 0.
+> Kolyvagin proved one direction of this conjecture in 1988: that E has finitely many rational points if L(E, 1) ≠ 0.
 
 ### T23. 定理 · PDF p.395-406 · `high`
 
@@ -2366,7 +2428,7 @@ $$
 
 **中文导读：** 这是“算术几何”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It was this parametrization that enabled us to determine a simple formula for the size of X( F p ) in this case.
+> It was this parametrization that enabled us to determine a simple formula for the size of X(F p) in this case.
 
 ### T30. 理论陈述 · PDF p.395-406 · `medium`
 
@@ -2396,7 +2458,7 @@ $$
 
 **中文导读：** 这是“算术几何”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For example, if f(x) is a degree 6 polynomial with no repeated roots, the curve y 2 = f(x) turns out to have genus 2; so by Faltings’s theorem there are only finitely many pairs of rational numbers (x, y) satisfying y 2 = f(x) .
+> For example, if f(x) is a degree 6 polynomial with no repeated roots, the curve y 2 = f(x) turns out to have genus 2; so by Faltings’s theorem there are only finitely many pairs of rational numbers (x, y) satisfying y 2 = f(x).
 
 ### T35. 猜想 · PDF p.395-406 · `high`
 

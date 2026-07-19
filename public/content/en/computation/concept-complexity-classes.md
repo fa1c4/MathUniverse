@@ -18,8 +18,7 @@ summary_en: Computational Complexity Classes is presented as a central concept a
   topics.
 intuition: ''
 objects:
-- ver-
-- ified
+- verified
 - found
 - complete
 - See
@@ -46,8 +45,7 @@ keywords:
 - III.10
 - 计算、算法与数值
 - Computation, Algorithms & Numerics
-- ver-
-- ified
+- verified
 - found
 - complete
 - See
@@ -145,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Computational Complexity Classes：complete mathematical theory card
+# Computational Complexity Classes: complete mathematical theory card
 
 > 中文: **计算复杂性类**
 
@@ -199,12 +197,12 @@ These problems are said to be complete for the class in question.
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.193 · `high`
 
 $$
-P ̸= NP
+P \ne NP
 $$
 
 - **Source transcription:** `P ̸= NP`

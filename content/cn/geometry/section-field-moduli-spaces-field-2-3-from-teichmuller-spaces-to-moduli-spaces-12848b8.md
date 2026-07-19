@@ -184,7 +184,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If the two bases are oriented , then this matrix will have determinant 1, which means that it is an element a b A = ∈ SL 2 ( Z ) c d IV.8.
+> If the two bases are oriented, then this matrix will have determinant 1, which means that it is an element a b A = ∈ SL 2 (Z) c d IV.8.
 
 ### D2. Definition 2
 
@@ -195,7 +195,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> That is, the group SL 2 ( Z ) is acting on the upper halfplane by linear fractional (or Möbius) transformations with integer coefficients, and two points in the upper half-plane correspond to the same elliptic curve if one can be turned into the other by means of such a transformation.
+> That is, the group SL 2 (Z) is acting on the upper halfplane by linear fractional (or Möbius) transformations with integer coefficients, and two points in the upper half-plane correspond to the same elliptic curve if one can be turned into the other by means of such a transformation.
 
 ### D3. coarse 模空间空间
 
@@ -206,7 +206,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This already qualifies M 1 , 1 as the coarse moduli space for elliptic curves, which means it is as good a moduli space as we can hope for.
+> This already qualifies M 1, 1 as the coarse moduli space for elliptic curves, which means it is as good a moduli space as we can hope for.
 
 ### D4. Definition 4
 
@@ -217,7 +217,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that the quotient H / PSL 2 ( Z ) naturally comes with conical singularities at the points corresponding to these two orbits: one looks like a cone with angle π , and the other like a cone with angle 2 3 π .
+> This means that the quotient H / PSL 2 (Z) naturally comes with conical singularities at the points corresponding to these two orbits: one looks like a cone with angle π, and the other like a cone with angle 2 3 π.
 
 ### D5. Definition 5
 
@@ -228,7 +228,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This means that we are looking at the family of elliptic curves over the circle where each member of the family is a copy of the elliptic curve E( i ) , but these copies twist by 90 ◦ as we go around the circle.
+> This means that we are looking at the family of elliptic curves over the circle where each member of the family is a copy of the elliptic curve E(i), but these copies twist by 90 ◦ as we go around the circle.
 
 ### D6. Definition 6
 
@@ -239,12 +239,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is easy to see that there is no way to capture this family of elliptic curves by means of a map from S 1 to the space M 1 , 1 .
+> It is easy to see that there is no way to capture this family of elliptic curves by means of a map from S 1 to the space M 1, 1.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.437 · `high`
 
@@ -278,9 +278,11 @@ $$
 
 ### F4. mathematical-expression · PDF p.438 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (\omega ^{′}
-$$
+```
 
 - **原始转写:** `(ω′`
 - **英文上下文:** Z. Similarly, given any two oriented bases (ω1, ω2) by some complex number λ of modulus 1. It is easy to 1, ω′ 2) of a lattice L, which can be thought of
@@ -298,9 +300,11 @@ $$
 
 ### F6. matrix · PDF p.438 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{1} a\omega _{1} + b\omega _{2}
-$$
+```
 
 - **原始转写:** `1= aω1 + bω2`
 - **英文上下文:** tion that sends L to itself is multiplication by λ = -1. matrix A ∈SL2(Z) such that ω′ Note that this is the same -1 that we quotiented out ω′
@@ -318,9 +322,11 @@ $$
 
 ### F8. equation-or-identity · PDF p.438 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{2} c\omega _{1} + d\omega _{2}
-$$
+```
 
 - **原始转写:** `2= cω1 + dω2`
 - **英文上下文:** 2= cω1 + dω2. If we now consider the normal-
@@ -329,7 +335,7 @@ $$
 ### F9. transform · PDF p.438 · `high`
 
 $$
-\omega _{′} = \omega \frac{′}{1}/\omega (1_{′}, \omega ) and (1, \omega ^{′}), where \omega = \omega _{1}/\omega _{2} and
+\omega _{\\text{prime}} = \omega \frac{\\text{prime} }{1}/\omega (1_{\\text{prime}}, \omega ) \text{and} (1, \omega ^{\\text{prime}}), \text{where} \omega = \omega _{1}/\omega _{2} \text{and}
 $$
 
 - **原始转写:** `ω′= ω′1/ω (1′, ω) and (1, ω′), where ω = ω1/ω2 and`
@@ -349,7 +355,7 @@ $$
 ### F11. equation-or-identity · PDF p.438 · `high`
 
 $$
-\omega ^{′}=a\omega c\omega + + d b.
+\omega ^{\\text{prime}}=a\omega c\omega + + d b.
 $$
 
 - **原始转写:** `ω′=aωcω + + d b.`
@@ -378,9 +384,11 @@ $$
 
 ### F14. mathematical-expression · PDF p.438 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}\mathbb{Z})/{\pm
-$$
+```
 
 - **原始转写:** `2(Z)/{±`
 - **英文上下文:** fact get an action of PSL2(Z) = SL2(Z)/{± Id} on H.
@@ -388,9 +396,11 @@ $$
 
 ### F15. equation-or-identity · PDF p.438 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (_{2}\mathbb{Z}) =
-$$
+```
 
 - **原始转写:** `2(Z) =`
 - **英文上下文:** fact get an action of PSL2(Z) = SL2(Z)/{± Id} on H.
@@ -408,9 +418,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.438 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 =_{1 , 1} H/
-$$
+```
 
 - **原始转写:** `1,1 = H/`
 - **英文上下文:** even complex-analytic, space M1,1 = H/ PSL2(Z) whose
@@ -448,9 +460,11 @@ $$
 
 ### F21. mathematical-expression · PDF p.439 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 S^{1} \to {
-$$
+```
 
 - **原始转写:** `S1→{`
 - **英文上下文:** H). But the constant map S1→{i} ∈M1,1 classifies
@@ -483,7 +497,7 @@ $$
 
 **中文导读：** 这是“From Teichmüller Spaces to Moduli Spaces”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is given by the formula ω ′ = aω + b cω + d .
+> It is given by the formula ω ′ = aω + b cω + d.
 
 ### T2. 公式性陈述 · PDF p.437-439 · `medium`
 

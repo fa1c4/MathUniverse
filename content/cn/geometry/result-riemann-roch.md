@@ -336,22 +336,22 @@ formula_confidence:
 - **英文术语:** Definition 1
 - **证据位置:** PDF p.746-748; confidence `medium`
 
-**中文结构化表述：** 的充要条件为：a certain condition holds at each point z , and the condition at z depends only on the behavior of f at points very close to z 。
+**中文结构化表述：** 的充要条件为：a certain condition holds at each point z, and the condition at z depends only on the behavior of f at points very close to z 。
 
 **原文严谨表述：**
 
-> The definition of differentiability is a local one: a function is differentiable if and only if a certain condition holds at each point z , and the condition at z depends only on the behavior of f at points very close to z .
+> The definition of differentiability is a local one: a function is differentiable if and only if a certain condition holds at each point z, and the condition at z depends only on the behavior of f at points very close to z.
 
 ### D2. holomorphic
 
 - **英文术语:** holomorphic
 - **证据位置:** PDF p.746-748; confidence `medium`
 
-**中文结构化表述：** 当满足以下条件时，称该对象为“holomorphic”： the following conditions hold: • f is differentiable at every point of C ; • f(z) tends to a limit w as z →∞ in any direction; • w is the value of f at ∞ 。
+**中文结构化表述：** 当满足以下条件时，称该对象为“holomorphic”： the following conditions hold: • f is differentiable at every point of C; • f(z) tends to a limit w as z →∞ in any direction; • w is the value of f at ∞ 。
 
 **原文严谨表述：**
 
-> One of the most basic Riemann surfaces is the so-called Riemann sphere C ˆ , which is obtained from C by adding a “point at infinity.” A function f : C ˆ → C is said to be holomorphic if the following conditions hold: • f is differentiable at every point of C ; • f(z) tends to a limit w as z →∞ in any direction; • w is the value of f at ∞ .
+> One of the most basic Riemann surfaces is the so-called Riemann sphere C ˆ, which is obtained from C by adding a “point at infinity.” A function f : C ˆ → C is said to be holomorphic if the following conditions hold: • f is differentiable at every point of C; • f(z) tends to a limit w as z →∞ in any direction; • w is the value of f at ∞.
 
 ### D3. Definition 3
 
@@ -373,7 +373,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Note that some familiar functions such as e z are ruled out since it is possible for | z | to be large and e z to be small.) Functions with this property are called meromorphic .
+> Note that some familiar functions such as e z are ruled out since it is possible for | z | to be large and e z to be small.) Functions with this property are called meromorphic.
 
 ### D5. 椭圆函数
 
@@ -384,7 +384,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Such functions are called elliptic functions .
+> Such functions are called elliptic functions.
 
 ### D6. order
 
@@ -406,7 +406,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Theorems and Problems As we might by now expect, this dimension turns out to be finite. riemann [VI.49] proved that if the poles are required to be simple (that is, d i = 1 for i = 1 , 2 , . . . r ), then the dimension l is at least r - g + 1, where g is the genus [III.33] of the surface, which means, roughly speaking, the number of holes it has.
+> Theorems and Problems As we might by now expect, this dimension turns out to be finite. riemann [VI.49] proved that if the poles are required to be simple (that is, d i = 1 for i = 1, 2,... r), then the dimension l is at least r - g + 1, where g is the genus [III.33] of the surface, which means, roughly speaking, the number of holes it has.
 
 ### D8. Riemann’s inequality
 
@@ -417,7 +417,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This result is called Riemann’s inequality .
+> This result is called Riemann’s inequality.
 
 ### D9. order
 
@@ -428,12 +428,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> One can even ask for some of the d i to be negative, interpreting a “pole of order at most d i ” to mean a zero of multiplicity at least - d i .
+> One can even ask for some of the d i to be negative, interpreting a “pole of order at most d i ” to mean a zero of multiplicity at least - d i.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.746 · `high`
 
@@ -457,19 +457,23 @@ $$
 
 ### F3. equation-or-identity · PDF p.747 · `low`
 
-$$
-i = 1, 2, . . . r),
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
 
-- **原始转写:** `i = 1, 2, . . . r),`
-- **英文上下文:** required to be simple (that is, di = 1 for i = 1, 2, . . . r),
+```text
+i = 1, 2, . . . r),
+```
+
+- **原始转写:** `i = 1, 2,... r),`
+- **英文上下文:** required to be simple (that is, di = 1 for i = 1, 2,... r),
 - **转写说明:** unknown PDF glyph, control glyph, or unbalanced delimiters
 
 ### F4. mathematical-expression · PDF p.747 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 r -g +
-$$
+```
 
 - **原始转写:** `r -g +`
 - **英文上下文:** then the dimension l is at least r -g + 1, where g is
@@ -497,9 +501,11 @@ $$
 
 ### F7. equation-or-identity · PDF p.747 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 l = r -g +
-$$
+```
 
 - **原始转写:** `l = r -g +`
 - **英文上下文:** by Roch is 0, in which case l = r -g + 1. In particular,
@@ -517,9 +523,11 @@ $$
 
 ### F9. mathematical-expression · PDF p.747 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 d_{1}+\cdot \cdot \cdot +d_{r} -g+
-$$
+```
 
 - **原始转写:** `d1+· · ·+dr -g+`
 - **英文上下文:** l is now at least d1+· · ·+dr -g+1, with the difference
@@ -537,9 +545,11 @@ $$
 
 ### F11. equation-or-identity · PDF p.747 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 ℘(z) =z1_{2} +
-$$
+```
 
 - **原始转写:** `℘(z) =z12 +`
 - **英文上下文:** given by the formula \sum (z-mu-nv)2 - (mu+nv)2
@@ -547,9 +557,11 @@ $$
 
 ### F12. mathematical-expression · PDF p.747 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 (z-mu-nv)^{2} -
-$$
+```
 
 - **原始转写:** `(z-mu-nv)2 -`
 - **英文上下文:** ℘(z) =1 z2 + (mu+nv)2 (n,m)̸=(0,0)
@@ -568,7 +580,7 @@ $$
 ### F14. definition · PDF p.747 · `high`
 
 $$
-(n,m)̸=(0,0)
+(n,m) \ne (0,0)
 $$
 
 - **原始转写:** `(n,m)̸=(0,0)`
@@ -604,13 +616,13 @@ $$
 
 **中文导读：** 这是“黎曼-罗赫定理”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Weierstrass’s function (for the generators u and v ) is given by the formula ∑ ℘(z) = 1 z 2 + (z - mu - nv) 2 - (mu + nv) 2 (n,m) ̸= ( 0 , 0 ) Notice that the double periodicity is built into the definition, and that ℘ has a pole at every point in the lattice generated by u and v .
+> Weierstrass’s function (for the generators u and v) is given by the formula ∑ ℘(z) = 1 z 2 + (z - mu - nv) 2 - (mu + nv) 2 (n,m) ̸= (0, 0) Notice that the double periodicity is built into the definition, and that ℘ has a pole at every point in the lattice generated by u and v.
 
 ### T4. 定理 · PDF p.746-748 · `high`
 
 **中文导读：** 这是“黎曼-罗赫定理”条目中的定理。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> The Riemann-Roch theorem is a basic tool for computing the dimensions of spaces of holomorphic or meromorphic functions on compact surfaces (which is often equivalent to requiring them to obey certain . symmetry conditions).
+> The Riemann-Roch theorem is a basic tool for computing the dimensions of spaces of holomorphic or meromorphic functions on compact surfaces (which is often equivalent to requiring them to obey certain. symmetry conditions).
 
 ### T5. 定理 · PDF p.746-748 · `high`
 

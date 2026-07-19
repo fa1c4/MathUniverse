@@ -104,7 +104,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Mirror Pairs：complete mathematical theory card
+# Mirror Pairs: complete mathematical theory card
 
 > 中文: **Mirror Pairs**
 
@@ -125,7 +125,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.553; confidence `medium`
 
-In this setup, we say that the Calabi-Yau manifolds M and W are “mirror pairs” if Q(M) is equivalent to Q(W) .
+In this setup, we say that the Calabi-Yau manifolds M and W are “mirror pairs” if Q(M) is equivalent to Q(W).
 
 
 ## Formulae and mathematical expressions

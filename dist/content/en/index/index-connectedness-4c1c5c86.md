@@ -116,7 +116,7 @@ relations:
 
 ### PDF p.326 / book p.303
 
-> Pa(t)Pb(t) = Pa∗b(t), where a ∗b = c is a sequence c0, c1, . . . , c2n given by Connectedness.
+> Pa(t)Pb(t) = Pa∗b(t), where a ∗b = c is a sequence c0, c1,..., c2n given by Connectedness.
 
 ## Linked knowledge cards
 

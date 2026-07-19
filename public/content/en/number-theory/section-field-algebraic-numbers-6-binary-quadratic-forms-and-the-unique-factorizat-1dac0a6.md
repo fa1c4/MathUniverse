@@ -143,7 +143,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Binary Quadratic Forms and the Unique Factorization Property：complete mathematical theory card
+# Binary Quadratic Forms and the Unique Factorization Property: complete mathematical theory card
 
 > 中文: **Binary Quadratic Forms and the Unique Factorization Property**
 
@@ -171,18 +171,20 @@ So when we talk of “essentially different” binary quadratic forms of discrim
 - **Chinese term:** equivalent
 - **Evidence:** PDF p.343-345; confidence `medium`
 
-The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d .
+The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.343 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aX^{2} + bXY +
-$$
+```
 
 - **Source transcription:** `aX2+ bXY +`
 - **Context:** tially different” binary quadratic forms aX2+ bXY +
@@ -190,9 +192,11 @@ $$
 
 ### F2. definition · PDF p.343 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aX^{2} + bXY + cY^{2} is b^{2} -4ac
-$$
+```
 
 - **Source transcription:** `aX2+ bXY + cY2is b2-4ac`
 - **Context:** cY2there are with discriminant equal to the fundamental discriminant D of Rd. (Recall that the discriminant unless d ≡1 mod 4, in which case it equals d.) In order to define a binary quadratic form aX2+
@@ -200,9 +204,11 @@ $$
 
 ### F3. definition · PDF p.343 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 aX^{2} +
-$$
+```
 
 - **Source transcription:** `aX2+`
 - **Context:** In order to define a binary quadratic form aX2+
@@ -271,7 +277,7 @@ $$
 ### F10. equation-or-identity · PDF p.343 · `high`
 
 $$
-rX + sY, Y^{′} = uX + vY
+rX + sY, Y^{\\text{prime}} = uX + vY
 $$
 
 - **Source transcription:** `rX + sY, Y′= uX + vY`
@@ -331,7 +337,7 @@ $$
 ### F16. equation-or-identity · PDF p.344 · `high`
 
 $$
-\tau _{- 23} \cdot \tau \frac{′}{-}_{23} = 2 \cdot 3,
+\tau _{- 23} \cdot \tau \frac{\\text{prime} }{-}_{23} = 2 \cdot 3,
 $$
 
 - **Source transcription:** `τ-23 · τ-′23= 2 · 3,`
@@ -340,9 +346,11 @@ $$
 
 ### F17. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 D = b^{2} -4ac =
-$$
+```
 
 - **Source transcription:** `D = b2-4ac =`
 - **Context:** of your choice with discriminant D = b2-4ac =
@@ -351,7 +359,7 @@ $$
 ### F18. mathematical-expression · PDF p.344 · `high`
 
 $$
-\tau _{- 23} \cdot \tau ^{′}
+\tau _{- 23} \cdot \tau ^{\\text{prime}}
 $$
 
 - **Source transcription:** `τ-23 · τ′`
@@ -360,9 +368,11 @@ $$
 
 ### F19. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 =_{- 23} 2 \cdot
-$$
+```
 
 - **Source transcription:** `-23= 2 ·`
 - **Context:** τ-23 · τ′ -23= 2 · 3, α · τ-23 + β · 2 -23u + 2v)
@@ -401,7 +411,7 @@ $$
 ### F23. mathematical-expression · PDF p.344 · `high`
 
 $$
-R_{- 23} ,
+R_{- 23},
 $$
 
 - **Source transcription:** `R-23,`
@@ -430,9 +440,11 @@ $$
 
 ### F26. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 N(2) =
-$$
+```
 
 - **Source transcription:** `N(2) =`
 - **Context:** and N(2) = 4, and therefore be equal to 2, which can
@@ -480,9 +492,11 @@ $$
 
 ### F31. equation-or-identity · PDF p.344 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 N(u \cdot \tau _{- 23} + v \cdot 2) = (\tau _{- 23} u + 2v)(\tau ^{′}
-$$
+```
 
 - **Source transcription:** `N(u · τ-23 + v · 2) = (τ-23u + 2v)(τ′`
 - **Context:** coefficients u, v: keep a and c within bounds as well). A big clue, and aid, here is that for any pair of relatively prime integers x, y if you evaluate your quadratic form aX2+bXY +cY2at
@@ -490,9 +504,11 @@ $$
 
 ### F32. mathematical-expression · PDF p.344 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 u_{- 23} + 2v)
-$$
+```
 
 - **Source transcription:** `-23u + 2v)`
 - **Context:** -23= 2 · 3 is that all the α · τ-23 + β · 2 = 6u2+ 2uv + 4v2. 6U2+ 2UV + 4V2= 2 · (3U2+ UV + 2V2).
@@ -500,9 +516,11 @@ $$
 
 ### F33. equation-or-identity · PDF p.344 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 = 6u^{2} + 2uv + 4v^{2}.
-$$
+```
 
 - **Source transcription:** `= 6u2+ 2uv + 4v2.`
 - **Context:** α · τ-23 + β · 2 -23u + 2v) 6U2+ 2UV + 4V2= 2 · (3U2+ UV + 2V2).
@@ -511,7 +529,7 @@ $$
 ### F34. equation-or-identity · PDF p.344 · `high`
 
 $$
-a^{′}= ax^{2}+bxy+cy^{2},
+a^{\\text{prime}}= ax^{2}+bxy+cy^{2},
 $$
 
 - **Source transcription:** `a′= ax2+bxy+cy2,`
@@ -531,7 +549,7 @@ $$
 ### F36. mathematical-expression · PDF p.344 · `high`
 
 $$
-a^{′}X^{2} +b^{′}XY +c^{′}Y^{2}
+a^{\\text{prime}}X^{2} +b^{\\text{prime}}XY +c^{\\text{prime}}Y^{2}
 $$
 
 - **Source transcription:** `a′X2+b′XY +c′Y2`
@@ -561,7 +579,7 @@ $$
 ### F39. equation-or-identity · PDF p.345 · `high`
 
 $$
-u \cdot \tau _{- 23} + v \cdot 2 = \gamma \cdot (r\tau _{- 23} + s) = r\gamma \tau _{- 23} + s\gamma .
+u \cdot \tau _{- 23} + v \cdot 2 = \gamma \cdot (r\tau _{- 23} + s) = r\gamma \tau _{- 23} + s\gamma.
 $$
 
 - **Source transcription:** `u · τ-23 + v · 2 = γ · (rτ-23 + s) = rγτ-23 + sγ.`
@@ -591,7 +609,7 @@ $$
 ### F42. mathematical-expression · PDF p.345 · `high`
 
 $$
-\cdot (3U^{2} +UV +2V^{2}) and 2\cdot (6R^{2}+RS +S^{2})
+\cdot (3U^{2} +UV +2V^{2}) \text{and} 2\cdot (6R^{2}+RS +S^{2})
 $$
 
 - **Source transcription:** `·(3U2+UV +2V2) and 2·(6R2+RS +S2)`
@@ -603,7 +621,7 @@ $$
 
 ### T1. Theory statement · PDF p.343-345 · `medium`
 
-Binary Quadratic Forms and the Unique Factorization Property The principle of unique factorization is an all-important fact for the ring of ordinary integers Z .
+Binary Quadratic Forms and the Unique Factorization Property The principle of unique factorization is an all-important fact for the ring of ordinary integers Z.
 
 ### T2. Theory statement · PDF p.343-345 · `medium`
 
@@ -615,7 +633,7 @@ The condition rv - su = ± 1 guarantees that by a similar operation we can get b
 
 ### T4. Theory statement · PDF p.343-345 · `medium`
 
-The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d .
+The unique factorization principle is valid in R d if and only if every homogeneous quadratic form aX 2 + bXY + cY 2 with discriminant equal to the fundamental discriminant of R d is equivalent to the fundamental quadratic form of R d.
 
 ### T5. Theory statement · PDF p.343-345 · `medium`
 

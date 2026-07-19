@@ -19,14 +19,11 @@ summary_en: Within “Probabilistic Models of Critical Phenomena,” this sectio
 intuition: ''
 objects:
 - not
-- configu-
-- ration
-- magnetiza-
-- thermodynamic
+- configuration
+- magnetizathermodynamic
 - tion
 - limit
-- Boltzmann fac-
-- tor
+- Boltzmann factor
 - partition function
 - spontaneous magnetization
 key_ideas: []
@@ -53,14 +50,11 @@ keywords:
 - 临界现象的概率模型
 - Probabilistic Models of Critical Phenomena
 - not
-- configu-
-- ration
-- magnetiza-
-- thermodynamic
+- configuration
+- magnetizathermodynamic
 - tion
 - limit
-- Boltzmann fac-
-- tor
+- Boltzmann factor
 - partition function
 - spontaneous magnetization
 source_synopsis_en: ''
@@ -128,7 +122,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Spins, Energy, and Temperature：complete mathematical theory card
+# Spins, Energy, and Temperature: complete mathematical theory card
 
 > 中文: **Spins, Energy, and Temperature**
 
@@ -149,25 +143,27 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** ration
 - **Evidence:** PDF p.689-690; confidence `high`
 
-The particular number chosen at x is denoted σ x , and a collection of choices, one for each x in the lattice, is called a configuration of the Ising model.
+The particular number chosen at x is denoted σ x, and a collection of choices, one for each x in the lattice, is called a configuration of the Ising model.
 
 ### D2. Definition 2
 
 - **Chinese term:** Definition 2
 - **Evidence:** PDF p.689-690; confidence `medium`
 
-If there is no external field, the energy of σ consists of the sum, taken over all pairs of neighboring vertices ⟨ x, y ⟩ , of the quantity - σ x σ y .
+If there is no external field, the energy of σ consists of the sum, taken over all pairs of neighboring vertices ⟨ x, y ⟩, of the quantity - σ x σ y.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.689 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {-1, 1}.)
-$$
+```
 
 - **Source transcription:** `{-1, 1}.)`
 - **Context:** a function from the lattice to the set {-1, 1}.)
@@ -205,9 +201,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.690 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 E(\sigma ) = -
-$$
+```
 
 - **Source transcription:** `E(σ) = -`
 - **Context:** σxσy -h σx, which of these two competing considerations will prex
@@ -236,17 +234,17 @@ $$
 ### F8. probability · PDF p.690 · `high`
 
 $$
-P(\sigma ) =Z1e^{- E(\sigma )/T} ,
+P(\sigma ) =Z1e^{- E(\sigma )/T},
 $$
 
-- **Source transcription:** `P(σ) =Z1e-E(σ)/T ,`
+- **Source transcription:** `P(σ) =Z1e-E(σ)/T,`
 - **Context:** represents the temperature. Thus, the probability is are overwhelmingly more likely (because their energy is lower), and the magnetization satisfies where the normalization constant, or partition function,
 - **Transcription note:** clean mathematical typography
 
 ### F9. definition · PDF p.690 · `high`
 
 $$
-Z =^{- E(\sigma )/T} ,
+Z =^{- E(\sigma )/T},
 $$
 
 - **Source transcription:** `Z =-E(σ)/T,`
@@ -275,9 +273,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.690 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 M_{+}(0) =
-$$
+```
 
 - **Source transcription:** `M+(0) =`
 - **Context:** how small the external field becomes, so M+(0) = 1. On

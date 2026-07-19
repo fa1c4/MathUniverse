@@ -155,7 +155,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Counting at Random”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> A central example is Identity Testing : given an arithmetic circuit over Q , decide if it computes the identically zero polynomial. determine whether a solution exists at all.
+> A central example is Identity Testing : given an arithmetic circuit over Q, decide if it computes the identically zero polynomial. determine whether a solution exists at all.
 
 ### T2. 公式性陈述 · PDF p.618-619 · `medium`
 
@@ -167,7 +167,7 @@ formula_confidence: {}
 
 **中文导读：** 这是“Counting at Random”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This tells us whether the formula is satisfiable and solves an instance of SAT .
+> This tells us whether the formula is satisfiable and solves an instance of SAT.
 
 
 ## 数学概念清单

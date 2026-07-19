@@ -69,7 +69,7 @@ relations:
 
 ### PDF p.241 / book p.218
 
-> Among the most profitable ∂ applications of this relationship is the Feynman-Kac Φ -ΔNMΦ = 0, ∂t formula which describes a deformation of the map Φ(t, ·) t √ √ u(t, x) = E exp - V( 2Bxs ) ds u0( 2Bxt ) , between two compact Riemannian manifolds M and N.
+> Among the most profitable ∂ applications of this relationship is the Feynman-Kac Φ -ΔNMΦ = 0, ∂t formula which describes a deformation of the map Φ(t, ·) t √ √ u(t, x) = E exp - V(2Bxs) ds u0(2Bxt), between two compact Riemannian manifolds M and N.
 
 ## Linked knowledge cards
 

@@ -114,7 +114,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Decomposing Representations：complete mathematical theory card
+# Decomposing Representations: complete mathematical theory card
 
 > 中文: **Decomposing Representations**
 
@@ -135,7 +135,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** 表示的invariant subspace
 - **Evidence:** PDF p.538-539; confidence `medium`
 
-If a closed subspace H 0 of H is mapped into itself by all the operators U g , then it is said to be an invariant subspace for the representation.
+If a closed subspace H 0 of H is mapped into itself by all the operators U g, then it is said to be an invariant subspace for the representation.
 
 ### D2. Definition 2
 

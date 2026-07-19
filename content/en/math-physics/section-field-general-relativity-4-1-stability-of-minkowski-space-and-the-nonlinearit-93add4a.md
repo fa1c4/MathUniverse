@@ -21,8 +21,7 @@ summary_en: Within “General Relativity and the Einstein Equations,” this sec
 intuition: ''
 objects:
 - all
-- laws of gravitational radi-
-- ation
+- laws of gravitational radiation
 - cannot
 - black hole
 - null infinity
@@ -51,8 +50,7 @@ keywords:
 - 广义相对论与爱因斯坦方程
 - General Relativity and the Einstein Equations
 - all
-- laws of gravitational radi-
-- ation
+- laws of gravitational radiation
 - cannot
 - black hole
 - null infinity
@@ -123,7 +121,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Stability of Minkowski Space and the Nonlinearity of Gravitational Radiation：complete mathematical theory card
+# Stability of Minkowski Space and the Nonlinearity of Gravitational Radiation: complete mathematical theory card
 
 > 中文: **Stability of Minkowski Space and the Nonlinearity of Gravitational Radiation**
 
@@ -143,7 +141,7 @@ No explicit definition sentence was detected in this source interval; use the th
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.514 · `high`
 

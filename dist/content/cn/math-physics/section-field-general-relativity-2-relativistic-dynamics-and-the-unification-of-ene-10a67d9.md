@@ -150,7 +150,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Now, instead of particles we consider matter fields ; the unification of dynamical concepts encompasses what is known as stress , and its complete expression is embodied by the so-called stress-energy-momentum tensor T .
+> Now, instead of particles we consider matter fields; the unification of dynamical concepts encompasses what is known as stress, and its complete expression is embodied by the so-called stress-energy-momentum tensor T.
 
 ### D2. Definition 2
 
@@ -161,7 +161,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> By R 4 q we mean the space of vectors at q .
+> By R 4 q we mean the space of vectors at q.
 
 ### D3. covariant 2 -tensors
 
@@ -172,7 +172,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (In Minkowski coordinates, we often identify R 4 with R 4 q , but it will be important to distinguish between the two when considering arbitrary coordinates in section 3.2.) Bilinear maps of the form (9) are known as covariant 2 -tensors .
+> (In Minkowski coordinates, we often identify R 4 with R 4 q, but it will be important to distinguish between the two when considering arbitrary coordinates in section 3.2.) Bilinear maps of the form (9) are known as covariant 2 -tensors.
 
 ### D4. perfect fluid
 
@@ -183,12 +183,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If the only matter present is described by what is known as a perfect fluid , then the components of T are given by T 00 = (ρ + p)u 0 u 0 - p, T 0 i = (ρ + p)u i u 0 , T ij = (ρ + p)u i u j + pδ ij , where u is the 4-velocity, a timelike vector normalized such that ⟨ u , u ⟩= - c 2 , ρ is the mass-energy , p is the pressure , and where δ ij = 1 if i = j , 0 if i ̸= j , and i and j range over 1, 2, 3.
+> If the only matter present is described by what is known as a perfect fluid, then the components of T are given by T 00 = (ρ + p)u 0 u 0 - p, T 0 i = (ρ + p)u i u 0, T ij = (ρ + p)u i u j + pδ ij, where u is the 4-velocity, a timelike vector normalized such that ⟨ u, u ⟩= - c 2, ρ is the mass-energy, p is the pressure, and where δ ij = 1 if i = j, 0 if i ̸= j, and i and j range over 1, 2, 3.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.508 · `high`
 
@@ -203,7 +203,7 @@ $$
 ### F2. equation-or-identity · PDF p.508 · `high`
 
 $$
-T(w, ˜w) =_{\alpha ,\beta = 0}
+T(w, ˜w) =_{\alpha,\beta = 0}
 $$
 
 - **原始转写:** `T(w, ˜w) =α,β=0`
@@ -302,9 +302,11 @@ $$
 
 ### F12. equation-or-identity · PDF p.509 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 T_{t = t 2 0 \alpha} dx^{1} dx^{2} dx^{3} =
-$$
+```
 
 - **原始转写:** `t=t2T0α dx1dx2dx3=`
 - **英文上下文:** one assumes that Tαβ is compactly supported, then, integrating between t = t1 and t = t2, one obtains t=t1 With respect to the chosen Lorentz frame, the zeroth
@@ -333,13 +335,13 @@ $$
 
 **中文导读：** 这是“Relativistic Dynamics and the Unification of Energy, Momentum, and Stress”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> This relation arises naturally when one attempts to generalize Newton’s second law m( d v / d t) = f to a relation between 4-vectors in Minkowski space.
+> This relation arises naturally when one attempts to generalize Newton’s second law m(d v / d t) = f to a relation between 4-vectors in Minkowski space.
 
 ### T3. 公式性陈述 · PDF p.508-509 · `medium`
 
 **中文导读：** 这是“Relativistic Dynamics and the Unification of Energy, Momentum, and Stress”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> For each point q ∈ R 3 + 1 , the stress-energy-momentum tensor field T gives us a map T : R 4 q × R 4 (9) q → R defined by the formula ∑ T αβ w α ˜ w β .
+> For each point q ∈ R 3 + 1, the stress-energy-momentum tensor field T gives us a map T : R 4 q × R 4 (9) q → R defined by the formula ∑ T αβ w α ˜ w β.
 
 ### T4. 定理 · PDF p.508-509 · `high`
 
@@ -351,7 +353,7 @@ $$
 
 **中文导读：** 这是“Relativistic Dynamics and the Unification of Energy, Momentum, and Stress”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> In the case of a perfect fluid, if we close the system (10) by adjoining a conservation law for particle number ∇ α (n u α ) = 0 and postulate constitutive relations between ρ , p , particle number density n , and entropy per particle s , compatible with the laws of thermodynamics, then we arrive at the so-called relativistic Euler equations .
+> In the case of a perfect fluid, if we close the system (10) by adjoining a conservation law for particle number ∇ α (n u α) = 0 and postulate constitutive relations between ρ, p, particle number density n, and entropy per particle s, compatible with the laws of thermodynamics, then we arrive at the so-called relativistic Euler equations.
 
 
 ## 数学概念清单

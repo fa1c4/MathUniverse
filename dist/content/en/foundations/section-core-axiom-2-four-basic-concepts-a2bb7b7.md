@@ -108,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Four Basic Concepts：complete mathematical theory card
+# Four Basic Concepts: complete mathematical theory card
 
 > 中文: **Four Basic Concepts**
 
@@ -141,7 +141,7 @@ As for (2), it would usually be written 5 < 10, where the symbol “ < ” means
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.32 · `medium`
 
@@ -156,28 +156,30 @@ $$
 ### F2. mathematical-expression · PDF p.32 · `medium`
 
 $$
-{1, 2, 3, . . . , 100}
+{1, 2, 3,..., 100}
 $$
 
-- **Source transcription:** `{1, 2, 3, . . . , 100}`
-- **Context:** down: for example, the expressions {1, 2, 3, . . . , 100}
+- **Source transcription:** `{1, 2, 3,..., 100}`
+- **Context:** down: for example, the expressions {1, 2, 3,..., 100}
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F3. mathematical-expression · PDF p.32 · `medium`
 
 $$
-{2, 4, 6, 8, . . . }
+{2, 4, 6, 8,... }
 $$
 
-- **Source transcription:** `{2, 4, 6, 8, . . . }`
-- **Context:** and {2, 4, 6, 8, . . . } can be used to represent the set of
+- **Source transcription:** `{2, 4, 6, 8,...}`
+- **Context:** and {2, 4, 6, 8,...} can be used to represent the set of
 - **Transcription note:** fragment, residual prose, or long multi-line expression
 
 ### F4. inequality · PDF p.32 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x < 20}
-$$
+```
 
 - **Source transcription:** `x < 20}`
 - **Context:** sion {x : x is prime and x < 20}. To read an expres-
@@ -185,9 +187,11 @@ $$
 
 ### F5. mathematical-expression · PDF p.32 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 {x : x
-$$
+```
 
 - **Source transcription:** `{x : x`
 - **Context:** sion {x : x is prime and x < 20}. To read an expres-
@@ -195,9 +199,11 @@ $$
 
 ### F6. inequality · PDF p.32 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 \in {n : n < 10}
-$$
+```
 
 - **Source transcription:** `∈{n : n < 10}`
 - **Context:** could be written as 5 ∈{n : n < 10}. Often there is

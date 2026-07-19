@@ -19,8 +19,7 @@ objects:
 - arithmetic mean
 - geometric mean
 - AM-GM inequality
-- continuum hypoth-
-- esis (or CH
+- continuum hypothesis (or CH
 key_ideas: []
 questions:
 - Which statements are provable?
@@ -47,8 +46,7 @@ keywords:
 - arithmetic mean
 - geometric mean
 - AM-GM inequality
-- continuum hypoth-
-- esis (or CH
+- continuum hypothesis (or CH
 source_synopsis_en: This result entry situates Independence of the Continuum Hypothesis in its mathematical setting. It records
   whether the item is a theorem, conjecture, paradox, or problem, why it matters, and which concepts and fields it connects.
 outline: []
@@ -212,7 +210,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Independence of the Continuum Hypothesis：complete mathematical theory card
+# The Independence of the Continuum Hypothesis: complete mathematical theory card
 
 > 中文: **连续统假设的独立性**
 
@@ -245,13 +243,15 @@ This model is called the “constructible universe.” Roughly speaking, it cons
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.726 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (\sqrt{}x-\sqrt{}y)^{2} = x+y -2\sqrt{}xy
-$$
+```
 
 - **Source transcription:** `(√x-√y)2= x+y -2√xy`
 - **Context:** The Independence of the Let x and y be two nonnegative real numbers. Then Continuum Hypothesis ber, from which it follows that1

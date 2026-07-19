@@ -213,7 +213,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# From Fermat to Birch-Swinnerton-Dyer：complete mathematical theory card
+# From Fermat to Birch-Swinnerton-Dyer: complete mathematical theory card
 
 > 中文: **From Fermat to Birch-Swinnerton-Dyer**
 
@@ -248,40 +248,40 @@ In general, if f(x) is a cubic polynomial with coefficients in Z and no repeated
 - **Chinese term:** 有限
 - **Evidence:** PDF p.403-405; confidence `medium`
 
-L(E, s) = (13) ′ means that this product is evaluated The notation over all primes apart from a finite set, which is easy to determine from the polynomial f .
+L(E, s) = (13) ′ means that this product is evaluated The notation over all primes apart from a finite set, which is easy to determine from the polynomial f.
 
 ### D4. finite
 
 - **Chinese term:** 有限
 - **Evidence:** PDF p.403-405; confidence `medium`
 
-The elliptic curve E has infinitely many points over Q if and only if L(E, 1 ) = 0.
+The elliptic curve E has infinitely many points over Q if and only if L(E, 1) = 0.
 
 ### D5. algebraic
 
 - **Chinese term:** 代数
 - **Evidence:** PDF p.403-405; confidence `medium`
 
-Then the complex points of X define a certain subset of C 2 , which we call an algebraic curve .
+Then the complex points of X define a certain subset of C 2, which we call an algebraic curve.
 
 ### D6. curve of genus
 
 - **Chinese term:** genus的曲线
 - **Evidence:** PDF p.403-405; confidence `medium`
 
-In this case we say that X is a curve of genus g .
+In this case we say that X is a curve of genus g.
 
 ### D7. étale cohomology
 
 - **Chinese term:** étale 上同调
 - **Evidence:** PDF p.403-405; confidence `medium`
 
-In modern language, we say that there is a theory applying to general schemes, called étale cohomology , which mimics the theory of cohomology applying to the topology of varieties over C .
+In modern language, we say that there is a theory applying to general schemes, called étale cohomology, which mimics the theory of cohomology applying to the topology of varieties over C.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. definition · PDF p.403 · `high`
 
@@ -305,9 +305,11 @@ $$
 
 ### F3. equation-or-identity · PDF p.403 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 x^{2} + y^{2} =
-$$
+```
 
 - **Source transcription:** `x2+ y2=`
 - **Context:** attached to x2+ y2= 1, the behavior of p -Np(X)
@@ -336,7 +338,7 @@ $$
 ### F6. mathematical-expression · PDF p.403 · `high`
 
 $$
-(mod b).^{5}
+(\operatorname{mod} b).^{5}
 $$
 
 - **Source transcription:** `(mod b).5`
@@ -425,9 +427,11 @@ $$
 
 ### F15. inequality · PDF p.403 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 a_{p}(E) \le 2\sqrt{}p
-$$
+```
 
 - **Source transcription:** `ap(E) ⩽2√p`
 - **Context:** shows that ap(E) ⩽2√p for all but finitely many p.
@@ -466,7 +470,7 @@ $$
 ### F19. equation-or-identity · PDF p.404 · `high`
 
 $$
-L(E, s) =_{p} (1 -a_{p}p^{- s} + p^{1 - 2 s} )^{- 1} .
+L(E, s) =_{p} (1 -a_{p}p^{- s} + p^{1 - 2 s} )^{- 1}.
 $$
 
 - **Source transcription:** `L(E, s) =p(1 -app-s + p1-2s)-1.`
@@ -475,9 +479,11 @@ $$
 
 ### F20. equation-or-identity · PDF p.404 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(x, y) =
-$$
+```
 
 - **Source transcription:** `F(x, y) =`
 - **Context:** solutions of F(x, y) = 0. Then the complex points of X
@@ -515,9 +521,11 @@ $$
 
 ### F24. mathematical-expression · PDF p.404 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 + 2g\sqrt{}p
-$$
+```
 
 - **Source transcription:** `p + 1 + 2g√p`
 - **Context:** primes p, the number of points of X over Fp is at most is widely believed, and supported by many partial results and numerical experiments. We do not have the space here to state the conjecture in full generality.
@@ -525,9 +533,11 @@ $$
 
 ### F25. mathematical-expression · PDF p.404 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 p + 1 -2g\sqrt{}p -d.
-$$
+```
 
 - **Source transcription:** `p + 1 -2g√p -d.`
 - **Context:** primes p, the number of points of X over Fp is at most is widely believed, and supported by many partial results and numerical experiments. We do not have the space here to state the conjecture in full generality.
@@ -545,9 +555,11 @@ $$
 
 ### F27. equation-or-identity · PDF p.405 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 F(x, y) = x^{2} + y^{2} -
-$$
+```
 
 - **Source transcription:** `F(x, y) = x2+ y2-`
 - **Context:** taking the polynomial F(x, y) = x2+ y2-1. In this
@@ -555,9 +567,11 @@ $$
 
 ### F28. equation-or-identity · PDF p.405 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 d = 2:
-$$
+```
 
 - **Source transcription:** `d = 2:`
 - **Context:** case, it turns out that X(C) has g = 0 and d = 2:
@@ -582,15 +596,15 @@ $$
 
 ### T2. Conjecture · PDF p.403-405 · `high`
 
-Fermat’s last theorem (rightly called “Fermat’s conjecture,” since it is almost impossible to imagine that fermat [VI.12] proved it) asserts that the equation A ℓ + B ℓ = C ℓ , where ℓ is an odd prime, has no solutions in positive integers A , B , C .
+Fermat’s last theorem (rightly called “Fermat’s conjecture,” since it is almost impossible to imagine that fermat [VI.12] proved it) asserts that the equation A ℓ + B ℓ = C ℓ, where ℓ is an odd prime, has no solutions in positive integers A, B, C.
 
 ### T3. Theorem · PDF p.403-405 · `high`
 
-In fact, the behavior of the a p is very irregular , as a famous theorem of Mazur shows; not only do the a p fail to vary periodically, even their reductions modulo various primes are irregular!
+In fact, the behavior of the a p is very irregular, as a famous theorem of Mazur shows; not only do the a p fail to vary periodically, even their reductions modulo various primes are irregular!
 
 ### T4. Theorem · PDF p.403-405 · `high`
 
-5 On the other hand—if I may compress a 200-page paper into a slogan—Wiles proved that, when A , B , C is a solution to (11), the reductions mod ℓ of the a p necessarily behaved periodically, contradicting Mazur’s theorem when ℓ> 3.
+5 On the other hand—if I may compress a 200-page paper into a slogan—Wiles proved that, when A, B, C is a solution to (11), the reductions mod ℓ of the a p necessarily behaved periodically, contradicting Mazur’s theorem when ℓ> 3.
 
 ### T5. Theorem · PDF p.403-405 · `high`
 
@@ -598,11 +612,11 @@ The case ℓ = 3 is an old theorem of euler [VI.19].
 
 ### T6. Conjecture · PDF p.403-405 · `high`
 
-This completes the proof of Fermat’s conjecture, and, I hope, bolsters our assertion that the careful study of the values N p (X) is an interesting way to study a variety X !
+This completes the proof of Fermat’s conjecture, and, I hope, bolsters our assertion that the careful study of the values N p (X) is an interesting way to study a variety X!
 
 ### T7. Theorem · PDF p.403-405 · `high`
 
-First of all, if our heuristic N p (E) ∼ p is a good estimate, we might expect that a p (E) is small compared with p ; and, in fact, a theorem of Hasse from the 1930s shows that a p (E) ⩽ 2 √ p for all but finitely many p .
+First of all, if our heuristic N p (E) ∼ p is a good estimate, we might expect that a p (E) is small compared with p; and, in fact, a theorem of Hasse from the 1930s shows that a p (E) ⩽ 2 √ p for all but finitely many p.
 
 ### T8. Theorem · PDF p.403-405 · `high`
 
@@ -610,11 +624,11 @@ The theorem proved by Mazur is stated by him in a very different and much more g
 
 ### T9. Theory statement · PDF p.403-405 · `medium`
 
-This implies that a version of the fact above is true, not only for X A,B , but for any equation of the form y 2 = f(x) , where f is a cubic polynomial without repeated roots.
+This implies that a version of the fact above is true, not only for X A,B, but for any equation of the form y 2 = f(x), where f is a cubic polynomial without repeated roots.
 
 ### T10. Theorem · PDF p.403-405 · `high`
 
-What is much deeper—following from the theorem of Wiles, together with later theorems of Breuil, Conrad, Diamond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s .
+What is much deeper—following from the theorem of Wiles, together with later theorems of Breuil, Conrad, Diamond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s.
 
 ### T11. Conjecture · PDF p.403-405 · `high`
 
@@ -630,7 +644,7 @@ However, the following conjecture would follow from Birch-Swinnerton-Dyer.
 
 ### T14. Conjecture · PDF p.403-405 · `high`
 
-Kolyvagin proved one direction of this conjecture in 1988: that E has finitely many rational points if L(E, 1 ) ≠ 0.
+Kolyvagin proved one direction of this conjecture in 1988: that E has finitely many rational points if L(E, 1) ≠ 0.
 
 ### T15. Theorem · PDF p.403-405 · `high`
 
@@ -658,7 +672,7 @@ We also remark that elliptic curves always have genus 1; so the theorem of Hasse
 
 ### T21. Formula / identity · PDF p.403-405 · `medium`
 
-It was this parametrization that enabled us to determine a simple formula for the size of X( F p ) in this case.
+It was this parametrization that enabled us to determine a simple formula for the size of X(F p) in this case.
 
 
 ## Mathematical concept inventory
@@ -685,7 +699,7 @@ It was this parametrization that enabled us to determine a simple formula for th
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-5-6-holomorphic-functions-bc85223`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 404
-> mond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s .
+> mond, and Taylor—is that we can extend L(E, s) to a holomorphic function [I.3 §5.6] defined for every complex number s.
 
 ### R2. Elliptic Curves (III.21)
 
@@ -701,7 +715,7 @@ It was this parametrization that enabled us to determine a simple formula for th
 - **Graph node:** `concept-l-functions`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 404
-> integers a p . Such a package is given by the L -function [III.47] of the elliptic curve, defined to be the following function of a variable s :
+> integers a p. Such a package is given by the L -function [III.47] of the elliptic curve, defined to be the following function of a variable s :
 
 ### R4. Fermat’s Last Theorem (V.10)
 

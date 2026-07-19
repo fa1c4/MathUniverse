@@ -225,7 +225,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# From Integral Equations to Functional Analysis：complete mathematical theory card
+# From Integral Equations to Functional Analysis: complete mathematical theory card
 
 > 中文: **From Integral Equations to Functional Analysis**
 
@@ -246,7 +246,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.534-535; confidence `medium`
 
-Such functions are called such that square-integrable , and the collection of all of them is denoted L 2 [ 0 , 1 ] .
+Such functions are called such that square-integrable, and the collection of all of them is denoted L 2 [0, 1].
 
 ### D2. Definition 2
 
@@ -258,7 +258,7 @@ Such functions are called such that square-integrable , and the collection of al
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.534 · `high`
 
@@ -272,9 +272,11 @@ $$
 
 ### F2. equation-or-identity · PDF p.534 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 |u(y)|^{2}dy =
-$$
+```
 
 - **Source transcription:** `|u(y)|2dy =`
 - **Context:** From Integral Equations to Functional Analysis |u(y)|2dy < ∞. Such functions are called
@@ -319,15 +321,15 @@ $$
 
 ### T2. Formula / identity · PDF p.534-535 · `medium`
 
-A simple example of a self-adjoint operator is the multiplication operator by a real-valued function m(y) ; this is the operator M defined by the formula (Mu)(y) = m(y)u(y) .
+A simple example of a self-adjoint operator is the multiplication operator by a real-valued function m(y); this is the operator M defined by the formula (Mu)(y) = m(y)u(y).
 
 ### T3. Theorem · PDF p.534-535 · `high`
 
-(The finite-dimensional counterpart to a multiplication operator is a diagonal matrix K , which multiplies the j th component of the vector by the matrix entry k jj .) Hilbert’s spectral theorem for symmetric integral operators tells us that every such operator can be given a particularly nice form: with respect to a suitable “basis” of L 2 [ 0 , 1 ] , namely a basis of eigenfunctions, it will have an infinite diagonal matrix.
+(The finite-dimensional counterpart to a multiplication operator is a diagonal matrix K, which multiplies the j th component of the vector by the matrix entry k jj.) Hilbert’s spectral theorem for symmetric integral operators tells us that every such operator can be given a particularly nice form: with respect to a suitable “basis” of L 2 [0, 1], namely a basis of eigenfunctions, it will have an infinite diagonal matrix.
 
 ### T4. Theory statement · PDF p.534-535 · `medium`
 
-This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y , which implies that u(y) = 0 for every y not | u(y) | 2 d y = 0.
+This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y, which implies that u(y) = 0 for every y not | u(y) | 2 d y = 0.
 
 ### T5. Formula / identity · PDF p.534-535 · `medium`
 
@@ -351,8 +353,8 @@ As a result of this, the spectral theorem for bounded self-adjoint operators is 
 - **Graph node:** `section-article-i-3-some-fundamental-mathematical-definitions-4-3-eigenvalues-and-eigenvectors-49008f3`
 - **Occurrences:** 2
 - **Evidence PDF pages:** 534
-> function u(y) to the function yu(y) . This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for
-> has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y , which implies that u(y) = 0 for every y not
+> function u(y) to the function yu(y). This operator has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for
+> has no eigenvectors [I.3 §4.3], since if λ is an eigenvalue [I.3 §4.3], then we need yu(y) = λu(y) for every y, which implies that u(y) = 0 for every y not
 
 ### R2. Vector Spaces (I.3 §2.3)
 
@@ -368,7 +370,7 @@ As a result of this, the spectral theorem for bounded self-adjoint operators is 
 - **Graph node:** `concept-hilbert-spaces`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 534
-> these operators are best viewed as linear transformations on the hilbert space [III.37] of all functions u(y) | u(y) | 2 d y < ∞ . Such functions are called
+> these operators are best viewed as linear transformations on the hilbert space [III.37] of all functions u(y) | u(y) | 2 d y < ∞. Such functions are called
 
 ### R4. Metric Spaces (III.56)
 
@@ -384,7 +386,7 @@ As a result of this, the spectral theorem for bounded self-adjoint operators is 
 - **Graph node:** `concept-spectrum`
 - **Occurrences:** 1
 - **Evidence PDF pages:** 535
-> To make this statement precise, we need the notion of the spectrum [III.86] of an operator T . This is the set of complex numbers λ for which the operator T - λI
+> To make this statement precise, we need the notion of the spectrum [III.86] of an operator T. This is the set of complex numbers λ for which the operator T - λI
 
 ### R6. Basic Definitions and Examples (IV.12 §1)
 

@@ -203,23 +203,25 @@ formula_confidence:
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. equation-or-identity · PDF p.173 · `high`
 
 $$
-K =_{n = 0} (2(n- +1) 1^{n})_{2} .
+K =_{n = 0} (2(n- +1) 1^{n})_{2}.
 $$
 
-- **原始转写:** `K =n=0(2(n- +1) 1n)2 .`
+- **原始转写:** `K =n=0(2(n- +1) 1n)2.`
 - **英文上下文:** ∞ \sum It is not known whether K is transcendental, so if p is the statement “Catalan’s constant is transcendental,”
 - **转写说明:** clean mathematical typography
 
 ### F2. recurrence · PDF p.173 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 x_{n + 1} = (x^{2}
-$$
+```
 
 - **原始转写:** `xn+1 = (x2`
 - **英文上下文:** such as the recurrence relation xn+1 = (x2
@@ -227,9 +229,11 @@ $$
 
 ### F3. recurrence · PDF p.173 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 +_{n} 2)/2x_{n}
-$$
+```
 
 - **原始转写:** `n+ 2)/2xn`
 - **英文上下文:** be produced. One way to produce them is to give a rule, such as the recurrence relation xn+1 = (x2 (and the initial condition x1 = 2). But another is to make less rigidly determined choices that obey certain
@@ -247,9 +251,11 @@ $$
 
 ### F5. equation-or-identity · PDF p.174 · `low`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 f(x) =
-$$
+```
 
 - **原始转写:** `f(x) =`
 - **英文上下文:** when x < 0 and f(x) = 1 when x ⩾0? For Brouwer,
@@ -268,7 +274,7 @@ $$
 
 **中文导读：** 这是“Intuitionism”条目中的理论陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> PEM is the logical principle that the statement p ∨¬ p (that is, either p or not p ) must always be true, whatever the proposition p may be.
+> PEM is the logical principle that the statement p ∨¬ p (that is, either p or not p) must always be true, whatever the proposition p may be.
 
 ### T3. 定理 · PDF p.172-174 · `high`
 

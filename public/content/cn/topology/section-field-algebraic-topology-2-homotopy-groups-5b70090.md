@@ -188,7 +188,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> If this is the case, we say that they are homotopic .
+> If this is the case, we say that they are homotopic.
 
 ### D2. 基本群
 
@@ -199,7 +199,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> It is this group that we call the fundamental group of X .
+> It is this group that we call the fundamental group of X.
 
 ### D3. winding 数
 
@@ -210,7 +210,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> This integer is known as the winding number .
+> This integer is known as the winding number.
 
 ### D4. 数
 
@@ -221,7 +221,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> For any natural number n , this is defined to be the set of points in R n + 1 at distance 1 from the origin.
+> For any natural number n, this is defined to be the set of points in R n + 1 at distance 1 from the origin.
 
 ### D5. Definition 5
 
@@ -298,7 +298,7 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> (Notice that if we replaced the word “homotopic” with “equal,” we would obtain the definition of a homeomorphism.) When there is a homotopy equivalence from X to Y , we say that X and Y are homotopy equivalent , and also that X and Y have the same homotopy type .
+> (Notice that if we replaced the word “homotopic” with “equal,” we would obtain the definition of a homeomorphism.) When there is a homotopy equivalence from X to Y, we say that X and Y are homotopy equivalent, and also that X and Y have the same homotopy type.
 
 ### D12. homotopy equivalent
 
@@ -309,12 +309,12 @@ formula_confidence:
 
 **原文严谨表述：**
 
-> Indeed, they are all homotopy equivalent to a point: such spaces are called contractible , and one thinks of them as the spaces that have no hole of any sort.
+> Indeed, they are all homotopy equivalent to a point: such spaces are called contractible, and one thinks of them as the spaces that have no hole of any sort.
 
 
 ## 完整公式与数学表达式
 
-公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。
+公式由 PDF 数学字体、上下标位置和版面结构转写为 Markdown LaTeX。每条均保留原始 Unicode 转写、页码和置信度；`low`/`medium` 项应与原页核对。 不完整或混合了正文的公式候选会保留为纯文本来源片段，不再交给数学公式渲染器。
 
 ### F1. mathematical-expression · PDF p.408 · `high`
 
@@ -328,9 +328,11 @@ $$
 
 ### F2. mathematical-expression · PDF p.408 · `high`
 
-$$
+> **格式状态：** 该条目是 PDF 文本层产生的不完整或混合文本片段；现保留为纯文本，不再交给数学公式渲染器。
+
+```text
 \mathbb{R}^{2}\{0}
-$$
+```
 
 - **原始转写:** `R2\{0}`
 - **英文上下文:** other hand, the fundamental group of R2\{0}, the plane
@@ -449,10 +451,10 @@ $$
 ### F14. mathematical-expression · PDF p.410 · `high`
 
 $$
-u^{2} + v^{2} , u^{2} + v^{2}
+u^{2} + v^{2}, u^{2} + v^{2}
 $$
 
-- **原始转写:** `u2+ v2 ,u2+ v2`
+- **原始转写:** `u2+ v2,u2+ v2`
 - **英文上下文:** √ is trivial. The two-dimensional torus S1×S1has funda- (Note that u2+v2is never zero because the origin is not
 - **转写说明:** clean mathematical typography
 
@@ -521,25 +523,25 @@ $$
 
 **中文导读：** 这是“同伦群”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Next, a homotopy equivalence from a space X to a space Y is a continuous map f : X → Y such that there is another continuous map g : Y → X with the property that the composition g ◦ f : X → X is homotopic to the identity map on X , and f ◦ g : Y → Y is homotopic to the identity map on Y .
+> Next, a homotopy equivalence from a space X to a space Y is a continuous map f : X → Y such that there is another continuous map g : Y → X with the property that the composition g ◦ f : X → X is homotopic to the identity map on X, and f ◦ g : Y → Y is homotopic to the identity map on Y.
 
 ### T5. 公式性陈述 · PDF p.408-410 · `medium`
 
 **中文导读：** 这是“同伦群”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> Let g : Y → X be the map that takes (u, v) to v u √ √ u 2 + v 2 , . u 2 + v 2 (Note that u 2 + v 2 is never zero because the origin is not contained in Y .) Then g ◦ f is easily seen to equal the identity on the unit circle, so it is certainly homotopic to the identity.
+> Let g : Y → X be the map that takes (u, v) to v u √ √ u 2 + v 2,. u 2 + v 2 (Note that u 2 + v 2 is never zero because the origin is not contained in Y.) Then g ◦ f is easily seen to equal the identity on the unit circle, so it is certainly homotopic to the identity.
 
 ### T6. 公式性陈述 · PDF p.408-410 · `medium`
 
 **中文导读：** 这是“同伦群”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> As for f ◦ g , it is given by the same formula as g itself.
+> As for f ◦ g, it is given by the same formula as g itself.
 
 ### T7. 公式性陈述 · PDF p.408-410 · `medium`
 
 **中文导读：** 这是“同伦群”条目中的公式性陈述。为避免自动翻译改变逻辑量词、条件或公式，以下保留原文完整陈述。
 
-> It is not hard to show that this map is homotopic to the identity on Y .
+> It is not hard to show that this map is homotopic to the identity on Y.
 
 
 ## 数学概念清单

@@ -24,19 +24,14 @@ objects:
 - law
 - cuts
 - Cours d’Analyse
-- Cours d’Analyse de l’École Royale Poly-
-- 'technique: Première Partie—Analyse Algébrique'
-- A History of Analy-
-- sis
+- 'Cours d’Analyse de l’École Royale Poly technique: Première Partie—Analyse Algébrique'
+- A History of Analysis
 - Historia Mathematica
 - A History of Analysis
 - Königlichen
 - Gesellschaft der Wissenschaften zu Göttingen
-- Gesam-
-- melte Mathematische Werke und Wissenschaftliche Nach-
-- lass und Nachträge
-- Einleitung in die Theorie der Ana-
-- 'lytischen Functionen: Vorlesung Berlin 1878'
+- Gesammelte Mathematische Werke und Wissenschaftliche Nachlass und Nachträge
+- 'Einleitung in die Theorie der Ana lytischen Functionen: Vorlesung Berlin 1878'
 key_ideas: []
 questions:
 - How do local and global geometry interact?
@@ -66,19 +61,14 @@ keywords:
 - law
 - cuts
 - Cours d’Analyse
-- Cours d’Analyse de l’École Royale Poly-
-- 'technique: Première Partie—Analyse Algébrique'
-- A History of Analy-
-- sis
+- 'Cours d’Analyse de l’École Royale Poly technique: Première Partie—Analyse Algébrique'
+- A History of Analysis
 - Historia Mathematica
 - A History of Analysis
 - Königlichen
 - Gesellschaft der Wissenschaften zu Göttingen
-- Gesam-
-- melte Mathematische Werke und Wissenschaftliche Nach-
-- lass und Nachträge
-- Einleitung in die Theorie der Ana-
-- 'lytischen Functionen: Vorlesung Berlin 1878'
+- Gesammelte Mathematische Werke und Wissenschaftliche Nachlass und Nachträge
+- 'Einleitung in die Theorie der Ana lytischen Functionen: Vorlesung Berlin 1878'
 source_synopsis_en: ''
 outline: []
 parent: section-article-ii-5-the-development-of-rigor-in-mathematical-analysi-4-weierstrass-and-his-school-68ab4ca
@@ -206,7 +196,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# The Aftermath of Weierstrass and Riemann：complete mathematical theory card
+# The Aftermath of Weierstrass and Riemann: complete mathematical theory card
 
 > 中文: **The Aftermath of Weierstrass and Riemann**
 
@@ -232,7 +222,7 @@ Real-valued functions of one real variable are defined as sets of ordered pairs 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.150 · `high`
 
@@ -249,7 +239,7 @@ $$
 
 ### T1. Theory statement · PDF p.150-152 · `high`
 
-(This idea is also Dedekind’s.) He then showed that the rational numbers satisfy a trichotomy law .
+(This idea is also Dedekind’s.) He then showed that the rational numbers satisfy a trichotomy law.
 
 
 ## Mathematical concept inventory

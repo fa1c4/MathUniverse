@@ -109,7 +109,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Creating New Structures Out of Old Ones：complete mathematical theory card
+# Creating New Structures Out of Old Ones: complete mathematical theory card
 
 > 中文: **Creating New Structures Out of Old Ones**
 
@@ -130,18 +130,20 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** Definition 1
 - **Evidence:** PDF p.45-46; confidence `high`
 
-For instance, the group Z 2 , which consists of all pairs of integers (x, y) , with addition defined by the obvious rule (x, y) + (x ′ , y ′ ) = (x + x ′ , y + y ′ ) , is a “product” of two copies of the group Z .
+For instance, the group Z 2, which consists of all pairs of integers (x, y), with addition defined by the obvious rule (x, y) + (x ′, y ′) = (x + x ′, y + y ′), is a “product” of two copies of the group Z.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. equation-or-identity · PDF p.46 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 (x, y) + (x^{′}, y^{′}) =
-$$
+```
 
 - **Source transcription:** `(x, y) + (x′, y′) =`
 - **Context:** which consists of all pairs of integers (x, y), with addiing substructures abound in analysis and geometry as well. For example, the plane R2is not a particularly (x + x′, y + y′), is a “product” of two copies of the
@@ -150,7 +152,7 @@ $$
 ### F2. mathematical-expression · PDF p.46 · `high`
 
 $$
-(x + x^{′}, y + y^{′})
+(x + x^{\\text{prime}}, y + y^{\\text{prime}})
 $$
 
 - **Source transcription:** `(x + x′, y + y′)`

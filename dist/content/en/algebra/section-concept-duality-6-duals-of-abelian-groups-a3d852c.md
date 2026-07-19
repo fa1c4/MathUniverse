@@ -22,8 +22,7 @@ objects:
 - dual group
 - intersection number
 - Poincaré duality
-- Pon-
-- cohomology
+- Poncohomology
 - tryagin duality
 - boundary map
 - coboundary map
@@ -56,8 +55,7 @@ keywords:
 - dual group
 - intersection number
 - Poincaré duality
-- Pon-
-- cohomology
+- Poncohomology
 - tryagin duality
 - boundary map
 - coboundary map
@@ -172,7 +170,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Duals of Abelian Groups：complete mathematical theory card
+# Duals of Abelian Groups: complete mathematical theory card
 
 > 中文: **Duals of Abelian Groups**
 
@@ -193,19 +191,19 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** tryagin 对偶性
 - **Evidence:** PDF p.212; confidence `high`
 
-This form of duality between groups is called Pontryagin duality .
+This form of duality between groups is called Pontryagin duality.
 
 ### D2. character
 
 - **Chinese term:** character
 - **Evidence:** PDF p.212; confidence `high`
 
-Note that there is an easily defined pairing between G and ˆ G : given an element g ∈ G and a character ψ ∈ ˆ G , we define ⟨ g, ψ ⟩ to be ψ(g) .
+Note that there is an easily defined pairing between G and ˆ G : given an element g ∈ G and a character ψ ∈ ˆ G, we define ⟨ g, ψ ⟩ to be ψ(g).
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. mathematical-expression · PDF p.212 · `medium`
 
@@ -309,9 +307,11 @@ $$
 
 ### F11. mathematical-expression · PDF p.212 · `high`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 g\in G \psi \in ^
-$$
+```
 
 - **Source transcription:** `g∈Gψ∈^`
 - **Context:** |G|-1 homology group Hi(X) to the homology group Hi(Y), and also to a homomorphism from the cohomology pairing between a complex hilbert space [III.37] of
@@ -359,9 +359,11 @@ $$
 
 ### F16. equation-or-identity · PDF p.212 · `low`
 
-$$
+> **Formatting status:** The PDF text layer produced an incomplete or mixed-text fragment. It is preserved as plain text and is not sent to the math renderer.
+
+```text
 f(n)^ =
-$$
+```
 
 - **Source transcription:** `f(n)^ =`
 - **Context:** instance, the article on differential forms [III.16] disf(eiθ)e-inθdθ. 2π cusses a pairing, and hence a duality, between k-forms
@@ -370,7 +372,7 @@ $$
 ### F17. mathematical-expression · PDF p.212 · `high`
 
 $$
-f(e^{i \theta} )e^{- i n\theta} d\theta .
+f(e^{i \theta} )e^{- i n\theta} d\theta.
 $$
 
 - **Source transcription:** `f(eiθ)e-inθdθ.`
@@ -382,7 +384,7 @@ $$
 
 ### T1. Formula / identity · PDF p.212 · `medium`
 
-Given a function in the Hilbert space L 2 ( T ) , its Fourier transform is the function f ˆ ∈ ℓ 2 ( Z ) that is defined by the formula 2 π f( e i θ ) e - i nθ d θ. f(n) ˆ = 2 π The Fourier transform, which can be defined similarly for functions on other Abelian groups, is immensely useful in many areas of mathematics.
+Given a function in the Hilbert space L 2 (T), its Fourier transform is the function f ˆ ∈ ℓ 2 (Z) that is defined by the formula 2 π f(e i θ) e - i nθ d θ. f(n) ˆ = 2 π The Fourier transform, which can be defined similarly for functions on other Abelian groups, is immensely useful in many areas of mathematics.
 
 
 ## Mathematical concept inventory

@@ -108,7 +108,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Introduction：complete mathematical theory card
+# Introduction: complete mathematical theory card
 
 > 中文: **Introduction**
 
@@ -129,7 +129,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** diversifiable
 - **Evidence:** PDF p.937-938; confidence `high`
 
-(A risk that can be canceled out by other risks that have a tendency to move in the opposite direction is called diversifiable .) The control of risk becomes particularly important when dealing with portfolios of derivatives, which are often of zero value initially but which can very quickly change value.
+(A risk that can be canceled out by other risks that have a tendency to move in the opposite direction is called diversifiable.) The control of risk becomes particularly important when dealing with portfolios of derivatives, which are often of zero value initially but which can very quickly change value.
 
 
 ## Formulae and mathematical expressions

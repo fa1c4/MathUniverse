@@ -156,7 +156,7 @@ This is an original structural synopsis based on the source hierarchy, page coor
 
 <!-- MATH-CONTENT:START -->
 
-# Bayesian Analysis：complete mathematical theory card
+# Bayesian Analysis: complete mathematical theory card
 
 > 中文: **贝叶斯分析**
 
@@ -177,17 +177,17 @@ This is an original structural synopsis based on the source hierarchy, page coor
 - **Chinese term:** given B的概率
 - **Evidence:** PDF p.182-183; confidence `high`
 
-In general, the probability of A given B is defined to be the probability of A and B divided by the probability of B .
+In general, the probability of A given B is defined to be the probability of A and B divided by the probability of B.
 
 
 ## Formulae and mathematical expressions
 
-Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page.
+Formulae are transcribed from the PDF math fonts, script positions, and layout into Markdown LaTeX. Each item retains its Unicode source transcription, page, and confidence; `low` and `medium` items should be checked against the source page. Formula candidates that are incomplete or contain mixed prose are retained as plain-text source fragments instead of being sent to the math renderer.
 
 ### F1. probability · PDF p.182 · `high`
 
 $$
-P[A|B] =P[AP[B] ∧B]
+P[A|B] =P[AP[B] \land B]
 $$
 
 - **Source transcription:** `P[A|B] =P[AP[B] ∧B]`
@@ -201,7 +201,7 @@ P[A|B] P[B] = P[B|A] P[A],
 $$
 
 - **Source transcription:** `P[A|B] P[B] = P[B|A] P[A],`
-- **Context:** . P[B] P[A|B] =P[B|A] P[A] ,
+- **Context:**. P[B] P[A|B] =P[B|A] P[A],
 - **Transcription note:** clean mathematical typography
 
 ### F3. equation-or-identity · PDF p.182 · `high`
@@ -211,7 +211,7 @@ P[A|B] =P[B|PA][B] P[A]
 $$
 
 - **Source transcription:** `P[A|B] =P[B|PA][B] P[A]`
-- **Context:** P[B] P[A|B] P[B] = P[B|A] P[A], P[H3|C = n]P[C = n] .
+- **Context:** P[B] P[A|B] P[B] = P[B|A] P[A], P[H3|C = n]P[C = n].
 - **Transcription note:** clean mathematical typography
 
 ### F4. equation-or-identity · PDF p.182 · `high`
@@ -221,7 +221,7 @@ P[H_{3}|C = n]P[CP[H =_{3} n]]
 $$
 
 - **Source transcription:** `P[H3|C = n]P[CP[H =3 n]]`
-- **Context:** , P[B]
+- **Context:**, P[B]
 - **Transcription note:** clean mathematical typography
 
 ### F5. equation-or-identity · PDF p.183 · `high`
@@ -249,7 +249,7 @@ $$
 
 ### T1. Theorem · PDF p.182-183 · `high`
 
-Dividing through by P [B] we obtain Bayes’s theorem : P [A | B] = P [B | A] P [A] , P [B] which expresses the conditional probability of A given B in terms of the conditional probability of B given A .
+Dividing through by P [B] we obtain Bayes’s theorem : P [A | B] = P [B | A] P [A], P [B] which expresses the conditional probability of A given B in terms of the conditional probability of B given A.
 
 ### T2. Theorem · PDF p.182-183 · `high`
 
@@ -257,7 +257,7 @@ Here, Bayes’s theorem can make a significant contribution.
 
 ### T3. Theorem · PDF p.182-183 · `high`
 
-Bayes’s theorem tells us that it is P [H 3 | C = n] P [C = n] .
+Bayes’s theorem tells us that it is P [H 3 | C = n] P [C = n].
 
 ### T4. Theorem · PDF p.182-183 · `high`
 

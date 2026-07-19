@@ -82,7 +82,7 @@ relations:
 
 ### PDF p.218 / book p.195
 
-> (3′) R3×(0,∞) i=1 ∂xi ω(x, t) = curl(u(x, t)) More precisely, given any smooth functions u(x, t) and = ∂u2 -∂u3 , ∂u3 -∂u1 , ∂u1 -∂u2 (5) p(x, t), equations (2) and (3) hold if and only if (2′) ∂x3 ∂x2 ∂x1 ∂x3 ∂x2 ∂x1 and (3′) are satisfied for arbitrary smooth functions grows so large as t →T that the integral θ1(x, t), θ2(x, t), θ3(x, t), and ϕ(x, t) that vanish T outside a compact subset of R3 × (0, ∞). max |ω(x, t)| dt 0 x∈R3 We call θ1, θ2, θ3, and φ test functions, and we diverges.
+> (3′) R3×(0,∞) i=1 ∂xi ω(x, t) = curl(u(x, t)) More precisely, given any smooth functions u(x, t) and = ∂u2 -∂u3, ∂u3 -∂u1, ∂u1 -∂u2 (5) p(x, t), equations (2) and (3) hold if and only if (2′) ∂x3 ∂x2 ∂x1 ∂x3 ∂x2 ∂x1 and (3′) are satisfied for arbitrary smooth functions grows so large as t →T that the integral θ1(x, t), θ2(x, t), θ3(x, t), and ϕ(x, t) that vanish T outside a compact subset of R3 × (0, ∞). max |ω(x, t)| dt 0 x∈R3 We call θ1, θ2, θ3, and φ test functions, and we diverges.
 
 ## 关联知识卡
 
